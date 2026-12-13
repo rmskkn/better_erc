@@ -4,6 +4,7 @@ Feature tracker: [FEATURES.md](FEATURES.md). Changes: [CHANGELOG.md](CHANGELOG.m
 under `[Unreleased]`; work commits never touch the version, `tpm land` writes it. The check catalogue (IDs like `I2C-3`) lives in
 this repo: [docs/checks.md](docs/checks.md), with a condensed [schematic review checklist](docs/review-checklist.md)
 alongside it. New checks go there first, then into FEATURES.md when code exists.
+Agent skills for using berc and changing this repo live in [.agents/skills](.agents/skills) (`.claude/skills` links there).
 
 ## Commands
 
@@ -21,6 +22,7 @@ just logo              # export assets/logo/logo.typ to SVG and PNG (typst, Imag
 just netlist-fixtures  # re-export the per-KiCad-version netlist fixtures with kicad-cli 8, 9, 10 (podman)
 just kicad-fixtures    # re-export erc_kicad's differential-test fixtures with kicad-cli 8, 9, 10 (podman)
 just footprint-fixture # place the footprint test's library footprints on a board again with KiCad 10 (podman)
-just install           # cargo install the better_erc app and the berc CLI
+just install           # cargo install the better_erc app and the berc CLI (runs just skills first)
+just skills            # link .agents/skills into ~/.agents/skills, ~/.claude/skills and ~/.hermes/skills
 just deploy            # this PC up to main: pull --ff-only (refuses on local changes), install, check it is on PATH
 ```

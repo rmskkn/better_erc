@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- Agent skills in `.agents/skills` for running berc, drawing sheets, parts and footprints, board tools and developing better_erc; `AGENTS.md` and `.claude/skills` link to them, and `just skills` (run by `just install`) links them into `~/.agents`, `~/.claude` and `~/.hermes`.
+
 ## [0.6.9] - 2026-12-12
 
 ### Added
