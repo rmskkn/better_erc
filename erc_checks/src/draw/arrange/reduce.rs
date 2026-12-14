@@ -341,7 +341,7 @@ fn bus_members(scene: &Scene) -> BTreeSet<String> {
         .flat_map(|s| s.pins.iter().map(|p| p.name.as_str()));
     labels
         .chain(pins)
-        .flat_map(super::bundle::members)
+        .flat_map(|l| super::bundle::members(l, &g.bus_aliases))
         .collect()
 }
 

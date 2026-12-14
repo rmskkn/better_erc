@@ -472,7 +472,13 @@ pub fn read(
         aliases: &aliases,
     });
     let mut board = assemble(&sch, &names, &insts, &syms, &conn, &project, &mut notes);
-    board.geometry = Some(geometry(&fonts, geom, &names, &insts, &syms));
+    let mut drawn = geometry(&fonts, geom, &names, &insts, &syms);
+    let mut sorted: Vec<(String, Vec<String>)> = aliases.into_iter().collect();
+    sorted.sort_unstable();
+    for sheet in &mut drawn.sheets {
+        sheet.bus_aliases.clone_from(&sorted);
+    }
+    board.geometry = Some(drawn);
     for family in fonts.missing() {
         notes.missing(
             &format!("font {family}"),

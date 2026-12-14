@@ -112,3 +112,28 @@ pub(super) fn places(plan: &SheetPlan, blocks: &[usize], ports: bool) -> String 
 }
 
 inventory::submit!(Registered(&Draw39));
+
+#[cfg(test)]
+mod tests {
+    /// The sheet's nets on a bus named by a bus alias are a bus already
+    #[test]
+    fn a_bus_alias_counts_as_the_bus() {
+        let path = concat!(
+            env!("CARGO_MANIFEST_DIR"),
+            "/../test_schematics/sources/draw-39_bundle_as_labels.kicad_sch"
+        );
+        let sheet = std::fs::read_to_string(path).expect("the test schematic is in the repo");
+        let plain = crate::testing::fingerprints_of(&super::Draw39, &sheet);
+        assert_eq!(plain, ["DRAW-39:item bus D[0..3]|sheet /"]);
+        let bus = "(bus_alias \"DATA\" (members \"D[0..3]\"))\n\
+             (bus (pts (xy 20.32 180.34) (xy 40.64 180.34)) (stroke (width 0) (type default)) \
+             (uuid \"d3900000-0000-4000-8000-0000000009a0\"))\n\
+             (label \"{DATA}\" (at 20.32 180.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) \
+             (uuid \"d3900000-0000-4000-8000-0000000009a1\"))\n(wire";
+        let named = sheet.replacen("(wire", bus, 1);
+        assert_eq!(
+            crate::testing::fingerprints_of(&super::Draw39, &named),
+            Vec::<String>::new()
+        );
+    }
+}

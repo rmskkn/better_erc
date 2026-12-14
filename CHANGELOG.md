@@ -20,6 +20,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - KiCad import: a bus member that passes through a sheet from bus to bus without a wire stays one net.
 - `berc place-fields` works on a project that places one sheet twice; it stopped with a panic.
 - `DRAW-9`, `DRAW-34`: a bus may meet its own label and the sheet pin it ends on, as a wire may.
+- `DRAW-39`: nets on a bus named by a bus alias count as bused.
+- `berc place-fields`: fields keep off no-connect flags.
 
 ## [0.7.0] - 2026-12-14
 

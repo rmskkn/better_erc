@@ -265,16 +265,25 @@ pub(super) fn bus_name(names: &[&str]) -> String {
 }
 
 /// The nets a bus label or a bus sheet pin carries: `D[0..7]` is `D0` to `D7`, `{SDA SCL}` and `I2C{SDA SCL}` are
-/// `SDA` and `SCL` (and `I2C.SDA`, `I2C.SCL`); empty for a net's own name
-pub(super) fn members(label: &str) -> Vec<String> {
+/// `SDA` and `SCL` (and `I2C.SDA`, `I2C.SCL`), a group member naming one of `aliases` stands for that alias's
+/// members; empty for a net's own name
+pub(super) fn members(label: &str, aliases: &[(String, Vec<String>)]) -> Vec<String> {
     if let Some(open) = group_open(label) {
         let Some(body) = label[open + 1..].strip_suffix('}') else {
             return Vec::new();
         };
         let prefix = &label[..open];
         let mut out = Vec::new();
-        for m in body.split_whitespace() {
-            let inner = members(m);
+        let alias = |m: &str| aliases.iter().find(|(name, _)| name == m);
+        let words = body.split_whitespace().flat_map(|m| {
+            alias(m).map_or_else(
+                || vec![m],
+                |(_, of)| of.iter().map(String::as_str).collect(),
+            )
+        });
+        for m in words {
+            // An alias's member is a net or a vector, never another alias
+            let inner = members(m, &[]);
             let names = if inner.is_empty() {
                 vec![m.to_owned()]
             } else {
@@ -441,10 +450,16 @@ mod tests {
 
     #[test]
     fn bus_members() {
-        assert_eq!(members("D[0..2]"), ["D0", "D1", "D2"]);
-        assert_eq!(members("{SDA SCL}"), ["SDA", "SCL"]);
-        assert_eq!(members("I2C{SDA}"), ["I2C.SDA", "SDA"]);
-        assert!(members("~{RESET}").is_empty());
-        assert!(members("XS0").is_empty());
+        assert_eq!(members("D[0..2]", &[]), ["D0", "D1", "D2"]);
+        assert_eq!(members("{SDA SCL}", &[]), ["SDA", "SCL"]);
+        assert_eq!(members("I2C{SDA}", &[]), ["I2C.SDA", "SDA"]);
+        assert!(members("~{RESET}", &[]).is_empty());
+        assert!(members("XS0", &[]).is_empty());
+        let aliases = [(
+            "PAIR".to_owned(),
+            vec!["D[0..1]".to_owned(), "EN".to_owned()],
+        )];
+        assert_eq!(members("{PAIR CLK}", &aliases), ["D0", "D1", "EN", "CLK"]);
+        assert_eq!(members("A{PAIR}", &aliases)[..2], ["A.D0", "D0"]);
     }
 }

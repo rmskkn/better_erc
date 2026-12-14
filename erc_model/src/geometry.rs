@@ -315,4 +315,7 @@ pub struct SheetGeometry {
     pub graphics: Vec<DrawnGraphic>,
     pub sheets: Vec<DrawnSheet>,
     pub groups: Vec<DrawnGroup>,
+    /// The bus aliases its bus labels may name, sorted by name, with their members
+    #[serde(default)]
+    pub bus_aliases: Vec<(String, Vec<String>)>,
 }
