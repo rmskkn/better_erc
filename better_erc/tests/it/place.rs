@@ -791,6 +791,24 @@ fn test_point_fields_go_right() {
 }
 
 /// The plans of `file`'s symbols after a run with `config`: reference and the fields hidden
+/// Fields keep off a no-connect flag as they keep off a wire
+#[test]
+fn fields_keep_off_no_connect_flags() {
+    let dir = scratch("place_fields_no_connect");
+    let file = dir.join("tp.kicad_sch");
+    let flags: String = (0..4)
+        .map(|i| {
+            let y = 45.72 + 2.54 * f64::from(i);
+            format!("(no_connect (at 106.68 {y:.2}) (uuid \"c1000000-0000-4000-8000-00000000000{i}\"))\n")
+        })
+        .collect();
+    let end = "(sheet_instances";
+    std::fs::write(&file, test_point().replace(end, &format!("{flags}{end}"))).unwrap();
+    let placed = place(&file, &PlaceOptions::default()).unwrap();
+    let sides: Vec<_> = placed.plan.symbols.iter().map(|s| s.side).collect();
+    assert!(!sides.contains(&Some(Side::Right)), "{:?}", placed.plan);
+}
+
 fn hidden_by_place(name: &str, text: &str, config: Config) -> Vec<(String, Vec<String>)> {
     let file = scratch(name).join("defaults.kicad_sch");
     std::fs::write(&file, text).unwrap();

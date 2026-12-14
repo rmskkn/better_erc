@@ -493,6 +493,25 @@ impl Board<'_, '_> {
     }
 }
 
+/// A no-connect flag at `at` as a thing in the way of fields: KiCad draws a cross of this half width
+fn no_connect(at: Pt) -> Item {
+    const HALF: i64 = 609_600;
+    Item {
+        kind: K::Pin,
+        name: "no-connect flag".to_owned(),
+        rect: Rect::of(
+            Pt::new(at.x - HALF, at.y - HALF),
+            Pt::new(at.x + HALF, at.y + HALF),
+        ),
+        shapes: Vec::new(),
+        text: None,
+        owner: None,
+        tie: None,
+        uuid: String::new(),
+        line: None,
+    }
+}
+
 /// How many times the placer goes over a sheet: a symbol whose fields found no room may find it once its
 /// neighbours' fields have moved
 const PASSES_MAX: usize = 3;
@@ -508,10 +527,12 @@ fn plan_scene(
     let (w, h) = g.paper_size;
     let frame = (w > 2 * FRAME && h > 2 * FRAME)
         .then(|| Rect::of(Pt::new(FRAME, FRAME), Pt::new(w - FRAME, h - FRAME)));
+    let mut items = scene.items.clone();
+    items.extend(g.no_connects.iter().map(|p| no_connect(*p)));
     let mut board = Board {
         scene,
-        items: scene.items.clone(),
-        gone: vec![false; scene.items.len()],
+        gone: vec![false; items.len()],
+        items,
         pending: vec![false; g.symbols.len()],
         margins,
         style,
