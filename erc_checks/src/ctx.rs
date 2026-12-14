@@ -624,7 +624,7 @@ impl<'a> Ctx<'a> {
     /// `DRAW-58` report from
     pub fn arranged(&self) -> &[crate::draw::arrange::SheetPlan] {
         self.arranged
-            .get_or_init(|| crate::draw::arrange::arrange(self, None))
+            .get_or_init(|| crate::draw::arrange::checked(self))
     }
 
     /// The real components of the board, fitted or not

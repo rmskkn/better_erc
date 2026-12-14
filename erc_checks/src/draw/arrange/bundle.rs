@@ -375,6 +375,7 @@ mod tests {
             places_max: 4,
             bus_members: 3,
             starts: 1,
+            routed: 1,
             passes: 0,
             parts_max: 3,
             pins_max: 4,

@@ -20,6 +20,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Changed
 
 - DRAW-39 reports a bus only of related names: an index, a shared prefix or suffix, or one interface (DRAW-39).
+- `berc arrange` keeps blocks on the page and clear of wires, routes buses as one line, and labels its preview (TOOL-22).
 
 ## [0.6.9] - 2026-12-12
 

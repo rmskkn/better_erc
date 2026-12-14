@@ -3,6 +3,7 @@
 //! against the columns and a page overflow cost a little. Each start is improved by moving one block at a time
 //! to the column (or a new column) that lowers the estimate most.
 
+use super::ports::{self, Area, Buses};
 use super::{Block, Flow, Settings, SheetNet};
 use erc_model::geometry::Dir;
 use erc_model::geometry::Rect;
@@ -12,13 +13,13 @@ use std::collections::{BTreeMap, BTreeSet, VecDeque};
 const BACKWARD: f64 = 0.1;
 /// Cost of a wire that leaves a fixed pin up or down to reach a neighbour column
 const TURNED: f64 = 0.3;
-/// Cost per share of the page a placement runs over
-const OVERFLOW: f64 = 2.0;
-/// The room between blocks the estimate allows, in nanometres: 10 mm across a column, 25.4 mm between columns
-const GAP_ROW: i64 = 10_000_000;
-const GAP_COLUMN: i64 = 25_400_000;
-/// The page's margin no block is placed in: 15 mm
-pub(super) const MARGIN: i64 = 15_000_000;
+/// Cost per share of the page a placement runs over, past `UNFIT`
+const OVERFLOW: f64 = 20.0;
+/// Cost of a placement that runs over the usable area at all: more than any sheet's joins, so a placement that fits
+/// comes first whatever it wires
+pub(super) const UNFIT: f64 = 10_000.0;
+/// The column of a block with no net to another block: it takes no column
+pub(super) const APART: usize = usize::MAX;
 
 /// What the estimate needs of a net: its blocks, the sides each block's pins on it face, and its drivers and readers
 pub(super) struct Ends {
@@ -94,11 +95,11 @@ pub(super) struct Graph<'b> {
     pub partners: Vec<Vec<usize>>,
     /// Each block's box as placed ([`super::ports::sized`])
     pub sizes: Vec<Rect>,
-    pub page: (i64, i64),
+    pub area: Area,
 }
 
 impl<'b> Graph<'b> {
-    pub fn new(blocks: &'b [Block], nets: &[SheetNet], page: (i64, i64)) -> Graph<'b> {
+    pub fn new(blocks: &'b [Block], nets: &[SheetNet], buses: &Buses, area: Area) -> Graph<'b> {
         let ends = ends(blocks, nets);
         let mut partners: Vec<BTreeSet<usize>> = vec![BTreeSet::new(); blocks.len()];
         for e in &ends {
@@ -113,8 +114,8 @@ impl<'b> Graph<'b> {
                 .into_iter()
                 .map(|p| p.into_iter().collect())
                 .collect(),
-            sizes: super::ports::sized(blocks, nets),
-            page,
+            sizes: super::ports::sized(blocks, nets, buses),
+            area,
         }
     }
 }
@@ -127,15 +128,24 @@ pub(super) struct Layout {
 }
 
 impl Layout {
-    /// The layout of these columns per block, with empty columns dropped and each column ordered
+    /// The layout of these columns per block, with empty columns dropped and each column ordered; a block with no
+    /// net to another block takes no column
     pub fn of(col: &[usize], g: &Graph) -> Layout {
-        let used: BTreeSet<usize> = col.iter().copied().collect();
+        let linked = |b: usize| !g.partners[b].is_empty();
+        let used: BTreeSet<usize> = (0..col.len())
+            .filter(|b| linked(*b))
+            .map(|b| col[b])
+            .collect();
         let renumber: BTreeMap<usize, usize> =
             used.iter().enumerate().map(|(i, c)| (*c, i)).collect();
-        let col: Vec<usize> = col.iter().map(|c| renumber[c]).collect();
+        let col: Vec<usize> = (0..col.len())
+            .map(|b| if linked(b) { renumber[&col[b]] } else { APART })
+            .collect();
         let mut columns = vec![Vec::new(); used.len()];
         for (b, c) in col.iter().enumerate() {
-            columns[*c].push(b);
+            if *c != APART {
+                columns[*c].push(b);
+            }
         }
         for c in &mut columns {
             c.sort_by_key(|b| (g.blocks[*b].rect.center().y, *b));
@@ -276,22 +286,37 @@ pub(super) fn rest(l: &Layout, g: &Graph) -> f64 {
                 .any(|o| e.ins.iter().any(|i| l.col[*o] > l.col[*i]))
         })
         .count();
-    BACKWARD * backward as f64 + OVERFLOW * overflow(l, &g.sizes, g.page)
+    let over = overflow(l, &g.sizes, &g.area);
+    let unfit = if over > 0.0 {
+        UNFIT + OVERFLOW * over
+    } else {
+        0.0
+    };
+    BACKWARD * backward as f64 + unfit
 }
 
-/// How far a placement runs over the page, as a share of it: across, plus the tallest column down
-fn overflow(l: &Layout, sizes: &[Rect], page: (i64, i64)) -> f64 {
-    let room_x = (page.0 - 2 * MARGIN).max(1) as f64;
-    let room_y = (page.1 - 2 * MARGIN).max(1) as f64;
-    let mut width = 0;
-    let mut tallest = 0;
+/// How far a placement runs over the usable area, as a share of it: across, plus the column that runs furthest
+/// down, stacked as tight as the placement may stack it
+fn overflow(l: &Layout, sizes: &[Rect], area: &Area) -> f64 {
+    let room_x = area.frame.width().max(1) as f64;
+    let room_y = area.frame.height().max(1) as f64;
+    let mut x = area.frame.min.x + ports::EDGE + ports::CLEAR;
+    let mut down: f64 = 0.0;
     for c in &l.columns {
-        width += c.iter().map(|b| sizes[*b].width()).max().unwrap_or(0);
-        let h: i64 = c.iter().map(|b| sizes[*b].height() + GAP_ROW).sum();
-        tallest = tallest.max(h - GAP_ROW);
+        let width = c.iter().map(|b| sizes[*b].width()).max().unwrap_or(0);
+        let h: i64 = c
+            .iter()
+            .map(|b| sizes[*b].height() + ports::GAP_TIGHT)
+            .sum::<i64>()
+            - ports::GAP_TIGHT;
+        let top = area.frame.min.y + ports::EDGE + ports::CLEAR + ports::NAME_BAND;
+        let floor = area.floor(x - ports::CLEAR, x + width + ports::CLEAR) - ports::CLEAR;
+        down = down.max((top + h - floor) as f64 / room_y);
+        x += width + ports::GAP_COLUMN;
     }
-    width += GAP_COLUMN * (l.columns.len() as i64 - 1).max(0);
-    (width as f64 / room_x - 1.0).max(0.0) + (tallest as f64 / room_y - 1.0).max(0.0)
+    let across =
+        (x - ports::GAP_COLUMN + ports::CLEAR + ports::EDGE - area.frame.max.x) as f64 / room_x;
+    across.max(0.0) + down.max(0.0)
 }
 
 /// A named start for the placement search
@@ -457,6 +482,9 @@ pub(super) fn improve(start: &[usize], g: &Graph, s: &Settings) -> (Layout, f64)
     for _ in 0..s.passes {
         let mut moved = false;
         for b in 0..g.blocks.len() {
+            if best.col[b] == APART {
+                continue;
+            }
             // Slot 2k + 1 is column k; slot 2k a new column left of it
             let slots = 2 * best.columns.len() + 1;
             let mut pick: Option<(f64, Layout)> = None;
@@ -468,7 +496,12 @@ pub(super) fn improve(start: &[usize], g: &Graph, s: &Settings) -> (Layout, f64)
                     .col
                     .iter()
                     .enumerate()
-                    .map(|(i, c)| if i == b { slot } else { 2 * c + 1 })
+                    // A block apart keeps no column: `Layout::of` sets it apart again
+                    .map(|(i, c)| match *c {
+                        _ if i == b => slot,
+                        APART => 0,
+                        c => 2 * c + 1,
+                    })
                     .collect();
                 let l = Layout::of(&col, g);
                 let c = estimate(&l, g);

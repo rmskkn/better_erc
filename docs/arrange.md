@@ -8,8 +8,9 @@ Point it at a project or a schematic:
 
 ```console
 $ berc arrange draw-58_labels_between_blocks.kicad_sch
-/ (draw-58_labels_between_blocks.kicad_sch): 4 blocks, 4 nets between them, 4 joins by label as drawn, 0 proposed (hub)
-  columns  [U1] [J1, J2] [U2]
+/ (draw-58_labels_between_blocks.kicad_sch): 4 blocks, 4 nets between them, 4 joins by label as drawn, 0 proposed (drawing)
+  columns  [U1] [J1, J2]
+  apart    U2
   net      EN                           1 -> 0  U1, J2
   net      FAULT                        1 -> 0  U1, J2
   net      RX                           1 -> 0  U1, J1
@@ -19,7 +20,9 @@ $ berc arrange draw-58_labels_between_blocks.kicad_sch
 Each sheet gets a block of lines:
 
 - The first line counts the sheet's blocks, the nets between them, and the joins by label as drawn and as proposed. The name in parentheses is the start the proposal came from.
+- A line `does not fit the frame` gives the frame the proposal needs when its blocks do not fit the page.
 - `columns` lists the blocks of each column from left to right, each column from top to bottom.
+- `apart` lists the blocks with no net to another block, which keep their place.
 - A `bus` line names a group of nets that travel together, with the blocks it runs between.
 - A `net` line gives the joins by label of one net as drawn and as proposed, with the blocks it reaches.
 
@@ -28,7 +31,7 @@ The sheet above, as drawn, joins U1 to J1 and J2 by labels across the page:
 ![The test schematic draw-58_labels_between_blocks, with U1 joined to J1 and J2 by labels](assets/schematics/draw-58_labels_between_blocks.svg#only-light){ width="733" }
 ![The test schematic draw-58_labels_between_blocks, with U1 joined to J1 and J2 by labels](assets/schematics/draw-58_labels_between_blocks-dark.svg#only-dark){ width="733" }
 
-The preview of its proposal (`--svg`) puts J1 and J2 in the column next to U1 and wires all four nets:
+The preview of its proposal (`--svg`) puts J1 and J2 in the column next to U1 and wires all four nets. U2 has no net to another block and keeps its place, off this crop:
 
 ![The proposal for draw-58_labels_between_blocks: U1 with four wires to J1 and J2 beside it](assets/arrange/draw-58_labels_between_blocks.svg){ width="733" }
 
@@ -38,8 +41,10 @@ The preview of its proposal (`--svg`) puts J1 and J2 in the column next to U1 an
 |---|---|
 | `--sheet NAME` | Arranges only this sheet, by its name in the parent sheet or its file |
 | `--format json` | Prints the whole arrangement: the blocks with their boxes, the nets with their pins, the buses, and the proposal with each routed wire |
-| `--svg FILE` | Writes a preview of the proposal: the page, each block's box and name, and the wires routed; with more than one sheet, one file per sheet beside `FILE` |
+| `--svg FILE` | Writes a preview of the proposal to redraw from; with more than one sheet, one file per sheet beside `FILE` |
 | `--set NAME=VALUE` | Sets one of the [settings](#settings) for this run |
+
+The preview shows the page with its frame and title block, and each block with the name of the net or bus at each pin. Each wire and bus carries its name on its line. Each join left to a label gets a short wire with the label's name at the pin.
 
 ## Blocks and joins
 
@@ -58,17 +63,33 @@ A join by label is one more piece of a net that reaches a block or a port. A net
 
 ## Buses
 
-Nets that share a name stem or prefix and reach a common pair of blocks form a bus. `XS0` to `XS3` become `XS[0..3]`, and `SPI_SCK`, `SPI_MOSI`, and `SPI_MISO` become `{SPI_MISO SPI_MOSI SPI_SCK}`. The nets left over form a bus when they reach exactly the same blocks. A bus needs `drawing.arrange.bus_members` nets (3).
+Nets make a bus only when their names are related, since a bus of unrelated signals hides what each one is. A name is related to the others in one of these ways:
+
+- An index on a shared stem: `XS0` to `XS3` become `XS[0..3]`.
+- A shared prefix or suffix: `EN_A`, `ISET_A`, and `VSET_A` become `{EN_A ISET_A VSET_A}`.
+- The roles of one known interface, each role once: SPI, I2C, UART, SWD, or JTAG. `METER_CS`, `SPI_MISO`, `SPI_MOSI`, and `SPI_SCK` make one SPI bus.
+
+Unrelated nets between the same blocks stay single wires. A bus needs `drawing.arrange.bus_members` nets (3), and its members must leave each block together.
+
+A bus is routed as one line. At a sheet symbol it takes one pin. At an IC or a connector, a short line runs along its members' pins, and each pin gets an entry. A bus counts as one wire for the room between columns:
+
+![The proposal for draw-39_bundle_as_labels: the bus D[0..3] as one line from U1 to J1, with an entry at each pin](assets/arrange/draw-39_bundle_as_labels.svg){ width="733" }
 
 ## How a placement is chosen
 
-1. The search starts from several placements of the blocks in columns: the drawing as it is, the signal flow from left to right, rings around the busiest block, and shuffles of the drawing.
-2. From each start, single blocks move between columns while the estimated joins drop, for up to `drawing.arrange.passes` rounds.
-3. The best placements are laid out on the grid. Each column's blocks are stacked and moved toward the height of their partners. The pins of a sheet symbol move to the side of their partners, in their partners' order from top to bottom; the pins of an IC or a connector stay where its symbol has them.
-4. Each net is routed between neighbour blocks with the router of `DRAW-56`, weighted by `drawing.route.w_len`, `.w_bend`, `.w_cross`, and `.w_cross_near`. A join with no route under a detour limit keeps its labels.
+1. The search starts from several placements of the blocks in columns. The starts are the drawing as it is, the signal flow from left to right, rings around the busiest block, and shuffles of the drawing. A block with no net to another block takes no column.
+2. From each start, single blocks move between columns while the estimated joins drop, for up to `drawing.arrange.passes` rounds. A placement that would not fit the page costs more than any number of joins.
+3. The best placements are laid out on the grid, from the top left of the frame. Each column's blocks are stacked and moved toward the height of their partners, then kept above the frame's bottom and the title block. The pins of a sheet symbol move to the side of their partners. The pins of an IC or a connector stay where its symbol has them.
+4. Each bus, then each net, is routed between neighbour blocks with the router of `DRAW-56`. A join with no route under a detour limit keeps its labels.
 5. The proposal that leaves the fewest joins, then the fewest bends, crossings, and wire length, is kept. When none leaves fewer joins than the drawing, the drawing is the proposal.
 
-The run is deterministic: the same design and settings always give the same proposal.
+A block with no net to another block stays where it is drawn. When that place is off the page or taken, it moves to the first free corner of the frame.
+
+Each block keeps a clearance of 2.54 mm, and the band of its name above it. A wire starts where its pin's stub leaves that zone, so no wire runs on a block's outline or through its name.
+
+When the blocks do not fit the frame less its title block, the proposal says so and gives the frame it needs. A proposal that does not fit never replaces a drawing that does.
+
+The run is deterministic: the same design and settings always give the same proposal. `berc arrange` routes every start; `berc check` routes only the start with the best estimate, so it stays fast in the editor.
 
 ## Settings
 
