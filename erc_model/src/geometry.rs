@@ -8,55 +8,12 @@ use crate::design::{EcadPinType, LabelKind};
 use crate::layout::Pt;
 use serde::{Deserialize, Serialize};
 
-pub use draw_check::{HAlign, Rect, Segment, Shape, Text, VAlign, text_rect};
+pub use draw_check::{Dir, HAlign, Rect, Segment, Shape, Text, VAlign, text_rect};
 
 /// Every sheet file of a board
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
 pub struct Geometry {
     pub sheets: Vec<SheetGeometry>,
-}
-
-/// One of the four directions on the sheet
-#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord, Serialize, Deserialize)]
-pub enum Dir {
-    Left,
-    Right,
-    Up,
-    Down,
-}
-
-impl Dir {
-    /// The unit step, y down
-    pub fn step(self) -> (i64, i64) {
-        match self {
-            Dir::Left => (-1, 0),
-            Dir::Right => (1, 0),
-            Dir::Up => (0, -1),
-            Dir::Down => (0, 1),
-        }
-    }
-
-    pub fn opposite(self) -> Dir {
-        match self {
-            Dir::Left => Dir::Right,
-            Dir::Right => Dir::Left,
-            Dir::Up => Dir::Down,
-            Dir::Down => Dir::Up,
-        }
-    }
-
-    pub fn is_horizontal(self) -> bool {
-        matches!(self, Dir::Left | Dir::Right)
-    }
-
-    pub fn name(self) -> &'static str {
-        match self {
-            Dir::Left => "left",
-            Dir::Right => "right",
-            Dir::Up => "up",
-            Dir::Down => "down",
-        }
-    }
 }
 
 /// A colour as a file writes it: red, green, blue 0..255; alpha 0..1
