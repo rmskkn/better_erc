@@ -14,6 +14,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Added
 
 - `draw_check` routes an orthogonal wire on a grid by length, bends and crossings, and scores drawn wires alike (DRAW-56).
+- A drawn sheet's ties carry the sheet pins on them, so drawing checks see sheet symbols wired to parts (TOOL-22).
 
 ## [0.6.9] - 2026-12-12
 
