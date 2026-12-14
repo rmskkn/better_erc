@@ -76,6 +76,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: move R2 to x 116.84 y 82.55 at 0°, then wire SIG_B to the wire of U1 at x 116.84 y 76.2 along x 116.84 y 77.47, x 116.84 y 76.2 (1.27 mm, 0 bends); then drop the labels the wires replace
 ```
 
-DRAW-56 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-52_label_islands`, `draw-53_label_share`.
+DRAW-56 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-52_label_islands`, `draw-53_label_share`, `draw-57_cells_in_a_row`, `draw-57_repeated_circuit`.
 
 <!-- berc:generated-end -->

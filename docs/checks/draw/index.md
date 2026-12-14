@@ -118,5 +118,6 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-53` Sheet whose parts reach their nets by labels more than by wires](draw-53.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-54` Part placed far from every other part of its signal nets](draw-54.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-56` Net in pieces where a wire would do: a small part joined by a label to a part beside it, or a lone rail capacitor not wired to the supply pin ≈ DRAW-52, ≈ DRAW-54](draw-56.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-57` The same circuit drawn twice by hand: one sheet placed twice would show it once](draw-57.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

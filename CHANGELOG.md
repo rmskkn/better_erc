@@ -18,6 +18,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `DRAW-56`: a small part joined by a label where a wire would do, with the route or the move (NET-26).
 - `DRAW-11`: a vertical label that fits written horizontally, on its wire or a stub of one bend; IC columns stay quiet.
 - `DRAW-40`: signal wires, each branch from a pin weighed against the routed wire; routes keep off part bodies (NET-26).
+- `DRAW-57`: the same circuit drawn twice by hand, with its differences, proposes one sheet placed twice (NET-5).
 
 ### Changed
 

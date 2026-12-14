@@ -34,11 +34,13 @@ mod draw_52;
 mod draw_53;
 mod draw_54;
 mod draw_56;
+mod draw_57;
 mod draw_7;
 mod draw_9;
 mod links;
 mod overlap;
 pub mod place;
+mod repeat;
 mod section;
 mod wiring;
 

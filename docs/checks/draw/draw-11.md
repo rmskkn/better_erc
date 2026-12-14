@@ -58,6 +58,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: write the label horizontally there
 ```
 
-DRAW-11 also fires on the test schematics of other checks: `draw-36_unrealisable`.
+DRAW-11 also fires on the test schematics of other checks: `draw-36_unrealisable`, `draw-57_cells_in_a_row`, `draw-57_repeated_circuit`.
 
 <!-- berc:generated-end -->

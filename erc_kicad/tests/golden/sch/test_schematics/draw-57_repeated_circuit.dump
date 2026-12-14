@@ -1,0 +1,655 @@
+board draw-57_repeated_circuit
+label "/Clamp A/" hierarchical IN at 40.64,36.83 shape input net /CL_A_IN
+label "/Clamp A/" hierarchical OUT at 111.76,64.77 shape output net /CL_A_OUT
+label "/Clamp A/" hierarchical OUT at 129.54,36.83 shape output net /CL_A_OUT
+label "/Clamp A/" local MID at 40.64,64.77 net "/Clamp A/MID"
+label "/Clamp A/" local MID at 58.42,64.77 net "/Clamp A/MID"
+label "/Clamp A/" local MID at 76.2,36.83 net "/Clamp A/MID"
+label "/Clamp A/" local MID at 93.98,36.83 net "/Clamp A/MID"
+label "/Clamp A/" local MID at 111.76,36.83 net "/Clamp A/MID"
+label "/Clamp A/" power +3V3 at 58.42,44.45 net +3V3
+label "/Clamp A/" power GND at 76.2,57.15 net GND
+label "/Clamp A/" power GND at 93.98,57.15 net GND
+label "/Clamp A/" power GND at 129.54,57.15 net GND
+label "/Clamp B/" hierarchical IN at 40.64,36.83 shape input net /CL_B_IN
+label "/Clamp B/" hierarchical OUT at 111.76,64.77 shape output net /CL_B_OUT
+label "/Clamp B/" hierarchical OUT at 129.54,36.83 shape output net /CL_B_OUT
+label "/Clamp B/" local MID at 40.64,64.77 net "/Clamp B/MID"
+label "/Clamp B/" local MID at 58.42,64.77 net "/Clamp B/MID"
+label "/Clamp B/" local MID at 76.2,36.83 net "/Clamp B/MID"
+label "/Clamp B/" local MID at 93.98,36.83 net "/Clamp B/MID"
+label "/Clamp B/" local MID at 111.76,36.83 net "/Clamp B/MID"
+label "/Clamp B/" power +3V3 at 58.42,44.45 net +3V3
+label "/Clamp B/" power GND at 76.2,57.15 net GND
+label "/Clamp B/" power GND at 93.98,57.15 net GND
+label "/Clamp B/" power GND at 129.54,57.15 net GND
+label "/Ladder A/" hierarchical IN at 40.64,36.83 shape input net /LP_A_IN
+label "/Ladder A/" hierarchical OUT at 111.76,64.77 shape output net /LP_A_OUT
+label "/Ladder A/" hierarchical OUT at 129.54,36.83 shape output net /LP_A_OUT
+label "/Ladder A/" local N1 at 40.64,64.77 net "/Ladder A/N1"
+label "/Ladder A/" local N1 at 58.42,36.83 net "/Ladder A/N1"
+label "/Ladder A/" local N1 at 76.2,36.83 net "/Ladder A/N1"
+label "/Ladder A/" local N2 at 76.2,64.77 net "/Ladder A/N2"
+label "/Ladder A/" local N2 at 93.98,36.83 net "/Ladder A/N2"
+label "/Ladder A/" local N2 at 111.76,36.83 net "/Ladder A/N2"
+label "/Ladder A/" power GND at 58.42,57.15 net GND
+label "/Ladder A/" power GND at 93.98,57.15 net GND
+label "/Ladder A/" power GND at 129.54,57.15 net GND
+label "/Ladder B/" hierarchical IN at 40.64,36.83 shape input net /LP_B_IN
+label "/Ladder B/" hierarchical OUT at 111.76,64.77 shape output net /LP_B_OUT
+label "/Ladder B/" hierarchical OUT at 129.54,36.83 shape output net /LP_B_OUT
+label "/Ladder B/" local N1 at 40.64,64.77 net "/Ladder B/N1"
+label "/Ladder B/" local N1 at 58.42,36.83 net "/Ladder B/N1"
+label "/Ladder B/" local N1 at 76.2,36.83 net "/Ladder B/N1"
+label "/Ladder B/" local N2 at 76.2,64.77 net "/Ladder B/N2"
+label "/Ladder B/" local N2 at 93.98,36.83 net "/Ladder B/N2"
+label "/Ladder B/" local N2 at 111.76,36.83 net "/Ladder B/N2"
+label "/Ladder B/" power GND at 58.42,57.15 net GND
+label "/Ladder B/" power GND at 93.98,57.15 net GND
+label "/Ladder B/" power GND at 129.54,57.15 net GND
+label "/Switch A/" hierarchical IN at 40.64,36.83 shape input net /SW_A_IN
+label "/Switch A/" hierarchical OUT at 121.92,64.77 shape output net /SW_A_OUT
+label "/Switch A/" hierarchical OUT at 139.7,36.83 shape output net /SW_A_OUT
+label "/Switch A/" local BASE at 40.64,64.77 net "/Switch A/BASE"
+label "/Switch A/" local BASE at 58.42,36.83 net "/Switch A/BASE"
+label "/Switch A/" local BASE at 71.12,50.8 net "/Switch A/BASE"
+label "/Switch A/" local COL at 88.9,35.56 net "/Switch A/COL"
+label "/Switch A/" local COL at 104.14,64.77 net "/Switch A/COL"
+label "/Switch A/" local COL at 121.92,36.83 net "/Switch A/COL"
+label "/Switch A/" power +3V3 at 104.14,44.45 net +3V3
+label "/Switch A/" power GND at 58.42,57.15 net GND
+label "/Switch A/" power GND at 88.9,58.42 net GND
+label "/Switch A/" power GND at 139.7,57.15 net GND
+label "/Switch B/" hierarchical IN at 40.64,36.83 shape input net /SW_B_IN
+label "/Switch B/" hierarchical OUT at 121.92,64.77 shape output net /SW_B_OUT
+label "/Switch B/" hierarchical OUT at 139.7,36.83 shape output net /SW_B_OUT
+label "/Switch B/" local BASE at 40.64,64.77 net "/Switch B/BASE"
+label "/Switch B/" local BASE at 58.42,36.83 net "/Switch B/BASE"
+label "/Switch B/" local BASE at 71.12,50.8 net "/Switch B/BASE"
+label "/Switch B/" local COL at 88.9,35.56 net "/Switch B/COL"
+label "/Switch B/" local COL at 104.14,64.77 net "/Switch B/COL"
+label "/Switch B/" local COL at 121.92,36.83 net "/Switch B/COL"
+label "/Switch B/" local COL at 157.48,36.83 net "/Switch B/COL"
+label "/Switch B/" power +3V3 at 104.14,44.45 net +3V3
+label "/Switch B/" power GND at 58.42,57.15 net GND
+label "/Switch B/" power GND at 88.9,58.42 net GND
+label "/Switch B/" power GND at 139.7,57.15 net GND
+label "/Switch B/" power GND at 157.48,57.15 net GND
+label / local CL_A_IN at 114.3,106.68 net /CL_A_IN
+label / local CL_A_OUT at 165.1,106.68 net /CL_A_OUT
+label / local CL_B_IN at 190.5,106.68 net /CL_B_IN
+label / local CL_B_OUT at 241.3,106.68 net /CL_B_OUT
+label / local LP_A_IN at 190.5,68.58 net /LP_A_IN
+label / local LP_A_OUT at 241.3,68.58 net /LP_A_OUT
+label / local LP_B_IN at 38.1,106.68 net /LP_B_IN
+label / local LP_B_OUT at 88.9,106.68 net /LP_B_OUT
+label / local SW_A_IN at 38.1,68.58 net /SW_A_IN
+label / local SW_A_OUT at 88.9,68.58 net /SW_A_OUT
+label / local SW_B_IN at 114.3,68.58 net /SW_B_IN
+label / local SW_B_OUT at 165.1,68.58 net /SW_B_OUT
+label / sheet_pin IN at 50.8,68.58 shape input child "/Switch A/" net /SW_A_IN
+label / sheet_pin IN at 50.8,106.68 shape input child "/Ladder B/" net /LP_B_IN
+label / sheet_pin IN at 127,68.58 shape input child "/Switch B/" net /SW_B_IN
+label / sheet_pin IN at 127,106.68 shape input child "/Clamp A/" net /CL_A_IN
+label / sheet_pin IN at 203.2,68.58 shape input child "/Ladder A/" net /LP_A_IN
+label / sheet_pin IN at 203.2,106.68 shape input child "/Clamp B/" net /CL_B_IN
+label / sheet_pin OUT at 76.2,68.58 shape output child "/Switch A/" net /SW_A_OUT
+label / sheet_pin OUT at 76.2,106.68 shape output child "/Ladder B/" net /LP_B_OUT
+label / sheet_pin OUT at 152.4,68.58 shape output child "/Switch B/" net /SW_B_OUT
+label / sheet_pin OUT at 152.4,106.68 shape output child "/Clamp A/" net /CL_A_OUT
+label / sheet_pin OUT at 228.6,68.58 shape output child "/Ladder A/" net /LP_A_OUT
+label / sheet_pin OUT at 228.6,106.68 shape output child "/Clamp B/" net /CL_B_OUT
+net "/Clamp A/MID" class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net "/Clamp A/MID" kind named
+net "/Clamp B/MID" class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net "/Clamp B/MID" kind named
+net "/Ladder A/N1" class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net "/Ladder A/N1" kind named
+net "/Ladder A/N2" class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net "/Ladder A/N2" kind named
+net "/Ladder B/N1" class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net "/Ladder B/N1" kind named
+net "/Ladder B/N2" class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net "/Ladder B/N2" kind named
+net "/Switch A/BASE" class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net "/Switch A/BASE" kind named
+net "/Switch A/COL" class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net "/Switch A/COL" kind named
+net "/Switch B/BASE" class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net "/Switch B/BASE" kind named
+net "/Switch B/COL" class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net "/Switch B/COL" kind named
+net +3V3 class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net +3V3 kind power
+net /CL_A_IN class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /CL_A_IN kind named
+net /CL_A_OUT class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /CL_A_OUT kind named
+net /CL_B_IN class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /CL_B_IN kind named
+net /CL_B_OUT class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /CL_B_OUT kind named
+net /LP_A_IN class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /LP_A_IN kind named
+net /LP_A_OUT class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /LP_A_OUT kind named
+net /LP_B_IN class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /LP_B_IN kind named
+net /LP_B_OUT class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /LP_B_OUT kind named
+net /SW_A_IN class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /SW_A_IN kind named
+net /SW_A_OUT class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /SW_A_OUT kind named
+net /SW_B_IN class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /SW_B_IN kind named
+net /SW_B_OUT class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net /SW_B_OUT kind named
+net GND class = Default @ sch draw-57_repeated_circuit.kicad_sch note "effective net class"
+net GND kind power
+part C101 field Value = 100n @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part C101 flag dnp = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part C101 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part C101 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part C101 flag on_board = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part C101 lib Device:C sheet "/Switch A/" symbol Device:C
+part C101 unit 1 sheet "/Switch A/" uuid d5701000-0000-4000-8000-00000000002c line 75 at 139.7,50.8 rot 0
+part C101 value = text 100n @ sch draw-57_repeated_circuit_switch_a.kicad_sch note "from the Value field"
+part C201 field Value = 100n @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part C201 flag dnp = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part C201 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part C201 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part C201 flag on_board = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part C201 lib Device:C sheet "/Switch B/" symbol Device:C
+part C201 unit 1 sheet "/Switch B/" uuid d5702000-0000-4000-8000-00000000002c line 75 at 139.7,50.8 rot 0
+part C201 value = text 100n @ sch draw-57_repeated_circuit_switch_b.kicad_sch note "from the Value field"
+part C202 field Value = 1n @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part C202 flag dnp = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part C202 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part C202 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part C202 flag on_board = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part C202 lib Device:C sheet "/Switch B/" symbol Device:C
+part C202 unit 1 sheet "/Switch B/" uuid d5702000-0000-4000-8000-000000000034 line 80 at 157.48,50.8 rot 0
+part C202 value = text 1n @ sch draw-57_repeated_circuit_switch_b.kicad_sch note "from the Value field"
+part C301 field Value = 10n @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C301 flag dnp = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C301 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C301 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C301 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C301 lib Device:C sheet "/Ladder A/" symbol Device:C
+part C301 unit 1 sheet "/Ladder A/" uuid d5703000-0000-4000-8000-00000000000a line 53 at 58.42,50.8 rot 0
+part C301 value = text 10n @ sch draw-57_repeated_circuit_ladder_a.kicad_sch note "from the Value field"
+part C302 field Value = 4n7 @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C302 flag dnp = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C302 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C302 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C302 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C302 lib Device:C sheet "/Ladder A/" symbol Device:C
+part C302 unit 1 sheet "/Ladder A/" uuid d5703000-0000-4000-8000-000000000019 line 63 at 93.98,50.8 rot 0
+part C302 value = text 4n7 @ sch draw-57_repeated_circuit_ladder_a.kicad_sch note "from the Value field"
+part C303 field Value = 2n2 @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C303 flag dnp = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C303 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C303 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C303 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part C303 lib Device:C sheet "/Ladder A/" symbol Device:C
+part C303 unit 1 sheet "/Ladder A/" uuid d5703000-0000-4000-8000-000000000028 line 73 at 129.54,50.8 rot 0
+part C303 value = text 2n2 @ sch draw-57_repeated_circuit_ladder_a.kicad_sch note "from the Value field"
+part C401 field Value = 10n @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C401 flag dnp = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C401 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C401 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C401 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C401 lib Device:C sheet "/Ladder B/" symbol Device:C
+part C401 unit 1 sheet "/Ladder B/" uuid d5704000-0000-4000-8000-00000000000a line 53 at 58.42,50.8 rot 0
+part C401 value = text 10n @ sch draw-57_repeated_circuit_ladder_b.kicad_sch note "from the Value field"
+part C402 field Value = 4n7 @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C402 flag dnp = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C402 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C402 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C402 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C402 lib Device:C sheet "/Ladder B/" symbol Device:C
+part C402 unit 1 sheet "/Ladder B/" uuid d5704000-0000-4000-8000-000000000019 line 63 at 93.98,50.8 rot 0
+part C402 value = text 4n7 @ sch draw-57_repeated_circuit_ladder_b.kicad_sch note "from the Value field"
+part C403 field Value = 2n2 @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C403 flag dnp = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C403 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C403 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C403 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part C403 lib Device:C sheet "/Ladder B/" symbol Device:C
+part C403 unit 1 sheet "/Ladder B/" uuid d5704000-0000-4000-8000-000000000028 line 73 at 129.54,50.8 rot 0
+part C403 value = text 2n2 @ sch draw-57_repeated_circuit_ladder_b.kicad_sch note "from the Value field"
+part C501 field Value = 100p @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C501 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C501 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C501 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C501 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C501 lib Device:C sheet "/Clamp A/" symbol Device:C
+part C501 unit 1 sheet "/Clamp A/" uuid d5705000-0000-4000-8000-00000000001a line 63 at 93.98,50.8 rot 0
+part C501 value = text 100p @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part C502 field Value = 1n @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C502 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C502 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C502 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C502 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C502 lib Device:C sheet "/Clamp A/" symbol Device:C
+part C502 unit 1 sheet "/Clamp A/" uuid d5705000-0000-4000-8000-000000000029 line 73 at 129.54,50.8 rot 0
+part C502 value = text 1n @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part C601 field Value = 100p @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C601 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C601 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C601 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C601 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C601 lib Device:C sheet "/Clamp B/" symbol Device:C
+part C601 unit 1 sheet "/Clamp B/" uuid d5705000-0000-4000-8000-00000000001a line 63 at 93.98,50.8 rot 0
+part C601 value = text 100p @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part C602 field Value = 1n @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C602 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C602 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C602 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C602 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part C602 lib Device:C sheet "/Clamp B/" symbol Device:C
+part C602 unit 1 sheet "/Clamp B/" uuid d5705000-0000-4000-8000-000000000029 line 73 at 129.54,50.8 rot 0
+part C602 value = text 1n @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part D501 field Value = BAT54 @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D501 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D501 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D501 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D501 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D501 lib Device:D sheet "/Clamp A/" symbol Device:D
+part D501 unit 1 sheet "/Clamp A/" uuid d5705000-0000-4000-8000-00000000000a line 53 at 58.42,50.8 rot 0
+part D501 value = text BAT54 @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part D502 field Value = BAT54 @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D502 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D502 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D502 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D502 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D502 lib Device:D sheet "/Clamp A/" symbol Device:D
+part D502 unit 1 sheet "/Clamp A/" uuid d5705000-0000-4000-8000-000000000012 line 58 at 76.2,50.8 rot 0
+part D502 value = text BAT54 @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part D601 field Value = BAT54 @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D601 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D601 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D601 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D601 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D601 lib Device:D sheet "/Clamp B/" symbol Device:D
+part D601 unit 1 sheet "/Clamp B/" uuid d5705000-0000-4000-8000-00000000000a line 53 at 58.42,50.8 rot 0
+part D601 value = text BAT54 @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part D602 field Value = BAT54 @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D602 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D602 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D602 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D602 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part D602 lib Device:D sheet "/Clamp B/" symbol Device:D
+part D602 unit 1 sheet "/Clamp B/" uuid d5705000-0000-4000-8000-000000000012 line 58 at 76.2,50.8 rot 0
+part D602 value = text BAT54 @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part Q101 field Value = BC847 @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part Q101 flag dnp = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part Q101 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part Q101 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part Q101 flag on_board = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part Q101 lib Device:Q_NPN_BEC sheet "/Switch A/" symbol Device:Q_NPN_BEC
+part Q101 unit 1 sheet "/Switch A/" uuid d5701000-0000-4000-8000-000000000013 line 58 at 86.36,50.8 rot 0
+part Q101 value = text BC847 @ sch draw-57_repeated_circuit_switch_a.kicad_sch note "from the Value field"
+part Q201 field Value = BC847 @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part Q201 flag dnp = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part Q201 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part Q201 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part Q201 flag on_board = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part Q201 lib Device:Q_NPN_BEC sheet "/Switch B/" symbol Device:Q_NPN_BEC
+part Q201 unit 1 sheet "/Switch B/" uuid d5702000-0000-4000-8000-000000000013 line 58 at 86.36,50.8 rot 0
+part Q201 value = text BC847 @ sch draw-57_repeated_circuit_switch_b.kicad_sch note "from the Value field"
+part R101 field Value = 10k @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R101 flag dnp = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R101 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R101 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R101 flag on_board = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R101 lib Device:R sheet "/Switch A/" symbol Device:R
+part R101 unit 1 sheet "/Switch A/" uuid d5701000-0000-4000-8000-000000000003 line 48 at 40.64,50.8 rot 0
+part R101 value = text 10k @ sch draw-57_repeated_circuit_switch_a.kicad_sch note "from the Value field"
+part R102 field Value = 47k @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R102 flag dnp = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R102 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R102 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R102 flag on_board = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R102 lib Device:R sheet "/Switch A/" symbol Device:R
+part R102 unit 1 sheet "/Switch A/" uuid d5701000-0000-4000-8000-00000000000a line 53 at 58.42,50.8 rot 0
+part R102 value = text 47k @ sch draw-57_repeated_circuit_switch_a.kicad_sch note "from the Value field"
+part R103 field Value = 4k7 @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R103 flag dnp = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R103 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R103 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R103 flag on_board = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R103 lib Device:R sheet "/Switch A/" symbol Device:R
+part R103 unit 1 sheet "/Switch A/" uuid d5701000-0000-4000-8000-00000000001d line 65 at 104.14,50.8 rot 0
+part R103 value = text 4k7 @ sch draw-57_repeated_circuit_switch_a.kicad_sch note "from the Value field"
+part R104 field Value = 100R @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R104 flag dnp = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R104 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R104 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R104 flag on_board = yes @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+part R104 lib Device:R sheet "/Switch A/" symbol Device:R
+part R104 unit 1 sheet "/Switch A/" uuid d5701000-0000-4000-8000-000000000025 line 70 at 121.92,50.8 rot 0
+part R104 value = qty 100 ohm @ sch draw-57_repeated_circuit_switch_a.kicad_sch note "from the Value field"
+part R201 field Value = 10k @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R201 flag dnp = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R201 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R201 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R201 flag on_board = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R201 lib Device:R sheet "/Switch B/" symbol Device:R
+part R201 unit 1 sheet "/Switch B/" uuid d5702000-0000-4000-8000-000000000003 line 48 at 40.64,50.8 rot 0
+part R201 value = text 10k @ sch draw-57_repeated_circuit_switch_b.kicad_sch note "from the Value field"
+part R202 field Value = 47k @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R202 flag dnp = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R202 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R202 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R202 flag on_board = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R202 lib Device:R sheet "/Switch B/" symbol Device:R
+part R202 unit 1 sheet "/Switch B/" uuid d5702000-0000-4000-8000-00000000000a line 53 at 58.42,50.8 rot 0
+part R202 value = text 47k @ sch draw-57_repeated_circuit_switch_b.kicad_sch note "from the Value field"
+part R203 field Value = 4k7 @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R203 flag dnp = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R203 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R203 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R203 flag on_board = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R203 lib Device:R sheet "/Switch B/" symbol Device:R
+part R203 unit 1 sheet "/Switch B/" uuid d5702000-0000-4000-8000-00000000001d line 65 at 104.14,50.8 rot 0
+part R203 value = text 4k7 @ sch draw-57_repeated_circuit_switch_b.kicad_sch note "from the Value field"
+part R204 field Value = 1k @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R204 flag dnp = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R204 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R204 flag in_bom = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R204 flag on_board = yes @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+part R204 lib Device:R sheet "/Switch B/" symbol Device:R
+part R204 unit 1 sheet "/Switch B/" uuid d5702000-0000-4000-8000-000000000025 line 70 at 121.92,50.8 rot 0
+part R204 value = text 1k @ sch draw-57_repeated_circuit_switch_b.kicad_sch note "from the Value field"
+part R301 field Value = 1k @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R301 flag dnp = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R301 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R301 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R301 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R301 lib Device:R sheet "/Ladder A/" symbol Device:R
+part R301 unit 1 sheet "/Ladder A/" uuid d5703000-0000-4000-8000-000000000003 line 48 at 40.64,50.8 rot 0
+part R301 value = text 1k @ sch draw-57_repeated_circuit_ladder_a.kicad_sch note "from the Value field"
+part R302 field Value = 2k2 @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R302 flag dnp = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R302 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R302 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R302 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R302 lib Device:R sheet "/Ladder A/" symbol Device:R
+part R302 unit 1 sheet "/Ladder A/" uuid d5703000-0000-4000-8000-000000000012 line 58 at 76.2,50.8 rot 0
+part R302 value = text 2k2 @ sch draw-57_repeated_circuit_ladder_a.kicad_sch note "from the Value field"
+part R303 field Value = 4k7 @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R303 flag dnp = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R303 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R303 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R303 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+part R303 lib Device:R sheet "/Ladder A/" symbol Device:R
+part R303 unit 1 sheet "/Ladder A/" uuid d5703000-0000-4000-8000-000000000021 line 68 at 111.76,50.8 rot 0
+part R303 value = text 4k7 @ sch draw-57_repeated_circuit_ladder_a.kicad_sch note "from the Value field"
+part R401 field Value = 1k @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R401 flag dnp = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R401 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R401 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R401 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R401 lib Device:R sheet "/Ladder B/" symbol Device:R
+part R401 unit 1 sheet "/Ladder B/" uuid d5704000-0000-4000-8000-000000000003 line 48 at 40.64,50.8 rot 0
+part R401 value = text 1k @ sch draw-57_repeated_circuit_ladder_b.kicad_sch note "from the Value field"
+part R402 field Value = 2k2 @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R402 flag dnp = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R402 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R402 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R402 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R402 lib Device:R sheet "/Ladder B/" symbol Device:R
+part R402 unit 1 sheet "/Ladder B/" uuid d5704000-0000-4000-8000-000000000012 line 58 at 76.2,50.8 rot 0
+part R402 value = text 2k2 @ sch draw-57_repeated_circuit_ladder_b.kicad_sch note "from the Value field"
+part R403 field Value = 4k7 @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R403 flag dnp = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R403 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R403 flag in_bom = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R403 flag on_board = yes @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+part R403 lib Device:R sheet "/Ladder B/" symbol Device:R
+part R403 unit 1 sheet "/Ladder B/" uuid d5704000-0000-4000-8000-000000000021 line 68 at 111.76,50.8 rot 0
+part R403 value = text 4k7 @ sch draw-57_repeated_circuit_ladder_b.kicad_sch note "from the Value field"
+part R501 field Value = 1k @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R501 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R501 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R501 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R501 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R501 lib Device:R sheet "/Clamp A/" symbol Device:R
+part R501 unit 1 sheet "/Clamp A/" uuid d5705000-0000-4000-8000-000000000003 line 48 at 40.64,50.8 rot 0
+part R501 value = text 1k @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part R502 field Value = 100R @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R502 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R502 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R502 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R502 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R502 lib Device:R sheet "/Clamp A/" symbol Device:R
+part R502 unit 1 sheet "/Clamp A/" uuid d5705000-0000-4000-8000-000000000022 line 68 at 111.76,50.8 rot 0
+part R502 value = qty 100 ohm @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part R601 field Value = 1k @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R601 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R601 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R601 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R601 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R601 lib Device:R sheet "/Clamp B/" symbol Device:R
+part R601 unit 1 sheet "/Clamp B/" uuid d5705000-0000-4000-8000-000000000003 line 48 at 40.64,50.8 rot 0
+part R601 value = text 1k @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+part R602 field Value = 100R @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R602 flag dnp = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R602 flag exclude_from_sim = no @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R602 flag in_bom = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R602 flag on_board = yes @ sch draw-57_repeated_circuit_clamp.kicad_sch
+part R602 lib Device:R sheet "/Clamp B/" symbol Device:R
+part R602 unit 1 sheet "/Clamp B/" uuid d5705000-0000-4000-8000-000000000022 line 68 at 111.76,50.8 rot 0
+part R602 value = qty 100 ohm @ sch draw-57_repeated_circuit_clamp.kicad_sch note "from the Value field"
+pin C101 1 name "" unit 1 net /SW_A_OUT
+pin C101 1 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin C101 2 name "" unit 1 net GND
+pin C101 2 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin C201 1 name "" unit 1 net /SW_B_OUT
+pin C201 1 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin C201 2 name "" unit 1 net GND
+pin C201 2 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin C202 1 name "" unit 1 net "/Switch B/COL"
+pin C202 1 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin C202 2 name "" unit 1 net GND
+pin C202 2 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin C301 1 name "" unit 1 net "/Ladder A/N1"
+pin C301 1 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin C301 2 name "" unit 1 net GND
+pin C301 2 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin C302 1 name "" unit 1 net "/Ladder A/N2"
+pin C302 1 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin C302 2 name "" unit 1 net GND
+pin C302 2 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin C303 1 name "" unit 1 net /LP_A_OUT
+pin C303 1 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin C303 2 name "" unit 1 net GND
+pin C303 2 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin C401 1 name "" unit 1 net "/Ladder B/N1"
+pin C401 1 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin C401 2 name "" unit 1 net GND
+pin C401 2 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin C402 1 name "" unit 1 net "/Ladder B/N2"
+pin C402 1 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin C402 2 name "" unit 1 net GND
+pin C402 2 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin C403 1 name "" unit 1 net /LP_B_OUT
+pin C403 1 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin C403 2 name "" unit 1 net GND
+pin C403 2 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin C501 1 name "" unit 1 net "/Clamp A/MID"
+pin C501 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin C501 2 name "" unit 1 net GND
+pin C501 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin C502 1 name "" unit 1 net /CL_A_OUT
+pin C502 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin C502 2 name "" unit 1 net GND
+pin C502 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin C601 1 name "" unit 1 net "/Clamp B/MID"
+pin C601 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin C601 2 name "" unit 1 net GND
+pin C601 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin C602 1 name "" unit 1 net /CL_B_OUT
+pin C602 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin C602 2 name "" unit 1 net GND
+pin C602 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin D501 1 name K unit 1 net +3V3
+pin D501 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin D501 2 name A unit 1 net "/Clamp A/MID"
+pin D501 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin D502 1 name K unit 1 net "/Clamp A/MID"
+pin D502 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin D502 2 name A unit 1 net GND
+pin D502 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin D601 1 name K unit 1 net +3V3
+pin D601 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin D601 2 name A unit 1 net "/Clamp B/MID"
+pin D601 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin D602 1 name K unit 1 net "/Clamp B/MID"
+pin D602 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin D602 2 name A unit 1 net GND
+pin D602 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin Q101 1 name B unit 1 net "/Switch A/BASE"
+pin Q101 1 type = input @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin Q101 2 name E unit 1 net GND
+pin Q101 2 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin Q101 3 name C unit 1 net "/Switch A/COL"
+pin Q101 3 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin Q201 1 name B unit 1 net "/Switch B/BASE"
+pin Q201 1 type = input @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin Q201 2 name E unit 1 net GND
+pin Q201 2 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin Q201 3 name C unit 1 net "/Switch B/COL"
+pin Q201 3 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin R101 1 name "" unit 1 net /SW_A_IN
+pin R101 1 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin R101 2 name "" unit 1 net "/Switch A/BASE"
+pin R101 2 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin R102 1 name "" unit 1 net "/Switch A/BASE"
+pin R102 1 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin R102 2 name "" unit 1 net GND
+pin R102 2 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin R103 1 name "" unit 1 net +3V3
+pin R103 1 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin R103 2 name "" unit 1 net "/Switch A/COL"
+pin R103 2 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin R104 1 name "" unit 1 net "/Switch A/COL"
+pin R104 1 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin R104 2 name "" unit 1 net /SW_A_OUT
+pin R104 2 type = passive @ sch draw-57_repeated_circuit_switch_a.kicad_sch
+pin R201 1 name "" unit 1 net /SW_B_IN
+pin R201 1 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin R201 2 name "" unit 1 net "/Switch B/BASE"
+pin R201 2 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin R202 1 name "" unit 1 net "/Switch B/BASE"
+pin R202 1 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin R202 2 name "" unit 1 net GND
+pin R202 2 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin R203 1 name "" unit 1 net +3V3
+pin R203 1 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin R203 2 name "" unit 1 net "/Switch B/COL"
+pin R203 2 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin R204 1 name "" unit 1 net "/Switch B/COL"
+pin R204 1 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin R204 2 name "" unit 1 net /SW_B_OUT
+pin R204 2 type = passive @ sch draw-57_repeated_circuit_switch_b.kicad_sch
+pin R301 1 name "" unit 1 net /LP_A_IN
+pin R301 1 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin R301 2 name "" unit 1 net "/Ladder A/N1"
+pin R301 2 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin R302 1 name "" unit 1 net "/Ladder A/N1"
+pin R302 1 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin R302 2 name "" unit 1 net "/Ladder A/N2"
+pin R302 2 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin R303 1 name "" unit 1 net "/Ladder A/N2"
+pin R303 1 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin R303 2 name "" unit 1 net /LP_A_OUT
+pin R303 2 type = passive @ sch draw-57_repeated_circuit_ladder_a.kicad_sch
+pin R401 1 name "" unit 1 net /LP_B_IN
+pin R401 1 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin R401 2 name "" unit 1 net "/Ladder B/N1"
+pin R401 2 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin R402 1 name "" unit 1 net "/Ladder B/N1"
+pin R402 1 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin R402 2 name "" unit 1 net "/Ladder B/N2"
+pin R402 2 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin R403 1 name "" unit 1 net "/Ladder B/N2"
+pin R403 1 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin R403 2 name "" unit 1 net /LP_B_OUT
+pin R403 2 type = passive @ sch draw-57_repeated_circuit_ladder_b.kicad_sch
+pin R501 1 name "" unit 1 net /CL_A_IN
+pin R501 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin R501 2 name "" unit 1 net "/Clamp A/MID"
+pin R501 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin R502 1 name "" unit 1 net "/Clamp A/MID"
+pin R502 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin R502 2 name "" unit 1 net /CL_A_OUT
+pin R502 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin R601 1 name "" unit 1 net /CL_B_IN
+pin R601 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin R601 2 name "" unit 1 net "/Clamp B/MID"
+pin R601 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin R602 1 name "" unit 1 net "/Clamp B/MID"
+pin R602 1 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+pin R602 2 name "" unit 1 net /CL_B_OUT
+pin R602 2 type = passive @ sch draw-57_repeated_circuit_clamp.kicad_sch
+sheet "/Clamp A/" name "Clamp A" file draw-57_repeated_circuit_clamp.kicad_sch uuid /d5700000-0000-4000-8000-100000000005 page 6
+sheet "/Clamp B/" name "Clamp B" file draw-57_repeated_circuit_clamp.kicad_sch uuid /d5700000-0000-4000-8000-100000000006 page 7
+sheet "/Ladder A/" name "Ladder A" file draw-57_repeated_circuit_ladder_a.kicad_sch uuid /d5700000-0000-4000-8000-100000000003 page 4
+sheet "/Ladder B/" name "Ladder B" file draw-57_repeated_circuit_ladder_b.kicad_sch uuid /d5700000-0000-4000-8000-100000000004 page 5
+sheet "/Switch A/" name "Switch A" file draw-57_repeated_circuit_switch_a.kicad_sch uuid /d5700000-0000-4000-8000-100000000001 page 2
+sheet "/Switch B/" name "Switch B" file draw-57_repeated_circuit_switch_b.kicad_sch uuid /d5700000-0000-4000-8000-100000000002 page 3
+sheet / name "" file draw-57_repeated_circuit.kicad_sch uuid /
+source file draw-57_repeated_circuit.kicad_sch
+source file draw-57_repeated_circuit_clamp.kicad_sch
+source file draw-57_repeated_circuit_ladder_a.kicad_sch
+source file draw-57_repeated_circuit_ladder_b.kicad_sch
+source file draw-57_repeated_circuit_switch_a.kicad_sch
+source file draw-57_repeated_circuit_switch_b.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D description Diode
+symbol Device:D field Description Diode
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash a2cd49c810dae14f
+symbol Device:D pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D units 1
+symbol Device:Q_NPN_BEC description "NPN transistor, base/emitter/collector"
+symbol Device:Q_NPN_BEC field Description "NPN transistor, base/emitter/collector"
+symbol Device:Q_NPN_BEC field Reference Q
+symbol Device:Q_NPN_BEC field Value Q_NPN_BEC
+symbol Device:Q_NPN_BEC hash 8ab1e9b950cd84c6
+symbol Device:Q_NPN_BEC pin 1 unit 1 body 1 name B type input style line
+symbol Device:Q_NPN_BEC pin 2 unit 1 body 1 name E type passive style line
+symbol Device:Q_NPN_BEC pin 3 unit 1 body 1 name C type passive style line
+symbol Device:Q_NPN_BEC units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 2a23d9851bf58643
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 4adb5df2ff58b301
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

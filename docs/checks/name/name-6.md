@@ -43,4 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: re-annotate the part with its sheet's series, or move it back
 ```
 
+NAME-6 also fires on the test schematics of other checks: `draw-57_repeated_circuit`.
+
 <!-- berc:generated-end -->
