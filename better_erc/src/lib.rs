@@ -42,6 +42,7 @@ pub use erc_kicad as kicad;
 pub use erc_model as model;
 pub use erc_step as step;
 
+pub mod arrange;
 pub mod datasheet;
 pub mod diff;
 pub mod fields;

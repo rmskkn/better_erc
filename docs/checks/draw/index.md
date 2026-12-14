@@ -20,8 +20,10 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | `drawing.clearance.spacing` | tight | `tight`: two parts' bodies, pins and fields need only the packed margin between them; `sparse`: their own margins |
 | `drawing.clearance.packed` | 0.127 mm | margin around a part's body, pins and fields against another part's, in tight spacing |
 | `drawing.section_gap` | 10 mm | gap that separates two sections (`DRAW-31`, `DRAW-16`) |
-| `drawing.bus_hint.places` | 3 | places each net of a group must reach before `DRAW-39` suggests a bus |
-| `drawing.bus_hint.members` | 4 | nets a group needs before `DRAW-39` suggests a bus |
+| `drawing.arrange.places_max` | 4 | most places (parts, sheet symbols, ports) a net may reach on its sheet and still be drawn as a wire or a bus between blocks (`berc arrange`, `DRAW-39`, `DRAW-58`) |
+| `drawing.arrange.bus_members` | 3 | fewest nets running between the same blocks that make a bus (`berc arrange`, `DRAW-39`, `DRAW-58`) |
+| `drawing.arrange.starts` | 8 | placements the arrangement of a sheet starts from (`berc arrange`, `DRAW-39`, `DRAW-58`) |
+| `drawing.arrange.passes` | 12 | rounds of moving single blocks between columns from each start (`berc arrange`, `DRAW-39`, `DRAW-58`) |
 | `drawing.route.w_len`, `.w_bend`, `.w_cross`, `.w_cross_near`, `.w_symbol`, `.w_detour` | 1, 2, 4, 8, 6, 4 | the routing cost weights ([routing is a weighed compromise](../../drawing-guide.md#routing-is-a-weighed-compromise)), `DRAW-40` |
 | `drawing.route.detour_max` | 1.5 | drawn length over Manhattan length of a tie above which `DRAW-40` looks for a cheaper drawing |
 | `drawing.pin_lead` | 1.27 mm | straight wire at a pin or power symbol before the first bend (`DRAW-41`), and the least wire between two pins (`DRAW-29`) |
@@ -101,7 +103,7 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-36` Near-miss alignment: label anchors, power symbols, tie verticals or part edges on one side of a part or within a window, off a shared column or row by more than zero and less than the snap distance ≈ DRAW-10](draw-36.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-37` Note box that names a part or block and has no leader to it](draw-37.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-38` Leader line crossing a wire, a part, a label or text](draw-38.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-39` Group of related nets (one stem with indices, or one prefix) each labelled in three or more places, with no bus: a bus would say they travel together](draw-39.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-39` Three or more nets running between the same blocks as single labels, where the sheet's arrangement draws them as a bus](draw-39.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-40` Power or tie wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing) exists by the routing cost](draw-40.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-41` Wire bending right at a pin or power symbol: its first or last segment shorter than one major grid step, or across the pin's axis](draw-41.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-42` Touching items too close in colour (a wire and its pin, power symbol or label) on the light or the dark theme](draw-42.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
@@ -117,5 +119,6 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-52` Label island: a part, or a few parts wired only to each other, joined to its sheet by labels alone](draw-52.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-53` Sheet whose parts reach their nets by labels more than by wires](draw-53.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-54` Part placed far from every other part of its signal nets](draw-54.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-58` Blocks of a sheet joined by labels where placing them side by side would let wires join them](draw-58.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

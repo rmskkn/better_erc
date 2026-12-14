@@ -482,6 +482,7 @@ pub struct Ctx<'a> {
     i2c: OnceLock<I2cBuses>,
     drawing: OnceLock<Drawing>,
     scenes: OnceLock<Vec<Scene<'a>>>,
+    arranged: OnceLock<Vec<crate::draw::arrange::SheetPlan>>,
     /// What checks noted about the run, apart from findings; checks run in parallel, so behind a lock
     check_notes: Mutex<Vec<String>>,
 }
@@ -506,6 +507,7 @@ impl<'a> Ctx<'a> {
             i2c: OnceLock::new(),
             drawing: OnceLock::new(),
             scenes: OnceLock::new(),
+            arranged: OnceLock::new(),
             check_notes: Mutex::new(Vec::new()),
         }
     }
@@ -616,6 +618,13 @@ impl<'a> Ctx<'a> {
     /// Each sheet as drawn, with its item boxes and wire ties (Need::Geometry)
     pub fn scenes(&self) -> &[Scene<'a>] {
         self.scenes.get_or_init(|| Scene::all(self.board()))
+    }
+
+    /// Every sheet arranged into blocks, buses and a placement (`TOOL-22`), once per run; what `DRAW-39` and
+    /// `DRAW-58` report from
+    pub fn arranged(&self) -> &[crate::draw::arrange::SheetPlan] {
+        self.arranged
+            .get_or_init(|| crate::draw::arrange::arrange(self, None))
     }
 
     /// The real components of the board, fitted or not

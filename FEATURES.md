@@ -278,7 +278,7 @@ Checks are named by their catalogue ID. Only the checks with code are listed her
   - ✅ `DRAW-36` Near-miss alignment under the snap distance
   - 📋 `DRAW-37` Note box naming a part with no leader to it (candidates only)
   - 📋 `DRAW-38` Leader line crossing a wire, part, label or text
-  - 📋 `DRAW-39` Group of related nets labelled in three or more places with no bus
+  - ✅ `DRAW-39` Three or more nets running between the same blocks as single labels, where the arrangement draws a bus
   - ✅ `DRAW-40` Tie wiring much longer than a cheaper drawing would need
   - ✅ `DRAW-41` Wire bending right at a pin or power symbol
   - ✅ `DRAW-42` Touching items too close in colour
@@ -294,6 +294,7 @@ Checks are named by their catalogue ID. Only the checks with code are listed her
   - ✅ `DRAW-52` Label island: parts joined to their sheet by labels alone (`parts_max`, `pins_max`)
   - ✅ `DRAW-53` Sheet joined by labels more than by wires (`share_max`, `pins_min`)
   - ✅ `DRAW-54` Part far from every other part of its signal nets (`distance_max`)
+  - ✅ `DRAW-58` Blocks joined by labels where a placement side by side would wire them (`saved_min`, `share_min`)
 - ✅ `DIAG-1` Parts on an I2C bus in no known role are analysis notes, not findings · `erc_analysis/src/i2c.rs`
 - ✅ `DIAG-2` Every catalogue check reported as ran, not run (with why) or planned · `erc_checks/src/engine.rs`
 - ✅ `DIAG-3` One `Finding` type across checks; overlapping checks fold into one finding · `erc_checks/src/finding.rs`
@@ -421,6 +422,7 @@ Footprint review paths are relative to `better_erc_app/src/tabs/footprint_review
 - ✅ `TOOL-12` `berc fp model`: each footprint's 3D models read, placed and measured against it (`LIB-22` to `LIB-28`) · `better_erc/src/fp/model.rs`
 - ✅ `TOOL-13` `berc place-fields`: symbol fields moved to clear overlaps, the fix of `DRAW-9` and `DRAW-34` ([docs/place-fields.md](docs/place-fields.md)) · `erc_checks/src/draw/place.rs`
 - ✅ `TOOL-19` `berc fix datasheet-links`: the fix of `LIB-30` · `better_erc/src/datasheet.rs`
+- ✅ `TOOL-22` `berc arrange`: a sheet's blocks, buses and a placement that wires more of them, as text, JSON or SVG ([docs/arrange.md](docs/arrange.md)) · `erc_checks/src/draw/arrange/mod.rs`
 - ✅ `TOOL-21` Crate `draw_check`: points, boxes, shapes, texts boxed through `FontMetrics` (newstroke), the pair sweep, near-miss and line-up that `DRAW-7`, `-9`, `-34`, `-36` and `-45` run on · `draw_check/src/lib.rs`
 - 🚧 `TOOL-20` better_erc inside KiCad: a cxx bridge `berc::check` on the editor's unsaved sheets, shown as ERC markers by a KiCad fork · `better_erc_cxx/src/lib.rs`
 
