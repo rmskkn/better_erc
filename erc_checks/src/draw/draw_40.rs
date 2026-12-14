@@ -2,7 +2,7 @@
 
 use super::{
     ALIGN_REACH, ALIGN_SNAP, ALIGN_WINDOW, CLEARANCE_PART, CLEARANCE_POWER, CLEARANCE_TEXT,
-    location, nm, sheet_subject,
+    MIN_SAVING, STEP, W_BEND, W_CROSS, W_CROSS_NEAR, W_LEN, location, nm, sheet_subject, weight,
 };
 use crate::meta::*;
 use crate::units::Units;
@@ -15,70 +15,41 @@ use std::collections::BTreeMap;
 
 pub struct Draw40;
 
-const fn weight(name: &'static str, default: f64, doc: &'static str) -> Param {
-    Param {
-        name,
-        default,
-        unit: "",
-        doc,
-        choices: &[],
-    }
-}
-
-const W_LEN: Param = weight("drawing.route.w_len", 1.0, "cost per step of wire");
-const W_BEND: Param = weight("drawing.route.w_bend", 2.0, "cost per bend");
-const W_CROSS: Param = weight(
-    "drawing.route.w_cross",
-    4.0,
-    "cost per crossing with another net",
-);
-const W_CROSS_NEAR: Param = weight(
-    "drawing.route.w_cross_near",
-    8.0,
-    "cost of a crossing within one step of a pin end or a junction",
-);
 const W_SYMBOL: Param = weight(
     "drawing.route.w_symbol",
     6.0,
     "cost per power or ground symbol beyond the first of that rail",
 );
+
 const W_DETOUR: Param = weight(
     "drawing.route.w_detour",
     4.0,
     "cost per unit of drawn length over Manhattan length, less one",
 );
+
 const DETOUR_MAX: Param = weight(
     "drawing.route.detour_max",
     1.5,
     "drawn length over Manhattan length above which a cheaper drawing is looked for",
 );
+
 const K_POWER: Param = weight(
     "drawing.route.k_power",
     2.0,
     "bends and detours of a power tie count this many times, and a bent one is looked at whatever its detour",
 );
+
 const K_GROUND: Param = weight(
     "drawing.route.k_ground",
     2.0,
     "bends and detours of a ground tie count this many times, and a bent one is looked at whatever its detour",
 );
+
 const K_SIGNAL: Param = weight(
     "drawing.route.k_signal",
     1.0,
     "bends and detours of a signal tie count this many times",
 );
-const MIN_SAVING: Param = weight(
-    "drawing.route.min_saving",
-    2.0,
-    "cost a redraw must save to be worth a finding",
-);
-const STEP: Param = Param {
-    name: "drawing.route.step",
-    default: 2.54,
-    unit: "mm",
-    doc: "the grid step wire is counted in",
-    choices: &[],
-};
 
 static META: CheckMeta = CheckMeta {
     id: "DRAW-40",

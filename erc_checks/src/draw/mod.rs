@@ -122,6 +122,46 @@ pub(crate) const PIN_LEAD: Param = Param {
     choices: &[],
 };
 
+pub(crate) const fn weight(name: &'static str, default: f64, doc: &'static str) -> Param {
+    Param {
+        name,
+        default,
+        unit: "",
+        doc,
+        choices: &[],
+    }
+}
+
+pub(crate) const W_LEN: Param = weight("drawing.route.w_len", 1.0, "cost per step of wire");
+
+pub(crate) const W_BEND: Param = weight("drawing.route.w_bend", 2.0, "cost per bend");
+
+pub(crate) const W_CROSS: Param = weight(
+    "drawing.route.w_cross",
+    4.0,
+    "cost per crossing with another net",
+);
+
+pub(crate) const W_CROSS_NEAR: Param = weight(
+    "drawing.route.w_cross_near",
+    8.0,
+    "cost of a crossing within one step of a pin end or a junction",
+);
+
+pub(crate) const MIN_SAVING: Param = weight(
+    "drawing.route.min_saving",
+    2.0,
+    "cost a redraw must save to be worth a finding",
+);
+
+pub(crate) const STEP: Param = Param {
+    name: "drawing.route.step",
+    default: 2.54,
+    unit: "mm",
+    doc: "the grid step wire is counted in",
+    choices: &[],
+};
+
 pub(crate) const HEADING_SIZE: Param = Param {
     name: "drawing.heading_size",
     default: 2.54,
