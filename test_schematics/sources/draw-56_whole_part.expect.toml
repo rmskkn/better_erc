@@ -1,0 +1,263 @@
+# What better_erc finds on draw-56_whole_part.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-56_whole_part"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /D_N", "pin U5.5"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net unconnected-(U1-EN-Pad5)", "pin U1.5"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net unconnected-(U2-EN-Pad5)", "pin U2.5"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net unconnected-(U3-EN-Pad5)", "pin U3.5"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net unconnected-(U4-EN-Pad5)", "pin U4.5"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label D_N", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label D_N", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label D_N", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label D_P", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label D_P", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label D_P", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label VBUS", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label VBUS", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label VBUS_S", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label VBUS_S", "sheet /"]
+
+[[finding]]
+check = "DRAW-29"
+subjects = ["item R3.2 pin", "item R4.1 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"DRAW-56: C1 (VCC by a la...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item C1 Value", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item C2 Value", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item J1 body", "item power +3V3", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item label VBUS_S", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item power +12V", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item C3.1 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item C3.2 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R3.2 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R4.1 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item C1 body", "part C1", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item C2 body", "item C3 body", "part C2", "part C3", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R3 body", "item R4 body", "part R3", "part R4", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R5 body", "part R5", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item C1.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item C2 Value", "item C3 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item C2.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R4.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U1 Value", "item U1 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U1.4 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U2 Value", "item U2 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U2.4 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U3 Value", "item U3 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U3.4 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U4 Value", "item U4 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U4.4 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U5 Value", "item U5 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U5.4 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /D_N", "pin U5.5"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /D_P", "pin U5.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /VBUS_S", "part R3", "part R4"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +12V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-3"
+subjects = ["net /D_N", "net /D_P", "part J2", "part R5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VCC"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

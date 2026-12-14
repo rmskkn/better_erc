@@ -18,13 +18,13 @@
 
 **Example.** `R615` drawn beside `Q601` with a `BLEED` label on each: a 3.81 mm wire joins them and both labels go.
 
-**How to check.** On each sheet, the groups and limits of `DRAW-52` (at most `DRAW-52.parts_max` parts of at most `DRAW-52.pins_max` drawn pins). For each net of such a group joined to other pieces of the net on the sheet by a label, and to no more than `places_max` places (a hierarchical label counts as a place):
+**How to check.** On each sheet, the groups and limits of `DRAW-52` (at most `DRAW-52.parts_max` parts of at most `DRAW-52.pins_max` drawn pins). For each net of such a group joined to other pieces of the net on the sheet by a label, and to no more than `places_max` places (a hierarchical label counts as a place; a rail named by a label, such as `VCC` or `USB_VBUS`, is a net like any other, ground is not):
 
-- The router of `draw_check` looks for an orthogonal wire from the group's pin or wire to the other piece, as drawn. Bodies and texts keep their clearance margins, another net's wire is crossed only straight and at a cost, and the cost is scored with the `drawing.route` weights of `DRAW-40`. A route under `cost_max` is the fix.
-- Without one, the group moves: its pin is tried at places around each pin and label of the other piece, in each quarter turn, nearest first. The first places that keep every margin are routed with the group at its new place, and the cheapest wire is the fix.
-- Without a place that fits, the finding names the pins to make room beside.
+- The router of `draw_check` looks for an orthogonal wire from the group's pin or wire to the other piece, as drawn. Bodies and texts keep their clearance margins, another net's wire is crossed only straight and at a cost, and the cost is scored with the `drawing.route` weights of `DRAW-40`. Where every net of the group has a route under `cost_max`, those wires are the fix.
+- Without one for each, the group is judged as a whole and moves once: where one part holds a piece of every net, the nearest such part is the partner of all of them, as a protection diode moves to its connector for both data lines, not to the connector for one and the IC for the other. The group's pins are tried at places around each pin and label of the partner, in each quarter turn, nearest first. The first places that keep every margin are routed with the group at its new place, a wire for each net, and the cheapest set is the fix.
+- Without a place that fits, the nets that route keep their wires and the finding names the pins to make room beside for the rest.
 
-A capacitor alone between a rail and ground is joined to the rail's supply pins the same way: always when the rail has at most `caps_max` such capacitors on the sheet, else only where a wire is free as drawn. A net that reaches more places is a bus or a shared line, and a label by right. Where it fires, `DRAW-52` and `DRAW-54` do not repeat the same parts.
+Capacitors between a rail and ground, alone or side by side across the same two, are joined to the rail's supply pin the same way. They serve the part whose body stands nearest theirs, the next nearest where that one has no room: always when the rail has at most `caps_max` such capacitors on the sheet, else only where a wire is free as drawn. A net that reaches more places is a bus or a shared line, and a label by right. Where it fires, `DRAW-52` and `DRAW-54` do not repeat the same parts.
 
 **Fix.** Wire the part to the other piece along the given path, or move it where the finding says and wire it there; then drop the local labels the wire replaces. A hierarchical or global label stays: it is the sheet's port.
 

@@ -11,7 +11,7 @@ use super::{
 use crate::meta::*;
 use crate::units::Units;
 use crate::{Ctx, Finding};
-use draw_check::{End, Route, Score};
+use draw_check::{End, Route, Score, Segment};
 use erc_analysis::power::{NameRole, read_name};
 use erc_analysis::scene::{Item, ItemKind, PinRef, Scene};
 use erc_model::design::{EcadPinType, LabelKind};
@@ -187,6 +187,15 @@ fn role(name: &str) -> NameRole {
     read_name(name, false).role
 }
 
+/// A net of a group to join: its tie, the name it is joined by, the pieces it may join and what it wants of them
+#[derive(Clone)]
+struct Ask {
+    tie: usize,
+    name: String,
+    partners: Vec<usize>,
+    want: Want,
+}
+
 /// What a group of small parts needs, one entry per tie joined by a label
 struct Join {
     tie: usize,
@@ -199,22 +208,28 @@ struct Join {
 enum How {
     /// A free route as drawn, ending on this pin or wire
     Wire { route: Route, to: String },
-    /// No route in place: the part moved beside the partner, and wired there
-    Move(Move),
+    /// The wire from the pin once the group is moved to its [`Place`]
+    Moved {
+        pin: String,
+        route: Route,
+        to: String,
+    },
     /// No route and no place beside the partner that keeps the margins: room to make beside these pins
     Room { to: String },
 }
 
-/// A move of one symbol of the group, the rest of the group with it, and the wire from its pin once moved
-struct Move {
+/// Where one symbol of the group goes, the rest of the group with it
+struct Place {
     symbol: usize,
-    /// The pin's number
-    pin: String,
     at: Pt,
     rotation: i32,
-    route: Route,
-    to: String,
 }
+
+/// A route where the group stands: the route, what it lands on, whom it reaches
+type Wired = (Route, String, String);
+
+/// The wire from a moved pin: the pin's symbol and number, the route, what it lands on
+type Lead = (usize, String, Route, String);
 
 /// The ends a wire from `tie` may start at: its small parts' pins, leaving outward, and its wires
 fn starts(scene: &Scene, tie: usize) -> Vec<End> {
@@ -359,6 +374,9 @@ const RING: i64 = 8;
 /// Most moves that fit whose wire is routed before the group is given up
 const ROUTES_MAX: usize = 24;
 
+/// Most supply pins a capacitor is tried beside, nearest first
+const SERVES_MAX: usize = 3;
+
 /// Moves that fit tried after the first that routes, for a cheaper wire
 const RIVALS: usize = 8;
 
@@ -375,24 +393,28 @@ struct Moved {
     rects: Vec<(Rect, ItemKind, Option<usize>)>,
 }
 
-/// Where the group could move so that a short wire joins its pin on `tie` to the partner: positions around each
-/// pin and label of the partner, in each quarter turn, nearest first. Of the first that keep their margins and route
-/// under the cost limit, the cheapest wire
+/// Where the group could move so that short wires join all its nets: positions around each of `contacts`, a pin or
+/// label of a partner, with the group's pin on a net that partner takes there, in each quarter turn, nearest first.
+/// Of the first that keep their margins and route every net under the cost limit, the cheapest wires in all
 fn movement(
     run: &Run,
     members: &[usize],
-    tie: usize,
-    partners: &[usize],
-    want: Want,
-) -> Option<Move> {
+    asks: &[Ask],
+    contacts: &[(Pt, usize)],
+) -> Option<(Place, Vec<Lead>)> {
     let sheet = run.sheet;
     let scene = sheet.scene;
     let g = scene.geometry;
     let symbols: Vec<usize> = members.iter().map(|i| sheet.parts[*i].symbol).collect();
+    let ties: Vec<usize> = asks.iter().map(|a| a.tie).collect();
+    let partners: Vec<usize> = asks
+        .iter()
+        .flat_map(|a| a.partners.iter().copied())
+        .collect();
     let carried: Vec<usize> = members
         .iter()
         .flat_map(|i| sheet.parts[*i].pins.iter().map(|(t, _)| *t))
-        .filter(|t| *t != tie && powered(scene, *t))
+        .filter(|t| !ties.contains(t) && powered(scene, *t))
         .collect();
     let away = Away {
         ties: &carried,
@@ -400,26 +422,11 @@ fn movement(
     };
     let group: Vec<&Item> = scene.items.iter().filter(|i| away.has(i)).collect();
     let span = Rect::around(group.iter().flat_map(|i| [i.rect.min, i.rect.max]))?;
-    let mine: Vec<PinRef> = scene.ties[tie]
-        .pins
-        .iter()
-        .filter(|p| symbols.contains(&p.symbol))
-        .copied()
-        .collect();
-    let mut contacts: Vec<Pt> = Vec::new();
-    for t in partners {
-        let on = &scene.ties[*t];
-        contacts.extend(
-            on.pins
-                .iter()
-                .filter(|p| !g.symbols[p.symbol].power)
-                .map(|p| g.symbols[p.symbol].pins[p.pin].at),
-        );
-        contacts.extend(on.labels.iter().map(|l| g.labels[*l].at));
-    }
     let mut tries: Vec<Try> = Vec::new();
-    for c in &contacts {
-        for p in &mine {
+    for (c, at) in contacts {
+        let leads = asks.iter().filter(|a| a.partners.contains(at));
+        let mine = leads.flat_map(|a| &scene.ties[a.tie].pins);
+        for p in mine.filter(|p| symbols.contains(&p.symbol)) {
             let from = g.symbols[p.symbol].pins[p.pin].at;
             for k in 0..4u8 {
                 for dx in -RING..=RING {
@@ -438,50 +445,61 @@ fn movement(
     }
     tries.sort_by_key(|t| (t.key, t.pin, t.shift.k, t.shift.to.x, t.shift.to.y));
     let reach = span.width().max(span.height()) + RING * GRID + run.wiring.margin(ItemKind::Body);
-    let near = Rect::around(contacts.iter().copied())?.grown(reach * 2);
+    let near = Rect::around(contacts.iter().map(|(p, _)| *p))?.grown(reach * 2);
     let fixed: Vec<&Item> = scene
         .items
         .iter()
-        .filter(|i| !away.has(i) && i.tie != Some(tie) && i.rect.overlaps(near))
+        .filter(|i| {
+            !away.has(i) && !i.tie.is_some_and(|t| ties.contains(&t)) && i.rect.overlaps(near)
+        })
         .collect();
     let mut fitted = 0;
-    let mut best: Option<(usize, Move)> = None;
-    for t in tries {
+    let mut best: Option<(usize, f64, &Try, Vec<Lead>)> = None;
+    for t in &tries {
         let moved = Moved {
             rects: group
                 .iter()
                 .map(|i| (t.shift.rect(i), i.kind, i.tie))
                 .collect(),
         };
-        if !fits(run, &moved, &fixed, (tie, partners), t.pin, &t.shift) {
+        if !fits(run, &moved, &fixed, (&ties, &partners), t.pin, &t.shift) {
             continue;
         }
         fitted += 1;
-        let done = best.as_ref().is_some_and(|(at, _)| fitted > at + RIVALS);
+        let done = best.as_ref().is_some_and(|(at, ..)| fitted > at + RIVALS);
         if fitted > ROUTES_MAX || done {
             break;
         }
-        let Some(m) = wire_moved(run, &away, &moved, tie, partners, want, &t) else {
+        let Some(leads) = wire_moved(run, &away, &moved, asks, &t.shift) else {
             continue;
         };
-        let cost = m.route.score.cost;
-        if best.as_ref().is_none_or(|(_, b)| cost < b.route.score.cost) {
-            best = Some((fitted, m));
+        let cost: f64 = leads.iter().map(|(_, _, r, _)| r.score.cost).sum();
+        if best.as_ref().is_none_or(|(_, c, ..)| cost < *c) {
+            best = Some((fitted, cost, t, leads));
         }
         if cost == 0.0 {
             break;
         }
     }
-    best.map(|(_, m)| m)
+    let (_, _, t, leads) = best?;
+    // Named by the symbol the first wire starts from
+    let symbol = leads.first().map_or(t.pin.symbol, |l| l.0);
+    let s = &g.symbols[symbol];
+    let place = Place {
+        symbol,
+        at: t.shift.pt(s.at),
+        rotation: (s.rotation - 90 * t.shift.k as i32).rem_euclid(360),
+    };
+    Some((place, leads))
 }
 
-/// Whether the moved group keeps its margins to everything that stays; the partner's local labels give way to it,
-/// and its wires may meet the moved pin
+/// Whether the moved group keeps its margins to everything that stays; the partners' local labels give way to it,
+/// and their wires may meet the moved pins on the nets joined
 fn fits(
     run: &Run,
     moved: &Moved,
     fixed: &[&Item],
-    (tie, partners): (usize, &[usize]),
+    (ties, partners): (&[usize], &[usize]),
     pin: PinRef,
     shift: &Shift,
 ) -> bool {
@@ -498,7 +516,7 @@ fn fits(
             return true;
         }
         moved.rects.iter().any(|(r, kind, own)| {
-            if partner && f.kind.is_wire() && *own == Some(tie) {
+            if partner && f.kind.is_wire() && own.is_some_and(|o| ties.contains(&o)) {
                 return false;
             }
             let m = run.wiring.margin(*kind).max(run.wiring.margin(f.kind));
@@ -507,117 +525,217 @@ fn fits(
     })
 }
 
-/// The wire from the moved pin to the partner, on the sheet with the group at its new place
+/// The wires from the moved group's pins to each net's partners, on the sheet with the group at its new place, each
+/// crossing those routed before it at a cost; `None` when one has no route
 fn wire_moved(
     run: &Run,
     away: &Away,
     moved: &Moved,
-    tie: usize,
-    partners: &[usize],
-    want: Want,
-    t: &Try,
-) -> Option<Move> {
+    asks: &[Ask],
+    shift: &Shift,
+) -> Option<Vec<Lead>> {
     let scene = run.sheet.scene;
     let g = scene.geometry;
-    let s = &g.symbols[t.pin.symbol];
-    let pin = &s.pins[t.pin.pin];
-    let from = [End::Point(t.shift.to, Some(turned(pin.outward, t.shift.k)))];
-    let to: Vec<End> = partners
-        .iter()
-        .flat_map(|p| goals(scene, *p, want != Want::Piece))
-        .collect();
-    let points = to.iter().flat_map(|e| match e {
-        End::Point(p, _) => vec![*p],
-        End::On(s) => vec![s.a, s.b],
-    });
-    let at = t.shift.to;
-    let out = turned(pin.outward, t.shift.k);
-    let (dx, dy) = out.step();
-    let ahead = |q: Pt| (q.x - at.x) * dx + (q.y - at.y) * dy > 0;
-    let meets = to.iter().any(|e| match e {
-        End::On(s) => (s.a == at && ahead(s.b)) || (s.b == at && ahead(s.a)),
-        End::Point(..) => false,
-    });
-    let place = |route: Route| Move {
-        symbol: t.pin.symbol,
-        pin: pin.number.clone(),
-        at: t.shift.pt(s.at),
-        rotation: (s.rotation - 90 * t.shift.k as i32).rem_euclid(360),
-        to: landing(
-            scene,
-            partners,
-            *route.points.last().unwrap_or(&at),
-            run.units,
-        ),
-        route,
-    };
-    if meets {
-        let route = Route {
-            points: vec![at],
-            score: Score::default(),
+    let mut drawn: Vec<Route> = Vec::new();
+    let mut out = Vec::new();
+    for a in asks {
+        let pins: Vec<(PinRef, Pt, Dir)> = scene.ties[a.tie]
+            .pins
+            .iter()
+            .filter(|p| away.symbols.contains(&p.symbol))
+            .map(|p| {
+                let pin = &g.symbols[p.symbol].pins[p.pin];
+                (*p, shift.pt(pin.at), turned(pin.outward, shift.k))
+            })
+            .collect();
+        let to: Vec<End> = a
+            .partners
+            .iter()
+            .flat_map(|p| goals(scene, *p, a.want != Want::Piece))
+            .collect();
+        let meets = |(_, at, out): &(PinRef, Pt, Dir)| {
+            let (dx, dy) = out.step();
+            let ahead = |q: Pt| (q.x - at.x) * dx + (q.y - at.y) * dy > 0;
+            to.iter().any(|e| match e {
+                End::On(s) => (s.a == *at && ahead(s.b)) || (s.b == *at && ahead(s.a)),
+                End::Point(..) => false,
+            })
         };
-        return Some(place(route));
+        let route = match pins.iter().find(|p| meets(p)) {
+            Some((_, at, _)) => Route {
+                points: vec![*at],
+                score: Score::default(),
+            },
+            None => {
+                let from: Vec<End> = pins
+                    .iter()
+                    .map(|(_, at, d)| End::Point(*at, Some(*d)))
+                    .collect();
+                let points = to.iter().flat_map(|e| match e {
+                    End::Point(p, _) => vec![*p],
+                    End::On(s) => vec![s.a, s.b],
+                });
+                let anchor = pins.first()?.1;
+                let w = window(scene, points.chain(pins.iter().map(|p| p.1)))?;
+                let mut ties = vec![a.tie];
+                ties.extend(&a.partners);
+                let mut map = run.wiring.map(scene, &ties, away, w, anchor)?;
+                for (r, kind, _) in &moved.rects {
+                    if !kind.is_text() {
+                        map.block(*r);
+                    }
+                }
+                for r in &drawn {
+                    for s in r.points.windows(2) {
+                        map.wire(Segment::new(s[0], s[1]));
+                    }
+                }
+                map.route(&run.wiring.weights, &from, &to, run.limits.cost_max)?
+            }
+        };
+        let start = *route.points.first()?;
+        let pin = pins.iter().find(|p| p.1 == start).or(pins.first())?.0;
+        let number = g.symbols[pin.symbol].pins[pin.pin].number.clone();
+        let end = *route.points.last()?;
+        let lands = landing(scene, &a.partners, end, run.units);
+        drawn.push(route.clone());
+        out.push((pin.symbol, number, route, lands));
     }
-    let w = window(scene, points.chain([at]))?;
-    let mut ties = vec![tie];
-    ties.extend(partners);
-    let mut map = run.wiring.map(scene, &ties, away, w, t.shift.to)?;
-    for (r, kind, _) in &moved.rects {
-        if !kind.is_text() {
-            map.block(*r);
-        }
-    }
-    let route = map.route(&run.wiring.weights, &from, &to, run.limits.cost_max)?;
-    Some(place(route))
+    Some(out)
 }
 
-/// How the group's tie `tie` is best joined to `partners`, with the partner it reaches, or `None` when it must have
-/// a route and has none
-fn join(
-    run: &Run,
-    members: &[usize],
-    tie: usize,
-    partners: &[usize],
-    want: Want,
-) -> Option<(How, String)> {
+/// The free route from the ask's tie to its partners as drawn, with what it lands on and whose that is
+fn in_place(run: &Run, a: &Ask) -> Option<Wired> {
     let scene = run.sheet.scene;
-    let from = starts(scene, tie);
-    let supply_only = want != Want::Piece;
-    let to: Vec<End> = partners
+    let from = starts(scene, a.tie);
+    let to: Vec<End> = a
+        .partners
         .iter()
-        .flat_map(|p| goals(scene, *p, supply_only))
+        .flat_map(|p| goals(scene, *p, a.want != Want::Piece))
         .collect();
     let point = |e: &End| match e {
         End::Point(p, _) => vec![*p],
         End::On(s) => vec![s.a, s.b],
     };
     let anchor = from.iter().flat_map(point).next()?;
-    let routed = window(scene, from.iter().chain(&to).flat_map(point)).and_then(|w| {
-        let mut ties = vec![tie];
-        ties.extend(partners);
-        let map = run.wiring.map(scene, &ties, &Away::default(), w, anchor)?;
-        map.route(&run.wiring.weights, &from, &to, run.limits.cost_max)
+    let w = window(scene, from.iter().chain(&to).flat_map(point))?;
+    let mut ties = vec![a.tie];
+    ties.extend(&a.partners);
+    let map = run.wiring.map(scene, &ties, &Away::default(), w, anchor)?;
+    let route = map.route(&run.wiring.weights, &from, &to, run.limits.cost_max)?;
+    let end = *route.points.last()?;
+    let lands = landing(scene, &a.partners, end, run.units);
+    Some((route, lands, whom(scene, &a.partners, end)))
+}
+
+/// How a group's nets are best joined: each by a free route where every one has one; else the group moved once,
+/// beside the block that all its nets reach where one does, with a wire for each; else the routes there are and
+/// room to make for the rest. A net that wants a route as drawn and has none is left out.
+fn plan(run: &Run, members: &[usize], asks: Vec<Ask>) -> (Vec<Join>, Option<Place>) {
+    let sheet = run.sheet;
+    let scene = sheet.scene;
+    let g = scene.geometry;
+    let mut asks_wired: Vec<(Ask, Option<Wired>)> = Vec::new();
+    for a in asks {
+        let wired = in_place(run, &a);
+        if wired.is_some() || a.want != (Want::Supply { routed: true }) {
+            asks_wired.push((a, wired));
+        }
+    }
+    if asks_wired.iter().all(|(_, w)| w.is_some()) {
+        let joins = asks_wired.into_iter().filter_map(|(a, w)| {
+            let (route, to, partner) = w?;
+            Some(Join {
+                tie: a.tie,
+                name: a.name,
+                partner,
+                how: How::Wire { route, to },
+            })
+        });
+        return (joins.collect(), None);
+    }
+    // The block every net reaches, the nearest of them; else the pieces of the nets with no route
+    let places =
+        |a: &Ask| -> BTreeSet<usize> { a.partners.iter().map(|t| sheet.place(*t)).collect() };
+    let mut common: Option<BTreeSet<usize>> = None;
+    for (a, _) in &asks_wired {
+        let p = places(a);
+        common = Some(common.map_or(p.clone(), |c| c.intersection(&p).copied().collect()));
+    }
+    let common = common.unwrap_or_default();
+    let at_common: Vec<usize> = asks_wired
+        .iter()
+        .flat_map(|(a, _)| a.partners.iter().copied())
+        .filter(|t| common.contains(&sheet.place(*t)))
+        .collect();
+    let block = nearest(sheet, members, &at_common)
+        .first()
+        .map(|t| sheet.place(*t));
+    let moving: Vec<Ask> = asks_wired
+        .iter()
+        .map(|(a, _)| Ask {
+            tie: a.tie,
+            name: a.name.clone(),
+            partners: a
+                .partners
+                .iter()
+                .copied()
+                .filter(|t| block.is_none_or(|b| sheet.place(*t) == b))
+                .collect(),
+            want: a.want,
+        })
+        .collect();
+    let mut contacts: Vec<(Pt, usize)> = Vec::new();
+    for (a, (_, wired)) in moving.iter().zip(&asks_wired) {
+        if block.is_none() && wired.is_some() {
+            continue;
+        }
+        for t in &a.partners {
+            let on = &scene.ties[*t];
+            let pins = on.pins.iter().filter(|p| !g.symbols[p.symbol].power);
+            contacts.extend(pins.map(|p| (g.symbols[p.symbol].pins[p.pin].at, *t)));
+            contacts.extend(on.labels.iter().map(|l| (g.labels[*l].at, *t)));
+        }
+    }
+    if let Some((place, leads)) = movement(run, members, &moving, &contacts) {
+        let joins = moving
+            .into_iter()
+            .zip(leads)
+            .map(|(a, (_, pin, route, to))| {
+                let end = *route.points.last().unwrap_or(&place.at);
+                Join {
+                    tie: a.tie,
+                    partner: whom(scene, &a.partners, end),
+                    name: a.name,
+                    how: How::Moved { pin, route, to },
+                }
+            });
+        return (joins.collect(), Some(place));
+    }
+    let joins = asks_wired.into_iter().map(|(a, wired)| match wired {
+        Some((route, to, partner)) => Join {
+            tie: a.tie,
+            name: a.name,
+            partner,
+            how: How::Wire { route, to },
+        },
+        None => {
+            let pins = partner_pins(scene, &a.partners, a.want != Want::Piece);
+            let partner = piece_name(scene, a.partners[0]);
+            let to = if pins.is_empty() {
+                partner.clone()
+            } else {
+                pins.join(", ")
+            };
+            Join {
+                tie: a.tie,
+                name: a.name,
+                partner,
+                how: How::Room { to },
+            }
+        }
     });
-    if let Some(route) = routed {
-        let end = *route.points.last()?;
-        let to = landing(scene, partners, end, run.units);
-        return Some((How::Wire { route, to }, whom(scene, partners, end)));
-    }
-    if want == (Want::Supply { routed: true }) {
-        return None;
-    }
-    if let Some(m) = movement(run, members, tie, partners, want) {
-        let end = *m.route.points.last()?;
-        return Some((How::Move(m), whom(scene, partners, end)));
-    }
-    let pins = partner_pins(scene, partners, want != Want::Piece);
-    let partner = piece_name(scene, partners[0]);
-    let to = if pins.is_empty() {
-        partner.clone()
-    } else {
-        pins.join(", ")
-    };
-    Some((How::Room { to }, partner))
+    (joins.collect(), None)
 }
 
 /// The board's net of a tie, through a part's pin on it
@@ -682,6 +800,37 @@ fn supplied(scene: &Scene, tie: usize) -> bool {
     })
 }
 
+/// The pieces, those whose parts' bodies stand nearest the group's first: the part a capacitor is drawn beside is the
+/// one it serves
+fn nearest(sheet: &Sheet, members: &[usize], pieces: &[usize]) -> Vec<usize> {
+    let scene = sheet.scene;
+    let g = scene.geometry;
+    let body = |symbol: usize| {
+        let items = scene.items.iter();
+        let mine = items.filter(move |i| i.kind == ItemKind::Body && i.owner == Some(symbol));
+        mine.map(|i| i.rect)
+    };
+    let symbols = members.iter().map(|i| sheet.parts[*i].symbol);
+    let Some(group) = Rect::around(symbols.flat_map(body).flat_map(|r| [r.min, r.max])) else {
+        return pieces.to_vec();
+    };
+    let gap = |r: Rect| {
+        let dx = (r.min.x - group.max.x).max(group.min.x - r.max.x).max(0);
+        let dy = (r.min.y - group.max.y).max(group.min.y - r.max.y).max(0);
+        dx + dy
+    };
+    let distance = |t: &usize| {
+        let pins = scene.ties[*t].pins.iter();
+        let parts = pins
+            .filter(|p| !g.symbols[p.symbol].power)
+            .map(|p| p.symbol);
+        parts.flat_map(body).map(gap).min().unwrap_or(i64::MAX)
+    };
+    let mut out = pieces.to_vec();
+    out.sort_by_cached_key(|t| (distance(t), *t));
+    out
+}
+
 /// Whether a group is small: few parts, each with few pins, none a connector or a test point
 fn small(sheet: &Sheet, members: &[usize], limits: &Limits) -> bool {
     let parts: BTreeSet<PartId> = members.iter().map(|i| sheet.parts[*i].part).collect();
@@ -692,13 +841,19 @@ fn small(sheet: &Sheet, members: &[usize], limits: &Limits) -> bool {
         })
 }
 
-/// A lone capacitor from a rail to ground: its rail tie and the rail's name
+/// A lone capacitor from a rail to ground, or capacitors side by side across the same two: the rail's tie and name
 fn rail_cap(cx: &Ctx, sheet: &Sheet, members: &[usize]) -> Option<(usize, String)> {
-    let [only] = members else { return None };
-    let p = &sheet.parts[*only];
-    if !cx.classes().get(p.part).is_capacitor() || p.pins.len() != 2 {
+    let first = &sheet.parts[*members.first()?];
+    let across = |i: &usize| {
+        let p = &sheet.parts[*i];
+        let ties: BTreeSet<usize> = p.pins.iter().map(|(t, _)| *t).collect();
+        let first: BTreeSet<usize> = first.pins.iter().map(|(t, _)| *t).collect();
+        cx.classes().get(p.part).is_capacitor() && p.pins.len() == 2 && ties == first
+    };
+    if !members.iter().all(across) {
         return None;
     }
+    let p = first;
     let scene = sheet.scene;
     let g = scene.geometry;
     let power_of = |t: usize| {
@@ -732,7 +887,7 @@ fn label_joins(
         }
         let signal: Vec<String> = names(scene, tie)
             .into_iter()
-            .filter(|n| !matches!(role(n), NameRole::Rail(_) | NameRole::Ground(_)))
+            .filter(|n| !matches!(role(n), NameRole::Ground(_)))
             .collect();
         let Some(name) = signal.first() else { continue };
         let partners: Vec<usize> = sheet
@@ -768,25 +923,14 @@ fn along(units: Units, name: &str, to: &str, route: &Route) -> String {
 }
 
 /// How a join reads in the fix
-fn advice(cx: &Ctx, scene: &Scene, j: &Join) -> String {
+fn advice(cx: &Ctx, j: &Join) -> String {
     let units = cx.units();
-    let g = scene.geometry;
     match &j.how {
         How::Wire { route, to } => along(units, &j.name, to, route),
-        How::Move(m) => {
-            let s = &g.symbols[m.symbol];
-            let then = if m.route.points.len() < 2 {
-                format!("pin {} on the end of {}", m.pin, m.to)
-            } else {
-                format!("then {}", along(units, &j.name, &m.to, &m.route))
-            };
-            format!(
-                "move {} to {} at {}°, {then}",
-                s.reference,
-                units.xy(m.at.x, m.at.y),
-                m.rotation,
-            )
+        How::Moved { pin, route, to } if route.points.len() < 2 => {
+            format!("pin {pin} on the end of {to}")
         }
+        How::Moved { route, to, .. } => along(units, &j.name, to, route),
         How::Room { to } => format!(
             "no place beside {to} keeps its margins as drawn: make room there and wire {}",
             j.name
@@ -794,7 +938,12 @@ fn advice(cx: &Ctx, scene: &Scene, j: &Join) -> String {
     }
 }
 
-fn finding(cx: &Ctx, sheet: &Sheet, members: &[usize], joins: &[Join]) -> Option<Finding> {
+fn finding(
+    cx: &Ctx,
+    sheet: &Sheet,
+    members: &[usize],
+    (joins, place): (&[Join], Option<&Place>),
+) -> Option<Finding> {
     let scene = sheet.scene;
     let subject = sheet_subject(cx, scene);
     let items: Vec<&Item> = members
@@ -815,8 +964,19 @@ fn finding(cx: &Ctx, sheet: &Sheet, members: &[usize], joins: &[Join]) -> Option
         if joins.len() == 1 { "net" } else { "nets" },
         nets.join("; ")
     );
-    let fixes: Vec<String> = joins.iter().map(|j| advice(cx, scene, j)).collect();
+    let fixes: Vec<String> = joins.iter().map(|j| advice(cx, j)).collect();
     let g = scene.geometry;
+    let moved = place.map_or_else(String::new, |p| {
+        let units = cx.units();
+        let reference = &g.symbols[p.symbol].reference;
+        let at = units.xy(p.at.x, p.at.y);
+        let then = if fixes.first().is_some_and(|f| f.starts_with("pin ")) {
+            ""
+        } else {
+            "then "
+        };
+        format!("move {reference} to {at} at {}°, {then}", p.rotation)
+    });
     let named: BTreeSet<&str> = joins.iter().map(|j| j.partner.as_str()).collect();
     let related = sheet
         .parts
@@ -838,7 +998,7 @@ fn finding(cx: &Ctx, sheet: &Sheet, members: &[usize], joins: &[Join]) -> Option
     Some(
         f.message(message)
             .fix(format!(
-                "{}; then drop the labels the wires replace",
+                "{moved}{}; then drop the labels the wires replace",
                 fixes.join("; ")
             ))
             .build(),
@@ -850,11 +1010,13 @@ impl Check for Draw56 {
         &META
     }
 
-    /// Per sheet, each group of small parts (`DRAW-52`'s groups and limits) whose tie reaches another piece of its
-    /// net on the sheet by a label, the net joining no more than `places_max` places: a route from the part's pin to
-    /// the other piece under `cost_max`, else a place beside it where the part fits. A lone capacitor from a rail to
-    /// ground is joined to the rail's supply pin the same way, always when the rail has at most `caps_max` of them
-    /// on the sheet, else only where a route is free as drawn.
+    /// Per sheet, each group of small parts (`DRAW-52`'s groups and limits) whose ties reach other pieces of their
+    /// nets on the sheet by a label (ground aside), each net joining no more than `places_max` places: a route from
+    /// the group's pin to the other piece under `cost_max` for every net, else one place for the whole group beside
+    /// the nearest part that holds a piece of every net, else the routes there are and room for the rest.
+    /// Capacitors from a rail to ground, alone or side by side, are joined to the supply pin of the part they stand
+    /// nearest the same way, always when the rail has at most `caps_max` of them on the sheet, else only where a
+    /// route is free as drawn.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let limits = Limits {
             parts_max: draw_52::parts_max(cx),
@@ -879,41 +1041,65 @@ impl Check for Draw56 {
                 .map(|m| rail_cap(cx, &sheet, m))
                 .collect();
             let mut per_rail: BTreeMap<&str, usize> = BTreeMap::new();
-            for (_, rail) in caps.iter().flatten() {
-                *per_rail.entry(rail.as_str()).or_default() += 1;
+            for (cap, members) in caps.iter().zip(&sheet.groups) {
+                if let Some((_, rail)) = cap {
+                    *per_rail.entry(rail.as_str()).or_default() += members.len();
+                }
             }
             for (k, members) in sheet.groups.iter().enumerate() {
                 if !small(&sheet, members, &limits) {
                     continue;
                 }
-                let mut joins = Vec::new();
-                for (tie, name, partners) in label_joins(&sheet, members, &limits) {
-                    let how = join(&run, members, tie, &partners, Want::Piece);
-                    joins.extend(how.map(|(how, partner)| Join {
+                let mut asks: Vec<Ask> = label_joins(&sheet, members, &limits)
+                    .into_iter()
+                    .map(|(tie, name, partners)| Ask {
                         tie,
                         name,
-                        partner,
-                        how,
-                    }));
-                }
+                        partners,
+                        want: Want::Piece,
+                    })
+                    .collect();
+                // A capacitor serves the supply pin it is drawn nearest; the next where that one has no room
+                let mut serves: Vec<usize> = Vec::new();
+                let mut cap: Option<Ask> = None;
                 if let Some((tie, rail)) = &caps[k] {
                     let pieces = sheet.pieces(*tie).into_iter();
-                    let partners: Vec<usize> = pieces.filter(|t| supplied(scene, *t)).collect();
+                    let supplies: Vec<usize> = pieces.filter(|t| supplied(scene, *t)).collect();
+                    serves = nearest(&sheet, members, &supplies);
                     let routed =
                         per_rail.get(rail.as_str()).copied().unwrap_or(0) > limits.caps_max;
-                    if !partners.is_empty() {
-                        let how = join(&run, members, *tie, &partners, Want::Supply { routed });
-                        joins.extend(how.map(|(how, partner)| Join {
-                            tie: *tie,
-                            name: rail.clone(),
-                            partner,
-                            how,
-                        }));
+                    cap = Some(Ask {
+                        tie: *tie,
+                        name: rail.clone(),
+                        partners: Vec::new(),
+                        want: Want::Supply { routed },
+                    });
+                }
+                let mut planned = None;
+                for t in serves.iter().take(SERVES_MAX) {
+                    let mut all = asks.clone();
+                    all.extend(cap.clone().map(|c| Ask {
+                        partners: vec![*t],
+                        ..c
+                    }));
+                    all.sort_by_key(|a| a.tie);
+                    let p = plan(&run, members, all);
+                    let room = p.0.iter().any(|j| matches!(j.how, How::Room { .. }));
+                    if planned.is_none() || !room {
+                        planned = Some(p);
+                    }
+                    if !room {
+                        break;
                     }
                 }
-                joins.sort_by_key(|j| j.tie);
+                asks.sort_by_key(|a| a.tie);
+                let (joins, place) = match planned {
+                    Some(p) => p,
+                    None if asks.is_empty() => continue,
+                    None => plan(&run, members, asks),
+                };
                 if !joins.is_empty() {
-                    out.extend(finding(cx, &sheet, members, &joins));
+                    out.extend(finding(cx, &sheet, members, (&joins, place.as_ref())));
                 }
             }
         }

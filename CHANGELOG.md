@@ -21,6 +21,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Fixed
 
 - `DRAW-11`: a vertical label on the corner of its drop and a horizontal wire, written along a T.
+- `DRAW-56`: one move per part for all its nets; rails named by labels and capacitor pairs join too.
 
 ## [0.6.9] - 2026-12-12
 
