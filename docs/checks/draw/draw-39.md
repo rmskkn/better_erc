@@ -16,7 +16,15 @@
 
 **Why it matters.** A group of single labels makes the reader collect the group by name: `XS0` here, `XS1` across the page, `XS2` somewhere else. A bus says once that the nets travel together and where they go. Rule: [buses for groups of signals that go to many places](../../drawing-guide.md#buses-for-groups-of-signals-that-go-to-many-places).
 
-**How to check.** The sheet is reduced to blocks and the signal nets between them, as `berc arrange` does it. Nets that share a name stem or prefix (`XS0` to `XS3`, `SPI_SCK` and `SPI_MOSI`) and reach a common pair of blocks form a bundle. The nets left over form a bundle when they reach exactly the same blocks. A bundle needs `drawing.arrange.bus_members` nets (3). It is reported when none of its nets is on a drawn bus and the proposed placement wires at least that many of its members. Members on pins scattered around an IC, which no placement brings together, keep their labels and raise nothing. A net to more than `drawing.arrange.places_max` places (4) is not a candidate: a net that goes everywhere keeps its labels.
+**How to check.** The sheet is reduced to blocks and the signal nets between them, as `berc arrange` does it. Nets with related names that reach a common pair of blocks form a bundle. Names are related in one of these ways:
+
+- An index on a shared stem: `XS0` to `XS3`.
+- A shared prefix or suffix: `EN_A`, `ISET_A`, and `VSET_A`.
+- The roles of one known interface, each role once: `METER_CS`, `SPI_MISO`, `SPI_MOSI`, and `SPI_SCK`.
+
+A bus of unrelated signals hides them, so unrelated nets stay single wires for `DRAW-58`. A bundle needs `drawing.arrange.bus_members` nets (3). It is reported when none of its nets is on a drawn bus and the proposed placement wires at least that many of its members.
+
+Members on pins scattered around an IC keep their labels and raise nothing, since no placement brings them together. A net to more than `drawing.arrange.places_max` places (4) is not a candidate: a net that goes everywhere keeps its labels.
 
 **Fix.** Draw the nets as one bus between the blocks, with a vector name (`XS[0..3]`) or a group name (`{SPI_MISO SPI_MOSI SPI_SCK}`). Where the blocks can sit side by side, wire them instead; `berc arrange` shows a placement that does.
 
