@@ -11,7 +11,7 @@ use erc_analysis::scene::{Item, ItemKind, Scene};
 use erc_model::Pt;
 use erc_model::design::LabelKind;
 use erc_model::geometry::Rect;
-use std::collections::BTreeSet;
+use std::collections::{BTreeMap, BTreeSet};
 
 /// The grid a wire is routed on: KiCad's default of 50 mil
 pub(super) const GRID: i64 = 1_270_000;
@@ -55,8 +55,9 @@ impl Wiring {
     }
 
     /// The map for a wire that joins `ties`, over `window` on the grid through `anchor`. What is on those ties is the
-    /// wire's own and left out, but for a port, which blocks with no margin; a symbol with a pin on them blocks with its outline alone, so the wire may run up to
-    /// its pins. What `away` names is not drawn at all. Everything else blocks with its margin; other nets' wires
+    /// wire's own and left out, but for a port, which blocks with no margin. A symbol with a pin on them blocks with
+    /// its body's margin cut to its shortest such pin, so the wire may reach the pin's tip, its other pins with
+    /// theirs, and its texts with none. What `away` names is not drawn at all. Everything else blocks with its margin; other nets' wires
     /// are crossed at a cost; their pins, labels and wire ends are never touched. `None` when the window is too
     /// large to search.
     pub fn map(
@@ -69,10 +70,13 @@ impl Wiring {
     ) -> Option<Map> {
         let g = scene.geometry;
         let mut map = Map::new(GRID, anchor, window).ok()?;
-        let own: BTreeSet<usize> = ties
-            .iter()
-            .flat_map(|t| scene.ties[*t].pins.iter().map(|p| p.symbol))
-            .collect();
+        // A symbol with a pin on them keeps its body's margin as far as the pin's tip stays clear of it
+        let mut own: BTreeMap<usize, i64> = BTreeMap::new();
+        for p in ties.iter().flat_map(|t| &scene.ties[*t].pins) {
+            let length = g.symbols[p.symbol].pins[p.pin].length.max(0);
+            let m = own.entry(p.symbol).or_insert(self.part);
+            *m = (*m).min(length);
+        }
         let mine = |t: Option<usize>| t.is_some_and(|t| ties.contains(&t));
         for item in &scene.items {
             if (mine(item.tie) && !stays(scene, item))
@@ -82,8 +86,16 @@ impl Wiring {
             {
                 continue;
             }
-            let owned = of_symbol(item.kind) && item.owner.is_some_and(|o| own.contains(&o));
-            let margin = if owned { 0 } else { self.margin(item.kind) };
+            let owned = item
+                .owner
+                .and_then(|o| own.get(&o))
+                .filter(|_| of_symbol(item.kind));
+            let margin = match (owned, item.kind) {
+                (Some(m), ItemKind::Body) => *m,
+                (Some(_), ItemKind::Pin) => self.part,
+                (Some(_), _) => 0,
+                (None, kind) => self.margin(kind),
+            };
             map.block(item.rect.grown(margin));
         }
         let skip: BTreeSet<usize> = ties

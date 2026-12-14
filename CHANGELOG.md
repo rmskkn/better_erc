@@ -15,6 +15,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 - `draw_check` routes an orthogonal wire on a grid by length, bends and crossings, and scores drawn wires alike (DRAW-56).
 - `DRAW-56`: a small part joined by a label where a wire would do, with the route or the move (NET-26).
+- `DRAW-40`: signal wires, each branch from a pin weighed against the routed wire; routes keep off part bodies (NET-26).
 
 ## [0.6.9] - 2026-12-12
 

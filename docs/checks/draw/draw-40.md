@@ -14,11 +14,13 @@
 
 Rule: [routing is a weighed compromise](../../drawing-guide.md#routing-is-a-weighed-compromise).
 
-**What it catches.** A tie (the wires of one power net, or of a few pins tied together, between its pins and its power symbols) whose drawn length is more than `drawing.route.detour_max` times its Manhattan length (the half-perimeter of the box around its pins and symbols), where a cheaper drawing exists by the routing cost.
+**What it catches.** A tie (the wires of one power net, or of a few pins tied together, between its pins and its power symbols) or a signal wire from a pin to the rest of its net whose drawn length is more than `drawing.route.detour_max` times its Manhattan length (the half-perimeter of the box around its pins and symbols), where a cheaper drawing exists by the routing cost.
 
 **How to check.** Score the drawn tie with the `drawing.route.*` weights (length in grid steps, bends, crossings with other nets, crossings within one grid step of a pin end or junction, extra symbols, detour ratio). Score the candidates: each pin group dropped straight along its pin axis to a symbol of its own, and the pin groups joined by the shortest L-shaped path to the existing symbol, counting the crossings each would make with the wires already drawn. Power and ground ties weigh their bends and detours `drawing.route.k_power` / `k_ground` times; ties are read where a power symbol ends them, or among pins of one part tied without a label; `PWR_FLAG` stubs are not part of the tie. Candidates are drawn the way the guide asks: each starts with the pin lead (`drawing.pin_lead`, its bend counted) and enters the symbol along its axis with a lead; a straight drop ends level with the tie's own symbol, so it stays on the section's power or ground row; a candidate touching another net's wire is dropped, and so is a straight drop whose symbols, text included, come within `drawing.clearance.power` of anything drawn or of each other. The drawn tie and every candidate count their bends the same way: a corner where exactly two wires meet is a bend, and a point where three meet is a junction. Report the drawn tie and the cheapest candidate in words: the drawn tie's bends and wire length, then what to move where and the bends and length that gives ("wire of GND at x 86.36 y 72.39 has 1 bend and 31.75 mm of wire; moving GND to x 88.9 y 92.71, straight below U1.5,6,7, takes 1 bend and 27.94 mm"). A suggestion only: the candidates ignore parts that would have to move.
 
 A power or ground symbol that shares a row or a column with another power symbol near it is lined up, as `DRAW-36` compares them: within `drawing.align.window`, or tied to the same side of a part, and never farther apart than `drawing.align.reach`. Wire that only brings a symbol onto that line is no detour, so a lined-up symbol stays where it is and only the wires to it are drawn again. For example, U401's GND pins run down to a GND on the row of C404's GND: no straight drop moves that symbol.
+
+A signal tie, one with no power or ground symbol, is read branch by branch. A branch is the wire from a part's pin up to the first point where anything else joins it: a junction, another pin, a sheet pin, a fork, or another wire's end, at a wire's end or inside it. A branch with a bend is scored the same way, with signal weights (`drawing.route.k_signal`), against the cheapest wire the router finds from that pin to the rest of the tie: any of its other wires or pins, keeping `drawing.clearance.*` from everything else and crossing other nets at their cost. It is a finding when that wire saves `drawing.route.min_saving` and the branch is more than `drawing.route.detour_max` times its length. For example, U605.9 (Vin-) on B201A's supply sheet runs left round to x 217.17 and back up to the VBUS wire at x 226.06: 38.1 mm and 2 bends, where 17.78 mm reaches the same wire. R609's sense wires stay quiet: their crossing comes from the pin order, and no shorter wire avoids it.
 
 A power or ground stub, one pin wired to one symbol, may bend once right where the wire into its symbol starts. That bend often lifts the symbol clear of a pin name or a field, so it is not counted. For example, a wire that leaves U905.2 to the right and turns up into the `+VIO` symbol has no counted bend and is no finding. A shared rail wire (several parts joined on one power wire with one symbol, as on a clamp or LDO rail) is weighed against a straight drop per part like any other tie: both drawings are fine, the cheaper wins (Roman, 31 Oct 2026).
 
@@ -89,6 +91,14 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 ```text
   suggestion DRAW-40 #a65   wire of GND at x 86.36 y 72.39 has 2 bends and 36.83 mm of wire; moving GND to x 88.9 y 92.71, straight below U1.5,6,7, takes 1 bend and 27.94 mm
                             sheet /, item wire of GND (U1.5,6,7)
+                            fix: redraw the tie the cheaper way
+```
+
+### `draw-40_signal_branch`
+
+```text
+  suggestion DRAW-40 #bwz   wire of R1.1 from R2.1 at x 76.2 y 91.44 has 2 bends, no crossing and 25.4 mm of wire; a wire along x 76.2 y 91.44, x 76.2 y 76.2 takes 0 bends, no crossing and 15.24 mm
+                            sheet /, item wire of R1.1 (R2.1)
                             fix: redraw the tie the cheaper way
 ```
 

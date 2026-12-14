@@ -1,5 +1,7 @@
 //! `DRAW-40` Power or tie wiring much longer than it needs, with a cheaper drawing at hand
 
+use super::branch::{better, branches};
+use super::wiring::Wiring;
 use super::{
     ALIGN_REACH, ALIGN_SNAP, ALIGN_WINDOW, CLEARANCE_PART, CLEARANCE_POWER, CLEARANCE_TEXT,
     MIN_SAVING, STEP, W_BEND, W_CROSS, W_CROSS_NEAR, W_LEN, location, nm, sheet_subject, weight,
@@ -743,13 +745,20 @@ impl Check for Draw40 {
     /// or fall short of its margin to, anything already drawn (`DRAW-7`, `DRAW-9`, `DRAW-34`), or place a new
     /// symbol as a near miss of another (`DRAW-36`), is dropped. A symbol lined up with another stays where it is:
     /// only the L paths to it are tried. A suggestion only: the candidates ignore parts that would have to move.
+    /// A signal tie is read branch by branch: the wires from a pin to the first joint against the router's wire
+    /// from that pin to the rest of the tie.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let w = Weights::of(cx);
+        let mut wiring = Wiring::of(cx, &META);
+        wiring.weights.bend *= w.k_signal;
         let mut out = Vec::new();
         for scene in cx.scenes() {
             let sheet = sheet_subject(cx, scene);
             for t in 0..scene.ties.len() {
                 let Some(j) = judge(scene, &w, t, cx.units()) else {
+                    if is_signal(scene, t) {
+                        out.extend(signal_branches(cx, scene, &wiring, &w, t));
+                    }
                     continue;
                 };
                 let wire = scene.ties[t].wires[0];
@@ -797,6 +806,76 @@ fn message(units: Units, what: &str, at: Pt, j: &Judged) -> String {
     )
 }
 
+/// Whether the tie has no power or ground symbol but a `PWR_FLAG`
+fn is_signal(scene: &Scene, t: usize) -> bool {
+    let g = scene.geometry;
+    let power = |p: &PinRef| g.symbols[p.symbol].power && !is_flag(&g.symbols[p.symbol]);
+    !scene.ties[t].pins.iter().any(power)
+}
+
+/// The signal tie's branches that the router draws cheaper, a finding each
+fn signal_branches(
+    cx: &Ctx,
+    scene: &Scene,
+    wiring: &Wiring,
+    w: &Weights,
+    t: usize,
+) -> Vec<Finding> {
+    let g = scene.geometry;
+    let sheet = sheet_subject(cx, scene);
+    let units = cx.units();
+    let mut out = Vec::new();
+    for b in branches(scene, t) {
+        let Some(better) = better(scene, wiring, t, &b, (w.min_saving, w.max)) else {
+            continue;
+        };
+        let wire = &g.wires[b.first];
+        let Some(item) = scene.items.iter().find(|i| i.uuid == wire.uuid) else {
+            continue;
+        };
+        let s = &g.symbols[b.pin.symbol];
+        let pin = &s.pins[b.pin.pin];
+        let name = format!("{}.{}", s.reference, pin.number);
+        let corners: Vec<String> = better
+            .best
+            .points
+            .iter()
+            .map(|p| units.xy(p.x, p.y))
+            .collect();
+        let best = &better.best.score;
+        out.push(
+            cx.finding(&META)
+                .subject(sheet)
+                .item(sheet, format!("{} ({name})", item.name))
+                .location(location(scene, item, pin.at))
+                .message(format!(
+                    "{} from {name} at {} has {}, {} and {} of wire; a wire along {} takes {}, {} and {}",
+                    item.name,
+                    units.xy(pin.at.x, pin.at.y),
+                    bends_text(better.drawn.bends),
+                    crossings_text(better.drawn.crossings),
+                    units.len(better.drawn.length),
+                    corners.join(", "),
+                    bends_text(best.bends),
+                    crossings_text(best.crossings),
+                    units.len(best.length),
+                ))
+                .fix("redraw the tie the cheaper way")
+                .build(),
+        );
+    }
+    out
+}
+
+/// `no crossing`, `1 crossing`, `2 crossings`
+fn crossings_text(n: usize) -> String {
+    match n {
+        0 => "no crossing".to_string(),
+        1 => "1 crossing".to_string(),
+        _ => format!("{n} crossings"),
+    }
+}
+
 inventory::submit!(Registered(&Draw40));
 
 #[cfg(test)]
@@ -819,6 +898,24 @@ mod tests {
         assert_eq!(
             crate::testing::fingerprints(&super::Draw40, "draw-40_tie_detour"),
             ["DRAW-40:item wire of GND (U1.5,6,7)|sheet /"]
+        );
+    }
+
+    #[test]
+    fn signal_branch_dropped_straight() {
+        // R4's wire runs on past R3's junction inside it: the branch ends there, and is as short as it gets
+        assert_eq!(
+            crate::testing::fingerprints(&super::Draw40, "draw-40_signal_branch"),
+            ["DRAW-40:item wire of R1.1 (R2.1)|sheet /"]
+        );
+        let opts = crate::RunOptions::default();
+        let report = crate::testing::report_with(&super::Draw40, "draw-40_signal_branch", &opts);
+        let message = &report.findings[0].message;
+        assert!(
+            message.ends_with(
+                "a wire along x 76.2 y 91.44, x 76.2 y 76.2 takes 0 bends, no crossing and 15.24 mm"
+            ),
+            "{message}"
         );
     }
 

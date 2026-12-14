@@ -279,7 +279,7 @@ Checks are named by their catalogue ID. Only the checks with code are listed her
   - 📋 `DRAW-37` Note box naming a part with no leader to it (candidates only)
   - 📋 `DRAW-38` Leader line crossing a wire, part, label or text
   - 📋 `DRAW-39` Group of related nets labelled in three or more places with no bus
-  - ✅ `DRAW-40` Tie wiring much longer than a cheaper drawing would need
+  - ✅ `DRAW-40` Tie wiring much longer than a cheaper drawing would need; a signal wire from a pin against the routed one
   - ✅ `DRAW-41` Wire bending right at a pin or power symbol
   - ✅ `DRAW-42` Touching items too close in colour
   - ✅ `DRAW-43` Sentence starting with a lower-case letter

@@ -8,6 +8,7 @@ use erc_model::geometry::{Colour, Rect};
 use erc_model::{Pt, Subject};
 
 mod block;
+mod branch;
 mod colour;
 mod draw_28;
 mod draw_29;

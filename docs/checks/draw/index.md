@@ -102,7 +102,7 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-37` Note box that names a part or block and has no leader to it](draw-37.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-38` Leader line crossing a wire, a part, a label or text](draw-38.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-39` Group of related nets (one stem with indices, or one prefix) each labelled in three or more places, with no bus: a bus would say they travel together](draw-39.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-40` Power or tie wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing) exists by the routing cost](draw-40.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-40` Power, tie or signal wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing, a routed wire) exists by the routing cost](draw-40.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-41` Wire bending right at a pin or power symbol: its first or last segment shorter than one major grid step, or across the pin's axis](draw-41.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-42` Touching items too close in colour (a wire and its pin, power symbol or label) on the light or the dark theme](draw-42.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-43` Sentence in a note, heading or table cell starting with a lower-case letter](draw-43.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
