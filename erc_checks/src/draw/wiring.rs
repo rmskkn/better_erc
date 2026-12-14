@@ -1,0 +1,174 @@
+//! What a new wire on a sheet must keep clear of, as a [`Map`] for `draw_check`'s router, and the weights it is
+//! scored by: read by the checks that propose a wire (`DRAW-56`) or compare a drawn one with the best (`DRAW-40`)
+
+use super::{
+    CLEARANCE_PART, CLEARANCE_POWER, CLEARANCE_TEXT, STEP, W_BEND, W_CROSS, W_CROSS_NEAR, W_LEN, nm,
+};
+use crate::Ctx;
+use crate::meta::CheckMeta;
+use draw_check::{Map, Weights};
+use erc_analysis::scene::{Item, ItemKind, Scene};
+use erc_model::Pt;
+use erc_model::design::LabelKind;
+use erc_model::geometry::Rect;
+use std::collections::BTreeSet;
+
+/// The grid a wire is routed on: KiCad's default of 50 mil
+pub(super) const GRID: i64 = 1_270_000;
+
+/// How far past its ends a wire may stray to find its way: the window a route is searched in
+pub(super) const REACH: i64 = 25_400_000;
+
+/// The router's weights and the margins it keeps, read once per run
+pub(super) struct Wiring {
+    pub weights: Weights,
+    part: i64,
+    power: i64,
+    text: i64,
+}
+
+impl Wiring {
+    /// The settings as `meta` reads them: it lists the shared `drawing.route` and `drawing.clearance` settings
+    pub fn of(cx: &Ctx, meta: &CheckMeta) -> Wiring {
+        Wiring {
+            weights: Weights {
+                len: cx.param(meta, W_LEN.name),
+                bend: cx.param(meta, W_BEND.name),
+                cross: cx.param(meta, W_CROSS.name),
+                cross_near: cx.param(meta, W_CROSS_NEAR.name),
+                step: nm(cx, meta, &STEP),
+            },
+            part: nm(cx, meta, &CLEARANCE_PART),
+            power: nm(cx, meta, &CLEARANCE_POWER),
+            text: nm(cx, meta, &CLEARANCE_TEXT),
+        }
+    }
+
+    /// The clearance margin `DRAW-34` gives an item's kind
+    pub fn margin(&self, kind: ItemKind) -> i64 {
+        match kind {
+            ItemKind::Body | ItemKind::Pin | ItemKind::Sheet => self.part,
+            ItemKind::Power => self.power,
+            ItemKind::Wire | ItemKind::Bus => 0,
+            _ => self.text,
+        }
+    }
+
+    /// The map for a wire that joins `ties`, over `window` on the grid through `anchor`. What is on those ties is the
+    /// wire's own and left out, but for a port, which blocks with no margin; a symbol with a pin on them blocks with its outline alone, so the wire may run up to
+    /// its pins. What `away` names is not drawn at all. Everything else blocks with its margin; other nets' wires
+    /// are crossed at a cost; their pins, labels and wire ends are never touched. `None` when the window is too
+    /// large to search.
+    pub fn map(
+        &self,
+        scene: &Scene,
+        ties: &[usize],
+        away: &Away,
+        window: Rect,
+        anchor: Pt,
+    ) -> Option<Map> {
+        let g = scene.geometry;
+        let mut map = Map::new(GRID, anchor, window).ok()?;
+        let own: BTreeSet<usize> = ties
+            .iter()
+            .flat_map(|t| scene.ties[*t].pins.iter().map(|p| p.symbol))
+            .collect();
+        let mine = |t: Option<usize>| t.is_some_and(|t| ties.contains(&t));
+        for item in &scene.items {
+            if (mine(item.tie) && !stays(scene, item))
+                || away.has(item)
+                || item.kind.is_wire()
+                || !item.rect.overlaps(window)
+            {
+                continue;
+            }
+            let owned = of_symbol(item.kind) && item.owner.is_some_and(|o| own.contains(&o));
+            let margin = if owned { 0 } else { self.margin(item.kind) };
+            map.block(item.rect.grown(margin));
+        }
+        let skip: BTreeSet<usize> = ties
+            .iter()
+            .chain(away.ties)
+            .flat_map(|t| scene.ties[*t].wires.iter().copied())
+            .collect();
+        for (i, w) in g.wires.iter().enumerate() {
+            if !skip.contains(&i) {
+                map.wire(w.segment());
+            }
+        }
+        for b in &g.buses {
+            map.wire(b.segment());
+        }
+        let step = self.weights.step;
+        for (t, tie) in scene.ties.iter().enumerate() {
+            if away.ties.contains(&t) {
+                continue;
+            }
+            let other = !ties.contains(&t);
+            for p in tie
+                .pins
+                .iter()
+                .filter(|p| !away.symbols.contains(&p.symbol))
+            {
+                let at = g.symbols[p.symbol].pins[p.pin].at;
+                map.mark(at, step);
+                if other {
+                    map.point(at);
+                }
+            }
+            if other {
+                for l in &tie.labels {
+                    map.point(g.labels[*l].at);
+                }
+            }
+        }
+        for j in &g.junctions {
+            map.mark(*j, step);
+        }
+        let sheet_pins = g.sheets.iter().flat_map(|s| s.pins.iter().map(|p| &p.at));
+        for p in g.no_connects.iter().chain(sheet_pins) {
+            map.point(*p);
+        }
+        Some(map)
+    }
+}
+
+/// Whether the item is a port that a new wire leaves in place: a hierarchical or global label. A local label is
+/// what the wire replaces.
+pub(super) fn stays(scene: &Scene, item: &Item) -> bool {
+    item.kind == ItemKind::Label
+        && scene.geometry.labels.iter().any(|l| {
+            l.uuid == item.uuid && matches!(l.kind, LabelKind::Global | LabelKind::Hierarchical)
+        })
+}
+
+/// Whether an item belongs to a symbol: its body, a pin with its texts, a field
+pub(super) fn of_symbol(k: ItemKind) -> bool {
+    matches!(
+        k,
+        ItemKind::Body | ItemKind::Pin | ItemKind::PinName | ItemKind::PinNumber | ItemKind::Field
+    )
+}
+
+/// What a map leaves out as if it were not drawn: a part about to move, with the ties that move with it
+#[derive(Default)]
+pub(super) struct Away<'g> {
+    pub ties: &'g [usize],
+    pub symbols: &'g [usize],
+}
+
+impl Away<'_> {
+    /// Whether the item is left out
+    pub fn has(&self, item: &Item) -> bool {
+        item.tie.is_some_and(|t| self.ties.contains(&t))
+            || (of_symbol(item.kind) && item.owner.is_some_and(|o| self.symbols.contains(&o)))
+    }
+}
+
+/// The window a route between these points is searched in: their box and [`REACH`] around it, on the paper
+pub(super) fn window(scene: &Scene, points: impl IntoIterator<Item = Pt>) -> Option<Rect> {
+    let (w, h) = scene.geometry.paper_size;
+    let paper = Rect::of(Pt::new(0, 0), Pt::new(w, h));
+    let around = Rect::around(points)?.grown(REACH);
+    around.intersection(paper)
+}

@@ -31,12 +31,14 @@ mod draw_51;
 mod draw_52;
 mod draw_53;
 mod draw_54;
+mod draw_56;
 mod draw_7;
 mod draw_9;
 mod links;
 mod overlap;
 pub mod place;
 mod section;
+mod wiring;
 
 const MM: f64 = 1e6;
 

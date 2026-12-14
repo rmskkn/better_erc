@@ -51,6 +51,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: connect the consumer, or note why the output is spare (a test point if it should be measurable)
 ```
 
-WIRE-13 also fires on the test schematics of other checks: `bom-4_placement`, `drv-14_fan_connector`, `drv-7_half_bridge_snubber`, `hs-9_choke_on_lanes`, `io-16_pull_up_and_down`, `leak-1_rail_dividers`, `name-4_uart_names`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `rail-18_parallel_regulators`.
+WIRE-13 also fires on the test schematics of other checks: `bom-4_placement`, `draw-56_wire_would_do`, `drv-14_fan_connector`, `drv-7_half_bridge_snubber`, `hs-9_choke_on_lanes`, `io-16_pull_up_and_down`, `leak-1_rail_dividers`, `name-4_uart_names`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `rail-18_parallel_regulators`.
 
 <!-- berc:generated-end -->

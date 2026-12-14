@@ -70,6 +70,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: drive EN through a resistor (or from a GPIO with a pull) and add a DNM resistor to the other level
 ```
 
-DBG-7 also fires on the test schematics of other checks: `clk-18_clock_fan_out`, `drv-5_inverter_gate_resistor`, `i2c-7_segments`, `logic-3_fan_out`, `logic-8_polarity`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `short-11_output_conflict`, `short-2_name_collision`, `usb-20_dead_battery`, `wire-2_similar_names`.
+DBG-7 also fires on the test schematics of other checks: `clk-18_clock_fan_out`, `draw-56_wire_would_do`, `drv-5_inverter_gate_resistor`, `i2c-7_segments`, `logic-3_fan_out`, `logic-8_polarity`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `short-11_output_conflict`, `short-2_name_collision`, `usb-20_dead_battery`, `wire-2_similar_names`.
 
 <!-- berc:generated-end -->

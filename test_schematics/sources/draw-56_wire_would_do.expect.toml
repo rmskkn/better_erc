@@ -1,0 +1,127 @@
+# What better_erc finds on draw-56_wire_would_do.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-56_wire_would_do"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net unconnected-(U1-EN-Pad5)", "pin U1.5"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SIG_A", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SIG_A", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SIG_B", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SIG_B", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SIG_C", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SIG_C", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SIG_C", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SIG_C", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"DRAW-56: R1 wired where ...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item C1 Value", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item C1 body", "part C1", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R1 body", "part R1", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R2 body", "part R2", "sheet /"]
+also = ["DRAW-54"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item C1.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R1.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R2.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R3.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R4.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R5.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R6.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U1 Value", "item U1 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item U1.4 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item power GND", "item text \"DRAW-56: R1 wired where ...\"", "sheet /"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /SIG_B", "pin U1.2"]
