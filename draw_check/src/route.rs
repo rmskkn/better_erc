@@ -28,7 +28,7 @@ pub struct Weights {
 pub enum End {
     /// A point; at a start, the way the wire must leave it, at a goal, the way the wire must run as it arrives
     Point(Pt, Option<Dir>),
-    /// Any grid point of a wire of the same net, reached from any side: a T onto it or an extension of it
+    /// Any grid point of a wire of the same net, left or reached on any side: a T onto it or an extension of it
     On(Segment),
 }
 
@@ -379,6 +379,26 @@ impl Map {
         s
     }
 
+    /// The grid points an end covers, each with the way the wire must run there
+    fn cells(&self, end: End) -> Vec<(usize, Option<Dir>)> {
+        match end {
+            End::Point(p, d) => self.cell(p).map(|c| (c, d)).into_iter().collect(),
+            End::On(s) => {
+                let r = s.bbox();
+                let mut out = Vec::new();
+                for row in self.range(r.min.y, r.max.y, self.origin.y, self.rows) {
+                    for col in self.range(r.min.x, r.max.x, self.origin.x, self.cols) {
+                        let c = row * self.cols + col;
+                        if s.contains(self.at(c)) {
+                            out.push((c, None));
+                        }
+                    }
+                }
+                out
+            }
+        }
+    }
+
     /// The cheapest route from any of `starts` to any of `goals` that costs at most `limit`, `None` when there is
     /// none. Ties between routes of equal cost are broken the same way on every run.
     pub fn route(&self, w: &Weights, starts: &[End], goals: &[End], limit: f64) -> Option<Route> {
@@ -398,38 +418,19 @@ impl Map {
             d as f64 * per_nm
         };
         let mut goal_at: Vec<Option<Option<Dir>>> = vec![None; n];
-        for g in goals {
-            match *g {
-                End::Point(p, d) => {
-                    if let Some(c) = self.cell(p) {
-                        goal_at[c] = Some(d);
-                    }
-                }
-                End::On(s) => {
-                    let r = s.bbox();
-                    for row in self.range(r.min.y, r.max.y, self.origin.y, self.rows) {
-                        for col in self.range(r.min.x, r.max.x, self.origin.x, self.cols) {
-                            let c = row * self.cols + col;
-                            if s.contains(self.at(c)) {
-                                goal_at[c] = Some(None);
-                            }
-                        }
-                    }
-                }
-            }
+        for (c, d) in goals.iter().flat_map(|g| self.cells(*g)) {
+            goal_at[c] = Some(d);
         }
         let index = |(cell, d): State| cell * 5 + d as usize;
         let mut best = vec![f64::INFINITY; n * 5];
         let mut from: Vec<Option<State>> = vec![None; n * 5];
         let mut heap = BinaryHeap::new();
         let mut leave: Vec<Option<Dir>> = vec![None; n];
-        for s in starts {
-            let End::Point(p, d) = *s else { continue };
-            let Some(c) = self.cell(p) else { continue };
+        for (c, d) in starts.iter().flat_map(|s| self.cells(*s)) {
             leave[c] = d;
             best[index((c, 4))] = 0.0;
             heap.push(Open {
-                f: estimate(p),
+                f: estimate(self.at(c)),
                 g: 0.0,
                 state: (c, 4),
             });
@@ -682,6 +683,19 @@ mod tests {
                 &W,
                 &[End::Point(p(10, 50), Some(Dir::Right))],
                 &[End::On(Segment::new(p(40, 0), p(40, 100)))],
+                f64::INFINITY,
+            )
+            .expect("open field");
+        assert_eq!(r.points, [p(10, 50), p(40, 50)]);
+    }
+
+    #[test]
+    fn a_route_may_leave_a_wire_anywhere() {
+        let r = map()
+            .route(
+                &W,
+                &[End::On(Segment::new(p(10, 20), p(10, 80)))],
+                &[End::Point(p(40, 50), Some(Dir::Right))],
                 f64::INFINITY,
             )
             .expect("open field");
