@@ -1,12 +1,14 @@
 //! A sheet's blocks, the nets and buses between them, and a placement to start from (`TOOL-22`): what
 //! `berc arrange` shows and what `DRAW-39` and `DRAW-58` report from. Passes, each deterministic:
 //!
-//! 1. [`reduce`]: the sheet as blocks (ICs, connectors, sheet symbols, wired groups of more than a few parts) and
+//! 1. `reduce`: the sheet as blocks (ICs, connectors, sheet symbols, wired groups of more than a few parts) and
 //!    the signal nets between them, each with the pieces it is drawn in.
-//! 2. [`bundle`]: nets that travel together between the same blocks, as buses.
-//! 3. [`columns`]: the blocks in columns, so that most nets run between neighbours, from left to right.
-//! 4. [`ports`]: the blocks stacked in each column, and the pins of each sheet symbol ordered by their partners.
-//! 5. [`route`]: each net between neighbours routed on the grid; one without a route keeps its labels.
+//! 2. `bundle`: nets with related names that travel together between the same blocks, as buses.
+//! 3. `columns`: the blocks in columns, so that most nets run between neighbours, from left to right.
+//! 4. `ports`: the blocks stacked in each column inside the page's usable area, and the pins of each sheet symbol
+//!    ordered by their partners.
+//! 5. `route`: each bus as one line, then each net, between neighbours on the grid; one without a route keeps its
+//!    labels.
 //!
 //! Passes 3 to 5 run from several starts, and the cheapest proposal is kept. Nothing is written into a design.
 
@@ -23,6 +25,8 @@ mod ports;
 mod reduce;
 mod route;
 pub mod svg;
+#[cfg(test)]
+mod tests;
 
 pub(crate) const PLACES_MAX: Param = Param {
     name: "drawing.arrange.places_max",
@@ -70,6 +74,8 @@ pub(crate) struct Settings {
     pub places_max: usize,
     pub bus_members: usize,
     pub starts: usize,
+    /// Of the starts, how many are placed and routed: those with the best estimates
+    pub routed: usize,
     pub passes: usize,
     /// `DRAW-52.parts_max`: a wired group of more parts is a block
     pub parts_max: usize,
@@ -90,6 +96,7 @@ impl Settings {
             places_max: n(&PLACES_MAX),
             bus_members: n(&BUS_MEMBERS).max(2),
             starts: n(&STARTS).max(1),
+            routed: n(&STARTS).max(1),
             passes: n(&PASSES),
             parts_max: cx.param(small, "parts_max").max(0.0) as usize,
             pins_max: cx.param(small, "pins_max").max(0.0) as usize,
@@ -210,25 +217,75 @@ pub struct Bundle {
     pub on_bus: bool,
 }
 
+/// What one pin of a placed sheet symbol carries: a net, or a bus of nets
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Port {
+    /// By index into the sheet's nets
+    Net(usize),
+    /// By index into the sheet's bundles
+    Bus(usize),
+}
+
 /// Where a sheet symbol's pins go: each side's pins from top to bottom
 #[derive(Clone, Debug, PartialEq, Serialize)]
 pub struct PinOrder {
     pub block: usize,
-    /// Net indices on the left side, top first
-    pub left: Vec<usize>,
-    /// Net indices on the right side, top first
-    pub right: Vec<usize>,
+    /// The left side, top first
+    pub left: Vec<Port>,
+    /// The right side, top first
+    pub right: Vec<Port>,
 }
 
 /// One net of a proposal: wired, or kept on labels
 #[derive(Clone, Debug, PartialEq, Serialize)]
 pub struct Drawn {
     pub net: usize,
-    /// The wire's corners, one run per piece of wire; empty when the net keeps its labels
+    /// The wire's corners, one run per piece of wire, from a pin where it starts or ends at one; empty when the net
+    /// keeps its labels
     #[serde(serialize_with = "ser_runs")]
     pub runs: Vec<Vec<Pt>>,
     /// Joins left to labels
     pub joins: usize,
+}
+
+/// A bundle drawn as one bus line between blocks, with an entry for each member at a part's pins
+#[derive(Clone, Debug, PartialEq, Serialize)]
+pub struct BusDrawn {
+    /// By index into the sheet's bundles
+    pub bundle: usize,
+    /// The bus line's corners, one run per piece, from a sheet's bus pin where it starts or ends at one
+    #[serde(serialize_with = "ser_runs")]
+    pub runs: Vec<Vec<Pt>>,
+    /// Along a part's pins: the bus line the entries meet
+    #[serde(serialize_with = "ser_runs")]
+    pub spines: Vec<Vec<Pt>>,
+    /// From each member's pin on a part to the spine
+    #[serde(serialize_with = "ser_runs")]
+    pub entries: Vec<Vec<Pt>>,
+}
+
+/// A label a join keeps: a short wire from the pin and the net's label at its end
+#[derive(Clone, Copy, Debug, PartialEq, Serialize)]
+pub struct LabelStub {
+    pub net: usize,
+    #[serde(serialize_with = "ser_pt")]
+    pub pin: Pt,
+    /// The wire's end, where the label sits
+    #[serde(serialize_with = "ser_pt")]
+    pub at: Pt,
+    /// The way the wire leaves the pin
+    pub side: Dir,
+}
+
+/// A pin of a placed block and what it carries, for the preview to name
+#[derive(Clone, Copy, Debug, PartialEq, Serialize)]
+pub struct PinTag {
+    #[serde(serialize_with = "ser_pt")]
+    pub at: Pt,
+    /// The way a wire leaves it
+    pub side: Dir,
+    pub port: Port,
 }
 
 /// A placement of a sheet's blocks
@@ -236,11 +293,30 @@ pub struct Drawn {
 pub struct Proposal {
     /// Block indices per column, left to right, each top to bottom
     pub columns: Vec<Vec<usize>>,
+    /// Blocks with no net to another block: in no column, where they are drawn or in a free place
+    pub apart: Vec<usize>,
     /// Each block's place, by block index
     #[serde(serialize_with = "ser_rects")]
     pub at: Vec<Rect>,
     pub pins: Vec<PinOrder>,
+    /// Every pin of a block on a net or a bus, where it is placed
+    pub tags: Vec<PinTag>,
     pub nets: Vec<Drawn>,
+    pub buses: Vec<BusDrawn>,
+    pub labels: Vec<LabelStub>,
+    /// The page's usable area: inside the frame, above the title block where it lies under it
+    #[serde(serialize_with = "ser_rect")]
+    pub frame: Rect,
+    #[serde(serialize_with = "ser_rect")]
+    pub title_block: Rect,
+    /// What the blocks, their clearance and their names take
+    #[serde(serialize_with = "ser_rect")]
+    pub extent: Rect,
+    /// The placement lies in the usable area
+    pub fits: bool,
+    /// The frame's size the placement needs, in nanometres: the frame's own size when it fits
+    #[serde(serialize_with = "ser_size")]
+    pub needs: (i64, i64),
     /// Joins left to labels, over all nets
     pub joins: usize,
     /// The cost the proposal was chosen by: joins, then bends, length, crossings and flow against the columns
@@ -268,6 +344,18 @@ pub struct SheetPlan {
     pub proposal: Proposal,
 }
 
+/// Starts the checks route: routing is the slow part, and `berc check` runs live in the editor
+const ROUTED_IN_CHECK: usize = 1;
+
+/// Every sheet arranged for the checks: the starts searched in full, only the best one routed
+pub(crate) fn checked(cx: &Ctx) -> Vec<SheetPlan> {
+    let s = Settings {
+        routed: ROUTED_IN_CHECK,
+        ..Settings::of(cx, super::draw_58::meta())
+    };
+    arranged(cx, None, &s)
+}
+
 /// Every sheet of the board arranged, or the one named (its name in the parent sheet or its file, with or without
 /// `.kicad_sch`)
 pub fn arrange(cx: &Ctx, sheet: Option<&str>) -> Vec<SheetPlan> {
@@ -285,7 +373,7 @@ pub(crate) fn arranged(cx: &Ctx, sheet: Option<&str>, s: &Settings) -> Vec<Sheet
             let r = reduce::reduce(cx, scene, s);
             let bundles = bundle::bundles(&r.nets, s);
             let page = scene.geometry.paper_size;
-            let proposal = route::propose(&r.blocks, &r.nets, page, s);
+            let proposal = route::propose(&r.blocks, &r.nets, &bundles, page, s);
             SheetPlan {
                 file: scene.geometry.file.clone(),
                 path: scene
@@ -316,6 +404,10 @@ fn named(cx: &Ctx, scene: &erc_analysis::scene::Scene, want: &str) -> bool {
 
 fn ser_pt<S: serde::Serializer>(p: &Pt, s: S) -> Result<S::Ok, S::Error> {
     s.collect_seq([mm(p.x), mm(p.y)])
+}
+
+fn ser_size<S: serde::Serializer>(v: &(i64, i64), s: S) -> Result<S::Ok, S::Error> {
+    s.collect_seq([mm(v.0), mm(v.1)])
 }
 
 fn ser_rect<S: serde::Serializer>(r: &Rect, s: S) -> Result<S::Ok, S::Error> {

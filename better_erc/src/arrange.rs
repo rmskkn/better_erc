@@ -2,6 +2,7 @@
 //! arrangement of [`erc_checks::arrange`] for every board of a design, as text, JSON or an SVG preview. Nothing is
 //! written into the design.
 
+use erc_analysis::scene::mm;
 use erc_checks::arrange::{SheetPlan, arrange as arrange_board};
 use erc_checks::{CheckError, Config, Ctx, Project};
 use erc_model::BoardId;
@@ -106,6 +107,16 @@ fn sheet(out: &mut String, s: &SheetPlan) {
         p.joins,
         p.start
     );
+    if !p.fits {
+        let _ = writeln!(
+            out,
+            "  does not fit the frame: needs {:.0} x {:.0} mm, the frame is {:.0} x {:.0} mm",
+            mm(p.needs.0),
+            mm(p.needs.1),
+            mm(p.frame.width()),
+            mm(p.frame.height())
+        );
+    }
     if s.nets.is_empty() {
         return;
     }
@@ -117,6 +128,10 @@ fn sheet(out: &mut String, s: &SheetPlan) {
             .map(|c| format!("[{}]", c.iter().map(name).collect::<Vec<_>>().join(", ")))
             .collect();
         let _ = writeln!(out, "  columns  {}", cols.join(" "));
+    }
+    if !p.apart.is_empty() {
+        let apart: Vec<String> = p.apart.iter().map(name).collect();
+        let _ = writeln!(out, "  apart    {}", apart.join(", "));
     }
     for bundle in &s.bundles {
         let mut at: Vec<String> = bundle.blocks.iter().map(name).collect();

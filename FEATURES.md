@@ -281,6 +281,7 @@ Checks are named by their catalogue ID. Only the checks with code are listed her
   - 📋 `DRAW-39` Group of related nets labelled in three or more places with no bus
   - ✅ `DRAW-40` Tie wiring much longer than a cheaper drawing would need; a signal wire from a pin against the routed one
   - ✅ `DRAW-39` Three or more nets running between the same blocks as single labels, where the arrangement draws a bus
+  - ✅ `DRAW-39` Three or more nets with related names running between the same blocks as single labels, where the arrangement draws a bus
   - ✅ `DRAW-40` Tie wiring much longer than a cheaper drawing would need
   - ✅ `DRAW-41` Wire bending right at a pin or power symbol
   - ✅ `DRAW-42` Touching items too close in colour

@@ -118,6 +118,8 @@ fn arrange_proposes_wires_between_blocks() {
         text.contains("net      TX                           1 -> 0  U1, J1"),
         "{text}"
     );
+    // U2 has no net to another block: it stays where it is drawn
+    assert!(text.contains("  apart    U2\n"), "{text}");
     let out = berc(&["arrange", sheet, "--format", "json"]);
     assert!(out.status.success(), "{out:?}");
     let json: serde_json::Value = serde_json::from_slice(&out.stdout).unwrap();
@@ -129,6 +131,8 @@ fn arrange_proposes_wires_between_blocks() {
     let svg = std::fs::read_to_string(&svg).unwrap();
     assert!(svg.starts_with("<svg "), "{svg}");
     assert_eq!(svg.matches("<polyline ").count(), 4, "{svg}");
+    // Each wire named on its line and at both its pins
+    assert_eq!(svg.matches(">TX</text>").count(), 3, "{svg}");
     let out = berc(&["arrange", sheet, "--sheet", "nothing"]);
     assert_eq!(out.status.code(), Some(2));
     let stderr = String::from_utf8(out.stderr).unwrap();

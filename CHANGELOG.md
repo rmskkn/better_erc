@@ -34,6 +34,11 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - DRAW-52 and DRAW-53 are warnings: parts and sheets joined by labels alone are easy to miss as suggestions.
 - DRAW-32: the solid grey parameter box is replaced by a Spec note and is reported as the old style.
 
+### Changed
+
+- DRAW-39 reports a bus only of related names: an index, a shared prefix or suffix, or one interface (DRAW-39).
+- `berc arrange` keeps blocks on the page and clear of wires, routes buses as one line, and labels its preview (TOOL-22).
+
 ## [0.6.9] - 2026-12-12
 
 ### Added

@@ -1,12 +1,75 @@
-//! Pass 2: nets that travel together, as buses. Nets that share a name stem or prefix and reach a common pair of
-//! blocks are one bus with taps (`SPI_SCK` and `SPI_MOSI` to two sheets, `SPI_MISO` to one of them); the nets left
-//! that reach the same set of blocks are a bus by that alone.
+//! Pass 2: nets that travel together, as buses. Only related names make a bus: a run of indices (`XS0` to `XS3`), a
+//! shared first or last word (`SPI_SCK`, `SPI_MOSI`; `EN_A`, `ISET_A`, `VSET_A`), or the signals of one known
+//! interface (`INT_SCL`, `INT_SDA`, `INA_ALERT`). Of the nets that share a relation, those that reach the pair of
+//! places most of them reach are one bus with taps (`SPI_SCK` and `SPI_MOSI` to two sheets, `SPI_MISO` to one of
+//! them). Unrelated nets that merely reach the same blocks stay single wires: a bus of them would hide them.
 
 use super::{Bundle, Settings, SheetNet};
 use std::collections::{BTreeMap, BTreeSet};
 
 /// The sheet's ports as one place of a bundle: a bus to the ports runs to the sheet's edge
 const PORTS: usize = usize::MAX;
+
+/// How a group of names is related, tried in this order
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum Relation {
+    /// One stem with a run of indices: `XS0`, `XS1`
+    Index,
+    /// The signals of one known interface, each role once: `SCL`, `SDA`, `ALERT`
+    Interface,
+    /// The same first word: `SPI_SCK`, `SPI_MOSI`
+    Prefix,
+    /// The same last word: `EN_A`, `ISET_A`
+    Suffix,
+}
+
+const RELATIONS: [Relation; 4] = [
+    Relation::Index,
+    Relation::Interface,
+    Relation::Prefix,
+    Relation::Suffix,
+];
+
+/// A known interface: its name, the roles of its signals, and the roles of which one each is needed for it to be
+/// the interface (a clock and its data)
+struct Interface {
+    name: &'static str,
+    roles: &'static [&'static str],
+    needs: &'static [&'static [&'static str]],
+}
+
+const INTERFACES: [Interface; 5] = [
+    Interface {
+        name: "SPI",
+        roles: &[
+            "SCK", "SCLK", "CLK", "MOSI", "MISO", "SDI", "SDO", "COPI", "CIPO", "CS", "NSS", "SS",
+        ],
+        needs: &[
+            &["SCK", "SCLK", "CLK"],
+            &["MOSI", "MISO", "SDI", "SDO", "COPI", "CIPO"],
+        ],
+    },
+    Interface {
+        name: "I2C",
+        roles: &["SCL", "SDA", "ALERT", "SMBALERT", "INT", "IRQ"],
+        needs: &[&["SCL"], &["SDA"]],
+    },
+    Interface {
+        name: "UART",
+        roles: &["TX", "RX", "TXD", "RXD", "RTS", "CTS"],
+        needs: &[&["TX", "TXD"], &["RX", "RXD"]],
+    },
+    Interface {
+        name: "SWD",
+        roles: &["SWCLK", "SWDIO", "SWO", "NRST", "RST"],
+        needs: &[&["SWCLK"], &["SWDIO"]],
+    },
+    Interface {
+        name: "JTAG",
+        roles: &["TCK", "TMS", "TDI", "TDO", "TRST", "NTRST"],
+        needs: &[&["TCK"], &["TMS"]],
+    },
+];
 
 pub(super) fn bundles(nets: &[SheetNet], s: &Settings) -> Vec<Bundle> {
     let places = |n: &SheetNet| -> BTreeSet<usize> {
@@ -17,35 +80,30 @@ pub(super) fn bundles(nets: &[SheetNet], s: &Settings) -> Vec<Bundle> {
         .filter(|i| nets[*i].joins > 0 && !nets[*i].terminals.is_empty())
         .collect();
     let mut out = Vec::new();
-    let mut by_key: BTreeMap<String, Vec<usize>> = BTreeMap::new();
-    for i in &left {
-        if let Some(k) = key(&nets[*i].name) {
-            by_key.entry(k).or_default().push(*i);
-        }
-    }
-    for members in by_key.into_values() {
-        let mut pool = members;
-        while pool.len() >= s.bus_members {
-            let Some(taken) = best_pair(&pool, |i| places(&nets[i])) else {
-                break;
-            };
-            if taken.len() < s.bus_members {
-                break;
+    for relation in RELATIONS {
+        let mut by_key: BTreeMap<String, Vec<usize>> = BTreeMap::new();
+        for i in &left {
+            if let Some(k) = key(relation, &nets[*i].name) {
+                by_key.entry(k).or_default().push(*i);
             }
-            pool.retain(|i| !taken.contains(i));
-            for i in &taken {
-                left.remove(i);
-            }
-            out.push(bundle(nets, taken, &places));
         }
-    }
-    let mut by_places: BTreeMap<BTreeSet<usize>, Vec<usize>> = BTreeMap::new();
-    for i in left {
-        by_places.entry(places(&nets[i])).or_default().push(i);
-    }
-    for members in by_places.into_values() {
-        if members.len() >= s.bus_members {
-            out.push(bundle(nets, members, &places));
+        for (k, members) in by_key {
+            let mut pool = members;
+            while pool.len() >= s.bus_members {
+                let Some(taken) = best_pair(&pool, |i| places(&nets[i])) else {
+                    break;
+                };
+                if taken.len() < s.bus_members
+                    || (relation == Relation::Interface && !complete(&k, &taken, nets))
+                {
+                    break;
+                }
+                pool.retain(|i| !taken.contains(i));
+                for i in &taken {
+                    left.remove(i);
+                }
+                out.push(bundle(nets, taken, &places));
+            }
         }
     }
     out.sort_by(|a, b| erc_model::natural_cmp(&a.name, &b.name));
@@ -65,6 +123,37 @@ fn best_pair(pool: &[usize], places: impl Fn(usize) -> BTreeSet<usize>) -> Optio
     }
     let most = count.values().map(Vec::len).max()?;
     count.into_values().find(|m| m.len() == most)
+}
+
+/// Whether the members are one instance of the interface `name`: each role once, and the roles it needs
+fn complete(name: &str, members: &[usize], nets: &[SheetNet]) -> bool {
+    let Some(i) = INTERFACES.iter().find(|i| i.name == name) else {
+        return false;
+    };
+    let roles: Vec<&str> = members
+        .iter()
+        .filter_map(|m| role(i, &nets[*m].name))
+        .collect();
+    let distinct: BTreeSet<&str> = roles.iter().copied().collect();
+    distinct.len() == members.len()
+        && i.needs
+            .iter()
+            .all(|any| any.iter().any(|r| distinct.contains(r)))
+}
+
+/// The role a name plays in an interface: the last of its words that is one of the interface's, as in `INT_SCL`
+fn role(i: &Interface, name: &str) -> Option<&'static str> {
+    let plain = plain(name);
+    let words: Vec<&str> = words(&plain).collect();
+    words
+        .into_iter()
+        .rev()
+        .find_map(|w| i.roles.iter().copied().find(|r| r.eq_ignore_ascii_case(w)))
+}
+
+/// A name's words: split at `_`, `-` and `.`
+fn words(name: &str) -> impl Iterator<Item = &str> {
+    name.split(['_', '-', '.']).filter(|w| !w.is_empty())
 }
 
 fn bundle(
@@ -88,17 +177,23 @@ fn bundle(
     }
 }
 
-/// What a net's name groups by: the part before its first `_` (`SPI` of `SPI_SCK`), else its stem without the
-/// index (`XS` of `XS0`); `None` for a name with neither
-fn key(name: &str) -> Option<String> {
+/// What a net's name groups by under a relation: `XS` of `XS3` by its index, `I2C` of `INT_SCL` by its interface,
+/// `SPI` of `SPI_SCK` by its first word, `A` of `EN_A` by its last; `None` when the name has no such part
+fn key(relation: Relation, name: &str) -> Option<String> {
     let plain = plain(name);
-    if let Some((head, _)) = plain.split_once('_')
-        && !head.is_empty()
-    {
-        return Some(head.to_owned());
+    let w: Vec<&str> = words(&plain).collect();
+    match relation {
+        Relation::Index => {
+            let (stem, index) = split_index(&plain);
+            (index.is_some() && !stem.is_empty() && !stem.ends_with('_')).then(|| stem.to_owned())
+        }
+        Relation::Interface => INTERFACES
+            .iter()
+            .find(|i| role(i, name).is_some())
+            .map(|i| i.name.to_owned()),
+        Relation::Prefix => (w.len() > 1).then(|| w[0].to_owned()),
+        Relation::Suffix => (w.len() > 1).then(|| w[w.len() - 1].to_owned()),
     }
-    let (stem, index) = split_index(&plain);
-    (index.is_some() && !stem.is_empty()).then(|| stem.to_owned())
 }
 
 /// A name without KiCad's text markup: `~{XE0}` is `XE0`
@@ -226,7 +321,7 @@ mod tests {
     use super::*;
 
     #[test]
-    fn names() {
+    fn bus_names() {
         assert_eq!(bus_name(&["XS0", "XS1", "XS2", "XS3"]), "XS[0..3]");
         assert_eq!(
             bus_name(&["SPI_SCK", "SPI_MOSI", "SPI_MISO"]),
@@ -244,10 +339,104 @@ mod tests {
 
     #[test]
     fn keys() {
-        assert_eq!(key("SPI_SCK").as_deref(), Some("SPI"));
-        assert_eq!(key("XS3").as_deref(), Some("XS"));
-        assert_eq!(key("~{XE0}").as_deref(), Some("XE"));
-        assert_eq!(key("RESET"), None);
+        use Relation::*;
+        assert_eq!(key(Prefix, "SPI_SCK").as_deref(), Some("SPI"));
+        assert_eq!(key(Suffix, "EN_A").as_deref(), Some("A"));
+        assert_eq!(key(Index, "XS3").as_deref(), Some("XS"));
+        assert_eq!(key(Index, "~{XE0}").as_deref(), Some("XE"));
+        assert_eq!(key(Interface, "INA_ALERT").as_deref(), Some("I2C"));
+        assert_eq!(key(Interface, "METER_CS").as_deref(), Some("SPI"));
+        assert_eq!(key(Index, "RESET"), None);
+        assert_eq!(key(Prefix, "RESET"), None);
+    }
+
+    fn net(name: &str, blocks: &[usize]) -> SheetNet {
+        SheetNet {
+            name: name.to_owned(),
+            terminals: vec![super::super::Terminal {
+                block: blocks[0],
+                at: erc_model::Pt::new(0, 0),
+                side: erc_model::geometry::Dir::Left,
+                flow: super::super::Flow::Both,
+            }],
+            blocks: blocks.to_vec(),
+            ports: 0,
+            places: blocks.len(),
+            joins: 1,
+            inside: 0,
+            wired: Vec::new(),
+            on_bus: false,
+            label: None,
+        }
+    }
+
+    fn names(nets: &[SheetNet]) -> Vec<String> {
+        let s = Settings {
+            places_max: 4,
+            bus_members: 3,
+            starts: 1,
+            routed: 1,
+            passes: 0,
+            parts_max: 3,
+            pins_max: 4,
+            weights: draw_check::Weights {
+                len: 1.0,
+                bend: 1.0,
+                cross: 1.0,
+                cross_near: 1.0,
+                step: 1,
+            },
+        };
+        let mut out: Vec<String> = bundles(nets, &s).into_iter().map(|b| b.name).collect();
+        out.sort();
+        out
+    }
+
+    /// Related names make a bus; unrelated ones between the same blocks stay single wires
+    #[test]
+    fn only_related_names() {
+        let nets: Vec<SheetNet> = [
+            "XS0",
+            "XS1",
+            "XS2",
+            "EN_A",
+            "ISET_A",
+            "VSET_A",
+            "INT_SCL",
+            "INT_SDA",
+            "INA_ALERT",
+            "A8_OE",
+            "FT_RST",
+            "SWAP_B",
+            "DUT_RST",
+            "JP201",
+        ]
+        .iter()
+        .map(|n| net(n, &[0, 1]))
+        .collect();
+        assert_eq!(
+            names(&nets),
+            [
+                "XS[0..2]",
+                "{EN_A ISET_A VSET_A}",
+                "{INA_ALERT INT_SCL INT_SDA}"
+            ]
+        );
+    }
+
+    /// An interface's roles each once: two I2C buses between the same blocks are not one bus
+    #[test]
+    fn interface_roles_once() {
+        let nets: Vec<SheetNet> = ["P_SCL", "P_SDA", "Q_SCL", "Q_SDA"]
+            .iter()
+            .map(|n| net(n, &[0, 1]))
+            .collect();
+        assert!(names(&nets).is_empty());
+        let spi: Vec<SheetNet> = ["METER_CS", "SPI_MISO", "SPI_MOSI", "SPI_SCK"]
+            .iter()
+            .map(|n| net(n, &[0, 1]))
+            .collect();
+        assert_eq!(names(&spi), ["{METER_CS SPI_MISO SPI_MOSI SPI_SCK}"]);
     }
 
     #[test]

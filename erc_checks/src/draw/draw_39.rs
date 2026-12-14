@@ -23,9 +23,10 @@ impl Check for Draw39 {
         &META
     }
 
-    /// Per sheet, each bundle of the arrangement (`TOOL-22`): `bus_members` nets or more between the same blocks,
-    /// or sharing a name stem between a pair of blocks, joined by labels and on no drawn bus, of which the proposed
-    /// placement wires `bus_members` or more. Members on pins scattered around an IC keep their labels.
+    /// Per sheet, each bundle of the arrangement (`TOOL-22`): `bus_members` nets or more with related names (an
+    /// index, a shared prefix or suffix, one interface) between a pair of blocks, joined by labels and on no drawn
+    /// bus, of which the proposed placement wires `bus_members` or more. Members on pins scattered around an IC keep
+    /// their labels.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let bus_members = cx.param(&META, arrange::BUS_MEMBERS.name).max(2.0) as usize;
         let mut out = Vec::new();
