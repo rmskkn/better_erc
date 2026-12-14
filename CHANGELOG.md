@@ -18,6 +18,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `DRAW-11`: a vertical label that fits written horizontally, on its wire or a stub of one bend; IC columns stay quiet.
 - `DRAW-40`: signal wires, each branch from a pin weighed against the routed wire; routes keep off part bodies (NET-26).
 
+### Fixed
+
+- `DRAW-11`: a vertical label on the corner of its drop and a horizontal wire, written along a T.
+
 ## [0.6.9] - 2026-12-12
 
 ### Added

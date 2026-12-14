@@ -109,12 +109,13 @@ impl Check for Draw11 {
         &META
     }
 
-    /// Labels written up or down on a wire's free end or along a horizontal wire: written to the right, else to the
-    /// left, a local label on a stub as long as its text and `drawing.label.stub_extra` (one bend where the wire
-    /// comes up or down to it), a global or hierarchical label's flag at the wire's end. It must keep the clearance
-    /// margins from everything drawn but its own net where it lies on it. A label with another vertical label on
-    /// its row closer than its text is long stays quiet: written horizontally, they would run into each other, as
-    /// on the top or bottom pins of an IC. A label in the middle of a vertical wire or on a bus is left alone.
+    /// Labels written up or down on a wire's free end, a corner, or along a horizontal wire: written to the right,
+    /// else to the left, a local label on a stub as long as its text and `drawing.label.stub_extra` (one bend where
+    /// the wire comes up or down to it, or a T out of the corner the label sits on), a global or hierarchical label's
+    /// flag at the wire's end. It must keep the clearance margins from everything drawn but its own net where it lies
+    /// on it. A label with another vertical label on its row closer than its text is long stays quiet: written
+    /// horizontally, they would run into each other, as on the top or bottom pins of an IC. A label in the middle of
+    /// a vertical wire or on a bus is left alone.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let room = Room {
             part: nm(cx, &META, &CLEARANCE_PART),
@@ -237,7 +238,7 @@ fn fit(
         ((want.x - end.x) * dx > 0).then_some((end, want))
     });
     let stub = stub.flatten();
-    if stub.is_some_and(|(a, _)| !free_end(scene, a)) {
+    if stub.is_some_and(|(a, _)| !free_end(scene, a) && !(a == l.at && corner(scene, a))) {
         return None;
     }
     let rect = ext.horizontal(l.kind, l.at, d);
@@ -282,6 +283,18 @@ fn free_end(scene: &Scene, p: Pt) -> bool {
     let pins = g.symbols.iter().flat_map(|s| &s.pins).any(|q| q.at == p);
     let sheet_pins = g.sheets.iter().flat_map(|s| &s.pins).any(|q| q.at == p);
     wires == 1 && !pins && !sheet_pins && !g.junctions.contains(&p)
+}
+
+/// Whether two wires end at `p`, one vertical and one horizontal, and nothing else meets it there: a label on the
+/// corner takes a stub out the other way, a T
+fn corner(scene: &Scene, p: Pt) -> bool {
+    let g = scene.geometry;
+    let on: Vec<_> = g.wires.iter().filter(|w| w.segment().contains(p)).collect();
+    let ends = on.iter().all(|w| w.a == p || w.b == p);
+    let vertical = on.iter().filter(|w| w.a.x == w.b.x).count();
+    let pins = g.symbols.iter().flat_map(|s| &s.pins).any(|q| q.at == p);
+    let sheet_pins = g.sheets.iter().flat_map(|s| &s.pins).any(|q| q.at == p);
+    on.len() == 2 && ends && vertical == 1 && !pins && !sheet_pins && !g.junctions.contains(&p)
 }
 
 /// Whether one of the label's own wires runs through its text or flag: a wire on the anchor's column comes up or
