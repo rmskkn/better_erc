@@ -1,0 +1,160 @@
+board draw-40_signal_branch
+label / power +3V3 at 101.6,63.5 net +3V3
+label / power GND at 60.96,93.98 net GND
+label / power GND at 76.2,104.14 net GND
+label / power GND at 101.6,88.9 net GND
+label / power GND at 121.92,93.98 net GND
+label / power GND at 139.7,93.98 net GND
+nc / at 91.44,78.74 pin U1 5
+nc / at 111.76,78.74 pin U1 6
+net +3V3 class = Default @ sch draw-40_signal_branch.kicad_sch note "effective net class"
+net +3V3 kind power
+net GND class = Default @ sch draw-40_signal_branch.kicad_sch note "effective net class"
+net GND kind power
+net Net-(U1-IN) class = Default @ sch draw-40_signal_branch.kicad_sch note "effective net class"
+net Net-(U1-IN) kind auto
+net Net-(U1-OUT) class = Default @ sch draw-40_signal_branch.kicad_sch note "effective net class"
+net Net-(U1-OUT) kind auto
+net unconnected-(R2-Pad1) class = Default @ sch draw-40_signal_branch.kicad_sch note "effective net class"
+net unconnected-(R2-Pad1) kind unconnected
+net unconnected-(R3-Pad1) class = Default @ sch draw-40_signal_branch.kicad_sch note "effective net class"
+net unconnected-(R3-Pad1) kind unconnected
+net unconnected-(U1-EN-Pad5) class = Default @ sch draw-40_signal_branch.kicad_sch note "effective net class"
+net unconnected-(U1-EN-Pad5) kind unconnected
+net unconnected-(U1-NC-Pad6) class = Default @ sch draw-40_signal_branch.kicad_sch note "effective net class"
+net unconnected-(U1-NC-Pad6) kind unconnected
+part R1 field Value = 10k @ sch draw-40_signal_branch.kicad_sch
+part R1 flag dnp = no @ sch draw-40_signal_branch.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-40_signal_branch.kicad_sch
+part R1 flag in_bom = yes @ sch draw-40_signal_branch.kicad_sch
+part R1 flag on_board = yes @ sch draw-40_signal_branch.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d4000000-0000-4000-8000-000000000014 line 86 at 60.96,86.36 rot 0
+part R1 value = text 10k @ sch draw-40_signal_branch.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-40_signal_branch.kicad_sch
+part R2 flag dnp = no @ sch draw-40_signal_branch.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-40_signal_branch.kicad_sch
+part R2 flag in_bom = yes @ sch draw-40_signal_branch.kicad_sch
+part R2 flag on_board = yes @ sch draw-40_signal_branch.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d4000000-0000-4000-8000-00000000001b line 90 at 76.2,96.52 rot 0
+part R2 value = text 10k @ sch draw-40_signal_branch.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch draw-40_signal_branch.kicad_sch
+part R3 flag dnp = no @ sch draw-40_signal_branch.kicad_sch
+part R3 flag exclude_from_sim = no @ sch draw-40_signal_branch.kicad_sch
+part R3 flag in_bom = yes @ sch draw-40_signal_branch.kicad_sch
+part R3 flag on_board = yes @ sch draw-40_signal_branch.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d4000000-0000-4000-8000-000000000026 line 98 at 121.92,86.36 rot 0
+part R3 value = text 10k @ sch draw-40_signal_branch.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch draw-40_signal_branch.kicad_sch
+part R4 flag dnp = no @ sch draw-40_signal_branch.kicad_sch
+part R4 flag exclude_from_sim = no @ sch draw-40_signal_branch.kicad_sch
+part R4 flag in_bom = yes @ sch draw-40_signal_branch.kicad_sch
+part R4 flag on_board = yes @ sch draw-40_signal_branch.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid d4000000-0000-4000-8000-00000000002e line 103 at 139.7,86.36 rot 0
+part R4 value = text 10k @ sch draw-40_signal_branch.kicad_sch note "from the Value field"
+part U1 field Value = IC6 @ sch draw-40_signal_branch.kicad_sch
+part U1 flag dnp = no @ sch draw-40_signal_branch.kicad_sch
+part U1 flag exclude_from_sim = no @ sch draw-40_signal_branch.kicad_sch
+part U1 flag in_bom = yes @ sch draw-40_signal_branch.kicad_sch
+part U1 flag on_board = yes @ sch draw-40_signal_branch.kicad_sch
+part U1 lib Test:IC6 sheet / symbol Test:IC6
+part U1 unit 1 sheet / uuid d4000000-0000-4000-8000-000000000008 line 78 at 101.6,76.2 rot 0
+part U1 value = text IC6 @ sch draw-40_signal_branch.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net Net-(U1-IN)
+pin R1 1 type = passive @ sch draw-40_signal_branch.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch draw-40_signal_branch.kicad_sch
+pin R2 1 name "" unit 1 net unconnected-(R2-Pad1)
+pin R2 1 type = passive @ sch draw-40_signal_branch.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch draw-40_signal_branch.kicad_sch
+pin R3 1 name "" unit 1 net unconnected-(R3-Pad1)
+pin R3 1 type = passive @ sch draw-40_signal_branch.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch draw-40_signal_branch.kicad_sch
+pin R4 1 name "" unit 1 net Net-(U1-OUT)
+pin R4 1 type = passive @ sch draw-40_signal_branch.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch draw-40_signal_branch.kicad_sch
+pin U1 1 name IN unit 1 net Net-(U1-IN)
+pin U1 1 type = input @ sch draw-40_signal_branch.kicad_sch
+pin U1 2 name OUT unit 1 net Net-(U1-OUT)
+pin U1 2 type = output @ sch draw-40_signal_branch.kicad_sch
+pin U1 3 name VDD unit 1 net +3V3
+pin U1 3 type = power_in @ sch draw-40_signal_branch.kicad_sch
+pin U1 4 name GND unit 1 net GND
+pin U1 4 type = power_in @ sch draw-40_signal_branch.kicad_sch
+pin U1 5 name EN unit 1 nc net unconnected-(U1-EN-Pad5)
+pin U1 5 type = input @ sch draw-40_signal_branch.kicad_sch
+pin U1 6 name NC unit 1 nc net unconnected-(U1-NC-Pad6)
+pin U1 6 type = no_connect @ sch draw-40_signal_branch.kicad_sch
+sheet / name "" file draw-40_signal_branch.kicad_sch uuid /
+source file draw-40_signal_branch.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:TestPoint description "test point"
+symbol Connector:TestPoint field Description "test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash d00642046aa6144f
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 4985abd619884438
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash b5a14eb0ef25d41d
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7f7587bd4e54ea91
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Test:IC6 description "A block with a supply"
+symbol Test:IC6 field Description "A block with a supply"
+symbol Test:IC6 field Reference U
+symbol Test:IC6 field Value IC6
+symbol Test:IC6 hash 9048437b17532806
+symbol Test:IC6 pin 1 unit 1 body 1 name IN type input style line
+symbol Test:IC6 pin 2 unit 1 body 1 name OUT type output style line
+symbol Test:IC6 pin 3 unit 1 body 1 name VDD type power_in style line
+symbol Test:IC6 pin 4 unit 1 body 1 name GND type power_in style line
+symbol Test:IC6 pin 5 unit 1 body 1 name EN type input style line
+symbol Test:IC6 pin 6 unit 1 body 1 name NC type no_connect style line
+symbol Test:IC6 units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash cf1f3d11a41471c7
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash fdd2169bf65faa94
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:PWR_FLAG field Reference "#FLG"
+symbol power:PWR_FLAG field Value PWR_FLAG
+symbol power:PWR_FLAG hash 8f072fbe48bbd6c0
+symbol power:PWR_FLAG pin 1 unit 0 body 0 name "" type power_out style line
+symbol power:PWR_FLAG units 1 power global

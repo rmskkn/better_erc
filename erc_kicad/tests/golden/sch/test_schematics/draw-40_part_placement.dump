@@ -1,0 +1,126 @@
+board draw-40_part_placement
+label / local SIG_C at 132.08,71.12 net /SIG_C
+label / power +3V3 at 66.04,71.12 net +3V3
+label / power GND at 81.28,86.36 net GND
+label / power GND at 127,93.98 net GND
+net +3V3 class = Default @ sch draw-40_part_placement.kicad_sch note "effective net class"
+net +3V3 kind power
+net /SIG_C class = Default @ sch draw-40_part_placement.kicad_sch note "effective net class"
+net /SIG_C kind named
+net GND class = Default @ sch draw-40_part_placement.kicad_sch note "effective net class"
+net GND kind power
+net Net-(J1-Pin_1) class = Default @ sch draw-40_part_placement.kicad_sch note "effective net class"
+net Net-(J1-Pin_1) kind auto
+part J1 field Value = Conn_01x02 @ sch draw-40_part_placement.kicad_sch
+part J1 flag dnp = no @ sch draw-40_part_placement.kicad_sch
+part J1 flag exclude_from_sim = no @ sch draw-40_part_placement.kicad_sch
+part J1 flag in_bom = yes @ sch draw-40_part_placement.kicad_sch
+part J1 flag on_board = yes @ sch draw-40_part_placement.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid d4010000-0000-4000-8000-000000000004 line 78 at 88.9,76.2 rot 0
+part J1 value = text Conn_01x02 @ sch draw-40_part_placement.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch draw-40_part_placement.kicad_sch
+part R5 flag dnp = no @ sch draw-40_part_placement.kicad_sch
+part R5 flag exclude_from_sim = no @ sch draw-40_part_placement.kicad_sch
+part R5 flag in_bom = yes @ sch draw-40_part_placement.kicad_sch
+part R5 flag on_board = yes @ sch draw-40_part_placement.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid d4010000-0000-4000-8000-00000000000b line 82 at 66.04,81.28 rot 0
+part R5 value = text 10k @ sch draw-40_part_placement.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch draw-40_part_placement.kicad_sch
+part R7 flag dnp = no @ sch draw-40_part_placement.kicad_sch
+part R7 flag exclude_from_sim = no @ sch draw-40_part_placement.kicad_sch
+part R7 flag in_bom = yes @ sch draw-40_part_placement.kicad_sch
+part R7 flag on_board = yes @ sch draw-40_part_placement.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid d4010000-0000-4000-8000-00000000001b line 95 at 127,86.36 rot 0
+part R7 value = text 10k @ sch draw-40_part_placement.kicad_sch note "from the Value field"
+part TP1 field Value = TestPoint @ sch draw-40_part_placement.kicad_sch
+part TP1 flag dnp = no @ sch draw-40_part_placement.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch draw-40_part_placement.kicad_sch
+part TP1 flag in_bom = yes @ sch draw-40_part_placement.kicad_sch
+part TP1 flag on_board = yes @ sch draw-40_part_placement.kicad_sch
+part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP1 unit 1 sheet / uuid d4010000-0000-4000-8000-000000000016 line 91 at 132.08,50.8 rot 0
+part TP1 value = text TestPoint @ sch draw-40_part_placement.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net Net-(J1-Pin_1)
+pin J1 1 type = passive @ sch draw-40_part_placement.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch draw-40_part_placement.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch draw-40_part_placement.kicad_sch
+pin R5 2 name "" unit 1 net Net-(J1-Pin_1)
+pin R5 2 type = passive @ sch draw-40_part_placement.kicad_sch
+pin R7 1 name "" unit 1 net /SIG_C
+pin R7 1 type = passive @ sch draw-40_part_placement.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch draw-40_part_placement.kicad_sch
+pin TP1 1 name 1 unit 1 net /SIG_C
+pin TP1 1 type = passive @ sch draw-40_part_placement.kicad_sch
+sheet / name "" file draw-40_part_placement.kicad_sch uuid /
+source file draw-40_part_placement.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:TestPoint description "test point"
+symbol Connector:TestPoint field Description "test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash d00642046aa6144f
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 4985abd619884438
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash b5a14eb0ef25d41d
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7f7587bd4e54ea91
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Test:IC6 description "A block with a supply"
+symbol Test:IC6 field Description "A block with a supply"
+symbol Test:IC6 field Reference U
+symbol Test:IC6 field Value IC6
+symbol Test:IC6 hash 9048437b17532806
+symbol Test:IC6 pin 1 unit 1 body 1 name IN type input style line
+symbol Test:IC6 pin 2 unit 1 body 1 name OUT type output style line
+symbol Test:IC6 pin 3 unit 1 body 1 name VDD type power_in style line
+symbol Test:IC6 pin 4 unit 1 body 1 name GND type power_in style line
+symbol Test:IC6 pin 5 unit 1 body 1 name EN type input style line
+symbol Test:IC6 pin 6 unit 1 body 1 name NC type no_connect style line
+symbol Test:IC6 units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash cf1f3d11a41471c7
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash fdd2169bf65faa94
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:PWR_FLAG field Reference "#FLG"
+symbol power:PWR_FLAG field Value PWR_FLAG
+symbol power:PWR_FLAG hash 8f072fbe48bbd6c0
+symbol power:PWR_FLAG pin 1 unit 0 body 0 name "" type power_out style line
+symbol power:PWR_FLAG units 1 power global

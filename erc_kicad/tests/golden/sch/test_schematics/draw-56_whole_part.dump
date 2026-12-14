@@ -1,0 +1,356 @@
+board draw-56_whole_part
+label / local D_N at 190.5,167.64 net /D_N
+label / local D_N at 231.14,99.06 net /D_N
+label / local D_N at 236.22,154.94 net /D_N
+label / local D_P at 190.5,152.4 net /D_P
+label / local D_P at 231.14,96.52 net /D_P
+label / local D_P at 236.22,152.4 net /D_P
+label / local VBUS at 76.2,139.7 net /VBUS
+label / local VBUS at 93.98,147.32 net /VBUS
+label / local VBUS_S at 68.58,152.4 net /VBUS_S
+label / local VBUS_S at 88.9,170.18 net /VBUS_S
+label / local VCC at 71.12,50.8 net /VCC
+label / local VCC at 81.28,67.31 net /VCC
+label / power +3V3 at 60.96,38.1 net +3V3
+label / power +3V3 at 101.6,157.48 net +3V3
+label / power +3V3 at 246.38,83.82 net +3V3
+label / power +12V at 139.7,96.52 net +12V
+label / power +12V at 165.1,74.93 net +12V
+label / power +12V at 190.5,48.26 net +12V
+label / power GND at 60.96,63.5 net GND
+label / power GND at 76.2,165.1 net GND
+label / power GND at 81.28,80.01 net GND
+label / power GND at 101.6,182.88 net GND
+label / power GND at 139.7,121.92 net GND
+label / power GND at 165.1,87.63 net GND
+label / power GND at 190.5,73.66 net GND
+label / power GND at 246.38,109.22 net GND
+nc / at 48.26,50.8 pin U1 1
+nc / at 48.26,53.34 pin U1 5
+nc / at 71.12,53.34 pin U1 6
+nc / at 88.9,172.72 pin U4 5
+nc / at 96.52,149.86 pin J1 2
+nc / at 111.76,172.72 pin U4 6
+nc / at 127,109.22 pin U3 1
+nc / at 127,111.76 pin U3 5
+nc / at 149.86,109.22 pin U3 2
+nc / at 149.86,111.76 pin U3 6
+nc / at 177.8,60.96 pin U2 1
+nc / at 177.8,63.5 pin U2 5
+nc / at 200.66,60.96 pin U2 2
+nc / at 200.66,63.5 pin U2 6
+nc / at 256.54,99.06 pin U5 6
+nc / at 259.08,96.52 pin U5 2
+net +3V3 class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net +3V3 kind power
+net +12V class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net +12V kind power
+net /D_N class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net /D_N kind named
+net /D_P class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net /D_P kind named
+net /VBUS class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net /VBUS kind named
+net /VBUS_S class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net /VBUS_S kind named
+net /VCC class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net /VCC kind named
+net GND class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-Pin_2-Pad2) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_2-Pad2) kind unconnected
+net unconnected-(U1-EN-Pad5) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U1-EN-Pad5) kind unconnected
+net unconnected-(U1-IN-Pad1) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U1-IN-Pad1) kind unconnected
+net unconnected-(U1-NC-Pad6) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U1-NC-Pad6) kind unconnected
+net unconnected-(U2-EN-Pad5) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U2-EN-Pad5) kind unconnected
+net unconnected-(U2-IN-Pad1) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U2-IN-Pad1) kind unconnected
+net unconnected-(U2-NC-Pad6) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U2-NC-Pad6) kind unconnected
+net unconnected-(U2-OUT-Pad2) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U2-OUT-Pad2) kind unconnected
+net unconnected-(U3-EN-Pad5) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U3-EN-Pad5) kind unconnected
+net unconnected-(U3-IN-Pad1) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U3-IN-Pad1) kind unconnected
+net unconnected-(U3-NC-Pad6) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U3-NC-Pad6) kind unconnected
+net unconnected-(U3-OUT-Pad2) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U3-OUT-Pad2) kind unconnected
+net unconnected-(U4-EN-Pad5) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U4-EN-Pad5) kind unconnected
+net unconnected-(U4-NC-Pad6) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U4-NC-Pad6) kind unconnected
+net unconnected-(U4-OUT-Pad2) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U4-OUT-Pad2) kind unconnected
+net unconnected-(U5-NC-Pad6) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U5-NC-Pad6) kind unconnected
+net unconnected-(U5-OUT-Pad2) class = Default @ sch draw-56_whole_part.kicad_sch note "effective net class"
+net unconnected-(U5-OUT-Pad2) kind unconnected
+part C1 field Value = 1u @ sch draw-56_whole_part.kicad_sch
+part C1 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part C1 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part C1 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part C1 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid d5600100-0000-4000-8000-000000000018 line 90 at 81.28,73.66 rot 0
+part C1 value = text 1u @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch draw-56_whole_part.kicad_sch
+part C2 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part C2 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part C2 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part C2 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid d5600100-0000-4000-8000-000000000047 line 118 at 165.1,81.28 rot 0
+part C2 value = text 100n @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part C3 field Value = 100n @ sch draw-56_whole_part.kicad_sch
+part C3 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part C3 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part C3 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part C3 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid d5600100-0000-4000-8000-00000000004a line 119 at 172.72,81.28 rot 0
+part C3 value = text 100n @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part J1 field Value = Conn_01x02 @ sch draw-56_whole_part.kicad_sch
+part J1 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part J1 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part J1 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part J1 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid d5600100-0000-4000-8000-000000000055 line 126 at 101.6,147.32 rot 0
+part J1 value = text Conn_01x02 @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x02 @ sch draw-56_whole_part.kicad_sch
+part J2 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part J2 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part J2 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part J2 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid d5600100-0000-4000-8000-00000000007b line 149 at 246.38,152.4 rot 0
+part J2 value = text Conn_01x02 @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part R3 field Value = 100k @ sch draw-56_whole_part.kicad_sch
+part R3 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part R3 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part R3 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part R3 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d5600100-0000-4000-8000-00000000005b line 130 at 76.2,147.32 rot 0
+part R3 value = text 100k @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch draw-56_whole_part.kicad_sch
+part R4 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part R4 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part R4 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part R4 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid d5600100-0000-4000-8000-000000000060 line 133 at 76.2,157.48 rot 0
+part R4 value = text 10k @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part R5 field Value = 0 @ sch draw-56_whole_part.kicad_sch
+part R5 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part R5 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part R5 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part R5 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid d5600100-0000-4000-8000-000000000096 line 166 at 190.5,160.02 rot 0
+part R5 value = text 0 @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part U1 field Value = IC6 @ sch draw-56_whole_part.kicad_sch
+part U1 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part U1 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part U1 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part U1 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part U1 lib Test:IC6 sheet / symbol Test:IC6
+part U1 unit 1 sheet / uuid d5600100-0000-4000-8000-000000000008 line 78 at 60.96,50.8 rot 0
+part U1 value = text IC6 @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part U2 field Value = IC6 @ sch draw-56_whole_part.kicad_sch
+part U2 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part U2 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part U2 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part U2 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part U2 lib Test:IC6 sheet / symbol Test:IC6
+part U2 unit 1 sheet / uuid d5600100-0000-4000-8000-000000000025 line 96 at 190.5,60.96 rot 0
+part U2 value = text IC6 @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part U3 field Value = IC6 @ sch draw-56_whole_part.kicad_sch
+part U3 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part U3 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part U3 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part U3 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part U3 lib Test:IC6 sheet / symbol Test:IC6
+part U3 unit 1 sheet / uuid d5600100-0000-4000-8000-000000000038 line 107 at 139.7,109.22 rot 0
+part U3 value = text IC6 @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part U4 field Value = IC6 @ sch draw-56_whole_part.kicad_sch
+part U4 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part U4 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part U4 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part U4 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part U4 lib Test:IC6 sheet / symbol Test:IC6
+part U4 unit 1 sheet / uuid d5600100-0000-4000-8000-00000000006d line 139 at 101.6,170.18 rot 0
+part U4 value = text IC6 @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+part U5 field Value = IC6 @ sch draw-56_whole_part.kicad_sch
+part U5 flag dnp = no @ sch draw-56_whole_part.kicad_sch
+part U5 flag exclude_from_sim = no @ sch draw-56_whole_part.kicad_sch
+part U5 flag in_bom = yes @ sch draw-56_whole_part.kicad_sch
+part U5 flag on_board = yes @ sch draw-56_whole_part.kicad_sch
+part U5 lib Test:IC6 sheet / symbol Test:IC6
+part U5 unit 1 sheet / uuid d5600100-0000-4000-8000-000000000086 line 154 at 246.38,96.52 rot 0
+part U5 value = text IC6 @ sch draw-56_whole_part.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /VCC
+pin C1 1 type = passive @ sch draw-56_whole_part.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch draw-56_whole_part.kicad_sch
+pin C2 1 name "" unit 1 net +12V
+pin C2 1 type = passive @ sch draw-56_whole_part.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch draw-56_whole_part.kicad_sch
+pin C3 1 name "" unit 1 net +12V
+pin C3 1 type = passive @ sch draw-56_whole_part.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch draw-56_whole_part.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /VBUS
+pin J1 1 type = passive @ sch draw-56_whole_part.kicad_sch
+pin J1 2 name Pin_2 unit 1 nc net unconnected-(J1-Pin_2-Pad2)
+pin J1 2 type = passive @ sch draw-56_whole_part.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /D_P
+pin J2 1 type = passive @ sch draw-56_whole_part.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /D_N
+pin J2 2 type = passive @ sch draw-56_whole_part.kicad_sch
+pin R3 1 name "" unit 1 net /VBUS
+pin R3 1 type = passive @ sch draw-56_whole_part.kicad_sch
+pin R3 2 name "" unit 1 net /VBUS_S
+pin R3 2 type = passive @ sch draw-56_whole_part.kicad_sch
+pin R4 1 name "" unit 1 net /VBUS_S
+pin R4 1 type = passive @ sch draw-56_whole_part.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch draw-56_whole_part.kicad_sch
+pin R5 1 name "" unit 1 net /D_P
+pin R5 1 type = passive @ sch draw-56_whole_part.kicad_sch
+pin R5 2 name "" unit 1 net /D_N
+pin R5 2 type = passive @ sch draw-56_whole_part.kicad_sch
+pin U1 1 name IN unit 1 nc net unconnected-(U1-IN-Pad1)
+pin U1 1 type = input @ sch draw-56_whole_part.kicad_sch
+pin U1 2 name OUT unit 1 net /VCC
+pin U1 2 type = output @ sch draw-56_whole_part.kicad_sch
+pin U1 3 name VDD unit 1 net +3V3
+pin U1 3 type = power_in @ sch draw-56_whole_part.kicad_sch
+pin U1 4 name GND unit 1 net GND
+pin U1 4 type = power_in @ sch draw-56_whole_part.kicad_sch
+pin U1 5 name EN unit 1 nc net unconnected-(U1-EN-Pad5)
+pin U1 5 type = input @ sch draw-56_whole_part.kicad_sch
+pin U1 6 name NC unit 1 nc net unconnected-(U1-NC-Pad6)
+pin U1 6 type = no_connect @ sch draw-56_whole_part.kicad_sch
+pin U2 1 name IN unit 1 nc net unconnected-(U2-IN-Pad1)
+pin U2 1 type = input @ sch draw-56_whole_part.kicad_sch
+pin U2 2 name OUT unit 1 nc net unconnected-(U2-OUT-Pad2)
+pin U2 2 type = output @ sch draw-56_whole_part.kicad_sch
+pin U2 3 name VDD unit 1 net +12V
+pin U2 3 type = power_in @ sch draw-56_whole_part.kicad_sch
+pin U2 4 name GND unit 1 net GND
+pin U2 4 type = power_in @ sch draw-56_whole_part.kicad_sch
+pin U2 5 name EN unit 1 nc net unconnected-(U2-EN-Pad5)
+pin U2 5 type = input @ sch draw-56_whole_part.kicad_sch
+pin U2 6 name NC unit 1 nc net unconnected-(U2-NC-Pad6)
+pin U2 6 type = no_connect @ sch draw-56_whole_part.kicad_sch
+pin U3 1 name IN unit 1 nc net unconnected-(U3-IN-Pad1)
+pin U3 1 type = input @ sch draw-56_whole_part.kicad_sch
+pin U3 2 name OUT unit 1 nc net unconnected-(U3-OUT-Pad2)
+pin U3 2 type = output @ sch draw-56_whole_part.kicad_sch
+pin U3 3 name VDD unit 1 net +12V
+pin U3 3 type = power_in @ sch draw-56_whole_part.kicad_sch
+pin U3 4 name GND unit 1 net GND
+pin U3 4 type = power_in @ sch draw-56_whole_part.kicad_sch
+pin U3 5 name EN unit 1 nc net unconnected-(U3-EN-Pad5)
+pin U3 5 type = input @ sch draw-56_whole_part.kicad_sch
+pin U3 6 name NC unit 1 nc net unconnected-(U3-NC-Pad6)
+pin U3 6 type = no_connect @ sch draw-56_whole_part.kicad_sch
+pin U4 1 name IN unit 1 net /VBUS_S
+pin U4 1 type = input @ sch draw-56_whole_part.kicad_sch
+pin U4 2 name OUT unit 1 net unconnected-(U4-OUT-Pad2)
+pin U4 2 type = output @ sch draw-56_whole_part.kicad_sch
+pin U4 3 name VDD unit 1 net +3V3
+pin U4 3 type = power_in @ sch draw-56_whole_part.kicad_sch
+pin U4 4 name GND unit 1 net GND
+pin U4 4 type = power_in @ sch draw-56_whole_part.kicad_sch
+pin U4 5 name EN unit 1 nc net unconnected-(U4-EN-Pad5)
+pin U4 5 type = input @ sch draw-56_whole_part.kicad_sch
+pin U4 6 name NC unit 1 nc net unconnected-(U4-NC-Pad6)
+pin U4 6 type = no_connect @ sch draw-56_whole_part.kicad_sch
+pin U5 1 name IN unit 1 net /D_P
+pin U5 1 type = input @ sch draw-56_whole_part.kicad_sch
+pin U5 2 name OUT unit 1 nc net unconnected-(U5-OUT-Pad2)
+pin U5 2 type = output @ sch draw-56_whole_part.kicad_sch
+pin U5 3 name VDD unit 1 net +3V3
+pin U5 3 type = power_in @ sch draw-56_whole_part.kicad_sch
+pin U5 4 name GND unit 1 net GND
+pin U5 4 type = power_in @ sch draw-56_whole_part.kicad_sch
+pin U5 5 name EN unit 1 net /D_N
+pin U5 5 type = input @ sch draw-56_whole_part.kicad_sch
+pin U5 6 name NC unit 1 nc net unconnected-(U5-NC-Pad6)
+pin U5 6 type = no_connect @ sch draw-56_whole_part.kicad_sch
+sheet / name "" file draw-56_whole_part.kicad_sch uuid /
+source file draw-56_whole_part.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:TestPoint description "test point"
+symbol Connector:TestPoint field Description "test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash d00642046aa6144f
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 4985abd619884438
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash b5a14eb0ef25d41d
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7f7587bd4e54ea91
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Test:IC6 description "A block with a supply"
+symbol Test:IC6 field Description "A block with a supply"
+symbol Test:IC6 field Reference U
+symbol Test:IC6 field Value IC6
+symbol Test:IC6 hash 9048437b17532806
+symbol Test:IC6 pin 1 unit 1 body 1 name IN type input style line
+symbol Test:IC6 pin 2 unit 1 body 1 name OUT type output style line
+symbol Test:IC6 pin 3 unit 1 body 1 name VDD type power_in style line
+symbol Test:IC6 pin 4 unit 1 body 1 name GND type power_in style line
+symbol Test:IC6 pin 5 unit 1 body 1 name EN type input style line
+symbol Test:IC6 pin 6 unit 1 body 1 name NC type no_connect style line
+symbol Test:IC6 units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash cf1f3d11a41471c7
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash fdd2169bf65faa94
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:PWR_FLAG field Reference "#FLG"
+symbol power:PWR_FLAG field Value PWR_FLAG
+symbol power:PWR_FLAG hash 8f072fbe48bbd6c0
+symbol power:PWR_FLAG pin 1 unit 0 body 0 name "" type power_out style line
+symbol power:PWR_FLAG units 1 power global

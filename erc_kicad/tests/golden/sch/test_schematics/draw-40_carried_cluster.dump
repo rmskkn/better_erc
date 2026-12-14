@@ -1,0 +1,321 @@
+board draw-40_carried_cluster
+label / local ISENSE at 96.52,76.2 net /ISENSE
+label / local ISENSE2 at 266.7,76.2 net /ISENSE2
+label / power +3V3 at 76.2,66.04 net +3V3
+label / power +3V3 at 76.2,137.16 net +3V3
+label / power +3V3 at 256.54,86.36 net +3V3
+label / power GND at 76.2,88.9 net GND
+label / power GND at 76.2,160.02 net GND
+label / power GND at 81.28,176.53 net GND
+label / power GND at 101.6,149.86 net GND
+label / power GND at 109.22,64.77 net GND
+label / power GND at 109.22,135.89 net GND
+label / power GND at 256.54,68.58 net GND
+label / power GND at 264.16,64.77 net GND
+net +3V3 class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net +3V3 kind power
+net /ISENSE class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net /ISENSE kind named
+net /ISENSE2 class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net /ISENSE2 kind named
+net GND class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net GND kind power
+net Net-(U603-+) class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net Net-(U603-+) kind auto
+net Net-(U603--) class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net Net-(U603--) kind auto
+net Net-(U604-+) class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net Net-(U604-+) kind auto
+net Net-(U604--) class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net Net-(U604--) kind auto
+net Net-(U605-+) class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net Net-(U605-+) kind auto
+net Net-(U605--) class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net Net-(U605--) kind auto
+net Net-(U605-OUT) class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net Net-(U605-OUT) kind auto
+net Net-(U605-REF) class = Default @ sch draw-40_carried_cluster.kicad_sch note "effective net class"
+net Net-(U605-REF) kind auto
+part C616 field Value = 10u @ sch draw-40_carried_cluster.kicad_sch
+part C616 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part C616 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part C616 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part C616 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part C616 lib Device:C sheet / symbol Device:C
+part C616 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000010 line 89 at 109.22,58.42 rot 0
+part C616 value = text 10u @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part C617 field Value = 10u @ sch draw-40_carried_cluster.kicad_sch
+part C617 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part C617 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part C617 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part C617 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part C617 lib Device:C sheet / symbol Device:C
+part C617 unit 1 sheet / uuid d4020000-0000-4000-8000-00000000003c line 121 at 264.16,58.42 rot 0
+part C617 value = text 10u @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part C618 field Value = 10u @ sch draw-40_carried_cluster.kicad_sch
+part C618 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part C618 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part C618 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part C618 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part C618 lib Device:C sheet / symbol Device:C
+part C618 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000068 line 154 at 109.22,129.54 rot 0
+part C618 value = text 10u @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part C619 field Value = 100n @ sch draw-40_carried_cluster.kicad_sch
+part C619 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part C619 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part C619 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part C619 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part C619 lib Device:C sheet / symbol Device:C
+part C619 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000083 line 170 at 81.28,170.18 rot 0
+part C619 value = text 100n @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part R609 field Value = 0R01 @ sch draw-40_carried_cluster.kicad_sch
+part R609 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part R609 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part R609 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part R609 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part R609 lib Device:R sheet / symbol Device:R
+part R609 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000009 line 82 at 73.66,50.8 rot 90
+part R609 value = qty 0.01 ohm @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part R610 field Value = 0R01 @ sch draw-40_carried_cluster.kicad_sch
+part R610 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part R610 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part R610 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part R610 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part R610 lib Device:R sheet / symbol Device:R
+part R610 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000035 line 114 at 226.06,50.8 rot 90
+part R610 value = qty 0.01 ohm @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part R611 field Value = 0R01 @ sch draw-40_carried_cluster.kicad_sch
+part R611 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part R611 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part R611 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part R611 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part R611 lib Device:R sheet / symbol Device:R
+part R611 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000061 line 147 at 73.66,121.92 rot 90
+part R611 value = qty 0.01 ohm @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part R612 field Value = 10k @ sch draw-40_carried_cluster.kicad_sch
+part R612 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part R612 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part R612 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part R612 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part R612 lib Device:R sheet / symbol Device:R
+part R612 unit 1 sheet / uuid d4020000-0000-4000-8000-00000000008a line 174 at 93.98,147.32 rot 90
+part R612 value = text 10k @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part TP1 field Value = TestPoint @ sch draw-40_carried_cluster.kicad_sch
+part TP1 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part TP1 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP1 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP1 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000003 line 78 at 45.72,50.8 rot 0
+part TP1 value = text TestPoint @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part TP2 field Value = TestPoint @ sch draw-40_carried_cluster.kicad_sch
+part TP2 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part TP2 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part TP2 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP2 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP2 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP2 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000005 line 79 at 124.46,50.8 rot 0
+part TP2 value = text TestPoint @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part TP3 field Value = TestPoint @ sch draw-40_carried_cluster.kicad_sch
+part TP3 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part TP3 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part TP3 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP3 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP3 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP3 unit 1 sheet / uuid d4020000-0000-4000-8000-00000000002f line 110 at 198.12,50.8 rot 0
+part TP3 value = text TestPoint @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part TP4 field Value = TestPoint @ sch draw-40_carried_cluster.kicad_sch
+part TP4 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part TP4 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part TP4 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP4 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP4 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP4 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000031 line 111 at 276.86,50.8 rot 0
+part TP4 value = text TestPoint @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part TP5 field Value = TestPoint @ sch draw-40_carried_cluster.kicad_sch
+part TP5 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part TP5 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part TP5 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP5 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP5 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP5 unit 1 sheet / uuid d4020000-0000-4000-8000-00000000005b line 143 at 45.72,121.92 rot 0
+part TP5 value = text TestPoint @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part TP6 field Value = TestPoint @ sch draw-40_carried_cluster.kicad_sch
+part TP6 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part TP6 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part TP6 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP6 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part TP6 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP6 unit 1 sheet / uuid d4020000-0000-4000-8000-00000000005d line 144 at 124.46,121.92 rot 0
+part TP6 value = text TestPoint @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part U603 field Value = INA @ sch draw-40_carried_cluster.kicad_sch
+part U603 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part U603 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part U603 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part U603 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part U603 lib Test:INA sheet / symbol Test:INA
+part U603 unit 1 sheet / uuid d4020000-0000-4000-8000-00000000001b line 93 at 78.74,76.2 rot 0
+part U603 value = text INA @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part U604 field Value = INA @ sch draw-40_carried_cluster.kicad_sch
+part U604 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part U604 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part U604 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part U604 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part U604 lib Test:INA sheet / symbol Test:INA
+part U604 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000047 line 125 at 246.38,76.2 rot 0 mirror x
+part U604 value = text INA @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+part U605 field Value = INA @ sch draw-40_carried_cluster.kicad_sch
+part U605 flag dnp = no @ sch draw-40_carried_cluster.kicad_sch
+part U605 flag exclude_from_sim = no @ sch draw-40_carried_cluster.kicad_sch
+part U605 flag in_bom = yes @ sch draw-40_carried_cluster.kicad_sch
+part U605 flag on_board = yes @ sch draw-40_carried_cluster.kicad_sch
+part U605 lib Test:INA sheet / symbol Test:INA
+part U605 unit 1 sheet / uuid d4020000-0000-4000-8000-000000000073 line 158 at 78.74,147.32 rot 0
+part U605 value = text INA @ sch draw-40_carried_cluster.kicad_sch note "from the Value field"
+pin C616 1 name "" unit 1 net Net-(U603--)
+pin C616 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin C616 2 name "" unit 1 net GND
+pin C616 2 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin C617 1 name "" unit 1 net Net-(U604--)
+pin C617 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin C617 2 name "" unit 1 net GND
+pin C617 2 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin C618 1 name "" unit 1 net Net-(U605--)
+pin C618 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin C618 2 name "" unit 1 net GND
+pin C618 2 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin C619 1 name "" unit 1 net Net-(U605-REF)
+pin C619 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin C619 2 name "" unit 1 net GND
+pin C619 2 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin R609 1 name "" unit 1 net Net-(U603-+)
+pin R609 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin R609 2 name "" unit 1 net Net-(U603--)
+pin R609 2 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin R610 1 name "" unit 1 net Net-(U604-+)
+pin R610 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin R610 2 name "" unit 1 net Net-(U604--)
+pin R610 2 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin R611 1 name "" unit 1 net Net-(U605-+)
+pin R611 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin R611 2 name "" unit 1 net Net-(U605--)
+pin R611 2 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin R612 1 name "" unit 1 net Net-(U605-OUT)
+pin R612 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin R612 2 name "" unit 1 net GND
+pin R612 2 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin TP1 1 name 1 unit 1 net Net-(U603-+)
+pin TP1 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin TP2 1 name 1 unit 1 net Net-(U603--)
+pin TP2 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin TP3 1 name 1 unit 1 net Net-(U604-+)
+pin TP3 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin TP4 1 name 1 unit 1 net Net-(U604--)
+pin TP4 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin TP5 1 name 1 unit 1 net Net-(U605-+)
+pin TP5 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin TP6 1 name 1 unit 1 net Net-(U605--)
+pin TP6 1 type = passive @ sch draw-40_carried_cluster.kicad_sch
+pin U603 1 name OUT unit 1 net /ISENSE
+pin U603 1 type = output @ sch draw-40_carried_cluster.kicad_sch
+pin U603 2 name GND unit 1 net GND
+pin U603 2 type = power_in @ sch draw-40_carried_cluster.kicad_sch
+pin U603 3 name + unit 1 net Net-(U603-+)
+pin U603 3 type = input @ sch draw-40_carried_cluster.kicad_sch
+pin U603 4 name - unit 1 net Net-(U603--)
+pin U603 4 type = input @ sch draw-40_carried_cluster.kicad_sch
+pin U603 5 name VS unit 1 net +3V3
+pin U603 5 type = power_in @ sch draw-40_carried_cluster.kicad_sch
+pin U603 6 name REF unit 1 net GND
+pin U603 6 type = input @ sch draw-40_carried_cluster.kicad_sch
+pin U604 1 name OUT unit 1 net /ISENSE2
+pin U604 1 type = output @ sch draw-40_carried_cluster.kicad_sch
+pin U604 2 name GND unit 1 net GND
+pin U604 2 type = power_in @ sch draw-40_carried_cluster.kicad_sch
+pin U604 3 name + unit 1 net Net-(U604-+)
+pin U604 3 type = input @ sch draw-40_carried_cluster.kicad_sch
+pin U604 4 name - unit 1 net Net-(U604--)
+pin U604 4 type = input @ sch draw-40_carried_cluster.kicad_sch
+pin U604 5 name VS unit 1 net +3V3
+pin U604 5 type = power_in @ sch draw-40_carried_cluster.kicad_sch
+pin U604 6 name REF unit 1 net GND
+pin U604 6 type = input @ sch draw-40_carried_cluster.kicad_sch
+pin U605 1 name OUT unit 1 net Net-(U605-OUT)
+pin U605 1 type = output @ sch draw-40_carried_cluster.kicad_sch
+pin U605 2 name GND unit 1 net GND
+pin U605 2 type = power_in @ sch draw-40_carried_cluster.kicad_sch
+pin U605 3 name + unit 1 net Net-(U605-+)
+pin U605 3 type = input @ sch draw-40_carried_cluster.kicad_sch
+pin U605 4 name - unit 1 net Net-(U605--)
+pin U605 4 type = input @ sch draw-40_carried_cluster.kicad_sch
+pin U605 5 name VS unit 1 net +3V3
+pin U605 5 type = power_in @ sch draw-40_carried_cluster.kicad_sch
+pin U605 6 name REF unit 1 net Net-(U605-REF)
+pin U605 6 type = input @ sch draw-40_carried_cluster.kicad_sch
+sheet / name "" file draw-40_carried_cluster.kicad_sch uuid /
+source file draw-40_carried_cluster.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:TestPoint description "test point"
+symbol Connector:TestPoint field Description "test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash d00642046aa6144f
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 4985abd619884438
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash b5a14eb0ef25d41d
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7f7587bd4e54ea91
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Test:INA description "A current sense amplifier"
+symbol Test:INA field Description "A current sense amplifier"
+symbol Test:INA field Reference U
+symbol Test:INA field Value INA
+symbol Test:INA hash b612548809f3d83f
+symbol Test:INA pin 1 unit 1 body 1 name OUT type output style line
+symbol Test:INA pin 2 unit 1 body 1 name GND type power_in style line
+symbol Test:INA pin 3 unit 1 body 1 name + type input style line
+symbol Test:INA pin 4 unit 1 body 1 name - type input style line
+symbol Test:INA pin 5 unit 1 body 1 name VS type power_in style line
+symbol Test:INA pin 6 unit 1 body 1 name REF type input style line
+symbol Test:INA units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash cf1f3d11a41471c7
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash fdd2169bf65faa94
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:PWR_FLAG field Reference "#FLG"
+symbol power:PWR_FLAG field Value PWR_FLAG
+symbol power:PWR_FLAG hash 8f072fbe48bbd6c0
+symbol power:PWR_FLAG pin 1 unit 0 body 0 name "" type power_out style line
+symbol power:PWR_FLAG units 1 power global

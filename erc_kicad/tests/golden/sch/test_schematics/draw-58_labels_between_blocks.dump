@@ -1,0 +1,151 @@
+board draw-58_labels_between_blocks
+label / local EN at 71.12,62.23 net /EN
+label / local EN at 226.06,76.2 net /EN
+label / local FAULT at 71.12,64.77 net /FAULT
+label / local FAULT at 226.06,78.74 net /FAULT
+label / local RX at 71.12,59.69 net /RX
+label / local RX at 226.06,53.34 net /RX
+label / local TX at 71.12,57.15 net /TX
+label / local TX at 226.06,50.8 net /TX
+net /EN class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net /EN kind named
+net /FAULT class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net /FAULT kind named
+net /RX class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net /RX kind named
+net /TX class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net /TX kind named
+net Net-(J3-Pin_1) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net Net-(J3-Pin_1) kind auto
+net Net-(J3-Pin_2) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net Net-(J3-Pin_2) kind auto
+net unconnected-(U1-L1-Pad1) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net unconnected-(U1-L1-Pad1) kind unconnected
+net unconnected-(U1-L2-Pad2) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net unconnected-(U1-L2-Pad2) kind unconnected
+net unconnected-(U1-L3-Pad3) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net unconnected-(U1-L3-Pad3) kind unconnected
+net unconnected-(U1-L4-Pad4) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net unconnected-(U1-L4-Pad4) kind unconnected
+net unconnected-(U2-L1-Pad1) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net unconnected-(U2-L1-Pad1) kind unconnected
+net unconnected-(U2-L2-Pad2) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net unconnected-(U2-L2-Pad2) kind unconnected
+net unconnected-(U2-L3-Pad3) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net unconnected-(U2-L3-Pad3) kind unconnected
+net unconnected-(U2-L4-Pad4) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net unconnected-(U2-L4-Pad4) kind unconnected
+net unconnected-(U2-R3-Pad7) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net unconnected-(U2-R3-Pad7) kind unconnected
+net unconnected-(U2-R4-Pad8) class = Default @ sch draw-58_labels_between_blocks.kicad_sch note "effective net class"
+net unconnected-(U2-R4-Pad8) kind unconnected
+part J1 field Value = Conn_01x02 @ sch draw-58_labels_between_blocks.kicad_sch
+part J1 flag dnp = no @ sch draw-58_labels_between_blocks.kicad_sch
+part J1 flag exclude_from_sim = no @ sch draw-58_labels_between_blocks.kicad_sch
+part J1 flag in_bom = yes @ sch draw-58_labels_between_blocks.kicad_sch
+part J1 flag on_board = yes @ sch draw-58_labels_between_blocks.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid d5800000-0000-4000-8000-00000000000c line 24 at 241.3,50.8 rot 0
+part J1 value = text Conn_01x02 @ sch draw-58_labels_between_blocks.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x02 @ sch draw-58_labels_between_blocks.kicad_sch
+part J2 flag dnp = no @ sch draw-58_labels_between_blocks.kicad_sch
+part J2 flag exclude_from_sim = no @ sch draw-58_labels_between_blocks.kicad_sch
+part J2 flag in_bom = yes @ sch draw-58_labels_between_blocks.kicad_sch
+part J2 flag on_board = yes @ sch draw-58_labels_between_blocks.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid d5800000-0000-4000-8000-00000000000f line 25 at 241.3,76.2 rot 0
+part J2 value = text Conn_01x02 @ sch draw-58_labels_between_blocks.kicad_sch note "from the Value field"
+part J3 field Value = Conn_01x02 @ sch draw-58_labels_between_blocks.kicad_sch
+part J3 flag dnp = no @ sch draw-58_labels_between_blocks.kicad_sch
+part J3 flag exclude_from_sim = no @ sch draw-58_labels_between_blocks.kicad_sch
+part J3 flag in_bom = yes @ sch draw-58_labels_between_blocks.kicad_sch
+part J3 flag on_board = yes @ sch draw-58_labels_between_blocks.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid d5800000-0000-4000-8000-00000000002b line 43 at 88.9,143.51 rot 0
+part J3 value = text Conn_01x02 @ sch draw-58_labels_between_blocks.kicad_sch note "from the Value field"
+part U1 field Value = IC8 @ sch draw-58_labels_between_blocks.kicad_sch
+part U1 flag dnp = no @ sch draw-58_labels_between_blocks.kicad_sch
+part U1 flag exclude_from_sim = no @ sch draw-58_labels_between_blocks.kicad_sch
+part U1 flag in_bom = yes @ sch draw-58_labels_between_blocks.kicad_sch
+part U1 flag on_board = yes @ sch draw-58_labels_between_blocks.kicad_sch
+part U1 lib Test:IC8 sheet / symbol Test:IC8
+part U1 unit 1 sheet / uuid d5800000-0000-4000-8000-000000000003 line 23 at 50.8,60.96 rot 0
+part U1 value = text IC8 @ sch draw-58_labels_between_blocks.kicad_sch note "from the Value field"
+part U2 field Value = IC8 @ sch draw-58_labels_between_blocks.kicad_sch
+part U2 flag dnp = no @ sch draw-58_labels_between_blocks.kicad_sch
+part U2 flag exclude_from_sim = no @ sch draw-58_labels_between_blocks.kicad_sch
+part U2 flag in_bom = yes @ sch draw-58_labels_between_blocks.kicad_sch
+part U2 flag on_board = yes @ sch draw-58_labels_between_blocks.kicad_sch
+part U2 lib Test:IC8 sheet / symbol Test:IC8
+part U2 unit 1 sheet / uuid d5800000-0000-4000-8000-000000000022 line 42 at 50.8,147.32 rot 0
+part U2 value = text IC8 @ sch draw-58_labels_between_blocks.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /TX
+pin J1 1 type = passive @ sch draw-58_labels_between_blocks.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /RX
+pin J1 2 type = passive @ sch draw-58_labels_between_blocks.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /EN
+pin J2 1 type = passive @ sch draw-58_labels_between_blocks.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /FAULT
+pin J2 2 type = passive @ sch draw-58_labels_between_blocks.kicad_sch
+pin J3 1 name Pin_1 unit 1 net Net-(J3-Pin_1)
+pin J3 1 type = passive @ sch draw-58_labels_between_blocks.kicad_sch
+pin J3 2 name Pin_2 unit 1 net Net-(J3-Pin_2)
+pin J3 2 type = passive @ sch draw-58_labels_between_blocks.kicad_sch
+pin U1 1 name L1 unit 1 net unconnected-(U1-L1-Pad1)
+pin U1 1 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U1 2 name L2 unit 1 net unconnected-(U1-L2-Pad2)
+pin U1 2 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U1 3 name L3 unit 1 net unconnected-(U1-L3-Pad3)
+pin U1 3 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U1 4 name L4 unit 1 net unconnected-(U1-L4-Pad4)
+pin U1 4 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U1 5 name R1 unit 1 net /TX
+pin U1 5 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U1 6 name R2 unit 1 net /RX
+pin U1 6 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U1 7 name R3 unit 1 net /EN
+pin U1 7 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U1 8 name R4 unit 1 net /FAULT
+pin U1 8 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U2 1 name L1 unit 1 net unconnected-(U2-L1-Pad1)
+pin U2 1 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U2 2 name L2 unit 1 net unconnected-(U2-L2-Pad2)
+pin U2 2 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U2 3 name L3 unit 1 net unconnected-(U2-L3-Pad3)
+pin U2 3 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U2 4 name L4 unit 1 net unconnected-(U2-L4-Pad4)
+pin U2 4 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U2 5 name R1 unit 1 net Net-(J3-Pin_1)
+pin U2 5 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U2 6 name R2 unit 1 net Net-(J3-Pin_2)
+pin U2 6 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U2 7 name R3 unit 1 net unconnected-(U2-R3-Pad7)
+pin U2 7 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+pin U2 8 name R4 unit 1 net unconnected-(U2-R4-Pad8)
+pin U2 8 type = bidirectional @ sch draw-58_labels_between_blocks.kicad_sch
+sheet / name "" file draw-58_labels_between_blocks.kicad_sch uuid /
+source file draw-58_labels_between_blocks.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d59596836232f93
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Test:IC8 description "Eight pin IC"
+symbol Test:IC8 field Description "Eight pin IC"
+symbol Test:IC8 field Reference U
+symbol Test:IC8 field Value IC8
+symbol Test:IC8 hash 3e5cf48c7b2d6f81
+symbol Test:IC8 pin 1 unit 1 body 1 name L1 type bidirectional style line
+symbol Test:IC8 pin 2 unit 1 body 1 name L2 type bidirectional style line
+symbol Test:IC8 pin 3 unit 1 body 1 name L3 type bidirectional style line
+symbol Test:IC8 pin 4 unit 1 body 1 name L4 type bidirectional style line
+symbol Test:IC8 pin 5 unit 1 body 1 name R1 type bidirectional style line
+symbol Test:IC8 pin 6 unit 1 body 1 name R2 type bidirectional style line
+symbol Test:IC8 pin 7 unit 1 body 1 name R3 type bidirectional style line
+symbol Test:IC8 pin 8 unit 1 body 1 name R4 type bidirectional style line
+symbol Test:IC8 units 1
