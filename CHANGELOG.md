@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- `draw_check` routes an orthogonal wire on a grid by length, bends and crossings, and scores drawn wires alike (DRAW-56).
+
 ## [0.6.9] - 2026-12-12
 
 ### Added
