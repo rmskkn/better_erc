@@ -19,26 +19,15 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `DRAW-11`: a vertical label that fits written horizontally, on its wire or a stub of one bend; IC columns stay quiet.
 - `DRAW-40`: signal wires, each branch from a pin weighed against the routed wire; routes keep off part bodies (NET-26).
 - `DRAW-57`: the same circuit drawn twice by hand, with its differences, proposes one sheet placed twice (NET-5).
-- `berc arrange` proposes a placement that wires a sheet's blocks; DRAW-39 and DRAW-58 report what labels join instead (TOOL-22).
+- `berc arrange` proposes a placement that wires a sheet's blocks, with an SVG; DRAW-39 (buses) and DRAW-58 report from it (TOOL-22).
 - A drawn sheet's ties carry the sheet pins on them, so drawing checks see sheet symbols wired to parts (TOOL-22).
 - `DRAW-40`: a part with few nets whose wires take fewer bends or crossings turned, mirrored or moved.
 - `DRAW-40`: a part of up to `pins_max` pins moves with the power symbols and labels hanging on its other pins.
-
-### Fixed
-
-- `DRAW-11`: a vertical label on the corner of its drop and a horizontal wire, written along a T.
-- `DRAW-56`: one move per part for all its nets; rails named by labels and capacitor pairs join too.
-- `DRAW-40`: a signal wire only where the route takes fewer bends or crossings; routes keep a step from bodies.
 
 ### Changed
 
 - DRAW-52 and DRAW-53 are warnings: parts and sheets joined by labels alone are easy to miss as suggestions.
 - DRAW-32: the solid grey parameter box is replaced by a Spec note and is reported as the old style.
-
-### Changed
-
-- DRAW-39 reports a bus only of related names: an index, a shared prefix or suffix, or one interface (DRAW-39).
-- `berc arrange` keeps blocks on the page and clear of wires, routes buses as one line, and labels its preview (TOOL-22).
 
 ## [0.6.9] - 2026-12-12
 

@@ -17,44 +17,197 @@ check = "DBG-4"
 subjects = ["net +3V3"]
 
 [[finding]]
-check = "DRAW-52"
-subjects = ["item Q11.1 pin", "part Q11", "sheet /"]
+check = "DRAW-11"
+subjects = ["item label CH1_B", "sheet /"]
 
 [[finding]]
-check = "DRAW-52"
-subjects = ["item Q21.1 pin", "part Q21", "sheet /"]
+check = "DRAW-11"
+subjects = ["item label CH1_B", "sheet /"]
 
 [[finding]]
-check = "DRAW-52"
-subjects = ["item Q31.1 pin", "part Q31", "sheet /"]
+check = "DRAW-11"
+subjects = ["item label CH1_C", "sheet /"]
 
 [[finding]]
-check = "DRAW-52"
-subjects = ["item R11.1 pin", "part R11", "sheet /"]
+check = "DRAW-11"
+subjects = ["item label CH1_C", "sheet /"]
 
 [[finding]]
-check = "DRAW-52"
-subjects = ["item R14.1 pin", "part R14", "sheet /"]
+check = "DRAW-11"
+subjects = ["item label CH1_C", "sheet /"]
 
 [[finding]]
-check = "DRAW-52"
-subjects = ["item R21.1 pin", "part R21", "sheet /"]
+check = "DRAW-11"
+subjects = ["item label CH1_IN", "sheet /"]
 
 [[finding]]
-check = "DRAW-52"
-subjects = ["item R24.1 pin", "part R24", "sheet /"]
+check = "DRAW-11"
+subjects = ["item label CH1_OUT", "sheet /"]
 
 [[finding]]
-check = "DRAW-52"
-subjects = ["item R31.1 pin", "part R31", "sheet /"]
+check = "DRAW-11"
+subjects = ["item label CH1_OUT", "sheet /"]
 
 [[finding]]
-check = "DRAW-52"
-subjects = ["item R34.1 pin", "part R34", "sheet /"]
+check = "DRAW-11"
+subjects = ["item label CH1_OUT", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH2_B", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH2_B", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH2_C", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH2_C", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH2_C", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH2_IN", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH2_OUT", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH2_OUT", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH2_OUT", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH3_B", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH3_B", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH3_C", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH3_C", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH3_C", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH3_IN", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH3_OUT", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH3_OUT", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label CH3_OUT", "sheet /"]
 
 [[finding]]
 check = "DRAW-53"
 subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item C11.1 pin", "part C11", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item C21.1 pin", "part C21", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item C31.1 pin", "part C31", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item Q11.1 pin", "part Q11", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item Q21.1 pin", "part Q21", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item Q31.1 pin", "part Q31", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R11.1 pin", "part R11", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R12.1 pin", "part R12", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R13.1 pin", "part R13", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R14.1 pin", "part R14", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R21.1 pin", "part R21", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R22.1 pin", "part R22", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R23.1 pin", "part R23", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R24.1 pin", "part R24", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R31.1 pin", "part R31", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R32.1 pin", "part R32", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R33.1 pin", "part R33", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R34.1 pin", "part R34", "sheet /"]
+also = ["DRAW-52"]
 
 [[finding]]
 check = "IO-16"

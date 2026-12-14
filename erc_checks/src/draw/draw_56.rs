@@ -1006,6 +1006,32 @@ fn finding(
     )
 }
 
+/// Whether the groups reported before this one tell all its joins from their side: one wire joins both, so the
+/// second finding would ask for it again. A side that found no room does not count.
+fn told(
+    sheet: &Sheet,
+    reported: &[(&[usize], Vec<Join>)],
+    members: &[usize],
+    joins: &[Join],
+) -> bool {
+    let symbols = &sheet.scene.geometry.symbols;
+    let holds = |group: &[usize], name: &str| {
+        group
+            .iter()
+            .any(|i| symbols[sheet.parts[*i].symbol].reference == name)
+    };
+    joins.iter().all(|j| {
+        reported.iter().any(|(group, theirs)| {
+            holds(group, &j.partner)
+                && theirs.iter().any(|t| {
+                    t.name == j.name
+                        && holds(members, &t.partner)
+                        && !matches!(t.how, How::Room { .. })
+                })
+        })
+    })
+}
+
 impl Check for Draw56 {
     fn meta(&self) -> &'static CheckMeta {
         &META
@@ -1017,7 +1043,7 @@ impl Check for Draw56 {
     /// the nearest part that holds a piece of every net, else the routes there are and room for the rest.
     /// Capacitors from a rail to ground, alone or side by side, are joined to the supply pin of the part they stand
     /// nearest the same way, always when the rail has at most `caps_max` of them on the sheet, else only where a
-    /// route is free as drawn.
+    /// route is free as drawn. Two groups that join each other are one finding.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let limits = Limits {
             parts_max: draw_52::parts_max(cx),
@@ -1047,6 +1073,7 @@ impl Check for Draw56 {
                     *per_rail.entry(rail.as_str()).or_default() += members.len();
                 }
             }
+            let mut reported: Vec<(&[usize], Vec<Join>)> = Vec::new();
             for (k, members) in sheet.groups.iter().enumerate() {
                 if !small(&sheet, members, &limits) {
                     continue;
@@ -1099,8 +1126,9 @@ impl Check for Draw56 {
                     None if asks.is_empty() => continue,
                     None => plan(&run, members, asks),
                 };
-                if !joins.is_empty() {
+                if !joins.is_empty() && !told(&sheet, &reported, members, &joins) {
                     out.extend(finding(cx, &sheet, members, (&joins, place.as_ref())));
+                    reported.push((members, joins));
                 }
             }
         }
@@ -1144,6 +1172,13 @@ mod tests {
         );
         assert!(fix("R2 ").starts_with("move R2 to "), "{}", fix("R2 "));
         assert!(fix("C1 ").starts_with("wire +3V3 to"), "{}", fix("C1 "));
+    }
+
+    #[test]
+    fn two_groups_that_join_each_other_are_one_finding() {
+        let found = fingerprints(&super::Draw56, "i2c-2_multiple_pull_ups");
+        let pair = |f: &&String| f.contains("part R508|") || f.contains("part R510|");
+        assert_eq!(found.iter().filter(pair).count(), 1, "{found:?}");
     }
 
     #[test]

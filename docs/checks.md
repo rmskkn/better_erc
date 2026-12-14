@@ -48,15 +48,15 @@ The catalogue lists the checks better_erc plans, not only the ones it has, so th
 
 <!-- berc:status (written by `just book` from the check registry, the test schematics and FEATURES.md) -->
 
-Of the 648 checks in the catalogue, better_erc runs 194. By status: 184 done, 10 in progress and 454 planned.
+Of the 645 checks in the catalogue, better_erc runs 191. By status: 181 done, 10 in progress and 454 planned.
 
 | Tier | Goal | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|---|
 | `easy` | v0.5 | 140 | 9 | 7 | 156 | 89 % |
-| `mid` | v0.6 | 35 | 1 | 355 | 391 | 8 % |
-| `hard` | v0.7 | 9 | 0 | 69 | 78 | 11 % |
+| `mid` | v0.6 | 33 | 1 | 355 | 389 | 8 % |
+| `hard` | v0.7 | 8 | 0 | 69 | 77 | 10 % |
 | `judgement` | v0.7 | 0 | 0 | 23 | 23 | 0 % |
-| all | | 184 | 10 | 454 | 648 | 28 % |
+| all | | 181 | 10 | 454 | 645 | 28 % |
 
 | Category | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|
@@ -93,7 +93,7 @@ Of the 648 checks in the catalogue, better_erc runs 194. By status: 184 done, 10
 | [TEST - Test points and testability](checks/test/index.md) | 8 | 0 | 3 | 11 | 72 % |
 | [BOM - BOM hygiene](checks/bom/index.md) | 15 | 0 | 7 | 22 | 68 % |
 | [NAME - Naming and conventions](checks/name/index.md) | 8 | 3 | 2 | 13 | 61 % |
-| [DRAW - Drawing style](checks/draw/index.md) | 32 | 0 | 28 | 60 | 53 % |
+| [DRAW - Drawing style](checks/draw/index.md) | 29 | 0 | 28 | 57 | 50 % |
 | [LIB - Library, symbols and footprints](checks/lib/index.md) | 8 | 0 | 23 | 31 | 25 % |
 | [LAY - Layout, placement and fabrication](checks/lay/index.md) | 0 | 0 | 25 | 25 | 0 % |
 
@@ -770,11 +770,8 @@ Of the 648 checks in the catalogue, better_erc runs 194. By status: 184 done, 10
 - <a id="draw-36" class="berc-done"></a>💡 `DRAW-36` Near-miss alignment: label anchors, power symbols, tie verticals or part edges on one side of a part or within a window, off a shared column or row by more than zero and less than the snap distance ≈ DRAW-10 · impl: mid (NET-26) · [📖](checks/draw/draw-36.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-37" class="berc-planned"></a>💡 `DRAW-37` Note box that names a part or block and has no leader to it · impl: judgement (NET-26) · [📖](checks/draw/draw-37.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-38" class="berc-planned"></a>💡 `DRAW-38` Leader line crossing a wire, a part, a label or text · impl: hard (NET-26) · [📖](checks/draw/draw-38.md) <!-- 31 Oct 2026, Roman -->
-- <a id="draw-39" class="berc-done"></a>💡 `DRAW-39` Group of related nets (one stem with indices, or one prefix) each labelled in three or more places, with no bus: a bus would say they travel together · impl: mid (NET-21, NET-26) · [📖](checks/draw/draw-39.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-40" class="berc-done"></a>💡 `DRAW-40` Power, tie or signal wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing, a routed wire) exists by the routing cost · impl: hard (NET-26) · [📖](checks/draw/draw-40.md) <!-- 31 Oct 2026, Roman -->
-- <a id="draw-39" class="berc-done"></a>💡 `DRAW-39` Three or more nets running between the same blocks as single labels, where the sheet's arrangement draws them as a bus · impl: mid (NET-26, TOOL-22) · [📖](checks/draw/draw-39.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-39" class="berc-done"></a>💡 `DRAW-39` Three or more nets with related names running between the same blocks as single labels, where the sheet's arrangement draws them as a bus · impl: mid (NET-26, TOOL-22) · [📖](checks/draw/draw-39.md) <!-- 31 Oct 2026, Roman -->
-- <a id="draw-40" class="berc-done"></a>💡 `DRAW-40` Power or tie wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing) exists by the routing cost · impl: hard (NET-26) · [📖](checks/draw/draw-40.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-41" class="berc-done"></a>💡 `DRAW-41` Wire bending right at a pin or power symbol: its first or last segment shorter than one major grid step, or across the pin's axis · impl: mid (NET-26) · [📖](checks/draw/draw-41.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-42" class="berc-done"></a>💡 `DRAW-42` Touching items too close in colour (a wire and its pin, power symbol or label) on the light or the dark theme · impl: mid (NET-26) · [📖](checks/draw/draw-42.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-43" class="berc-done"></a>💡 `DRAW-43` Sentence in a note, heading or table cell starting with a lower-case letter · impl: easy (NET-26) · [📖](checks/draw/draw-43.md) <!-- 31 Oct 2026, Roman -->

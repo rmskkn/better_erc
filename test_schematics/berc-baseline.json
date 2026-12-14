@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "tool": "better_erc 0.6.8",
+  "tool": "better_erc 0.6.9",
   "summary": {
     "boards": [
       {
@@ -15,14 +15,14 @@
     ],
     "variant": null,
     "errors": 9,
-    "warnings": 39,
-    "suggestions": 105,
+    "warnings": 41,
+    "suggestions": 106,
     "infos": 0,
     "waived": 0,
     "candidates": 0,
-    "ran": 169,
-    "not_run": 9,
-    "planned": 458
+    "ran": 176,
+    "not_run": 15,
+    "planned": 454
   },
   "checks": [
     {
@@ -46,7 +46,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 917
+      "micros": 290
     },
     {
       "id": "PIN-4",
@@ -55,7 +55,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 864
+      "micros": 2
     },
     {
       "id": "PIN-5",
@@ -71,7 +71,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1042
+      "micros": 4
     },
     {
       "id": "PIN-7",
@@ -157,7 +157,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1769
+      "micros": 863
     },
     {
       "id": "RAIL-2",
@@ -187,7 +187,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 193
+      "micros": 644
     },
     {
       "id": "RAIL-6",
@@ -280,7 +280,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 15
+      "micros": 5
     },
     {
       "id": "RAIL-19",
@@ -289,7 +289,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 364
+      "micros": 594
     },
     {
       "id": "RAIL-20",
@@ -347,7 +347,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 130
+      "micros": 301
     },
     {
       "id": "DEC-2",
@@ -370,7 +370,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 28
     },
     {
       "id": "DEC-5",
@@ -393,7 +393,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 21
     },
     {
       "id": "DEC-8",
@@ -402,7 +402,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 78
+      "micros": 49
     },
     {
       "id": "DEC-9",
@@ -418,7 +418,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 237
+      "micros": 208
     },
     {
       "id": "DEC-11",
@@ -427,7 +427,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 25
+      "micros": 24
     },
     {
       "id": "DEC-12",
@@ -436,7 +436,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 12
+      "micros": 25
     },
     {
       "id": "DEC-13",
@@ -531,7 +531,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 20
+      "micros": 7
     },
     {
       "id": "GND-4",
@@ -561,7 +561,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 56
+      "micros": 40
     },
     {
       "id": "DRV-1",
@@ -598,7 +598,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 40
+      "micros": 35
     },
     {
       "id": "DRV-6",
@@ -607,7 +607,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 69
+      "micros": 50
     },
     {
       "id": "DRV-7",
@@ -616,7 +616,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 44
+      "micros": 37
     },
     {
       "id": "DRV-8",
@@ -632,7 +632,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 22
+      "micros": 25
     },
     {
       "id": "DRV-10",
@@ -655,7 +655,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 54
+      "micros": 25
     },
     {
       "id": "DRV-13",
@@ -671,7 +671,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 19
+      "micros": 15
     },
     {
       "id": "DRV-15",
@@ -694,7 +694,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 39
+      "micros": 9
     },
     {
       "id": "DRV-18",
@@ -773,7 +773,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 237
+      "micros": 78
     },
     {
       "id": "SHORT-2",
@@ -782,7 +782,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 678
+      "micros": 213
     },
     {
       "id": "SHORT-3",
@@ -791,7 +791,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 272
+      "micros": 121
     },
     {
       "id": "SHORT-4",
@@ -800,7 +800,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 210
+      "micros": 95
     },
     {
       "id": "SHORT-5",
@@ -809,7 +809,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1490
+      "micros": 498
     },
     {
       "id": "SHORT-6",
@@ -818,7 +818,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 80
+      "micros": 34
     },
     {
       "id": "SHORT-7",
@@ -827,7 +827,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1021
+      "micros": 474
     },
     {
       "id": "SHORT-8",
@@ -857,7 +857,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 163
+      "micros": 52
     },
     {
       "id": "SHORT-12",
@@ -866,7 +866,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2744
+      "micros": 8391
     },
     {
       "id": "WIRE-1",
@@ -875,7 +875,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 353
+      "micros": 336
     },
     {
       "id": "WIRE-2",
@@ -884,7 +884,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 191
+      "micros": 111
     },
     {
       "id": "WIRE-3",
@@ -949,7 +949,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 3
     },
     {
       "id": "WIRE-12",
@@ -965,7 +965,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 148
+      "micros": 76
     },
     {
       "id": "WIRE-14",
@@ -974,7 +974,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 659
+      "micros": 408
     },
     {
       "id": "WIRE-15",
@@ -1004,7 +1004,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1064
+      "micros": 5091
     },
     {
       "id": "BKF-1",
@@ -1097,7 +1097,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 95
+      "micros": 118
     },
     {
       "id": "LEAK-2",
@@ -1169,7 +1169,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 124
+      "micros": 137
     },
     {
       "id": "LVL-5",
@@ -1192,7 +1192,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 1121
+      "micros": 2895
     },
     {
       "id": "LVL-8",
@@ -1208,7 +1208,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1185
+      "micros": 55
     },
     {
       "id": "LVL-10",
@@ -1259,7 +1259,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 11,
-      "micros": 494
+      "micros": 225
     },
     {
       "id": "IO-2",
@@ -1296,7 +1296,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 356
+      "micros": 726
     },
     {
       "id": "IO-7",
@@ -1305,7 +1305,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 13
+      "micros": 25
     },
     {
       "id": "IO-8",
@@ -1314,7 +1314,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 641
+      "micros": 3093
     },
     {
       "id": "IO-9",
@@ -1330,7 +1330,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 307
+      "micros": 652
     },
     {
       "id": "IO-11",
@@ -1339,7 +1339,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 22
+      "micros": 39
     },
     {
       "id": "IO-12",
@@ -1369,7 +1369,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 343
+      "micros": 1019
     },
     {
       "id": "IO-16",
@@ -1378,7 +1378,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 309
+      "micros": 800
     },
     {
       "id": "IO-17",
@@ -1415,7 +1415,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 471
+      "micros": 1671
     },
     {
       "id": "LOGIC-4",
@@ -1445,7 +1445,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 197
+      "micros": 303
     },
     {
       "id": "LOGIC-8",
@@ -1454,7 +1454,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 239
+      "micros": 427
     },
     {
       "id": "MUX-1",
@@ -1463,7 +1463,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2820
+      "micros": 10517
     },
     {
       "id": "MUX-2",
@@ -1605,7 +1605,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 14
+      "micros": 11
     },
     {
       "id": "CLK-4",
@@ -1621,7 +1621,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 364
+      "micros": 347
     },
     {
       "id": "CLK-6",
@@ -1630,7 +1630,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 374
+      "micros": 288
     },
     {
       "id": "CLK-7",
@@ -1639,7 +1639,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 359
+      "micros": 315
     },
     {
       "id": "CLK-8",
@@ -1690,7 +1690,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 353
+      "micros": 306
     },
     {
       "id": "CLK-15",
@@ -1699,7 +1699,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 359
+      "micros": 283
     },
     {
       "id": "CLK-16",
@@ -1722,7 +1722,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 353
+      "micros": 1799
     },
     {
       "id": "CLK-19",
@@ -1738,7 +1738,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 46
+      "micros": 36
     },
     {
       "id": "I2C-2",
@@ -1747,7 +1747,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 3,
-      "micros": 367
+      "micros": 96
     },
     {
       "id": "I2C-3",
@@ -1756,7 +1756,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 102
+      "micros": 61
     },
     {
       "id": "I2C-4",
@@ -1765,7 +1765,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 150
+      "micros": 79
     },
     {
       "id": "I2C-5",
@@ -1788,7 +1788,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 123
+      "micros": 86
     },
     {
       "id": "I2C-8",
@@ -1804,7 +1804,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 282
+      "micros": 159
     },
     {
       "id": "I2C-10",
@@ -1813,7 +1813,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 230
+      "micros": 146
     },
     {
       "id": "I2C-11",
@@ -1871,7 +1871,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 29
+      "micros": 23
     },
     {
       "id": "I2C-19",
@@ -1999,7 +1999,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 18
+      "micros": 12
     },
     {
       "id": "SER-15",
@@ -2092,7 +2092,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 369
+      "micros": 258
     },
     {
       "id": "ETH-4",
@@ -2178,7 +2178,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 20
+      "micros": 19
     },
     {
       "id": "MEM-2",
@@ -2194,7 +2194,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 11
+      "micros": 14
     },
     {
       "id": "MEM-4",
@@ -2231,7 +2231,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 201
+      "micros": 262
     },
     {
       "id": "MEM-9",
@@ -2247,7 +2247,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 6
     },
     {
       "id": "MEM-11",
@@ -2291,7 +2291,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 134
+      "micros": 170
     },
     {
       "id": "HS-5",
@@ -2314,7 +2314,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 7
     },
     {
       "id": "HS-8",
@@ -2330,7 +2330,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 6
     },
     {
       "id": "HS-10",
@@ -2374,7 +2374,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 829
+      "micros": 831
     },
     {
       "id": "HS-16",
@@ -2453,7 +2453,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 16
+      "micros": 9
     },
     {
       "id": "USB-2",
@@ -2476,7 +2476,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 23
+      "micros": 13
     },
     {
       "id": "USB-5",
@@ -2513,7 +2513,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 75
+      "micros": 33
     },
     {
       "id": "USB-10",
@@ -2522,7 +2522,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 11
+      "micros": 6
     },
     {
       "id": "USB-11",
@@ -2531,7 +2531,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 114
+      "micros": 25
     },
     {
       "id": "USB-12",
@@ -2568,7 +2568,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 10
+      "micros": 6
     },
     {
       "id": "USB-17",
@@ -2592,6 +2592,15 @@
       "status": "planned"
     },
     {
+      "id": "USB-20",
+      "title": "STM32 UCPD dead-battery pins (DBCC) wired against the port role: open, on another net, strapped low on a sink port or tied to CC on a source-only port ≈ USB-1, USB-8",
+      "severity": "error",
+      "tier": "mid",
+      "status": "ran",
+      "findings": 0,
+      "micros": 154
+    },
+    {
       "id": "CONN-1",
       "title": "No protection on lines going to connectors",
       "severity": "warning",
@@ -2605,7 +2614,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 426
+      "micros": 108
     },
     {
       "id": "CONN-3",
@@ -2621,7 +2630,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 44
+      "micros": 42
     },
     {
       "id": "CONN-5",
@@ -2651,7 +2660,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 29
+      "micros": 9
     },
     {
       "id": "CONN-9",
@@ -2667,7 +2676,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 79
+      "micros": 35
     },
     {
       "id": "CONN-11",
@@ -2688,14 +2697,20 @@
       "title": "Mating pair pinout not mirrored: board-to-board plug and receptacle, or two boards joined by an FPC, both drawn from the same side",
       "severity": "error",
       "tier": "hard",
-      "status": "planned"
+      "status": "not_run",
+      "check": "CONN-13",
+      "need": "multi-board",
+      "hint": "one board only: join boards through connectors in the project file (NET-13) (the check looks at: both boards' netlists, the mating connector pair)"
     },
     {
       "id": "CONN-14",
       "title": "FPC / FFC contact side (top or bottom) and pin order vs the cable: a same-side cable reverses the pin order",
       "severity": "error",
       "tier": "hard",
-      "status": "planned"
+      "status": "not_run",
+      "check": "CONN-14",
+      "need": "multi-board",
+      "hint": "one board only: join boards through connectors in the project file (NET-13) (the check looks at: both ends' connectors (contact side), cable type, board orientation)"
     },
     {
       "id": "CONN-15",
@@ -2711,7 +2726,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 16
+      "micros": 10
     },
     {
       "id": "CONN-17",
@@ -2720,7 +2735,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 20
+      "micros": 10
     },
     {
       "id": "CONN-18",
@@ -2764,7 +2779,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 21
+      "micros": 13
     },
     {
       "id": "ANA-4",
@@ -2773,7 +2788,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 411
+      "micros": 228
     },
     {
       "id": "ANA-5",
@@ -2817,7 +2832,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 61
+      "micros": 12
     },
     {
       "id": "ANA-11",
@@ -2826,7 +2841,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 20
+      "micros": 8
     },
     {
       "id": "ANA-12",
@@ -2835,7 +2850,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 19
+      "micros": 7
     },
     {
       "id": "ANA-13",
@@ -2865,7 +2880,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 32
+      "micros": 8
     },
     {
       "id": "ANA-17",
@@ -2902,7 +2917,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 20
+      "micros": 7
     },
     {
       "id": "ANA-22",
@@ -2911,7 +2926,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1749
+      "micros": 219
     },
     {
       "id": "ANA-23",
@@ -2933,6 +2948,15 @@
       "severity": "suggestion",
       "tier": "hard",
       "status": "planned"
+    },
+    {
+      "id": "ANA-26",
+      "title": "Signal on an analog switch or mux pin (COM, NO, NC, S, D, X, Y, Z, D±) beyond the switch's supply: its ESD diodes conduct, back-power the switch and leak into the other channels; tolerant and USB switches below their supply only ≈ ANA-20, BKF-7",
+      "severity": "error",
+      "tier": "mid",
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "RATE-1",
@@ -3464,7 +3488,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1758
+      "micros": 894
     },
     {
       "id": "DBG-2",
@@ -3473,7 +3497,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 122
+      "micros": 151
     },
     {
       "id": "DBG-3",
@@ -3482,7 +3506,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 182
+      "micros": 63
     },
     {
       "id": "DBG-4",
@@ -3491,7 +3515,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 141
+      "micros": 51
     },
     {
       "id": "DBG-5",
@@ -3514,7 +3538,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 1086
+      "micros": 350
     },
     {
       "id": "DBG-8",
@@ -3523,7 +3547,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1213
+      "micros": 362
     },
     {
       "id": "DBG-9",
@@ -3539,7 +3563,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 261
+      "micros": 77
     },
     {
       "id": "DBG-11",
@@ -3548,7 +3572,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1113
+      "micros": 338
     },
     {
       "id": "DBG-12",
@@ -3571,7 +3595,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 263
+      "micros": 157
     },
     {
       "id": "DBG-15",
@@ -3587,7 +3611,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 18
+      "micros": 13
     },
     {
       "id": "DBG-17",
@@ -3596,7 +3620,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 844
+      "micros": 303
     },
     {
       "id": "DBG-18",
@@ -3605,7 +3629,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 14,
-      "micros": 895
+      "micros": 570
     },
     {
       "id": "DBG-19",
@@ -3656,7 +3680,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 20,
-      "micros": 461
+      "micros": 571
     },
     {
       "id": "TEST-2",
@@ -3665,7 +3689,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 42
+      "micros": 56
     },
     {
       "id": "TEST-3",
@@ -3681,7 +3705,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 6,
-      "micros": 38
+      "micros": 56
     },
     {
       "id": "TEST-5",
@@ -3690,7 +3714,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 28,
-      "micros": 2365
+      "micros": 728
     },
     {
       "id": "TEST-6",
@@ -3707,13 +3731,53 @@
       "status": "planned"
     },
     {
+      "id": "TEST-8",
+      "title": "Fixture needle lands on no pad of the board it presses on (position link)",
+      "severity": "error",
+      "tier": "mid",
+      "status": "not_run",
+      "check": "TEST-8",
+      "need": "project file: links",
+      "hint": "no better_erc project file (CFG-2): it would set `links` (the check looks at: a position link of the project file (`[links.NAME]`): the breakout's needle footprints, the board under test's pads on the side that faces them, both from their `.kicad_pcb` files)"
+    },
+    {
+      "id": "TEST-9",
+      "title": "Fixture needle within its tolerance of the pad's edge or of another pad",
+      "severity": "warning",
+      "tier": "mid",
+      "status": "not_run",
+      "check": "TEST-9",
+      "need": "project file: links",
+      "hint": "no better_erc project file (CFG-2): it would set `links` (the check looks at: a position link's needles as `TEST-8` places them, the pad each lands on and the link's `tolerance_mm`)"
+    },
+    {
+      "id": "TEST-10",
+      "title": "Two fixture needles on one pad",
+      "severity": "warning",
+      "tier": "mid",
+      "status": "not_run",
+      "check": "TEST-10",
+      "need": "project file: links",
+      "hint": "no better_erc project file (CFG-2): it would set `links` (the check looks at: a position link's needles as `TEST-8` places them, and the pad each lands on)"
+    },
+    {
+      "id": "TEST-11",
+      "title": "Fixture needle on a pad or hole without a net",
+      "severity": "warning",
+      "tier": "mid",
+      "status": "not_run",
+      "check": "TEST-11",
+      "need": "project file: links",
+      "hint": "no better_erc project file (CFG-2): it would set `links` (the check looks at: a position link's needles as `TEST-8` places them, and the net of the pad each lands on in the board's schematic)"
+    },
+    {
       "id": "BOM-1",
       "title": "Resistors (or capacitors) with values a step apart that could be one value",
       "severity": "suggestion",
       "tier": "easy",
       "status": "ran",
       "findings": 6,
-      "micros": 828
+      "micros": 364
     },
     {
       "id": "BOM-2",
@@ -3729,7 +3793,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 925
+      "micros": 230
     },
     {
       "id": "BOM-4",
@@ -3738,7 +3802,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 321
+      "micros": 162
     },
     {
       "id": "BOM-5",
@@ -3747,7 +3811,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 423
+      "micros": 1220
     },
     {
       "id": "BOM-6",
@@ -3756,7 +3820,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1824
+      "micros": 1166
     },
     {
       "id": "BOM-7",
@@ -3772,7 +3836,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 15
+      "micros": 25
     },
     {
       "id": "BOM-9",
@@ -3781,7 +3845,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 595
+      "micros": 1256
     },
     {
       "id": "BOM-10",
@@ -3790,7 +3854,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 27
+      "micros": 77
     },
     {
       "id": "BOM-11",
@@ -3799,7 +3863,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 16
+      "micros": 41
     },
     {
       "id": "BOM-12",
@@ -3825,7 +3889,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 350
+      "micros": 4388
     },
     {
       "id": "BOM-15",
@@ -3848,7 +3912,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 296
+      "micros": 263
     },
     {
       "id": "BOM-18",
@@ -3891,7 +3955,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 592
+      "micros": 500
     },
     {
       "id": "NAME-1",
@@ -3900,7 +3964,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 162
+      "micros": 204
     },
     {
       "id": "NAME-2",
@@ -3909,7 +3973,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 129
+      "micros": 141
     },
     {
       "id": "NAME-3",
@@ -3925,7 +3989,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 229
+      "micros": 83
     },
     {
       "id": "NAME-5",
@@ -3934,7 +3998,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 566
+      "micros": 231
     },
     {
       "id": "NAME-6",
@@ -3943,7 +4007,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 169
+      "micros": 76
     },
     {
       "id": "NAME-7",
@@ -3952,7 +4016,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 3342
+      "micros": 1623
     },
     {
       "id": "NAME-8",
@@ -3968,7 +4032,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 227
+      "micros": 73
     },
     {
       "id": "NAME-10",
@@ -3977,7 +4041,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 232
+      "micros": 69
     },
     {
       "id": "NAME-11",
@@ -3986,7 +4050,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 500
+      "micros": 151
     },
     {
       "id": "NAME-12",
@@ -3995,7 +4059,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 127
+      "micros": 1090
     },
     {
       "id": "NAME-13",
@@ -4004,7 +4068,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 2,
-      "micros": 56
+      "micros": 42
     },
     {
       "id": "DRAW-1",
@@ -4055,7 +4119,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 15906
+      "micros": 25576
     },
     {
       "id": "DRAW-8",
@@ -4071,7 +4135,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 14589
+      "micros": 28046
     },
     {
       "id": "DRAW-10",
@@ -4085,7 +4149,9 @@
       "title": "Net label written vertically where a horizontal wire stub would carry it",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 5991
     },
     {
       "id": "DRAW-12",
@@ -4206,7 +4272,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 1,
-      "micros": 3763
+      "micros": 971
     },
     {
       "id": "DRAW-29",
@@ -4215,7 +4281,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 4097
+      "micros": 12234
     },
     {
       "id": "DRAW-30",
@@ -4224,7 +4290,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2050
+      "micros": 297
     },
     {
       "id": "DRAW-31",
@@ -4240,7 +4306,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2852
+      "micros": 55
     },
     {
       "id": "DRAW-33",
@@ -4256,7 +4322,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 10,
-      "micros": 34894
+      "micros": 43355
     },
     {
       "id": "DRAW-35",
@@ -4265,7 +4331,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2131
+      "micros": 39
     },
     {
       "id": "DRAW-36",
@@ -4274,7 +4340,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 2,
-      "micros": 11496
+      "micros": 7024
     },
     {
       "id": "DRAW-37",
@@ -4291,20 +4357,22 @@
       "status": "planned"
     },
     {
-      "id": "DRAW-39",
-      "title": "Group of related nets (one stem with indices, or one prefix) each labelled in three or more places, with no bus: a bus would say they travel together",
-      "severity": "suggestion",
-      "tier": "mid",
-      "status": "planned"
-    },
-    {
       "id": "DRAW-40",
-      "title": "Power or tie wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing) exists by the routing cost",
+      "title": "Power, tie or signal wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing, a routed wire) exists by the routing cost",
       "severity": "suggestion",
       "tier": "hard",
       "status": "ran",
+      "findings": 2,
+      "micros": 871844
+    },
+    {
+      "id": "DRAW-39",
+      "title": "Three or more nets with related names running between the same blocks as single labels, where the sheet's arrangement draws them as a bus",
+      "severity": "suggestion",
+      "tier": "mid",
+      "status": "ran",
       "findings": 0,
-      "micros": 2482
+      "micros": 3698
     },
     {
       "id": "DRAW-41",
@@ -4313,7 +4381,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 4837
+      "micros": 11396
     },
     {
       "id": "DRAW-42",
@@ -4332,7 +4400,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1512
+      "micros": 7256
     },
     {
       "id": "DRAW-44",
@@ -4341,7 +4409,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 744
+      "micros": 135
     },
     {
       "id": "DRAW-45",
@@ -4350,7 +4418,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1626
+      "micros": 123
     },
     {
       "id": "DRAW-46",
@@ -4359,7 +4427,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 3
     },
     {
       "id": "DRAW-47",
@@ -4368,7 +4436,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 16
+      "micros": 9
     },
     {
       "id": "DRAW-48",
@@ -4377,7 +4445,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1294
+      "micros": 77
     },
     {
       "id": "DRAW-49",
@@ -4386,7 +4454,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1588
+      "micros": 619
     },
     {
       "id": "DRAW-50",
@@ -4405,25 +4473,25 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 15
+      "micros": 8
     },
     {
       "id": "DRAW-52",
       "title": "Label island: a part, or a few parts wired only to each other, joined to its sheet by labels alone",
-      "severity": "suggestion",
+      "severity": "warning",
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 3755
+      "micros": 410
     },
     {
       "id": "DRAW-53",
       "title": "Sheet whose parts reach their nets by labels more than by wires",
-      "severity": "suggestion",
+      "severity": "warning",
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2113
+      "micros": 237
     },
     {
       "id": "DRAW-54",
@@ -4431,8 +4499,35 @@
       "severity": "suggestion",
       "tier": "mid",
       "status": "ran",
-      "findings": 1,
-      "micros": 3193
+      "findings": 0,
+      "micros": 956
+    },
+    {
+      "id": "DRAW-56",
+      "title": "Net in pieces where a wire would do: a small part joined by a label to a part beside it, or a lone rail capacitor not wired to the supply pin ≈ DRAW-52, ≈ DRAW-54",
+      "severity": "warning",
+      "tier": "hard",
+      "status": "ran",
+      "findings": 2,
+      "micros": 73521
+    },
+    {
+      "id": "DRAW-57",
+      "title": "The same circuit drawn twice by hand: one sheet placed twice would show it once",
+      "severity": "suggestion",
+      "tier": "mid",
+      "status": "ran",
+      "findings": 0,
+      "micros": 1222
+    },
+    {
+      "id": "DRAW-58",
+      "title": "Blocks of a sheet joined by labels where placing them side by side would let wires join them",
+      "severity": "suggestion",
+      "tier": "mid",
+      "status": "ran",
+      "findings": 0,
+      "micros": 9914
     },
     {
       "id": "LIB-1",
@@ -4455,7 +4550,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 15
+      "micros": 24
     },
     {
       "id": "LIB-4",
@@ -4478,7 +4573,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 377
+      "micros": 2128
     },
     {
       "id": "LIB-7",
@@ -4536,7 +4631,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 28
+      "micros": 9
     },
     {
       "id": "LIB-15",
@@ -4545,7 +4640,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1063
+      "micros": 1548
     },
     {
       "id": "LIB-16",
@@ -4647,7 +4742,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 43
+      "micros": 25
     },
     {
       "id": "LIB-30",
@@ -4656,7 +4751,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 33
+      "micros": 9
     },
     {
       "id": "LIB-31",
@@ -4665,7 +4760,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 50
+      "micros": 24
     },
     {
       "id": "LAY-1",
@@ -7368,7 +7463,7 @@
         }
       ],
       "also": [],
-      "short_id": "qc6"
+      "short_id": "qc6v"
     },
     {
       "check": "CLK-5",
@@ -9975,6 +10070,261 @@
       ],
       "also": [],
       "short_id": "6bz"
+    },
+    {
+      "check": "DRAW-56",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              5
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C107: I2C multiple pull-ups/"
+        },
+        {
+          "subject": {
+            "Part": [
+              0,
+              36
+            ]
+          },
+          "kind": "part",
+          "name": "R507"
+        },
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              5
+            ]
+          },
+          "kind": "item",
+          "name": "R507 body"
+        }
+      ],
+      "related": [
+        {
+          "subject": {
+            "Net": [
+              0,
+              32
+            ]
+          },
+          "kind": "net",
+          "name": "/C107: I2C multiple pull-ups/SCL1_1V8"
+        },
+        {
+          "subject": {
+            "Part": [
+              0,
+              60
+            ]
+          },
+          "kind": "part",
+          "name": "U506"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "R507 joins other parts of its net on this sheet by name, where a wire would do: SCL1_1V8 to U506",
+      "facts": [],
+      "fingerprint": "DRAW-56:item R507 body|part R507|sheet /C107: I2C multiple pull-ups/@a66a1be4",
+      "explain": "docs/checks/draw/draw-56.md",
+      "fix": "move R507 to x 222.25 y 54.61 at 180°, then wire SCL1_1V8 to the wire of U506 at x 222.25 y 49.53 along x 222.25 y 50.8, x 222.25 y 49.53 (1.27 mm, 0 bends); then drop the labels the wires replace",
+      "locations": [
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "R507 body",
+          "line": 2555,
+          "at": [
+            25.4,
+            181.61
+          ]
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "local label SCL1_1V8",
+          "at": [
+            50.8,
+            190.5
+          ],
+          "related": "net /C107: I2C multiple pull-ups/SCL1_1V8"
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "local label SCL1_1V8",
+          "at": [
+            222.25,
+            49.53
+          ],
+          "related": "net /C107: I2C multiple pull-ups/SCL1_1V8"
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "sheet /C107: I2C multiple pull-ups/",
+          "at": null
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "symbol R507",
+          "line": 2555,
+          "at": [
+            25.4,
+            181.61
+          ]
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "symbol U506",
+          "line": 3532,
+          "at": [
+            248.92,
+            44.45
+          ],
+          "related": "part U506"
+        }
+      ],
+      "also": [
+        "DRAW-54"
+      ],
+      "short_id": "qc6m"
+    },
+    {
+      "check": "DRAW-56",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              5
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C107: I2C multiple pull-ups/"
+        },
+        {
+          "subject": {
+            "Part": [
+              0,
+              39
+            ]
+          },
+          "kind": "part",
+          "name": "R510"
+        },
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              5
+            ]
+          },
+          "kind": "item",
+          "name": "R510 body"
+        }
+      ],
+      "related": [
+        {
+          "subject": {
+            "Net": [
+              0,
+              35
+            ]
+          },
+          "kind": "net",
+          "name": "/C107: I2C multiple pull-ups/SDA1_1V8"
+        },
+        {
+          "subject": {
+            "Part": [
+              0,
+              37
+            ]
+          },
+          "kind": "part",
+          "name": "R508"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "R510 joins other parts of its net on this sheet by name, where a wire would do: SDA1_1V8 to R508",
+      "facts": [],
+      "fingerprint": "DRAW-56:item R510 body|part R510|sheet /C107: I2C multiple pull-ups/@0618a10d",
+      "explain": "docs/checks/draw/draw-56.md",
+      "fix": "wire SDA1_1V8 to the wire of R508 at x 50.8 y 187.96 along x 72.39 y 187.96, x 50.8 y 187.96 (21.59 mm, 0 bends); then drop the labels the wires replace",
+      "locations": [
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "R510 body",
+          "line": 2486,
+          "at": [
+            72.39,
+            181.61
+          ]
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "local label SDA1_1V8",
+          "at": [
+            50.8,
+            187.96
+          ],
+          "related": "net /C107: I2C multiple pull-ups/SDA1_1V8"
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "local label SDA1_1V8",
+          "at": [
+            87.63,
+            187.96
+          ],
+          "related": "net /C107: I2C multiple pull-ups/SDA1_1V8"
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "local label SDA1_1V8",
+          "at": [
+            222.25,
+            46.99
+          ],
+          "related": "net /C107: I2C multiple pull-ups/SDA1_1V8"
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "sheet /C107: I2C multiple pull-ups/",
+          "at": null
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "symbol R508",
+          "line": 3114,
+          "at": [
+            35.56,
+            181.61
+          ],
+          "related": "part R508"
+        },
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "symbol R510",
+          "line": 2486,
+          "at": [
+            72.39,
+            181.61
+          ]
+        }
+      ],
+      "also": [],
+      "short_id": "x62"
     },
     {
       "check": "RAIL-19",
@@ -17933,7 +18283,60 @@
       "short_id": "efz"
     },
     {
-      "check": "DRAW-54",
+      "check": "DRAW-40",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              4
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C22: I2C Segments/"
+        },
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              4
+            ]
+          },
+          "kind": "item",
+          "name": "R402 body"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "R402 at x 147.32 y 100.33 has 3 bends, 2 crossings and 49.53 mm of wire on its nets; turned 90° clockwise, moved to x 142.24 y 99.06, it takes 3 bends, 1 crossing and 38.1 mm",
+      "facts": [],
+      "fingerprint": "DRAW-40:item R402 body|sheet /C22: I2C Segments/@a538481d",
+      "explain": "docs/checks/draw/draw-40.md",
+      "fix": "put R402 there and draw its wires again; that saves 16 on the route cost",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "R402 body",
+          "line": 4755,
+          "at": [
+            147.32,
+            100.33
+          ]
+        },
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "sheet /C22: I2C Segments/",
+          "at": null
+        }
+      ],
+      "also": [],
+      "short_id": "ztm"
+    },
+    {
+      "check": "DRAW-40",
       "severity": "suggestion",
       "confidence": "certain",
       "board": "test_schematics",
@@ -17950,119 +18353,40 @@
         },
         {
           "subject": {
-            "Part": [
-              0,
-              36
-            ]
-          },
-          "kind": "part",
-          "name": "R507"
-        },
-        {
-          "subject": {
             "Sheet": [
               0,
               5
             ]
           },
           "kind": "item",
-          "name": "R507 body"
-        }
-      ],
-      "related": [
-        {
-          "subject": {
-            "Net": [
-              0,
-              32
-            ]
-          },
-          "kind": "net",
-          "name": "/C107: I2C multiple pull-ups/SCL1_1V8"
-        },
-        {
-          "subject": {
-            "Part": [
-              0,
-              6
-            ]
-          },
-          "kind": "part",
-          "name": "Q504"
+          "name": "U503 body"
         }
       ],
       "variant": null,
       "state": null,
-      "message": "R507 stands 151.38 mm from the nearest other part of its nets (Q504 on /C107: I2C multiple pull-ups/SCL1_1V8), more than 100",
+      "message": "U503 at x 204.47 y 104.14 has 0 bends, 1 crossing and 53.34 mm of wire on its nets; moved with what hangs on its other pins to x 191.77 y 104.14, it takes 0 bends, no crossing and 31.75 mm",
       "facts": [],
-      "fingerprint": "DRAW-54:item R507 body|part R507|sheet /C107: I2C multiple pull-ups/@a66a1be4",
-      "explain": "docs/checks/draw/draw-54.md",
-      "fix": "move the part next to the parts it works with, and wire it to them",
+      "fingerprint": "DRAW-40:item U503 body|sheet /C107: I2C multiple pull-ups/@5e336a55",
+      "explain": "docs/checks/draw/draw-40.md",
+      "fix": "put U503 there and draw its wires again; that saves 16 on the route cost",
       "locations": [
         {
           "file": "i2c-2_multiple_pull_ups.kicad_sch",
-          "what": "Q504 body",
-          "line": 2346,
+          "what": "U503 body",
+          "line": 3027,
           "at": [
-            182.88,
-            64.4525
+            204.47,
+            104.14
           ]
-        },
-        {
-          "file": "i2c-2_multiple_pull_ups.kicad_sch",
-          "what": "R507 body",
-          "line": 2555,
-          "at": [
-            25.4,
-            181.61
-          ]
-        },
-        {
-          "file": "i2c-2_multiple_pull_ups.kicad_sch",
-          "what": "local label SCL1_1V8",
-          "at": [
-            50.8,
-            190.5
-          ],
-          "related": "net /C107: I2C multiple pull-ups/SCL1_1V8"
-        },
-        {
-          "file": "i2c-2_multiple_pull_ups.kicad_sch",
-          "what": "local label SCL1_1V8",
-          "at": [
-            222.25,
-            49.53
-          ],
-          "related": "net /C107: I2C multiple pull-ups/SCL1_1V8"
         },
         {
           "file": "i2c-2_multiple_pull_ups.kicad_sch",
           "what": "sheet /C107: I2C multiple pull-ups/",
           "at": null
-        },
-        {
-          "file": "i2c-2_multiple_pull_ups.kicad_sch",
-          "what": "symbol Q504",
-          "line": 2346,
-          "at": [
-            182.88,
-            63.5
-          ],
-          "related": "part Q504"
-        },
-        {
-          "file": "i2c-2_multiple_pull_ups.kicad_sch",
-          "what": "symbol R507",
-          "line": 2555,
-          "at": [
-            25.4,
-            181.61
-          ]
         }
       ],
       "also": [],
-      "input_hash": "in1:d821be55dea71fe2",
-      "short_id": "5kd"
+      "short_id": "he7"
     }
   ],
   "candidates": [],
@@ -18080,11 +18404,11 @@
     {
       "kind": "analysis",
       "at": "test_schematics",
-      "message": "note colours (DRAW-32): TODO, Information, Caution, Debug, Critical, Layout, Ref the drawing guide's defaults; Cost none (prefix only)"
+      "message": "note colours (DRAW-32): TODO, Information, Caution, Debug, Critical, Layout, Ref, Spec the drawing guide's defaults; Cost none (prefix only)"
     }
   ],
   "timing": {
-    "checks_micros": 43637,
-    "total_micros": 45636
+    "checks_micros": 898195,
+    "total_micros": 901601
   }
 }
