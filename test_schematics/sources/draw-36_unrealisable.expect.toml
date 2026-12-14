@@ -1,6 +1,22 @@
 # What better_erc finds on draw-36_unrealisable.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "DRAW-11"
+subjects = ["item label LV", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label LW", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label NC", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label ND", "sheet /"]
+
+[[finding]]
 check = "DRAW-34"
 subjects = ["item label LV", "item wire of x 76.2 y 54.61", "sheet /"]
 

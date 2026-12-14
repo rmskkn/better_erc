@@ -63,6 +63,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: run the wire straight out of the pin before the first bend
 ```
 
-DRAW-41 also fires on the test schematics of other checks: `draw-28_label_off_wire`, `draw-35_small_part_horizontal`, `draw-40_sideways_symbol`, `draw-56_wire_would_do`.
+DRAW-41 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-28_label_off_wire`, `draw-35_small_part_horizontal`, `draw-40_sideways_symbol`, `draw-56_wire_would_do`.
 
 <!-- berc:generated-end -->

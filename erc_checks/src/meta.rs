@@ -323,6 +323,7 @@ pub const STYLE: &[&str] = &[
     "DRAW-28", "DRAW-29", "DRAW-30", "DRAW-31", "DRAW-32", "DRAW-33", "DRAW-34", "DRAW-35",
     "DRAW-36", "DRAW-37", "DRAW-38", "DRAW-40", "DRAW-41", "DRAW-42", "DRAW-43", "DRAW-44",
     "DRAW-45", "DRAW-46", "DRAW-47", "DRAW-48", "DRAW-49", "DRAW-52", "DRAW-53", "DRAW-54",
+    "DRAW-56",
 ];
 
 /// Whether a check is one of the [`STYLE`] checks
@@ -358,7 +359,7 @@ mod tests {
             assert!(!is_style(&format!("DRAW-{n}")), "DRAW-{n}");
         }
         assert!(is_style("DRAW-32"), "DRAW-32");
-        assert_eq!(STYLE.len(), 41, "{STYLE:?}");
+        assert_eq!(STYLE.len(), 42, "{STYLE:?}");
         assert!(STYLE.iter().all(|id| id.starts_with("DRAW-")), "{STYLE:?}");
     }
 }

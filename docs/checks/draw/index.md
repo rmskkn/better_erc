@@ -73,7 +73,7 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-8` Reference or value reading vertically: the fields of a rotated part turned with it instead of being placed horizontally](draw-8.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-9` Text overlapping other text, a symbol body or a wire (fields, labels, notes)](draw-9.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-10` Labels stacked next to each other but not aligned (anchors a grid step or two apart)](draw-10.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-11` Net label written vertically where a horizontal wire stub would carry it](draw-11.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-11` Net label written vertically where a horizontal wire stub would carry it](draw-11.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-12` Symbol placed so its inputs face right and its outputs left (pin types as drawn, after rotation and mirror), against the sheet's left-to-right flow](draw-12.md) | info | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-13` Hierarchical sheet symbol with input pins on its right side or output pins on its left](draw-13.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-14` Connector drawn in the middle of the circuit instead of at the sheet's edge, with its protection beside it](draw-14.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |

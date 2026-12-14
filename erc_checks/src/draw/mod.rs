@@ -10,6 +10,7 @@ use erc_model::{Pt, Subject};
 mod block;
 mod branch;
 mod colour;
+mod draw_11;
 mod draw_28;
 mod draw_29;
 mod draw_30;
