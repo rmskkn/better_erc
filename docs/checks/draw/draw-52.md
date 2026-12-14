@@ -35,26 +35,6 @@ Set them in the project file under `[checks."DRAW-52"]`, or for one run with `--
 | `DRAW-52.parts_max` | 3 | most parts wired to each other that still make an island; a larger group is a circuit of its own |
 | `DRAW-52.pins_max` | 4 | most drawn pins a symbol of an island has: an IC with a label on every pin is a hub, not an island |
 
-## Test schematics
-
-Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only DRAW-52` reports on it.
-
-### `draw-52_label_islands`
-
-<div class="berc-sheet" markdown>
-![The test schematic draw-52_label_islands](../../assets/schematics/draw-52_label_islands.svg#only-light){ width="1431" }
-![The test schematic draw-52_label_islands](../../assets/schematics/draw-52_label_islands-dark.svg#only-dark){ width="1431" }
-</div>
-
-```text
-  warning    DRAW-52 #mkf   C1 and R2 are wired only to each other and joined to the sheet by labels only (NET_B, NET_C)
-                            sheet /, part C1, part R2, item C1 body, item R2 body
-                            fix: draw the part wired into the circuit it serves; keep labels for links between sections and sheets
-  warning    DRAW-52 #g0t   R1 is joined to the sheet by labels only (NET_A, NET_B): no wire to another part
-                            sheet /, part R1, item R1 body
-                            fix: draw the part wired into the circuit it serves; keep labels for links between sections and sheets
-```
-
-DRAW-52 also fires on the test schematics of other checks: `draw-28_label_off_wire`, `draw-53_label_share`.
+DRAW-52 also fires on the test schematics of other checks: `draw-28_label_off_wire`.
 
 <!-- berc:generated-end -->

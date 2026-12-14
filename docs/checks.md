@@ -48,15 +48,15 @@ The catalogue lists the checks better_erc plans, not only the ones it has, so th
 
 <!-- berc:status (written by `just book` from the check registry, the test schematics and FEATURES.md) -->
 
-Of the 642 checks in the catalogue, better_erc runs 186. By status: 176 done, 10 in progress and 456 planned.
+Of the 643 checks in the catalogue, better_erc runs 188. By status: 178 done, 10 in progress and 455 planned.
 
 | Tier | Goal | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|---|
 | `easy` | v0.5 | 140 | 9 | 7 | 156 | 89 % |
-| `mid` | v0.6 | 29 | 1 | 357 | 387 | 7 % |
-| `hard` | v0.7 | 7 | 0 | 69 | 76 | 9 % |
+| `mid` | v0.6 | 30 | 1 | 356 | 387 | 7 % |
+| `hard` | v0.7 | 8 | 0 | 69 | 77 | 10 % |
 | `judgement` | v0.7 | 0 | 0 | 23 | 23 | 0 % |
-| all | | 176 | 10 | 456 | 642 | 27 % |
+| all | | 178 | 10 | 455 | 643 | 27 % |
 
 | Category | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|
@@ -93,7 +93,7 @@ Of the 642 checks in the catalogue, better_erc runs 186. By status: 176 done, 10
 | [TEST - Test points and testability](checks/test/index.md) | 8 | 0 | 3 | 11 | 72 % |
 | [BOM - BOM hygiene](checks/bom/index.md) | 15 | 0 | 7 | 22 | 68 % |
 | [NAME - Naming and conventions](checks/name/index.md) | 8 | 3 | 2 | 13 | 61 % |
-| [DRAW - Drawing style](checks/draw/index.md) | 24 | 0 | 30 | 54 | 44 % |
+| [DRAW - Drawing style](checks/draw/index.md) | 26 | 0 | 29 | 55 | 47 % |
 | [LIB - Library, symbols and footprints](checks/lib/index.md) | 8 | 0 | 23 | 31 | 25 % |
 | [LAY - Layout, placement and fabrication](checks/lay/index.md) | 0 | 0 | 25 | 25 | 0 % |
 
@@ -742,7 +742,7 @@ Of the 642 checks in the catalogue, better_erc runs 186. By status: 176 done, 10
 - <a id="draw-8" class="berc-planned"></a>💡 `DRAW-8` Reference or value reading vertically: the fields of a rotated part turned with it instead of being placed horizontally · impl: mid (NET-26) · [📖](checks/draw/draw-8.md) <!-- 30 Oct 2026 -->
 - <a id="draw-9" class="berc-done"></a>💡 `DRAW-9` Text overlapping other text, a symbol body or a wire (fields, labels, notes) · impl: hard (NET-26) · [📖](checks/draw/draw-9.md) <!-- 30 Oct 2026 -->
 - <a id="draw-10" class="berc-planned"></a>💡 `DRAW-10` Labels stacked next to each other but not aligned (anchors a grid step or two apart) · impl: mid (NET-21, NET-26) · [📖](checks/draw/draw-10.md) <!-- 30 Oct 2026 -->
-- <a id="draw-11" class="berc-planned"></a>💡 `DRAW-11` Net label written vertically where a horizontal wire stub would carry it · impl: mid (NET-21, NET-26) · [📖](checks/draw/draw-11.md) <!-- 30 Oct 2026 -->
+- <a id="draw-11" class="berc-done"></a>💡 `DRAW-11` Net label written vertically where a horizontal wire stub would carry it · impl: mid (NET-21, NET-26) · [📖](checks/draw/draw-11.md) <!-- 30 Oct 2026 -->
 - <a id="draw-12" class="berc-planned"></a>ℹ️ `DRAW-12` Symbol placed so its inputs face right and its outputs left (pin types as drawn, after rotation and mirror), against the sheet's left-to-right flow · impl: mid (NET-7, NET-26) · [📖](checks/draw/draw-12.md) <!-- 30 Oct 2026; info not warning, 31 Oct 2026, Roman -->
 - <a id="draw-13" class="berc-planned"></a>💡 `DRAW-13` Hierarchical sheet symbol with input pins on its right side or output pins on its left · impl: mid (NET-21, NET-26) · [📖](checks/draw/draw-13.md) <!-- 30 Oct 2026 -->
 - <a id="draw-14" class="berc-planned"></a>💡 `DRAW-14` Connector drawn in the middle of the circuit instead of at the sheet's edge, with its protection beside it · impl: mid (NET-19, NET-26) · [📖](checks/draw/draw-14.md) <!-- 30 Oct 2026 -->
@@ -771,7 +771,7 @@ Of the 642 checks in the catalogue, better_erc runs 186. By status: 176 done, 10
 - <a id="draw-37" class="berc-planned"></a>💡 `DRAW-37` Note box that names a part or block and has no leader to it · impl: judgement (NET-26) · [📖](checks/draw/draw-37.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-38" class="berc-planned"></a>💡 `DRAW-38` Leader line crossing a wire, a part, a label or text · impl: hard (NET-26) · [📖](checks/draw/draw-38.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-39" class="berc-planned"></a>💡 `DRAW-39` Group of related nets (one stem with indices, or one prefix) each labelled in three or more places, with no bus: a bus would say they travel together · impl: mid (NET-21, NET-26) · [📖](checks/draw/draw-39.md) <!-- 31 Oct 2026, Roman -->
-- <a id="draw-40" class="berc-done"></a>💡 `DRAW-40` Power or tie wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing) exists by the routing cost · impl: hard (NET-26) · [📖](checks/draw/draw-40.md) <!-- 31 Oct 2026, Roman -->
+- <a id="draw-40" class="berc-done"></a>💡 `DRAW-40` Power, tie or signal wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing, a routed wire) exists by the routing cost · impl: hard (NET-26) · [📖](checks/draw/draw-40.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-41" class="berc-done"></a>💡 `DRAW-41` Wire bending right at a pin or power symbol: its first or last segment shorter than one major grid step, or across the pin's axis · impl: mid (NET-26) · [📖](checks/draw/draw-41.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-42" class="berc-done"></a>💡 `DRAW-42` Touching items too close in colour (a wire and its pin, power symbol or label) on the light or the dark theme · impl: mid (NET-26) · [📖](checks/draw/draw-42.md) <!-- 31 Oct 2026, Roman -->
 - <a id="draw-43" class="berc-done"></a>💡 `DRAW-43` Sentence in a note, heading or table cell starting with a lower-case letter · impl: easy (NET-26) · [📖](checks/draw/draw-43.md) <!-- 31 Oct 2026, Roman -->
@@ -786,6 +786,7 @@ Of the 642 checks in the catalogue, better_erc runs 186. By status: 176 done, 10
 - <a id="draw-52" class="berc-done"></a>⚠️ `DRAW-52` Label island: a part, or a few parts wired only to each other, joined to its sheet by labels alone · impl: mid (NET-26) · [📖](checks/draw/draw-52.md) <!-- 30 Nov 2026 -->
 - <a id="draw-53" class="berc-done"></a>⚠️ `DRAW-53` Sheet whose parts reach their nets by labels more than by wires · impl: mid (NET-26) · [📖](checks/draw/draw-53.md) <!-- 30 Nov 2026 -->
 - <a id="draw-54" class="berc-done"></a>💡 `DRAW-54` Part placed far from every other part of its signal nets · impl: mid (NET-5, NET-26) · [📖](checks/draw/draw-54.md) <!-- 30 Nov 2026 -->
+- <a id="draw-56" class="berc-done"></a>⚠️ `DRAW-56` Net in pieces where a wire would do: a small part joined by a label to a part beside it, or a lone rail capacitor not wired to the supply pin ≈ DRAW-52, ≈ DRAW-54 · impl: hard (NET-26) · [📖](checks/draw/draw-56.md) <!-- 14 Dec 2026, Roman, B201A -->
 
 ### 📚 LIB - Library, symbols and footprints
 - <a id="lib-1" class="berc-planned"></a>⚠️ `LIB-1` Symbol pin names differ from the same part elsewhere in the database · impl: mid (CFG-5, NET-7) · [📖](checks/lib/lib-1.md) <!-- CHK-78; split 21 Oct 2026: LIB-4, LIB-5 -->

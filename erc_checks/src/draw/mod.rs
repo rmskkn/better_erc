@@ -8,7 +8,9 @@ use erc_model::geometry::{Colour, Rect};
 use erc_model::{Pt, Subject};
 
 mod block;
+mod branch;
 mod colour;
+mod draw_11;
 mod draw_28;
 mod draw_29;
 mod draw_30;
@@ -31,12 +33,14 @@ mod draw_51;
 mod draw_52;
 mod draw_53;
 mod draw_54;
+mod draw_56;
 mod draw_7;
 mod draw_9;
 mod links;
 mod overlap;
 pub mod place;
 mod section;
+mod wiring;
 
 const MM: f64 = 1e6;
 
@@ -119,6 +123,46 @@ pub(crate) const PIN_LEAD: Param = Param {
     default: 1.27,
     unit: "mm",
     doc: "straight wire at a pin or power symbol before the first bend",
+    choices: &[],
+};
+
+pub(crate) const fn weight(name: &'static str, default: f64, doc: &'static str) -> Param {
+    Param {
+        name,
+        default,
+        unit: "",
+        doc,
+        choices: &[],
+    }
+}
+
+pub(crate) const W_LEN: Param = weight("drawing.route.w_len", 1.0, "cost per step of wire");
+
+pub(crate) const W_BEND: Param = weight("drawing.route.w_bend", 2.0, "cost per bend");
+
+pub(crate) const W_CROSS: Param = weight(
+    "drawing.route.w_cross",
+    4.0,
+    "cost per crossing with another net",
+);
+
+pub(crate) const W_CROSS_NEAR: Param = weight(
+    "drawing.route.w_cross_near",
+    8.0,
+    "cost of a crossing within one step of a pin end or a junction",
+);
+
+pub(crate) const MIN_SAVING: Param = weight(
+    "drawing.route.min_saving",
+    2.0,
+    "cost a redraw must save to be worth a finding",
+);
+
+pub(crate) const STEP: Param = Param {
+    name: "drawing.route.step",
+    default: 2.54,
+    unit: "mm",
+    doc: "the grid step wire is counted in",
     choices: &[],
 };
 

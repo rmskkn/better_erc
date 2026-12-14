@@ -714,7 +714,7 @@ nav = [
             { "DRAW-37 Note box that names a part or block and has no leader to it" = "checks/draw/draw-37.md" },
             { "DRAW-38 Leader line crossing a wire, a part, a label or text" = "checks/draw/draw-38.md" },
             { "DRAW-39 Group of related nets (one stem with indices, or one prefix) each labelled in three or more places, with no bus: a bus would say they travel together" = "checks/draw/draw-39.md" },
-            { "DRAW-40 Power or tie wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing) exists by the routing cost" = "checks/draw/draw-40.md" },
+            { "DRAW-40 Power, tie or signal wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing, a routed wire) exists by the routing cost" = "checks/draw/draw-40.md" },
             { "DRAW-41 Wire bending right at a pin or power symbol: its first or last segment shorter than one major grid step, or across the pin's axis" = "checks/draw/draw-41.md" },
             { "DRAW-42 Touching items too close in colour (a wire and its pin, power symbol or label) on the light or the dark theme" = "checks/draw/draw-42.md" },
             { "DRAW-43 Sentence in a note, heading or table cell starting with a lower-case letter" = "checks/draw/draw-43.md" },
@@ -729,6 +729,7 @@ nav = [
             { "DRAW-52 Label island: a part, or a few parts wired only to each other, joined to its sheet by labels alone" = "checks/draw/draw-52.md" },
             { "DRAW-53 Sheet whose parts reach their nets by labels more than by wires" = "checks/draw/draw-53.md" },
             { "DRAW-54 Part placed far from every other part of its signal nets" = "checks/draw/draw-54.md" },
+            { "DRAW-56 Net in pieces where a wire would do: a small part joined by a label to a part beside it, or a lone rail capacitor not wired to the supply pin ≈ DRAW-52, ≈ DRAW-54" = "checks/draw/draw-56.md" },
         ] },
         { "Library, symbols and footprints" = [
             "checks/lib/index.md",

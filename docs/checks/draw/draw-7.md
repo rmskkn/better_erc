@@ -35,6 +35,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: route the wire around it
 ```
 
-DRAW-7 also fires on the test schematics of other checks: `draw-41_test_points`.
+DRAW-7 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-41_test_points`.
 
 <!-- berc:generated-end -->

@@ -35,6 +35,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: start each sentence with a capital letter
 ```
 
-DRAW-43 also fires on the test schematics of other checks: `draw-49_placeholders`.
+DRAW-43 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-49_placeholders`.
 
 <!-- berc:generated-end -->

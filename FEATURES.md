@@ -250,7 +250,7 @@ Checks are named by their catalogue ID. Only the checks with code are listed her
   - 📋 `DRAW-8` Reference or value reading vertically on a rotated part
   - ✅ `DRAW-9` Text overlapping text, a symbol body or a wire
   - 📋 `DRAW-10` Stacked labels not aligned
-  - 📋 `DRAW-11` Net label written vertically
+  - ✅ `DRAW-11` Net label written vertically where it fits horizontally: on its wire, or on a stub of one bend
   - 📋 `DRAW-12` Symbol with its inputs facing right and outputs left
   - 📋 `DRAW-13` Sheet symbol with inputs on the right or outputs on the left
   - 📋 `DRAW-14` Connector not at the sheet's edge
@@ -279,7 +279,7 @@ Checks are named by their catalogue ID. Only the checks with code are listed her
   - 📋 `DRAW-37` Note box naming a part with no leader to it (candidates only)
   - 📋 `DRAW-38` Leader line crossing a wire, part, label or text
   - 📋 `DRAW-39` Group of related nets labelled in three or more places with no bus
-  - ✅ `DRAW-40` Tie wiring much longer than a cheaper drawing would need
+  - ✅ `DRAW-40` Tie wiring much longer than a cheaper drawing would need; a signal wire from a pin against the routed one
   - ✅ `DRAW-41` Wire bending right at a pin or power symbol
   - ✅ `DRAW-42` Touching items too close in colour
   - ✅ `DRAW-43` Sentence starting with a lower-case letter
@@ -294,6 +294,7 @@ Checks are named by their catalogue ID. Only the checks with code are listed her
   - ✅ `DRAW-52` Label island: parts joined to their sheet by labels alone (`parts_max`, `pins_max`)
   - ✅ `DRAW-53` Sheet joined by labels more than by wires (`share_max`, `pins_min`)
   - ✅ `DRAW-54` Part far from every other part of its signal nets (`distance_max`)
+  - ✅ `DRAW-56` Net in pieces where a wire would do: the route, or where to move the part (`places_max`, `caps_max`, `cost_max`)
 - ✅ `DIAG-1` Parts on an I2C bus in no known role are analysis notes, not findings · `erc_analysis/src/i2c.rs`
 - ✅ `DIAG-2` Every catalogue check reported as ran, not run (with why) or planned · `erc_checks/src/engine.rs`
 - ✅ `DIAG-3` One `Finding` type across checks; overlapping checks fold into one finding · `erc_checks/src/finding.rs`

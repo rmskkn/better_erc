@@ -1,0 +1,369 @@
+# What better_erc finds on draw-11_vertical_label.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-11_vertical_label"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label NET_A", "sheet /"]
+
+[[finding]]
+check = "DRAW-11"
+subjects = ["item label NET_B", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"DRAW-11: NET_A (a free e...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"left note\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"right note\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item R16 body", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item R17 body", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item R18 body", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item R6 body", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item R7 body", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item R8 body", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R4.1 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-43"
+subjects = ["item text \"left note\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-43"
+subjects = ["item text \"right note\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R1 body", "part R1", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R10 body", "item R9 body", "part R10", "part R9", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R11 body", "part R11", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R12 body", "part R12", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R13 body", "part R13", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R15 body", "part R15", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R16 body", "part R16", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R17 body", "part R17", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R18 body", "part R18", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R2 body", "part R2", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R5 body", "part R5", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R6 body", "part R6", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R7 body", "part R7", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R8 body", "part R8", "sheet /"]
+
+[[finding]]
+check = "DRAW-7"
+subjects = ["item power GND", "item wire of GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-7"
+subjects = ["item power GND", "item wire of GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-7"
+subjects = ["item power GND", "item wire of GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-7"
+subjects = ["item power GND", "item wire of GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-7"
+subjects = ["item power GND", "item wire of GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-7"
+subjects = ["item power GND", "item wire of GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R1.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R11.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R12.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R13.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R15 Reference", "item R16 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R15 Value", "item R16 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R15.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R16 Reference", "item R17 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R16 Value", "item R17 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R16.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R16.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R17 Reference", "item R18 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R17 Value", "item R18 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R17.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R17.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R18.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R18.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R2.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R3 Reference", "item R3 Value", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R3 Value", "item R3 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R3 Value", "item R3.2 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R3.1 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R4.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R5 Reference", "item R6 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R5 Value", "item R6 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R5.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R6 Reference", "item R7 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R6 Value", "item R7 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R6.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R6.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R7 Reference", "item R8 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R7 Value", "item R8 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R7.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R7.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R8.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R8.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R9.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /NET_C", "part R10", "part R13", "part R9"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R10", "part R13"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R10", "part R9"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R13", "part R15"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R1", "part R2"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R11", "part R12"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R15", "part R5"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R16", "part R6"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R17", "part R7"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R18", "part R8"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R3", "part R4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

@@ -73,7 +73,7 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-8` Reference or value reading vertically: the fields of a rotated part turned with it instead of being placed horizontally](draw-8.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-9` Text overlapping other text, a symbol body or a wire (fields, labels, notes)](draw-9.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-10` Labels stacked next to each other but not aligned (anchors a grid step or two apart)](draw-10.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-11` Net label written vertically where a horizontal wire stub would carry it](draw-11.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-11` Net label written vertically where a horizontal wire stub would carry it](draw-11.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-12` Symbol placed so its inputs face right and its outputs left (pin types as drawn, after rotation and mirror), against the sheet's left-to-right flow](draw-12.md) | info | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-13` Hierarchical sheet symbol with input pins on its right side or output pins on its left](draw-13.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-14` Connector drawn in the middle of the circuit instead of at the sheet's edge, with its protection beside it](draw-14.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
@@ -102,7 +102,7 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-37` Note box that names a part or block and has no leader to it](draw-37.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-38` Leader line crossing a wire, a part, a label or text](draw-38.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-39` Group of related nets (one stem with indices, or one prefix) each labelled in three or more places, with no bus: a bus would say they travel together](draw-39.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-40` Power or tie wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing) exists by the routing cost](draw-40.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-40` Power, tie or signal wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing, a routed wire) exists by the routing cost](draw-40.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-41` Wire bending right at a pin or power symbol: its first or last segment shorter than one major grid step, or across the pin's axis](draw-41.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-42` Touching items too close in colour (a wire and its pin, power symbol or label) on the light or the dark theme](draw-42.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-43` Sentence in a note, heading or table cell starting with a lower-case letter](draw-43.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
@@ -117,5 +117,6 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-52` Label island: a part, or a few parts wired only to each other, joined to its sheet by labels alone](draw-52.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-53` Sheet whose parts reach their nets by labels more than by wires](draw-53.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-54` Part placed far from every other part of its signal nets](draw-54.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-56` Net in pieces where a wire would do: a small part joined by a label to a part beside it, or a lone rail capacitor not wired to the supply pin ≈ DRAW-52, ≈ DRAW-54](draw-56.md) | warning | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

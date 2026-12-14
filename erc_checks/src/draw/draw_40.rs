@@ -1,8 +1,10 @@
 //! `DRAW-40` Power or tie wiring much longer than it needs, with a cheaper drawing at hand
 
+use super::branch::{better, branches};
+use super::wiring::Wiring;
 use super::{
     ALIGN_REACH, ALIGN_SNAP, ALIGN_WINDOW, CLEARANCE_PART, CLEARANCE_POWER, CLEARANCE_TEXT,
-    location, nm, sheet_subject,
+    MIN_SAVING, STEP, W_BEND, W_CROSS, W_CROSS_NEAR, W_LEN, location, nm, sheet_subject, weight,
 };
 use crate::meta::*;
 use crate::units::Units;
@@ -15,70 +17,41 @@ use std::collections::BTreeMap;
 
 pub struct Draw40;
 
-const fn weight(name: &'static str, default: f64, doc: &'static str) -> Param {
-    Param {
-        name,
-        default,
-        unit: "",
-        doc,
-        choices: &[],
-    }
-}
-
-const W_LEN: Param = weight("drawing.route.w_len", 1.0, "cost per step of wire");
-const W_BEND: Param = weight("drawing.route.w_bend", 2.0, "cost per bend");
-const W_CROSS: Param = weight(
-    "drawing.route.w_cross",
-    4.0,
-    "cost per crossing with another net",
-);
-const W_CROSS_NEAR: Param = weight(
-    "drawing.route.w_cross_near",
-    8.0,
-    "cost of a crossing within one step of a pin end or a junction",
-);
 const W_SYMBOL: Param = weight(
     "drawing.route.w_symbol",
     6.0,
     "cost per power or ground symbol beyond the first of that rail",
 );
+
 const W_DETOUR: Param = weight(
     "drawing.route.w_detour",
     4.0,
     "cost per unit of drawn length over Manhattan length, less one",
 );
+
 const DETOUR_MAX: Param = weight(
     "drawing.route.detour_max",
     1.5,
     "drawn length over Manhattan length above which a cheaper drawing is looked for",
 );
+
 const K_POWER: Param = weight(
     "drawing.route.k_power",
     2.0,
     "bends and detours of a power tie count this many times, and a bent one is looked at whatever its detour",
 );
+
 const K_GROUND: Param = weight(
     "drawing.route.k_ground",
     2.0,
     "bends and detours of a ground tie count this many times, and a bent one is looked at whatever its detour",
 );
+
 const K_SIGNAL: Param = weight(
     "drawing.route.k_signal",
     1.0,
     "bends and detours of a signal tie count this many times",
 );
-const MIN_SAVING: Param = weight(
-    "drawing.route.min_saving",
-    2.0,
-    "cost a redraw must save to be worth a finding",
-);
-const STEP: Param = Param {
-    name: "drawing.route.step",
-    default: 2.54,
-    unit: "mm",
-    doc: "the grid step wire is counted in",
-    choices: &[],
-};
 
 static META: CheckMeta = CheckMeta {
     id: "DRAW-40",
@@ -772,13 +745,20 @@ impl Check for Draw40 {
     /// or fall short of its margin to, anything already drawn (`DRAW-7`, `DRAW-9`, `DRAW-34`), or place a new
     /// symbol as a near miss of another (`DRAW-36`), is dropped. A symbol lined up with another stays where it is:
     /// only the L paths to it are tried. A suggestion only: the candidates ignore parts that would have to move.
+    /// A signal tie is read branch by branch: the wires from a pin to the first joint against the router's wire
+    /// from that pin to the rest of the tie.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let w = Weights::of(cx);
+        let mut wiring = Wiring::of(cx, &META);
+        wiring.weights.bend *= w.k_signal;
         let mut out = Vec::new();
         for scene in cx.scenes() {
             let sheet = sheet_subject(cx, scene);
             for t in 0..scene.ties.len() {
                 let Some(j) = judge(scene, &w, t, cx.units()) else {
+                    if is_signal(scene, t) {
+                        out.extend(signal_branches(cx, scene, &wiring, &w, t));
+                    }
                     continue;
                 };
                 let wire = scene.ties[t].wires[0];
@@ -826,6 +806,76 @@ fn message(units: Units, what: &str, at: Pt, j: &Judged) -> String {
     )
 }
 
+/// Whether the tie has no power or ground symbol but a `PWR_FLAG`
+fn is_signal(scene: &Scene, t: usize) -> bool {
+    let g = scene.geometry;
+    let power = |p: &PinRef| g.symbols[p.symbol].power && !is_flag(&g.symbols[p.symbol]);
+    !scene.ties[t].pins.iter().any(power)
+}
+
+/// The signal tie's branches that the router draws cheaper, a finding each
+fn signal_branches(
+    cx: &Ctx,
+    scene: &Scene,
+    wiring: &Wiring,
+    w: &Weights,
+    t: usize,
+) -> Vec<Finding> {
+    let g = scene.geometry;
+    let sheet = sheet_subject(cx, scene);
+    let units = cx.units();
+    let mut out = Vec::new();
+    for b in branches(scene, t) {
+        let Some(better) = better(scene, wiring, t, &b, (w.min_saving, w.max)) else {
+            continue;
+        };
+        let wire = &g.wires[b.first];
+        let Some(item) = scene.items.iter().find(|i| i.uuid == wire.uuid) else {
+            continue;
+        };
+        let s = &g.symbols[b.pin.symbol];
+        let pin = &s.pins[b.pin.pin];
+        let name = format!("{}.{}", s.reference, pin.number);
+        let corners: Vec<String> = better
+            .best
+            .points
+            .iter()
+            .map(|p| units.xy(p.x, p.y))
+            .collect();
+        let best = &better.best.score;
+        out.push(
+            cx.finding(&META)
+                .subject(sheet)
+                .item(sheet, format!("{} ({name})", item.name))
+                .location(location(scene, item, pin.at))
+                .message(format!(
+                    "{} from {name} at {} has {}, {} and {} of wire; a wire along {} takes {}, {} and {}",
+                    item.name,
+                    units.xy(pin.at.x, pin.at.y),
+                    bends_text(better.drawn.bends),
+                    crossings_text(better.drawn.crossings),
+                    units.len(better.drawn.length),
+                    corners.join(", "),
+                    bends_text(best.bends),
+                    crossings_text(best.crossings),
+                    units.len(best.length),
+                ))
+                .fix("redraw the tie the cheaper way")
+                .build(),
+        );
+    }
+    out
+}
+
+/// `no crossing`, `1 crossing`, `2 crossings`
+fn crossings_text(n: usize) -> String {
+    match n {
+        0 => "no crossing".to_string(),
+        1 => "1 crossing".to_string(),
+        _ => format!("{n} crossings"),
+    }
+}
+
 inventory::submit!(Registered(&Draw40));
 
 #[cfg(test)]
@@ -848,6 +898,24 @@ mod tests {
         assert_eq!(
             crate::testing::fingerprints(&super::Draw40, "draw-40_tie_detour"),
             ["DRAW-40:item wire of GND (U1.5,6,7)|sheet /"]
+        );
+    }
+
+    #[test]
+    fn signal_branch_dropped_straight() {
+        // R4's wire runs on past R3's junction inside it: the branch ends there, and is as short as it gets
+        assert_eq!(
+            crate::testing::fingerprints(&super::Draw40, "draw-40_signal_branch"),
+            ["DRAW-40:item wire of R1.1 (R2.1)|sheet /"]
+        );
+        let opts = crate::RunOptions::default();
+        let report = crate::testing::report_with(&super::Draw40, "draw-40_signal_branch", &opts);
+        let message = &report.findings[0].message;
+        assert!(
+            message.ends_with(
+                "a wire along x 76.2 y 91.44, x 76.2 y 76.2 takes 0 bends, no crossing and 15.24 mm"
+            ),
+            "{message}"
         );
     }
 

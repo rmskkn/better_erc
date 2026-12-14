@@ -56,7 +56,7 @@ impl Groups {
 }
 
 /// The symbols wired to each other, and the units of one part, as groups of indices into `parts`
-fn groups(parts: &[Placed]) -> Vec<Vec<usize>> {
+pub(super) fn groups(parts: &[Placed]) -> Vec<Vec<usize>> {
     let mut g = Groups((0..parts.len()).collect());
     let mut on_tie: BTreeMap<usize, usize> = BTreeMap::new();
     let mut of_part: BTreeMap<PartId, usize> = BTreeMap::new();
@@ -75,6 +75,16 @@ fn groups(parts: &[Placed]) -> Vec<Vec<usize>> {
         out.entry(g.root(i)).or_default().push(i);
     }
     out.into_values().collect()
+}
+
+/// The most parts wired to each other that still make a small group
+pub(super) fn parts_max(cx: &Ctx) -> usize {
+    cx.param(&META, PARTS_MAX.name) as usize
+}
+
+/// The most drawn pins a symbol of a small group has
+pub(super) fn pins_max(cx: &Ctx) -> usize {
+    cx.param(&META, PINS_MAX.name) as usize
 }
 
 /// The label ties of a group when it is an island: small parts, none a connector or test point, two labels or more
@@ -151,8 +161,7 @@ impl Check for Draw52 {
     /// rest of the sheet only through labels, two of them at least. A group holding a connector or a test point, a
     /// symbol with many pins, or more than a few parts is no island: labels are their job.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
-        let parts_max = cx.param(&META, PARTS_MAX.name) as usize;
-        let pins_max = cx.param(&META, PINS_MAX.name) as usize;
+        let (parts_max, pins_max) = (parts_max(cx), pins_max(cx));
         let mut out = Vec::new();
         for scene in cx.scenes() {
             let parts = placed(cx, scene);

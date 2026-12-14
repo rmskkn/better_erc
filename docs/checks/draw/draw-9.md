@@ -39,4 +39,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: move one of them; a part's fields go beside its body, clear of wires
 ```
 
+DRAW-9 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-40_signal_branch`, `draw-56_wire_would_do`.
+
 <!-- berc:generated-end -->

@@ -8,7 +8,7 @@ use erc_model::LabelKind;
 
 pub struct Draw28;
 
-const STUB_EXTRA: Param = Param {
+pub(super) const STUB_EXTRA: Param = Param {
     name: "drawing.label.stub_extra",
     default: 1.27,
     unit: "mm",
