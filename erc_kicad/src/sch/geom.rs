@@ -1067,8 +1067,14 @@ pub(crate) fn upright_field(rotation: i32, mirror: Option<char>, halign: HAlign)
     )
 }
 
-/// Places the symbols of a sheet file by what one instance of the sheet resolved
-pub(crate) fn place(fonts: &Fonts, raw: RawSheet, res: &[SymRes], file: &str) -> SheetGeometry {
+/// Places the symbols of a sheet file by what one instance of the sheet resolved, its sheet symbol's fields filled in
+pub(crate) fn place(
+    fonts: &Fonts,
+    raw: RawSheet,
+    res: &[SymRes],
+    sheet_fields: &[(String, String)],
+    file: &str,
+) -> SheetGeometry {
     let RawSheet {
         mut sheet,
         libs,
@@ -1104,11 +1110,13 @@ pub(crate) fn place(fonts: &Fonts, raw: RawSheet, res: &[SymRes], file: &str) ->
             .filter(|p| shows(p.unit, p.body))
             .map(|p| place_pin(fonts, p, base, s, t))
             .collect();
+        let own = s.fields.iter().map(|f| f.name.as_str());
+        let filled = |v: &str| super::with_sheet_fields(v, sheet_fields, own.clone());
         let value = s
             .fields
             .iter()
             .find(|f| f.name == "Value")
-            .map_or("", |f| f.value.as_str());
+            .map_or_else(String::new, |f| filled(&f.value));
         let fields = s
             .fields
             .iter()
@@ -1117,7 +1125,7 @@ pub(crate) fn place(fonts: &Fonts, raw: RawSheet, res: &[SymRes], file: &str) ->
                 let mut text = if f.name == "Reference" && !reference.is_empty() {
                     reference.to_string()
                 } else {
-                    super::unescape(&f.value)
+                    super::unescape(&filled(&f.value))
                 };
                 if f.name == "Reference" && lib.units.max(base.units) > 1 {
                     text.push_str(&super::connect::unit_letter(unit));
@@ -1133,7 +1141,7 @@ pub(crate) fn place(fonts: &Fonts, raw: RawSheet, res: &[SymRes], file: &str) ->
             lib_id: s.lib_id.clone(),
             unit,
             power: lib.power || base.power,
-            value: shown(value),
+            value: shown(&value),
             at: s.at,
             rotation: s.rotation,
             mirror: s.mirror,

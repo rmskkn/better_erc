@@ -32,6 +32,8 @@ pub(crate) struct Inst {
     /// Human path with a trailing slash: `/`, `/MCU/`
     pub path: String,
     pub name: String,
+    /// The fields of its sheet symbol, which a field of a part in it may name (`${RS}`)
+    pub fields: Vec<(String, String)>,
     pub page: Option<String>,
     pub depth: usize,
     pub on_board: bool,
@@ -58,6 +60,37 @@ pub(crate) fn escape_netname(s: &str) -> String {
             c => out.push(c),
         }
     }
+    out
+}
+
+/// A part's field with each `${NAME}` that names a field of its sheet symbol replaced by that field's text. A name
+/// the part has a field of itself is the part's own, and stays as written, like any other variable.
+pub(crate) fn with_sheet_fields<'a>(
+    text: &str,
+    sheet: &[(String, String)],
+    own: impl Iterator<Item = &'a str> + Clone,
+) -> String {
+    let mut out = String::with_capacity(text.len());
+    let mut rest = text;
+    while let Some(start) = rest.find("${") {
+        let Some(len) = rest[start..].find('}') else {
+            break;
+        };
+        let name = &rest[start + 2..start + len];
+        let field = sheet
+            .iter()
+            .find(|(k, _)| k == name && !own.clone().any(|o| o == name));
+        let end = start + len + 1;
+        match field {
+            Some((_, value)) => {
+                out.push_str(&rest[..start]);
+                out.push_str(value);
+            }
+            None => out.push_str(&rest[..end]),
+        }
+        rest = &rest[end..];
+    }
+    out.push_str(rest);
     out
 }
 
@@ -293,6 +326,7 @@ pub fn read(
         uuid_path: "/".into(),
         path: "/".into(),
         name: String::new(),
+        fields: Vec::new(),
         page: None,
         depth: 0,
         on_board: true,
@@ -349,6 +383,7 @@ pub fn read(
                 uuid_path,
                 path: format!("{}{}/", parent.path, escape_netname(&sh.name)),
                 name: sh.name.clone(),
+                fields: sh.fields.clone(),
                 page,
                 depth: parent.depth + 1,
                 on_board: parent.on_board && sh.on_board.unwrap_or(true),
@@ -459,7 +494,13 @@ fn geometry(
     let mut sheets = Vec::new();
     for (i, r) in raw.into_iter().enumerate() {
         if let Some(first) = insts.iter().position(|inst| inst.file == i) {
-            sheets.push(geom::place(fonts, r, &syms[first], &names[i]));
+            sheets.push(geom::place(
+                fonts,
+                r,
+                &syms[first],
+                &insts[first].fields,
+                &names[i],
+            ));
         }
     }
     Geometry { sheets }
@@ -644,6 +685,8 @@ fn assemble(
                     if !unannotated {
                         parts.insert(res.reference.clone(), id);
                     }
+                    let own = s.properties.iter().map(|(k, _)| k.as_str());
+                    let filled = |v: &str| with_sheet_fields(v, &inst.fields, own.clone());
                     let mut fields = Vec::new();
                     let mut blank_fields: Vec<String> = Vec::new();
                     for (k, v) in &s.properties {
@@ -654,10 +697,10 @@ fn assemble(
                             continue;
                         }
                         if !fields.iter().any(|f: &Field| f.name == *k) {
-                            fields.push(Field::new(k.clone(), fact(v.clone())));
+                            fields.push(Field::new(k.clone(), fact(filled(v))));
                         }
                     }
-                    let value = s.property("Value").unwrap_or("");
+                    let value = filled(s.property("Value").unwrap_or(""));
                     let mut flags = PartFlags::default();
                     let flag =
                         |v: Option<bool>, inherited: Option<bool>, what: &str| -> Facts<bool> {
@@ -709,7 +752,7 @@ fn assemble(
                             slot.set(Fact::new(val, src.clone()));
                         }
                         for (k, val) in &v.fields {
-                            pv.fields.push(Field::new(k.clone(), fact(val.clone())));
+                            pv.fields.push(Field::new(k.clone(), fact(filled(val))));
                         }
                         pvs.push(pv);
                     }
@@ -722,7 +765,7 @@ fn assemble(
                         units: vec![placement],
                         fields,
                         value: Facts::one(
-                            Fact::new(Value::parse(value).0, src.clone())
+                            Fact::new(Value::parse(&value).0, src.clone())
                                 .with_note("from the Value field"),
                         ),
                         flags,
@@ -853,6 +896,20 @@ fn assemble(
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_sheet_field_fills_the_fields_of_its_parts() {
+        let sheet = [
+            ("RS".to_owned(), "470R".to_owned()),
+            ("Mpn1".to_owned(), "SHEET".to_owned()),
+        ];
+        let own = ["Value", "Mpn1"];
+        let filled = |t: &str| with_sheet_fields(t, &sheet, own.iter().copied());
+        assert_eq!(filled("${RS}"), "470R");
+        assert_eq!(filled("a ${RS} b ${RS}"), "a 470R b 470R");
+        assert_eq!(filled("mx3:${Mpn1} ${REV}"), "mx3:${Mpn1} ${REV}");
+        assert_eq!(filled("${RS"), "${RS");
+    }
 
     #[test]
     fn paths_and_stacks() {

@@ -147,6 +147,8 @@ pub struct SchSheet {
     pub uuid: String,
     pub name: String,
     pub file: String,
+    /// Its own fields, the name and the file aside
+    pub fields: Vec<(String, String)>,
     pub pins: Vec<SheetPin>,
     /// `(path, page)` per instance of the parent
     pub instances: Vec<(String, Option<String>)>,
@@ -560,7 +562,11 @@ fn sheet(s: &Sexp, notes: &mut Notes) -> SchSheet {
                 // KiCad 7 and later; "Sheet name" / "Sheet file" before
                 Some("Sheetname" | "Sheet name") => sh.name = item.arg(1).unwrap_or("").into(),
                 Some("Sheetfile" | "Sheet file") => sh.file = item.arg(1).unwrap_or("").into(),
-                _ => {}
+                Some(name) => {
+                    let value = item.arg(1).unwrap_or("");
+                    sh.fields.push((name.into(), value.into()));
+                }
+                None => {}
             },
             Some("pin") => {
                 if let Some(at) = pt(item.child("at")) {
