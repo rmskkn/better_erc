@@ -82,8 +82,16 @@ pub struct PinRef {
     pub pin: usize,
 }
 
-/// Wires, pins and labels joined by touching: ends that meet, a junction, a pin or a label on a wire. A wire end on
-/// the middle of another wire without a junction does not join (`DRAW-4`).
+/// A pin of a sheet symbol in a scene's geometry
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord)]
+pub struct SheetPinRef {
+    /// By index into the geometry's sheet symbols
+    pub sheet: usize,
+    pub pin: usize,
+}
+
+/// Wires, pins, labels and sheet pins joined by touching: ends that meet, a junction, a pin, a label or a sheet pin
+/// on a wire. A wire end on the middle of another wire without a junction does not join (`DRAW-4`).
 #[derive(Clone, Debug, Default, PartialEq)]
 pub struct Tie {
     /// By index into the geometry's wires
@@ -91,6 +99,7 @@ pub struct Tie {
     pub pins: Vec<PinRef>,
     /// By index into the geometry's labels
     pub labels: Vec<usize>,
+    pub sheet_pins: Vec<SheetPinRef>,
 }
 
 /// One sheet file as the drawing checks see it
@@ -474,8 +483,16 @@ fn ties(g: &SheetGeometry) -> TieMaps {
         })
         .collect();
     let at_pin = |r: &PinRef| g.symbols[r.symbol].pins[r.pin].at;
+    let sheet_pins: Vec<SheetPinRef> = g
+        .sheets
+        .iter()
+        .enumerate()
+        .flat_map(|(sheet, s)| (0..s.pins.len()).map(move |pin| SheetPinRef { sheet, pin }))
+        .collect();
+    let at_sheet_pin = |r: &SheetPinRef| g.sheets[r.sheet].pins[r.pin].at;
     let labels = wires + pins.len();
-    let mut joined = Joined((0..labels + g.labels.len()).collect());
+    let sheet_pins_from = labels + g.labels.len();
+    let mut joined = Joined((0..sheet_pins_from + sheet_pins.len()).collect());
     let mut at_point: BTreeMap<Pt, Vec<usize>> = BTreeMap::new();
     for (i, w) in g.wires.iter().enumerate() {
         at_point.entry(w.a).or_default().push(i);
@@ -486,6 +503,12 @@ fn ties(g: &SheetGeometry) -> TieMaps {
     }
     for (i, l) in g.labels.iter().enumerate() {
         at_point.entry(l.at).or_default().push(labels + i);
+    }
+    for (i, p) in sheet_pins.iter().enumerate() {
+        at_point
+            .entry(at_sheet_pin(p))
+            .or_default()
+            .push(sheet_pins_from + i);
     }
     for same in at_point.values() {
         for pair in same.windows(2) {
@@ -511,10 +534,15 @@ fn ties(g: &SheetGeometry) -> TieMaps {
                 joined.join(i, labels + k);
             }
         }
+        for (k, p) in sheet_pins.iter().enumerate() {
+            if w.segment().contains(at_sheet_pin(p)) {
+                joined.join(i, sheet_pins_from + k);
+            }
+        }
     }
     let mut index: BTreeMap<usize, usize> = BTreeMap::new();
     let mut ties: Vec<Tie> = Vec::new();
-    let total = labels + g.labels.len();
+    let total = sheet_pins_from + sheet_pins.len();
     let roots: Vec<usize> = (0..total).map(|i| joined.root(i)).collect();
     let mut tie_of = |root: usize, ties: &mut Vec<Tie>| {
         *index.entry(root).or_insert_with(|| {
@@ -540,5 +568,66 @@ fn ties(g: &SheetGeometry) -> TieMaps {
         ties[t].labels.push(i);
         of_label.push(t);
     }
+    for (i, p) in sheet_pins.iter().enumerate() {
+        let t = tie_of(roots[sheet_pins_from + i], &mut ties);
+        ties[t].sheet_pins.push(*p);
+    }
     (ties, of_wire, of_pin, of_label)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use erc_model::geometry::{DrawnSheet, DrawnSheetPin, DrawnWire, Stroke};
+
+    fn sheet_pin(name: &str, at: Pt) -> DrawnSheetPin {
+        DrawnSheetPin {
+            name: name.to_owned(),
+            shape: "input".to_owned(),
+            at,
+            side: Dir::Left,
+            text: Default::default(),
+            text_colour: None,
+        }
+    }
+
+    /// A sheet pin at a wire's end is on the wire's tie; a pin on no wire is a tie of its own
+    #[test]
+    fn sheet_pins_join_ties() {
+        let g = SheetGeometry {
+            wires: vec![DrawnWire {
+                a: Pt::new(0, 0),
+                b: Pt::new(10_000_000, 0),
+                stroke: Stroke::default(),
+                uuid: String::new(),
+                line: None,
+            }],
+            sheets: vec![DrawnSheet {
+                rect: Rect::of(
+                    Pt::new(10_000_000, -5_000_000),
+                    Pt::new(30_000_000, 20_000_000),
+                ),
+                name: "Child".to_owned(),
+                file: "child.kicad_sch".to_owned(),
+                pins: vec![
+                    sheet_pin("A", Pt::new(10_000_000, 0)),
+                    sheet_pin("B", Pt::new(10_000_000, 10_000_000)),
+                ],
+                fields: Vec::new(),
+                uuid: String::new(),
+            }],
+            ..Default::default()
+        };
+        let (ties, of_wire, _, _) = ties(&g);
+        assert_eq!(ties.len(), 2);
+        assert_eq!(
+            ties[of_wire[0]].sheet_pins,
+            vec![SheetPinRef { sheet: 0, pin: 0 }]
+        );
+        let lone = ties
+            .iter()
+            .find(|t| t.wires.is_empty())
+            .expect("a tie of the lone pin");
+        assert_eq!(lone.sheet_pins, vec![SheetPinRef { sheet: 0, pin: 1 }]);
+    }
 }

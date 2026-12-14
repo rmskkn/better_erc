@@ -1,8 +1,8 @@
 //! `DRAW-56` Net in pieces where a wire would do: a small part joined by a label to another piece of its net on the
 //! same sheet, where a wire, with the part moved if need be, would join them
 
-use super::draw_52::{self, groups};
-use super::links::{Placed, placed, symbol_item};
+use super::draw_52;
+use super::links::{Placed, groups, placed, symbol_item};
 use super::wiring::{Away, GRID, Wiring, stays, window};
 use super::{
     CLEARANCE_PART, CLEARANCE_POWER, CLEARANCE_TEXT, STEP, W_BEND, W_CROSS, W_CROSS_NEAR, W_LEN,

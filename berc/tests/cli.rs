@@ -64,6 +64,7 @@ fn help_lists_each_command_with_its_about() {
         ("waive", "Accept a finding for this project"),
         ("explain", "Explain a check of the catalogue"),
         ("place-fields", "Move symbol fields that overlap something"),
+        ("arrange", "Propose a placement of a sheet's blocks"),
         ("probe-access", "Where a probe reaches each net of a board"),
         ("diff", "Compare two designs"),
         ("checks", "The check catalogue"),
@@ -97,6 +98,41 @@ fn completion_scripts_for_bash_zsh_and_fish() {
         let script = String::from_utf8(out.stdout).unwrap();
         assert!(script.contains("berc"), "{shell}: {script}");
     }
+}
+
+/// Text, JSON and the SVG preview of one sheet, and an error for a sheet the design lacks
+#[test]
+fn arrange_proposes_wires_between_blocks() {
+    let sheet = concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/../test_schematics/sources/draw-58_labels_between_blocks.kicad_sch"
+    );
+    let out = berc(&["arrange", sheet]);
+    assert!(out.status.success(), "{out:?}");
+    let text = String::from_utf8(out.stdout).unwrap();
+    assert!(
+        text.contains("4 blocks, 4 nets between them, 4 joins by label as drawn, 0 proposed"),
+        "{text}"
+    );
+    assert!(
+        text.contains("net      TX                           1 -> 0  U1, J1"),
+        "{text}"
+    );
+    let out = berc(&["arrange", sheet, "--format", "json"]);
+    assert!(out.status.success(), "{out:?}");
+    let json: serde_json::Value = serde_json::from_slice(&out.stdout).unwrap();
+    assert_eq!(json[0]["sheets"][0]["proposal"]["joins"], 0);
+    assert_eq!(json[0]["sheets"][0]["joins"], 4);
+    let svg = std::path::Path::new(env!("CARGO_TARGET_TMPDIR")).join("arrange.svg");
+    let out = berc(&["arrange", sheet, "--svg", svg.to_str().unwrap()]);
+    assert!(out.status.success(), "{out:?}");
+    let svg = std::fs::read_to_string(&svg).unwrap();
+    assert!(svg.starts_with("<svg "), "{svg}");
+    assert_eq!(svg.matches("<polyline ").count(), 4, "{svg}");
+    let out = berc(&["arrange", sheet, "--sheet", "nothing"]);
+    assert_eq!(out.status.code(), Some(2));
+    let stderr = String::from_utf8(out.stderr).unwrap();
+    assert!(stderr.contains("no sheet nothing"), "{stderr}");
 }
 
 /// The JSON is the library's types; the text is a table

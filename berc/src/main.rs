@@ -88,6 +88,11 @@ Examples:\n  berc fp model hw/board\n  berc fp model hw/board U3 J1 --details\n 
 berc fp model ~/kicad-library/footprints/VHRD_Package_SO.pretty --format json\n  \
 berc fp model Lib.pretty/SOT-23.kicad_mod";
 
+/// Exit codes of `berc arrange`, under its --help
+const ARRANGE_AFTER_HELP: &str = "Exit codes: 0 arranged, 2 usage or read error.\n\nExamples:\n  berc arrange \
+hw/board\n  berc arrange hw/board --sheet mcu\n  berc arrange hw/board --sheet matrix --svg matrix.svg\n  berc arrange \
+hw/board --format json --set drawing.arrange.starts=16";
+
 /// Exit codes of `berc place-fields`, under its --help
 const PLACE_FIELDS_AFTER_HELP: &str = "Exit codes: 0 planned (or written), 2 usage, read or write error; nothing \
 is written when any file fails to edit.\n\nA written file differs only in the moved fields' (at ...) and justify, \
@@ -158,6 +163,16 @@ enum Command {
     /// default; --write edits the .kicad_sch files in place.
     #[command(after_help = PLACE_FIELDS_AFTER_HELP)]
     PlaceFields(PlaceFieldsArgs),
+    /// Propose a placement of a sheet's blocks that draws more of the nets between them as wires and buses (DRAW-39,
+    /// DRAW-58)
+    ///
+    /// Each sheet is reduced to blocks (ICs, connectors, sheet symbols, wired groups of more than DRAW-52.parts_max
+    /// parts) and the signal nets between them. Nets that travel together become buses. The blocks are placed in
+    /// columns from several starts (drawing.arrange.starts) improved over drawing.arrange.passes rounds, the pins of
+    /// each sheet symbol are ordered by their partners, and each net between neighbours is routed on the grid. A
+    /// net to more than drawing.arrange.places_max places keeps its labels. Read-only: nothing is written.
+    #[command(after_help = ARRANGE_AFTER_HELP)]
+    Arrange(ArrangeArgs),
     /// Where a probe reaches each net of a board, by side: the pads a hand probe touches, and the vias
     ///
     /// Test points and connectors count by their part class, fitted or not, as for the DBG and TEST checks, and
@@ -662,6 +677,30 @@ struct CheckArgs {
 }
 
 #[derive(clap::Args)]
+struct ArrangeArgs {
+    /// The design: a directory with one .kicad_pro, or the .kicad_pro
+    #[arg(value_hint = ValueHint::AnyPath, default_value = ".")]
+    project: PathBuf,
+    /// Only this sheet: its name in the parent sheet or its file
+    #[arg(long, value_name = "NAME")]
+    sheet: Option<String>,
+    #[arg(long, value_enum, default_value_t = ArrangeFormat::Text)]
+    format: ArrangeFormat,
+    /// Write an SVG preview of the proposal: to FILE for one sheet, else one file per sheet beside it
+    #[arg(long, value_name = "FILE", value_hint = ValueHint::FilePath)]
+    svg: Option<PathBuf>,
+    /// A setting over its default, repeatable: `drawing.arrange.starts=16`, `drawing.arrange.places_max=5`
+    #[arg(long = "set", value_name = "NAME=VALUE")]
+    set: Vec<String>,
+}
+
+#[derive(Clone, Copy, clap::ValueEnum)]
+enum ArrangeFormat {
+    Text,
+    Json,
+}
+
+#[derive(clap::Args)]
 struct PlaceFieldsArgs {
     /// The design: a directory with one .kicad_pro, or the .kicad_pro
     #[arg(value_hint = ValueHint::AnyPath, default_value = ".")]
@@ -810,6 +849,7 @@ fn main() -> ExitCode {
         Command::Explain { id, format } => explain(&id, format),
         Command::Diff(args) => diff(args),
         Command::PlaceFields(args) => place_fields(&args),
+        Command::Arrange(args) => arrange(&args),
         Command::ProbeAccess(args) => probe_access(&args),
         Command::Checks {
             command:
@@ -943,6 +983,47 @@ fn probe_access(args: &ProbeAccessArgs) -> ExitCode {
         },
     };
     let _ = std::io::stdout().lock().write_all(out.as_bytes());
+    ExitCode::SUCCESS
+}
+
+fn arrange(args: &ArrangeArgs) -> ExitCode {
+    let config = match settings(&args.set) {
+        Ok(c) => c,
+        Err(e) => {
+            error(&e);
+            return ExitCode::from(CheckError::EXIT_CODE);
+        }
+    };
+    let opts = better_erc::arrange::ArrangeOptions {
+        sheet: args.sheet.clone(),
+        config,
+    };
+    let spinner = progress::Delayed::start();
+    spinner.set("arranging".into());
+    let plans = better_erc::arrange::arrange(&args.project, &opts);
+    spinner.finish();
+    let plans = match plans {
+        Ok(p) => p,
+        Err(e) => {
+            error(&e.to_string());
+            return ExitCode::from(CheckError::EXIT_CODE);
+        }
+    };
+    if let Some(file) = &args.svg {
+        for (path, svg) in better_erc::arrange::svgs(&plans, file) {
+            if let Err(e) = std::fs::write(&path, svg) {
+                error(&format!("{}: {e}", path.display()));
+                return ExitCode::from(CheckError::EXIT_CODE);
+            }
+        }
+    }
+    let out = match args.format {
+        ArrangeFormat::Text => better_erc::arrange::render(&plans),
+        ArrangeFormat::Json => {
+            serde_json::to_string_pretty(&plans).expect("an arrangement serialises") + "\n"
+        }
+    };
+    let _ = anstream::stdout().lock().write_all(out.as_bytes());
     ExitCode::SUCCESS
 }
 

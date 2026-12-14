@@ -1,12 +1,12 @@
 //! `DRAW-52` Label island: a small part, or a few parts wired to each other, joined to the sheet by labels only
 
-use super::links::{Placed, label_names, placed, symbol_item};
+use super::links::{Placed, groups, label_names, placed, symbol_item};
 use super::{location, sheet_subject};
 use crate::meta::*;
 use crate::{Ctx, Finding};
 use erc_analysis::scene::Scene;
 use erc_model::PartId;
-use std::collections::{BTreeMap, BTreeSet};
+use std::collections::BTreeSet;
 
 pub struct Draw52;
 
@@ -36,46 +36,6 @@ static META: CheckMeta = CheckMeta {
     overlaps: &[],
     params: &[PARTS_MAX, PINS_MAX],
 };
-
-/// Union-find over the placed symbols of a sheet
-struct Groups(Vec<usize>);
-
-impl Groups {
-    fn root(&mut self, mut i: usize) -> usize {
-        while self.0[i] != i {
-            self.0[i] = self.0[self.0[i]];
-            i = self.0[i];
-        }
-        i
-    }
-
-    fn join(&mut self, a: usize, b: usize) {
-        let (a, b) = (self.root(a), self.root(b));
-        self.0[a.max(b)] = a.min(b);
-    }
-}
-
-/// The symbols wired to each other, and the units of one part, as groups of indices into `parts`
-pub(super) fn groups(parts: &[Placed]) -> Vec<Vec<usize>> {
-    let mut g = Groups((0..parts.len()).collect());
-    let mut on_tie: BTreeMap<usize, usize> = BTreeMap::new();
-    let mut of_part: BTreeMap<PartId, usize> = BTreeMap::new();
-    for (i, p) in parts.iter().enumerate() {
-        if let Some(j) = of_part.insert(p.part, i) {
-            g.join(i, j);
-        }
-        for (tie, _) in &p.pins {
-            if let Some(j) = on_tie.insert(*tie, i) {
-                g.join(i, j);
-            }
-        }
-    }
-    let mut out: BTreeMap<usize, Vec<usize>> = BTreeMap::new();
-    for i in 0..parts.len() {
-        out.entry(g.root(i)).or_default().push(i);
-    }
-    out.into_values().collect()
-}
 
 /// The most parts wired to each other that still make a small group
 pub(super) fn parts_max(cx: &Ctx) -> usize {

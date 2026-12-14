@@ -24,6 +24,7 @@ nav = [
         { "Drawing guide" = "drawing-guide.md" },
         { "KiCad settings and shortcuts" = "kicad-tips.md" },
         { "Placing fields" = "place-fields.md" },
+        { "Arranging a sheet" = "arrange.md" },
         { "Review checklist" = "review-checklist.md" },
     ] },
     { "Parts and boards" = [
@@ -715,6 +716,8 @@ nav = [
             { "DRAW-38 Leader line crossing a wire, a part, a label or text" = "checks/draw/draw-38.md" },
             { "DRAW-39 Group of related nets (one stem with indices, or one prefix) each labelled in three or more places, with no bus: a bus would say they travel together" = "checks/draw/draw-39.md" },
             { "DRAW-40 Power, tie or signal wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing, a routed wire) exists by the routing cost" = "checks/draw/draw-40.md" },
+            { "DRAW-39 Three or more nets running between the same blocks as single labels, where the sheet's arrangement draws them as a bus" = "checks/draw/draw-39.md" },
+            { "DRAW-40 Power or tie wiring much longer than its Manhattan minimum, where a cheaper drawing (a straight drop, a second symbol, a crossing) exists by the routing cost" = "checks/draw/draw-40.md" },
             { "DRAW-41 Wire bending right at a pin or power symbol: its first or last segment shorter than one major grid step, or across the pin's axis" = "checks/draw/draw-41.md" },
             { "DRAW-42 Touching items too close in colour (a wire and its pin, power symbol or label) on the light or the dark theme" = "checks/draw/draw-42.md" },
             { "DRAW-43 Sentence in a note, heading or table cell starting with a lower-case letter" = "checks/draw/draw-43.md" },
@@ -731,6 +734,7 @@ nav = [
             { "DRAW-54 Part placed far from every other part of its signal nets" = "checks/draw/draw-54.md" },
             { "DRAW-56 Net in pieces where a wire would do: a small part joined by a label to a part beside it, or a lone rail capacitor not wired to the supply pin ≈ DRAW-52, ≈ DRAW-54" = "checks/draw/draw-56.md" },
             { "DRAW-57 The same circuit drawn twice by hand: one sheet placed twice would show it once" = "checks/draw/draw-57.md" },
+            { "DRAW-58 Blocks of a sheet joined by labels where placing them side by side would let wires join them" = "checks/draw/draw-58.md" },
         ] },
         { "Library, symbols and footprints" = [
             "checks/lib/index.md",
