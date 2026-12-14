@@ -117,5 +117,6 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-52` Label island: a part, or a few parts wired only to each other, joined to its sheet by labels alone](draw-52.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-53` Sheet whose parts reach their nets by labels more than by wires](draw-53.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-54` Part placed far from every other part of its signal nets](draw-54.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-57` The same circuit drawn twice by hand: one sheet placed twice would show it once](draw-57.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

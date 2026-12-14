@@ -1,0 +1,113 @@
+# What better_erc finds on draw-57_cells_in_a_row.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R11", "part R13", "part R21", "part R23", "part R31", "part R33"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R12", "part R15", "part R22", "part R25", "part R32", "part R35"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-57_cells_in_a_row"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item Q11.1 pin", "part Q11", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item Q21.1 pin", "part Q21", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item Q31.1 pin", "part Q31", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R11.1 pin", "part R11", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R14.1 pin", "part R14", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R21.1 pin", "part R21", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R24.1 pin", "part R24", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R31.1 pin", "part R31", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R34.1 pin", "part R34", "sheet /"]
+
+[[finding]]
+check = "DRAW-53"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /CH1_C", "part R13", "part R14", "part R15"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /CH1_OUT", "part R13", "part R14", "part R15"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /CH2_C", "part R23", "part R24", "part R25"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /CH2_OUT", "part R23", "part R24", "part R25"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /CH3_C", "part R33", "part R34", "part R35"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /CH3_OUT", "part R33", "part R34", "part R35"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C11", "part C21", "part C31"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part Q11", "part Q21", "part Q31"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R15", "part R21", "part R25", "part R31"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CH1_IN", "pin R11.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CH2_IN", "pin R21.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CH3_IN", "pin R31.1"]

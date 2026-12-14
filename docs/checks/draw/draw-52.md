@@ -55,6 +55,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: draw the part wired into the circuit it serves; keep labels for links between sections and sheets
 ```
 
-DRAW-52 also fires on the test schematics of other checks: `draw-28_label_off_wire`, `draw-53_label_share`.
+DRAW-52 also fires on the test schematics of other checks: `draw-28_label_off_wire`, `draw-53_label_share`, `draw-57_cells_in_a_row`, `draw-57_repeated_circuit`.
 
 <!-- berc:generated-end -->

@@ -1,0 +1,93 @@
+# What better_erc finds on draw-57_repeated_circuit.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C202", "part C303", "part C403", "part C502", "part C602"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C301", "part C302", "part C401", "part C402"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C302", "part C303", "part C402", "part C403"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R101", "part R103", "part R201", "part R203", "part R303", "part R403"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R103", "part R203", "part R302", "part R303", "part R402", "part R403"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R204", "part R301", "part R302", "part R401", "part R402", "part R501", "part R601"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-57_repeated_circuit"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item Q101.1 pin", "part Q101", "sheet /Switch A/"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item Q201.1 pin", "part Q201", "sheet /Switch B/"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R302.1 pin", "part R302", "sheet /Ladder A/"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R402.1 pin", "part R402", "sheet /Ladder B/"]
+
+[[finding]]
+check = "DRAW-57"
+subjects = ["part C301", "part C401"]
+
+[[finding]]
+check = "DRAW-57"
+subjects = ["part Q101", "part Q201"]
+
+[[finding]]
+check = "NAME-6"
+subjects = ["board draw-57_repeated_circuit"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CL_A_IN", "pin R501.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CL_B_IN", "pin R601.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LP_A_IN", "pin R301.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LP_B_IN", "pin R401.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SW_A_IN", "pin R101.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SW_B_IN", "pin R201.1"]

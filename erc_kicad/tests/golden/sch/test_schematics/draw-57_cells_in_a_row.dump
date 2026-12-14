@@ -1,0 +1,379 @@
+board draw-57_cells_in_a_row
+label / local CH1_B at 40.64,64.77 net /CH1_B
+label / local CH1_B at 58.42,36.83 net /CH1_B
+label / local CH1_B at 71.12,50.8 net /CH1_B
+label / local CH1_C at 88.9,35.56 net /CH1_C
+label / local CH1_C at 104.14,64.77 net /CH1_C
+label / local CH1_C at 121.92,36.83 net /CH1_C
+label / local CH1_IN at 40.64,36.83 net /CH1_IN
+label / local CH1_OUT at 121.92,64.77 net /CH1_OUT
+label / local CH1_OUT at 139.7,36.83 net /CH1_OUT
+label / local CH1_OUT at 157.48,36.83 net /CH1_OUT
+label / local CH2_B at 40.64,105.41 net /CH2_B
+label / local CH2_B at 58.42,77.47 net /CH2_B
+label / local CH2_B at 71.12,91.44 net /CH2_B
+label / local CH2_C at 88.9,76.2 net /CH2_C
+label / local CH2_C at 104.14,105.41 net /CH2_C
+label / local CH2_C at 121.92,77.47 net /CH2_C
+label / local CH2_IN at 40.64,77.47 net /CH2_IN
+label / local CH2_OUT at 121.92,105.41 net /CH2_OUT
+label / local CH2_OUT at 139.7,77.47 net /CH2_OUT
+label / local CH2_OUT at 157.48,77.47 net /CH2_OUT
+label / local CH3_B at 40.64,146.05 net /CH3_B
+label / local CH3_B at 58.42,118.11 net /CH3_B
+label / local CH3_B at 71.12,132.08 net /CH3_B
+label / local CH3_C at 88.9,116.84 net /CH3_C
+label / local CH3_C at 104.14,146.05 net /CH3_C
+label / local CH3_C at 121.92,118.11 net /CH3_C
+label / local CH3_IN at 40.64,118.11 net /CH3_IN
+label / local CH3_OUT at 121.92,146.05 net /CH3_OUT
+label / local CH3_OUT at 139.7,118.11 net /CH3_OUT
+label / local CH3_OUT at 157.48,118.11 net /CH3_OUT
+label / power +3V3 at 104.14,44.45 net +3V3
+label / power +3V3 at 104.14,85.09 net +3V3
+label / power +3V3 at 104.14,125.73 net +3V3
+label / power GND at 58.42,57.15 net GND
+label / power GND at 58.42,97.79 net GND
+label / power GND at 58.42,138.43 net GND
+label / power GND at 88.9,58.42 net GND
+label / power GND at 88.9,99.06 net GND
+label / power GND at 88.9,139.7 net GND
+label / power GND at 139.7,57.15 net GND
+label / power GND at 139.7,97.79 net GND
+label / power GND at 139.7,138.43 net GND
+label / power GND at 157.48,57.15 net GND
+label / power GND at 157.48,97.79 net GND
+label / power GND at 157.48,138.43 net GND
+net +3V3 class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net +3V3 kind power
+net /CH1_B class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH1_B kind named
+net /CH1_C class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH1_C kind named
+net /CH1_IN class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH1_IN kind named
+net /CH1_OUT class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH1_OUT kind named
+net /CH2_B class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH2_B kind named
+net /CH2_C class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH2_C kind named
+net /CH2_IN class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH2_IN kind named
+net /CH2_OUT class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH2_OUT kind named
+net /CH3_B class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH3_B kind named
+net /CH3_C class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH3_C kind named
+net /CH3_IN class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH3_IN kind named
+net /CH3_OUT class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net /CH3_OUT kind named
+net GND class = Default @ sch draw-57_cells_in_a_row.kicad_sch note "effective net class"
+net GND kind power
+part C11 field Value = 100n @ sch draw-57_cells_in_a_row.kicad_sch
+part C11 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part C11 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part C11 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part C11 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid d5710000-0000-4000-8000-00000000002d line 76 at 139.7,50.8 rot 0
+part C11 value = text 100n @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part C21 field Value = 100n @ sch draw-57_cells_in_a_row.kicad_sch
+part C21 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part C21 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part C21 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part C21 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part C21 lib Device:C sheet / symbol Device:C
+part C21 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000066 line 113 at 139.7,91.44 rot 0
+part C21 value = text 100n @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part C31 field Value = 100n @ sch draw-57_cells_in_a_row.kicad_sch
+part C31 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part C31 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part C31 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part C31 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part C31 lib Device:C sheet / symbol Device:C
+part C31 unit 1 sheet / uuid d5710000-0000-4000-8000-00000000009f line 150 at 139.7,132.08 rot 0
+part C31 value = text 100n @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part Q11 field Value = BC847 @ sch draw-57_cells_in_a_row.kicad_sch
+part Q11 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part Q11 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part Q11 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part Q11 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part Q11 lib Device:Q_NPN_BEC sheet / symbol Device:Q_NPN_BEC
+part Q11 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000014 line 59 at 86.36,50.8 rot 0
+part Q11 value = text BC847 @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part Q21 field Value = BC847 @ sch draw-57_cells_in_a_row.kicad_sch
+part Q21 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part Q21 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part Q21 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part Q21 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part Q21 lib Device:Q_NPN_BEC sheet / symbol Device:Q_NPN_BEC
+part Q21 unit 1 sheet / uuid d5710000-0000-4000-8000-00000000004d line 96 at 86.36,91.44 rot 0
+part Q21 value = text BC847 @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part Q31 field Value = BC847 @ sch draw-57_cells_in_a_row.kicad_sch
+part Q31 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part Q31 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part Q31 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part Q31 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part Q31 lib Device:Q_NPN_BEC sheet / symbol Device:Q_NPN_BEC
+part Q31 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000086 line 133 at 86.36,132.08 rot 0
+part Q31 value = text BC847 @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R11 field Value = 10k @ sch draw-57_cells_in_a_row.kicad_sch
+part R11 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R11 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R11 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R11 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000004 line 49 at 40.64,50.8 rot 0
+part R11 value = text 10k @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R12 field Value = 47k @ sch draw-57_cells_in_a_row.kicad_sch
+part R12 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R12 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R12 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R12 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid d5710000-0000-4000-8000-00000000000b line 54 at 58.42,50.8 rot 0
+part R12 value = text 47k @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R13 field Value = 4k7 @ sch draw-57_cells_in_a_row.kicad_sch
+part R13 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R13 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R13 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R13 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid d5710000-0000-4000-8000-00000000001e line 66 at 104.14,50.8 rot 0
+part R13 value = text 4k7 @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R14 field Value = 100R @ sch draw-57_cells_in_a_row.kicad_sch
+part R14 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R14 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R14 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R14 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000026 line 71 at 121.92,50.8 rot 0
+part R14 value = qty 100 ohm @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R15 field Value = 100k @ sch draw-57_cells_in_a_row.kicad_sch
+part R15 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R15 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R15 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R15 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R15 lib Device:R sheet / symbol Device:R
+part R15 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000035 line 81 at 157.48,50.8 rot 0
+part R15 value = text 100k @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R21 field Value = 10k @ sch draw-57_cells_in_a_row.kicad_sch
+part R21 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R21 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R21 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R21 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R21 lib Device:R sheet / symbol Device:R
+part R21 unit 1 sheet / uuid d5710000-0000-4000-8000-00000000003d line 86 at 40.64,91.44 rot 0
+part R21 value = text 10k @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R22 field Value = 47k @ sch draw-57_cells_in_a_row.kicad_sch
+part R22 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R22 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R22 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R22 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R22 lib Device:R sheet / symbol Device:R
+part R22 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000044 line 91 at 58.42,91.44 rot 0
+part R22 value = text 47k @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R23 field Value = 4k7 @ sch draw-57_cells_in_a_row.kicad_sch
+part R23 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R23 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R23 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R23 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R23 lib Device:R sheet / symbol Device:R
+part R23 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000057 line 103 at 104.14,91.44 rot 0
+part R23 value = text 4k7 @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R24 field Value = 100R @ sch draw-57_cells_in_a_row.kicad_sch
+part R24 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R24 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R24 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R24 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R24 lib Device:R sheet / symbol Device:R
+part R24 unit 1 sheet / uuid d5710000-0000-4000-8000-00000000005f line 108 at 121.92,91.44 rot 0
+part R24 value = qty 100 ohm @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R25 field Value = 100k @ sch draw-57_cells_in_a_row.kicad_sch
+part R25 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R25 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R25 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R25 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R25 lib Device:R sheet / symbol Device:R
+part R25 unit 1 sheet / uuid d5710000-0000-4000-8000-00000000006e line 118 at 157.48,91.44 rot 0
+part R25 value = text 100k @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R31 field Value = 10k @ sch draw-57_cells_in_a_row.kicad_sch
+part R31 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R31 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R31 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R31 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R31 lib Device:R sheet / symbol Device:R
+part R31 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000076 line 123 at 40.64,132.08 rot 0
+part R31 value = text 10k @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R32 field Value = 47k @ sch draw-57_cells_in_a_row.kicad_sch
+part R32 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R32 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R32 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R32 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R32 lib Device:R sheet / symbol Device:R
+part R32 unit 1 sheet / uuid d5710000-0000-4000-8000-00000000007d line 128 at 58.42,132.08 rot 0
+part R32 value = text 47k @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R33 field Value = 4k7 @ sch draw-57_cells_in_a_row.kicad_sch
+part R33 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R33 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R33 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R33 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R33 lib Device:R sheet / symbol Device:R
+part R33 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000090 line 140 at 104.14,132.08 rot 0
+part R33 value = text 4k7 @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R34 field Value = 100R @ sch draw-57_cells_in_a_row.kicad_sch
+part R34 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R34 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R34 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R34 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R34 lib Device:R sheet / symbol Device:R
+part R34 unit 1 sheet / uuid d5710000-0000-4000-8000-000000000098 line 145 at 121.92,132.08 rot 0
+part R34 value = qty 100 ohm @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+part R35 field Value = 100k @ sch draw-57_cells_in_a_row.kicad_sch
+part R35 flag dnp = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R35 flag exclude_from_sim = no @ sch draw-57_cells_in_a_row.kicad_sch
+part R35 flag in_bom = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R35 flag on_board = yes @ sch draw-57_cells_in_a_row.kicad_sch
+part R35 lib Device:R sheet / symbol Device:R
+part R35 unit 1 sheet / uuid d5710000-0000-4000-8000-0000000000a7 line 155 at 157.48,132.08 rot 0
+part R35 value = text 100k @ sch draw-57_cells_in_a_row.kicad_sch note "from the Value field"
+pin C11 1 name "" unit 1 net /CH1_OUT
+pin C11 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin C11 2 name "" unit 1 net GND
+pin C11 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin C21 1 name "" unit 1 net /CH2_OUT
+pin C21 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin C21 2 name "" unit 1 net GND
+pin C21 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin C31 1 name "" unit 1 net /CH3_OUT
+pin C31 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin C31 2 name "" unit 1 net GND
+pin C31 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin Q11 1 name B unit 1 net /CH1_B
+pin Q11 1 type = input @ sch draw-57_cells_in_a_row.kicad_sch
+pin Q11 2 name E unit 1 net GND
+pin Q11 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin Q11 3 name C unit 1 net /CH1_C
+pin Q11 3 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin Q21 1 name B unit 1 net /CH2_B
+pin Q21 1 type = input @ sch draw-57_cells_in_a_row.kicad_sch
+pin Q21 2 name E unit 1 net GND
+pin Q21 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin Q21 3 name C unit 1 net /CH2_C
+pin Q21 3 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin Q31 1 name B unit 1 net /CH3_B
+pin Q31 1 type = input @ sch draw-57_cells_in_a_row.kicad_sch
+pin Q31 2 name E unit 1 net GND
+pin Q31 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin Q31 3 name C unit 1 net /CH3_C
+pin Q31 3 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R11 1 name "" unit 1 net /CH1_IN
+pin R11 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R11 2 name "" unit 1 net /CH1_B
+pin R11 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R12 1 name "" unit 1 net /CH1_B
+pin R12 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R12 2 name "" unit 1 net GND
+pin R12 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R13 1 name "" unit 1 net +3V3
+pin R13 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R13 2 name "" unit 1 net /CH1_C
+pin R13 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R14 1 name "" unit 1 net /CH1_C
+pin R14 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R14 2 name "" unit 1 net /CH1_OUT
+pin R14 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R15 1 name "" unit 1 net /CH1_OUT
+pin R15 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R15 2 name "" unit 1 net GND
+pin R15 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R21 1 name "" unit 1 net /CH2_IN
+pin R21 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R21 2 name "" unit 1 net /CH2_B
+pin R21 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R22 1 name "" unit 1 net /CH2_B
+pin R22 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R22 2 name "" unit 1 net GND
+pin R22 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R23 1 name "" unit 1 net +3V3
+pin R23 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R23 2 name "" unit 1 net /CH2_C
+pin R23 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R24 1 name "" unit 1 net /CH2_C
+pin R24 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R24 2 name "" unit 1 net /CH2_OUT
+pin R24 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R25 1 name "" unit 1 net /CH2_OUT
+pin R25 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R25 2 name "" unit 1 net GND
+pin R25 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R31 1 name "" unit 1 net /CH3_IN
+pin R31 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R31 2 name "" unit 1 net /CH3_B
+pin R31 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R32 1 name "" unit 1 net /CH3_B
+pin R32 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R32 2 name "" unit 1 net GND
+pin R32 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R33 1 name "" unit 1 net +3V3
+pin R33 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R33 2 name "" unit 1 net /CH3_C
+pin R33 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R34 1 name "" unit 1 net /CH3_C
+pin R34 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R34 2 name "" unit 1 net /CH3_OUT
+pin R34 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R35 1 name "" unit 1 net /CH3_OUT
+pin R35 1 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+pin R35 2 name "" unit 1 net GND
+pin R35 2 type = passive @ sch draw-57_cells_in_a_row.kicad_sch
+sheet / name "" file draw-57_cells_in_a_row.kicad_sch uuid /
+source file draw-57_cells_in_a_row.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D description Diode
+symbol Device:D field Description Diode
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash a2cd49c810dae14f
+symbol Device:D pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D units 1
+symbol Device:Q_NPN_BEC description "NPN transistor, base/emitter/collector"
+symbol Device:Q_NPN_BEC field Description "NPN transistor, base/emitter/collector"
+symbol Device:Q_NPN_BEC field Reference Q
+symbol Device:Q_NPN_BEC field Value Q_NPN_BEC
+symbol Device:Q_NPN_BEC hash 8ab1e9b950cd84c6
+symbol Device:Q_NPN_BEC pin 1 unit 1 body 1 name B type input style line
+symbol Device:Q_NPN_BEC pin 2 unit 1 body 1 name E type passive style line
+symbol Device:Q_NPN_BEC pin 3 unit 1 body 1 name C type passive style line
+symbol Device:Q_NPN_BEC units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 2a23d9851bf58643
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 4adb5df2ff58b301
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

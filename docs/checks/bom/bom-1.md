@@ -67,6 +67,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: pick one value where the circuit allows (pull-ups, LED resistors, series terminations, bulk decoupling); leave dividers and filters alone
 ```
 
-BOM-1 also fires on the test schematics of other checks: `ana-16_gain_resistor_range`, `bom-10_values`, `bom-4_placement`, `bom-4_resistor_arrays`, `conn-13_mirrored_mezzanine`, `dbg-16_heartbeat_led`, `draw-48_block_notes`, `drv-12_base_resistor`, `drv-7_half_bridge_snubber`, `i2c-10_non_equal_pull_ups`, `i2c-1_pull_ups_on_linked_board`, `i2c-4_pull_up_to_signal`, `i2c-7_segments`, `io-16_pull_up_and_down`, `io-8_series_pull`, `mem-8_ddr_zq`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `rail-19_unfiltered_analog_supply`, `rate-2_resistor_power`, `seq-5_bleeder`, `short-5_fixture_short`.
+BOM-1 also fires on the test schematics of other checks: `ana-16_gain_resistor_range`, `bom-10_values`, `bom-4_placement`, `bom-4_resistor_arrays`, `conn-13_mirrored_mezzanine`, `dbg-16_heartbeat_led`, `draw-48_block_notes`, `draw-57_cells_in_a_row`, `draw-57_repeated_circuit`, `drv-12_base_resistor`, `drv-7_half_bridge_snubber`, `i2c-10_non_equal_pull_ups`, `i2c-1_pull_ups_on_linked_board`, `i2c-4_pull_up_to_signal`, `i2c-7_segments`, `io-16_pull_up_and_down`, `io-8_series_pull`, `mem-8_ddr_zq`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `rail-19_unfiltered_analog_supply`, `rate-2_resistor_power`, `seq-5_bleeder`, `short-5_fixture_short`.
 
 <!-- berc:generated-end -->
