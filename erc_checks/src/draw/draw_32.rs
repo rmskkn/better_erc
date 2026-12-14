@@ -1,5 +1,5 @@
 //! `DRAW-32` Free-standing text, or a note that is of no kind (TODO, Information, Caution, Debug, Critical, Layout,
-//! Cost, Ref) by its box's stroke colour or its text's prefix
+//! Cost, Ref, Spec) by its box's stroke colour or its text's prefix
 
 use super::block::is_cost;
 use super::draw_50::note_id;
@@ -62,6 +62,10 @@ const REF: Param = colour(
     "drawing.note.colour.ref",
     "stroke colour of a Ref note box (a pointer to notes elsewhere); unset: a legend box's, else rgb(230, 0, 160)",
 );
+const SPEC: Param = colour(
+    "drawing.note.colour.spec",
+    "stroke colour of a Spec note box (a section's design values); unset: a legend box's, else rgb(56, 142, 60)",
+);
 
 static META: CheckMeta = CheckMeta {
     id: "DRAW-32",
@@ -83,6 +87,7 @@ static META: CheckMeta = CheckMeta {
         LAYOUT,
         COST,
         REF,
+        SPEC,
     ],
 };
 
@@ -100,7 +105,7 @@ struct Kind {
 }
 
 /// The note kinds
-const KINDS: [Kind; 8] = [
+const KINDS: [Kind; 9] = [
     Kind {
         name: "TODO",
         alias: None,
@@ -158,9 +163,16 @@ const KINDS: [Kind; 8] = [
         default: Some((230, 0, 160)),
         earlier: &[],
     },
+    Kind {
+        name: "Spec",
+        alias: None,
+        setting: SPEC,
+        default: Some((56, 142, 60)),
+        earlier: &[],
+    },
 ];
 
-/// The index of the Information kind in [`KINDS`]: a parameter box is drawn solid in its colour, a note dashed
+/// The index of the Information kind in [`KINDS`]: a solid box in its colour is the old parameter box, now a Spec
 const INFORMATION_KIND: usize = 1;
 
 /// The index of the Cost kind in [`KINDS`]
@@ -337,7 +349,10 @@ fn note_box(
     let near =
         |k: &[(u8, u8, u8)]| stroke.is_some_and(|c| k.iter().any(|k| near_colour(c, *k, slack)));
     if b.stroke.style == "solid" && near(&colours[INFORMATION_KIND]) {
-        return None;
+        return Some(format!(
+            "{} is a parameter box in the old style, solid in the Information colour: make it a Spec note",
+            item.name
+        ));
     }
     let by_colour: Vec<usize> = (0..KINDS.len()).filter(|i| near(&colours[*i])).collect();
     let heading = || {
@@ -551,15 +566,16 @@ pub(super) mod tests {
     }
 
     #[test]
-    fn information_is_dark_grey_and_parameter_boxes_share_it() {
+    fn information_is_dark_grey_and_a_solid_grey_box_is_an_old_parameter_box() {
         let solid = text_box(2, "R1 = 10k", (110, 110, 110)).replace("(type dash)", "(type solid)");
         let items = [
             text_box(1, "How the divider was found", (110, 110, 110)),
             solid,
+            text_box(3, "Vout = 3.3 V", (56, 142, 60)),
         ];
         assert_eq!(
             fingerprints_of(&Draw32, &sheet(&items)),
-            Vec::<String>::new()
+            ["DRAW-32:item text box \"R1 = 10k\"|sheet /"]
         );
         let earlier = sheet(&[text_box(1, "Earlier grey", (72, 72, 72))]);
         assert_eq!(
@@ -588,7 +604,7 @@ pub(super) mod tests {
         assert_eq!(
             colour_note(&sources),
             "note colours (DRAW-32): Information from drawing.note.colour; TODO from the legend on /Notes/; \
-             Caution, Debug, Critical, Layout, Ref the drawing guide's defaults; Cost none (prefix only)"
+             Caution, Debug, Critical, Layout, Ref, Spec the drawing guide's defaults; Cost none (prefix only)"
         );
     }
 

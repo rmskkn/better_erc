@@ -38,7 +38,7 @@ impl Check for Draw44 {
         &META
     }
 
-    /// The boxes of each pair of sections, heading, parameter box, parts and labels; boxes that run into each other
+    /// The boxes of each pair of sections, heading, Spec note, parts and labels; boxes that run into each other
     /// have no gap at all
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let gap = nm(cx, &META, &SECTION_GAP);

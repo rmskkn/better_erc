@@ -36,7 +36,7 @@ A sheet's parts fall into groups by function: a filter, a regulator, a clamp. Dr
 
 1. Leave a clear gap between sections, at least `drawing.section_gap` (10 mm) and more than the gaps inside a section. The gap says where a section ends. ([DRAW-44](checks/draw/draw-44.md))
 2. Put a heading above each section's top-left corner that names the function: `DC-DC 3V3`, `Low-pass filter`, `Clamp bus`. ([DRAW-31](checks/draw/draw-31.md))
-3. When the section has numbers a reviewer checks first, such as an output voltage, a corner frequency or a trip current, list them in a small parameter box under the heading, one per line.
+3. When the section has numbers a reviewer checks first, such as an output voltage, a corner frequency or a trip current, list them in a small Spec note under the heading, one per line.
 4. Line sections up: sections side by side share their heading row, and sections stacked share their left edge. ([DRAW-45](checks/draw/draw-45.md))
 
 In this test schematic, `First` and `Second` sit too close together to read as two sections, while `Far off` is clearly apart:
@@ -46,7 +46,7 @@ In this test schematic, `First` and `Second` sit too close together to read as t
 ![Three sections, two of them closer than the section gap](assets/schematics/draw-44_section_gap-dark.svg#only-dark){ width="733" }
 </div>
 
-A heading is free text in the default font, 2.54 mm and bold, 2.54 mm above the section's top edge. The checks take any free text at heading size as a heading, bold or not. The parameter box is a KiCad text box with 1.27 mm normal text, a 0.1524 mm solid stroke in the Information grey and no fill, right under the heading. Group the heading and its box (KiCad 10 groups), so they move together.
+A heading is free text in the default font, 2.54 mm and bold, 2.54 mm above the section's top edge. The checks take any free text at heading size as a heading, bold or not. The Spec note is a note box like any other ([note box geometry](#note-box-geometry)), in the Spec green, right under the section heading. Put the section heading, the Spec heading and the box in one group (KiCad 10 groups), not a group inside a group, so they move together and the checks see the box as the section's.
 
 ## Lay out the flow
 
@@ -233,7 +233,7 @@ Nothing is smaller than 1.27 mm, the smallest size that survives an A3 printed o
 
 | Text | Size | Weight |
 |---|---|---|
-| fields, labels, pin names, note and parameter box bodies, table cells | 1.27 mm | normal |
+| fields, labels, pin names, note bodies, table cells | 1.27 mm | normal |
 | note box headings | 1.27 mm | bold |
 | section headings | 2.54 mm | bold |
 | group headings inside a section | 1.905 mm | bold |
@@ -266,7 +266,7 @@ An offset above zero but under `drawing.align.snap` (5.08 mm) is a near miss and
 
 Write down why a part is there and how its value was found: the divider formula with its result, the filter corner, why this TVS. A value without its calculation gets "fixed" in the next revision. ([DRAW-26](checks/draw/draw-26.md))
 
-Put the numbers of one section in its parameter box. Put reasoning that spans sections, open questions and instructions in a note box next to the section it is about, or in a column of boxes at the edge of the sheet when it concerns the whole sheet.
+Put the numbers of one section in its Spec note. Put reasoning that spans sections, open questions and instructions in a note box next to the section it is about, or in a column of boxes at the edge of the sheet when it concerns the whole sheet.
 
 ### Notes live in boxes by kind
 
@@ -282,10 +282,11 @@ Apart from section headings, no text stands loose on a sheet: every note has a k
 | Layout | placement and routing instructions for the layout | `rgb(21, 101, 192)` blue |
 | Cost | the price of a part, a block or a sheet | none: a prefix or a cost line |
 | Ref | a pointer to notes kept elsewhere: `See N4`, `See N12, N14` | `rgb(230, 0, 160)` magenta, dotted |
+| Spec | a section's design values, one per line: output voltage, gain, trip current | `rgb(56, 142, 60)` green |
 
 Loose text has no owner and no weight: a reviewer cannot tell a design reason from a forgotten TODO. A box by kind says at a glance what a text is and how much it matters, and the layout engineer reads the blue boxes and nothing else.
 
-A short note can carry its kind in a prefix instead of a box colour. The first word of its text, followed by a colon, names the kind: `TODO:`, `Information:` or `Info:`, `Caution:`, `Debug:`, `Critical:`, `Layout:`, `Cost:`, `Ref:`, in any case. A prefix works on free text, such as `Debug: J3 shorts the boot pin`, and on a box of any colour. Two kinds need no prefix at all: a cost line (`$0.19 @25 · $0.12 @1k`) is a Cost note, and a text that starts with `See` and note numbers (`See N4`) is a Ref note.
+A short note can carry its kind in a prefix instead of a box colour. The first word of its text, followed by a colon, names the kind: `TODO:`, `Information:` or `Info:`, `Caution:`, `Debug:`, `Critical:`, `Layout:`, `Cost:`, `Ref:`, `Spec:`, in any case. A prefix works on free text, such as `Debug: J3 shorts the boot pin`, and on a box of any colour. Two kinds need no prefix at all: a cost line (`$0.19 @25 · $0.12 @1k`) is a Cost note, and a text that starts with `See` and note numbers (`See N4`) is a Ref note.
 
 In this test schematic, `A loose remark` and the two text lines below it are free text, and `No kind at all` is a box of no kind's colour:
 

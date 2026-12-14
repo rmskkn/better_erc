@@ -1,4 +1,4 @@
-//! The sections of a sheet: each heading with its parameter box and the parts nearest below and right of it
+//! The sections of a sheet: each heading with its Spec note and the parts nearest below and right of it
 
 use super::{HEADING_SIZE, SECTION_REACH, nm};
 use crate::Ctx;
@@ -15,7 +15,7 @@ pub(super) struct Section<'s> {
     pub heading: &'s Item,
     /// Parts, power symbols and labels, wires left out: they run between sections
     pub items: Vec<&'s Item>,
-    /// The box around the heading, its parameter box and the items
+    /// The box around the heading, its Spec note and the items
     pub rect: Rect,
 }
 

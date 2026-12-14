@@ -11,6 +11,14 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- DRAW-32: a Spec note kind for a section's design values, green `rgb(56, 142, 60)` by default (`drawing.note.colour.spec`).
+
+### Changed
+
+- DRAW-32: the solid grey parameter box is replaced by a Spec note and is reported as the old style.
+
 ## [0.6.9] - 2026-12-12
 
 ### Added

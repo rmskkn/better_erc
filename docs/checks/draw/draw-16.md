@@ -14,7 +14,7 @@
 
 **Why it matters.** A small drawing on a big sheet prints small; one under the title block loses parts in print.
 
-**How to check.** The fill is measured on the circuit alone: symbols, wires, labels, section headings and parameter boxes, without note boxes, tables and free text, which are often parked in a column and would make a cramped circuit look like a full sheet. The frame and title block test takes every item.
+**How to check.** The fill is measured on the circuit alone: symbols, wires, labels, section headings and Spec notes, without note boxes, tables and free text, which are often parked in a column and would make a cramped circuit look like a full sheet. The frame and title block test takes every item.
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->
