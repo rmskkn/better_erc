@@ -26,7 +26,7 @@ const PINS_MIN: Param = Param {
 static META: CheckMeta = CheckMeta {
     id: "DRAW-53",
     category: "DRAW",
-    severity: Severity::Suggestion,
+    severity: Severity::Warning,
     tier: Tier::Mid,
     scope: Scope::Board,
     needs: &[Need::Geometry, Need::PartClasses],

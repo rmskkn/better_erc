@@ -17,6 +17,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ### Changed
 
+- DRAW-52 and DRAW-53 are warnings: parts and sheets joined by labels alone are easy to miss as suggestions.
 - DRAW-32: the solid grey parameter box is replaced by a Spec note and is reported as the old style.
 
 ## [0.6.9] - 2026-12-12

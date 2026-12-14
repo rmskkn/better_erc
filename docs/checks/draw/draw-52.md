@@ -4,7 +4,7 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| suggestion | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-26 |
+| warning | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-26 |
 
 **Data it needs:** drawing geometry, part classes.
 
@@ -47,10 +47,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  suggestion DRAW-52 #mkf   C1 and R2 are wired only to each other and joined to the sheet by labels only (NET_B, NET_C)
+  warning    DRAW-52 #mkf   C1 and R2 are wired only to each other and joined to the sheet by labels only (NET_B, NET_C)
                             sheet /, part C1, part R2, item C1 body, item R2 body
                             fix: draw the part wired into the circuit it serves; keep labels for links between sections and sheets
-  suggestion DRAW-52 #g0t   R1 is joined to the sheet by labels only (NET_A, NET_B): no wire to another part
+  warning    DRAW-52 #g0t   R1 is joined to the sheet by labels only (NET_A, NET_B): no wire to another part
                             sheet /, part R1, item R1 body
                             fix: draw the part wired into the circuit it serves; keep labels for links between sections and sheets
 ```

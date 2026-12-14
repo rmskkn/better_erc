@@ -4,7 +4,7 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| suggestion | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-26 |
+| warning | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-26 |
 
 **Data it needs:** drawing geometry, part classes.
 
@@ -45,7 +45,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  suggestion DRAW-53 #pmk   24 of 24 joined pins (100%) reach their net by a label, not a wire: more than 40%
+  warning    DRAW-53 #pmk   24 of 24 joined pins (100%) reach their net by a label, not a wire: more than 40%
                             sheet /
                             fix: wire the parts of each function to each other; keep labels for links between sections and sheets
 ```

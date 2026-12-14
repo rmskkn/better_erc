@@ -29,7 +29,7 @@ const PINS_MAX: Param = Param {
 static META: CheckMeta = CheckMeta {
     id: "DRAW-52",
     category: "DRAW",
-    severity: Severity::Suggestion,
+    severity: Severity::Warning,
     tier: Tier::Mid,
     scope: Scope::Board,
     needs: &[Need::Geometry, Need::PartClasses],

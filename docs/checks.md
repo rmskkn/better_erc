@@ -783,8 +783,8 @@ Of the 642 checks in the catalogue, better_erc runs 186. By status: 176 done, 10
 - <a id="draw-49" class="berc-done"></a>⚠️ `DRAW-49` Placeholder left in a note, a text or a field (`x V .. y V`, `TBD`, `???`, an empty `Max current:`) ≈ BOM-5 · impl: easy (NET-26) · [📖](checks/draw/draw-49.md) <!-- 25 Nov 2026; B153B -->
 - <a id="draw-50" class="berc-done"></a>⚠️ `DRAW-50` Note reference (`See N12`) to a note the board's notes file does not have · impl: mid (NET-26, CFG-2) · [📖](checks/draw/draw-50.md) <!-- 25 Nov 2026; B153B -->
 - <a id="draw-51" class="berc-done"></a>ℹ️ `DRAW-51` Block name that contradicts its parts: a DC-DC or buck with a linear regulator and no inductor, an LDO with an inductor · impl: mid (NET-26) · [📖](checks/draw/draw-51.md) <!-- 25 Nov 2026; B153B -->
-- <a id="draw-52" class="berc-done"></a>💡 `DRAW-52` Label island: a part, or a few parts wired only to each other, joined to its sheet by labels alone · impl: mid (NET-26) · [📖](checks/draw/draw-52.md) <!-- 30 Nov 2026 -->
-- <a id="draw-53" class="berc-done"></a>💡 `DRAW-53` Sheet whose parts reach their nets by labels more than by wires · impl: mid (NET-26) · [📖](checks/draw/draw-53.md) <!-- 30 Nov 2026 -->
+- <a id="draw-52" class="berc-done"></a>⚠️ `DRAW-52` Label island: a part, or a few parts wired only to each other, joined to its sheet by labels alone · impl: mid (NET-26) · [📖](checks/draw/draw-52.md) <!-- 30 Nov 2026 -->
+- <a id="draw-53" class="berc-done"></a>⚠️ `DRAW-53` Sheet whose parts reach their nets by labels more than by wires · impl: mid (NET-26) · [📖](checks/draw/draw-53.md) <!-- 30 Nov 2026 -->
 - <a id="draw-54" class="berc-done"></a>💡 `DRAW-54` Part placed far from every other part of its signal nets · impl: mid (NET-5, NET-26) · [📖](checks/draw/draw-54.md) <!-- 30 Nov 2026 -->
 
 ### 📚 LIB - Library, symbols and footprints

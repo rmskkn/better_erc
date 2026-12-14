@@ -114,8 +114,8 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-49` Placeholder left in a note, a text or a field (`x V .. y V`, `TBD`, `???`, an empty `Max current:`) ≈ BOM-5](draw-49.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-50` Note reference (`See N12`) to a note the board's notes file does not have](draw-50.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-51` Block name that contradicts its parts: a DC-DC or buck with a linear regulator and no inductor, an LDO with an inductor](draw-51.md) | info | <span class="berc-dot berc-done">●</span> done |
-| [`DRAW-52` Label island: a part, or a few parts wired only to each other, joined to its sheet by labels alone](draw-52.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DRAW-53` Sheet whose parts reach their nets by labels more than by wires](draw-53.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-52` Label island: a part, or a few parts wired only to each other, joined to its sheet by labels alone](draw-52.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-53` Sheet whose parts reach their nets by labels more than by wires](draw-53.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-54` Part placed far from every other part of its signal nets](draw-54.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->
