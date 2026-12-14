@@ -134,8 +134,9 @@ fn straight(a: Pt, b: Pt, c: Pt) -> bool {
         || (a.y == b.y && b.y == c.y && same(b.x - a.x, c.x - b.x))
 }
 
-/// The cheapest wire from the branch's pin to the rest of its tie, when it saves `min_saving` on the branch as drawn
-/// and the branch runs more than `detour_max` times its length
+/// The cheapest wire from the branch's pin to the rest of its tie, when it saves `min_saving` on the branch as drawn,
+/// the branch runs more than `detour_max` times its length, and it takes fewer bends or crossings and no more of
+/// either: a shorter wire alone is no fault
 pub(super) fn better(
     scene: &Scene,
     wiring: &Wiring,
@@ -173,5 +174,13 @@ pub(super) fn better(
     }
     let best = map.route(&wiring.weights, &from, &to, limit)?;
     let detour = drawn.length as f64 > detour_max * best.score.length as f64;
-    (detour && best.score.cost + min_saving <= drawn.cost).then_some(Better { drawn, best })
+    let simpler = fewer(&best.score, &drawn);
+    (detour && simpler && best.score.cost + min_saving <= drawn.cost)
+        .then_some(Better { drawn, best })
+}
+
+/// Whether `new` takes fewer bends or fewer crossings than `old`, and no more of either
+pub(super) fn fewer(new: &Score, old: &Score) -> bool {
+    let less = new.bends < old.bends || new.crossings < old.crossings;
+    less && new.bends <= old.bends && new.crossings <= old.crossings
 }

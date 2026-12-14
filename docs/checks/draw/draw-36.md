@@ -123,6 +123,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: put it on their line, or clearly apart
 ```
 
-DRAW-36 also fires on the test schematics of other checks: `draw-40_power_text_clash`, `draw-52_label_islands`.
+DRAW-36 also fires on the test schematics of other checks: `draw-40_power_text_clash`, `draw-52_label_islands`, `draw-56_whole_part`.
 
 <!-- berc:generated-end -->

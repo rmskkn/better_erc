@@ -44,6 +44,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a ground pin next to the signals; for a differential bus the transceiver's reference ground, or a documented reason why the other end provides it
 ```
 
-CONN-4 also fires on the test schematics of other checks: `ana-10_opamp_feedback`, `ana-11_unused_channels`, `ana-16_gain_resistor_range`, `ana-22_bias_divider_caps`, `dbg-7_internal_pull`, `draw-52_label_islands`, `drv-14_fan_connector`, `drv-7_half_bridge_snubber`, `io-16_high_rail_divider`, `name-11_negative_rail_names`, `short-12_pair_halves_tied`, `short-5_supply_pins_swapped`, `short-7_shorted_ios`, `test-8_pogo_needles`, `usb-20_dead_battery`.
+CONN-4 also fires on the test schematics of other checks: `ana-10_opamp_feedback`, `ana-11_unused_channels`, `ana-16_gain_resistor_range`, `ana-22_bias_divider_caps`, `dbg-7_internal_pull`, `draw-52_label_islands`, `draw-56_whole_part`, `drv-14_fan_connector`, `drv-7_half_bridge_snubber`, `io-16_high_rail_divider`, `name-11_negative_rail_names`, `short-12_pair_halves_tied`, `short-5_supply_pins_swapped`, `short-7_shorted_ios`, `test-8_pogo_needles`, `usb-20_dead_battery`.
 
 <!-- berc:generated-end -->

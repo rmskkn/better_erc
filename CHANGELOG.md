@@ -21,6 +21,13 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `DRAW-57`: the same circuit drawn twice by hand, with its differences, proposes one sheet placed twice (NET-5).
 - `berc arrange` proposes a placement that wires a sheet's blocks; DRAW-39 and DRAW-58 report what labels join instead (TOOL-22).
 - A drawn sheet's ties carry the sheet pins on them, so drawing checks see sheet symbols wired to parts (TOOL-22).
+- `DRAW-40`: a part with few nets whose wires take fewer bends or crossings turned, mirrored or moved.
+
+### Fixed
+
+- `DRAW-11`: a vertical label on the corner of its drop and a horizontal wire, written along a T.
+- `DRAW-56`: one move per part for all its nets; rails named by labels and capacitor pairs join too.
+- `DRAW-40`: a signal wire only where the route takes fewer bends or crossings; routes keep a step from bodies.
 
 ### Changed
 

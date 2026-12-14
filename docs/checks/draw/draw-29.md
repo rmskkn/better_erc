@@ -46,4 +46,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: move the parts apart: at least the pin lead (`drawing.pin_lead`) of wire between two pins
 ```
 
+DRAW-29 also fires on the test schematics of other checks: `draw-56_whole_part`.
+
 <!-- berc:generated-end -->

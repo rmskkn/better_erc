@@ -17,6 +17,10 @@ check = "DRAW-11"
 subjects = ["item label NET_B", "sheet /"]
 
 [[finding]]
+check = "DRAW-11"
+subjects = ["item label PORT", "sheet /"]
+
+[[finding]]
 check = "DRAW-32"
 subjects = ["item text \"DRAW-11: NET_A (a free e...\"", "sheet /"]
 
@@ -159,6 +163,10 @@ subjects = ["item R12.2 pin", "item power GND", "sheet /"]
 [[finding]]
 check = "DRAW-9"
 subjects = ["item R13.2 pin", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item R14.2 pin", "item power GND", "sheet /"]
 
 [[finding]]
 check = "DRAW-9"
@@ -329,10 +337,6 @@ check = "LEAK-1"
 subjects = ["net +3V3", "part R10", "part R9"]
 
 [[finding]]
-check = "NAME-5"
-subjects = ["part R13", "part R15"]
-
-[[finding]]
 check = "SHORT-2"
 subjects = ["net GND", "part R1", "part R2"]
 
@@ -367,3 +371,7 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net PORT", "pin R14.1"]

@@ -20,7 +20,9 @@ Rule: [routing is a weighed compromise](../../drawing-guide.md#routing-is-a-weig
 
 A power or ground symbol that shares a row or a column with another power symbol near it is lined up, as `DRAW-36` compares them: within `drawing.align.window`, or tied to the same side of a part, and never farther apart than `drawing.align.reach`. Wire that only brings a symbol onto that line is no detour, so a lined-up symbol stays where it is and only the wires to it are drawn again. For example, U401's GND pins run down to a GND on the row of C404's GND: no straight drop moves that symbol.
 
-A signal tie, one with no power or ground symbol, is read branch by branch. A branch is the wire from a part's pin up to the first point where anything else joins it: a junction, another pin, a sheet pin, a fork, or another wire's end, at a wire's end or inside it. A branch with a bend is scored the same way, with signal weights (`drawing.route.k_signal`), against the cheapest wire the router finds from that pin to the rest of the tie: any of its other wires or pins, keeping `drawing.clearance.*` from everything else and crossing other nets at their cost. It is a finding when that wire saves `drawing.route.min_saving` and the branch is more than `drawing.route.detour_max` times its length. For example, U605.9 (Vin-) on B201A's supply sheet runs left round to x 217.17 and back up to the VBUS wire at x 226.06: 38.1 mm and 2 bends, where 17.78 mm reaches the same wire. R609's sense wires stay quiet: their crossing comes from the pin order, and no shorter wire avoids it.
+A signal tie, one with no power or ground symbol, is read branch by branch. A branch is the wire from a part's pin up to the first point where anything else joins it: a junction, another pin, a sheet pin, a fork, or another wire's end, at a wire's end or inside it. A branch with a bend is scored the same way, with signal weights (`drawing.route.k_signal`), against the cheapest wire the router finds from that pin to the rest of the tie: any of its other wires or pins, keeping `drawing.clearance.*` from everything else and crossing other nets at their cost. It is a finding when that wire saves `drawing.route.min_saving`, the branch is more than `drawing.route.detour_max` times its length, and the wire takes fewer bends or fewer crossings than the branch and no more of either: a shorter wire alone is no fault. A routed wire keeps one grid step (`drawing.route.step`) from a part's body, or `drawing.clearance.part` where that is wider, and reaches the tip of a pin on its own net; in `DRAW-56` alike. For example, R713.2 on B153B's user expansion header sheet runs out and round to the SB_1 wire beside it, 20.32 mm and 1 bend, where a straight 5.08 mm wire reaches it. A wire that runs out to a straight trunk and would only hug the part at less than a step stays quiet.
+
+A part with at most `nets_max` nets, each its own and wired at its pin, is weighed as a whole. Its wires to the pins and ports near it (a part whose body stands within 25.4 mm of its own, at most 76.2 mm along the wires, a net reaching at most four pieces) are drawn again by the router: with the part where it stands, and at each place up to 16 grid steps each way, turned a quarter at a time and mirrored, nearest estimate first, keeping the clearance margins. What stays (the far end of a net, a wire past what is near) is joined as drawn, a route starting on the wires drawn so far or a piece already joined. It is a finding when the best place saves `place_saving` on the route cost of all the part's wires as drawn and takes fewer bends or crossings and no more of either; a move must also cost less than drawing the wires again where the part stands. Parts on one net weigh the same wires, so the one that saves most speaks for them, and a redraw in place on a tie already reported is left out. For example, R613 on B201A's supply sheet: its wires to U605 pins 8, 9 and 10 take 4 bends, 1 crossing and 104.14 mm; moved to x 220.98 y 205.74 they take 3 bends, 1 crossing and 80.01 mm. R609 stays quiet: with U603's pins in that order and R609 on the main line, no place tried takes fewer than its 4 bends and 1 crossing, and shorter wire alone is no fault.
 
 A power or ground stub, one pin wired to one symbol, may bend once right where the wire into its symbol starts. That bend often lifts the symbol clear of a pin name or a field, so it is not counted. For example, a wire that leaves U905.2 to the right and turns up into the `+VIO` symbol has no counted bend and is no finding. A shared rail wire (several parts joined on one power wire with one symbol, as on a clamp or LDO rail) is weighed against a straight drop per part like any other tie: both drawings are fine, the cheaper wins (Roman, 31 Oct 2026).
 
@@ -50,6 +52,8 @@ Set them in the project file under `[checks."DRAW-40"]`, or for one run with `--
 | `drawing.align.window` | 20.32 mm | neighbourhood within which items must align exactly |
 | `drawing.align.snap` | 5.08 mm | offsets below this (and above zero) are near misses |
 | `drawing.align.reach` | 0.5 | farthest apart two items may be and still be compared, as a share of the page's longer side |
+| `DRAW-40.nets_max` | 3 | most nets a part may have to be weighed put elsewhere with its wires drawn again |
+| `DRAW-40.place_saving` | 8 | cost a part put elsewhere must save on its wires as drawn to be worth a finding |
 
 ## Test schematics
 
@@ -66,6 +70,19 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   suggestion DRAW-40 #vyz   shared rail wire of +3V3_LDO at x 88.9 y 45.72 has 2 bends and 30.48 mm of wire; a +3V3_LDO of its own straight above each of R3.1 and R4.1 (at x 88.9 y 38.1, x 104.14 y 38.1), takes 0 bends and 15.24 mm
                             sheet /, item wire of +3V3_LDO (R3.1, R4.1)
                             fix: redraw the tie the cheaper way
+```
+
+### `draw-40_part_placement`
+
+<div class="berc-sheet" markdown>
+![The test schematic draw-40_part_placement](../../assets/schematics/draw-40_part_placement.svg#only-light){ width="1006" }
+![The test schematic draw-40_part_placement](../../assets/schematics/draw-40_part_placement-dark.svg#only-dark){ width="1006" }
+</div>
+
+```text
+  suggestion DRAW-40 #n5n   R5 at x 66.04 y 81.28 has 5 bends, no crossing and 38.1 mm of wire on its nets; turned 270° clockwise, moved to x 77.47 y 76.2, it takes 1 bend, no crossing and 12.7 mm
+                            sheet /, item R5 body
+                            fix: put R5 there and draw its wires again; that saves 18 on the route cost
 ```
 
 ### `draw-40_power_sideways`

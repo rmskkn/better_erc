@@ -10,7 +10,7 @@ use draw_check::{Map, Weights};
 use erc_analysis::scene::{Item, ItemKind, Scene};
 use erc_model::Pt;
 use erc_model::design::LabelKind;
-use erc_model::geometry::Rect;
+use erc_model::geometry::{Dir, Rect};
 use std::collections::{BTreeMap, BTreeSet};
 
 /// The grid a wire is routed on: KiCad's default of 50 mil
@@ -55,9 +55,10 @@ impl Wiring {
     }
 
     /// The map for a wire that joins `ties`, over `window` on the grid through `anchor`. What is on those ties is the
-    /// wire's own and left out, but for a port, which blocks with no margin. A symbol with a pin on them blocks with
-    /// its body's margin cut to its shortest such pin, so the wire may reach the pin's tip, its other pins with
-    /// theirs, and its texts with none. What `away` names is not drawn at all. Everything else blocks with its margin; other nets' wires
+    /// wire's own and left out, but for a port, which blocks with no margin. A body keeps one grid step of wire
+    /// (`drawing.route.step`) from it, or its margin where that is wider. A symbol with a pin on them blocks with
+    /// that cut to the nearest such pin's tip, so the wire may reach it, its other pins with their margin, and its
+    /// texts with none. What `away` names is not drawn at all. Everything else blocks with its margin; other nets' wires
     /// are crossed at a cost; their pins, labels and wire ends are never touched. `None` when the window is too
     /// large to search.
     pub fn map(
@@ -71,11 +72,12 @@ impl Wiring {
         let g = scene.geometry;
         let mut map = Map::new(GRID, anchor, window).ok()?;
         // A symbol with a pin on them keeps its body's margin as far as the pin's tip stays clear of it
+        let body = self.part.max(self.weights.step);
         let mut own: BTreeMap<usize, i64> = BTreeMap::new();
         for p in ties.iter().flat_map(|t| &scene.ties[*t].pins) {
-            let length = g.symbols[p.symbol].pins[p.pin].length.max(0);
-            let m = own.entry(p.symbol).or_insert(self.part);
-            *m = (*m).min(length);
+            let pin = &g.symbols[p.symbol].pins[p.pin];
+            let m = own.entry(p.symbol).or_insert(body);
+            *m = (*m).min(tip(scene, p.symbol, pin.at, pin.outward));
         }
         let mine = |t: Option<usize>| t.is_some_and(|t| ties.contains(&t));
         for item in &scene.items {
@@ -94,6 +96,7 @@ impl Wiring {
                 (Some(m), ItemKind::Body) => *m,
                 (Some(_), ItemKind::Pin) => self.part,
                 (Some(_), _) => 0,
+                (None, ItemKind::Body) => body,
                 (None, kind) => self.margin(kind),
             };
             map.block(item.rect.grown(margin));
@@ -104,7 +107,7 @@ impl Wiring {
             .flat_map(|t| scene.ties[*t].wires.iter().copied())
             .collect();
         for (i, w) in g.wires.iter().enumerate() {
-            if !skip.contains(&i) {
+            if !skip.contains(&i) && !away.gone.contains(&w.uuid) {
                 map.wire(w.segment());
             }
         }
@@ -129,8 +132,10 @@ impl Wiring {
                 }
             }
             if other {
-                for l in &tie.labels {
-                    map.point(g.labels[*l].at);
+                for l in tie.labels.iter().map(|l| &g.labels[*l]) {
+                    if !away.gone.contains(&l.uuid) {
+                        map.point(l.at);
+                    }
                 }
             }
         }
@@ -162,17 +167,39 @@ pub(super) fn of_symbol(k: ItemKind) -> bool {
     )
 }
 
-/// What a map leaves out as if it were not drawn: a part about to move, with the ties that move with it
+/// How far a pin's tip stands out of its symbol's body the way the pin points: its length where the body is not
+/// drawn, nothing where the body reaches past it
+fn tip(scene: &Scene, symbol: usize, at: Pt, out: Dir) -> i64 {
+    let bodies = scene
+        .items
+        .iter()
+        .filter(|i| i.owner == Some(symbol) && i.kind == ItemKind::Body);
+    let Some(r) = Rect::around(bodies.flat_map(|i| [i.rect.min, i.rect.max])) else {
+        return 0;
+    };
+    let d = match out {
+        Dir::Right => at.x - r.max.x,
+        Dir::Left => r.min.x - at.x,
+        Dir::Down => at.y - r.max.y,
+        Dir::Up => r.min.y - at.y,
+    };
+    d.max(0)
+}
+
+/// What a map leaves out as if it were not drawn: a part about to move, with the ties that move with it, and wires
+/// and labels drawn again elsewhere, by UUID
 #[derive(Default)]
 pub(super) struct Away<'g> {
     pub ties: &'g [usize],
     pub symbols: &'g [usize],
+    pub gone: &'g [String],
 }
 
 impl Away<'_> {
     /// Whether the item is left out
     pub fn has(&self, item: &Item) -> bool {
         item.tie.is_some_and(|t| self.ties.contains(&t))
+            || self.gone.contains(&item.uuid)
             || (of_symbol(item.kind) && item.owner.is_some_and(|o| self.symbols.contains(&o)))
     }
 }

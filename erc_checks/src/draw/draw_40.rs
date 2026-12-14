@@ -1,6 +1,7 @@
 //! `DRAW-40` Power or tie wiring much longer than it needs, with a cheaper drawing at hand
 
 use super::branch::{better, branches};
+use super::moving::{Limits, Placed, placements};
 use super::wiring::Wiring;
 use super::{
     ALIGN_REACH, ALIGN_SNAP, ALIGN_WINDOW, CLEARANCE_PART, CLEARANCE_POWER, CLEARANCE_TEXT,
@@ -13,7 +14,7 @@ use erc_analysis::power::{NameRole, read_name};
 use erc_analysis::scene::{Item, ItemKind, PinRef, Scene, Tie};
 use erc_model::Pt;
 use erc_model::geometry::{Dir, DrawnPin, DrawnSymbol, Rect};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 
 pub struct Draw40;
 
@@ -53,6 +54,20 @@ const K_SIGNAL: Param = weight(
     "bends and detours of a signal tie count this many times",
 );
 
+const NETS_MAX: Param = Param {
+    name: "nets_max",
+    default: 3.0,
+    unit: "",
+    doc: "most nets a part may have to be weighed put elsewhere with its wires drawn again",
+    choices: &[],
+};
+
+const PLACE_SAVING: Param = weight(
+    "place_saving",
+    8.0,
+    "cost a part put elsewhere must save on its wires as drawn to be worth a finding",
+);
+
 static META: CheckMeta = CheckMeta {
     id: "DRAW-40",
     category: "DRAW",
@@ -80,6 +95,8 @@ static META: CheckMeta = CheckMeta {
         ALIGN_WINDOW,
         ALIGN_SNAP,
         ALIGN_REACH,
+        NETS_MAX,
+        PLACE_SAVING,
     ],
 };
 
@@ -754,13 +771,20 @@ impl Check for Draw40 {
         let mut out = Vec::new();
         for scene in cx.scenes() {
             let sheet = sheet_subject(cx, scene);
+            // The ties already reported: a part's wires drawn again where it stands say nothing new on them
+            let mut said: BTreeSet<usize> = BTreeSet::new();
             for t in 0..scene.ties.len() {
                 let Some(j) = judge(scene, &w, t, cx.units()) else {
                     if is_signal(scene, t) {
-                        out.extend(signal_branches(cx, scene, &wiring, &w, t));
+                        let found = signal_branches(cx, scene, &wiring, &w, t);
+                        if !found.is_empty() {
+                            said.insert(t);
+                        }
+                        out.extend(found);
                     }
                     continue;
                 };
+                said.insert(t);
                 let wire = scene.ties[t].wires[0];
                 let item = scene
                     .items
@@ -787,9 +811,74 @@ impl Check for Draw40 {
                         .build(),
                 );
             }
+            let limits = Limits {
+                nets_max: cx.param(&META, NETS_MAX.name) as usize,
+                saving: cx.param(&META, PLACE_SAVING.name),
+            };
+            for p in placements(scene, &wiring, &limits) {
+                if p.pose.stays() && p.ties.iter().any(|t| said.contains(t)) {
+                    continue;
+                }
+                out.extend(placed(cx, scene, &p));
+            }
         }
         out
     }
+}
+
+/// A part put elsewhere, in words: "R1 at x 50.8 y 45.72 has 4 bends, 1 crossing and 66.04 mm of wire on its nets;
+/// turned 90° clockwise and moved to x 55.88 y 50.8, it takes 2 bends, 1 crossing and 50.8 mm"
+fn placed(cx: &Ctx, scene: &Scene, p: &Placed) -> Option<Finding> {
+    let units = cx.units();
+    let s = &scene.geometry.symbols[p.symbol];
+    let body = scene
+        .items
+        .iter()
+        .find(|i| i.owner == Some(p.symbol) && i.kind == ItemKind::Body)?;
+    let sheet = sheet_subject(cx, scene);
+    let mut how: Vec<String> = Vec::new();
+    if p.pose.mirror {
+        how.push("mirrored left to right".to_owned());
+    }
+    if p.pose.k > 0 {
+        how.push(format!("turned {}° clockwise", 90 * p.pose.k as i32));
+    }
+    let to = p.pose.pt(s.at);
+    let stays = p.pose.stays();
+    if stays {
+        how.push("drawn again where it stands".to_owned());
+    } else if to != s.at {
+        how.push(format!("moved to {}", units.xy(to.x, to.y)));
+    }
+    let fix = if stays {
+        format!("draw the wires of {} again", s.reference)
+    } else {
+        format!("put {} there and draw its wires again", s.reference)
+    };
+    let (d, b) = (&p.drawn, &p.best);
+    Some(
+        cx.finding(&META)
+            .subject(sheet)
+            .scene_item(sheet, body)
+            .location(location(scene, body, s.at))
+            .message(format!(
+                "{} at {} has {}, {} and {} of wire on its nets; {}, it takes {}, {} and {}",
+                s.reference,
+                units.xy(s.at.x, s.at.y),
+                bends_text(d.bends),
+                crossings_text(d.crossings),
+                units.len(d.length),
+                how.join(", "),
+                bends_text(b.bends),
+                crossings_text(b.crossings),
+                units.len(b.length),
+            ))
+            .fix(format!(
+                "{fix}; that saves {:.0} on the route cost",
+                d.cost - b.cost
+            ))
+            .build(),
+    )
 }
 
 /// The drawn tie and the redraw, in words: "wire of GND at x 50.8 y 45.72 has 3 bends and 25.4 mm of wire; moving

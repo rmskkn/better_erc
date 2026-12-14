@@ -18,7 +18,7 @@
 
 **Example.** On B201A, `DUT_RST` sits on top of the drop at x 187.96 y 223.52 written down beside its wire; a stub of 10.16 mm to the right clears Q1501, and the label goes on it written across. `VBUS_A_S`, a hierarchical label on the top end of a short drop, fits written right from the same point.
 
-**How to check.** For each label written up or down, not on a bus and not in the middle of a vertical wire: try it written to the right, then to the left. A local label lies on a wire at least as long as its text and `drawing.label.stub_extra` (the rule of `DRAW-28`): the horizontal wire already there, else a new stub from the vertical wire's free end, where no other wire, pin or junction meets it. A global or hierarchical label's flag starts at the anchor. The text or flag keeps the clearance margins of `DRAW-34` from everything drawn, but its own net's wire where it lies on it; the stub touches no other wire or pin. Labels are placed top to bottom, left to right, each clear of those placed before it.
+**How to check.** For each label written up or down, not on a bus and not in the middle of a vertical wire: try it written to the right, then to the left. A local label lies on a wire at least as long as its text and `drawing.label.stub_extra` (the rule of `DRAW-28`): the horizontal wire already there, else a new stub from the vertical wire's free end, where no other wire, pin or junction meets it, or out of the corner the label sits on, away from the horizontal wire there (a T): `BLEED` on B201A sits on the corner of its drop and the short wire to its port, and fits on a stub out the other way. A global or hierarchical label's flag starts at the anchor. The text or flag keeps the clearance margins of `DRAW-34` from everything drawn, but its own net's wire where it lies on it; the stub touches no other wire or pin. Labels are placed top to bottom, left to right, each clear of those placed before it.
 
 **Fix.** Turn the label to 0° or 180° and draw the stub the finding names.
 
@@ -45,8 +45,8 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 ### `draw-11_vertical_label`
 
 <div class="berc-sheet" markdown>
-![The test schematic draw-11_vertical_label](../../assets/schematics/draw-11_vertical_label.svg#only-light){ width="1422" }
-![The test schematic draw-11_vertical_label](../../assets/schematics/draw-11_vertical_label-dark.svg#only-dark){ width="1422" }
+![The test schematic draw-11_vertical_label](../../assets/schematics/draw-11_vertical_label.svg#only-light){ width="1649" }
+![The test schematic draw-11_vertical_label](../../assets/schematics/draw-11_vertical_label-dark.svg#only-dark){ width="1649" }
 </div>
 
 ```text
@@ -56,6 +56,9 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   suggestion DRAW-11 #5ev   label NET_B at x 60.96 y 101.6 is written up, where it fits written right from x 60.96 y 101.6
                             sheet /, item label NET_B
                             fix: write the label horizontally there
+  suggestion DRAW-11 #zgb   label PORT at x 195.58 y 99.06 is written up, where it fits written right along a stub of 6.35 mm from x 195.58 y 99.06
+                            sheet /, item label PORT
+                            fix: write the label horizontally there, on the stub
 ```
 
 DRAW-11 also fires on the test schematics of other checks: `draw-36_unrealisable`, `draw-57_cells_in_a_row`, `draw-57_repeated_circuit`.

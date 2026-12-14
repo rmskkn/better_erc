@@ -44,6 +44,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: connect the net to its rail (a label, a ferrite or a 0 Ω as intended)
 ```
 
-DEC-10 also fires on the test schematics of other checks: `conn-10_few_grounds`, `conn-4_no_ground`, `conn-8_micro_hdmi_pinout`, `hs-15_mipi_lane_parts`, `hs-7_usb_dp_dm_swapped`, `hs-9_choke_on_lanes`, `mem-10_ddr_reset_cke`, `rail-5_unsourced_rail`, `ser-14_can_split_termination`.
+DEC-10 also fires on the test schematics of other checks: `conn-10_few_grounds`, `conn-4_no_ground`, `conn-8_micro_hdmi_pinout`, `draw-56_whole_part`, `hs-15_mipi_lane_parts`, `hs-7_usb_dp_dm_swapped`, `hs-9_choke_on_lanes`, `mem-10_ddr_reset_cke`, `rail-5_unsourced_rail`, `ser-14_can_split_termination`.
 
 <!-- berc:generated-end -->

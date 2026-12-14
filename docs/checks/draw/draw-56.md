@@ -18,13 +18,13 @@
 
 **Example.** `R615` drawn beside `Q601` with a `BLEED` label on each: a 3.81 mm wire joins them and both labels go.
 
-**How to check.** On each sheet, the groups and limits of `DRAW-52` (at most `DRAW-52.parts_max` parts of at most `DRAW-52.pins_max` drawn pins). For each net of such a group joined to other pieces of the net on the sheet by a label, and to no more than `places_max` places (a hierarchical label counts as a place):
+**How to check.** On each sheet, the groups and limits of `DRAW-52` (at most `DRAW-52.parts_max` parts of at most `DRAW-52.pins_max` drawn pins). For each net of such a group joined to other pieces of the net on the sheet by a label, and to no more than `places_max` places (a hierarchical label counts as a place; a rail named by a label, such as `VCC` or `USB_VBUS`, is a net like any other, ground is not):
 
-- The router of `draw_check` looks for an orthogonal wire from the group's pin or wire to the other piece, as drawn. Bodies and texts keep their clearance margins, another net's wire is crossed only straight and at a cost, and the cost is scored with the `drawing.route` weights of `DRAW-40`. A route under `cost_max` is the fix.
-- Without one, the group moves: its pin is tried at places around each pin and label of the other piece, in each quarter turn, nearest first. The first places that keep every margin are routed with the group at its new place, and the cheapest wire is the fix.
-- Without a place that fits, the finding names the pins to make room beside.
+- The router of `draw_check` looks for an orthogonal wire from the group's pin or wire to the other piece, as drawn. Bodies and texts keep their clearance margins, another net's wire is crossed only straight and at a cost, and the cost is scored with the `drawing.route` weights of `DRAW-40`. Where every net of the group has a route under `cost_max`, those wires are the fix.
+- Without one for each, the group is judged as a whole and moves once: where one part holds a piece of every net, the nearest such part is the partner of all of them, as a protection diode moves to its connector for both data lines, not to the connector for one and the IC for the other. The group's pins are tried at places around each pin and label of the partner, in each quarter turn, nearest first. The first places that keep every margin are routed with the group at its new place, a wire for each net, and the cheapest set is the fix.
+- Without a place that fits, the nets that route keep their wires and the finding names the pins to make room beside for the rest.
 
-A capacitor alone between a rail and ground is joined to the rail's supply pins the same way: always when the rail has at most `caps_max` such capacitors on the sheet, else only where a wire is free as drawn. A net that reaches more places is a bus or a shared line, and a label by right. Where it fires, `DRAW-52` and `DRAW-54` do not repeat the same parts.
+Capacitors between a rail and ground, alone or side by side across the same two, are joined to the rail's supply pin the same way. They serve the part whose body stands nearest theirs, the next nearest where that one has no room: always when the rail has at most `caps_max` such capacitors on the sheet, else only where a wire is free as drawn. A net that reaches more places is a bus or a shared line, and a label by right. Where it fires, `DRAW-52` and `DRAW-54` do not repeat the same parts.
 
 **Fix.** Wire the part to the other piece along the given path, or move it where the finding says and wire it there; then drop the local labels the wire replaces. A hierarchical or global label stays: it is the sheet's port.
 
@@ -53,6 +53,32 @@ Set them in the project file under `[checks."DRAW-56"]`, or for one run with `--
 ## Test schematics
 
 Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only DRAW-56` reports on it.
+
+### `draw-56_whole_part`
+
+<div class="berc-sheet" markdown>
+![The test schematic draw-56_whole_part](../../assets/schematics/draw-56_whole_part.svg#only-light){ width="1900" }
+![The test schematic draw-56_whole_part](../../assets/schematics/draw-56_whole_part-dark.svg#only-dark){ width="1900" }
+</div>
+
+```text
+  warning    DRAW-56 #y3q   C1 joins other parts of its net on this sheet by name, where a wire would do: VCC to U1
+                            sheet /, part C1, item C1 body
+                            related: net /VCC, part U1
+                            fix: wire VCC to the wire of U1 at x 76.2 y 50.8 along x 81.28 y 67.31, x 81.28 y 50.8, x 76.2 y 50.8 (21.59 mm, 1 bend); then drop the labels the wires replace
+  warning    DRAW-56 #hs8   C2 and C3 join other parts of their net on this sheet by name, where a wire would do: +12V to U2
+                            sheet /, part C2, part C3, item C2 body, item C3 body
+                            related: net +12V, part U2
+                            fix: wire +12V to U2.3 along x 172.72 y 77.47, x 172.72 y 50.8, x 190.5 y 50.8 (44.45 mm, 1 bend); then drop the labels the wires replace
+  warning    DRAW-56 #ct3   R3 and R4 join other parts of their nets on this sheet by name, where a wire would do: VBUS to J1; VBUS_S to U4 (also DRAW-52)
+                            sheet /, part R3, part R4, item R3 body, item R4 body
+                            related: net /VBUS, net /VBUS_S, part J1, part U4
+                            fix: wire VBUS to the wire of J1 at x 93.98 y 147.32 along x 76.2 y 142.24, x 93.98 y 142.24, x 93.98 y 147.32 (22.86 mm, 1 bend); wire VBUS_S to the wire of U4 at x 88.9 y 170.18 along x 76.2 y 152.4, x 88.9 y 152.4, x 88.9 y 170.18 (30.48 mm, 1 bend); then drop the labels the wires replace
+  warning    DRAW-56 #1mq   R5 joins other parts of its nets on this sheet by name, where a wire would do: D_P to J2; D_N to J2 (also DRAW-52)
+                            sheet /, part R5, item R5 body
+                            related: net /D_N, net /D_P, part J2
+                            fix: move R5 to x 231.14 y 152.4 at 270°, pin 1 on the end of the wire of J2 at x 236.22 y 152.4; wire D_N to the wire of J2 at x 236.22 y 154.94 along x 226.06 y 152.4, x 224.79 y 152.4, x 224.79 y 154.94, x 236.22 y 154.94 (15.24 mm, 2 bends); then drop the labels the wires replace
+```
 
 ### `draw-56_wire_would_do`
 
