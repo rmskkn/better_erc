@@ -65,9 +65,30 @@ check-baseline:
 netlists:
     cargo run -p generate_netlists
 
+# Codex reads ~/.agents/skills; Claude Code and Hermes get links there, only where they are installed. A real folder
+# of a skill's name is left alone.
+
+# Link the agent skills of .agents/skills into the global skill folders: ~/.agents, ~/.claude, ~/.hermes
+skills:
+    #!/usr/bin/env bash
+    set -eu
+    mkdir -p ~/.agents/skills
+    for skill in {{justfile_directory()}}/.agents/skills/*/; do
+        name=$(basename "$skill")
+        for dir in ~/.agents/skills ~/.claude/skills "${HERMES_HOME:-$HOME/.hermes}/skills"; do
+            [ -d "$(dirname "$dir")" ] || continue
+            target=$HOME/.agents/skills/$name
+            [ "$dir" = ~/.agents/skills ] && target=${skill%/}
+            link=$dir/$name
+            if [ -e "$link" ] && [ ! -L "$link" ]; then echo "$link is a real folder, not linked"; continue; fi
+            mkdir -p "$dir"
+            ln -sfn "$target" "$link"
+        done
+    done
+
 # Build the better_erc app and the berc command line tool and install them on this PC through binkeep (the sets of
-# deploy/binkeep.toml), the app with its launcher entry and icon
-install:
+# deploy/binkeep.toml), the app with its launcher entry and icon, and link the agent skills
+install: skills
     cargo build --profile deploy --locked -p better_erc_app -p berc --features berc/mx3
     # The build has the mx3 part source.
     install -Dm644 better_erc_app/deploy/better_erc.desktop target/deploy/deploy/better_erc.desktop
