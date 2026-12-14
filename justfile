@@ -150,6 +150,7 @@ kicad-fixtures:
     {{ kicad }}:9.0 kicad-cli sch export netlist -o alias.kicad9.net alias.kicad_sch
     {{ kicad }}:10.0 kicad-cli sch export netlist -o alias.kicad10.net alias.kicad_sch
     {{ kicad }}:10.0 kicad-cli sch export netlist -o alias_pro.kicad10.net alias_pro.kicad_sch
+    {{ kicad }}:10.0 kicad-cli sch export netlist -o bus_pass.kicad10.net bus_pass.kicad_sch
 
 # The book's check pages (docs/checks/<category>/) and the checks' nav in zensical.toml (pictures: just netlists), from the catalogue, the checks' metadata and a run of every test schematic (erc_book)
 book:

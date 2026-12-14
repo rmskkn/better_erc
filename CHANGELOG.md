@@ -15,6 +15,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 - A part's field naming a field of its sheet symbol (`${RS}`) reads that field's text, per copy of the sheet.
 
+### Fixed
+
+- KiCad import: a bus member that passes through a sheet from bus to bus without a wire stays one net.
+
 ## [0.7.0] - 2026-12-14
 
 ### Added

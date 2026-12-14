@@ -55,6 +55,10 @@ const FIXTURES: &[Fixture] = &[
         versions: &[10],
     },
     Fixture {
+        root: "erc_kicad/tests/fixtures/bus_pass.kicad_sch",
+        versions: &[10],
+    },
+    Fixture {
         root: "erc_kicad/tests/fixtures/netlist/kicad_versions/fixture.kicad_sch",
         versions: &[8, 9, 10],
     },

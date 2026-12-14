@@ -404,6 +404,8 @@ pub fn build(inp: &Input) -> Connectivity {
         }
     }
 
+    join_passing_members(&sgs, insts, &groups, &mut hdsu, &mut name);
+
     // A weakly driven subgraph whose only driver is one pin is "unconnected-(...)"
     for (i, s) in sgs.iter().enumerate() {
         if s.absorbed_into.is_some() || s.strong || s.drivers.len() != 1 {
@@ -464,6 +466,81 @@ pub fn build(inp: &Input) -> Connectivity {
         }
     }
     out
+}
+
+/// Joins the nets of bus members that pass through a sheet from one bus to another by their name alone, with no
+/// wire of that name on the sheet: the members of all buses of an instance share its names, and a bus shares its
+/// members with the buses its sheet pins and hierarchical labels lead to.
+fn join_passing_members(
+    sgs: &[Subgraph],
+    insts: &[Inst],
+    groups: &BTreeMap<usize, Vec<usize>>,
+    hdsu: &mut Dsu,
+    name: &mut [Option<(String, NameKind)>],
+) {
+    // One node per bus member name of an instance
+    let mut nodes: HashMap<(usize, String), usize> = HashMap::new();
+    let mut links: Vec<(usize, usize)> = Vec::new();
+    for members in groups.values() {
+        let mut by_key: HashMap<String, usize> = HashMap::new();
+        for &m in members.iter().filter(|&&m| sgs[m].is_bus) {
+            for b in sgs[m].drivers.iter().filter_map(|d| d.bus.as_ref()) {
+                for (key, local) in b.member_keys().into_iter().zip(b.member_names()) {
+                    let next = nodes.len();
+                    let node = *nodes.entry((sgs[m].inst, local)).or_insert(next);
+                    links.push((*by_key.entry(key).or_insert(node), node));
+                }
+            }
+        }
+    }
+    let mut dsu = Dsu::new(nodes.len());
+    for (a, b) in links {
+        dsu.union(a, b);
+    }
+    // The hierarchical groups of the nets named like a member, by the member's joined node
+    let mut nets: BTreeMap<usize, Vec<usize>> = BTreeMap::new();
+    for (i, s) in sgs.iter().enumerate() {
+        if s.absorbed_into.is_some() || s.is_bus || !s.strong {
+            continue;
+        }
+        // A net with a global name keeps it
+        if s.driver
+            .is_some_and(|d| s.drivers[d].prio >= Priority::GlobalPowerPin)
+        {
+            continue;
+        }
+        for d in s.drivers.iter().filter(|d| d.prio >= Priority::HierLabel) {
+            if let Some(&node) = nodes.get(&(s.inst, d.name.clone())) {
+                nets.entry(dsu.find(node)).or_default().push(hdsu.find(i));
+            }
+        }
+    }
+    // The name on the shallowest sheet wins, as in a bus that reaches every net
+    let mut shallowest: HashMap<usize, (usize, String)> = HashMap::new();
+    for ((inst, local), &node) in &nodes {
+        let full = (
+            insts[*inst].depth,
+            format!("{}{}", insts[*inst].path, label_netname(local)),
+        );
+        shallowest
+            .entry(dsu.find(node))
+            .and_modify(|best| *best = full.clone().min(best.clone()))
+            .or_insert(full);
+    }
+    for (node, found) in nets {
+        let names: HashSet<&String> = found
+            .iter()
+            .filter_map(|&g| name[g].as_ref().map(|(n, _)| n))
+            .collect();
+        if names.len() < 2 {
+            continue;
+        }
+        for g in found {
+            for &x in &groups[&g] {
+                name[x] = Some((shallowest[&node].1.clone(), NameKind::Label));
+            }
+        }
+    }
 }
 
 /// Ordering of the best driver in a hierarchical group: global names first, then strong, priority, the
