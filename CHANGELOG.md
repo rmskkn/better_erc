@@ -23,6 +23,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - A drawn sheet's ties carry the sheet pins on them, so drawing checks see sheet symbols wired to parts (TOOL-22).
 - `DRAW-40`: a part with few nets whose wires take fewer bends or crossings turned, mirrored or moved.
 - `DRAW-40`: a part of up to `pins_max` pins moves with the power symbols and labels hanging on its other pins.
+- Agent skills in `.agents/skills` for running berc, drawing sheets, parts and footprints, board tools and developing better_erc; `AGENTS.md` and `.claude/skills` link to them, and `just skills` (run by `just install`) links them into `~/.agents`, `~/.claude` and `~/.hermes`.
 
 ### Changed
 
