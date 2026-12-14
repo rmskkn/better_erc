@@ -8,7 +8,7 @@ use crate::meta::CheckMeta;
 use crate::{Ctx, Finding};
 use draw_check::{overlap_area, shortfall, sweep};
 use erc_analysis::scene::{Item, ItemKind as K, Scene};
-use erc_model::geometry::Shape;
+use erc_model::geometry::{DrawnWire, Shape};
 use std::borrow::Cow;
 
 /// Whether a pair can never be a finding: two wires, two pins, two things of one symbol as the library drew them,
@@ -32,8 +32,9 @@ pub(super) fn exempt(scene: &Scene, a: &Item, b: &Item) -> bool {
         | (K::Label, K::Pin | K::Power)
         | (K::Pin | K::Power, K::Label) => joined,
         (K::Wire, K::Body) => on_part(scene, first, second) && !one_pin(scene, second),
-        (K::Wire, K::Sheet) => on_sheet_pin(scene, first, second),
+        (K::Wire | K::Bus, K::Sheet) => on_sheet_pin(scene, first, second),
         (K::Wire, K::Label) => joined && along(scene, first, second),
+        (K::Bus, K::Label) => names_bus(scene, first, second) && along(scene, first, second),
         _ => false,
     }
 }
@@ -58,9 +59,9 @@ fn on_sheet_pin(scene: &Scene, w: &Item, sheet: &Item) -> bool {
     let Some(s) = sheet.owner.and_then(|i| scene.geometry.sheets.get(i)) else {
         return false;
     };
-    let wires = &scene.geometry.wires;
+    let wires = scene.geometry.wires.iter();
     let Some(seg) = wires
-        .iter()
+        .chain(&scene.geometry.buses)
         .find(|g| g.uuid == w.uuid && g.bbox() == w.rect)
     else {
         return false;
@@ -83,6 +84,34 @@ fn tied(scene: &Scene, a: &Item, b: &Item) -> bool {
                 .is_some_and(|(tie, part)| scene.ties[tie].pins.iter().any(|p| p.symbol == part))
     };
     on(a, b) || on(b, a)
+}
+
+/// Whether the label names the bus the line `w` is a piece of: its anchor lies on a line joined to `w`
+fn names_bus(scene: &Scene, w: &Item, label: &Item) -> bool {
+    let labels = &scene.geometry.labels;
+    let Some(at) = labels.iter().find(|l| l.uuid == label.uuid).map(|l| l.at) else {
+        return false;
+    };
+    let (mut joined, mut rest): (Vec<&DrawnWire>, Vec<&DrawnWire>) = scene
+        .geometry
+        .buses
+        .iter()
+        .partition(|b| b.segment().contains(at));
+    let mut next = 0;
+    while let Some(&line) = joined.get(next) {
+        if line.uuid == w.uuid && line.bbox() == w.rect {
+            return true;
+        }
+        let touching = |b: &&DrawnWire| {
+            let (s, t) = (b.segment(), line.segment());
+            s.contains(line.a) || s.contains(line.b) || t.contains(b.a) || t.contains(b.b)
+        };
+        let (more, left) = rest.into_iter().partition(touching);
+        joined.extend::<Vec<_>>(more);
+        rest = left;
+        next += 1;
+    }
+    false
 }
 
 /// Whether the wire `w` runs the way the label's text does
@@ -272,7 +301,7 @@ pub(super) fn close_with<'s>(scene: &'s Scene, m: Margins) -> Vec<(&'s Item, &'s
 
 /// How far a pair that is not exempt falls short of its margins, when the boxes stay apart bare
 pub(super) fn close_hit(scene: &Scene, m: Margins, a: &Item, b: &Item) -> Option<i64> {
-    if own(a, b) || tied(scene, a, b) || one_unit(a, b) || own_net(a, b) {
+    if own(a, b) || tied(scene, a, b) || one_unit(a, b) || own_net(scene, a, b) {
         return None;
     }
     let (ma, mb) = m.between(a, b);
@@ -281,10 +310,14 @@ pub(super) fn close_hit(scene: &Scene, m: Margins, a: &Item, b: &Item) -> Option
     shortfall(&sa, &sb, (ma, mb))
 }
 
-/// A label beside a wire of its own net: it names that wire, closeness says nothing wrong
-fn own_net(a: &Item, b: &Item) -> bool {
-    let pair = |l: &Item, w: &Item| l.kind == K::Label && w.kind.is_wire();
-    (pair(a, b) || pair(b, a)) && a.tie.is_some() && a.tie == b.tie
+/// A label beside a wire or bus of its own net: it names that line, closeness says nothing wrong
+fn own_net(scene: &Scene, a: &Item, b: &Item) -> bool {
+    let names = |l: &Item, w: &Item| match (l.kind, w.kind) {
+        (K::Label, K::Wire) => l.tie.is_some() && l.tie == w.tie,
+        (K::Label, K::Bus) => names_bus(scene, w, l),
+        _ => false,
+    };
+    names(a, b) || names(b, a)
 }
 
 /// What of `a` keeps room from `b`: a text box only its text against what is not text, its border may run close
@@ -430,6 +463,35 @@ mod tests {
             fingerprints_of(&Draw9, &onto),
             ["DRAW-9:item TP1 body|item TP2 body|sheet /"]
         );
+    }
+
+    #[test]
+    fn a_bus_meets_its_own_label_and_sheet_pin() {
+        let bus = |x1: f64, y1: f64, x2: f64, y2: f64, n: u32| {
+            format!(
+                "(bus (pts (xy {x1} {y1}) (xy {x2} {y2})) (stroke (width 0) (type default)) \
+                 (uuid \"e9000000-0000-4000-8000-0000000003{n:02}\"))"
+            )
+        };
+        let label = |x: f64, y: f64| {
+            format!(
+                "(label \"{{SDA SCL}}\" (at {x} {y} 0) (effects (font (size 1.27 1.27)) (justify left bottom)) \
+                 (uuid \"e9000000-0000-4000-8000-000000000400\"))"
+            )
+        };
+        let child = "(sheet (at 81.28 45.72) (size 25.4 12.7) (stroke (width 0.1524) (type solid)) \
+             (fill (color 0 0 0 0)) (uuid \"e9000000-0000-4000-8000-000000000500\") \
+             (property \"Sheetname\" \"Child\" (at 81.28 45 0) (effects (font (size 1.27 1.27)) (justify left bottom))) \
+             (property \"Sheetfile\" \"child.kicad_sch\" (at 81.28 59 0) (effects (font (size 1.27 1.27)) (justify left top))) \
+             (pin \"{SDA SCL}\" bidirectional (at 81.28 50.8 180) (uuid \"e9000000-0000-4000-8000-000000000501\") \
+             (effects (font (size 1.27 1.27)) (justify left))))";
+        let line = bus(60.96, 50.8, 81.28, 50.8, 1) + &bus(60.96, 50.8, 60.96, 71.12, 2);
+        let drawn = sheet(&(line.clone() + &label(63.5, 50.8) + child));
+        assert_eq!(fingerprints_of(&Draw9, &drawn), Vec::<String>::new());
+        assert_eq!(sparse(&Draw34, &drawn), Vec::<String>::new());
+        // Another bus through the label's text
+        let crossed = sheet(&(line + &label(63.5, 50.8) + &bus(66.04, 43.18, 66.04, 49.8, 3)));
+        assert_eq!(fingerprints_of(&Draw9, &crossed).len(), 1);
     }
 
     #[test]
