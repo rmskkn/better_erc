@@ -900,3 +900,43 @@ fn always_hides_every_default() {
     );
     assert!(!hides(&in_the_way, "R4"), "{in_the_way:?}");
 }
+
+/// A root sheet with two copies of the sheet file `channel.kicad_sch`
+fn two_copies() -> String {
+    let copy = |n: u32, y: f64| {
+        format!(
+            "(sheet (at 50.8 {y}) (size 25.4 12.7) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) \
+             (uuid \"d0000000-0000-4000-8000-00000000000{n}\")\n\
+             (property \"Sheetname\" \"Channel {n}\" (at 50.8 {y} 0) (effects (font (size 1.27 1.27))))\n\
+             (property \"Sheetfile\" \"channel.kicad_sch\" (at 50.8 {y} 0) (effects (font (size 1.27 1.27))))\n\
+             (instances (project \"place\" (path \"/d0000000-0000-4000-8000-000000000000\" (page \"{n}\")))))\n"
+        )
+    };
+    format!(
+        "(kicad_sch (version 20231120) (generator \"eeschema\") (generator_version \"8.0\")\n\
+         (uuid \"d0000000-0000-4000-8000-000000000000\")\n(paper \"A4\")\n(lib_symbols)\n{}{}\
+         (sheet_instances (path \"/\" (page \"1\")))\n)\n",
+        copy(2, 50.8),
+        copy(3, 101.6)
+    )
+}
+
+#[test]
+fn a_sheet_placed_twice_is_edited_once() {
+    let dir = scratch("place_twice");
+    std::fs::write(dir.join("place.kicad_sch"), two_copies()).unwrap();
+    std::fs::write(dir.join("place.kicad_pro"), "{}").unwrap();
+    std::fs::write(dir.join("channel.kicad_sch"), schematic()).unwrap();
+    let write = PlaceOptions {
+        write: true,
+        ..PlaceOptions::default()
+    };
+    let placed = place(&dir, &write).unwrap();
+    let mut uuids: Vec<&str> = placed.plan.symbols.iter().map(|s| &*s.uuid).collect();
+    let planned = uuids.len();
+    uuids.sort_unstable();
+    uuids.dedup();
+    assert_eq!((planned, uuids.len()), (3, 3));
+    assert_eq!(placed.written, [dir.join("channel.kicad_sch")]);
+    assert_eq!(placed.after.draw_9_fields, 0);
+}

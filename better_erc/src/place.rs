@@ -8,7 +8,7 @@ use erc_checks::place::{
 use erc_checks::{CheckError, Config, Ctx, Project};
 use erc_kicad::fields::{FieldChange, FieldPlace, PlaceError, place_fields};
 use erc_model::{BoardId, Design};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::fmt;
 use std::path::{Path, PathBuf};
 
@@ -152,7 +152,7 @@ pub fn place(path: &Path, opts: &PlaceOptions) -> Result<Placed, PlaceFieldsErro
     })
 }
 
-/// The plan `planner` makes for every board, in one
+/// The plan `planner` makes for every board, in one, with one entry per drawn symbol
 fn plan_all(
     design: &Design,
     config: &Config,
@@ -160,10 +160,16 @@ fn plan_all(
     planner: fn(&Ctx, Option<&str>) -> Result<FieldPlan, StyleError>,
 ) -> Result<FieldPlan, PlaceFieldsError> {
     let mut plan = FieldPlan::default();
+    let mut planned = BTreeSet::new();
     for bi in 0..design.boards.len() {
         let cx = Ctx::new(design, BoardId::from_index(bi), None, config);
         let board = planner(&cx, sheet).map_err(PlaceFieldsError::Style)?;
-        plan.symbols.extend(board.symbols);
+        for symbol in board.symbols {
+            // A sheet placed twice draws its symbols once: the plan of its first copy is for all
+            if planned.insert((symbol.file.clone(), symbol.uuid.clone())) {
+                plan.symbols.push(symbol);
+            }
+        }
     }
     Ok(plan)
 }

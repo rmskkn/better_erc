@@ -18,6 +18,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Fixed
 
 - KiCad import: a bus member that passes through a sheet from bus to bus without a wire stays one net.
+- `berc place-fields` works on a project that places one sheet twice; it stopped with a panic.
 
 ## [0.7.0] - 2026-12-14
 
