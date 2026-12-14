@@ -22,6 +22,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 - `DRAW-11`: a vertical label on the corner of its drop and a horizontal wire, written along a T.
 - `DRAW-56`: one move per part for all its nets; rails named by labels and capacitor pairs join too.
+- `DRAW-40`: a signal wire only where the route takes fewer bends or crossings; routes keep a step from bodies.
 
 ## [0.6.9] - 2026-12-12
 
