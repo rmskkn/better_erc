@@ -1,0 +1,88 @@
+# What better_erc finds on draw-40_carried_cluster.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-40_carried_cluster"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"DRAW-40: U603 moves with...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-40"
+subjects = ["item U603 body", "sheet /"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net Net-(U605-REF)", "pin U605.6"]
+
+[[finding]]
+check = "IO-6"
+subjects = ["net Net-(U603-+)", "pin U603.3"]
+also = ["IO-1"]
+
+[[finding]]
+check = "IO-6"
+subjects = ["net Net-(U603--)", "pin U603.4"]
+also = ["IO-1"]
+
+[[finding]]
+check = "IO-6"
+subjects = ["net Net-(U604-+)", "pin U604.3"]
+also = ["IO-1"]
+
+[[finding]]
+check = "IO-6"
+subjects = ["net Net-(U604--)", "pin U604.4"]
+also = ["IO-1"]
+
+[[finding]]
+check = "IO-6"
+subjects = ["net Net-(U605-+)", "pin U605.3"]
+also = ["IO-1"]
+
+[[finding]]
+check = "IO-6"
+subjects = ["net Net-(U605--)", "pin U605.4"]
+also = ["IO-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U603", "pin U603.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U604", "pin U604.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /ISENSE", "pin U603.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /ISENSE2", "pin U604.1"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net Net-(U605-OUT)", "pin U605.1"]

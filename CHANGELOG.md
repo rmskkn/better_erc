@@ -22,6 +22,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `berc arrange` proposes a placement that wires a sheet's blocks; DRAW-39 and DRAW-58 report what labels join instead (TOOL-22).
 - A drawn sheet's ties carry the sheet pins on them, so drawing checks see sheet symbols wired to parts (TOOL-22).
 - `DRAW-40`: a part with few nets whose wires take fewer bends or crossings turned, mirrored or moved.
+- `DRAW-40`: a part of up to `pins_max` pins moves with the power symbols and labels hanging on its other pins.
 
 ### Fixed
 

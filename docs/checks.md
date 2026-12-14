@@ -48,15 +48,15 @@ The catalogue lists the checks better_erc plans, not only the ones it has, so th
 
 <!-- berc:status (written by `just book` from the check registry, the test schematics and FEATURES.md) -->
 
-Of the 647 checks in the catalogue, better_erc runs 193. By status: 183 done, 10 in progress and 454 planned.
+Of the 648 checks in the catalogue, better_erc runs 194. By status: 184 done, 10 in progress and 454 planned.
 
 | Tier | Goal | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|---|
 | `easy` | v0.5 | 140 | 9 | 7 | 156 | 89 % |
-| `mid` | v0.6 | 34 | 1 | 355 | 390 | 8 % |
+| `mid` | v0.6 | 35 | 1 | 355 | 391 | 8 % |
 | `hard` | v0.7 | 9 | 0 | 69 | 78 | 11 % |
 | `judgement` | v0.7 | 0 | 0 | 23 | 23 | 0 % |
-| all | | 183 | 10 | 454 | 647 | 28 % |
+| all | | 184 | 10 | 454 | 648 | 28 % |
 
 | Category | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|
@@ -93,7 +93,7 @@ Of the 647 checks in the catalogue, better_erc runs 193. By status: 183 done, 10
 | [TEST - Test points and testability](checks/test/index.md) | 8 | 0 | 3 | 11 | 72 % |
 | [BOM - BOM hygiene](checks/bom/index.md) | 15 | 0 | 7 | 22 | 68 % |
 | [NAME - Naming and conventions](checks/name/index.md) | 8 | 3 | 2 | 13 | 61 % |
-| [DRAW - Drawing style](checks/draw/index.md) | 31 | 0 | 28 | 59 | 52 % |
+| [DRAW - Drawing style](checks/draw/index.md) | 32 | 0 | 28 | 60 | 53 % |
 | [LIB - Library, symbols and footprints](checks/lib/index.md) | 8 | 0 | 23 | 31 | 25 % |
 | [LAY - Layout, placement and fabrication](checks/lay/index.md) | 0 | 0 | 25 | 25 | 0 % |
 
