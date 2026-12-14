@@ -419,6 +419,7 @@ fn movement(
     let away = Away {
         ties: &carried,
         symbols: &symbols,
+        gone: &[],
     };
     let group: Vec<&Item> = scene.items.iter().filter(|i| away.has(i)).collect();
     let span = Rect::around(group.iter().flat_map(|i| [i.rect.min, i.rect.max]))?;

@@ -37,6 +37,7 @@ mod draw_56;
 mod draw_7;
 mod draw_9;
 mod links;
+mod moving;
 mod overlap;
 pub mod place;
 mod section;

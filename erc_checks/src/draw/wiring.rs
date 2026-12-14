@@ -107,7 +107,7 @@ impl Wiring {
             .flat_map(|t| scene.ties[*t].wires.iter().copied())
             .collect();
         for (i, w) in g.wires.iter().enumerate() {
-            if !skip.contains(&i) {
+            if !skip.contains(&i) && !away.gone.contains(&w.uuid) {
                 map.wire(w.segment());
             }
         }
@@ -132,8 +132,10 @@ impl Wiring {
                 }
             }
             if other {
-                for l in &tie.labels {
-                    map.point(g.labels[*l].at);
+                for l in tie.labels.iter().map(|l| &g.labels[*l]) {
+                    if !away.gone.contains(&l.uuid) {
+                        map.point(l.at);
+                    }
                 }
             }
         }
@@ -184,17 +186,20 @@ fn tip(scene: &Scene, symbol: usize, at: Pt, out: Dir) -> i64 {
     d.max(0)
 }
 
-/// What a map leaves out as if it were not drawn: a part about to move, with the ties that move with it
+/// What a map leaves out as if it were not drawn: a part about to move, with the ties that move with it, and wires
+/// and labels drawn again elsewhere, by UUID
 #[derive(Default)]
 pub(super) struct Away<'g> {
     pub ties: &'g [usize],
     pub symbols: &'g [usize],
+    pub gone: &'g [String],
 }
 
 impl Away<'_> {
     /// Whether the item is left out
     pub fn has(&self, item: &Item) -> bool {
         item.tie.is_some_and(|t| self.ties.contains(&t))
+            || self.gone.contains(&item.uuid)
             || (of_symbol(item.kind) && item.owner.is_some_and(|o| self.symbols.contains(&o)))
     }
 }
