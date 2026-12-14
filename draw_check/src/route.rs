@@ -47,16 +47,20 @@ impl End {
 pub struct Route {
     /// The start, each bend, the goal
     pub points: Vec<Pt>,
+    /// What the route costs
     pub score: Score,
 }
 
 /// What a drawn or routed wire costs, and the counts the cost comes from
 #[derive(Clone, Copy, Debug, Default, PartialEq)]
 pub struct Score {
+    /// The weighted sum of length, bends and crossings
     pub cost: f64,
     /// Wire length, in the caller's unit
     pub length: i64,
+    /// Corners where the way changes
     pub bends: usize,
+    /// Other nets' wires crossed
     pub crossings: usize,
 }
 
