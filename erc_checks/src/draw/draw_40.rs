@@ -58,7 +58,16 @@ const NETS_MAX: Param = Param {
     name: "nets_max",
     default: 3.0,
     unit: "",
-    doc: "most nets a part may have to be weighed put elsewhere with its wires drawn again",
+    doc: "most nets wired to parts that stay a part may have to be weighed put elsewhere with its wires drawn again",
+    choices: &[],
+};
+
+const PINS_MAX: Param = Param {
+    name: "pins_max",
+    default: 8.0,
+    unit: "",
+    doc: "most pins a part with more than nets_max may have to be weighed put elsewhere, carrying the power symbols and \
+          labels that hang on its other pins",
     choices: &[],
 };
 
@@ -96,6 +105,7 @@ static META: CheckMeta = CheckMeta {
         ALIGN_SNAP,
         ALIGN_REACH,
         NETS_MAX,
+        PINS_MAX,
         PLACE_SAVING,
     ],
 };
@@ -813,6 +823,7 @@ impl Check for Draw40 {
             }
             let limits = Limits {
                 nets_max: cx.param(&META, NETS_MAX.name) as usize,
+                pins_max: cx.param(&META, PINS_MAX.name) as usize,
                 saving: cx.param(&META, PLACE_SAVING.name),
             };
             for p in placements(scene, &wiring, &limits) {
@@ -837,10 +848,13 @@ fn placed(cx: &Ctx, scene: &Scene, p: &Placed) -> Option<Finding> {
         .find(|i| i.owner == Some(p.symbol) && i.kind == ItemKind::Body)?;
     let sheet = sheet_subject(cx, scene);
     let mut how: Vec<String> = Vec::new();
-    if p.pose.mirror {
-        how.push("mirrored left to right".to_owned());
+    // Mirrored left to right and turned half round is mirrored top to bottom
+    match (p.pose.mirror, p.pose.k) {
+        (true, 2) => how.push("mirrored top to bottom".to_owned()),
+        (true, _) => how.push("mirrored left to right".to_owned()),
+        _ => {}
     }
-    if p.pose.k > 0 {
+    if p.pose.k > 0 && !(p.pose.mirror && p.pose.k == 2) {
         how.push(format!("turned {}° clockwise", 90 * p.pose.k as i32));
     }
     let to = p.pose.pt(s.at);
@@ -848,7 +862,12 @@ fn placed(cx: &Ctx, scene: &Scene, p: &Placed) -> Option<Finding> {
     if stays {
         how.push("drawn again where it stands".to_owned());
     } else if to != s.at {
-        how.push(format!("moved to {}", units.xy(to.x, to.y)));
+        let with = if p.carries {
+            " with what hangs on its other pins"
+        } else {
+            ""
+        };
+        how.push(format!("moved{with} to {}", units.xy(to.x, to.y)));
     }
     let fix = if stays {
         format!("draw the wires of {} again", s.reference)
