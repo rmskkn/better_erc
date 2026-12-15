@@ -18,7 +18,7 @@
 
 **Example.** A BSS138 inverting an MCU reset output into an open-drain enable with a 100 kΩ pull-up: on the fast falling edge from the MCU the enable dips below ground and the downstream part sees an extra edge.
 
-**How to check.** N-channel FETs with source on a ground, a resistor from drain to a rail, gate on a net driven by a logic output with no series resistor.
+**How to check.** N-channel FETs with source on a ground, a resistor from drain to a rail, gate on a net driven by a logic output with no series resistor, and the drain reaching an input: an IC pin that is not a power pin or an output, or a connector pin, on the drain or one resistor away. A drain with only a load to a rail (a bleed resistor, a switched load) has no input to disturb and is not reported.
 
 **Fix.** A gate series resistor (100 Ω to 1 kΩ) to slow the gate edge, a stronger pull-up, or a logic inverter.
 
@@ -30,6 +30,24 @@
 
 Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only DRV-5` reports on it.
 
+### `drv-5_bleed_load`
+
+<div class="berc-sheet" markdown>
+![The test schematic drv-5_bleed_load](../../assets/schematics/drv-5_bleed_load.svg#only-light){ width="1512" }
+![The test schematic drv-5_bleed_load](../../assets/schematics/drv-5_bleed_load-dark.svg#only-dark){ width="1512" }
+</div>
+
+```text
+  warning    DRV-5 #wdp     Q2 inverts with a pull-up on /INV_A_OUT, and its gate /INV_A is driven straight by U1.4 (PA1): the gate edge couples through Cgd and drives the drain below ground
+                            net /INV_A, part Q2
+                            related: net /INV_A_OUT, pin U1.4, pin U1.6
+                            fix: a gate series resistor (100 Ω to 1 kΩ), a stronger pull-up, or a logic inverter
+  warning    DRV-5 #mzr     Q3 inverts with a pull-up on /INV_B_D, and its gate /INV_B is driven straight by U1.5 (PA2): the gate edge couples through Cgd and drives the drain below ground
+                            net /INV_B, part Q3
+                            related: net /INV_B_D, pin U1.5, pin U1.7
+                            fix: a gate series resistor (100 Ω to 1 kΩ), a stronger pull-up, or a logic inverter
+```
+
 ### `drv-5_inverter_gate_resistor`
 
 <div class="berc-sheet" markdown>
@@ -40,10 +58,8 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 ```text
   warning    DRV-5 #y3j     Q1 inverts with a pull-up on /EN_OUT, and its gate /RST_MCU is driven straight by U1.3 (PA0): the gate edge couples through Cgd and drives the drain below ground
                             net /RST_MCU, part Q1
-                            related: net /EN_OUT, pin U1.3
+                            related: net /EN_OUT, pin U1.3, pin U2.3
                             fix: a gate series resistor (100 Ω to 1 kΩ), a stronger pull-up, or a logic inverter
 ```
-
-DRV-5 also fires on the test schematics of other checks: `io-11_gate_pulls`, `io-11_pulled_off`.
 
 <!-- berc:generated-end -->

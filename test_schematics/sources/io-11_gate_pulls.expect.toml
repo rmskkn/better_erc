@@ -25,10 +25,6 @@ check = "DEC-1"
 subjects = ["net +5V"]
 
 [[finding]]
-check = "DRV-5"
-subjects = ["net /GPIO3", "part Q4"]
-
-[[finding]]
 check = "IO-10"
 subjects = ["net /GATE6", "pin Q6.1"]
 also = ["IO-6"]
