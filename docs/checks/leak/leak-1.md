@@ -56,6 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: raise the values to what the load allows (a capacitor at the tap for a dynamic load), use a reference or buffer, or switch the divider (LEAK-7)
 ```
 
-LEAK-1 also fires on the test schematics of other checks: `ana-10_opamp_feedback`, `ana-11_unused_channels`, `conn-13_mirrored_mezzanine`, `draw-11_vertical_label`, `draw-54_scattered_parts`, `io-16_adc_alternate`, `io-16_high_rail_divider`, `io-16_pull_up_and_down`, `io-16_sense_divider`, `short-4_low_resistance`, `short-5_fixture_short`, `wire-11_unnamed_nets`, `wire-18_two_names`.
+LEAK-1 also fires on the test schematics of other checks: `ana-10_opamp_feedback`, `ana-11_unused_channels`, `conn-13_mirrored_mezzanine`, `draw-11_vertical_label`, `draw-34_label_side_gap`, `draw-54_scattered_parts`, `io-16_adc_alternate`, `io-16_high_rail_divider`, `io-16_pull_up_and_down`, `io-16_sense_divider`, `short-4_low_resistance`, `short-5_fixture_short`, `wire-11_unnamed_nets`, `wire-18_two_names`.
 
 <!-- berc:generated-end -->

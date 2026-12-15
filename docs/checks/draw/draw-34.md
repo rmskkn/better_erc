@@ -18,7 +18,7 @@
 
 **Example.** A `+3V3` power symbol on a one-step stub beside a series resistor: its name lies 0.5 mm from the resistor's body.
 
-**How to check.** The item boxes at the top of this page, grown by their margins; exempt a part's own fields and pin names against its own body, a label against any wire of its own net, a heading against its Spec note, a wire against the sheet box whose pin it ends on (coming in from outside). Report per sheet, closest pairs first.
+**How to check.** The item boxes at the top of this page, grown by their margins; exempt a part's own fields and pin names against its own body, a label against any wire of its own net except one that runs past a local label's text at its start or end (a tee under the label, or a wire that ends at the anchor from the text's side: the text keeps its margin on its sides; a wire that comes to the anchor from below and turns along the label only meets the baseline and is not held), a heading against its Spec note, a wire against the sheet box whose pin it ends on (coming in from outside). Report per sheet, closest pairs first.
 
 **Fix.** `berc place-fields PROJECT` moves the fields of each symbol in the way into a column beside its body, on the side where the column hits nothing (see the README, "Placing fields").
 
@@ -47,6 +47,22 @@ Set them in the project file under `[checks."DRAW-34"]`, or for one run with `--
 
 Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only DRAW-34` reports on it.
 
+### `draw-34_label_side_gap`
+
+<div class="berc-sheet" markdown>
+![The test schematic draw-34_label_side_gap](../../assets/schematics/draw-34_label_side_gap.svg#only-light){ width="1233" }
+![The test schematic draw-34_label_side_gap](../../assets/schematics/draw-34_label_side_gap-dark.svg#only-dark){ width="1233" }
+</div>
+
+```text
+  suggestion DRAW-34 #7es   wire of TAP at x 50.8 y 53.72 is 0.64 mm short of its margin to label TAP at x 52.46 y 53.72
+                            sheet /, item label TAP, item wire of TAP
+                            fix: give them room: move one, or set the drawing.clearance margins
+  suggestion DRAW-34 #et1   wire of VMID at x 174.37 y 54.61 is 0.64 mm short of its margin to label VMID at x 174.37 y 56.82
+                            sheet /, item label VMID, item wire of VMID
+                            fix: give them room: move one, or set the drawing.clearance margins
+```
+
 ### `draw-34_power_row`
 
 <div class="berc-sheet" markdown>
@@ -73,6 +89,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: give them room: move one, or set the drawing.clearance margins
 ```
 
-DRAW-34 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-36_unrealisable`, `draw-56_whole_part`, `draw-56_wire_would_do`, `draw-9_text_overlap`.
+DRAW-34 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-36_unrealisable`, `draw-40_part_placement`, `draw-41_pin_lead`, `draw-52_label_islands`, `draw-53_label_share`, `draw-54_scattered_parts`, `draw-56_whole_part`, `draw-56_wire_would_do`, `draw-9_text_overlap`.
 
 <!-- berc:generated-end -->

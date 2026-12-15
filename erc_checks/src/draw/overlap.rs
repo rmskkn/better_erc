@@ -310,14 +310,33 @@ pub(super) fn close_hit(scene: &Scene, m: Margins, a: &Item, b: &Item) -> Option
     shortfall(&sa, &sb, (ma, mb))
 }
 
-/// A label beside a wire or bus of its own net: it names that line, closeness says nothing wrong
+/// A label beside a wire or bus of its own net: it names that line, closeness says nothing wrong. Not a wire of its
+/// net that runs past a local label's text at its start or end, as at a tee under the label: the text keeps its
+/// margin from that wire on its sides
 fn own_net(scene: &Scene, a: &Item, b: &Item) -> bool {
     let names = |l: &Item, w: &Item| match (l.kind, w.kind) {
-        (K::Label, K::Wire) => l.tie.is_some() && l.tie == w.tie,
+        (K::Label, K::Wire) => l.tie.is_some() && l.tie == w.tie && !passes_text(scene, w, l),
         (K::Label, K::Bus) => names_bus(scene, w, l),
         _ => false,
     };
     names(a, b) || names(b, a)
+}
+
+/// Whether the wire `w` runs across a local label's text and beside it, overlapping the band the text stands in,
+/// as a wire through the anchor or one that ends there from the text's side does; a wire that comes to the anchor
+/// from the other side and turns along the label only meets the text's baseline
+fn passes_text(scene: &Scene, w: &Item, label: &Item) -> bool {
+    let labels = &scene.geometry.labels;
+    let Some(l) = labels.iter().find(|l| l.uuid == label.uuid) else {
+        return false;
+    };
+    let (r, t) = (w.rect, l.bbox);
+    l.kind == erc_model::LabelKind::Local
+        && if l.runs.is_horizontal() {
+            r.width() == 0 && r.min.y < t.max.y && r.max.y > t.min.y
+        } else {
+            r.height() == 0 && r.min.x < t.max.x && r.max.x > t.min.x
+        }
 }
 
 /// What of `a` keeps room from `b`: a text box only its text against what is not text, its border may run close

@@ -1,0 +1,53 @@
+# What better_erc finds on draw-34_label_side_gap.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-34_label_side_gap"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item label TAP", "item wire of TAP", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item label VMID", "item wire of VMID", "sheet /"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /MID", "part R3", "part R4"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /TAP", "part R1", "part R2"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /VMID", "part R6", "part R7"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R1", "part R2"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R3", "part R4"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R6", "part R7"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part C3", "part R5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

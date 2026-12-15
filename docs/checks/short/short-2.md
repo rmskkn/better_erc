@@ -54,6 +54,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one end was meant for another net: rename the label on that side
 ```
 
-SHORT-2 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-36_port_section`.
+SHORT-2 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-34_label_side_gap`, `draw-36_port_section`.
 
 <!-- berc:generated-end -->

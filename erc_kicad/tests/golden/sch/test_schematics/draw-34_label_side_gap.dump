@@ -1,0 +1,192 @@
+board draw-34_label_side_gap
+label / local MID at 90.17,54.61 net /MID
+label / local OUT at 127,54.61 net /OUT
+label / local TAP at 50.8,54.61 net /TAP
+label / local VMID at 175.26,54.61 net /VMID
+label / power +3V3 at 50.8,35.56 net +3V3
+label / power +3V3 at 88.9,35.56 net +3V3
+label / power +3V3 at 157.48,45.72 net +3V3
+label / power GND at 50.8,73.66 net GND
+label / power GND at 63.5,73.66 net GND
+label / power GND at 88.9,73.66 net GND
+label / power GND at 101.6,73.66 net GND
+label / power GND at 127,73.66 net GND
+label / power GND at 139.7,73.66 net GND
+label / power GND at 175.26,73.66 net GND
+label / power GND at 193.04,73.66 net GND
+net +3V3 class = Default @ sch draw-34_label_side_gap.kicad_sch note "effective net class"
+net +3V3 kind power
+net /MID class = Default @ sch draw-34_label_side_gap.kicad_sch note "effective net class"
+net /MID kind named
+net /OUT class = Default @ sch draw-34_label_side_gap.kicad_sch note "effective net class"
+net /OUT kind named
+net /TAP class = Default @ sch draw-34_label_side_gap.kicad_sch note "effective net class"
+net /TAP kind named
+net /VMID class = Default @ sch draw-34_label_side_gap.kicad_sch note "effective net class"
+net /VMID kind named
+net GND class = Default @ sch draw-34_label_side_gap.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 100n @ sch draw-34_label_side_gap.kicad_sch
+part C1 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part C1 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part C1 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part C1 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000009 line 13 at 63.5,64.77 rot 0
+part C1 value = text 100n @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch draw-34_label_side_gap.kicad_sch
+part C2 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part C2 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part C2 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part C2 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000033 line 28 at 101.6,64.77 rot 0
+part C2 value = text 100n @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+part C3 field Value = 1u @ sch draw-34_label_side_gap.kicad_sch
+part C3 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part C3 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part C3 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part C3 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000054 line 42 at 139.7,64.77 rot 0
+part C3 value = text 1u @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+part C4 field Value = 100n @ sch draw-34_label_side_gap.kicad_sch
+part C4 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part C4 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part C4 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part C4 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000073 line 53 at 175.26,64.77 rot 0
+part C4 value = text 100n @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch draw-34_label_side_gap.kicad_sch
+part R1 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part R1 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part R1 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000003 line 11 at 50.8,45.72 rot 0
+part R1 value = text 10k @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-34_label_side_gap.kicad_sch
+part R2 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part R2 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part R2 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000006 line 12 at 50.8,63.5 rot 0
+part R2 value = text 10k @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch draw-34_label_side_gap.kicad_sch
+part R3 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part R3 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part R3 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part R3 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000027 line 26 at 88.9,45.72 rot 0
+part R3 value = text 10k @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch draw-34_label_side_gap.kicad_sch
+part R4 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part R4 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part R4 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part R4 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000030 line 27 at 88.9,63.5 rot 0
+part R4 value = text 10k @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+part R5 field Value = 1k @ sch draw-34_label_side_gap.kicad_sch
+part R5 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part R5 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part R5 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part R5 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000051 line 41 at 127,63.5 rot 0
+part R5 value = text 1k @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch draw-34_label_side_gap.kicad_sch
+part R6 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part R6 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part R6 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part R6 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000067 line 51 at 165.1,54.61 rot 90
+part R6 value = text 10k @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch draw-34_label_side_gap.kicad_sch
+part R7 flag dnp = no @ sch draw-34_label_side_gap.kicad_sch
+part R7 flag exclude_from_sim = no @ sch draw-34_label_side_gap.kicad_sch
+part R7 flag in_bom = yes @ sch draw-34_label_side_gap.kicad_sch
+part R7 flag on_board = yes @ sch draw-34_label_side_gap.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid d3340000-0000-4000-8000-000000000070 line 52 at 185.42,54.61 rot 90
+part R7 value = text 10k @ sch draw-34_label_side_gap.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /TAP
+pin C1 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin C2 1 name "" unit 1 net /MID
+pin C2 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin C3 1 name "" unit 1 net /OUT
+pin C3 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin C4 1 name "" unit 1 net /VMID
+pin C4 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R1 2 name "" unit 1 net /TAP
+pin R1 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R2 1 name "" unit 1 net /TAP
+pin R2 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R3 2 name "" unit 1 net /MID
+pin R3 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R4 1 name "" unit 1 net /MID
+pin R4 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R5 1 name "" unit 1 net /OUT
+pin R5 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R6 2 name "" unit 1 net /VMID
+pin R6 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R7 1 name "" unit 1 net /VMID
+pin R7 1 type = passive @ sch draw-34_label_side_gap.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch draw-34_label_side_gap.kicad_sch
+sheet / name "" file draw-34_label_side_gap.kicad_sch uuid /
+source file draw-34_label_side_gap.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 60d35ddd2587c170
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash 3e12f34e25ce7325
+symbol Device:D pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:D pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:D units 1
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 640f4c6126aa2dee
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

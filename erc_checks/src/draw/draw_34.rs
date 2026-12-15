@@ -82,6 +82,19 @@ mod tests {
         );
     }
 
+    /// A wire of the label's own net that passes the start of its text, at a tee under it, needs the text's margin
+    /// (b201a Supply A, CTL.MON_VBUS); a label one step along, or a wire that turns at the anchor from below, does not
+    #[test]
+    fn a_wire_passing_a_labels_text_keeps_its_margin() {
+        assert_eq!(
+            crate::testing::fingerprints(&super::Draw34, "draw-34_label_side_gap"),
+            [
+                "DRAW-34:item label TAP|item wire of TAP|sheet /",
+                "DRAW-34:item label VMID|item wire of VMID|sheet /"
+            ]
+        );
+    }
+
     #[test]
     fn power_symbols_share_one_margin() {
         // Ground symbols at 6.35 mm pitch keep one margin between their names, at 4.445 mm they do not
