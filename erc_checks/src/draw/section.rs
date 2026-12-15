@@ -32,9 +32,10 @@ pub(super) fn sections<'s>(cx: &Ctx, meta: &CheckMeta, scene: &'s Scene) -> Vec<
     let size = nm(cx, meta, &HEADING_SIZE);
     let reach = nm(cx, meta, &SECTION_REACH);
     let texts = scene.items.iter().filter(|i| i.kind == K::Text);
+    // A heading is any free text at the heading size, bold or not (the drawing guide)
     let heads: Vec<(&Item, &str)> = texts
         .zip(&scene.geometry.texts)
-        .filter(|(_, t)| t.text.bold && t.text.size.0 == size)
+        .filter(|(_, t)| t.text.size.0 == size)
         .map(|(i, t)| (i, t.text.text.as_str()))
         .collect();
     let items: Vec<&Item> = heads.iter().map(|(i, _)| *i).collect();

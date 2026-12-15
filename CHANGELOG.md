@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Fixed
+
+- `DRAW-36`: sections start at non-bold headings too (also `DRAW-44`, `DRAW-45`); parts passing along one column always pair.
+
 ## [0.8.1] - 2026-12-15
 
 ### Fixed

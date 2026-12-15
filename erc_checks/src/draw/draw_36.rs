@@ -360,6 +360,21 @@ fn akin(scene: &Scene, axis: Axis, a: &Liner, b: &Liner) -> bool {
     })
 }
 
+/// Whether a part passes along the axis's line: its pins leave both ways along the line and none across it, as a
+/// resistor or a diode drawn upright does in a column. Two such parts stacked on one line are a chain, whatever
+/// their sizes, rotations or nets.
+fn passes_along(scene: &Scene, axis: Axis, item: &Item) -> bool {
+    let Some(s) = item.owner.map(|o| &scene.geometry.symbols[o]) else {
+        return false;
+    };
+    let leaves = |d: Dir| s.pins.iter().any(|p| p.outward == d);
+    let (ways, across) = match axis {
+        Axis::X => ([Dir::Up, Dir::Down], [Dir::Left, Dir::Right]),
+        Axis::Y => ([Dir::Left, Dir::Right], [Dir::Up, Dir::Down]),
+    };
+    ways.into_iter().all(leaves) && !across.into_iter().any(leaves)
+}
+
 /// Whether two parts stand at the same rotation, half a turn apart counting as the same: their outlines then lie
 /// the same way. A part a quarter turn off has the edges and centre of another outline: a test point at 180 degrees
 /// and one at 90 degrees never line up body to body.
@@ -689,6 +704,8 @@ impl Check for Draw36 {
                             continue;
                         }
                         if a.class == Class::Part
+                            && !(passes_along(scene, axis, a.item)
+                                && passes_along(scene, axis, b.item))
                             && !(same_turn(scene, a.item, b.item) && akin(scene, axis, a, b))
                         {
                             continue;
@@ -811,18 +828,21 @@ mod tests {
         );
     }
 
-    /// A narrow part `R` and a wide part `W`, each with a pin above and below, placed at `r` and `w`
+    /// A narrow part `R` with a pin above and below and a wide part `W` with a third pin on its left, placed at `r`
+    /// and `w`: `W` does not pass along a column
     fn parts(r: (f64, f64), w: (f64, f64), wires: &str) -> String {
         let pins = "(pin passive line (at 0 5.08 270) (length 2.54) (name \"~\" (effects (font (size 1.27 1.27)))) \
                     (number \"1\" (effects (font (size 1.27 1.27))))) \
                     (pin passive line (at 0 -5.08 90) (length 2.54) (name \"~\" (effects (font (size 1.27 1.27)))) \
                     (number \"2\" (effects (font (size 1.27 1.27)))))";
-        let lib = |name: &str, half: f64| {
+        let side = "(pin passive line (at -5.08 0 0) (length 2.54) (name \"~\" (effects (font (size 1.27 1.27)))) \
+                    (number \"3\" (effects (font (size 1.27 1.27)))))";
+        let lib = |name: &str, half: f64, extra: &str| {
             format!(
                 "(symbol \"Test:{name}\" (pin_numbers (hide yes)) (pin_names (hide yes)) \
                  (property \"Reference\" \"{name}\" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) \
                  (symbol \"{name}_0_1\" (rectangle (start -{half} -2.54) (end {half} 2.54) (stroke (width 0.254) (type default)) (fill (type none)))) \
-                 (symbol \"{name}_1_1\" {pins}))"
+                 (symbol \"{name}_1_1\" {pins} {extra}))"
             )
         };
         let place = |name: &str, at: (f64, f64), n: u32| {
@@ -838,8 +858,8 @@ mod tests {
             "(kicad_sch (version 20231120) (generator \"eeschema\") (generator_version \"8.0\") \
              (uuid \"e9000000-0000-4000-8000-000000000000\") (paper \"A4\") (lib_symbols {} {}) {} {} {wires} \
              (sheet_instances (path \"/\" (page \"1\"))))",
-            lib("R", 1.016),
-            lib("W", 2.54),
+            lib("R", 1.016, ""),
+            lib("W", 2.54, side),
             place("R", r, 1),
             place("W", w, 2),
         )
@@ -923,6 +943,21 @@ mod tests {
                 "DRAW-36:item label IN1|item label IN2|sheet /",
                 "DRAW-36:item section Ladder ground symbols|sheet /",
                 "DRAW-36:item section Ladder input ports|sheet /"
+            ]
+        );
+    }
+
+    /// A diode turned upright above a resistor and a resistor above an unwired capacitor, each 2.54 mm off a
+    /// column, and ground symbols 1.27 mm off a row under a heading that is not bold (b201a Supply A, D602, R615,
+    /// Q601, R617). A diode above a resistor on one column says nothing.
+    #[test]
+    fn parts_passing_along_a_column_and_a_plain_heading() {
+        assert_eq!(
+            crate::testing::fingerprints(&super::Draw36, "draw-36_port_section"),
+            [
+                "DRAW-36:item C1 body|item R2 body|sheet /",
+                "DRAW-36:item D1 body|item R1 body|sheet /",
+                "DRAW-36:item section Port ground symbols|sheet /"
             ]
         );
     }

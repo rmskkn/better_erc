@@ -1,0 +1,29 @@
+# What better_erc finds on draw-36_port_section.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R2", "part R3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-36_port_section"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item C1 body", "item R2 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item D1 body", "item R1 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item section Port ground symbols", "sheet /"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part C1", "part R1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

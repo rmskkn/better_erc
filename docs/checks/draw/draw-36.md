@@ -12,7 +12,7 @@
 
 **Looks at.** The schematic drawing (geometry).
 
-**What it catches.** Two alignable items (label anchors, power and ground symbol pins, vertical or horizontal tie wires, part body edges and centre lines) that are neighbours (on the same side of the same part, or within `drawing.align.window` of each other) and whose x (or y) differs by more than zero and less than `drawing.align.snap`. Each finding names the pair and the offset ("+3V3_LDO at x 152.4, GND at x 149.86: 2.54 mm"). Larger offsets are deliberate and not reported. Within a section the ladders are compared on their own: its ground symbols, its supplies, its input ports and its output ports ([ladders](../../drawing-guide.md#ladders-one-row-for-ground-one-for-supplies-ports-in-columns)). Wires that end on pins of one symbol are not compared (their pitch is the symbol's), and bodies of different size compare centres only (a shared pin line or edge clears them), and only when the two parts are wired to each other by a net without a power symbol: unrelated parts of different sizes only happen to stand near each other. Part bodies pair only at the same rotation, half a turn apart counting as the same: a test point at 180 degrees and one at 90 degrees have outlines lying other ways and never line up body to body. Labels compare with labels of their own kind only (local labels on stubs, ports in port columns). "The same side of a part" counts along that side: a column for its left and right sides, a row for its top and bottom; across it the labels sit on the part's pin rows. Two ties whose wires overlap on neighbouring lines are not a miss: lining them up would join or cross them. Nothing farther apart than `drawing.align.reach` (a share of the page's longer side, half by default) is compared.
+**What it catches.** Two alignable items (label anchors, power and ground symbol pins, vertical or horizontal tie wires, part body edges and centre lines) that are neighbours (on the same side of the same part, or within `drawing.align.window` of each other) and whose x (or y) differs by more than zero and less than `drawing.align.snap`. Each finding names the pair and the offset ("+3V3_LDO at x 152.4, GND at x 149.86: 2.54 mm"). Larger offsets are deliberate and not reported. Within a section the ladders are compared on their own: its ground symbols, its supplies, its input ports and its output ports ([ladders](../../drawing-guide.md#ladders-one-row-for-ground-one-for-supplies-ports-in-columns)). A section starts at a heading: free text at `drawing.heading_size`, bold or not. Wires that end on pins of one symbol are not compared (their pitch is the symbol's), and bodies of different size compare centres only (a shared pin line or edge clears them), and only when the two parts are wired to each other by a net without a power symbol: unrelated parts of different sizes only happen to stand near each other. Part bodies pair only at the same rotation, half a turn apart counting as the same: a test point at 180 degrees and one at 90 degrees have outlines lying other ways and never line up body to body. Two parts that pass along the line, with pins leaving both ways along it and none across, always pair: a diode turned upright above a resistor is a column whatever their sizes, rotations and nets. Labels compare with labels of their own kind only (local labels on stubs, ports in port columns). "The same side of a part" counts along that side: a column for its left and right sides, a row for its top and bottom; across it the labels sit on the part's pin rows. Two ties whose wires overlap on neighbouring lines are not a miss: lining them up would join or cross them. Nothing farther apart than `drawing.align.reach` (a share of the page's longer side, half by default) is compared.
 
 **Only what can be lined up.** A pair is reported only when one of the two can move onto the other's line and leave a drawing that works. A wire takes the wires joined at its ends along, stretched or shortened; a label or a power symbol slides along its wire or stretches it. A move fails when it would:
 
@@ -70,6 +70,25 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   suggestion DRAW-36 #tyn   wire of STEPA at y 50.8, wire of STEPB at y 53.34: 2.54 mm
                             sheet /, item wire of STEPA, item wire of STEPB
                             fix: line them up, or move one clearly away
+```
+
+### `draw-36_port_section`
+
+<div class="berc-sheet" markdown>
+![The test schematic draw-36_port_section](../../assets/schematics/draw-36_port_section.svg#only-light){ width="694" }
+![The test schematic draw-36_port_section](../../assets/schematics/draw-36_port_section-dark.svg#only-dark){ width="694" }
+</div>
+
+```text
+  suggestion DRAW-36 #6c6   R2 body at x 76.2, C1 body at x 78.74: 2.54 mm
+                            sheet /, item C1 body, item R2 body
+                            fix: line them up, or move one clearly away
+  suggestion DRAW-36 #r0b   D1 body at x 45.72, R1 body at x 48.26: 2.54 mm
+                            sheet /, item D1 body, item R1 body
+                            fix: line them up, or move one clearly away
+  suggestion DRAW-36 #0w4   section Port: ground symbols line up at y 73.66, off it: power GND at y 72.39
+                            sheet /, item section Port ground symbols
+                            fix: put them on one line, or clearly apart
 ```
 
 ### `draw-36_section_ladder`
