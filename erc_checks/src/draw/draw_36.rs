@@ -12,7 +12,7 @@ use draw_check::{Axis, Line, Mark, Miss, Segment, line_up};
 use erc_analysis::power::{NameRole, read_name};
 use erc_analysis::scene::{Item, ItemKind as K, Scene};
 use erc_model::geometry::{Dir, Rect};
-use erc_model::{LabelKind, Pt};
+use erc_model::{EcadPinType, LabelKind, Pt};
 use std::collections::{BTreeMap, BTreeSet};
 
 pub struct Draw36;
@@ -427,9 +427,10 @@ fn ladders<'s>(scene: &'s Scene, section: &Section<'s>) -> [Ladder<'s>; 4] {
                 let Some(l) = i.map(|i| &g.labels[i]) else {
                     continue;
                 };
-                if matches!(read_name(&l.text.text, false).role, NameRole::Rail(_)) {
+                let rail = matches!(read_name(&l.text.text, false).role, NameRole::Rail(_));
+                if rail && (!l.runs.is_horizontal() || rises(scene, l.at)) {
                     out[1].members.push((l.at.y, *item));
-                } else if l.runs.is_horizontal() {
+                } else if l.runs.is_horizontal() && !loops(scene, item) {
                     // A local label's text runs along its stub to the block, a flag away from it
                     let inward = l.kind == LabelKind::Local;
                     let left = (l.runs == Dir::Right) == inward;
@@ -440,6 +441,32 @@ fn ladders<'s>(scene: &'s Scene, section: &Section<'s>) -> [Ladder<'s>; 4] {
         }
     }
     out
+}
+
+/// Whether a vertical wire meets the point: a rail label there tops a riser, on a horizontal stub alone it is a
+/// port, as on a connector's pin
+fn rises(scene: &Scene, at: Pt) -> bool {
+    let wires = &scene.geometry.wires;
+    wires
+        .iter()
+        .any(|w| w.a.x == w.b.x && w.segment().contains(at))
+}
+
+/// Whether the label's wires run from an output of one part back into the same part and nowhere else, as an
+/// amplifier's feedback loop does: the label names the loop, it is no port of the section. Two contacts of one relay
+/// tied together are no loop.
+fn loops(scene: &Scene, label: &Item) -> bool {
+    let Some(pins) = label.tie.map(|t| &scene.ties[t].pins) else {
+        return false;
+    };
+    let symbols = &scene.geometry.symbols;
+    let output = |p: &erc_analysis::scene::PinRef| {
+        symbols[p.symbol]
+            .pins
+            .get(p.pin)
+            .is_some_and(|d| d.etype == EcadPinType::Output)
+    };
+    pins.len() >= 2 && pins.iter().all(|p| p.symbol == pins[0].symbol) && pins.iter().any(output)
 }
 
 /// A finding on the members of a section that form a ladder off their row or column
@@ -958,6 +985,21 @@ mod tests {
                 "DRAW-36:item C1 body|item R2 body|sheet /",
                 "DRAW-36:item D1 body|item R1 body|sheet /",
                 "DRAW-36:item section Port ground symbols|sheet /"
+            ]
+        );
+    }
+
+    /// FB names a buffer's feedback loop and +12V sits on a connector pin's stub, each near a ladder (b201a MBIAS,
+    /// P_3V3_DCDC): neither is a port or a supply off its line. LINK ties two contacts of one relay and stays a port
+    /// off its column (b201a A_CC1).
+    #[test]
+    fn loop_and_pin_stub_labels_stay_off_ladders() {
+        assert_eq!(
+            crate::testing::fingerprints(&super::Draw36, "draw-36_loop_and_stub_labels"),
+            [
+                "DRAW-36:item label CTL|item label LINK|sheet /",
+                "DRAW-36:item label FB|item label IN|sheet /",
+                "DRAW-36:item section Relay input ports|sheet /"
             ]
         );
     }

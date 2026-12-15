@@ -12,7 +12,7 @@
 
 **Looks at.** The schematic drawing (geometry).
 
-**What it catches.** Two alignable items (label anchors, power and ground symbol pins, vertical or horizontal tie wires, part body edges and centre lines) that are neighbours (on the same side of the same part, or within `drawing.align.window` of each other) and whose x (or y) differs by more than zero and less than `drawing.align.snap`. Each finding names the pair and the offset ("+3V3_LDO at x 152.4, GND at x 149.86: 2.54 mm"). Larger offsets are deliberate and not reported. Within a section the ladders are compared on their own: its ground symbols, its supplies, its input ports and its output ports ([ladders](../../drawing-guide.md#ladders-one-row-for-ground-one-for-supplies-ports-in-columns)). A section starts at a heading: free text at `drawing.heading_size`, bold or not. Wires that end on pins of one symbol are not compared (their pitch is the symbol's), and bodies of different size compare centres only (a shared pin line or edge clears them), and only when the two parts are wired to each other by a net without a power symbol: unrelated parts of different sizes only happen to stand near each other. Part bodies pair only at the same rotation, half a turn apart counting as the same: a test point at 180 degrees and one at 90 degrees have outlines lying other ways and never line up body to body. Two parts that pass along the line, with pins leaving both ways along it and none across, always pair: a diode turned upright above a resistor is a column whatever their sizes, rotations and nets. Labels compare with labels of their own kind only (local labels on stubs, ports in port columns). "The same side of a part" counts along that side: a column for its left and right sides, a row for its top and bottom; across it the labels sit on the part's pin rows. Two ties whose wires overlap on neighbouring lines are not a miss: lining them up would join or cross them. Nothing farther apart than `drawing.align.reach` (a share of the page's longer side, half by default) is compared.
+**What it catches.** Two alignable items (label anchors, power and ground symbol pins, vertical or horizontal tie wires, part body edges and centre lines) that are neighbours (on the same side of the same part, or within `drawing.align.window` of each other) and whose x (or y) differs by more than zero and less than `drawing.align.snap`. Each finding names the pair and the offset ("+3V3_LDO at x 152.4, GND at x 149.86: 2.54 mm"). Larger offsets are deliberate and not reported. Within a section the ladders are compared on their own: its ground symbols, its supplies, its input ports and its output ports ([ladders](../../drawing-guide.md#ladders-one-row-for-ground-one-for-supplies-ports-in-columns)). A section starts at a heading: free text at `drawing.heading_size`, bold or not. A label that names a feedback loop (its wire runs from an output pin back into the same part and nowhere else) is no port. A rail-named label is a supply only atop a vertical wire; on a horizontal stub alone, as on a connector pin, it is a port. Wires that end on pins of one symbol are not compared (their pitch is the symbol's), and bodies of different size compare centres only (a shared pin line or edge clears them), and only when the two parts are wired to each other by a net without a power symbol: unrelated parts of different sizes only happen to stand near each other. Part bodies pair only at the same rotation, half a turn apart counting as the same: a test point at 180 degrees and one at 90 degrees have outlines lying other ways and never line up body to body. Two parts that pass along the line, with pins leaving both ways along it and none across, always pair: a diode turned upright above a resistor is a column whatever their sizes, rotations and nets. Labels compare with labels of their own kind only (local labels on stubs, ports in port columns). "The same side of a part" counts along that side: a column for its left and right sides, a row for its top and bottom; across it the labels sit on the part's pin rows. Two ties whose wires overlap on neighbouring lines are not a miss: lining them up would join or cross them. Nothing farther apart than `drawing.align.reach` (a share of the page's longer side, half by default) is compared.
 
 **Only what can be lined up.** A pair is reported only when one of the two can move onto the other's line and leave a drawing that works. A wire takes the wires joined at its ends along, stretched or shortened; a label or a power symbol slides along its wire or stretches it. A move fails when it would:
 
@@ -45,6 +45,25 @@ Set them in the project file under `[checks."DRAW-36"]`, or for one run with `--
 ## Test schematics
 
 Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only DRAW-36` reports on it.
+
+### `draw-36_loop_and_stub_labels`
+
+<div class="berc-sheet" markdown>
+![The test schematic draw-36_loop_and_stub_labels](../../assets/schematics/draw-36_loop_and_stub_labels.svg#only-light){ width="1626" }
+![The test schematic draw-36_loop_and_stub_labels](../../assets/schematics/draw-36_loop_and_stub_labels-dark.svg#only-dark){ width="1626" }
+</div>
+
+```text
+  suggestion DRAW-36 #9gf   label LINK at x 58.42, label CTL at x 55.88: 2.54 mm
+                            sheet /, item label CTL, item label LINK
+                            fix: line them up, or move one clearly away
+  suggestion DRAW-36 #tp3   label IN at x 45.72, label FB at x 48.26: 2.54 mm
+                            sheet /, item label FB, item label IN
+                            fix: line them up, or move one clearly away
+  suggestion DRAW-36 #4et   section Relay: input ports line up at x 55.88, off it: label LINK at x 58.42
+                            sheet /, item section Relay input ports
+                            fix: put them on one line, or clearly apart
+```
 
 ### `draw-36_near_miss`
 

@@ -13,6 +13,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ### Fixed
 
+- `DRAW-36`: feedback-loop labels are no ports; rail labels on plain stubs are ports, not supplies.
 - `DRAW-34`: a wire of a label's own net passing its text's start or end keeps the text margin.
 - `DRAW-36`: sections start at non-bold headings too (also `DRAW-44`, `DRAW-45`); parts passing along one column always pair.
 

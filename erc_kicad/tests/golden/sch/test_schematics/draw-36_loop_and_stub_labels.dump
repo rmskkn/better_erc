@@ -1,0 +1,146 @@
+board draw-36_loop_and_stub_labels
+label / local +3V3 at 165.1,38.1 net /+3V3
+label / local +5V at 180.34,38.1 net /+5V
+label / local +12V at 198.12,39.37 net /+12V
+label / local CTL at 55.88,137.16 net /CTL
+label / local FB at 48.26,48.26 net /FB
+label / local IN at 45.72,53.34 net /IN
+label / local LINK at 58.42,124.46 net /LINK
+net /+3V3 class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /+5V class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net /+5V kind named
+net /+12V class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net /+12V kind named
+net /CTL class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net /CTL kind named
+net /FB class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net /FB kind named
+net /IN class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net /IN kind named
+net /LINK class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net /LINK kind named
+net unconnected-(J1-Pad2) class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net unconnected-(J1-Pad2) kind unconnected
+net unconnected-(K1-Pad3) class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net unconnected-(K1-Pad3) kind unconnected
+net unconnected-(K1-Pad4) class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net unconnected-(K1-Pad4) kind unconnected
+net unconnected-(R10-Pad2) class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net unconnected-(R10-Pad2) kind unconnected
+net unconnected-(R11-Pad2) class = Default @ sch draw-36_loop_and_stub_labels.kicad_sch note "effective net class"
+net unconnected-(R11-Pad2) kind unconnected
+part J1 field Value = CONN2 @ sch draw-36_loop_and_stub_labels.kicad_sch
+part J1 flag dnp = no @ sch draw-36_loop_and_stub_labels.kicad_sch
+part J1 flag exclude_from_sim = no @ sch draw-36_loop_and_stub_labels.kicad_sch
+part J1 flag in_bom = yes @ sch draw-36_loop_and_stub_labels.kicad_sch
+part J1 flag on_board = yes @ sch draw-36_loop_and_stub_labels.kicad_sch
+part J1 lib Test:CONN2 sheet / symbol Test:CONN2
+part J1 unit 1 sheet / uuid d3680000-0000-4000-8000-000000000041 line 40 at 210.82,38.1 rot 0
+part J1 value = text CONN2 @ sch draw-36_loop_and_stub_labels.kicad_sch note "from the Value field"
+part K1 field Value = SW2 @ sch draw-36_loop_and_stub_labels.kicad_sch
+part K1 flag dnp = no @ sch draw-36_loop_and_stub_labels.kicad_sch
+part K1 flag exclude_from_sim = no @ sch draw-36_loop_and_stub_labels.kicad_sch
+part K1 flag in_bom = yes @ sch draw-36_loop_and_stub_labels.kicad_sch
+part K1 flag on_board = yes @ sch draw-36_loop_and_stub_labels.kicad_sch
+part K1 lib Test:SW2 sheet / symbol Test:SW2
+part K1 unit 1 sheet / uuid d3680000-0000-4000-8000-000000000019 line 24 at 71.12,127 rot 0
+part K1 value = text SW2 @ sch draw-36_loop_and_stub_labels.kicad_sch note "from the Value field"
+part R10 field Value = 10k @ sch draw-36_loop_and_stub_labels.kicad_sch
+part R10 flag dnp = no @ sch draw-36_loop_and_stub_labels.kicad_sch
+part R10 flag exclude_from_sim = no @ sch draw-36_loop_and_stub_labels.kicad_sch
+part R10 flag in_bom = yes @ sch draw-36_loop_and_stub_labels.kicad_sch
+part R10 flag on_board = yes @ sch draw-36_loop_and_stub_labels.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid d3680000-0000-4000-8000-000000000029 line 32 at 165.1,50.8 rot 0
+part R10 value = text 10k @ sch draw-36_loop_and_stub_labels.kicad_sch note "from the Value field"
+part R11 field Value = 10k @ sch draw-36_loop_and_stub_labels.kicad_sch
+part R11 flag dnp = no @ sch draw-36_loop_and_stub_labels.kicad_sch
+part R11 flag exclude_from_sim = no @ sch draw-36_loop_and_stub_labels.kicad_sch
+part R11 flag in_bom = yes @ sch draw-36_loop_and_stub_labels.kicad_sch
+part R11 flag on_board = yes @ sch draw-36_loop_and_stub_labels.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid d3680000-0000-4000-8000-000000000032 line 33 at 180.34,50.8 rot 0
+part R11 value = text 10k @ sch draw-36_loop_and_stub_labels.kicad_sch note "from the Value field"
+part U1 field Value = OPAMP @ sch draw-36_loop_and_stub_labels.kicad_sch
+part U1 flag dnp = no @ sch draw-36_loop_and_stub_labels.kicad_sch
+part U1 flag exclude_from_sim = no @ sch draw-36_loop_and_stub_labels.kicad_sch
+part U1 flag in_bom = yes @ sch draw-36_loop_and_stub_labels.kicad_sch
+part U1 flag on_board = yes @ sch draw-36_loop_and_stub_labels.kicad_sch
+part U1 lib Test:OPAMP sheet / symbol Test:OPAMP
+part U1 unit 1 sheet / uuid d3680000-0000-4000-8000-000000000005 line 14 at 60.96,50.8 rot 0
+part U1 value = text OPAMP @ sch draw-36_loop_and_stub_labels.kicad_sch note "from the Value field"
+pin J1 1 name "" unit 1 net /+12V
+pin J1 1 type = passive @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin J1 2 name "" unit 1 net unconnected-(J1-Pad2)
+pin J1 2 type = passive @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin K1 1 name "" unit 1 net /LINK
+pin K1 1 type = passive @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin K1 2 name "" unit 1 net /LINK
+pin K1 2 type = passive @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin K1 3 name "" unit 1 net unconnected-(K1-Pad3)
+pin K1 3 type = passive @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin K1 4 name "" unit 1 net unconnected-(K1-Pad4)
+pin K1 4 type = passive @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin R10 1 name "" unit 1 net /+3V3
+pin R10 1 type = passive @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin R10 2 name "" unit 1 net unconnected-(R10-Pad2)
+pin R10 2 type = passive @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin R11 1 name "" unit 1 net /+5V
+pin R11 1 type = passive @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin R11 2 name "" unit 1 net unconnected-(R11-Pad2)
+pin R11 2 type = passive @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin U1 1 name "" unit 1 net /FB
+pin U1 1 type = output @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin U1 2 name - unit 1 net /FB
+pin U1 2 type = input @ sch draw-36_loop_and_stub_labels.kicad_sch
+pin U1 3 name + unit 1 net /IN
+pin U1 3 type = input @ sch draw-36_loop_and_stub_labels.kicad_sch
+sheet / name "" file draw-36_loop_and_stub_labels.kicad_sch uuid /
+source file draw-36_loop_and_stub_labels.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 60d35ddd2587c170
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash 3e12f34e25ce7325
+symbol Device:D pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:D pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:D units 1
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Test:CONN2 field Reference J
+symbol Test:CONN2 field Value CONN2
+symbol Test:CONN2 hash 5bf9c5ed993cbd55
+symbol Test:CONN2 pin 1 unit 1 body 1 name "" type passive style line
+symbol Test:CONN2 pin 2 unit 1 body 1 name "" type passive style line
+symbol Test:CONN2 units 1
+symbol Test:OPAMP field Reference U
+symbol Test:OPAMP field Value OPAMP
+symbol Test:OPAMP hash 8ef5dc8a69bf8f9f
+symbol Test:OPAMP pin 1 unit 1 body 1 name "" type output style line
+symbol Test:OPAMP pin 2 unit 1 body 1 name - type input style line
+symbol Test:OPAMP pin 3 unit 1 body 1 name + type input style line
+symbol Test:OPAMP units 1
+symbol Test:SW2 field Reference K
+symbol Test:SW2 field Value SW2
+symbol Test:SW2 hash 85d6aff64dc0273f
+symbol Test:SW2 pin 1 unit 1 body 1 name "" type passive style line
+symbol Test:SW2 pin 2 unit 1 body 1 name "" type passive style line
+symbol Test:SW2 pin 3 unit 1 body 1 name "" type passive style line
+symbol Test:SW2 pin 4 unit 1 body 1 name "" type passive style line
+symbol Test:SW2 units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
