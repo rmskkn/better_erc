@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-15
+
 ### Added
 
 - A part's field naming a field of its sheet symbol (`${RS}`) reads that field's text, per copy of the sheet.
