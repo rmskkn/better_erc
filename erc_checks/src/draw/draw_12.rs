@@ -26,11 +26,20 @@ enum Flow {
     Out,
 }
 
-/// The flow of a pin by its type. Power pins carry none: a chip's supply and ground pins sit on either side.
-fn flow(p: &DrawnPin) -> Option<Flow> {
+/// The flow of a signal pin by its type
+fn signal(p: &DrawnPin) -> Option<Flow> {
     match p.etype {
         T::Input => Some(Flow::In),
         T::Output | T::TriState | T::OpenCollector | T::OpenEmitter => Some(Flow::Out),
+        _ => None,
+    }
+}
+
+/// The flow of a power pin: supply in, supply out
+fn power(p: &DrawnPin) -> Option<Flow> {
+    match p.etype {
+        T::PowerIn => Some(Flow::In),
+        T::PowerOut => Some(Flow::Out),
         _ => None,
     }
 }
@@ -58,14 +67,22 @@ fn pin_name(p: &DrawnPin) -> String {
     }
 }
 
-/// The input names on the right and the output names on the left, when the symbol reads right to left. A symbol in
+/// The input names on the right and the output names on the left, when the symbol's main path reads right to left.
+/// The main path is the power path (supply in to supply out) when a shown supply output leaves the body to a side, as
+/// on a regulator or load switch, whose control inputs may sit on either side; otherwise the signal pins. A symbol in
 /// its library orientation is the library's choice and is left alone.
 fn backwards(s: &DrawnSymbol) -> Option<(Vec<String>, Vec<String>)> {
     if s.mirror.is_none() && s.rotation.rem_euclid(360) == 0 {
         return None;
     }
-    let shown = s.pins.iter().filter(|p| !p.hidden);
-    let pins: Vec<(&DrawnPin, Flow)> = shown.filter_map(|p| Some((p, flow(p)?))).collect();
+    let shown: Vec<&DrawnPin> = s.pins.iter().filter(|p| !p.hidden).collect();
+    let sideways = |p: &&&DrawnPin| matches!(p.outward, Dir::Left | Dir::Right);
+    let supplies = shown
+        .iter()
+        .filter(sideways)
+        .any(|p| p.etype == T::PowerOut);
+    let flow = if supplies { power } else { signal };
+    let pins: Vec<(&DrawnPin, Flow)> = shown.iter().filter_map(|p| Some((*p, flow(p)?))).collect();
     let count = |f: Flow, side: Dir| {
         pins.iter()
             .filter(|(p, g)| *g == f && p.outward == side)

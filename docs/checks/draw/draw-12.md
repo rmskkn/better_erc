@@ -14,7 +14,7 @@
 
 A hint, never a warning. Library orientation is the default. Mirroring, or even an upside-down IC, is fine when it makes the signal flow read better, such as a level shifter whose line side faces the connector it serves.
 
-Found from each shown pin's side after the placement transform and its electrical type. A symbol fires when more inputs leave its body to the right than to the left and more outputs to the left than to the right. Inputs are `input` pins; outputs are `output`, `tri_state`, `open_collector` and `open_emitter` pins. Power pins do not count: a chip's supply and ground pins sit on either side. A symbol in its library orientation, neither mirrored nor turned, is the library's choice and is not reported.
+Found from each shown pin's side after the placement transform and its electrical type. A symbol fires when more inputs leave its body to the right than to the left and more outputs to the left than to the right. Inputs are `input` pins; outputs are `output`, `tri_state`, `open_collector` and `open_emitter` pins. Power pins do not count: a chip's supply and ground pins sit on either side. A symbol with a supply output on its left or right, such as a regulator or a load switch, is judged by its power path instead: supply inputs (`power_in`) against supply outputs (`power_out`). Its enable and limit inputs often sit beside the output and do not count. A symbol in its library orientation, neither mirrored nor turned, is the library's choice and is not reported.
 
 The fix: mirror the symbol back, or turn it the other way, so inputs face left and outputs right.
 

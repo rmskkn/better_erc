@@ -15,6 +15,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 - `DRAW-12`: a mirrored or turned symbol whose inputs face right and outputs left, against left-to-right flow.
 - `DRAW-59`: a bus broken out into labels that each reach one place on the sheet, where wires would do.
+- `DRAW-12`: judges a regulator or load switch by its supply path, not its control inputs.
 
 ## [0.8.1] - 2026-12-15
 

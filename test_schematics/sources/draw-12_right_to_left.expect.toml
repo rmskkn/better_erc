@@ -22,7 +22,19 @@ subjects = ["board draw-12_right_to_left"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net /VIN5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VOUT5"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net VDD"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VIN5"]
 
 [[finding]]
 check = "DEC-1"
@@ -73,6 +85,10 @@ check = "NAME-7"
 subjects = ["board draw-12_right_to_left"]
 
 [[finding]]
+check = "RAIL-1"
+subjects = ["net /VIN5", "part U5"]
+
+[[finding]]
 check = "RAIL-5"
 subjects = ["net VDD"]
 also = ["RAIL-1"]
@@ -95,11 +111,27 @@ subjects = ["part U4", "pin U4.1", "pin U4.2", "pin U4.3"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net /VIN5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VOUT5"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net GND"]
 
 [[finding]]
 check = "TEST-4"
 subjects = ["net VDD"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /EN5", "pin U5.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /FLT5", "pin U5.4"]
 
 [[finding]]
 check = "WIRE-1"
@@ -148,3 +180,11 @@ subjects = ["net /P3", "pin U3.3"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /P4", "pin U4.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /VIN5", "pin U5.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /VOUT5", "pin U5.2"]

@@ -60,6 +60,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: wire the pin to its rail; place the power unit of a multi-unit symbol; make hidden power pins visible in the library
 ```
 
-RAIL-1 also fires on the test schematics of other checks: `ana-26_switch_supply`, `draw-40_signal_branch`, `io-11_gate_pulls`, `io-16_pull_up_and_down`, `io-6_touch_inputs`, `lib-14_unplaced_units`, `lib-15_no_power_pins`, `lib-19_hidden_pins`, `lib-31_mount_attribute`, `name-11_negative_rail_names`, `short-6_sense_nets`, `usb-10_plug_rd`, `usb-16_vbus_gnd_pins`, `usb-4_shield`, `usb-9_cc_tied`, `wire-11_unnamed_nets`, `wire-13_passive_loads`, `wire-1_single_pin_nets`.
+RAIL-1 also fires on the test schematics of other checks: `ana-26_switch_supply`, `draw-12_right_to_left`, `draw-40_signal_branch`, `io-11_gate_pulls`, `io-16_pull_up_and_down`, `io-6_touch_inputs`, `lib-14_unplaced_units`, `lib-15_no_power_pins`, `lib-19_hidden_pins`, `lib-31_mount_attribute`, `name-11_negative_rail_names`, `short-6_sense_nets`, `usb-10_plug_rd`, `usb-16_vbus_gnd_pins`, `usb-4_shield`, `usb-9_cc_tied`, `wire-11_unnamed_nets`, `wire-13_passive_loads`, `wire-1_single_pin_nets`.
 
 <!-- berc:generated-end -->
