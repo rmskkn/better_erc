@@ -1,0 +1,223 @@
+board dec-7_regulator_caps
+label / local SW1 at 20.32,35.56 net /SW1
+label / local SW2 at 20.32,66.04 net /SW2
+label / power +3V3 at 20.32,91.44 net +3V3
+label / power +3V3 at 20.32,93.98 net +3V3
+label / power +3V3 at 60.96,87.63 net +3V3
+label / power +3V3 at 76.2,87.63 net +3V3
+label / power +12V at 20.32,60.96 net +12V
+label / power +12V at 60.96,57.15 net +12V
+label / power +20V at 20.32,30.48 net +20V
+label / power +20V at 60.96,26.67 net +20V
+label / power +20V at 76.2,26.67 net +20V
+label / power -20V at 20.32,33.02 net -20V
+label / power -20V at 76.2,34.29 net -20V
+label / power -20V at 91.44,26.67 net -20V
+label / power GND at 20.32,63.5 net GND
+label / power GND at 20.32,96.52 net GND
+label / power GND at 60.96,34.29 net GND
+label / power GND at 60.96,64.77 net GND
+label / power GND at 60.96,95.25 net GND
+label / power GND at 76.2,95.25 net GND
+label / power GND at 91.44,34.29 net GND
+net +3V3 class = Default @ sch dec-7_regulator_caps.kicad_sch note "effective net class"
+net +3V3 kind power
+net +12V class = Default @ sch dec-7_regulator_caps.kicad_sch note "effective net class"
+net +12V kind power
+net +20V class = Default @ sch dec-7_regulator_caps.kicad_sch note "effective net class"
+net +20V kind power
+net -20V class = Default @ sch dec-7_regulator_caps.kicad_sch note "effective net class"
+net -20V kind power
+net /SW1 class = Default @ sch dec-7_regulator_caps.kicad_sch note "effective net class"
+net /SW1 kind named
+net /SW2 class = Default @ sch dec-7_regulator_caps.kicad_sch note "effective net class"
+net /SW2 kind named
+net GND class = Default @ sch dec-7_regulator_caps.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 10uF @ sch dec-7_regulator_caps.kicad_sch
+part C1 flag dnp = no @ sch dec-7_regulator_caps.kicad_sch
+part C1 flag exclude_from_sim = no @ sch dec-7_regulator_caps.kicad_sch
+part C1 flag in_bom = yes @ sch dec-7_regulator_caps.kicad_sch
+part C1 flag on_board = yes @ sch dec-7_regulator_caps.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid dec70002-0000-4000-8000-00000000000a line 126 at 60.96,30.48 rot 0
+part C1 value = qty 0.00001 F @ sch dec-7_regulator_caps.kicad_sch note "from the Value field"
+part C2 field Value = 2.2uF @ sch dec-7_regulator_caps.kicad_sch
+part C2 flag dnp = no @ sch dec-7_regulator_caps.kicad_sch
+part C2 flag exclude_from_sim = no @ sch dec-7_regulator_caps.kicad_sch
+part C2 flag in_bom = yes @ sch dec-7_regulator_caps.kicad_sch
+part C2 flag on_board = yes @ sch dec-7_regulator_caps.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid dec70002-0000-4000-8000-000000000011 line 148 at 76.2,30.48 rot 0
+part C2 value = qty 0.0000022 F @ sch dec-7_regulator_caps.kicad_sch note "from the Value field"
+part C3 field Value = 100uF @ sch dec-7_regulator_caps.kicad_sch
+part C3 flag dnp = no @ sch dec-7_regulator_caps.kicad_sch
+part C3 flag exclude_from_sim = no @ sch dec-7_regulator_caps.kicad_sch
+part C3 flag in_bom = yes @ sch dec-7_regulator_caps.kicad_sch
+part C3 flag on_board = yes @ sch dec-7_regulator_caps.kicad_sch
+part C3 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C3 unit 1 sheet / uuid dec70002-0000-4000-8000-000000000018 line 170 at 91.44,30.48 rot 0
+part C3 value = qty 0.0001 F @ sch dec-7_regulator_caps.kicad_sch note "from the Value field"
+part C4 field Value = 100uF @ sch dec-7_regulator_caps.kicad_sch
+part C4 flag dnp = no @ sch dec-7_regulator_caps.kicad_sch
+part C4 flag exclude_from_sim = no @ sch dec-7_regulator_caps.kicad_sch
+part C4 flag in_bom = yes @ sch dec-7_regulator_caps.kicad_sch
+part C4 flag on_board = yes @ sch dec-7_regulator_caps.kicad_sch
+part C4 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C4 unit 1 sheet / uuid dec70002-0000-4000-8000-000000000028 line 216 at 60.96,60.96 rot 0
+part C4 value = qty 0.0001 F @ sch dec-7_regulator_caps.kicad_sch note "from the Value field"
+part C5 field Value = 100nF @ sch dec-7_regulator_caps.kicad_sch
+part C5 flag dnp = no @ sch dec-7_regulator_caps.kicad_sch
+part C5 flag exclude_from_sim = no @ sch dec-7_regulator_caps.kicad_sch
+part C5 flag in_bom = yes @ sch dec-7_regulator_caps.kicad_sch
+part C5 flag on_board = yes @ sch dec-7_regulator_caps.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid dec70002-0000-4000-8000-000000000039 line 268 at 60.96,91.44 rot 0
+part C5 value = qty 0.0000001 F @ sch dec-7_regulator_caps.kicad_sch note "from the Value field"
+part C6 field Value = 10uF @ sch dec-7_regulator_caps.kicad_sch
+part C6 flag dnp = no @ sch dec-7_regulator_caps.kicad_sch
+part C6 flag exclude_from_sim = no @ sch dec-7_regulator_caps.kicad_sch
+part C6 flag in_bom = yes @ sch dec-7_regulator_caps.kicad_sch
+part C6 flag on_board = yes @ sch dec-7_regulator_caps.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid dec70002-0000-4000-8000-000000000040 line 290 at 76.2,91.44 rot 0
+part C6 value = qty 0.00001 F @ sch dec-7_regulator_caps.kicad_sch note "from the Value field"
+part U1 field Value = INV_BUCK @ sch dec-7_regulator_caps.kicad_sch
+part U1 flag dnp = no @ sch dec-7_regulator_caps.kicad_sch
+part U1 flag exclude_from_sim = no @ sch dec-7_regulator_caps.kicad_sch
+part U1 flag in_bom = yes @ sch dec-7_regulator_caps.kicad_sch
+part U1 flag on_board = yes @ sch dec-7_regulator_caps.kicad_sch
+part U1 lib Regulator_Switching:INV_BUCK sheet / symbol Regulator_Switching:INV_BUCK
+part U1 unit 1 sheet / uuid dec70002-0000-4000-8000-000000000001 line 102 at 30.48,30.48 rot 0
+part U1 value = text INV_BUCK @ sch dec-7_regulator_caps.kicad_sch note "from the Value field"
+part U2 field Value = INV_BUCK @ sch dec-7_regulator_caps.kicad_sch
+part U2 flag dnp = no @ sch dec-7_regulator_caps.kicad_sch
+part U2 flag exclude_from_sim = no @ sch dec-7_regulator_caps.kicad_sch
+part U2 flag in_bom = yes @ sch dec-7_regulator_caps.kicad_sch
+part U2 flag on_board = yes @ sch dec-7_regulator_caps.kicad_sch
+part U2 lib Regulator_Switching:INV_BUCK sheet / symbol Regulator_Switching:INV_BUCK
+part U2 unit 1 sheet / uuid dec70002-0000-4000-8000-00000000001f line 192 at 30.48,60.96 rot 0
+part U2 value = text INV_BUCK @ sch dec-7_regulator_caps.kicad_sch note "from the Value field"
+part U3 field Value = MCU_Generic @ sch dec-7_regulator_caps.kicad_sch
+part U3 flag dnp = no @ sch dec-7_regulator_caps.kicad_sch
+part U3 flag exclude_from_sim = no @ sch dec-7_regulator_caps.kicad_sch
+part U3 flag in_bom = yes @ sch dec-7_regulator_caps.kicad_sch
+part U3 flag on_board = yes @ sch dec-7_regulator_caps.kicad_sch
+part U3 lib MCU_Test:MCU_Generic sheet / symbol MCU_Test:MCU_Generic
+part U3 unit 1 sheet / uuid dec70002-0000-4000-8000-00000000002f line 238 at 30.48,91.44 rot 0
+part U3 value = text MCU_Generic @ sch dec-7_regulator_caps.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +20V
+pin C1 1 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C2 1 name "" unit 1 net +20V
+pin C2 1 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C2 2 name "" unit 1 net -20V
+pin C2 2 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C3 1 name "" unit 1 net -20V
+pin C3 1 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C4 1 name "" unit 1 net +12V
+pin C4 1 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C5 1 name "" unit 1 net +3V3
+pin C5 1 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C6 1 name "" unit 1 net +3V3
+pin C6 1 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch dec-7_regulator_caps.kicad_sch
+pin U1 1 name VIN unit 1 net +20V
+pin U1 1 type = power_in @ sch dec-7_regulator_caps.kicad_sch
+pin U1 2 name GND unit 1 net -20V
+pin U1 2 type = power_in @ sch dec-7_regulator_caps.kicad_sch
+pin U1 3 name SW unit 1 net /SW1
+pin U1 3 type = power_out @ sch dec-7_regulator_caps.kicad_sch
+pin U2 1 name VIN unit 1 net +12V
+pin U2 1 type = power_in @ sch dec-7_regulator_caps.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch dec-7_regulator_caps.kicad_sch
+pin U2 3 name SW unit 1 net /SW2
+pin U2 3 type = power_out @ sch dec-7_regulator_caps.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch dec-7_regulator_caps.kicad_sch
+pin U3 2 name VDDA unit 1 net +3V3
+pin U3 2 type = power_in @ sch dec-7_regulator_caps.kicad_sch
+pin U3 3 name VSS unit 1 net GND
+pin U3 3 type = power_in @ sch dec-7_regulator_caps.kicad_sch
+sheet / name "" file dec-7_regulator_caps.kicad_sch uuid /
+source file dec-7_regulator_caps.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 4f61469a234b07ab
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:C_Polarized description "Polarized capacitor"
+symbol Device:C_Polarized field Description "Polarized capacitor"
+symbol Device:C_Polarized field Reference C
+symbol Device:C_Polarized field Value C_Polarized
+symbol Device:C_Polarized hash 0fb4d5b0a9854e25
+symbol Device:C_Polarized pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C_Polarized pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C_Polarized units 1
+symbol MCU_Test:MCU_Generic description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Generic field Description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Generic field Reference U
+symbol MCU_Test:MCU_Generic field Value MCU_Generic
+symbol MCU_Test:MCU_Generic hash 50d91e1a9e842fa6
+symbol MCU_Test:MCU_Generic pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Test:MCU_Generic pin 2 unit 1 body 1 name VDDA type power_in style line
+symbol MCU_Test:MCU_Generic pin 3 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Test:MCU_Generic units 1
+symbol Regulator_Switching:INV_BUCK description "Step-down DC/DC converter, test symbol"
+symbol Regulator_Switching:INV_BUCK field Description "Step-down DC/DC converter, test symbol"
+symbol Regulator_Switching:INV_BUCK field Reference U
+symbol Regulator_Switching:INV_BUCK field Value INV_BUCK
+symbol Regulator_Switching:INV_BUCK hash b624c5aaea868074
+symbol Regulator_Switching:INV_BUCK pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:INV_BUCK pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:INV_BUCK pin 3 unit 1 body 1 name SW type power_out style line
+symbol Regulator_Switching:INV_BUCK units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:+20V description "Power symbol +20V"
+symbol power:+20V field Description "Power symbol +20V"
+symbol power:+20V field Reference "#PWR"
+symbol power:+20V field Value +20V
+symbol power:+20V hash ab9ab57513e0c8e5
+symbol power:+20V pin 1 unit 1 body 1 name +20V type power_in style line
+symbol power:+20V units 1 power global
+symbol power:-20V description "Power symbol -20V"
+symbol power:-20V field Description "Power symbol -20V"
+symbol power:-20V field Reference "#PWR"
+symbol power:-20V field Value -20V
+symbol power:-20V hash 6a101c1961e360ab
+symbol power:-20V pin 1 unit 1 body 1 name -20V type power_in style line
+symbol power:-20V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

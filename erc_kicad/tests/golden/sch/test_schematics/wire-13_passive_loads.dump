@@ -1,0 +1,193 @@
+board wire-13_passive_loads
+label / local LED at 91.44,38.1 net /LED
+label / local LED at 152.4,26.67 net /LED
+label / local PHY_REF at 91.44,30.48 net /PHY_REF
+label / local PHY_REF at 132.08,26.67 net /PHY_REF
+label / local REF_TP at 91.44,60.96 net /REF_TP
+label / local REF_TP at 132.08,60.96 net /REF_TP
+label / local SW at 20.32,35.56 net /SW
+label / local SW at 60.96,26.67 net /SW
+label / power +5V at 60.96,34.29 net +5V
+label / power +5V at 91.44,33.02 net +5V
+label / power +5V at 91.44,63.5 net +5V
+label / power +12V at 20.32,30.48 net +12V
+label / power GND at 20.32,33.02 net GND
+label / power GND at 91.44,35.56 net GND
+label / power GND at 91.44,66.04 net GND
+label / power GND at 132.08,34.29 net GND
+label / power GND at 152.4,34.29 net GND
+net +5V class = Default @ sch wire-13_passive_loads.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch wire-13_passive_loads.kicad_sch note "effective net class"
+net +12V kind power
+net /LED class = Default @ sch wire-13_passive_loads.kicad_sch note "effective net class"
+net /LED kind named
+net /PHY_REF class = Default @ sch wire-13_passive_loads.kicad_sch note "effective net class"
+net /PHY_REF kind named
+net /REF_TP class = Default @ sch wire-13_passive_loads.kicad_sch note "effective net class"
+net /REF_TP kind named
+net /SW class = Default @ sch wire-13_passive_loads.kicad_sch note "effective net class"
+net /SW kind named
+net GND class = Default @ sch wire-13_passive_loads.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U3-LED-Pad4) class = Default @ sch wire-13_passive_loads.kicad_sch note "effective net class"
+net unconnected-(U3-LED-Pad4) kind unconnected
+part L1 field Value = 6.8uH @ sch wire-13_passive_loads.kicad_sch
+part L1 flag dnp = no @ sch wire-13_passive_loads.kicad_sch
+part L1 flag exclude_from_sim = no @ sch wire-13_passive_loads.kicad_sch
+part L1 flag in_bom = yes @ sch wire-13_passive_loads.kicad_sch
+part L1 flag on_board = yes @ sch wire-13_passive_loads.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 31e01301-0000-4000-8000-00000000000a line 117 at 60.96,30.48 rot 0
+part L1 value = qty 0.0000068 H @ sch wire-13_passive_loads.kicad_sch note "from the Value field"
+part R1 field Value = 12k @ sch wire-13_passive_loads.kicad_sch
+part R1 flag dnp = no @ sch wire-13_passive_loads.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-13_passive_loads.kicad_sch
+part R1 flag in_bom = yes @ sch wire-13_passive_loads.kicad_sch
+part R1 flag on_board = yes @ sch wire-13_passive_loads.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 31e01301-0000-4000-8000-00000000001b line 159 at 132.08,30.48 rot 0
+part R1 value = text 12k @ sch wire-13_passive_loads.kicad_sch note "from the Value field"
+part R2 field Value = 1k @ sch wire-13_passive_loads.kicad_sch
+part R2 flag dnp = no @ sch wire-13_passive_loads.kicad_sch
+part R2 flag exclude_from_sim = no @ sch wire-13_passive_loads.kicad_sch
+part R2 flag in_bom = yes @ sch wire-13_passive_loads.kicad_sch
+part R2 flag on_board = yes @ sch wire-13_passive_loads.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 31e01301-0000-4000-8000-000000000021 line 175 at 152.4,30.48 rot 0
+part R2 value = text 1k @ sch wire-13_passive_loads.kicad_sch note "from the Value field"
+part TP1 field Value = TestPoint @ sch wire-13_passive_loads.kicad_sch
+part TP1 flag dnp = no @ sch wire-13_passive_loads.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch wire-13_passive_loads.kicad_sch
+part TP1 flag in_bom = yes @ sch wire-13_passive_loads.kicad_sch
+part TP1 flag on_board = yes @ sch wire-13_passive_loads.kicad_sch
+part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP1 unit 1 sheet / uuid 31e01301-0000-4000-8000-000000000031 line 216 at 132.08,60.96 rot 0
+part TP1 value = text TestPoint @ sch wire-13_passive_loads.kicad_sch note "from the Value field"
+part U1 field Value = BUCK @ sch wire-13_passive_loads.kicad_sch
+part U1 flag dnp = no @ sch wire-13_passive_loads.kicad_sch
+part U1 flag exclude_from_sim = no @ sch wire-13_passive_loads.kicad_sch
+part U1 flag in_bom = yes @ sch wire-13_passive_loads.kicad_sch
+part U1 flag on_board = yes @ sch wire-13_passive_loads.kicad_sch
+part U1 lib Regulator_Fixture:BUCK sheet / symbol Regulator_Fixture:BUCK
+part U1 unit 1 sheet / uuid 31e01301-0000-4000-8000-000000000001 line 93 at 30.48,30.48 rot 0
+part U1 value = text BUCK @ sch wire-13_passive_loads.kicad_sch note "from the Value field"
+part U2 field Value = PHY @ sch wire-13_passive_loads.kicad_sch
+part U2 flag dnp = no @ sch wire-13_passive_loads.kicad_sch
+part U2 flag exclude_from_sim = no @ sch wire-13_passive_loads.kicad_sch
+part U2 flag in_bom = yes @ sch wire-13_passive_loads.kicad_sch
+part U2 flag on_board = yes @ sch wire-13_passive_loads.kicad_sch
+part U2 lib Interface_Fixture:PHY sheet / symbol Interface_Fixture:PHY
+part U2 unit 1 sheet / uuid 31e01301-0000-4000-8000-000000000010 line 133 at 101.6,30.48 rot 0
+part U2 value = text PHY @ sch wire-13_passive_loads.kicad_sch note "from the Value field"
+part U3 field Value = PHY @ sch wire-13_passive_loads.kicad_sch
+part U3 flag dnp = no @ sch wire-13_passive_loads.kicad_sch
+part U3 flag exclude_from_sim = no @ sch wire-13_passive_loads.kicad_sch
+part U3 flag in_bom = yes @ sch wire-13_passive_loads.kicad_sch
+part U3 flag on_board = yes @ sch wire-13_passive_loads.kicad_sch
+part U3 lib Interface_Fixture:PHY sheet / symbol Interface_Fixture:PHY
+part U3 unit 1 sheet / uuid 31e01301-0000-4000-8000-000000000027 line 191 at 101.6,60.96 rot 0
+part U3 value = text PHY @ sch wire-13_passive_loads.kicad_sch note "from the Value field"
+pin L1 1 name "" unit 1 net /SW
+pin L1 1 type = passive @ sch wire-13_passive_loads.kicad_sch
+pin L1 2 name "" unit 1 net +5V
+pin L1 2 type = passive @ sch wire-13_passive_loads.kicad_sch
+pin R1 1 name "" unit 1 net /PHY_REF
+pin R1 1 type = passive @ sch wire-13_passive_loads.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch wire-13_passive_loads.kicad_sch
+pin R2 1 name "" unit 1 net /LED
+pin R2 1 type = passive @ sch wire-13_passive_loads.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch wire-13_passive_loads.kicad_sch
+pin TP1 1 name 1 unit 1 net /REF_TP
+pin TP1 1 type = passive @ sch wire-13_passive_loads.kicad_sch
+pin U1 1 name VIN unit 1 net +12V
+pin U1 1 type = power_in @ sch wire-13_passive_loads.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch wire-13_passive_loads.kicad_sch
+pin U1 3 name SW unit 1 net /SW
+pin U1 3 type = power_out @ sch wire-13_passive_loads.kicad_sch
+pin U2 1 name REF unit 1 net /PHY_REF
+pin U2 1 type = output @ sch wire-13_passive_loads.kicad_sch
+pin U2 2 name VCC unit 1 net +5V
+pin U2 2 type = power_in @ sch wire-13_passive_loads.kicad_sch
+pin U2 3 name GND unit 1 net GND
+pin U2 3 type = power_in @ sch wire-13_passive_loads.kicad_sch
+pin U2 4 name LED unit 1 net /LED
+pin U2 4 type = output @ sch wire-13_passive_loads.kicad_sch
+pin U3 1 name REF unit 1 net /REF_TP
+pin U3 1 type = output @ sch wire-13_passive_loads.kicad_sch
+pin U3 2 name VCC unit 1 net +5V
+pin U3 2 type = power_in @ sch wire-13_passive_loads.kicad_sch
+pin U3 3 name GND unit 1 net GND
+pin U3 3 type = power_in @ sch wire-13_passive_loads.kicad_sch
+pin U3 4 name LED unit 1 net unconnected-(U3-LED-Pad4)
+pin U3 4 type = output @ sch wire-13_passive_loads.kicad_sch
+sheet / name "" file wire-13_passive_loads.kicad_sch uuid /
+source file wire-13_passive_loads.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:TestPoint description "test point"
+symbol Connector:TestPoint field Description "test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash 628289b26f78f9ac
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash b7203c5ac8ea9182
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Fixture:PHY description "USB PHY"
+symbol Interface_Fixture:PHY field Description "USB PHY"
+symbol Interface_Fixture:PHY field Reference U
+symbol Interface_Fixture:PHY field Value PHY
+symbol Interface_Fixture:PHY hash ca81454127cbf7f5
+symbol Interface_Fixture:PHY pin 1 unit 1 body 1 name REF type output style line
+symbol Interface_Fixture:PHY pin 2 unit 1 body 1 name VCC type power_in style line
+symbol Interface_Fixture:PHY pin 3 unit 1 body 1 name GND type power_in style line
+symbol Interface_Fixture:PHY pin 4 unit 1 body 1 name LED type output style line
+symbol Interface_Fixture:PHY units 1
+symbol Regulator_Fixture:BUCK description "Buck converter"
+symbol Regulator_Fixture:BUCK field Description "Buck converter"
+symbol Regulator_Fixture:BUCK field Reference U
+symbol Regulator_Fixture:BUCK field Value BUCK
+symbol Regulator_Fixture:BUCK hash 1c23facc2f277d78
+symbol Regulator_Fixture:BUCK pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Fixture:BUCK pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Fixture:BUCK pin 3 unit 1 body 1 name SW type power_out style line
+symbol Regulator_Fixture:BUCK units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
