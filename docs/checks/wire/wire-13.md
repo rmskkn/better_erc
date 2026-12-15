@@ -14,6 +14,8 @@
 
 **What it catches.** A net driven by an output pin with no input, bidirectional or passive load other than passives to a rail, test points or a connector-free dead end.
 
+Two passives are loads themselves. An inductor or ferrite bead into a rail takes a converter's switch node, and a resistor or capacitor takes an output named as a setting pin (`REF`, `ISET`, `COMP`), whose value the part sets. An output with only a test point, or with only a resistor to a rail under any other name, is still reported.
+
 **Why it matters.** An output that drives nothing is a function that was designed and then lost on the way: the consumer was deleted, renamed (`WIRE-1`), or sits on another sheet behind a broken sheet pin (`WIRE-4`). Sometimes it is on purpose (a spare kept for rework), and then the review should say so.
 
 **Example.** On B200A the last shift register's serial output `EX4_QH_CHK` (U1404 QH') goes to TP1401 only: the MCU cannot read the 32-bit chain back to verify it loaded. A deliberate choice there, and exactly the kind of net this check lists for a decision.
@@ -51,6 +53,22 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: connect the consumer, or note why the output is spare (a test point if it should be measurable)
 ```
 
-WIRE-13 also fires on the test schematics of other checks: `bom-4_placement`, `draw-40_carried_cluster`, `draw-40_signal_branch`, `draw-56_wire_would_do`, `drv-14_fan_connector`, `drv-7_half_bridge_snubber`, `hs-9_choke_on_lanes`, `io-16_pull_up_and_down`, `leak-1_rail_dividers`, `name-4_uart_names`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `rail-18_parallel_regulators`.
+### `wire-13_passive_loads`
+
+<div class="berc-sheet" markdown>
+![The test schematic wire-13_passive_loads](../../assets/schematics/wire-13_passive_loads.svg#only-light){ width="1164" }
+![The test schematic wire-13_passive_loads](../../assets/schematics/wire-13_passive_loads-dark.svg#only-dark){ width="1164" }
+</div>
+
+```text
+  warning    WIRE-13 #61d   /LED: driven by U2.4 (LED) and taken by no input, only passives, test points or other outputs
+                            net /LED, pin U2.4
+                            fix: connect the consumer, or note why the output is spare (a test point if it should be measurable)
+  warning    WIRE-13 #ec4   /REF_TP: driven by U3.1 (REF) and taken by no input, only passives, test points or other outputs
+                            net /REF_TP, pin U3.1
+                            fix: connect the consumer, or note why the output is spare (a test point if it should be measurable)
+```
+
+WIRE-13 also fires on the test schematics of other checks: `bom-4_placement`, `draw-40_carried_cluster`, `draw-40_signal_branch`, `draw-56_wire_would_do`, `drv-14_fan_connector`, `hs-9_choke_on_lanes`, `name-4_uart_names`.
 
 <!-- berc:generated-end -->

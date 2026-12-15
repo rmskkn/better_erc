@@ -57,41 +57,21 @@ pub fn sense_pin(name: &str, etype: Option<EcadPinType>) -> Option<(bool, String
     })
 }
 
-/// A pin name of an analog input or a setting pin that a divider feeds on purpose: feedback (`FB`, `VFB`, `ADJ`),
-/// sense, reference, ADC inputs (`ADC1`, `AIN0`, `PA0/ADC1_IN0`), threshold and limit pins (`UVLO`, `ILIM`,
-/// `RT`, `ISET`), and amplifier inputs
+/// A pin name of an analog input or a setting pin that a divider feeds on purpose: feedback and setting pins
+/// ([`is_setting_pin`]), sense, ADC inputs (`ADC1`, `AIN0`, `PA0/ADC1_IN0`) and amplifier inputs
 pub fn is_analog_input(name: &str) -> bool {
     if amp_pin(name, None).is_some_and(|(r, _)| r != AmpPin::Out) || sense_pin(name, None).is_some()
     {
         return true;
     }
-    let plain = name.replace("~{", "").replace('}', "").to_uppercase();
-    plain
-        .split(['/', '_', '-', ' ', '(', ')', '.', ','])
-        .filter(|w| !w.is_empty())
-        .any(|w| {
-            let base = w.trim_end_matches(|c: char| c.is_ascii_digit());
+    is_setting_pin(name)
+        || words(name).iter().any(|w| {
+            let base = base(w);
             matches!(
                 base,
-                "FB" | "VFB"
-                    | "ADJ"
-                    | "SENSE"
+                "SENSE"
                     | "VSENSE"
                     | "ISENSE"
-                    | "REF"
-                    | "VREF"
-                    | "REFIN"
-                    | "UVLO"
-                    | "OVP"
-                    | "OV"
-                    | "UV"
-                    | "ILIM"
-                    | "ISET"
-                    | "IPROG"
-                    | "PROG"
-                    | "RT"
-                    | "TRIP"
-                    | "VSET"
                     | "ADC"
                     | "AIN"
                     | "AN"
@@ -102,10 +82,53 @@ pub fn is_analog_input(name: &str) -> bool {
                     | "VINN"
                     | "INP"
                     | "INN"
-                    | "VCOMP"
-                    | "COMP"
             ) && (base != "AN" || base.len() < w.len())
         })
+}
+
+/// A pin name of a pin whose value the parts on it set: feedback (`FB`, `VFB`, `ADJ`), reference (`REF`,
+/// `VREF`), threshold and limit pins (`UVLO`, `ILIM`, `RT`, `ISET`) and compensation (`COMP`). A resistor or
+/// capacitor on such a pin is what the pin is for.
+pub fn is_setting_pin(name: &str) -> bool {
+    words(name).iter().any(|w| {
+        matches!(
+            base(w),
+            "FB" | "VFB"
+                | "ADJ"
+                | "REF"
+                | "VREF"
+                | "REFIN"
+                | "UVLO"
+                | "OVP"
+                | "OV"
+                | "UV"
+                | "ILIM"
+                | "ISET"
+                | "IPROG"
+                | "PROG"
+                | "RT"
+                | "TRIP"
+                | "VSET"
+                | "VCOMP"
+                | "COMP"
+        )
+    })
+}
+
+/// The words of a pin name, upper case
+fn words(name: &str) -> Vec<String> {
+    name.replace("~{", "")
+        .replace('}', "")
+        .to_uppercase()
+        .split(['/', '_', '-', ' ', '(', ')', '.', ','])
+        .filter(|w| !w.is_empty())
+        .map(str::to_owned)
+        .collect()
+}
+
+/// A word without its trailing digits (`ADC1`: `ADC`)
+fn base(word: &str) -> &str {
+    word.trim_end_matches(|c: char| c.is_ascii_digit())
 }
 
 /// One channel of an op-amp or comparator: its pins by role (a pin the symbol does not have is `None`)
@@ -327,6 +350,16 @@ mod tests {
         }
         for name in ["EN", "PA0", "BOOT0", "SDA", "RESET", "ANT"] {
             assert!(!is_analog_input(name), "{name}");
+        }
+    }
+
+    #[test]
+    fn setting_pins() {
+        for name in ["REF", "FB", "ISET", "RT/SYNC", "COMP1"] {
+            assert!(is_setting_pin(name), "{name}");
+        }
+        for name in ["SW", "OUT", "PA0/ADC1_IN0", "SENSE", "TXD"] {
+            assert!(!is_setting_pin(name), "{name}");
         }
     }
 }

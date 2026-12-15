@@ -99,11 +99,3 @@ subjects = ["net +5V"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
-
-[[finding]]
-check = "WIRE-13"
-subjects = ["net /SW1", "pin U3.3"]
-
-[[finding]]
-check = "WIRE-13"
-subjects = ["net /SW2", "pin U4.3"]

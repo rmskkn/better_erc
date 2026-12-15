@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Fixed
+
+- `WIRE-13`: an inductor into a rail takes a switch node, and a resistor takes a `REF`-type setting pin.
+
 ## [0.8.0] - 2026-12-15
 
 ### Added

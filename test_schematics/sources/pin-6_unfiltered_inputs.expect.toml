@@ -176,19 +176,3 @@ subjects = ["net +9V_IN"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
-
-[[finding]]
-check = "WIRE-13"
-subjects = ["net /SW1", "pin U1.3"]
-
-[[finding]]
-check = "WIRE-13"
-subjects = ["net /SW2", "pin U2.3"]
-
-[[finding]]
-check = "WIRE-13"
-subjects = ["net /SW3", "pin U3.3"]
-
-[[finding]]
-check = "WIRE-13"
-subjects = ["net /SW4", "pin U4.3"]
