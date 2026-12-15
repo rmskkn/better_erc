@@ -13,6 +13,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ### Fixed
 
+- `DEC-7`: regulators count their ceramic input capacitors, a capacitor across two power pins counts, uncounted capacitors are named.
 - `DRV-5`: only an inverter whose drain reaches an input is reported, not a FET switching a bleed load.
 - `WIRE-13`: an inductor into a rail takes a switch node, and a resistor takes a `REF`-type setting pin.
 

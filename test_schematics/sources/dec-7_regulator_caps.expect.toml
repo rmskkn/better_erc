@@ -1,0 +1,124 @@
+# What better_erc finds on dec-7_regulator_caps.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board dec-7_regulator_caps"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +20V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net -20V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SW1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SW2"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-11"
+subjects = ["net +3V3", "part C5", "part C6"]
+
+[[finding]]
+check = "DEC-12"
+subjects = ["net -20V", "net GND", "part C3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +12V", "part U2"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U3"]
+
+[[finding]]
+check = "RAIL-19"
+subjects = ["net +3V3", "pin U3.2"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +12V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +20V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +20V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net -20V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SW1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SW2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SW1", "pin U1.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SW2", "pin U2.3"]
+
+[[finding]]
+check = "WIRE-14"
+subjects = ["net -20V", "part U1", "pin U1.2"]

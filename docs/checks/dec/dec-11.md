@@ -56,6 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: several of one value, or a graded set (10 µF, 2.2 µF, 470 nF, 100 nF); for fast rails a PDN target and a simulation
 ```
 
-DEC-11 also fires on the test schematics of other checks: `conn-13_mirrored_mezzanine`, `i2c-1_pull_ups_on_linked_board`, `rate-1_capacitor_voltage`, `short-5_fixture_short`.
+DEC-11 also fires on the test schematics of other checks: `conn-13_mirrored_mezzanine`, `dec-7_regulator_caps`, `i2c-1_pull_ups_on_linked_board`, `rate-1_capacitor_voltage`, `short-5_fixture_short`.
 
 <!-- berc:generated-end -->

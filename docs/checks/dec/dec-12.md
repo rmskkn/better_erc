@@ -50,4 +50,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: flip the capacitor; on a negative rail the + goes to ground
 ```
 
+DEC-12 also fires on the test schematics of other checks: `dec-7_regulator_caps`.
+
 <!-- berc:generated-end -->

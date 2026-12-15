@@ -20,6 +20,8 @@
 
 **How to check.** Count power-input pins per part per rail and the capacitors of ≤ 1 µF on that rail; capacitors already counted for another part on the same rail reduce the pool. Report the deficit.
 
+Two kinds of capacitor count for one part only. A capacitor between two of a part's power pins on two rails counts for that part on both: an inverting regulator's input capacitor runs from VIN to its GND pin on the negative output. A regulator also counts the non-polarized capacitors above 1 µF on its input, the ceramic input capacitors its datasheet asks for, shared among the regulators on that rail. A finding names the capacitors on the rail that did not count and why: larger than 1 µF, polarized, or counted for another regulator.
+
 **Fix.** One capacitor per power pin, placed at the pin.
 
 **References.** AN4488 §8.3; AN2586 §6.4; MT-101 "Localized high frequency decoupling recommendations".
@@ -53,6 +55,26 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one capacitor per power pin, placed at the pin
 ```
 
-DEC-7 also fires on the test schematics of other checks: `conn-10_few_grounds`, `conn-4_no_ground`, `conn-8_micro_hdmi_pinout`, `drv-5_inverter_gate_resistor`, `drv-7_half_bridge_snubber`, `eth-3_mdio_pull_up`, `gnd-3_split_ground_joints`, `hs-7_usb_dp_dm_swapped`, `i2c-1_pull_ups_on_linked_board`, `i2c-4_pull_up_to_signal`, `mem-10_ddr_reset_cke`, `mem-1_sd_pull_ups`, `mem-3_clk_and_detect_pulls`, `mem-8_ddr_zq`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `rail-18_module_schematic`, `rail-19_unfiltered_analog_supply`, `ser-14_can_split_termination`, `test-1_unconnected_pins`.
+### `dec-7_regulator_caps`
+
+<div class="berc-sheet" markdown>
+![The test schematic dec-7_regulator_caps](../../assets/schematics/dec-7_regulator_caps.svg#only-light){ width="704" }
+![The test schematic dec-7_regulator_caps](../../assets/schematics/dec-7_regulator_caps-dark.svg#only-dark){ width="704" }
+</div>
+
+```text
+  warning    DEC-7 #dm6     U2 has 1 power pin on +12V (U2.1 (VIN)) and there are no capacitors of at most 1 µF on it; C4 is not counted: polarized
+                            net +12V, part U2
+                            related: part C4, pin U2.1
+                            max_decoupling = 1 µF (derived DEC-7 default)
+                            fix: one capacitor per power pin, placed at the pin
+  warning    DEC-7 #cjb     U3 has 2 power pins on +3V3 (U3.1 (VDD) and U3.2 (VDDA)) and 1 of the 1 capacitors of at most 1 µF serve it; C6 is not counted: above 1 µF
+                            net +3V3, part U3
+                            related: part C6, pin U3.1, pin U3.2
+                            max_decoupling = 1 µF (derived DEC-7 default)
+                            fix: one capacitor per power pin, placed at the pin
+```
+
+DEC-7 also fires on the test schematics of other checks: `conn-10_few_grounds`, `conn-4_no_ground`, `conn-8_micro_hdmi_pinout`, `drv-5_inverter_gate_resistor`, `drv-7_half_bridge_snubber`, `eth-3_mdio_pull_up`, `gnd-3_split_ground_joints`, `hs-7_usb_dp_dm_swapped`, `i2c-4_pull_up_to_signal`, `mem-10_ddr_reset_cke`, `mem-1_sd_pull_ups`, `mem-3_clk_and_detect_pulls`, `mem-8_ddr_zq`, `pin-3_unprotected_outputs`, `pin-6_unfiltered_inputs`, `rail-18_module_schematic`, `rail-19_unfiltered_analog_supply`, `ser-14_can_split_termination`, `test-1_unconnected_pins`.
 
 <!-- berc:generated-end -->
