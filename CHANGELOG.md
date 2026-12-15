@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-12-15
+
 ### Fixed
 
 - `DEC-7`: regulators count their ceramic input capacitors, a capacitor across two power pins counts, uncounted capacitors are named.
