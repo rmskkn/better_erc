@@ -554,6 +554,19 @@ fn segment(item: &Sexp, lines: &Lines) -> Option<DrawnWire> {
     }
 }
 
+/// A wire-to-bus entry as the segment it draws, from its position to the far corner of its size
+fn bus_entry(item: &Sexp, lines: &Lines) -> Option<DrawnWire> {
+    let a = item.child("at").and_then(point)?;
+    let size = item.child("size").and_then(point)?;
+    Some(DrawnWire {
+        a,
+        b: Pt::new(a.x + size.x, a.y + size.y),
+        stroke: stroke(item),
+        uuid: item.value("uuid").unwrap_or("").to_string(),
+        line: lines.line_of(item),
+    })
+}
+
 /// The direction a label's text runs: the justification decides, not the angle (KiCad 10)
 fn label_runs(angle: i32, halign: HAlign) -> Dir {
     match (is_vertical(angle), halign) {
@@ -855,6 +868,7 @@ pub(crate) fn read(fonts: &Fonts, root: &Sexp, lines: &Lines) -> RawSheet {
             "symbol" => r.symbols.push(raw_symbol(item, lines)),
             "wire" => r.sheet.wires.extend(segment(item, lines)),
             "bus" => r.sheet.buses.extend(segment(item, lines)),
+            "bus_entry" => r.sheet.bus_entries.extend(bus_entry(item, lines)),
             "junction" => r.sheet.junctions.extend(item.child("at").and_then(point)),
             "no_connect" => r.sheet.no_connects.extend(item.child("at").and_then(point)),
             "label" | "global_label" | "hierarchical_label" | "directive_label"

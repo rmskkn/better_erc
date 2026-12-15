@@ -297,6 +297,7 @@ Checks are named by their catalogue ID. Only the checks with code are listed her
   - ✅ `DRAW-56` Net in pieces where a wire would do: the route, or where to move the part (`places_max`, `caps_max`, `cost_max`)
   - ✅ `DRAW-57` The same circuit drawn twice: exact and near copies, their differences, one sheet proposed (`parts_min`, `row_parts_min`, `same_min`, `places_max`)
   - ✅ `DRAW-58` Blocks joined by labels where a placement side by side would wire them (`saved_min`, `share_min`)
+  - ✅ `DRAW-59` Bus broken out into labels that each reach one place on the sheet (`members_min`)
 - ✅ `DIAG-1` Parts on an I2C bus in no known role are analysis notes, not findings · `erc_analysis/src/i2c.rs`
 - ✅ `DIAG-2` Every catalogue check reported as ran, not run (with why) or planned · `erc_checks/src/engine.rs`
 - ✅ `DIAG-3` One `Finding` type across checks; overlapping checks fold into one finding · `erc_checks/src/finding.rs`

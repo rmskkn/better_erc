@@ -48,15 +48,15 @@ The catalogue lists the checks better_erc plans, not only the ones it has, so th
 
 <!-- berc:status (written by `just book` from the check registry, the test schematics and FEATURES.md) -->
 
-Of the 645 checks in the catalogue, better_erc runs 192. By status: 182 done, 10 in progress and 453 planned.
+Of the 646 checks in the catalogue, better_erc runs 193. By status: 183 done, 10 in progress and 453 planned.
 
 | Tier | Goal | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|---|
 | `easy` | v0.5 | 140 | 9 | 7 | 156 | 89 % |
-| `mid` | v0.6 | 34 | 1 | 354 | 389 | 8 % |
+| `mid` | v0.6 | 35 | 1 | 354 | 390 | 8 % |
 | `hard` | v0.7 | 8 | 0 | 69 | 77 | 10 % |
 | `judgement` | v0.7 | 0 | 0 | 23 | 23 | 0 % |
-| all | | 182 | 10 | 453 | 645 | 28 % |
+| all | | 183 | 10 | 453 | 646 | 28 % |
 
 | Category | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|
@@ -93,7 +93,7 @@ Of the 645 checks in the catalogue, better_erc runs 192. By status: 182 done, 10
 | [TEST - Test points and testability](checks/test/index.md) | 8 | 0 | 3 | 11 | 72 % |
 | [BOM - BOM hygiene](checks/bom/index.md) | 15 | 0 | 7 | 22 | 68 % |
 | [NAME - Naming and conventions](checks/name/index.md) | 8 | 3 | 2 | 13 | 61 % |
-| [DRAW - Drawing style](checks/draw/index.md) | 30 | 0 | 27 | 57 | 52 % |
+| [DRAW - Drawing style](checks/draw/index.md) | 31 | 0 | 27 | 58 | 53 % |
 | [LIB - Library, symbols and footprints](checks/lib/index.md) | 8 | 0 | 23 | 31 | 25 % |
 | [LAY - Layout, placement and fabrication](checks/lay/index.md) | 0 | 0 | 25 | 25 | 0 % |
 
@@ -789,6 +789,7 @@ Of the 645 checks in the catalogue, better_erc runs 192. By status: 182 done, 10
 - <a id="draw-56" class="berc-done"></a>⚠️ `DRAW-56` Net in pieces where a wire would do: a small part joined by a label to a part beside it, or a lone rail capacitor not wired to the supply pin ≈ DRAW-52, ≈ DRAW-54 · impl: hard (NET-26) · [📖](checks/draw/draw-56.md) <!-- 14 Dec 2026, Roman, B201A -->
 - <a id="draw-57" class="berc-done"></a>💡 `DRAW-57` The same circuit drawn twice by hand: one sheet placed twice would show it once · impl: mid (NET-5) · [📖](checks/draw/draw-57.md) <!-- 14 Dec 2026; B201A -->
 - <a id="draw-58" class="berc-done"></a>💡 `DRAW-58` Blocks of a sheet joined by labels where placing them side by side would let wires join them · impl: mid (NET-26, TOOL-22) · [📖](checks/draw/draw-58.md) <!-- 14 Dec 2026, Roman -->
+- <a id="draw-59" class="berc-done"></a>💡 `DRAW-59` Bus broken out into net labels that each reach one place on the sheet, where wires from the bus entries would join the parts · impl: mid (NET-26) · [📖](checks/draw/draw-59.md) <!-- 15 Dec 2026, Roman, B201A -->
 
 ### 📚 LIB - Library, symbols and footprints
 - <a id="lib-1" class="berc-planned"></a>⚠️ `LIB-1` Symbol pin names differ from the same part elsewhere in the database · impl: mid (CFG-5, NET-7) · [📖](checks/lib/lib-1.md) <!-- CHK-78; split 21 Oct 2026: LIB-4, LIB-5 -->

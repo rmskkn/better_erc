@@ -14,6 +14,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Added
 
 - `DRAW-12`: a mirrored or turned symbol whose inputs face right and outputs left, against left-to-right flow.
+- `DRAW-59`: a bus broken out into labels that each reach one place on the sheet, where wires would do.
 
 ## [0.8.1] - 2026-12-15
 

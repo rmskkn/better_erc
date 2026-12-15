@@ -241,3 +241,19 @@ fn pins_face_out_of_the_turned_body() {
         }
     }
 }
+
+#[test]
+fn bus_entries_run_from_their_position_by_their_size() {
+    let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("../test_schematics/sources");
+    let imported = erc_kicad::project::read(
+        &DirFiles(dir),
+        "draw-59_bus_breakout_labels.kicad_sch",
+        &ImportOptions::default(),
+    )
+    .unwrap();
+    let geometry = imported.design.boards[0].geometry.clone().unwrap();
+    let entries = &geometry.sheets[0].bus_entries;
+    assert_eq!(entries.len(), 10);
+    assert_eq!(entries[0].a, pt_mm(50.8, 48.26));
+    assert_eq!(entries[0].b, pt_mm(53.34, 50.8));
+}

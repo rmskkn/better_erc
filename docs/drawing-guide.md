@@ -219,6 +219,8 @@ Draw a group of related nets that each reach three or more places as a KiCad bus
 
 One bus line says "these go together to all of these places", where a dozen scattered labels make the reader collect the group by name. Signals that do not travel together get no bus, since a bus of unrelated signals hides them.
 
+Inside a sheet, bring the bus to the parts and wire each member from its entry to its pin. A breakout into labels in a corner, each picked up once beside a part, draws every member twice. ([DRAW-59](checks/draw/draw-59.md))
+
 ## Text
 
 ### Reference and value horizontal, next to the part
