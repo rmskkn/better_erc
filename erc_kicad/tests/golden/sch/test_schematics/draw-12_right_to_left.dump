@@ -1,0 +1,144 @@
+board draw-12_right_to_left
+label / local N1 at 33.02,66.04 net /N1
+label / local N2 at 124.46,66.04 net /N2
+label / local N3 at 180.34,60.96 net /N3
+label / local N4 at 200.66,60.96 net /N4
+label / local OUT1 at 68.58,63.5 net /OUT1
+label / local OUT2 at 88.9,63.5 net /OUT2
+label / local OUT3 at 144.78,63.5 net /OUT3
+label / local OUT4 at 236.22,63.5 net /OUT4
+label / local P1 at 33.02,60.96 net /P1
+label / local P2 at 124.46,60.96 net /P2
+label / local P3 at 180.34,66.04 net /P3
+label / local P4 at 200.66,66.04 net /P4
+label / power GND at 48.26,73.66 net GND
+label / power GND at 109.22,73.66 net GND
+label / power GND at 165.1,53.34 net GND
+label / power GND at 215.9,53.34 net GND
+label / power VDD at 48.26,53.34 net VDD
+label / power VDD at 109.22,53.34 net VDD
+label / power VDD at 165.1,73.66 net VDD
+label / power VDD at 215.9,73.66 net VDD
+net /N1 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /N1 kind named
+net /N2 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /N2 kind named
+net /N3 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /N3 kind named
+net /N4 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /N4 kind named
+net /OUT1 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /OUT1 kind named
+net /OUT2 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /OUT2 kind named
+net /OUT3 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /OUT3 kind named
+net /OUT4 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /OUT4 kind named
+net /P1 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /P1 kind named
+net /P2 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /P2 kind named
+net /P3 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /P3 kind named
+net /P4 class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net /P4 kind named
+net GND class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net GND kind power
+net VDD class = Default @ sch draw-12_right_to_left.kicad_sch note "effective net class"
+net VDD kind power
+part U1 field Value = OPAMP @ sch draw-12_right_to_left.kicad_sch
+part U1 flag dnp = no @ sch draw-12_right_to_left.kicad_sch
+part U1 flag exclude_from_sim = no @ sch draw-12_right_to_left.kicad_sch
+part U1 flag in_bom = yes @ sch draw-12_right_to_left.kicad_sch
+part U1 flag on_board = yes @ sch draw-12_right_to_left.kicad_sch
+part U1 lib Test:OPAMP sheet / symbol Test:OPAMP
+part U1 unit 1 sheet / uuid d1200000-0000-4000-8000-000000000001 line 9 at 50.8,63.5 rot 0
+part U1 value = text OPAMP @ sch draw-12_right_to_left.kicad_sch note "from the Value field"
+part U2 field Value = OPAMP @ sch draw-12_right_to_left.kicad_sch
+part U2 flag dnp = no @ sch draw-12_right_to_left.kicad_sch
+part U2 flag exclude_from_sim = no @ sch draw-12_right_to_left.kicad_sch
+part U2 flag in_bom = yes @ sch draw-12_right_to_left.kicad_sch
+part U2 flag on_board = yes @ sch draw-12_right_to_left.kicad_sch
+part U2 lib Test:OPAMP sheet / symbol Test:OPAMP
+part U2 unit 1 sheet / uuid d1200000-0000-4000-8000-000000000013 line 20 at 106.68,63.5 rot 0 mirror y
+part U2 value = text OPAMP @ sch draw-12_right_to_left.kicad_sch note "from the Value field"
+part U3 field Value = OPAMP @ sch draw-12_right_to_left.kicad_sch
+part U3 flag dnp = no @ sch draw-12_right_to_left.kicad_sch
+part U3 flag exclude_from_sim = no @ sch draw-12_right_to_left.kicad_sch
+part U3 flag in_bom = yes @ sch draw-12_right_to_left.kicad_sch
+part U3 flag on_board = yes @ sch draw-12_right_to_left.kicad_sch
+part U3 lib Test:OPAMP sheet / symbol Test:OPAMP
+part U3 unit 1 sheet / uuid d1200000-0000-4000-8000-000000000025 line 31 at 162.56,63.5 rot 180
+part U3 value = text OPAMP @ sch draw-12_right_to_left.kicad_sch note "from the Value field"
+part U4 field Value = OPAMP @ sch draw-12_right_to_left.kicad_sch
+part U4 flag dnp = no @ sch draw-12_right_to_left.kicad_sch
+part U4 flag exclude_from_sim = no @ sch draw-12_right_to_left.kicad_sch
+part U4 flag in_bom = yes @ sch draw-12_right_to_left.kicad_sch
+part U4 flag on_board = yes @ sch draw-12_right_to_left.kicad_sch
+part U4 lib Test:OPAMP sheet / symbol Test:OPAMP
+part U4 unit 1 sheet / uuid d1200000-0000-4000-8000-000000000037 line 42 at 218.44,63.5 rot 0 mirror x
+part U4 value = text OPAMP @ sch draw-12_right_to_left.kicad_sch note "from the Value field"
+pin U1 1 name "" unit 1 net /OUT1
+pin U1 1 type = output @ sch draw-12_right_to_left.kicad_sch
+pin U1 2 name - unit 1 net /N1
+pin U1 2 type = input @ sch draw-12_right_to_left.kicad_sch
+pin U1 3 name + unit 1 net /P1
+pin U1 3 type = input @ sch draw-12_right_to_left.kicad_sch
+pin U1 4 name V- unit 1 net GND
+pin U1 4 type = power_in @ sch draw-12_right_to_left.kicad_sch
+pin U1 8 name V+ unit 1 net VDD
+pin U1 8 type = power_in @ sch draw-12_right_to_left.kicad_sch
+pin U2 1 name "" unit 1 net /OUT2
+pin U2 1 type = output @ sch draw-12_right_to_left.kicad_sch
+pin U2 2 name - unit 1 net /N2
+pin U2 2 type = input @ sch draw-12_right_to_left.kicad_sch
+pin U2 3 name + unit 1 net /P2
+pin U2 3 type = input @ sch draw-12_right_to_left.kicad_sch
+pin U2 4 name V- unit 1 net GND
+pin U2 4 type = power_in @ sch draw-12_right_to_left.kicad_sch
+pin U2 8 name V+ unit 1 net VDD
+pin U2 8 type = power_in @ sch draw-12_right_to_left.kicad_sch
+pin U3 1 name "" unit 1 net /OUT3
+pin U3 1 type = output @ sch draw-12_right_to_left.kicad_sch
+pin U3 2 name - unit 1 net /N3
+pin U3 2 type = input @ sch draw-12_right_to_left.kicad_sch
+pin U3 3 name + unit 1 net /P3
+pin U3 3 type = input @ sch draw-12_right_to_left.kicad_sch
+pin U3 4 name V- unit 1 net GND
+pin U3 4 type = power_in @ sch draw-12_right_to_left.kicad_sch
+pin U3 8 name V+ unit 1 net VDD
+pin U3 8 type = power_in @ sch draw-12_right_to_left.kicad_sch
+pin U4 1 name "" unit 1 net /OUT4
+pin U4 1 type = output @ sch draw-12_right_to_left.kicad_sch
+pin U4 2 name - unit 1 net /N4
+pin U4 2 type = input @ sch draw-12_right_to_left.kicad_sch
+pin U4 3 name + unit 1 net /P4
+pin U4 3 type = input @ sch draw-12_right_to_left.kicad_sch
+pin U4 4 name V- unit 1 net GND
+pin U4 4 type = power_in @ sch draw-12_right_to_left.kicad_sch
+pin U4 8 name V+ unit 1 net VDD
+pin U4 8 type = power_in @ sch draw-12_right_to_left.kicad_sch
+sheet / name "" file draw-12_right_to_left.kicad_sch uuid /
+source file draw-12_right_to_left.kicad_sch
+source tool kicad
+source version 8.0
+symbol Test:OPAMP field Reference U
+symbol Test:OPAMP field Value OPAMP
+symbol Test:OPAMP hash 1e81c3318ec36204
+symbol Test:OPAMP pin 1 unit 1 body 1 name "" type output style line
+symbol Test:OPAMP pin 2 unit 1 body 1 name - type input style line
+symbol Test:OPAMP pin 3 unit 1 body 1 name + type input style line
+symbol Test:OPAMP pin 4 unit 1 body 1 name V- type power_in style line
+symbol Test:OPAMP pin 8 unit 1 body 1 name V+ type power_in style line
+symbol Test:OPAMP units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:VDD field Reference "#PWR"
+symbol power:VDD field Value VDD
+symbol power:VDD hash 2662a930d7b940c5
+symbol power:VDD pin 1 unit 1 body 1 name VDD type power_in style line
+symbol power:VDD units 1 power global

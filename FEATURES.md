@@ -251,7 +251,7 @@ Checks are named by their catalogue ID. Only the checks with code are listed her
   - ✅ `DRAW-9` Text overlapping text, a symbol body or a wire
   - 📋 `DRAW-10` Stacked labels not aligned
   - ✅ `DRAW-11` Net label written vertically where it fits horizontally: on its wire, or on a stub of one bend
-  - 📋 `DRAW-12` Symbol with its inputs facing right and outputs left
+  - ✅ `DRAW-12` Mirrored or turned symbol with its inputs facing right and outputs left
   - 📋 `DRAW-13` Sheet symbol with inputs on the right or outputs on the left
   - 📋 `DRAW-14` Connector not at the sheet's edge
   - 📋 `DRAW-15` Decoupling capacitor drawn far from its pin
