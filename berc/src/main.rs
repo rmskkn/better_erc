@@ -11,6 +11,7 @@ use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
 mod complete;
+mod guidance;
 mod progress;
 mod usage;
 
@@ -1286,6 +1287,7 @@ fn check(args: CheckArgs) -> ExitCode {
     if matches!(args.format, Format::Text) {
         // anstream drops the colours on a pipe and with NO_COLOR
         let _ = anstream::stdout().lock().write_all(out.as_bytes());
+        guidance::print(run.report.findings.iter().any(|f| !f.waived()));
     } else {
         let _ = std::io::stdout().lock().write_all(out.as_bytes());
     }

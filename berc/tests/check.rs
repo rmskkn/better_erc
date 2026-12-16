@@ -37,8 +37,16 @@ fn code(out: &Output) -> i32 {
     out.status.code().expect("exited")
 }
 
+/// The first line of the guidance `berc check` prints under a text report on a pipe
+const GUIDANCE: &str = "\nEvery finding is work to do";
+
+/// The report on stdout, without the guidance under it
 fn stdout(out: &Output) -> String {
-    String::from_utf8(out.stdout.clone()).unwrap()
+    let text = String::from_utf8(out.stdout.clone()).unwrap();
+    match text.split_once(GUIDANCE) {
+        Some((report, _)) => report.to_owned(),
+        None => text,
+    }
 }
 
 fn stderr(out: &Output) -> String {
@@ -62,6 +70,31 @@ fn text_matches_the_snapshot() {
     let out = berc(&["check", i2c1().to_str().unwrap(), "--only", "I2C"]);
     assert_eq!(code(&out), 1, "{}", stderr(&out));
     matches_snapshot(&stdout(&out), "check_i2c-1.txt");
+}
+
+/// On a pipe (an agent, a CI log) a report with open findings ends with the note to fix every one of them,
+/// drawing findings included; a clean report and the machine formats carry none
+#[test]
+fn a_report_with_findings_on_a_pipe_ends_with_the_guidance() {
+    let p = i2c1();
+    let raw = |out: &Output| String::from_utf8(out.stdout.clone()).unwrap();
+    let text = raw(&berc(&["check", p.to_str().unwrap(), "--only", "I2C"]));
+    let (_, note) = text
+        .split_once(GUIDANCE)
+        .expect("the guidance under the report");
+    assert!(note.contains("(DRAW, WIRE, NAME)"), "{note}");
+    assert!(note.contains("berc explain ID"), "{note}");
+    let clean = raw(&berc(&["check", p.to_str().unwrap(), "--only", "USB-1"]));
+    assert!(!clean.contains(GUIDANCE), "{clean}");
+    let json = raw(&berc(&[
+        "check",
+        p.to_str().unwrap(),
+        "--only",
+        "I2C",
+        "--format",
+        "json",
+    ]));
+    assert!(!json.contains(GUIDANCE), "{json}");
 }
 
 /// The I2C-4 test schematic: one finding whose message names pull-downs besides its subjects

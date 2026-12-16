@@ -42,6 +42,8 @@ Run it from the repository root with a relative project path. The SARIF file nam
 berc check hw/board --fail-on warning
 ```
 
+When stdout is not a terminal (an agent, a CI log), a text report with open findings ends with a short note: every finding is work to fix, warnings, suggestions and the drawing checks (`DRAW`, `WIRE`, `NAME`) included; waive only what is right as it is, and never pass by a baseline, a raised threshold or a check turned off. JSON, SARIF and Markdown carry no note.
+
 A waived finding never fails the run; see [Waivers](waivers.md). The exit codes:
 
 | Code | Meaning |
