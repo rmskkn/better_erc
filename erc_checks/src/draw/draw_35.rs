@@ -1,9 +1,8 @@
 //! `DRAW-35` Capacitor between a rail and ground drawn horizontal
 
-use super::{at, one};
+use super::{at, body_of, one};
 use crate::meta::*;
 use crate::{Ctx, Finding};
-use erc_analysis::scene::{ItemKind as K, Scene};
 use erc_model::NetId;
 use erc_model::geometry::{DrawnPin, DrawnSymbol};
 
@@ -42,12 +41,6 @@ fn net_of(cx: &Ctx, s: &DrawnSymbol, p: &DrawnPin) -> Option<NetId> {
     pins.filter(|q| q.number == p.number).find_map(|q| q.net)
 }
 
-/// The part's body item, or the first thing of it
-fn part_item<'s>(scene: &'s Scene, symbol: usize) -> Option<&'s erc_analysis::scene::Item> {
-    let mut own = scene.items.iter().filter(|i| i.owner == Some(symbol));
-    own.find(|i| i.kind == K::Body)
-}
-
 impl Check for Draw35 {
     fn meta(&self) -> &'static CheckMeta {
         &META
@@ -78,7 +71,7 @@ impl Check for Draw35 {
                     .iter()
                     .zip(&nets)
                     .find(|(p, n)| on_power(n) && p.outward.is_horizontal());
-                let Some(((p, _), item)) = lying.zip(part_item(scene, i)) else {
+                let Some(((p, _), item)) = lying.zip(body_of(scene, i)) else {
                     continue;
                 };
                 out.push(

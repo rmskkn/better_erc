@@ -12,6 +12,7 @@ mod block;
 mod branch;
 mod colour;
 mod draw_11;
+mod draw_12;
 mod draw_28;
 mod draw_29;
 mod draw_30;
@@ -38,6 +39,7 @@ mod draw_54;
 mod draw_56;
 mod draw_57;
 mod draw_58;
+mod draw_59;
 mod draw_7;
 mod draw_9;
 mod links;
@@ -305,6 +307,12 @@ fn one<'c, 'a>(
         .subject(sheet)
         .scene_item(sheet, item)
         .location(location(scene, item, p))
+}
+
+/// The body item of a symbol of the scene
+fn body_of<'s>(scene: &'s Scene, symbol: usize) -> Option<&'s Item> {
+    let mut own = scene.items.iter().filter(|i| i.owner == Some(symbol));
+    own.find(|i| i.kind == erc_analysis::scene::ItemKind::Body)
 }
 
 /// A point of the box to name for the item: its centre, or the part of a wire next to `near`

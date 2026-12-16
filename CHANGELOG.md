@@ -11,6 +11,12 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- `DRAW-12`: a mirrored or turned symbol whose inputs face right and outputs left, against left-to-right flow.
+- `DRAW-59`: a bus broken out into labels that each reach one place on the sheet, where wires would do.
+- `DRAW-12`: judges a regulator or load switch by its supply path, not its control inputs.
+
 ### Fixed
 
 - `DRAW-36`: feedback-loop labels are no ports; rail labels on plain stubs are ports, not supplies.

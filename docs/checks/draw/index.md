@@ -76,7 +76,7 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-9` Text overlapping other text, a symbol body or a wire (fields, labels, notes)](draw-9.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-10` Labels stacked next to each other but not aligned (anchors a grid step or two apart)](draw-10.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-11` Net label written vertically where a horizontal wire stub would carry it](draw-11.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DRAW-12` Symbol placed so its inputs face right and its outputs left (pin types as drawn, after rotation and mirror), against the sheet's left-to-right flow](draw-12.md) | info | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-12` Symbol placed so its inputs face right and its outputs left (pin types as drawn, after rotation and mirror), against the sheet's left-to-right flow](draw-12.md) | info | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-13` Hierarchical sheet symbol with input pins on its right side or output pins on its left](draw-13.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-14` Connector drawn in the middle of the circuit instead of at the sheet's edge, with its protection beside it](draw-14.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-15` Decoupling capacitor drawn far from the power pin it serves, or on another sheet ≈ LAY-17](draw-15.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
@@ -122,5 +122,6 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-56` Net in pieces where a wire would do: a small part joined by a label to a part beside it, or a lone rail capacitor not wired to the supply pin ≈ DRAW-52, ≈ DRAW-54](draw-56.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-57` The same circuit drawn twice by hand: one sheet placed twice would show it once](draw-57.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-58` Blocks of a sheet joined by labels where placing them side by side would let wires join them](draw-58.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-59` Bus broken out into net labels that each reach one place on the sheet, where wires from the bus entries would join the parts](draw-59.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

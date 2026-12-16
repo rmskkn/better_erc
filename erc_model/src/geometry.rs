@@ -306,6 +306,9 @@ pub struct SheetGeometry {
     pub symbols: Vec<DrawnSymbol>,
     pub wires: Vec<DrawnWire>,
     pub buses: Vec<DrawnWire>,
+    /// Wire-to-bus entries, from their position to the far corner of their size
+    #[serde(default)]
+    pub bus_entries: Vec<DrawnWire>,
     pub junctions: Vec<Pt>,
     pub no_connects: Vec<Pt>,
     pub labels: Vec<DrawnLabel>,
