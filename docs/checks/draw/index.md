@@ -122,6 +122,6 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-56` Net in pieces where a wire would do: a small part joined by a label to a part beside it, or a lone rail capacitor not wired to the supply pin ≈ DRAW-52, ≈ DRAW-54](draw-56.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-57` The same circuit drawn twice by hand: one sheet placed twice would show it once](draw-57.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-58` Blocks of a sheet joined by labels where placing them side by side would let wires join them](draw-58.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DRAW-59` Bus broken out into net labels that each reach one place on the sheet, where wires from the bus entries would join the parts](draw-59.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-59` Bus broken out into net labels that each reach one place on the sheet, where wires from the bus entries would join the parts](draw-59.md) | warning | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

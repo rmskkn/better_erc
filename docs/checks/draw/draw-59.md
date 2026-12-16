@@ -4,7 +4,7 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| suggestion | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-26 |
+| warning | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-26 |
 
 **Data it needs:** drawing geometry.
 
@@ -46,7 +46,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  suggestion DRAW-59 #a64   bus C[0..2] breaks out into 3 labels, each picked up at one place on the sheet: C0 at R1.1, C1 at R2.1, C2 at R3.1
+  warning    DRAW-59 #a64   bus C[0..2] breaks out into 3 labels, each picked up at one place on the sheet: C0 at R1.1, C1 at R2.1, C2 at R3.1
                             sheet /, item bus C[0..2]
                             related: pin R1.1, pin R2.1, pin R3.1
                             fix: wire each member from its bus entry to the pin it reaches, with the breakout beside the parts; keep the bus between sheets

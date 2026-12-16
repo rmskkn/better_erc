@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Changed
+
+- `DRAW-59` is a warning: KiCad showed it as info, so the drawer never saw it.
+
 ## [0.8.2] - 2026-12-16
 
 ### Added

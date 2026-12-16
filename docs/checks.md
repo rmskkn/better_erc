@@ -789,7 +789,7 @@ Of the 646 checks in the catalogue, better_erc runs 193. By status: 183 done, 10
 - <a id="draw-56" class="berc-done"></a>⚠️ `DRAW-56` Net in pieces where a wire would do: a small part joined by a label to a part beside it, or a lone rail capacitor not wired to the supply pin ≈ DRAW-52, ≈ DRAW-54 · impl: hard (NET-26) · [📖](checks/draw/draw-56.md) <!-- 14 Dec 2026, Roman, B201A -->
 - <a id="draw-57" class="berc-done"></a>💡 `DRAW-57` The same circuit drawn twice by hand: one sheet placed twice would show it once · impl: mid (NET-5) · [📖](checks/draw/draw-57.md) <!-- 14 Dec 2026; B201A -->
 - <a id="draw-58" class="berc-done"></a>💡 `DRAW-58` Blocks of a sheet joined by labels where placing them side by side would let wires join them · impl: mid (NET-26, TOOL-22) · [📖](checks/draw/draw-58.md) <!-- 14 Dec 2026, Roman -->
-- <a id="draw-59" class="berc-done"></a>💡 `DRAW-59` Bus broken out into net labels that each reach one place on the sheet, where wires from the bus entries would join the parts · impl: mid (NET-26) · [📖](checks/draw/draw-59.md) <!-- 15 Dec 2026, Roman, B201A -->
+- <a id="draw-59" class="berc-done"></a>⚠️ `DRAW-59` Bus broken out into net labels that each reach one place on the sheet, where wires from the bus entries would join the parts · impl: mid (NET-26) · [📖](checks/draw/draw-59.md) <!-- 15 Dec 2026, Roman, B201A -->
 
 ### 📚 LIB - Library, symbols and footprints
 - <a id="lib-1" class="berc-planned"></a>⚠️ `LIB-1` Symbol pin names differ from the same part elsewhere in the database · impl: mid (CFG-5, NET-7) · [📖](checks/lib/lib-1.md) <!-- CHK-78; split 21 Oct 2026: LIB-4, LIB-5 -->
