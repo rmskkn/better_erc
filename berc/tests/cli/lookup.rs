@@ -1,5 +1,6 @@
 //! `berc net` and `berc part` on `tests/fixtures/lookup`: a divider into an MCU pin, a net through a series
-//! resistor and a hierarchical label to a part on another rail, a DNP pull-down. The text and JSON are compared with
+//! resistor and a hierarchical label to a part on another rail, a DNP pull-down, and a divider from a net named
+//! like a rail that a hub's output drives. The text and JSON are compared with
 //! goldens beside the fixture; `BLESS=1 cargo test -p berc --test cli lookup` rewrites them.
 
 use std::path::{Path, PathBuf};
@@ -100,8 +101,8 @@ fn net_ambiguous_or_missing() {
     let stderr = refused(&["net", "HUB", &design()]);
     assert_eq!(
         stderr,
-        "berc: error: HUB matches 3 of them; name one:\n  +3V3_HUB (2 pins)\n  /HUB_EN (3 pins)\n  \
-         /HUB_EN_S (3 pins)\n"
+        "berc: error: HUB matches 5 of them; name one:\n  +3V3_HUB (2 pins)\n  /HUB_EN (3 pins)\n  \
+         /HUB_EN_S (3 pins)\n  /Hub/USB_VBUS (2 pins)\n  /Hub/VBUS_DET (2 pins)\n"
     );
     let stderr = refused(&["net", "NOPE", &design()]);
     assert_eq!(stderr, "berc: error: no net matches NOPE\n");
@@ -121,7 +122,7 @@ fn part_pins() {
     assert_eq!(report["pins"][0]["others"][0], "U1.4");
     let stderr = refused(&["part", "R", &design()]);
     assert!(
-        stderr.starts_with("berc: error: R matches 4 of them"),
+        stderr.starts_with("berc: error: R matches 6 of them"),
         "{stderr}"
     );
 }
@@ -165,4 +166,21 @@ fn net_drawn() {
     let ascii = shown(&["net", "VBUS_SENSE", &design(), "--sch", "--ascii"]);
     assert!(ascii.is_ascii(), "{ascii}");
     golden("net_vbus_sense_ascii.txt", &ascii);
+}
+
+/// A net named like a rail (`USB_VBUS`) that a hub's logic output drives is a signal, and the resistor from it into
+/// a divider is the divider's top, not a pull-up
+#[test]
+fn net_driven_by_a_logic_output() {
+    golden(
+        "net_vbus_det_sch.txt",
+        &shown(&["net", "VBUS_DET", &design(), "--sch"]),
+    );
+    let json = shown(&["net", "VBUS_DET", &design(), "--json"]);
+    let report: serde_json::Value = serde_json::from_str(&json).expect("JSON");
+    let top = &report["tree"][0];
+    assert_eq!(top["part"], "R5");
+    assert_eq!(top["role"], "divider_top");
+    assert_eq!(top["far"]["power"]["kind"], "signal");
+    assert_eq!(report["tree"][1]["role"], "divider_bottom");
 }

@@ -106,6 +106,10 @@ pub enum BranchRole {
     Decoupling,
     /// A capacitor from a signal to a ground
     Filter,
+    /// The upper resistor of a divider: to a rail or to a net a part drives
+    DividerTop,
+    /// The lower resistor of a divider, to a ground
+    DividerBottom,
 }
 
 impl BranchRole {
@@ -118,6 +122,8 @@ impl BranchRole {
             BranchRole::Series => "series",
             BranchRole::Decoupling => "decoupling",
             BranchRole::Filter => "filter",
+            BranchRole::DividerTop => "divider top",
+            BranchRole::DividerBottom => "divider bottom",
         }
     }
 }
@@ -479,6 +485,8 @@ struct Roles {
     down: BTreeSet<PartId>,
     switched: BTreeSet<PartId>,
     series: BTreeSet<PartId>,
+    /// The net has a pull-up and a pull-down on it: a divider
+    divided: bool,
     power: NetPower,
     grounds: BTreeSet<NetId>,
     rails: BTreeSet<NetId>,
@@ -501,6 +509,7 @@ impl Roles {
                 .collect()
         };
         Roles {
+            divided: p.pulled_up() && !p.down.is_empty(),
             up: direct(&p.up),
             down: direct(&p.down),
             switched: direct(&p.switched),
@@ -510,7 +519,13 @@ impl Roles {
                 .collect(),
             power: NetPower::of(cx, net),
             grounds: cx.power().grounds.keys().copied().collect(),
-            rails: cx.power().rails.keys().copied().collect(),
+            rails: cx
+                .power()
+                .rails
+                .keys()
+                .copied()
+                .filter(|n| NetPower::of(cx, *n).is_power())
+                .collect(),
         }
     }
 
@@ -518,7 +533,15 @@ impl Roles {
     /// see it, else, for a part they skip (not fitted), by what it joins
     fn role(&self, part: PartId, class: PartClass, far: Option<NetId>) -> Option<BranchRole> {
         let far_power = far.map(|n| self.power_of(n));
-        if self.up.contains(&part) {
+        let upper = self.up.contains(&part) || self.switched.contains(&part);
+        if self.divided && upper {
+            Some(BranchRole::DividerTop)
+        } else if self.divided && self.down.contains(&part) {
+            Some(BranchRole::DividerBottom)
+        } else if self.up.contains(&part) && far_power == Some(NetPower::Signal) {
+            // a rail by name the lookup takes for a driven signal
+            Some(BranchRole::SwitchedPullUp)
+        } else if self.up.contains(&part) {
             Some(BranchRole::PullUp)
         } else if self.down.contains(&part) {
             Some(BranchRole::PullDown)
@@ -586,7 +609,9 @@ fn divider(cx: &Ctx, net: NetId) -> Option<Divider> {
     from.sort();
     from.dedup();
     let rail = match from.as_slice() {
-        [one] if p.switched.is_empty() => cx.power().volts(*one),
+        [one] if p.switched.is_empty() && NetPower::of(cx, *one).is_power() => {
+            cx.power().volts(*one)
+        }
         _ => None,
     };
     let names = |rs: &[&Pull]| -> Vec<String> {

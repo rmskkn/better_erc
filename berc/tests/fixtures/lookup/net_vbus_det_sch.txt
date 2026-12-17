@@ -1,0 +1,13 @@
+/Hub/VBUS_DET  signal
+  names   VBUS_DET  local  /Hub/ x2
+  sheets  /Hub/
+
+  /Hub/VBUS_DET
+  ├──[R5 10K]──┬─ /Hub/USB_VBUS  resistor, divider top
+  │            └── U2.4  PRTPWR  output  USB2514
+  └──[R6 100K]──── ▽ GND  resistor, divider bottom
+
+divider  R5 10K from /Hub/USB_VBUS, R6 100K to GND: ratio 0.909
+
+rails
+  U2  +3V3_HUB  through R5

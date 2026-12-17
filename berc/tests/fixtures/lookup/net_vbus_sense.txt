@@ -10,9 +10,9 @@ pins (4)
 
 through passives (depth 1)
   ├─ C1 100n capacitor, filter -> GND (ground)
-  ├─ R1 10K resistor, pull-up -> +5V (rail 5 V)
+  ├─ R1 10K resistor, divider top -> +5V (rail 5 V)
   │  =  J1.1  Pin_1  passive  Header
-  └─ R2 20K resistor, pull-down -> GND (ground)
+  └─ R2 20K resistor, divider bottom -> GND (ground)
 
 divider  R1 10K from +5V, R2 20K to GND: ratio 0.667, 3.333 V
 

@@ -22,9 +22,9 @@ pins (4)
 
 through passives (depth 1)
   ├─ C1 100n capacitor, filter -> GND (ground)
-  ├─ R1 10K resistor, pull-up -> +5V (rail 5 V)
+  ├─ R1 10K resistor, divider top -> +5V (rail 5 V)
   │  =  J1.1  Pin_1  passive  Header
-  └─ R2 20K resistor, pull-down -> GND (ground)
+  └─ R2 20K resistor, divider bottom -> GND (ground)
 
 divider  R1 10K from +5V, R2 20K to GND: ratio 0.667, 3.333 V
 
@@ -49,12 +49,16 @@ A role says what a passive is between its two nets, as the checks see it:
 |---|---|
 | pull-up | A resistor from the net to a rail |
 | pull-down | A resistor from the net to a ground |
+| divider top | The upper resistor of a divider, from the net to a rail or to a net a part drives |
+| divider bottom | The lower resistor of a divider, from the net to a ground |
 | switched pull-up | A resistor to a net that a controller or a transistor switches high |
 | series | A resistor, ferrite bead, net tie, or jumper between two signals |
 | decoupling | A capacitor from a rail to a ground |
 | filter | A capacitor from a signal to a ground |
 
 A part that is not fitted keeps the role its connections give it, and shows `DNP`.
+
+A net counts as a rail when its name, a power symbol, a power pin, or the project file says so. A name alone is not enough when a logic output drives the net. For example, a hub drives its `USB_VBUS` port power enable from an output pin, so that net counts as a signal. A resistor from it into a divider is then the divider's top, not a pull-up to a rail.
 
 ### How deep the tree goes
 
@@ -73,9 +77,9 @@ $ berc net USB_VBUS_S hw/board --sch
 ...
   /MCU/USB_VBUS_S
   ├── U301.55  PD2  bidirectional  STM32G474RET6  MCU
-  ├──[R303 10K]──┬─ △ /USB_VBUS  resistor, pull-up
+  ├──[R303 10K]──┬─ /USB_VBUS  resistor, divider top
   │              └── U2101.12  PRTPWR1/BC_EN1  bidirectional  USB2514B-I/M2
-  └──[R304 100K]──── ▽ GND  resistor, pull-down
+  └──[R304 100K]──── ▽ GND  resistor, divider bottom
 ...
 ```
 

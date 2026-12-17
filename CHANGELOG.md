@@ -15,6 +15,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 - `berc net` and `berc part`: where a net goes through passives, with pin types, dividers and rails (TOOL-26).
 - `berc net --sch`: the net drawn top to bottom in the terminal, passives inline, `--ascii` fallback (TOOL-26).
+- `berc net`: divider resistors named top and bottom; a rail-named net a logic output drives is a signal (TOOL-26).
 - `berc check` on a pipe ends a report with open findings with a note to fix every one, drawing findings too (TOOL-24).
 
 ## [0.8.3] - 2026-12-16
