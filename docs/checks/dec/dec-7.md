@@ -75,6 +75,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one capacitor per power pin, placed at the pin
 ```
 
-DEC-7 also fires on the test schematics of other checks: `conn-10_few_grounds`, `conn-4_no_ground`, `conn-8_micro_hdmi_pinout`, `drv-5_inverter_gate_resistor`, `drv-7_half_bridge_snubber`, `eth-3_mdio_pull_up`, `gnd-3_split_ground_joints`, `hs-7_usb_dp_dm_swapped`, `i2c-4_pull_up_to_signal`, `mem-10_ddr_reset_cke`, `mem-1_sd_pull_ups`, `mem-3_clk_and_detect_pulls`, `mem-8_ddr_zq`, `pin-3_unprotected_outputs`, `pin-6_unfiltered_inputs`, `rail-18_module_schematic`, `rail-19_unfiltered_analog_supply`, `ser-14_can_split_termination`, `test-1_unconnected_pins`.
+DEC-7 also fires on the test schematics of other checks: `conn-10_few_grounds`, `conn-4_no_ground`, `conn-8_micro_hdmi_pinout`, `drv-5_inverter_gate_resistor`, `drv-7_half_bridge_snubber`, `eth-3_mdio_pull_up`, `gnd-3_split_ground_joints`, `hs-7_usb_dp_dm_swapped`, `i2c-4_pull_up_to_signal`, `mem-10_ddr_reset_cke`, `mem-1_sd_pull_ups`, `mem-3_clk_and_detect_pulls`, `mem-8_ddr_zq`, `pin-3_unprotected_outputs`, `pin-6_unfiltered_inputs`, `rail-18_module_schematic`, `rail-19_unfiltered_analog_supply`, `ser-14_can_split_termination`, `short-6_logic_driven_names`, `test-1_unconnected_pins`, `test-4_bootstrap_nodes`.
 
 <!-- berc:generated-end -->

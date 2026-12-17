@@ -45,6 +45,19 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: tie through 1-10 kΩ, or leave it open and set it to analog or output-low in firmware (LEAK-3)
 ```
 
+### `short-6_logic_driven_names`
+
+<div class="berc-sheet" markdown>
+![The test schematic short-6_logic_driven_names](../../assets/schematics/short-6_logic_driven_names.svg#only-light){ width="723" }
+![The test schematic short-6_logic_driven_names](../../assets/schematics/short-6_logic_driven_names-dark.svg#only-dark){ width="723" }
+</div>
+
+```text
+  error      SHORT-6 #ex9   U1.4 (PA1, bidirectional) is tied straight to the rail /+5V0_X: a short when it drives the other level
+                            net /+5V0_X, part U1, pin U1.4
+                            fix: tie through 1-10 kΩ, or leave it open and set it to analog or output-low in firmware (LEAK-3)
+```
+
 ### `short-6_sense_nets`
 
 <div class="berc-sheet" markdown>
@@ -61,6 +74,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: tie through 1-10 kΩ, or leave it open and set it to analog or output-low in firmware (LEAK-3)
 ```
 
-SHORT-6 also fires on the test schematics of other checks: `ana-26_switch_supply`, `dbg-7_internal_pull`, `usb-20_dead_battery`.
+SHORT-6 also fires on the test schematics of other checks: `ana-26_switch_supply`, `usb-20_dead_battery`.
 
 <!-- berc:generated-end -->

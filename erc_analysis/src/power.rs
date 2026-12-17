@@ -13,7 +13,7 @@
 //! 2. **The drawing and the pins**: a power symbol on the net, power pins (`power_in`, `power_out`) of components on
 //!    it; pins named like a ground (`GND`, `VSS`, `AGND`) make a ground of a net whose name does not decide. A
 //!    net a name alone makes a rail is a signal when logic outputs drive it and no power pin takes from it (`SW_5V`
-//!    from a GPIO).
+//!    from a GPIO), and a net on a regulator's bootstrap pin (`CBOOT`, `BST`) is never a rail.
 //! 3. **The project** ([`NetSource`], the better_erc project file, CFG-2): a declared rail, ground or signal, and
 //!    a voltage, ranked above everything the schematic implies.
 //!
@@ -293,6 +293,13 @@ impl Power {
                     }
                 }
             }
+            // A regulator's bootstrap node rides on its switching node: no rail, whatever its name or pins say
+            if pins
+                .iter()
+                .any(|p| classes.get(p.part).is_regulator() && is_bootstrap_pin(&p.name))
+            {
+                continue;
+            }
             match name.role {
                 NameRole::Signal => {
                     // A sense or enable line: only a power symbol makes it power
@@ -543,6 +550,16 @@ fn supply_output_name(name: &str) -> bool {
     })
 }
 
+/// Pin names of a regulator's bootstrap capacitor or resistor: `CB`, `BST`, `BOOT`, `BOOST`, `CBOOT`, `RBOOT`, with
+/// a channel number (`BST1`) or an overbar
+pub fn is_bootstrap_pin(name: &str) -> bool {
+    let name = name.to_uppercase().replace("~{", "").replace('}', "");
+    matches!(
+        name.trim_end_matches(|c: char| c.is_ascii_digit()),
+        "CB" | "CBOOT" | "RBOOT" | "BST" | "BOOT" | "BOOST"
+    )
+}
+
 /// What a net name says
 #[derive(Clone, Copy, Debug, Default, PartialEq)]
 pub struct NetName {
@@ -632,6 +649,8 @@ const SIGNAL_WORDS: &[&str] = &[
     "IN_DET",
     "DISCH",
     "DISCHARGE",
+    "BST",
+    "BOOT",
 ];
 
 /// Suffixes that name a copy of a rail rather than the rail (`VIO_S` its sense divider, `VIO_SP` a set point):
@@ -970,6 +989,25 @@ mod tests {
         assert_eq!(role("VSYNC"), NameRole::None, "+V only with its +");
         assert_eq!(role("VINT"), NameRole::None);
         assert_eq!(role("VIO_DISCH"), NameRole::Signal, "a discharge control");
+        assert_eq!(role("/Power/5V0_BST"), NameRole::Signal, "a bootstrap node");
+        assert_eq!(role("BOOT_3V3"), NameRole::Signal);
+        assert_eq!(
+            role("+12V_BOOST"),
+            NameRole::Rail(RailKind::Supply),
+            "a boost converter's output"
+        );
+    }
+
+    #[test]
+    fn bootstrap_pins() {
+        for n in [
+            "CB", "CBOOT", "RBOOT", "BST", "BST1", "boot", "BOOST", "~{BOOT}",
+        ] {
+            assert!(is_bootstrap_pin(n), "{n}");
+        }
+        for n in ["BOOT0/PB8", "VBOOST", "SW", "CBYP"] {
+            assert!(!is_bootstrap_pin(n), "{n}");
+        }
     }
 
     #[test]

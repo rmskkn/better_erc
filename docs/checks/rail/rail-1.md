@@ -18,7 +18,7 @@
 
 **Example.** A quad op-amp drawn as four units A-D with the power pins in unit E, which nobody placed: V+ and V− exist only in the library, the netlist has them on auto-named single-pin nets.
 
-**How to check.** For each power-input pin, its net must be a rail of the power structure (`NET-5`); report single-pin nets and nets without a source (`RAIL-5`) separately so the message says which.
+**How to check.** For each power-input pin, its net must be a rail of the power structure (`NET-5`); report single-pin nets and nets without a source (`RAIL-5`) separately so the message says which. A regulator's bootstrap pin (`BST`, `CBOOT`) is left out: some libraries type it a power input, yet its net is no rail.
 
 **Fix.** Wire the pin to its rail; place the power unit; make hidden power pins visible in the library.
 

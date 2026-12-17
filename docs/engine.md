@@ -245,11 +245,13 @@ A net is a rail by its name, by a power symbol on it (not `PWR_FLAG`), or by the
 - voltage tokens: `+3V3`, `3V3`, `-5V`, `12V0`, `3.3V`, `3P3V`;
 - power words: `VDD*`, `VCC*`, `VBUS`, `VBAT`, `VIN`, `VSYS`, `VREF`, `AVDD`, `V+`, `V-`, and `VEE` as a negative rail;
 - ground words: `GND*`, `AGND`, `PGND`, `VSS*`, `CHASSIS`, `SHIELD`, `EARTH`, `PE`, `0V`;
-- signal words (`EN`, `PG`, `SENSE`, `FB`, `SCL`, `TX`, ...), which make a name a signal whatever voltage it mentions: `VDD_EN`, `SCL1_3V3`.
+- signal words (`EN`, `PG`, `SENSE`, `FB`, `SCL`, `TX`, `BST`, ...), which make a name a signal whatever voltage it mentions: `VDD_EN`, `SCL1_3V3`.
 
 A rail name ending in `S` or `SP` (`VIO_S`, `VBUS_SP`) names a sense or set-point copy: that net is a rail only with a power pin, a power symbol or a regulator on it. The sheet path is left out of the name, and auto-named nets have no name to read.
 
 A net that only its name makes a rail is a signal when logic outputs alone drive it: an output, bidirectional, tri-state or open-drain pin of an IC, no power pin on the net, and no output of a regulator, a load switch or a generic IC's pin named like a supply (`OUT`, `VOUT`). `SW_5V` from a GPIO into a buffer, and `USB_VBUS` from a hub's `PRTPWR` pin into a divider, are signals; `+5V0_X` from an LDO's `output`-typed `VO` stays a rail.
+
+A regulator's bootstrap node is never a rail: a net on a regulator pin named `CB`, `CBOOT`, `RBOOT`, `BST`, `BOOT` or `BOOST`, and a name with the word `BST` or `BOOT` (`5V0_BST`).
 
 A rail's voltage keeps every source: the name's reading and the project file's, which ranks first. Grounds joined by a fitted net tie, jumper, 0 Ω resistor, ferrite or inductor form one ground group. A switching node, the net between an IC and an inductor that no name makes a rail, is neither rail nor ground.
 

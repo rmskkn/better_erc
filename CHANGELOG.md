@@ -20,6 +20,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Fixed
 
 - A net named like a rail that only logic outputs drive, with no power pin on it, is a signal (NET-5).
+- A regulator's bootstrap node (`CBOOT`, `BST` pins, `5V0_BST` names) is no rail; RAIL-1 skips bootstrap pins (NET-5).
 
 ## [0.8.3] - 2026-12-16
 
