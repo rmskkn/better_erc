@@ -1,0 +1,14 @@
+/VBUS_SENSE  signal  at U1.3
+  names   VBUS_SENSE  local  / x4
+  sheets  /
+
+pins (4)
+  IC       U1.3  PA0 (PA0/ADC1_IN1)  bidirectional  STM32  MCU  /
+  passive  C1.1                      passive        100n        /
+           R1.2                      passive        10K         /
+           R2.1                      passive        20K         /
+
+divider  R1 10K from +5V, R2 20K to GND: ratio 0.667, 3.333 V
+
+rails
+  U1  +3V3

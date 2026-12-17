@@ -2,6 +2,9 @@
 
 use std::process::Command;
 
+#[path = "cli/lookup.rs"]
+mod lookup;
+
 fn berc(args: &[&str]) -> std::process::Output {
     Command::new(env!("CARGO_BIN_EXE_berc"))
         .env("BERC_USAGE", "off")
@@ -66,6 +69,8 @@ fn help_lists_each_command_with_its_about() {
         ("place-fields", "Move symbol fields that overlap something"),
         ("arrange", "Propose a placement of a sheet's blocks"),
         ("probe-access", "Where a probe reaches each net of a board"),
+        ("net", "Where a net goes: its names, its pins"),
+        ("part", "A part's value, MPNs, footprint and rails"),
         ("diff", "Compare two designs"),
         ("checks", "The check catalogue"),
         ("fp", "Footprint review: the review hash of a footprint"),

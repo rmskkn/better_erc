@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "board": "lookup",
+  "net": "/HUB_EN",
+  "power": {
+    "kind": "signal"
+  },
+  "names": [
+    {
+      "text": "HUB_EN",
+      "kind": "hierarchical",
+      "sheets": [
+        {
+          "sheet": "/Hub/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "text": "HUB_EN",
+      "kind": "local",
+      "sheets": [
+        {
+          "sheet": "/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "text": "HUB_EN",
+      "kind": "sheet_pin",
+      "sheets": [
+        {
+          "sheet": "/",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "sheets": [
+    "/",
+    "/Hub/"
+  ],
+  "pins": [
+    {
+      "reference": "U2",
+      "pin": "3",
+      "name": "EN",
+      "etype": "output",
+      "sheet": "/Hub/",
+      "value": "USB2514",
+      "class": "IC",
+      "group": "ic",
+      "dnp": false
+    },
+    {
+      "reference": "R3",
+      "pin": "2",
+      "name": "",
+      "etype": "passive",
+      "sheet": "/",
+      "value": "1K",
+      "class": "resistor",
+      "group": "passive",
+      "dnp": false
+    },
+    {
+      "reference": "TP1",
+      "pin": "1",
+      "name": "1",
+      "etype": "passive",
+      "sheet": "/Hub/",
+      "value": "TP",
+      "class": "test point",
+      "group": "test_point",
+      "dnp": false
+    }
+  ],
+  "depth": 2,
+  "tree": [
+    {
+      "part": "R3",
+      "value": "1K",
+      "class": "resistor",
+      "pin": "2",
+      "dnp": false,
+      "role": "series",
+      "far": {
+        "net": "/HUB_EN_S",
+        "power": {
+          "kind": "signal"
+        },
+        "ends": [
+          {
+            "reference": "U1",
+            "pin": "4",
+            "name": "PA1",
+            "etype": "bidirectional",
+            "sheet": "/",
+            "value": "STM32",
+            "class": "MCU",
+            "group": "ic",
+            "dnp": false
+          }
+        ],
+        "branches": [
+          {
+            "part": "R4",
+            "value": "100K",
+            "class": "resistor",
+            "pin": "1",
+            "dnp": true,
+            "role": "pull_down",
+            "far": {
+              "net": "GND",
+              "power": {
+                "kind": "ground"
+              },
+              "ends": [],
+              "branches": []
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "rails": [
+    {
+      "reference": "U1",
+      "rails": [
+        "+3V3"
+      ],
+      "through": [
+        "R3"
+      ]
+    },
+    {
+      "reference": "U2",
+      "rails": [
+        "+3V3_HUB"
+      ],
+      "through": []
+    }
+  ],
+  "cross_rail": true
+}

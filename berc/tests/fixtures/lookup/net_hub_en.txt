@@ -1,0 +1,19 @@
+/HUB_EN  signal
+  names   HUB_EN  hierarchical  /Hub/ x2
+          HUB_EN  local         / x2
+          HUB_EN  sheet pin     /
+  sheets  /, /Hub/
+
+pins (3)
+  IC          U2.3   EN  output   USB2514  /Hub/
+  passive     R3.2       passive  1K       /
+  test point  TP1.1  1   passive  TP       /Hub/
+
+through passives (depth 2)
+  └─ R3 1K resistor, series -> /HUB_EN_S
+     =  U1.4  PA1  bidirectional  STM32  MCU
+     └─ R4 100K resistor DNP, pull-down -> GND (ground)
+
+rails  parts on different rails
+  U1  +3V3      through R3
+  U2  +3V3_HUB

@@ -1,0 +1,117 @@
+# Where a net goes
+
+A question about a schematic often starts with one signal: what is `USB_VBUS_S` for, which part drives it, and does it cross from one supply rail to another? `berc net` answers this in one screen. It finds the net by any name you know, lists every pin on it, and follows the resistors and capacitors on it to the nets behind them. `berc part` does the same for one part: each of its pins with the net it is on and where that net goes.
+
+Both commands read the design the way `berc check` reads it, and they run no check unless you ask for findings. A large board answers in a few seconds.
+
+## Asking about a net
+
+Give the command a name and the design. The design is a directory with one design in it, or a design file, and defaults to the current directory:
+
+```console
+$ berc net VBUS_SENSE hw/board
+/VBUS_SENSE  signal
+  names   VBUS_SENSE  local  / x4
+  sheets  /
+
+pins (4)
+  IC       U1.3  PA0 (PA0/ADC1_IN1)  bidirectional  STM32  MCU  /
+  passive  C1.1                      passive        100n        /
+           R1.2                      passive        10K         /
+           R2.1                      passive        20K         /
+
+through passives (depth 1)
+  ├─ C1 100n capacitor, filter -> GND (ground)
+  ├─ R1 10K resistor, pull-up -> +5V (rail 5 V)
+  │  =  J1.1  Pin_1  passive  Header
+  └─ R2 20K resistor, pull-down -> GND (ground)
+
+divider  R1 10K from +5V, R2 20K to GND: ratio 0.667, 3.333 V
+
+rails
+  U1  +3V3
+```
+
+The report has these parts:
+
+- **The header** gives the net's full name and whether it is a signal, a rail with its voltage, or a ground.
+- **Names** lists every label, global label, hierarchical label, sheet pin, and power symbol the net is drawn with, with the sheets each one is on. A name drawn several times on one sheet shows a count, such as `x4`.
+- **Pins** lists every component pin on the net, grouped as ICs, other parts (transistors, switches, crystals), connectors, passives, and test points. Each pin shows its name, the alternate function chosen on the symbol, its electrical type, its unit for a symbol drawn in several units, the part's value, its class, the sheet it is drawn on, and `DNP` when the part is not fitted.
+- **Through passives** is a tree of the two-pin passives on the net: resistors, capacitors, inductors, ferrite beads, diodes, fuses, net ties, and jumpers. Each branch names the part, its value, and its role, and then the net at its other end with the pins on that net (after `=`).
+- **Divider** appears when the net has both a pull-up and a pull-down. It gives the ratio of the two sides, each side's resistors taken in parallel, and the voltage when the pull-ups come from one rail of known voltage.
+- **Rails** lists each IC on the net, and each IC behind its resistors, ferrites, inductors, fuses, and links, with the rails it is supplied from. When two of these ICs share no rail, the section says `parts on different rails`: the signal crosses between supplies, and its levels deserve a look.
+
+### Roles of the passives
+
+A role says what a passive is between its two nets, as the checks see it:
+
+| Role | Meaning |
+|---|---|
+| pull-up | A resistor from the net to a rail |
+| pull-down | A resistor from the net to a ground |
+| switched pull-up | A resistor to a net that a controller or a transistor switches high |
+| series | A resistor, ferrite bead, net tie, or jumper between two signals |
+| decoupling | A capacitor from a rail to a ground |
+| filter | A capacitor from a signal to a ground |
+
+A part that is not fitted keeps the role its connections give it, and shows `DNP`.
+
+### How deep the tree goes
+
+`--depth` sets how many passives deep the tree goes. The default is 1: the passives on the net and the nets just behind them. With `--depth 2`, the tree also follows the passives on those nets. `--depth 0` shows no tree.
+
+The tree stops at rails and grounds, because they connect to most of the board. On a rail, it lists only the pins that use the rail as a signal: a hub's port power output on a USB VBUS rail, for example, but not the power inputs of the parts the rail supplies. A net the tree has already shown is marked `(above)` instead of being shown again.
+
+When you ask about a rail or a ground itself, the capacitors between it and other rails or grounds are listed on one line, after the tree.
+
+## Names you can give
+
+The name can be any of these:
+
+1. The net's full name, such as `/MCU/USB_VBUS_S`.
+2. A label drawn on any sheet, or the last part of a hierarchical name, such as `USB_VBUS_S`.
+3. A pin as `REF.PIN`, with the pin's number or name, such as `U301.55` or `U301.PD2`. The report then names the pin it was asked for.
+
+When nothing matches exactly, the command ignores case, and then looks for the name as a part of a net name or a label. When several nets match at the same step, it lists them all with their pin counts and stops:
+
+```console
+$ berc net HUB hw/board
+berc: error: HUB matches 3 of them; name one:
+  +3V3_HUB (2 pins)
+  /HUB_EN (3 pins)
+  /HUB_EN_S (3 pins)
+```
+
+Shell completion offers the nets of the design, by full name and by the last part of the name.
+
+## Asking about a part
+
+`berc part` takes a reference and shows the part's value, class, symbol, MPNs, footprint, sheet, and rails, and then each pin:
+
+```console
+$ berc part U1 hw/board --pins 'PA*'
+U1  STM32  MCU
+  symbol  Fixture:MCU
+  sheet   /
+  rails   +3V3
+
+pins matching PA* (2)
+  3  PA0 (PA0/ADC1_IN1)  bidirectional  /VBUS_SENSE  -> C1, R1, R2
+  4  PA1                 bidirectional  /HUB_EN_S    -> R3, R4
+```
+
+After the arrow come the other ends of the pin's net: `REF.PIN` for ICs, connectors, and other parts, and only the reference for passives and test points. For a rail or a ground, the arrow shows only its kind, because the list would be long; `berc net` shows it.
+
+`--pins` picks pins by number, name, alternate function, or net. A pattern with `*` or `?` is a glob, such as `PA*`. Any other pattern matches a pin number exactly or a part of the other texts, such as `usart`. Case does not matter.
+
+## Findings and variants
+
+`--findings` runs the checks and adds the findings that name the net, or the part and its pins, one line each. A finding that a waiver of the project file covers shows the waiver's reason. This takes as long as `berc check`.
+
+`--variant` reads the design in one of its variants, so that `DNP` follows that variant.
+
+## Output for programs
+
+`--json` (or `--format json`) prints the report as JSON with a `schema` version. The fields carry the same names as the text sections: `names`, `pins`, `tree`, `divider`, `rails`, `cross_rail`, and `findings`. Each branch of the tree holds its `far` net with its `ends` and its own `branches`.
+
+In Rust, `better_erc::lookup::net` and `better_erc::lookup::part` return the same reports.

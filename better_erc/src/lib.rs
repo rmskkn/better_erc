@@ -14,6 +14,8 @@
 //!   library side of `berc fp`.
 //! - [`fields`]: the display fields of resistors and capacitors written from the parts snapshot, the library side
 //!   of `berc fields sync`.
+//! - [`lookup`]: where a net goes, through passives, with pin types and rails, and a part's pins with their nets,
+//!   the library side of `berc net` and `berc part`.
 //! - [`probe`]: where a probe reaches each net of a board, by side, the library side of `berc probe-access`.
 //! - [`place`]: symbol fields moved clear of what they overlap (`DRAW-9`, `DRAW-34`), the library side of
 //!   `berc place-fields`.
@@ -47,6 +49,7 @@ pub mod datasheet;
 pub mod diff;
 pub mod fields;
 pub mod fp;
+pub mod lookup;
 pub mod parts;
 pub mod place;
 pub mod probe;

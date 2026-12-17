@@ -93,3 +93,22 @@ fn part_chains() {
     let no_power = part_chains(&b, &[&ic, &inductor], &|n| power.is_power_net(n));
     assert_eq!(names(no_power), [["U1", "L1"]], "only through /SW");
 }
+
+/// The rails a part is supplied from: power-input pins first, any pin on a rail when none is typed so; never a ground
+#[test]
+fn part_rails() {
+    use erc_analysis::supply::part_rails;
+    let (b, _) = erc_kicad::netlist::read(include_str!("fixtures/buck.net"), "buck.net").unwrap();
+    let classes = PartClasses::of(&b);
+    let view = b.view(None);
+    let power = Power::of(view, &classes, &Values::of(view, &classes));
+    let of = |r: &str| {
+        names(
+            &b,
+            part_rails(view, &power, b.part_by_designator(r).unwrap()),
+        )
+    };
+    assert_eq!(of("U1"), ["+5V"], "its power_in pin; GND is not a rail");
+    assert_eq!(of("U2"), ["+1V25", "/AUX"]);
+    assert_eq!(of("L1"), ["+1V25"], "no power_in pin: its pin on a rail");
+}

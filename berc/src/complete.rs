@@ -1,6 +1,6 @@
 //! Live values for shell completion, each with its help text: check ids and categories from the embedded
-//! catalogue, the needs `--require` knows, the variants of the design in the current directory, and the references
-//! of the board named earlier on the command line.
+//! catalogue, the needs `--require` knows, the variants of the design in the current directory, the nets and parts
+//! of a design, and the references of the board named earlier on the command line.
 
 use better_erc::checks::{Need, Project, catalogue::catalogue, registered};
 use clap_complete::engine::CompletionCandidate;
@@ -49,6 +49,62 @@ pub fn variants() -> Vec<CompletionCandidate> {
         .map(|v| {
             CompletionCandidate::new(v).help(Some(format!("variant of {}", project.main).into()))
         })
+        .collect()
+}
+
+/// The design named on the command line (an existing directory or file after the command), else the one in the
+/// current directory, without its parts snapshot
+fn design() -> Option<Project> {
+    let named = std::env::args()
+        .skip(2)
+        .map(std::path::PathBuf::from)
+        .filter(|p| p.components().count() > 0 && p.exists())
+        .find_map(|p| Project::open_without_parts(&p).ok());
+    named.or_else(|| Project::open_without_parts(std::path::Path::new(".")).ok())
+}
+
+/// The nets of the design named on the command line ([`design`]), by full name and by the last part of a
+/// hierarchical name, each with its pin count (`berc net`)
+pub fn net_names() -> Vec<CompletionCandidate> {
+    let Some(project) = design() else {
+        return Vec::new();
+    };
+    let mut names: Vec<(String, usize)> = Vec::new();
+    for b in &project.imported.design.boards {
+        for (i, n) in b.nets.iter().enumerate() {
+            let pins =
+                better_erc::analysis::graph::net_degree(b, better_erc::model::NetId::from_index(i));
+            names.push((n.name.clone(), pins));
+            if let Some((_, leaf)) = n.name.rsplit_once('/').filter(|(_, leaf)| !leaf.is_empty()) {
+                names.push((leaf.to_owned(), pins));
+            }
+        }
+    }
+    names.sort_by(|a, b| better_erc::model::natural_cmp(&a.0, &b.0));
+    names.dedup_by(|a, b| a.0 == b.0);
+    names
+        .into_iter()
+        .map(|(n, pins)| CompletionCandidate::new(n).help(Some(format!("{pins} pins").into())))
+        .collect()
+}
+
+/// The part references of the design named on the command line ([`design`]), each with its value (`berc part`)
+pub fn part_references() -> Vec<CompletionCandidate> {
+    let Some(project) = design() else {
+        return Vec::new();
+    };
+    let mut refs: Vec<(String, String)> = Vec::new();
+    for b in &project.imported.design.boards {
+        let view = better_erc::model::View::new(b, None);
+        for part in view.components() {
+            let value = view.value_text(part).unwrap_or_default().to_owned();
+            refs.push((b.part(part).designator.clone(), value));
+        }
+    }
+    refs.sort_by(|a, b| better_erc::model::natural_cmp(&a.0, &b.0));
+    refs.dedup_by(|a, b| a.0 == b.0);
+    refs.into_iter()
+        .map(|(r, v)| CompletionCandidate::new(r).help(Some(v.into())))
         .collect()
 }
 

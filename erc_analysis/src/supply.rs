@@ -46,3 +46,30 @@ pub fn caps_to_ground(view: View, classes: &PartClasses, power: &Power, net: Net
     out.dedup();
     out
 }
+
+/// The rails a part is supplied from: the rails its power-input pins sit on, else, for a symbol whose
+/// supply pins are typed otherwise (passive, unspecified), every rail a pin of it sits on; grounds never. Sorted by
+/// net id, each once.
+pub fn part_rails(view: View, power: &Power, part: PartId) -> Vec<NetId> {
+    let b = view.board;
+    let rails = |power_in_only: bool| -> Vec<NetId> {
+        let mut out: Vec<NetId> = b
+            .part(part)
+            .pins
+            .iter()
+            .map(|p| b.pin(*p))
+            .filter(|p| !power_in_only || p.etype.get() == Some(&EcadPinType::PowerIn))
+            .filter_map(|p| p.net)
+            .filter(|n| power.is_rail(*n))
+            .collect();
+        out.sort();
+        out.dedup();
+        out
+    };
+    let typed = rails(true);
+    if typed.is_empty() {
+        rails(false)
+    } else {
+        typed
+    }
+}

@@ -12,6 +12,7 @@ use std::process::ExitCode;
 
 mod complete;
 mod guidance;
+mod lookup;
 mod progress;
 mod usage;
 
@@ -191,6 +192,22 @@ enum Command {
     /// `hwb pcb tent-vias` reads the JSON to open vias for hand probing.
     #[command(after_help = PROBE_ACCESS_AFTER_HELP)]
     ProbeAccess(ProbeAccessArgs),
+    /// Where a net goes: its names, its pins with their types, the passives on it and what is behind them, its rails
+    ///
+    /// Pins are grouped as ICs, other parts, connectors, passives and test points. The tree follows resistors,
+    /// capacitors, inductors, ferrites, diodes, fuses, net ties and jumpers --depth deep, naming each as the checks
+    /// see it (pull-up, pull-down, series, decoupling, filter); it stops at rails and grounds. The rails are those
+    /// of each IC on the net and behind its resistors, ferrites, inductors, fuses and links; parts on rails that
+    /// share none are flagged. No check runs unless --findings.
+    #[command(after_help = lookup::NET_AFTER_HELP)]
+    Net(lookup::NetArgs),
+    /// A part's value, MPNs, footprint and rails, and each pin with its type, net and the net's other ends
+    ///
+    /// The other ends of a signal net show as REF.PIN for ICs, connectors and other parts, as REF for passives and
+    /// test points; a rail or ground shows its kind only (`berc net` lists its pins). No check runs unless
+    /// --findings.
+    #[command(after_help = lookup::PART_AFTER_HELP)]
+    Part(lookup::PartArgs),
     /// Compare two designs: their placements (--pnp) or their nets (--nets)
     ///
     /// --pnp: A and B are PnP files (KiCad, Altium, Allegro CSV), board files (.kicad_pcb) or KiCad projects with
@@ -852,6 +869,8 @@ fn main() -> ExitCode {
         Command::PlaceFields(args) => place_fields(&args),
         Command::Arrange(args) => arrange(&args),
         Command::ProbeAccess(args) => probe_access(&args),
+        Command::Net(args) => lookup::net(&args),
+        Command::Part(args) => lookup::part(&args),
         Command::Checks {
             command:
                 ChecksCommand::List {
