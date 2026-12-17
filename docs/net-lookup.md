@@ -64,6 +64,20 @@ The tree stops at rails and grounds, because they connect to most of the board. 
 
 When you ask about a rail or a ground itself, the capacitors between it and other rails or grounds are listed on one line, after the tree.
 
+### The net as drawn
+
+A tree tells you what is connected, but you sometimes want to see the drawing itself. `--sch` writes an SVG excerpt of the schematic and names the file on the last line of the report. Without a file name, it writes `net-NAME.svg` in the current directory; `--sch=FILE` picks the file:
+
+```console
+$ berc net USB_VBUS_S hw/board --sch
+...
+drawing  net-USB_VBUS_S.svg
+```
+
+The excerpt is cut from the real drawing, so the parts keep the places, labels, and wires they have on the sheets. Each sheet the net and the nets behind its passives are on gives a crop under the sheet's name, and a sheet where the net is drawn in two distant places gives two crops. A large IC counts only by its pins on these nets, so its crop shows those pins with their names and numbers instead of the whole body.
+
+The net's own wires, labels, and pins are orange, and those of the nets behind its passives are blue; everything else inside a crop is grey. On a rail behind a passive, only the wires at the pins of the parts in the report are blue, because the rail's labels are all over the board.
+
 ## Names you can give
 
 The name can be any of these:

@@ -149,6 +149,10 @@ impl NetReport {
             table(&mut out, "  ", &rows, colour);
         }
         findings(&mut out, self.findings.as_deref(), colour);
+        if let Some(path) = &self.drawing {
+            out.push('\n');
+            let _ = writeln!(out, "drawing  {path}");
+        }
         out
     }
 }

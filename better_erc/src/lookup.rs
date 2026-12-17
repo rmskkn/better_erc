@@ -15,9 +15,12 @@
 mod net;
 mod part;
 mod resolve;
+mod sch;
 mod text;
 
-pub use net::{Branch, BranchRole, Divider, FarNet, NetName, NetReport, OnSheet, PartRails, net};
+pub use net::{
+    Branch, BranchRole, Divider, FarNet, NetName, NetReport, OnSheet, PartRails, net, net_drawn,
+};
 pub use part::{PartPin, PartReport, part};
 pub use resolve::Target;
 

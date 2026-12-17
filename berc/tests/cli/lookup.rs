@@ -153,3 +153,20 @@ fn completion_offers_nets_and_parts() {
     let parts = complete(&["part", "R", &design()]);
     assert!(parts.contains("R4"), "{parts}");
 }
+
+/// `--sch` writes the excerpt of the drawing, one crop on each sheet the net is on, and names the file last
+#[test]
+fn net_drawn() {
+    let svg = Path::new(env!("CARGO_TARGET_TMPDIR")).join("lookup-hub_en.svg");
+    let _ = std::fs::remove_file(&svg);
+    let arg = format!("--sch={}", svg.display());
+    let text = shown(&["net", "HUB_EN", &design(), &arg]);
+    assert!(
+        text.ends_with(&format!("\ndrawing  {}\n", svg.display())),
+        "{text}"
+    );
+    let drawn = std::fs::read_to_string(&svg).expect("the excerpt is written");
+    assert!(drawn.contains(">/ (lookup.kicad_sch)<"), "{drawn}");
+    assert!(drawn.contains(">/Hub/ (hub.kicad_sch)<"), "{drawn}");
+    golden("net_hub_en.svg", &drawn);
+}
