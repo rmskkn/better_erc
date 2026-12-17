@@ -5,6 +5,7 @@ under `[Unreleased]`; work commits never touch the version, `tpm land` writes it
 this repo: [docs/checks.md](docs/checks.md), with a condensed [schematic review checklist](docs/review-checklist.md)
 alongside it. New checks go there first, then into FEATURES.md when code exists.
 Agent skills for using berc and changing this repo live in [.agents/skills](.agents/skills) (`.claude/skills` links there).
+Python prototypes live in `proto/`, each a uv project tested with `uv run pytest` inside it; `just test` does not run them.
 
 ## Commands
 
