@@ -1,0 +1,25 @@
+[project]
+name = "placer"
+version = "0.1.0"
+description = "Prototype PCB placer: clusters parts around their anchors by a priority cascade and checks escape routing"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+python-preference = "only-system"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+addopts = "-rs"
+filterwarnings = ["ignore:The SWIG-based Python interface:DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+extend-select = ["I", "B", "UP"]

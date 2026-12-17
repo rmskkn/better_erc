@@ -14,6 +14,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Added
 
 - `berc check` on a pipe ends a report with open findings with a note to fix every one, drawing findings too (TOOL-24).
+- Python placer prototype: parts clustered around their anchors, grouped beside the board, escape-checked on 1 and 2 layers (TOOL-25).
 
 ## [0.8.3] - 2026-12-16
 
