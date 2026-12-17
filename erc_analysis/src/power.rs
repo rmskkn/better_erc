@@ -11,7 +11,9 @@
 //!    ...) is a signal however it mentions a voltage (`VDD_EN`, `SCL1_3V3`), and an auto-named net (`Net-(U1-VDD)`)
 //!    has no name to read.
 //! 2. **The drawing and the pins**: a power symbol on the net, power pins (`power_in`, `power_out`) of components on
-//!    it; pins named like a ground (`GND`, `VSS`, `AGND`) make a ground of a net whose name does not decide.
+//!    it; pins named like a ground (`GND`, `VSS`, `AGND`) make a ground of a net whose name does not decide. A
+//!    net a name alone makes a rail is a signal when logic outputs drive it and no power pin takes from it (`SW_5V`
+//!    from a GPIO).
 //! 3. **The project** ([`NetSource`], the better_erc project file, CFG-2): a declared rail, ground or signal, and
 //!    a voltage, ranked above everything the schematic implies.
 //!
@@ -318,6 +320,15 @@ impl Power {
             if name.sense && !symbol && !power_pins && !regulator {
                 continue;
             }
+            // `SW_5V` from a GPIO, `USB_VBUS` from a hub's PRTPWR: a rail by its name alone, but logic outputs drive
+            // it and no power pin takes from it
+            if matches!(name.role, NameRole::Rail(_))
+                && !symbol
+                && !power_pins
+                && logic_driven(&pins, classes)
+            {
+                continue;
+            }
             if name.role == NameRole::None && ground_pins {
                 power.grounds.insert(
                     id,
@@ -493,6 +504,43 @@ impl Power {
         }
         self.ground_groups = by_root.into_values().collect();
     }
+}
+
+/// Whether logic outputs alone drive a net: an output, bidirectional, tri-state, open-collector or open-emitter pin
+/// of an IC is on it, and no such pin of a regulator or load switch, nor one of a generic IC named like a supply
+/// output ([`supply_output_name`]): any of those may feed a rail through it
+fn logic_driven(pins: &[&erc_model::PinInst], classes: &PartClasses) -> bool {
+    use EcadPinType as T;
+    let mut logic = false;
+    for p in pins {
+        if !matches!(
+            p.etype.get(),
+            Some(T::Output | T::Bidirectional | T::TriState | T::OpenCollector | T::OpenEmitter)
+        ) {
+            continue;
+        }
+        let class = classes.get(p.part);
+        if class.is_regulator()
+            || class == PartClass::LoadSwitch
+            || class == PartClass::Ic && supply_output_name(&p.name)
+        {
+            return false;
+        }
+        logic |= class.is_ic();
+    }
+    logic
+}
+
+/// A pin name a supply output goes by: `OUT`, `VOUT`, `VO`, `OUT2`, or a rail's name (`+5V`, `VDD_OUT`); a regulator
+/// of an unknown library is a generic IC, and its output may be typed `output`
+fn supply_output_name(name: &str) -> bool {
+    name.split('/').any(|alt| {
+        let alt = alt.trim().to_uppercase();
+        matches!(
+            alt.trim_end_matches(|c: char| c.is_ascii_digit()),
+            "OUT" | "VO" | "VOUT"
+        ) || matches!(read_name(&alt, false).role, NameRole::Rail(_))
+    })
 }
 
 /// What a net name says
@@ -922,6 +970,16 @@ mod tests {
         assert_eq!(role("VSYNC"), NameRole::None, "+V only with its +");
         assert_eq!(role("VINT"), NameRole::None);
         assert_eq!(role("VIO_DISCH"), NameRole::Signal, "a discharge control");
+    }
+
+    #[test]
+    fn supply_output_names() {
+        for n in ["OUT", "VOUT", "VO", "OUT2", "+5V", "VDD_OUT", "SW/OUT"] {
+            assert!(supply_output_name(n), "{n}");
+        }
+        for n in ["PRTPWR1/BC_EN1", "Y", "PA10", "QG", "OUTA_EN"] {
+            assert!(!supply_output_name(n), "{n}");
+        }
     }
 
     #[test]

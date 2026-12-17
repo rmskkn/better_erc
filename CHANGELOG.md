@@ -17,6 +17,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - Python placer prototype: parts clustered around their anchors, grouped beside the board, escape-checked on 1 and 2 layers (TOOL-25).
 - Placer prototype keeps parts inside the outline, lines blocks up in same-size rows, puts the inductor at SW first (TOOL-25).
 
+### Fixed
+
+- A net named like a rail that only logic outputs drive, with no power pin on it, is a signal (NET-5).
+
 ## [0.8.3] - 2026-12-16
 
 ### Changed
