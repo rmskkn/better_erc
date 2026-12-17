@@ -87,11 +87,12 @@ impl BetterErcApp {
     fn show(&mut self, ui: &mut egui::Ui) {
         let ctx = ui.ctx().clone();
 
-        Panel::top("top_panel").show(ui, |ui| {
-            egui::MenuBar::new().ui(ui, |ui| {
-                self.menu_bar(&ctx, ui);
-            });
-        });
+        Panel::top("top_panel")
+            .exact_size(ve_theme::Tokens::of_ui(ui).chrome.top_bar)
+            .resizable(false)
+            .show_separator_line(false)
+            .frame(egui::Frame::NONE)
+            .show(ui, |ui| self.menu_bar(&ctx, ui));
 
         Panel::left("side_panel").resizable(true).show(ui, |ui| {
             ScrollArea::vertical().show(ui, |ui| {
