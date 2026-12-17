@@ -1703,8 +1703,8 @@ dependencies = [
 
 [[package]]
 name = "exact_units"
-version = "0.1.0"
-source = "git+https://github.com/romixlab/exact_units#7383e5273eb345567c0b8f9a89777a7011d30996"
+version = "0.1.2"
+source = "git+https://github.com/romixlab/exact_units#a0ffe7d9c6bfa93f895b0938c6b99d7adf987720"
 
 [[package]]
 name = "fastrand"
@@ -3185,7 +3185,7 @@ dependencies = [
 [[package]]
 name = "mx3_api_core"
 version = "0.1.0"
-source = "git+https://github.com/vhrdtech/mx3_api#abb4338b82a3f92130158ff75599788975d4064e"
+source = "git+https://github.com/vhrdtech/mx3_api#798aa3461d3294dd42bb3be32f0b66c8cbc25795"
 dependencies = [
  "base64 0.22.1",
  "reqwest",
@@ -3196,7 +3196,7 @@ dependencies = [
 [[package]]
 name = "mx3_api_lab"
 version = "0.1.0"
-source = "git+https://github.com/vhrdtech/mx3_api#abb4338b82a3f92130158ff75599788975d4064e"
+source = "git+https://github.com/vhrdtech/mx3_api#798aa3461d3294dd42bb3be32f0b66c8cbc25795"
 dependencies = [
  "anyhow",
  "chrono",
@@ -5791,21 +5791,39 @@ dependencies = [
 ]
 
 [[package]]
+name = "ve_alloc_count"
+version = "0.64.0"
+source = "git+https://github.com/vhrdtech/vhrd_egui#089a662cedf71f48e6982b09fdef65ddfbda208c"
+
+[[package]]
 name = "ve_basics"
-version = "0.37.1"
-source = "git+https://github.com/vhrdtech/vhrd_egui#e7e67cddeb029b94f7220d116d6309e88a7ef322"
+version = "0.64.0"
+source = "git+https://github.com/vhrdtech/vhrd_egui#089a662cedf71f48e6982b09fdef65ddfbda208c"
 dependencies = [
  "egui",
  "image",
  "inventory",
  "toml",
+ "ve_alloc_count",
  "web-time",
 ]
 
 [[package]]
+name = "ve_gpu"
+version = "0.64.0"
+source = "git+https://github.com/vhrdtech/vhrd_egui#089a662cedf71f48e6982b09fdef65ddfbda208c"
+dependencies = [
+ "bytemuck",
+ "egui",
+ "egui-wgpu",
+ "pollster 1.0.1",
+ "ve_basics",
+]
+
+[[package]]
 name = "ve_spacemouse"
-version = "0.37.1"
-source = "git+https://github.com/vhrdtech/vhrd_egui#e7e67cddeb029b94f7220d116d6309e88a7ef322"
+version = "0.64.0"
+source = "git+https://github.com/vhrdtech/vhrd_egui#089a662cedf71f48e6982b09fdef65ddfbda208c"
 dependencies = [
  "egui",
  "log",
@@ -5816,8 +5834,8 @@ dependencies = [
 
 [[package]]
 name = "ve_theme"
-version = "0.37.1"
-source = "git+https://github.com/vhrdtech/vhrd_egui#e7e67cddeb029b94f7220d116d6309e88a7ef322"
+version = "0.64.0"
+source = "git+https://github.com/vhrdtech/vhrd_egui#089a662cedf71f48e6982b09fdef65ddfbda208c"
 dependencies = [
  "egui",
  "egui-phosphor",
@@ -5830,15 +5848,17 @@ dependencies = [
 
 [[package]]
 name = "ve_view3d"
-version = "0.37.1"
-source = "git+https://github.com/vhrdtech/vhrd_egui#e7e67cddeb029b94f7220d116d6309e88a7ef322"
+version = "0.64.0"
+source = "git+https://github.com/vhrdtech/vhrd_egui#089a662cedf71f48e6982b09fdef65ddfbda208c"
 dependencies = [
  "bytemuck",
  "egui",
  "egui-wgpu",
  "glam",
  "serde",
+ "ve_gpu",
  "ve_spacemouse",
+ "ve_theme",
 ]
 
 [[package]]
