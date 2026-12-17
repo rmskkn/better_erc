@@ -9,7 +9,7 @@ import synth
 from placer.cluster import Cluster, build_clusters, place_all
 from placer.layout import lay_out
 from placer.model import Board, rects_overlap
-from placer.report import overlaps, relation_dist
+from placer.report import arrangement, overlaps, relation_dist
 
 
 def placed(b: Board) -> dict[str, Cluster]:
@@ -46,8 +46,11 @@ def test_buck_switcher_parts():
         "R1": "sw_feedback",
         "R2": "sw_feedback",
     }
-    assert pad_dist(b, ("L1", "1"), ("U1", "2")) < 3.0, "inductor at SW"
-    assert pad_dist(b, ("C1", "1"), ("U1", "3")) < 3.5, "input cap at VIN"
+    sw = pad_dist(b, ("L1", "1"), ("U1", "2"))
+    assert sw < 2.0, "inductor at SW, placed before every other part"
+    assert sw < pad_dist(b, ("L1", "2"), ("U1", "2")), "the inductor's SW pad faces the SW pin"
+    loop = pad_dist(b, ("C1", "1"), ("U1", "3")) + pad_dist(b, ("C1", "2"), ("U1", "1"))
+    assert loop < 7.0, "input cap across VIN and GND, next after the inductor"
     assert pad_dist(b, ("C2", "1"), ("L1", "2")) < 3.0, "output cap at the inductor's output"
     for r in ("R1", "R2"):
         to_fb = min(pad_dist(b, (r, p), ("U1", "4")) for p in ("1", "2"))
@@ -65,7 +68,7 @@ def test_mcu_decoupling_spread_smallest_closest():
     d_small = [relation_dist(b, c, r) for r in small]
     assert max(d_small) < 2.0, d_small
     assert relation_dist(b, c, "C6") >= min(d_small), "the bulk cap is not closer than the small ones"
-    assert "C1 at U1.1: decoupling, rank 2" == c.relations["C1"].explain()
+    assert "C1 at U1.1: decoupling, rank 3" == c.relations["C1"].explain()
 
 
 def test_crystal_and_load_caps():
@@ -91,8 +94,44 @@ def test_connector_esd_and_series():
     assert pad_dist(b, ("R1", "2"), ("U1", "20")) < 2.0, "series resistor at the driving pin"
 
 
+def test_same_size_parts_in_one_row():
+    b = synth.pulls()
+    c = placed(b)["U1"]
+    rs = [f"R{k}" for k in range(2, 8)]
+    assert {rules_of(c)[r] for r in rs} == {"pull"}
+    a = arrangement(b, rs)
+    assert (a.aligned, a.grouped) == (6, 6), "six 0402 pull-ups side by side in one row, one orientation"
+    assert len({b.parts[r].rot % 180 for r in rs}) == 1
+
+
+def test_parts_on_board_stay_put():
+    b = synth.mcu()
+    for ref in ("U1", "C1"):
+        b.parts[ref].x, b.parts[ref].y = 20.0, 20.0 if ref == "U1" else 25.0
+    for ref in ("C2", "C3", "C4", "C5", "C6"):
+        b.parts[ref].x = 80.0
+    b.mark_on_board()
+    cl = placed(b)
+    assert list(cl) == ["U1"]
+    c = cl["U1"]
+    assert c.ghost, "the anchor is on the board: the block forms around a stand-in"
+    assert sorted(c.members) == ["C2", "C3", "C4", "C5", "C6", "U1"], "C1 is on the board and stays out"
+    assert (b.parts["C1"].x, b.parts["C1"].y) == (20.0, 25.0)
+
+
+def test_satellite_on_board_not_plucked():
+    b = synth.mcu()
+    b.parts["U1"].x = 80.0
+    b.parts["C2"].x, b.parts["C2"].y = 20.0, 20.0
+    b.mark_on_board()
+    c = placed(b)["U1"]
+    assert not c.ghost
+    assert "C2" not in c.members
+    assert (b.parts["C2"].x, b.parts["C2"].y) == (20.0, 20.0)
+
+
 def test_every_part_explained():
-    for f in (synth.buck, synth.mcu, synth.crystal, synth.connector_esd):
+    for f in (synth.buck, synth.mcu, synth.crystal, synth.connector_esd, synth.pulls):
         b = f()
         cl = placed(b)
         refs = [r for c in cl.values() for r in c.members]

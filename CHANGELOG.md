@@ -15,6 +15,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 - `berc check` on a pipe ends a report with open findings with a note to fix every one, drawing findings too (TOOL-24).
 - Python placer prototype: parts clustered around their anchors, grouped beside the board, escape-checked on 1 and 2 layers (TOOL-25).
+- Placer prototype keeps parts inside the outline, lines blocks up in same-size rows, puts the inductor at SW first (TOOL-25).
 
 ## [0.8.3] - 2026-12-16
 

@@ -83,6 +83,8 @@ class Part:
     rot: float = 0.0
     locked: bool = False
     fields: dict[str, str] = field(default_factory=dict)
+    on_board: bool = False
+    """Already inside the outline: fixed where it is, though an anchor on the board still gets a block."""
 
     @property
     def prefix(self) -> str:
@@ -136,6 +138,14 @@ class Board:
     outline: Rect
     rules: Rules = field(default_factory=Rules)
 
+    def mark_on_board(self) -> None:
+        """Marks free parts whose courtyard centre lies inside the outline as placed."""
+        o = self.outline
+        for p in self.parts.values():
+            c = p.court_world()
+            cx, cy = (c[0] + c[2]) / 2, (c[1] + c[3]) / 2
+            p.on_board = not p.locked and o[0] <= cx <= o[2] and o[1] <= cy <= o[3]
+
     def nets(self) -> dict[str, list[tuple[str, str]]]:
         """Net name to its (ref, pad number) list, unconnected pads left out."""
         out: dict[str, list[tuple[str, str]]] = {}
@@ -144,6 +154,18 @@ class Board:
                 if p.net:
                     out.setdefault(p.net, []).append((part.ref, p.number))
         return out
+
+
+CHIP_SIZE = re.compile(r"(?:^|[_:])(01005|0201|0402|0603|0805|1008|1206|1210|1806|1812|2010|2512)(?:_|$)")
+
+
+def size_class(part: Part) -> tuple:
+    """Parts of one class look alike: the same chip size (0402, 0603) and pad count, else the same courtyard."""
+    m = CHIP_SIZE.search(part.footprint)
+    if m:
+        return ("chip", m.group(1), len(part.pads))
+    c = part.court
+    return (round(c[2] - c[0], 1), round(c[3] - c[1], 1), len(part.pads))
 
 
 def pin_name(raw: str, number: str) -> str:

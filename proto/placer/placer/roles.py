@@ -25,12 +25,12 @@ RULES = {
     r.key: r
     for r in [
         Rule("anchor", 1, 0, 0.0, "anchor"),
-        Rule("decoupling", 2, 0, 2.0, "decoupling"),
-        Rule("sw_input", 3, 0, 2.0, "switcher input cap"),
-        Rule("sw_inductor", 3, 1, 2.0, "switcher inductor at SW"),
-        Rule("sw_bootstrap", 3, 2, 2.0, "switcher bootstrap cap"),
-        Rule("sw_output", 3, 3, 3.0, "switcher output cap at the inductor"),
-        Rule("sw_feedback", 3, 4, 3.0, "switcher feedback divider"),
+        Rule("sw_inductor", 2, 0, 2.0, "switcher inductor at SW"),
+        Rule("sw_input", 2, 1, 2.0, "switcher input cap"),
+        Rule("sw_bootstrap", 2, 2, 2.0, "switcher bootstrap cap"),
+        Rule("sw_output", 2, 3, 3.0, "switcher output cap at the inductor"),
+        Rule("sw_feedback", 2, 4, 3.0, "switcher feedback divider"),
+        Rule("decoupling", 3, 0, 2.0, "decoupling"),
         Rule("crystal", 4, 0, 3.0, "crystal at the oscillator pins"),
         Rule("load_cap", 4, 1, 2.0, "crystal load cap"),
         Rule("esd", 5, 0, 3.0, "ESD/TVS at the connector pin"),
@@ -41,6 +41,9 @@ RULES = {
         Rule("rest", 7, 1, 10.0, "rest, short wires"),
     ]
 }
+
+OWN_CIRCUIT = {"sw_inductor", "sw_input", "sw_bootstrap", "sw_output", "sw_feedback", "crystal", "load_cap"}
+"""Rules whose parts belong to a switcher or crystal: such a part takes no other rule, decoupling included."""
 
 PinRef = tuple[str, str]
 """A pad by (part reference, pad number)."""
@@ -232,7 +235,7 @@ class Cascade:
             self.switcher(a)
         for ref in sats:
             part = nl.board.parts[ref]
-            if ref in self.cands and self.cands[ref][0].rule.rank <= 4:
+            if any(r.rule.key in OWN_CIRCUIT for r in self.cands.get(ref, [])):
                 continue
             if is_cap(part):
                 self.load_cap(part)
@@ -417,7 +420,7 @@ class Cascade:
         for ref in caps:
             part = nl.board.parts[ref]
             pads = two_pad(part)
-            if not pads or any(r.rule.rank in (3, 4) for r in self.cands.get(ref, [])):
+            if not pads or any(r.rule.key in OWN_CIRCUIT for r in self.cands.get(ref, [])):
                 continue
             for pw, g in (pads, pads[::-1]):
                 if nl.power(pw.net) and nl.ground(g.net):

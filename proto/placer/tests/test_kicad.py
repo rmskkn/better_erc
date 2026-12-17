@@ -25,8 +25,15 @@ def _pcbnew():
         pytest.skip("skipped: pcbnew (KiCad's Python module) missing")
 
 
-def write_board(pcbnew, board, path: str) -> None:
-    """Writes a model board as a .kicad_pcb: outline, footprints with SMD pads, nets and courtyards."""
+OUTSIDE = (70.0, 10.0)
+"""Offset that puts a synthetic part beyond the outline's right edge, where it joins a block."""
+
+
+def write_board(pcbnew, board, path: str, inside: tuple[str, ...] = ()) -> None:
+    """Writes a model board as a .kicad_pcb: outline, footprints with SMD pads, nets and courtyards.
+
+    Parts named in `inside` go inside the outline at their model position plus 10 mm; the rest go beyond it.
+    """
     kb = pcbnew.BOARD()
     nm = lambda v: round(v * 1e6)
     o = board.outline
@@ -70,7 +77,9 @@ def write_board(pcbnew, board, path: str) -> None:
             s.SetEnd(pcbnew.VECTOR2I(nm(b[0]), nm(b[1])))
             s.SetWidth(nm(0.05))
             fp.Add(s)
-        fp.SetPosition(pcbnew.VECTOR2I(nm(part.x + 10), nm(part.y + 10)))
+        dx, dy = (10.0, 10.0) if part.ref in inside else OUTSIDE
+        fp.SetPosition(pcbnew.VECTOR2I(nm(part.x + dx), nm(part.y + dy)))
+        fp.SetOrientationDegrees(part.rot)
         kb.Add(fp)
     kb.Save(path)
 
@@ -93,8 +102,15 @@ def check_output(pcbnew, src: str, out: str, pictures: bool = True) -> dict:
     for c in data["clusters"]:
         g = groups[c["name"]]
         refs = {i.GetReference() for i in g.GetItems() if isinstance(i, pcbnew.FOOTPRINT)}
-        assert c["anchor"] in refs
-        assert refs == {p["ref"] for p in c["parts"]}, c["name"]
+        members = {p["ref"] for p in c["parts"]}
+        if c["ghost"]:
+            assert c["anchor"] not in refs, "an anchor on the board stays out of its block's group"
+            members.discard(c["anchor"])
+            drawn = [i for i in g.GetItems() if i.GetLayer() == pcbnew.Dwgs_User]
+            assert len(drawn) == 5, "the anchor's courtyard outline and reference stand in for it"
+        else:
+            assert c["anchor"] in refs
+        assert refs == members, c["name"]
         for i in g.GetItems():
             assert i.GetBoundingBox().GetLeft() > edge, f"{c['name']} lies beyond the board's right edge"
     assert os.path.exists(os.path.join(out, "report.md"))
@@ -125,6 +141,31 @@ def test_synthetic_board_round_trip(tmp_path):
     assert rules["D1"] == "esd"
     assert rules["L91"] == "sw_inductor"
     assert data["score"]["escape"]["2"]["failed_signals"] == 0
+
+
+def test_parts_on_board_stay(tmp_path):
+    """U1 and C1 sit inside the outline: they keep their spots; C2 to C6 form U1's block around a stand-in."""
+    pcbnew = _pcbnew()
+    b = synth.mcu()
+    b.parts["U1"].rot = 90.0
+    src = str(tmp_path / "mcu.kicad_pcb")
+    write_board(pcbnew, b, src, inside=("U1", "C1"))
+    out = str(tmp_path / "out")
+    assert main([src, out, "--jobs", "1", "--no-pictures"]) == 0
+    data = check_output(pcbnew, src, out, pictures=False)
+    assert data["on_board"] == 2
+    (c,) = data["clusters"]
+    assert c["ghost"]
+    assert {p["ref"] for p in c["parts"]} == {"U1", "C2", "C3", "C4", "C5", "C6"}
+    kb = pcbnew.LoadBoard(os.path.join(out, "mcu.kicad_pcb"))
+    for ref in ("U1", "C1"):
+        pos = kb.FindFootprintByReference(ref).GetPosition()
+        assert (pos.x, pos.y) == (10_000_000, 10_000_000), f"{ref} stays where it was"
+    assert kb.FindFootprintByReference("U1").GetOrientationDegrees() == 90.0
+    with open(os.path.join(out, "report.md")) as f:
+        md = f.read()
+    assert "U1: cluster anchor, stays on the board" in md
+    assert "2 stay where they are" in md
 
 
 def lab_boards() -> list[str]:

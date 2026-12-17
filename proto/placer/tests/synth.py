@@ -159,3 +159,9 @@ def connector_esd() -> Board:
         two_pin("R2", "22R", "/USB_P", "/MCU_P"),
         two_pin("C1", "100nF", "+3V3", "GND"),
     )
+
+
+def pulls() -> Board:
+    """The MCU with a 0402 pull-up on each of its six IO pins on one side and a 0603 cap on its VDDA pin."""
+    pulls = [two_pin(f"R{k}", "10k", f"/IO{k}", "+3V3") for k in range(2, 8)]
+    return board(qfn("U1", "STM32G0", mcu_pins()), *pulls, two_pin("C1", "1uF", "+3V3", "GND", "0805"))

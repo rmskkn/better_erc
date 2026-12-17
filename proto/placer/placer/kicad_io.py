@@ -126,11 +126,17 @@ def load(path: str) -> tuple[Board, object]:
         via=_mm(nc.GetViaDiameter()),
         drill=_mm(nc.GetViaDrill()),
     )
-    return Board(parts=parts, outline=outline, rules=rules), kb
+    board = Board(parts=parts, outline=outline, rules=rules)
+    board.mark_on_board()
+    return board, kb
 
 
-def save(kb, board: Board, groups: dict[str, list[str]], path: str) -> None:
-    """Moves every footprint to its model placement, groups clusters by name and saves to `path`."""
+def save(kb, board: Board, groups: dict[str, list[str]], ghosts: dict[str, str], path: str) -> None:
+    """Moves every free footprint off the board to its model placement, groups clusters by name, saves to `path`.
+
+    `ghosts` maps a group to its anchor that stays on the board: the group gets the anchor's courtyard outline and
+    reference on Dwgs.User, at the spot the anchor has in the block.
+    """
     pcbnew = import_pcbnew()
     fps = {fp.GetReference(): fp for fp in kb.GetFootprints()}
     left = set()
@@ -144,7 +150,7 @@ def save(kb, board: Board, groups: dict[str, list[str]], path: str) -> None:
         if not list(g.GetItems()):
             kb.Remove(g)
     for ref, part in board.parts.items():
-        if part.locked:
+        if part.locked or part.on_board:
             continue
         fp = fps[ref]
         fp.SetOrientationDegrees(part.rot)
@@ -155,4 +161,28 @@ def save(kb, board: Board, groups: dict[str, list[str]], path: str) -> None:
         kb.Add(g)
         for ref in refs:
             g.AddItem(fps[ref])
+        if name in ghosts:
+            for item in _ghost(pcbnew, kb, board.parts[ghosts[name]]):
+                kb.Add(item)
+                g.AddItem(item)
     kb.Save(path)
+
+
+def _ghost(pcbnew, kb, part) -> list:
+    c = part.court_world()
+    pts = [(c[0], c[1]), (c[2], c[1]), (c[2], c[3]), (c[0], c[3])]
+    out = []
+    for a, b in zip(pts, pts[1:] + pts[:1], strict=True):
+        s = pcbnew.PCB_SHAPE(kb)
+        s.SetShape(pcbnew.SHAPE_T_SEGMENT)
+        s.SetLayer(pcbnew.Dwgs_User)
+        s.SetWidth(round(0.1 * NM))
+        s.SetStart(pcbnew.VECTOR2I(round(a[0] * NM), round(a[1] * NM)))
+        s.SetEnd(pcbnew.VECTOR2I(round(b[0] * NM), round(b[1] * NM)))
+        out.append(s)
+    t = pcbnew.PCB_TEXT(kb)
+    t.SetLayer(pcbnew.Dwgs_User)
+    t.SetText(f"{part.ref} (on the board)")
+    t.SetPosition(pcbnew.VECTOR2I(round((c[0] + c[2]) / 2 * NM), round((c[1] + c[3]) / 2 * NM)))
+    out.append(t)
+    return out

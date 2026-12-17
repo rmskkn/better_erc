@@ -8,10 +8,11 @@ grid around its targets. Legal means no courtyard overlap and no part over anoth
 
 from __future__ import annotations
 
+import bisect
 import math
 from dataclasses import dataclass, field
 
-from .model import Board, Part, Rect, rect_union, rects_overlap
+from .model import Board, Part, Rect, rect_union, rects_overlap, rotate_rect, size_class
 from .reach import ReachMap
 from .roles import RULES, Cascade, Netlist, Pull, Relation, parse_value
 
@@ -46,6 +47,8 @@ class Cluster:
     unplaced: list[str] = field(default_factory=list)
     walls: dict[str, list[str]] = field(default_factory=dict)
     channels: list[Channel] = field(default_factory=list)
+    ghost: bool = False
+    """The anchor is already on the board: the block is built around a copy of it at its board rotation."""
 
     def bbox(self, board: Board) -> Rect:
         r = None
@@ -71,10 +74,17 @@ def build_clusters(board: Board) -> list[Cluster]:
         clusters[rel.anchor].relations[ref] = rel
         of[ref] = rel.anchor
     attach(nl, clusters, of)
-    rest = [r for r in sorted(nl.free) if r not in of]
+    rest = [r for r in sorted(nl.free) if r not in of and not board.parts[r].on_board]
     for c in rest_clusters(nl, rest):
         clusters[c.name] = c
-    return list(clusters.values())
+    out = []
+    for c in clusters.values():
+        c.members = [r for r in c.members if r == c.anchor or not board.parts[r].on_board]
+        c.relations = {r: rel for r, rel in c.relations.items() if not board.parts[r].on_board}
+        c.ghost = board.parts[c.anchor].on_board
+        if not (c.ghost and len(c.members) == 1):
+            out.append(c)
+    return out
 
 
 def attach(nl: Netlist, clusters: dict[str, Cluster], of: dict[str, str]) -> None:
@@ -82,9 +92,9 @@ def attach(nl: Netlist, clusters: dict[str, Cluster], of: dict[str, str]) -> Non
     for _ in range(3):
         added = {}
         for ref in sorted(nl.free):
-            if ref in of:
-                continue
             part = nl.board.parts[ref]
+            if ref in of or part.on_board:
+                continue
             votes: dict[str, list[Pull]] = {}
             for p in part.pads:
                 if not p.net or nl.power(p.net) or nl.ground(p.net) or nl.degree(p.net) > ATTACH_DEGREE_MAX:
@@ -215,7 +225,9 @@ def place_cluster(board: Board, c: Cluster, nl: Netlist | None = None) -> None:
     """Places the cluster around its anchor at the origin, in cascade order."""
     nl = nl or Netlist(board)
     a = board.parts[c.anchor]
-    a.x, a.y, a.rot = 0.0, 0.0, 0.0
+    a.x, a.y = 0.0, 0.0
+    if not c.ghost:
+        a.rot = 0.0
     placed = [c.anchor]
     courts: list[Rect] = [a.court_world()]
     c.channels = [] if c.rest else channels(board, c.anchor)
@@ -249,16 +261,94 @@ def _target(board: Board, placed: set[str], t: tuple[str, str]) -> tuple[float, 
     return sum(x for x, _ in xs) / len(xs), sum(y for _, y in xs) / len(xs)
 
 
+ROW_BONUS = 1.5
+"""Cost taken off a spot whose centre lines up with a placed part of the same size and orientation, mm-equivalent."""
+ABUT_BONUS = 1.0
+"""Extra off when that row neighbour's courtyard is within ABUT_GAP, so same-size parts close up in one row."""
+ABUT_GAP = 0.3
+ALIGN_BONUS = 0.5
+"""Cost taken off a spot whose centre or courtyard edge lines up with any other placed satellite."""
+BONUS_MAX = ROW_BONUS + ABUT_BONUS
+ROT_PENALTY = 0.4
+"""Cost of an orientation other than the one most same-size parts of the block have."""
+FACE = 1.0
+"""Weight of the facing term: a two-pad part pulled by one pad turns that pad to its target, the other away."""
+SUBGROUP_RADIUS = 3.0
+ALIGN_TOL = 0.01
+ALIGN_BUDGET = 1.0
+"""Share of a rule's distance limit a part may use to line up with its neighbours."""
+
+
+def _lines(part: Part, rot: float, others: list[Part]) -> tuple[list[float], list[float]]:
+    """Origins at which the part's centre or courtyard edges line up with, or abut, a placed part's."""
+    r = rotate_rect(part.court, rot)
+    xs, ys = [], []
+    for q in others:
+        qc = q.court_world()
+        xs += [(qc[0] + qc[2] - r[0] - r[2]) / 2, qc[0] - r[0], qc[2] - r[2], qc[2] - r[0], qc[0] - r[2]]
+        ys += [(qc[1] + qc[3] - r[1] - r[3]) / 2, qc[1] - r[1], qc[3] - r[3], qc[3] - r[1], qc[1] - r[3]]
+    return sorted(xs), sorted(ys)
+
+
+def _snap(lines: list[float], v: float, step: float) -> list[float]:
+    """`v`, and the nearest alignment line when one lies within half a grid step of it."""
+    i = bisect.bisect_left(lines, v)
+    near = [lines[k] for k in (i - 1, i) if 0 <= k < len(lines) and abs(lines[k] - v) <= step / 2]
+    return [v, min(near, key=lambda w: abs(w - v))] if near else [v]
+
+
+def align_bonus(part: Part, r: Rect, rot: float, others: list[Part]) -> float:
+    """What lining up with the placed satellites is worth at courtyard `r`: the best single neighbour counts."""
+    cx, cy = (r[0] + r[2]) / 2, (r[1] + r[3]) / 2
+    cls = size_class(part)
+    best = 0.0
+    for q in others:
+        qc = q.court_world()
+        qx, qy = (qc[0] + qc[2]) / 2, (qc[1] + qc[3]) / 2
+        on_x = abs(cx - qx) < ALIGN_TOL
+        on_y = abs(cy - qy) < ALIGN_TOL
+        if (on_x or on_y) and size_class(q) == cls and (q.rot - rot) % 180 == 0:
+            row = on_y and min(abs(r[0] - qc[2]), abs(qc[0] - r[2])) <= ABUT_GAP
+            column = on_x and min(abs(r[1] - qc[3]), abs(qc[1] - r[3])) <= ABUT_GAP
+            b = ROW_BONUS + (ABUT_BONUS if row or column else 0.0)
+        elif (
+            on_x
+            or on_y
+            or any(abs(a - b) < ALIGN_TOL for a, b in ((r[0], qc[0]), (r[2], qc[2]), (r[1], qc[1]), (r[3], qc[3])))
+        ):
+            b = ALIGN_BONUS
+        else:
+            continue
+        best = max(best, b)
+    return best
+
+
+def _usual_rot(part: Part, others: list[Part], tx: float, ty: float) -> float | None:
+    """The orientation, modulo 180, most placed same-size parts near the target have; None when there are none.
+
+    Near means within SUBGROUP_RADIUS: caps on another side of an IC form a sub-group of their own orientation.
+    """
+    cls = size_class(part)
+    rots = [q.rot % 180 for q in others if size_class(q) == cls and math.hypot(q.x - tx, q.y - ty) <= SUBGROUP_RADIUS]
+    return max(sorted(set(rots)), key=rots.count) if rots else None
+
+
 def place_one(board: Board, c: Cluster, ref: str, placed: list[str], courts: list[Rect], reach: ReachMap) -> bool:
     part = board.parts[ref]
     rel = c.relations[ref]
     done = set(placed)
+    others = [board.parts[r] for r in placed if r != c.anchor]
     pulls = []
     for pl in rel.pulls:
         t = _target(board, done, pl.target)
         if t is not None:
             pulls.append(([p for p in part.pads if p.number == pl.pad], t, pl.weight))
     pushes = [(t, pl.weight) for pl in rel.pushes if (t := _target(board, done, pl.target)) is not None]
+    face = None
+    if len(part.pads) == 2 and len(pulls) == 1 and len(pulls[0][0]) == 1:
+        p = pulls[0][0][0]
+        q = part.pads[1] if part.pads[0] is p else part.pads[0]
+        face = (p, q, pulls[0][1], pulls[0][2] * FACE, math.hypot(p.x - q.x, p.y - q.y))
     cx = sum(board.parts[r].x for r in placed) / len(placed)
     cy = sum(board.parts[r].y for r in placed) / len(placed)
     compact = 0.05 if rel.rule.rank < 7 else 0.3
@@ -277,18 +367,55 @@ def place_one(board: Board, c: Cluster, ref: str, placed: list[str], courts: lis
         ty = sum(t[1] * w for _, t, w in pulls) / wsum
     else:
         tx, ty = cx, cy
+    usual = _usual_rot(part, others, tx, ty)
     own_nets = part.nets
     blocks = [ch.rect for ch in c.channels if ch.net not in own_nets]
     size = max(part.court[2] - part.court[0], part.court[3] - part.court[1])
     radius = 2.0 + size
+
+    def cost_at(x: float, y: float, rot: float) -> float:
+        cost = 0.0
+        for pads, t, w in pulls:
+            for p in pads:
+                px, py = part.pad_pos(p, x, y, rot)
+                cost += w * math.hypot(px - t[0], py - t[1])
+        if face:
+            p, q, t, w, pitch = face
+            px, py = part.pad_pos(p, x, y, rot)
+            qx, qy = part.pad_pos(q, x, y, rot)
+            cost += w * max(0.0, math.hypot(px - t[0], py - t[1]) + 0.9 * pitch - math.hypot(qx - t[0], qy - t[1]))
+        for t, w in pushes:
+            cost += w / max(math.hypot(x - t[0], y - t[1]), 0.3)
+        if mating:
+            (mx, my), pcx, pcy = mating
+            ahead = (x - pcx) * mx + (y - pcy) * my
+            if ahead > 0:
+                cost += 5.0 * ahead
+        if usual is not None and rot % 180 != usual:
+            cost += ROT_PENALTY
+        return cost + compact * math.hypot(x - cx, y - cy) + (0.001 if rot else 0.0)
+
+    def rule_dist(x: float, y: float, rot: float) -> float:
+        if not pulls or not pulls[0][0]:
+            return 0.0
+        px, py = part.pad_pos(pulls[0][0][0], x, y, rot)
+        return math.hypot(px - pulls[0][1][0], py - pulls[0][1][1])
+
+    def legal(x: float, y: float, rot: float) -> Rect | None:
+        r = part.court_at(x, y, rot)
+        if any(rects_overlap(r, o) for o in courts) or any(rects_overlap(r, b) for b in blocks):
+            return None
+        return r
+
     tried = 0.0
     fallback = None
     checks = 0
     while radius <= SEARCH_MAX + size:
-        cands = []
+        cands = set()
         step = STEP if radius <= 8.0 else STEP * math.ceil(radius / 8.0)
         n = int(radius / step)
         for rot in ROTATIONS:
+            lx, ly = _lines(part, rot, others)
             offs = []
             for pads, _, _w in pulls:
                 for p in pads:
@@ -299,27 +426,28 @@ def place_one(board: Board, c: Cluster, ref: str, placed: list[str], courts: lis
                 for j in range(-n, n + 1):
                     if max(abs(i), abs(j)) * step < tried:
                         continue
-                    x = tx - ox + i * step
-                    y = ty - oy + j * step
-                    cost = 0.0
-                    for pads, t, w in pulls:
-                        for p in pads:
-                            px, py = part.pad_pos(p, x, y, rot)
-                            cost += w * math.hypot(px - t[0], py - t[1])
-                    for t, w in pushes:
-                        cost += w / max(math.hypot(x - t[0], y - t[1]), 0.3)
-                    if mating:
-                        (mx, my), pcx, pcy = mating
-                        ahead = (x - pcx) * mx + (y - pcy) * my
-                        if ahead > 0:
-                            cost += 5.0 * ahead
-                    cost += compact * math.hypot(x - cx, y - cy) + (0.001 if rot else 0.0)
-                    cands.append((cost, x, y, rot))
-        cands.sort()
-        for _, x, y, rot in cands:
-            r = part.court_at(x, y, rot)
-            if any(rects_overlap(r, o) for o in courts) or any(rects_overlap(r, b) for b in blocks):
-                continue
+                    for x in _snap(lx, tx - ox + i * step, step):
+                        for y in _snap(ly, ty - oy + j * step, step):
+                            cands.add((x, y, rot))
+        ranked = sorted((cost_at(x, y, rot), x, y, rot) for x, y, rot in cands)
+        # Alignment can only lower a cost by BONUS_MAX: legal spots within that of the cheapest are re-ranked.
+        near = []
+        rest = []
+        for k, (cost, x, y, rot) in enumerate(ranked):
+            if near and cost > near[0][0] + BONUS_MAX:
+                rest = ranked[k:]
+                break
+            r = legal(x, y, rot)
+            if r is not None:
+                near.append((cost, x, y, rot, r))
+        # Alignment never takes a part past its rule's distance budget, nor past the cheapest spot's distance.
+        budget = max(ALIGN_BUDGET * rel.rule.max_dist, rule_dist(*near[0][1:4])) if near else 0.0
+        order = sorted(
+            (cost - (align_bonus(part, r, rot, others) if rule_dist(x, y, rot) <= budget + 1e-9 else 0.0), x, y, rot)
+            for cost, x, y, rot, r in near
+        )
+        order += [t for t in rest if legal(t[1], t[2], t[3]) is not None]
+        for _, x, y, rot in order:
             part.x, part.y, part.rot = x, y, rot
             walls = [n for n in reach.blocked_nets(ref) if n not in reach.base]
             if not walls:

@@ -30,6 +30,8 @@ class Options:
     only: tuple[str, ...] = ()
     jobs: int = 0
     pictures: bool = True
+    all_parts: bool = False
+    """Parts inside the outline join blocks too, to compare with a finished board."""
 
 
 @dataclass
@@ -41,6 +43,7 @@ class Run:
     hand: Placement
     routes: dict[tuple[str, str, int], RouteResult]
     hand_placed: bool
+    on_board: int | None
 
 
 _JOB: tuple[Board, list[Cluster], Placement, Placement] | None = None
@@ -76,8 +79,13 @@ def hand_placed(board: Board) -> bool:
 def place(board: Board, opts: Options) -> Run:
     """Builds and places every cluster, lays the blocks out and runs the escape checks."""
     global _JOB
+    if opts.all_parts:
+        for p in board.parts.values():
+            p.on_board = False
+    on_board = None if opts.all_parts else sum(p.on_board for p in board.parts.values())
     hand = snapshot(board)
-    by_hand = hand_placed(board)
+    # Without all_parts, blocks hold only parts outside the outline: their input spot says nothing of a hand placement.
+    by_hand = opts.all_parts and hand_placed(board)
     clusters = build_clusters(board)
     if opts.only:
         clusters = [c for c in clusters if c.name in opts.only]
@@ -106,7 +114,7 @@ def place(board: Board, opts: Options) -> Run:
         routes.update(map(_check, jobs))
         _JOB = None
     restore(board, placed)
-    return Run(board, clusters, blocks, placed, hand, routes, by_hand)
+    return Run(board, clusters, blocks, placed, hand, routes, by_hand, on_board)
 
 
 def score(run: Run, source: str) -> tuple[str, dict]:
@@ -121,12 +129,13 @@ def score(run: Run, source: str) -> tuple[str, dict]:
         scores.append(s)
     ov = overlaps(run.board, run.clusters)
     t = total(scores, len(ov))
-    md = markdown(t, scores, source, run.hand_placed)
+    md = markdown(t, scores, source, run.hand_placed, run.on_board)
     if ov:
         md += "\n## Courtyard overlaps\n\n" + "\n".join(f"- {a} and {b}" for a, b in ov) + "\n"
     data = as_json(t, scores)
     data["overlaps"] = ov
     data["hand_placed"] = run.hand_placed
+    data["on_board"] = run.on_board
     return md, data
 
 
@@ -142,8 +151,11 @@ def write(run: Run, kb, src: str, out: str, opts: Options) -> dict:
         side = os.path.splitext(src)[0] + ext
         if os.path.exists(side):
             shutil.copyfile(side, os.path.join(out, stem + ext))
-    groups = {c.name: [r for r in c.members if r not in c.unplaced] for c in run.clusters}
-    save(kb, run.board, groups, board_out)
+    groups = {
+        c.name: [r for r in c.members if r not in c.unplaced and not (c.ghost and r == c.anchor)] for c in run.clusters
+    }
+    ghosts = {c.name: c.anchor for c in run.clusters if c.ghost}
+    save(kb, run.board, groups, ghosts, board_out)
     md, data = score(run, os.path.basename(src))
     with open(os.path.join(out, "report.md"), "w") as f:
         f.write(md)
