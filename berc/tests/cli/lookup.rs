@@ -143,7 +143,7 @@ fn completion_offers_nets_and_parts() {
             .expect("berc runs");
         String::from_utf8(out.stdout).expect("UTF-8")
     };
-    let nets = complete(&["net", "VBUS", &design()]);
+    let nets = complete(&["net", "VBUS_S", &design()]);
     assert_eq!(nets.trim(), "VBUS_SENSE");
     let nets = complete(&["net", "/HUB", &design()]);
     assert_eq!(
@@ -154,19 +154,15 @@ fn completion_offers_nets_and_parts() {
     assert!(parts.contains("R4"), "{parts}");
 }
 
-/// `--sch` writes the excerpt of the drawing, one crop on each sheet the net is on, and names the file last
+/// `--sch` draws the net top to bottom: each pin and passive on its own row, the net behind a passive as a branch
+/// of its own, in box-drawing characters or, with `--ascii`, plain ASCII
 #[test]
 fn net_drawn() {
-    let svg = Path::new(env!("CARGO_TARGET_TMPDIR")).join("lookup-hub_en.svg");
-    let _ = std::fs::remove_file(&svg);
-    let arg = format!("--sch={}", svg.display());
-    let text = shown(&["net", "HUB_EN", &design(), &arg]);
-    assert!(
-        text.ends_with(&format!("\ndrawing  {}\n", svg.display())),
-        "{text}"
+    golden(
+        "net_hub_en_sch.txt",
+        &shown(&["net", "HUB_EN", &design(), "--sch", "--depth", "2"]),
     );
-    let drawn = std::fs::read_to_string(&svg).expect("the excerpt is written");
-    assert!(drawn.contains(">/ (lookup.kicad_sch)<"), "{drawn}");
-    assert!(drawn.contains(">/Hub/ (hub.kicad_sch)<"), "{drawn}");
-    golden("net_hub_en.svg", &drawn);
+    let ascii = shown(&["net", "VBUS_SENSE", &design(), "--sch", "--ascii"]);
+    assert!(ascii.is_ascii(), "{ascii}");
+    golden("net_vbus_sense_ascii.txt", &ascii);
 }

@@ -428,7 +428,7 @@ Footprint review paths are relative to `better_erc_app/src/tabs/footprint_review
 - ✅ `TOOL-22` `berc arrange`: a sheet's blocks, buses and a placement that wires more of them, as text, JSON or SVG ([docs/arrange.md](docs/arrange.md)) · `erc_checks/src/draw/arrange/mod.rs`
 - ✅ `TOOL-21` Crate `draw_check`: points, boxes, shapes, texts boxed through `FontMetrics` (newstroke), the pair sweep, near-miss and line-up that `DRAW-7`, `-9`, `-34`, `-36` and `-45` run on · `draw_check/src/lib.rs`
 - ✅ `TOOL-24` `berc check` guidance: a text report with open findings, on a pipe, ends with a note to fix every finding, drawing ones included, and waive only what is right · `berc/src/guidance.rs`
-- ✅ `TOOL-26` `berc net` and `berc part`: a net's names, pins, passives as a tree with roles, divider and rails, `--sch` an SVG excerpt of the drawing; a part's pins and nets ([docs/net-lookup.md](docs/net-lookup.md)) · `better_erc/src/lookup.rs`
+- ✅ `TOOL-26` `berc net` and `berc part`: a net's names, pins, passives as a tree with roles, divider and rails, `--sch` the net drawn top to bottom in the terminal; a part's pins and nets ([docs/net-lookup.md](docs/net-lookup.md)) · `better_erc/src/lookup.rs`
 - 🚧 `TOOL-20` better_erc inside KiCad: a cxx bridge `berc::check` on the editor's unsaved sheets, shown as ERC markers by a KiCad fork · `better_erc_cxx/src/lib.rs`
 
 ## Code generation (`GEN`)

@@ -12,7 +12,7 @@ use std::process::ExitCode;
 /// Exit codes and examples of `berc net`, under its --help
 pub const NET_AFTER_HELP: &str = "Exit codes: 0 shown, 2 usage or read error, no net or several match the name.\n\n\
 Examples:\n  berc net USB_VBUS_S\n  berc net /MCU/USB_VBUS_S hw/board --depth 2\n  berc net U301.PD2\n  \
-berc net usb_vbus --findings\n  berc net HUB_EN --sch\n  berc net HUB_EN --sch=hub_en.svg --format json";
+berc net usb_vbus --findings\n  berc net HUB_EN --sch --depth 2\n  berc net HUB_EN --format json";
 
 /// Exit codes and examples of `berc part`, under its --help
 pub const PART_AFTER_HELP: &str = "Exit codes: 0 shown, 2 usage or read error, no part or several match the \
@@ -33,10 +33,13 @@ pub struct NetArgs {
     /// How many two-pin passives deep the tree goes; 0 shows no tree
     #[arg(long, value_name = "N", default_value_t = lookup::DEPTH_DEFAULT)]
     depth: usize,
-    /// Write an SVG excerpt of the drawing: one crop of each sheet the net and the nets behind its passives are on,
-    /// the net in orange; to FILE, else to `net-NAME.svg` in the current directory
-    #[arg(long, value_name = "FILE", num_args = 0..=1, require_equals = true, value_hint = ValueHint::FilePath)]
-    sch: Option<Option<PathBuf>>,
+    /// Draw the net top to bottom in place of the pin list and the tree: the net as a vertical line, each pin and
+    /// passive on a row of its own, the net behind a passive as a short branch, rails and grounds as end symbols
+    #[arg(long)]
+    sch: bool,
+    /// Draw with plain ASCII instead of box-drawing characters
+    #[arg(long, requires = "sch")]
+    ascii: bool,
     #[command(flatten)]
     common: Common,
 }
@@ -101,43 +104,21 @@ pub fn net(args: &NetArgs) -> ExitCode {
         }
         .into(),
     );
-    let found = lookup::net_drawn(&args.project, &args.name, &opts, args.sch.is_some());
+    let found = lookup::net(&args.project, &args.name, &opts);
     spinner.finish();
     match found {
-        Ok((mut r, svg)) => {
-            if let Some(file) = &args.sch {
-                let Some(svg) = svg else {
-                    return fail("the design has no drawing to excerpt");
-                };
-                let path = file.clone().unwrap_or_else(|| drawing_file(&r.net));
-                if let Err(e) = std::fs::write(&path, svg) {
-                    return fail(&format!("cannot write {}: {e}", path.display()));
+        Ok(r) => show(
+            args.common.json().then(|| serde_json::to_string_pretty(&r)),
+            |c| {
+                if args.sch {
+                    r.render_drawn(c, args.ascii)
+                } else {
+                    r.render(c)
                 }
-                r.drawing = Some(path.display().to_string());
-            }
-            show(
-                args.common.json().then(|| serde_json::to_string_pretty(&r)),
-                |c| r.render(c),
-            )
-        }
+            },
+        ),
         Err(e) => fail(&e.to_string()),
     }
-}
-
-/// `net-NAME.svg` for the net's leaf name, with what a file name cannot hold replaced
-fn drawing_file(net: &str) -> PathBuf {
-    let leaf = net.rsplit('/').next().unwrap_or(net);
-    let safe: String = leaf
-        .chars()
-        .map(|c| {
-            if c.is_alphanumeric() || "+-_.".contains(c) {
-                c
-            } else {
-                '_'
-            }
-        })
-        .collect();
-    PathBuf::from(format!("net-{safe}.svg"))
 }
 
 /// `berc part`

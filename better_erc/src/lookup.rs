@@ -12,15 +12,13 @@
 //! Nothing here reads KiCad itself: the design is opened as `berc check` opens it, and every role comes from
 //! [`erc_analysis`]. The checks run only for [`LookupOptions::findings`].
 
+mod art;
 mod net;
 mod part;
 mod resolve;
-mod sch;
 mod text;
 
-pub use net::{
-    Branch, BranchRole, Divider, FarNet, NetName, NetReport, OnSheet, PartRails, net, net_drawn,
-};
+pub use net::{Branch, BranchRole, Divider, FarNet, NetName, NetReport, OnSheet, PartRails, net};
 pub use part::{PartPin, PartReport, part};
 pub use resolve::Target;
 

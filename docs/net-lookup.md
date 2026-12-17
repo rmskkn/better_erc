@@ -64,19 +64,22 @@ The tree stops at rails and grounds, because they connect to most of the board. 
 
 When you ask about a rail or a ground itself, the capacitors between it and other rails or grounds are listed on one line, after the tree.
 
-### The net as drawn
+### The net as a drawing
 
-A tree tells you what is connected, but you sometimes want to see the drawing itself. `--sch` writes an SVG excerpt of the schematic and names the file on the last line of the report. Without a file name, it writes `net-NAME.svg` in the current directory; `--sch=FILE` picks the file:
+`--sch` draws the net from top to bottom in place of the pin list and the tree. The net is a vertical line, and each pin and passive is attached to it from the right on its own row. Pin names, values, and net names therefore never overlap. A passive sits inline as `[R303 10K]`, and the net behind it continues as a short line of its own with its pins. A rail ends its line with `△` and a ground with `▽`:
 
 ```console
 $ berc net USB_VBUS_S hw/board --sch
 ...
-drawing  net-USB_VBUS_S.svg
+  /MCU/USB_VBUS_S
+  ├── U301.55  PD2  bidirectional  STM32G474RET6  MCU
+  ├──[R303 10K]──┬─ △ /USB_VBUS  resistor, pull-up
+  │              └── U2101.12  PRTPWR1/BC_EN1  bidirectional  USB2514B-I/M2
+  └──[R304 100K]──── ▽ GND  resistor, pull-down
+...
 ```
 
-The excerpt is cut from the real drawing, so the parts keep the places, labels, and wires they have on the sheets. Each sheet the net and the nets behind its passives are on gives a crop under the sheet's name, and a sheet where the net is drawn in two distant places gives two crops. A large IC counts only by its pins on these nets, so its crop shows those pins with their names and numbers instead of the whole body.
-
-The net's own wires, labels, and pins are orange, and those of the nets behind its passives are blue; everything else inside a crop is grey. On a rail behind a passive, only the wires at the pins of the parts in the report are blue, because the rail's labels are all over the board.
+`--depth` sets how far the drawing goes, as it does for the tree. A terminal or a file without box-drawing characters takes `--ascii`, which draws the same with `|`, `+`, `-`, `^`, and `v`. The report keeps its other sections: the names, the divider, the rails, and the findings.
 
 ## Names you can give
 

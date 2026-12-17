@@ -14,7 +14,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Added
 
 - `berc net` and `berc part`: where a net goes through passives, with pin types, dividers and rails (TOOL-26).
-- `berc net --sch`: an SVG excerpt of the drawing, cropped around the net and its passives, the net highlighted (TOOL-26).
+- `berc net --sch`: the net drawn top to bottom in the terminal, passives inline, `--ascii` fallback (TOOL-26).
 - `berc check` on a pipe ends a report with open findings with a note to fix every one, drawing findings too (TOOL-24).
 
 ## [0.8.3] - 2026-12-16

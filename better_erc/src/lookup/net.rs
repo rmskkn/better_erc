@@ -52,9 +52,6 @@ pub struct NetReport {
     /// The findings that name it; `None` when the checks did not run
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub findings: Option<Vec<FindingLine>>,
-    /// Where the excerpt of the drawing was written, when it was asked for
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub drawing: Option<String>,
 }
 
 /// A name the net is drawn with
@@ -169,17 +166,6 @@ pub struct PartRails {
 
 /// The report of the net `name` names in the design at `path`
 pub fn net(path: &Path, name: &str, opts: &LookupOptions) -> Result<NetReport, LookupError> {
-    net_drawn(path, name, opts, false).map(|(report, _)| report)
-}
-
-/// [`net`], with the excerpt of the drawing as an SVG document when `drawn` is set and the design has a drawing:
-/// one crop of each sheet the net and the nets behind its passives are on, the net highlighted
-pub fn net_drawn(
-    path: &Path,
-    name: &str,
-    opts: &LookupOptions,
-    drawn: bool,
-) -> Result<(NetReport, Option<String>), LookupError> {
     let opened = Opened::open(path)?;
     let Target::Net { board, net, pin } = resolve::net(opened.design(), name)? else {
         unreachable!("resolve::net gives only nets")
@@ -190,10 +176,7 @@ pub fn net_drawn(
     let full = report.net.clone();
     report.findings =
         opened.findings(opts, &report.board, &|s| s.kind == "net" && s.name == full)?;
-    let svg = drawn
-        .then(|| super::sch::render(cx.board(), &report, net))
-        .flatten();
-    Ok((report, svg))
+    Ok(report)
 }
 
 /// The report of a net of the board `cx` reads, its tree `depth` passives deep, without findings
@@ -239,7 +222,6 @@ pub fn of(cx: &Ctx, net: NetId, depth: usize) -> NetReport {
         rails,
         cross_rail,
         findings: None,
-        drawing: None,
     }
 }
 

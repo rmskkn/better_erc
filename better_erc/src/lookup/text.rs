@@ -1,19 +1,20 @@
 //! The reports as a terminal shows them: aligned columns, the tree drawn with box lines, colour on request.
 
+use super::art;
 use super::{Branch, Divider, FarNet, FindingLine, NetPower, NetReport, PartReport, PinEnd};
 use anstyle::{AnsiColor, Style};
 use std::fmt::Write as _;
 
-const BOLD: Style = Style::new().bold();
-const DIM: Style = Style::new().dimmed();
-const ROLE: Style = AnsiColor::Cyan.on_default();
-const WARN: Style = AnsiColor::Yellow.on_default().bold();
+pub(super) const BOLD: Style = Style::new().bold();
+pub(super) const DIM: Style = Style::new().dimmed();
+pub(super) const ROLE: Style = AnsiColor::Cyan.on_default();
+pub(super) const WARN: Style = AnsiColor::Yellow.on_default().bold();
 
 /// Text with the style it is shown in when colour is on
 struct Cell(String, Style);
 
 /// Text in a style, or plain without colour
-fn paint(colour: bool, style: Style, text: &str) -> String {
+pub(super) fn paint(colour: bool, style: Style, text: &str) -> String {
     if colour && !text.is_empty() {
         format!("{}{text}{}", style.render(), style.render_reset())
     } else {
@@ -67,6 +68,19 @@ fn power_note(p: NetPower) -> String {
 impl NetReport {
     /// The report as text, coloured when `colour`
     pub fn render(&self, colour: bool) -> String {
+        self.compose(colour, None)
+    }
+
+    /// The report as text with the net drawn top to bottom in place of the pin list and the tree: box-drawing
+    /// characters, or plain ASCII when `ascii`
+    pub fn render_drawn(&self, colour: bool, ascii: bool) -> String {
+        self.compose(
+            colour,
+            Some(if ascii { &art::ASCII } else { &art::UNICODE }),
+        )
+    }
+
+    fn compose(&self, colour: bool, drawn: Option<&art::Glyphs>) -> String {
         let mut out = String::new();
         let _ = write!(out, "{}  {}", paint(colour, BOLD, &self.net), self.power);
         if let Some(pin) = &self.named_by {
@@ -99,15 +113,26 @@ impl NetReport {
         table(&mut out, "  ", &head, colour);
         let _ = writeln!(out, "  sheets  {}", self.sheets.join(", "));
         out.push('\n');
+        if let Some(g) = drawn {
+            art::draw(&mut out, self, g, "  ", colour);
+        } else {
+            self.sections(&mut out, colour);
+        }
+        self.tail(&mut out, colour);
+        out
+    }
+
+    /// The pin list and the tree
+    fn sections(&self, out: &mut String, colour: bool) {
         let _ = writeln!(out, "pins ({})", self.pins.len());
-        table(&mut out, "  ", &pin_rows(&self.pins, true), colour);
+        table(out, "  ", &pin_rows(&self.pins, true), colour);
         if self.depth > 0 {
             out.push('\n');
             let _ = writeln!(out, "through passives (depth {})", self.depth);
             if self.tree.is_empty() {
                 out.push_str("  none\n");
             }
-            tree(&mut out, "  ", &self.tree, colour);
+            tree(out, "  ", &self.tree, colour);
             if !self.decoupling.is_empty() {
                 let _ = writeln!(
                     out,
@@ -117,6 +142,10 @@ impl NetReport {
                 );
             }
         }
+    }
+
+    /// The divider, the rails and the findings
+    fn tail(&self, out: &mut String, colour: bool) {
         if let Some(d) = &self.divider {
             out.push('\n');
             let _ = writeln!(out, "divider  {}", divider(d));
@@ -146,14 +175,9 @@ impl NetReport {
                     vec![plain(r.reference.clone()), plain(rails), Cell(through, DIM)]
                 })
                 .collect();
-            table(&mut out, "  ", &rows, colour);
+            table(out, "  ", &rows, colour);
         }
-        findings(&mut out, self.findings.as_deref(), colour);
-        if let Some(path) = &self.drawing {
-            out.push('\n');
-            let _ = writeln!(out, "drawing  {path}");
-        }
-        out
+        findings(out, self.findings.as_deref(), colour);
     }
 }
 
@@ -203,7 +227,7 @@ fn pin_rows(pins: &[PinEnd], sheet: bool) -> Vec<Vec<Cell>> {
 }
 
 /// The class of an IC when it says more than `IC`, else nothing
-fn ic_class(p: &PinEnd) -> String {
+pub(super) fn ic_class(p: &PinEnd) -> String {
     if p.group == super::Group::Ic && p.class != "IC" {
         p.class.clone()
     } else {
@@ -275,7 +299,7 @@ fn far(out: &mut String, indent: &str, f: &FarNet, colour: bool) {
 }
 
 /// `R303 10K from /USB_VBUS, R304 100K to GND: 0.909, 4.55 V`
-fn divider(d: &Divider) -> String {
+pub(super) fn divider(d: &Divider) -> String {
     let mut s = format!(
         "{} from {}, {} to {}",
         d.upper.join(" || "),

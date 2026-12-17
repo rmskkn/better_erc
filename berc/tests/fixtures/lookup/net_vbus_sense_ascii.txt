@@ -1,0 +1,15 @@
+/VBUS_SENSE  signal
+  names   VBUS_SENSE  local  / x4
+  sheets  /
+
+  /VBUS_SENSE
+  +-- U1.3  PA0 (PA0/ADC1_IN1)  bidirectional  STM32  MCU
+  +--[C1 100n]---- v GND  capacitor, filter
+  +--[R1 10K]--+- ^ +5V (rail 5 V)  resistor, pull-up
+  |            `-- J1.1  Pin_1  passive  Header
+  `--[R2 20K]---- v GND  resistor, pull-down
+
+divider  R1 10K from +5V, R2 20K to GND: ratio 0.667, 3.333 V
+
+rails
+  U1  +3V3
