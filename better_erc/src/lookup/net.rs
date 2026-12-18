@@ -7,6 +7,7 @@ use super::{
 };
 use erc_analysis::access::series_neighbours;
 use erc_analysis::graph::net_pins;
+use erc_analysis::power::logic_driven;
 use erc_analysis::pull::{Pull, pulls};
 use erc_analysis::supply::part_rails;
 use erc_checks::Ctx;
@@ -508,24 +509,22 @@ impl Roles {
                 .map(|p| p.part)
                 .collect()
         };
+        let driven: Vec<Pull> = driven_tops(cx, net, &p.down);
         Roles {
-            divided: p.pulled_up() && !p.down.is_empty(),
+            divided: (p.pulled_up() || !driven.is_empty()) && !p.down.is_empty(),
             up: direct(&p.up),
             down: direct(&p.down),
-            switched: direct(&p.switched),
+            switched: direct(&p.switched)
+                .into_iter()
+                .chain(direct(&driven))
+                .collect(),
             series: series_neighbours(cx.view(), cx.classes(), cx.power(), net)
                 .into_iter()
                 .map(|(part, _)| part)
                 .collect(),
             power: NetPower::of(cx, net),
             grounds: cx.power().grounds.keys().copied().collect(),
-            rails: cx
-                .power()
-                .rails
-                .keys()
-                .copied()
-                .filter(|n| NetPower::of(cx, *n).is_power())
-                .collect(),
+            rails: cx.power().rails.keys().copied().collect(),
         }
     }
 
@@ -538,9 +537,6 @@ impl Roles {
             Some(BranchRole::DividerTop)
         } else if self.divided && self.down.contains(&part) {
             Some(BranchRole::DividerBottom)
-        } else if self.up.contains(&part) && far_power == Some(NetPower::Signal) {
-            // a rail by name the lookup takes for a driven signal
-            Some(BranchRole::SwitchedPullUp)
         } else if self.up.contains(&part) {
             Some(BranchRole::PullUp)
         } else if self.down.contains(&part) {
@@ -577,7 +573,46 @@ impl Roles {
     }
 }
 
-/// The divider a net sits on: its pull-ups (from rails or switched) and pull-downs, when it has both
+/// The tops of a divider that are no pull-ups: with a pull-down of `down` on the net itself, each other fitted two-pin
+/// resistor from it to a signal that logic outputs drive ([`logic_driven`]), such as a hub's `USB_VBUS` port power
+/// enable
+fn driven_tops(cx: &Ctx, net: NetId, down: &[Pull]) -> Vec<Pull> {
+    let b = cx.board();
+    if down.iter().all(|d| d.via.is_some()) {
+        return Vec::new();
+    }
+    let mut out = Vec::new();
+    for pin in net_pins(b, net) {
+        let r = b.pin(pin).part;
+        if !cx.view().fitted(r)
+            || !cx.classes().get(r).is_resistor()
+            || b.part(r).pins.len() != 2
+            || down.iter().any(|d| d.part == r || d.via == Some(r))
+        {
+            continue;
+        }
+        let far = b
+            .part(r)
+            .pins
+            .iter()
+            .filter(|p| **p != pin)
+            .find_map(|p| b.pin(*p).net);
+        let Some(to) = far.filter(|to| *to != net && !NetPower::of(cx, *to).is_power()) else {
+            continue;
+        };
+        let pins: Vec<_> = net_pins(b, to).map(|p| b.pin(p)).collect();
+        if logic_driven(&pins, cx.classes()) {
+            out.push(Pull {
+                part: r,
+                to,
+                via: None,
+            });
+        }
+    }
+    out
+}
+
+/// The divider a net sits on: its pull-ups (from rails, switched or driven) and pull-downs, when it has both
 fn divider(cx: &Ctx, net: NetId) -> Option<Divider> {
     if NetPower::of(cx, net).is_power() {
         return None;
@@ -590,7 +625,8 @@ fn divider(cx: &Ctx, net: NetId) -> Option<Divider> {
         cx.feeds(),
         net,
     );
-    let upper: Vec<&Pull> = p.up.iter().chain(&p.switched).collect();
+    let driven = driven_tops(cx, net, &p.down);
+    let upper: Vec<&Pull> = p.up.iter().chain(&p.switched).chain(&driven).collect();
     if upper.is_empty() || p.down.is_empty() {
         return None;
     }
@@ -609,7 +645,9 @@ fn divider(cx: &Ctx, net: NetId) -> Option<Divider> {
     from.sort();
     from.dedup();
     let rail = match from.as_slice() {
-        [one] if p.switched.is_empty() && NetPower::of(cx, *one).is_power() => {
+        [one]
+            if p.switched.is_empty() && driven.is_empty() && NetPower::of(cx, *one).is_power() =>
+        {
             cx.power().volts(*one)
         }
         _ => None,

@@ -516,7 +516,7 @@ impl Power {
 /// Whether logic outputs alone drive a net: an output, bidirectional, tri-state, open-collector or open-emitter pin
 /// of an IC is on it, and no such pin of a regulator or load switch, nor one of a generic IC named like a supply
 /// output ([`supply_output_name`]): any of those may feed a rail through it
-fn logic_driven(pins: &[&erc_model::PinInst], classes: &PartClasses) -> bool {
+pub fn logic_driven(pins: &[&erc_model::PinInst], classes: &PartClasses) -> bool {
     use EcadPinType as T;
     let mut logic = false;
     for p in pins {

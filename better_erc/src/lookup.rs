@@ -179,13 +179,13 @@ pub enum NetPower {
 }
 
 impl NetPower {
-    /// What the net is: a ground, a rail, or a signal; a net the power analysis takes for a rail by its name alone
-    /// (`USB_VBUS`) is a signal when the logic output of a part drives it, as a hub's port power enable does
+    /// What the net is, as the power analysis reads it: a ground, a rail, or a signal; a rail name a logic output
+    /// drives (`USB_VBUS` from a hub's port power enable) is a signal there
     fn of(cx: &Ctx, net: erc_model::NetId) -> NetPower {
         let power = cx.power();
         if power.is_ground(net) {
             NetPower::Ground
-        } else if power.is_rail(net) && !driven_by_logic(cx, net) {
+        } else if power.is_rail(net) {
             NetPower::Rail {
                 volts: power.volts(net),
             }
@@ -209,29 +209,6 @@ impl fmt::Display for NetPower {
             NetPower::Ground => f.write_str("ground"),
         }
     }
-}
-
-/// Whether the net is a rail only by its name (no power symbol, power pin or project entry makes it one) and a
-/// logic output (output, bidirectional, tri-state, open collector or emitter) of a part other than a passive drives it
-fn driven_by_logic(cx: &Ctx, net: erc_model::NetId) -> bool {
-    use erc_analysis::power::PowerSignal;
-    use erc_model::EcadPinType as T;
-    let by_name = cx.power().rails.get(&net).is_some_and(|r| {
-        r.signals
-            .iter()
-            .all(|s| matches!(s.value, PowerSignal::Name))
-    });
-    by_name
-        && erc_analysis::graph::net_pins(cx.board(), net).any(|pin| {
-            let p = cx.board().pin(pin);
-            let logic = matches!(
-                p.etype.get(),
-                Some(
-                    T::Output | T::Bidirectional | T::TriState | T::OpenCollector | T::OpenEmitter
-                )
-            );
-            logic && Group::of(cx.classes().get(p.part)) != Group::Passive
-        })
 }
 
 /// A voltage as the reports show it: `3.3 V`, `4.55 V`
