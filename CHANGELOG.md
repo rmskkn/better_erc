@@ -11,13 +11,16 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
-## [0.8.4] - 2026-12-18
-
 ### Added
 
 - `berc net` and `berc part`: where a net goes through passives, with pin types, dividers and rails (TOOL-26).
 - `berc net --sch`: the net drawn top to bottom in the terminal, passives inline, `--ascii` fallback (TOOL-26).
 - `berc net`: divider resistors named top and bottom; a resistor from a logic-driven signal is a divider's top (TOOL-26).
+
+## [0.8.4] - 2026-12-18
+
+### Added
+
 - `berc check` on a pipe ends a report with open findings with a note to fix every one, drawing findings too (TOOL-24).
 - Python placer prototype: parts clustered around their anchors, grouped beside the board, escape-checked on 1 and 2 layers (TOOL-25).
 - Placer prototype keeps parts inside the outline, lines blocks up in same-size rows, puts the inductor at SW first (TOOL-25).
