@@ -20,7 +20,7 @@
 
 **Example.** An unused STM32 GPIO tied to GND "so it does not float". A later firmware maps an LED to that pin and drives it high: the pin sinks its short-circuit current, the port's IO current budget is gone, and the pin is degraded.
 
-**How to check.** Pins of IO or bidirectional type, or input pins of parts with configurable IO (`NET-7`), whose net is a rail or ground with no series resistor (`NET-10`). A sense, set-point or discharge net named after its rail (`VIO_S`, `VIO_SP`, `VIO_DISCH`) is no rail: an ADC input on a divider or a DAC output there is the design. Such a name makes a rail again with a power pin, power symbol or regulator on the net.
+**How to check.** Pins of IO or bidirectional type, or input pins of parts with configurable IO (`NET-7`), whose net is a rail or ground with no series resistor (`NET-10`). A sense, set-point or discharge net named after its rail (`VIO_S`, `VIO_SP`, `VIO_DISCH`) is no rail: an ADC input on a divider or a DAC output there is the design. Such a name makes a rail again with a power pin, power symbol or regulator on the net. A net named like a rail that logic outputs alone drive is a signal (`SW_5V` from a GPIO, `USB_VBUS` from a hub's `PRTPWR`), unless a power pin is on it or a regulator drives it.
 
 **Fix.** Tie through 1-10 kΩ, or leave the GPIO unconnected and configure it as analog or output-low in firmware (`LEAK-3`).
 
@@ -45,6 +45,19 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: tie through 1-10 kΩ, or leave it open and set it to analog or output-low in firmware (LEAK-3)
 ```
 
+### `short-6_logic_driven_names`
+
+<div class="berc-sheet" markdown>
+![The test schematic short-6_logic_driven_names](../../assets/schematics/short-6_logic_driven_names.svg#only-light){ width="723" }
+![The test schematic short-6_logic_driven_names](../../assets/schematics/short-6_logic_driven_names-dark.svg#only-dark){ width="723" }
+</div>
+
+```text
+  error      SHORT-6 #ex9   U1.4 (PA1, bidirectional) is tied straight to the rail /+5V0_X: a short when it drives the other level
+                            net /+5V0_X, part U1, pin U1.4
+                            fix: tie through 1-10 kΩ, or leave it open and set it to analog or output-low in firmware (LEAK-3)
+```
+
 ### `short-6_sense_nets`
 
 <div class="berc-sheet" markdown>
@@ -61,6 +74,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: tie through 1-10 kΩ, or leave it open and set it to analog or output-low in firmware (LEAK-3)
 ```
 
-SHORT-6 also fires on the test schematics of other checks: `ana-26_switch_supply`, `dbg-7_internal_pull`, `usb-20_dead_battery`.
+SHORT-6 also fires on the test schematics of other checks: `ana-26_switch_supply`, `usb-20_dead_battery`.
 
 <!-- berc:generated-end -->

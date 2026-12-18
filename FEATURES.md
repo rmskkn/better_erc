@@ -429,6 +429,7 @@ Footprint review paths are relative to `better_erc_app/src/tabs/footprint_review
 - ✅ `TOOL-21` Crate `draw_check`: points, boxes, shapes, texts boxed through `FontMetrics` (newstroke), the pair sweep, near-miss and line-up that `DRAW-7`, `-9`, `-34`, `-36` and `-45` run on · `draw_check/src/lib.rs`
 - ✅ `TOOL-24` `berc check` guidance: a text report with open findings, on a pipe, ends with a note to fix every finding, drawing ones included, and waive only what is right · `berc/src/guidance.rs`
 - ✅ `TOOL-26` `berc net` and `berc part`: a net's names, pins, passives as a tree with roles, divider and rails, `--sch` the net drawn top to bottom in the terminal; a part's pins and nets ([docs/net-lookup.md](docs/net-lookup.md)) · `better_erc/src/lookup.rs`
+- 🚧 `TOOL-25` Placer, cluster pass: each anchor's decoupling, switcher, crystal, ESD and pin parts placed by a priority cascade, grouped beside the board, escape-checked on 1 and 2 layers ([proto/placer](proto/placer/README.md)). Missing: mode 2 (blocks onto the board), the Rust port · `proto/placer/placer/cluster.py`
 - 🚧 `TOOL-20` better_erc inside KiCad: a cxx bridge `berc::check` on the editor's unsaved sheets, shown as ERC markers by a KiCad fork · `better_erc_cxx/src/lib.rs`
 
 ## Code generation (`GEN`)

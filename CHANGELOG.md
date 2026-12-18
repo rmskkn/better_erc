@@ -11,12 +11,22 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.8.4] - 2026-12-18
+
 ### Added
 
 - `berc net` and `berc part`: where a net goes through passives, with pin types, dividers and rails (TOOL-26).
 - `berc net --sch`: the net drawn top to bottom in the terminal, passives inline, `--ascii` fallback (TOOL-26).
 - `berc net`: divider resistors named top and bottom; a rail-named net a logic output drives is a signal (TOOL-26).
 - `berc check` on a pipe ends a report with open findings with a note to fix every one, drawing findings too (TOOL-24).
+- Python placer prototype: parts clustered around their anchors, grouped beside the board, escape-checked on 1 and 2 layers (TOOL-25).
+- Placer prototype keeps parts inside the outline, lines blocks up in same-size rows, puts the inductor at SW first (TOOL-25).
+
+### Fixed
+
+- A net named like a rail that only logic outputs drive, with no power pin on it, is a signal (NET-5).
+- A regulator's bootstrap node (`CBOOT`, `BST` pins, `5V0_BST` names) is no rail; RAIL-1 skips bootstrap pins (NET-5).
+- The app's top bar is vhrd_egui's current `TopBar`, with File, Window, Theme and Colours in its slots (APP-7).
 
 ## [0.8.3] - 2026-12-16
 

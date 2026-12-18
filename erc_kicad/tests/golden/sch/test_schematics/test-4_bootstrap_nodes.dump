@@ -1,0 +1,256 @@
+board test-4_bootstrap_nodes
+label / local +3V3_CB at 20.32,78.74 net /+3V3_CB
+label / local +3V3_CB at 71.12,67.31 net /+3V3_CB
+label / local +3V3_DCDC at 20.32,81.28 net /+3V3_DCDC
+label / local +3V3_DCDC at 81.28,74.93 net /+3V3_DCDC
+label / local +3V3_DCDC at 91.44,67.31 net /+3V3_DCDC
+label / local +5V0_DCDC at 20.32,45.72 net /+5V0_DCDC
+label / local +5V0_DCDC at 81.28,34.29 net /+5V0_DCDC
+label / local +5V0_DCDC at 91.44,26.67 net /+5V0_DCDC
+label / local 5V0_BST at 20.32,40.64 net /5V0_BST
+label / local 5V0_BST at 20.32,43.18 net /5V0_BST
+label / local 5V0_BST at 71.12,26.67 net /5V0_BST
+label / local EN at 20.32,35.56 net /EN
+label / local EN at 101.6,34.29 net /EN
+label / local SW1 at 20.32,38.1 net /SW1
+label / local SW1 at 71.12,34.29 net /SW1
+label / local SW1 at 81.28,26.67 net /SW1
+label / local SW2 at 20.32,76.2 net /SW2
+label / local SW2 at 71.12,74.93 net /SW2
+label / local SW2 at 81.28,67.31 net /SW2
+label / power +12V at 20.32,30.48 net +12V
+label / power +12V at 20.32,71.12 net +12V
+label / power +12V at 101.6,26.67 net +12V
+label / power +12V at 111.76,26.67 net +12V
+label / power GND at 20.32,33.02 net GND
+label / power GND at 20.32,73.66 net GND
+label / power GND at 91.44,34.29 net GND
+label / power GND at 91.44,74.93 net GND
+label / power GND at 111.76,34.29 net GND
+net +12V class = Default @ sch test-4_bootstrap_nodes.kicad_sch note "effective net class"
+net +12V kind power
+net /+3V3_CB class = Default @ sch test-4_bootstrap_nodes.kicad_sch note "effective net class"
+net /+3V3_CB kind named
+net /+3V3_DCDC class = Default @ sch test-4_bootstrap_nodes.kicad_sch note "effective net class"
+net /+3V3_DCDC kind named
+net /+5V0_DCDC class = Default @ sch test-4_bootstrap_nodes.kicad_sch note "effective net class"
+net /+5V0_DCDC kind named
+net /5V0_BST class = Default @ sch test-4_bootstrap_nodes.kicad_sch note "effective net class"
+net /5V0_BST kind named
+net /EN class = Default @ sch test-4_bootstrap_nodes.kicad_sch note "effective net class"
+net /EN kind named
+net /SW1 class = Default @ sch test-4_bootstrap_nodes.kicad_sch note "effective net class"
+net /SW1 kind named
+net /SW2 class = Default @ sch test-4_bootstrap_nodes.kicad_sch note "effective net class"
+net /SW2 kind named
+net GND class = Default @ sch test-4_bootstrap_nodes.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 100n @ sch test-4_bootstrap_nodes.kicad_sch
+part C1 flag dnp = no @ sch test-4_bootstrap_nodes.kicad_sch
+part C1 flag exclude_from_sim = no @ sch test-4_bootstrap_nodes.kicad_sch
+part C1 flag in_bom = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part C1 flag on_board = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 7e5704b0-0000-4000-8000-000000000025 line 175 at 71.12,30.48 rot 0
+part C1 value = text 100n @ sch test-4_bootstrap_nodes.kicad_sch note "from the Value field"
+part C2 field Value = 22u @ sch test-4_bootstrap_nodes.kicad_sch
+part C2 flag dnp = no @ sch test-4_bootstrap_nodes.kicad_sch
+part C2 flag exclude_from_sim = no @ sch test-4_bootstrap_nodes.kicad_sch
+part C2 flag in_bom = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part C2 flag on_board = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 7e5704b0-0000-4000-8000-00000000002a line 185 at 91.44,30.48 rot 0
+part C2 value = text 22u @ sch test-4_bootstrap_nodes.kicad_sch note "from the Value field"
+part C3 field Value = 100n @ sch test-4_bootstrap_nodes.kicad_sch
+part C3 flag dnp = no @ sch test-4_bootstrap_nodes.kicad_sch
+part C3 flag exclude_from_sim = no @ sch test-4_bootstrap_nodes.kicad_sch
+part C3 flag in_bom = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part C3 flag on_board = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 7e5704b0-0000-4000-8000-000000000030 line 201 at 71.12,71.12 rot 0
+part C3 value = text 100n @ sch test-4_bootstrap_nodes.kicad_sch note "from the Value field"
+part C4 field Value = 22u @ sch test-4_bootstrap_nodes.kicad_sch
+part C4 flag dnp = no @ sch test-4_bootstrap_nodes.kicad_sch
+part C4 flag exclude_from_sim = no @ sch test-4_bootstrap_nodes.kicad_sch
+part C4 flag in_bom = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part C4 flag on_board = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 7e5704b0-0000-4000-8000-000000000035 line 211 at 91.44,71.12 rot 0
+part C4 value = text 22u @ sch test-4_bootstrap_nodes.kicad_sch note "from the Value field"
+part C5 field Value = 10u @ sch test-4_bootstrap_nodes.kicad_sch
+part C5 flag dnp = no @ sch test-4_bootstrap_nodes.kicad_sch
+part C5 flag exclude_from_sim = no @ sch test-4_bootstrap_nodes.kicad_sch
+part C5 flag in_bom = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part C5 flag on_board = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 7e5704b0-0000-4000-8000-00000000003b line 227 at 111.76,30.48 rot 0
+part C5 value = text 10u @ sch test-4_bootstrap_nodes.kicad_sch note "from the Value field"
+part L1 field Value = 4u7 @ sch test-4_bootstrap_nodes.kicad_sch
+part L1 flag dnp = no @ sch test-4_bootstrap_nodes.kicad_sch
+part L1 flag exclude_from_sim = no @ sch test-4_bootstrap_nodes.kicad_sch
+part L1 flag in_bom = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part L1 flag on_board = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 7e5704b0-0000-4000-8000-000000000042 line 249 at 81.28,30.48 rot 0
+part L1 value = text 4u7 @ sch test-4_bootstrap_nodes.kicad_sch note "from the Value field"
+part L2 field Value = 4u7 @ sch test-4_bootstrap_nodes.kicad_sch
+part L2 flag dnp = no @ sch test-4_bootstrap_nodes.kicad_sch
+part L2 flag exclude_from_sim = no @ sch test-4_bootstrap_nodes.kicad_sch
+part L2 flag in_bom = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part L2 flag on_board = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 7e5704b0-0000-4000-8000-000000000047 line 259 at 81.28,71.12 rot 0
+part L2 value = text 4u7 @ sch test-4_bootstrap_nodes.kicad_sch note "from the Value field"
+part R1 field Value = 100k @ sch test-4_bootstrap_nodes.kicad_sch
+part R1 flag dnp = no @ sch test-4_bootstrap_nodes.kicad_sch
+part R1 flag exclude_from_sim = no @ sch test-4_bootstrap_nodes.kicad_sch
+part R1 flag in_bom = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part R1 flag on_board = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 7e5704b0-0000-4000-8000-00000000001f line 159 at 101.6,30.48 rot 0
+part R1 value = text 100k @ sch test-4_bootstrap_nodes.kicad_sch note "from the Value field"
+part U1 field Value = BUCK @ sch test-4_bootstrap_nodes.kicad_sch
+part U1 flag dnp = no @ sch test-4_bootstrap_nodes.kicad_sch
+part U1 flag exclude_from_sim = no @ sch test-4_bootstrap_nodes.kicad_sch
+part U1 flag in_bom = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part U1 flag on_board = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part U1 lib Regulator_Switching:BUCK_RBOOT sheet / symbol Regulator_Switching:BUCK_RBOOT
+part U1 unit 1 sheet / uuid 7e5704b0-0000-4000-8000-000000000001 line 99 at 30.48,30.48 rot 0
+part U1 value = text BUCK @ sch test-4_bootstrap_nodes.kicad_sch note "from the Value field"
+part U2 field Value = BUCK @ sch test-4_bootstrap_nodes.kicad_sch
+part U2 flag dnp = no @ sch test-4_bootstrap_nodes.kicad_sch
+part U2 flag exclude_from_sim = no @ sch test-4_bootstrap_nodes.kicad_sch
+part U2 flag in_bom = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part U2 flag on_board = yes @ sch test-4_bootstrap_nodes.kicad_sch
+part U2 lib Regulator_Switching:BUCK_BST sheet / symbol Regulator_Switching:BUCK_BST
+part U2 unit 1 sheet / uuid 7e5704b0-0000-4000-8000-000000000012 line 131 at 30.48,71.12 rot 0
+part U2 value = text BUCK @ sch test-4_bootstrap_nodes.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /5V0_BST
+pin C1 1 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin C1 2 name "" unit 1 net /SW1
+pin C1 2 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin C2 1 name "" unit 1 net /+5V0_DCDC
+pin C2 1 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin C3 1 name "" unit 1 net /+3V3_CB
+pin C3 1 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin C3 2 name "" unit 1 net /SW2
+pin C3 2 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin C4 1 name "" unit 1 net /+3V3_DCDC
+pin C4 1 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin C5 1 name "" unit 1 net +12V
+pin C5 1 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin L1 1 name "" unit 1 net /SW1
+pin L1 1 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin L1 2 name "" unit 1 net /+5V0_DCDC
+pin L1 2 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin L2 1 name "" unit 1 net /SW2
+pin L2 1 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin L2 2 name "" unit 1 net /+3V3_DCDC
+pin L2 2 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin R1 1 name "" unit 1 net +12V
+pin R1 1 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin R1 2 name "" unit 1 net /EN
+pin R1 2 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin U1 1 name VIN unit 1 net +12V
+pin U1 1 type = power_in @ sch test-4_bootstrap_nodes.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch test-4_bootstrap_nodes.kicad_sch
+pin U1 3 name EN unit 1 net /EN
+pin U1 3 type = input @ sch test-4_bootstrap_nodes.kicad_sch
+pin U1 4 name SW unit 1 net /SW1
+pin U1 4 type = power_out @ sch test-4_bootstrap_nodes.kicad_sch
+pin U1 5 name CBOOT unit 1 net /5V0_BST
+pin U1 5 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin U1 6 name RBOOT unit 1 net /5V0_BST
+pin U1 6 type = passive @ sch test-4_bootstrap_nodes.kicad_sch
+pin U1 7 name FB unit 1 net /+5V0_DCDC
+pin U1 7 type = input @ sch test-4_bootstrap_nodes.kicad_sch
+pin U2 1 name VIN unit 1 net +12V
+pin U2 1 type = power_in @ sch test-4_bootstrap_nodes.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch test-4_bootstrap_nodes.kicad_sch
+pin U2 3 name SW unit 1 net /SW2
+pin U2 3 type = power_out @ sch test-4_bootstrap_nodes.kicad_sch
+pin U2 4 name BST unit 1 net /+3V3_CB
+pin U2 4 type = power_in @ sch test-4_bootstrap_nodes.kicad_sch
+pin U2 5 name FB unit 1 net /+3V3_DCDC
+pin U2 5 type = input @ sch test-4_bootstrap_nodes.kicad_sch
+sheet / name "" file test-4_bootstrap_nodes.kicad_sch uuid /
+source file test-4_bootstrap_nodes.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 4f61469a234b07ab
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash b7203c5ac8ea9182
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Switching:BUCK_BST description "Step-down converter"
+symbol Regulator_Switching:BUCK_BST field Description "Step-down converter"
+symbol Regulator_Switching:BUCK_BST field Reference U
+symbol Regulator_Switching:BUCK_BST field Value BUCK_BST
+symbol Regulator_Switching:BUCK_BST hash 3475562d998a50b0
+symbol Regulator_Switching:BUCK_BST pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:BUCK_BST pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:BUCK_BST pin 3 unit 1 body 1 name SW type power_out style line
+symbol Regulator_Switching:BUCK_BST pin 4 unit 1 body 1 name BST type power_in style line
+symbol Regulator_Switching:BUCK_BST pin 5 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:BUCK_BST units 1
+symbol Regulator_Switching:BUCK_RBOOT description "Step-down converter"
+symbol Regulator_Switching:BUCK_RBOOT field Description "Step-down converter"
+symbol Regulator_Switching:BUCK_RBOOT field Reference U
+symbol Regulator_Switching:BUCK_RBOOT field Value BUCK_RBOOT
+symbol Regulator_Switching:BUCK_RBOOT hash 090b618bc9c87c04
+symbol Regulator_Switching:BUCK_RBOOT pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:BUCK_RBOOT pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:BUCK_RBOOT pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Switching:BUCK_RBOOT pin 4 unit 1 body 1 name SW type power_out style line
+symbol Regulator_Switching:BUCK_RBOOT pin 5 unit 1 body 1 name CBOOT type passive style line
+symbol Regulator_Switching:BUCK_RBOOT pin 6 unit 1 body 1 name RBOOT type passive style line
+symbol Regulator_Switching:BUCK_RBOOT pin 7 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:BUCK_RBOOT units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

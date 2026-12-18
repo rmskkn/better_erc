@@ -1,0 +1,280 @@
+board short-6_logic_driven_names
+label / local +5V0_X at 20.32,38.1 net /+5V0_X
+label / local +5V0_X at 20.32,99.06 net /+5V0_X
+label / local +5V0_X at 71.12,87.63 net /+5V0_X
+label / local SW_5V at 20.32,35.56 net /SW_5V
+label / local SW_5V at 20.32,63.5 net /SW_5V
+label / local SW_5V at 71.12,26.67 net /SW_5V
+label / local SW_5V_G at 20.32,68.58 net /SW_5V_G
+label / local SW_5V_G at 20.32,96.52 net /SW_5V_G
+label / local SW_5V_G at 71.12,57.15 net /SW_5V_G
+label / local USB_VBUS at 20.32,127 net /USB_VBUS
+label / local USB_VBUS at 71.12,118.11 net /USB_VBUS
+label / local USB_VBUS_S at 20.32,40.64 net /USB_VBUS_S
+label / local USB_VBUS_S at 71.12,125.73 net /USB_VBUS_S
+label / local USB_VBUS_S at 81.28,118.11 net /USB_VBUS_S
+label / power +3V3 at 20.32,30.48 net +3V3
+label / power +3V3 at 20.32,71.12 net +3V3
+label / power +3V3 at 20.32,121.92 net +3V3
+label / power +3V3 at 91.44,26.67 net +3V3
+label / power +12V at 20.32,91.44 net +12V
+label / power +12V at 81.28,87.63 net +12V
+label / power GND at 20.32,33.02 net GND
+label / power GND at 20.32,60.96 net GND
+label / power GND at 20.32,66.04 net GND
+label / power GND at 20.32,93.98 net GND
+label / power GND at 20.32,124.46 net GND
+label / power GND at 71.12,34.29 net GND
+label / power GND at 71.12,64.77 net GND
+label / power GND at 71.12,95.25 net GND
+label / power GND at 81.28,95.25 net GND
+label / power GND at 81.28,125.73 net GND
+label / power GND at 91.44,34.29 net GND
+net +3V3 class = Default @ sch short-6_logic_driven_names.kicad_sch note "effective net class"
+net +3V3 kind power
+net +12V class = Default @ sch short-6_logic_driven_names.kicad_sch note "effective net class"
+net +12V kind power
+net /+5V0_X class = Default @ sch short-6_logic_driven_names.kicad_sch note "effective net class"
+net /+5V0_X kind named
+net /SW_5V class = Default @ sch short-6_logic_driven_names.kicad_sch note "effective net class"
+net /SW_5V kind named
+net /SW_5V_G class = Default @ sch short-6_logic_driven_names.kicad_sch note "effective net class"
+net /SW_5V_G kind named
+net /USB_VBUS class = Default @ sch short-6_logic_driven_names.kicad_sch note "effective net class"
+net /USB_VBUS kind named
+net /USB_VBUS_S class = Default @ sch short-6_logic_driven_names.kicad_sch note "effective net class"
+net /USB_VBUS_S kind named
+net GND class = Default @ sch short-6_logic_driven_names.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 1u @ sch short-6_logic_driven_names.kicad_sch
+part C1 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part C1 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part C1 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part C1 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-000000000047 line 281 at 71.12,91.44 rot 0
+part C1 value = text 1u @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+part C2 field Value = 1u @ sch short-6_logic_driven_names.kicad_sch
+part C2 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part C2 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part C2 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part C2 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-00000000004d line 297 at 81.28,91.44 rot 0
+part C2 value = text 1u @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+part C3 field Value = 100n @ sch short-6_logic_driven_names.kicad_sch
+part C3 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part C3 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part C3 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part C3 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-000000000054 line 319 at 91.44,30.48 rot 0
+part C3 value = text 100n @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+part R1 field Value = 100k @ sch short-6_logic_driven_names.kicad_sch
+part R1 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part R1 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part R1 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part R1 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-000000000030 line 223 at 71.12,30.48 rot 0
+part R1 value = text 100k @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+part R2 field Value = 100k @ sch short-6_logic_driven_names.kicad_sch
+part R2 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part R2 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part R2 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part R2 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-000000000036 line 239 at 71.12,60.96 rot 0
+part R2 value = text 100k @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch short-6_logic_driven_names.kicad_sch
+part R3 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part R3 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part R3 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part R3 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-00000000003c line 255 at 71.12,121.92 rot 0
+part R3 value = text 10k @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+part R4 field Value = 20k @ sch short-6_logic_driven_names.kicad_sch
+part R4 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part R4 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part R4 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part R4 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-000000000041 line 265 at 81.28,121.92 rot 0
+part R4 value = text 20k @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+part U1 field Value = MCU @ sch short-6_logic_driven_names.kicad_sch
+part U1 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part U1 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part U1 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part U1 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part U1 lib MCU_Fixture:MCU sheet / symbol MCU_Fixture:MCU
+part U1 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-000000000001 line 111 at 30.48,30.48 rot 0
+part U1 value = text MCU @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+part U2 field Value = 74LVC1G125 @ sch short-6_logic_driven_names.kicad_sch
+part U2 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part U2 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part U2 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part U2 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part U2 lib 74xGxx:74LVC1G125 sheet / symbol 74xGxx:74LVC1G125
+part U2 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-00000000000e line 139 at 30.48,60.96 rot 0
+part U2 value = text 74LVC1G125 @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+part U3 field Value = LDO @ sch short-6_logic_driven_names.kicad_sch
+part U3 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part U3 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part U3 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part U3 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part U3 lib Regulator_Linear:LDO_EN sheet / symbol Regulator_Linear:LDO_EN
+part U3 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-00000000001c line 173 at 30.48,91.44 rot 0
+part U3 value = text LDO @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+part U4 field Value = HUB @ sch short-6_logic_driven_names.kicad_sch
+part U4 flag dnp = no @ sch short-6_logic_driven_names.kicad_sch
+part U4 flag exclude_from_sim = no @ sch short-6_logic_driven_names.kicad_sch
+part U4 flag in_bom = yes @ sch short-6_logic_driven_names.kicad_sch
+part U4 flag on_board = yes @ sch short-6_logic_driven_names.kicad_sch
+part U4 lib Interface_USB:HUB sheet / symbol Interface_USB:HUB
+part U4 unit 1 sheet / uuid 5e0006b0-0000-4000-8000-000000000027 line 199 at 30.48,121.92 rot 0
+part U4 value = text HUB @ sch short-6_logic_driven_names.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /+5V0_X
+pin C1 1 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin C2 1 name "" unit 1 net +12V
+pin C2 1 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin C3 1 name "" unit 1 net +3V3
+pin C3 1 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin R1 1 name "" unit 1 net /SW_5V
+pin R1 1 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin R2 1 name "" unit 1 net /SW_5V_G
+pin R2 1 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin R3 1 name "" unit 1 net /USB_VBUS
+pin R3 1 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin R3 2 name "" unit 1 net /USB_VBUS_S
+pin R3 2 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin R4 1 name "" unit 1 net /USB_VBUS_S
+pin R4 1 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch short-6_logic_driven_names.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch short-6_logic_driven_names.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch short-6_logic_driven_names.kicad_sch
+pin U1 3 name PA0 unit 1 net /SW_5V
+pin U1 3 type = bidirectional @ sch short-6_logic_driven_names.kicad_sch
+pin U1 4 name PA1 unit 1 net /+5V0_X
+pin U1 4 type = bidirectional @ sch short-6_logic_driven_names.kicad_sch
+pin U1 5 name PA2 unit 1 net /USB_VBUS_S
+pin U1 5 type = bidirectional @ sch short-6_logic_driven_names.kicad_sch
+pin U2 1 name ~{OE} unit 1 net GND
+pin U2 1 type = input @ sch short-6_logic_driven_names.kicad_sch
+pin U2 2 name A unit 1 net /SW_5V
+pin U2 2 type = input @ sch short-6_logic_driven_names.kicad_sch
+pin U2 3 name GND unit 1 net GND
+pin U2 3 type = power_in @ sch short-6_logic_driven_names.kicad_sch
+pin U2 4 name Y unit 1 net /SW_5V_G
+pin U2 4 type = tri_state @ sch short-6_logic_driven_names.kicad_sch
+pin U2 5 name VCC unit 1 net +3V3
+pin U2 5 type = power_in @ sch short-6_logic_driven_names.kicad_sch
+pin U3 1 name VI unit 1 net +12V
+pin U3 1 type = power_in @ sch short-6_logic_driven_names.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch short-6_logic_driven_names.kicad_sch
+pin U3 3 name EN unit 1 net /SW_5V_G
+pin U3 3 type = input @ sch short-6_logic_driven_names.kicad_sch
+pin U3 4 name VO unit 1 net /+5V0_X
+pin U3 4 type = output @ sch short-6_logic_driven_names.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch short-6_logic_driven_names.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch short-6_logic_driven_names.kicad_sch
+pin U4 3 name PRTPWR unit 1 net /USB_VBUS
+pin U4 3 type = output @ sch short-6_logic_driven_names.kicad_sch
+sheet / name "" file short-6_logic_driven_names.kicad_sch uuid /
+source file short-6_logic_driven_names.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:74LVC1G125 description "Single buffer, tri-state output"
+symbol 74xGxx:74LVC1G125 field Description "Single buffer, tri-state output"
+symbol 74xGxx:74LVC1G125 field Reference U
+symbol 74xGxx:74LVC1G125 field Value 74LVC1G125
+symbol 74xGxx:74LVC1G125 hash 5243290d8a17aaf4
+symbol 74xGxx:74LVC1G125 pin 1 unit 1 body 1 name ~{OE} type input style line
+symbol 74xGxx:74LVC1G125 pin 2 unit 1 body 1 name A type input style line
+symbol 74xGxx:74LVC1G125 pin 3 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:74LVC1G125 pin 4 unit 1 body 1 name Y type tri_state style line
+symbol 74xGxx:74LVC1G125 pin 5 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:74LVC1G125 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 4f61469a234b07ab
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_USB:HUB description "USB 2.0 hub controller"
+symbol Interface_USB:HUB field Description "USB 2.0 hub controller"
+symbol Interface_USB:HUB field Reference U
+symbol Interface_USB:HUB field Value HUB
+symbol Interface_USB:HUB hash c282a108aa26e70f
+symbol Interface_USB:HUB pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Interface_USB:HUB pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_USB:HUB pin 3 unit 1 body 1 name PRTPWR type output style line
+symbol Interface_USB:HUB units 1
+symbol MCU_Fixture:MCU description Microcontroller
+symbol MCU_Fixture:MCU field Description Microcontroller
+symbol MCU_Fixture:MCU field Reference U
+symbol MCU_Fixture:MCU field Value MCU
+symbol MCU_Fixture:MCU hash 8fc4b1e22415cf55
+symbol MCU_Fixture:MCU pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU units 1
+symbol Regulator_Linear:LDO_EN description "Low dropout regulator with enable"
+symbol Regulator_Linear:LDO_EN field Description "Low dropout regulator with enable"
+symbol Regulator_Linear:LDO_EN field Reference U
+symbol Regulator_Linear:LDO_EN field Value LDO_EN
+symbol Regulator_Linear:LDO_EN hash d4b650243103b95c
+symbol Regulator_Linear:LDO_EN pin 1 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:LDO_EN pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_EN pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_EN pin 4 unit 1 body 1 name VO type output style line
+symbol Regulator_Linear:LDO_EN units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

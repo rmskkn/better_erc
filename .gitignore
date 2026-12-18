@@ -36,3 +36,7 @@ test_schematics/generated_netlists
 
 # KiCad's local view settings, left by kicad-cli beside a test case with a project of its own
 *.kicad_prl
+
+# Python prototypes (proto/)
+__pycache__/
+.pytest_cache/

@@ -368,7 +368,8 @@ fn calibrate_from_the_tab_and_the_mapping_saved() {
     h.get_by_label("Calibrate…").click();
     h.step();
     h.step();
-    h.get_by_label("Calibrate the SpaceMouse");
+    // The window, not its heading of the same text
+    h.get_by_role_and_label(egui::accesskit::Role::Window, "Calibrate the SpaceMouse");
     let full = Mapping::default().full_scale as i32;
     let pan = h.state().pan;
     push(&mut h, &fake, [full, 0, 0, 0, 0, 0]);

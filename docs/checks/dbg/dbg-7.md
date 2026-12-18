@@ -59,8 +59,9 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  suggestion DBG-7 #29y     U1.2 (PRTPWR2/BC_EN2) tied to /PWR2_U1
+  suggestion DBG-7 #29y     U1.2 (PRTPWR2/BC_EN2) driven by J1.1 (Pin_1) only
                             net /PWR2_U1, pin U1.2
+                            related: pin J1.1
                             fix: drive EN through a resistor (or from a GPIO with a pull) and add a DNM resistor to the other level
   suggestion DBG-7 #19e     U2.1 (PRTPWR1/BC_EN1) left with no pull either way
                             net unconnected-(U2-PRTPWR1{slash}BC_EN1-Pad1), pin U2.1
@@ -70,6 +71,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: drive EN through a resistor (or from a GPIO with a pull) and add a DNM resistor to the other level
 ```
 
-DBG-7 also fires on the test schematics of other checks: `clk-18_clock_fan_out`, `draw-40_signal_branch`, `draw-56_whole_part`, `draw-56_wire_would_do`, `drv-5_inverter_gate_resistor`, `i2c-7_segments`, `logic-3_fan_out`, `logic-8_polarity`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `short-11_output_conflict`, `short-2_name_collision`, `usb-20_dead_battery`, `wire-2_similar_names`.
+DBG-7 also fires on the test schematics of other checks: `clk-18_clock_fan_out`, `draw-40_signal_branch`, `draw-56_whole_part`, `draw-56_wire_would_do`, `drv-5_inverter_gate_resistor`, `i2c-7_segments`, `logic-3_fan_out`, `logic-8_polarity`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `short-11_output_conflict`, `short-2_name_collision`, `short-6_logic_driven_names`, `test-4_bootstrap_nodes`, `usb-20_dead_battery`, `wire-2_similar_names`.
 
 <!-- berc:generated-end -->

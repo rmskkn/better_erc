@@ -9,7 +9,7 @@ mod rail_5;
 use crate::Ctx;
 use crate::meta::{CheckMeta, Param};
 use erc_analysis::feed::{Link, LinkKind, MAX_FEED_OHMS, SourceKind};
-use erc_analysis::power::{NameRole, read_name};
+use erc_analysis::power::{NameRole, is_bootstrap_pin, read_name};
 use erc_model::{NetId, PartId, PinId};
 use std::collections::BTreeMap;
 
@@ -96,6 +96,13 @@ pub(crate) fn ground_named(cx: &Ctx, pin: PinId) -> bool {
         read_name(&cx.board().pin(pin).name, false).role,
         NameRole::Ground(_)
     )
+}
+
+/// Whether a pin is a regulator's bootstrap pin (`BST`, `CBOOT`): some libraries type it a power input, yet its net
+/// is no rail
+pub(crate) fn bootstrap(cx: &Ctx, pin: PinId) -> bool {
+    let p = cx.board().pin(pin);
+    cx.classes().get(p.part).is_regulator() && is_bootstrap_pin(&p.name)
 }
 
 /// Whether all component pins on a net belong to one part (a pin alone, or a part's pins joined to nothing else)

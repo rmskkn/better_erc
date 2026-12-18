@@ -13,10 +13,6 @@ check = "DBG-4"
 subjects = ["net +3V3"]
 
 [[finding]]
-check = "DBG-4"
-subjects = ["net /PWR2_U1"]
-
-[[finding]]
 check = "DBG-7"
 subjects = ["net /PWR2_U1", "pin U1.2"]
 
@@ -39,16 +35,8 @@ subjects = ["part U2"]
 confidence = "estimate"
 
 [[finding]]
-check = "SHORT-6"
-subjects = ["net /PWR2_U1", "part U1", "pin U1.2"]
-
-[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
-
-[[finding]]
-check = "TEST-4"
-subjects = ["net /PWR2_U1"]
 
 [[finding]]
 check = "TEST-4"

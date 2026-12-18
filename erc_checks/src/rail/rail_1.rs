@@ -1,6 +1,6 @@
 //! `RAIL-1` Power input pins of parts not powered
 
-use super::{MAX_FEED, designators, fed, ground_named, one_part, pin_list};
+use super::{MAX_FEED, bootstrap, designators, fed, ground_named, one_part, pin_list};
 use crate::meta::*;
 use crate::{Ctx, Finding};
 use erc_analysis::feed::power_in_on;
@@ -25,7 +25,7 @@ impl Check for Rail1 {
         &META
     }
 
-    /// Power-input pins of fitted parts (ground-named ones left out) on a net that joins nothing else, on a net
+    /// Power-input pins of fitted parts (ground-named ones and regulator bootstrap pins left out) on a net that joins nothing else, on a net
     /// that is no rail, or on a rail no source reaches (`RAIL-5` says that one from the rail's side)
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
@@ -39,7 +39,7 @@ impl Check for Rail1 {
             }
             let pins: Vec<PinId> = power_in_on(cx.view(), net)
                 .into_iter()
-                .filter(|p| !ground_named(cx, *p))
+                .filter(|p| !ground_named(cx, *p) && !bootstrap(cx, *p))
                 .collect();
             if !pins.is_empty() {
                 by_net.insert(net, pins);
