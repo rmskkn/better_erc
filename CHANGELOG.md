@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.8.5] - 2026-12-18
+
 ### Added
 
 - `berc net` and `berc part`: where a net goes through passives, with pin types, dividers and rails (TOOL-26).
