@@ -20,15 +20,15 @@ test *flags:
 
 # Run every test in the workspace, then erc_parts and berc with the mx3 part source; the hw differential compares a sample of the boards (BERC_HW_FULL: all)
 test-all:
-    cargo test --workspace
-    cargo test -p erc_parts -p berc --features erc_parts/mx3,berc/mx3
+    cargo test --workspace --no-fail-fast
+    cargo test -p erc_parts -p berc --features erc_parts/mx3,berc/mx3 --no-fail-fast
 
 # The hw boards (~41) take 30-50 s through kicad-cli; the default `just test` compares a sample of them.
 
 # Run every test with the full hw differential, for CI and before landing
 test-full:
-    BERC_HW_FULL=1 cargo test --workspace
-    cargo test -p erc_parts -p berc --features erc_parts/mx3,berc/mx3
+    BERC_HW_FULL=1 cargo test --workspace --no-fail-fast
+    cargo test -p erc_parts -p berc --features erc_parts/mx3,berc/mx3 --no-fail-fast
 
 # Clippy with warnings as errors, the format check, and that the book's check pages are current
 lint:
