@@ -76,7 +76,6 @@ fn help_lists_each_command_with_its_about() {
         ("fp", "Footprint review: the review hash of a footprint"),
         ("parts", "The parts snapshot"),
         ("fields", "The display fields of resistors and capacitors"),
-        ("fix", "Fix what a check finds"),
         ("usage", "How often each command ran on this PC"),
         (
             "textconv",

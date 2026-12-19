@@ -184,7 +184,6 @@ Checks are named by their catalogue ID. Only the checks with code are listed her
 - ✅ `LIB-15` IC symbol without power pins · `lib/lib_15.rs`
 - ✅ `LIB-19` Hidden pin not grouped with a visible pin of the same meaning · `lib/lib_19.rs`
 - ✅ `LIB-29` Placed symbol carrying a `ki_` field · `lib/lib_29.rs`
-- ✅ `LIB-30` `mx3:` Datasheet link out of step with the symbol's MPN fields · `lib/lib_30.rs`
 - ✅ `LIB-31` SMD or through-hole attribute that disagrees with the pads · `lib/lib_31.rs`
 - ✅ `MUX-1` Interface signal on a pin named for another (SCL and SDA, TX and TX) · `mux/mux_1.rs`
 - ✅ `LOGIC-3` High fan-out on a driver or clock · `logic/logic_3.rs`
@@ -424,7 +423,6 @@ Footprint review paths are relative to `better_erc_app/src/tabs/footprint_review
 - ✅ `TOOL-11` Where a footprint review was made (document, page, scale, placement) kept with the review · `better_erc_app/src/tabs/footprint_review/recorded.rs`
 - ✅ `TOOL-12` `berc fp model`: each footprint's 3D models read, placed and measured against it (`LIB-22` to `LIB-28`) · `better_erc/src/fp/model.rs`
 - ✅ `TOOL-13` `berc place-fields`: symbol fields moved to clear overlaps, the fix of `DRAW-9` and `DRAW-34` ([docs/place-fields.md](docs/place-fields.md)) · `erc_checks/src/draw/place.rs`
-- ✅ `TOOL-19` `berc fix datasheet-links`: the fix of `LIB-30` · `better_erc/src/datasheet.rs`
 - ✅ `TOOL-22` `berc arrange`: a sheet's blocks, buses and a placement that wires more of them, as text, JSON or SVG ([docs/arrange.md](docs/arrange.md)) · `erc_checks/src/draw/arrange/mod.rs`
 - ✅ `TOOL-21` Crate `draw_check`: points, boxes, shapes, texts boxed through `FontMetrics` (newstroke), the pair sweep, near-miss and line-up that `DRAW-7`, `-9`, `-34`, `-36` and `-45` run on · `draw_check/src/lib.rs`
 - ✅ `TOOL-24` `berc check` guidance: a text report with open findings, on a pipe, ends with a note to fix every finding, drawing ones included, and waive only what is right · `berc/src/guidance.rs`

@@ -31,15 +31,6 @@ berc fields sync . --write    # edit .kicad_sch in place (KiCad closed)
 
 Run `berc parts refresh` first. Writes `Voltage` (capacitors) and `Power` (resistors) as lowest rating over all MPNs, `Dielectric` as worst ceramic code, `Package` as case all MPNs share. Field equal to board default text variable (`DEFAULT_C_VOLTAGE`, `DEFAULT_R_POWER`, ...) removed. Field left alone, with reason, when an MPN lacks the fact or MPNs differ in case. Rounded rating such as `63mW` for 62.5 mW passes within `drawing.fields.rating_rounding_max` (1 %).
 
-## mx3 datasheet links (LIB-30)
-
-```sh
-berc fix datasheet-links .            # dry run
-berc fix datasheet-links . --write    # refuses while KiCad holds a lock file
-```
-
-Rewrites each `mx3:` Datasheet link to name every MPN field of symbol in field order (`mx3:${Mpn1} ${Mpn2}`), and `lib_symbols` copies from library. Fix library first.
-
 ## Footprint review
 
 Review says one footprint, by its review hash (`fp1:` + 16 hex), fits parts of one datasheet. Covers MPNs alone or as family (decoding scheme plus shared package segments, e.g. every Yageo RC0603). Reviews live in part source (`--from FILE` or mx3), never on symbols or footprints. `berc parts refresh` copies them into snapshot.

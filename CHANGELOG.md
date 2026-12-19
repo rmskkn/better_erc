@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Removed
+
+- **Breaking:** `LIB-30` and `berc fix datasheet-links` dropped: the KiCad fork's datasheet handler passes a symbol's Mpn fields to a program (TOOL-19).
+
 ### Fixed
 
 - `IO-1`: a regulator's bootstrap pin with its bootstrap capacitor no longer counts as a floating input.
