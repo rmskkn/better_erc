@@ -47,7 +47,7 @@ References used throughout:
 | [`LIB-27` 3D model turned by an angle that is not a multiple of 90°](lib-27.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`LIB-28` Footprint with copper pads and no 3D model shown (none, or every one hidden)](lib-28.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`LIB-29` Placed symbol carrying a `ki_` field (`ki_fp_filters`, `ki_keywords`): library-symbol properties that KiCad's schematic parity then reports as missing in the footprint](lib-29.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`LIB-30` Placed symbol whose `mx3:` Datasheet link references an MPN field the symbol lacks, or misses one it has (a field added later goes unnamed)](lib-30.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`LIB-30` Dropped, never reuse: the `mx3:` Datasheet link check; KiCad's datasheet handler now passes the Mpn fields to `mx3 d`](lib-30.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`LIB-31` Footprint's SMD or through-hole attribute disagrees with its pads (a QFN with thermal vias or a USB-C receptacle with shell pegs marked through-hole): wrong position files and BOM-3 mix ≈ BOM-3](lib-31.md) | warning | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

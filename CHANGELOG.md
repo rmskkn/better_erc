@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Removed
+
+- **Breaking:** `LIB-30` and `berc fix datasheet-links` dropped: the KiCad fork's datasheet handler resolves `mx3:` links itself (TOOL-19).
+
 ## [0.8.5] - 2026-12-18
 
 ### Added

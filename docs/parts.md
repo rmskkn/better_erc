@@ -111,22 +111,6 @@ A `Voltage` or `Power` text states a rating when it equals the rating, or when i
 
 So `63mW` states 62.5 mW (1/16 W, 0.8 % apart), while `62mW` and `0.1W` do not. A fraction such as `1/16W` is not rounded. A field that already states the rating keeps its text.
 
-## Fixing mx3: datasheet links
-
-A symbol's `Datasheet` field can be an `mx3:` link such as `mx3:${Mpn1} ${Mpn2}`. KiCad's Show Datasheet then opens the document library's document for the symbol's part numbers. KiCad has no wildcard over fields, so the link must name each MPN field.
-
-[LIB-30](checks/lib/lib-30.md) warns when a placed symbol's link names an MPN field the symbol lacks (KiCad shows `${Mpn2}` unresolved), or misses one it has. An empty field counts as present; a vendor URL or an empty `Datasheet` is never looked at. `berc fix datasheet-links` rewrites such links:
-
-```console
-$ berc fix datasheet-links .
-board.kicad_sch U6: mx3:${Mpn1} ${Mpn2} -> mx3:${Mpn1}
-Dry run: 1 links and 0 lib_symbols copies in 1 files; 0 left alone; --write edits the files.
-```
-
-Each link becomes `mx3:` and a reference to each of the symbol's MPN fields, in field order. Each copy in the schematic's `lib_symbols` whose `Datasheet` is an `mx3:` link takes the library symbol's text, found through the project's and KiCad's `sym-lib-table` or `--symbols`. Only the `Datasheet` text changes. Fix the library first, so the copies take its corrected links.
-
-`--write` edits the files. It refuses while KiCad holds the project or a sheet (a `~NAME.kicad_pro.lck` or `~NAME.kicad_sch.lck` lock file), since KiCad's next save would overwrite the fix.
-
 ## Reference
 
 ### Facts the checks read
@@ -144,7 +128,6 @@ Each link becomes `mx3:` and a reference to each of the symbol's MPN fields, in 
 |---|---|---|
 | `berc parts refresh [PROJECT]` | a directory with one design, or a design file; default `.` | `--from FILE`, `--symbols DIR`, `--footprints DIR`, `--check`, `--format text` or `json` |
 | `berc fields sync [PROJECT]` | a directory with one `.kicad_pro`, or the `.kicad_pro`; default `.` | `--write`, `--set NAME=VALUE` |
-| `berc fix datasheet-links [PROJECT]` | a directory with one `.kicad_pro`, the `.kicad_pro` or the root `.kicad_sch`; default `.` | `--write`, `--symbols DIR` |
 
 ### Exit codes
 
@@ -152,6 +135,5 @@ Each link becomes `mx3:` and a reference to each of the symbol's MPN fields, in 
 |---|---|---|---|
 | `berc parts refresh` | written or unchanged | out of date (`--check`) | the design, the source or the file failed |
 | `berc fields sync` | planned or written | | usage, read or write error, or no snapshot |
-| `berc fix datasheet-links` | planned or written | | usage, read or write error, or KiCad holds a project file |
 
 Both editing commands write nothing when any file fails to edit.

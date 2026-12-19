@@ -48,15 +48,15 @@ The catalogue lists the checks better_erc plans, not only the ones it has, so th
 
 <!-- berc:status (written by `just book` from the check registry, the test schematics and FEATURES.md) -->
 
-Of the 646 checks in the catalogue, better_erc runs 193. By status: 183 done, 10 in progress and 453 planned.
+Of the 646 checks in the catalogue, better_erc runs 192. By status: 182 done, 10 in progress and 454 planned.
 
 | Tier | Goal | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|---|
-| `easy` | v0.5 | 140 | 9 | 7 | 156 | 89 % |
+| `easy` | v0.5 | 139 | 9 | 8 | 156 | 89 % |
 | `mid` | v0.6 | 35 | 1 | 354 | 390 | 8 % |
 | `hard` | v0.7 | 8 | 0 | 69 | 77 | 10 % |
 | `judgement` | v0.7 | 0 | 0 | 23 | 23 | 0 % |
-| all | | 183 | 10 | 453 | 646 | 28 % |
+| all | | 182 | 10 | 454 | 646 | 28 % |
 
 | Category | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|
@@ -94,7 +94,7 @@ Of the 646 checks in the catalogue, better_erc runs 193. By status: 183 done, 10
 | [BOM - BOM hygiene](checks/bom/index.md) | 15 | 0 | 7 | 22 | 68 % |
 | [NAME - Naming and conventions](checks/name/index.md) | 8 | 3 | 2 | 13 | 61 % |
 | [DRAW - Drawing style](checks/draw/index.md) | 31 | 0 | 27 | 58 | 53 % |
-| [LIB - Library, symbols and footprints](checks/lib/index.md) | 8 | 0 | 23 | 31 | 25 % |
+| [LIB - Library, symbols and footprints](checks/lib/index.md) | 7 | 0 | 24 | 31 | 22 % |
 | [LAY - Layout, placement and fabrication](checks/lay/index.md) | 0 | 0 | 25 | 25 | 0 % |
 
 <!-- berc:status-end -->
@@ -821,7 +821,7 @@ Of the 646 checks in the catalogue, better_erc runs 193. By status: 183 done, 10
 - <a id="lib-27" class="berc-planned"></a>⚠️ `LIB-27` 3D model turned by an angle that is not a multiple of 90° · impl: easy (IMP-21) · [📖](checks/lib/lib-27.md) <!-- 13 Nov 2026, TOOL-12 -->
 - <a id="lib-28" class="berc-planned"></a>💡 `LIB-28` Footprint with copper pads and no 3D model shown (none, or every one hidden) · impl: easy (IMP-21) · [📖](checks/lib/lib-28.md) <!-- 13 Nov 2026, TOOL-12 -->
 - <a id="lib-29" class="berc-done"></a>⚠️ `LIB-29` Placed symbol carrying a `ki_` field (`ki_fp_filters`, `ki_keywords`): library-symbol properties that KiCad's schematic parity then reports as missing in the footprint · impl: easy · [📖](checks/lib/lib-29.md) <!-- 26 Nov 2026 -->
-- <a id="lib-30" class="berc-done"></a>⚠️ `LIB-30` Placed symbol whose `mx3:` Datasheet link references an MPN field the symbol lacks, or misses one it has (a field added later goes unnamed) · impl: easy · [📖](checks/lib/lib-30.md) <!-- 27 Nov 2026 -->
+- <a id="lib-30" class="berc-planned"></a>⚠️ `LIB-30` Dropped, never reuse: the `mx3:` Datasheet link check; KiCad's datasheet handler now passes the Mpn fields to `mx3 d` · impl: easy · [📖](checks/lib/lib-30.md)
 - <a id="lib-31" class="berc-done"></a>⚠️ `LIB-31` Footprint's SMD or through-hole attribute disagrees with its pads (a QFN with thermal vias or a USB-C receptacle with shell pegs marked through-hole): wrong position files and BOM-3 mix ≈ BOM-3 · impl: easy (TOOL-3) · [📖](checks/lib/lib-31.md) <!-- 29 Nov 2026; B153B -->
 
 ## Layout
