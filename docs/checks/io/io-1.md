@@ -18,7 +18,7 @@
 
 **Example.** A comparator's output stage removed in a revision while the MCU's `~ALERT` input stays on the net with nothing else: the IRQ fires at random and the low-power mode never holds.
 
-**How to check.** From KiCad pin types (`IMP-1`), list nets whose pins are all inputs (and passives). A resistor counts as a source when its far end is a rail or a driven net; a FET or switch counts when its other side is (`NET-10`); a connector alone does not (`IO-10`).
+**How to check.** From KiCad pin types (`IMP-1`), list nets whose pins are all inputs (and passives). A resistor counts as a source when its far end is a rail or a driven net; a FET or switch counts when its other side is (`NET-10`); a connector alone does not (`IO-10`). A regulator's bootstrap pin (`CB`, `BST`, `BOOT`) with a capacitor on its net is left out: the regulator drives that node from its switching node through the capacitor.
 
 **Fix.** A driver or a pull to the safe level.
 
@@ -38,6 +38,9 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  warning    IO-1 #hq4      U4.5 (CB2) on /BST2_OPEN: nothing drives the net, the input floats
+                            net /BST2_OPEN, pin U4.5
+                            fix: a driver, or a pull to the safe level
   warning    IO-1 #kdm      U2.3 (A1) on /IN_CAP_ONLY: nothing drives the net, the input floats
                             net /IN_CAP_ONLY, pin U2.3
                             fix: a driver, or a pull to the safe level

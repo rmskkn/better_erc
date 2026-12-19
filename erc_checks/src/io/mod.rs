@@ -118,7 +118,8 @@ pub(crate) fn driven_nets(cx: &Ctx) -> BTreeSet<NetId> {
 }
 
 /// The input pins (pin type `input`) of fitted parts on nets nothing drives, by net; a pin with a no-connect flag
-/// is left out (the designer says so on purpose)
+/// is left out (the designer says so on purpose), and so is a regulator's bootstrap pin with a fitted capacitor on
+/// its net: the regulator drives that node through the capacitor from its switching node
 pub(crate) fn undriven_inputs(cx: &Ctx) -> BTreeMap<NetId, Vec<PinId>> {
     let b = cx.board();
     let driven = driven_nets(cx);
@@ -127,6 +128,16 @@ pub(crate) fn undriven_inputs(cx: &Ctx) -> BTreeMap<NetId, Vec<PinId>> {
         for pin in &b.part(part).pins {
             let p = b.pin(*pin);
             if p.etype.get() != Some(&EcadPinType::Input) || p.no_connect {
+                continue;
+            }
+            if crate::rail::bootstrap(cx, *pin)
+                && p.net.is_some_and(|net| {
+                    net_pins(b, net).any(|q| {
+                        let part = b.pin(q).part;
+                        cx.fitted(part) && cx.classes().get(part).is_capacitor()
+                    })
+                })
+            {
                 continue;
             }
             if let Some(net) = p.net

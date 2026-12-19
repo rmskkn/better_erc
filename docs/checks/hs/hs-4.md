@@ -18,7 +18,7 @@
 
 **Example.** A USB 2.0 pair with a single-line TPD1E10B06 (12 pF) on D+ only, because the symbol for D- was forgotten: D+ is slowed and loaded, D- is not, and the high-speed eye fails while full speed still works.
 
-**How to check.** Pair the nets by name (`_P`/`_N`, `+`/`-`, `DP`/`DM`) or by pin role, then compare the multiset of parts (class, value, footprint) attached to each line. Whitelist the deliberate asymmetries: the D+ pull-up of a full-speed USB device (`HS-6`), the DP AUX pull-up and pull-down pair (`HS-14`), RS-485 fail-safe bias.
+**How to check.** Pair the nets by name (`_P`/`_N`, `+`/`-`, `DP`/`DM`) or by pin role, then compare the multiset of parts (class, value, footprint) attached to each line. A series chain of two-pin parts that starts on one line and ends on the other (a solder jumper and a 120 Ω termination) sits across the pair and counts on neither line. Whitelist the deliberate asymmetries: the D+ pull-up of a full-speed USB device (`HS-6`), the DP AUX pull-up and pull-down pair (`HS-14`), RS-485 fail-safe bias.
 
 **Fix.** Mirror the part on the other line, or use a two-channel part (array, dual resistor) that treats both lines alike; keep test points as a pair or off the pair entirely.
 
@@ -33,11 +33,14 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 ### `hs-4_pair_asymmetry`
 
 <div class="berc-sheet" markdown>
-![The test schematic hs-4_pair_asymmetry](../../assets/schematics/hs-4_pair_asymmetry.svg#only-light){ width="2880" }
-![The test schematic hs-4_pair_asymmetry](../../assets/schematics/hs-4_pair_asymmetry-dark.svg#only-dark){ width="2880" }
+![The test schematic hs-4_pair_asymmetry](../../assets/schematics/hs-4_pair_asymmetry.svg#only-light){ width="2887" }
+![The test schematic hs-4_pair_asymmetry](../../assets/schematics/hs-4_pair_asymmetry-dark.svg#only-dark){ width="2887" }
 </div>
 
 ```text
+  warning    HS-4 #qz8      differential pair /CAN3_H / /CAN3_L is not symmetric: R6 only on /CAN3_H: part of the differential signal turns into common mode
+                            net /CAN3_H, net /CAN3_L, part R6
+                            fix: mirror the part on the other line, or a two-channel part (array, dual resistor) that treats both lines alike; test points as a pair or off the pair
   warning    HS-4 #c60      differential pair /LVDS_P / /LVDS_N is not symmetric: TP1 only on /LVDS_P: part of the differential signal turns into common mode
                             net /LVDS_N, net /LVDS_P, part TP1
                             fix: mirror the part on the other line, or a two-channel part (array, dual resistor) that treats both lines alike; test points as a pair or off the pair

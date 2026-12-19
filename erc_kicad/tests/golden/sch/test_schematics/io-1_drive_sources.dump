@@ -1,4 +1,7 @@
 board io-1_drive_sources
+label / local BST1 at 166.38,77.46 net /BST1
+label / local BST1 at 222,76.19 net /BST1
+label / local BST2_OPEN at 166.38,82.54 net /BST2_OPEN
 label / local DEAD_END at 366,33.81 net /DEAD_END
 label / local FET_GATE at 22.38,30 net /FET_GATE
 label / local FET_GATE at 22.38,72.38 net /FET_GATE
@@ -19,10 +22,13 @@ label / local IN_SW at 70.38,40.16 net /IN_SW
 label / local IN_SW at 126,76.19 net /IN_SW
 label / local MID at 270,33.81 net /MID
 label / local MID at 318,26.19 net /MID
+label / local SW1 at 166.38,80 net /SW1
+label / local SW1 at 222,83.81 net /SW1
 label / power +3V3 at 22.38,22.38 net +3V3
 label / power +3V3 at 70.38,22.38 net +3V3
 label / power +3V3 at 118.38,22.38 net +3V3
 label / power +3V3 at 118.38,30 net +3V3
+label / power +3V3 at 166.38,72.38 net +3V3
 label / power +3V3 at 222,33.81 net +3V3
 label / power GND at 22.38,24.92 net GND
 label / power GND at 22.38,74.92 net GND
@@ -30,6 +36,7 @@ label / power GND at 70.38,24.92 net GND
 label / power GND at 78,83.81 net GND
 label / power GND at 118.38,24.92 net GND
 label / power GND at 126,83.81 net GND
+label / power GND at 166.38,74.92 net GND
 label / power GND at 174,33.81 net GND
 label / power GND at 318,33.81 net GND
 nc / at 70.38,42.7 pin U2 9
@@ -40,6 +47,10 @@ nc / at 118.38,40.16 pin U3 8
 nc / at 118.38,42.7 pin U3 9
 net +3V3 class = Default @ sch io-1_drive_sources.kicad_sch note "effective net class"
 net +3V3 kind power
+net /BST1 class = Default @ sch io-1_drive_sources.kicad_sch note "effective net class"
+net /BST1 kind named
+net /BST2_OPEN class = Default @ sch io-1_drive_sources.kicad_sch note "effective net class"
+net /BST2_OPEN kind named
 net /DEAD_END class = Default @ sch io-1_drive_sources.kicad_sch note "effective net class"
 net /DEAD_END kind named
 net /FET_GATE class = Default @ sch io-1_drive_sources.kicad_sch note "effective net class"
@@ -60,6 +71,8 @@ net /IN_SW class = Default @ sch io-1_drive_sources.kicad_sch note "effective ne
 net /IN_SW kind named
 net /MID class = Default @ sch io-1_drive_sources.kicad_sch note "effective net class"
 net /MID kind named
+net /SW1 class = Default @ sch io-1_drive_sources.kicad_sch note "effective net class"
+net /SW1 kind named
 net GND class = Default @ sch io-1_drive_sources.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(U2-Y1-Pad9) class = Default @ sch io-1_drive_sources.kicad_sch note "effective net class"
@@ -80,15 +93,23 @@ part C1 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part C1 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part C1 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000055 line 206 at 174,30 rot 0
+part C1 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000055 line 220 at 174,30 rot 0
 part C1 value = text 100n @ sch io-1_drive_sources.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch io-1_drive_sources.kicad_sch
+part C2 flag dnp = no @ sch io-1_drive_sources.kicad_sch
+part C2 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
+part C2 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
+part C2 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000116 line 366 at 222,80 rot 0
+part C2 value = text 100n @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 part Q1 field Value = 2N7002 @ sch io-1_drive_sources.kicad_sch
 part Q1 flag dnp = no @ sch io-1_drive_sources.kicad_sch
 part Q1 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part Q1 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part Q1 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part Q1 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
-part Q1 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000083 line 274 at 30,80 rot 0
+part Q1 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000083 line 288 at 30,80 rot 0
 part Q1 value = text 2N7002 @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 part R1 field Value = 10k @ sch io-1_drive_sources.kicad_sch
 part R1 flag dnp = no @ sch io-1_drive_sources.kicad_sch
@@ -96,7 +117,7 @@ part R1 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part R1 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part R1 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000061 line 222 at 222,30 rot 0
+part R1 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000061 line 236 at 222,30 rot 0
 part R1 value = text 10k @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 part R2 field Value = 1k @ sch io-1_drive_sources.kicad_sch
 part R2 flag dnp = no @ sch io-1_drive_sources.kicad_sch
@@ -104,7 +125,7 @@ part R2 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part R2 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part R2 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000067 line 238 at 270,30 rot 0
+part R2 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000067 line 252 at 270,30 rot 0
 part R2 value = text 1k @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 part R3 field Value = 10k @ sch io-1_drive_sources.kicad_sch
 part R3 flag dnp = no @ sch io-1_drive_sources.kicad_sch
@@ -112,7 +133,7 @@ part R3 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part R3 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part R3 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000072 line 248 at 318,30 rot 0
+part R3 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000072 line 262 at 318,30 rot 0
 part R3 value = text 10k @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 part R4 field Value = 10k @ sch io-1_drive_sources.kicad_sch
 part R4 flag dnp = no @ sch io-1_drive_sources.kicad_sch
@@ -120,7 +141,7 @@ part R4 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part R4 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part R4 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000078 line 264 at 366,30 rot 0
+part R4 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000078 line 278 at 366,30 rot 0
 part R4 value = text 10k @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 part R5 field Value = 100k @ sch io-1_drive_sources.kicad_sch
 part R5 flag dnp = no @ sch io-1_drive_sources.kicad_sch
@@ -128,7 +149,7 @@ part R5 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part R5 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part R5 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000091 line 292 at 78,80 rot 0
+part R5 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000091 line 306 at 78,80 rot 0
 part R5 value = text 100k @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 part SW1 field Value = SW_Push @ sch io-1_drive_sources.kicad_sch
 part SW1 flag dnp = no @ sch io-1_drive_sources.kicad_sch
@@ -136,7 +157,7 @@ part SW1 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part SW1 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part SW1 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
-part SW1 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000097 line 308 at 126,80 rot 0
+part SW1 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000097 line 322 at 126,80 rot 0
 part SW1 value = text SW_Push @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 part U1 field Value = MCU_IO4 @ sch io-1_drive_sources.kicad_sch
 part U1 flag dnp = no @ sch io-1_drive_sources.kicad_sch
@@ -144,7 +165,7 @@ part U1 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part U1 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part U1 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part U1 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
-part U1 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000001 line 102 at 30,30 rot 0
+part U1 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000001 line 116 at 30,30 rot 0
 part U1 value = text MCU_IO4 @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 part U2 field Value = HexBuffer @ sch io-1_drive_sources.kicad_sch
 part U2 flag dnp = no @ sch io-1_drive_sources.kicad_sch
@@ -152,7 +173,7 @@ part U2 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part U2 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part U2 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part U2 lib Logic_Fixture:HexBuffer sheet / symbol Logic_Fixture:HexBuffer
-part U2 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000012 line 128 at 78,30 rot 0
+part U2 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000012 line 142 at 78,30 rot 0
 part U2 value = text HexBuffer @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 part U3 field Value = HexBuffer @ sch io-1_drive_sources.kicad_sch
 part U3 flag dnp = no @ sch io-1_drive_sources.kicad_sch
@@ -160,12 +181,24 @@ part U3 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
 part U3 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
 part U3 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
 part U3 lib Logic_Fixture:HexBuffer sheet / symbol Logic_Fixture:HexBuffer
-part U3 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000033 line 164 at 126,30 rot 0
+part U3 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000033 line 178 at 126,30 rot 0
 part U3 value = text HexBuffer @ sch io-1_drive_sources.kicad_sch note "from the Value field"
+part U4 field Value = BUCK_CB_FIXTURE @ sch io-1_drive_sources.kicad_sch
+part U4 flag dnp = no @ sch io-1_drive_sources.kicad_sch
+part U4 flag exclude_from_sim = no @ sch io-1_drive_sources.kicad_sch
+part U4 flag in_bom = yes @ sch io-1_drive_sources.kicad_sch
+part U4 flag on_board = yes @ sch io-1_drive_sources.kicad_sch
+part U4 lib Regulator_Switching:BUCK_CB_FIXTURE sheet / symbol Regulator_Switching:BUCK_CB_FIXTURE
+part U4 unit 1 sheet / uuid 5a90357a-0000-4000-8000-000000000103 line 338 at 174,80 rot 0
+part U4 value = text BUCK_CB_FIXTURE @ sch io-1_drive_sources.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net /IN_CAP_ONLY
 pin C1 1 type = passive @ sch io-1_drive_sources.kicad_sch
 pin C1 2 name "" unit 1 net GND
 pin C1 2 type = passive @ sch io-1_drive_sources.kicad_sch
+pin C2 1 name "" unit 1 net /BST1
+pin C2 1 type = passive @ sch io-1_drive_sources.kicad_sch
+pin C2 2 name "" unit 1 net /SW1
+pin C2 2 type = passive @ sch io-1_drive_sources.kicad_sch
 pin Q1 1 name G unit 1 net /FET_GATE
 pin Q1 1 type = input @ sch io-1_drive_sources.kicad_sch
 pin Q1 2 name S unit 1 net GND
@@ -240,6 +273,16 @@ pin U3 8 name A6 unit 1 nc net unconnected-(U3-A6-Pad8)
 pin U3 8 type = input @ sch io-1_drive_sources.kicad_sch
 pin U3 9 name Y1 unit 1 nc net unconnected-(U3-Y1-Pad9)
 pin U3 9 type = output @ sch io-1_drive_sources.kicad_sch
+pin U4 1 name VIN unit 1 net +3V3
+pin U4 1 type = power_in @ sch io-1_drive_sources.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch io-1_drive_sources.kicad_sch
+pin U4 3 name CB1 unit 1 net /BST1
+pin U4 3 type = input @ sch io-1_drive_sources.kicad_sch
+pin U4 4 name SW1 unit 1 net /SW1
+pin U4 4 type = output @ sch io-1_drive_sources.kicad_sch
+pin U4 5 name CB2 unit 1 net /BST2_OPEN
+pin U4 5 type = input @ sch io-1_drive_sources.kicad_sch
 sheet / name "" file io-1_drive_sources.kicad_sch uuid /
 source file io-1_drive_sources.kicad_sch
 source tool kicad
@@ -285,6 +328,17 @@ symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
 symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
 symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
 symbol MCU_Fixture:MCU_IO4 units 1
+symbol Regulator_Switching:BUCK_CB_FIXTURE description "Buck converter with bootstrap pins typed input"
+symbol Regulator_Switching:BUCK_CB_FIXTURE field Description "Buck converter with bootstrap pins typed input"
+symbol Regulator_Switching:BUCK_CB_FIXTURE field Reference U
+symbol Regulator_Switching:BUCK_CB_FIXTURE field Value BUCK_CB_FIXTURE
+symbol Regulator_Switching:BUCK_CB_FIXTURE hash c3c4d98371bf702e
+symbol Regulator_Switching:BUCK_CB_FIXTURE pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:BUCK_CB_FIXTURE pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:BUCK_CB_FIXTURE pin 3 unit 1 body 1 name CB1 type input style line
+symbol Regulator_Switching:BUCK_CB_FIXTURE pin 4 unit 1 body 1 name SW1 type output style line
+symbol Regulator_Switching:BUCK_CB_FIXTURE pin 5 unit 1 body 1 name CB2 type input style line
+symbol Regulator_Switching:BUCK_CB_FIXTURE units 1
 symbol Switch:SW_Push description "Push button switch, generic, two pins"
 symbol Switch:SW_Push field Description "Push button switch, generic, two pins"
 symbol Switch:SW_Push field Reference SW

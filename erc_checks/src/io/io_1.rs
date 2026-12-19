@@ -55,6 +55,7 @@ mod tests {
         assert_eq!(
             found,
             [
+                "IO-1:net /BST2_OPEN|pin U4.5",
                 "IO-1:net /IN_CAP_ONLY|pin U2.3",
                 "IO-1:net /IN_DEAD|pin U3.3"
             ],
