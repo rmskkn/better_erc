@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-19
+
 ### Removed
 
 - **Breaking:** `LIB-30` and `berc fix datasheet-links` dropped: the KiCad fork's datasheet handler passes a symbol's Mpn fields to a program (TOOL-19).
