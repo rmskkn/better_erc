@@ -1,4 +1,15 @@
 board hs-4_pair_asymmetry
+label / local CAN2_H at 118.38,113.18 net /CAN2_H
+label / local CAN2_H at 174,116.99 net /CAN2_H
+label / local CAN2_L at 118.38,115.72 net /CAN2_L
+label / local CAN2_L at 222,124.61 net /CAN2_L
+label / local CAN2_TERM at 174,124.61 net /CAN2_TERM
+label / local CAN2_TERM at 222,116.99 net /CAN2_TERM
+label / local CAN3_H at 262.38,113.18 net /CAN3_H
+label / local CAN3_H at 318,116.99 net /CAN3_H
+label / local CAN3_L at 262.38,115.72 net /CAN3_L
+label / local CAN3_STUB at 318,124.61 net /CAN3_STUB
+label / local CAN3_STUB at 366,116.99 net /CAN3_STUB
 label / local CAN_H at 166.38,80.48 net /CAN_H
 label / local CAN_H at 222,69.05 net /CAN_H
 label / local CAN_H at 262.38,65.24 net /CAN_H
@@ -44,20 +55,35 @@ label / power GND at 70.38,32.54 net GND
 label / power GND at 70.38,35.08 net GND
 label / power GND at 78,124.61 net GND
 label / power GND at 118.38,70.32 net GND
+label / power GND at 118.38,118.26 net GND
 label / power GND at 126,33.81 net GND
 label / power GND at 166.38,67.78 net GND
 label / power GND at 166.38,83.02 net GND
 label / power GND at 214.38,24.92 net GND
 label / power GND at 262.38,27.46 net GND
 label / power GND at 262.38,70.32 net GND
+label / power GND at 262.38,118.26 net GND
 label / power GND at 358.38,24.92 net GND
 label / power GND at 366,76.67 net GND
+label / power GND at 366,124.61 net GND
 label / power VBUS at 70.38,22.38 net VBUS
 nc / at 70.38,30 pin J1 4
 net +3V3 class = Default @ sch hs-4_pair_asymmetry.kicad_sch note "effective net class"
 net +3V3 kind power
 net +5V class = Default @ sch hs-4_pair_asymmetry.kicad_sch note "effective net class"
 net +5V kind power
+net /CAN2_H class = Default @ sch hs-4_pair_asymmetry.kicad_sch note "effective net class"
+net /CAN2_H kind named
+net /CAN2_L class = Default @ sch hs-4_pair_asymmetry.kicad_sch note "effective net class"
+net /CAN2_L kind named
+net /CAN2_TERM class = Default @ sch hs-4_pair_asymmetry.kicad_sch note "effective net class"
+net /CAN2_TERM kind named
+net /CAN3_H class = Default @ sch hs-4_pair_asymmetry.kicad_sch note "effective net class"
+net /CAN3_H kind named
+net /CAN3_L class = Default @ sch hs-4_pair_asymmetry.kicad_sch note "effective net class"
+net /CAN3_L kind named
+net /CAN3_STUB class = Default @ sch hs-4_pair_asymmetry.kicad_sch note "effective net class"
+net /CAN3_STUB kind named
 net /CAN_H class = Default @ sch hs-4_pair_asymmetry.kicad_sch note "effective net class"
 net /CAN_H kind named
 net /CAN_L class = Default @ sch hs-4_pair_asymmetry.kicad_sch note "effective net class"
@@ -100,7 +126,7 @@ part C1 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part C1 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part C1 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000073 line 346 at 30,72.86 rot 0
+part C1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000073 line 357 at 30,72.86 rot 0
 part C1 value = text 100n @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part C2 field Value = 100n @ sch hs-4_pair_asymmetry.kicad_sch
 part C2 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -108,7 +134,7 @@ part C2 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part C2 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part C2 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part C2 lib Device:C sheet / symbol Device:C
-part C2 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000078 line 356 at 78,72.86 rot 0
+part C2 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000078 line 367 at 78,72.86 rot 0
 part C2 value = text 100n @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part C3 field Value = 100n @ sch hs-4_pair_asymmetry.kicad_sch
 part C3 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -116,15 +142,23 @@ part C3 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part C3 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part C3 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part C3 lib Device:C sheet / symbol Device:C
-part C3 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000145 line 508 at 78,120.8 rot 0
+part C3 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000145 line 519 at 78,120.8 rot 0
 part C3 value = text 100n @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
+part C4 field Value = 100n @ sch hs-4_pair_asymmetry.kicad_sch
+part C4 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
+part C4 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
+part C4 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part C4 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000183 line 607 at 366,120.8 rot 0
+part C4 value = text 100n @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part D1 field Value = TPD1E10B06 @ sch hs-4_pair_asymmetry.kicad_sch
 part D1 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
 part D1 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part D1 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part D1 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part D1 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000027 line 235 at 126,30 rot 0
+part D1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000027 line 246 at 126,30 rot 0
 part D1 value = text TPD1E10B06 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part J1 field Value = USB_B_Micro @ sch hs-4_pair_asymmetry.kicad_sch
 part J1 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -132,7 +166,7 @@ part J1 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part J1 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part J1 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part J1 lib Connector:USB_B_Micro sheet / symbol Connector:USB_B_Micro
-part J1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000011 line 199 at 78,30 rot 0
+part J1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000011 line 210 at 78,30 rot 0
 part J1 value = text USB_B_Micro @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part J2 field Value = Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch
 part J2 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -140,7 +174,7 @@ part J2 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part J2 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part J2 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part J2 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
-part J2 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000051 line 294 at 270,30 rot 0
+part J2 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000051 line 305 at 270,30 rot 0
 part J2 value = text Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part J3 field Value = Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch
 part J3 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -148,7 +182,7 @@ part J3 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part J3 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part J3 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part J3 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
-part J3 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000083 line 366 at 126,72.86 rot 0
+part J3 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000083 line 377 at 126,72.86 rot 0
 part J3 value = text Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part J4 field Value = Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch
 part J4 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -156,7 +190,7 @@ part J4 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part J4 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part J4 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part J4 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
-part J4 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000117 line 440 at 270,72.86 rot 0
+part J4 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000117 line 451 at 270,72.86 rot 0
 part J4 value = text Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part J5 field Value = Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch
 part J5 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -164,15 +198,39 @@ part J5 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part J5 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part J5 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part J5 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
-part J5 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000137 line 490 at 30,120.8 rot 0
+part J5 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000137 line 501 at 30,120.8 rot 0
 part J5 value = text Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
+part J6 field Value = Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch
+part J6 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
+part J6 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
+part J6 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part J6 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part J6 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J6 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000152 line 541 at 126,120.8 rot 0
+part J6 value = text Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
+part J7 field Value = Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch
+part J7 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
+part J7 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
+part J7 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part J7 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part J7 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J7 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000170 line 579 at 270,120.8 rot 0
+part J7 value = text Conn_01x03 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
+part JP1 field Value = SolderJumper_2_Open @ sch hs-4_pair_asymmetry.kicad_sch
+part JP1 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
+part JP1 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
+part JP1 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part JP1 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part JP1 lib Jumper:SolderJumper_2_Open sheet / symbol Jumper:SolderJumper_2_Open
+part JP1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000160 line 559 at 174,120.8 rot 0
+part JP1 value = text SolderJumper_2_Open @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part R1 field Value = 1k5 @ sch hs-4_pair_asymmetry.kicad_sch
 part R1 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
 part R1 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part R1 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part R1 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000033 line 251 at 174,30 rot 0
+part R1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000033 line 262 at 174,30 rot 0
 part R1 value = text 1k5 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part R2 field Value = 120 @ sch hs-4_pair_asymmetry.kicad_sch
 part R2 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -180,7 +238,7 @@ part R2 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part R2 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part R2 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000112 line 430 at 222,72.86 rot 0
+part R2 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000112 line 441 at 222,72.86 rot 0
 part R2 value = text 120 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part R3 field Value = 680 @ sch hs-4_pair_asymmetry.kicad_sch
 part R3 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -188,7 +246,7 @@ part R3 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part R3 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part R3 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000125 line 458 at 318,72.86 rot 0
+part R3 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000125 line 469 at 318,72.86 rot 0
 part R3 value = text 680 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part R4 field Value = 680 @ sch hs-4_pair_asymmetry.kicad_sch
 part R4 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -196,15 +254,31 @@ part R4 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part R4 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part R4 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000131 line 474 at 366,72.86 rot 0
+part R4 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000131 line 485 at 366,72.86 rot 0
 part R4 value = text 680 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
+part R5 field Value = 120 @ sch hs-4_pair_asymmetry.kicad_sch
+part R5 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
+part R5 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
+part R5 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part R5 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000165 line 569 at 222,120.8 rot 0
+part R5 value = text 120 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
+part R6 field Value = 120 @ sch hs-4_pair_asymmetry.kicad_sch
+part R6 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
+part R6 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
+part R6 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part R6 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000178 line 597 at 318,120.8 rot 0
+part R6 value = text 120 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part TP1 field Value = TestPoint @ sch hs-4_pair_asymmetry.kicad_sch
 part TP1 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
 part TP1 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part TP1 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part TP1 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
-part TP1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000059 line 312 at 318,30 rot 0
+part TP1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000059 line 323 at 318,30 rot 0
 part TP1 value = text TestPoint @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part U1 field Value = MCU_USB @ sch hs-4_pair_asymmetry.kicad_sch
 part U1 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -212,7 +286,7 @@ part U1 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part U1 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part U1 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part U1 lib MCU_Fixture:MCU_USB sheet / symbol MCU_Fixture:MCU_USB
-part U1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000000 line 173 at 30,30 rot 0
+part U1 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000000 line 184 at 30,30 rot 0
 part U1 value = text MCU_USB @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part U2 field Value = LVDS_TX @ sch hs-4_pair_asymmetry.kicad_sch
 part U2 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -220,7 +294,7 @@ part U2 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part U2 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part U2 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part U2 lib Interface_Fixture:LVDS_TX sheet / symbol Interface_Fixture:LVDS_TX
-part U2 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000039 line 267 at 222,30 rot 0
+part U2 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000039 line 278 at 222,30 rot 0
 part U2 value = text LVDS_TX @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part U3 field Value = PHY @ sch hs-4_pair_asymmetry.kicad_sch
 part U3 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -228,7 +302,7 @@ part U3 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part U3 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part U3 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part U3 lib Interface_Ethernet:PHY_FIXTURE sheet / symbol Interface_Ethernet:PHY_FIXTURE
-part U3 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000062 line 320 at 366,30 rot 0
+part U3 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000062 line 331 at 366,30 rot 0
 part U3 value = text PHY @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 part U4 field Value = TCAN1042 @ sch hs-4_pair_asymmetry.kicad_sch
 part U4 flag dnp = no @ sch hs-4_pair_asymmetry.kicad_sch
@@ -236,7 +310,7 @@ part U4 flag exclude_from_sim = no @ sch hs-4_pair_asymmetry.kicad_sch
 part U4 flag in_bom = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part U4 flag on_board = yes @ sch hs-4_pair_asymmetry.kicad_sch
 part U4 lib Interface_CAN_LIN:TCAN1042 sheet / symbol Interface_CAN_LIN:TCAN1042
-part U4 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000091 line 384 at 174,72.86 rot 0
+part U4 unit 1 sheet / uuid 71b3806b-0000-4000-8000-000000000091 line 395 at 174,72.86 rot 0
 part U4 value = text TCAN1042 @ sch hs-4_pair_asymmetry.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net /ETH_TX_P
 pin C1 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
@@ -250,6 +324,10 @@ pin C3 1 name "" unit 1 net +5V
 pin C3 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
 pin C3 2 name "" unit 1 net GND
 pin C3 2 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin C4 1 name "" unit 1 net /CAN3_STUB
+pin C4 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
 pin D1 1 name A1 unit 1 net /USB_DP
 pin D1 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
 pin D1 2 name A2 unit 1 net GND
@@ -290,6 +368,22 @@ pin J5 2 name Pin_2 unit 1 net /RS485_N
 pin J5 2 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
 pin J5 3 name Pin_3 unit 1 net GND
 pin J5 3 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /CAN2_H
+pin J6 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /CAN2_L
+pin J6 2 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin J6 3 name Pin_3 unit 1 net GND
+pin J6 3 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /CAN3_H
+pin J7 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin J7 2 name Pin_2 unit 1 net /CAN3_L
+pin J7 2 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin J7 3 name Pin_3 unit 1 net GND
+pin J7 3 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin JP1 1 name A unit 1 net /CAN2_H
+pin JP1 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin JP1 2 name B unit 1 net /CAN2_TERM
+pin JP1 2 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
 pin R1 1 name "" unit 1 net /USB_DP
 pin R1 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
 pin R1 2 name "" unit 1 net +3V3
@@ -306,6 +400,14 @@ pin R4 1 name "" unit 1 net /RS485_N
 pin R4 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
 pin R4 2 name "" unit 1 net GND
 pin R4 2 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin R5 1 name "" unit 1 net /CAN2_TERM
+pin R5 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin R5 2 name "" unit 1 net /CAN2_L
+pin R5 2 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin R6 1 name "" unit 1 net /CAN3_H
+pin R6 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
+pin R6 2 name "" unit 1 net /CAN3_STUB
+pin R6 2 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
 pin TP1 1 name 1 unit 1 net /LVDS_P
 pin TP1 1 type = passive @ sch hs-4_pair_asymmetry.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
@@ -441,6 +543,14 @@ symbol Interface_Fixture:LVDS_TX pin 3 unit 1 body 1 name IN type input style li
 symbol Interface_Fixture:LVDS_TX pin 4 unit 1 body 1 name OUT+ type output style line
 symbol Interface_Fixture:LVDS_TX pin 5 unit 1 body 1 name OUT- type output style line
 symbol Interface_Fixture:LVDS_TX units 1
+symbol Jumper:SolderJumper_2_Open description "Solder Jumper, 2-pole, open"
+symbol Jumper:SolderJumper_2_Open field Description "Solder Jumper, 2-pole, open"
+symbol Jumper:SolderJumper_2_Open field Reference JP
+symbol Jumper:SolderJumper_2_Open field Value SolderJumper_2_Open
+symbol Jumper:SolderJumper_2_Open hash e89230dc6c3be86f
+symbol Jumper:SolderJumper_2_Open pin 1 unit 1 body 1 name A type passive style line
+symbol Jumper:SolderJumper_2_Open pin 2 unit 1 body 1 name B type passive style line
+symbol Jumper:SolderJumper_2_Open units 1
 symbol MCU_Fixture:MCU_USB description "Microcontroller with USB"
 symbol MCU_Fixture:MCU_USB field Description "Microcontroller with USB"
 symbol MCU_Fixture:MCU_USB field Reference U

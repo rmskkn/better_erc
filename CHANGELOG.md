@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Fixed
+
+- `HS-4`: a series chain from one line of a pair to the other (jumper plus termination) counts as symmetric.
+
 ## [0.8.5] - 2026-12-18
 
 ### Added
