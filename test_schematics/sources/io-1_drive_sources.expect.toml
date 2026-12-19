@@ -18,6 +18,10 @@ subjects = ["net +3V3"]
 
 [[finding]]
 check = "IO-1"
+subjects = ["net /BST2_OPEN", "pin U4.5"]
+
+[[finding]]
+check = "IO-1"
 subjects = ["net /IN_CAP_ONLY", "pin U2.3"]
 
 [[finding]]
@@ -34,12 +38,20 @@ subjects = ["net +3V3"]
 also = ["RAIL-1"]
 
 [[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.5"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /BST2_OPEN", "pin U4.5"]
 
 [[finding]]
 check = "WIRE-1"
