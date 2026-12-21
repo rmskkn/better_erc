@@ -1,0 +1,25 @@
+# What better_erc finds on wire-1_bus_member_named_on_root.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board wire-1_bus_member_named_on_root"]
+
+[[finding]]
+check = "NAME-6"
+subjects = ["board wire-1_bus_member_named_on_root"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R1", "part R3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /Matrix/SIG_B", "pin R4.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SIG_C", "pin R2.1"]

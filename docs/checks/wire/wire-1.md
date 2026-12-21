@@ -30,6 +30,35 @@
 
 Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only WIRE-1` reports on it.
 
+### `wire-1_bus_member_named_deeper`
+
+<div class="berc-sheet" markdown>
+![The test schematic wire-1_bus_member_named_deeper](../../assets/schematics/wire-1_bus_member_named_deeper.svg#only-light){ width="2933" }
+![The test schematic wire-1_bus_member_named_deeper](../../assets/schematics/wire-1_bus_member_named_deeper-dark.svg#only-dark){ width="2933" }
+</div>
+
+```text
+  warning    WIRE-1 #0z5    /Connector/SIG_B reaches one pin only (R2.1): a label without a partner, or a misspelled one
+                            net /Connector/SIG_B, pin R2.1
+                            fix: rename the label to match its partner, or delete it and mark the pin no-connect (WIRE-8)
+```
+
+### `wire-1_bus_member_named_on_root`
+
+<div class="berc-sheet" markdown>
+![The test schematic wire-1_bus_member_named_on_root](../../assets/schematics/wire-1_bus_member_named_on_root.svg#only-light){ width="2912" }
+![The test schematic wire-1_bus_member_named_on_root](../../assets/schematics/wire-1_bus_member_named_on_root-dark.svg#only-dark){ width="2912" }
+</div>
+
+```text
+  warning    WIRE-1 #csh    /Matrix/SIG_B reaches one pin only (R4.1): a label without a partner, or a misspelled one
+                            net /Matrix/SIG_B, pin R4.1
+                            fix: rename the label to match its partner, or delete it and mark the pin no-connect (WIRE-8)
+  warning    WIRE-1 #m1e    /SIG_C reaches one pin only (R2.1): a label without a partner, or a misspelled one
+                            net /SIG_C, pin R2.1
+                            fix: rename the label to match its partner, or delete it and mark the pin no-connect (WIRE-8)
+```
+
 ### `wire-1_single_pin_nets`
 
 <div class="berc-sheet" markdown>

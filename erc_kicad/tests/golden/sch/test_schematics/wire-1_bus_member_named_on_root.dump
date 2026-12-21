@@ -1,0 +1,95 @@
+board wire-1_bus_member_named_on_root
+label / local {RELAY_LINES} at 30.48,60.96
+label / sheet_pin {RELAY_LINES} at 330.2,35.56 shape bidirectional child /Matrix/
+label / sheet_pin {RELAY_LINES} at 330.2,50.8 shape bidirectional child /Relays/
+label /Matrix/ hierarchical {RELAY_LINES} at 30.48,45.72 shape bidirectional
+label /Matrix/ local {MATRIX_LINES} at 35.56,55.88
+label /Matrix/ sheet_pin {MATRIX_LINES} at 330.2,35.56 shape bidirectional child /Matrix/Taps/
+label /Matrix/Taps/ hierarchical {MATRIX_LINES} at 30.48,30.48 shape bidirectional
+label /Matrix/Taps/ local SIG_A at 254,38.1 net /SIG_A
+label /Matrix/Taps/ local SIG_B at 254,43.18 net /Matrix/SIG_B
+label /Matrix/Taps/ power GND at 289.56,38.1 net GND
+label /Matrix/Taps/ power GND at 289.56,43.18 net GND
+label /Relays/ hierarchical {RELAY_LINES} at 30.48,30.48 shape bidirectional
+label /Relays/ local SIG_A at 254,38.1 net /SIG_A
+label /Relays/ local SIG_C at 254,43.18 net /SIG_C
+label /Relays/ power GND at 289.56,38.1 net GND
+label /Relays/ power GND at 289.56,43.18 net GND
+net /Matrix/SIG_B class = Default @ pro wire-1_bus_member_named_on_root.kicad_pro note "effective net class"
+net /Matrix/SIG_B kind named
+net /SIG_A class = Default @ pro wire-1_bus_member_named_on_root.kicad_pro note "effective net class"
+net /SIG_A kind named
+net /SIG_C class = Default @ pro wire-1_bus_member_named_on_root.kicad_pro note "effective net class"
+net /SIG_C kind named
+net GND class = Default @ pro wire-1_bus_member_named_on_root.kicad_pro note "effective net class"
+net GND kind power
+part R1 field Value = 10k @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+part R1 flag dnp = no @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+part R1 flag in_bom = yes @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+part R1 flag on_board = yes @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+part R1 lib Device:R sheet /Relays/ symbol Device:R
+part R1 unit 1 sheet /Relays/ uuid 3c3fba93-6f4b-57ea-9e5c-6ab241ea827e line 12 at 284.48,38.1 rot 90
+part R1 value = text 10k @ sch wire-1_bus_member_named_on_root_relays.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+part R2 flag dnp = no @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+part R2 flag exclude_from_sim = no @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+part R2 flag in_bom = yes @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+part R2 flag on_board = yes @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+part R2 lib Device:R sheet /Relays/ symbol Device:R
+part R2 unit 1 sheet /Relays/ uuid d2f6b9ee-ced7-5193-87dc-3b2db5f570c7 line 17 at 284.48,43.18 rot 90
+part R2 value = text 10k @ sch wire-1_bus_member_named_on_root_relays.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+part R3 flag dnp = no @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+part R3 flag exclude_from_sim = no @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+part R3 flag in_bom = yes @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+part R3 flag on_board = yes @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+part R3 lib Device:R sheet /Matrix/Taps/ symbol Device:R
+part R3 unit 1 sheet /Matrix/Taps/ uuid 308030a3-2da7-5341-9b76-c99ac389f66f line 12 at 284.48,38.1 rot 90
+part R3 value = text 10k @ sch wire-1_bus_member_named_on_root_taps.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+part R4 flag dnp = no @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+part R4 flag exclude_from_sim = no @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+part R4 flag in_bom = yes @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+part R4 flag on_board = yes @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+part R4 lib Device:R sheet /Matrix/Taps/ symbol Device:R
+part R4 unit 1 sheet /Matrix/Taps/ uuid e2085dcd-da36-5c89-bbae-87dad4ae5bfd line 17 at 284.48,43.18 rot 90
+part R4 value = text 10k @ sch wire-1_bus_member_named_on_root_taps.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /SIG_A
+pin R1 1 type = passive @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+pin R2 1 name "" unit 1 net /SIG_C
+pin R2 1 type = passive @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch wire-1_bus_member_named_on_root_relays.kicad_sch
+pin R3 1 name "" unit 1 net /SIG_A
+pin R3 1 type = passive @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+pin R4 1 name "" unit 1 net /Matrix/SIG_B
+pin R4 1 type = passive @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch wire-1_bus_member_named_on_root_taps.kicad_sch
+sheet / name "" file wire-1_bus_member_named_on_root.kicad_sch uuid /
+sheet /Matrix/ name Matrix file wire-1_bus_member_named_on_root_matrix.kicad_sch uuid /23eb86f0-f3a9-5fbf-8c3c-ee5d6dd229e2 page 2
+sheet /Matrix/Taps/ name Taps file wire-1_bus_member_named_on_root_taps.kicad_sch uuid /23eb86f0-f3a9-5fbf-8c3c-ee5d6dd229e2/d79d862f-5a8c-5552-a467-6e27352ce06e page 4
+sheet /Relays/ name Relays file wire-1_bus_member_named_on_root_relays.kicad_sch uuid /4b41e0c2-9f84-56a5-a9f1-99ab031e762c page 3
+source file wire-1_bus_member_named_on_root.kicad_pro
+source file wire-1_bus_member_named_on_root.kicad_sch
+source file wire-1_bus_member_named_on_root_matrix.kicad_sch
+source file wire-1_bus_member_named_on_root_relays.kicad_sch
+source file wire-1_bus_member_named_on_root_taps.kicad_sch
+source tool kicad
+source version 9.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

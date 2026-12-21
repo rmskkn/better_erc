@@ -7,6 +7,7 @@ pub(crate) mod bus;
 pub(crate) mod connect;
 pub(crate) mod font;
 pub(crate) mod geom;
+mod names;
 pub(crate) mod outline;
 pub(crate) mod parse;
 
