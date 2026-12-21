@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-21
+
 ### Fixed
 
 - `IO-16` no longer flags a divider when a pull-up or pull-down is a thermistor: a temperature sensor, not a strap.
