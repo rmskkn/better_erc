@@ -42,6 +42,9 @@ pub struct LibSymbol {
     pub fields: Vec<(String, String)>,
     pub pins: Vec<LibPin>,
     pub units: u32,
+    /// A unit's name as the library gives it (`(unit_name "Power")`), by unit number, when it differs from the
+    /// default letter: KiCad's default net and pad names use it in place of the letter
+    pub unit_names: Vec<(u32, String)>,
     pub duplicate_pins_are_jumpers: bool,
     pub jumper_pin_groups: Vec<Vec<String>>,
     /// Hash of the library copy as written, for LIB-17
@@ -385,9 +388,15 @@ fn lib_symbol(s: &Sexp, notes: &mut Notes) -> LibSymbol {
                 for p in item.args() {
                     match p.head() {
                         Some("pin") => ls.pins.push(lib_pin(p, unit, body, &ctx, notes)),
+                        Some("unit_name") => {
+                            let v = p.arg(0).unwrap_or("");
+                            if !v.is_empty() && !ls.unit_names.iter().any(|(u, _)| *u == unit) {
+                                ls.unit_names.push((unit, v.into()));
+                            }
+                        }
                         Some(
                             "rectangle" | "polyline" | "circle" | "arc" | "bezier" | "text"
-                            | "text_box" | "unit_name" | "image",
+                            | "text_box" | "image",
                         ) => {}
                         _ => {
                             if p.head().is_some() {
@@ -594,4 +603,23 @@ fn sheet(s: &Sexp, notes: &mut Notes) -> SchSheet {
         notes.missing(&format!("sheet {}", sh.name), "no sheet file");
     }
     sh
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::sexpr;
+
+    #[test]
+    fn unit_name_is_parsed_per_unit() {
+        let text = r#"(symbol "Lib:Relay"
+            (symbol "Relay_0_1" (pin power_in line (at 0 0 0) (length 2.54) (name "VCC") (number "1")))
+            (symbol "Relay_1_1" (unit_name "Power"))
+            (symbol "Relay_2_1")
+        )"#;
+        let root = &sexpr::parse(text).unwrap()[0];
+        let mut notes = Notes::new("test.kicad_sym");
+        let ls = lib_symbol(root, &mut notes);
+        assert_eq!(ls.unit_names, vec![(1, "Power".into())]);
+    }
 }

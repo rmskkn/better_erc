@@ -15,7 +15,7 @@
 //! 5. Nets are the subgraphs grouped by their final full name (`/MCU/SWDIO`, `GND`, `Net-(R1-Pad2)`).
 
 use super::bus::Bus;
-use super::parse::{SchFile, SchLabelKind};
+use super::parse::{LibSymbol, SchFile, SchLabelKind};
 use super::{Inst, SymRes, label_netname, unescape};
 use erc_model::{EcadPinType, PowerScope, Pt};
 use std::collections::{BTreeMap, HashMap, HashSet};
@@ -207,6 +207,15 @@ pub fn unit_letter(unit: u32) -> String {
         n = (n - 1) / 26;
     }
     s.iter().rev().collect()
+}
+
+/// What KiCad puts after a reference in a default net or pad name: the unit's own name
+/// (`(unit_name "Power")`) when the library gives it one, else the letter
+fn unit_suffix(lib: &LibSymbol, unit: u32) -> String {
+    lib.unit_names
+        .iter()
+        .find(|(u, _)| *u == unit)
+        .map_or_else(|| unit_letter(unit), |(_, name)| name.clone())
 }
 
 /// What connectivity is built from: the sheet files, their instances, the placed symbols per instance, the
@@ -935,7 +944,7 @@ fn default_pin_name(f: &SchFile, res: &SymRes, s: usize, p: usize, force_nc: boo
     } else if !shown.is_empty() && shown != *number {
         name += &res.reference;
         if lib.units > 1 {
-            name += &unit_letter(res.unit);
+            name += &unit_suffix(lib, res.unit);
         }
         name += "-";
         name += &label_netname(&shown);
@@ -969,6 +978,16 @@ mod tests {
         assert_eq!(unit_letter(1), "A");
         assert_eq!(unit_letter(26), "Z");
         assert_eq!(unit_letter(27), "AA");
+    }
+
+    #[test]
+    fn unit_suffix_prefers_the_library_name() {
+        let lib = LibSymbol {
+            unit_names: vec![(1, "Power".into())],
+            ..LibSymbol::default()
+        };
+        assert_eq!(unit_suffix(&lib, 1), "Power");
+        assert_eq!(unit_suffix(&lib, 2), "B");
     }
 
     #[test]

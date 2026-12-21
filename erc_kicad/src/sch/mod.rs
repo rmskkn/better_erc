@@ -554,6 +554,7 @@ fn assemble(
             }
             let l = &f.lib_symbols[k];
             let mut pins = l.pins.clone();
+            let mut unit_names = l.unit_names.clone();
             if pins.is_empty()
                 && let Some(parent) = l.extends.as_ref().and_then(|e| {
                     let lib = k.split_once(':').map_or("", |(lib, _)| lib);
@@ -563,6 +564,9 @@ fn assemble(
                 })
             {
                 pins = parent.pins.clone();
+                if unit_names.is_empty() {
+                    unit_names = parent.unit_names.clone();
+                }
             }
             symbol_ids.insert(k.clone(), SymbolId::from_index(b.symbols.len()));
             b.symbols.push(SymbolDef {
@@ -572,7 +576,7 @@ fn assemble(
                 footprint_filters: l.footprint_filters.clone(),
                 power: l.power,
                 units: l.units,
-                unit_names: Vec::new(),
+                unit_names,
                 pins: pins
                     .iter()
                     .map(|p| PinDef {
