@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Fixed
+
+- A sheet name containing `/` no longer breaks the dump round-trip of hierarchical net paths.
+
 ## [0.9.1] - 2026-12-21
 
 ### Fixed

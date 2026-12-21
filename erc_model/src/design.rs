@@ -850,7 +850,9 @@ impl Board {
             .filter(move |p| self.pin(*p).number == number)
     }
 
-    /// `/MCU/Power/` for a sheet two levels down, `/` for the root
+    /// `/MCU/Power/` for a sheet two levels down, `/` for the root. A `/` inside a sheet's own name is escaped to
+    /// `{slash}` (as KiCad escapes it in net and label text) so it never collides with the `/` that separates
+    /// sheets
     pub fn sheet_path(&self, id: SheetId) -> String {
         let mut names = Vec::new();
         let mut cur = Some(id);
@@ -864,7 +866,7 @@ impl Board {
         names.reverse();
         let mut path = String::from("/");
         for n in names {
-            path += n;
+            path += &n.replace('/', "{slash}");
             path.push('/');
         }
         path
