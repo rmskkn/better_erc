@@ -1,0 +1,129 @@
+board wire-1_bus_member_named_deeper
+label / local {RELAY_LINES} at 35.56,81.28
+label / sheet_pin {CONN_LINES} at 330.2,35.56 shape bidirectional child /Connector/
+label / sheet_pin {CONN_LINES} at 330.2,50.8 shape bidirectional child /Matrix/
+label / sheet_pin {RELAY_LINES} at 330.2,55.88 shape bidirectional child /Matrix/
+label / sheet_pin {RELAY_LINES} at 330.2,71.12 shape bidirectional child /Relays/
+label /Connector/ hierarchical {CONN_LINES} at 30.48,30.48 shape bidirectional
+label /Connector/ local SIG_A at 254,38.1 net /Connector/SIG_A
+label /Connector/ local SIG_B at 254,43.18 net /Connector/SIG_B
+label /Connector/ power GND at 289.56,38.1 net GND
+label /Connector/ power GND at 289.56,43.18 net GND
+label /Matrix/ hierarchical {CONN_LINES} at 30.48,45.72 shape bidirectional
+label /Matrix/ hierarchical {RELAY_LINES} at 35.56,55.88 shape bidirectional
+label /Matrix/ local {MATRIX_LINES} at 40.64,66.04
+label /Matrix/ sheet_pin {MATRIX_LINES} at 330.2,35.56 shape bidirectional child /Matrix/Taps/
+label /Matrix/Taps/ hierarchical {MATRIX_LINES} at 30.48,30.48 shape bidirectional
+label /Matrix/Taps/ local SIG_A at 254,38.1 net /Connector/SIG_A
+label /Matrix/Taps/ local SIG_C at 254,43.18 net /SIG_C
+label /Matrix/Taps/ power GND at 289.56,38.1 net GND
+label /Matrix/Taps/ power GND at 289.56,43.18 net GND
+label /Relays/ hierarchical {RELAY_LINES} at 30.48,30.48 shape bidirectional
+label /Relays/ local SIG_A at 254,38.1 net /Connector/SIG_A
+label /Relays/ local SIG_C at 254,43.18 net /SIG_C
+label /Relays/ power GND at 289.56,38.1 net GND
+label /Relays/ power GND at 289.56,43.18 net GND
+net /Connector/SIG_A class = Default @ pro wire-1_bus_member_named_deeper.kicad_pro note "effective net class"
+net /Connector/SIG_A kind named
+net /Connector/SIG_B class = Default @ pro wire-1_bus_member_named_deeper.kicad_pro note "effective net class"
+net /Connector/SIG_B kind named
+net /SIG_C class = Default @ pro wire-1_bus_member_named_deeper.kicad_pro note "effective net class"
+net /SIG_C kind named
+net GND class = Default @ pro wire-1_bus_member_named_deeper.kicad_pro note "effective net class"
+net GND kind power
+part R1 field Value = 10k @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+part R1 flag dnp = no @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+part R1 flag in_bom = yes @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+part R1 flag on_board = yes @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+part R1 lib Device:R sheet /Connector/ symbol Device:R
+part R1 unit 1 sheet /Connector/ uuid 969bb499-8867-5d55-84c1-d92ec7e43e9d line 12 at 284.48,38.1 rot 90
+part R1 value = text 10k @ sch wire-1_bus_member_named_deeper_connector.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+part R2 flag dnp = no @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+part R2 flag exclude_from_sim = no @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+part R2 flag in_bom = yes @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+part R2 flag on_board = yes @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+part R2 lib Device:R sheet /Connector/ symbol Device:R
+part R2 unit 1 sheet /Connector/ uuid 1de23527-536b-5e9a-8963-275fdc5974e4 line 17 at 284.48,43.18 rot 90
+part R2 value = text 10k @ sch wire-1_bus_member_named_deeper_connector.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+part R3 flag dnp = no @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+part R3 flag exclude_from_sim = no @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+part R3 flag in_bom = yes @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+part R3 flag on_board = yes @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+part R3 lib Device:R sheet /Relays/ symbol Device:R
+part R3 unit 1 sheet /Relays/ uuid c50f7ef1-42dd-5866-932c-3e55b01e0c67 line 12 at 284.48,38.1 rot 90
+part R3 value = text 10k @ sch wire-1_bus_member_named_deeper_relays.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+part R4 flag dnp = no @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+part R4 flag exclude_from_sim = no @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+part R4 flag in_bom = yes @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+part R4 flag on_board = yes @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+part R4 lib Device:R sheet /Relays/ symbol Device:R
+part R4 unit 1 sheet /Relays/ uuid 7a2cf0d4-28dc-5da3-8c11-0bd2b91584ed line 17 at 284.48,43.18 rot 90
+part R4 value = text 10k @ sch wire-1_bus_member_named_deeper_relays.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+part R5 flag dnp = no @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+part R5 flag exclude_from_sim = no @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+part R5 flag in_bom = yes @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+part R5 flag on_board = yes @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+part R5 lib Device:R sheet /Matrix/Taps/ symbol Device:R
+part R5 unit 1 sheet /Matrix/Taps/ uuid d7f982a9-1511-5eb2-a4ca-2b4eb1e047d3 line 12 at 284.48,38.1 rot 90
+part R5 value = text 10k @ sch wire-1_bus_member_named_deeper_taps.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+part R6 flag dnp = no @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+part R6 flag exclude_from_sim = no @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+part R6 flag in_bom = yes @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+part R6 flag on_board = yes @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+part R6 lib Device:R sheet /Matrix/Taps/ symbol Device:R
+part R6 unit 1 sheet /Matrix/Taps/ uuid 0c1948b7-be0e-54ce-bcc7-6607772162a3 line 17 at 284.48,43.18 rot 90
+part R6 value = text 10k @ sch wire-1_bus_member_named_deeper_taps.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /Connector/SIG_A
+pin R1 1 type = passive @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+pin R2 1 name "" unit 1 net /Connector/SIG_B
+pin R2 1 type = passive @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch wire-1_bus_member_named_deeper_connector.kicad_sch
+pin R3 1 name "" unit 1 net /Connector/SIG_A
+pin R3 1 type = passive @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+pin R4 1 name "" unit 1 net /SIG_C
+pin R4 1 type = passive @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch wire-1_bus_member_named_deeper_relays.kicad_sch
+pin R5 1 name "" unit 1 net /Connector/SIG_A
+pin R5 1 type = passive @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+pin R6 1 name "" unit 1 net /SIG_C
+pin R6 1 type = passive @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch wire-1_bus_member_named_deeper_taps.kicad_sch
+sheet / name "" file wire-1_bus_member_named_deeper.kicad_sch uuid /
+sheet /Connector/ name Connector file wire-1_bus_member_named_deeper_connector.kicad_sch uuid /14f7880e-d079-5471-989e-34ff5082f79b page 2
+sheet /Matrix/ name Matrix file wire-1_bus_member_named_deeper_matrix.kicad_sch uuid /0c3b32d1-89ee-5cd9-8697-4872f19009d4 page 3
+sheet /Matrix/Taps/ name Taps file wire-1_bus_member_named_deeper_taps.kicad_sch uuid /0c3b32d1-89ee-5cd9-8697-4872f19009d4/5d9bfe31-0f9d-5427-a7b6-970292d9ac40 page 5
+sheet /Relays/ name Relays file wire-1_bus_member_named_deeper_relays.kicad_sch uuid /855ff5b0-14c6-5869-a08c-a8a853099fd2 page 4
+source file wire-1_bus_member_named_deeper.kicad_pro
+source file wire-1_bus_member_named_deeper.kicad_sch
+source file wire-1_bus_member_named_deeper_connector.kicad_sch
+source file wire-1_bus_member_named_deeper_matrix.kicad_sch
+source file wire-1_bus_member_named_deeper_relays.kicad_sch
+source file wire-1_bus_member_named_deeper_taps.kicad_sch
+source tool kicad
+source version 9.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

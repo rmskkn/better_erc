@@ -23,7 +23,11 @@ pub enum Bus {
 #[derive(Clone, Debug, PartialEq)]
 pub enum GroupMember {
     Net(String),
-    Vector(Vec<String>),
+    /// A vector: its label (`PU_EN[0..7]`) and its members
+    Vector {
+        label: String,
+        members: Vec<String>,
+    },
 }
 
 fn is_format(c: char) -> bool {
@@ -50,7 +54,9 @@ impl Bus {
                     .iter()
                     .flat_map(|m| match m {
                         GroupMember::Net(n) => vec![format!("{p}{n}")],
-                        GroupMember::Vector(v) => v.iter().map(|n| format!("{p}{n}")).collect(),
+                        GroupMember::Vector { members, .. } => {
+                            members.iter().map(|n| format!("{p}{n}")).collect()
+                        }
                     })
                     .collect()
             }
@@ -71,9 +77,10 @@ impl Bus {
                             .map(|a| {
                                 let name = a.replace('/', "{slash}");
                                 match vector(&name) {
-                                    Some(Bus::Vector { members, .. }) => {
-                                        GroupMember::Vector(members)
-                                    }
+                                    Some(Bus::Vector { members, .. }) => GroupMember::Vector {
+                                        label: name,
+                                        members,
+                                    },
                                     _ => GroupMember::Net(name),
                                 }
                             })
@@ -83,21 +90,6 @@ impl Bus {
                     .collect(),
             },
             v => v,
-        }
-    }
-
-    /// The keys members are matched by between two buses: the index for a vector, the name inside the group
-    /// (without the group's prefix) for a group
-    pub fn member_keys(&self) -> Vec<String> {
-        match self {
-            Bus::Vector { members, .. } => (0..members.len()).map(|i| format!("#{i}")).collect(),
-            Bus::Group { members, .. } => members
-                .iter()
-                .flat_map(|m| match m {
-                    GroupMember::Net(n) => vec![n.clone()],
-                    GroupMember::Vector(v) => v.clone(),
-                })
-                .collect(),
         }
     }
 }
@@ -247,7 +239,10 @@ fn group(text: &str) -> Option<Bus> {
         if !tmp.is_empty() {
             let name = tmp.replace('/', "{slash}");
             members.push(match vector(&name) {
-                Some(Bus::Vector { members, .. }) => GroupMember::Vector(members),
+                Some(Bus::Vector { members, .. }) => GroupMember::Vector {
+                    label: name,
+                    members,
+                },
                 _ => GroupMember::Net(name),
             });
             tmp.clear();
@@ -317,7 +312,6 @@ mod tests {
     fn groups() {
         let b = Bus::parse("EXP{CLK LATCH ~{OE}}").unwrap();
         assert_eq!(b.member_names(), vec!["EXP.CLK", "EXP.LATCH", "EXP.~{OE}"]);
-        assert_eq!(b.member_keys(), vec!["CLK", "LATCH", "~{OE}"]);
         let b = Bus::parse("{PU_EN[0..1],PD_EN[0..1]}").unwrap();
         assert_eq!(
             b.member_names(),

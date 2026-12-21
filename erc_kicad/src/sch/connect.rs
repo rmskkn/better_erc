@@ -8,10 +8,10 @@
 //! 2. Drivers: each subgraph is named by its strongest driver: global label, global power pin, local power
 //!    pin, local label, hierarchical label, sheet pin, pin, in that order; ties are broken as KiCad does (power
 //!    symbols first, output sheet pins first, names without `-Pad` first, then by name).
-//! 3. Same sheet instance: strongly driven subgraphs sharing a driver name join.
-//! 4. Hierarchy: a sheet pin joins the subgraphs of the child instance whose hierarchical label has its name;
-//!    the joined group takes the best name (strong, then priority, then the shallowest sheet, then by name).
-//!    Bus members follow their bus through sheet pins by index (vectors) or member name (groups).
+//! 3. Same sheet instance: strongly driven subgraphs sharing a driver name join, and a bus links the nets named
+//!    like its members ([`super::names`]).
+//! 4. Hierarchy: names propagate through sheet pins and hierarchical labels, and a bus renames the nets it links,
+//!    in KiCad's order ([`super::names`]).
 //! 5. Nets are the subgraphs grouped by their final full name (`/MCU/SWDIO`, `GND`, `Net-(R1-Pad2)`).
 
 use super::bus::Bus;
@@ -78,32 +78,30 @@ pub struct InstNets {
 
 /// A driver of a subgraph
 #[derive(Clone, Debug)]
-struct Driver {
-    item: Item,
-    prio: Priority,
+pub(super) struct Driver {
+    pub(super) item: Item,
+    pub(super) prio: Priority,
     /// Name without the sheet path
-    name: String,
-    /// Full name
-    full: String,
+    pub(super) name: String,
     /// For sorting: a pin of a global / local power symbol, an output sheet pin
-    global_power_parent: bool,
-    local_power_parent: bool,
-    output_sheet_pin: bool,
-    bus: Option<Bus>,
+    pub(super) global_power_parent: bool,
+    pub(super) local_power_parent: bool,
+    pub(super) output_sheet_pin: bool,
+    pub(super) bus: Option<Bus>,
     /// For a pin: its name when KiCad finds it unconnected (`unconnected-(...)`)
-    nc_name: Option<String>,
+    pub(super) nc_name: Option<String>,
 }
 
 #[derive(Debug)]
-struct Subgraph {
-    inst: usize,
-    items: Vec<Item>,
-    drivers: Vec<Driver>,
-    driver: Option<usize>,
-    strong: bool,
-    is_bus: bool,
-    has_nc: bool,
-    absorbed_into: Option<usize>,
+pub(super) struct Subgraph {
+    pub(super) inst: usize,
+    pub(super) items: Vec<Item>,
+    pub(super) drivers: Vec<Driver>,
+    pub(super) driver: Option<usize>,
+    pub(super) strong: bool,
+    pub(super) is_bus: bool,
+    pub(super) has_nc: bool,
+    pub(super) absorbed_into: Option<usize>,
 }
 
 /// A transform matrix as KiCad's `TRANSFORM` (x1, y1, x2, y2)
@@ -239,191 +237,17 @@ pub fn build(inp: &Input) -> Connectivity {
         inst_items.push(items_sg);
     }
 
-    // 3. Strong subgraphs of one sheet instance with a common driver name join
-    let mut by_inst: Vec<Vec<usize>> = vec![Vec::new(); insts.len()];
-    for (i, s) in sgs.iter().enumerate() {
-        by_inst[s.inst].push(i);
-    }
-    let mut dsu = Dsu::new(sgs.len());
-    for list in &by_inst {
-        let mut by_name: HashMap<(bool, &str), usize> = HashMap::new();
-        for &i in list {
-            if !sgs[i].strong {
-                continue;
-            }
-            for d in &sgs[i].drivers {
-                if d.prio < Priority::HierLabel {
-                    continue;
-                }
-                match by_name.get(&(sgs[i].is_bus, d.name.as_str())) {
-                    Some(&j) => dsu.union(i, j),
-                    None => {
-                        by_name.insert((sgs[i].is_bus, d.name.as_str()), i);
-                    }
-                }
-            }
+    // 3-4. Names across sheets, as KiCad gives them
+    let naming = super::names::name(files, insts, inp.aliases, &sgs);
+    for (i, into) in naming.joined_into.iter().enumerate() {
+        if let Some(r) = *into {
+            sgs[i].absorbed_into = Some(r);
+            let nc = sgs[i].has_nc;
+            sgs[r].has_nc |= nc;
         }
     }
-    // Merge absorbed subgraphs into their root
-    for i in 0..sgs.len() {
-        let r = dsu.find(i);
-        if r != i {
-            let (items, drivers, nc) = {
-                let s = &mut sgs[i];
-                s.absorbed_into = Some(r);
-                (
-                    std::mem::take(&mut s.items),
-                    std::mem::take(&mut s.drivers),
-                    s.has_nc,
-                )
-            };
-            let root = &mut sgs[r];
-            root.items.extend(items);
-            root.drivers.extend(drivers);
-            root.has_nc |= nc;
-        }
-    }
-    for s in sgs.iter_mut().filter(|s| s.absorbed_into.is_none()) {
-        resolve(s);
-    }
+    let name = naming.name;
     let root_of = |i: usize, sgs: &[Subgraph]| sgs[i].absorbed_into.unwrap_or(i);
-
-    // 4. Hierarchy: sheet pins to the hierarchical labels of the child instance
-    let mut child_of: HashMap<(usize, usize), usize> = HashMap::new();
-    for (ii, inst) in insts.iter().enumerate() {
-        if let (Some(p), Some(s)) = (inst.parent, inst.sheet_in_parent) {
-            child_of.insert((p, s), ii);
-        }
-    }
-    // Hierarchical labels per instance and name
-    let mut hier: HashMap<(usize, String), Vec<usize>> = HashMap::new();
-    for (i, s) in sgs.iter().enumerate() {
-        if s.absorbed_into.is_some() {
-            continue;
-        }
-        for it in &s.items {
-            if let Item::Label(l) = it {
-                let file = &files[insts[s.inst].file];
-                let lab = &file.labels[*l];
-                if lab.kind == SchLabelKind::Hierarchical {
-                    hier.entry((s.inst, lab.text.clone())).or_default().push(i);
-                }
-            }
-        }
-    }
-    let mut hdsu = Dsu::new(sgs.len());
-    for (i, s) in sgs.iter().enumerate() {
-        if s.absorbed_into.is_some() {
-            continue;
-        }
-        for it in &s.items {
-            if let Item::SheetPin(sh, p) = it {
-                let file = &files[insts[s.inst].file];
-                let pin = &file.sheets[*sh].pins[*p];
-                let Some(&child) = child_of.get(&(s.inst, *sh)) else {
-                    continue;
-                };
-                if let Some(list) = hier.get(&(child, pin.name.clone())) {
-                    for &c in list {
-                        if sgs[c].is_bus == s.is_bus {
-                            hdsu.union(i, c);
-                        }
-                    }
-                }
-            }
-        }
-    }
-    let mut groups: BTreeMap<usize, Vec<usize>> = BTreeMap::new();
-    for (i, s) in sgs.iter().enumerate() {
-        if s.absorbed_into.is_none() {
-            groups.entry(hdsu.find(i)).or_default().push(i);
-        }
-    }
-    // The name each live subgraph ends with, and what named it
-    let mut name: Vec<Option<(String, NameKind)>> = vec![None; sgs.len()];
-    let mut best_of: HashMap<usize, usize> = HashMap::new();
-    for members in groups.values() {
-        let best = members
-            .iter()
-            .copied()
-            .filter(|&m| sgs[m].driver.is_some())
-            .max_by(|&a, &b| rank(&sgs[a], insts).cmp(&rank(&sgs[b], insts)));
-        let Some(best) = best else { continue };
-        let d = &sgs[best].drivers[sgs[best].driver.unwrap_or(0)];
-        let kind = match d.item {
-            Item::Pin(..) if d.prio >= Priority::LocalPowerPin => NameKind::Power,
-            Item::Pin(..) => NameKind::Pin,
-            _ => NameKind::Label,
-        };
-        for &m in members {
-            name[m] = Some((d.full.clone(), kind));
-            best_of.insert(m, best);
-        }
-    }
-
-    // Bus members follow their bus through the hierarchy
-    for members in groups.values() {
-        let Some(&best) = members.first().and_then(|m| best_of.get(m)) else {
-            continue;
-        };
-        if !sgs[best].is_bus || members.len() < 2 {
-            continue;
-        }
-        let bd = &sgs[best].drivers[sgs[best].driver.unwrap_or(0)];
-        let Some(best_bus) = &bd.bus else { continue };
-        let prefix = &bd.full[..bd.full.len() - bd.name.len()];
-        let best_members: HashMap<String, String> = best_bus
-            .member_keys()
-            .into_iter()
-            .zip(best_bus.member_names())
-            .collect();
-        for &m in members {
-            // Every bus name in this subgraph: its members, by key
-            for d in &sgs[m].drivers {
-                let Some(b) = &d.bus else { continue };
-                for (key, local) in b.member_keys().into_iter().zip(b.member_names()) {
-                    let Some(target) = best_members.get(&key) else {
-                        continue;
-                    };
-                    let target = format!("{prefix}{target}");
-                    // Net subgraphs of this instance driven by the member's name
-                    for &n in &by_inst[sgs[m].inst] {
-                        let n = root_of(n, &sgs);
-                        let s = &sgs[n];
-                        if s.is_bus || !s.strong {
-                            continue;
-                        }
-                        let Some(di) = s.driver else { continue };
-                        if s.drivers[di].prio >= Priority::GlobalPowerPin {
-                            continue;
-                        }
-                        if s.drivers
-                            .iter()
-                            .any(|d| d.prio >= Priority::HierLabel && d.name == local)
-                        {
-                            // Rename the member net's whole hierarchical group
-                            let g = hdsu.find(n);
-                            for &x in &groups[&g] {
-                                name[x] = Some((target.clone(), NameKind::Label));
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
-
-    join_passing_members(&sgs, insts, &groups, &mut hdsu, &mut name);
-
-    // A weakly driven subgraph whose only driver is one pin is "unconnected-(...)"
-    for (i, s) in sgs.iter().enumerate() {
-        if s.absorbed_into.is_some() || s.strong || s.drivers.len() != 1 {
-            continue;
-        }
-        if let Some(n) = &s.drivers[0].nc_name {
-            name[i] = Some((n.clone(), NameKind::Pin));
-        }
-    }
 
     // 5. Nets by final name
     let mut out = Connectivity::default();
@@ -477,142 +301,39 @@ pub fn build(inp: &Input) -> Connectivity {
     out
 }
 
-/// Joins the nets of bus members that pass through a sheet from one bus to another by their name alone, with no
-/// wire of that name on the sheet: the members of all buses of an instance share its names, and a bus shares its
-/// members with the buses its sheet pins and hierarchical labels lead to.
-fn join_passing_members(
-    sgs: &[Subgraph],
-    insts: &[Inst],
-    groups: &BTreeMap<usize, Vec<usize>>,
-    hdsu: &mut Dsu,
-    name: &mut [Option<(String, NameKind)>],
-) {
-    // One node per bus member name of an instance
-    let mut nodes: HashMap<(usize, String), usize> = HashMap::new();
-    let mut links: Vec<(usize, usize)> = Vec::new();
-    for members in groups.values() {
-        let mut by_key: HashMap<String, usize> = HashMap::new();
-        for &m in members.iter().filter(|&&m| sgs[m].is_bus) {
-            for b in sgs[m].drivers.iter().filter_map(|d| d.bus.as_ref()) {
-                for (key, local) in b.member_keys().into_iter().zip(b.member_names()) {
-                    let next = nodes.len();
-                    let node = *nodes.entry((sgs[m].inst, local)).or_insert(next);
-                    links.push((*by_key.entry(key).or_insert(node), node));
-                }
-            }
-        }
-    }
-    let mut dsu = Dsu::new(nodes.len());
-    for (a, b) in links {
-        dsu.union(a, b);
-    }
-    // The hierarchical groups of the nets named like a member, by the member's joined node
-    let mut nets: BTreeMap<usize, Vec<usize>> = BTreeMap::new();
-    for (i, s) in sgs.iter().enumerate() {
-        if s.absorbed_into.is_some() || s.is_bus || !s.strong {
-            continue;
-        }
-        // A net with a global name keeps it
-        if s.driver
-            .is_some_and(|d| s.drivers[d].prio >= Priority::GlobalPowerPin)
-        {
-            continue;
-        }
-        for d in s.drivers.iter().filter(|d| d.prio >= Priority::HierLabel) {
-            if let Some(&node) = nodes.get(&(s.inst, d.name.clone())) {
-                nets.entry(dsu.find(node)).or_default().push(hdsu.find(i));
-            }
-        }
-    }
-    // The name on the shallowest sheet wins, as in a bus that reaches every net
-    let mut shallowest: HashMap<usize, (usize, String)> = HashMap::new();
-    for ((inst, local), &node) in &nodes {
-        let full = (
-            insts[*inst].depth,
-            format!("{}{}", insts[*inst].path, label_netname(local)),
-        );
-        shallowest
-            .entry(dsu.find(node))
-            .and_modify(|best| *best = full.clone().min(best.clone()))
-            .or_insert(full);
-    }
-    for (node, found) in nets {
-        let names: HashSet<&String> = found
-            .iter()
-            .filter_map(|&g| name[g].as_ref().map(|(n, _)| n))
-            .collect();
-        if names.len() < 2 {
-            continue;
-        }
-        for g in found {
-            for &x in &groups[&g] {
-                name[x] = Some((shallowest[&node].1.clone(), NameKind::Label));
-            }
-        }
-    }
-}
-
-/// Ordering of the best driver in a hierarchical group: global names first, then strong, priority, the
-/// shallowest sheet, the smallest name
-fn rank(
-    s: &Subgraph,
-    insts: &[Inst],
-) -> (
-    bool,
-    bool,
-    Priority,
-    std::cmp::Reverse<usize>,
-    std::cmp::Reverse<String>,
-) {
-    let d = &s.drivers[s.driver.unwrap_or(0)];
-    (
-        d.prio >= Priority::GlobalPowerPin,
-        s.strong,
-        d.prio,
-        std::cmp::Reverse(insts[s.inst].depth),
-        std::cmp::Reverse(d.full.clone()),
-    )
-}
-
 /// Picks the subgraph's driver by priority and KiCad's tie rules; drops weak drivers of a strong subgraph
 fn resolve(s: &mut Subgraph) {
-    let Some(top) = s.drivers.iter().map(|d| d.prio).max() else {
-        s.driver = None;
-        s.strong = false;
-        return;
+    let (driver, top) = resolve_drivers(&mut s.drivers);
+    s.driver = driver;
+    s.strong = top >= Some(Priority::HierLabel);
+}
+
+/// `ResolveDrivers`: the chosen driver among `drivers` and the highest priority; a strong subgraph keeps only its
+/// strong drivers
+pub(super) fn resolve_drivers(drivers: &mut Vec<Driver>) -> (Option<usize>, Option<Priority>) {
+    let Some(top) = drivers.iter().map(|d| d.prio).max() else {
+        return (None, None);
     };
-    s.strong = top >= Priority::HierLabel;
     if top == Priority::None {
-        s.driver = None;
-        return;
+        return (None, Some(top));
     }
     let mut best: Option<usize> = None;
-    for (i, d) in s.drivers.iter().enumerate() {
+    for (i, d) in drivers.iter().enumerate() {
         if d.prio != top {
             continue;
         }
         best = Some(match best {
             None => i,
-            Some(b) if better(d, &s.drivers[b]) => i,
+            Some(b) if better(d, &drivers[b]) => i,
             Some(b) => b,
         });
     }
-    s.driver = best;
-    // A sheet pin that drives its subgraph is promoted to strong (no conflict check needed for joining)
-    if top == Priority::SheetPin {
-        s.strong = true;
-    }
     if top >= Priority::HierLabel {
-        let keep: Vec<Driver> = s
-            .drivers
-            .iter()
-            .filter(|d| d.prio >= Priority::HierLabel)
-            .cloned()
-            .collect();
-        let chosen = best.map(|b| s.drivers[b].item);
-        s.drivers = keep;
-        s.driver = chosen.and_then(|c| s.drivers.iter().position(|d| d.item == c));
+        let chosen = best.map(|b| drivers[b].item);
+        drivers.retain(|d| d.prio >= Priority::HierLabel);
+        best = chosen.and_then(|c| drivers.iter().position(|d| d.item == c));
     }
+    (best, Some(top))
 }
 
 /// KiCad's candidate order among drivers of equal priority
@@ -795,17 +516,11 @@ fn subgraph(inp: &Input, ii: usize, items: Vec<Item>) -> Subgraph {
                     SchLabelKind::Directive => continue,
                 };
                 let name = label_netname(&lab.text);
-                let full = if lab.kind == SchLabelKind::Global {
-                    name.clone()
-                } else {
-                    format!("{}{name}", inst.path)
-                };
                 Driver {
                     item: *it,
                     prio,
                     bus: Bus::parse(&unescape(&lab.text)).map(|b| b.with_aliases(inp.aliases)),
                     name,
-                    full,
                     global_power_parent: false,
                     local_power_parent: false,
                     output_sheet_pin: false,
@@ -819,7 +534,6 @@ fn subgraph(inp: &Input, ii: usize, items: Vec<Item>) -> Subgraph {
                     item: *it,
                     prio: Priority::SheetPin,
                     bus: Bus::parse(&unescape(&pin.name)).map(|b| b.with_aliases(inp.aliases)),
-                    full: format!("{}{name}", inst.path),
                     name,
                     global_power_parent: false,
                     local_power_parent: false,
@@ -827,7 +541,7 @@ fn subgraph(inp: &Input, ii: usize, items: Vec<Item>) -> Subgraph {
                     nc_name: None,
                 }
             }
-            Item::Pin(s, p) => pin_driver(f, inst, &syms[ii][s], s, p, has_nc),
+            Item::Pin(s, p) => pin_driver(f, &syms[ii][s], s, p, has_nc),
             _ => continue,
         };
         drivers.push(d);
@@ -848,7 +562,7 @@ fn subgraph(inp: &Input, ii: usize, items: Vec<Item>) -> Subgraph {
 }
 
 /// A symbol pin as a driver: power pins name their net, other pins get KiCad's default net name
-fn pin_driver(f: &SchFile, inst: &Inst, res: &SymRes, s: usize, p: usize, has_nc: bool) -> Driver {
+fn pin_driver(f: &SchFile, res: &SymRes, s: usize, p: usize, has_nc: bool) -> Driver {
     let sym = &f.symbols[s];
     let lib = f.lib_symbols.get(sym.lib_key());
     let pin = lib.map(|l| &l.pins[p]);
@@ -860,20 +574,16 @@ fn pin_driver(f: &SchFile, inst: &Inst, res: &SymRes, s: usize, p: usize, has_nc
     let local_power = is_power_in && power == Some(PowerScope::Local);
     let value = sym.property("Value").unwrap_or("");
     let mut nc_name = None;
-    let (prio, name, full) = if global_power || local_power {
+    let (prio, name) = if global_power || local_power {
         let name = if power.is_some() {
             label_netname(value)
         } else {
             label_netname(pin.map_or("", |p| p.name.as_str()))
         };
         if local_power {
-            (
-                Priority::LocalPowerPin,
-                name.clone(),
-                format!("{}{name}", inst.path),
-            )
+            (Priority::LocalPowerPin, name)
         } else {
-            (Priority::GlobalPowerPin, name.clone(), name)
+            (Priority::GlobalPowerPin, name)
         }
     } else {
         let excluded = res.reference.starts_with('#') || res.on_board == Some(false);
@@ -884,14 +594,13 @@ fn pin_driver(f: &SchFile, inst: &Inst, res: &SymRes, s: usize, p: usize, has_nc
         };
         let name = default_pin_name(f, res, s, p, has_nc);
         nc_name = Some(default_pin_name(f, res, s, p, true));
-        (prio, name.clone(), name)
+        (prio, name)
     };
     Driver {
         item: Item::Pin(s, p),
         prio,
         bus: None,
         name,
-        full,
         global_power_parent: power == Some(PowerScope::Global),
         local_power_parent: power == Some(PowerScope::Local),
         output_sheet_pin: false,
@@ -925,7 +634,9 @@ fn default_pin_name(f: &SchFile, res: &SymRes, s: usize, p: usize, force_nc: boo
     } else {
         "Net-("
     });
+    // KiCad compares the shown names, an alternate chosen included, but names the net by the library pin
     let shown = shown_name(f, s, p);
+    let lib_name = &pin.name;
     let number = &pin.number;
     let has_multiple = unit_pins(f, s, res.unit).iter().any(|&(q, _)| {
         let other = &lib.pins[q];
@@ -941,13 +652,13 @@ fn default_pin_name(f: &SchFile, res: &SymRes, s: usize, p: usize, force_nc: boo
             .take(8)
             .collect::<String>();
         name += &format!("{}-{hash}-Pad{number})", res.reference);
-    } else if !shown.is_empty() && shown != *number {
+    } else if !lib_name.is_empty() && lib_name != number {
         name += &res.reference;
         if lib.units > 1 {
             name += &unit_suffix(lib, res.unit);
         }
         name += "-";
-        name += &label_netname(&shown);
+        name += &label_netname(lib_name);
         if unconnected || has_multiple {
             name += &format!("-Pad{}", label_netname(number));
         }

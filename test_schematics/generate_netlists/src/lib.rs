@@ -234,7 +234,7 @@ pub fn get_netlist_path(name: &str) -> PathBuf {
         .unwrap()
         .filter_map(|e| {
             let Ok(e) = e else { return None };
-            if e.file_name().to_str().unwrap().starts_with(name) {
+            if is_cache_of(e.file_name().to_str().unwrap(), name) {
                 Some(e.path())
             } else {
                 None
@@ -252,10 +252,20 @@ pub fn get_netlist_path(name: &str) -> PathBuf {
     }
 }
 
+/// Whether `file` is a cache entry of case `name`: `{name}_{sha256 hex}`, with an extension or none.
+/// A plain prefix test would also take the entries of a case whose name extends `name`.
+fn is_cache_of(file: &str, name: &str) -> bool {
+    let Some(rest) = file.strip_prefix(name).and_then(|r| r.strip_prefix('_')) else {
+        return false;
+    };
+    let hash = rest.split('.').next().unwrap_or("");
+    hash.len() == 64 && hash.chars().all(|c| c.is_ascii_hexdigit())
+}
+
 fn remove_outdated(folder: &Path, file_name: &str) {
     for entry in fs::read_dir(folder).unwrap() {
         let Ok(entry) = entry else { continue };
-        if entry.file_name().to_str().unwrap().starts_with(file_name) {
+        if is_cache_of(entry.file_name().to_str().unwrap(), file_name) {
             // println!("Removing outdated netlist for: {:?}", entry.path());
             fs::remove_file(entry.path()).unwrap();
         }
@@ -316,4 +326,20 @@ fn get_parent_folder(folder_name: &str) -> io::Result<PathBuf> {
     path.push(folder_name);
     fs::create_dir_all(&path)?; // generated_netlists is gitignored, missing on a fresh clone
     fs::canonicalize(path)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::is_cache_of;
+
+    #[test]
+    fn cache_entries_match_their_own_case_only() {
+        let hash = "c81a96799e85e1396ef0873ddc52c26450f363b394d43acd47f4426a4f65d558";
+        assert!(is_cache_of(&format!("io-16_adc_{hash}.net"), "io-16_adc"));
+        assert!(is_cache_of(&format!("io-16_adc_{hash}"), "io-16_adc"));
+        assert!(!is_cache_of(
+            &format!("io-16_adc_other_{hash}.net"),
+            "io-16_adc"
+        ));
+    }
 }
