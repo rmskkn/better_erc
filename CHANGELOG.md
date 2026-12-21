@@ -16,6 +16,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - A sheet name containing `/` no longer breaks the dump round-trip of hierarchical net paths.
 - erc_kicad now uses a symbol's library unit name, not just the unit letter, in default net and pad names.
 - IMP-13: nets reaching other sheets through buses are now named as KiCad 10 names them.
+- IMP-13: a pin's default net name uses its library name, not the alternate chosen, as KiCad does.
 
 ## [0.9.1] - 2026-12-21
 

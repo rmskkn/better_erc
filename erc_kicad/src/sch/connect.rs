@@ -634,7 +634,9 @@ fn default_pin_name(f: &SchFile, res: &SymRes, s: usize, p: usize, force_nc: boo
     } else {
         "Net-("
     });
+    // KiCad compares the shown names, an alternate chosen included, but names the net by the library pin
     let shown = shown_name(f, s, p);
+    let lib_name = &pin.name;
     let number = &pin.number;
     let has_multiple = unit_pins(f, s, res.unit).iter().any(|&(q, _)| {
         let other = &lib.pins[q];
@@ -650,13 +652,13 @@ fn default_pin_name(f: &SchFile, res: &SymRes, s: usize, p: usize, force_nc: boo
             .take(8)
             .collect::<String>();
         name += &format!("{}-{hash}-Pad{number})", res.reference);
-    } else if !shown.is_empty() && shown != *number {
+    } else if !lib_name.is_empty() && lib_name != number {
         name += &res.reference;
         if lib.units > 1 {
             name += &unit_suffix(lib, res.unit);
         }
         name += "-";
-        name += &label_netname(&shown);
+        name += &label_netname(lib_name);
         if unconnected || has_multiple {
             name += &format!("-Pad{}", label_netname(number));
         }
