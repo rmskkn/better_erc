@@ -250,6 +250,7 @@ fn by_library(lib: &str, name: &str) -> Option<PartClass> {
         _ if prefixed("FPGA_") => PartClass::Fpga,
         _ => match base {
             "R" => PartClass::Resistor,
+            "Thermistor" => PartClass::Thermistor { kind: None },
             "C" => PartClass::Capacitor {
                 polarized: starts("C_Polarized"),
             },
@@ -410,6 +411,9 @@ fn by_description(t: &Text) -> Option<PartClass> {
             P::Solenoid
         } else if t.has("transformer") {
             P::Transformer
+        } else if t.has("thermistor") {
+            // Before the fuse branch: a PTC thermistor's keywords say "PTC" too, and it is a sensor, not a fuse
+            P::Thermistor { kind: None }
         } else if t.any(&["polyfuse", "ptc", "resettable fuse", "fuse"]) {
             P::Fuse { kind: None }
         } else if t.any(&["battery cell", "battery holder", "coin cell", "battery"]) {
@@ -524,6 +528,15 @@ fn connector_kind(t: &Text) -> Option<ConnectorKind> {
 fn refine(class: PartClass, t: &Text) -> PartClass {
     use PartClass as P;
     match class {
+        P::Thermistor { kind: None } => P::Thermistor {
+            kind: if t.has("ntc") || t.word_starting("thermistor_ntc") {
+                Some(ThermistorKind::Ntc)
+            } else if t.has("ptc") || t.word_starting("thermistor_ptc") {
+                Some(ThermistorKind::Ptc)
+            } else {
+                None
+            },
+        },
         P::Capacitor { polarized: false } => P::Capacitor {
             polarized: polarized(t),
         },
@@ -732,6 +745,7 @@ fn by_prefix(designator: &str) -> PartClass {
         .to_ascii_uppercase();
     match prefix.as_str() {
         "R" | "RN" => P::Resistor,
+        "TH" => P::Thermistor { kind: None },
         "C" => P::Capacitor { polarized: false },
         "L" => P::Inductor,
         "FB" => P::FerriteBead,
@@ -788,6 +802,34 @@ mod tests {
     fn library_then_description_then_prefix() {
         assert_eq!(lib("Device:R_Small", ""), Some(P::Resistor));
         assert_eq!(lib("Fixture:R", ""), Some(P::Resistor));
+        assert_eq!(
+            lib("Device:Thermistor", "Temperature dependent resistor"),
+            Some(P::Thermistor { kind: None })
+        );
+        assert_eq!(
+            lib(
+                "Device:Thermistor_NTC",
+                "Temperature dependent resistor, negative temperature coefficient"
+            ),
+            Some(P::Thermistor {
+                kind: Some(ThermistorKind::Ntc)
+            })
+        );
+        assert_eq!(
+            lib(
+                "Device:Thermistor_PTC",
+                "Temperature dependent resistor, positive temperature coefficient"
+            ),
+            Some(P::Thermistor {
+                kind: Some(ThermistorKind::Ptc)
+            })
+        );
+        assert_eq!(
+            desc("NTC thermistor, 10k at 25C"),
+            Some(P::Thermistor {
+                kind: Some(ThermistorKind::Ntc)
+            })
+        );
         assert_eq!(lib("Device:C", ""), Some(P::Capacitor { polarized: false }));
         assert_eq!(
             lib("Device:C_Polarized", ""),
@@ -1016,6 +1058,7 @@ mod tests {
             }
         );
         assert_eq!(by_prefix("BT1"), P::Battery);
+        assert_eq!(by_prefix("TH1"), P::Thermistor { kind: None });
         assert_eq!(by_prefix("#PWR01"), P::Unknown);
     }
 }

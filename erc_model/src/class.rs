@@ -13,6 +13,11 @@ use serde::{Deserialize, Serialize};
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord, Serialize, Deserialize)]
 pub enum PartClass {
     Resistor,
+    /// An NTC or PTC thermistor: a temperature sensor, not a plain resistor, so a divider it sits in is made on
+    /// purpose
+    Thermistor {
+        kind: Option<ThermistorKind>,
+    },
     /// A capacitor; `polarized` for electrolytic, tantalum and polymer parts
     Capacitor {
         polarized: bool,
@@ -92,6 +97,13 @@ pub enum PartClass {
     /// An integrated circuit with no more specific class
     Ic,
     Unknown,
+}
+
+/// What kind of thermistor
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord, Serialize, Deserialize)]
+pub enum ThermistorKind {
+    Ntc,
+    Ptc,
 }
 
 /// What kind of diode
@@ -218,6 +230,7 @@ impl PartClass {
     pub fn name(self) -> &'static str {
         match self {
             PartClass::Resistor => "resistor",
+            PartClass::Thermistor { .. } => "thermistor",
             PartClass::Capacitor { .. } => "capacitor",
             PartClass::Inductor => "inductor",
             PartClass::FerriteBead => "ferrite bead",
@@ -266,6 +279,10 @@ impl PartClass {
     /// regulator`)
     pub fn describe(self) -> String {
         let kind = match self {
+            PartClass::Thermistor { kind: Some(k) } => Some(match k {
+                ThermistorKind::Ntc => "NTC",
+                ThermistorKind::Ptc => "PTC",
+            }),
             PartClass::Capacitor { polarized: true } => Some("polarized"),
             PartClass::Diode { kind: Some(k) } => match k {
                 DiodeKind::Rectifier => Some("rectifier"),
@@ -368,6 +385,8 @@ impl PartClass {
     pub fn value_unit(self) -> Option<Unit> {
         Some(match self {
             PartClass::Resistor => Unit::Ohm,
+            // A thermistor's Value field states its nominal resistance at 25 °C (`10k`)
+            PartClass::Thermistor { .. } => Unit::Ohm,
             PartClass::Capacitor { .. } => Unit::Farad,
             PartClass::Inductor => Unit::Henry,
             PartClass::Crystal | PartClass::Oscillator => Unit::Hertz,
@@ -383,6 +402,11 @@ impl PartClass {
 
     pub fn is_resistor(self) -> bool {
         self == PartClass::Resistor
+    }
+
+    /// An NTC or PTC thermistor, kind known or not
+    pub fn is_thermistor(self) -> bool {
+        matches!(self, PartClass::Thermistor { .. })
     }
 
     pub fn is_capacitor(self) -> bool {
