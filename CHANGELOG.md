@@ -11,6 +11,11 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Fixed
+
+- A sheet name containing `/` no longer breaks the dump round-trip of hierarchical net paths.
+- erc_kicad now uses a symbol's library unit name, not just the unit letter, in default net and pad names.
+
 ## [0.9.1] - 2026-12-21
 
 ### Fixed

@@ -444,3 +444,51 @@ fn read_errors_name_the_line() {
     assert!(dump::read("part R1\n").is_err());
     assert!(dump::read("board x\nfrobnicate\n").is_err());
 }
+
+/// A sheet named with a `/` (KiCad allows it, e.g. "Pi I/O") must round-trip: the path it is written at escapes
+/// the `/` so it is never mistaken for the separator between sheets
+#[test]
+fn sheet_name_with_slash_round_trips() {
+    let mut b = Board {
+        name: "sample".into(),
+        source: SourceInfo {
+            tool: "kicad".into(),
+            version: Some("10.0".into()),
+            files: vec!["root.kicad_sch".into()],
+            connectivity: None,
+        },
+        ..Board::default()
+    };
+    b.sheets.push(Sheet {
+        name: String::new(),
+        file: "root.kicad_sch".into(),
+        parent: None,
+        uuid_path: "/aaaa".into(),
+        page: Some("1".into()),
+        rev: None,
+    });
+    b.sheets.push(Sheet {
+        name: "Raspberry Pi".into(),
+        file: "pi.kicad_sch".into(),
+        parent: Some(SheetId(0)),
+        uuid_path: "/aaaa/bbbb".into(),
+        page: Some("2".into()),
+        rev: None,
+    });
+    b.sheets.push(Sheet {
+        name: "Pi I/O".into(),
+        file: "pi_io.kicad_sch".into(),
+        parent: Some(SheetId(1)),
+        uuid_path: "/aaaa/bbbb/cccc".into(),
+        page: Some("3".into()),
+        rev: None,
+    });
+    b.finish();
+    assert_eq!(b.sheet_path(SheetId(2)), "/Raspberry Pi/Pi I{slash}O/");
+
+    let d = Design::single(b);
+    let text = dump::write(&d);
+    let back = dump::read(&text).unwrap_or_else(|e| panic!("the dump does not read back: {e}"));
+    assert_eq!(dump::write(&back), text);
+    assert!(back == d, "read gives back the dumped design");
+}
