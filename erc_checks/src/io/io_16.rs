@@ -33,9 +33,10 @@ impl Check for Io16 {
     /// A signal net with a fitted resistor to a rail and another to a ground, unless the net or one series part
     /// away reaches an analog input by name or by the alternate chosen on the placed symbol (`FB`, `ADC`, `VREF`,
     /// `PA5/ADC1_IN5`, amplifier inputs), a pin of an op-amp, comparator, regulator or load switch (feedback, enable
-    /// and UVLO thresholds are dividers on purpose), a [`sense_divider`], or a divider whose pull-ups all come from
-    /// rails above the supplies of its readers ([`above_readers`]); with the divided voltage where values and the
-    /// rail's voltage are known
+    /// and UVLO thresholds are dividers on purpose), a [`sense_divider`], a divider whose pull-ups all come from
+    /// rails above the supplies of its readers ([`above_readers`]), or a pull-up or pull-down that is a thermistor
+    /// ([`thermistor_divider`]): a temperature sensor divider, made on purpose; with the divided voltage where
+    /// values and the rail's voltage are known
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let power = cx.power();
@@ -68,7 +69,11 @@ impl Check for Io16 {
                                 | PartClass::LoadSwitch
                         ))
             });
-            if analog || sense_divider(cx, net, &p.up) || above_readers(cx, &reach, &p) {
+            if analog
+                || sense_divider(cx, net, &p.up)
+                || above_readers(cx, &reach, &p)
+                || thermistor_divider(cx, &p)
+            {
                 continue;
             }
             let mut f = cx.finding(&META).net(net).parts(p.parts());
@@ -192,6 +197,14 @@ fn above_readers(cx: &Ctx, reach: &[NetId], p: &Pulls) -> bool {
             .all(|u| power.volts(u.to).is_some_and(|v| v > io + 1e-6))
 }
 
+/// Whether a pull-up or pull-down of the divider is a thermistor (NTC or PTC): the divider measures temperature on
+/// purpose, not an accidental strap
+fn thermistor_divider(cx: &Ctx, p: &Pulls) -> bool {
+    p.up.iter()
+        .chain(&p.down)
+        .any(|pull| cx.classes().get(pull.part).is_thermistor())
+}
+
 inventory::submit!(Registered(&Io16));
 
 #[cfg(test)]
@@ -225,5 +238,11 @@ mod tests {
             ],
             "{found:?}"
         );
+    }
+
+    #[test]
+    fn thermistor_divider_is_a_sensor() {
+        let found = crate::testing::fingerprints(&super::Io16, "io-16_thermistor_divider");
+        assert_eq!(found, ["IO-16:net /PLAIN|part R2|part R3"], "{found:?}");
     }
 }

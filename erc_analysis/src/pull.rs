@@ -1,6 +1,7 @@
-//! Pull resistors: the fitted resistors from a net to a rail (pull-ups), to a ground (pull-downs) and to a net that a
-//! controller or a transistor switches high (switched pull-ups), on the net itself or behind one series part much
-//! smaller than the pull. What the IO and CLK checks ask of every input, button, gate and reset net.
+//! Pull resistors: the fitted resistors (thermistors counted the same way) from a net to a rail (pull-ups), to a
+//! ground (pull-downs) and to a net that a controller or a transistor switches high (switched pull-ups), on the net
+//! itself or behind one series part much smaller than the pull. What the IO and CLK checks ask of every input,
+//! button, gate and reset net.
 
 use crate::access::series_neighbours;
 use crate::class::PartClasses;
@@ -145,8 +146,9 @@ fn direct(
     let mut out = Pulls::default();
     for pin in net_pins(b, net) {
         let r = b.pin(pin).part;
+        let class = classes.get(r);
         if !view.fitted(r)
-            || !classes.get(r).is_resistor()
+            || !(class.is_resistor() || class.is_thermistor())
             || b.part(r).pins.len() != 2
             || values.get(r).value == Some(0.0)
         {
