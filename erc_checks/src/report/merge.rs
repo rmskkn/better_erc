@@ -18,6 +18,44 @@ pub(crate) enum Item<'a> {
     Rest(Rest),
 }
 
+impl Item<'_> {
+    pub fn check(&self) -> &str {
+        match self {
+            Item::Full(f) => &f.check,
+            Item::Rest(r) => &r.check,
+        }
+    }
+
+    /// How many findings the line stands for
+    fn count(&self) -> usize {
+        match self {
+            Item::Full(_) => 1,
+            Item::Rest(r) => r.count,
+        }
+    }
+}
+
+/// The lines of the style checks ([`crate::STYLE`]), which a report shows in a group of their own
+pub(crate) struct StyleGroup<'a> {
+    pub items: Vec<Item<'a>>,
+    /// The findings in the group, merged ones included
+    pub count: usize,
+}
+
+/// `items` without the style checks' lines, and those lines as a group; both keep their order
+pub(crate) fn split_style(items: Vec<Item<'_>>) -> (Vec<Item<'_>>, StyleGroup<'_>) {
+    let (style, rest): (Vec<_>, Vec<_>) =
+        items.into_iter().partition(|i| crate::is_style(i.check()));
+    let count = style.iter().map(Item::count).sum();
+    (
+        rest,
+        StyleGroup {
+            items: style,
+            count,
+        },
+    )
+}
+
 /// The findings of one check and severity past the first [`MERGE_SHOWN`]
 pub(crate) struct Rest {
     pub check: String,

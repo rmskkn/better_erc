@@ -190,7 +190,8 @@ impl Report {
         })
     }
 
-    /// Plain text: findings worst first and grouped by category (in catalogue order), candidates, the checks
+    /// Plain text: findings worst first and grouped by category (in catalogue order), the findings of the style
+    /// checks ([`crate::STYLE`]) as a group of their own, candidates, the checks
     /// that did not run with what would enable them, notes, the baseline delta, and a summary line
     pub fn to_text(&self) -> String {
         self.to_text_with(Render::default())
@@ -231,7 +232,8 @@ impl Report {
         }
         let cat = catalogue();
         let mut category = None;
-        for item in merge::items(&self.findings, render.merge) {
+        let (items, style) = merge::split_style(merge::items(&self.findings, render.merge));
+        for item in items {
             let f = match item {
                 merge::Item::Full(f) => f,
                 merge::Item::Rest(r) => {
@@ -256,6 +258,17 @@ impl Report {
                 .unwrap();
             }
             write_finding(&mut out, f, &st, render.related);
+        }
+        if style.count > 0 {
+            writeln!(
+                out,
+                "\n{}Drawing style ({}){}",
+                st.bold.render(),
+                style.count,
+                st.bold.render_reset()
+            )
+            .unwrap();
+            write_items(&mut out, style.items, &st, render);
         }
         if !self.candidates.is_empty() {
             writeln!(
@@ -432,7 +445,11 @@ impl Finding {
 
 /// A list of findings, merged as `render` says
 fn write_findings(out: &mut String, findings: &[Finding], st: &Styles, render: Render) {
-    for item in merge::items(findings, render.merge) {
+    write_items(out, merge::items(findings, render.merge), st, render);
+}
+
+fn write_items(out: &mut String, items: Vec<merge::Item>, st: &Styles, render: Render) {
+    for item in items {
         match item {
             merge::Item::Full(f) => write_finding(out, f, st, render.related),
             merge::Item::Rest(r) => write_rest(out, &r, st),

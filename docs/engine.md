@@ -121,7 +121,7 @@ A `candidate` is not a rule. It comes from a judgement check and is a list for a
 
 `to_json` writes the report with a versioned schema (`schema: 1`, `erc_checks::report::SCHEMA_VERSION`), and `from_json` reads it back. Optional fields such as `baseline` are absent when empty. The other renderings are for people and tools:
 
-- `to_text`, and `to_text_color` with ANSI colours: findings worst first, grouped by category, then candidates, fixed findings, checks that did not run with what would enable each, the notes and a summary line.
+- `to_text`, and `to_text_color` with ANSI colours: findings worst first, grouped by category, then the style checks' findings (`STYLE`) as `Drawing style`, candidates, fixed findings, checks that did not run with what would enable each, the notes and a summary line.
 - `to_text_with` and `to_markdown_with` take a `Render`. Its `merge` field, on by default, shows the first `MERGE_SHOWN` (three) findings of each check and severity in full and the rest as one `more of the same` line.
 - `to_markdown`: a headline with the counts, the baseline delta and a table of the findings, with the rest folded in `<details>`, for a pull request comment.
 - `to_sarif(uri_base, main)`: SARIF 2.1.0 for code scanning, described below.

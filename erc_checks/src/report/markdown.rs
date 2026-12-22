@@ -1,5 +1,5 @@
 //! The report as Markdown for a pull request comment: a headline with the counts, the baseline delta, a table of
-//! the findings worst first, and the fixed findings, candidates, not-run checks and notes folded away.
+//! the findings worst first, and the style checks' findings, fixed findings, candidates, not-run checks and notes folded away.
 
 use super::merge::{self, Item};
 use super::{Render, Report, plural};
@@ -59,7 +59,15 @@ impl Report {
         }
         if !self.findings.is_empty() {
             out.push('\n');
-            table(&mut out, &self.findings, render);
+            let (items, style) = merge::split_style(merge::items(&self.findings, render.merge));
+            if !items.is_empty() {
+                rows(&mut out, items, render);
+            }
+            if style.count > 0 {
+                details(&mut out, &format!("Drawing style ({})", style.count), |o| {
+                    rows(o, style.items, render);
+                });
+            }
         }
         if let Some(d) = &self.baseline
             && !d.fixed.is_empty()
@@ -112,9 +120,13 @@ impl Report {
 }
 
 fn table(out: &mut String, findings: &[Finding], render: Render) {
+    rows(out, merge::items(findings, render.merge), render);
+}
+
+fn rows(out: &mut String, items: Vec<Item>, render: Render) {
     writeln!(out, "| | Check | Finding | Subjects |").unwrap();
     writeln!(out, "|---|---|---|---|").unwrap();
-    for item in merge::items(findings, render.merge) {
+    for item in items {
         let f = match item {
             Item::Full(f) => f,
             Item::Rest(r) => {

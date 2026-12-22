@@ -54,6 +54,10 @@ A finding has these parts, top to bottom:
 - **Facts.** The values the verdict rests on and where each came from: the schematic file, or the check's default.
 - **Fix.** How to repair it.
 
+## Drawing style comes last
+
+Some checks judge only how the drawing looks, such as text that reads vertically or a sheet that is nearly empty. Their findings appear after all the others, under `Drawing style` with their number, so that they do not mix with findings that can point at a mistake in the circuit. In Markdown the group is folded. They are on by default and count in the last line and the exit code like any other finding.
+
 ## When a check fires many times
 
 One check often fires on many parts of a design, such as a missing field on every resistor. To keep such repeats from burying the rest, the report merges them. Of each check and severity, it shows the first three findings in full and folds the rest into one line. That line counts the folded findings and names their parts, or their pins or nets where a finding names no part:
