@@ -6,6 +6,7 @@
 
 use crate::model::LocalFootprint;
 use crate::model::layout::{Geom, Pad, Pt, Shape};
+use crate::model::paste::{PasteDefaults, paste_margin};
 use serde::{Deserialize, Serialize};
 use std::f64::consts::PI;
 
@@ -205,28 +206,36 @@ fn rect_points(w: f64, h: f64, radius: f64, chamfer: [f64; 4]) -> Vec<P> {
     out
 }
 
-/// A pad's copper outline in the pad's own frame (unrotated, about its drill), grown by `grow` mm on every side
-/// (shrunk when negative: a mask or paste margin), and whether it is convex
-fn pad_shape(pad: &Pad, grow: f64) -> (Vec<P>, bool) {
+/// The smallest half side a margin leaves of a pad, mm: an opening is never shrunk past nothing
+const HALF_SIDE_MIN: f64 = 1e-3;
+
+/// A pad's copper outline in the pad's own frame (unrotated, about its drill), grown by `grow` mm on each side in x
+/// and y (shrunk when negative: a mask or paste margin), and whether it is convex
+fn pad_shape(pad: &Pad, grow: [f64; 2]) -> (Vec<P>, bool) {
     let small0 = len(pad.size.x.min(pad.size.y));
-    // Never shrunk past nothing
-    let g = grow.max(-small0 / 2.0 + 1e-3);
-    let (w, h) = (len(pad.size.x) + 2.0 * g, len(pad.size.y) + 2.0 * g);
+    let grown = |side: i64, g: f64| {
+        let g = g.max(-len(side) / 2.0 + HALF_SIDE_MIN);
+        (len(side) + 2.0 * g, g)
+    };
+    let ((w, g), (h, gy)) = (grown(pad.size.x, grow[0]), grown(pad.size.y, grow[1]));
     let small = w.min(h);
     let d = &pad.details;
-    // Corners grow round by the margin and shrink sharp, as KiCad draws a margin
-    let rounded = |r: f64| (r + g).max(0.0);
+    // As KiCad plots a margin: one margin all round grows corners round and shrinks them sharp; margins that differ in
+    // x and y keep the corner's ratio to the smaller side
+    let even = (g - gy).abs() < 1e-9;
+    let corner_side = if even { small0 } else { small };
+    let rounded = |ratio: f64| {
+        let r = ratio * corner_side;
+        if even { (r + g).max(0.0) } else { r }
+    };
+    // A sharp corner grows round by the x margin
+    let square = g.clamp(0.0, small / 2.0);
     let mut points = match pad.shape.as_str() {
         "circle" => circle_points([0.0, 0.0], w / 2.0),
         "oval" => rect_points(w, h, small / 2.0, [0.0; 4]),
-        "roundrect" => rect_points(
-            w,
-            h,
-            rounded(d.roundrect_rratio.unwrap_or(0.25) * small0),
-            [0.0; 4],
-        ),
+        "roundrect" => rect_points(w, h, rounded(d.roundrect_rratio.unwrap_or(0.25)), [0.0; 4]),
         "chamfered_rect" => {
-            let k = d.chamfer_ratio.unwrap_or(0.0) * small0;
+            let k = d.chamfer_ratio.unwrap_or(0.0) * corner_side;
             let corner = |name: &str| {
                 if d.chamfer.iter().any(|c| c == name) {
                     k
@@ -240,12 +249,7 @@ fn pad_shape(pad: &Pad, grow: f64) -> (Vec<P>, bool) {
                 corner("bottom_right"),
                 corner("bottom_left"),
             ];
-            rect_points(
-                w,
-                h,
-                rounded(d.roundrect_rratio.unwrap_or(0.0) * small0),
-                chamfer,
-            )
+            rect_points(w, h, rounded(d.roundrect_rratio.unwrap_or(0.0)), chamfer)
         }
         "trapezoid" => {
             // KiCad: delta x narrows the right side's height, delta y the bottom side's width
@@ -262,9 +266,9 @@ fn pad_shape(pad: &Pad, grow: f64) -> (Vec<P>, bool) {
         }
         "custom" => match d.anchor.as_deref() {
             Some("circle") => circle_points([0.0, 0.0], w / 2.0),
-            _ => rect_points(w, h, rounded(0.0), [0.0; 4]),
+            _ => rect_points(w, h, square, [0.0; 4]),
         },
-        _ => rect_points(w, h, rounded(0.0), [0.0; 4]),
+        _ => rect_points(w, h, square, [0.0; 4]),
     };
     if let Some(o) = d.drill_offset {
         for p in &mut points {
@@ -283,7 +287,7 @@ pub fn pad_copper(pad: &Pad) -> Vec<Vec<P>> {
         let r = rotate(p, pad.rotation);
         [r[0] + at[0], r[1] + at[1]]
     };
-    let mut out = vec![pad_shape(pad, 0.0).0.into_iter().map(place).collect()];
+    let mut out = vec![pad_shape(pad, [0.0; 2]).0.into_iter().map(place).collect()];
     for prim in &pad.primitives {
         let (points, closed) = shape_points(&prim.geom);
         if closed && points.len() > 2 {
@@ -384,17 +388,16 @@ pub struct Margins {
 impl Margins {
     /// From a board's design settings; none set is all zero, as KiCad takes them
     pub fn of_setup(setup: &[(String, String)]) -> Margins {
-        let get = |k: &str| {
-            setup
-                .iter()
-                .find(|(n, _)| n == k)
-                .and_then(|(_, v)| v.parse::<f64>().ok())
-                .unwrap_or(0.0)
-        };
+        let mask = setup
+            .iter()
+            .find(|(n, _)| n == "pad_to_mask_clearance")
+            .and_then(|(_, v)| v.parse::<f64>().ok())
+            .unwrap_or(0.0);
+        let paste = PasteDefaults::of_setup(setup);
         Margins {
-            mask: get("pad_to_mask_clearance"),
-            paste: get("pad_to_paste_clearance"),
-            paste_ratio: get("pad_to_paste_clearance_ratio"),
+            mask,
+            paste: paste.margin,
+            paste_ratio: paste.ratio,
         }
     }
 }
@@ -443,22 +446,22 @@ pub fn items(f: &LocalFootprint, board: Margins) -> Vec<Item> {
         let mask = pad
             .solder_mask_margin
             .or(st.solder_mask_margin)
-            .map_or(board.mask, len);
-        let paste = pad
-            .solder_paste_margin
-            .or(st.solder_paste_margin)
-            .map_or(board.paste, len)
-            + pad
-                .solder_paste_ratio
-                .or(st.solder_paste_ratio)
-                .unwrap_or(board.paste_ratio)
-                * small;
+            .map_or(board.mask, len)
+            .max(-small / 2.0 + HALF_SIDE_MIN);
+        let paste = paste_margin(
+            pad,
+            st,
+            PasteDefaults {
+                margin: board.paste,
+                ratio: board.paste_ratio,
+            },
+        );
         let via = is_via(pad, &f.pads);
         for (layer, kind, grow) in [
-            ("F.Cu", Kind::Copper, 0.0),
-            ("B.Cu", Kind::BackCopper, 0.0),
-            ("F.Mask", Kind::Mask, mask),
-            ("B.Mask", Kind::BackMask, mask),
+            ("F.Cu", Kind::Copper, [0.0; 2]),
+            ("B.Cu", Kind::BackCopper, [0.0; 2]),
+            ("F.Mask", Kind::Mask, [mask; 2]),
+            ("B.Mask", Kind::BackMask, [mask; 2]),
             ("F.Paste", Kind::Paste, paste),
             ("B.Paste", Kind::BackPaste, paste),
         ] {
@@ -695,7 +698,7 @@ mod tests {
     }
 
     /// A pad and footprint without margins take the board's: its mask opening grows by `pad_to_mask_clearance`, its
-    /// paste aperture by `pad_to_paste_clearance_ratio` of the pad's smaller side; a pad's own margin wins
+    /// paste aperture by `pad_to_paste_clearance_ratio` of the pad's size; a pad's own margin wins
     #[test]
     fn board_margins_where_none_set() {
         let mut f = fixture("Asym_SOT.kicad_mod");
@@ -736,5 +739,46 @@ mod tests {
             .collect();
         assert_eq!(openings.len(), 2);
         assert!(openings.iter().all(|i| matches!(i, Item::Area { .. })));
+    }
+
+    /// The paste ratio counts along each side of the pad, and a paste-only pad is drawn as it is
+    #[test]
+    fn paste_openings_as_kicad_plots_them() {
+        let mut f = fixture("Asym_SOT.kicad_mod");
+        f.pads.truncate(1);
+        f.footprint.settings = Default::default();
+        let p = &mut f.pads[0];
+        p.rotation = 0.0;
+        p.at = Pt::default();
+        p.size = Pt::new(2_000_000, 1_000_000);
+        p.layers = vec!["F.Cu".into(), "F.Mask".into(), "F.Paste".into()];
+        p.solder_paste_margin = None;
+        p.solder_paste_ratio = None;
+        let board = Margins {
+            mask: 0.0,
+            paste: -0.05,
+            paste_ratio: -0.1,
+        };
+        let size = |f: &LocalFootprint| {
+            let paste: Vec<Item> = items(f, board)
+                .into_iter()
+                .filter(|i| i.kind() == Some(Kind::Paste))
+                .collect();
+            let (lo, hi) = extent(&paste).unwrap();
+            [hi[0] - lo[0], hi[1] - lo[1]]
+        };
+        let near = |got: P, want: P| {
+            assert!(
+                (got[0] - want[0]).abs() < 1e-9 && (got[1] - want[1]).abs() < 1e-9,
+                "{got:?}, not {want:?}"
+            );
+        };
+        for shape in ["rect", "roundrect", "oval"] {
+            f.pads[0].shape = shape.into();
+            // 2 - 2 * (0.05 + 0.2) by 1 - 2 * (0.05 + 0.1)
+            near(size(&f), [1.5, 0.7]);
+        }
+        f.pads[0].layers = vec!["F.Paste".into()];
+        near(size(&f), [2.0, 1.0]);
     }
 }
