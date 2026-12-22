@@ -20,7 +20,7 @@ Without a stated current the regulator is taken as fully loaded, and the finding
 
 **Why it matters.** In dropout the LDO is a resistor: the output follows the input down, ripple passes straight through (PSRR collapses) and the "3.3 V" rail is 3.1 V on a half-empty battery. It works on the bench supply and fails in the field.
 
-**Example.** 3.3 V from a Li-ion cell through a TLV70233: dropout 260 mV typical, 375 mV maximum at 300 mA, so the rail falls out of regulation below about 3.7 V, which is most of the cell's discharge curve. B200A's TLV70233 fed from 3.32 V has no headroom at all and sits at ~3.2 V.
+**Example.** 3.3 V from a Li-ion cell through a TLV70233: dropout 260 mV typical, 375 mV maximum at 300 mA, so the rail falls out of regulation below about 3.7 V, which is most of the cell's discharge curve. A TLV70233 fed from a 3.32 V rail has no headroom at all and sits at about 3.2 V.
 
 **How to check.** Take the lowest input from the source rail or the project file, the load current from `[nets."NAME"] current` of the output net, and the dropout from the datasheet at that current and temperature.
 

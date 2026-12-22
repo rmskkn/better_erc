@@ -16,7 +16,7 @@
 
 **Why it matters.** The capacitor filters noise and ESD on a high-impedance node and, with the pull-up, holds the part in reset until the supply is up. Espressif recommends R = 10 kΩ and C = 1 µF on CHIP_PU for the power-up timing (ESP32 checklist). On STM32G0 the internal reset holder pulls NRST low until the capacitor is discharged (AN5096 §6.1.2), so a capacitor there is expected.
 
-**Example.** B200A's RP2350 `RUN` has 10 kΩ and 100 nF (B200A hardware reference §3), and the pin also goes to the SWD header: without the capacitor, that header and whatever cable hangs on it feed noise straight into the reset.
+**Example.** An RP2350's `RUN` has 10 kΩ and 100 nF, and the pin also goes to the SWD header: without the capacitor, that header and whatever cable hangs on it feed noise straight into the reset.
 
 **How to check.** Reset-role pins (`IMP-1`) whose net has no capacitor to ground.
 

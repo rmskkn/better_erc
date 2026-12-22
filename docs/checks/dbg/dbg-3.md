@@ -22,8 +22,6 @@
 
 **Fix.** One LED on a free GPIO (`DBG-16`), 1-2 mA is enough with a modern high-efficiency LED.
 
-**References.** B153A schematic review §11 (LED_RED on PF0, LED_GREEN on PF1).
-
 <!-- berc:generated (written by `just book`) -->
 
 ## Test schematics

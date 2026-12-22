@@ -16,7 +16,7 @@
 
 **Why it matters.** Two failure modes: creepage and clearance inside the housing and on the board between the two pads (the rating of `CONN-12` assumes a voltage between any neighbours), and the far more common wrong-pin fault, where a shifted plug, a bent pin or a probe bridges the high voltage onto the logic pin, which survives at most a few volts above its rail.
 
-**Example.** B153A's J101: VBUS_SW on pin 10 (5 V, up to 20 V once the host negotiated PD) sits between USB D− on pin 9 (hub port 3) and the relay output RL1 on pin 11. A probe slipping from pin 10 to pin 9 puts up to 20 V on the hub's downstream D−.
+**Example.** On the header of a USB hub board, a switched VBUS on pin 10 (5 V, up to 20 V once the host negotiated PD) sits between USB D− on pin 9 (a downstream port of the hub) and a relay output on pin 11. A probe slipping from pin 10 to pin 9 puts up to 20 V on the hub's downstream D−.
 
 **How to check.** Take each pin pair next to each other in a row or straight across the rows. Report a rail at or above `high_voltage` next to a signal that reaches a pin of an MCU, FPGA, memory, logic part, translator, analog switch, op-amp or comparator, when the rail is at least `ratio` times that part's own supply. The pin counts as reached directly or through a series resistor of at most `max_series`. A rail counts with the top of the range the project file states as its `voltage`, else with its voltage, so a VBUS that USB PD can raise needs its range there. The check is quiet where a voltage or the numbering is not known (a two-row power connector numbers its pins its own way), and on connectors whose pinout is fixed by a standard or by their `Internals`. A motor or relay output that is no rail is not seen.
 

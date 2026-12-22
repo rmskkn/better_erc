@@ -16,13 +16,13 @@
 
 **Why it matters.** The first bring-up step is measuring every rail; on a dense board the only other places to touch are capacitor ends the size of a grain of sand. A ground test point next to the rail ones (or a loop for the scope clip) is just as important: it makes the measurement possible with one hand. Production test measures rails on every unit.
 
-**Example.** B153A and B200A both had a "1.8 V" LDO that was really a TLV70233 (3.3 V); both boards have a test point on `+1V8_LDO` (TP801, TP1605), so the wrong voltage is one probe touch away, not a search for a capacitor pad.
+**Example.** A board has a TLV70233 (3.3 V) fitted as its "1.8 V" LDO. With a test point on `+1V8` the wrong voltage is one probe touch away, not a search for a capacitor pad.
 
 **How to check.** For each rail and ground of the power structure, look for a test point on the net (or on a net joined to it by a 0 Ω); report those without. A regulator's bootstrap node (`5V0_BST`, a net on a `CBOOT` or `BST` pin) is no rail and needs no test point.
 
 **Fix.** A test point per rail and at least one ground pad (or a ground loop) per board area.
 
-**References.** B153A schematic review §2 (TP801-TP803); B200A schematic review §2 (TP1601-TP1605); PCBCart TP.
+**References.** PCBCart TP.
 
 <!-- berc:generated (written by `just book`) -->
 

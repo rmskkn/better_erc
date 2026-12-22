@@ -16,7 +16,7 @@
 
 **Why it matters.** Inputs see more than their nominal voltage: inductive spikes when a cable is unplugged under load, hot-plug ringing (`PIN-14`), a wrong adapter, ESD, automotive load dump. The regulator behind the connector is usually rated with little margin above the highest normal input, and its silicon fails on the first spike over its absolute maximum.
 
-**Example.** A 12 V vehicle input straight into a 40 V buck: an unsuppressed load dump (ISO 16750-2) rises far above 40 V for hundreds of milliseconds and destroys it. On B153A and B200A, VBUS has an SMF-series TVS at the receptacle; the cases where its values are wrong are `PIN-8` and `PIN-9`.
+**Example.** A 12 V vehicle input straight into a 40 V buck: an unsuppressed load dump (ISO 16750-2) rises far above 40 V for hundreds of milliseconds and destroys it. A TVS at the connector is the usual clamp; the cases where its values are wrong are `PIN-8` and `PIN-9`.
 
 **How to check.** A power input is a battery, a barrel jack or a USB port (a Type-A receptacle left out) that no supply on the board feeds, or any other connector whose rail leads to a converter and that nothing on the board feeds. A rail that another board regulates, a second connector further along the same input, and the AC inputs of a diode bridge do not count. Any TVS or zener from one of the nets the supply gets to and a ground is enough, also behind the fuse, ferrite or series diode. So is a load switch or eFuse on them. A diode whose kind the symbol does not say, and a two-terminal part of no known class (a varistor, a spark gap), count as a clamp too. Whether the clamp fits the input is `PIN-8` and `PIN-9`.
 

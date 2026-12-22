@@ -14,7 +14,7 @@
 
 **Why it matters.** KiCad embeds a copy of each symbol in the schematic. When a library symbol is corrected (a pin type, a pin number, the `PF2-NRST` name of `LIB-7`), older schematics keep the wrong copy until someone updates them. A broken footprint link means the board was laid out with whatever footprint happened to be loaded, and the next update may swap it; a footprint outside the filter is a strong hint that the package does not match (`LIB-6`).
 
-**Example.** The B153 rev B change list fixes the MCU symbol's pin name in the library; any other board that placed the old symbol keeps `PF2` until its symbols are updated from the library. ERC reports "Symbol doesn't match copy in library" only when the library is installed on the reviewer's PC.
+**Example.** An MCU symbol's pin name is corrected in the library from `PF2` to `PF2-NRST`; any board that placed the old symbol keeps `PF2` until its symbols are updated from the library. ERC reports "Symbol doesn't match copy in library" only when the library is installed on the reviewer's PC.
 
 **How to check.** Compare the embedded symbol in the `.kicad_sch` with the library version, resolve each footprint link against the footprint libraries, and match the footprint name against the symbol's filter patterns. KiCad's ERC has all three ("Symbol doesn't match copy in library", "Footprint link issue", "Assigned footprint doesn't match footprint filters"); better_erc runs them in batch and in CI where the GUI does not.
 

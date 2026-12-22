@@ -16,7 +16,7 @@
 
 **Why it matters.** When the firmware turns the SWD pins into GPIO, puts the part into a low-power mode with the debug clock off, or sets every pin analog, the probe can only regain control by holding NRST low while it connects ("connect under reset"). Without NRST on the header that needs a finger on a button or a power cycle at the right moment. SWO gives printf-style trace without a UART.
 
-**Example.** AN4989 notes that STM32Cube power examples switch every GPIO, SWD included, to analog to save current, which disconnects the debugger: only connect under reset with NRST recovers. B200A's 2×3 "Just Screw It SWD" header does carry `~RST` on pin 5.
+**Example.** AN4989 notes that STM32Cube power examples switch every GPIO, SWD included, to analog to save current, which disconnects the debugger: only connect under reset with NRST recovers. A 2×3 SWD header has room for that line too.
 
 **How to check.** Find the header carrying the SWD nets; check that the MCU's reset net reaches a pin of the same header (or a test point beside the SWD ones); for parts with SWO, the same.
 

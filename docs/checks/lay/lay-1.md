@@ -14,7 +14,7 @@
 
 **Why it matters.** Every other check reviews the schematic; the board is what gets built. A late fix made in the schematic and never pushed to the layout (or a net edited by hand in the layout) means the reviewed design is not the manufactured one. KiCad warns when the update is run, but nothing forces anyone to run it before the Gerbers are plotted, and Altium and OrCAD flows have the same gap when the PCB comes from another person.
 
-**Example.** A pull-up changed from 10 kΩ to 4.7 kΩ in the schematic after layout: the BOM (from the schematic) says 4.7 kΩ, the placement file and the assembly drawing (from the board) say 10 kΩ, and the assembler asks which one is right, or does not ask. The same for a net rename such as B153's `+5V` to `VBUS_SW` (rev B): the silk keeps the old name unless the board is updated.
+**Example.** A pull-up changed from 10 kΩ to 4.7 kΩ in the schematic after layout: the BOM (from the schematic) says 4.7 kΩ, the placement file and the assembly drawing (from the board) say 10 kΩ, and the assembler asks which one is right, or does not ask. The same for a net rename such as `+5V` to `VBUS`: the silk keeps the old name unless the board is updated.
 
 **How to check.** Read pads, nets, footprints and values from the board file (`TOOL-3`) and compare them with the netlist per reference designator (`TOOL-2`): missing and extra parts, pin-to-net differences, footprint and value differences. Report them grouped by part.
 

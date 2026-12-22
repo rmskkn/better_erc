@@ -16,13 +16,11 @@
 
 **Why it matters.** An unconnected output is a signal nobody can observe once the board is built: the last stage of a chain, a clock output, a status pin. A pad costs nothing at layout; adding one later means a wire on a fine-pitch pin. The table is optional because most unconnected pins really are unused; the point is that someone decided.
 
-**Example.** On B200A the serial output of the last 74HC595 in the 32-bit chain (`EX4_QH_CHK`) goes to TP1401 only: the MCU cannot read it, but the test plan shifts a walking one through the chain and reads it back on TP1401 after 32 clocks. Without the test point the chain could only be checked through its effects on the outputs.
+**Example.** The serial output of the last 74HC595 in a 32-bit chain goes to no other part, so the MCU cannot read it. With a test point on it, a production test shifts a walking one through the chain and reads it back there after 32 clocks. Without the test point the chain can only be checked through its effects on the outputs.
 
 **How to check.** Pins on a net of their own and no test point on that net; list them by part and pin type, outputs first. A pin with a no-connect flag is left out: the flag is the decision the check asks for. The pins `WIRE-8` reports make a finding of their own, which folds into that warning; the part's other unconnected pins (inputs `IO-1` reports, a pin alone on a named net) make a second one.
 
 **Fix.** A test point on outputs and spare pins worth observing; an explicit no-connect flag on the rest (`WIRE-8`).
-
-**References.** B200A test plan P3 (chain readback on TP1401); B200A schematic review §4 (shift-register chain).
 
 <!-- berc:generated (written by `just book`) -->
 

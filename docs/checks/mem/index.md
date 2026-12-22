@@ -13,7 +13,7 @@ References used throughout:
 - **ESP-IDF SD pull-ups** · Espressif, *SD Pull-up Requirements*, ESP-IDF Programming Guide v6.1. [docs.espressif.com](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/sd_pullup_requirements.html)
 - **W25Q128JV** · Winbond, *W25Q128JV 3V 128M-bit serial flash memory with Dual/Quad SPI*, Rev F (March 2018). /WP, /HOLD, /RESET and the Quad Enable bit. [winbond.com](https://www.winbond.com/resource-files/w25q128jv%20revf%2003272018%20plus.pdf)
 - **CAT24C256** · onsemi, *EEPROM Serial 256-Kb I2C*, Rev. 16 (February 2022). An EEPROM whose WP pin has an internal pull-down (fetched through a headless browser). [onsemi.com](https://www.onsemi.com/pdf/datasheet/cat24c256-d.pdf)
-- **MEM2061** · GCT, *MEM2061 Micro SD Memory Card Connector, 1.88mm Profile* (drawing). The micro-SD socket of B125A, with its card-detect switch circuit. [gct.co/files/drawings/mem2061.pdf](https://gct.co/files/drawings/mem2061.pdf)
+- **MEM2061** · GCT, *MEM2061 Micro SD Memory Card Connector, 1.88mm Profile* (drawing). A micro-SD socket with its card-detect switch circuit. [gct.co/files/drawings/mem2061.pdf](https://gct.co/files/drawings/mem2061.pdf)
 - **RP2350 HW design** · Raspberry Pi, *Hardware design with RP2350*, release 3 (2026). Chapter 3, the QSPI flash. [datasheets.raspberrypi.com](https://datasheets.raspberrypi.com/rp2350/hardware-design-with-rp2350.pdf)
 - **U-Boot mmc** · *mmc command*, U-Boot documentation: `mmc rst-function` and the write-once `RST_n_FUNCTION` field. [docs.u-boot.org](https://docs.u-boot.org/en/latest/usage/cmd/mmc.html)
 - **Wikipedia, SD card** · overview with the bus speed modes, UHS-I at 1.8 V and the pinout. [en.wikipedia.org/wiki/SD_card](https://en.wikipedia.org/wiki/SD_card)

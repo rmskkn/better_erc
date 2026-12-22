@@ -4355,7 +4355,7 @@ fn layer_colour(c: &LayerColors, k: Kind) -> Rgb {
     }
 }
 
-/// The source by file name: `Mixed_Pads.kicad_mod`, `U3 on b153a.kicad_pcb`, `Lib:Name (library)`
+/// The source by file name: `Mixed_Pads.kicad_mod`, `U3 on sensor.kicad_pcb`, `Lib:Name (library)`
 fn short_source(s: &FootprintSource) -> String {
     let name = |p: &Path| {
         p.file_name().map_or_else(

@@ -18,7 +18,7 @@
 
 **Why it matters.** The high-side N-MOSFET needs a gate voltage above Vin; the bootstrap capacitor, refreshed while SW is low, provides it. Without it the high side never turns fully on: no output, or a hot regulator in linear mode. To ground it is simply wrong; far too small and it sags during long on-times.
 
-**Example.** The AP64060 on B153A: 100 nF from BST (pin 1) to SW (pin 6), as the datasheet asks. A copy of the symbol with BST to GND would give a buck that never starts.
+**Example.** An AP64060 with 100 nF from BST (pin 1) to SW (pin 6) is wired as the datasheet asks. A copy of the symbol with BST to GND would give a buck that never starts.
 
 **How to check.** For each required bootstrap capacitor of the part data, add up the capacitors from the pin's net to the net of the pin the entry names; compare the sum with the entry's range or typical value.
 

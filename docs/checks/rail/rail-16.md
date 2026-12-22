@@ -18,7 +18,7 @@
 
 **Why it matters.** An external-compensation buck with COMP open has no loop compensation: it oscillates or latches off. RT open sets no frequency (some parts default, others do not start). SS open starts with no soft start, so the inrush trips the source's current limit (`SEQ-6`).
 
-**Example.** The AOZ1375DI on B153A has its SS pin with 1 nF; drawn from a template that left SS open, the switch would turn on hard into the plug's capacitance.
+**Example.** An AOZ1375DI switches VBUS onto a USB plug, with 1 nF on its SS pin. Drawn from a template that left SS open, the switch would turn on hard into the plug's capacitance.
 
 **How to check.** For each pin the part data requires a part at, the parts on its net that lead to ground (a capacitor, a resistor, an RC network); a single-pin net is the clearest miss.
 

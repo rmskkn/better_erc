@@ -16,7 +16,7 @@
 
 **Why it matters.** The checks that compare an MPN with its instance's fields and the footprint review read part facts only from the snapshot, so CI runs offline and the same on every PC. An MPN added since the last refresh has no facts there: every check of it would say "not checked", and a new part would reach the BOM unreviewed.
 
-**Example.** `Mpn2` of C412 set to `GRM155R60J105KE19D` after the last `berc parts refresh`: the rated voltage of the new candidate is never compared with the rail.
+**Example.** `Mpn2` of C1 set to `GRM155R60J105KE19D` after the last `berc parts refresh`: the rated voltage of the new candidate is never compared with the rail.
 
 **How to check.** Every MPN field (`Mpn1`, `MPN_2`, `Manufacturer_Part_Number`, ...) of each fitted part, against the snapshot's `[[part]]` entries by MPN as written. better_erc (`erc_checks/src/bom/bom_20.rs`) reports one finding per missing MPN on the parts carrying it. Without a snapshot the check does not run.
 

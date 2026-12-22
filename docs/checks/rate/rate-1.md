@@ -16,7 +16,7 @@
 
 **Why it matters.** A capacitor at or above its rating fails early: ceramics crack and short, electrolytics and tantalums leak and vent. The nominal rail value is rarely the worst case: a "24 V" industrial supply runs up to about 30 V, a USB-C VBUS can be negotiated to 20 V (`RATE-19`), and hot-plugging a cable with inductance rings well above the steady voltage. Ceramics also lose capacitance with bias (`RATE-16`), which is a second reason to choose a higher rating.
 
-**Example.** A 25 V MLCC on a 24 V industrial input: 24 V +20 % is 28.8 V before any surge. The input needs 50 V parts (or a clamp in front of 35 V parts). On B200A the assembly notes asked whether the USB input capacitors should be 50 V parts.
+**Example.** A 25 V MLCC on a 24 V industrial input: 24 V +20 % is 28.8 V before any surge. The input needs 50 V parts (or a clamp in front of 35 V parts).
 
 **How to check.** Take the rail's maximum voltage (from the project's range for the net, or the name's voltage with a default tolerance), read the capacitor's rating from its value field (`100n 50V`) or MPN, and report a margin below a set ratio (for example rating under 1.25 × maximum for ceramics; electrolytics and tantalums per `RATE-17`).
 
@@ -26,7 +26,7 @@ Example finding: `C1 Mpn1 GRM188R61C105KA93D: 16 V rated, 12 V working (+12V (12
 
 **Fix.** A higher voltage rating; for inputs exposed to hot-plug, a TVS or an input filter that limits the overshoot.
 
-**References.** Wikipedia, Ceramic capacitor "Voltage proof"; AVX derating (why rated voltage is not a safe working voltage for tantalum); B200 rev B change list ("50V rating at USB?").
+**References.** Wikipedia, Ceramic capacitor "Voltage proof"; AVX derating (why rated voltage is not a safe working voltage for tantalum).
 
 <!-- berc:generated (written by `just book`) -->
 

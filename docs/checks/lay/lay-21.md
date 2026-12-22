@@ -14,7 +14,7 @@
 
 **Why it matters.** Boards outlive their documentation. A board on the bench with no revision on it makes every bug report ambiguous; a board with no field for a serial number cannot be traced to its test results or rework history. Rev A, rev B and a reworked rev A look the same without it.
 
-**Example.** A B-series board whose silk shows the project name only: two revisions in the lab, a rework on some rev A units, and no way to tell which board a measurement came from without reading the BOM differences.
+**Example.** A board whose silk shows the project name only: two revisions in the lab, a rework on some rev A units, and no way to tell which board a measurement came from without reading the BOM differences.
 
 **How to check.** Search the silk text for a revision (`rev`, `${REVISION}` text variable, `A`/`B` after the board name) and a date; look for an unfilled rectangle or a labelled field for the serial. Report what is missing.
 

@@ -16,7 +16,7 @@
 
 **Why it matters.** A TVS is meant to be an open circuit up to VRWM and conduct only during a transient. Below the net's working voltage it conducts all the time: it heats, drags the rail down, or burns open and leaves the line unprotected. A zener clamp below the signal's high level clips every high.
 
-**Example.** A 5 V TVS (SMAJ5.0A, VRWM 5 V) on a USB-C VBUS that negotiates 9 V or 20 V with USB PD: at 9 V it conducts heavily, the source sees a short and drops the contract, or the TVS fails short. On B153A the header IO lines clamp 3.3 V signals with 5V6 zeners behind 255 Ω: above the working level, so they stay open in normal use.
+**Example.** A 5 V TVS (SMAJ5.0A, VRWM 5 V) on a USB-C VBUS that negotiates 9 V or 20 V with USB PD: at 9 V it conducts heavily, the source sees a short and drops the contract, or the TVS fails short. A 5V6 zener that clamps a 3.3 V signal behind a series resistor is right: it is above the working level, so it stays open in normal use.
 
 **How to check.** Standoff or zener voltage from the MPN (common TVS series, BZX84, BZX384, BZB84, BZT52, BZV55, MM3Z, MMSZ5V1, 1N47xx) or a value in volts (`5V6`), against the rail's maximum voltage: the range in the project file, else the voltage in its name (`NET-5`). Error for a zener, or a TVS above its minimum breakdown voltage (`breakdown_ratio` × standoff); warning for a TVS between the two. Left out: a TVS on a power input, which is `PIN-8`'s; a zener on a net fed only through a resistor, which is a shunt regulator; and clamps on signal nets.
 

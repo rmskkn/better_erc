@@ -14,7 +14,7 @@
 
 **What it catches.** A horizontal label whose text does not lie along the wire it is anchored on: the text runs off the end of the stub into free space, or past the far end of a stub too short for it into the pin.
 
-**Why it matters.** Text over its wire says which wire it names; text in the air next to a wire end can be read as naming the wire below, and a label on the left of a block that runs away from it breaks the column of label ends. House style (Roman, 31 Oct 2026): left side left-justified, right side right-justified.
+**Why it matters.** Text over its wire says which wire it names; text in the air next to a wire end can be read as naming the wire below, and a label on the left of a block that runs away from it breaks the column of label ends. The house style: left side left-justified, right side right-justified.
 
 **Example.** `SEL` anchored at the left end of the stub to `SEL1` with `justify right`: the text sits left of the wire end, over nothing.
 

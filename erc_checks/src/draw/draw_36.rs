@@ -975,8 +975,8 @@ mod tests {
     }
 
     /// A diode turned upright above a resistor and a resistor above an unwired capacitor, each 2.54 mm off a
-    /// column, and ground symbols 1.27 mm off a row under a heading that is not bold (b201a Supply A, D602, R615,
-    /// Q601, R617). A diode above a resistor on one column says nothing.
+    /// column, and ground symbols 1.27 mm off a row under a heading that is not bold. A diode above a
+    /// resistor on one column says nothing.
     #[test]
     fn parts_passing_along_a_column_and_a_plain_heading() {
         assert_eq!(
@@ -989,9 +989,9 @@ mod tests {
         );
     }
 
-    /// FB names a buffer's feedback loop and +12V sits on a connector pin's stub, each near a ladder (b201a MBIAS,
-    /// P_3V3_DCDC): neither is a port or a supply off its line. LINK ties two contacts of one relay and stays a port
-    /// off its column (b201a A_CC1).
+    /// FB names a buffer's feedback loop and +12V sits on a connector pin's stub, each near a ladder:
+    /// neither is a port or a supply off its line. LINK ties two contacts of one relay and stays a port
+    /// off its column.
     #[test]
     fn loop_and_pin_stub_labels_stay_off_ladders() {
         assert_eq!(
@@ -1004,7 +1004,7 @@ mod tests {
         );
     }
 
-    /// TP1 at 180 degrees and TP2 at 90 degrees miss by 2.03 mm (b153b TP505, TP506): parts a quarter turn
+    /// TP1 at 180 degrees and TP2 at 90 degrees miss by 2.03 mm: parts a quarter turn
     /// apart are no pair. TP3 and TP4, both at 90 degrees, are, and so are TP5 at 0 and TP6 at 180 degrees.
     #[test]
     fn parts_pair_only_at_one_rotation() {

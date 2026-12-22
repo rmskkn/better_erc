@@ -14,13 +14,13 @@
 
 **Why it matters.** The schematic is what the reviewer reads. If the symbol says `PF2`, nobody suspects that pulling the pin low resets the MCU. The check `MUX-4` (shared functions in conflict) cannot work either if the name carries no hint and no pin data is loaded. This class of bug passes every review and shows up at bring-up as "the board resets itself" or "the hub never comes out of reset".
 
-**Example.** On B153A the STM32G0B1's pin 10 is drawn as `PF2` and drives the USB hub's reset with a 10 kΩ pull-down; but on this package the pin is `PF2-NRST`, the MCU's reset. The pull-down held the MCU in reset; rev A was reworked (trace cut, hub reset moved to PC13) and the rev B symbol names the pin `PF2-NRST`.
+**Example.** An STM32G0B1's pin 10 is drawn as `PF2` and drives a USB hub's reset with a 10 kΩ pull-down; but on this package the pin is `PF2-NRST`, the MCU's reset. The pull-down holds the MCU in reset, and the board needs a rework: cut the trace and move the hub reset to another pin. A symbol that names the pin `PF2-NRST` shows the mistake in the schematic.
 
 **How to check.** For MCUs with known pin data (stm32-data for STM32, vendor tables per `IMP-9`), list the pins whose function list contains a reset, boot, oscillator or default debug function, and check that the symbol's pin name mentions it.
 
 **Fix.** Name the pin with all its fixed functions (`PF2-NRST`, `PA14-BOOT0`), or use KiCad alternate pin functions so the special one is visible.
 
-**References.** B153 rev B change list ("PF2 is NRST", MCU symbol); KLC S4.1; KiCad 9 Schematic Editor manual, "Alternate pin functions" ([docs.kicad.org/9.0/en/eeschema](https://docs.kicad.org/9.0/en/eeschema/eeschema.html#alternate_pin_functions)).
+**References.** KLC S4.1; KiCad 9 Schematic Editor manual, "Alternate pin functions" ([docs.kicad.org/9.0/en/eeschema](https://docs.kicad.org/9.0/en/eeschema/eeschema.html#alternate_pin_functions)).
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

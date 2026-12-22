@@ -14,7 +14,7 @@
 
 **Why it matters.** In a connector the return current of a signal flows on the nearest ground pin. With grounds far away, the loop is large: it has inductance (ringing, ground bounce for all signals sharing that ground), it couples into the neighbours (crosstalk scales with the shared loop area), and it radiates. Interleaving signals and grounds is the cheapest fix there is and only possible while the pinout is still open.
 
-**Example.** On B200A the 2×15 IDC header J102 puts a ground next to each of IO0-IO3 in the ribbon (pins 3/4, 5/6, 7/8, 9/10) but SCK on pin 16 runs between TX (15) and MOSI (17) with grounds two conductors away on 14 and 18. At 20-30 MHz SPI over a 30 cm ribbon that is where crosstalk shows up first.
+**Example.** A 2×15 IDC header puts a ground next to each of four IO lines in the ribbon (pins 3/4, 5/6, 7/8, 9/10), but SCK on pin 16 runs between TX (15) and MOSI (17) with grounds two conductors away on 14 and 18. At 20-30 MHz SPI over a 30 cm ribbon that is where crosstalk shows up first.
 
 **How to check.** Nets marked as high speed (net classes, `_P`/`_N` pairs, interface classes, `CFG-2`) on a connector; neighbours from the pin geometry (rows, pitch, ribbon order) of the connector type: is a ground pin adjacent to each pair or fast line?
 

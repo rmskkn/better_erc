@@ -14,7 +14,7 @@
 
 **Why it matters.** The high-side FET's body diode connects the output to the input: a buck with a live output and a dead input powers its own input rail, and everything else on that rail, through the diode. With the controller still switching as VIN falls, the converter can also run backwards (current flows from output to input through the low-side FET) and the reverse current can destroy the low-side FET.
 
-**Example.** A 12 V → 5 V synchronous buck whose 5 V output is joined straight to a USB 5 V input, with no diode or switch between them. Unplug the 12 V supply with USB connected, and the 12 V rail (with its fan, its relay coil and the input of another regulator) rises to about 4.3 V through the buck's high-side body diode.
+**Example.** A 12 V → 5 V synchronous buck whose 5 V output is joined straight to a USB 5 V input, with no diode or switch between them. Unplug the 12 V supply with USB connected, and the 12 V rail, with every load on it, rises to about 4.3 V through the buck's high-side body diode.
 
 **How to check.** For each regulator, other sources that reach its output net (`NET-5`); a finding when a power state has the output fed and the input off, unless the regulator's data says it blocks reverse current.
 

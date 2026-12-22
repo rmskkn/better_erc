@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Changed
+
+- Check pages: examples describe the fault in general terms, references name public documents only.
+
 ## [0.11.0] - 2026-12-23
 
 ### Added

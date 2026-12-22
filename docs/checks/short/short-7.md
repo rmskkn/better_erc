@@ -16,7 +16,7 @@
 
 **Why it matters.** It is a legitimate trick (two pins to reach an alternate function on either, a rework that needs a pin from another port, a PIO and a hardware peripheral on one line), but only if firmware never drives the two pins against each other. The schematic should say which pin is the driver and which must stay an input.
 
-**Example.** On B200A SPI0 SCK (GPIO34) and SPI1 SCK (GPIO26) are one net, so SPI1 can listen to the bus SPI0 drives (the SPI monitor): fine while GPIO26 stays an input, a short if SPI1 is ever set up as a master.
+**Example.** The SCK pins of two SPI peripherals of one MCU are on one net, so the second peripheral can listen to the bus the first one drives (an SPI monitor): fine while the second SCK pin stays an input, a short if that peripheral is ever set up as a master.
 
 **How to check.** Nets with two or more IO-type pins of programmable parts and nothing else driving; report them for a firmware note rather than as a fault.
 

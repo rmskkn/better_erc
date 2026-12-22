@@ -14,7 +14,7 @@
 
 **Why it matters.** A 5 V TVS on CC conducts on a 5.5 V VCONN and in a short to a 20 V VBUS it carries the whole supply until it fails short; a deep-snapback diode triggered by the ringing stays on. On the capacitance side, PD's BMC signalling is specified for 200-600 pF on CC: too much rounds the edges into errors, too little lets noise in. Both mistakes come from adding "one more ESD part" next to a port protector.
 
-**Example.** B153A has 330 pF on each CC in front of the DPO2036 and UCPD1. Copying ST's AN5225 recommendation of 390 pF next to it, or adding a 30 pF TVS array, takes the line past 600 pF together with the protector and the MCU pin. A USB-C board using an ESDA6V1-class 6 V TVS on CC survives on a 5 V charger and dies the first time a 20 V VBUS shorts to CC.
+**Example.** A board has 330 pF on each CC line in front of a port protector and an STM32 UCPD pin. Adding the 390 pF that ST's AN5225 recommends next to it takes the line past 600 pF. A USB-C board using an ESDA6V1-class 6 V TVS on CC survives on a 5 V charger and dies the first time a 20 V VBUS shorts to CC.
 
 **How to check.** For each CC/SBU protection part, its standoff and clamp voltage from the library against 5.5 V and 24 V; sum the capacitances on each CC net from the part data and capacitor values against 200-600 pF.
 

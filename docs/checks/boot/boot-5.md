@@ -14,7 +14,7 @@
 
 **Why it matters.** Firmware that boots and hangs before its own update code runs can only be fixed through the ROM. Without a way to force it, every such board needs a debug probe or a return.
 
-**Example.** B200A has no BOOT button, but `BOOT_EXT` on header J103 pin 5 goes through 255 Ω and 1 kΩ to QSPI_SS: shorting it to the GND pin next to it while plugging in starts the RP2350's USB bootloader (B200A hardware reference §3). The RP2350 reference design uses a button on QSPI_SS through 1 kΩ (RP2350 HW §3.1, §5.4).
+**Example.** An RP2350 board has no BOOT button, but a header pin goes through series resistors to QSPI_SS: shorting it to the GND pin next to it while plugging in starts the RP2350's USB bootloader. The RP2350 reference design uses a button on QSPI_SS through 1 kΩ (RP2350 HW §3.1, §5.4).
 
 **How to check.** The ROM entry pin of each programmable part (`NET-12`); require a path to a switch, jumper, connector or test point, through at most a resistor.
 

@@ -14,7 +14,7 @@
 
 **Why it matters.** The Rd and Rp values in the spec are the total resistance seen at the pin, including every internal and parallel path. Two Rd in parallel make ~2.55 kΩ, outside the 5.1 kΩ ±20 % window: the sink reads the advertised current one step low, and against a default-current Rp the voltage sits at the Ra threshold, so some sources see a powered cable and no sink. BMC messaging does not care about the DC level, but the port is out of spec and fragile.
 
-**Example.** B153A's receptacle got a hand-added 5K1 Rd on both CC lines after the DPO2036 removal, so the board powers up from a C-to-C host with an empty MCU. UCPD1 on PA8/PB15 switches its own Rd on together with its receivers, so enabling PD makes 5K1 ∥ 5K1. Against a 56 kΩ default Rp that is ~0.22 V on CC, at the 0.2 V Ra threshold. The rev B change list calls for one source of Rd.
+**Example.** A receptacle has a fixed 5.1 kΩ Rd on both CC lines, so the board powers up from a C-to-C host with an unprogrammed MCU. The CC lines also reach the UCPD of an STM32, which switches its own Rd on together with its receivers, so enabling PD makes 5.1 kΩ ∥ 5.1 kΩ. Against a 56 kΩ default Rp that is ~0.22 V on CC, at the 0.2 V Ra threshold.
 
 **How to check.** On each CC net count resistors to ground and to a rail, plus IC pins whose function includes CC termination (UCPD CCx, TCPC CC, port protectors with dead-battery Rd); more than one Rd or Rp that can be present together is a finding.
 

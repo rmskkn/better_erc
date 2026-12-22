@@ -16,7 +16,7 @@
 
 **Why it matters.** VC is far above VR: an SMF22A has VR 22 V but clamps at 35.5 V at its 5.6 A rated pulse. The TVS only limits the spike to VC; if the part behind it is rated for less, the part breaks down first and the TVS protects nothing.
 
-**Example.** B200A's VBUS TVS D1605 carries the symbol SMF22A while its value says SMF5V0A. If the SMF22A is what gets fitted, it clamps at up to 35.5 V in front of the RT5760 buck, which the review notes rate at 6.5 V absolute maximum. The SMF5.0A (VC 9.2 V at 21.7 A) is the right family member for a 5 V-only input, and still above 6.5 V at full pulse current: the review note "fine for 5 V only" holds only for pulses well below the rated Ipp.
+**Example.** An SMF22A on a 5 V VBUS clamps at up to 35.5 V in front of an RT5760 buck, whose absolute maximum input is 6.5 V. The SMF5.0A (VC 9.2 V at 21.7 A) is the right family member for a 5 V-only input, and still above 6.5 V at full pulse current: it protects the buck only against pulses well below the rated Ipp.
 
 **How to check.** The voltage at the TVS reaches the pins on its net, and those behind a fuse, a ferrite, a filter inductor, a 0 Ω resistor or a diode (the setting `diode_drop` is taken off for each diode). A resistor limits the pulse current and a FET may cut the pulse off, so parts behind them are left out. The pin with the lowest absolute maximum decides. There are two cases:
 

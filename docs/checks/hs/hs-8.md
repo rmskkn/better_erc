@@ -14,7 +14,7 @@
 
 **Why it matters.** The diode capacitance is a shunt load at the worst place, right at the connector: it slows edges, reflects and adds insertion loss. A general-purpose TVS of 10-50 pF that is fine on a button or a UART closes the eye at 480 Mbit/s and kills a 5 Gbit/s lane outright.
 
-**Example.** TI's own ratings show the scale: the TPD1E10B06 (12 pF) is rated for data rates up to 400 Mbit/s, below USB high speed; the TPD2E2U06 (1.5 pF typical) names USB 2.0 as its application; the TPD2EUSB30 (0.7 pF) supports more than 5 Gbit/s and the TPDxE05U06 (0.42-0.5 pF) up to 6 Gbit/s. A TPD1E10B06 pair on a high-speed USB port is the finding. B200A's RCLAMP0502BA on a full-speed RP2350 port is not: 12 Mbit/s tolerates far more.
+**Example.** TI's own ratings show the scale: the TPD1E10B06 (12 pF) is rated for data rates up to 400 Mbit/s, below USB high speed; the TPD2E2U06 (1.5 pF typical) names USB 2.0 as its application; the TPD2EUSB30 (0.7 pF) supports more than 5 Gbit/s and the TPDxE05U06 (0.42-0.5 pF) up to 6 Gbit/s. A TPD1E10B06 pair on a high-speed USB port is the finding. An RCLAMP0502BA on a full-speed RP2350 port is not: 12 Mbit/s tolerates far more.
 
 **How to check.** For each protection part on a classified high-speed net, read its line capacitance or rated data rate from part data and compare with the interface's rate (from the PHY's pin role, or a project setting when the speed is not obvious, `CFG-2`).
 

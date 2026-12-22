@@ -14,7 +14,7 @@
 
 **Why it matters.** On a Type-C receptacle CC and SBU sit right next to VBUS (A4/A5 and B8/B9). A tilted plug, a bent contact, debris or a non-compliant cable can short them, and with USB PD VBUS may be 20 V. Ringing on a hot short can reach twice the settled voltage. A CC/PD controller or MCU pin rated 5.5 V dies, and with it the port. At 5 V only, most parts survive; the risk is real once the port negotiates more.
 
-**Example.** B153A was built with both DPO2036 (U402 receptacle, U501 plug) removed and their footprints shorted across. A CC or SBU short to a 20 V PD VBUS then lands straight on PA8, PB15 (UCPD1), PA13, PA14 (SWD) on the receptacle side, PD0 and PD2 on the plug side. The board reference warns the firmware and the user; rev B has to decide the protection again.
+**Example.** A board routes CC and SBU of a PD-capable receptacle straight to MCU pins (UCPD on CC, SWD on SBU), with no port protector fitted. A CC or SBU short to a 20 V PD VBUS then lands on pins rated far below it.
 
 **How to check.** Follow each CC and SBU net from the connector to the first IC pin; a part on the path must be of the OVP-switch class, or the IC pin itself must be rated for the highest VBUS the port can see (from the project or from a PD controller on the board).
 

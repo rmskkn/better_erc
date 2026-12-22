@@ -20,7 +20,5 @@
 
 **Fix.** Fit a part of the kind the datasheet asks for, or waive with the reason the datasheet's condition does not apply.
 
-**References.** The constraint format: better_erc design note *passive-selection* §5.1.
-
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

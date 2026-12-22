@@ -22,7 +22,7 @@
 
 **Fix.** Turn the LED in the schematic; check the footprint's pad 1 against the datasheet's cathode mark.
 
-**References.** B135 rev C change list (pin-1 marks on D201, D601, D603); catalogue `LIB-11`, `LAY-6`, `RATE-24`.
+**References.** Catalogue `LIB-11`, `LAY-6`, `RATE-24`.
 
 <!-- berc:generated (written by `just book`) -->
 

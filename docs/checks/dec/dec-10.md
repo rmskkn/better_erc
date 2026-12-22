@@ -16,13 +16,13 @@
 
 **Why it matters.** The schematic looks complete at the IC: a supply pin with its 100 nF to ground. But the net name was mistyped or the label never joins the rail, so the IC is unpowered. A normal ERC is satisfied, because a power input "driven" by a capacitor's passive pin passes the pin-type matrix in most tools.
 
-**Example.** B200A: `+5V0_FLT`, the V+ of the two TLV9004 op-amps U201/U202 with C201/C202, had no source in the schematic or on the PCB; the tracks joined the four pads to each other only. All eight analog channels read garbage and the op-amp inputs were back-powered through the IO pins' ESD diodes until rework 1 added the feed from `+5V0_USBIN`. (`RAIL-5` catches the same board from the rail side.)
+**Example.** The net `+5VA` joins the V+ pins of two TLV9004 op-amps and their two capacitors, and has no source in the schematic or on the PCB; the tracks join the four pads to each other only. All eight analog channels read garbage, and the op-amp inputs are back-powered through the IO pins' ESD diodes, until a rework adds the feed from the 5 V rail. (`RAIL-5` catches the same board from the rail side.)
 
 **How to check.** Every net whose members are power-input pins and capacitor pins only (the capacitors' other pins on ground) is a finding.
 
 **Fix.** Connect the net to its rail (label, ferrite or 0 Ω as intended).
 
-**References.** B200 rev B change list (`+5V0_FLT` has no source); MT-101 for what the capacitor is for.
+**References.** MT-101 for what the capacitor is for.
 
 <!-- berc:generated (written by `just book`) -->
 

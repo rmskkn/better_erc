@@ -14,7 +14,7 @@
 
 **Why it matters.** USB 2.0 limits what a device may show at attach to 10 µF in parallel with 44 Ω, so the host's VBUS droops by no more than 330 mV and the other ports on the hub stay up. A larger capacitance charges from the host's bulk at attach: the host's port droops, other devices on the same hub reset or disconnect, and an over-current limit may trip. More bulk is allowed only behind a soft-start or a current limit.
 
-**Example.** On our bench, B153A switched its plug VBUS hard onto a B129A with more than 110 µF on its input: the dongle's own supply dipped and the hub reset. A 10 Ω in series in the wire cured it; the rev B change list asks for a soft start on that switch. The same B129A plugged into a laptop port droops the laptop's port in the same way.
+**Example.** A USB dongle with more than 110 µF directly on its VBUS is plugged into a hub port: the port's VBUS droops and the hub resets. The same dongle droops a laptop's port in the same way. A 10 Ω resistor in series limits the inrush current; a load switch with soft start is the better fix.
 
 **How to check.** Decide the port role (Rd on CC, a Type-B or Micro-B receptacle, a device PHY); sum the capacitance on the VBUS net and on nets reached through ferrites, 0 Ω ties and regulators that have no soft start, up to the first load switch or limiter; compare with 10 µF.
 

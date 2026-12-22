@@ -16,7 +16,7 @@
 
 **Why it matters.** Split termination exists to give the common-mode noise a low-impedance path to ground at high frequency through the centre capacitor (typically 4.7 nF). Without the capacitor the pair is just a 120 Ω termination with an extra part, and the designer believes the EMC problem was handled. The two halves also need matched tolerance (1 %) or common-mode noise is converted into differential noise.
 
-**Example.** B125 (2 × 60.4 Ω) and B135 (R506/R507, 2 × 60 Ω) put a 4n7 (C515 on B135) from the centre to the isolated ground, the textbook form. The usual mistake is a DNP centre capacitor kept from an EMC experiment, or a value of 100 nF that loads the common-mode at the bit rate.
+**Example.** A split pair of 2 × 60 Ω with 4.7 nF from the centre to the ground of the bus side is the textbook form. The usual mistake is a DNP centre capacitor kept from an EMC experiment, or a value of 100 nF that loads the common-mode at the bit rate.
 
 **How to check.** A series pair of resistors, each 50-70 Ω, between two nets that reach one transceiver's `CANH` and `CANL`; the centre net must have a capacitor (fitted in this variant) to a ground.
 

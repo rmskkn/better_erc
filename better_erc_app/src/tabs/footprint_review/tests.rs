@@ -996,7 +996,7 @@ pub(super) fn harness(name: &'static str) -> Harness<'static, FootprintReview> {
         )
 }
 
-/// A WQFN-20 land pattern in `dir` shaped as U401's on b153a (3 x 3 mm, 0.4 mm pitch, a 1.7 mm exposed pad): pins
+/// A WQFN-20 land pattern in `dir` as drawn on a board (3 x 3 mm, 0.4 mm pitch, a 1.7 mm exposed pad): pins
 /// whose mask opening is the pad itself, an exposed pad with a mask margin of -0.05 mm and its back copper, four
 /// paste windows inside it and five thermal vias
 fn wqfn_footprint(dir: &Path) -> PathBuf {

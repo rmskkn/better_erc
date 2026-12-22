@@ -16,13 +16,11 @@
 
 **Why it matters.** These are the lines one probes in the first hours: is the console sending, does the sensor ACK, does the flash answer. With test points a logic analyser or a probe connects without soldering; on a production fixture the same pads flash the firmware (SWD) and read the self-test result (UART). `DBG-18` is the same question from the debug side.
 
-**Example.** B153A brings SWDIO and SWCLK to TP201 and TP202 besides the receptacle SBU pins; its rev B change list adds silk labels on those test points, because unlabelled pads were hard to find (`LAY-7`).
+**Example.** A board brings SWDIO and SWCLK to two test points besides its connector, so a probe or a fixture reaches them without soldering. Without silk labels such pads are hard to find (`LAY-7`).
 
 **How to check.** For each bus line (I2C from `NET-4`, UART/SPI/SWD by pin names), a test point or connector pin on the net.
 
 **Fix.** A test point per line plus a nearby ground; on SWD, also NRST (`DBG-17`).
-
-**References.** B153 rev B change list (silk on the test points); B153A schematic review §4 (SWD on TP201, TP202).
 
 <!-- berc:generated (written by `just book`) -->
 

@@ -14,7 +14,7 @@
 
 **Why it matters.** An isolated interface is only as isolated as its narrowest copper gap. A ground pour that creeps under an isolator, a via placed in the barrier, or a trace routed across it reduces the creepage to whatever the layout left, and the board fails its hipot test or, worse, passes it new and fails in a dirty, humid installation. The barrier is also a safety feature on mains- or high-voltage-connected products.
 
-**Example.** An isolated CAN interface (the B125 and B135 boards have them) with a digital isolator whose wide-body package is specified with about 8 mm creepage pin to pin: a ground pour on the bus side extended under the package to within 1.5 mm of a logic-side pad reduces the board's creepage to 1.5 mm, whatever the isolator is rated for.
+**Example.** An isolated CAN interface with a digital isolator whose wide-body package is specified with about 8 mm creepage pin to pin: a ground pour on the bus side extended under the package to within 1.5 mm of a logic-side pad reduces the board's creepage to 1.5 mm, whatever the isolator is rated for.
 
 **How to check.** Take the barrier from the parts that form it and the net sets on each side (the project gives the required clearance and creepage per barrier, `CFG-2`); compute the minimum copper-to-copper distance between the sets on each layer and along the surface (slots count). Report distances below the requirement.
 

@@ -14,7 +14,7 @@
 
 **Why it matters.** "Rail-to-rail output" means within 10-50 mV at light load, more as the load current rises; older outputs stop 1-1.5 V short. A single-supply current or sensor amplifier then cannot show "zero": the low end of the range is lost, and a reading that should be 0 sits at 20 mV forever. Downstream comparators and ADCs inherit the dead zone.
 
-**Example.** A unidirectional current monitor with REF at ground: the INA181's output swing to ground is specified at 5 mV, but with a +40 µV offset at gain 200 the output cannot go below 8 mV (its own datasheet example), so the first 40 µV of shunt voltage (4 mA on a 10 mΩ shunt) never shows. B200A's TLV9004 followers on 5 V drive 13.7 kΩ / 26.7 kΩ dividers and swing to within about 20 mV of the rails at 10 kΩ, so 0 V and 5 V read as about 13 mV and 3.29 V at the ADC.
+**Example.** A unidirectional current monitor with REF at ground: the INA181's output swing to ground is specified at 5 mV, but with a +40 µV offset at gain 200 the output cannot go below 8 mV (its own datasheet example), so the first 40 µV of shunt voltage (4 mA on a 10 mΩ shunt) never shows. A TLV9004 follower on 5 V that drives a 13.7 kΩ / 26.7 kΩ divider swings to within about 20 mV of the rails at 10 kΩ, so 0 V and 5 V read as about 13 mV and 3.29 V at the ADC.
 
 **How to check.** For each op-amp output, the range the next stage expects (ADC full scale, comparator threshold, a project setting), against the output swing of the part at the load the netlist shows. Needs the transfer function of the stage (`RPT-10`).
 

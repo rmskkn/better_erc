@@ -18,7 +18,7 @@
 
 **Why it matters.** A divider swapped top for bottom, a value from another design or a 1 % slip in a BOM line puts the wrong voltage on every part of the rail at the first power-up. Nothing in an ordinary ERC looks at values.
 
-**Example.** On B153A the AP64060 (VFB 0.8 V) has 69K8 over 22K1: 0.8 × (1 + 69.8 / 22.1) = 3.33 V on `+3V3_DCDC`, right, and the datasheet's Table 1 gives the same pair for 3.3 V. On B200A the RT5760 (VFB 0.6 V) with 45K3 over 10K gives 3.32 V. Either pair with the resistors swapped gives 1.05 V (AP64060) or 0.73 V (RT5760).
+**Example.** An AP64060 (VFB 0.8 V) with 69.8 kΩ over 22.1 kΩ gives 0.8 × (1 + 69.8 / 22.1) = 3.33 V, right for a `+3V3` rail, and the datasheet's Table 1 gives the same pair for 3.3 V. An RT5760 (VFB 0.6 V) with 45.3 kΩ over 10 kΩ gives 3.32 V. Either pair with the resistors swapped gives 1.05 V (AP64060) or 0.73 V (RT5760).
 
 **How to check.** Find the regulator's FB pin, follow it to the resistors to the output and to ground, compute Vout with VFB from the part data, and compare it with the rail's voltage.
 

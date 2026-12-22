@@ -16,13 +16,13 @@
 
 **Why it matters.** Each mix can add a process step: a single THT part means wave or selective soldering or a hand step; a second passive size means more nozzles and feeders; a part on the bottom side means a second reflow pass. Often the odd part is there by accident and has an SMT or same-size twin.
 
-**Example.** B125A's assembly notes: a Y-rated capacitor footprint far bigger than needed, and a wish to spread out 0402s for hand assembly.
+**Example.** A Y-rated capacitor footprint far bigger than needed, or a few 0402 parts on a board meant for hand assembly.
 
 **How to check.** Group footprints by package size and mount type from the footprint name or library data; report minorities. better_erc (`erc_checks/src/bom/bom_3.rs`, `erc_analysis::package`) reads each fitted part's footprint: the chip case size (`R_0402_1005Metric` is 0402), SMD or through-hole and the side (board file). With the board file, the pads give the mount type: through-hole only when a soldered pin is a plated through-hole pad, so thermal vias and shell pegs do not count (`LIB-31` lists them). Without it, or for a footprint left out of the BOM, the footprint's attribute or name gives it. Among the fitted parts it reports the minority mount type, each minority case size, each minority connector family (the footprint name up to its part number, with the pitch: `JST_PH P2.00mm`, `PinHeader P2.54mm`; only connectors whose family is a choice, not USB, HDMI, RJ45, card or coax), and the minority side; a minority is a group of at most `minority` (0.2) of its kind. A part in two minorities (a THT header that is also the odd family) is one finding.
 
 **Fix.** Pick an SMT or same-size alternative where it exists; if a mix stays, plan the assembly step for it.
 
-**References.** B125 rev B change list ("From the VB125A assembly"); catalogue `LAY-11`.
+**References.** Catalogue `LAY-11`.
 
 <!-- berc:generated (written by `just book`) -->
 

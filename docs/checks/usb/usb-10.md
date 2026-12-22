@@ -16,7 +16,7 @@
 
 **Why it matters.** A plug has only one CC contact, A5. B5 in a plug is VCONN, the supply for the electronics in a cable or accessory. Rd on both pins of a plug shows the host Rd/Rd, which the spec reserves for Debug Accessory Mode, so the host may enter debug mode instead of USB, or not attach as a sink at all.
 
-**Example.** A USB-C thumb-drive design copied from a receptacle reference keeps "one 5K1 per CC": the plug now shows Rd/Rd. B153A's plug J501 does it right: CC (A5) and VCONN (B5) go to UCPD2, and the firmware sets the role.
+**Example.** A USB-C thumb-drive design copied from a receptacle reference keeps "one 5K1 per CC": the plug now shows Rd/Rd. A plug whose CC (A5) and VCONN (B5) go to a PD controller, which sets the role, is right.
 
 **How to check.** On parts whose symbol or footprint is a Type-C plug (or a captive cable entry in the project), resistors to ground on both A5 and B5.
 

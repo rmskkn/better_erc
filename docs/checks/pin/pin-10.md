@@ -14,7 +14,7 @@
 
 **Why it matters.** The hold current is the highest current at which the PTC is guaranteed not to trip, at 25 °C; it falls with temperature. Above it the PTC trips during normal use and the load browns out. Its resistance is not small (ohms for 100 mA parts) and after a trip it settles higher than new, so a PTC in front of a sensor supply or an ADC reference adds a load-dependent error.
 
-**Example.** B200A J102 pin 1 `+3V3_OUT` goes through F102, a 100 mA hold, 300 mA trip polyfuse. An adapter card drawing 120 mA works at the bench and trips after a few minutes in a warm enclosure; one drawing 80 mA sees the 3.3 V output sag by the PTC's resistance times its current.
+**Example.** A header's 3.3 V output goes through a polyfuse with 100 mA hold and 300 mA trip current. An adapter card drawing 120 mA works at the bench and trips after a few minutes in a warm enclosure; one drawing 80 mA sees the 3.3 V output sag by the PTC's resistance times its current.
 
 **How to check.** The load per output from the project or a consumption report (`CFG-2`, `RPT-2`) against the hold current, rerated for the ambient temperature; for rails the project marks as accurate, flag any PTC in series.
 

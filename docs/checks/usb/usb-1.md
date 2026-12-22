@@ -16,7 +16,7 @@
 
 **Why it matters.** A Type-C source keeps VBUS off until it sees Rd on a CC pin: that is how it knows a sink is attached and which way the plug is turned. Without Rd a C-to-C cable from a laptop or a Type-C charger gives no power at all. The board still "works" on the bench with a C-to-A cable, whose A end always has VBUS and whose C plug carries its own 56 kΩ Rp, so the mistake survives until the first customer with a modern laptop.
 
-**Example.** B200A (rePort) does it right: CC1 and CC2 of J1601 each have their own 5K1 to GND (R1603, R1604), a USB 2.0 sink with default power and no PD. Leave them out and the rePort is dead on every C-to-C host.
+**Example.** A USB 2.0 sink with default power and no PD needs one 5.1 kΩ resistor to GND on CC1 and another on CC2. Leave them out and the board is dead on every C-to-C host.
 
 **How to check.** Find Type-C receptacles by symbol or pin names (CC1/CC2, A5/B5), follow each CC net: a resistor of 5.1 kΩ (±20 %, or ±10 % if the sink reads the advertised current) to a ground net, or a pin of a part that terminates CC itself, must be there.
 

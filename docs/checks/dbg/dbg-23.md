@@ -14,13 +14,11 @@
 
 **Why it matters.** A free GPIO on a pad is the material of every rework: a wire to a signal the design forgot, a scope trigger from firmware, a timing measurement, a second UART. On a QFN, an unrouted pin is out of reach.
 
-**Example.** B153A's hub reset sat on PF2, which is the MCU's NRST; the rework cut it and wired it to PC13, the only free pin, and the review notes "Free pins: none on rev A once PC13 carries the hub reset". With PC13 unrouted under the QFN the fix would have needed a respin.
+**Example.** The reset of a USB hub is wired to PF2 of an STM32G0, which is the MCU's NRST. The rework cuts the trace and wires the reset to the only free pin of the MCU. If that pin is unrouted under the QFN, the fix needs a respin.
 
 **How to check.** GPIO-class pins of programmable parts with no net (or a one-pin net) and no test point.
 
 **Fix.** Route spare GPIOs to test points or a 2.54 mm header footprint, and tie their default in firmware (`WIRE-8`, `WIRE-9` for unused pins).
-
-**References.** B153A schematic review §11 (MCU pin map, free pins); B153 rev B change list (PF2 is NRST).
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

@@ -16,13 +16,13 @@
 
 **Why it matters.** A divider is a load. V / (R1 + R2) flows as long as the rail is up: 1.65 mA for 1 kΩ + 1 kΩ on 3.3 V, which is more than the whole sleep current of most MCUs. Low values are often chosen for a stiff reference without asking whether the load needs it. Regulator feedback dividers are excluded (they are part of the regulator and sized by its datasheet).
 
-**Example.** On B153A the INA181's REF comes from R603/R604, 1 kΩ / 1 kΩ off 3.3 V: 1.65 mA forever. On a bus-powered dongle that is harmless; on a battery board the same circuit would be the largest consumer in sleep. The REF input current of the INA181 decides how high the divider can go.
+**Example.** An INA181's REF comes from a divider R1/R2, 1 kΩ / 1 kΩ off 3.3 V: 1.65 mA forever. On a bus-powered dongle that is harmless; on a battery board the same circuit would be the largest consumer in sleep. The REF input current of the INA181 decides how high the divider can go.
 
 **How to check.** Chains of resistors from a rail to ground (`NET-5`, `NET-2`) with no switch in the chain; compute the current from the values (`IMP-6`) and report it, sorted, against a project budget.
 
 **Fix.** Raise the values to what the load allows (with a capacitor at the tap if the load is dynamic), use a reference or buffer, or switch the divider (`LEAK-7`).
 
-**References.** Wikipedia, Voltage divider; Microchip analog TB §5 (Figure 5-1 "Simple Voltage Divider Circuit", Figure 5-2 "Voltage Divider with On and Off"); B153A review notes §3 (INA181 REF divider).
+**References.** Wikipedia, Voltage divider; Microchip analog TB §5 (Figure 5-1 "Simple Voltage Divider Circuit", Figure 5-2 "Voltage Divider with On and Off").
 
 <!-- berc:generated (written by `just book`) -->
 

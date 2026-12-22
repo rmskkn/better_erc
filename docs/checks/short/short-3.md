@@ -16,13 +16,13 @@
 
 **Why it matters.** Assembly options are drawn in parallel on purpose, with one of them DNP. When both are fitted, the option collapses: the 0 Ω shorts the filter resistor, or two selector resistors tie two rails or two signals together. It happens when variants are kept by hand and one BOM forgets the DNP.
 
-**Example.** On B153A R211/R212 (0 Ω, bypass of the TXS0102 shifter U203) are DNP in both KiCad variants, but an old BOM export and an importer that ignored variants showed them as fitted. Fitted, they short the shifter's A and B sides: `V_SBU` at 1.8 V tied to 3.3 V MCU pins.
+**Example.** Two 0 Ω resistors bypass a TXS0102 level shifter as an assembly option and are DNP in every variant, but a BOM export that ignores variants lists them as fitted. Fitted, they short the shifter's A and B sides: a 1.8 V rail tied to 3.3 V MCU pins.
 
 **How to check.** For parts whose terminal sets are on the same pair of nets, count the ones fitted in the current variant; a 0 Ω, jumper or switch parallel to another fitted part is a finding.
 
 **Fix.** Mark the option DNP in every variant that does not use it, and generate BOMs from the variants, not from the base flags.
 
-**References.** Catalogue `BOM-13` (variant BOMs from the base DNP flags); B153 rev B change list (R211/R212 shown as fitted by the old BOM export).
+**References.** Catalogue `BOM-13` (variant BOMs from the base DNP flags).
 
 <!-- berc:generated (written by `just book`) -->
 

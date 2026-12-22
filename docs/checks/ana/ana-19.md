@@ -14,7 +14,7 @@
 
 **Why it matters.** On-chip DAC buffers are weak: the output sags under resistive load, rings or oscillates with capacitance, and stops a few hundred mV from the rails. With the buffer off the output is a resistor ladder of around 10 kΩ, and any load divides it.
 
-**Example.** STM32G0B1: with the DAC buffer on, the load must be at least 5 kΩ to ground and at most 50 pF, and the output stays 0.2 V away from the rails; with it off, the output impedance is 9.6-13.8 kΩ. B153B considers setting V_SBU with the DAC on PA4 through an LDO's feedback network: that network and the LDO's feedback pin are the DAC's load and must be checked against these numbers, or buffered.
+**Example.** STM32G0B1: with the DAC buffer on, the load must be at least 5 kΩ to ground and at most 50 pF, and the output stays 0.2 V away from the rails; with it off, the output impedance is 9.6-13.8 kΩ. When the DAC sets an adjustable LDO's output through its feedback network, that network and the LDO's feedback pin are the DAC's load and must be checked against these numbers, or buffered.
 
 **How to check.** DAC-capable pins in use (`NET-12`), the resistance and capacitance to ground on their nets, against the DAC's drive limits from the part data (`IMP-9`).
 

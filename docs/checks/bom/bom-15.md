@@ -14,13 +14,13 @@
 
 **Why it matters.** A part going end of life forces a redesign at the worst time; a single-source part can stop production on an allocation. Knowing it at review allows a second footprint, a stock buy or another part.
 
-**Example.** B153A uses the DPO2036 for CC/SBU overvoltage protection; the change list asks to re-evaluate it as single source, comparing TI TPD4S311A / TPD6S300A, ST TCPP01-M12 / TCPP03-M20 and discrete options.
+**Example.** A board uses the DPO2036 for CC/SBU overvoltage protection. If it is single source, the alternatives to compare are TI TPD4S311A / TPD6S300A, ST TCPP01-M12 / TCPP03-M20 and discrete options.
 
 **How to check.** Look each MPN up in a lifecycle source (cached), report status and the number of manufacturers.
 
 **Fix.** Pick an active, multi-source part, or plan the risk (footprint for an alternative, stock).
 
-**References.** JESD48 (product discontinuance notices); B153 rev B change list (DPO2036).
+**References.** JESD48 (product discontinuance notices).
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

@@ -16,13 +16,13 @@
 
 **Why it matters.** The gate oxide is thin; above VGS(max) it breaks down, the gate shorts to the source or drain, and the FET fails on or off, often taking the driver with it. It may survive the first power-up and fail weeks later.
 
-**Example.** A PMOS (±20 V gate) on a 24 V input with its gate pulled to ground by an NPN: VGS = −24 V. On B153A the PMOS Q102 switches VBUS, which can reach 20 V after USB PD, and its gate is clamped by a 5V6 zener D101 so VGS stays within rating whatever VBUS is.
+**Example.** A PMOS (±20 V gate) on a 24 V input with its gate pulled to ground by an NPN: VGS = −24 V. In the safe form, a PMOS that switches a VBUS of up to 20 V (after USB PD) has its gate clamped by a 5V6 zener, so VGS stays within rating whatever VBUS is.
 
 **How to check.** For each FET, the extreme gate and source voltages from the rails and drive levels (`NET-5`, `NET-7`) against VGS(max) from the part data. A zener between gate and source limits the voltage to its own. The check reports nothing for a gate level that is not known, when the source is on no rail or ground with a known voltage, or when the part database has no figure for the transistor. A P-channel MOSFET whose gate only resistors hold is left to `PIN-17`.
 
 **Fix.** A zener (and a resistor) from gate to source, a divider in the gate drive, or a FET with a higher gate rating.
 
-**References.** AN11158 §2.4 "Limiting values" (Table 3, VGS); SLUA618 §5.1.1 "P-Channel Direct Drive"; B153A review notes §10 (Q102, D101).
+**References.** AN11158 §2.4 "Limiting values" (Table 3, VGS); SLUA618 §5.1.1 "P-Channel Direct Drive".
 
 <!-- berc:generated (written by `just book`) -->
 

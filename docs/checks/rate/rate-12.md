@@ -16,7 +16,7 @@
 
 **Why it matters.** Regulators are fed from the board's highest rails, where the voltage is least controlled: a wall adapter, a battery charger, a USB-C VBUS after PD negotiation, an automotive supply with load dumps. Over the absolute maximum the regulator fails, usually short, and passes the input voltage to every part on its output.
 
-**Example.** A TLV702 (absolute maximum 6 V on IN) fed from a USB-C VBUS: correct for a 5 V-only sink, destroyed the first time the port negotiates 9 V or more. On a board like B153, where VBUS can be 20 V, such an LDO must sit behind a regulator or a switch that limits its input.
+**Example.** A TLV702 (absolute maximum 6 V on IN) fed from a USB-C VBUS: correct for a 5 V-only sink, destroyed the first time the port negotiates 9 V or more. On a board where VBUS can be 20 V, such an LDO must sit behind a regulator or a switch that limits its input.
 
 **How to check.** Take the highest voltage of the input rail against the regulator's own ground pin: an inverting regulator, whose ground pin is on its negative output, sees the input plus the output voltage. Above the absolute maximum is an error, above the operating maximum a warning.
 

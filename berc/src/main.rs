@@ -345,7 +345,7 @@ const PARTS_REFRESH_AFTER_HELP: &str = "\
 Exit codes: 0 written or unchanged; 1 out of date (--check); 2 the design, the source or the file failed.
 
 Examples:
-  berc parts refresh boards/b153 --from parts.toml
+  berc parts refresh boards/sensor --from parts.toml
   berc parts refresh --check --from parts.toml";
 
 #[derive(Subcommand)]

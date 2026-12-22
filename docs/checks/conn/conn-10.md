@@ -16,7 +16,7 @@
 
 **Why it matters.** All return currents crowd onto the few ground pins: their shared inductance becomes common ground impedance, so every edge on one signal shows up as noise on all others (ground bounce through the connector), and the far signals have a large loop. It also leaves little current capacity on the return (`CONN-6`).
 
-**Example.** A 40-pin 0.5 mm FPC to an RGB parallel display with one ground pin, the pixel clock at 30 MHz on the far end: the display shows sparkles on fast transitions. B200A's J102 has 9 grounds for 30 pins, spread across the ribbon.
+**Example.** A 40-pin 0.5 mm FPC to an RGB parallel display with one ground pin, the pixel clock at 30 MHz on the far end: the display shows sparkles on fast transitions. A 30-pin ribbon header with 9 grounds spread across the ribbon is a sound pinout.
 
 **How to check.** Count ground pins against the signal pins per connector (`NET-5`), and the largest distance from a signal pin to the nearest ground in pin order; report ratios below about 1 ground per 4-6 signals for fast interfaces.
 

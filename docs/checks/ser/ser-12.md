@@ -14,7 +14,7 @@
 
 **Why it matters.** A swapped differential pair inverts every bit. CAN with H/L swapped holds the bus dominant from the first frame and every node goes error-passive; RS-485 swapped reads inverted data, which a UART turns into framing errors. RS-485 adds a naming trap: the standard's A is the inverting line, most transceiver datasheets name the non-inverting pin A, and Profibus calls the green wire A. Two products wired "A to A" can be inverted against each other.
 
-**Example.** B125 and B135 bring CAN out on a DE-9 plug: the de facto pinout (CiA 303-1) puts CAN_L on pin 2, ground on pin 3, CAN_H on pin 7. A footprint whose pin numbering runs mirrored (plug vs receptacle) swaps 2 and 7 without a single wrong label on the schematic.
+**Example.** A CAN adapter brings CAN out on a DE-9 plug: the de facto pinout (CiA 303-1) puts CAN_L on pin 2, ground on pin 3, CAN_H on pin 7. A footprint whose pin numbering runs mirrored (plug vs receptacle) swaps 2 and 7 without a single wrong label on the schematic.
 
 **How to check.** For a connector with a known pinout (DE-9 CAN, RJ45 for RS-485 on a given standard, a project setting `CFG-2`), compare the pin each bus line reaches with the documented one. Without data: report the pairing for review.
 

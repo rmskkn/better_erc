@@ -16,7 +16,7 @@
 
 **Why it matters.** One part per maker: the same part number from two makers is two parts, with their own facts, footprint reviews and stock. When the maker is not settled, no fact is resolved, so `BOM-12`, `LIB-6` and the `RATE` checks say "not checked" for the MPN, and the BOM leaves the choice of maker to whoever buys it.
 
-**Example.** b153b: `SN74LVC1G17DCKR` is in mx3 by Texas Instruments and by UMW. A symbol with only `Mpn1` gets `match = "not_unique"` in `parts.lock.toml`; with `Mfg1 = Texas Instruments` it gets TI's part and its facts.
+**Example.** The part source lists `SN74LVC1G17DCKR` by Texas Instruments and by UMW. A symbol with only `Mpn1` gets `match = "not_unique"` in `parts.lock.toml`; with `Mfg1 = Texas Instruments` it gets TI's part and its facts.
 
 **How to check.** Every MPN field of each fitted part with the maker field beside it (`Mfg` beside `MPN`, `Mfg1` beside `Mpn1`, `MFG_2` beside `MPN_2`), against the snapshot's `[[part]]` entry of that MPN and maker. `berc parts refresh` asks the source by MPN and maker (mx3 matches the maker through its company synonyms) and records the part chosen, or the makers to choose from. better_erc (`erc_checks/src/bom/bom_21.rs`) reports one finding per MPN and maker on the parts carrying it, naming the makers. A symbol without `MfgN` whose MPN has one part is checked as before. Test case `bom-21_mpn_makers`.
 

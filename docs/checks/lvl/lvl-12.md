@@ -16,13 +16,13 @@
 
 **Why it matters.** A floating DIR is a floating CMOS input: random direction, possibly oscillating, and two outputs fighting on the side that should have been an input. A DIR tied the wrong way turns the translator's output against the real driver: both drive the line, one of them at the wrong voltage.
 
-**Example.** B200A's IO channels use one SN74LVC1T45 each with DIR pulled down by 10 kΩ, so every channel starts as an input (the safe state). On rev A, DIR of IO0-IO3 come from the 595 chain, whose outputs are undefined while `EXP.~OE` floats low at power-up (`IO-12`): until the firmware loads the chain, those four channels may drive the user's connector.
+**Example.** A board's IO channels use one SN74LVC1T45 each with DIR pulled down by 10 kΩ, so every channel starts as an input (the safe state). On four channels DIR comes from a 595 chain instead, whose outputs are undefined while its `~OE` floats low at power-up (`IO-12`): until the firmware loads the chain, those four channels may drive the user's connector.
 
 **How to check.** A direction pin needs a pull or a driver that is defined at reset. For a fixed one, the check takes high as A to B, as usual on these parts, and says so in the finding. A pin counts as a driver only when that is certain: a push-pull output of a part that is always enabled, or a controller's pin whose net name says `TX`, `RX`, `MOSI` or `MISO` and whose alternate functions in the vendor's pin data include that one and not the opposite. Signals are followed through series resistors up to `series_max`. Where both ends could be either, and on a translator that is not enabled all the time, nothing is reported.
 
 **Fix.** A pull on DIR to the "input" direction (B → A towards the controller), driven by a pin that is valid at reset; tie DIR only when the direction never changes.
 
-**References.** SN74LVC2T45 (DIR referenced to VCCA, §8.1 "no floating I/Os when changing direction"); SCEA035A §2; B200A hardware reference §4 and §6.
+**References.** SN74LVC2T45 (DIR referenced to VCCA, §8.1 "no floating I/Os when changing direction"); SCEA035A §2.
 
 <!-- berc:generated (written by `just book`) -->
 

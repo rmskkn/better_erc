@@ -16,7 +16,7 @@
 
 **Why it matters.** It is one of the most basic errors, and still common, because the netlist does not carry voltages and the part's range lives in its datasheet. It hides in parts with many variants (the same flash in 1.8 V and 3.3 V versions), in nets whose names do not tell the truth, and in reused blocks moved to a board with different rails.
 
-**Example.** B153A and B200A both have a "1V8" LDO that is a TLV70233, a fixed 3.3 V part: the `+1V8_LDO` net is really about 3.2 V. On B153A it is the low option of the voltage for the target's SBU lines, so a 1.8 V target would see 3.2 V. On B200A the flash is a 2.7-3.6 V part on 3.3 V, correct, but its BOM datasheet link points at the 1.8 V variant: a check reading that range would have flagged it, and a buyer following the link could order a part that 3.3 V would destroy.
+**Example.** A `+1V8` net is made by a TLV70233, a fixed 3.3 V part, so a 1.8 V part on it sees about 3.2 V. The same mistake can come through the BOM: a 2.7-3.6 V flash on 3.3 V is correct, but if its datasheet link points at the 1.8 V variant, a buyer following the link could order a part that 3.3 V would destroy.
 
 **How to check.** The voltage is taken between the supply pin and the part's own ground, by the regulator's real output where that differs from the net's name. The limits are those of the pin where the part database states them, else those of the part's supply input. The severity depends on what is exceeded:
 
@@ -29,9 +29,7 @@
 
 A load switch counts as a part here, since it makes no voltage. A part without limits in the part database, without a ground pin or on a rail of unknown voltage is not judged.
 
-**Fix.** The right part variant or the right rail; fix the regulator (TLV70218 for 1.8 V in the B153 and B200 rev B change lists).
-
-**References.** B153A and B200A schematic review notes (TLV70233 on `+1V8_LDO`, flash datasheet link); B153 and B200 rev B change lists.
+**Fix.** The right part variant or the right rail; fix the regulator (for example a TLV70218 for 1.8 V).
 
 <!-- berc:generated (written by `just book`) -->
 

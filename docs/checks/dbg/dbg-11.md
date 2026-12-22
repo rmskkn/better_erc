@@ -16,13 +16,13 @@
 
 **Why it matters.** These are the signals most often crossed wrong: TX to TX, RTS to RTS, MISO to MOSI, because "TX" can mean "this pin sends" or "the net to the other side's TX". A pair of 0 Ω footprints (or a crossover option) turns a respin into a rework. The resistor also isolates a module that back-powers through its RX (`BKF-1`) and is a probe point.
 
-**Example.** On B153A the SBU lines carry UART in both orientations (SBU1 = TX or RX), and the design reaches both through net ties and several MCU pins; an MCU-to-GPS link where both sides' TX pins meet on one net is the plain version of the same mistake.
+**Example.** The SBU lines of a USB-C port carry a UART in both plug orientations (SBU1 = TX or RX), so each line needs a path to both a TX and an RX pin of the MCU; an MCU-to-GPS link where both sides' TX pins meet on one net is the plain version of the same mistake.
 
 **How to check.** Nets that join a UART or SPI data pin to another part or a connector without a resistor in the path; `MUX-1` and `NAME-4` catch the crossing itself.
 
 **Fix.** 0 Ω in each line near the MCU, or a 2×2 footprint that allows straight and crossed fitting.
 
-**References.** SparkFun, *Serial Communication* ("Rules and wiring": TX to RX) ([learn.sparkfun.com/tutorials/serial-communication](https://learn.sparkfun.com/tutorials/serial-communication/all)); B153A schematic review §8 (SBU modes and swapped wiring).
+**References.** SparkFun, *Serial Communication* ("Rules and wiring": TX to RX) ([learn.sparkfun.com/tutorials/serial-communication](https://learn.sparkfun.com/tutorials/serial-communication/all)).
 
 <!-- berc:generated (written by `just book`) -->
 

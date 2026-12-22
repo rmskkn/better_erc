@@ -16,7 +16,7 @@
 
 **Why it matters.** A floating channel picks up whatever is around it and its output swings between the rails, drawing extra supply current and coupling into the used channels in the same package. Tying both inputs to a rail is no better: the input stage may sit outside its common-mode range or see a large differential voltage. TI's guidance is a follower whose input is held inside the common-mode and output ranges, ideally at mid-supply.
 
-**Example.** B200A: the eighth follower U7 (second TLV9004) has its input grounded on a single 5 V supply. The TLV9004 input range includes ground, but the output cannot reach 0 V, so the loop sits in saturation at the bottom rail: the configuration TI's note warns about. A 10 kΩ / 10 kΩ divider to mid-supply, or the input tied to any in-range voltage already on the board, is the clean version.
+**Example.** The spare follower of a TLV9004 has its input grounded on a single 5 V supply. The TLV9004 input range includes ground, but the output cannot reach 0 V, so the loop sits in saturation at the bottom rail: the configuration TI's note warns about. A 10 kΩ / 10 kΩ divider to mid-supply, or the input tied to any in-range voltage already on the board, is the clean version.
 
 **How to check.** For each op-amp unit, inputs with no connection, or a follower whose non-inverting input is on the negative rail while the part's output cannot reach it.
 

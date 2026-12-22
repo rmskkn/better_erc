@@ -14,7 +14,7 @@
 
 **What it catches.** A free text that is no heading, no cost line and has no kind prefix; a free text that starts with `.` but is no simulator directive; a text box that is of no note kind; a text box whose stroke colour names one kind while its prefix or heading names another; and a parameter box in the old style, solid in the Information colour, which is now a Spec note.
 
-**Why it matters.** Loose text has no owner and no weight: a design reason, a forgotten TODO and a layout instruction look the same. A note's kind tells the reader at a glance what it is and how much it matters. House style (Roman, 31 Oct 2026).
+**Why it matters.** Loose text has no owner and no weight: a design reason, a forgotten TODO and a layout instruction look the same. A note's kind tells the reader at a glance what it is and how much it matters.
 
 **How a note gets its kind.** A note has one of nine kinds: TODO, Information, Caution, Debug, Critical, Layout, Cost, Ref (a pointer to notes kept elsewhere) and Spec (a section's design values). Its kind comes from either of two marks:
 

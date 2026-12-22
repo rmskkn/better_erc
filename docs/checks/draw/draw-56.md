@@ -16,7 +16,7 @@
 
 **Why it matters.** A reader follows wires. Two pieces of one net joined by a name ask the reader to search the sheet for the name, and they hide that the part belongs to the pin beside it. A wire shows it at a glance.
 
-**Example.** `R615` drawn beside `Q601` with a `BLEED` label on each: a 3.81 mm wire joins them and both labels go.
+**Example.** `R1` drawn beside `Q1` with a `DISCHARGE` label on each: a 3.81 mm wire joins them and both labels go.
 
 **How to check.** On each sheet, the groups and limits of `DRAW-52` (at most `DRAW-52.parts_max` parts of at most `DRAW-52.pins_max` drawn pins). For each net of such a group joined to other pieces of the net on the sheet by a label, and to no more than `places_max` places (a hierarchical label counts as a place; a rail named by a label, such as `VCC` or `USB_VBUS`, is a net like any other, ground is not):
 
