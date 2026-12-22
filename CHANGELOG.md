@@ -11,6 +11,94 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- `BKF-10`: Translators whose internal pull-ups feed a device behind a connector without a supply contact.
+- `BOOT-4`: Boot button, jumper or header on an STM32 pin that the delivered option bytes ignore.
+- `BOOT-5`: Field-updatable board where nothing can force the ROM bootloader.
+- `BOOT-7`: RP2350 whose only flash is on the second chip select, which the ROM does not boot from.
+- `BOOT-8`: Parts strapped to wait for a controller's configuration.
+- `BOOT-9`: Strap pin that another chip's pull or output works against at reset.
+- `CFG-2`: `usb_role` and `usb_uses` state what a USB connector is for.
+- `CFG-2`: `bus_nodes` states how many nodes a connector's bus has.
+- `CFG-2`: `keeps_time` states that a board keeps time without its main supply.
+- `CFG-5`: Pin limits, crystal drive and pulls of more STM32 parts, gate drivers, USB and RF modules, crystals, fuses and diodes.
+- `CLK-4`: LEDs and pull-ups that overload a crystal pin used as an IO.
+- `CLK-11`: Watch crystal that the low-speed oscillator cannot drive.
+- `CLK-12`: Oscillator output on a crystal pin without the coupling the datasheet asks for.
+- `CLK-16`: RTC without a 32 kHz crystal or a backup source.
+- `CLK-17`: Watchdog wired to the reset with no way to disable it for debugging.
+- `CLK-19`: Crystal tolerance looser than USB or CAN needs.
+- `CONN-1`: Signal lines from external connectors to an IC without a TVS, ESD array or clamp.
+- `CONN-3`: One-way TVS or Zener diodes on CAN, RS-485, RS-232 and other bipolar lines.
+- `CONN-9`: Bidirectional TVS diodes in front of logic and supply pins that nothing else holds at ground.
+- `CONN-11`: Connector contacts that carry more than their rating, from the currents in the project file.
+- `CONN-12`: Connectors rated below the highest voltage of their nets.
+- `DBG-5`: Fault flags that nothing reads or shows.
+- `DBG-9`: Firmware-controlled power switch of the whole board without a bypass footprint.
+- `DBG-13`: Board that writes to a card without an early warning of power failure.
+- `DBG-23`: Leadless MCU with free GPIOs and none of them on a pad.
+- `DEC-6`: Switching converter outputs with too little derated capacitance for the datasheet or a load step.
+- `DEC-9`: Ferrite beads near their rated current, or whose DC resistance drops the rail.
+- `DRV-3`: PWM pins too weak for a MOSFET's gate charge.
+- `DRV-13`: Loads on a low-side switch whose signals reach ICs on the main ground.
+- `DRV-16`: Gate drivers without their bootstrap capacitor or diode.
+- `DRV-19`: Gate driver output wired straight to a gate, without a resistor.
+- `ETH-9`: Ethernet PHY crystal or oscillator tolerance above the PHY's limit.
+- `HS-1`: AC coupling capacitors missing, doubled or on the wrong side of PCIe, USB 3 and DisplayPort lanes.
+- `HS-8`: Protection parts with too much line capacitance for high-speed USB, HDMI, USB 3 or PCIe.
+- `HS-11`: PCIe reset or clock not connected, WAKE# or CLKREQ# without pull-up, cards without the PRSNT loop.
+- `HS-13`: HDMI sources without 5 V, with DDC at the wrong level or unpulled, or HPD without its pull-down.
+- `LIB-1`: Pin names that differ between symbols of one part, and MCU symbols without their part number's pinout.
+- `LIB-11`: Diodes whose symbol puts the anode at the footprint's cathode bar.
+- `LVL-1`: Pull-ups and dividers that put a pin above its maximum, above its output supply or below its threshold.
+- `LVL-5`: Auto-direction translators on one-way signals, or with resistors against their weak outputs.
+- `LVL-11`: Edge-accelerated translators that drive push-pull signals into a pull-down, a connector or a capacitor.
+- `LVL-15`: MOSFET level shifters whose pull-up is too slow for SPI, clock, debug or LED data lines.
+- `MEM-5`: SD card-detect inputs that read the same with and without a card.
+- `MEM-6`: eMMC VCCQ on another voltage than the host's pins, and an RST_n that nothing pulls or drives.
+- `MEM-7`: SD line stated faster than 50 MHz on host pins with a fixed 3.3 V supply.
+- `MUX-7`: One peripheral signal on two pins, and peripherals that cannot run together.
+- `MUX-8`: Level too high for an MCU pin when a free pin would take it.
+- `PIN-10`: Resettable fuses that can trip in normal use, or drop too much after a trip.
+- `PIN-13`: Series input diodes above 1 A that a MOSFET would replace.
+- `PIN-14`: Cable-fed or hot-plugged inputs whose ringing passes a part's absolute maximum.
+- `PIN-16`: Regulators on long cables that stay on below their output voltage.
+- `RAIL-20`: Reference inputs without a capacitor or straight on a switching converter's output.
+- `RAIL-26`: Switching converters that rectify through a slow diode, a MOSFET's body diode or nothing.
+- `RATE-14`: TVS and Zener diodes that let a signal exceed the absolute maximum of the IC pin behind them.
+- `RATE-17`: Tantalum and electrolytic capacitors without derating, and tantalums straight on a battery or connector.
+- `RATE-19`: Parts rated too low for the VBUS of a USB-C port that can negotiate Power Delivery.
+- `RATE-21`: Linear regulators whose stated load heats the junction above its limit in their package.
+- `RATE-31`: Supercapacitors and electrolytics in series without a balancing resistor across each.
+- `RF-1`: Radio chip to antenna or connector without a tuning network.
+- `RF-2`: Radio path to an antenna or connector without a π or T network.
+- `RF-5`: Control pins of RF switches and amplifiers that are open or only driven by a port.
+- `RF-6`: Radio crystal tolerance looser than the radio allows.
+- `RF-7`: Module antenna pin wired to an antenna the module does not use.
+- `RF-9`: Radio with nothing on its RF port.
+- `SEQ-3`: SD sockets on an IC's rail with no switch or resistor, or no capacitor behind it.
+- `SEQ-8`: Resets of multi-rail parts that only resistors and capacitors release.
+- `SER-3`: CAN termination switched by a MOSFET, analog switch or solid-state relay.
+- `SER-4`: LVDS receiver input without the termination its datasheet asks for.
+- `SER-12`: CAN or RS-485 lines swapped against the connector's pinout, stated or CiA's for a 9-pin D-sub.
+- `SER-16`: Stated CAN bus speed above the transceiver's data rate.
+- `SER-24`: RS-485 unit loads of nodes and bias resistors over 32, from the stated node count.
+- `USB-3`: Type-C SBU contacts with less than 950 kΩ to ground outside an alternate mode.
+- `USB-15`: SuperSpeed lane on one orientation of a Type-C receptacle, or on both without a mux.
+- `USB-17`: Micro/Mini-B ID pin open on an On-The-Go port, or wired on a device-only port.
+- `USB-18`: Type-C CC and SBU clamps that conduct below VCONN or VBUS, and too much capacitance on CC.
+- `USB-19`: Reduced Type-C receptacle without the contacts that `usb_uses` in the project file needs.
+
+### Fixed
+
+- `CLK-5`: A reset pin that is also the part's power-good output needs no pull-up or capacitor (also `CLK-7`).
+- `HS-5`: Pins named `DP` and `DM` on one IC are USB lines.
+- `NET-7`: A compute module is a processor, and a part `M` with many pins is no motor.
+- `TEST-5`: Lines of a PCIe or Ethernet pair are no UART.
+- `USB-7`: CC lines are followed through port protectors with `CC1C` and `CC1S` pins.
+- `USB-20`: No finding behind a port protector that shows Rd while unpowered.
+
 ## [0.12.0] - 2026-12-23
 
 ### Added

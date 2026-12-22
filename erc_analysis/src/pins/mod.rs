@@ -182,6 +182,8 @@ pub struct Pin {
     pub sink_current: Option<Fact<f64>>,
     /// The absolute maximum of its output current, A
     pub current_max: Option<Fact<f64>>,
+    /// Whether it may supply a load such as an LED, where the datasheet says so
+    pub current_source: Option<Fact<bool>>,
 }
 
 impl Pin {

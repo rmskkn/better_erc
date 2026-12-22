@@ -1,0 +1,10 @@
+[docs]
+SD-104031-001 = "Molex 104031, sales drawing SD-104031-001, revision B2, September 2012"
+
+[[part]]
+name = "104031-0811"
+match = ["104031-0811", "1040310811"]
+
+[part.card_detect]
+closes_to = "contact"
+doc = "SD-104031-001 p. 1, card detect switch table"

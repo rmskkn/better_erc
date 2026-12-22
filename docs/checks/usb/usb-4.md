@@ -43,6 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: shell straight to the ground plane with several vias, or to the chassis net in a metal case (GND-7)
 ```
 
-USB-4 also fires on the test schematics of other checks: `lib-31_mount_attribute`.
+USB-4 also fires on the test schematics of other checks: `hs-8_line_capacitance`, `lib-31_mount_attribute`.
 
 <!-- berc:generated-end -->

@@ -9,6 +9,18 @@ check = "BOM-14"
 subjects = ["board hs-10_pair_polarity"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
 check = "DBG-10"
 subjects = ["net +3V3"]
 
@@ -41,6 +53,14 @@ check = "DEC-1"
 subjects = ["net unconnected-(J2-+5V-Pad18)"]
 
 [[finding]]
+check = "HS-1"
+subjects = ["net /PCIE_A_N", "net /PCIE_A_P", "part U5", "part U6"]
+
+[[finding]]
+check = "HS-1"
+subjects = ["net /PCIE_B_N", "net /PCIE_B_P", "part U5", "part U6"]
+
+[[finding]]
 check = "HS-10"
 subjects = ["part J1", "part U2", "pin J1.2", "pin J1.3", "pin U2.3", "pin U2.4"]
 
@@ -51,6 +71,10 @@ subjects = ["part J2", "part U4", "pin J2.10", "pin J2.12", "pin U4.1", "pin U4.
 [[finding]]
 check = "HS-10"
 subjects = ["part U1", "part U2", "pin U1.32", "pin U1.33", "pin U2.1", "pin U2.2"]
+
+[[finding]]
+check = "HS-13"
+subjects = ["part J2", "pin J2.18"]
 
 [[finding]]
 check = "NAME-2"

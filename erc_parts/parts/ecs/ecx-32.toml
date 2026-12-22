@@ -23,3 +23,23 @@ figures.cap_load = { typ = 18e-12, doc = "ECX-32 part numbering guide p. 1" }
 [[part.variant]]
 match = ["ECS-???-20-33*"]
 figures.cap_load = { typ = 20e-12, doc = "ECX-32 part numbering guide p. 1" }
+
+# Standard tolerance and stability
+[[part.variant]]
+match = ["ECS-250-18-33-TR*"]
+figures.cap_load = { typ = 18e-12, doc = "ECX-32 part numbering guide p. 1" }
+figures.cap_shunt = { max = 5e-12, doc = "ECX-32 electrical characteristics p. 1" }
+figures.esr = { max = 40.0, doc = "ECX-32 equivalent series resistance p. 1" }
+figures.frequency_ageing = { max = 5e-6, doc = "ECX-32 electrical characteristics p. 1, first year" }
+figures.frequency_stability = { max = 50e-6, doc = "ECX-32 electrical characteristics p. 1, -20 to 70 °C" }
+figures.frequency_tolerance = { max = 50e-6, doc = "ECX-32 electrical characteristics p. 1" }
+
+# Tolerance A, stability G, temperature range N
+[[part.variant]]
+match = ["ECS-240-8-33-AGN*"]
+figures.cap_load = { typ = 8e-12, doc = "ECX-32 part numbering guide p. 1" }
+figures.cap_shunt = { max = 5e-12, doc = "ECX-32 electrical characteristics p. 1" }
+figures.esr = { max = 40.0, doc = "ECX-32 equivalent series resistance p. 1" }
+figures.frequency_ageing = { max = 5e-6, doc = "ECX-32 electrical characteristics p. 1, first year" }
+figures.frequency_stability = { max = 30e-6, doc = "ECX-32 part numbering guide p. 1, -40 to 85 °C" }
+figures.frequency_tolerance = { max = 25e-6, doc = "ECX-32 part numbering guide p. 1" }

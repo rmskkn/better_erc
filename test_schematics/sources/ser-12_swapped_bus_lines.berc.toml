@@ -1,0 +1,19 @@
+[parts.J3.pins]
+1 = { role = "bidirectional", signal = "CAN_L" }
+2 = { role = "bidirectional", signal = "CAN_H" }
+
+[parts.J4.pins]
+1 = { role = "bidirectional", signal = "CAN_H" }
+2 = { role = "bidirectional", signal = "CAN_L" }
+
+[parts.J5.pins]
+1 = { role = "bidirectional", signal = "RS485_B" }
+2 = { role = "bidirectional", signal = "RS485_A" }
+
+[parts.J6.pins]
+1 = { role = "bidirectional", signal = "RS485_A" }
+2 = { role = "bidirectional", signal = "RS485_B" }
+
+[parts.J8.pins]
+2 = { role = "bidirectional", signal = "CAN_H" }
+7 = { role = "bidirectional", signal = "CAN_L" }

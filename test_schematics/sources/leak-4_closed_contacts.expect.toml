@@ -41,6 +41,10 @@ check = "LEAK-4"
 subjects = ["part R5", "part R6", "part SW5"]
 
 [[finding]]
+check = "LIB-1"
+subjects = ["part U1"]
+
+[[finding]]
 check = "PIN-1"
 subjects = ["net +5V", "pin J1.1"]
 

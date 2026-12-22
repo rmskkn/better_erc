@@ -59,6 +59,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: 10 kΩ to the part's IO rail, with a capacitor to ground (CLK-7)
 ```
 
-CLK-5 also fires on the test schematics of other checks: `boot-1_floating_boot_pin`, `boot-3_wrong_boot_level`, `conn-15_debug_pinouts`, `conn-18_supply_next_to_ground`, `conn-19_high_voltage_next_to_logic`, `dbg-17_swd_without_reset`, `i2c-10_non_equal_pull_ups`, `i2c-1_no_pull_ups`, `i2c-2_multiple_pull_ups`, `i2c-7_segments`, `i2c-9_non_standard_pull_ups`, `mem-4_flash_control_pins`, `mux-4_reset_pin_as_gpio`, `test-6_bring_up_nets`.
+CLK-5 also fires on the test schematics of other checks: `boot-1_floating_boot_pin`, `boot-3_wrong_boot_level`, `boot-4_ignored_boot_pin`, `boot-5_no_bootloader_entry`, `boot-9_loaded_straps`, `clk-17_watchdog_wired_hard`, `conn-15_debug_pinouts`, `conn-18_supply_next_to_ground`, `conn-19_high_voltage_next_to_logic`, `dbg-17_swd_without_reset`, `i2c-10_non_equal_pull_ups`, `i2c-1_no_pull_ups`, `i2c-2_multiple_pull_ups`, `i2c-7_segments`, `i2c-9_non_standard_pull_ups`, `mem-4_flash_control_pins`, `mem-6_emmc_supply_and_reset`, `mux-4_reset_pin_as_gpio`, `test-6_bring_up_nets`.
 
 <!-- berc:generated-end -->

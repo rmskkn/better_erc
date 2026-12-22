@@ -29,7 +29,7 @@ References used throughout:
 |---|---|---|
 | [`DRV-1` MOSFET gate threshold vs driving level](drv-1.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-2` High side MOSFETs driven incorrectly](drv-2.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`DRV-3` PWM from MCU or SoC pins driving transistors directly: suggest a driver to protect the pin](drv-3.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRV-3` PWM from MCU or SoC pins driving transistors directly: suggest a driver to protect the pin](drv-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-4` Several gates on one driver: check charge pump capacity](drv-4.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRV-5` MOSFET as inverter: gate resistor to stop Cgd pulling the output below ground](drv-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-6` Q-Q chain not back to back, e.g. pogo-pin VBUS protection; double check thresholds](drv-6.md) | error | <span class="berc-dot berc-done">●</span> done |
@@ -39,13 +39,13 @@ References used throughout:
 | [`DRV-10` Gate drive beyond Vgs(max): a high-side PMOS on a 24 V rail with its gate pulled to ground sees −24 V on a ±20 V gate](drv-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-11` MOSFET body diode conducting in the off state: source and drain swapped, or a load switch oriented so the load is fed through the diode](drv-11.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-12` BJT base driven from a logic pin without a base resistor](drv-12.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`DRV-13` Low-side switch under a load whose signals are ground-referenced elsewhere: the load's ground floats when off](drv-13.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRV-13` Low-side switch under a load whose signals are ground-referenced elsewhere: the load's ground floats when off](drv-13.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-14` Inductive load (solenoid, motor, coil, transformer) switched without a freewheel diode, TVS or snubber ≈ DRV-9](drv-14.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-15` Half bridge driven by one signal and its inverter with no dead time: both transistors on during the edge](drv-15.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRV-16` Gate driver bootstrap diode or capacitor missing](drv-16.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRV-16` Gate driver bootstrap diode or capacitor missing](drv-16.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-17` LED driven from a GPIO or a rail without a series resistor or current limit](drv-17.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-18` LED forward voltage above its rail (a white or blue LED on 1.8 V, two in series on 3.3 V): never lights](drv-18.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`DRV-19` No gate resistor between a gate driver and a MOSFET: ringing and EMI](drv-19.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRV-19` No gate resistor between a gate driver and a MOSFET: ringing and EMI](drv-19.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-20` Rds(on) only specified at a gate voltage above the drive available (a 10 V-rated FET driven at 3.3 V) ≈ DRV-1](drv-20.md) | warning | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

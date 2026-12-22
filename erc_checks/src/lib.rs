@@ -54,6 +54,7 @@ mod leak;
 #[path = "lib/mod.rs"]
 mod library;
 mod logic;
+mod losses;
 mod lvl;
 mod mem;
 mod mux;
@@ -63,6 +64,7 @@ mod placeholder;
 mod rail;
 mod rate;
 mod required;
+mod rf;
 mod seq;
 mod ser;
 mod short;

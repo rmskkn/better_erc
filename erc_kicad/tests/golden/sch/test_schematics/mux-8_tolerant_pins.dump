@@ -1,0 +1,354 @@
+board mux-8_tolerant_pins
+label / local +3V3 at 40.64,40.64 net /+3V3
+label / local +3V3 at 40.64,43.18 net /+3V3
+label / local +3V3 at 40.64,91.44 net /+3V3
+label / local +3V3 at 40.64,93.98 net /+3V3
+label / local +3V3 at 40.64,127 net /+3V3
+label / local +3V3 at 40.64,129.54 net /+3V3
+label / local +5V at 40.64,53.34 net /+5V
+label / local +5V at 104.14,38.1 net /+5V
+label / local +5V at 165.1,46.99 net /+5V
+label / local +5V at 165.1,92.71 net /+5V
+label / local +5V at 185.42,46.99 net /+5V
+label / local +5V at 185.42,92.71 net /+5V
+label / local +5V at 205.74,46.99 net /+5V
+label / local +5V at 205.74,92.71 net /+5V
+label / local ALERT at 40.64,58.42 net /ALERT
+label / local ALERT at 104.14,66.04 net /ALERT
+label / local ALERT at 185.42,54.61 net /ALERT
+label / local BUSY at 40.64,99.06 net /BUSY
+label / local BUSY at 104.14,93.98 net /BUSY
+label / local BUSY at 165.1,100.33 net /BUSY
+label / local ENCODER at 40.64,50.8 net /ENCODER
+label / local ENCODER at 104.14,45.72 net /ENCODER
+label / local ENC_IN at 104.14,43.18 net /ENC_IN
+label / local ENC_IN at 104.14,68.58 net /ENC_IN
+label / local FAULT at 40.64,48.26 net /FAULT
+label / local FAULT at 104.14,63.5 net /FAULT
+label / local FAULT at 165.1,54.61 net /FAULT
+label / local GND at 40.64,45.72 net /GND
+label / local GND at 40.64,96.52 net /GND
+label / local GND at 40.64,132.08 net /GND
+label / local GND at 104.14,40.64 net /GND
+label / local GND at 226.06,54.61 net /GND
+label / local HALF_DUPLEX at 40.64,134.62 net /HALF_DUPLEX
+label / local HALF_DUPLEX at 104.14,99.06 net /HALF_DUPLEX
+label / local HALF_DUPLEX at 205.74,100.33 net /HALF_DUPLEX
+label / local LEVEL at 40.64,55.88 net /LEVEL
+label / local LEVEL at 205.74,54.61 net /LEVEL
+label / local LEVEL at 226.06,46.99 net /LEVEL
+label / local READY at 40.64,101.6 net /READY
+label / local READY at 104.14,96.52 net /READY
+label / local READY at 185.42,100.33 net /READY
+nc / at 40.64,60.96 pin U1 34
+nc / at 40.64,63.5 pin U1 35
+nc / at 40.64,137.16 pin U3 33
+nc / at 40.64,139.7 pin U3 34
+net /+3V3 class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /+5V class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /+5V kind named
+net /ALERT class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /ALERT kind named
+net /BUSY class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /BUSY kind named
+net /ENCODER class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /ENCODER kind named
+net /ENC_IN class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /ENC_IN kind named
+net /FAULT class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /FAULT kind named
+net /GND class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /GND kind named
+net /HALF_DUPLEX class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /HALF_DUPLEX kind named
+net /LEVEL class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /LEVEL kind named
+net /READY class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net /READY kind named
+net unconnected-(U1-PB13-Pad34) class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PB13-Pad34) kind unconnected
+net unconnected-(U1-PB14-Pad35) class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PB14-Pad35) kind unconnected
+net unconnected-(U3-PB12-Pad33) class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net unconnected-(U3-PB12-Pad33) kind unconnected
+net unconnected-(U3-PB13-Pad34) class = Default @ sch mux-8_tolerant_pins.kicad_sch note "effective net class"
+net unconnected-(U3-PB13-Pad34) kind unconnected
+part J1 field Description = Connector @ sch mux-8_tolerant_pins.kicad_sch
+part J1 field Value = CONN @ sch mux-8_tolerant_pins.kicad_sch
+part J1 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part J1 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part J1 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part J1 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part J1 lib Fixture:CONN sheet / symbol Fixture:CONN
+part J1 unit 1 sheet / uuid 7a81003b-0000-4000-8000-000000000000 line 207 at 124.46,66.04 rot 0
+part J1 value = text CONN @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part J2 field Description = Connector @ sch mux-8_tolerant_pins.kicad_sch
+part J2 field Value = CONN @ sch mux-8_tolerant_pins.kicad_sch
+part J2 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part J2 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part J2 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part J2 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part J2 lib Fixture:CONN sheet / symbol Fixture:CONN
+part J2 unit 1 sheet / uuid 7a810042-0000-4000-8000-000000000000 line 218 at 124.46,96.52 rot 0
+part J2 value = text CONN @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch mux-8_tolerant_pins.kicad_sch
+part R1 field Value = 4k7 @ sch mux-8_tolerant_pins.kicad_sch
+part R1 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part R1 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part R1 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R1 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R1 lib Fixture:R sheet / symbol Fixture:R
+part R1 unit 1 sheet / uuid 7a810048-0000-4000-8000-000000000000 line 229 at 165.1,50.8 rot 0
+part R1 value = text 4k7 @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch mux-8_tolerant_pins.kicad_sch
+part R2 field Value = 4k7 @ sch mux-8_tolerant_pins.kicad_sch
+part R2 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part R2 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part R2 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R2 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R2 lib Fixture:R sheet / symbol Fixture:R
+part R2 unit 1 sheet / uuid 7a81004d-0000-4000-8000-000000000000 line 239 at 185.42,50.8 rot 0
+part R2 value = text 4k7 @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch mux-8_tolerant_pins.kicad_sch
+part R3 field Value = 10k @ sch mux-8_tolerant_pins.kicad_sch
+part R3 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part R3 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part R3 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R3 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R3 lib Fixture:R sheet / symbol Fixture:R
+part R3 unit 1 sheet / uuid 7a810052-0000-4000-8000-000000000000 line 249 at 205.74,50.8 rot 0
+part R3 value = text 10k @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch mux-8_tolerant_pins.kicad_sch
+part R4 field Value = 20k @ sch mux-8_tolerant_pins.kicad_sch
+part R4 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part R4 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part R4 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R4 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R4 lib Fixture:R sheet / symbol Fixture:R
+part R4 unit 1 sheet / uuid 7a810057-0000-4000-8000-000000000000 line 259 at 226.06,50.8 rot 0
+part R4 value = text 20k @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch mux-8_tolerant_pins.kicad_sch
+part R5 field Value = 4k7 @ sch mux-8_tolerant_pins.kicad_sch
+part R5 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part R5 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part R5 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R5 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R5 lib Fixture:R sheet / symbol Fixture:R
+part R5 unit 1 sheet / uuid 7a81005c-0000-4000-8000-000000000000 line 269 at 165.1,96.52 rot 0
+part R5 value = text 4k7 @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part R6 field Description = Resistor @ sch mux-8_tolerant_pins.kicad_sch
+part R6 field Value = 4k7 @ sch mux-8_tolerant_pins.kicad_sch
+part R6 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part R6 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part R6 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R6 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R6 lib Fixture:R sheet / symbol Fixture:R
+part R6 unit 1 sheet / uuid 7a810061-0000-4000-8000-000000000000 line 279 at 185.42,96.52 rot 0
+part R6 value = text 4k7 @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part R7 field Description = Resistor @ sch mux-8_tolerant_pins.kicad_sch
+part R7 field Value = 4k7 @ sch mux-8_tolerant_pins.kicad_sch
+part R7 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part R7 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part R7 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R7 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part R7 lib Fixture:R sheet / symbol Fixture:R
+part R7 unit 1 sheet / uuid 7a810066-0000-4000-8000-000000000000 line 289 at 205.74,96.52 rot 0
+part R7 value = text 4k7 @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch mux-8_tolerant_pins.kicad_sch
+part U1 field Value = STM32F103RCT6 @ sch mux-8_tolerant_pins.kicad_sch
+part U1 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part U1 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part U1 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part U1 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part U1 lib Fixture:F103_A sheet / symbol Fixture:F103_A
+part U1 unit 1 sheet / uuid 7a81000c-0000-4000-8000-000000000000 line 150 at 60.96,50.8 rot 0
+part U1 value = text STM32F103RCT6 @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part U2 field Description = Microcontroller @ sch mux-8_tolerant_pins.kicad_sch
+part U2 field Value = STM32F103RCT6 @ sch mux-8_tolerant_pins.kicad_sch
+part U2 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part U2 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part U2 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part U2 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part U2 lib Fixture:F103_B sheet / symbol Fixture:F103_B
+part U2 unit 1 sheet / uuid 7a81001c-0000-4000-8000-000000000000 line 168 at 60.96,96.52 rot 0
+part U2 value = text STM32F103RCT6 @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part U3 field Description = Microcontroller @ sch mux-8_tolerant_pins.kicad_sch
+part U3 field Value = STM32F103RCT6 @ sch mux-8_tolerant_pins.kicad_sch
+part U3 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part U3 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part U3 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part U3 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part U3 lib Fixture:F103_C sheet / symbol Fixture:F103_C
+part U3 unit 1 sheet / uuid 7a810028-0000-4000-8000-000000000000 line 181 at 60.96,132.08 rot 0
+part U3 value = text STM32F103RCT6 @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+part U5 field Description = "Single buffer" @ sch mux-8_tolerant_pins.kicad_sch
+part U5 field Value = SN74LVC1G17DCKR @ sch mux-8_tolerant_pins.kicad_sch
+part U5 flag dnp = no @ sch mux-8_tolerant_pins.kicad_sch
+part U5 flag exclude_from_sim = no @ sch mux-8_tolerant_pins.kicad_sch
+part U5 flag in_bom = yes @ sch mux-8_tolerant_pins.kicad_sch
+part U5 flag on_board = yes @ sch mux-8_tolerant_pins.kicad_sch
+part U5 lib Fixture:BUF sheet / symbol Fixture:BUF
+part U5 unit 1 sheet / uuid 7a810033-0000-4000-8000-000000000000 line 195 at 124.46,40.64 rot 0
+part U5 value = text SN74LVC1G17DCKR @ sch mux-8_tolerant_pins.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /FAULT
+pin J1 1 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /ALERT
+pin J1 2 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /ENC_IN
+pin J1 3 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /BUSY
+pin J2 1 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /READY
+pin J2 2 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /HALF_DUPLEX
+pin J2 3 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R1 1 name "" unit 1 net /+5V
+pin R1 1 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R1 2 name "" unit 1 net /FAULT
+pin R1 2 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R2 1 name "" unit 1 net /+5V
+pin R2 1 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R2 2 name "" unit 1 net /ALERT
+pin R2 2 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R3 1 name "" unit 1 net /+5V
+pin R3 1 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R3 2 name "" unit 1 net /LEVEL
+pin R3 2 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R4 1 name "" unit 1 net /LEVEL
+pin R4 1 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R4 2 name "" unit 1 net /GND
+pin R4 2 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R5 1 name "" unit 1 net /+5V
+pin R5 1 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R5 2 name "" unit 1 net /BUSY
+pin R5 2 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R6 1 name "" unit 1 net /+5V
+pin R6 1 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R6 2 name "" unit 1 net /READY
+pin R6 2 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R7 1 name "" unit 1 net /+5V
+pin R7 1 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin R7 2 name "" unit 1 net /HALF_DUPLEX
+pin R7 2 type = passive @ sch mux-8_tolerant_pins.kicad_sch
+pin U1 1 name VBAT unit 1 net /+3V3
+pin U1 1 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+pin U1 20 name PA4 unit 1 net /FAULT
+pin U1 20 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U1 21 name PA5 unit 1 net /ENCODER
+pin U1 21 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U1 22 name PA6 unit 1 net /+5V
+pin U1 22 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U1 23 name PA7 unit 1 net /LEVEL
+pin U1 23 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U1 33 name PB12 unit 1 net /ALERT
+pin U1 33 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U1 34 name PB13 unit 1 nc net unconnected-(U1-PB13-Pad34)
+pin U1 34 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U1 35 name PB14 unit 1 nc net unconnected-(U1-PB14-Pad35)
+pin U1 35 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U1 63 name VSS unit 1 net /GND
+pin U1 63 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+pin U1 64 name VDD unit 1 net /+3V3
+pin U1 64 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+pin U2 1 name VBAT unit 1 net /+3V3
+pin U2 1 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+pin U2 20 name PA4 unit 1 net /BUSY
+pin U2 20 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U2 33 name PB12 unit 1 net /READY
+pin U2 33 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U2 63 name VSS unit 1 net /GND
+pin U2 63 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+pin U2 64 name VDD unit 1 net /+3V3
+pin U2 64 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+pin U3 1 name VBAT unit 1 net /+3V3
+pin U3 1 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+pin U3 16 name PA2 unit 1 alt PA2/USART2_TX net /HALF_DUPLEX
+pin U3 16 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U3 33 name PB12 unit 1 nc net unconnected-(U3-PB12-Pad33)
+pin U3 33 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U3 34 name PB13 unit 1 nc net unconnected-(U3-PB13-Pad34)
+pin U3 34 type = bidirectional @ sch mux-8_tolerant_pins.kicad_sch
+pin U3 63 name VSS unit 1 net /GND
+pin U3 63 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+pin U3 64 name VDD unit 1 net /+3V3
+pin U3 64 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+pin U5 2 name A unit 1 net /ENC_IN
+pin U5 2 type = input @ sch mux-8_tolerant_pins.kicad_sch
+pin U5 3 name GND unit 1 net /GND
+pin U5 3 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+pin U5 4 name Y unit 1 net /ENCODER
+pin U5 4 type = output @ sch mux-8_tolerant_pins.kicad_sch
+pin U5 5 name VCC unit 1 net /+5V
+pin U5 5 type = power_in @ sch mux-8_tolerant_pins.kicad_sch
+sheet / name "" file mux-8_tolerant_pins.kicad_sch uuid /
+source file mux-8_tolerant_pins.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:BUF description "Single buffer"
+symbol Fixture:BUF field Description "Single buffer"
+symbol Fixture:BUF field Reference U
+symbol Fixture:BUF field Value BUF
+symbol Fixture:BUF hash fb805df598d6792c
+symbol Fixture:BUF pin 2 unit 1 body 1 name A type input style line
+symbol Fixture:BUF pin 3 unit 1 body 1 name GND type power_in style line
+symbol Fixture:BUF pin 4 unit 1 body 1 name Y type output style line
+symbol Fixture:BUF pin 5 unit 1 body 1 name VCC type power_in style line
+symbol Fixture:BUF units 1
+symbol Fixture:CONN description Connector
+symbol Fixture:CONN field Description Connector
+symbol Fixture:CONN field Reference J
+symbol Fixture:CONN field Value CONN
+symbol Fixture:CONN hash 9dbbda0178da50c2
+symbol Fixture:CONN pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Fixture:CONN pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Fixture:CONN pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Fixture:CONN units 1
+symbol Fixture:F103_A description Microcontroller
+symbol Fixture:F103_A field Description Microcontroller
+symbol Fixture:F103_A field Reference U
+symbol Fixture:F103_A field Value F103_A
+symbol Fixture:F103_A hash 0e16a65e0f24258c
+symbol Fixture:F103_A pin 1 unit 1 body 1 name VBAT type power_in style line
+symbol Fixture:F103_A pin 20 unit 1 body 1 name PA4 type bidirectional style line
+symbol Fixture:F103_A pin 21 unit 1 body 1 name PA5 type bidirectional style line
+symbol Fixture:F103_A pin 22 unit 1 body 1 name PA6 type bidirectional style line
+symbol Fixture:F103_A pin 23 unit 1 body 1 name PA7 type bidirectional style line
+symbol Fixture:F103_A pin 33 unit 1 body 1 name PB12 type bidirectional style line
+symbol Fixture:F103_A pin 34 unit 1 body 1 name PB13 type bidirectional style line
+symbol Fixture:F103_A pin 35 unit 1 body 1 name PB14 type bidirectional style line
+symbol Fixture:F103_A pin 63 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:F103_A pin 64 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:F103_A units 1
+symbol Fixture:F103_B description Microcontroller
+symbol Fixture:F103_B field Description Microcontroller
+symbol Fixture:F103_B field Reference U
+symbol Fixture:F103_B field Value F103_B
+symbol Fixture:F103_B hash 11a23c2760416246
+symbol Fixture:F103_B pin 1 unit 1 body 1 name VBAT type power_in style line
+symbol Fixture:F103_B pin 20 unit 1 body 1 name PA4 type bidirectional style line
+symbol Fixture:F103_B pin 33 unit 1 body 1 name PB12 type bidirectional style line
+symbol Fixture:F103_B pin 63 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:F103_B pin 64 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:F103_B units 1
+symbol Fixture:F103_C description Microcontroller
+symbol Fixture:F103_C field Description Microcontroller
+symbol Fixture:F103_C field Reference U
+symbol Fixture:F103_C field Value F103_C
+symbol Fixture:F103_C hash 946df7a379b6907e
+symbol Fixture:F103_C pin 1 unit 1 body 1 name VBAT type power_in style line
+symbol Fixture:F103_C pin 16 unit 1 body 1 alt PA2/USART2_TX type bidirectional style line
+symbol Fixture:F103_C pin 16 unit 1 body 1 name PA2 type bidirectional style line
+symbol Fixture:F103_C pin 33 unit 1 body 1 name PB12 type bidirectional style line
+symbol Fixture:F103_C pin 34 unit 1 body 1 name PB13 type bidirectional style line
+symbol Fixture:F103_C pin 63 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:F103_C pin 64 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:F103_C units 1
+symbol Fixture:R description Resistor
+symbol Fixture:R field Description Resistor
+symbol Fixture:R field Reference R
+symbol Fixture:R field Value R
+symbol Fixture:R hash 448da3f7f9000746
+symbol Fixture:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:R units 1

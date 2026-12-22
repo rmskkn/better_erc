@@ -1,6 +1,36 @@
 # What better_erc finds on lvl-13_output_enables.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-10"
+subjects = ["part J10", "part U6"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-10"
+subjects = ["part J11", "part U6"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-10"
+subjects = ["part J12", "part U7"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-10"
+subjects = ["part J13", "part U7"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-10"
+subjects = ["part J6", "part U4"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-10"
+subjects = ["part J7", "part U4"]
+confidence = "estimate"
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board lvl-13_output_enables"]
 
@@ -87,6 +117,10 @@ subjects = ["net +3V3_SW"]
 [[finding]]
 check = "DBG-7"
 subjects = ["net /SW_EN", "pin U9.3"]
+
+[[finding]]
+check = "DBG-9"
+subjects = ["part U9"]
 
 [[finding]]
 check = "DEC-1"

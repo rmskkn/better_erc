@@ -1,0 +1,211 @@
+# What better_erc finds on boot-7_flash_on_second_select.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board boot-7_flash_on_second_select"]
+
+[[finding]]
+check = "BOOT-3"
+subjects = ["net /CS_J", "pin U11.60"]
+
+[[finding]]
+check = "BOOT-7"
+subjects = ["part U2", "pin U1.60"]
+
+[[finding]]
+check = "BOOT-7"
+subjects = ["part U5", "pin U4.60"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /CLK1", "net /CS_A", "net /CS_B"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /CLK2", "net /CS_C", "net /CS_D"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /CLK3", "net /CS_F"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /CLK4", "net /CS_G", "net unconnected-(U9-~{QSPI_SS}-Pad60)"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /CLK5", "net /CS_H", "net /CS_J"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U11", "part U4", "part U6", "part U9"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /CS_A", "part U2"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /CS_C", "part U5"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /CS_E", "part U8"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /CS_G", "part U10"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /CS_H", "part U12"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_A", "pin U2.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_B", "pin U1.60", "pin U3.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_C", "pin U5.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_D", "pin U4.60"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_E", "pin U8.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_F", "pin U6.60", "pin U7.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_G", "pin U10.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_H", "pin U12.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_J", "pin U11.60"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CLK1"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CLK2"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CLK3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CLK4"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CLK5"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_C"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_D"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_F"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_G"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_H"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_J"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U9-~{QSPI_SS}-Pad60)"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /CS_J", "pin U11.60"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.12"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U11", "pin U11.12"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.2"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.12"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U9", "pin U9.12", "pin U9.60"]
+also = ["TEST-1"]

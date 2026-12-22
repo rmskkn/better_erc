@@ -30,21 +30,21 @@ References used throughout:
 | [`CLK-1` MCU with CAN or USB and no crystal](clk-1.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`CLK-2` HS crystal capacitors should be high frequency rated](clk-2.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`CLK-3` Crystal NC pins may need to go to ground](clk-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`CLK-4` Crystal pins used as IO: warn about low drive strength](clk-4.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`CLK-4` Crystal pins used as IO: warn about low drive strength](clk-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CLK-5` No pull-up on a reset_n input](clk-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CLK-6` Suggest a cap on buttons to reset inputs; note hw debounce in the programmer report](clk-6.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`CLK-7` No capacitor on a reset_n input: noise and brown-outs reach it ≈ CLK-6](clk-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CLK-8` Crystal load capacitors vs the crystal's CL: C1 = C2 ≈ 2·CL − Cstray; far off means the frequency is off or it does not start](clk-8.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CLK-9` Crystal ESR and drive level vs the oscillator: gain margin (gm / gm_crit) under 5, or no series resistor where the drive level is exceeded (ST AN2867)](clk-9.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`CLK-10` Crystal frequency outside the range the part's oscillator supports](clk-10.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`CLK-11` 32.768 kHz crystal with a CL or ESR the low-power oscillator cannot drive](clk-11.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`CLK-12` Active oscillator output into a crystal pin without bypass mode or the attenuation the datasheet asks for](clk-12.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`CLK-11` 32.768 kHz crystal with a CL or ESR the low-power oscillator cannot drive](clk-11.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`CLK-12` Active oscillator output into a crystal pin without bypass mode or the attenuation the datasheet asks for](clk-12.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CLK-13` Oscillator or clock buffer output-enable / standby pin floating](clk-13.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`CLK-14` Reset input driven by a push-pull output: fights the debugger, supervisor or button that also drives it; reset lines are open-drain](clk-14.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CLK-15` One reset net shared by the MCU and its peripherals: a debugger reset (or a watchdog) resets the whole board, and peripherals lose configuration on every firmware restart ≈ IO-13](clk-15.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`CLK-16` RTC in use with VBAT floating, no backup source, or no 32 kHz crystal](clk-16.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`CLK-17` External watchdog with no way to disable it for debugging (jumper, DNM resistor)](clk-17.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`CLK-16` RTC in use with VBAT floating, no backup source, or no 32 kHz crystal](clk-16.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`CLK-17` External watchdog with no way to disable it for debugging (jumper, DNM resistor)](clk-17.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`CLK-18` Clock output fanned out to several loads without a buffer or series termination](clk-18.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`CLK-19` Crystal tolerance vs the interface that uses it: USB HS ±500 ppm, Ethernet ±50 ppm, BLE ±50 ppm or tighter, CAN FD per bit rate](clk-19.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`CLK-19` Crystal tolerance vs the interface that uses it: USB HS ±500 ppm, Ethernet ±50 ppm, BLE ±50 ppm or tighter, CAN FD per bit rate](clk-19.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

@@ -30,9 +30,9 @@ References used throughout:
 | [`MEM-2` DDR pin swap across bytes and other errors](mem-2.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`MEM-3` SD / eMMC CLK with a pull-up, or CD / WP switch pins without one](mem-3.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`MEM-4` SPI / QSPI flash WP#, HOLD# or RESET# floating: writes blocked or the part held at random](mem-4.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`MEM-5` SD card detect wired to the wrong pins (shell instead of the switch pins, or to ground on a socket that signals to VDD)](mem-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`MEM-6` eMMC VCCQ on a different voltage than the host's IO bank, or RST_n without a pull-up](mem-6.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`MEM-7` SD host IO voltage vs card mode: UHS needs 1.8 V signalling, a 3.3 V-only host stays at high-speed](mem-7.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`MEM-5` SD card detect wired to the wrong pins (shell instead of the switch pins, or to ground on a socket that signals to VDD)](mem-5.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`MEM-6` eMMC VCCQ on a different voltage than the host's IO bank, or RST_n without a pull-up](mem-6.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`MEM-7` SD host IO voltage vs card mode: UHS needs 1.8 V signalling, a 3.3 V-only host stays at high-speed](mem-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`MEM-8` DDR ZQ pin without its 240 Ω to VSS](mem-8.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`MEM-9` DDR VREF (CA, DQ) not at VDD/2, or VTT termination missing on a fly-by topology](mem-9.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`MEM-10` DDR RESET_n without a pull-down and CKE without a defined level at power-up](mem-10.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |

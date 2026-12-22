@@ -137,7 +137,7 @@ pub(super) fn is_clock_part(cx: &Ctx, part: PartId) -> bool {
 }
 
 /// What a part says of itself: its value, its description field, its symbol's description
-fn texts(cx: &Ctx, part: PartId) -> Vec<(String, Provenance)> {
+pub(super) fn texts(cx: &Ctx, part: PartId) -> Vec<(String, Provenance)> {
     let b = cx.board();
     let own = cx.values().get(part);
     let value = own.source.clone().map(|s| (own.text.clone(), s));

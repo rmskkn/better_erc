@@ -32,14 +32,14 @@ References used throughout:
 | [`RATE-11` Supply pin voltage outside the part's operating range or above its absolute maximum (a 3.3 V rail into a 1.8 V-only part)](rate-11.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-12` Regulator input above its maximum Vin (24 V into a 6 V LDO)](rate-12.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-13` Diode forward current or reverse voltage vs the circuit (a 20 V Schottky on a 24 V rail, a 200 mA diode in a 1 A path)](rate-13.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RATE-14` TVS clamping voltage above the absolute maximum of the pin it protects ≈ PIN-9](rate-14.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RATE-14` TVS clamping voltage above the absolute maximum of the pin it protects ≈ PIN-9](rate-14.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-15` Inductor saturation current below the peak current of its converter (Iout plus half the ripple)](rate-15.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-16` Ceramic capacitor DC-bias derating ignored: effective capacitance at the working voltage below what the circuit needs](rate-16.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`RATE-17` Electrolytic or tantalum without voltage derating (50 % for tantalum), or tantalum on a low-impedance rail without surge limiting](rate-17.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RATE-17` Electrolytic or tantalum without voltage derating (50 % for tantalum), or tantalum on a low-impedance rail without surge limiting](rate-17.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-18` Relay, solenoid or motor current above its driver's rating (BJT Ic, driver IC, GPIO)](rate-18.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`RATE-19` Parts on a PD-capable VBUS rated below 22 V: the port can negotiate 20 V](rate-19.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RATE-19` Parts on a PD-capable VBUS rated below 22 V: the port can negotiate 20 V](rate-19.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-20` Bus termination resistors not rated for a bus fault (RS-485 or CAN shorted to the supply)](rate-20.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`RATE-21` Linear regulator dissipation (Vin − Vout) × Iout vs its package (a SOT-23 at 200 °C/W does not do 0.3 W) ≈ RATE-6](rate-21.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RATE-21` Linear regulator dissipation (Vin − Vout) × Iout vs its package (a SOT-23 at 200 °C/W does not do 0.3 W) ≈ RATE-6](rate-21.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-22` Zener power at the maximum current its series resistor allows](rate-22.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-23` Optocoupler LED current vs its CTR at the load: not enough drive, or over its maximum](rate-23.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`RATE-24` LED reverse voltage exceeded (LEDs across AC or a reversed supply)](rate-24.md) | warning | <span class="berc-dot berc-done">●</span> done |
@@ -49,6 +49,6 @@ References used throughout:
 | [`RATE-28` Inductor RMS current above its thermal (Irms) rating, or ambient plus temperature rise above its maximum part temperature ≈ RATE-15](rate-28.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`RATE-29` Zero-ohm jumper or bridge carrying more than its current rating (0402: 1 A)](rate-29.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`RATE-30` Film capacitor dV/dt rating below the circuit's slew (snubber, resonant, pulse discharge) ≈ PAS-12](rate-30.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`RATE-31` Capacitors in series (supercapacitors, electrolytics) without voltage balancing: leakage mismatch puts most of the voltage on one](rate-31.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RATE-31` Capacitors in series (supercapacitors, electrolytics) without voltage balancing: leakage mismatch puts most of the voltage on one](rate-31.md) | warning | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

@@ -64,24 +64,41 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `adc_source_ohms` | Ω | `max` | The highest source resistance that an MCU's ADC converts at 12 bits, with its longest sampling time. Where silicon revisions differ, the lowest, with the revision in `doc` |
 | `cap_load` | F | | A crystal's specified load capacitance |
 | `cap_load_max` | F | `max` | The load capacitance that an amplifier's output is stable with |
+| `cap_shunt` | F | `max` | A crystal's shunt capacitance C0 |
 | `clamp_current` | A | `max` | The pulse current that `clamp_voltage` is given at |
 | `clamp_pulse` | s | `max` | The time that this pulse takes to fall to half its peak: 0.001 for a 10/1000 µs pulse |
 | `clamp_voltage` | V | `max` | The clamping voltage of a transient voltage suppressor (TVS) at its rated pulse current |
 | `clock_error_can` | | `max` | The frequency error of the best internal clock that an MCU can run CAN from, as a fraction (0.02 for 2 %) |
+| `clock_error_max` | | `max` | The largest frequency error of the clock that a part may be given, with tolerance, drift over temperature and ageing together, as a fraction: 40e-6 for ±40 ppm |
 | `clock_error_usb` | | `max` | The same for USB. Left out for an MCU that trims an internal clock by the USB frames, unless its datasheet states the trimmed error |
+| `clock_tolerance_max` | | `max` | The same for the crystal at 25 °C alone, for a datasheet that limits only that |
+| `data_rate_max` | bit/s | `max` | The highest bit rate that a bus transceiver is specified for: 5e6 for a CAN FD transceiver with timing for 5 Mbit/s in the data phase, 1e6 for a classic CAN one |
 | `dropout` | V | | A linear regulator's dropout voltage at full load |
 | `duty_max` | | `max` | The highest duty cycle that a converter reaches, as a fraction |
+| `esr` | Ω | `max` | A crystal's equivalent series resistance |
 | `feedback_bias` | A | | The current into a regulator's feedback pin, as a magnitude |
 | `feedback_bottom` | Ω | | The recommended resistor from the feedback pin to ground |
 | `feedback_top` | Ω | | The recommended resistor from the output to the feedback pin |
+| `flash_in_package` | B | | The flash memory in an MCU's package, for a family that also has parts without one |
 | `forward_current_max` | A | `max` | The continuous or average forward current that a diode or an LED is rated for, per diode in an array |
 | `forward_voltage` | V | | The forward voltage of a diode or an LED |
 | `frequency` | Hz | | A converter's switching frequency |
+| `frequency_ageing` | | `max` | How far a crystal's frequency moves in its first year, as a fraction |
 | `frequency_in` | Hz | | The crystal frequencies that an oscillator accepts |
 | `frequency_resistor` | Hz·Ω | | The switching frequency times the resistor that sets it: 2e10 for 100 kΩ at 200 kHz |
+| `frequency_stability` | | `max` | How far a crystal's frequency moves over its temperature range, as a fraction |
+| `frequency_tolerance` | | `max` | How far off a crystal's frequency is at 25 °C, as a fraction: 30e-6 for ±30 ppm |
 | `gain` | | | The gain of a fixed-gain amplifier, in volts per volt |
+| `gate_charge` | C | | A MOSFET's total gate charge at the lowest gate voltage that the datasheet gives it for: 48e-9 for 48 nC. Name the gate voltage in `doc` |
+| `hold_current` | A | `max` | The current that a resettable fuse (PTC) carries without tripping at 20 to 25 °C |
+| `hold_current_85` | A | `max` | The same at 85 °C, from the derating table |
 | `inductance` | H | | The recommended inductor of a converter |
 | `iout_max` | A | `max` | The rated output current of a regulator or a switch |
+| `junction_max` | °C | `max` | A regulator's highest junction temperature |
+| `line_capacitance` | F | `max` | The capacitance that a TVS or an ESD array puts on one line, to ground |
+| `low_speed_cap_load` | F | `max` | The highest load capacitance of a 32.768 kHz crystal that an MCU's low-speed oscillator drives |
+| `low_speed_esr` | Ω | `max` | The highest series resistance of a 32.768 kHz crystal that an MCU's low-speed oscillator drives |
+| `low_speed_gm_crit` | S | `max` | The highest critical gain, in A/V, of a 32.768 kHz crystal that an MCU's low-speed oscillator drives. With several drive levels, `min` is the figure of the lowest and `max` that of the highest |
 | `on_time_min` | s | | The shortest on-time of a converter's switch |
 | `out_headroom` | V | `max` | How far below its positive supply an amplifier's output stops |
 | `output_cap` | F | | The output capacitance that a regulator is stable with |
@@ -92,11 +109,16 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `receiver_threshold` | V | `max` | The differential input voltage above which a bus receiver certainly reads high: below 0 V for an RS-485 receiver that is fail-safe on an idle bus |
 | `ref_ohms` | Ω | | The resistance between an amplifier's reference pin and each of its inputs |
 | `ref_source_ohms` | Ω | `max` | The highest source resistance that the datasheet allows at an amplifier's reference pin |
+| `reverse_recovery` | s | | A diode's reverse recovery time |
 | `reverse_voltage_max` | V | `max` | The reverse voltage that a diode or an LED is rated for: the DC rating if the datasheet also gives a higher peak rating |
 | `ripple_ratio` | | | The recommended peak-to-peak ripple current of the inductor, as a fraction of `iout_max` |
 | `standoff` | V | `max` | The reverse stand-off voltage of a TVS |
+| `theta_ja` | °C/W | `max` | The thermal resistance from junction to ambient of a regulator in its package, usually a figure of a variant. `doc` names the package and the board it was measured on |
+| `tripped_ohms` | Ω | `max` | The highest resistance of a resettable fuse after it has tripped once and cooled down (R1max) |
 | `ts_resistor` | Ω | | The fixed resistor to ground that replaces the thermistor on a charger's temperature input (TS), as `typ` |
+| `unit_load` | | `max` | The load that an RS-485 transceiver puts on the bus, in unit loads: 0.125 for a 1/8 UL part |
 | `usb_pull_up` | Ω | | The external D+ pull-up that a USB 2.0 device needs, as `typ`: 0 if the part has one built in |
+| `usb_rate` | bit/s | `max` | The highest bit rate that a USB 2.0 transceiver signals at: 480e6 for one with high speed, 12e6 for one with full speed only |
 | `usb_series_resistor` | Ω | | The resistor that a USB 2.0 transceiver needs in series with D+ and with D-, as `typ`: 0 if the datasheet says that none is needed |
 | `uvlo` | V | `max` | The falling input voltage at which the undervoltage lockout (UVLO) of a converter turns it off |
 | `vds_max` | V | `max` | A MOSFET's drain-source rating |
@@ -126,12 +148,18 @@ Each `[[part.pin]]` table describes one pin, or several pins with the same limit
 | `reset` | The state after power-up: `"high_z"`, `"low"`, `"high"`, `"pull_up"`, `"pull_down"` or `"analog"` |
 | `fail_safe` | `true` if the pin may carry a voltage while the part has no supply |
 | `offset_low` | The raised low that an I2C bus buffer drives on the pin, the typical value at the bus's sink current. Only for a side with a static voltage offset, which does not take such a low from another buffer. |
+| `lvds_input` | The pin is one line of an LVDS receiver's input. `pair` is the name of the other line's pin, and `termination` is a figure with the resistor that the datasheet asks for between the two. Leave out `termination` if the part has it inside. Each pair gets a `[[part.pin]]` table of its own, for its non-inverting line. |
 | `polarity_swap` | `true` if a setting of the part exchanges the pin with the other line of its differential pair |
 | `strap` | The pin is read at reset to configure the part, see [Strap pins](#strap-pins) |
+| `dead_battery_rd` | `true` for a Type-C CC pin that shows Rd to the port while the part has no supply, as port protectors with dead battery support do |
+| `held_until_powered` | `true` for a reset input that the datasheet wants held until every supply of the part is valid. Leave it out where the datasheet allows a resistor and a capacitor on the reset. |
+| `boot_select` | `true` for the chip select that a boot ROM reads its external memory through, on an MCU without flash of its own |
+| `external_rectifier` | `true` for the switching pin of a converter that is not synchronous: it needs a rectifier diode outside the part |
 | `rmii_ref_clk` | `"in"` or `"out"`: the pin of an Ethernet PHY that takes or gives the 50 MHz reference clock in RMII mode |
 | `leakage` | The highest leakage current of the pin while it reads or is switched off, in amperes, without a sign |
 | `sink_current` | The highest current that the pin sinks with its low level still at 0.4 V or less, in amperes |
 | `current_max` | The absolute maximum of the pin's output current, in amperes, the lower of sink and source |
+| `current_source` | `false` if the datasheet says that the pin must not be used as a current source, such as for an LED |
 
 A level has one of three forms: `{ volts = 6.0 }`, `{ of_supply = 0.7 }` for 0.7 × VCC, or `{ above_supply = 0.3 }` for VCC + 0.3 V.
 
@@ -143,11 +171,11 @@ A pin has only one `vih` and one `vil`. If the datasheet gives thresholds that n
 
 | Key | Meaning |
 |---|---|
-| `sets` | What the pin sets: `{ phy_address = 0 }` for this bit of an Ethernet PHY's MDIO address, `{ rmii = "high" }` for RMII in place of MII when the pin is read at this level, `{ ref_clk_out = "low" }` for a PHY that gives the RMII reference clock at this level |
+| `sets` | What the pin sets: `{ phy_address = 0 }` for this bit of an Ethernet PHY's MDIO address, `{ rmii = "high" }` for RMII in place of MII when the pin is read at this level, `{ ref_clk_out = "low" }` for a PHY that gives the RMII reference clock at this level, `{ host_config = "low" }` for a part that waits for a controller to configure it over a bus when the pin is read at this level |
 | `led_follows` | `true` if the pin drives an LED after reset, active low when strapped high and active high when strapped low |
 | `resistor_with_load` | `true` if the datasheet asks for an external resistor as soon as the pin is connected to a load |
 
-When several pins set `rmii`, the part is in RMII mode if each of them is at its level. Give each address bit a `[[part.pin]]` table of its own, with the internal pull in `pull`.
+When several pins set `rmii`, the part is in RMII mode if each of them is at its level. The same goes for `host_config`. Give each address bit a `[[part.pin]]` table of its own, with the internal pull in `pull`.
 
 ## I2C address
 
@@ -181,6 +209,80 @@ Each `[[part.i2c.strap]]` table describes one address pin. `pin` is its name, an
 - `resistors`: a list such as `[{ ohms = 14300.0, adds = 1 }]` for a pin that is read by its resistor to ground
 
 Leave out a connection that the datasheet does not list. The address is the sum of `address` and what each pin adds. If the datasheet's table is not such a sum, leave out `[part.i2c]`.
+
+## Card detect switch
+
+`[part.card_detect]` tells how a memory card socket signals an inserted card.
+
+```toml
+[part.card_detect]
+closes_to = "shell"
+pads = 2
+doc = "DS9012 p. 1"
+```
+
+| Key | Meaning |
+|---|---|
+| `closes_to` | `"shell"` if the detect contact closes to the socket's metal shell, `"contact"` if the switch lies between two contacts of its own |
+| `pads` | How many solder pads the one contact of a switch to the shell has, 1 if left out |
+
+## Radio modules
+
+`[part.radio]` tells where the RF signal of a radio module goes. Modules of one family often share a symbol and a footprint and differ only here, so give each part number an entry of its own.
+
+```toml
+[part.radio]
+antenna = "onboard"
+ports = ["ANT"]
+doc = "DS3456 section 1.4 p. 7"
+```
+
+| Key | Meaning |
+|---|---|
+| `antenna` | `"onboard"` for an antenna on the module, `"connector"` for a coaxial connector on the module, `"pin"` for an RF pin that needs an antenna on the board |
+| `ports` | The names of the RF pins. For a module with its own antenna or connector, the pins that carry RF on another variant of the family or that the datasheet does not allow for an external antenna |
+
+## Peripherals that exclude each other
+
+Each `[[part.exclusive]]` table lists peripherals of a microcontroller that share a resource, so that only one of them runs at a time.
+
+```toml
+[[part.exclusive]]
+peripherals = ["USB", "CAN"]
+share = "one 512-byte SRAM"
+doc = "RM1234 section 23.2 p. 622"
+```
+
+| Key | Meaning |
+|---|---|
+| `peripherals` | Two or more names, as the vendor's pin data writes them |
+| `share` | What they share. Messages use it after the word "share". |
+
+## Gate drivers
+
+`[part.gate_driver]` tells which outputs of a gate driver IC drive a gate, and how its high sides are supplied.
+
+```toml
+[part.gate_driver]
+outputs = ["HO", "LO"]
+doc = "DS7890 table 1 p. 3"
+
+[[part.gate_driver.bootstrap]]
+pin = "HB"
+switch = "HS"
+diode = "external"
+doc = "DS7890 section 8.2 p. 13"
+```
+
+Each `[[part.gate_driver.bootstrap]]` table describes one high side that runs from a bootstrap capacitor:
+
+| Key | Meaning |
+|---|---|
+| `pin` | The supply pin of the high side, such as HB, VB or BOOT |
+| `switch` | The pin at the source of the high-side transistor, where the capacitor returns, such as HS or VS |
+| `diode` | `"internal"` if the driver has the bootstrap diode inside, `"external"` if the datasheet asks for one on the board |
+
+Do not list this capacitor under `[[part.required]]` as well, or it is reported twice.
 
 ## Required parts
 

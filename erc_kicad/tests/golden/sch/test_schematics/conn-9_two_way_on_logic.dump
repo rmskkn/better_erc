@@ -1,0 +1,483 @@
+board conn-9_two_way_on_logic
+label / local CAN_H at 43.18,160.02 net /CAN_H
+label / local CAN_H at 93.98,144.78 net /CAN_H
+label / local CAN_H at 152.4,148.59 net /CAN_H
+label / local CAN_L at 43.18,157.48 net /CAN_L
+label / local CAN_L at 93.98,147.32 net /CAN_L
+label / local CAN_RX at 43.18,152.4 net /CAN_RX
+label / local CAN_RX at 195.58,104.14 net /CAN_RX
+label / local CAN_TX at 43.18,144.78 net /CAN_TX
+label / local CAN_TX at 195.58,101.6 net /CAN_TX
+label / local IO1 at 43.18,48.26 net /IO1
+label / local IO1 at 93.98,43.18 net /IO1
+label / local IO1 at 152.4,46.99 net /IO1
+label / local IO2 at 43.18,50.8 net /IO2
+label / local IO2 at 93.98,45.72 net /IO2
+label / local IO2 at 203.2,46.99 net /IO2
+label / local IO3 at 43.18,53.34 net /IO3
+label / local IO3 at 93.98,48.26 net /IO3
+label / local IO3 at 254,46.99 net /IO3
+label / local IO4 at 43.18,55.88 net /IO4
+label / local IO4 at 355.6,54.61 net /IO4
+label / local IO4_EXT at 93.98,50.8 net /IO4_EXT
+label / local IO4_EXT at 304.8,46.99 net /IO4_EXT
+label / local IO4_EXT at 355.6,46.99 net /IO4_EXT
+label / local IO5 at 195.58,99.06 net /IO5
+label / local IO5 at 246.38,93.98 net /IO5
+label / local IO5 at 304.8,97.79 net /IO5
+label / local IO5 at 355.6,97.79 net /IO5
+label / power +3V3 at 43.18,43.18 net +3V3
+label / power +3V3 at 43.18,154.94 net +3V3
+label / power +3V3 at 144.78,104.14 net +3V3
+label / power +3V3 at 195.58,93.98 net +3V3
+label / power +5V at 43.18,93.98 net +5V
+label / power +5V at 43.18,96.52 net +5V
+label / power +5V at 101.6,97.79 net +5V
+label / power +5V at 144.78,99.06 net +5V
+label / power +5V_CAN at 43.18,149.86 net +5V_CAN
+label / power GND at 43.18,45.72 net GND
+label / power GND at 43.18,99.06 net GND
+label / power GND at 43.18,101.6 net GND
+label / power GND at 43.18,104.14 net GND
+label / power GND at 43.18,147.32 net GND
+label / power GND at 43.18,162.56 net GND
+label / power GND at 93.98,53.34 net GND
+label / power GND at 93.98,149.86 net GND
+label / power GND at 101.6,105.41 net GND
+label / power GND at 144.78,101.6 net GND
+label / power GND at 152.4,54.61 net GND
+label / power GND at 152.4,156.21 net GND
+label / power GND at 195.58,96.52 net GND
+label / power GND at 203.2,54.61 net GND
+label / power GND at 246.38,104.14 net GND
+label / power GND at 254,54.61 net GND
+label / power GND at 304.8,54.61 net GND
+label / power GND at 304.8,105.41 net GND
+label / power GND at 355.6,105.41 net GND
+nc / at 43.18,58.42 pin U1 7
+nc / at 43.18,60.96 pin U1 8
+nc / at 195.58,106.68 pin U3 6
+nc / at 195.58,109.22 pin U3 7
+nc / at 195.58,111.76 pin U3 8
+nc / at 246.38,96.52 pin J3 2
+nc / at 246.38,99.06 pin J3 3
+nc / at 246.38,101.6 pin J3 4
+net +3V3 class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net +5V kind power
+net +5V_CAN class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net +5V_CAN kind power
+net /CAN_H class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net /CAN_H kind named
+net /CAN_L class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net /CAN_L kind named
+net /CAN_RX class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net /CAN_RX kind named
+net /CAN_TX class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net /CAN_TX kind named
+net /IO1 class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net /IO1 kind named
+net /IO2 class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net /IO2 kind named
+net /IO3 class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net /IO3 kind named
+net /IO4 class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net /IO4 kind named
+net /IO4_EXT class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net /IO4_EXT kind named
+net /IO5 class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net /IO5 kind named
+net GND class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J3-Pin_2-Pad2) class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_2-Pad2) kind unconnected
+net unconnected-(J3-Pin_3-Pad3) class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_3-Pad3) kind unconnected
+net unconnected-(J3-Pin_4-Pad4) class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_4-Pad4) kind unconnected
+net unconnected-(U1-PA11{slash}USB_DM-Pad7) class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net unconnected-(U1-PA11{slash}USB_DM-Pad7) kind unconnected
+net unconnected-(U1-PA12{slash}USB_DP-Pad8) class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net unconnected-(U1-PA12{slash}USB_DP-Pad8) kind unconnected
+net unconnected-(U3-PA3-Pad6) class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net unconnected-(U3-PA3-Pad6) kind unconnected
+net unconnected-(U3-PA11{slash}USB_DM-Pad7) class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net unconnected-(U3-PA11{slash}USB_DM-Pad7) kind unconnected
+net unconnected-(U3-PA12{slash}USB_DP-Pad8) class = Default @ sch conn-9_two_way_on_logic.kicad_sch note "effective net class"
+net unconnected-(U3-PA12{slash}USB_DP-Pad8) kind unconnected
+part D1 field Value = SMF5.0CA @ sch conn-9_two_way_on_logic.kicad_sch
+part D1 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D1 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D1 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D1 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D1 lib Device:D_TVS sheet / symbol Device:D_TVS
+part D1 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000032 line 207 at 152.4,50.8 rot 0
+part D1 value = text SMF5.0CA @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part D2 field Value = SMF5.0CA @ sch conn-9_two_way_on_logic.kicad_sch
+part D2 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D2 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D2 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D2 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D2 lib Device:D_TVS sheet / symbol Device:D_TVS
+part D2 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000038 line 223 at 203.2,50.8 rot 0
+part D2 value = text SMF5.0CA @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part D3 field Value = SMF5.0CA @ sch conn-9_two_way_on_logic.kicad_sch
+part D3 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D3 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D3 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D3 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D3 lib Device:D_TVS sheet / symbol Device:D_TVS
+part D3 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000077 line 327 at 101.6,101.6 rot 0
+part D3 value = text SMF5.0CA @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part D4 field Value = SMF5.0A @ sch conn-9_two_way_on_logic.kicad_sch
+part D4 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D4 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D4 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D4 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D4 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D4 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000044 line 239 at 254,50.8 rot 0
+part D4 value = text SMF5.0A @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part D5 field Value = SMF5.0CA @ sch conn-9_two_way_on_logic.kicad_sch
+part D5 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D5 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D5 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D5 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D5 lib Device:D_TVS sheet / symbol Device:D_TVS
+part D5 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000050 line 255 at 304.8,50.8 rot 0
+part D5 value = text SMF5.0CA @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part D6 field Value = SMF5.0CA @ sch conn-9_two_way_on_logic.kicad_sch
+part D6 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D6 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D6 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D6 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D6 lib Device:D_TVS sheet / symbol Device:D_TVS
+part D6 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000125 line 435 at 304.8,101.6 rot 0
+part D6 value = text SMF5.0CA @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part D7 field Value = SMF5.0A @ sch conn-9_two_way_on_logic.kicad_sch
+part D7 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D7 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D7 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D7 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D7 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D7 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000131 line 451 at 355.6,101.6 rot 0
+part D7 value = text SMF5.0A @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part D8 field Value = SMF24CA @ sch conn-9_two_way_on_logic.kicad_sch
+part D8 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D8 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part D8 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D8 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part D8 lib Device:D_TVS sheet / symbol Device:D_TVS
+part D8 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000166 line 531 at 152.4,152.4 rot 0
+part D8 value = text SMF24CA @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part J1 field Value = IO @ sch conn-9_two_way_on_logic.kicad_sch
+part J1 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part J1 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part J1 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part J1 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part J1 lib Connector_Generic:Conn_01x05 sheet / symbol Connector_Generic:Conn_01x05
+part J1 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000020 line 185 at 101.6,50.8 rot 0
+part J1 value = text IO @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part J2 field Value = POWER @ sch conn-9_two_way_on_logic.kicad_sch
+part J2 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part J2 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part J2 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part J2 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part J2 lib Connector_Generic:Conn_01x05 sheet / symbol Connector_Generic:Conn_01x05
+part J2 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000061 line 281 at 50.8,101.6 rot 0
+part J2 value = text POWER @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part J3 field Value = IO @ sch conn-9_two_way_on_logic.kicad_sch
+part J3 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part J3 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part J3 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part J3 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part J3 lib Connector_Generic:Conn_01x05 sheet / symbol Connector_Generic:Conn_01x05
+part J3 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000113 line 413 at 254,101.6 rot 0
+part J3 value = text IO @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part J4 field Value = CAN @ sch conn-9_two_way_on_logic.kicad_sch
+part J4 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part J4 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part J4 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part J4 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part J4 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J4 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000158 line 513 at 101.6,152.4 rot 0
+part J4 value = text CAN @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch conn-9_two_way_on_logic.kicad_sch
+part R1 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part R1 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part R1 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part R1 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000056 line 271 at 355.6,50.8 rot 0
+part R1 value = text 1k @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part U1 field Value = MCU @ sch conn-9_two_way_on_logic.kicad_sch
+part U1 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part U1 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part U1 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part U1 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part U1 lib MCU_Fixture:MCU_GPIO sheet / symbol MCU_Fixture:MCU_GPIO
+part U1 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000001 line 151 at 50.8,50.8 rot 0
+part U1 value = text MCU @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part U2 field Value = LDO @ sch conn-9_two_way_on_logic.kicad_sch
+part U2 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part U2 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part U2 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part U2 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part U2 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U2 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000084 line 349 at 152.4,101.6 rot 0
+part U2 value = text LDO @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part U3 field Value = MCU @ sch conn-9_two_way_on_logic.kicad_sch
+part U3 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part U3 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part U3 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part U3 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part U3 lib MCU_Fixture:MCU_GPIO sheet / symbol MCU_Fixture:MCU_GPIO
+part U3 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000094 line 379 at 203.2,101.6 rot 0
+part U3 value = text MCU @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+part U4 field Value = TCAN1042 @ sch conn-9_two_way_on_logic.kicad_sch
+part U4 flag dnp = no @ sch conn-9_two_way_on_logic.kicad_sch
+part U4 flag exclude_from_sim = no @ sch conn-9_two_way_on_logic.kicad_sch
+part U4 flag in_bom = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part U4 flag on_board = yes @ sch conn-9_two_way_on_logic.kicad_sch
+part U4 lib Interface_CAN_LIN:TCAN1042 sheet / symbol Interface_CAN_LIN:TCAN1042
+part U4 unit 1 sheet / uuid c0090000-0000-4000-8000-000000000137 line 467 at 50.8,152.4 rot 0
+part U4 value = text TCAN1042 @ sch conn-9_two_way_on_logic.kicad_sch note "from the Value field"
+pin D1 1 name A1 unit 1 net /IO1
+pin D1 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D1 2 name A2 unit 1 net GND
+pin D1 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D2 1 name A1 unit 1 net /IO2
+pin D2 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D2 2 name A2 unit 1 net GND
+pin D2 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D3 1 name A1 unit 1 net +5V
+pin D3 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D3 2 name A2 unit 1 net GND
+pin D3 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D4 1 name K unit 1 net /IO3
+pin D4 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D4 2 name A unit 1 net GND
+pin D4 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D5 1 name A1 unit 1 net /IO4_EXT
+pin D5 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D5 2 name A2 unit 1 net GND
+pin D5 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D6 1 name A1 unit 1 net /IO5
+pin D6 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D6 2 name A2 unit 1 net GND
+pin D6 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D7 1 name K unit 1 net /IO5
+pin D7 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D7 2 name A unit 1 net GND
+pin D7 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D8 1 name A1 unit 1 net /CAN_H
+pin D8 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin D8 2 name A2 unit 1 net GND
+pin D8 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /IO1
+pin J1 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /IO2
+pin J1 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /IO3
+pin J1 3 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J1 4 name Pin_4 unit 1 net /IO4_EXT
+pin J1 4 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J1 5 name Pin_5 unit 1 net GND
+pin J1 5 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +5V
+pin J2 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J2 2 name Pin_2 unit 1 net +5V
+pin J2 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J2 3 name Pin_3 unit 1 net GND
+pin J2 3 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J2 4 name Pin_4 unit 1 net GND
+pin J2 4 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J2 5 name Pin_5 unit 1 net GND
+pin J2 5 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /IO5
+pin J3 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J3 2 name Pin_2 unit 1 nc net unconnected-(J3-Pin_2-Pad2)
+pin J3 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J3 3 name Pin_3 unit 1 nc net unconnected-(J3-Pin_3-Pad3)
+pin J3 3 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J3 4 name Pin_4 unit 1 nc net unconnected-(J3-Pin_4-Pad4)
+pin J3 4 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J3 5 name Pin_5 unit 1 net GND
+pin J3 5 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /CAN_H
+pin J4 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /CAN_L
+pin J4 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin J4 3 name Pin_3 unit 1 net GND
+pin J4 3 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin R1 1 name "" unit 1 net /IO4_EXT
+pin R1 1 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin R1 2 name "" unit 1 net /IO4
+pin R1 2 type = passive @ sch conn-9_two_way_on_logic.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch conn-9_two_way_on_logic.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch conn-9_two_way_on_logic.kicad_sch
+pin U1 3 name PA0 unit 1 net /IO1
+pin U1 3 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U1 4 name PA1 unit 1 net /IO2
+pin U1 4 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U1 5 name PA2 unit 1 net /IO3
+pin U1 5 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U1 6 name PA3 unit 1 net /IO4
+pin U1 6 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U1 7 name PA11/USB_DM unit 1 nc net unconnected-(U1-PA11{slash}USB_DM-Pad7)
+pin U1 7 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U1 8 name PA12/USB_DP unit 1 nc net unconnected-(U1-PA12{slash}USB_DP-Pad8)
+pin U1 8 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U2 1 name VIN unit 1 net +5V
+pin U2 1 type = power_in @ sch conn-9_two_way_on_logic.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch conn-9_two_way_on_logic.kicad_sch
+pin U2 3 name VOUT unit 1 net +3V3
+pin U2 3 type = power_out @ sch conn-9_two_way_on_logic.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch conn-9_two_way_on_logic.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch conn-9_two_way_on_logic.kicad_sch
+pin U3 3 name PA0 unit 1 net /IO5
+pin U3 3 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U3 4 name PA1 unit 1 net /CAN_TX
+pin U3 4 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U3 5 name PA2 unit 1 net /CAN_RX
+pin U3 5 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U3 6 name PA3 unit 1 nc net unconnected-(U3-PA3-Pad6)
+pin U3 6 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U3 7 name PA11/USB_DM unit 1 nc net unconnected-(U3-PA11{slash}USB_DM-Pad7)
+pin U3 7 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U3 8 name PA12/USB_DP unit 1 nc net unconnected-(U3-PA12{slash}USB_DP-Pad8)
+pin U3 8 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U4 1 name TXD unit 1 net /CAN_TX
+pin U4 1 type = input @ sch conn-9_two_way_on_logic.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch conn-9_two_way_on_logic.kicad_sch
+pin U4 3 name VCC unit 1 net +5V_CAN
+pin U4 3 type = power_in @ sch conn-9_two_way_on_logic.kicad_sch
+pin U4 4 name RXD unit 1 net /CAN_RX
+pin U4 4 type = output @ sch conn-9_two_way_on_logic.kicad_sch
+pin U4 5 name VIO unit 1 net +3V3
+pin U4 5 type = power_in @ sch conn-9_two_way_on_logic.kicad_sch
+pin U4 6 name CANL unit 1 net /CAN_L
+pin U4 6 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U4 7 name CANH unit 1 net /CAN_H
+pin U4 7 type = bidirectional @ sch conn-9_two_way_on_logic.kicad_sch
+pin U4 8 name STB unit 1 net GND
+pin U4 8 type = input @ sch conn-9_two_way_on_logic.kicad_sch
+sheet / name "" file conn-9_two_way_on_logic.kicad_sch uuid /
+source file conn-9_two_way_on_logic.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Screw_Terminal_01x03 description "Generic screw terminal, single row"
+symbol Connector:Screw_Terminal_01x03 field Description "Generic screw terminal, single row"
+symbol Connector:Screw_Terminal_01x03 field Reference J
+symbol Connector:Screw_Terminal_01x03 field Value Screw_Terminal_01x03
+symbol Connector:Screw_Terminal_01x03 hash e60a7b9e1e72e58e
+symbol Connector:Screw_Terminal_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector:Screw_Terminal_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector:Screw_Terminal_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector:Screw_Terminal_01x03 units 1
+symbol Connector_Generic:Conn_01x05 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x05 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x05 field Reference J
+symbol Connector_Generic:Conn_01x05 field Value Conn_01x05
+symbol Connector_Generic:Conn_01x05 hash 0a4b7930abe3ac46
+symbol Connector_Generic:Conn_01x05 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x05 units 1
+symbol Device:D_TVS description "Bidirectional transient-voltage-suppression diode"
+symbol Device:D_TVS field Description "Bidirectional transient-voltage-suppression diode"
+symbol Device:D_TVS field Reference D
+symbol Device:D_TVS field Value D_TVS
+symbol Device:D_TVS hash d86434bc9ce9380c
+symbol Device:D_TVS pin 1 unit 1 body 1 name A1 type passive style line
+symbol Device:D_TVS pin 2 unit 1 body 1 name A2 type passive style line
+symbol Device:D_TVS units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Diode:SMAJ5.0A description "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
+symbol Diode:SMAJ5.0A field Description "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
+symbol Diode:SMAJ5.0A field Reference D
+symbol Diode:SMAJ5.0A field Value SMAJ5.0A
+symbol Diode:SMAJ5.0A hash 15709fd207cae869
+symbol Diode:SMAJ5.0A pin 1 unit 1 body 1 name K type passive style line
+symbol Diode:SMAJ5.0A pin 2 unit 1 body 1 name A type passive style line
+symbol Diode:SMAJ5.0A units 1
+symbol Interface_CAN_LIN:TCAN1042 description "CAN transceiver"
+symbol Interface_CAN_LIN:TCAN1042 field Description "CAN transceiver"
+symbol Interface_CAN_LIN:TCAN1042 field Reference U
+symbol Interface_CAN_LIN:TCAN1042 field Value TCAN1042
+symbol Interface_CAN_LIN:TCAN1042 hash 20938e730be3ae86
+symbol Interface_CAN_LIN:TCAN1042 pin 1 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:TCAN1042 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:TCAN1042 pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:TCAN1042 pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:TCAN1042 pin 5 unit 1 body 1 name VIO type power_in style line
+symbol Interface_CAN_LIN:TCAN1042 pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1042 pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1042 pin 8 unit 1 body 1 name STB type input style line
+symbol Interface_CAN_LIN:TCAN1042 units 1
+symbol MCU_Fixture:MCU_GPIO description Microcontroller
+symbol MCU_Fixture:MCU_GPIO field Description Microcontroller
+symbol MCU_Fixture:MCU_GPIO field Reference U
+symbol MCU_Fixture:MCU_GPIO field Value MCU_GPIO
+symbol MCU_Fixture:MCU_GPIO hash 84a211b3a8a9021c
+symbol MCU_Fixture:MCU_GPIO pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_GPIO pin 2 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:MCU_GPIO pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 7 unit 1 body 1 name PA11/USB_DM type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 8 unit 1 body 1 name PA12/USB_DP type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO units 1
+symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash 21c208fd1fffd030
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+5V_CAN description "Power symbol +5V_CAN"
+symbol power:+5V_CAN field Description "Power symbol +5V_CAN"
+symbol power:+5V_CAN field Reference "#PWR"
+symbol power:+5V_CAN field Value +5V_CAN
+symbol power:+5V_CAN hash 132a86dd6a7d15ad
+symbol power:+5V_CAN pin 1 unit 1 body 1 name +5V_CAN type power_in style line
+symbol power:+5V_CAN units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

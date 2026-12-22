@@ -20,7 +20,7 @@ With this, the checks that compare ratings or levels against a rail voltage can 
 | Table | What it holds |
 |---|---|
 | `[nets]` | the voltage, current, kind, and speed of a net |
-| `[intent]` | what the design is for: its ambient temperature, isolation voltage, and field updates |
+| `[intent]` | what the design is for: its ambient temperature, isolation voltage, field updates, and timekeeping |
 | `[connectors]` | what a connector meets: its cable, hot plugging, and ratings |
 | `[derating]` | how far below its rating a part must work |
 | `[checks]` | checks to skip, severities and thresholds |
@@ -83,6 +83,7 @@ Some limits depend on where the product works, which no schematic shows. The `[i
 ambient = { min = -20, max = 60 }
 isolation_voltage = "1500 V"
 field_updatable = true
+keeps_time = true
 ```
 
 | Key | Value |
@@ -90,6 +91,7 @@ field_updatable = true
 | `ambient` | the range of temperatures around the board, in °C, with both `min` and `max` |
 | `isolation_voltage` | the voltage an isolation barrier must hold, in volts RMS |
 | `field_updatable` | `true` when the firmware is updated after the product has shipped |
+| `keeps_time` | `true` when the product must know the time of day, also after its power was off |
 
 No key has a default. A check that needs one you have not set is listed as not run, with the key it needs.
 
@@ -104,6 +106,7 @@ hot_plug = true
 contact_current = "3 A"
 rated_voltage = "60 V"
 bus_end = true
+bus_nodes = 32
 ```
 
 | Key | Value |
@@ -112,7 +115,10 @@ bus_end = true
 | `hot_plug` | `true` when the connector is plugged with the power on |
 | `contact_current` | the current each contact is rated for: a number in amperes, or a text with its unit |
 | `rated_voltage` | the voltage the connector is rated for: a number in volts, or a text with its unit |
+| `usb_role` | `device`, `host`, or `otg`: what a USB port is on the bus |
+| `usb_uses` | what a Type-C port carries, as a list: `usb2`, `usb3`, `alternate_mode` (DisplayPort, Thunderbolt, USB4), or `sideband` (a protocol of your own on SBU) |
 | `bus_end` | `true` when this board is an end of the bus the connector carries, such as CAN or RS-485 |
+| `bus_nodes` | how many nodes the bus the connector carries has at most, this board among them: a whole number from 1 |
 
 ## Set the rating margins
 

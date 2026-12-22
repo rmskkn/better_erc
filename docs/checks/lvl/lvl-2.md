@@ -90,6 +90,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:b1750fa9ac48a67d
 ```
 
-LVL-2 also fires on the test schematics of other checks: `ana-1_adc_source_resistance`, `lvl-7_several_rails`, `short-5_fixture_short`.
+LVL-2 also fires on the test schematics of other checks: `ana-1_adc_source_resistance`, `boot-9_loaded_straps`, `lvl-7_several_rails`, `short-5_fixture_short`.
 
 <!-- berc:generated-end -->

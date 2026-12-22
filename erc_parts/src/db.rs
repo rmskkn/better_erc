@@ -30,7 +30,7 @@ pub enum Bound {
 #[derive(Clone, Copy, Debug)]
 pub struct FigureKey {
     pub key: &'static str,
-    /// SI base unit (`V`, `A`, `F`, `Ω`, `Hz`, `s`), empty for a ratio
+    /// SI base unit (`V`, `A`, `F`, `Ω`, `Hz`, `s`) or °C, empty for a ratio
     pub unit: &'static str,
     /// The field every figure of this key fills, so that a check reads it there
     pub bound: Bound,
@@ -79,6 +79,12 @@ pub const FIGURES: &[FigureKey] = &[
         "the load capacitance an amplifier's output is stable with",
     ),
     key(
+        "cap_shunt",
+        "F",
+        Bound::Max,
+        "a crystal's shunt capacitance C0",
+    ),
+    key(
         "clamp_current",
         "A",
         Bound::Max,
@@ -103,10 +109,28 @@ pub const FIGURES: &[FigureKey] = &[
         "the error of the best internal clock an MCU can run CAN from, as a fraction",
     ),
     key(
+        "clock_error_max",
+        "",
+        Bound::Max,
+        "the largest error of the clock a part may be given, tolerance, drift and ageing together, as a fraction",
+    ),
+    key(
         "clock_error_usb",
         "",
         Bound::Max,
         "the error of the best internal clock an MCU can run USB from, clock recovery included, as a fraction",
+    ),
+    key(
+        "clock_tolerance_max",
+        "",
+        Bound::Max,
+        "the largest error at 25 °C of the crystal a part may be given, as a fraction",
+    ),
+    key(
+        "data_rate_max",
+        "bit/s",
+        Bound::Max,
+        "the highest bit rate a bus transceiver is specified for, in the data phase for CAN FD",
     ),
     key(
         "dropout",
@@ -119,6 +143,12 @@ pub const FIGURES: &[FigureKey] = &[
         "",
         Bound::Max,
         "the highest duty cycle a converter reaches, as a fraction",
+    ),
+    key(
+        "esr",
+        "Ω",
+        Bound::Max,
+        "a crystal's equivalent series resistance",
     ),
     key(
         "feedback_bias",
@@ -139,6 +169,12 @@ pub const FIGURES: &[FigureKey] = &[
         "the recommended resistor from the output to the feedback pin",
     ),
     key(
+        "flash_in_package",
+        "B",
+        Bound::Any,
+        "the flash memory in an MCU's package, for a family that also has parts without one",
+    ),
+    key(
         "forward_current_max",
         "A",
         Bound::Max,
@@ -157,6 +193,12 @@ pub const FIGURES: &[FigureKey] = &[
         "a converter's switching frequency",
     ),
     key(
+        "frequency_ageing",
+        "",
+        Bound::Max,
+        "how far a crystal's frequency moves in its first year, as a fraction",
+    ),
+    key(
         "frequency_in",
         "Hz",
         Bound::Any,
@@ -169,10 +211,40 @@ pub const FIGURES: &[FigureKey] = &[
         "the switching frequency times the resistor that sets it",
     ),
     key(
+        "frequency_stability",
+        "",
+        Bound::Max,
+        "how far a crystal's frequency moves over its temperature range, as a fraction",
+    ),
+    key(
+        "frequency_tolerance",
+        "",
+        Bound::Max,
+        "how far off a crystal's frequency is at 25 °C, as a fraction",
+    ),
+    key(
         "gain",
         "",
         Bound::Any,
         "a fixed-gain amplifier's gain, volts per volt",
+    ),
+    key(
+        "gate_charge",
+        "C",
+        Bound::Any,
+        "a MOSFET's total gate charge at the lowest gate voltage the datasheet gives it for",
+    ),
+    key(
+        "hold_current",
+        "A",
+        Bound::Max,
+        "the current a resettable fuse carries without tripping at 20 to 25 °C",
+    ),
+    key(
+        "hold_current_85",
+        "A",
+        Bound::Max,
+        "the current a resettable fuse carries without tripping at 85 °C",
     ),
     key(
         "inductance",
@@ -185,6 +257,36 @@ pub const FIGURES: &[FigureKey] = &[
         "A",
         Bound::Max,
         "the output current a regulator or switch is rated for",
+    ),
+    key(
+        "junction_max",
+        "°C",
+        Bound::Max,
+        "a regulator's highest junction temperature",
+    ),
+    key(
+        "line_capacitance",
+        "F",
+        Bound::Max,
+        "the capacitance a TVS or ESD array puts on one line, to ground",
+    ),
+    key(
+        "low_speed_cap_load",
+        "F",
+        Bound::Max,
+        "the highest load capacitance of a crystal that a low-speed (32.768 kHz) oscillator drives",
+    ),
+    key(
+        "low_speed_esr",
+        "Ω",
+        Bound::Max,
+        "the highest series resistance of a crystal that a low-speed (32.768 kHz) oscillator drives",
+    ),
+    key(
+        "low_speed_gm_crit",
+        "S",
+        Bound::Max,
+        "the highest critical gain of a crystal that a low-speed (32.768 kHz) oscillator drives: `min` at its lowest drive level, `max` at its highest",
     ),
     key(
         "on_time_min",
@@ -247,6 +349,12 @@ pub const FIGURES: &[FigureKey] = &[
         "the highest source resistance the datasheet allows at an amplifier's reference pin",
     ),
     key(
+        "reverse_recovery",
+        "s",
+        Bound::Any,
+        "a diode's reverse recovery time",
+    ),
+    key(
         "reverse_voltage_max",
         "V",
         Bound::Max,
@@ -265,16 +373,40 @@ pub const FIGURES: &[FigureKey] = &[
         "a TVS's reverse stand-off (working) voltage",
     ),
     key(
+        "theta_ja",
+        "°C/W",
+        Bound::Max,
+        "the thermal resistance from junction to ambient of a part in its package",
+    ),
+    key(
+        "tripped_ohms",
+        "Ω",
+        Bound::Max,
+        "the highest resistance of a resettable fuse after it has tripped once",
+    ),
+    key(
         "ts_resistor",
         "Ω",
         Bound::Any,
         "the fixed resistor to ground that replaces the thermistor on a charger's temperature input",
     ),
     key(
+        "unit_load",
+        "",
+        Bound::Max,
+        "the load an RS-485 transceiver puts on the bus, in unit loads",
+    ),
+    key(
         "usb_pull_up",
         "Ω",
         Bound::Any,
         "the external D+ pull-up a USB 2.0 device asks for, 0 when it has one built in",
+    ),
+    key(
+        "usb_rate",
+        "bit/s",
+        Bound::Max,
+        "the highest bit rate a USB 2.0 transceiver signals at",
     ),
     key(
         "usb_series_resistor",

@@ -1,0 +1,9 @@
+[docs]
+SLLSE09J = "Texas Instruments TUSB1210, SLLSE09J, July 2021"
+
+[[part]]
+name = "TUSB1210"
+match = ["TUSB1210B*"]
+
+[part.figures]
+usb_rate = { max = 480e6, doc = "SLLSE09J p. 1" }

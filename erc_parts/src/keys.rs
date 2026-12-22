@@ -27,6 +27,11 @@ pub const FACT_KEYS: &[FactKey] = &[
         used_by: &["LIB-6"],
     },
     FactKey {
+        key: "dcr",
+        unit: "Ω",
+        used_by: &["DEC-9"],
+    },
+    FactKey {
         key: "dielectric",
         unit: "",
         used_by: &["BOM-12", "RATE-1"],
@@ -42,9 +47,16 @@ pub const FACT_KEYS: &[FactKey] = &[
         used_by: &["RATE-2"],
     },
     FactKey {
+        key: "rated_current",
+        unit: "A",
+        used_by: &["DEC-9"],
+    },
+    FactKey {
         key: "rated_voltage",
         unit: "V",
-        used_by: &["PIN-15", "RATE-1", "RATE-9"],
+        used_by: &[
+            "CONN-12", "PIN-15", "RATE-1", "RATE-9", "RATE-17", "RATE-19", "RATE-31",
+        ],
     },
     FactKey {
         key: "resistance",
@@ -59,7 +71,7 @@ pub const FACT_KEYS: &[FactKey] = &[
     FactKey {
         key: "technology",
         unit: "",
-        used_by: &["RATE-1", "RATE-2"],
+        used_by: &["RATE-1", "RATE-2", "RATE-17", "RATE-31"],
     },
     FactKey {
         key: "tolerance",

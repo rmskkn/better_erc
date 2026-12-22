@@ -27,15 +27,15 @@ References used throughout:
 | [`DBG-2` No series resistors on an obvious debug header (e.g. SWD)](dbg-2.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-3` No LEDs on the board at all: suggest at least one for debug](dbg-3.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-4` No power rail LEDs](dbg-4.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DBG-5` No error flag LEDs when flags aren't routed to IOs](dbg-5.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DBG-5` No error flag LEDs when flags aren't routed to IOs](dbg-5.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-6` Power rails not monitored by an ADC](dbg-6.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DBG-7` Suggest DNM pull-up and down on EN pins](dbg-7.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-8` Suggest DNM pull-ups on open drain pins; test point detector should highlight those nets](dbg-8.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DBG-9` Suggest DNM 0R bypasses on power switches](dbg-9.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DBG-9` Suggest DNM 0R bypasses on power switches](dbg-9.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-10` Many things on one power net: suggest splitting with a 0R before each power input](dbg-10.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-11` Suggest 0R on USART TX, RX, CTS, RTS and SPI MOSI, MISO, as they're often wrong](dbg-11.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-12` Spot potentially useful 0R series resistors (AI?)](dbg-12.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DBG-13` No early power-fail signal on a board that writes storage (SD, eMMC, flash): a comparator on the input ahead of the rail lets firmware stop writing before the rail drops](dbg-13.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DBG-13` No early power-fail signal on a board that writes storage (SD, eMMC, flash): a comparator on the input ahead of the rail lets firmware stop writing before the rail drops](dbg-13.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-14` No UART console reachable on a header or test points](dbg-14.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-15` Board revision and variant not readable by firmware (ID resistor divider on an ADC pin, straps): the firmware cannot tell boards apart](dbg-15.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DBG-16` No firmware-driven LED (heartbeat), only power LEDs ≈ DBG-3](dbg-16.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
@@ -45,7 +45,7 @@ References used throughout:
 | [`DBG-20` No hardware way to reset or power-cycle bus peripherals after an MCU-only reset: a stuck I2C slave stays stuck](dbg-20.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DBG-21` JTAG pulls: TCK without a pull-down, TMS and TDI without pull-ups, nTRST floating where the header has no nTRST pin (the debug logic resets)](dbg-21.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`DBG-22` SWDIO without a pull-up or SWCLK without a pull-down (10k-100k): noise on an unplugged header enters the debug port ≈ DBG-2](dbg-22.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DBG-23` Spare GPIOs not brought to pads or a header for bodges and debug](dbg-23.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DBG-23` Spare GPIOs not brought to pads or a header for bodges and debug](dbg-23.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-24` No non-volatile or backup storage for reset cause and crash logs (backup registers, FRAM, a few flash pages reserved)](dbg-24.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 
 <!-- berc:checks-end -->

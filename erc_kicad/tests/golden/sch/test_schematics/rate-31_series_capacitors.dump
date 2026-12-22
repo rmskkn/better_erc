@@ -1,0 +1,352 @@
+board rate-31_series_capacitors
+label / local MID_1 at 88.9,49.53 net /MID_1
+label / local MID_1 at 114.3,41.91 net /MID_1
+label / local MID_2 at 88.9,113.03 net /MID_2
+label / local MID_2 at 101.6,113.03 net /MID_2
+label / local MID_2 at 114.3,105.41 net /MID_2
+label / local MID_2 at 127,105.41 net /MID_2
+label / local MID_3 at 88.9,176.53 net /MID_3
+label / local MID_3 at 101.6,176.53 net /MID_3
+label / local MID_3 at 114.3,168.91 net /MID_3
+label / local MID_3 at 127,168.91 net /MID_3
+label / local MID_4 at 114.3,176.53 net /MID_4
+label / local MID_4 at 127,176.53 net /MID_4
+label / local MID_4 at 139.7,168.91 net /MID_4
+label / local MID_5 at 88.9,240.03 net /MID_5
+label / local MID_5 at 114.3,232.41 net /MID_5
+label / local MID_6 at 88.9,303.53 net /MID_6
+label / local MID_6 at 114.3,303.53 net /MID_6
+label / local MID_7 at 88.9,367.03 net /MID_7
+label / local MID_7 at 114.3,359.41 net /MID_7
+label / local MID_7 at 177.8,360.68 net /MID_7
+label / power +5V at 88.9,41.91 net +5V
+label / power +5V at 88.9,105.41 net +5V
+label / power +5V at 88.9,232.41 net +5V
+label / power +5V at 88.9,295.91 net +5V
+label / power +5V at 88.9,359.41 net +5V
+label / power +5V at 101.6,105.41 net +5V
+label / power +5V at 152.4,360.68 net +5V
+label / power +7V5 at 88.9,168.91 net +7V5
+label / power +7V5 at 101.6,168.91 net +7V5
+label / power GND at 114.3,49.53 net GND
+label / power GND at 114.3,113.03 net GND
+label / power GND at 114.3,240.03 net GND
+label / power GND at 114.3,295.91 net GND
+label / power GND at 114.3,367.03 net GND
+label / power GND at 127,113.03 net GND
+label / power GND at 139.7,176.53 net GND
+label / power GND at 152.4,363.22 net GND
+net +5V class = Default @ sch rate-31_series_capacitors.kicad_sch note "effective net class"
+net +5V kind power
+net +7V5 class = Default @ sch rate-31_series_capacitors.kicad_sch note "effective net class"
+net +7V5 kind power
+net /MID_1 class = Default @ sch rate-31_series_capacitors.kicad_sch note "effective net class"
+net /MID_1 kind named
+net /MID_2 class = Default @ sch rate-31_series_capacitors.kicad_sch note "effective net class"
+net /MID_2 kind named
+net /MID_3 class = Default @ sch rate-31_series_capacitors.kicad_sch note "effective net class"
+net /MID_3 kind named
+net /MID_4 class = Default @ sch rate-31_series_capacitors.kicad_sch note "effective net class"
+net /MID_4 kind named
+net /MID_5 class = Default @ sch rate-31_series_capacitors.kicad_sch note "effective net class"
+net /MID_5 kind named
+net /MID_6 class = Default @ sch rate-31_series_capacitors.kicad_sch note "effective net class"
+net /MID_6 kind named
+net /MID_7 class = Default @ sch rate-31_series_capacitors.kicad_sch note "effective net class"
+net /MID_7 kind named
+net GND class = Default @ sch rate-31_series_capacitors.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C1 field Value = 1F @ sch rate-31_series_capacitors.kicad_sch
+part C1 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C1 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C1 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C1 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C1 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C1 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C1 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000002 line 72 at 88.9,45.72 rot 0
+part C1 value = qty 1 F @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C2 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C2 field Value = 1F @ sch rate-31_series_capacitors.kicad_sch
+part C2 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C2 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C2 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C2 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C2 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C2 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C2 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000008 line 90 at 114.3,45.72 rot 0
+part C2 value = qty 1 F @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C3 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C3 field Value = 1F @ sch rate-31_series_capacitors.kicad_sch
+part C3 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C3 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C3 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C3 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C3 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C3 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C3 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000015 line 109 at 88.9,109.22 rot 0
+part C3 value = qty 1 F @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C4 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C4 field Value = 1F @ sch rate-31_series_capacitors.kicad_sch
+part C4 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C4 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C4 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C4 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C4 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C4 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C4 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000021 line 127 at 114.3,109.22 rot 0
+part C4 value = qty 1 F @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C5 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C5 field Value = 1F @ sch rate-31_series_capacitors.kicad_sch
+part C5 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C5 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C5 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C5 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C5 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C5 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C5 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000040 line 178 at 88.9,172.72 rot 0
+part C5 value = qty 1 F @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C6 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C6 field Value = 1F @ sch rate-31_series_capacitors.kicad_sch
+part C6 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C6 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C6 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C6 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C6 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C6 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C6 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000046 line 196 at 114.3,172.72 rot 0
+part C6 value = qty 1 F @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C7 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C7 field Value = 1F @ sch rate-31_series_capacitors.kicad_sch
+part C7 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C7 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C7 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C7 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C7 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C7 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C7 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000051 line 208 at 139.7,172.72 rot 0
+part C7 value = qty 1 F @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C8 field Description = "Aluminium electrolytic capacitor" @ sch rate-31_series_capacitors.kicad_sch
+part C8 field Value = 100u @ sch rate-31_series_capacitors.kicad_sch
+part C8 field Voltage = 6.3V @ sch rate-31_series_capacitors.kicad_sch
+part C8 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C8 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C8 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C8 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C8 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C8 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000069 line 253 at 88.9,236.22 rot 0
+part C8 value = text 100u @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C9 field Description = "Aluminium electrolytic capacitor" @ sch rate-31_series_capacitors.kicad_sch
+part C9 field Value = 100u @ sch rate-31_series_capacitors.kicad_sch
+part C9 field Voltage = 6.3V @ sch rate-31_series_capacitors.kicad_sch
+part C9 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C9 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C9 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C9 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C9 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C9 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000075 line 271 at 114.3,236.22 rot 0
+part C9 value = text 100u @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C10 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C10 field Value = 100u @ sch rate-31_series_capacitors.kicad_sch
+part C10 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C10 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C10 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C10 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C10 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C10 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C10 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000082 line 290 at 88.9,299.72 rot 0
+part C10 value = text 100u @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C11 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C11 field Value = 100u @ sch rate-31_series_capacitors.kicad_sch
+part C11 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C11 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C11 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C11 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C11 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C11 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C11 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000088 line 308 at 114.3,299.72 rot 0
+part C11 value = text 100u @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C12 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C12 field Value = 1F @ sch rate-31_series_capacitors.kicad_sch
+part C12 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C12 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C12 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C12 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C12 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C12 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C12 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000095 line 327 at 88.9,363.22 rot 0
+part C12 value = qty 1 F @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part C13 field Description = Supercapacitor @ sch rate-31_series_capacitors.kicad_sch
+part C13 field Value = 1F @ sch rate-31_series_capacitors.kicad_sch
+part C13 field Voltage = 2.7V @ sch rate-31_series_capacitors.kicad_sch
+part C13 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part C13 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part C13 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part C13 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part C13 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C13 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000101 line 345 at 114.3,363.22 rot 0
+part C13 value = qty 1 F @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch rate-31_series_capacitors.kicad_sch
+part R1 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part R1 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part R1 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000027 line 145 at 101.6,109.22 rot 0
+part R1 value = text 1k @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part R2 field Value = 1k @ sch rate-31_series_capacitors.kicad_sch
+part R2 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part R2 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part R2 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part R2 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000033 line 161 at 127,109.22 rot 0
+part R2 value = text 1k @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part R3 field Value = 1k @ sch rate-31_series_capacitors.kicad_sch
+part R3 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part R3 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part R3 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000057 line 226 at 101.6,172.72 rot 0
+part R3 value = text 1k @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part R4 field Value = 1k @ sch rate-31_series_capacitors.kicad_sch
+part R4 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part R4 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part R4 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part R4 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000063 line 242 at 127,172.72 rot 0
+part R4 value = text 1k @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+part U1 field Value = Balancer_Test @ sch rate-31_series_capacitors.kicad_sch
+part U1 flag dnp = no @ sch rate-31_series_capacitors.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rate-31_series_capacitors.kicad_sch
+part U1 flag in_bom = yes @ sch rate-31_series_capacitors.kicad_sch
+part U1 flag on_board = yes @ sch rate-31_series_capacitors.kicad_sch
+part U1 lib Power_Management:Balancer_Test sheet / symbol Power_Management:Balancer_Test
+part U1 unit 1 sheet / uuid 4c310000-0000-4000-8000-000000000107 line 363 at 165.1,363.22 rot 0
+part U1 value = text Balancer_Test @ sch rate-31_series_capacitors.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +5V
+pin C1 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C1 2 name "" unit 1 net /MID_1
+pin C1 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C2 1 name "" unit 1 net /MID_1
+pin C2 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C3 1 name "" unit 1 net +5V
+pin C3 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C3 2 name "" unit 1 net /MID_2
+pin C3 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C4 1 name "" unit 1 net /MID_2
+pin C4 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C5 1 name "" unit 1 net +7V5
+pin C5 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C5 2 name "" unit 1 net /MID_3
+pin C5 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C6 1 name "" unit 1 net /MID_3
+pin C6 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C6 2 name "" unit 1 net /MID_4
+pin C6 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C7 1 name "" unit 1 net /MID_4
+pin C7 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C7 2 name "" unit 1 net GND
+pin C7 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C8 1 name "" unit 1 net +5V
+pin C8 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C8 2 name "" unit 1 net /MID_5
+pin C8 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C9 1 name "" unit 1 net /MID_5
+pin C9 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C9 2 name "" unit 1 net GND
+pin C9 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C10 1 name "" unit 1 net +5V
+pin C10 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C10 2 name "" unit 1 net /MID_6
+pin C10 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C11 1 name "" unit 1 net GND
+pin C11 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C11 2 name "" unit 1 net /MID_6
+pin C11 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C12 1 name "" unit 1 net +5V
+pin C12 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C12 2 name "" unit 1 net /MID_7
+pin C12 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C13 1 name "" unit 1 net /MID_7
+pin C13 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin C13 2 name "" unit 1 net GND
+pin C13 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin R1 1 name "" unit 1 net +5V
+pin R1 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin R1 2 name "" unit 1 net /MID_2
+pin R1 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin R2 1 name "" unit 1 net /MID_2
+pin R2 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin R3 1 name "" unit 1 net +7V5
+pin R3 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin R3 2 name "" unit 1 net /MID_3
+pin R3 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin R4 1 name "" unit 1 net /MID_3
+pin R4 1 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin R4 2 name "" unit 1 net /MID_4
+pin R4 2 type = passive @ sch rate-31_series_capacitors.kicad_sch
+pin U1 1 name VCC unit 1 net +5V
+pin U1 1 type = power_in @ sch rate-31_series_capacitors.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rate-31_series_capacitors.kicad_sch
+pin U1 3 name MID unit 1 net /MID_7
+pin U1 3 type = passive @ sch rate-31_series_capacitors.kicad_sch
+sheet / name "" file rate-31_series_capacitors.kicad_sch uuid /
+source file rate-31_series_capacitors.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C_Polarized description "Polarized capacitor"
+symbol Device:C_Polarized field Description "Polarized capacitor"
+symbol Device:C_Polarized field Reference C
+symbol Device:C_Polarized field Value C_Polarized
+symbol Device:C_Polarized hash 4715d104940be009
+symbol Device:C_Polarized pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C_Polarized pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C_Polarized units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Power_Management:Balancer_Test description "Supercapacitor balancer"
+symbol Power_Management:Balancer_Test field Description "Supercapacitor balancer"
+symbol Power_Management:Balancer_Test field Reference U
+symbol Power_Management:Balancer_Test field Value Balancer_Test
+symbol Power_Management:Balancer_Test hash 11b46420f9e81949
+symbol Power_Management:Balancer_Test pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Power_Management:Balancer_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Management:Balancer_Test pin 3 unit 1 body 1 name MID type passive style line
+symbol Power_Management:Balancer_Test units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+7V5 description "Power symbol +7V5"
+symbol power:+7V5 field Description "Power symbol +7V5"
+symbol power:+7V5 field Reference "#PWR"
+symbol power:+7V5 field Value +7V5
+symbol power:+7V5 hash 44fe26f81e58b849
+symbol power:+7V5 pin 1 unit 1 body 1 name +7V5 type power_in style line
+symbol power:+7V5 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

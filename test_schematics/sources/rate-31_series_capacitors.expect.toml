@@ -1,0 +1,50 @@
+# What better_erc finds on rate-31_series_capacitors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rate-31_series_capacitors"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +7V5"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /MID_2", "part R1", "part R2"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R1", "part R2"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RATE-31"
+subjects = ["part C1", "part C2"]
+
+[[finding]]
+check = "RATE-31"
+subjects = ["part C5", "part C6", "part C7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +7V5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

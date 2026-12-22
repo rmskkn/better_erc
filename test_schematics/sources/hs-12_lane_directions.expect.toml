@@ -5,28 +5,24 @@ check = "BOM-14"
 subjects = ["board hs-12_lane_directions"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J4"]
+
+[[finding]]
 check = "DBG-10"
 subjects = ["net +3V3"]
-
-[[finding]]
-check = "DBG-11"
-subjects = ["net /PCIE_B_N", "pin U1.4", "pin U2.4"]
-
-[[finding]]
-check = "DBG-11"
-subjects = ["net /PCIE_B_P", "pin U1.3", "pin U2.3"]
-
-[[finding]]
-check = "DBG-11"
-subjects = ["net /PCIE_D_N", "pin U1.8", "pin U6.2"]
-
-[[finding]]
-check = "DBG-11"
-subjects = ["net /PCIE_D_P", "pin U1.7", "pin U6.1"]
-
-[[finding]]
-check = "DBG-14"
-subjects = ["part U1"]
 
 [[finding]]
 check = "DBG-3"
@@ -43,6 +39,10 @@ subjects = ["net VBUS"]
 [[finding]]
 check = "DEC-1"
 subjects = ["net +3V3"]
+
+[[finding]]
+check = "HS-1"
+subjects = ["net /PCIE_D_N", "net /PCIE_D_P", "part U1", "part U6"]
 
 [[finding]]
 check = "HS-12"
@@ -90,38 +90,6 @@ check = "TEST-4"
 subjects = ["net VBUS"]
 
 [[finding]]
-check = "TEST-5"
-subjects = ["net /PCIE_A_N"]
-
-[[finding]]
-check = "TEST-5"
-subjects = ["net /PCIE_A_P"]
-
-[[finding]]
-check = "TEST-5"
-subjects = ["net /PCIE_B_N"]
-
-[[finding]]
-check = "TEST-5"
-subjects = ["net /PCIE_B_P"]
-
-[[finding]]
-check = "TEST-5"
-subjects = ["net /PCIE_C_N"]
-
-[[finding]]
-check = "TEST-5"
-subjects = ["net /PCIE_C_P"]
-
-[[finding]]
-check = "TEST-5"
-subjects = ["net /PCIE_D_N"]
-
-[[finding]]
-check = "TEST-5"
-subjects = ["net /PCIE_D_P"]
-
-[[finding]]
 check = "USB-1"
 subjects = ["part J1", "pin J1.A5"]
 
@@ -136,6 +104,14 @@ subjects = ["part J2", "pin J2.A5"]
 [[finding]]
 check = "USB-1"
 subjects = ["part J2", "pin J2.B5"]
+
+[[finding]]
+check = "USB-15"
+subjects = ["part J1", "part U3"]
+
+[[finding]]
+check = "USB-15"
+subjects = ["part J2", "part U4"]
 
 [[finding]]
 check = "WIRE-13"

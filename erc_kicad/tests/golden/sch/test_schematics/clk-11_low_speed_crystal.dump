@@ -1,0 +1,246 @@
+board clk-11_low_speed_crystal
+label / local LF1_IN at 40.64,46.99 net /LF1_IN
+label / local LF1_IN at 78.74,48.26 net /LF1_IN
+label / local LF1_OUT at 40.64,54.61 net /LF1_OUT
+label / local LF1_OUT at 78.74,50.8 net /LF1_OUT
+label / local LF2_IN at 142.24,46.99 net /LF2_IN
+label / local LF2_IN at 180.34,48.26 net /LF2_IN
+label / local LF2_OUT at 142.24,54.61 net /LF2_OUT
+label / local LF2_OUT at 180.34,50.8 net /LF2_OUT
+label / local LF3_IN at 243.84,46.99 net /LF3_IN
+label / local LF3_IN at 281.94,48.26 net /LF3_IN
+label / local LF3_OUT at 243.84,54.61 net /LF3_OUT
+label / local LF3_OUT at 281.94,50.8 net /LF3_OUT
+label / local LF4_IN at 40.64,110.49 net /LF4_IN
+label / local LF4_IN at 78.74,111.76 net /LF4_IN
+label / local LF4_OUT at 40.64,118.11 net /LF4_OUT
+label / local LF4_OUT at 78.74,114.3 net /LF4_OUT
+label / local LF5_IN at 142.24,110.49 net /LF5_IN
+label / local LF5_IN at 180.34,111.76 net /LF5_IN
+label / local LF5_OUT at 142.24,118.11 net /LF5_OUT
+label / local LF5_OUT at 180.34,114.3 net /LF5_OUT
+label / power +3V3 at 78.74,43.18 net +3V3
+label / power +3V3 at 78.74,106.68 net +3V3
+label / power +3V3 at 180.34,43.18 net +3V3
+label / power +3V3 at 180.34,106.68 net +3V3
+label / power +3V3 at 281.94,43.18 net +3V3
+label / power GND at 78.74,45.72 net GND
+label / power GND at 78.74,109.22 net GND
+label / power GND at 180.34,45.72 net GND
+label / power GND at 180.34,109.22 net GND
+label / power GND at 281.94,45.72 net GND
+net +3V3 class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net +3V3 kind power
+net /LF1_IN class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net /LF1_IN kind named
+net /LF1_OUT class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net /LF1_OUT kind named
+net /LF2_IN class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net /LF2_IN kind named
+net /LF2_OUT class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net /LF2_OUT kind named
+net /LF3_IN class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net /LF3_IN kind named
+net /LF3_OUT class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net /LF3_OUT kind named
+net /LF4_IN class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net /LF4_IN kind named
+net /LF4_OUT class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net /LF4_OUT kind named
+net /LF5_IN class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net /LF5_IN kind named
+net /LF5_OUT class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net /LF5_OUT kind named
+net GND class = Default @ sch clk-11_low_speed_crystal.kicad_sch note "effective net class"
+net GND kind power
+part U1 field Value = STM32F411CEU6 @ sch clk-11_low_speed_crystal.kicad_sch
+part U1 flag dnp = no @ sch clk-11_low_speed_crystal.kicad_sch
+part U1 flag exclude_from_sim = no @ sch clk-11_low_speed_crystal.kicad_sch
+part U1 flag in_bom = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part U1 flag on_board = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part U1 lib MCU_Fixture:STM32_48 sheet / symbol MCU_Fixture:STM32_48
+part U1 unit 1 sheet / uuid c1110001-0000-4000-8000-000000000006 line 80 at 86.36,50.8 rot 0
+part U1 value = text STM32F411CEU6 @ sch clk-11_low_speed_crystal.kicad_sch note "from the Value field"
+part U2 field Value = STM32F411CEU6 @ sch clk-11_low_speed_crystal.kicad_sch
+part U2 flag dnp = no @ sch clk-11_low_speed_crystal.kicad_sch
+part U2 flag exclude_from_sim = no @ sch clk-11_low_speed_crystal.kicad_sch
+part U2 flag in_bom = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part U2 flag on_board = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part U2 lib MCU_Fixture:STM32_48 sheet / symbol MCU_Fixture:STM32_48
+part U2 unit 1 sheet / uuid c1110001-0000-4000-8000-000000000022 line 117 at 187.96,50.8 rot 0
+part U2 value = text STM32F411CEU6 @ sch clk-11_low_speed_crystal.kicad_sch note "from the Value field"
+part U3 field Value = STM32L431CCT6 @ sch clk-11_low_speed_crystal.kicad_sch
+part U3 flag dnp = no @ sch clk-11_low_speed_crystal.kicad_sch
+part U3 flag exclude_from_sim = no @ sch clk-11_low_speed_crystal.kicad_sch
+part U3 flag in_bom = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part U3 flag on_board = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part U3 lib MCU_Fixture:STM32_48 sheet / symbol MCU_Fixture:STM32_48
+part U3 unit 1 sheet / uuid c1110001-0000-4000-8000-000000000038 line 154 at 289.56,50.8 rot 0
+part U3 value = text STM32L431CCT6 @ sch clk-11_low_speed_crystal.kicad_sch note "from the Value field"
+part U4 field Value = nRF51822-QFAA @ sch clk-11_low_speed_crystal.kicad_sch
+part U4 flag dnp = no @ sch clk-11_low_speed_crystal.kicad_sch
+part U4 flag exclude_from_sim = no @ sch clk-11_low_speed_crystal.kicad_sch
+part U4 flag in_bom = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part U4 flag on_board = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part U4 lib MCU_Fixture:nRF51822_LF sheet / symbol MCU_Fixture:nRF51822_LF
+part U4 unit 1 sheet / uuid c1110001-0000-4000-8000-000000000054 line 192 at 86.36,114.3 rot 0
+part U4 value = text nRF51822-QFAA @ sch clk-11_low_speed_crystal.kicad_sch note "from the Value field"
+part U5 field Value = STM32F411CEU6 @ sch clk-11_low_speed_crystal.kicad_sch
+part U5 flag dnp = no @ sch clk-11_low_speed_crystal.kicad_sch
+part U5 flag exclude_from_sim = no @ sch clk-11_low_speed_crystal.kicad_sch
+part U5 flag in_bom = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part U5 flag on_board = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part U5 lib MCU_Fixture:STM32_48 sheet / symbol MCU_Fixture:STM32_48
+part U5 unit 1 sheet / uuid c1110001-0000-4000-8000-000000000070 line 228 at 187.96,114.3 rot 0
+part U5 value = text STM32F411CEU6 @ sch clk-11_low_speed_crystal.kicad_sch note "from the Value field"
+part Y1 field Mpn1 = ECX-.327-CDX-1293 @ sch clk-11_low_speed_crystal.kicad_sch
+part Y1 field Value = 32.768kHz @ sch clk-11_low_speed_crystal.kicad_sch
+part Y1 flag dnp = no @ sch clk-11_low_speed_crystal.kicad_sch
+part Y1 flag exclude_from_sim = no @ sch clk-11_low_speed_crystal.kicad_sch
+part Y1 flag in_bom = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part Y1 flag on_board = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part Y1 lib Device:Crystal sheet / symbol Device:Crystal
+part Y1 unit 1 sheet / uuid c1110001-0000-4000-8000-000000000001 line 69 at 40.64,50.8 rot 0
+part Y1 value = qty 32768 Hz @ sch clk-11_low_speed_crystal.kicad_sch note "from the Value field"
+part Y2 field Mpn1 = ECS-.327-CDX-1128 @ sch clk-11_low_speed_crystal.kicad_sch
+part Y2 field Value = 32.768kHz @ sch clk-11_low_speed_crystal.kicad_sch
+part Y2 flag dnp = no @ sch clk-11_low_speed_crystal.kicad_sch
+part Y2 flag exclude_from_sim = no @ sch clk-11_low_speed_crystal.kicad_sch
+part Y2 flag in_bom = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part Y2 flag on_board = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part Y2 lib Device:Crystal sheet / symbol Device:Crystal
+part Y2 unit 1 sheet / uuid c1110001-0000-4000-8000-000000000017 line 106 at 142.24,50.8 rot 0
+part Y2 value = qty 32768 Hz @ sch clk-11_low_speed_crystal.kicad_sch note "from the Value field"
+part Y3 field Mpn1 = ECS-.327-12.5-34B-TR @ sch clk-11_low_speed_crystal.kicad_sch
+part Y3 field Value = 32.768kHz @ sch clk-11_low_speed_crystal.kicad_sch
+part Y3 flag dnp = no @ sch clk-11_low_speed_crystal.kicad_sch
+part Y3 flag exclude_from_sim = no @ sch clk-11_low_speed_crystal.kicad_sch
+part Y3 flag in_bom = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part Y3 flag on_board = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part Y3 lib Device:Crystal sheet / symbol Device:Crystal
+part Y3 unit 1 sheet / uuid c1110001-0000-4000-8000-000000000033 line 143 at 243.84,50.8 rot 0
+part Y3 value = qty 32768 Hz @ sch clk-11_low_speed_crystal.kicad_sch note "from the Value field"
+part Y4 field CL = 9pF @ sch clk-11_low_speed_crystal.kicad_sch
+part Y4 field ESR = 90k @ sch clk-11_low_speed_crystal.kicad_sch
+part Y4 field Value = 32.768kHz @ sch clk-11_low_speed_crystal.kicad_sch
+part Y4 flag dnp = no @ sch clk-11_low_speed_crystal.kicad_sch
+part Y4 flag exclude_from_sim = no @ sch clk-11_low_speed_crystal.kicad_sch
+part Y4 flag in_bom = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part Y4 flag on_board = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part Y4 lib Device:Crystal sheet / symbol Device:Crystal
+part Y4 unit 1 sheet / uuid c1110001-0000-4000-8000-000000000049 line 180 at 40.64,114.3 rot 0
+part Y4 value = qty 32768 Hz @ sch clk-11_low_speed_crystal.kicad_sch note "from the Value field"
+part Y5 field Value = 32.768kHz @ sch clk-11_low_speed_crystal.kicad_sch
+part Y5 flag dnp = no @ sch clk-11_low_speed_crystal.kicad_sch
+part Y5 flag exclude_from_sim = no @ sch clk-11_low_speed_crystal.kicad_sch
+part Y5 flag in_bom = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part Y5 flag on_board = yes @ sch clk-11_low_speed_crystal.kicad_sch
+part Y5 lib Device:Crystal sheet / symbol Device:Crystal
+part Y5 unit 1 sheet / uuid c1110001-0000-4000-8000-000000000065 line 218 at 142.24,114.3 rot 0
+part Y5 value = qty 32768 Hz @ sch clk-11_low_speed_crystal.kicad_sch note "from the Value field"
+pin U1 3 name PC14-OSC32_IN unit 1 net /LF1_IN
+pin U1 3 type = bidirectional @ sch clk-11_low_speed_crystal.kicad_sch
+pin U1 4 name PC15-OSC32_OUT unit 1 net /LF1_OUT
+pin U1 4 type = bidirectional @ sch clk-11_low_speed_crystal.kicad_sch
+pin U1 23 name VSS unit 1 net GND
+pin U1 23 type = power_in @ sch clk-11_low_speed_crystal.kicad_sch
+pin U1 24 name VDD unit 1 net +3V3
+pin U1 24 type = power_in @ sch clk-11_low_speed_crystal.kicad_sch
+pin U2 3 name PC14-OSC32_IN unit 1 net /LF2_IN
+pin U2 3 type = bidirectional @ sch clk-11_low_speed_crystal.kicad_sch
+pin U2 4 name PC15-OSC32_OUT unit 1 net /LF2_OUT
+pin U2 4 type = bidirectional @ sch clk-11_low_speed_crystal.kicad_sch
+pin U2 23 name VSS unit 1 net GND
+pin U2 23 type = power_in @ sch clk-11_low_speed_crystal.kicad_sch
+pin U2 24 name VDD unit 1 net +3V3
+pin U2 24 type = power_in @ sch clk-11_low_speed_crystal.kicad_sch
+pin U3 3 name PC14-OSC32_IN unit 1 net /LF3_IN
+pin U3 3 type = bidirectional @ sch clk-11_low_speed_crystal.kicad_sch
+pin U3 4 name PC15-OSC32_OUT unit 1 net /LF3_OUT
+pin U3 4 type = bidirectional @ sch clk-11_low_speed_crystal.kicad_sch
+pin U3 23 name VSS unit 1 net GND
+pin U3 23 type = power_in @ sch clk-11_low_speed_crystal.kicad_sch
+pin U3 24 name VDD unit 1 net +3V3
+pin U3 24 type = power_in @ sch clk-11_low_speed_crystal.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch clk-11_low_speed_crystal.kicad_sch
+pin U4 13 name VSS unit 1 net GND
+pin U4 13 type = power_in @ sch clk-11_low_speed_crystal.kicad_sch
+pin U4 45 name P0.26/AIN0/XL2 unit 1 net /LF4_OUT
+pin U4 45 type = bidirectional @ sch clk-11_low_speed_crystal.kicad_sch
+pin U4 46 name P0.27/AIN1/XL1 unit 1 net /LF4_IN
+pin U4 46 type = bidirectional @ sch clk-11_low_speed_crystal.kicad_sch
+pin U5 3 name PC14-OSC32_IN unit 1 net /LF5_IN
+pin U5 3 type = bidirectional @ sch clk-11_low_speed_crystal.kicad_sch
+pin U5 4 name PC15-OSC32_OUT unit 1 net /LF5_OUT
+pin U5 4 type = bidirectional @ sch clk-11_low_speed_crystal.kicad_sch
+pin U5 23 name VSS unit 1 net GND
+pin U5 23 type = power_in @ sch clk-11_low_speed_crystal.kicad_sch
+pin U5 24 name VDD unit 1 net +3V3
+pin U5 24 type = power_in @ sch clk-11_low_speed_crystal.kicad_sch
+pin Y1 1 name "" unit 1 net /LF1_IN
+pin Y1 1 type = passive @ sch clk-11_low_speed_crystal.kicad_sch
+pin Y1 2 name "" unit 1 net /LF1_OUT
+pin Y1 2 type = passive @ sch clk-11_low_speed_crystal.kicad_sch
+pin Y2 1 name "" unit 1 net /LF2_IN
+pin Y2 1 type = passive @ sch clk-11_low_speed_crystal.kicad_sch
+pin Y2 2 name "" unit 1 net /LF2_OUT
+pin Y2 2 type = passive @ sch clk-11_low_speed_crystal.kicad_sch
+pin Y3 1 name "" unit 1 net /LF3_IN
+pin Y3 1 type = passive @ sch clk-11_low_speed_crystal.kicad_sch
+pin Y3 2 name "" unit 1 net /LF3_OUT
+pin Y3 2 type = passive @ sch clk-11_low_speed_crystal.kicad_sch
+pin Y4 1 name "" unit 1 net /LF4_IN
+pin Y4 1 type = passive @ sch clk-11_low_speed_crystal.kicad_sch
+pin Y4 2 name "" unit 1 net /LF4_OUT
+pin Y4 2 type = passive @ sch clk-11_low_speed_crystal.kicad_sch
+pin Y5 1 name "" unit 1 net /LF5_IN
+pin Y5 1 type = passive @ sch clk-11_low_speed_crystal.kicad_sch
+pin Y5 2 name "" unit 1 net /LF5_OUT
+pin Y5 2 type = passive @ sch clk-11_low_speed_crystal.kicad_sch
+sheet / name "" file clk-11_low_speed_crystal.kicad_sch uuid /
+source file clk-11_low_speed_crystal.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:Crystal description "Two pin crystal"
+symbol Device:Crystal field Description "Two pin crystal"
+symbol Device:Crystal field Reference Y
+symbol Device:Crystal field Value Crystal
+symbol Device:Crystal hash b436a80315c56b06
+symbol Device:Crystal pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:Crystal pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:Crystal units 1
+symbol MCU_Fixture:STM32_48 description Microcontroller
+symbol MCU_Fixture:STM32_48 field Description Microcontroller
+symbol MCU_Fixture:STM32_48 field Reference U
+symbol MCU_Fixture:STM32_48 field Value STM32_48
+symbol MCU_Fixture:STM32_48 hash c24f5b5290642be6
+symbol MCU_Fixture:STM32_48 pin 3 unit 1 body 1 name PC14-OSC32_IN type bidirectional style line
+symbol MCU_Fixture:STM32_48 pin 4 unit 1 body 1 name PC15-OSC32_OUT type bidirectional style line
+symbol MCU_Fixture:STM32_48 pin 23 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:STM32_48 pin 24 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:STM32_48 units 1
+symbol MCU_Fixture:nRF51822_LF description "Microcontroller with a 2.4 GHz radio"
+symbol MCU_Fixture:nRF51822_LF field Description "Microcontroller with a 2.4 GHz radio"
+symbol MCU_Fixture:nRF51822_LF field Reference U
+symbol MCU_Fixture:nRF51822_LF field Value nRF51822_LF
+symbol MCU_Fixture:nRF51822_LF hash 326579adccb706c4
+symbol MCU_Fixture:nRF51822_LF pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:nRF51822_LF pin 13 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:nRF51822_LF pin 45 unit 1 body 1 name P0.26/AIN0/XL2 type bidirectional style line
+symbol MCU_Fixture:nRF51822_LF pin 46 unit 1 body 1 name P0.27/AIN1/XL1 type bidirectional style line
+symbol MCU_Fixture:nRF51822_LF units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

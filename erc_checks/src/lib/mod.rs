@@ -1,6 +1,8 @@
 //! `LIB` - Library, symbols and footprints
 
+mod lib_1;
 mod lib_10;
+mod lib_11;
 mod lib_12;
 mod lib_13;
 mod lib_13_nets;

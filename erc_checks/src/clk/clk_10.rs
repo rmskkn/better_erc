@@ -119,7 +119,7 @@ fn judge(cx: &Ctx, crystal: &Crystal) -> Vec<Finding> {
 }
 
 /// Whether a pin is a second, 32 kHz oscillator's, by its name or the vendor's names of its signals
-fn low_speed(cx: &Ctx, pin: PinId) -> bool {
+pub(super) fn low_speed(cx: &Ctx, pin: PinId) -> bool {
     let marked = |name: &str| {
         let name = name.to_uppercase();
         LOW_SPEED.iter().any(|m| name.contains(m))

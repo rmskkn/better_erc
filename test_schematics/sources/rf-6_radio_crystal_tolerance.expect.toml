@@ -1,0 +1,42 @@
+# What better_erc finds on rf-6_radio_crystal_tolerance.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rf-6_radio_crystal_tolerance"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RF-6"
+subjects = ["part U1", "part Y1"]
+
+[[finding]]
+check = "RF-6"
+subjects = ["part U3", "part Y3"]
+
+[[finding]]
+check = "RF-9"
+subjects = ["pin U5.5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

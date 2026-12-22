@@ -119,7 +119,8 @@ So `63mW` states 62.5 mW (1/16 W, 0.8 % apart), while `62mW` and `0.1W` do not. 
 |---|---|
 | `capacitance`, `resistance`, `inductance` | the value, in F, Ω, H |
 | `tolerance` | below and above the value, in % or in its unit |
-| `rated_voltage`, `power`, `saturation_current` | ratings, in V, W, A |
+| `rated_voltage`, `power`, `saturation_current`, `rated_current` | ratings, in V, W, A, A |
+| `dcr` | the DC resistance of an inductor or a ferrite bead, in Ω |
 | `dielectric`, `technology`, `case_eia` | words: `X7R`, `thick_film`, `0402` |
 
 ### Commands

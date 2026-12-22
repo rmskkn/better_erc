@@ -2,7 +2,11 @@
 //! HDMI wired as type A, floating shells, look-alike connectors with incompatible pinouts; shell pins by name
 //! ([`erc_analysis::connector`])
 
+mod conn_1;
 mod conn_10;
+mod conn_11;
+mod conn_12;
+pub(crate) mod conn_12_rating;
 mod conn_13;
 mod conn_14;
 mod conn_15;
@@ -12,9 +16,12 @@ mod conn_18;
 mod conn_18_rows;
 mod conn_19;
 mod conn_2;
+mod conn_3;
 mod conn_4;
 mod conn_8;
+mod conn_9;
 mod mated;
+pub(crate) mod protect;
 
 use crate::Ctx;
 use crate::usb::connected;

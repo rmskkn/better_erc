@@ -31,14 +31,14 @@ static META: CheckMeta = CheckMeta {
 };
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
-enum Bus {
+pub(super) enum Bus {
     Pcie,
     Usb3,
     Sata,
 }
 
 impl Bus {
-    fn name(self) -> &'static str {
+    pub(super) fn name(self) -> &'static str {
         match self {
             Bus::Pcie => "PCIe",
             Bus::Usb3 => "USB 3",
@@ -48,14 +48,14 @@ impl Bus {
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-enum Direction {
+pub(super) enum Direction {
     Tx,
     Rx,
 }
 
 /// How the far end of a link names its pins
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
-enum Naming {
+pub(super) enum Naming {
     /// An IC, from its own side: TX goes to RX
     Ic,
     /// A receptacle, from the side of the board it is on: TX goes to TX
@@ -166,19 +166,24 @@ fn finding(
         .build()
 }
 
-/// Whether a part names its lanes from its own side: an IC that is no switch, multiplexer or repeater, whose pins
-/// are often named for the part they connect to
-fn names_own_lanes(cx: &Ctx, part: PartId) -> bool {
+/// A part's symbol name, description and keywords, in lower case
+pub(super) fn symbol_text(cx: &Ctx, part: PartId) -> String {
     let b = cx.board();
     let p = b.part(part);
     let symbol = p.symbol.map(|s| &b.symbols[s.index()]);
-    let text = format!(
+    format!(
         "{} {} {}",
         p.lib_id,
         symbol.map_or("", |s| s.description.as_str()),
         symbol.map_or("", |s| s.keywords.as_str())
     )
-    .to_lowercase();
+    .to_lowercase()
+}
+
+/// Whether a part names its lanes from its own side: an IC that is no switch, multiplexer or repeater, whose pins
+/// are often named for the part they connect to
+pub(super) fn names_own_lanes(cx: &Ctx, part: PartId) -> bool {
+    let text = symbol_text(cx, part);
     let passes = [
         "mux",
         "multiplexer",
@@ -193,7 +198,7 @@ fn names_own_lanes(cx: &Ctx, part: PartId) -> bool {
 }
 
 /// The lane at the far end of a line: an IC's pin or a USB connector's contact
-fn far_lane(cx: &Ctx, pin: PinId) -> Option<(Naming, Bus, Direction)> {
+pub(super) fn far_lane(cx: &Ctx, pin: PinId) -> Option<(Naming, Bus, Direction)> {
     let b = cx.board();
     let p = b.pin(pin);
     let class = cx.classes().get(p.part);
@@ -229,7 +234,7 @@ fn far_lane(cx: &Ctx, pin: PinId) -> Option<(Naming, Bus, Direction)> {
 }
 
 /// The bus and direction of a lane pin by its name: `SSTXP`, `USB3_RX_N`, `PETP0`, `PCIE_TX1_N`, `SATA_RXP`
-fn lane(name: &str) -> Option<(Bus, Direction)> {
+pub(super) fn lane(name: &str) -> Option<(Bus, Direction)> {
     let upper = name.to_uppercase();
     upper.split('/').find_map(|function| {
         let words: Vec<&str> = function

@@ -1,0 +1,98 @@
+# What better_erc finds on dbg-13_watched_input.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board dbg-13_watched_input"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD_CLK", "pin J2.5", "pin U1.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD_CMD", "pin J2.3", "pin U1.4"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD_D0", "pin J2.7", "pin U1.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD_D1", "pin J2.8", "pin U1.6"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD_D2", "pin J2.1", "pin U1.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SD_D3", "pin J2.2", "pin U1.8"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U2.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net +3V3", "pin J2.4"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "SEQ-3"
+subjects = ["net +3V3", "part J2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.10"]
+also = ["TEST-1"]

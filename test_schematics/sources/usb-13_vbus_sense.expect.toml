@@ -5,6 +5,14 @@ check = "BOM-14"
 subjects = ["board usb-13_vbus_sense"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J5"]
+
+[[finding]]
 check = "CONN-2"
 subjects = ["net /CC1_2", "pin J2.A5", "pin U21.28"]
 
@@ -178,6 +186,11 @@ subjects = ["net /VBUS_1", "pin U1.2"]
 [[finding]]
 check = "USB-13"
 subjects = ["net /VBUS_3", "pin U3.14"]
+
+[[finding]]
+check = "USB-2"
+subjects = ["part J2", "part U21", "pin J2.A5", "pin J2.B5"]
+confidence = "estimate"
 
 [[finding]]
 check = "WIRE-8"

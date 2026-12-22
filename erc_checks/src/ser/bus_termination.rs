@@ -18,7 +18,7 @@ pub(super) struct Bus {
     /// The nets of the high line and of the low line, over the parts in series with them
     pub lines: [BTreeSet<NetId>; 2],
     /// The connectors that carry both lines
-    connectors: Vec<PartId>,
+    pub connectors: Vec<PartId>,
 }
 
 /// The place on the bus the project states for a connector
@@ -91,7 +91,7 @@ pub(super) fn buses(
         .collect()
 }
 
-fn is_connector(cx: &Ctx, part: PartId) -> bool {
+pub(super) fn is_connector(cx: &Ctx, part: PartId) -> bool {
     let class = cx.classes().get(part);
     class.is_connector() || class == PartClass::Mated
 }
@@ -143,21 +143,25 @@ impl Bus {
 
     /// The resistors between the lines that are not fitted
     pub fn unfitted(&self, cx: &Ctx) -> Vec<PartId> {
-        let b = cx.board();
-        let [high, low] = &self.lines;
-        cx.components()
-            .filter(|p| !cx.fitted(*p) && cx.classes().get(*p).is_resistor())
-            .filter(|p| {
-                let nets: Vec<NetId> = b
-                    .part(*p)
-                    .pins
-                    .iter()
-                    .filter_map(|q| b.pin(*q).net)
-                    .collect();
-                nets.iter().any(|n| high.contains(n)) && nets.iter().any(|n| low.contains(n))
-            })
-            .collect()
+        unfitted(cx, &self.lines)
     }
+}
+
+/// The resistors between two lines that are not fitted
+pub(super) fn unfitted(cx: &Ctx, [high, low]: &[BTreeSet<NetId>; 2]) -> Vec<PartId> {
+    let b = cx.board();
+    cx.components()
+        .filter(|p| !cx.fitted(*p) && cx.classes().get(*p).is_resistor())
+        .filter(|p| {
+            let nets: Vec<NetId> = b
+                .part(*p)
+                .pins
+                .iter()
+                .filter_map(|q| b.pin(*q).net)
+                .collect();
+            nets.iter().any(|n| high.contains(n)) && nets.iter().any(|n| low.contains(n))
+        })
+        .collect()
 }
 
 /// The project's statement of the place as a finding's fact: its name, value and source
@@ -206,11 +210,11 @@ pub(super) fn missing(
 }
 
 /// A way from the high line to the low line through a resistance
-struct Way {
-    parts: Vec<PartId>,
-    ohms: f64,
+pub(super) struct Way {
+    pub parts: Vec<PartId>,
+    pub ohms: f64,
     /// Nothing on it opens, and every value reads
-    fixed: bool,
+    pub fixed: bool,
 }
 
 /// A step along a way: over a part to its net
@@ -233,7 +237,7 @@ struct Walk {
 
 /// The ways between the lines with half the least termination or more, up to the largest. An unread value makes a way
 /// that is not fixed.
-fn ways(cx: &Ctx, lines: &[BTreeSet<NetId>; 2], ohms: Ohms) -> Vec<Way> {
+pub(super) fn ways(cx: &Ctx, lines: &[BTreeSet<NetId>; 2], ohms: Ohms) -> Vec<Way> {
     let [high, low] = lines;
     let mut open: Vec<Walk> = high
         .iter()
@@ -297,7 +301,7 @@ fn ways(cx: &Ctx, lines: &[BTreeSet<NetId>; 2], ohms: Ohms) -> Vec<Way> {
 }
 
 /// Whether the value of a resistor among `parts` does not read
-fn unread(cx: &Ctx, parts: &[PartId]) -> bool {
+pub(super) fn unread(cx: &Ctx, parts: &[PartId]) -> bool {
     parts
         .iter()
         .any(|p| cx.classes().get(*p).is_resistor() && cx.values().get(*p).value.is_none())

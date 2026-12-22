@@ -1,0 +1,14 @@
+[nets."+48V"]
+voltage = { min = 44, max = 57, nominal = 48 }
+
+[nets."+24V"]
+voltage = { min = 22.8, max = 25.2, nominal = 24 }
+
+[connectors.J1]
+rated_voltage = "50 V"
+
+[connectors.J2]
+rated_voltage = "100 V"
+
+[connectors.J3]
+rated_voltage = "24 V"

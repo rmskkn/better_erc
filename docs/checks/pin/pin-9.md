@@ -70,4 +70,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:ea4799d803ec9750
 ```
 
+PIN-9 also fires on the test schematics of other checks: `pin-14_ringing_inputs`, `rate-19_pd_vbus_ratings`.
+
 <!-- berc:generated-end -->

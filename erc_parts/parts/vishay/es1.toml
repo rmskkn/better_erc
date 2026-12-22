@@ -1,0 +1,26 @@
+[docs]
+88586 = "Vishay ES1A to ES1D, 88586, 1 April 2020"
+
+[[part]]
+name = "ES1"
+
+[part.figures]
+forward_voltage = { max = 0.92, doc = "88586 electrical characteristics p. 2, 1 A" }
+forward_current_max = { max = 1.0, doc = "88586 maximum ratings p. 1, average" }
+reverse_recovery = { max = 15e-9, doc = "88586 electrical characteristics p. 2, 0.5 A to 1 A reverse" }
+
+[[part.variant]]
+match = ["ES1A-[EM]3*", "ES1AHE3*", "ES1AHM3*"]
+figures.reverse_voltage_max = { max = 50.0, doc = "88586 maximum ratings p. 1" }
+
+[[part.variant]]
+match = ["ES1B-[EM]3*", "ES1BHE3*", "ES1BHM3*"]
+figures.reverse_voltage_max = { max = 100.0, doc = "88586 maximum ratings p. 1" }
+
+[[part.variant]]
+match = ["ES1C-[EM]3*", "ES1CHE3*", "ES1CHM3*"]
+figures.reverse_voltage_max = { max = 150.0, doc = "88586 maximum ratings p. 1" }
+
+[[part.variant]]
+match = ["ES1D-[EM]3*", "ES1DHE3*", "ES1DHM3*"]
+figures.reverse_voltage_max = { max = 200.0, doc = "88586 maximum ratings p. 1" }

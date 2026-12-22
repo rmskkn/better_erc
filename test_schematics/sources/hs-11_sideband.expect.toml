@@ -1,0 +1,259 @@
+# What better_erc finds on hs-11_sideband.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board hs-11_sideband"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /B_CLKREQ", "pin J2.9", "pin U3.2"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /C_CLKREQ", "pin J3.9", "pin U5.2"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["net /B_CLKREQ", "part J2"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["net /B_WAKE", "part J2"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["part J1", "pin J1.5", "pin J1.6", "pin J1.7"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["part J4", "pin J4.10"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["part U6", "pin U6.5", "pin U6.6", "pin U6.7"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /D_FWD_N", "pin U6.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /D_FWD_P", "pin U6.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /D_RX_N", "pin U7.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /D_RX_P", "pin U7.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /E_FWD_N", "pin U8.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /E_FWD_P", "pin U8.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /E_RX_N", "pin U9.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /E_RX_P", "pin U9.3"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /A_RX_N", "pin U1.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /A_RX_P", "pin U1.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /B_CLKREQ", "pin U3.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /B_RX_N", "pin U2.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /B_RX_P", "pin U2.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /B_WAKE", "pin Q1.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /C_RX_N", "pin U4.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /C_RX_P", "pin U4.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /F_CLK_N", "pin U10.7"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /F_CLK_P", "pin U10.6"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /F_HOST_N", "pin U10.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /F_HOST_P", "pin U10.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /F_PERST", "pin U10.5"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /G_CLK_N", "pin U11.7"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /G_CLK_P", "pin U11.6"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /G_HOST_N", "pin U11.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /G_HOST_P", "pin U11.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /G_PERST", "pin U11.5"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /B_WAKE", "part Q1"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /C_WAKE", "part Q2"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /B_CLKREQ", "pin J2.9"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /B_PERST", "pin J2.5", "pin U2.5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /B_WAKE", "pin J2.8"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /C_CLKREQ", "pin J3.9"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /C_PERST", "pin J3.5", "pin U4.5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /C_WAKE", "pin J3.8"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /E_PERST", "pin U8.5", "pin U9.5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /F_PERST", "pin J4.5", "pin U10.5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /G_PERST", "pin J5.5", "pin U11.5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /G_PRSNT", "pin J5.10", "pin J5.11"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.12"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J2.12"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J3.12"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J4.12"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J5.12"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /B_CLKOE", "pin U3.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /C_CLKOE", "pin U5.4"]

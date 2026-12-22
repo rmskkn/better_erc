@@ -1,0 +1,588 @@
+board dbg-5_silent_flags
+label / local CELL at 195.58,124.46 net /CELL
+label / local CELL at 254,118.11 net /CELL
+label / local CS at 297.18,132.08 net /CS
+label / local CS at 347.98,137.16 net /CS
+label / local FLAG2 at 195.58,55.88 net /FLAG2
+label / local FLAG2 at 254,54.61 net /FLAG2
+label / local FLAG3 at 297.18,55.88 net /FLAG3
+label / local FLAG3 at 347.98,124.46 net /FLAG3
+label / local FLAG3 at 355.6,54.61 net /FLAG3
+label / local FLAG4 at 43.18,91.44 net /FLAG4
+label / local FLAG4 at 101.6,82.55 net /FLAG4
+label / local FLAG5 at 195.58,91.44 net /FLAG5
+label / local FLAG5 at 254,90.17 net /FLAG5
+label / local FLAG5 at 304.8,86.36 net /FLAG5
+label / local FLAG6 at 50.8,125.73 net /FLAG6
+label / local FLAG6 at 101.6,118.11 net /FLAG6
+label / local FLAG6 at 347.98,91.44 net /FLAG6
+label / local FLAG6_IO at 101.6,125.73 net /FLAG6_IO
+label / local FLAG6_IO at 347.98,127 net /FLAG6_IO
+label / local LED4 at 101.6,90.17 net /LED4
+label / local LED4 at 152.4,90.17 net /LED4
+label / local MISO at 297.18,129.54 net /MISO
+label / local MISO at 347.98,134.62 net /MISO
+label / local MOSI at 297.18,127 net /MOSI
+label / local MOSI at 347.98,132.08 net /MOSI
+label / local OUT1 at 144.78,58.42 net /OUT1
+label / local OUT2 at 195.58,58.42 net /OUT2
+label / local OUT3 at 297.18,58.42 net /OUT3
+label / local OUT4 at 43.18,93.98 net /OUT4
+label / local OUT5 at 195.58,93.98 net /OUT5
+label / local OUT6 at 347.98,93.98 net /OUT6
+label / local OUT7 at 144.78,129.54 net /OUT7
+label / local SCLK at 297.18,124.46 net /SCLK
+label / local SCLK at 347.98,129.54 net /SCLK
+label / power +3V3 at 50.8,118.11 net +3V3
+label / power +3V3 at 93.98,55.88 net +3V3
+label / power +3V3 at 152.4,82.55 net +3V3
+label / power +3V3 at 254,46.99 net +3V3
+label / power +3V3 at 254,82.55 net +3V3
+label / power +3V3 at 297.18,119.38 net +3V3
+label / power +3V3 at 347.98,119.38 net +3V3
+label / power +3V3 at 355.6,46.99 net +3V3
+label / power +5V at 43.18,83.82 net +5V
+label / power +5V at 43.18,88.9 net +5V
+label / power +5V at 50.8,46.99 net +5V
+label / power +5V at 93.98,48.26 net +5V
+label / power +5V at 93.98,53.34 net +5V
+label / power +5V at 144.78,48.26 net +5V
+label / power +5V at 144.78,53.34 net +5V
+label / power +5V at 144.78,119.38 net +5V
+label / power +5V at 144.78,124.46 net +5V
+label / power +5V at 195.58,48.26 net +5V
+label / power +5V at 195.58,53.34 net +5V
+label / power +5V at 195.58,83.82 net +5V
+label / power +5V at 195.58,88.9 net +5V
+label / power +5V at 195.58,119.38 net +5V
+label / power +5V at 297.18,48.26 net +5V
+label / power +5V at 297.18,53.34 net +5V
+label / power +5V at 347.98,83.82 net +5V
+label / power +5V at 347.98,88.9 net +5V
+label / power GND at 43.18,86.36 net GND
+label / power GND at 50.8,54.61 net GND
+label / power GND at 93.98,50.8 net GND
+label / power GND at 144.78,50.8 net GND
+label / power GND at 144.78,121.92 net GND
+label / power GND at 195.58,50.8 net GND
+label / power GND at 195.58,86.36 net GND
+label / power GND at 195.58,121.92 net GND
+label / power GND at 254,125.73 net GND
+label / power GND at 297.18,50.8 net GND
+label / power GND at 297.18,121.92 net GND
+label / power GND at 347.98,86.36 net GND
+label / power GND at 347.98,121.92 net GND
+net +3V3 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net +5V kind power
+net /CELL class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /CELL kind named
+net /CS class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /CS kind named
+net /FLAG2 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /FLAG2 kind named
+net /FLAG3 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /FLAG3 kind named
+net /FLAG4 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /FLAG4 kind named
+net /FLAG5 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /FLAG5 kind named
+net /FLAG6 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /FLAG6 kind named
+net /FLAG6_IO class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /FLAG6_IO kind named
+net /LED4 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /LED4 kind named
+net /MISO class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /MISO kind named
+net /MOSI class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /MOSI kind named
+net /OUT1 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /OUT1 kind named
+net /OUT2 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /OUT2 kind named
+net /OUT3 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /OUT3 kind named
+net /OUT4 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /OUT4 kind named
+net /OUT5 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /OUT5 kind named
+net /OUT6 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /OUT6 kind named
+net /OUT7 class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /OUT7 kind named
+net /SCLK class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net /SCLK kind named
+net GND class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-~{FLT}-Pad4) class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net unconnected-(U1-~{FLT}-Pad4) kind unconnected
+net unconnected-(U7-PG-Pad4) class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net unconnected-(U7-PG-Pad4) kind unconnected
+net unconnected-(U8-~{CHG}-Pad4) class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net unconnected-(U8-~{CHG}-Pad4) kind unconnected
+net unconnected-(U8-~{PGOOD}-Pad5) class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net unconnected-(U8-~{PGOOD}-Pad5) kind unconnected
+net unconnected-(U9-~{FAULT}-Pad7) class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net unconnected-(U9-~{FAULT}-Pad7) kind unconnected
+net unconnected-(U10-PA6-Pad9) class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net unconnected-(U10-PA6-Pad9) kind unconnected
+net unconnected-(U10-PA7-Pad10) class = Default @ sch dbg-5_silent_flags.kicad_sch note "effective net class"
+net unconnected-(U10-PA7-Pad10) kind unconnected
+part D1 field Value = RED @ sch dbg-5_silent_flags.kicad_sch
+part D1 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part D1 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part D1 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part D1 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part D1 lib Device:LED sheet / symbol Device:LED
+part D1 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000088 line 396 at 101.6,86.36 rot 0
+part D1 value = text RED @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch dbg-5_silent_flags.kicad_sch
+part J1 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part J1 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part J1 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part J1 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000001 line 169 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part J2 field Value = CELL @ sch dbg-5_silent_flags.kicad_sch
+part J2 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part J2 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part J2 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part J2 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000171 line 599 at 254,121.92 rot 0
+part J2 value = text CELL @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch dbg-5_silent_flags.kicad_sch
+part R1 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part R1 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part R1 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part R1 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000048 line 296 at 254,50.8 rot 0
+part R1 value = text 10k @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch dbg-5_silent_flags.kicad_sch
+part R2 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part R2 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part R2 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part R2 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000068 line 346 at 355.6,50.8 rot 0
+part R2 value = text 10k @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part R3 field Value = 1k @ sch dbg-5_silent_flags.kicad_sch
+part R3 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part R3 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part R3 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part R3 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000093 line 406 at 152.4,86.36 rot 0
+part R3 value = text 1k @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch dbg-5_silent_flags.kicad_sch
+part R4 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part R4 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part R4 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part R4 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000113 line 456 at 254,86.36 rot 0
+part R4 value = text 10k @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch dbg-5_silent_flags.kicad_sch
+part R5 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part R5 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part R5 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part R5 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000136 line 514 at 50.8,121.92 rot 0
+part R5 value = text 10k @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part R6 field Value = 1k @ sch dbg-5_silent_flags.kicad_sch
+part R6 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part R6 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part R6 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part R6 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000142 line 530 at 101.6,121.92 rot 0
+part R6 value = text 1k @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part TP1 field Value = TestPoint @ sch dbg-5_silent_flags.kicad_sch
+part TP1 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part TP1 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part TP1 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP1 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000119 line 472 at 304.8,86.36 rot 0
+part TP1 value = text TestPoint @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U1 field Value = SWITCH @ sch dbg-5_silent_flags.kicad_sch
+part U1 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U1 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U1 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U1 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U1 lib Power_Management:LoadSwitch_FLT_Test sheet / symbol Power_Management:LoadSwitch_FLT_Test
+part U1 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000021 line 229 at 152.4,50.8 rot 0
+part U1 value = text SWITCH @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U2 field Value = SWITCH @ sch dbg-5_silent_flags.kicad_sch
+part U2 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U2 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U2 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U2 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U2 lib Power_Management:LoadSwitch_FLT_Test sheet / symbol Power_Management:LoadSwitch_FLT_Test
+part U2 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000034 line 262 at 203.2,50.8 rot 0
+part U2 value = text SWITCH @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U3 field Value = SWITCH @ sch dbg-5_silent_flags.kicad_sch
+part U3 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U3 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U3 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U3 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U3 lib Power_Management:LoadSwitch_FLT_Test sheet / symbol Power_Management:LoadSwitch_FLT_Test
+part U3 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000054 line 312 at 304.8,50.8 rot 0
+part U3 value = text SWITCH @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U4 field Value = SWITCH @ sch dbg-5_silent_flags.kicad_sch
+part U4 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U4 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U4 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U4 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U4 lib Power_Management:LoadSwitch_FLT_Test sheet / symbol Power_Management:LoadSwitch_FLT_Test
+part U4 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000074 line 362 at 50.8,86.36 rot 0
+part U4 value = text SWITCH @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U5 field Value = SWITCH @ sch dbg-5_silent_flags.kicad_sch
+part U5 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U5 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U5 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U5 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U5 lib Power_Management:LoadSwitch_FLT_Test sheet / symbol Power_Management:LoadSwitch_FLT_Test
+part U5 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000099 line 422 at 203.2,86.36 rot 0
+part U5 value = text SWITCH @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U6 field Value = SWITCH @ sch dbg-5_silent_flags.kicad_sch
+part U6 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U6 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U6 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U6 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U6 lib Power_Management:LoadSwitch_FLT_Test sheet / symbol Power_Management:LoadSwitch_FLT_Test
+part U6 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000122 line 480 at 355.6,86.36 rot 0
+part U6 value = text SWITCH @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U7 field Value = LDO @ sch dbg-5_silent_flags.kicad_sch
+part U7 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U7 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U7 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U7 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U7 lib Regulator_Linear:LDO_PG_Test sheet / symbol Regulator_Linear:LDO_PG_Test
+part U7 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000147 line 540 at 152.4,121.92 rot 0
+part U7 value = text LDO @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U8 field Value = CHARGER @ sch dbg-5_silent_flags.kicad_sch
+part U8 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U8 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U8 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U8 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U8 lib Battery_Management:Charger_STAT_Test sheet / symbol Battery_Management:Charger_STAT_Test
+part U8 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000160 line 573 at 203.2,121.92 rot 0
+part U8 value = text CHARGER @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U9 field Value = DRIVER @ sch dbg-5_silent_flags.kicad_sch
+part U9 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U9 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U9 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U9 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U9 lib Driver_Fixture:Driver_SPI_Test sheet / symbol Driver_Fixture:Driver_SPI_Test
+part U9 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000177 line 615 at 304.8,121.92 rot 0
+part U9 value = text DRIVER @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U10 field Value = MCU @ sch dbg-5_silent_flags.kicad_sch
+part U10 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U10 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U10 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U10 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U10 lib MCU_ST_STM32G0:MCU_IO8_Test sheet / symbol MCU_ST_STM32G0:MCU_IO8_Test
+part U10 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000193 line 646 at 355.6,121.92 rot 0
+part U10 value = text MCU @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+part U11 field Value = LDO @ sch dbg-5_silent_flags.kicad_sch
+part U11 flag dnp = no @ sch dbg-5_silent_flags.kicad_sch
+part U11 flag exclude_from_sim = no @ sch dbg-5_silent_flags.kicad_sch
+part U11 flag in_bom = yes @ sch dbg-5_silent_flags.kicad_sch
+part U11 flag on_board = yes @ sch dbg-5_silent_flags.kicad_sch
+part U11 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U11 unit 1 sheet / uuid 3c505000-0000-4000-8000-000000000008 line 191 at 101.6,50.8 rot 0
+part U11 value = text LDO @ sch dbg-5_silent_flags.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net /FLAG4
+pin D1 1 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin D1 2 name A unit 1 net /LED4
+pin D1 2 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /CELL
+pin J2 1 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R1 2 name "" unit 1 net /FLAG2
+pin R1 2 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R2 2 name "" unit 1 net /FLAG3
+pin R2 2 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R3 2 name "" unit 1 net /LED4
+pin R3 2 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R4 2 name "" unit 1 net /FLAG5
+pin R4 2 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R5 2 name "" unit 1 net /FLAG6
+pin R5 2 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R6 1 name "" unit 1 net /FLAG6
+pin R6 1 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin R6 2 name "" unit 1 net /FLAG6_IO
+pin R6 2 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin TP1 1 name 1 unit 1 net /FLAG5
+pin TP1 1 type = passive @ sch dbg-5_silent_flags.kicad_sch
+pin U1 1 name IN unit 1 net +5V
+pin U1 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U1 3 name EN unit 1 net +5V
+pin U1 3 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U1 4 name ~{FLT} unit 1 net unconnected-(U1-~{FLT}-Pad4)
+pin U1 4 type = open_collector @ sch dbg-5_silent_flags.kicad_sch
+pin U1 5 name OUT unit 1 net /OUT1
+pin U1 5 type = power_out @ sch dbg-5_silent_flags.kicad_sch
+pin U2 1 name IN unit 1 net +5V
+pin U2 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U2 3 name EN unit 1 net +5V
+pin U2 3 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U2 4 name ~{FLT} unit 1 net /FLAG2
+pin U2 4 type = open_collector @ sch dbg-5_silent_flags.kicad_sch
+pin U2 5 name OUT unit 1 net /OUT2
+pin U2 5 type = power_out @ sch dbg-5_silent_flags.kicad_sch
+pin U3 1 name IN unit 1 net +5V
+pin U3 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U3 3 name EN unit 1 net +5V
+pin U3 3 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U3 4 name ~{FLT} unit 1 net /FLAG3
+pin U3 4 type = open_collector @ sch dbg-5_silent_flags.kicad_sch
+pin U3 5 name OUT unit 1 net /OUT3
+pin U3 5 type = power_out @ sch dbg-5_silent_flags.kicad_sch
+pin U4 1 name IN unit 1 net +5V
+pin U4 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U4 3 name EN unit 1 net +5V
+pin U4 3 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U4 4 name ~{FLT} unit 1 net /FLAG4
+pin U4 4 type = open_collector @ sch dbg-5_silent_flags.kicad_sch
+pin U4 5 name OUT unit 1 net /OUT4
+pin U4 5 type = power_out @ sch dbg-5_silent_flags.kicad_sch
+pin U5 1 name IN unit 1 net +5V
+pin U5 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U5 3 name EN unit 1 net +5V
+pin U5 3 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U5 4 name ~{FLT} unit 1 net /FLAG5
+pin U5 4 type = open_collector @ sch dbg-5_silent_flags.kicad_sch
+pin U5 5 name OUT unit 1 net /OUT5
+pin U5 5 type = power_out @ sch dbg-5_silent_flags.kicad_sch
+pin U6 1 name IN unit 1 net +5V
+pin U6 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U6 3 name EN unit 1 net +5V
+pin U6 3 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U6 4 name ~{FLT} unit 1 net /FLAG6
+pin U6 4 type = open_collector @ sch dbg-5_silent_flags.kicad_sch
+pin U6 5 name OUT unit 1 net /OUT6
+pin U6 5 type = power_out @ sch dbg-5_silent_flags.kicad_sch
+pin U7 1 name IN unit 1 net +5V
+pin U7 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U7 3 name EN unit 1 net +5V
+pin U7 3 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U7 4 name PG unit 1 net unconnected-(U7-PG-Pad4)
+pin U7 4 type = open_collector @ sch dbg-5_silent_flags.kicad_sch
+pin U7 5 name OUT unit 1 net /OUT7
+pin U7 5 type = power_out @ sch dbg-5_silent_flags.kicad_sch
+pin U8 1 name VIN unit 1 net +5V
+pin U8 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U8 3 name BAT unit 1 net /CELL
+pin U8 3 type = power_out @ sch dbg-5_silent_flags.kicad_sch
+pin U8 4 name ~{CHG} unit 1 net unconnected-(U8-~{CHG}-Pad4)
+pin U8 4 type = open_collector @ sch dbg-5_silent_flags.kicad_sch
+pin U8 5 name ~{PGOOD} unit 1 net unconnected-(U8-~{PGOOD}-Pad5)
+pin U8 5 type = open_collector @ sch dbg-5_silent_flags.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U9 3 name SCLK unit 1 net /SCLK
+pin U9 3 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U9 4 name MOSI unit 1 net /MOSI
+pin U9 4 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U9 5 name MISO unit 1 net /MISO
+pin U9 5 type = tri_state @ sch dbg-5_silent_flags.kicad_sch
+pin U9 6 name ~{CS} unit 1 net /CS
+pin U9 6 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U9 7 name ~{FAULT} unit 1 net unconnected-(U9-~{FAULT}-Pad7)
+pin U9 7 type = open_collector @ sch dbg-5_silent_flags.kicad_sch
+pin U10 1 name VDD unit 1 net +3V3
+pin U10 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U10 2 name VSS unit 1 net GND
+pin U10 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U10 3 name PA0 unit 1 net /FLAG3
+pin U10 3 type = bidirectional @ sch dbg-5_silent_flags.kicad_sch
+pin U10 4 name PA1 unit 1 net /FLAG6_IO
+pin U10 4 type = bidirectional @ sch dbg-5_silent_flags.kicad_sch
+pin U10 5 name PA2 unit 1 net /SCLK
+pin U10 5 type = bidirectional @ sch dbg-5_silent_flags.kicad_sch
+pin U10 6 name PA3 unit 1 net /MOSI
+pin U10 6 type = bidirectional @ sch dbg-5_silent_flags.kicad_sch
+pin U10 7 name PA4 unit 1 net /MISO
+pin U10 7 type = bidirectional @ sch dbg-5_silent_flags.kicad_sch
+pin U10 8 name PA5 unit 1 net /CS
+pin U10 8 type = bidirectional @ sch dbg-5_silent_flags.kicad_sch
+pin U10 9 name PA6 unit 1 net unconnected-(U10-PA6-Pad9)
+pin U10 9 type = bidirectional @ sch dbg-5_silent_flags.kicad_sch
+pin U10 10 name PA7 unit 1 net unconnected-(U10-PA7-Pad10)
+pin U10 10 type = bidirectional @ sch dbg-5_silent_flags.kicad_sch
+pin U11 1 name IN unit 1 net +5V
+pin U11 1 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch dbg-5_silent_flags.kicad_sch
+pin U11 3 name EN unit 1 net +5V
+pin U11 3 type = input @ sch dbg-5_silent_flags.kicad_sch
+pin U11 4 name OUT unit 1 net +3V3
+pin U11 4 type = power_out @ sch dbg-5_silent_flags.kicad_sch
+sheet / name "" file dbg-5_silent_flags.kicad_sch uuid /
+source file dbg-5_silent_flags.kicad_sch
+source tool kicad
+source version 8.0
+symbol Battery_Management:Charger_STAT_Test description "Battery charger with status outputs, test symbol"
+symbol Battery_Management:Charger_STAT_Test field Description "Battery charger with status outputs, test symbol"
+symbol Battery_Management:Charger_STAT_Test field Reference U
+symbol Battery_Management:Charger_STAT_Test field Value Charger_STAT_Test
+symbol Battery_Management:Charger_STAT_Test hash c35d4ed9988435c2
+symbol Battery_Management:Charger_STAT_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Battery_Management:Charger_STAT_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Battery_Management:Charger_STAT_Test pin 3 unit 1 body 1 name BAT type power_out style line
+symbol Battery_Management:Charger_STAT_Test pin 4 unit 1 body 1 name ~{CHG} type open_collector style line
+symbol Battery_Management:Charger_STAT_Test pin 5 unit 1 body 1 name ~{PGOOD} type open_collector style line
+symbol Battery_Management:Charger_STAT_Test units 1
+symbol Connector:TestPoint description "Test point"
+symbol Connector:TestPoint field Description "Test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash e9720dc7b1cdad0c
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 14c525a21a3448bf
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:LED description "Light emitting diode"
+symbol Device:LED field Description "Light emitting diode"
+symbol Device:LED field Reference D
+symbol Device:LED field Value LED
+symbol Device:LED hash 8545bcb048e32c87
+symbol Device:LED pin 1 unit 1 body 1 name K type passive style line
+symbol Device:LED pin 2 unit 1 body 1 name A type passive style line
+symbol Device:LED units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Driver_Fixture:Driver_SPI_Test description "Relay driver with SPI, test symbol"
+symbol Driver_Fixture:Driver_SPI_Test field Description "Relay driver with SPI, test symbol"
+symbol Driver_Fixture:Driver_SPI_Test field Reference U
+symbol Driver_Fixture:Driver_SPI_Test field Value Driver_SPI_Test
+symbol Driver_Fixture:Driver_SPI_Test hash 7dceb63a2ed20eb7
+symbol Driver_Fixture:Driver_SPI_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Driver_Fixture:Driver_SPI_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Driver_Fixture:Driver_SPI_Test pin 3 unit 1 body 1 name SCLK type input style line
+symbol Driver_Fixture:Driver_SPI_Test pin 4 unit 1 body 1 name MOSI type input style line
+symbol Driver_Fixture:Driver_SPI_Test pin 5 unit 1 body 1 name MISO type tri_state style line
+symbol Driver_Fixture:Driver_SPI_Test pin 6 unit 1 body 1 name ~{CS} type input style line
+symbol Driver_Fixture:Driver_SPI_Test pin 7 unit 1 body 1 name ~{FAULT} type open_collector style line
+symbol Driver_Fixture:Driver_SPI_Test units 1
+symbol MCU_ST_STM32G0:MCU_IO8_Test description "Microcontroller, test symbol"
+symbol MCU_ST_STM32G0:MCU_IO8_Test field Description "Microcontroller, test symbol"
+symbol MCU_ST_STM32G0:MCU_IO8_Test field Reference U
+symbol MCU_ST_STM32G0:MCU_IO8_Test field Value MCU_IO8_Test
+symbol MCU_ST_STM32G0:MCU_IO8_Test hash 91d70babfc077e9a
+symbol MCU_ST_STM32G0:MCU_IO8_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G0:MCU_IO8_Test pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G0:MCU_IO8_Test pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO8_Test pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO8_Test pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO8_Test pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO8_Test pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO8_Test pin 8 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO8_Test pin 9 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO8_Test pin 10 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_IO8_Test units 1
+symbol Power_Management:LoadSwitch_FLT_Test description "Load switch with a fault flag, test symbol"
+symbol Power_Management:LoadSwitch_FLT_Test field Description "Load switch with a fault flag, test symbol"
+symbol Power_Management:LoadSwitch_FLT_Test field Reference U
+symbol Power_Management:LoadSwitch_FLT_Test field Value LoadSwitch_FLT_Test
+symbol Power_Management:LoadSwitch_FLT_Test hash e26adcd4733d1dff
+symbol Power_Management:LoadSwitch_FLT_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Management:LoadSwitch_FLT_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Management:LoadSwitch_FLT_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Power_Management:LoadSwitch_FLT_Test pin 4 unit 1 body 1 name ~{FLT} type open_collector style line
+symbol Power_Management:LoadSwitch_FLT_Test pin 5 unit 1 body 1 name OUT type power_out style line
+symbol Power_Management:LoadSwitch_FLT_Test units 1
+symbol Regulator_Linear:LDO_EN_Test description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Reference U
+symbol Regulator_Linear:LDO_EN_Test field Value LDO_EN_Test
+symbol Regulator_Linear:LDO_EN_Test hash 1397a0b6fd00f81b
+symbol Regulator_Linear:LDO_EN_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_EN_Test pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_EN_Test units 1
+symbol Regulator_Linear:LDO_PG_Test description "Low dropout regulator with power good, test symbol"
+symbol Regulator_Linear:LDO_PG_Test field Description "Low dropout regulator with power good, test symbol"
+symbol Regulator_Linear:LDO_PG_Test field Reference U
+symbol Regulator_Linear:LDO_PG_Test field Value LDO_PG_Test
+symbol Regulator_Linear:LDO_PG_Test hash dfae6b212d4b0263
+symbol Regulator_Linear:LDO_PG_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_PG_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_PG_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_PG_Test pin 4 unit 1 body 1 name PG type open_collector style line
+symbol Regulator_Linear:LDO_PG_Test pin 5 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_PG_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

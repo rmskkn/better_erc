@@ -1,0 +1,419 @@
+board rf-5_front_end_controls
+label / local DIO_SW at 185.42,129.54 net /DIO_SW
+label / local DIO_SW at 255.27,127 net /DIO_SW
+label / local GAIN at 29.21,180.34 net /GAIN
+label / local LNA_ON at 29.21,177.8 net /LNA_ON
+label / local LNA_ON at 105.41,171.45 net /LNA_ON
+label / local PA_ON at 29.21,175.26 net /PA_ON
+label / local PA_ON at 80.01,171.45 net /PA_ON
+label / local SW_SEL at 49.53,39.37 net /SW_SEL
+label / local SW_SEL at 185.42,85.09 net /SW_SEL
+label / local SW_SEL at 229.87,81.28 net /SW_SEL
+label / local SW_V1 at 29.21,129.54 net /SW_V1
+label / local SW_V1 at 49.53,34.29 net /SW_V1
+label / local SW_V2 at 29.21,132.08 net /SW_V2
+label / local SW_V2 at 49.53,36.83 net /SW_V2
+label / power +3V3 at 29.21,34.29 net +3V3
+label / power +3V3 at 29.21,80.01 net +3V3
+label / power +3V3 at 29.21,124.46 net +3V3
+label / power +3V3 at 29.21,170.18 net +3V3
+label / power +3V3 at 185.42,80.01 net +3V3
+label / power +3V3 at 185.42,124.46 net +3V3
+label / power +3V3 at 185.42,170.18 net +3V3
+label / power +3V3 at 185.42,175.26 net +3V3
+label / power +3V3 at 234.95,124.46 net +3V3
+label / power +3V3 at 330.2,35.56 net +3V3
+label / power GND at 29.21,36.83 net GND
+label / power GND at 29.21,82.55 net GND
+label / power GND at 29.21,127 net GND
+label / power GND at 29.21,172.72 net GND
+label / power GND at 80.01,179.07 net GND
+label / power GND at 105.41,179.07 net GND
+label / power GND at 185.42,82.55 net GND
+label / power GND at 185.42,127 net GND
+label / power GND at 185.42,172.72 net GND
+label / power GND at 185.42,177.8 net GND
+label / power GND at 229.87,88.9 net GND
+label / power GND at 234.95,127 net GND
+label / power GND at 330.2,43.18 net GND
+nc / at 49.53,80.01 pin U2 4
+nc / at 49.53,82.55 pin U2 5
+nc / at 49.53,85.09 pin U2 6
+nc / at 49.53,124.46 pin U3 5
+nc / at 49.53,127 pin U3 6
+nc / at 49.53,129.54 pin U3 7
+nc / at 49.53,170.18 pin U4 6
+nc / at 49.53,172.72 pin U4 7
+nc / at 205.74,80.01 pin U5 4
+nc / at 205.74,82.55 pin U5 5
+nc / at 205.74,85.09 pin U5 6
+nc / at 205.74,124.46 pin U6 4
+nc / at 205.74,127 pin U6 5
+nc / at 205.74,129.54 pin U6 6
+nc / at 205.74,170.18 pin U7 5
+nc / at 205.74,172.72 pin U7 6
+nc / at 205.74,175.26 pin U7 7
+nc / at 234.95,129.54 pin U8 3
+nc / at 255.27,124.46 pin U8 4
+net +3V3 class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net +3V3 kind power
+net /DIO_SW class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net /DIO_SW kind named
+net /GAIN class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net /GAIN kind named
+net /LNA_ON class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net /LNA_ON kind named
+net /PA_ON class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net /PA_ON kind named
+net /SW_SEL class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net /SW_SEL kind named
+net /SW_V1 class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net /SW_V1 kind named
+net /SW_V2 class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net /SW_V2 kind named
+net GND class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U2-CTRL-Pad3) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U2-CTRL-Pad3) kind unconnected
+net unconnected-(U2-RF1-Pad5) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U2-RF1-Pad5) kind unconnected
+net unconnected-(U2-RF2-Pad6) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U2-RF2-Pad6) kind unconnected
+net unconnected-(U2-RFC-Pad4) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U2-RFC-Pad4) kind unconnected
+net unconnected-(U3-RF1-Pad6) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U3-RF1-Pad6) kind unconnected
+net unconnected-(U3-RF2-Pad7) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U3-RF2-Pad7) kind unconnected
+net unconnected-(U3-RFC-Pad5) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U3-RFC-Pad5) kind unconnected
+net unconnected-(U4-ANT-Pad7) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U4-ANT-Pad7) kind unconnected
+net unconnected-(U4-RF_IN-Pad6) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U4-RF_IN-Pad6) kind unconnected
+net unconnected-(U5-RF1-Pad5) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U5-RF1-Pad5) kind unconnected
+net unconnected-(U5-RF2-Pad6) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U5-RF2-Pad6) kind unconnected
+net unconnected-(U5-RFC-Pad4) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U5-RFC-Pad4) kind unconnected
+net unconnected-(U6-RF1-Pad5) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U6-RF1-Pad5) kind unconnected
+net unconnected-(U6-RF2-Pad6) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U6-RF2-Pad6) kind unconnected
+net unconnected-(U6-RFC-Pad4) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U6-RFC-Pad4) kind unconnected
+net unconnected-(U7-RF1-Pad6) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U7-RF1-Pad6) kind unconnected
+net unconnected-(U7-RF2-Pad7) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U7-RF2-Pad7) kind unconnected
+net unconnected-(U7-RFC-Pad5) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U7-RFC-Pad5) kind unconnected
+net unconnected-(U8-RF_IO-Pad4) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U8-RF_IO-Pad4) kind unconnected
+net unconnected-(U8-XTA-Pad3) class = Default @ sch rf-5_front_end_controls.kicad_sch note "effective net class"
+net unconnected-(U8-XTA-Pad3) kind unconnected
+part J1 field Value = "+3V3 in" @ sch rf-5_front_end_controls.kicad_sch
+part J1 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part J1 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part J1 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000001 line 129 at 330.2,39.37 rot 0
+part J1 value = qty 3.3 V @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part R1 field Value = 100k @ sch rf-5_front_end_controls.kicad_sch
+part R1 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part R1 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part R1 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000069 line 272 at 80.01,175.26 rot 0
+part R1 value = text 100k @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part R2 field Value = 100k @ sch rf-5_front_end_controls.kicad_sch
+part R2 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part R2 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part R2 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part R2 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000075 line 288 at 105.41,175.26 rot 0
+part R2 value = text 100k @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part R3 field Value = 100k @ sch rf-5_front_end_controls.kicad_sch
+part R3 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part R3 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part R3 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000096 line 334 at 229.87,85.09 rot 0
+part R3 value = text 100k @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part U1 field Value = MCU_Pins @ sch rf-5_front_end_controls.kicad_sch
+part U1 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part U1 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part U1 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part U1 lib MCU_Fixture:MCU_Pins sheet / symbol MCU_Fixture:MCU_Pins
+part U1 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000008 line 151 at 39.37,39.37 rot 0
+part U1 value = text MCU_Pins @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part U2 field Value = Switch_1 @ sch rf-5_front_end_controls.kicad_sch
+part U2 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part U2 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part U2 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part U2 lib RF_Fixture:Switch_1 sheet / symbol RF_Fixture:Switch_1
+part U2 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000021 line 179 at 39.37,85.09 rot 0
+part U2 value = text Switch_1 @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part U3 field Value = Switch_2 @ sch rf-5_front_end_controls.kicad_sch
+part U3 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part U3 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part U3 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part U3 lib RF_Fixture:Switch_2 sheet / symbol RF_Fixture:Switch_2
+part U3 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000035 line 208 at 39.37,129.54 rot 0
+part U3 value = text Switch_2 @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part U4 field Value = Front_End @ sch rf-5_front_end_controls.kicad_sch
+part U4 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part U4 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part U4 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part U4 lib RF_Fixture:Front_End sheet / symbol RF_Fixture:Front_End
+part U4 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000052 line 240 at 39.37,175.26 rot 0
+part U4 value = text Front_End @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part U5 field Value = Switch_1 @ sch rf-5_front_end_controls.kicad_sch
+part U5 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part U5 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part U5 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part U5 lib RF_Fixture:Switch_1 sheet / symbol RF_Fixture:Switch_1
+part U5 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000081 line 304 at 195.58,85.09 rot 0
+part U5 value = text Switch_1 @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part U6 field Value = Switch_1 @ sch rf-5_front_end_controls.kicad_sch
+part U6 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part U6 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part U6 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part U6 lib RF_Fixture:Switch_1 sheet / symbol RF_Fixture:Switch_1
+part U6 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000102 line 350 at 195.58,129.54 rot 0
+part U6 value = text Switch_1 @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part U7 field Value = Switch_2 @ sch rf-5_front_end_controls.kicad_sch
+part U7 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part U7 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part U7 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part U7 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part U7 lib RF_Fixture:Switch_2 sheet / symbol RF_Fixture:Switch_2
+part U7 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000130 line 408 at 195.58,175.26 rot 0
+part U7 value = text Switch_2 @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+part U8 field Value = Radio_Chip @ sch rf-5_front_end_controls.kicad_sch
+part U8 flag dnp = no @ sch rf-5_front_end_controls.kicad_sch
+part U8 flag exclude_from_sim = no @ sch rf-5_front_end_controls.kicad_sch
+part U8 flag in_bom = yes @ sch rf-5_front_end_controls.kicad_sch
+part U8 flag on_board = yes @ sch rf-5_front_end_controls.kicad_sch
+part U8 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
+part U8 unit 1 sheet / uuid 4f100005-0000-4000-8000-000000000117 line 380 at 245.11,129.54 rot 0
+part U8 value = text Radio_Chip @ sch rf-5_front_end_controls.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin R1 1 name "" unit 1 net /PA_ON
+pin R1 1 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin R2 1 name "" unit 1 net /LNA_ON
+pin R2 1 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin R3 1 name "" unit 1 net /SW_SEL
+pin R3 1 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U1 3 name PA9 unit 1 net /SW_V1
+pin U1 3 type = bidirectional @ sch rf-5_front_end_controls.kicad_sch
+pin U1 4 name PA10 unit 1 net /SW_V2
+pin U1 4 type = bidirectional @ sch rf-5_front_end_controls.kicad_sch
+pin U1 5 name PB0 unit 1 net /SW_SEL
+pin U1 5 type = bidirectional @ sch rf-5_front_end_controls.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U2 3 name CTRL unit 1 net unconnected-(U2-CTRL-Pad3)
+pin U2 3 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U2 4 name RFC unit 1 nc net unconnected-(U2-RFC-Pad4)
+pin U2 4 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U2 5 name RF1 unit 1 nc net unconnected-(U2-RF1-Pad5)
+pin U2 5 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U2 6 name RF2 unit 1 nc net unconnected-(U2-RF2-Pad6)
+pin U2 6 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U3 3 name V1 unit 1 net /SW_V1
+pin U3 3 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U3 4 name V2 unit 1 net /SW_V2
+pin U3 4 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U3 5 name RFC unit 1 nc net unconnected-(U3-RFC-Pad5)
+pin U3 5 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U3 6 name RF1 unit 1 nc net unconnected-(U3-RF1-Pad6)
+pin U3 6 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U3 7 name RF2 unit 1 nc net unconnected-(U3-RF2-Pad7)
+pin U3 7 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U4 3 name PA_EN unit 1 net /PA_ON
+pin U4 3 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U4 4 name LNA_EN unit 1 net /LNA_ON
+pin U4 4 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U4 5 name HGM unit 1 net /GAIN
+pin U4 5 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U4 6 name RF_IN unit 1 nc net unconnected-(U4-RF_IN-Pad6)
+pin U4 6 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U4 7 name ANT unit 1 nc net unconnected-(U4-ANT-Pad7)
+pin U4 7 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U5 3 name CTRL unit 1 net /SW_SEL
+pin U5 3 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U5 4 name RFC unit 1 nc net unconnected-(U5-RFC-Pad4)
+pin U5 4 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U5 5 name RF1 unit 1 nc net unconnected-(U5-RF1-Pad5)
+pin U5 5 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U5 6 name RF2 unit 1 nc net unconnected-(U5-RF2-Pad6)
+pin U5 6 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U6 3 name CTRL unit 1 net /DIO_SW
+pin U6 3 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U6 4 name RFC unit 1 nc net unconnected-(U6-RFC-Pad4)
+pin U6 4 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U6 5 name RF1 unit 1 nc net unconnected-(U6-RF1-Pad5)
+pin U6 5 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U6 6 name RF2 unit 1 nc net unconnected-(U6-RF2-Pad6)
+pin U6 6 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U7 1 name VDD unit 1 net +3V3
+pin U7 1 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U7 3 name V1 unit 1 net +3V3
+pin U7 3 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U7 4 name V2 unit 1 net GND
+pin U7 4 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U7 5 name RFC unit 1 nc net unconnected-(U7-RFC-Pad5)
+pin U7 5 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U7 6 name RF1 unit 1 nc net unconnected-(U7-RF1-Pad6)
+pin U7 6 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U7 7 name RF2 unit 1 nc net unconnected-(U7-RF2-Pad7)
+pin U7 7 type = passive @ sch rf-5_front_end_controls.kicad_sch
+pin U8 1 name VDD unit 1 net +3V3
+pin U8 1 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch rf-5_front_end_controls.kicad_sch
+pin U8 3 name XTA unit 1 nc net unconnected-(U8-XTA-Pad3)
+pin U8 3 type = input @ sch rf-5_front_end_controls.kicad_sch
+pin U8 4 name RF_IO unit 1 nc net unconnected-(U8-RF_IO-Pad4)
+pin U8 4 type = bidirectional @ sch rf-5_front_end_controls.kicad_sch
+pin U8 5 name DIO2 unit 1 net /DIO_SW
+pin U8 5 type = bidirectional @ sch rf-5_front_end_controls.kicad_sch
+sheet / name "" file rf-5_front_end_controls.kicad_sch uuid /
+source file rf-5_front_end_controls.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_Pins description "Microcontroller, test symbol"
+symbol MCU_Fixture:MCU_Pins field Description "Microcontroller, test symbol"
+symbol MCU_Fixture:MCU_Pins field Reference U
+symbol MCU_Fixture:MCU_Pins field Value MCU_Pins
+symbol MCU_Fixture:MCU_Pins hash 7a1c2f75f3648b84
+symbol MCU_Fixture:MCU_Pins pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_Pins pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_Pins pin 3 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 4 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 5 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins units 1
+symbol RF_Fixture:Front_End description "2.4 GHz range extender, power amplifier and low-noise amplifier, test symbol"
+symbol RF_Fixture:Front_End field Description "2.4 GHz range extender, power amplifier and low-noise amplifier, test symbol"
+symbol RF_Fixture:Front_End field Reference U
+symbol RF_Fixture:Front_End field Value Front_End
+symbol RF_Fixture:Front_End hash f1a8f4f891876b03
+symbol RF_Fixture:Front_End pin 1 unit 1 body 1 name VDD type power_in style line
+symbol RF_Fixture:Front_End pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_Fixture:Front_End pin 3 unit 1 body 1 name PA_EN type input style line
+symbol RF_Fixture:Front_End pin 4 unit 1 body 1 name LNA_EN type input style line
+symbol RF_Fixture:Front_End pin 5 unit 1 body 1 name HGM type input style line
+symbol RF_Fixture:Front_End pin 6 unit 1 body 1 name RF_IN type passive style line
+symbol RF_Fixture:Front_End pin 7 unit 1 body 1 name ANT type passive style line
+symbol RF_Fixture:Front_End units 1
+symbol RF_Fixture:Radio_Chip description "Sub-GHz transceiver chip, test symbol"
+symbol RF_Fixture:Radio_Chip field Description "Sub-GHz transceiver chip, test symbol"
+symbol RF_Fixture:Radio_Chip field Reference U
+symbol RF_Fixture:Radio_Chip field Value Radio_Chip
+symbol RF_Fixture:Radio_Chip hash 9c73cd14513561c9
+symbol RF_Fixture:Radio_Chip pin 1 unit 1 body 1 name VDD type power_in style line
+symbol RF_Fixture:Radio_Chip pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_Fixture:Radio_Chip pin 3 unit 1 body 1 name XTA type input style line
+symbol RF_Fixture:Radio_Chip pin 4 unit 1 body 1 name RF_IO type bidirectional style line
+symbol RF_Fixture:Radio_Chip pin 5 unit 1 body 1 name DIO2 type bidirectional style line
+symbol RF_Fixture:Radio_Chip units 1
+symbol RF_Fixture:Switch_1 description "RF switch SPDT with one control input, test symbol"
+symbol RF_Fixture:Switch_1 field Description "RF switch SPDT with one control input, test symbol"
+symbol RF_Fixture:Switch_1 field Reference U
+symbol RF_Fixture:Switch_1 field Value Switch_1
+symbol RF_Fixture:Switch_1 hash 738692a66c46693f
+symbol RF_Fixture:Switch_1 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol RF_Fixture:Switch_1 pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_Fixture:Switch_1 pin 3 unit 1 body 1 name CTRL type input style line
+symbol RF_Fixture:Switch_1 pin 4 unit 1 body 1 name RFC type passive style line
+symbol RF_Fixture:Switch_1 pin 5 unit 1 body 1 name RF1 type passive style line
+symbol RF_Fixture:Switch_1 pin 6 unit 1 body 1 name RF2 type passive style line
+symbol RF_Fixture:Switch_1 units 1
+symbol RF_Fixture:Switch_2 description "RF switch SPDT with two control inputs, test symbol"
+symbol RF_Fixture:Switch_2 field Description "RF switch SPDT with two control inputs, test symbol"
+symbol RF_Fixture:Switch_2 field Reference U
+symbol RF_Fixture:Switch_2 field Value Switch_2
+symbol RF_Fixture:Switch_2 hash 5a4d0f5641c260c9
+symbol RF_Fixture:Switch_2 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol RF_Fixture:Switch_2 pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_Fixture:Switch_2 pin 3 unit 1 body 1 name V1 type input style line
+symbol RF_Fixture:Switch_2 pin 4 unit 1 body 1 name V2 type input style line
+symbol RF_Fixture:Switch_2 pin 5 unit 1 body 1 name RFC type passive style line
+symbol RF_Fixture:Switch_2 pin 6 unit 1 body 1 name RF1 type passive style line
+symbol RF_Fixture:Switch_2 pin 7 unit 1 body 1 name RF2 type passive style line
+symbol RF_Fixture:Switch_2 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -1,0 +1,148 @@
+# What better_erc finds on pin-10_polyfuse_hold.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board pin-10_polyfuse_hold"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_G"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-10"
+subjects = ["net +3V3", "net +3V3_A", "part F1"]
+confidence = "estimate"
+
+[[finding]]
+check = "PIN-10"
+subjects = ["net +3V3", "net +3V3_D", "part F4"]
+confidence = "estimate"
+
+[[finding]]
+check = "PIN-10"
+subjects = ["net +5V", "net +5V_B", "part F2"]
+confidence = "estimate"
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net +5V_B", "pin J3.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net +5V_C", "pin J4.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net +5V_F", "pin J7.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net +5V_G", "pin J8.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_G"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

@@ -1,0 +1,109 @@
+[docs]
+DS39724 = "Diodes Incorporated AP2112, DS39724 Rev. 2, June 2017"
+
+[[part]]
+name = "AP2112"
+match = ["AP2112K-*", "AP2112M-*", "AP2112R5*"]
+
+[part.figures]
+vin = { min = 2.5, max = 6.0, doc = "DS39724 recommended operating conditions p. 3" }
+vin_abs_max = { max = 6.5, doc = "DS39724 absolute maximum ratings p. 3" }
+iout_max = { max = 0.6, doc = "DS39724 electrical characteristics p. 4 to 8" }
+junction_max = { max = 150.0, doc = "DS39724 absolute maximum ratings p. 3" }
+
+[[part.pin]]
+names = ["EN"]
+vih = { volts = 1.5 }
+vil = { volts = 0.4 }
+pull = { side = "down", ohms = { typ = 3e6, doc = "DS39724 electrical characteristics p. 8" }, doc = "DS39724 electrical characteristics p. 8" }
+doc = "DS39724 electrical characteristics p. 8"
+
+[[part.variant]]
+match = ["AP2112K-1.2*"]
+figures.vout = { min = 1.182, typ = 1.2, max = 1.218, doc = "DS39724 electrical characteristics p. 4" }
+figures.dropout = { typ = 1.0, max = 1.3, doc = "DS39724 electrical characteristics p. 4, 600 mA" }
+figures.theta_ja = { max = 184.0, doc = "DS39724 absolute maximum ratings p. 3, SOT25, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112K-1.8*"]
+figures.vout = { min = 1.773, typ = 1.8, max = 1.827, doc = "DS39724 electrical characteristics p. 5" }
+figures.dropout = { typ = 0.5, max = 0.7, doc = "DS39724 electrical characteristics p. 5, 600 mA" }
+figures.theta_ja = { max = 184.0, doc = "DS39724 absolute maximum ratings p. 3, SOT25, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112K-2.5*"]
+figures.vout = { typ = 2.5, doc = "DS39724 electrical characteristics p. 6" }
+figures.dropout = { typ = 0.25, max = 0.4, doc = "DS39724 electrical characteristics p. 6, 600 mA" }
+figures.theta_ja = { max = 184.0, doc = "DS39724 absolute maximum ratings p. 3, SOT25, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112K-2.6*"]
+figures.vout = { typ = 2.6, doc = "DS39724 electrical characteristics p. 7" }
+figures.dropout = { typ = 0.25, max = 0.4, doc = "DS39724 electrical characteristics p. 7, 600 mA" }
+figures.theta_ja = { max = 184.0, doc = "DS39724 absolute maximum ratings p. 3, SOT25, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112K-3.3*"]
+figures.vout = { min = 3.251, typ = 3.3, max = 3.35, doc = "DS39724 electrical characteristics p. 8" }
+figures.dropout = { typ = 0.25, max = 0.4, doc = "DS39724 electrical characteristics p. 8, 600 mA" }
+figures.theta_ja = { max = 184.0, doc = "DS39724 absolute maximum ratings p. 3, SOT25, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112M-1.2*"]
+figures.vout = { min = 1.182, typ = 1.2, max = 1.218, doc = "DS39724 electrical characteristics p. 4" }
+figures.dropout = { typ = 1.0, max = 1.3, doc = "DS39724 electrical characteristics p. 4, 600 mA" }
+figures.theta_ja = { max = 114.0, doc = "DS39724 absolute maximum ratings p. 3, SO-8, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112M-1.8*"]
+figures.vout = { min = 1.773, typ = 1.8, max = 1.827, doc = "DS39724 electrical characteristics p. 5" }
+figures.dropout = { typ = 0.5, max = 0.7, doc = "DS39724 electrical characteristics p. 5, 600 mA" }
+figures.theta_ja = { max = 114.0, doc = "DS39724 absolute maximum ratings p. 3, SO-8, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112M-2.5*"]
+figures.vout = { typ = 2.5, doc = "DS39724 electrical characteristics p. 6" }
+figures.dropout = { typ = 0.25, max = 0.4, doc = "DS39724 electrical characteristics p. 6, 600 mA" }
+figures.theta_ja = { max = 114.0, doc = "DS39724 absolute maximum ratings p. 3, SO-8, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112M-2.6*"]
+figures.vout = { typ = 2.6, doc = "DS39724 electrical characteristics p. 7" }
+figures.dropout = { typ = 0.25, max = 0.4, doc = "DS39724 electrical characteristics p. 7, 600 mA" }
+figures.theta_ja = { max = 114.0, doc = "DS39724 absolute maximum ratings p. 3, SO-8, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112M-3.3*"]
+figures.vout = { min = 3.251, typ = 3.3, max = 3.35, doc = "DS39724 electrical characteristics p. 8" }
+figures.dropout = { typ = 0.25, max = 0.4, doc = "DS39724 electrical characteristics p. 8, 600 mA" }
+figures.theta_ja = { max = 114.0, doc = "DS39724 absolute maximum ratings p. 3, SO-8, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112R5-1.2*", "AP2112R5A-1.2*"]
+figures.vout = { min = 1.182, typ = 1.2, max = 1.218, doc = "DS39724 electrical characteristics p. 4" }
+figures.dropout = { typ = 1.0, max = 1.3, doc = "DS39724 electrical characteristics p. 4, 600 mA" }
+figures.theta_ja = { max = 120.0, doc = "DS39724 absolute maximum ratings p. 3, SOT89-5, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112R5-1.8*", "AP2112R5A-1.8*"]
+figures.vout = { min = 1.773, typ = 1.8, max = 1.827, doc = "DS39724 electrical characteristics p. 5" }
+figures.dropout = { typ = 0.5, max = 0.7, doc = "DS39724 electrical characteristics p. 5, 600 mA" }
+figures.theta_ja = { max = 120.0, doc = "DS39724 absolute maximum ratings p. 3, SOT89-5, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112R5-2.5*", "AP2112R5A-2.5*"]
+figures.vout = { typ = 2.5, doc = "DS39724 electrical characteristics p. 6" }
+figures.dropout = { typ = 0.25, max = 0.4, doc = "DS39724 electrical characteristics p. 6, 600 mA" }
+figures.theta_ja = { max = 120.0, doc = "DS39724 absolute maximum ratings p. 3, SOT89-5, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112R5-2.6*", "AP2112R5A-2.6*"]
+figures.vout = { typ = 2.6, doc = "DS39724 electrical characteristics p. 7" }
+figures.dropout = { typ = 0.25, max = 0.4, doc = "DS39724 electrical characteristics p. 7, 600 mA" }
+figures.theta_ja = { max = 120.0, doc = "DS39724 absolute maximum ratings p. 3, SOT89-5, no heatsink" }
+
+[[part.variant]]
+match = ["AP2112R5-3.3*", "AP2112R5A-3.3*"]
+figures.vout = { min = 3.251, typ = 3.3, max = 3.35, doc = "DS39724 electrical characteristics p. 8" }
+figures.dropout = { typ = 0.25, max = 0.4, doc = "DS39724 electrical characteristics p. 8, 600 mA" }
+figures.theta_ja = { max = 120.0, doc = "DS39724 absolute maximum ratings p. 3, SOT89-5, no heatsink" }

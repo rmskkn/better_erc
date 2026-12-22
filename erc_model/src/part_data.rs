@@ -3,7 +3,7 @@
 //!
 //! Every number names the document it was read from. A figure the datasheet does not state is absent, never a guess.
 
-use crate::PinId;
+use crate::{PartId, PinId};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 
@@ -124,6 +124,8 @@ pub enum StrapSets {
     Rmii(StrapLevel),
     /// The PHY gives the 50 MHz RMII reference clock instead of taking it, at this level
     RefClkOut(StrapLevel),
+    /// The part starts with nothing set up and waits for a controller to configure it over a bus, at this level
+    HostConfig(StrapLevel),
 }
 
 /// A pin whose level at reset configures the part
@@ -147,6 +149,17 @@ pub struct Strap {
 pub enum RefClkPin {
     In,
     Out,
+}
+
+/// One line of an LVDS receiver's input pair
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct LvdsInput {
+    /// The other line's pin, by name
+    pub pair: String,
+    /// The resistor the datasheet asks for between the two lines, ohms; absent when the part has it inside
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub termination: Option<Figure>,
 }
 
 /// The datasheet facts of some pins of a part
@@ -185,6 +198,18 @@ pub struct PinData {
     /// The pin is read at reset to configure the part
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub strap: Option<Strap>,
+    /// A reset that the datasheet wants held until every supply of the part is valid
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub held_until_powered: Option<bool>,
+    /// The chip select of the memory a boot ROM starts the part from, where it has no flash of its own
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub boot_select: Option<bool>,
+    /// A Type-C CC pin that shows Rd to the port while the part has no supply
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub dead_battery_rd: Option<bool>,
+    /// The switching node of a converter that is not synchronous: it needs a rectifier diode outside the part
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub external_rectifier: Option<bool>,
     /// The pin takes or gives an Ethernet PHY's 50 MHz RMII reference clock
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub rmii_ref_clk: Option<RefClkPin>,
@@ -197,10 +222,16 @@ pub struct PinData {
     /// The absolute maximum of the pin's output current, sunk or sourced, A
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub current_max: Option<f64>,
+    /// `false` when the datasheet rules the pin out as a current source, such as for an LED
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub current_source: Option<bool>,
     /// The raised low that an I2C bus buffer drives on the pin, typically, to tell it from a low of another part: it
     /// takes no level as high as this for a low of its bus
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub offset_low: Option<Level>,
+    /// The pin is one line of an LVDS receiver's input
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub lvds_input: Option<LvdsInput>,
     /// Document, table and page of everything above that names none
     pub doc: String,
 }
@@ -315,6 +346,94 @@ fn one() -> u8 {
     1
 }
 
+/// What the card-detect contact of a memory card socket closes to
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum DetectSwitch {
+    /// The socket's metal shell
+    Shell,
+    /// A second contact of its own
+    Contact,
+}
+
+/// The card-detect switch of a memory card socket
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct CardDetect {
+    pub closes_to: DetectSwitch,
+    /// How many solder pads the one contact has, for a switch to the shell
+    #[serde(default = "one")]
+    pub pads: u8,
+    pub doc: String,
+}
+
+/// Where a radio module's RF signal goes
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ModuleAntenna {
+    /// To an antenna on the module
+    Onboard,
+    /// To a coaxial connector on the module
+    Connector,
+    /// To a pin, for an antenna on the board
+    Pin,
+}
+
+/// The antenna of a radio module's part number
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct RadioData {
+    pub antenna: ModuleAntenna,
+    /// The RF pins of the module and of the variants that share its symbol, by name
+    pub ports: Vec<String>,
+    pub doc: String,
+}
+
+/// Peripherals of an MCU that share a resource, so that only one of them runs at a time
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Exclusive {
+    /// As the vendor's pin data names them: `USB`, `CAN`
+    pub peripherals: Vec<String>,
+    /// What they share, to read after "share": `one 512-byte SRAM`
+    pub share: String,
+    pub doc: String,
+}
+
+/// Whether a gate driver has the diode that charges its bootstrap capacitor
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum BootstrapDiode {
+    /// Inside the driver
+    Internal,
+    /// The datasheet asks for one on the board
+    External,
+}
+
+/// A high side of a gate driver that is supplied from a bootstrap capacitor
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct BootstrapSupply {
+    /// The supply pin of the high side (HB, VB, BOOT), by name
+    pub pin: String,
+    /// The pin at the source of the high-side transistor, where the capacitor returns (HS, VS), by name
+    pub switch: String,
+    pub diode: BootstrapDiode,
+    pub doc: String,
+}
+
+/// What a gate driver IC drives and how its high sides are supplied
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct GateDriver {
+    /// The output pins that drive a gate, by name
+    pub outputs: Vec<String>,
+    /// One for each high side that needs a bootstrap capacitor
+    #[serde(default, rename = "bootstrap", skip_serializing_if = "Vec::is_empty")]
+    pub bootstraps: Vec<BootstrapSupply>,
+    pub doc: String,
+}
+
 /// One entry of the part database, as matched to a part
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -328,6 +447,15 @@ pub struct PartData {
     pub required: Vec<Required>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub i2c: Option<I2cData>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub gate_driver: Option<GateDriver>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub card_detect: Option<CardDetect>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub radio: Option<RadioData>,
+    /// Peripherals of an MCU that cannot run at the same time
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub exclusive: Vec<Exclusive>,
 }
 
 /// The entry of a part and where it was found
@@ -402,6 +530,26 @@ pub struct McuPins {
     /// The pins with a role at reset, dedicated pins (`NRST`, `BOOT0`) included
     #[serde(default)]
     pub reset_roles: BTreeMap<PinId, Vec<ResetRole>>,
+    /// The part numbers whose package has other GPIOs at some pin numbers than the symbol names there
+    #[serde(default)]
+    pub other_pinouts: Vec<OtherPinout>,
+}
+
+/// A part number the design gives an MCU that does not have the symbol's pinout
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct OtherPinout {
+    pub part: PartId,
+    /// The part number as the design writes it
+    pub number: String,
+    pub pins: Vec<OtherPin>,
+}
+
+/// A pin number that does not carry the GPIO the symbol names there
+#[derive(Clone, Debug, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]
+pub struct OtherPin {
+    pub pin: PinId,
+    /// What the package has at the pin number (`PA9+PA11`, `NRST`); `None` for a pin that is no GPIO (a supply)
+    pub has: Option<String>,
 }
 
 impl McuPins {

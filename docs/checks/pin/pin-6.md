@@ -44,6 +44,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a ferrite or small inductor with a bulk capacitor, damped (an electrolytic or a series R) so the LC does not ring
 ```
 
-PIN-6 also fires on the test schematics of other checks: `bat-6_low_lockout`, `leak-1_rail_dividers`, `lib-4_pin_types`, `name-3_unnamed_voltage`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-9_tvs_clamp`, `rail-11_feedback_sense_point`, `rail-12_on_time_and_duty`, `rail-14_power_good_pull_ups`, `rail-15_enable_levels`, `rail-17_open_mode_pins`, `rail-18_parallel_regulators`, `rail-22_inductor_values`, `rail-24_open_enables`, `rail-25_low_input`, `rail-2_divider_output`, `rail-3_wrong_voltage_names`, `rail-7_feedback_dividers`, `seq-2_enable_loops`.
+PIN-6 also fires on the test schematics of other checks: `bat-6_low_lockout`, `dec-6_bulk_capacitance`, `leak-1_rail_dividers`, `lib-4_pin_types`, `name-3_unnamed_voltage`, `pin-14_ringing_inputs`, `pin-16_sagging_inputs`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-9_tvs_clamp`, `rail-11_feedback_sense_point`, `rail-12_on_time_and_duty`, `rail-14_power_good_pull_ups`, `rail-15_enable_levels`, `rail-17_open_mode_pins`, `rail-18_parallel_regulators`, `rail-20_reference_inputs`, `rail-22_inductor_values`, `rail-24_open_enables`, `rail-25_low_input`, `rail-2_divider_output`, `rail-3_wrong_voltage_names`, `rail-7_feedback_dividers`, `seq-2_enable_loops`, `seq-8_reset_by_rc`.
 
 <!-- berc:generated-end -->

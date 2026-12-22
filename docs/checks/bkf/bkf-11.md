@@ -49,6 +49,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: an ideal diode, a Schottky diode or a load switch with reverse blocking between VBUS and the rail, or a power multiplexer
 ```
 
-BKF-11 also fires on the test schematics of other checks: `hs-10_pair_polarity`, `hs-5_usb_series_resistors`, `hs-6_usb_pull_up`, `hs-7_usb_dp_dm_swapped`, `short-12_pair_halves_tied`, `usb-10_plug_rd`, `usb-11_one_orientation`, `usb-16_vbus_gnd_pins`, `usb-1_no_rd`, `usb-4_shield`, `usb-9_cc_tied`.
+BKF-11 also fires on the test schematics of other checks: `hs-10_pair_polarity`, `hs-5_usb_series_resistors`, `hs-6_usb_pull_up`, `hs-7_usb_dp_dm_swapped`, `hs-8_line_capacitance`, `short-12_pair_halves_tied`, `usb-10_plug_rd`, `usb-11_one_orientation`, `usb-16_vbus_gnd_pins`, `usb-1_no_rd`, `usb-4_shield`, `usb-9_cc_tied`.
 
 <!-- berc:generated-end -->

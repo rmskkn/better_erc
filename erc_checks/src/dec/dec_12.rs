@@ -75,7 +75,7 @@ impl Check for Dec12 {
 
 /// The `+` and `-` pins of a polarized capacitor: by name, else pin 1 is `+` and pin 2 is `-` (KiCad's
 /// `C_Polarized`)
-fn terminals(cx: &Ctx, cap: erc_model::PartId) -> Option<(PinId, PinId)> {
+pub(crate) fn terminals(cx: &Ctx, cap: erc_model::PartId) -> Option<(PinId, PinId)> {
     let b = cx.board();
     let pins = &b.part(cap).pins;
     if pins.len() != 2 {

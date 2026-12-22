@@ -8,7 +8,9 @@ name = "USB3315"
 match = ["USB3315C*"]
 
 [part.figures]
+clock_error_max = { max = 500e-6, doc = "USB3315-2.1 table 4.2 p. 15, REFCLK frequency accuracy" }
 usb_pull_up = { typ = 0.0, doc = "USB3315-2.1 section 5.2.2 p. 21, built in" }
+usb_rate = { max = 480e6, doc = "USB3315-2.1 p. 1, high speed" }
 usb_series_resistor = { typ = 0.0, doc = "USB3315-2.1 section 5.2.2 p. 21, terminations built in" }
 
 [[part.pin]]

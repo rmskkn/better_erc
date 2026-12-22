@@ -24,10 +24,10 @@ References used throughout:
 | [`DEC-3` STM32 VCAP pins need 2.2 µF ceramic caps](dec-3.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DEC-4` Caution against ferrite beads without measurements](dec-4.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DEC-5` Datasheet-specified filter or bypass capacitors (PLL, CRFILT, VCORE, VCAP, VDDA filter) missing or at a different value than the datasheet gives](dec-5.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`DEC-6` Bulk capacitance on a rail below what its regulator or load needs (sum per rail, derated)](dec-6.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`DEC-6` Bulk capacitance on a rail below what its regulator or load needs (sum per rail, derated)](dec-6.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`DEC-7` Fewer decoupling capacitors than power pins on a part that wants one per pin](dec-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DEC-8` Decoupling only on the source side of a ferrite, filter or series resistor: nothing at the pin it serves](dec-8.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`DEC-9` Ferrite bead in series with a high-current rail: saturates, and its DC resistance drops the rail](dec-9.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`DEC-9` Ferrite bead in series with a high-current rail: saturates, and its DC resistance drops the rail](dec-9.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DEC-10` Bypass capacitor on the IC's power pin but not on the rail: a two-pin net of one passive and one power pin passes every ERC and powers nothing](dec-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DEC-11` Parallel ceramics a decade apart (10 µF with 10 nF): anti-resonance between them; prefer multiples of one value or a graded set](dec-11.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DEC-12` Polarized capacitor (electrolytic, tantalum) with its negative terminal on the higher-potential net](dec-12.md) | error | <span class="berc-dot berc-done">●</span> done |

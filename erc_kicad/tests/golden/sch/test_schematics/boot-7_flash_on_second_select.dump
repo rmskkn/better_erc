@@ -1,0 +1,599 @@
+board boot-7_flash_on_second_select
+label / local +3V3 at 36.83,35.56 net /+3V3
+label / local +3V3 at 36.83,92.71 net /+3V3
+label / local +3V3 at 36.83,149.86 net /+3V3
+label / local +3V3 at 76.2,40.64 net /+3V3
+label / local +3V3 at 76.2,97.79 net /+3V3
+label / local +3V3 at 76.2,154.94 net /+3V3
+label / local +3V3 at 100.33,38.1 net /+3V3
+label / local +3V3 at 100.33,95.25 net /+3V3
+label / local +3V3 at 100.33,152.4 net /+3V3
+label / local +3V3 at 151.13,38.1 net /+3V3
+label / local +3V3 at 151.13,152.4 net /+3V3
+label / local +3V3 at 190.5,97.79 net /+3V3
+label / local +3V3 at 240.03,35.56 net /+3V3
+label / local +3V3 at 240.03,92.71 net /+3V3
+label / local +3V3 at 279.4,40.64 net /+3V3
+label / local +3V3 at 279.4,97.79 net /+3V3
+label / local +3V3 at 303.53,38.1 net /+3V3
+label / local +3V3 at 303.53,95.25 net /+3V3
+label / local CLK1 at 36.83,45.72 net /CLK1
+label / local CLK1 at 100.33,45.72 net /CLK1
+label / local CLK1 at 151.13,45.72 net /CLK1
+label / local CLK2 at 36.83,102.87 net /CLK2
+label / local CLK2 at 100.33,102.87 net /CLK2
+label / local CLK3 at 36.83,160.02 net /CLK3
+label / local CLK3 at 100.33,160.02 net /CLK3
+label / local CLK3 at 151.13,160.02 net /CLK3
+label / local CLK4 at 240.03,45.72 net /CLK4
+label / local CLK4 at 303.53,45.72 net /CLK4
+label / local CLK5 at 240.03,102.87 net /CLK5
+label / local CLK5 at 303.53,102.87 net /CLK5
+label / local CS_A at 36.83,40.64 net /CS_A
+label / local CS_A at 76.2,48.26 net /CS_A
+label / local CS_A at 100.33,43.18 net /CS_A
+label / local CS_B at 36.83,53.34 net /CS_B
+label / local CS_B at 151.13,43.18 net /CS_B
+label / local CS_C at 36.83,100.33 net /CS_C
+label / local CS_C at 76.2,105.41 net /CS_C
+label / local CS_C at 100.33,100.33 net /CS_C
+label / local CS_D at 36.83,110.49 net /CS_D
+label / local CS_D at 152.4,97.79 net /CS_D
+label / local CS_D at 190.5,105.41 net /CS_D
+label / local CS_E at 36.83,154.94 net /CS_E
+label / local CS_E at 76.2,162.56 net /CS_E
+label / local CS_E at 151.13,157.48 net /CS_E
+label / local CS_F at 36.83,167.64 net /CS_F
+label / local CS_F at 100.33,157.48 net /CS_F
+label / local CS_G at 240.03,40.64 net /CS_G
+label / local CS_G at 279.4,48.26 net /CS_G
+label / local CS_G at 303.53,43.18 net /CS_G
+label / local CS_H at 240.03,97.79 net /CS_H
+label / local CS_H at 279.4,105.41 net /CS_H
+label / local CS_H at 303.53,100.33 net /CS_H
+label / local CS_J at 240.03,110.49 net /CS_J
+label / local CS_J at 361.95,97.79 net /CS_J
+label / local D0_1 at 36.83,48.26 net /D0_1
+label / local D0_1 at 100.33,48.26 net /D0_1
+label / local D0_1 at 151.13,48.26 net /D0_1
+label / local D0_2 at 36.83,105.41 net /D0_2
+label / local D0_2 at 100.33,105.41 net /D0_2
+label / local D0_3 at 36.83,162.56 net /D0_3
+label / local D0_3 at 100.33,162.56 net /D0_3
+label / local D0_3 at 151.13,162.56 net /D0_3
+label / local D0_4 at 240.03,48.26 net /D0_4
+label / local D0_4 at 303.53,48.26 net /D0_4
+label / local D0_5 at 240.03,105.41 net /D0_5
+label / local D0_5 at 303.53,105.41 net /D0_5
+label / local D1_1 at 36.83,50.8 net /D1_1
+label / local D1_1 at 100.33,50.8 net /D1_1
+label / local D1_1 at 151.13,50.8 net /D1_1
+label / local D1_2 at 36.83,107.95 net /D1_2
+label / local D1_2 at 100.33,107.95 net /D1_2
+label / local D1_3 at 36.83,165.1 net /D1_3
+label / local D1_3 at 100.33,165.1 net /D1_3
+label / local D1_3 at 151.13,165.1 net /D1_3
+label / local D1_4 at 240.03,50.8 net /D1_4
+label / local D1_4 at 303.53,50.8 net /D1_4
+label / local D1_5 at 240.03,107.95 net /D1_5
+label / local D1_5 at 303.53,107.95 net /D1_5
+label / local GND at 36.83,38.1 net /GND
+label / local GND at 36.83,95.25 net /GND
+label / local GND at 36.83,152.4 net /GND
+label / local GND at 100.33,40.64 net /GND
+label / local GND at 100.33,97.79 net /GND
+label / local GND at 100.33,154.94 net /GND
+label / local GND at 151.13,40.64 net /GND
+label / local GND at 151.13,154.94 net /GND
+label / local GND at 152.4,105.41 net /GND
+label / local GND at 240.03,38.1 net /GND
+label / local GND at 240.03,95.25 net /GND
+label / local GND at 303.53,40.64 net /GND
+label / local GND at 303.53,97.79 net /GND
+label / local GND at 361.95,105.41 net /GND
+net /+3V3 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /CLK1 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CLK1 kind named
+net /CLK2 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CLK2 kind named
+net /CLK3 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CLK3 kind named
+net /CLK4 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CLK4 kind named
+net /CLK5 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CLK5 kind named
+net /CS_A class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CS_A kind named
+net /CS_B class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CS_B kind named
+net /CS_C class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CS_C kind named
+net /CS_D class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CS_D kind named
+net /CS_E class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CS_E kind named
+net /CS_F class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CS_F kind named
+net /CS_G class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CS_G kind named
+net /CS_H class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CS_H kind named
+net /CS_J class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /CS_J kind named
+net /D0_1 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /D0_1 kind named
+net /D0_2 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /D0_2 kind named
+net /D0_3 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /D0_3 kind named
+net /D0_4 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /D0_4 kind named
+net /D0_5 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /D0_5 kind named
+net /D1_1 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /D1_1 kind named
+net /D1_2 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /D1_2 kind named
+net /D1_3 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /D1_3 kind named
+net /D1_4 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /D1_4 kind named
+net /D1_5 class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /D1_5 kind named
+net /GND class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net /GND kind named
+net unconnected-(U1-GPIO8-Pad12) class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net unconnected-(U1-GPIO8-Pad12) kind unconnected
+net unconnected-(U4-GPIO0-Pad2) class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net unconnected-(U4-GPIO0-Pad2) kind unconnected
+net unconnected-(U6-GPIO8-Pad12) class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net unconnected-(U6-GPIO8-Pad12) kind unconnected
+net unconnected-(U9-GPIO8-Pad12) class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net unconnected-(U9-GPIO8-Pad12) kind unconnected
+net unconnected-(U9-~{QSPI_SS}-Pad60) class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net unconnected-(U9-~{QSPI_SS}-Pad60) kind unconnected
+net unconnected-(U11-GPIO8-Pad12) class = Default @ sch boot-7_flash_on_second_select.kicad_sch note "effective net class"
+net unconnected-(U11-GPIO8-Pad12) kind unconnected
+part R1 field Description = Resistor @ sch boot-7_flash_on_second_select.kicad_sch
+part R1 field Value = 10k @ sch boot-7_flash_on_second_select.kicad_sch
+part R1 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R1 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R1 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R1 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid b0070012-0000-4000-8000-000000000000 line 203 at 76.2,44.45 rot 0
+part R1 value = text 10k @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch boot-7_flash_on_second_select.kicad_sch
+part R2 field Value = 10k @ sch boot-7_flash_on_second_select.kicad_sch
+part R2 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R2 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R2 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R2 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid b0070041-0000-4000-8000-000000000000 line 257 at 76.2,101.6 rot 0
+part R2 value = text 10k @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch boot-7_flash_on_second_select.kicad_sch
+part R3 field Value = 10k @ sch boot-7_flash_on_second_select.kicad_sch
+part R3 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R3 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R3 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R3 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid b0070046-0000-4000-8000-000000000000 line 267 at 190.5,101.6 rot 0
+part R3 value = text 10k @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch boot-7_flash_on_second_select.kicad_sch
+part R4 field Value = 10k @ sch boot-7_flash_on_second_select.kicad_sch
+part R4 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R4 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R4 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R4 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid b007006d-0000-4000-8000-000000000000 line 317 at 76.2,158.75 rot 0
+part R4 value = text 10k @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch boot-7_flash_on_second_select.kicad_sch
+part R5 field Value = 10k @ sch boot-7_flash_on_second_select.kicad_sch
+part R5 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R5 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R5 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R5 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid b007009b-0000-4000-8000-000000000000 line 371 at 279.4,44.45 rot 0
+part R5 value = text 10k @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part R6 field Description = Resistor @ sch boot-7_flash_on_second_select.kicad_sch
+part R6 field Value = 10k @ sch boot-7_flash_on_second_select.kicad_sch
+part R6 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R6 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R6 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R6 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid b00700bd-0000-4000-8000-000000000000 line 411 at 279.4,101.6 rot 0
+part R6 value = text 10k @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part R7 field Description = Resistor @ sch boot-7_flash_on_second_select.kicad_sch
+part R7 field Value = 4.7k @ sch boot-7_flash_on_second_select.kicad_sch
+part R7 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R7 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part R7 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R7 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid b00700c2-0000-4000-8000-000000000000 line 421 at 361.95,101.6 rot 0
+part R7 value = text 4.7k @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part SW1 field Description = "Push button switch" @ sch boot-7_flash_on_second_select.kicad_sch
+part SW1 field Value = SW_Push @ sch boot-7_flash_on_second_select.kicad_sch
+part SW1 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part SW1 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part SW1 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid b007004b-0000-4000-8000-000000000000 line 277 at 152.4,101.6 rot 0
+part SW1 value = text SW_Push @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch boot-7_flash_on_second_select.kicad_sch
+part U1 field Value = RP2350A @ sch boot-7_flash_on_second_select.kicad_sch
+part U1 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U1 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U1 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U1 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U1 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
+part U1 unit 1 sheet / uuid b0070002-0000-4000-8000-000000000000 line 187 at 57.15,44.45 rot 0
+part U1 value = text RP2350A @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U2 field Description = "SPI NOR flash memory" @ sch boot-7_flash_on_second_select.kicad_sch
+part U2 field Value = SPI_NOR @ sch boot-7_flash_on_second_select.kicad_sch
+part U2 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U2 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U2 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U2 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U2 lib Memory_Flash:SPI_NOR sheet / symbol Memory_Flash:SPI_NOR
+part U2 unit 1 sheet / uuid b0070017-0000-4000-8000-000000000000 line 213 at 120.65,44.45 rot 0
+part U2 value = text SPI_NOR @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U3 field Description = "PSRAM with an SPI interface" @ sch boot-7_flash_on_second_select.kicad_sch
+part U3 field Value = SPI_PSRAM @ sch boot-7_flash_on_second_select.kicad_sch
+part U3 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U3 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U3 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U3 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U3 lib Memory_RAM:SPI_PSRAM sheet / symbol Memory_RAM:SPI_PSRAM
+part U3 unit 1 sheet / uuid b0070024-0000-4000-8000-000000000000 line 227 at 171.45,44.45 rot 0
+part U3 value = text SPI_PSRAM @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U4 field Description = Microcontroller @ sch boot-7_flash_on_second_select.kicad_sch
+part U4 field Value = RP2350A @ sch boot-7_flash_on_second_select.kicad_sch
+part U4 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U4 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U4 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U4 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U4 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
+part U4 unit 1 sheet / uuid b0070031-0000-4000-8000-000000000000 line 241 at 57.15,101.6 rot 0
+part U4 value = text RP2350A @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U5 field Description = "SPI NOR flash memory" @ sch boot-7_flash_on_second_select.kicad_sch
+part U5 field Value = SPI_NOR @ sch boot-7_flash_on_second_select.kicad_sch
+part U5 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U5 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U5 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U5 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U5 lib Memory_Flash:SPI_NOR sheet / symbol Memory_Flash:SPI_NOR
+part U5 unit 1 sheet / uuid b0070050-0000-4000-8000-000000000000 line 287 at 120.65,101.6 rot 0
+part U5 value = text SPI_NOR @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U6 field Description = Microcontroller @ sch boot-7_flash_on_second_select.kicad_sch
+part U6 field Value = RP2350A @ sch boot-7_flash_on_second_select.kicad_sch
+part U6 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U6 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U6 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U6 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U6 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
+part U6 unit 1 sheet / uuid b007005d-0000-4000-8000-000000000000 line 301 at 57.15,158.75 rot 0
+part U6 value = text RP2350A @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U7 field Description = "SPI NOR flash memory" @ sch boot-7_flash_on_second_select.kicad_sch
+part U7 field Value = SPI_NOR @ sch boot-7_flash_on_second_select.kicad_sch
+part U7 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U7 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U7 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U7 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U7 lib Memory_Flash:SPI_NOR sheet / symbol Memory_Flash:SPI_NOR
+part U7 unit 1 sheet / uuid b0070072-0000-4000-8000-000000000000 line 327 at 120.65,158.75 rot 0
+part U7 value = text SPI_NOR @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U8 field Description = "PSRAM with an SPI interface" @ sch boot-7_flash_on_second_select.kicad_sch
+part U8 field Value = SPI_PSRAM @ sch boot-7_flash_on_second_select.kicad_sch
+part U8 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U8 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U8 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U8 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U8 lib Memory_RAM:SPI_PSRAM sheet / symbol Memory_RAM:SPI_PSRAM
+part U8 unit 1 sheet / uuid b007007f-0000-4000-8000-000000000000 line 341 at 171.45,158.75 rot 0
+part U8 value = text SPI_PSRAM @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U9 field Description = Microcontroller @ sch boot-7_flash_on_second_select.kicad_sch
+part U9 field Value = RP2354A @ sch boot-7_flash_on_second_select.kicad_sch
+part U9 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U9 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U9 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U9 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U9 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
+part U9 unit 1 sheet / uuid b007008c-0000-4000-8000-000000000000 line 355 at 260.35,44.45 rot 0
+part U9 value = text RP2354A @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U10 field Description = "SPI NOR flash memory" @ sch boot-7_flash_on_second_select.kicad_sch
+part U10 field Value = SPI_NOR @ sch boot-7_flash_on_second_select.kicad_sch
+part U10 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U10 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U10 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U10 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U10 lib Memory_Flash:SPI_NOR sheet / symbol Memory_Flash:SPI_NOR
+part U10 unit 1 sheet / uuid b00700a0-0000-4000-8000-000000000000 line 381 at 323.85,44.45 rot 0
+part U10 value = text SPI_NOR @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U11 field Description = Microcontroller @ sch boot-7_flash_on_second_select.kicad_sch
+part U11 field Value = RP2350A @ sch boot-7_flash_on_second_select.kicad_sch
+part U11 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U11 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U11 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U11 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U11 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
+part U11 unit 1 sheet / uuid b00700ad-0000-4000-8000-000000000000 line 395 at 260.35,101.6 rot 0
+part U11 value = text RP2350A @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+part U12 field Description = "SPI NOR flash memory" @ sch boot-7_flash_on_second_select.kicad_sch
+part U12 field Value = SPI_NOR @ sch boot-7_flash_on_second_select.kicad_sch
+part U12 flag dnp = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U12 flag exclude_from_sim = no @ sch boot-7_flash_on_second_select.kicad_sch
+part U12 flag in_bom = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U12 flag on_board = yes @ sch boot-7_flash_on_second_select.kicad_sch
+part U12 lib Memory_Flash:SPI_NOR sheet / symbol Memory_Flash:SPI_NOR
+part U12 unit 1 sheet / uuid b00700c7-0000-4000-8000-000000000000 line 431 at 323.85,101.6 rot 0
+part U12 value = text SPI_NOR @ sch boot-7_flash_on_second_select.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /+3V3
+pin R1 1 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R1 2 name "" unit 1 net /CS_A
+pin R1 2 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R2 1 name "" unit 1 net /+3V3
+pin R2 1 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R2 2 name "" unit 1 net /CS_C
+pin R2 2 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R3 1 name "" unit 1 net /+3V3
+pin R3 1 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R3 2 name "" unit 1 net /CS_D
+pin R3 2 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R4 1 name "" unit 1 net /+3V3
+pin R4 1 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R4 2 name "" unit 1 net /CS_E
+pin R4 2 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R5 1 name "" unit 1 net /+3V3
+pin R5 1 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R5 2 name "" unit 1 net /CS_G
+pin R5 2 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R6 1 name "" unit 1 net /+3V3
+pin R6 1 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R6 2 name "" unit 1 net /CS_H
+pin R6 2 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R7 1 name "" unit 1 net /CS_J
+pin R7 1 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin R7 2 name "" unit 1 net /GND
+pin R7 2 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin SW1 1 name "" unit 1 net /CS_D
+pin SW1 1 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin SW1 2 name "" unit 1 net /GND
+pin SW1 2 type = passive @ sch boot-7_flash_on_second_select.kicad_sch
+pin U1 1 name IOVDD unit 1 net /+3V3
+pin U1 1 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U1 2 name GPIO0 unit 1 net /CS_A
+pin U1 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U1 12 name GPIO8 unit 1 net unconnected-(U1-GPIO8-Pad12)
+pin U1 12 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U1 56 name QSPI_SCLK unit 1 net /CLK1
+pin U1 56 type = output @ sch boot-7_flash_on_second_select.kicad_sch
+pin U1 57 name QSPI_SD0 unit 1 net /D0_1
+pin U1 57 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U1 59 name QSPI_SD1 unit 1 net /D1_1
+pin U1 59 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U1 60 name ~{QSPI_SS} unit 1 net /CS_B
+pin U1 60 type = output @ sch boot-7_flash_on_second_select.kicad_sch
+pin U1 61 name GND unit 1 net /GND
+pin U1 61 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U2 1 name ~{CS} unit 1 net /CS_A
+pin U2 1 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U2 2 name DO unit 1 net /D1_1
+pin U2 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U2 4 name GND unit 1 net /GND
+pin U2 4 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U2 5 name DI unit 1 net /D0_1
+pin U2 5 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U2 6 name CLK unit 1 net /CLK1
+pin U2 6 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U2 8 name VCC unit 1 net /+3V3
+pin U2 8 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U3 1 name ~{CE} unit 1 net /CS_B
+pin U3 1 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U3 2 name SO unit 1 net /D1_1
+pin U3 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U3 4 name VSS unit 1 net /GND
+pin U3 4 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U3 5 name SI unit 1 net /D0_1
+pin U3 5 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U3 6 name SCLK unit 1 net /CLK1
+pin U3 6 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U3 8 name VDD unit 1 net /+3V3
+pin U3 8 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U4 1 name IOVDD unit 1 net /+3V3
+pin U4 1 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U4 2 name GPIO0 unit 1 net unconnected-(U4-GPIO0-Pad2)
+pin U4 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U4 12 name GPIO8 unit 1 net /CS_C
+pin U4 12 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U4 56 name QSPI_SCLK unit 1 net /CLK2
+pin U4 56 type = output @ sch boot-7_flash_on_second_select.kicad_sch
+pin U4 57 name QSPI_SD0 unit 1 net /D0_2
+pin U4 57 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U4 59 name QSPI_SD1 unit 1 net /D1_2
+pin U4 59 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U4 60 name ~{QSPI_SS} unit 1 net /CS_D
+pin U4 60 type = output @ sch boot-7_flash_on_second_select.kicad_sch
+pin U4 61 name GND unit 1 net /GND
+pin U4 61 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U5 1 name ~{CS} unit 1 net /CS_C
+pin U5 1 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U5 2 name DO unit 1 net /D1_2
+pin U5 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U5 4 name GND unit 1 net /GND
+pin U5 4 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U5 5 name DI unit 1 net /D0_2
+pin U5 5 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U5 6 name CLK unit 1 net /CLK2
+pin U5 6 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U5 8 name VCC unit 1 net /+3V3
+pin U5 8 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U6 1 name IOVDD unit 1 net /+3V3
+pin U6 1 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U6 2 name GPIO0 unit 1 net /CS_E
+pin U6 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U6 12 name GPIO8 unit 1 net unconnected-(U6-GPIO8-Pad12)
+pin U6 12 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U6 56 name QSPI_SCLK unit 1 net /CLK3
+pin U6 56 type = output @ sch boot-7_flash_on_second_select.kicad_sch
+pin U6 57 name QSPI_SD0 unit 1 net /D0_3
+pin U6 57 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U6 59 name QSPI_SD1 unit 1 net /D1_3
+pin U6 59 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U6 60 name ~{QSPI_SS} unit 1 net /CS_F
+pin U6 60 type = output @ sch boot-7_flash_on_second_select.kicad_sch
+pin U6 61 name GND unit 1 net /GND
+pin U6 61 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U7 1 name ~{CS} unit 1 net /CS_F
+pin U7 1 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U7 2 name DO unit 1 net /D1_3
+pin U7 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U7 4 name GND unit 1 net /GND
+pin U7 4 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U7 5 name DI unit 1 net /D0_3
+pin U7 5 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U7 6 name CLK unit 1 net /CLK3
+pin U7 6 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U7 8 name VCC unit 1 net /+3V3
+pin U7 8 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U8 1 name ~{CE} unit 1 net /CS_E
+pin U8 1 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U8 2 name SO unit 1 net /D1_3
+pin U8 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U8 4 name VSS unit 1 net /GND
+pin U8 4 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U8 5 name SI unit 1 net /D0_3
+pin U8 5 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U8 6 name SCLK unit 1 net /CLK3
+pin U8 6 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U8 8 name VDD unit 1 net /+3V3
+pin U8 8 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U9 1 name IOVDD unit 1 net /+3V3
+pin U9 1 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U9 2 name GPIO0 unit 1 net /CS_G
+pin U9 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U9 12 name GPIO8 unit 1 net unconnected-(U9-GPIO8-Pad12)
+pin U9 12 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U9 56 name QSPI_SCLK unit 1 net /CLK4
+pin U9 56 type = output @ sch boot-7_flash_on_second_select.kicad_sch
+pin U9 57 name QSPI_SD0 unit 1 net /D0_4
+pin U9 57 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U9 59 name QSPI_SD1 unit 1 net /D1_4
+pin U9 59 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U9 60 name ~{QSPI_SS} unit 1 net unconnected-(U9-~{QSPI_SS}-Pad60)
+pin U9 60 type = output @ sch boot-7_flash_on_second_select.kicad_sch
+pin U9 61 name GND unit 1 net /GND
+pin U9 61 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U10 1 name ~{CS} unit 1 net /CS_G
+pin U10 1 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U10 2 name DO unit 1 net /D1_4
+pin U10 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U10 4 name GND unit 1 net /GND
+pin U10 4 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U10 5 name DI unit 1 net /D0_4
+pin U10 5 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U10 6 name CLK unit 1 net /CLK4
+pin U10 6 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U10 8 name VCC unit 1 net /+3V3
+pin U10 8 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U11 1 name IOVDD unit 1 net /+3V3
+pin U11 1 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U11 2 name GPIO0 unit 1 net /CS_H
+pin U11 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U11 12 name GPIO8 unit 1 net unconnected-(U11-GPIO8-Pad12)
+pin U11 12 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U11 56 name QSPI_SCLK unit 1 net /CLK5
+pin U11 56 type = output @ sch boot-7_flash_on_second_select.kicad_sch
+pin U11 57 name QSPI_SD0 unit 1 net /D0_5
+pin U11 57 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U11 59 name QSPI_SD1 unit 1 net /D1_5
+pin U11 59 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U11 60 name ~{QSPI_SS} unit 1 net /CS_J
+pin U11 60 type = output @ sch boot-7_flash_on_second_select.kicad_sch
+pin U11 61 name GND unit 1 net /GND
+pin U11 61 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U12 1 name ~{CS} unit 1 net /CS_H
+pin U12 1 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U12 2 name DO unit 1 net /D1_5
+pin U12 2 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U12 4 name GND unit 1 net /GND
+pin U12 4 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+pin U12 5 name DI unit 1 net /D0_5
+pin U12 5 type = bidirectional @ sch boot-7_flash_on_second_select.kicad_sch
+pin U12 6 name CLK unit 1 net /CLK5
+pin U12 6 type = input @ sch boot-7_flash_on_second_select.kicad_sch
+pin U12 8 name VCC unit 1 net /+3V3
+pin U12 8 type = power_in @ sch boot-7_flash_on_second_select.kicad_sch
+sheet / name "" file boot-7_flash_on_second_select.kicad_sch uuid /
+source file boot-7_flash_on_second_select.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description Capacitor
+symbol Device:C field Description Capacitor
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 8bb71927b3a9326e
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:RP2350A description Microcontroller
+symbol MCU_Fixture:RP2350A field Description Microcontroller
+symbol MCU_Fixture:RP2350A field Reference U
+symbol MCU_Fixture:RP2350A field Value RP2350A
+symbol MCU_Fixture:RP2350A hash d45398c0668ae56e
+symbol MCU_Fixture:RP2350A pin 1 unit 1 body 1 name IOVDD type power_in style line
+symbol MCU_Fixture:RP2350A pin 2 unit 1 body 1 name GPIO0 type bidirectional style line
+symbol MCU_Fixture:RP2350A pin 12 unit 1 body 1 name GPIO8 type bidirectional style line
+symbol MCU_Fixture:RP2350A pin 56 unit 1 body 1 name QSPI_SCLK type output style line
+symbol MCU_Fixture:RP2350A pin 57 unit 1 body 1 name QSPI_SD0 type bidirectional style line
+symbol MCU_Fixture:RP2350A pin 59 unit 1 body 1 name QSPI_SD1 type bidirectional style line
+symbol MCU_Fixture:RP2350A pin 60 unit 1 body 1 name ~{QSPI_SS} type output style line
+symbol MCU_Fixture:RP2350A pin 61 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:RP2350A units 1
+symbol Memory_Flash:SPI_NOR description "SPI NOR flash memory"
+symbol Memory_Flash:SPI_NOR field Description "SPI NOR flash memory"
+symbol Memory_Flash:SPI_NOR field Reference U
+symbol Memory_Flash:SPI_NOR field Value SPI_NOR
+symbol Memory_Flash:SPI_NOR hash f304118e0bd0d158
+symbol Memory_Flash:SPI_NOR pin 1 unit 1 body 1 name ~{CS} type input style line
+symbol Memory_Flash:SPI_NOR pin 2 unit 1 body 1 name DO type bidirectional style line
+symbol Memory_Flash:SPI_NOR pin 4 unit 1 body 1 name GND type power_in style line
+symbol Memory_Flash:SPI_NOR pin 5 unit 1 body 1 name DI type bidirectional style line
+symbol Memory_Flash:SPI_NOR pin 6 unit 1 body 1 name CLK type input style line
+symbol Memory_Flash:SPI_NOR pin 8 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:SPI_NOR units 1
+symbol Memory_RAM:SPI_PSRAM description "PSRAM with an SPI interface"
+symbol Memory_RAM:SPI_PSRAM field Description "PSRAM with an SPI interface"
+symbol Memory_RAM:SPI_PSRAM field Reference U
+symbol Memory_RAM:SPI_PSRAM field Value SPI_PSRAM
+symbol Memory_RAM:SPI_PSRAM hash e66bcd6990106d49
+symbol Memory_RAM:SPI_PSRAM pin 1 unit 1 body 1 name ~{CE} type input style line
+symbol Memory_RAM:SPI_PSRAM pin 2 unit 1 body 1 name SO type bidirectional style line
+symbol Memory_RAM:SPI_PSRAM pin 4 unit 1 body 1 name VSS type power_in style line
+symbol Memory_RAM:SPI_PSRAM pin 5 unit 1 body 1 name SI type bidirectional style line
+symbol Memory_RAM:SPI_PSRAM pin 6 unit 1 body 1 name SCLK type input style line
+symbol Memory_RAM:SPI_PSRAM pin 8 unit 1 body 1 name VDD type power_in style line
+symbol Memory_RAM:SPI_PSRAM units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 3694b3651a7123e3
+symbol Switch:SW_Push pin 1 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push units 1

@@ -1,0 +1,472 @@
+board drv-13_switched_ground
+label / local +3V3 at 36.83,30.48 net /+3V3
+label / local +3V3 at 36.83,97.79 net /+3V3
+label / local +3V3 at 36.83,142.24 net /+3V3
+label / local +3V3 at 36.83,189.23 net /+3V3
+label / local +3V3 at 220.98,97.79 net /+3V3
+label / local +3V3 at 220.98,142.24 net /+3V3
+label / local +3V3 at 278.13,44.45 net /+3V3
+label / local +3V3 at 278.13,97.79 net /+3V3
+label / local +3V3 at 317.5,142.24 net /+3V3
+label / local ALWAYS_ON at 278.13,143.51 net /ALWAYS_ON
+label / local ALWAYS_ON at 317.5,149.86 net /ALWAYS_ON
+label / local BASE_B at 93.98,143.51 net /BASE_B
+label / local BASE_B at 133.35,149.86 net /BASE_B
+label / local DATA_A at 36.83,48.26 net /DATA_A
+label / local DATA_A at 36.83,102.87 net /DATA_A
+label / local DATA_B at 36.83,147.32 net /DATA_B
+label / local DATA_B at 152.4,142.24 net /DATA_B
+label / local DATA_B_MCU at 36.83,50.8 net /DATA_B_MCU
+label / local DATA_B_MCU at 152.4,149.86 net /DATA_B_MCU
+label / local DATA_D at 36.83,53.34 net /DATA_D
+label / local DATA_D at 220.98,45.72 net /DATA_D
+label / local DATA_E at 220.98,102.87 net /DATA_E
+label / local DATA_E at 278.13,105.41 net /DATA_E
+label / local DATA_F at 36.83,55.88 net /DATA_F
+label / local DATA_F at 220.98,147.32 net /DATA_F
+label / local EN_A at 36.83,35.56 net /EN_A
+label / local EN_A at 93.98,99.06 net /EN_A
+label / local EN_B at 36.83,38.1 net /EN_B
+label / local EN_B at 133.35,142.24 net /EN_B
+label / local EN_C at 36.83,40.64 net /EN_C
+label / local EN_C at 93.98,187.96 net /EN_C
+label / local EN_D at 36.83,43.18 net /EN_D
+label / local EN_D at 278.13,41.91 net /EN_D
+label / local EN_E at 36.83,45.72 net /EN_E
+label / local EN_E at 335.28,99.06 net /EN_E
+label / local GND at 36.83,33.02 net /GND
+label / local GND at 93.98,101.6 net /GND
+label / local GND at 93.98,146.05 net /GND
+label / local GND at 93.98,190.5 net /GND
+label / local GND at 220.98,43.18 net /GND
+label / local GND at 278.13,146.05 net /GND
+label / local GND at 335.28,101.6 net /GND
+label / local LOAD_LOW at 36.83,191.77 net /LOAD_LOW
+label / local LOAD_LOW at 93.98,193.04 net /LOAD_LOW
+label / local RETURN_A at 36.83,100.33 net /RETURN_A
+label / local RETURN_A at 93.98,104.14 net /RETURN_A
+label / local RETURN_B at 36.83,144.78 net /RETURN_B
+label / local RETURN_B at 93.98,148.59 net /RETURN_B
+label / local RETURN_E at 220.98,100.33 net /RETURN_E
+label / local RETURN_E at 278.13,100.33 net /RETURN_E
+label / local RETURN_E at 335.28,104.14 net /RETURN_E
+label / local RETURN_F at 220.98,144.78 net /RETURN_F
+label / local RETURN_F at 278.13,148.59 net /RETURN_F
+label / local SWITCHED_3V3 at 220.98,40.64 net /SWITCHED_3V3
+label / local SWITCHED_3V3 at 278.13,46.99 net /SWITCHED_3V3
+net /+3V3 class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /ALWAYS_ON class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /ALWAYS_ON kind named
+net /BASE_B class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /BASE_B kind named
+net /DATA_A class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /DATA_A kind named
+net /DATA_B class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /DATA_B kind named
+net /DATA_B_MCU class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /DATA_B_MCU kind named
+net /DATA_D class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /DATA_D kind named
+net /DATA_E class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /DATA_E kind named
+net /DATA_F class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /DATA_F kind named
+net /EN_A class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /EN_A kind named
+net /EN_B class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /EN_B kind named
+net /EN_C class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /EN_C kind named
+net /EN_D class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /EN_D kind named
+net /EN_E class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /EN_E kind named
+net /GND class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /GND kind named
+net /LOAD_LOW class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /LOAD_LOW kind named
+net /RETURN_A class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /RETURN_A kind named
+net /RETURN_B class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /RETURN_B kind named
+net /RETURN_E class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /RETURN_E kind named
+net /RETURN_F class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /RETURN_F kind named
+net /SWITCHED_3V3 class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net /SWITCHED_3V3 kind named
+net unconnected-(U1-PB5-Pad44) class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net unconnected-(U1-PB5-Pad44) kind unconnected
+net unconnected-(U2-RXD-Pad3) class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net unconnected-(U2-RXD-Pad3) kind unconnected
+net unconnected-(U3-RXD-Pad3) class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net unconnected-(U3-RXD-Pad3) kind unconnected
+net unconnected-(U4-RXD-Pad3) class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net unconnected-(U4-RXD-Pad3) kind unconnected
+net unconnected-(U5-RXD-Pad3) class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net unconnected-(U5-RXD-Pad3) kind unconnected
+net unconnected-(U6-TXD-Pad2) class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net unconnected-(U6-TXD-Pad2) kind unconnected
+net unconnected-(U7-RXD-Pad3) class = Default @ sch drv-13_switched_ground.kicad_sch note "effective net class"
+net unconnected-(U7-RXD-Pad3) kind unconnected
+part J1 field Description = "Generic connector, single row" @ sch drv-13_switched_ground.kicad_sch
+part J1 field Value = Conn_01x02 @ sch drv-13_switched_ground.kicad_sch
+part J1 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part J1 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part J1 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part J1 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid d3130042-0000-4000-8000-000000000000 line 268 at 57.15,190.5 rot 0
+part J1 value = text Conn_01x02 @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part Q1 field Description = "N-channel MOSFET" @ sch drv-13_switched_ground.kicad_sch
+part Q1 field Value = NMOS @ sch drv-13_switched_ground.kicad_sch
+part Q1 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part Q1 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part Q1 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part Q1 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q1 unit 1 sheet / uuid d3130022-0000-4000-8000-000000000000 line 214 at 114.3,101.6 rot 0
+part Q1 value = text NMOS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part Q2 field Description = "NPN transistor" @ sch drv-13_switched_ground.kicad_sch
+part Q2 field Value = NPN @ sch drv-13_switched_ground.kicad_sch
+part Q2 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part Q2 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part Q2 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part Q2 lib Transistor_BJT:NPN sheet / symbol Transistor_BJT:NPN
+part Q2 unit 1 sheet / uuid d3130031-0000-4000-8000-000000000000 line 237 at 114.3,146.05 rot 0
+part Q2 value = text NPN @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part Q3 field Description = "N-channel MOSFET" @ sch drv-13_switched_ground.kicad_sch
+part Q3 field Value = NMOS @ sch drv-13_switched_ground.kicad_sch
+part Q3 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part Q3 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part Q3 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part Q3 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part Q3 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q3 unit 1 sheet / uuid d3130047-0000-4000-8000-000000000000 line 278 at 114.3,190.5 rot 0
+part Q3 value = text NMOS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part Q4 field Description = "P-channel MOSFET" @ sch drv-13_switched_ground.kicad_sch
+part Q4 field Value = PMOS @ sch drv-13_switched_ground.kicad_sch
+part Q4 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part Q4 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part Q4 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part Q4 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part Q4 lib Transistor_FET:PMOS sheet / symbol Transistor_FET:PMOS
+part Q4 unit 1 sheet / uuid d3130056-0000-4000-8000-000000000000 line 301 at 298.45,44.45 rot 0
+part Q4 value = text PMOS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part Q5 field Description = "N-channel MOSFET" @ sch drv-13_switched_ground.kicad_sch
+part Q5 field Value = NMOS @ sch drv-13_switched_ground.kicad_sch
+part Q5 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part Q5 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part Q5 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part Q5 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part Q5 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q5 unit 1 sheet / uuid d313006d-0000-4000-8000-000000000000 line 336 at 355.6,101.6 rot 0
+part Q5 value = text NMOS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part Q6 field Description = "N-channel MOSFET" @ sch drv-13_switched_ground.kicad_sch
+part Q6 field Value = NMOS @ sch drv-13_switched_ground.kicad_sch
+part Q6 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part Q6 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part Q6 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part Q6 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part Q6 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q6 unit 1 sheet / uuid d313007c-0000-4000-8000-000000000000 line 359 at 298.45,146.05 rot 0
+part Q6 value = text NMOS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch drv-13_switched_ground.kicad_sch
+part R1 field Value = 4.7k @ sch drv-13_switched_ground.kicad_sch
+part R1 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part R1 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part R1 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part R1 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d3130038-0000-4000-8000-000000000000 line 248 at 133.35,146.05 rot 0
+part R1 value = text 4.7k @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch drv-13_switched_ground.kicad_sch
+part R2 field Value = 1k @ sch drv-13_switched_ground.kicad_sch
+part R2 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part R2 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part R2 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part R2 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d313003d-0000-4000-8000-000000000000 line 258 at 152.4,146.05 rot 0
+part R2 value = text 1k @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch drv-13_switched_ground.kicad_sch
+part R3 field Value = 10k @ sch drv-13_switched_ground.kicad_sch
+part R3 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part R3 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part R3 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part R3 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d3130083-0000-4000-8000-000000000000 line 370 at 317.5,146.05 rot 0
+part R3 value = text 10k @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch drv-13_switched_ground.kicad_sch
+part U1 field Value = STM32G0B1CETx @ sch drv-13_switched_ground.kicad_sch
+part U1 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part U1 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part U1 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part U1 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part U1 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U1 unit 1 sheet / uuid d3130002-0000-4000-8000-000000000000 line 182 at 57.15,44.45 rot 0
+part U1 value = text STM32G0B1CETx @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part U2 field Description = "GNSS receiver module" @ sch drv-13_switched_ground.kicad_sch
+part U2 field Value = GNSS @ sch drv-13_switched_ground.kicad_sch
+part U2 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part U2 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part U2 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part U2 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part U2 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U2 unit 1 sheet / uuid d313001a-0000-4000-8000-000000000000 line 202 at 57.15,101.6 rot 0
+part U2 value = text GNSS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part U3 field Description = "GNSS receiver module" @ sch drv-13_switched_ground.kicad_sch
+part U3 field Value = GNSS @ sch drv-13_switched_ground.kicad_sch
+part U3 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part U3 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part U3 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part U3 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part U3 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U3 unit 1 sheet / uuid d3130029-0000-4000-8000-000000000000 line 225 at 57.15,146.05 rot 0
+part U3 value = text GNSS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part U4 field Description = "GNSS receiver module" @ sch drv-13_switched_ground.kicad_sch
+part U4 field Value = GNSS @ sch drv-13_switched_ground.kicad_sch
+part U4 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part U4 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part U4 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part U4 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part U4 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U4 unit 1 sheet / uuid d313004e-0000-4000-8000-000000000000 line 289 at 241.3,44.45 rot 0
+part U4 value = text GNSS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part U5 field Description = "GNSS receiver module" @ sch drv-13_switched_ground.kicad_sch
+part U5 field Value = GNSS @ sch drv-13_switched_ground.kicad_sch
+part U5 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part U5 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part U5 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part U5 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part U5 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U5 unit 1 sheet / uuid d313005d-0000-4000-8000-000000000000 line 312 at 241.3,101.6 rot 0
+part U5 value = text GNSS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part U6 field Description = "GNSS receiver module" @ sch drv-13_switched_ground.kicad_sch
+part U6 field Value = GNSS @ sch drv-13_switched_ground.kicad_sch
+part U6 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part U6 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part U6 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part U6 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part U6 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U6 unit 1 sheet / uuid d3130065-0000-4000-8000-000000000000 line 324 at 298.45,101.6 rot 0
+part U6 value = text GNSS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+part U7 field Description = "GNSS receiver module" @ sch drv-13_switched_ground.kicad_sch
+part U7 field Value = GNSS @ sch drv-13_switched_ground.kicad_sch
+part U7 flag dnp = no @ sch drv-13_switched_ground.kicad_sch
+part U7 flag exclude_from_sim = no @ sch drv-13_switched_ground.kicad_sch
+part U7 flag in_bom = yes @ sch drv-13_switched_ground.kicad_sch
+part U7 flag on_board = yes @ sch drv-13_switched_ground.kicad_sch
+part U7 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U7 unit 1 sheet / uuid d3130074-0000-4000-8000-000000000000 line 347 at 241.3,146.05 rot 0
+part U7 value = text GNSS @ sch drv-13_switched_ground.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /+3V3
+pin J1 1 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /LOAD_LOW
+pin J1 2 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q1 1 name G unit 1 net /EN_A
+pin Q1 1 type = input @ sch drv-13_switched_ground.kicad_sch
+pin Q1 2 name S unit 1 net /GND
+pin Q1 2 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q1 3 name D unit 1 net /RETURN_A
+pin Q1 3 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q2 1 name B unit 1 net /BASE_B
+pin Q2 1 type = input @ sch drv-13_switched_ground.kicad_sch
+pin Q2 2 name E unit 1 net /GND
+pin Q2 2 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q2 3 name C unit 1 net /RETURN_B
+pin Q2 3 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q3 1 name G unit 1 net /EN_C
+pin Q3 1 type = input @ sch drv-13_switched_ground.kicad_sch
+pin Q3 2 name S unit 1 net /GND
+pin Q3 2 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q3 3 name D unit 1 net /LOAD_LOW
+pin Q3 3 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q4 1 name G unit 1 net /EN_D
+pin Q4 1 type = input @ sch drv-13_switched_ground.kicad_sch
+pin Q4 2 name S unit 1 net /+3V3
+pin Q4 2 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q4 3 name D unit 1 net /SWITCHED_3V3
+pin Q4 3 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q5 1 name G unit 1 net /EN_E
+pin Q5 1 type = input @ sch drv-13_switched_ground.kicad_sch
+pin Q5 2 name S unit 1 net /GND
+pin Q5 2 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q5 3 name D unit 1 net /RETURN_E
+pin Q5 3 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q6 1 name G unit 1 net /ALWAYS_ON
+pin Q6 1 type = input @ sch drv-13_switched_ground.kicad_sch
+pin Q6 2 name S unit 1 net /GND
+pin Q6 2 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin Q6 3 name D unit 1 net /RETURN_F
+pin Q6 3 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin R1 1 name "" unit 1 net /EN_B
+pin R1 1 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin R1 2 name "" unit 1 net /BASE_B
+pin R1 2 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin R2 1 name "" unit 1 net /DATA_B
+pin R2 1 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin R2 2 name "" unit 1 net /DATA_B_MCU
+pin R2 2 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin R3 1 name "" unit 1 net /+3V3
+pin R3 1 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin R3 2 name "" unit 1 net /ALWAYS_ON
+pin R3 2 type = passive @ sch drv-13_switched_ground.kicad_sch
+pin U1 6 name VDD unit 1 net /+3V3
+pin U1 6 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U1 7 name VSS unit 1 net /GND
+pin U1 7 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U1 11 name PA0 unit 1 net /EN_A
+pin U1 11 type = bidirectional @ sch drv-13_switched_ground.kicad_sch
+pin U1 12 name PA1 unit 1 net /EN_B
+pin U1 12 type = bidirectional @ sch drv-13_switched_ground.kicad_sch
+pin U1 13 name PA2 unit 1 net /EN_C
+pin U1 13 type = bidirectional @ sch drv-13_switched_ground.kicad_sch
+pin U1 14 name PA3 unit 1 net /EN_D
+pin U1 14 type = bidirectional @ sch drv-13_switched_ground.kicad_sch
+pin U1 17 name PA6 unit 1 net /EN_E
+pin U1 17 type = bidirectional @ sch drv-13_switched_ground.kicad_sch
+pin U1 18 name PA7 unit 1 net /DATA_A
+pin U1 18 type = bidirectional @ sch drv-13_switched_ground.kicad_sch
+pin U1 19 name PB0 unit 1 net /DATA_B_MCU
+pin U1 19 type = bidirectional @ sch drv-13_switched_ground.kicad_sch
+pin U1 20 name PB1 unit 1 net /DATA_D
+pin U1 20 type = bidirectional @ sch drv-13_switched_ground.kicad_sch
+pin U1 43 name PB4 unit 1 net /DATA_F
+pin U1 43 type = bidirectional @ sch drv-13_switched_ground.kicad_sch
+pin U1 44 name PB5 unit 1 net unconnected-(U1-PB5-Pad44)
+pin U1 44 type = bidirectional @ sch drv-13_switched_ground.kicad_sch
+pin U2 2 name TXD unit 1 net /DATA_A
+pin U2 2 type = output @ sch drv-13_switched_ground.kicad_sch
+pin U2 3 name RXD unit 1 net unconnected-(U2-RXD-Pad3)
+pin U2 3 type = input @ sch drv-13_switched_ground.kicad_sch
+pin U2 8 name VCC unit 1 net /+3V3
+pin U2 8 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U2 10 name GND unit 1 net /RETURN_A
+pin U2 10 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U3 2 name TXD unit 1 net /DATA_B
+pin U3 2 type = output @ sch drv-13_switched_ground.kicad_sch
+pin U3 3 name RXD unit 1 net unconnected-(U3-RXD-Pad3)
+pin U3 3 type = input @ sch drv-13_switched_ground.kicad_sch
+pin U3 8 name VCC unit 1 net /+3V3
+pin U3 8 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U3 10 name GND unit 1 net /RETURN_B
+pin U3 10 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U4 2 name TXD unit 1 net /DATA_D
+pin U4 2 type = output @ sch drv-13_switched_ground.kicad_sch
+pin U4 3 name RXD unit 1 net unconnected-(U4-RXD-Pad3)
+pin U4 3 type = input @ sch drv-13_switched_ground.kicad_sch
+pin U4 8 name VCC unit 1 net /SWITCHED_3V3
+pin U4 8 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U4 10 name GND unit 1 net /GND
+pin U4 10 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U5 2 name TXD unit 1 net /DATA_E
+pin U5 2 type = output @ sch drv-13_switched_ground.kicad_sch
+pin U5 3 name RXD unit 1 net unconnected-(U5-RXD-Pad3)
+pin U5 3 type = input @ sch drv-13_switched_ground.kicad_sch
+pin U5 8 name VCC unit 1 net /+3V3
+pin U5 8 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U5 10 name GND unit 1 net /RETURN_E
+pin U5 10 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U6 2 name TXD unit 1 net unconnected-(U6-TXD-Pad2)
+pin U6 2 type = output @ sch drv-13_switched_ground.kicad_sch
+pin U6 3 name RXD unit 1 net /DATA_E
+pin U6 3 type = input @ sch drv-13_switched_ground.kicad_sch
+pin U6 8 name VCC unit 1 net /+3V3
+pin U6 8 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U6 10 name GND unit 1 net /RETURN_E
+pin U6 10 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U7 2 name TXD unit 1 net /DATA_F
+pin U7 2 type = output @ sch drv-13_switched_ground.kicad_sch
+pin U7 3 name RXD unit 1 net unconnected-(U7-RXD-Pad3)
+pin U7 3 type = input @ sch drv-13_switched_ground.kicad_sch
+pin U7 8 name VCC unit 1 net /+3V3
+pin U7 8 type = power_in @ sch drv-13_switched_ground.kicad_sch
+pin U7 10 name GND unit 1 net /RETURN_F
+pin U7 10 type = power_in @ sch drv-13_switched_ground.kicad_sch
+sheet / name "" file drv-13_switched_ground.kicad_sch uuid /
+source file drv-13_switched_ground.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 92c91f30b31bcb77
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description Capacitor
+symbol Device:C field Description Capacitor
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 8bb71927b3a9326e
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:G0 description Microcontroller
+symbol MCU_Fixture:G0 field Description Microcontroller
+symbol MCU_Fixture:G0 field Reference U
+symbol MCU_Fixture:G0 field Value G0
+symbol MCU_Fixture:G0 hash 8f65c809a8543ca5
+symbol MCU_Fixture:G0 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G0 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G0 pin 11 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:G0 pin 12 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:G0 pin 13 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:G0 pin 14 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:G0 pin 17 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:G0 pin 18 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:G0 pin 19 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_Fixture:G0 pin 20 unit 1 body 1 name PB1 type bidirectional style line
+symbol MCU_Fixture:G0 pin 43 unit 1 body 1 name PB4 type bidirectional style line
+symbol MCU_Fixture:G0 pin 44 unit 1 body 1 name PB5 type bidirectional style line
+symbol MCU_Fixture:G0 units 1
+symbol RF_GPS:GNSS description "GNSS receiver module"
+symbol RF_GPS:GNSS field Description "GNSS receiver module"
+symbol RF_GPS:GNSS field Reference U
+symbol RF_GPS:GNSS field Value GNSS
+symbol RF_GPS:GNSS hash a74c7ef1484c9735
+symbol RF_GPS:GNSS pin 2 unit 1 body 1 name TXD type output style line
+symbol RF_GPS:GNSS pin 3 unit 1 body 1 name RXD type input style line
+symbol RF_GPS:GNSS pin 8 unit 1 body 1 name VCC type power_in style line
+symbol RF_GPS:GNSS pin 10 unit 1 body 1 name GND type power_in style line
+symbol RF_GPS:GNSS units 1
+symbol Transistor_BJT:NPN description "NPN transistor"
+symbol Transistor_BJT:NPN field Description "NPN transistor"
+symbol Transistor_BJT:NPN field Reference Q
+symbol Transistor_BJT:NPN field Value NPN
+symbol Transistor_BJT:NPN hash 56aecdd78a81a707
+symbol Transistor_BJT:NPN pin 1 unit 1 body 1 name B type input style line
+symbol Transistor_BJT:NPN pin 2 unit 1 body 1 name E type passive style line
+symbol Transistor_BJT:NPN pin 3 unit 1 body 1 name C type passive style line
+symbol Transistor_BJT:NPN units 1
+symbol Transistor_FET:NMOS description "N-channel MOSFET"
+symbol Transistor_FET:NMOS field Description "N-channel MOSFET"
+symbol Transistor_FET:NMOS field Reference Q
+symbol Transistor_FET:NMOS field Value NMOS
+symbol Transistor_FET:NMOS hash aa4d41ded6f4e40f
+symbol Transistor_FET:NMOS pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:NMOS pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:NMOS pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:NMOS units 1
+symbol Transistor_FET:PMOS description "P-channel MOSFET"
+symbol Transistor_FET:PMOS field Description "P-channel MOSFET"
+symbol Transistor_FET:PMOS field Reference Q
+symbol Transistor_FET:PMOS field Value PMOS
+symbol Transistor_FET:PMOS hash 1ed43a328c469a0d
+symbol Transistor_FET:PMOS pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:PMOS pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:PMOS pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:PMOS units 1

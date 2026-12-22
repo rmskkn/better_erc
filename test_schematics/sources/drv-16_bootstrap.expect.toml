@@ -1,0 +1,247 @@
+# What better_erc finds on drv-16_bootstrap.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board drv-16_bootstrap"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net /+12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+12V"]
+
+[[finding]]
+check = "DRV-16"
+subjects = ["pin U1.8"]
+
+[[finding]]
+check = "DRV-16"
+subjects = ["pin U2.8"]
+
+[[finding]]
+check = "DRV-16"
+subjects = ["pin U3.8"]
+
+[[finding]]
+check = "DRV-16"
+subjects = ["pin U4.8"]
+
+[[finding]]
+check = "DRV-16"
+subjects = ["pin U7.8"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_1", "part Q1", "part Q2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_2", "part Q3", "part Q4"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_3", "part Q5", "part Q6"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_4", "part Q7", "part Q8"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_5", "part Q10", "part Q9"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_6", "part Q11", "part Q12"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_7", "part Q13", "part Q14"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /HI_1", "pin U1.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /HI_2", "pin U2.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /HI_3", "pin U3.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /HI_4", "pin U4.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /HI_5", "pin U5.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /HI_6", "pin U6.5"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /IN_7", "pin U7.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /LI_1", "pin U1.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /LI_2", "pin U2.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /LI_3", "pin U3.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /LI_4", "pin U4.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /LI_5", "pin U5.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /LI_6", "pin U6.6"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /LI_8", "pin U8.3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part Q14", "part Q16"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R14", "part R16"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board drv-16_bootstrap"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+12V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.2", "pin U1.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.2", "pin U2.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.2", "pin U3.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.2", "pin U4.3", "pin U4.8"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.2", "pin U5.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.5", "pin U6.6"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.2"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U8", "pin U8.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /BOOT_4", "pin U4.8"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HI_1", "pin U1.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HI_2", "pin U2.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HI_3", "pin U3.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HI_4", "pin U4.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HI_5", "pin U5.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HI_6", "pin U6.5"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN_7", "pin U7.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LI_1", "pin U1.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LI_2", "pin U2.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LI_3", "pin U3.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LI_4", "pin U4.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LI_5", "pin U5.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LI_6", "pin U6.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LI_8", "pin U8.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /PHASE_8", "pin Q16.3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U8", "pin U8.7", "pin U8.8"]
+also = ["TEST-1"]

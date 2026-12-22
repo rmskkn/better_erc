@@ -1,0 +1,202 @@
+# What better_erc finds on mux-7_signal_on_two_pins.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board mux-7_signal_on_two_pins"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /FAN1", "pin J2.1", "pin U4.30"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /FAN2", "pin J2.2", "pin U4.17"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN3_RX", "pin U14.4", "pin U3.61"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN3_TX", "pin U14.1", "pin U3.62"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN5_RX", "pin U16.4", "pin U5.61"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN5_TX", "pin U16.1", "pin U5.62"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /GPS_RXD", "pin U1.29", "pin U11.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /MAIN_RXD", "pin U12.4", "pin U2.47"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /MAIN_TXD", "pin U12.1", "pin U2.48"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /MODEM_RXD", "pin U1.45", "pin U10.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /SPARE_RXD", "pin U13.4", "pin U2.38"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /SPARE_TXD", "pin U13.1", "pin U2.39"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "MUX-7"
+subjects = ["net /CAN3_RX", "net /USB_D+", "part U3"]
+
+[[finding]]
+check = "MUX-7"
+subjects = ["net /GPS_RXD", "net /MODEM_RXD", "part U1"]
+
+[[finding]]
+check = "MUX-7"
+subjects = ["net /MAIN_RXD", "net /SPARE_RXD", "part U2"]
+
+[[finding]]
+check = "MUX-7"
+subjects = ["net /MAIN_TXD", "net /SPARE_TXD", "part U2"]
+
+[[finding]]
+check = "NAME-2"
+subjects = ["net /USB_D+", "net /USB_D-"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /GPS_RXD", "pin U11.3"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /MAIN_RXD", "pin U12.4"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /MAIN_TXD", "pin U12.1"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /MODEM_RXD", "pin U10.3"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /SPARE_RXD", "pin U13.4"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /SPARE_TXD", "pin U13.1"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U10", "part U5"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.13"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U12", "pin U12.6", "pin U12.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U13", "pin U13.6", "pin U13.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U14", "pin U14.6", "pin U14.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U16", "pin U16.6", "pin U16.7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN3_H", "pin U14.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN3_L", "pin U14.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN5_H", "pin U16.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN5_L", "pin U16.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CANA_H", "pin U12.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CANA_L", "pin U12.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CANB_H", "pin U13.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CANB_L", "pin U13.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LOG_TX", "pin U1.13"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /VBUS", "pin J1.1"]

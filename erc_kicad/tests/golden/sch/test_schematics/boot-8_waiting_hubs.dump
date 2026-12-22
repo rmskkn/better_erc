@@ -1,0 +1,596 @@
+board boot-8_waiting_hubs
+label / local RESET_A at 185.42,50.8 net /RESET_A
+label / local RESET_A at 243.84,44.45 net /RESET_A
+label / local RESET_B at 474.98,50.8 net /RESET_B
+label / local RESET_B at 533.4,44.45 net /RESET_B
+label / local RESET_C at 88.9,86.36 net /RESET_C
+label / local RESET_C at 147.32,80.01 net /RESET_C
+label / local RESET_D at 281.94,86.36 net /RESET_D
+label / local RESET_D at 340.36,80.01 net /RESET_D
+label / local RESET_E at 426.72,86.36 net /RESET_E
+label / local RESET_E at 485.14,80.01 net /RESET_E
+label / local SCL_A at 185.42,55.88 net /SCL_A
+label / local SCL_A at 292.1,57.15 net /SCL_A
+label / local SCL_A at 426.72,48.26 net /SCL_A
+label / local SCL_B at 474.98,55.88 net /SCL_B
+label / local SCL_B at 581.66,57.15 net /SCL_B
+label / local SCL_C at 88.9,91.44 net /SCL_C
+label / local SCL_C at 195.58,92.71 net /SCL_C
+label / local SCL_E at 426.72,91.44 net /SCL_E
+label / local SCL_E at 533.4,92.71 net /SCL_E
+label / local SDA_A at 185.42,58.42 net /SDA_A
+label / local SDA_A at 340.36,57.15 net /SDA_A
+label / local SDA_A at 426.72,50.8 net /SDA_A
+label / local SDA_B at 50.8,92.71 net /SDA_B
+label / local SDA_B at 474.98,58.42 net /SDA_B
+label / local SDA_C at 88.9,93.98 net /SDA_C
+label / local SDA_C at 243.84,92.71 net /SDA_C
+label / local SDA_E at 426.72,93.98 net /SDA_E
+label / local SDA_E at 581.66,92.71 net /SDA_E
+label / local SMBUS_A at 185.42,53.34 net /SMBUS_A
+label / local SMBUS_A at 388.62,44.45 net /SMBUS_A
+label / local SMBUS_D at 281.94,88.9 net /SMBUS_D
+label / local SMBUS_D at 388.62,80.01 net /SMBUS_D
+label / local SMBUS_E at 40.64,114.3 net /SMBUS_E
+label / local SMBUS_E at 426.72,88.9 net /SMBUS_E
+label / power +1V1 at 91.44,81.28 net +1V1
+label / power +1V1 at 139.7,53.34 net +1V1
+label / power +1V1 at 187.96,45.72 net +1V1
+label / power +1V1 at 284.48,81.28 net +1V1
+label / power +1V1 at 429.26,81.28 net +1V1
+label / power +1V1 at 477.52,45.72 net +1V1
+label / power +3V3 at 43.18,121.92 net +3V3
+label / power +3V3 at 50.8,82.55 net +3V3
+label / power +3V3 at 91.44,53.34 net +3V3
+label / power +3V3 at 91.44,78.74 net +3V3
+label / power +3V3 at 187.96,43.18 net +3V3
+label / power +3V3 at 195.58,82.55 net +3V3
+label / power +3V3 at 243.84,82.55 net +3V3
+label / power +3V3 at 284.48,78.74 net +3V3
+label / power +3V3 at 292.1,46.99 net +3V3
+label / power +3V3 at 340.36,46.99 net +3V3
+label / power +3V3 at 429.26,43.18 net +3V3
+label / power +3V3 at 429.26,78.74 net +3V3
+label / power +3V3 at 477.52,43.18 net +3V3
+label / power +3V3 at 533.4,82.55 net +3V3
+label / power +3V3 at 581.66,46.99 net +3V3
+label / power +3V3 at 581.66,82.55 net +3V3
+label / power +5V at 50.8,46.99 net +5V
+label / power +5V at 91.44,48.26 net +5V
+label / power +5V at 139.7,48.26 net +5V
+label / power GND at 43.18,116.84 net GND
+label / power GND at 50.8,54.61 net GND
+label / power GND at 91.44,50.8 net GND
+label / power GND at 91.44,83.82 net GND
+label / power GND at 139.7,50.8 net GND
+label / power GND at 147.32,90.17 net GND
+label / power GND at 187.96,48.26 net GND
+label / power GND at 243.84,54.61 net GND
+label / power GND at 284.48,83.82 net GND
+label / power GND at 340.36,90.17 net GND
+label / power GND at 388.62,54.61 net GND
+label / power GND at 388.62,90.17 net GND
+label / power GND at 429.26,45.72 net GND
+label / power GND at 429.26,83.82 net GND
+label / power GND at 477.52,48.26 net GND
+label / power GND at 477.52,53.34 net GND
+label / power GND at 485.14,90.17 net GND
+label / power GND at 533.4,54.61 net GND
+nc / at 43.18,119.38 pin U6 3
+nc / at 91.44,88.9 pin U3 5
+nc / at 284.48,91.44 pin U4 6
+nc / at 284.48,93.98 pin U4 7
+nc / at 429.26,53.34 pin U10 5
+net +1V1 class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net +1V1 kind power
+net +3V3 class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net +5V kind power
+net /RESET_A class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /RESET_A kind named
+net /RESET_B class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /RESET_B kind named
+net /RESET_C class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /RESET_C kind named
+net /RESET_D class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /RESET_D kind named
+net /RESET_E class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /RESET_E kind named
+net /SCL_A class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SCL_A kind named
+net /SCL_B class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SCL_B kind named
+net /SCL_C class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SCL_C kind named
+net /SCL_E class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SCL_E kind named
+net /SDA_A class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SDA_A kind named
+net /SDA_B class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SDA_B kind named
+net /SDA_C class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SDA_C kind named
+net /SDA_E class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SDA_E kind named
+net /SMBUS_A class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SMBUS_A kind named
+net /SMBUS_D class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SMBUS_D kind named
+net /SMBUS_E class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net /SMBUS_E kind named
+net GND class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U3-SMBUSz{slash}SS_SUSPEND-Pad5) class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net unconnected-(U3-SMBUSz{slash}SS_SUSPEND-Pad5) kind unconnected
+net unconnected-(U4-SCL{slash}SMBCLK-Pad6) class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net unconnected-(U4-SCL{slash}SMBCLK-Pad6) kind unconnected
+net unconnected-(U4-SDA{slash}SMBDAT-Pad7) class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net unconnected-(U4-SDA{slash}SMBDAT-Pad7) kind unconnected
+net unconnected-(U6-~{MR}-Pad3) class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net unconnected-(U6-~{MR}-Pad3) kind unconnected
+net unconnected-(U10-PA2-Pad5) class = Default @ sch boot-8_waiting_hubs.kicad_sch note "effective net class"
+net unconnected-(U10-PA2-Pad5) kind unconnected
+part C1 field Value = 1uF @ sch boot-8_waiting_hubs.kicad_sch
+part C1 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part C1 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part C1 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part C1 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000050 line 258 at 243.84,50.8 rot 0
+part C1 value = qty 0.000001 F @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part C2 field Value = 1uF @ sch boot-8_waiting_hubs.kicad_sch
+part C2 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part C2 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part C2 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part C2 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000115 line 403 at 533.4,50.8 rot 0
+part C2 value = qty 0.000001 F @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part C3 field Value = 1uF @ sch boot-8_waiting_hubs.kicad_sch
+part C3 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part C3 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part C3 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part C3 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000157 line 495 at 147.32,86.36 rot 0
+part C3 value = qty 0.000001 F @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part C4 field Value = 1uF @ sch boot-8_waiting_hubs.kicad_sch
+part C4 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part C4 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part C4 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part C4 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000198 line 586 at 340.36,86.36 rot 0
+part C4 value = qty 0.000001 F @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part C5 field Value = 1uF @ sch boot-8_waiting_hubs.kicad_sch
+part C5 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part C5 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part C5 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part C5 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000234 line 662 at 485.14,86.36 rot 0
+part C5 value = qty 0.000001 F @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch boot-8_waiting_hubs.kicad_sch
+part J1 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part J1 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part J1 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part J1 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000001 line 134 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part R11 field Value = 1k @ sch boot-8_waiting_hubs.kicad_sch
+part R11 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part R11 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part R11 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R11 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000071 line 309 at 388.62,50.8 rot 0
+part R11 value = text 1k @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part R12 field Value = 4k7 @ sch boot-8_waiting_hubs.kicad_sch
+part R12 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part R12 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part R12 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R12 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000057 line 275 at 292.1,50.8 rot 0
+part R12 value = text 4k7 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part R13 field Value = 4k7 @ sch boot-8_waiting_hubs.kicad_sch
+part R13 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part R13 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part R13 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R13 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000064 line 292 at 340.36,50.8 rot 0
+part R13 value = text 4k7 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part R22 field Value = 4k7 @ sch boot-8_waiting_hubs.kicad_sch
+part R22 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part R22 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part R22 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R22 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R22 lib Device:R sheet / symbol Device:R
+part R22 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000122 line 420 at 581.66,50.8 rot 0
+part R22 value = text 4k7 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part R23 field Value = 4k7 @ sch boot-8_waiting_hubs.kicad_sch
+part R23 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part R23 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part R23 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R23 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R23 lib Device:R sheet / symbol Device:R
+part R23 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000129 line 437 at 50.8,86.36 rot 0
+part R23 value = text 4k7 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part R32 field Value = 4k7 @ sch boot-8_waiting_hubs.kicad_sch
+part R32 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part R32 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part R32 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R32 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R32 lib Device:R sheet / symbol Device:R
+part R32 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000164 line 512 at 195.58,86.36 rot 0
+part R32 value = text 4k7 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part R33 field Value = 4k7 @ sch boot-8_waiting_hubs.kicad_sch
+part R33 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part R33 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part R33 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R33 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R33 lib Device:R sheet / symbol Device:R
+part R33 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000171 line 529 at 243.84,86.36 rot 0
+part R33 value = text 4k7 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part R41 field Value = 1k @ sch boot-8_waiting_hubs.kicad_sch
+part R41 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part R41 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part R41 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R41 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R41 lib Device:R sheet / symbol Device:R
+part R41 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000205 line 603 at 388.62,86.36 rot 0
+part R41 value = text 1k @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part R52 field Value = 4k7 @ sch boot-8_waiting_hubs.kicad_sch
+part R52 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part R52 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part R52 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R52 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R52 lib Device:R sheet / symbol Device:R
+part R52 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000241 line 679 at 533.4,86.36 rot 0
+part R52 value = text 4k7 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part R53 field Value = 4k7 @ sch boot-8_waiting_hubs.kicad_sch
+part R53 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part R53 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part R53 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R53 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part R53 lib Device:R sheet / symbol Device:R
+part R53 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000248 line 696 at 581.66,86.36 rot 0
+part R53 value = text 4k7 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part U1 field Value = TUSB8041 @ sch boot-8_waiting_hubs.kicad_sch
+part U1 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part U1 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part U1 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U1 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U1 lib Interface_USB:USB_Hub_Fixture sheet / symbol Interface_USB:USB_Hub_Fixture
+part U1 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000028 line 216 at 195.58,50.8 rot 0
+part U1 value = text TUSB8041 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part U2 field Value = TUSB8041 @ sch boot-8_waiting_hubs.kicad_sch
+part U2 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part U2 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part U2 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U2 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U2 lib Interface_USB:USB_Hub_Fixture sheet / symbol Interface_USB:USB_Hub_Fixture
+part U2 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000093 line 356 at 485.14,50.8 rot 0
+part U2 value = text TUSB8041 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part U3 field Value = TUSB8041 @ sch boot-8_waiting_hubs.kicad_sch
+part U3 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part U3 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part U3 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U3 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U3 lib Interface_USB:USB_Hub_Fixture sheet / symbol Interface_USB:USB_Hub_Fixture
+part U3 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000136 line 454 at 99.06,86.36 rot 0
+part U3 value = text TUSB8041 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part U4 field Value = TUSB8041 @ sch boot-8_waiting_hubs.kicad_sch
+part U4 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part U4 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part U4 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U4 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U4 lib Interface_USB:USB_Hub_Fixture sheet / symbol Interface_USB:USB_Hub_Fixture
+part U4 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000178 line 546 at 292.1,86.36 rot 0
+part U4 value = text TUSB8041 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part U5 field Value = TUSB8041 @ sch boot-8_waiting_hubs.kicad_sch
+part U5 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part U5 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part U5 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U5 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U5 lib Interface_USB:USB_Hub_Fixture sheet / symbol Interface_USB:USB_Hub_Fixture
+part U5 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000212 line 620 at 436.88,86.36 rot 0
+part U5 value = text TUSB8041 @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part U6 field Value = PushPull_Fixture @ sch boot-8_waiting_hubs.kicad_sch
+part U6 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part U6 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part U6 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U6 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U6 lib Power_Supervisor:PushPull_Fixture sheet / symbol Power_Supervisor:PushPull_Fixture
+part U6 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000255 line 713 at 50.8,121.92 rot 0
+part U6 value = text PushPull_Fixture @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part U7 field Value = LDO @ sch boot-8_waiting_hubs.kicad_sch
+part U7 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part U7 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part U7 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U7 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U7 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U7 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000008 line 156 at 99.06,50.8 rot 0
+part U7 value = text LDO @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part U8 field Value = LDO @ sch boot-8_waiting_hubs.kicad_sch
+part U8 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part U8 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part U8 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U8 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U8 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U8 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000018 line 186 at 147.32,50.8 rot 0
+part U8 value = text LDO @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+part U10 field Value = MCU @ sch boot-8_waiting_hubs.kicad_sch
+part U10 flag dnp = no @ sch boot-8_waiting_hubs.kicad_sch
+part U10 flag exclude_from_sim = no @ sch boot-8_waiting_hubs.kicad_sch
+part U10 flag in_bom = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U10 flag on_board = yes @ sch boot-8_waiting_hubs.kicad_sch
+part U10 lib MCU_Fixture:MCU_IO3 sheet / symbol MCU_Fixture:MCU_IO3
+part U10 unit 1 sheet / uuid b4080001-0000-4000-8000-000000000078 line 326 at 436.88,50.8 rot 0
+part U10 value = text MCU @ sch boot-8_waiting_hubs.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /RESET_A
+pin C1 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin C2 1 name "" unit 1 net /RESET_B
+pin C2 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin C3 1 name "" unit 1 net /RESET_C
+pin C3 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin C4 1 name "" unit 1 net /RESET_D
+pin C4 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin C5 1 name "" unit 1 net /RESET_E
+pin C5 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R11 1 name "" unit 1 net /SMBUS_A
+pin R11 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R11 2 name "" unit 1 net GND
+pin R11 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R12 1 name "" unit 1 net +3V3
+pin R12 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R12 2 name "" unit 1 net /SCL_A
+pin R12 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R13 1 name "" unit 1 net +3V3
+pin R13 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R13 2 name "" unit 1 net /SDA_A
+pin R13 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R22 1 name "" unit 1 net +3V3
+pin R22 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R22 2 name "" unit 1 net /SCL_B
+pin R22 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R23 1 name "" unit 1 net +3V3
+pin R23 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R23 2 name "" unit 1 net /SDA_B
+pin R23 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R32 1 name "" unit 1 net +3V3
+pin R32 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R32 2 name "" unit 1 net /SCL_C
+pin R32 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R33 1 name "" unit 1 net +3V3
+pin R33 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R33 2 name "" unit 1 net /SDA_C
+pin R33 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R41 1 name "" unit 1 net /SMBUS_D
+pin R41 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R41 2 name "" unit 1 net GND
+pin R41 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R52 1 name "" unit 1 net +3V3
+pin R52 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R52 2 name "" unit 1 net /SCL_E
+pin R52 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R53 1 name "" unit 1 net +3V3
+pin R53 1 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin R53 2 name "" unit 1 net /SDA_E
+pin R53 2 type = passive @ sch boot-8_waiting_hubs.kicad_sch
+pin U1 1 name VDD33 unit 1 net +3V3
+pin U1 1 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U1 2 name VDD unit 1 net +1V1
+pin U1 2 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U1 3 name GND unit 1 net GND
+pin U1 3 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U1 4 name GRSTz unit 1 net /RESET_A
+pin U1 4 type = input @ sch boot-8_waiting_hubs.kicad_sch
+pin U1 5 name SMBUSz/SS_SUSPEND unit 1 net /SMBUS_A
+pin U1 5 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U1 6 name SCL/SMBCLK unit 1 net /SCL_A
+pin U1 6 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U1 7 name SDA/SMBDAT unit 1 net /SDA_A
+pin U1 7 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U2 1 name VDD33 unit 1 net +3V3
+pin U2 1 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U2 2 name VDD unit 1 net +1V1
+pin U2 2 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U2 3 name GND unit 1 net GND
+pin U2 3 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U2 4 name GRSTz unit 1 net /RESET_B
+pin U2 4 type = input @ sch boot-8_waiting_hubs.kicad_sch
+pin U2 5 name SMBUSz/SS_SUSPEND unit 1 net GND
+pin U2 5 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U2 6 name SCL/SMBCLK unit 1 net /SCL_B
+pin U2 6 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U2 7 name SDA/SMBDAT unit 1 net /SDA_B
+pin U2 7 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U3 1 name VDD33 unit 1 net +3V3
+pin U3 1 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U3 2 name VDD unit 1 net +1V1
+pin U3 2 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U3 3 name GND unit 1 net GND
+pin U3 3 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U3 4 name GRSTz unit 1 net /RESET_C
+pin U3 4 type = input @ sch boot-8_waiting_hubs.kicad_sch
+pin U3 5 name SMBUSz/SS_SUSPEND unit 1 nc net unconnected-(U3-SMBUSz{slash}SS_SUSPEND-Pad5)
+pin U3 5 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U3 6 name SCL/SMBCLK unit 1 net /SCL_C
+pin U3 6 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U3 7 name SDA/SMBDAT unit 1 net /SDA_C
+pin U3 7 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U4 1 name VDD33 unit 1 net +3V3
+pin U4 1 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U4 2 name VDD unit 1 net +1V1
+pin U4 2 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U4 3 name GND unit 1 net GND
+pin U4 3 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U4 4 name GRSTz unit 1 net /RESET_D
+pin U4 4 type = input @ sch boot-8_waiting_hubs.kicad_sch
+pin U4 5 name SMBUSz/SS_SUSPEND unit 1 net /SMBUS_D
+pin U4 5 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U4 6 name SCL/SMBCLK unit 1 nc net unconnected-(U4-SCL{slash}SMBCLK-Pad6)
+pin U4 6 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U4 7 name SDA/SMBDAT unit 1 nc net unconnected-(U4-SDA{slash}SMBDAT-Pad7)
+pin U4 7 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U5 1 name VDD33 unit 1 net +3V3
+pin U5 1 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U5 2 name VDD unit 1 net +1V1
+pin U5 2 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U5 3 name GND unit 1 net GND
+pin U5 3 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U5 4 name GRSTz unit 1 net /RESET_E
+pin U5 4 type = input @ sch boot-8_waiting_hubs.kicad_sch
+pin U5 5 name SMBUSz/SS_SUSPEND unit 1 net /SMBUS_E
+pin U5 5 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U5 6 name SCL/SMBCLK unit 1 net /SCL_E
+pin U5 6 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U5 7 name SDA/SMBDAT unit 1 net /SDA_E
+pin U5 7 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U6 1 name ~{RESET} unit 1 net /SMBUS_E
+pin U6 1 type = output @ sch boot-8_waiting_hubs.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U6 3 name ~{MR} unit 1 nc net unconnected-(U6-~{MR}-Pad3)
+pin U6 3 type = input @ sch boot-8_waiting_hubs.kicad_sch
+pin U6 4 name VDD unit 1 net +3V3
+pin U6 4 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U7 1 name VIN unit 1 net +5V
+pin U7 1 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U7 3 name VOUT unit 1 net +3V3
+pin U7 3 type = power_out @ sch boot-8_waiting_hubs.kicad_sch
+pin U8 1 name VIN unit 1 net +5V
+pin U8 1 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U8 3 name VOUT unit 1 net +1V1
+pin U8 3 type = power_out @ sch boot-8_waiting_hubs.kicad_sch
+pin U10 1 name VDD unit 1 net +3V3
+pin U10 1 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U10 2 name VSS unit 1 net GND
+pin U10 2 type = power_in @ sch boot-8_waiting_hubs.kicad_sch
+pin U10 3 name PA0 unit 1 net /SCL_A
+pin U10 3 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U10 4 name PA1 unit 1 net /SDA_A
+pin U10 4 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+pin U10 5 name PA2 unit 1 nc net unconnected-(U10-PA2-Pad5)
+pin U10 5 type = bidirectional @ sch boot-8_waiting_hubs.kicad_sch
+sheet / name "" file boot-8_waiting_hubs.kicad_sch uuid /
+source file boot-8_waiting_hubs.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_USB:USB_Hub_Fixture description "USB 3.0 hub"
+symbol Interface_USB:USB_Hub_Fixture field Description "USB 3.0 hub"
+symbol Interface_USB:USB_Hub_Fixture field Reference U
+symbol Interface_USB:USB_Hub_Fixture field Value USB_Hub_Fixture
+symbol Interface_USB:USB_Hub_Fixture hash a8fef546c60e0e4c
+symbol Interface_USB:USB_Hub_Fixture pin 1 unit 1 body 1 name VDD33 type power_in style line
+symbol Interface_USB:USB_Hub_Fixture pin 2 unit 1 body 1 name VDD type power_in style line
+symbol Interface_USB:USB_Hub_Fixture pin 3 unit 1 body 1 name GND type power_in style line
+symbol Interface_USB:USB_Hub_Fixture pin 4 unit 1 body 1 name GRSTz type input style line
+symbol Interface_USB:USB_Hub_Fixture pin 5 unit 1 body 1 name SMBUSz/SS_SUSPEND type bidirectional style line
+symbol Interface_USB:USB_Hub_Fixture pin 6 unit 1 body 1 name SCL/SMBCLK type bidirectional style line
+symbol Interface_USB:USB_Hub_Fixture pin 7 unit 1 body 1 name SDA/SMBDAT type bidirectional style line
+symbol Interface_USB:USB_Hub_Fixture units 1
+symbol MCU_Fixture:MCU_IO3 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO3 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO3 field Reference U
+symbol MCU_Fixture:MCU_IO3 field Value MCU_IO3
+symbol MCU_Fixture:MCU_IO3 hash baae4eea9f830e69
+symbol MCU_Fixture:MCU_IO3 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO3 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO3 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO3 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO3 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO3 units 1
+symbol Power_Supervisor:PushPull_Fixture description "Voltage supervisor, push-pull reset output"
+symbol Power_Supervisor:PushPull_Fixture field Description "Voltage supervisor, push-pull reset output"
+symbol Power_Supervisor:PushPull_Fixture field Reference U
+symbol Power_Supervisor:PushPull_Fixture field Value PushPull_Fixture
+symbol Power_Supervisor:PushPull_Fixture hash 3157b4bac0b2e1cd
+symbol Power_Supervisor:PushPull_Fixture pin 1 unit 1 body 1 name ~{RESET} type output style line
+symbol Power_Supervisor:PushPull_Fixture pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Supervisor:PushPull_Fixture pin 3 unit 1 body 1 name ~{MR} type input style line
+symbol Power_Supervisor:PushPull_Fixture pin 4 unit 1 body 1 name VDD type power_in style line
+symbol Power_Supervisor:PushPull_Fixture units 1
+symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash 21c208fd1fffd030
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol power:+1V1 description "Power symbol +1V1"
+symbol power:+1V1 field Description "Power symbol +1V1"
+symbol power:+1V1 field Reference "#PWR"
+symbol power:+1V1 field Value +1V1
+symbol power:+1V1 hash ed1a22bfa5dbcafb
+symbol power:+1V1 pin 1 unit 1 body 1 name +1V1 type power_in style line
+symbol power:+1V1 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -1,0 +1,525 @@
+board boot-5_no_bootloader_entry
+label / local +3V3 at 43.18,34.29 net /+3V3
+label / local +3V3 at 43.18,78.74 net /+3V3
+label / local +3V3 at 43.18,123.19 net /+3V3
+label / local +3V3 at 43.18,160.02 net /+3V3
+label / local +3V3 at 88.9,78.74 net /+3V3
+label / local +3V3 at 107.95,161.29 net /+3V3
+label / local +3V3 at 119.38,76.2 net /+3V3
+label / local +3V3 at 208.28,34.29 net /+3V3
+label / local +3V3 at 208.28,78.74 net /+3V3
+label / local +3V3 at 208.28,121.92 net /+3V3
+label / local +3V3 at 208.28,167.64 net /+3V3
+label / local +3V3 at 254,167.64 net /+3V3
+label / local +3V3 at 297.18,120.65 net /+3V3
+label / local ENTRY at 254,41.91 net /ENTRY
+label / local ENTRY at 284.48,36.83 net /ENTRY
+label / local FLASH_CS at 43.18,86.36 net /FLASH_CS
+label / local FLASH_CS at 88.9,86.36 net /FLASH_CS
+label / local FLASH_CS at 119.38,81.28 net /FLASH_CS
+label / local GND at 43.18,36.83 net /GND
+label / local GND at 43.18,81.28 net /GND
+label / local GND at 43.18,125.73 net /GND
+label / local GND at 43.18,130.81 net /GND
+label / local GND at 43.18,162.56 net /GND
+label / local GND at 88.9,41.91 net /GND
+label / local GND at 88.9,168.91 net /GND
+label / local GND at 107.95,41.91 net /GND
+label / local GND at 119.38,78.74 net /GND
+label / local GND at 208.28,36.83 net /GND
+label / local GND at 208.28,81.28 net /GND
+label / local GND at 208.28,124.46 net /GND
+label / local GND at 208.28,170.18 net /GND
+label / local GND at 254,86.36 net /GND
+label / local GND at 254,130.81 net /GND
+label / local GND at 284.48,39.37 net /GND
+label / local GND at 297.18,123.19 net /GND
+label / local STRAP_A at 43.18,41.91 net /STRAP_A
+label / local STRAP_A at 88.9,34.29 net /STRAP_A
+label / local STRAP_A at 107.95,34.29 net /STRAP_A
+label / local STRAP_B at 43.18,170.18 net /STRAP_B
+label / local STRAP_B at 88.9,161.29 net /STRAP_B
+label / local STRAP_B at 107.95,168.91 net /STRAP_B
+label / local STRAP_C at 208.28,41.91 net /STRAP_C
+label / local STRAP_C at 254,34.29 net /STRAP_C
+label / local STRAP_D at 208.28,86.36 net /STRAP_D
+label / local STRAP_D at 254,78.74 net /STRAP_D
+label / local STRAP_D at 284.48,82.55 net /STRAP_D
+label / local STRAP_E at 208.28,132.08 net /STRAP_E
+label / local STRAP_E at 254,123.19 net /STRAP_E
+label / local STRAP_E at 297.18,133.35 net /STRAP_E
+label / local STRAP_F at 208.28,175.26 net /STRAP_F
+label / local STRAP_F at 254,175.26 net /STRAP_F
+net /+3V3 class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /ENTRY class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net /ENTRY kind named
+net /FLASH_CS class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net /FLASH_CS kind named
+net /GND class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net /GND kind named
+net /STRAP_A class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net /STRAP_A kind named
+net /STRAP_B class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net /STRAP_B kind named
+net /STRAP_C class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net /STRAP_C kind named
+net /STRAP_D class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net /STRAP_D kind named
+net /STRAP_E class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net /STRAP_E kind named
+net /STRAP_F class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net /STRAP_F kind named
+net unconnected-(U1-NRST-Pad14) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U1-NRST-Pad14) kind unconnected
+net unconnected-(U2-RUN-Pad26) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U2-RUN-Pad26) kind unconnected
+net unconnected-(U3-NRST-Pad14) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U3-NRST-Pad14) kind unconnected
+net unconnected-(U4-PA13-SWDIO-Pad49) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U4-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U4-PG10-NRST-Pad7) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U4-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U5-RUN-Pad26) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U5-RUN-Pad26) kind unconnected
+net unconnected-(U6-NRST-Pad14) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U6-NRST-Pad14) kind unconnected
+net unconnected-(U7-PA13-SWDIO-Pad49) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U7-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U7-PG10-NRST-Pad7) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U7-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U8-PA13-SWDIO-Pad35) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U8-PA13-SWDIO-Pad35) kind unconnected
+net unconnected-(U8-PA14-BOOT0-Pad36) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U8-PA14-BOOT0-Pad36) kind unconnected
+net unconnected-(U8-PF2-NRST-Pad10) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U8-PF2-NRST-Pad10) kind unconnected
+net unconnected-(U9-CLK-Pad6) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U9-CLK-Pad6) kind unconnected
+net unconnected-(U9-DI-Pad5) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U9-DI-Pad5) kind unconnected
+net unconnected-(U9-DO-Pad2) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U9-DO-Pad2) kind unconnected
+net unconnected-(U10-NRST-Pad14) class = Default @ sch boot-5_no_bootloader_entry.kicad_sch note "effective net class"
+net unconnected-(U10-NRST-Pad14) kind unconnected
+part C1 field Description = Capacitor @ sch boot-5_no_bootloader_entry.kicad_sch
+part C1 field Value = 100n @ sch boot-5_no_bootloader_entry.kicad_sch
+part C1 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part C1 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part C1 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part C1 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid b005000f-0000-4000-8000-000000000000 line 224 at 107.95,38.1 rot 0
+part C1 value = text 100n @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part J1 field Description = "Generic connector, single row" @ sch boot-5_no_bootloader_entry.kicad_sch
+part J1 field Value = Conn_01x02 @ sch boot-5_no_bootloader_entry.kicad_sch
+part J1 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part J1 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part J1 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part J1 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid b0050053-0000-4000-8000-000000000000 line 337 at 304.8,38.1 rot 0
+part J1 value = text Conn_01x02 @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch boot-5_no_bootloader_entry.kicad_sch
+part R1 field Value = 10k @ sch boot-5_no_bootloader_entry.kicad_sch
+part R1 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R1 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R1 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R1 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid b005000a-0000-4000-8000-000000000000 line 214 at 88.9,38.1 rot 0
+part R1 value = text 10k @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch boot-5_no_bootloader_entry.kicad_sch
+part R2 field Value = 10k @ sch boot-5_no_bootloader_entry.kicad_sch
+part R2 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R2 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R2 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R2 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid b005001c-0000-4000-8000-000000000000 line 246 at 88.9,82.55 rot 0
+part R2 value = text 10k @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch boot-5_no_bootloader_entry.kicad_sch
+part R3 field Value = 10k @ sch boot-5_no_bootloader_entry.kicad_sch
+part R3 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R3 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R3 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R3 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid b005003c-0000-4000-8000-000000000000 line 295 at 88.9,165.1 rot 0
+part R3 value = text 10k @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch boot-5_no_bootloader_entry.kicad_sch
+part R4 field Value = 1k @ sch boot-5_no_bootloader_entry.kicad_sch
+part R4 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R4 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R4 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R4 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid b005004e-0000-4000-8000-000000000000 line 327 at 254,38.1 rot 0
+part R4 value = text 1k @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch boot-5_no_bootloader_entry.kicad_sch
+part R5 field Value = 10k @ sch boot-5_no_bootloader_entry.kicad_sch
+part R5 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R5 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R5 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R5 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid b0050060-0000-4000-8000-000000000000 line 359 at 254,82.55 rot 0
+part R5 value = text 10k @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part R6 field Description = Resistor @ sch boot-5_no_bootloader_entry.kicad_sch
+part R6 field Value = 10k @ sch boot-5_no_bootloader_entry.kicad_sch
+part R6 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R6 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R6 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R6 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid b0050071-0000-4000-8000-000000000000 line 391 at 254,127 rot 0
+part R6 value = text 10k @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part R7 field Description = Resistor @ sch boot-5_no_bootloader_entry.kicad_sch
+part R7 field Value = 10k @ sch boot-5_no_bootloader_entry.kicad_sch
+part R7 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R7 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part R7 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R7 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid b0050088-0000-4000-8000-000000000000 line 427 at 254,171.45 rot 0
+part R7 value = text 10k @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part SW1 field Description = "Push button switch" @ sch boot-5_no_bootloader_entry.kicad_sch
+part SW1 field Value = SW_Push @ sch boot-5_no_bootloader_entry.kicad_sch
+part SW1 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part SW1 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part SW1 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid b0050041-0000-4000-8000-000000000000 line 305 at 107.95,165.1 rot 0
+part SW1 value = text SW_Push @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part TP1 field Description = "Test point" @ sch boot-5_no_bootloader_entry.kicad_sch
+part TP1 field Value = TestPoint @ sch boot-5_no_bootloader_entry.kicad_sch
+part TP1 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part TP1 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part TP1 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP1 unit 1 sheet / uuid b0050065-0000-4000-8000-000000000000 line 369 at 304.8,82.55 rot 0
+part TP1 value = text TestPoint @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch boot-5_no_bootloader_entry.kicad_sch
+part U1 field Value = STM32H743VITx @ sch boot-5_no_bootloader_entry.kicad_sch
+part U1 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U1 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U1 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U1 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U1 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U1 unit 1 sheet / uuid b0050002-0000-4000-8000-000000000000 line 202 at 63.5,38.1 rot 0
+part U1 value = text STM32H743VITx @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part U2 field Description = Microcontroller @ sch boot-5_no_bootloader_entry.kicad_sch
+part U2 field Value = RP2350A @ sch boot-5_no_bootloader_entry.kicad_sch
+part U2 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U2 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U2 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U2 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U2 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
+part U2 unit 1 sheet / uuid b0050014-0000-4000-8000-000000000000 line 234 at 63.5,82.55 rot 0
+part U2 value = text RP2350A @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part U3 field Description = Microcontroller @ sch boot-5_no_bootloader_entry.kicad_sch
+part U3 field Value = STM32H743VITx @ sch boot-5_no_bootloader_entry.kicad_sch
+part U3 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U3 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U3 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U3 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U3 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U3 unit 1 sheet / uuid b005002b-0000-4000-8000-000000000000 line 270 at 63.5,127 rot 0
+part U3 value = text STM32H743VITx @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part U4 field Description = Microcontroller @ sch boot-5_no_bootloader_entry.kicad_sch
+part U4 field Value = STM32G474RETx @ sch boot-5_no_bootloader_entry.kicad_sch
+part U4 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U4 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U4 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U4 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U4 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U4 unit 1 sheet / uuid b0050033-0000-4000-8000-000000000000 line 282 at 63.5,165.1 rot 0
+part U4 value = text STM32G474RETx @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part U5 field Description = Microcontroller @ sch boot-5_no_bootloader_entry.kicad_sch
+part U5 field Value = RP2350A @ sch boot-5_no_bootloader_entry.kicad_sch
+part U5 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U5 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U5 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U5 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U5 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
+part U5 unit 1 sheet / uuid b0050046-0000-4000-8000-000000000000 line 315 at 228.6,38.1 rot 0
+part U5 value = text RP2350A @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part U6 field Description = Microcontroller @ sch boot-5_no_bootloader_entry.kicad_sch
+part U6 field Value = STM32H743VITx @ sch boot-5_no_bootloader_entry.kicad_sch
+part U6 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U6 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U6 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U6 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U6 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U6 unit 1 sheet / uuid b0050058-0000-4000-8000-000000000000 line 347 at 228.6,82.55 rot 0
+part U6 value = text STM32H743VITx @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part U7 field Description = Microcontroller @ sch boot-5_no_bootloader_entry.kicad_sch
+part U7 field Value = STM32G474RETx @ sch boot-5_no_bootloader_entry.kicad_sch
+part U7 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U7 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U7 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U7 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U7 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U7 unit 1 sheet / uuid b0050068-0000-4000-8000-000000000000 line 378 at 228.6,127 rot 0
+part U7 value = text STM32G474RETx @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part U8 field Description = Microcontroller @ sch boot-5_no_bootloader_entry.kicad_sch
+part U8 field Value = STM32G0B1CETx @ sch boot-5_no_bootloader_entry.kicad_sch
+part U8 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U8 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U8 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U8 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U8 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U8 unit 1 sheet / uuid b0050076-0000-4000-8000-000000000000 line 401 at 317.5,127 rot 0
+part U8 value = text STM32G0B1CETx @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part U9 field Description = "SPI NOR flash memory" @ sch boot-5_no_bootloader_entry.kicad_sch
+part U9 field Value = SPI_NOR @ sch boot-5_no_bootloader_entry.kicad_sch
+part U9 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U9 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U9 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U9 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U9 lib Memory_Flash:SPI_NOR sheet / symbol Memory_Flash:SPI_NOR
+part U9 unit 1 sheet / uuid b0050021-0000-4000-8000-000000000000 line 256 at 139.7,82.55 rot 0
+part U9 value = text SPI_NOR @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+part U10 field Description = Microcontroller @ sch boot-5_no_bootloader_entry.kicad_sch
+part U10 field Value = STM32H743VITx @ sch boot-5_no_bootloader_entry.kicad_sch
+part U10 flag dnp = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U10 flag exclude_from_sim = no @ sch boot-5_no_bootloader_entry.kicad_sch
+part U10 flag in_bom = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U10 flag on_board = yes @ sch boot-5_no_bootloader_entry.kicad_sch
+part U10 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U10 unit 1 sheet / uuid b0050080-0000-4000-8000-000000000000 line 415 at 228.6,171.45 rot 0
+part U10 value = text STM32H743VITx @ sch boot-5_no_bootloader_entry.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /STRAP_A
+pin C1 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin C1 2 name "" unit 1 net /GND
+pin C1 2 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /ENTRY
+pin J1 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /GND
+pin J1 2 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R1 1 name "" unit 1 net /STRAP_A
+pin R1 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R1 2 name "" unit 1 net /GND
+pin R1 2 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R2 1 name "" unit 1 net /+3V3
+pin R2 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R2 2 name "" unit 1 net /FLASH_CS
+pin R2 2 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R3 1 name "" unit 1 net /STRAP_B
+pin R3 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R3 2 name "" unit 1 net /GND
+pin R3 2 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R4 1 name "" unit 1 net /STRAP_C
+pin R4 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R4 2 name "" unit 1 net /ENTRY
+pin R4 2 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R5 1 name "" unit 1 net /STRAP_D
+pin R5 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R5 2 name "" unit 1 net /GND
+pin R5 2 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R6 1 name "" unit 1 net /STRAP_E
+pin R6 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R6 2 name "" unit 1 net /GND
+pin R6 2 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R7 1 name "" unit 1 net /+3V3
+pin R7 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin R7 2 name "" unit 1 net /STRAP_F
+pin R7 2 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin SW1 1 name "" unit 1 net /+3V3
+pin SW1 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin SW1 2 name "" unit 1 net /STRAP_B
+pin SW1 2 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin TP1 1 name 1 unit 1 net /STRAP_D
+pin TP1 1 type = passive @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U1 10 name VSS unit 1 net /GND
+pin U1 10 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U1 11 name VDD unit 1 net /+3V3
+pin U1 11 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U1 14 name NRST unit 1 net unconnected-(U1-NRST-Pad14)
+pin U1 14 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U1 94 name BOOT0 unit 1 net /STRAP_A
+pin U1 94 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U2 1 name IOVDD unit 1 net /+3V3
+pin U2 1 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U2 26 name RUN unit 1 net unconnected-(U2-RUN-Pad26)
+pin U2 26 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U2 60 name ~{QSPI_SS} unit 1 net /FLASH_CS
+pin U2 60 type = output @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U2 61 name GND unit 1 net /GND
+pin U2 61 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U3 10 name VSS unit 1 net /GND
+pin U3 10 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U3 11 name VDD unit 1 net /+3V3
+pin U3 11 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U3 14 name NRST unit 1 net unconnected-(U3-NRST-Pad14)
+pin U3 14 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U3 94 name BOOT0 unit 1 net /GND
+pin U3 94 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U4 7 name PG10-NRST unit 1 net unconnected-(U4-PG10-NRST-Pad7)
+pin U4 7 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U4 15 name VSS unit 1 net /GND
+pin U4 15 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U4 16 name VDD unit 1 net /+3V3
+pin U4 16 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U4 49 name PA13-SWDIO unit 1 net unconnected-(U4-PA13-SWDIO-Pad49)
+pin U4 49 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U4 61 name PB8-BOOT0 unit 1 net /STRAP_B
+pin U4 61 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U5 1 name IOVDD unit 1 net /+3V3
+pin U5 1 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U5 26 name RUN unit 1 net unconnected-(U5-RUN-Pad26)
+pin U5 26 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U5 60 name ~{QSPI_SS} unit 1 net /STRAP_C
+pin U5 60 type = output @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U5 61 name GND unit 1 net /GND
+pin U5 61 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U6 10 name VSS unit 1 net /GND
+pin U6 10 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U6 11 name VDD unit 1 net /+3V3
+pin U6 11 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U6 14 name NRST unit 1 net unconnected-(U6-NRST-Pad14)
+pin U6 14 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U6 94 name BOOT0 unit 1 net /STRAP_D
+pin U6 94 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U7 7 name PG10-NRST unit 1 net unconnected-(U7-PG10-NRST-Pad7)
+pin U7 7 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U7 15 name VSS unit 1 net /GND
+pin U7 15 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U7 16 name VDD unit 1 net /+3V3
+pin U7 16 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U7 49 name PA13-SWDIO unit 1 net unconnected-(U7-PA13-SWDIO-Pad49)
+pin U7 49 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U7 61 name PB8-BOOT0 unit 1 net /STRAP_E
+pin U7 61 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U8 6 name VDD unit 1 net /+3V3
+pin U8 6 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U8 7 name VSS unit 1 net /GND
+pin U8 7 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U8 10 name PF2-NRST unit 1 net unconnected-(U8-PF2-NRST-Pad10)
+pin U8 10 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U8 30 name PC6 unit 1 net /STRAP_E
+pin U8 30 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U8 35 name PA13-SWDIO unit 1 net unconnected-(U8-PA13-SWDIO-Pad35)
+pin U8 35 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U8 36 name PA14-BOOT0 unit 1 net unconnected-(U8-PA14-BOOT0-Pad36)
+pin U8 36 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U9 1 name ~{CS} unit 1 net /FLASH_CS
+pin U9 1 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U9 2 name DO unit 1 net unconnected-(U9-DO-Pad2)
+pin U9 2 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U9 4 name GND unit 1 net /GND
+pin U9 4 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U9 5 name DI unit 1 net unconnected-(U9-DI-Pad5)
+pin U9 5 type = bidirectional @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U9 6 name CLK unit 1 net unconnected-(U9-CLK-Pad6)
+pin U9 6 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U9 8 name VCC unit 1 net /+3V3
+pin U9 8 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U10 10 name VSS unit 1 net /GND
+pin U10 10 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U10 11 name VDD unit 1 net /+3V3
+pin U10 11 type = power_in @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U10 14 name NRST unit 1 net unconnected-(U10-NRST-Pad14)
+pin U10 14 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+pin U10 94 name BOOT0 unit 1 net /STRAP_F
+pin U10 94 type = input @ sch boot-5_no_bootloader_entry.kicad_sch
+sheet / name "" file boot-5_no_bootloader_entry.kicad_sch uuid /
+source file boot-5_no_bootloader_entry.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:TestPoint description "Test point"
+symbol Connector:TestPoint field Description "Test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash bb1b5d78f6eab1e0
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 92c91f30b31bcb77
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description Capacitor
+symbol Device:C field Description Capacitor
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 8bb71927b3a9326e
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:G0 description Microcontroller
+symbol MCU_Fixture:G0 field Description Microcontroller
+symbol MCU_Fixture:G0 field Reference U
+symbol MCU_Fixture:G0 field Value G0
+symbol MCU_Fixture:G0 hash 1358fc10f871a922
+symbol MCU_Fixture:G0 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G0 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G0 pin 10 unit 1 body 1 name PF2-NRST type bidirectional style line
+symbol MCU_Fixture:G0 pin 30 unit 1 body 1 name PC6 type bidirectional style line
+symbol MCU_Fixture:G0 pin 35 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G0 pin 36 unit 1 body 1 name PA14-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G0 units 1
+symbol MCU_Fixture:G4 description Microcontroller
+symbol MCU_Fixture:G4 field Description Microcontroller
+symbol MCU_Fixture:G4 field Reference U
+symbol MCU_Fixture:G4 field Value G4
+symbol MCU_Fixture:G4 hash 31285c0eae99fe96
+symbol MCU_Fixture:G4 pin 7 unit 1 body 1 name PG10-NRST type bidirectional style line
+symbol MCU_Fixture:G4 pin 15 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G4 pin 16 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G4 pin 49 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G4 pin 61 unit 1 body 1 name PB8-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G4 units 1
+symbol MCU_Fixture:H7 description Microcontroller
+symbol MCU_Fixture:H7 field Description Microcontroller
+symbol MCU_Fixture:H7 field Reference U
+symbol MCU_Fixture:H7 field Value H7
+symbol MCU_Fixture:H7 hash 3bd97b4afd938a33
+symbol MCU_Fixture:H7 pin 10 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:H7 pin 11 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:H7 pin 14 unit 1 body 1 name NRST type input style line
+symbol MCU_Fixture:H7 pin 94 unit 1 body 1 name BOOT0 type input style line
+symbol MCU_Fixture:H7 units 1
+symbol MCU_Fixture:RP2350A description Microcontroller
+symbol MCU_Fixture:RP2350A field Description Microcontroller
+symbol MCU_Fixture:RP2350A field Reference U
+symbol MCU_Fixture:RP2350A field Value RP2350A
+symbol MCU_Fixture:RP2350A hash 9787143f55e843c8
+symbol MCU_Fixture:RP2350A pin 1 unit 1 body 1 name IOVDD type power_in style line
+symbol MCU_Fixture:RP2350A pin 26 unit 1 body 1 name RUN type input style line
+symbol MCU_Fixture:RP2350A pin 60 unit 1 body 1 name ~{QSPI_SS} type output style line
+symbol MCU_Fixture:RP2350A pin 61 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:RP2350A units 1
+symbol Memory_Flash:SPI_NOR description "SPI NOR flash memory"
+symbol Memory_Flash:SPI_NOR field Description "SPI NOR flash memory"
+symbol Memory_Flash:SPI_NOR field Reference U
+symbol Memory_Flash:SPI_NOR field Value SPI_NOR
+symbol Memory_Flash:SPI_NOR hash f304118e0bd0d158
+symbol Memory_Flash:SPI_NOR pin 1 unit 1 body 1 name ~{CS} type input style line
+symbol Memory_Flash:SPI_NOR pin 2 unit 1 body 1 name DO type bidirectional style line
+symbol Memory_Flash:SPI_NOR pin 4 unit 1 body 1 name GND type power_in style line
+symbol Memory_Flash:SPI_NOR pin 5 unit 1 body 1 name DI type bidirectional style line
+symbol Memory_Flash:SPI_NOR pin 6 unit 1 body 1 name CLK type input style line
+symbol Memory_Flash:SPI_NOR pin 8 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:SPI_NOR units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 3694b3651a7123e3
+symbol Switch:SW_Push pin 1 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push units 1

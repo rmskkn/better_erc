@@ -2,8 +2,12 @@
 //! regulator feeds the rail ([`erc_analysis::feed`])
 
 mod pin_1;
+mod pin_10;
 mod pin_12;
+mod pin_13;
+mod pin_14;
 mod pin_15;
+mod pin_16;
 mod pin_17;
 mod pin_3;
 mod pin_4;

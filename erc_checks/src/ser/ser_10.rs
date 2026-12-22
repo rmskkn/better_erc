@@ -62,18 +62,18 @@ struct Receiver {
 }
 
 /// A resistor from a line to a rail or a ground
-struct Pull {
-    part: PartId,
+pub(super) struct Pull {
+    pub part: PartId,
     /// `None` when a value does not read
-    ohms: Option<f64>,
+    pub ohms: Option<f64>,
     rail: NetId,
 }
 
 /// The resistors that pull a line
 #[derive(Default)]
-struct Pulls {
-    up: Vec<Pull>,
-    down: Vec<Pull>,
+pub(super) struct Pulls {
+    pub up: Vec<Pull>,
+    pub down: Vec<Pull>,
     /// One is behind a switch, a jumper, a transistor or a controller's pin
     optional: bool,
 }
@@ -169,7 +169,7 @@ fn judge(cx: &Ctx, bus: &Bus, ohms: Ohms) -> Option<Finding> {
 }
 
 /// The resistors that pull the line of this index
-fn pulls(cx: &Ctx, line: usize, lines: &[BTreeSet<NetId>; 2]) -> Pulls {
+pub(super) fn pulls(cx: &Ctx, line: usize, lines: &[BTreeSet<NetId>; 2]) -> Pulls {
     let power = cx.power();
     let on_bus = |net: NetId| lines.iter().any(|l| l.contains(&net));
     let mut out = Pulls::default();

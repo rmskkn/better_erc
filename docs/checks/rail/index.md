@@ -46,12 +46,12 @@ References used throughout:
 | [`RAIL-17` Regulator configuration pins (MODE, SYNC, FREQ, FPWM, VSEL) floating where the datasheet says tie them](rail-17.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-18` Two regulator outputs tied together without a part that allows it (parallel LDOs fight, one sinks)](rail-18.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-19` Analog supply (VDDA, AVDD, VREF+) fed straight from the digital rail without a filter](rail-19.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`RAIL-20` Reference input (VREF+, REF, VREFIN) without its own decoupling, or sourced from a noisy rail](rail-20.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RAIL-20` Reference input (VREF+, REF, VREFIN) without its own decoupling, or sourced from a noisy rail](rail-20.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-21` Total output capacitance of a regulator outside its stable range after ceramic DC-bias derating (a 10 µF 0603 at 5 V is about 4 µF), or more than its soft-start and current limit can charge](rail-21.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`RAIL-22` Inductor value outside the datasheet range for the switching frequency and current](rail-22.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-23` Regulator symbol shared by orderable siblings with different VFB or Vout (0.6 / 0.8 V, 1.8 / 3.3 V): the divider or the net was computed for the other sibling, the MPN decides ≈ RAIL-2, RAIL-4](rail-23.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`RAIL-24` Regulator EN pin floating on a part without an internal pull: never starts, or starts at random](rail-24.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-25` Input range below the regulator's minimum Vin or UVLO at the low end (a 4.5 V-minimum buck on a 3-cell battery) ≈ RATE-12](rail-25.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RAIL-26` Asynchronous converter rectifying through a slow diode or a MOSFET body diode instead of a Schottky: losses and reverse recovery](rail-26.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RAIL-26` Asynchronous converter rectifying through a slow diode or a MOSFET body diode instead of a Schottky: losses and reverse recovery](rail-26.md) | warning | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

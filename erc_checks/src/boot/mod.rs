@@ -2,4 +2,9 @@
 
 mod boot_1;
 mod boot_3;
+mod boot_4;
+mod boot_5;
+mod boot_7;
+mod boot_8;
+mod boot_9;
 pub(crate) mod boot_pins;

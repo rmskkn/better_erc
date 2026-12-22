@@ -1,0 +1,108 @@
+board clk-16_time_lost
+label / local +3V3 at 40.64,40.64 net /+3V3
+label / local +3V3 at 40.64,43.18 net /+3V3
+label / local +3V3 at 104.14,48.26 net /+3V3
+label / local +5V at 104.14,43.18 net /+5V
+label / local +5V at 104.14,71.12 net /+5V
+label / local GND at 40.64,45.72 net /GND
+label / local GND at 104.14,45.72 net /GND
+label / local GND at 104.14,73.66 net /GND
+nc / at 40.64,48.26 pin U1 3
+nc / at 40.64,50.8 pin U1 4
+net /+3V3 class = Default @ sch clk-16_time_lost.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /+5V class = Default @ sch clk-16_time_lost.kicad_sch note "effective net class"
+net /+5V kind named
+net /GND class = Default @ sch clk-16_time_lost.kicad_sch note "effective net class"
+net /GND kind named
+net unconnected-(U1-PC14-Pad3) class = Default @ sch clk-16_time_lost.kicad_sch note "effective net class"
+net unconnected-(U1-PC14-Pad3) kind unconnected
+net unconnected-(U1-PC15-Pad4) class = Default @ sch clk-16_time_lost.kicad_sch note "effective net class"
+net unconnected-(U1-PC15-Pad4) kind unconnected
+part J1 field Description = Connector @ sch clk-16_time_lost.kicad_sch
+part J1 field Value = CONN @ sch clk-16_time_lost.kicad_sch
+part J1 flag dnp = no @ sch clk-16_time_lost.kicad_sch
+part J1 flag exclude_from_sim = no @ sch clk-16_time_lost.kicad_sch
+part J1 flag in_bom = yes @ sch clk-16_time_lost.kicad_sch
+part J1 flag on_board = yes @ sch clk-16_time_lost.kicad_sch
+part J1 lib Fixture:CONN sheet / symbol Fixture:CONN
+part J1 unit 1 sheet / uuid 7b160016-0000-4000-8000-000000000000 line 97 at 124.46,71.12 rot 0
+part J1 value = text CONN @ sch clk-16_time_lost.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch clk-16_time_lost.kicad_sch
+part U1 field Value = STM32F103RCT6 @ sch clk-16_time_lost.kicad_sch
+part U1 flag dnp = no @ sch clk-16_time_lost.kicad_sch
+part U1 flag exclude_from_sim = no @ sch clk-16_time_lost.kicad_sch
+part U1 flag in_bom = yes @ sch clk-16_time_lost.kicad_sch
+part U1 flag on_board = yes @ sch clk-16_time_lost.kicad_sch
+part U1 lib Fixture:F103RC sheet / symbol Fixture:F103RC
+part U1 unit 1 sheet / uuid 7b160007-0000-4000-8000-000000000000 line 73 at 60.96,45.72 rot 0
+part U1 value = text STM32F103RCT6 @ sch clk-16_time_lost.kicad_sch note "from the Value field"
+part U2 field Description = "Low dropout regulator" @ sch clk-16_time_lost.kicad_sch
+part U2 field Value = "LDO 3.3V" @ sch clk-16_time_lost.kicad_sch
+part U2 flag dnp = no @ sch clk-16_time_lost.kicad_sch
+part U2 flag exclude_from_sim = no @ sch clk-16_time_lost.kicad_sch
+part U2 flag in_bom = yes @ sch clk-16_time_lost.kicad_sch
+part U2 flag on_board = yes @ sch clk-16_time_lost.kicad_sch
+part U2 lib Fixture:LDO sheet / symbol Fixture:LDO
+part U2 unit 1 sheet / uuid 7b160010-0000-4000-8000-000000000000 line 86 at 124.46,45.72 rot 0
+part U2 value = text "LDO 3.3V" @ sch clk-16_time_lost.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /+5V
+pin J1 1 type = passive @ sch clk-16_time_lost.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /GND
+pin J1 2 type = passive @ sch clk-16_time_lost.kicad_sch
+pin U1 1 name VBAT unit 1 net /+3V3
+pin U1 1 type = power_in @ sch clk-16_time_lost.kicad_sch
+pin U1 3 name PC14 unit 1 nc net unconnected-(U1-PC14-Pad3)
+pin U1 3 type = bidirectional @ sch clk-16_time_lost.kicad_sch
+pin U1 4 name PC15 unit 1 nc net unconnected-(U1-PC15-Pad4)
+pin U1 4 type = bidirectional @ sch clk-16_time_lost.kicad_sch
+pin U1 63 name VSS unit 1 net /GND
+pin U1 63 type = power_in @ sch clk-16_time_lost.kicad_sch
+pin U1 64 name VDD unit 1 net /+3V3
+pin U1 64 type = power_in @ sch clk-16_time_lost.kicad_sch
+pin U2 1 name GND unit 1 net /GND
+pin U2 1 type = power_in @ sch clk-16_time_lost.kicad_sch
+pin U2 2 name VO unit 1 net /+3V3
+pin U2 2 type = power_out @ sch clk-16_time_lost.kicad_sch
+pin U2 3 name VI unit 1 net /+5V
+pin U2 3 type = power_in @ sch clk-16_time_lost.kicad_sch
+sheet / name "" file clk-16_time_lost.kicad_sch uuid /
+source file clk-16_time_lost.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:CONN description Connector
+symbol Fixture:CONN field Description Connector
+symbol Fixture:CONN field Reference J
+symbol Fixture:CONN field Value CONN
+symbol Fixture:CONN hash 406b90817855c1df
+symbol Fixture:CONN pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Fixture:CONN pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Fixture:CONN units 1
+symbol Fixture:F103RC description Microcontroller
+symbol Fixture:F103RC field Description Microcontroller
+symbol Fixture:F103RC field Reference U
+symbol Fixture:F103RC field Value F103RC
+symbol Fixture:F103RC hash fcaf01ad86c1e886
+symbol Fixture:F103RC pin 1 unit 1 body 1 name VBAT type power_in style line
+symbol Fixture:F103RC pin 3 unit 1 body 1 name PC14 type bidirectional style line
+symbol Fixture:F103RC pin 4 unit 1 body 1 name PC15 type bidirectional style line
+symbol Fixture:F103RC pin 63 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:F103RC pin 64 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:F103RC units 1
+symbol Fixture:LDO description "Low dropout regulator"
+symbol Fixture:LDO field Description "Low dropout regulator"
+symbol Fixture:LDO field Reference U
+symbol Fixture:LDO field Value LDO
+symbol Fixture:LDO hash e1e1220b93e9978a
+symbol Fixture:LDO pin 1 unit 1 body 1 name GND type power_in style line
+symbol Fixture:LDO pin 2 unit 1 body 1 name VO type power_out style line
+symbol Fixture:LDO pin 3 unit 1 body 1 name VI type power_in style line
+symbol Fixture:LDO units 1
+symbol Fixture:R description Resistor
+symbol Fixture:R field Description Resistor
+symbol Fixture:R field Reference R
+symbol Fixture:R field Value R
+symbol Fixture:R hash 448da3f7f9000746
+symbol Fixture:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:R units 1

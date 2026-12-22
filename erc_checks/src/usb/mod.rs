@@ -5,9 +5,14 @@ mod usb_1;
 mod usb_10;
 mod usb_11;
 mod usb_13;
+mod usb_15;
 mod usb_16;
+mod usb_17;
+mod usb_18;
+mod usb_19;
 mod usb_2;
 mod usb_20;
+mod usb_3;
 mod usb_4;
 mod usb_5;
 mod usb_6;
@@ -15,7 +20,7 @@ mod usb_7;
 mod usb_8;
 mod usb_9;
 pub(crate) mod usb_vbus;
-mod usb_vbus_ports;
+pub(crate) mod usb_vbus_ports;
 
 use crate::Ctx;
 use crate::text::designators;
@@ -207,8 +212,45 @@ fn two_way(b: &Board, part: PartId) -> bool {
 /// not a pull or a divider
 pub(crate) const CC_SERIES_OHMS_MAX: f64 = 1000.0;
 
+/// The pin names a port protector may give the other side of the CC or SBU line whose pin is `name`: `C_CC1` and
+/// `CC1`, or `CC1C` and `CC1S`, for connector and system side
+fn other_side(name: &str) -> Option<String> {
+    let name = name.to_uppercase();
+    let is_line = |line: &str| line.starts_with("CC") || line.starts_with("SBU");
+    let is_numbered = |line: &str| matches!(line, "CC1" | "CC2" | "SBU1" | "SBU2");
+    if let Some(line) = name.strip_prefix("C_") {
+        return is_line(line).then(|| line.to_owned());
+    }
+    for (own, other) in [('C', 'S'), ('S', 'C')] {
+        if let Some(line) = name.strip_suffix(own).filter(|line| is_numbered(line)) {
+            return Some(format!("{line}{other}"));
+        }
+    }
+    is_line(&name).then(|| format!("C_{name}"))
+}
+
+/// The nets behind a port protector from its CC or SBU pin `pin`, on whichever side the pin is. Empty for a pin of
+/// any other part.
+pub(crate) fn behind_protector(cx: &Ctx, pin: PinId) -> Vec<NetId> {
+    let b = cx.board();
+    let p = b.pin(pin);
+    if !cx.fitted(p.part) || !cx.classes().get(p.part).is_ic() {
+        return Vec::new();
+    }
+    let Some(other) = other_side(&p.name) else {
+        return Vec::new();
+    };
+    b.part(p.part)
+        .pins
+        .iter()
+        .map(|q| b.pin(*q))
+        .filter(|q| q.name.eq_ignore_ascii_case(&other))
+        .filter_map(|q| q.net)
+        .collect()
+}
+
 /// The nets a CC line runs over from `net`: through series resistors up to [`CC_SERIES_OHMS_MAX`], ferrites, jumpers
-/// and net ties, and through a port protector from its `C_CCn` pin to its `CCn` pin
+/// and net ties, and through a port protector ([`behind_protector`])
 pub(crate) fn cc_path(cx: &Ctx, net: NetId) -> BTreeSet<NetId> {
     let b = cx.board();
     let classes = cx.classes();
@@ -227,26 +269,7 @@ pub(crate) fn cc_path(cx: &Ctx, net: NetId) -> BTreeSet<NetId> {
             })
             .map(|(_, far)| far)
             .collect();
-        for pin in net_pins(b, n) {
-            let p = b.pin(pin);
-            if !cx.fitted(p.part) || !classes.get(p.part).is_ic() {
-                continue;
-            }
-            let name = p.name.to_uppercase();
-            let partner = match name.strip_prefix("C_") {
-                Some(own) if own.starts_with("CC") => own.to_owned(),
-                _ if name.starts_with("CC") => format!("C_{name}"),
-                _ => continue,
-            };
-            next.extend(
-                b.part(p.part)
-                    .pins
-                    .iter()
-                    .map(|q| b.pin(*q))
-                    .filter(|q| q.name.eq_ignore_ascii_case(&partner))
-                    .filter_map(|q| q.net),
-            );
-        }
+        next.extend(net_pins(b, n).flat_map(|pin| behind_protector(cx, pin)));
         for far in next {
             if seen.insert(far) {
                 queue.push(far);
@@ -279,4 +302,47 @@ pub(crate) fn cc_contact(cx: &Ctx, nets: &BTreeSet<NetId>) -> Option<(PartId, Pi
         }
     }
     None
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::ctx::Config;
+    use erc_model::BoardId;
+
+    #[test]
+    fn protector_pin_names() {
+        for (name, other) in [
+            ("C_CC1", "CC1"),
+            ("CC2", "C_CC2"),
+            ("CC1C", "CC1S"),
+            ("CC2S", "CC2C"),
+            ("SBU1C", "SBU1S"),
+            ("C_SBU2", "SBU2"),
+        ] {
+            assert_eq!(other_side(name).as_deref(), Some(other), "{name}");
+        }
+        for name in ["VCC", "C_FLT", "RPD_G1", "SCL"] {
+            assert_eq!(other_side(name), None, "{name}");
+        }
+    }
+
+    #[test]
+    fn cc_path_through_a_protector_with_c_and_s_pins() {
+        // U2 joins J2's CC1 to the system side, where R21 pulls it down
+        let design = crate::testing::design("usb-3_sbu_pull_downs");
+        let config = Config::default();
+        let cx = Ctx::new(&design, BoardId(0), None, &config);
+        let b = cx.board();
+        let net = |name: &str| {
+            b.nets
+                .iter()
+                .position(|n| n.name == name)
+                .map(NetId::from_index)
+                .unwrap()
+        };
+        let line = cc_path(&cx, net("/CC1_2"));
+        assert_eq!(line, BTreeSet::from([net("/CC1_2"), net("/CC1_S2")]));
+        assert_eq!(cc_path(&cx, net("/CC1_S2")), line);
+    }
 }

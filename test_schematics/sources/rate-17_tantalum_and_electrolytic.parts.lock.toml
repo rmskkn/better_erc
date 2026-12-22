@@ -1,0 +1,15 @@
+# The parts snapshot of rate-17_tantalum_and_electrolytic.kicad_sch: C9's MPN, which RATE-1 reports
+version = 1
+source = "file parts.toml"
+keys = ["capacitance", "case_eia", "dielectric", "inductance", "power", "rated_voltage", "resistance", "saturation_current", "technology", "tolerance"]
+unknown_keys = []
+
+[[part]]
+mpn = "TAJB476K006RNJ"
+match = "found"
+missing = []
+facts = [
+    { key = "capacitance", value = 4.7e-05, unit = "F", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+    { key = "rated_voltage", value = 6.3, unit = "V", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+    { key = "technology", text = "tantalum", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]

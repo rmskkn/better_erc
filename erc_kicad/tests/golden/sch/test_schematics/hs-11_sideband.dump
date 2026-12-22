@@ -1,0 +1,1231 @@
+board hs-11_sideband
+label / local A_RX_N at 66.04,50.8 net /A_RX_N
+label / local A_RX_N at 101.6,45.72 net /A_RX_N
+label / local A_RX_P at 66.04,48.26 net /A_RX_P
+label / local A_RX_P at 101.6,43.18 net /A_RX_P
+label / local A_SLOT_N at 101.6,40.64 net /A_SLOT_N
+label / local A_SLOT_N at 162.56,67.31 net /A_SLOT_N
+label / local A_SLOT_P at 101.6,38.1 net /A_SLOT_P
+label / local A_SLOT_P at 162.56,44.45 net /A_SLOT_P
+label / local A_TX_N at 66.04,45.72 net /A_TX_N
+label / local A_TX_N at 162.56,54.61 net /A_TX_N
+label / local A_TX_P at 66.04,43.18 net /A_TX_P
+label / local A_TX_P at 162.56,31.75 net /A_TX_P
+label / local B_CLKOE at 170.18,106.68 net /B_CLKOE
+label / local B_CLKREQ at 132.08,109.22 net /B_CLKREQ
+label / local B_CLKREQ at 170.18,104.14 net /B_CLKREQ
+label / local B_CLK_N at 35.56,114.3 net /B_CLK_N
+label / local B_CLK_N at 132.08,104.14 net /B_CLK_N
+label / local B_CLK_P at 35.56,111.76 net /B_CLK_P
+label / local B_CLK_P at 132.08,101.6 net /B_CLK_P
+label / local B_PERST at 35.56,109.22 net /B_PERST
+label / local B_PERST at 132.08,99.06 net /B_PERST
+label / local B_RX_N at 66.04,111.76 net /B_RX_N
+label / local B_RX_N at 101.6,106.68 net /B_RX_N
+label / local B_RX_P at 66.04,109.22 net /B_RX_P
+label / local B_RX_P at 101.6,104.14 net /B_RX_P
+label / local B_SLOT_N at 101.6,101.6 net /B_SLOT_N
+label / local B_SLOT_N at 228.6,128.27 net /B_SLOT_N
+label / local B_SLOT_P at 101.6,99.06 net /B_SLOT_P
+label / local B_SLOT_P at 228.6,105.41 net /B_SLOT_P
+label / local B_TX_N at 66.04,106.68 net /B_TX_N
+label / local B_TX_N at 228.6,115.57 net /B_TX_N
+label / local B_TX_P at 66.04,104.14 net /B_TX_P
+label / local B_TX_P at 228.6,92.71 net /B_TX_P
+label / local B_WAKE at 132.08,106.68 net /B_WAKE
+label / local B_WAKE at 246.38,99.06 net /B_WAKE
+label / local B_WAKE_OUT at 254,128.27 net /B_WAKE_OUT
+label / local B_WAKE_OUT at 256.54,91.44 net /B_WAKE_OUT
+label / local C_CLKOE at 170.18,167.64 net /C_CLKOE
+label / local C_CLKREQ at 132.08,170.18 net /C_CLKREQ
+label / local C_CLKREQ at 170.18,165.1 net /C_CLKREQ
+label / local C_CLKREQ at 279.4,189.23 net /C_CLKREQ
+label / local C_CLK_N at 35.56,175.26 net /C_CLK_N
+label / local C_CLK_N at 132.08,165.1 net /C_CLK_N
+label / local C_CLK_P at 35.56,172.72 net /C_CLK_P
+label / local C_CLK_P at 132.08,162.56 net /C_CLK_P
+label / local C_PERST at 35.56,170.18 net /C_PERST
+label / local C_PERST at 132.08,160.02 net /C_PERST
+label / local C_RX_N at 66.04,172.72 net /C_RX_N
+label / local C_RX_N at 101.6,167.64 net /C_RX_N
+label / local C_RX_P at 66.04,170.18 net /C_RX_P
+label / local C_RX_P at 101.6,165.1 net /C_RX_P
+label / local C_SLOT_N at 101.6,162.56 net /C_SLOT_N
+label / local C_SLOT_N at 228.6,189.23 net /C_SLOT_N
+label / local C_SLOT_P at 101.6,160.02 net /C_SLOT_P
+label / local C_SLOT_P at 228.6,166.37 net /C_SLOT_P
+label / local C_TX_N at 66.04,167.64 net /C_TX_N
+label / local C_TX_N at 228.6,176.53 net /C_TX_N
+label / local C_TX_P at 66.04,165.1 net /C_TX_P
+label / local C_TX_P at 228.6,153.67 net /C_TX_P
+label / local C_WAKE at 132.08,167.64 net /C_WAKE
+label / local C_WAKE at 246.38,160.02 net /C_WAKE
+label / local C_WAKE at 279.4,166.37 net /C_WAKE
+label / local C_WAKE_OUT at 254,189.23 net /C_WAKE_OUT
+label / local C_WAKE_OUT at 256.54,152.4 net /C_WAKE_OUT
+label / local D_BACK_N at 66.04,228.6 net /D_BACK_N
+label / local D_BACK_N at 187.96,237.49 net /D_BACK_N
+label / local D_BACK_P at 66.04,226.06 net /D_BACK_P
+label / local D_BACK_P at 187.96,214.63 net /D_BACK_P
+label / local D_FWD_N at 66.04,233.68 net /D_FWD_N
+label / local D_FWD_N at 162.56,250.19 net /D_FWD_N
+label / local D_FWD_P at 66.04,231.14 net /D_FWD_P
+label / local D_FWD_P at 162.56,227.33 net /D_FWD_P
+label / local D_RX_N at 132.08,233.68 net /D_RX_N
+label / local D_RX_N at 187.96,250.19 net /D_RX_N
+label / local D_RX_P at 132.08,231.14 net /D_RX_P
+label / local D_RX_P at 187.96,227.33 net /D_RX_P
+label / local D_TX_N at 132.08,228.6 net /D_TX_N
+label / local D_TX_N at 162.56,237.49 net /D_TX_N
+label / local D_TX_P at 132.08,226.06 net /D_TX_P
+label / local D_TX_P at 162.56,214.63 net /D_TX_P
+label / local E_BACK_N at 66.04,289.56 net /E_BACK_N
+label / local E_BACK_N at 187.96,298.45 net /E_BACK_N
+label / local E_BACK_P at 66.04,287.02 net /E_BACK_P
+label / local E_BACK_P at 187.96,275.59 net /E_BACK_P
+label / local E_CLK_N at 35.56,297.18 net /E_CLK_N
+label / local E_CLK_N at 101.6,297.18 net /E_CLK_N
+label / local E_CLK_P at 35.56,294.64 net /E_CLK_P
+label / local E_CLK_P at 101.6,294.64 net /E_CLK_P
+label / local E_FWD_N at 66.04,294.64 net /E_FWD_N
+label / local E_FWD_N at 162.56,311.15 net /E_FWD_N
+label / local E_FWD_P at 66.04,292.1 net /E_FWD_P
+label / local E_FWD_P at 162.56,288.29 net /E_FWD_P
+label / local E_PERST at 35.56,292.1 net /E_PERST
+label / local E_PERST at 101.6,292.1 net /E_PERST
+label / local E_RX_N at 132.08,294.64 net /E_RX_N
+label / local E_RX_N at 187.96,311.15 net /E_RX_N
+label / local E_RX_P at 132.08,292.1 net /E_RX_P
+label / local E_RX_P at 187.96,288.29 net /E_RX_P
+label / local E_TX_N at 132.08,289.56 net /E_TX_N
+label / local E_TX_N at 162.56,298.45 net /E_TX_N
+label / local E_TX_P at 132.08,287.02 net /E_TX_P
+label / local E_TX_P at 162.56,275.59 net /E_TX_P
+label / local F_CLK_N at 35.56,358.14 net /F_CLK_N
+label / local F_CLK_N at 132.08,347.98 net /F_CLK_N
+label / local F_CLK_P at 35.56,355.6 net /F_CLK_P
+label / local F_CLK_P at 132.08,345.44 net /F_CLK_P
+label / local F_EDGE_N at 101.6,350.52 net /F_EDGE_N
+label / local F_EDGE_N at 162.56,372.11 net /F_EDGE_N
+label / local F_EDGE_P at 101.6,347.98 net /F_EDGE_P
+label / local F_EDGE_P at 162.56,349.25 net /F_EDGE_P
+label / local F_HOST_N at 66.04,355.6 net /F_HOST_N
+label / local F_HOST_N at 101.6,345.44 net /F_HOST_N
+label / local F_HOST_P at 66.04,353.06 net /F_HOST_P
+label / local F_HOST_P at 101.6,342.9 net /F_HOST_P
+label / local F_PERST at 35.56,353.06 net /F_PERST
+label / local F_PERST at 132.08,342.9 net /F_PERST
+label / local F_TX_N at 66.04,350.52 net /F_TX_N
+label / local F_TX_N at 162.56,359.41 net /F_TX_N
+label / local F_TX_P at 66.04,347.98 net /F_TX_P
+label / local F_TX_P at 162.56,336.55 net /F_TX_P
+label / local G_CLK_N at 35.56,419.1 net /G_CLK_N
+label / local G_CLK_N at 132.08,408.94 net /G_CLK_N
+label / local G_CLK_P at 35.56,416.56 net /G_CLK_P
+label / local G_CLK_P at 132.08,406.4 net /G_CLK_P
+label / local G_EDGE_N at 101.6,411.48 net /G_EDGE_N
+label / local G_EDGE_N at 162.56,433.07 net /G_EDGE_N
+label / local G_EDGE_P at 101.6,408.94 net /G_EDGE_P
+label / local G_EDGE_P at 162.56,410.21 net /G_EDGE_P
+label / local G_HOST_N at 66.04,416.56 net /G_HOST_N
+label / local G_HOST_N at 101.6,406.4 net /G_HOST_N
+label / local G_HOST_P at 66.04,414.02 net /G_HOST_P
+label / local G_HOST_P at 101.6,403.86 net /G_HOST_P
+label / local G_PERST at 35.56,414.02 net /G_PERST
+label / local G_PERST at 132.08,403.86 net /G_PERST
+label / local G_PRSNT at 132.08,416.56 net /G_PRSNT
+label / local G_PRSNT at 132.08,419.1 net /G_PRSNT
+label / local G_TX_N at 66.04,411.48 net /G_TX_N
+label / local G_TX_N at 162.56,420.37 net /G_TX_N
+label / local G_TX_P at 66.04,408.94 net /G_TX_P
+label / local G_TX_P at 162.56,397.51 net /G_TX_P
+label / power +3V3 at 35.56,43.18 net +3V3
+label / power +3V3 at 35.56,104.14 net +3V3
+label / power +3V3 at 35.56,165.1 net +3V3
+label / power +3V3 at 35.56,226.06 net +3V3
+label / power +3V3 at 35.56,287.02 net +3V3
+label / power +3V3 at 35.56,347.98 net +3V3
+label / power +3V3 at 35.56,408.94 net +3V3
+label / power +3V3 at 101.6,226.06 net +3V3
+label / power +3V3 at 101.6,287.02 net +3V3
+label / power +3V3 at 132.08,55.88 net +3V3
+label / power +3V3 at 132.08,116.84 net +3V3
+label / power +3V3 at 132.08,177.8 net +3V3
+label / power +3V3 at 132.08,360.68 net +3V3
+label / power +3V3 at 132.08,421.64 net +3V3
+label / power +3V3 at 170.18,109.22 net +3V3
+label / power +3V3 at 170.18,170.18 net +3V3
+label / power +3V3 at 254,115.57 net +3V3
+label / power +3V3 at 254,176.53 net +3V3
+label / power +3V3 at 279.4,153.67 net +3V3
+label / power +3V3 at 279.4,176.53 net +3V3
+label / power GND at 35.56,45.72 net GND
+label / power GND at 35.56,106.68 net GND
+label / power GND at 35.56,167.64 net GND
+label / power GND at 35.56,228.6 net GND
+label / power GND at 35.56,289.56 net GND
+label / power GND at 35.56,350.52 net GND
+label / power GND at 35.56,411.48 net GND
+label / power GND at 101.6,228.6 net GND
+label / power GND at 101.6,289.56 net GND
+label / power GND at 132.08,58.42 net GND
+label / power GND at 132.08,119.38 net GND
+label / power GND at 132.08,180.34 net GND
+label / power GND at 132.08,363.22 net GND
+label / power GND at 132.08,424.18 net GND
+label / power GND at 170.18,111.76 net GND
+label / power GND at 170.18,172.72 net GND
+label / power GND at 256.54,106.68 net GND
+label / power GND at 256.54,167.64 net GND
+nc / at 38.1,48.26 pin U1 5
+nc / at 38.1,50.8 pin U1 6
+nc / at 38.1,53.34 pin U1 7
+nc / at 38.1,231.14 pin U6 5
+nc / at 38.1,233.68 pin U6 6
+nc / at 38.1,236.22 pin U6 7
+nc / at 104.14,231.14 pin U7 5
+nc / at 104.14,233.68 pin U7 6
+nc / at 104.14,236.22 pin U7 7
+nc / at 129.54,38.1 pin J1 5
+nc / at 129.54,40.64 pin J1 6
+nc / at 129.54,43.18 pin J1 7
+nc / at 129.54,45.72 pin J1 8
+nc / at 129.54,48.26 pin J1 9
+nc / at 129.54,50.8 pin J1 10
+nc / at 129.54,53.34 pin J1 11
+nc / at 129.54,111.76 pin J2 10
+nc / at 129.54,114.3 pin J2 11
+nc / at 129.54,172.72 pin J3 10
+nc / at 129.54,175.26 pin J3 11
+nc / at 129.54,350.52 pin J4 8
+nc / at 129.54,353.06 pin J4 9
+nc / at 129.54,355.6 pin J4 10
+nc / at 129.54,358.14 pin J4 11
+nc / at 129.54,411.48 pin J5 8
+nc / at 129.54,414.02 pin J5 9
+net +3V3 class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net +3V3 kind power
+net /A_RX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /A_RX_N kind named
+net /A_RX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /A_RX_P kind named
+net /A_SLOT_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /A_SLOT_N kind named
+net /A_SLOT_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /A_SLOT_P kind named
+net /A_TX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /A_TX_N kind named
+net /A_TX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /A_TX_P kind named
+net /B_CLKOE class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_CLKOE kind named
+net /B_CLKREQ class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_CLKREQ kind named
+net /B_CLK_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_CLK_N kind named
+net /B_CLK_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_CLK_P kind named
+net /B_PERST class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_PERST kind named
+net /B_RX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_RX_N kind named
+net /B_RX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_RX_P kind named
+net /B_SLOT_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_SLOT_N kind named
+net /B_SLOT_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_SLOT_P kind named
+net /B_TX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_TX_N kind named
+net /B_TX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_TX_P kind named
+net /B_WAKE class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_WAKE kind named
+net /B_WAKE_OUT class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /B_WAKE_OUT kind named
+net /C_CLKOE class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_CLKOE kind named
+net /C_CLKREQ class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_CLKREQ kind named
+net /C_CLK_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_CLK_N kind named
+net /C_CLK_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_CLK_P kind named
+net /C_PERST class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_PERST kind named
+net /C_RX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_RX_N kind named
+net /C_RX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_RX_P kind named
+net /C_SLOT_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_SLOT_N kind named
+net /C_SLOT_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_SLOT_P kind named
+net /C_TX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_TX_N kind named
+net /C_TX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_TX_P kind named
+net /C_WAKE class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_WAKE kind named
+net /C_WAKE_OUT class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /C_WAKE_OUT kind named
+net /D_BACK_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /D_BACK_N kind named
+net /D_BACK_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /D_BACK_P kind named
+net /D_FWD_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /D_FWD_N kind named
+net /D_FWD_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /D_FWD_P kind named
+net /D_RX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /D_RX_N kind named
+net /D_RX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /D_RX_P kind named
+net /D_TX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /D_TX_N kind named
+net /D_TX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /D_TX_P kind named
+net /E_BACK_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_BACK_N kind named
+net /E_BACK_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_BACK_P kind named
+net /E_CLK_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_CLK_N kind named
+net /E_CLK_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_CLK_P kind named
+net /E_FWD_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_FWD_N kind named
+net /E_FWD_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_FWD_P kind named
+net /E_PERST class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_PERST kind named
+net /E_RX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_RX_N kind named
+net /E_RX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_RX_P kind named
+net /E_TX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_TX_N kind named
+net /E_TX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /E_TX_P kind named
+net /F_CLK_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /F_CLK_N kind named
+net /F_CLK_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /F_CLK_P kind named
+net /F_EDGE_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /F_EDGE_N kind named
+net /F_EDGE_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /F_EDGE_P kind named
+net /F_HOST_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /F_HOST_N kind named
+net /F_HOST_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /F_HOST_P kind named
+net /F_PERST class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /F_PERST kind named
+net /F_TX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /F_TX_N kind named
+net /F_TX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /F_TX_P kind named
+net /G_CLK_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /G_CLK_N kind named
+net /G_CLK_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /G_CLK_P kind named
+net /G_EDGE_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /G_EDGE_N kind named
+net /G_EDGE_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /G_EDGE_P kind named
+net /G_HOST_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /G_HOST_N kind named
+net /G_HOST_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /G_HOST_P kind named
+net /G_PERST class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /G_PERST kind named
+net /G_PRSNT class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /G_PRSNT kind named
+net /G_TX_N class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /G_TX_N kind named
+net /G_TX_P class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net /G_TX_P kind named
+net GND class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-REFCLK+-Pad6) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J1-REFCLK+-Pad6) kind unconnected
+net unconnected-(J1-REFCLK--Pad7) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J1-REFCLK--Pad7) kind unconnected
+net unconnected-(J1-~{CLKREQ}-Pad9) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J1-~{CLKREQ}-Pad9) kind unconnected
+net unconnected-(J1-~{PERST}-Pad5) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J1-~{PERST}-Pad5) kind unconnected
+net unconnected-(J1-~{PRSNT1}-Pad10) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J1-~{PRSNT1}-Pad10) kind unconnected
+net unconnected-(J1-~{PRSNT2}-Pad11) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J1-~{PRSNT2}-Pad11) kind unconnected
+net unconnected-(J1-~{WAKE}-Pad8) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J1-~{WAKE}-Pad8) kind unconnected
+net unconnected-(J2-~{PRSNT1}-Pad10) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J2-~{PRSNT1}-Pad10) kind unconnected
+net unconnected-(J2-~{PRSNT2}-Pad11) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J2-~{PRSNT2}-Pad11) kind unconnected
+net unconnected-(J3-~{PRSNT1}-Pad10) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J3-~{PRSNT1}-Pad10) kind unconnected
+net unconnected-(J3-~{PRSNT2}-Pad11) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J3-~{PRSNT2}-Pad11) kind unconnected
+net unconnected-(J4-~{CLKREQ}-Pad9) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J4-~{CLKREQ}-Pad9) kind unconnected
+net unconnected-(J4-~{PRSNT1}-Pad10) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J4-~{PRSNT1}-Pad10) kind unconnected
+net unconnected-(J4-~{PRSNT2}-Pad11) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J4-~{PRSNT2}-Pad11) kind unconnected
+net unconnected-(J4-~{WAKE}-Pad8) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J4-~{WAKE}-Pad8) kind unconnected
+net unconnected-(J5-~{CLKREQ}-Pad9) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J5-~{CLKREQ}-Pad9) kind unconnected
+net unconnected-(J5-~{WAKE}-Pad8) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(J5-~{WAKE}-Pad8) kind unconnected
+net unconnected-(U1-REFCLK_OUTN-Pad7) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(U1-REFCLK_OUTN-Pad7) kind unconnected
+net unconnected-(U1-REFCLK_OUTP-Pad6) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(U1-REFCLK_OUTP-Pad6) kind unconnected
+net unconnected-(U1-~{PERST_OUT}-Pad5) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(U1-~{PERST_OUT}-Pad5) kind unconnected
+net unconnected-(U6-REFCLKN-Pad7) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(U6-REFCLKN-Pad7) kind unconnected
+net unconnected-(U6-REFCLKP-Pad6) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(U6-REFCLKP-Pad6) kind unconnected
+net unconnected-(U6-~{PERST}-Pad5) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(U6-~{PERST}-Pad5) kind unconnected
+net unconnected-(U7-REFCLK_OUTN-Pad7) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(U7-REFCLK_OUTN-Pad7) kind unconnected
+net unconnected-(U7-REFCLK_OUTP-Pad6) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(U7-REFCLK_OUTP-Pad6) kind unconnected
+net unconnected-(U7-~{PERST_OUT}-Pad5) class = Default @ sch hs-11_sideband.kicad_sch note "effective net class"
+net unconnected-(U7-~{PERST_OUT}-Pad5) kind unconnected
+part C1 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C1 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C1 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C1 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C1 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000040 line 239 at 162.56,38.1 rot 0
+part C1 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C2 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C2 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C2 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C2 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C2 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000047 line 251 at 162.56,60.96 rot 0
+part C2 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C3 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C3 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C3 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C3 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C3 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000000a4 line 394 at 228.6,99.06 rot 0
+part C3 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C4 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C4 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C4 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C4 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C4 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000000ab line 406 at 228.6,121.92 rot 0
+part C4 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C5 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C5 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C5 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C5 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C5 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000011b line 588 at 228.6,160.02 rot 0
+part C5 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C6 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C6 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C6 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C6 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C6 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000122 line 600 at 228.6,182.88 rot 0
+part C6 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C7 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C7 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C7 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C7 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C7 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000183 line 772 at 162.56,220.98 rot 0
+part C7 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C8 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C8 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C8 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C8 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C8 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000018a line 784 at 162.56,243.84 rot 0
+part C8 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C9 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C9 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C9 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C9 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C9 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000191 line 796 at 187.96,220.98 rot 0
+part C9 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C10 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C10 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C10 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C10 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C10 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000198 line 808 at 187.96,243.84 rot 0
+part C10 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C11 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C11 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C11 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C11 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C11 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000001dc line 911 at 162.56,281.94 rot 0
+part C11 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C12 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C12 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C12 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C12 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C12 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000001e3 line 923 at 162.56,304.8 rot 0
+part C12 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C13 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C13 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C13 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C13 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C13 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C13 lib Device:C sheet / symbol Device:C
+part C13 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000001ea line 935 at 187.96,281.94 rot 0
+part C13 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C14 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C14 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C14 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C14 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C14 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C14 lib Device:C sheet / symbol Device:C
+part C14 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000001f1 line 947 at 187.96,304.8 rot 0
+part C14 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C15 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C15 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C15 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C15 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C15 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C15 lib Device:C sheet / symbol Device:C
+part C15 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000023d line 1058 at 162.56,342.9 rot 0
+part C15 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C16 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C16 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C16 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C16 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C16 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C16 lib Device:C sheet / symbol Device:C
+part C16 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000244 line 1070 at 162.56,365.76 rot 0
+part C16 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C17 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C17 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C17 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C17 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C17 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C17 lib Device:C sheet / symbol Device:C
+part C17 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000292 line 1183 at 162.56,403.86 rot 0
+part C17 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part C18 field Value = 220n @ sch hs-11_sideband.kicad_sch
+part C18 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part C18 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part C18 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part C18 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part C18 lib Device:C sheet / symbol Device:C
+part C18 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000299 line 1195 at 162.56,426.72 rot 0
+part C18 value = text 220n @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part J1 field Value = PCIE_X1 @ sch hs-11_sideband.kicad_sch
+part J1 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part J1 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part J1 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part J1 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part J1 lib Connector:PCIE_X1 sheet / symbol Connector:PCIE_X1
+part J1 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000001d line 189 at 116.84,48.26 rot 0
+part J1 value = text PCIE_X1 @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part J2 field Value = PCIE_X1 @ sch hs-11_sideband.kicad_sch
+part J2 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part J2 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part J2 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part J2 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part J2 lib Connector:PCIE_X1 sheet / symbol Connector:PCIE_X1
+part J2 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000006d line 309 at 116.84,109.22 rot 0
+part J2 value = text PCIE_X1 @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part J3 field Value = PCIE_X1 @ sch hs-11_sideband.kicad_sch
+part J3 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part J3 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part J3 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part J3 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part J3 lib Connector:PCIE_X1 sheet / symbol Connector:PCIE_X1
+part J3 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000000e4 line 503 at 116.84,170.18 rot 0
+part J3 value = text PCIE_X1 @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part J4 field Value = PCIE_X1 @ sch hs-11_sideband.kicad_sch
+part J4 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part J4 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part J4 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part J4 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part J4 lib Connector:PCIE_X1 sheet / symbol Connector:PCIE_X1
+part J4 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000217 line 1005 at 116.84,353.06 rot 0
+part J4 value = text PCIE_X1 @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part J5 field Value = PCIE_X1 @ sch hs-11_sideband.kicad_sch
+part J5 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part J5 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part J5 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part J5 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part J5 lib Connector:PCIE_X1 sheet / symbol Connector:PCIE_X1
+part J5 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000026a line 1128 at 116.84,414.02 rot 0
+part J5 value = text PCIE_X1 @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part Q1 field Value = BSS138 @ sch hs-11_sideband.kicad_sch
+part Q1 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part Q1 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part Q1 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part Q1 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q1 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000000b2 line 418 at 254,99.06 rot 0
+part Q1 value = text BSS138 @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part Q2 field Value = BSS138 @ sch hs-11_sideband.kicad_sch
+part Q2 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part Q2 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part Q2 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part Q2 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q2 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000129 line 612 at 254,160.02 rot 0
+part Q2 value = text BSS138 @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch hs-11_sideband.kicad_sch
+part R1 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part R1 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part R1 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part R1 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000000bd line 439 at 254,121.92 rot 0
+part R1 value = text 10k @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch hs-11_sideband.kicad_sch
+part R2 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part R2 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part R2 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part R2 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000134 line 633 at 254,182.88 rot 0
+part R2 value = text 10k @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch hs-11_sideband.kicad_sch
+part R3 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part R3 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part R3 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part R3 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000013c line 651 at 279.4,160.02 rot 0
+part R3 value = text 10k @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch hs-11_sideband.kicad_sch
+part R4 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part R4 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part R4 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part R4 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000144 line 669 at 279.4,182.88 rot 0
+part R4 value = text 10k @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U1 field Value = PCIE_ROOT @ sch hs-11_sideband.kicad_sch
+part U1 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U1 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U1 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U1 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U1 lib Interface_Fixture:PCIE_ROOT sheet / symbol Interface_Fixture:PCIE_ROOT
+part U1 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000002 line 147 at 50.8,48.26 rot 0
+part U1 value = text PCIE_ROOT @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U2 field Value = PCIE_ROOT @ sch hs-11_sideband.kicad_sch
+part U2 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U2 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U2 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U2 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U2 lib Interface_Fixture:PCIE_ROOT sheet / symbol Interface_Fixture:PCIE_ROOT
+part U2 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000004f line 264 at 50.8,109.22 rot 0
+part U2 value = text PCIE_ROOT @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U3 field Value = SN74LVC1G17DCKR @ sch hs-11_sideband.kicad_sch
+part U3 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U3 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U3 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U3 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U3 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
+part U3 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000095 line 364 at 182.88,109.22 rot 0
+part U3 value = text SN74LVC1G17DCKR @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U4 field Value = PCIE_ROOT @ sch hs-11_sideband.kicad_sch
+part U4 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U4 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U4 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U4 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U4 lib Interface_Fixture:PCIE_ROOT sheet / symbol Interface_Fixture:PCIE_ROOT
+part U4 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000000c6 line 458 at 50.8,170.18 rot 0
+part U4 value = text PCIE_ROOT @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U5 field Value = SN74LVC1G17DCKR @ sch hs-11_sideband.kicad_sch
+part U5 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U5 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U5 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U5 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U5 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
+part U5 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000010c line 558 at 182.88,170.18 rot 0
+part U5 value = text SN74LVC1G17DCKR @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U6 field Value = PCIE_ENDPOINT @ sch hs-11_sideband.kicad_sch
+part U6 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U6 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U6 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U6 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U6 lib Interface_Fixture:PCIE_ENDPOINT sheet / symbol Interface_Fixture:PCIE_ENDPOINT
+part U6 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000014d line 688 at 50.8,231.14 rot 0
+part U6 value = text PCIE_ENDPOINT @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U7 field Value = PCIE_ROOT @ sch hs-11_sideband.kicad_sch
+part U7 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U7 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U7 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U7 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U7 lib Interface_Fixture:PCIE_ROOT sheet / symbol Interface_Fixture:PCIE_ROOT
+part U7 unit 1 sheet / uuid 05110001-0000-4000-8000-000000000168 line 730 at 116.84,231.14 rot 0
+part U7 value = text PCIE_ROOT @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U8 field Value = PCIE_ENDPOINT @ sch hs-11_sideband.kicad_sch
+part U8 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U8 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U8 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U8 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U8 lib Interface_Fixture:PCIE_ENDPOINT sheet / symbol Interface_Fixture:PCIE_ENDPOINT
+part U8 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000001a0 line 821 at 50.8,292.1 rot 0
+part U8 value = text PCIE_ENDPOINT @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U9 field Value = PCIE_ROOT @ sch hs-11_sideband.kicad_sch
+part U9 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U9 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U9 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U9 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U9 lib Interface_Fixture:PCIE_ROOT sheet / symbol Interface_Fixture:PCIE_ROOT
+part U9 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000001be line 866 at 116.84,292.1 rot 0
+part U9 value = text PCIE_ROOT @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U10 field Value = PCIE_ENDPOINT @ sch hs-11_sideband.kicad_sch
+part U10 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U10 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U10 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U10 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U10 lib Interface_Fixture:PCIE_ENDPOINT sheet / symbol Interface_Fixture:PCIE_ENDPOINT
+part U10 unit 1 sheet / uuid 05110001-0000-4000-8000-0000000001f9 line 960 at 50.8,353.06 rot 0
+part U10 value = text PCIE_ENDPOINT @ sch hs-11_sideband.kicad_sch note "from the Value field"
+part U11 field Value = PCIE_ENDPOINT @ sch hs-11_sideband.kicad_sch
+part U11 flag dnp = no @ sch hs-11_sideband.kicad_sch
+part U11 flag exclude_from_sim = no @ sch hs-11_sideband.kicad_sch
+part U11 flag in_bom = yes @ sch hs-11_sideband.kicad_sch
+part U11 flag on_board = yes @ sch hs-11_sideband.kicad_sch
+part U11 lib Interface_Fixture:PCIE_ENDPOINT sheet / symbol Interface_Fixture:PCIE_ENDPOINT
+part U11 unit 1 sheet / uuid 05110001-0000-4000-8000-00000000024c line 1083 at 50.8,414.02 rot 0
+part U11 value = text PCIE_ENDPOINT @ sch hs-11_sideband.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /A_TX_P
+pin C1 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C1 2 name "" unit 1 net /A_SLOT_P
+pin C1 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C2 1 name "" unit 1 net /A_TX_N
+pin C2 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C2 2 name "" unit 1 net /A_SLOT_N
+pin C2 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C3 1 name "" unit 1 net /B_TX_P
+pin C3 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C3 2 name "" unit 1 net /B_SLOT_P
+pin C3 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C4 1 name "" unit 1 net /B_TX_N
+pin C4 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C4 2 name "" unit 1 net /B_SLOT_N
+pin C4 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C5 1 name "" unit 1 net /C_TX_P
+pin C5 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C5 2 name "" unit 1 net /C_SLOT_P
+pin C5 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C6 1 name "" unit 1 net /C_TX_N
+pin C6 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C6 2 name "" unit 1 net /C_SLOT_N
+pin C6 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C7 1 name "" unit 1 net /D_TX_P
+pin C7 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C7 2 name "" unit 1 net /D_FWD_P
+pin C7 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C8 1 name "" unit 1 net /D_TX_N
+pin C8 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C8 2 name "" unit 1 net /D_FWD_N
+pin C8 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C9 1 name "" unit 1 net /D_BACK_P
+pin C9 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C9 2 name "" unit 1 net /D_RX_P
+pin C9 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C10 1 name "" unit 1 net /D_BACK_N
+pin C10 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C10 2 name "" unit 1 net /D_RX_N
+pin C10 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C11 1 name "" unit 1 net /E_TX_P
+pin C11 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C11 2 name "" unit 1 net /E_FWD_P
+pin C11 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C12 1 name "" unit 1 net /E_TX_N
+pin C12 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C12 2 name "" unit 1 net /E_FWD_N
+pin C12 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C13 1 name "" unit 1 net /E_BACK_P
+pin C13 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C13 2 name "" unit 1 net /E_RX_P
+pin C13 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C14 1 name "" unit 1 net /E_BACK_N
+pin C14 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C14 2 name "" unit 1 net /E_RX_N
+pin C14 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C15 1 name "" unit 1 net /F_TX_P
+pin C15 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C15 2 name "" unit 1 net /F_EDGE_P
+pin C15 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C16 1 name "" unit 1 net /F_TX_N
+pin C16 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C16 2 name "" unit 1 net /F_EDGE_N
+pin C16 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C17 1 name "" unit 1 net /G_TX_P
+pin C17 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C17 2 name "" unit 1 net /G_EDGE_P
+pin C17 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin C18 1 name "" unit 1 net /G_TX_N
+pin C18 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin C18 2 name "" unit 1 net /G_EDGE_N
+pin C18 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 1 name PETp0 unit 1 net /A_SLOT_P
+pin J1 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 2 name PETn0 unit 1 net /A_SLOT_N
+pin J1 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 3 name PERp0 unit 1 net /A_RX_P
+pin J1 3 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 4 name PERn0 unit 1 net /A_RX_N
+pin J1 4 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 5 name ~{PERST} unit 1 nc net unconnected-(J1-~{PERST}-Pad5)
+pin J1 5 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 6 name REFCLK+ unit 1 nc net unconnected-(J1-REFCLK+-Pad6)
+pin J1 6 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 7 name REFCLK- unit 1 nc net unconnected-(J1-REFCLK--Pad7)
+pin J1 7 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 8 name ~{WAKE} unit 1 nc net unconnected-(J1-~{WAKE}-Pad8)
+pin J1 8 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 9 name ~{CLKREQ} unit 1 nc net unconnected-(J1-~{CLKREQ}-Pad9)
+pin J1 9 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 10 name ~{PRSNT1} unit 1 nc net unconnected-(J1-~{PRSNT1}-Pad10)
+pin J1 10 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 11 name ~{PRSNT2} unit 1 nc net unconnected-(J1-~{PRSNT2}-Pad11)
+pin J1 11 type = passive @ sch hs-11_sideband.kicad_sch
+pin J1 12 name +3.3V unit 1 net +3V3
+pin J1 12 type = power_in @ sch hs-11_sideband.kicad_sch
+pin J1 13 name GND unit 1 net GND
+pin J1 13 type = power_in @ sch hs-11_sideband.kicad_sch
+pin J2 1 name PETp0 unit 1 net /B_SLOT_P
+pin J2 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 2 name PETn0 unit 1 net /B_SLOT_N
+pin J2 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 3 name PERp0 unit 1 net /B_RX_P
+pin J2 3 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 4 name PERn0 unit 1 net /B_RX_N
+pin J2 4 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 5 name ~{PERST} unit 1 net /B_PERST
+pin J2 5 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 6 name REFCLK+ unit 1 net /B_CLK_P
+pin J2 6 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 7 name REFCLK- unit 1 net /B_CLK_N
+pin J2 7 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 8 name ~{WAKE} unit 1 net /B_WAKE
+pin J2 8 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 9 name ~{CLKREQ} unit 1 net /B_CLKREQ
+pin J2 9 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 10 name ~{PRSNT1} unit 1 nc net unconnected-(J2-~{PRSNT1}-Pad10)
+pin J2 10 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 11 name ~{PRSNT2} unit 1 nc net unconnected-(J2-~{PRSNT2}-Pad11)
+pin J2 11 type = passive @ sch hs-11_sideband.kicad_sch
+pin J2 12 name +3.3V unit 1 net +3V3
+pin J2 12 type = power_in @ sch hs-11_sideband.kicad_sch
+pin J2 13 name GND unit 1 net GND
+pin J2 13 type = power_in @ sch hs-11_sideband.kicad_sch
+pin J3 1 name PETp0 unit 1 net /C_SLOT_P
+pin J3 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 2 name PETn0 unit 1 net /C_SLOT_N
+pin J3 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 3 name PERp0 unit 1 net /C_RX_P
+pin J3 3 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 4 name PERn0 unit 1 net /C_RX_N
+pin J3 4 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 5 name ~{PERST} unit 1 net /C_PERST
+pin J3 5 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 6 name REFCLK+ unit 1 net /C_CLK_P
+pin J3 6 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 7 name REFCLK- unit 1 net /C_CLK_N
+pin J3 7 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 8 name ~{WAKE} unit 1 net /C_WAKE
+pin J3 8 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 9 name ~{CLKREQ} unit 1 net /C_CLKREQ
+pin J3 9 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 10 name ~{PRSNT1} unit 1 nc net unconnected-(J3-~{PRSNT1}-Pad10)
+pin J3 10 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 11 name ~{PRSNT2} unit 1 nc net unconnected-(J3-~{PRSNT2}-Pad11)
+pin J3 11 type = passive @ sch hs-11_sideband.kicad_sch
+pin J3 12 name +3.3V unit 1 net +3V3
+pin J3 12 type = power_in @ sch hs-11_sideband.kicad_sch
+pin J3 13 name GND unit 1 net GND
+pin J3 13 type = power_in @ sch hs-11_sideband.kicad_sch
+pin J4 1 name PETp0 unit 1 net /F_HOST_P
+pin J4 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 2 name PETn0 unit 1 net /F_HOST_N
+pin J4 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 3 name PERp0 unit 1 net /F_EDGE_P
+pin J4 3 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 4 name PERn0 unit 1 net /F_EDGE_N
+pin J4 4 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 5 name ~{PERST} unit 1 net /F_PERST
+pin J4 5 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 6 name REFCLK+ unit 1 net /F_CLK_P
+pin J4 6 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 7 name REFCLK- unit 1 net /F_CLK_N
+pin J4 7 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 8 name ~{WAKE} unit 1 nc net unconnected-(J4-~{WAKE}-Pad8)
+pin J4 8 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 9 name ~{CLKREQ} unit 1 nc net unconnected-(J4-~{CLKREQ}-Pad9)
+pin J4 9 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 10 name ~{PRSNT1} unit 1 nc net unconnected-(J4-~{PRSNT1}-Pad10)
+pin J4 10 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 11 name ~{PRSNT2} unit 1 nc net unconnected-(J4-~{PRSNT2}-Pad11)
+pin J4 11 type = passive @ sch hs-11_sideband.kicad_sch
+pin J4 12 name +3.3V unit 1 net +3V3
+pin J4 12 type = power_in @ sch hs-11_sideband.kicad_sch
+pin J4 13 name GND unit 1 net GND
+pin J4 13 type = power_in @ sch hs-11_sideband.kicad_sch
+pin J5 1 name PETp0 unit 1 net /G_HOST_P
+pin J5 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 2 name PETn0 unit 1 net /G_HOST_N
+pin J5 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 3 name PERp0 unit 1 net /G_EDGE_P
+pin J5 3 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 4 name PERn0 unit 1 net /G_EDGE_N
+pin J5 4 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 5 name ~{PERST} unit 1 net /G_PERST
+pin J5 5 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 6 name REFCLK+ unit 1 net /G_CLK_P
+pin J5 6 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 7 name REFCLK- unit 1 net /G_CLK_N
+pin J5 7 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 8 name ~{WAKE} unit 1 nc net unconnected-(J5-~{WAKE}-Pad8)
+pin J5 8 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 9 name ~{CLKREQ} unit 1 nc net unconnected-(J5-~{CLKREQ}-Pad9)
+pin J5 9 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 10 name ~{PRSNT1} unit 1 net /G_PRSNT
+pin J5 10 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 11 name ~{PRSNT2} unit 1 net /G_PRSNT
+pin J5 11 type = passive @ sch hs-11_sideband.kicad_sch
+pin J5 12 name +3.3V unit 1 net +3V3
+pin J5 12 type = power_in @ sch hs-11_sideband.kicad_sch
+pin J5 13 name GND unit 1 net GND
+pin J5 13 type = power_in @ sch hs-11_sideband.kicad_sch
+pin Q1 1 name G unit 1 net /B_WAKE
+pin Q1 1 type = input @ sch hs-11_sideband.kicad_sch
+pin Q1 2 name S unit 1 net GND
+pin Q1 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin Q1 3 name D unit 1 net /B_WAKE_OUT
+pin Q1 3 type = passive @ sch hs-11_sideband.kicad_sch
+pin Q2 1 name G unit 1 net /C_WAKE
+pin Q2 1 type = input @ sch hs-11_sideband.kicad_sch
+pin Q2 2 name S unit 1 net GND
+pin Q2 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin Q2 3 name D unit 1 net /C_WAKE_OUT
+pin Q2 3 type = passive @ sch hs-11_sideband.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin R1 2 name "" unit 1 net /B_WAKE_OUT
+pin R1 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin R2 2 name "" unit 1 net /C_WAKE_OUT
+pin R2 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin R3 2 name "" unit 1 net /C_WAKE
+pin R3 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch hs-11_sideband.kicad_sch
+pin R4 2 name "" unit 1 net /C_CLKREQ
+pin R4 2 type = passive @ sch hs-11_sideband.kicad_sch
+pin U1 1 name PETP0 unit 1 net /A_TX_P
+pin U1 1 type = output @ sch hs-11_sideband.kicad_sch
+pin U1 2 name PETN0 unit 1 net /A_TX_N
+pin U1 2 type = output @ sch hs-11_sideband.kicad_sch
+pin U1 3 name PERP0 unit 1 net /A_RX_P
+pin U1 3 type = input @ sch hs-11_sideband.kicad_sch
+pin U1 4 name PERN0 unit 1 net /A_RX_N
+pin U1 4 type = input @ sch hs-11_sideband.kicad_sch
+pin U1 5 name ~{PERST_OUT} unit 1 nc net unconnected-(U1-~{PERST_OUT}-Pad5)
+pin U1 5 type = output @ sch hs-11_sideband.kicad_sch
+pin U1 6 name REFCLK_OUTP unit 1 nc net unconnected-(U1-REFCLK_OUTP-Pad6)
+pin U1 6 type = output @ sch hs-11_sideband.kicad_sch
+pin U1 7 name REFCLK_OUTN unit 1 nc net unconnected-(U1-REFCLK_OUTN-Pad7)
+pin U1 7 type = output @ sch hs-11_sideband.kicad_sch
+pin U1 8 name VDD unit 1 net +3V3
+pin U1 8 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U1 9 name GND unit 1 net GND
+pin U1 9 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U2 1 name PETP0 unit 1 net /B_TX_P
+pin U2 1 type = output @ sch hs-11_sideband.kicad_sch
+pin U2 2 name PETN0 unit 1 net /B_TX_N
+pin U2 2 type = output @ sch hs-11_sideband.kicad_sch
+pin U2 3 name PERP0 unit 1 net /B_RX_P
+pin U2 3 type = input @ sch hs-11_sideband.kicad_sch
+pin U2 4 name PERN0 unit 1 net /B_RX_N
+pin U2 4 type = input @ sch hs-11_sideband.kicad_sch
+pin U2 5 name ~{PERST_OUT} unit 1 net /B_PERST
+pin U2 5 type = output @ sch hs-11_sideband.kicad_sch
+pin U2 6 name REFCLK_OUTP unit 1 net /B_CLK_P
+pin U2 6 type = output @ sch hs-11_sideband.kicad_sch
+pin U2 7 name REFCLK_OUTN unit 1 net /B_CLK_N
+pin U2 7 type = output @ sch hs-11_sideband.kicad_sch
+pin U2 8 name VDD unit 1 net +3V3
+pin U2 8 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U2 9 name GND unit 1 net GND
+pin U2 9 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U3 2 name A unit 1 net /B_CLKREQ
+pin U3 2 type = input @ sch hs-11_sideband.kicad_sch
+pin U3 3 name GND unit 1 net GND
+pin U3 3 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U3 4 name Y unit 1 net /B_CLKOE
+pin U3 4 type = output @ sch hs-11_sideband.kicad_sch
+pin U3 5 name VCC unit 1 net +3V3
+pin U3 5 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U4 1 name PETP0 unit 1 net /C_TX_P
+pin U4 1 type = output @ sch hs-11_sideband.kicad_sch
+pin U4 2 name PETN0 unit 1 net /C_TX_N
+pin U4 2 type = output @ sch hs-11_sideband.kicad_sch
+pin U4 3 name PERP0 unit 1 net /C_RX_P
+pin U4 3 type = input @ sch hs-11_sideband.kicad_sch
+pin U4 4 name PERN0 unit 1 net /C_RX_N
+pin U4 4 type = input @ sch hs-11_sideband.kicad_sch
+pin U4 5 name ~{PERST_OUT} unit 1 net /C_PERST
+pin U4 5 type = output @ sch hs-11_sideband.kicad_sch
+pin U4 6 name REFCLK_OUTP unit 1 net /C_CLK_P
+pin U4 6 type = output @ sch hs-11_sideband.kicad_sch
+pin U4 7 name REFCLK_OUTN unit 1 net /C_CLK_N
+pin U4 7 type = output @ sch hs-11_sideband.kicad_sch
+pin U4 8 name VDD unit 1 net +3V3
+pin U4 8 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U4 9 name GND unit 1 net GND
+pin U4 9 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U5 2 name A unit 1 net /C_CLKREQ
+pin U5 2 type = input @ sch hs-11_sideband.kicad_sch
+pin U5 3 name GND unit 1 net GND
+pin U5 3 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U5 4 name Y unit 1 net /C_CLKOE
+pin U5 4 type = output @ sch hs-11_sideband.kicad_sch
+pin U5 5 name VCC unit 1 net +3V3
+pin U5 5 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U6 1 name PETP0 unit 1 net /D_BACK_P
+pin U6 1 type = output @ sch hs-11_sideband.kicad_sch
+pin U6 2 name PETN0 unit 1 net /D_BACK_N
+pin U6 2 type = output @ sch hs-11_sideband.kicad_sch
+pin U6 3 name PERP0 unit 1 net /D_FWD_P
+pin U6 3 type = input @ sch hs-11_sideband.kicad_sch
+pin U6 4 name PERN0 unit 1 net /D_FWD_N
+pin U6 4 type = input @ sch hs-11_sideband.kicad_sch
+pin U6 5 name ~{PERST} unit 1 nc net unconnected-(U6-~{PERST}-Pad5)
+pin U6 5 type = input @ sch hs-11_sideband.kicad_sch
+pin U6 6 name REFCLKP unit 1 nc net unconnected-(U6-REFCLKP-Pad6)
+pin U6 6 type = input @ sch hs-11_sideband.kicad_sch
+pin U6 7 name REFCLKN unit 1 nc net unconnected-(U6-REFCLKN-Pad7)
+pin U6 7 type = input @ sch hs-11_sideband.kicad_sch
+pin U6 8 name VDD unit 1 net +3V3
+pin U6 8 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U6 9 name GND unit 1 net GND
+pin U6 9 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U7 1 name PETP0 unit 1 net /D_TX_P
+pin U7 1 type = output @ sch hs-11_sideband.kicad_sch
+pin U7 2 name PETN0 unit 1 net /D_TX_N
+pin U7 2 type = output @ sch hs-11_sideband.kicad_sch
+pin U7 3 name PERP0 unit 1 net /D_RX_P
+pin U7 3 type = input @ sch hs-11_sideband.kicad_sch
+pin U7 4 name PERN0 unit 1 net /D_RX_N
+pin U7 4 type = input @ sch hs-11_sideband.kicad_sch
+pin U7 5 name ~{PERST_OUT} unit 1 nc net unconnected-(U7-~{PERST_OUT}-Pad5)
+pin U7 5 type = output @ sch hs-11_sideband.kicad_sch
+pin U7 6 name REFCLK_OUTP unit 1 nc net unconnected-(U7-REFCLK_OUTP-Pad6)
+pin U7 6 type = output @ sch hs-11_sideband.kicad_sch
+pin U7 7 name REFCLK_OUTN unit 1 nc net unconnected-(U7-REFCLK_OUTN-Pad7)
+pin U7 7 type = output @ sch hs-11_sideband.kicad_sch
+pin U7 8 name VDD unit 1 net +3V3
+pin U7 8 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U7 9 name GND unit 1 net GND
+pin U7 9 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U8 1 name PETP0 unit 1 net /E_BACK_P
+pin U8 1 type = output @ sch hs-11_sideband.kicad_sch
+pin U8 2 name PETN0 unit 1 net /E_BACK_N
+pin U8 2 type = output @ sch hs-11_sideband.kicad_sch
+pin U8 3 name PERP0 unit 1 net /E_FWD_P
+pin U8 3 type = input @ sch hs-11_sideband.kicad_sch
+pin U8 4 name PERN0 unit 1 net /E_FWD_N
+pin U8 4 type = input @ sch hs-11_sideband.kicad_sch
+pin U8 5 name ~{PERST} unit 1 net /E_PERST
+pin U8 5 type = input @ sch hs-11_sideband.kicad_sch
+pin U8 6 name REFCLKP unit 1 net /E_CLK_P
+pin U8 6 type = input @ sch hs-11_sideband.kicad_sch
+pin U8 7 name REFCLKN unit 1 net /E_CLK_N
+pin U8 7 type = input @ sch hs-11_sideband.kicad_sch
+pin U8 8 name VDD unit 1 net +3V3
+pin U8 8 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U8 9 name GND unit 1 net GND
+pin U8 9 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U9 1 name PETP0 unit 1 net /E_TX_P
+pin U9 1 type = output @ sch hs-11_sideband.kicad_sch
+pin U9 2 name PETN0 unit 1 net /E_TX_N
+pin U9 2 type = output @ sch hs-11_sideband.kicad_sch
+pin U9 3 name PERP0 unit 1 net /E_RX_P
+pin U9 3 type = input @ sch hs-11_sideband.kicad_sch
+pin U9 4 name PERN0 unit 1 net /E_RX_N
+pin U9 4 type = input @ sch hs-11_sideband.kicad_sch
+pin U9 5 name ~{PERST_OUT} unit 1 net /E_PERST
+pin U9 5 type = output @ sch hs-11_sideband.kicad_sch
+pin U9 6 name REFCLK_OUTP unit 1 net /E_CLK_P
+pin U9 6 type = output @ sch hs-11_sideband.kicad_sch
+pin U9 7 name REFCLK_OUTN unit 1 net /E_CLK_N
+pin U9 7 type = output @ sch hs-11_sideband.kicad_sch
+pin U9 8 name VDD unit 1 net +3V3
+pin U9 8 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U9 9 name GND unit 1 net GND
+pin U9 9 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U10 1 name PETP0 unit 1 net /F_TX_P
+pin U10 1 type = output @ sch hs-11_sideband.kicad_sch
+pin U10 2 name PETN0 unit 1 net /F_TX_N
+pin U10 2 type = output @ sch hs-11_sideband.kicad_sch
+pin U10 3 name PERP0 unit 1 net /F_HOST_P
+pin U10 3 type = input @ sch hs-11_sideband.kicad_sch
+pin U10 4 name PERN0 unit 1 net /F_HOST_N
+pin U10 4 type = input @ sch hs-11_sideband.kicad_sch
+pin U10 5 name ~{PERST} unit 1 net /F_PERST
+pin U10 5 type = input @ sch hs-11_sideband.kicad_sch
+pin U10 6 name REFCLKP unit 1 net /F_CLK_P
+pin U10 6 type = input @ sch hs-11_sideband.kicad_sch
+pin U10 7 name REFCLKN unit 1 net /F_CLK_N
+pin U10 7 type = input @ sch hs-11_sideband.kicad_sch
+pin U10 8 name VDD unit 1 net +3V3
+pin U10 8 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U10 9 name GND unit 1 net GND
+pin U10 9 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U11 1 name PETP0 unit 1 net /G_TX_P
+pin U11 1 type = output @ sch hs-11_sideband.kicad_sch
+pin U11 2 name PETN0 unit 1 net /G_TX_N
+pin U11 2 type = output @ sch hs-11_sideband.kicad_sch
+pin U11 3 name PERP0 unit 1 net /G_HOST_P
+pin U11 3 type = input @ sch hs-11_sideband.kicad_sch
+pin U11 4 name PERN0 unit 1 net /G_HOST_N
+pin U11 4 type = input @ sch hs-11_sideband.kicad_sch
+pin U11 5 name ~{PERST} unit 1 net /G_PERST
+pin U11 5 type = input @ sch hs-11_sideband.kicad_sch
+pin U11 6 name REFCLKP unit 1 net /G_CLK_P
+pin U11 6 type = input @ sch hs-11_sideband.kicad_sch
+pin U11 7 name REFCLKN unit 1 net /G_CLK_N
+pin U11 7 type = input @ sch hs-11_sideband.kicad_sch
+pin U11 8 name VDD unit 1 net +3V3
+pin U11 8 type = power_in @ sch hs-11_sideband.kicad_sch
+pin U11 9 name GND unit 1 net GND
+pin U11 9 type = power_in @ sch hs-11_sideband.kicad_sch
+sheet / name "" file hs-11_sideband.kicad_sch uuid /
+source file hs-11_sideband.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:74LVC1G17 description "Single Schmitt-trigger buffer"
+symbol 74xGxx:74LVC1G17 field Description "Single Schmitt-trigger buffer"
+symbol 74xGxx:74LVC1G17 field Reference U
+symbol 74xGxx:74LVC1G17 field Value 74LVC1G17
+symbol 74xGxx:74LVC1G17 hash 74d621660bab1d68
+symbol 74xGxx:74LVC1G17 pin 2 unit 1 body 1 name A type input style line
+symbol 74xGxx:74LVC1G17 pin 3 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:74LVC1G17 pin 4 unit 1 body 1 name Y type output style line
+symbol 74xGxx:74LVC1G17 pin 5 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:74LVC1G17 units 1
+symbol Connector:PCIE_X1 description "PCI Express x1 connector"
+symbol Connector:PCIE_X1 field Description "PCI Express x1 connector"
+symbol Connector:PCIE_X1 field Reference J
+symbol Connector:PCIE_X1 field Value PCIE_X1
+symbol Connector:PCIE_X1 hash e423427873a4cae7
+symbol Connector:PCIE_X1 pin 1 unit 1 body 1 name PETp0 type passive style line
+symbol Connector:PCIE_X1 pin 2 unit 1 body 1 name PETn0 type passive style line
+symbol Connector:PCIE_X1 pin 3 unit 1 body 1 name PERp0 type passive style line
+symbol Connector:PCIE_X1 pin 4 unit 1 body 1 name PERn0 type passive style line
+symbol Connector:PCIE_X1 pin 5 unit 1 body 1 name ~{PERST} type passive style line
+symbol Connector:PCIE_X1 pin 6 unit 1 body 1 name REFCLK+ type passive style line
+symbol Connector:PCIE_X1 pin 7 unit 1 body 1 name REFCLK- type passive style line
+symbol Connector:PCIE_X1 pin 8 unit 1 body 1 name ~{WAKE} type passive style line
+symbol Connector:PCIE_X1 pin 9 unit 1 body 1 name ~{CLKREQ} type passive style line
+symbol Connector:PCIE_X1 pin 10 unit 1 body 1 name ~{PRSNT1} type passive style line
+symbol Connector:PCIE_X1 pin 11 unit 1 body 1 name ~{PRSNT2} type passive style line
+symbol Connector:PCIE_X1 pin 12 unit 1 body 1 name +3.3V type power_in style line
+symbol Connector:PCIE_X1 pin 13 unit 1 body 1 name GND type power_in style line
+symbol Connector:PCIE_X1 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash a7514f062d400ec6
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Fixture:PCIE_ENDPOINT description "PCI Express endpoint"
+symbol Interface_Fixture:PCIE_ENDPOINT field Description "PCI Express endpoint"
+symbol Interface_Fixture:PCIE_ENDPOINT field Reference U
+symbol Interface_Fixture:PCIE_ENDPOINT field Value PCIE_ENDPOINT
+symbol Interface_Fixture:PCIE_ENDPOINT hash 01172b840b33954e
+symbol Interface_Fixture:PCIE_ENDPOINT pin 1 unit 1 body 1 name PETP0 type output style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 2 unit 1 body 1 name PETN0 type output style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 3 unit 1 body 1 name PERP0 type input style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 4 unit 1 body 1 name PERN0 type input style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 5 unit 1 body 1 name ~{PERST} type input style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 6 unit 1 body 1 name REFCLKP type input style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 7 unit 1 body 1 name REFCLKN type input style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 8 unit 1 body 1 name VDD type power_in style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 9 unit 1 body 1 name GND type power_in style line
+symbol Interface_Fixture:PCIE_ENDPOINT units 1
+symbol Interface_Fixture:PCIE_ROOT description "PCI Express root complex"
+symbol Interface_Fixture:PCIE_ROOT field Description "PCI Express root complex"
+symbol Interface_Fixture:PCIE_ROOT field Reference U
+symbol Interface_Fixture:PCIE_ROOT field Value PCIE_ROOT
+symbol Interface_Fixture:PCIE_ROOT hash c2195b6280ab14f5
+symbol Interface_Fixture:PCIE_ROOT pin 1 unit 1 body 1 name PETP0 type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 2 unit 1 body 1 name PETN0 type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 3 unit 1 body 1 name PERP0 type input style line
+symbol Interface_Fixture:PCIE_ROOT pin 4 unit 1 body 1 name PERN0 type input style line
+symbol Interface_Fixture:PCIE_ROOT pin 5 unit 1 body 1 name ~{PERST_OUT} type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 6 unit 1 body 1 name REFCLK_OUTP type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 7 unit 1 body 1 name REFCLK_OUTN type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 8 unit 1 body 1 name VDD type power_in style line
+symbol Interface_Fixture:PCIE_ROOT pin 9 unit 1 body 1 name GND type power_in style line
+symbol Interface_Fixture:PCIE_ROOT units 1
+symbol Transistor_FET:BSS138 description "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+symbol Transistor_FET:BSS138 field Description "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+symbol Transistor_FET:BSS138 field Reference Q
+symbol Transistor_FET:BSS138 field Value BSS138
+symbol Transistor_FET:BSS138 hash 91b4527adfbbf6ad
+symbol Transistor_FET:BSS138 pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:BSS138 pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:BSS138 pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:BSS138 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

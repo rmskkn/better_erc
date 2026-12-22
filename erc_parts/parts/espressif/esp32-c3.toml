@@ -1,0 +1,11 @@
+[docs]
+ESP32-C3-HDG = "Espressif ESP32-C3 Hardware Design Guidelines, release master, 14 December 2026"
+
+# The chip alone: a module brings its own main crystal
+[[part]]
+name = "ESP32-C3"
+match = ["ESP32-C3", "ESP32-C3F*"]
+
+[part.figures]
+clock_tolerance_max = { max = 10e-6, doc = "ESP32-C3-HDG section 1.3.5 p. 11" }
+low_speed_esr = { max = 70e3, doc = "ESP32-C3-HDG section 1.3.5 p. 12" }

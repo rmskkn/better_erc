@@ -155,7 +155,7 @@ fn percent(fraction: f64) -> f64 {
 }
 
 /// The D+ pin of an MCU whose own USB pins reach a connector or an IC's USB pins
-fn usb_pin(cx: &Ctx, mcu: PartId) -> Option<PinId> {
+pub(super) fn usb_pin(cx: &Ctx, mcu: PartId) -> Option<PinId> {
     let is_dp = |pin: PinId| match functions(cx, pin) {
         Some(signals) => signals.iter().any(|s| s.signal == "DP"),
         None => usb_data(&cx.board().pin(pin).name) == Some(Half::Pos),
@@ -167,7 +167,7 @@ fn usb_pin(cx: &Ctx, mcu: PartId) -> Option<PinId> {
 }
 
 /// A CAN pin of an MCU on a transceiver's line
-fn can_pin(cx: &Ctx, mcu: PartId) -> Option<PinId> {
+pub(super) fn can_pin(cx: &Ctx, mcu: PartId) -> Option<PinId> {
     can_lines(cx)
         .iter()
         .flat_map(|line| line.controllers.iter().copied())
@@ -175,7 +175,7 @@ fn can_pin(cx: &Ctx, mcu: PartId) -> Option<PinId> {
 }
 
 /// Whether a pin takes the part's clock, from a crystal or as a signal
-fn is_clock_input(cx: &Ctx, pin: PinId) -> bool {
+pub(super) fn is_clock_input(cx: &Ctx, pin: PinId) -> bool {
     let by_data = functions(cx, pin).is_some_and(|signals| {
         signals.iter().any(|s| {
             s.peripheral == "RCC"

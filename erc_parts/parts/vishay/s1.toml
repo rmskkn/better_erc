@@ -1,0 +1,38 @@
+[docs]
+88711 = "Vishay S1A to S1M, 88711, 7 May 2024"
+
+[[part]]
+name = "S1"
+
+[part.figures]
+forward_voltage = { max = 1.1, doc = "88711 electrical characteristics p. 2, 1 A" }
+forward_current_max = { max = 1.0, doc = "88711 maximum ratings p. 1, average" }
+reverse_recovery = { typ = 1.8e-6, doc = "88711 electrical characteristics p. 2, 0.5 A to 1 A reverse" }
+
+[[part.variant]]
+match = ["S1A-[EM]3*", "S1AHE3*", "S1AHM3*"]
+figures.reverse_voltage_max = { max = 50.0, doc = "88711 maximum ratings p. 1" }
+
+[[part.variant]]
+match = ["S1B-[EM]3*", "S1BHE3*", "S1BHM3*"]
+figures.reverse_voltage_max = { max = 100.0, doc = "88711 maximum ratings p. 1" }
+
+[[part.variant]]
+match = ["S1D-[EM]3*", "S1DHE3*", "S1DHM3*"]
+figures.reverse_voltage_max = { max = 200.0, doc = "88711 maximum ratings p. 1" }
+
+[[part.variant]]
+match = ["S1G-[EM]3*", "S1GHE3*", "S1GHM3*"]
+figures.reverse_voltage_max = { max = 400.0, doc = "88711 maximum ratings p. 1" }
+
+[[part.variant]]
+match = ["S1J-[EM]3*", "S1JHE3*", "S1JHM3*"]
+figures.reverse_voltage_max = { max = 600.0, doc = "88711 maximum ratings p. 1" }
+
+[[part.variant]]
+match = ["S1K-[EM]3*", "S1KHE3*", "S1KHM3*"]
+figures.reverse_voltage_max = { max = 800.0, doc = "88711 maximum ratings p. 1" }
+
+[[part.variant]]
+match = ["S1M-[EM]3*", "S1MHE3*", "S1MHM3*"]
+figures.reverse_voltage_max = { max = 1000.0, doc = "88711 maximum ratings p. 1" }

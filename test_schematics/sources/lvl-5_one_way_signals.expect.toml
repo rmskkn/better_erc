@@ -1,0 +1,180 @@
+# What better_erc finds on lvl-5_one_way_signals.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lvl-5_one_way_signals"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /GNSS1_RX", "pin U11.4", "pin U2.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /GNSS2_RX", "pin U12.4", "pin U3.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /GNSS2_TX", "pin U12.3", "pin U3.4"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_1V8", "net /SDA_1V8"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_3V3", "net /SDA_3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U10"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "I2C-18"
+subjects = ["net /SCL_1V8", "net /SDA_1V8"]
+also = ["I2C-1"]
+
+[[finding]]
+check = "I2C-18"
+subjects = ["net /SCL_3V3", "net /SDA_3V3"]
+also = ["I2C-1"]
+
+[[finding]]
+check = "LVL-5"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LVL-5"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U2"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U3"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U4"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U5"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U6"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U7"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /GNSS1_RX", "pin U11.4"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /GNSS2_RX", "pin U12.4"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /GNSS2_TX", "pin U12.3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J2", "part J90"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U10", "part U7"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +1V8", "pin J91.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J90.1"]
+
+[[finding]]
+check = "SER-5"
+subjects = ["pin U11.3"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_1V8"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_3V3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_1V8"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_3V3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.14"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U10", "pin U10.10", "pin U10.11", "pin U10.12", "pin U10.13", "pin U10.3", "pin U10.4", "pin U10.5", "pin U10.6", "pin U10.8", "pin U10.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U11", "pin U11.3"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.8"]
+also = ["TEST-1"]

@@ -1,0 +1,32 @@
+# The parts snapshot of dec-9_bead_current.kicad_sch: made-up beads, their rated current and DC resistance
+version = 1
+source = "file parts.toml"
+keys = ["capacitance", "case_eia", "dcr", "dielectric", "inductance", "power", "rated_current", "rated_voltage", "resistance", "saturation_current", "technology", "tolerance"]
+unknown_keys = []
+
+[[part]]
+mpn = "BEAD-1A3"
+match = "found"
+missing = []
+facts = [
+    { key = "dcr", value = 0.015, unit = "Ω", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+    { key = "rated_current", value = 1.3, unit = "A", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "BEAD-3A"
+match = "found"
+missing = []
+facts = [
+    { key = "dcr", value = 0.01, unit = "Ω", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+    { key = "rated_current", value = 3.0, unit = "A", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "BEAD-3A-HR"
+match = "found"
+missing = []
+facts = [
+    { key = "dcr", value = 0.3, unit = "Ω", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+    { key = "rated_current", value = 3.0, unit = "A", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]

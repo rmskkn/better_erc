@@ -5,6 +5,14 @@ check = "BOM-14"
 subjects = ["board usb-7_two_terminations"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J5"]
+
+[[finding]]
 check = "CONN-2"
 subjects = ["net /CC1_1", "pin J1.A5", "pin U1.28"]
 
@@ -148,6 +156,16 @@ subjects = ["net /CC1_5", "part J5", "pin J5.A5"]
 [[finding]]
 check = "USB-1"
 subjects = ["net /CC2_5", "part J5", "pin J5.B5"]
+
+[[finding]]
+check = "USB-2"
+subjects = ["part J1", "part U1", "pin J1.A5", "pin J1.B5"]
+confidence = "estimate"
+
+[[finding]]
+check = "USB-2"
+subjects = ["part J5", "part U5", "pin J5.A5", "pin J5.B5"]
+confidence = "estimate"
 
 [[finding]]
 check = "USB-7"

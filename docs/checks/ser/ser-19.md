@@ -56,4 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a pull-up of 10-100 kΩ from the chip select to the slave's supply
 ```
 
+SER-19 also fires on the test schematics of other checks: `dbg-5_silent_flags`.
+
 <!-- berc:generated-end -->

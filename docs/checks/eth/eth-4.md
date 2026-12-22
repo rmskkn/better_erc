@@ -71,4 +71,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a pull resistor on each address strap, of the value the datasheet gives, to the level of the address wanted
 ```
 
+ETH-4 also fires on the test schematics of other checks: `boot-9_loaded_straps`.
+
 <!-- berc:generated-end -->

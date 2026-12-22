@@ -1,0 +1,317 @@
+[docs]
+MFMSMF = "Bourns MF-MSMF Series, Rev. BE, September 2026"
+
+[[part]]
+name = "MF-MSMF"
+
+[[part.variant]]
+match = ["MF-MSMF010", "MF-MSMF010-*"]
+figures.hold_current = { max = 0.1, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.03, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 15.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF010/33X", "MF-MSMF010/33X-*"]
+figures.hold_current = { max = 0.1, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.03, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 15.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF010/60X", "MF-MSMF010/60X-*"]
+figures.hold_current = { max = 0.1, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.03, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 15.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF014", "MF-MSMF014-*"]
+figures.hold_current = { max = 0.14, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.06, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 6.5, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF014/60X", "MF-MSMF014/60X-*"]
+figures.hold_current = { max = 0.14, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.05, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 6.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF020", "MF-MSMF020-*"]
+figures.hold_current = { max = 0.2, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.09, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 6.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF020/33X", "MF-MSMF020/33X-*"]
+figures.hold_current = { max = 0.2, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.07, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 5.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF020/60", "MF-MSMF020/60-*"]
+figures.hold_current = { max = 0.2, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.08, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 6.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF020/60X", "MF-MSMF020/60X-*"]
+figures.hold_current = { max = 0.2, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.07, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 4.4, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF030", "MF-MSMF030-*"]
+figures.hold_current = { max = 0.3, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.14, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 3.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF030/33X", "MF-MSMF030/33X-*"]
+figures.hold_current = { max = 0.3, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.13, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 3.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF030/60X", "MF-MSMF030/60X-*"]
+figures.hold_current = { max = 0.3, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.13, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 3.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF035/33X", "MF-MSMF035/33X-*"]
+figures.hold_current = { max = 0.35, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.15, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 1.7, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF035/60X", "MF-MSMF035/60X-*"]
+figures.hold_current = { max = 0.35, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.15, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 1.7, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF050", "MF-MSMF050-*"]
+figures.hold_current = { max = 0.5, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.29, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 1.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF050/16X", "MF-MSMF050/16X-*"]
+figures.hold_current = { max = 0.5, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.25, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 1.3, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF050/24X", "MF-MSMF050/24X-*"]
+figures.hold_current = { max = 0.5, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.25, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 1.3, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF050/30X", "MF-MSMF050/30X-*"]
+figures.hold_current = { max = 0.5, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.25, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 1.3, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF050/40X", "MF-MSMF050/40X-*"]
+figures.hold_current = { max = 0.5, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.25, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 1.3, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF050/60X", "MF-MSMF050/60X-*"]
+figures.hold_current = { max = 0.5, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.2, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 1.0, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF075", "MF-MSMF075-*"]
+figures.hold_current = { max = 0.75, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.43, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 0.45, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF075/16X", "MF-MSMF075/16X-*"]
+figures.hold_current = { max = 0.75, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.37, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 0.45, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF075/24", "MF-MSMF075/24-*"]
+figures.hold_current = { max = 0.75, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.43, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 0.45, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF075/24X", "MF-MSMF075/24X-*"]
+figures.hold_current = { max = 0.75, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.37, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 0.4, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF075/33X", "MF-MSMF075/33X-*"]
+figures.hold_current = { max = 0.75, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.32, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 0.4, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF110/16", "MF-MSMF110/16-*"]
+figures.hold_current = { max = 1.1, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.6, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 0.21, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF110/16X", "MF-MSMF110/16X-*"]
+figures.hold_current = { max = 1.1, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.58, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 0.2, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF110/24X", "MF-MSMF110/24X-*"]
+figures.hold_current = { max = 1.1, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.61, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.18, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF110/33X", "MF-MSMF110/33X-*"]
+figures.hold_current = { max = 1.1, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.5, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.2, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF110/8X", "MF-MSMF110/8X-*"]
+figures.hold_current = { max = 1.1, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.58, doc = "MFMSMF thermal derating table p. 9, 85 °C" }
+figures.tripped_ohms = { max = 0.21, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF125/12X", "MF-MSMF125/12X-*"]
+figures.hold_current = { max = 1.25, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.61, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.14, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF125/16X", "MF-MSMF125/16X-*"]
+figures.hold_current = { max = 1.25, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.61, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.14, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF125/24X", "MF-MSMF125/24X-*"]
+figures.hold_current = { max = 1.25, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.53, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.14, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF125/8X", "MF-MSMF125/8X-*"]
+figures.hold_current = { max = 1.25, doc = "MFMSMF electrical characteristics p. 1, 23 °C" }
+figures.hold_current_85 = { max = 0.61, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.14, doc = "MFMSMF electrical characteristics p. 1, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF150/12", "MF-MSMF150/12-*"]
+figures.hold_current = { max = 1.5, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.82, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.12, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF150/12X", "MF-MSMF150/12X-*"]
+figures.hold_current = { max = 1.5, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.68, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.11, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF150/16X", "MF-MSMF150/16X-*"]
+figures.hold_current = { max = 1.5, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.64, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.12, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF150/24X", "MF-MSMF150/24X-*"]
+figures.hold_current = { max = 1.5, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.69, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.12, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF150/8X", "MF-MSMF150/8X-*"]
+figures.hold_current = { max = 1.5, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.68, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.11, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF160/12X", "MF-MSMF160/12X-*"]
+figures.hold_current = { max = 1.6, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.68, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.1, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF160/16X", "MF-MSMF160/16X-*"]
+figures.hold_current = { max = 1.6, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.68, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.1, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF160/24X", "MF-MSMF160/24X-*"]
+figures.hold_current = { max = 1.6, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.66, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.1, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF160/8X", "MF-MSMF160/8X-*"]
+figures.hold_current = { max = 1.6, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.72, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.1, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF200/12X", "MF-MSMF200/12X-*"]
+figures.hold_current = { max = 2.0, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 1.25, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.07, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF200/16X", "MF-MSMF200/16X-*"]
+figures.hold_current = { max = 2.0, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 1.25, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.07, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF200/8X", "MF-MSMF200/8X-*"]
+figures.hold_current = { max = 2.0, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 1.29, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.07, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF250/16X", "MF-MSMF250/16X-*"]
+figures.hold_current = { max = 2.5, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 0.94, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.1, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF260/12X", "MF-MSMF260/12X-*"]
+figures.hold_current = { max = 2.6, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 1.5, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.05, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF260/16X", "MF-MSMF260/16X-*"]
+figures.hold_current = { max = 2.6, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 1.63, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.05, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF260/6X", "MF-MSMF260/6X-*"]
+figures.hold_current = { max = 2.6, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 1.5, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.06, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF260/8X", "MF-MSMF260/8X-*"]
+figures.hold_current = { max = 2.6, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 1.5, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.05, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }
+
+[[part.variant]]
+match = ["MF-MSMF300/6X", "MF-MSMF300/6X-*"]
+figures.hold_current = { max = 3.0, doc = "MFMSMF electrical characteristics p. 2, 23 °C" }
+figures.hold_current_85 = { max = 1.78, doc = "MFMSMF thermal derating table p. 10, 85 °C" }
+figures.tripped_ohms = { max = 0.04, doc = "MFMSMF electrical characteristics p. 2, R1max, 23 °C" }

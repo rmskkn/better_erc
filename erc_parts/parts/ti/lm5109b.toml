@@ -1,0 +1,20 @@
+[docs]
+SNVS477C = "Texas Instruments LM5109B, SNVS477C, January 2016"
+
+[[part]]
+name = "LM5109B"
+match = ["LM5109B*"]
+
+[part.figures]
+vin = { min = 8.0, max = 14.0, doc = "SNVS477C table 6.3 p. 4" }
+vin_abs_max = { max = 18.0, doc = "SNVS477C table 6.1 p. 4" }
+
+[part.gate_driver]
+outputs = ["LO", "HO"]
+doc = "SNVS477C p. 3"
+
+[[part.gate_driver.bootstrap]]
+pin = "HB"
+switch = "HS"
+diode = "external"
+doc = "SNVS477C p. 3, section 8.2.2.2 p. 13"

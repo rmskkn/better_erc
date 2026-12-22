@@ -1,0 +1,13 @@
+[docs]
+SLUSBQ0C = "Texas Instruments UCC27517A, SLUSBQ0C, August 2015"
+
+[[part]]
+name = "UCC27517A"
+match = ["UCC27517A*"]
+
+[part.figures]
+vin_abs_max = { max = 20.0, doc = "SLUSBQ0C table 8.1 p. 4" }
+
+[part.gate_driver]
+outputs = ["OUT"]
+doc = "SLUSBQ0C p. 4"

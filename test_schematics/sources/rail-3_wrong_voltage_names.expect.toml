@@ -153,6 +153,14 @@ check = "PIN-6"
 subjects = ["net +5V", "part J1", "part U5", "part U6"]
 
 [[finding]]
+check = "RAIL-26"
+subjects = ["net /SW1", "part U5"]
+
+[[finding]]
+check = "RAIL-26"
+subjects = ["net /SW2", "part U6"]
+
+[[finding]]
 check = "RAIL-3"
 subjects = ["net +1V25_REF", "part R3", "part R4"]
 

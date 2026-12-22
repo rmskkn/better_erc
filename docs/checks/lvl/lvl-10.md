@@ -97,6 +97,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:003cdc3e591fea85
 ```
 
-LVL-10 also fires on the test schematics of other checks: `rail-15_enable_levels`.
+LVL-10 also fires on the test schematics of other checks: `hs-13_source_side`, `lvl-1_foreign_pull_ups`, `rail-15_enable_levels`.
 
 <!-- berc:generated-end -->

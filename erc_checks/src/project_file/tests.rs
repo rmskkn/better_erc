@@ -1,4 +1,4 @@
-use super::intent::{ConnectorFacts, Intent, absent_connectors};
+use super::intent::{ConnectorFacts, Intent, UsbRole, UsbUse, absent_connectors};
 use super::*;
 use crate::finding::input_hash;
 use crate::{Availability, Ctx, Need};
@@ -563,6 +563,7 @@ fn intent_and_connectors() {
 [intent]
 ambient = { min = -20, max = 60.5 }
 isolation_voltage = "1.5 kV"
+keeps_time = true
 field_updatable = true
 [connectors.J1]
 cable_length = "30 cm"
@@ -570,6 +571,9 @@ hot_plug = true
 contact_current = "500 mA"
 rated_voltage = 60
 bus_end = false
+usb_role = "otg"
+usb_uses = ["usb3", "usb2"]
+bus_nodes = 32
 [connectors.J2]
 cable_length = 0
 "#,
@@ -580,6 +584,7 @@ cable_length = 0
             ambient: Some((-20.0, 60.5)),
             isolation_voltage: Some(1500.0),
             field_updatable: Some(true),
+            keeps_time: Some(true),
         }
     );
     assert_eq!(
@@ -590,6 +595,9 @@ cable_length = 0
             contact_current: Some(0.5),
             rated_voltage: Some(60.0),
             bus_end: Some(false),
+            usb_role: Some(UsbRole::Otg),
+            usb_uses: Some([UsbUse::Usb2, UsbUse::Usb3].into()),
+            bus_nodes: Some(32),
         }
     );
     assert_eq!(c.connectors["J2"].cable_length, Some(0.0));
@@ -623,12 +631,28 @@ fn intent_and_connector_mistakes() {
             "intent.field_updatable: true or false, not a string",
         ),
         (
+            "[connectors.J1]\nbus_nodes = 0\n",
+            "connectors.J1.bus_nodes: a whole number from 1, not 0",
+        ),
+        (
             "[connectors.J1]\ncable_length = \"2 ft\"\n",
             "connectors.J1.cable_length: metres from 0, a number or a text like \"2 m\" or \"30 cm\", not \"2 ft\"",
         ),
         (
             "[connectors.J1]\nhot_plug = 1\n",
             "connectors.J1.hot_plug: true or false, not an integer",
+        ),
+        (
+            "[connectors.J1]\nusb_role = \"dual\"\n",
+            "connectors.J1.usb_role: device, host or otg, not \"dual\"",
+        ),
+        (
+            "[connectors.J1]\nusb_uses = \"usb2\"\n",
+            "connectors.J1.usb_uses: an array of words, not a string",
+        ),
+        (
+            "[connectors.J1]\nusb_uses = [\"hdmi\"]\n",
+            "connectors.J1.usb_uses: usb2, usb3, alternate_mode or sideband, not \"hdmi\"",
         ),
         (
             "[connectors]\nJ1 = 1\n",

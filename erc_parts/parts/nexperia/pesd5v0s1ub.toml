@@ -9,4 +9,5 @@ match = ["PESD5V0S1UB*"]
 standoff = { max = 5.0, doc = "PESD5V0S1UB p. 4" }
 clamp_current = { max = 15.0, doc = "PESD5V0S1UB p. 4" }
 clamp_pulse = { max = 20e-6, doc = "PESD5V0S1UB p. 4, 8/20 µs" }
+line_capacitance = { typ = 152e-12, max = 200e-12, doc = "PESD5V0S1UB p. 4, at 0 V" }
 clamp_voltage = { max = 20.0, doc = "PESD5V0S1UB p. 4, 15 A 8/20 µs" }

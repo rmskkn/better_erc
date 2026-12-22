@@ -1,0 +1,17 @@
+[docs]
+SLLSES9D = "Texas Instruments TCAN1042-Q1 family, SLLSES9D, October 2021"
+
+[[part]]
+name = "TCAN1042-Q1"
+match = ["TCAN1042*Q1"]
+
+[part.figures]
+data_rate_max = { max = 2e6, doc = "SLLSES9D features p. 1" }
+
+[[part.variant]]
+match = ["TCAN1042G*Q1"]
+figures.data_rate_max = { max = 5e6, doc = "SLLSES9D table 5 p. 4" }
+
+[[part.variant]]
+match = ["TCAN1042HG*Q1"]
+figures.data_rate_max = { max = 5e6, doc = "SLLSES9D table 5 p. 4" }

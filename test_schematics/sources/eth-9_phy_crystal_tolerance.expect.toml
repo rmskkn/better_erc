@@ -1,0 +1,94 @@
+# What better_erc finds on eth-9_phy_crystal_tolerance.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part X1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part X2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Y2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Y3"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin X1.1"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin X2.1"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "ETH-9"
+subjects = ["part U1", "part Y1"]
+
+[[finding]]
+check = "ETH-9"
+subjects = ["part U3", "part X1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /OSC3"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /OSC4"]

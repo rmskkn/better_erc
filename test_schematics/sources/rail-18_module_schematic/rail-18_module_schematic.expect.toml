@@ -33,6 +33,10 @@ check = "DEC-7"
 subjects = ["net /3V3_SENSOR = sensor-board/+3V3", "part sensor-board/U2"]
 
 [[finding]]
+check = "LIB-1"
+subjects = ["part U4"]
+
+[[finding]]
 check = "NAME-7"
 subjects = ["board rail-18_module_schematic"]
 

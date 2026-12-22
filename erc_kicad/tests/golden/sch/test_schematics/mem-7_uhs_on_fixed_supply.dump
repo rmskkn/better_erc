@@ -1,0 +1,465 @@
+board mem-7_uhs_on_fixed_supply
+label / local SD1_CK at 31.75,54.61 net /SD1_CK
+label / local SD1_CK at 102.87,46.99 net /SD1_CK
+label / local SD1_CMD at 31.75,52.07 net /SD1_CMD
+label / local SD1_CMD at 102.87,41.91 net /SD1_CMD
+label / local SD1_D0 at 31.75,41.91 net /SD1_D0
+label / local SD1_D0 at 102.87,52.07 net /SD1_D0
+label / local SD1_D1 at 31.75,44.45 net /SD1_D1
+label / local SD1_D1 at 102.87,54.61 net /SD1_D1
+label / local SD1_D2 at 31.75,46.99 net /SD1_D2
+label / local SD1_D2 at 102.87,36.83 net /SD1_D2
+label / local SD1_D3 at 31.75,49.53 net /SD1_D3
+label / local SD1_D3 at 102.87,39.37 net /SD1_D3
+label / local SD2_CK at 222.25,54.61 net /SD2_CK
+label / local SD2_CK at 292.1,46.99 net /SD2_CK
+label / local SD2_CMD at 222.25,52.07 net /SD2_CMD
+label / local SD2_CMD at 292.1,41.91 net /SD2_CMD
+label / local SD2_D0 at 222.25,41.91 net /SD2_D0
+label / local SD2_D0 at 292.1,52.07 net /SD2_D0
+label / local SD2_D1 at 222.25,44.45 net /SD2_D1
+label / local SD2_D1 at 292.1,54.61 net /SD2_D1
+label / local SD2_D2 at 222.25,46.99 net /SD2_D2
+label / local SD2_D2 at 292.1,36.83 net /SD2_D2
+label / local SD2_D3 at 222.25,49.53 net /SD2_D3
+label / local SD2_D3 at 292.1,39.37 net /SD2_D3
+label / local SD3_CK at 31.75,125.73 net /SD3_CK
+label / local SD3_CK at 102.87,118.11 net /SD3_CK
+label / local SD3_CMD at 31.75,123.19 net /SD3_CMD
+label / local SD3_CMD at 102.87,113.03 net /SD3_CMD
+label / local SD3_D0 at 31.75,113.03 net /SD3_D0
+label / local SD3_D0 at 102.87,123.19 net /SD3_D0
+label / local SD3_D1 at 31.75,115.57 net /SD3_D1
+label / local SD3_D1 at 102.87,125.73 net /SD3_D1
+label / local SD3_D2 at 31.75,118.11 net /SD3_D2
+label / local SD3_D2 at 102.87,107.95 net /SD3_D2
+label / local SD3_D3 at 31.75,120.65 net /SD3_D3
+label / local SD3_D3 at 102.87,110.49 net /SD3_D3
+label / local SD4_CK at 222.25,125.73 net /SD4_CK
+label / local SD4_CK at 292.1,118.11 net /SD4_CK
+label / local SD4_CMD at 222.25,123.19 net /SD4_CMD
+label / local SD4_CMD at 292.1,113.03 net /SD4_CMD
+label / local SD4_D0 at 222.25,113.03 net /SD4_D0
+label / local SD4_D0 at 292.1,123.19 net /SD4_D0
+label / local SD4_D1 at 222.25,115.57 net /SD4_D1
+label / local SD4_D1 at 292.1,125.73 net /SD4_D1
+label / local SD4_D2 at 222.25,118.11 net /SD4_D2
+label / local SD4_D2 at 292.1,107.95 net /SD4_D2
+label / local SD4_D3 at 222.25,120.65 net /SD4_D3
+label / local SD4_D3 at 292.1,110.49 net /SD4_D3
+label / local VDD_SD at 39.37,184.15 net /VDD_SD
+label / local VDD_SD at 74.93,176.53 net /VDD_SD
+label / local VDD_SD at 102.87,44.45 net /VDD_SD
+label / local VDD_SD at 102.87,115.57 net /VDD_SD
+label / local VDD_SD at 292.1,44.45 net /VDD_SD
+label / local VDD_SD at 292.1,115.57 net /VDD_SD
+label / power +1V8 at 31.75,107.95 net +1V8
+label / power +3V3 at 31.75,36.83 net +3V3
+label / power +3V3 at 39.37,176.53 net +3V3
+label / power +3V3 at 222.25,36.83 net +3V3
+label / power +3V3 at 222.25,107.95 net +3V3
+label / power GND at 31.75,39.37 net GND
+label / power GND at 31.75,110.49 net GND
+label / power GND at 74.93,184.15 net GND
+label / power GND at 102.87,49.53 net GND
+label / power GND at 102.87,57.15 net GND
+label / power GND at 102.87,120.65 net GND
+label / power GND at 102.87,128.27 net GND
+label / power GND at 222.25,39.37 net GND
+label / power GND at 222.25,110.49 net GND
+label / power GND at 292.1,49.53 net GND
+label / power GND at 292.1,57.15 net GND
+label / power GND at 292.1,120.65 net GND
+label / power GND at 292.1,128.27 net GND
+nc / at 31.75,57.15 pin U1 9
+nc / at 31.75,59.69 pin U1 10
+nc / at 31.75,128.27 pin U3 9
+nc / at 31.75,130.81 pin U3 10
+nc / at 222.25,57.15 pin U2 9
+nc / at 222.25,59.69 pin U2 10
+nc / at 222.25,128.27 pin U4 9
+nc / at 222.25,130.81 pin U4 10
+net +1V8 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net +1V8 kind power
+net +3V3 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net +3V3 kind power
+net /SD1_CK class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD1_CK kind named
+net /SD1_CMD class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD1_CMD kind named
+net /SD1_D0 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD1_D0 kind named
+net /SD1_D1 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD1_D1 kind named
+net /SD1_D2 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD1_D2 kind named
+net /SD1_D3 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD1_D3 kind named
+net /SD2_CK class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD2_CK kind named
+net /SD2_CMD class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD2_CMD kind named
+net /SD2_D0 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD2_D0 kind named
+net /SD2_D1 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD2_D1 kind named
+net /SD2_D2 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD2_D2 kind named
+net /SD2_D3 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD2_D3 kind named
+net /SD3_CK class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD3_CK kind named
+net /SD3_CMD class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD3_CMD kind named
+net /SD3_D0 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD3_D0 kind named
+net /SD3_D1 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD3_D1 kind named
+net /SD3_D2 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD3_D2 kind named
+net /SD3_D3 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD3_D3 kind named
+net /SD4_CK class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD4_CK kind named
+net /SD4_CMD class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD4_CMD kind named
+net /SD4_D0 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD4_D0 kind named
+net /SD4_D1 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD4_D1 kind named
+net /SD4_D2 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD4_D2 kind named
+net /SD4_D3 class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /SD4_D3 kind named
+net /VDD_SD class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net /VDD_SD kind named
+net GND class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA0-Pad9) class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net unconnected-(U1-PA0-Pad9) kind unconnected
+net unconnected-(U1-PA1-Pad10) class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net unconnected-(U1-PA1-Pad10) kind unconnected
+net unconnected-(U2-PA0-Pad9) class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net unconnected-(U2-PA0-Pad9) kind unconnected
+net unconnected-(U2-PA1-Pad10) class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net unconnected-(U2-PA1-Pad10) kind unconnected
+net unconnected-(U3-PA0-Pad9) class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net unconnected-(U3-PA0-Pad9) kind unconnected
+net unconnected-(U3-PA1-Pad10) class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net unconnected-(U3-PA1-Pad10) kind unconnected
+net unconnected-(U4-PA0-Pad9) class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net unconnected-(U4-PA0-Pad9) kind unconnected
+net unconnected-(U4-PA1-Pad10) class = Default @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "effective net class"
+net unconnected-(U4-PA1-Pad10) kind unconnected
+part C1 field Value = 4.7uF @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part C1 flag dnp = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part C1 flag exclude_from_sim = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part C1 flag in_bom = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part C1 flag on_board = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 5db6f282-0000-4000-8000-000000000187 line 411 at 74.93,180.34 rot 0
+part C1 value = qty 0.0000047 F @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "from the Value field"
+part J1 field Value = Micro_SD_Card @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J1 flag dnp = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J1 flag exclude_from_sim = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J1 flag in_bom = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J1 flag on_board = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J1 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J1 unit 1 sheet / uuid 5db6f282-0000-4000-8000-000000000025 line 134 at 110.49,44.45 rot 0
+part J1 value = text Micro_SD_Card @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "from the Value field"
+part J2 field Value = Micro_SD_Card @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J2 flag dnp = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J2 flag exclude_from_sim = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J2 flag in_bom = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J2 flag on_board = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J2 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J2 unit 1 sheet / uuid 5db6f282-0000-4000-8000-000000000070 line 209 at 299.72,44.45 rot 0
+part J2 value = text Micro_SD_Card @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "from the Value field"
+part J3 field Value = Micro_SD_Card @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J3 flag dnp = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J3 flag exclude_from_sim = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J3 flag in_bom = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J3 flag on_board = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J3 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J3 unit 1 sheet / uuid 5db6f282-0000-4000-8000-000000000115 line 284 at 110.49,115.57 rot 0
+part J3 value = text Micro_SD_Card @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "from the Value field"
+part J4 field Value = Micro_SD_Card @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J4 flag dnp = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J4 flag exclude_from_sim = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J4 flag in_bom = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J4 flag on_board = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part J4 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J4 unit 1 sheet / uuid 5db6f282-0000-4000-8000-000000000160 line 359 at 299.72,115.57 rot 0
+part J4 value = text Micro_SD_Card @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "from the Value field"
+part R1 field Value = 2R2 @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part R1 flag dnp = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part R1 flag exclude_from_sim = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part R1 flag in_bom = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part R1 flag on_board = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5db6f282-0000-4000-8000-000000000181 line 395 at 39.37,180.34 rot 0
+part R1 value = qty 2.2 ohm @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "from the Value field"
+part U1 field Value = MCU_SDMMC @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U1 flag dnp = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U1 flag exclude_from_sim = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U1 flag in_bom = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U1 flag on_board = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U1 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U1 unit 1 sheet / uuid 5db6f282-0000-4000-8000-000000000002 line 96 at 39.37,44.45 rot 0
+part U1 value = text MCU_SDMMC @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "from the Value field"
+part U2 field Value = MCU_SDMMC @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U2 flag dnp = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U2 flag exclude_from_sim = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U2 flag in_bom = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U2 flag on_board = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U2 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U2 unit 1 sheet / uuid 5db6f282-0000-4000-8000-000000000047 line 171 at 229.87,44.45 rot 0
+part U2 value = text MCU_SDMMC @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "from the Value field"
+part U3 field Value = MCU_SDMMC @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U3 flag dnp = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U3 flag exclude_from_sim = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U3 flag in_bom = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U3 flag on_board = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U3 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U3 unit 1 sheet / uuid 5db6f282-0000-4000-8000-000000000092 line 246 at 39.37,115.57 rot 0
+part U3 value = text MCU_SDMMC @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "from the Value field"
+part U4 field Value = MCU_SDMMC @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U4 flag dnp = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U4 flag exclude_from_sim = no @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U4 flag in_bom = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U4 flag on_board = yes @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+part U4 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U4 unit 1 sheet / uuid 5db6f282-0000-4000-8000-000000000137 line 321 at 229.87,115.57 rot 0
+part U4 value = text MCU_SDMMC @ sch mem-7_uhs_on_fixed_supply.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /VDD_SD
+pin C1 1 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J1 1 name DAT2 unit 1 net /SD1_D2
+pin J1 1 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J1 2 name DAT3/CD unit 1 net /SD1_D3
+pin J1 2 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J1 3 name CMD unit 1 net /SD1_CMD
+pin J1 3 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J1 4 name VDD unit 1 net /VDD_SD
+pin J1 4 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J1 5 name CLK unit 1 net /SD1_CK
+pin J1 5 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J1 6 name VSS unit 1 net GND
+pin J1 6 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J1 7 name DAT0 unit 1 net /SD1_D0
+pin J1 7 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J1 8 name DAT1 unit 1 net /SD1_D1
+pin J1 8 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J1 9 name SHIELD unit 1 net GND
+pin J1 9 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J2 1 name DAT2 unit 1 net /SD2_D2
+pin J2 1 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J2 2 name DAT3/CD unit 1 net /SD2_D3
+pin J2 2 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J2 3 name CMD unit 1 net /SD2_CMD
+pin J2 3 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J2 4 name VDD unit 1 net /VDD_SD
+pin J2 4 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J2 5 name CLK unit 1 net /SD2_CK
+pin J2 5 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J2 6 name VSS unit 1 net GND
+pin J2 6 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J2 7 name DAT0 unit 1 net /SD2_D0
+pin J2 7 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J2 8 name DAT1 unit 1 net /SD2_D1
+pin J2 8 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J2 9 name SHIELD unit 1 net GND
+pin J2 9 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J3 1 name DAT2 unit 1 net /SD3_D2
+pin J3 1 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J3 2 name DAT3/CD unit 1 net /SD3_D3
+pin J3 2 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J3 3 name CMD unit 1 net /SD3_CMD
+pin J3 3 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J3 4 name VDD unit 1 net /VDD_SD
+pin J3 4 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J3 5 name CLK unit 1 net /SD3_CK
+pin J3 5 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J3 6 name VSS unit 1 net GND
+pin J3 6 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J3 7 name DAT0 unit 1 net /SD3_D0
+pin J3 7 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J3 8 name DAT1 unit 1 net /SD3_D1
+pin J3 8 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J3 9 name SHIELD unit 1 net GND
+pin J3 9 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J4 1 name DAT2 unit 1 net /SD4_D2
+pin J4 1 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J4 2 name DAT3/CD unit 1 net /SD4_D3
+pin J4 2 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J4 3 name CMD unit 1 net /SD4_CMD
+pin J4 3 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J4 4 name VDD unit 1 net /VDD_SD
+pin J4 4 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J4 5 name CLK unit 1 net /SD4_CK
+pin J4 5 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J4 6 name VSS unit 1 net GND
+pin J4 6 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J4 7 name DAT0 unit 1 net /SD4_D0
+pin J4 7 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J4 8 name DAT1 unit 1 net /SD4_D1
+pin J4 8 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin J4 9 name SHIELD unit 1 net GND
+pin J4 9 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin R1 2 name "" unit 1 net /VDD_SD
+pin R1 2 type = passive @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U1 3 name PC8/SDMMC1_D0 unit 1 net /SD1_D0
+pin U1 3 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U1 4 name PC9/SDMMC1_D1 unit 1 net /SD1_D1
+pin U1 4 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U1 5 name PC10/SDMMC1_D2 unit 1 net /SD1_D2
+pin U1 5 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U1 6 name PC11/SDMMC1_D3 unit 1 net /SD1_D3
+pin U1 6 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U1 7 name PD2/SDMMC1_CMD unit 1 net /SD1_CMD
+pin U1 7 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U1 8 name PC12/SDMMC1_CK unit 1 net /SD1_CK
+pin U1 8 type = output @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U1 9 name PA0 unit 1 nc net unconnected-(U1-PA0-Pad9)
+pin U1 9 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U1 10 name PA1 unit 1 nc net unconnected-(U1-PA1-Pad10)
+pin U1 10 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U2 3 name PC8/SDMMC1_D0 unit 1 net /SD2_D0
+pin U2 3 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U2 4 name PC9/SDMMC1_D1 unit 1 net /SD2_D1
+pin U2 4 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U2 5 name PC10/SDMMC1_D2 unit 1 net /SD2_D2
+pin U2 5 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U2 6 name PC11/SDMMC1_D3 unit 1 net /SD2_D3
+pin U2 6 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U2 7 name PD2/SDMMC1_CMD unit 1 net /SD2_CMD
+pin U2 7 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U2 8 name PC12/SDMMC1_CK unit 1 net /SD2_CK
+pin U2 8 type = output @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U2 9 name PA0 unit 1 nc net unconnected-(U2-PA0-Pad9)
+pin U2 9 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U2 10 name PA1 unit 1 nc net unconnected-(U2-PA1-Pad10)
+pin U2 10 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U3 1 name VDD unit 1 net +1V8
+pin U3 1 type = power_in @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U3 3 name PC8/SDMMC1_D0 unit 1 net /SD3_D0
+pin U3 3 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U3 4 name PC9/SDMMC1_D1 unit 1 net /SD3_D1
+pin U3 4 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U3 5 name PC10/SDMMC1_D2 unit 1 net /SD3_D2
+pin U3 5 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U3 6 name PC11/SDMMC1_D3 unit 1 net /SD3_D3
+pin U3 6 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U3 7 name PD2/SDMMC1_CMD unit 1 net /SD3_CMD
+pin U3 7 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U3 8 name PC12/SDMMC1_CK unit 1 net /SD3_CK
+pin U3 8 type = output @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U3 9 name PA0 unit 1 nc net unconnected-(U3-PA0-Pad9)
+pin U3 9 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U3 10 name PA1 unit 1 nc net unconnected-(U3-PA1-Pad10)
+pin U3 10 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U4 3 name PC8/SDMMC1_D0 unit 1 net /SD4_D0
+pin U4 3 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U4 4 name PC9/SDMMC1_D1 unit 1 net /SD4_D1
+pin U4 4 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U4 5 name PC10/SDMMC1_D2 unit 1 net /SD4_D2
+pin U4 5 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U4 6 name PC11/SDMMC1_D3 unit 1 net /SD4_D3
+pin U4 6 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U4 7 name PD2/SDMMC1_CMD unit 1 net /SD4_CMD
+pin U4 7 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U4 8 name PC12/SDMMC1_CK unit 1 net /SD4_CK
+pin U4 8 type = output @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U4 9 name PA0 unit 1 nc net unconnected-(U4-PA0-Pad9)
+pin U4 9 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+pin U4 10 name PA1 unit 1 nc net unconnected-(U4-PA1-Pad10)
+pin U4 10 type = bidirectional @ sch mem-7_uhs_on_fixed_supply.kicad_sch
+sheet / name "" file mem-7_uhs_on_fixed_supply.kicad_sch uuid /
+source file mem-7_uhs_on_fixed_supply.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Micro_SD_Card description "Micro SD Card Socket"
+symbol Connector:Micro_SD_Card field Description "Micro SD Card Socket"
+symbol Connector:Micro_SD_Card field Reference J
+symbol Connector:Micro_SD_Card field Value Micro_SD_Card
+symbol Connector:Micro_SD_Card hash 210dfd9ecda2a084
+symbol Connector:Micro_SD_Card pin 1 unit 1 body 1 name DAT2 type passive style line
+symbol Connector:Micro_SD_Card pin 2 unit 1 body 1 name DAT3/CD type passive style line
+symbol Connector:Micro_SD_Card pin 3 unit 1 body 1 name CMD type passive style line
+symbol Connector:Micro_SD_Card pin 4 unit 1 body 1 name VDD type passive style line
+symbol Connector:Micro_SD_Card pin 5 unit 1 body 1 name CLK type passive style line
+symbol Connector:Micro_SD_Card pin 6 unit 1 body 1 name VSS type passive style line
+symbol Connector:Micro_SD_Card pin 7 unit 1 body 1 name DAT0 type passive style line
+symbol Connector:Micro_SD_Card pin 8 unit 1 body 1 name DAT1 type passive style line
+symbol Connector:Micro_SD_Card pin 9 unit 1 body 1 name SHIELD type passive style line
+symbol Connector:Micro_SD_Card units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_SDMMC description "Microcontroller with SDMMC"
+symbol MCU_Fixture:MCU_SDMMC field Description "Microcontroller with SDMMC"
+symbol MCU_Fixture:MCU_SDMMC field Reference U
+symbol MCU_Fixture:MCU_SDMMC field Value MCU_SDMMC
+symbol MCU_Fixture:MCU_SDMMC hash beb9ea158d90f162
+symbol MCU_Fixture:MCU_SDMMC pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_SDMMC pin 2 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:MCU_SDMMC pin 3 unit 1 body 1 name PC8/SDMMC1_D0 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 4 unit 1 body 1 name PC9/SDMMC1_D1 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 5 unit 1 body 1 name PC10/SDMMC1_D2 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 6 unit 1 body 1 name PC11/SDMMC1_D3 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 7 unit 1 body 1 name PD2/SDMMC1_CMD type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 8 unit 1 body 1 name PC12/SDMMC1_CK type output style line
+symbol MCU_Fixture:MCU_SDMMC pin 9 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 10 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

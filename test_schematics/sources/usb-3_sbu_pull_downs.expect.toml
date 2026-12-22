@@ -1,0 +1,134 @@
+# What better_erc finds on usb-3_sbu_pull_downs.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board usb-3_sbu_pull_downs"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_6"]
+
+[[finding]]
+check = "DBG-5"
+subjects = ["part U2", "pin U2.6"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /OE_6", "part U6"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /OE_6", "pin U6.6"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_1", "part J1"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_3", "part J3"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_4", "part J4"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_6", "part J6"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C22", "part C61"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R15", "part R21", "part R23", "part R31", "part R34", "part R41", "part R42", "part R51", "part R54", "part R61"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U2", "part U6"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["net /CC1_2", "part J2", "pin J2.A5"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["net /CC2_2", "part J2", "pin J2.B5"]
+
+[[finding]]
+check = "USB-19"
+subjects = ["part J5"]
+
+[[finding]]
+check = "USB-3"
+subjects = ["part J1", "pin J1.A8", "pin J1.B8"]
+
+[[finding]]
+check = "USB-3"
+subjects = ["part J2", "pin J2.A8"]

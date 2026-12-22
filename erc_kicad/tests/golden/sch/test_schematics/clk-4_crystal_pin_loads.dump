@@ -1,0 +1,388 @@
+board clk-4_crystal_pin_loads
+label / local +3V3 at 40.64,43.18 net /+3V3
+label / local +3V3 at 40.64,45.72 net /+3V3
+label / local +3V3 at 40.64,88.9 net /+3V3
+label / local +3V3 at 40.64,91.44 net /+3V3
+label / local +3V3 at 40.64,134.62 net /+3V3
+label / local +3V3 at 40.64,137.16 net /+3V3
+label / local +3V3 at 104.14,48.26 net /+3V3
+label / local +3V3 at 104.14,93.98 net /+3V3
+label / local +3V3 at 160.02,92.71 net /+3V3
+label / local +3V3 at 180.34,46.99 net /+3V3
+label / local +3V3 at 200.66,46.99 net /+3V3
+label / local GND at 40.64,48.26 net /GND
+label / local GND at 40.64,93.98 net /GND
+label / local GND at 40.64,139.7 net /GND
+label / local GND at 104.14,50.8 net /GND
+label / local GND at 104.14,96.52 net /GND
+label / local GND at 160.02,67.31 net /GND
+label / local GND at 180.34,100.33 net /GND
+label / local GND at 180.34,113.03 net /GND
+label / local IDLE at 40.64,96.52 net /IDLE
+label / local IDLE at 160.02,113.03 net /IDLE
+label / local IDLE_A at 160.02,100.33 net /IDLE_A
+label / local IDLE_A at 160.02,120.65 net /IDLE_A
+label / local POWER at 40.64,104.14 net /POWER
+label / local POWER at 200.66,92.71 net /POWER
+label / local POWER_A at 180.34,120.65 net /POWER_A
+label / local POWER_A at 200.66,100.33 net /POWER_A
+label / local RUN at 40.64,50.8 net /RUN
+label / local RUN at 160.02,46.99 net /RUN
+label / local RUN_A at 160.02,54.61 net /RUN_A
+label / local RUN_A at 160.02,74.93 net /RUN_A
+label / local SELECT at 40.64,55.88 net /SELECT
+label / local SELECT at 104.14,53.34 net /SELECT
+label / local SELECT at 200.66,54.61 net /SELECT
+label / local SELECT2 at 40.64,99.06 net /SELECT2
+label / local SELECT2 at 104.14,99.06 net /SELECT2
+label / local SELECT2 at 180.34,92.71 net /SELECT2
+label / local STATE at 40.64,53.34 net /STATE
+label / local STATE at 180.34,67.31 net /STATE
+label / local STATE_A at 180.34,54.61 net /STATE_A
+label / local STATE_A at 180.34,74.93 net /STATE_A
+label / local XIN at 40.64,144.78 net /XIN
+label / local XIN at 124.46,138.43 net /XIN
+label / local XOUT at 40.64,147.32 net /XOUT
+label / local XOUT at 124.46,146.05 net /XOUT
+nc / at 40.64,58.42 pin U1 41
+nc / at 40.64,101.6 pin U2 4
+nc / at 40.64,142.24 pin U3 2
+nc / at 40.64,149.86 pin U3 41
+net /+3V3 class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /GND class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /GND kind named
+net /IDLE class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /IDLE kind named
+net /IDLE_A class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /IDLE_A kind named
+net /POWER class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /POWER kind named
+net /POWER_A class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /POWER_A kind named
+net /RUN class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /RUN kind named
+net /RUN_A class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /RUN_A kind named
+net /SELECT class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /SELECT kind named
+net /SELECT2 class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /SELECT2 kind named
+net /STATE class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /STATE kind named
+net /STATE_A class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /STATE_A kind named
+net /XIN class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /XIN kind named
+net /XOUT class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net /XOUT kind named
+net unconnected-(U1-PA8-Pad41) class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net unconnected-(U1-PA8-Pad41) kind unconnected
+net unconnected-(U2-PC15-Pad4) class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net unconnected-(U2-PC15-Pad4) kind unconnected
+net unconnected-(U3-PA8-Pad41) class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net unconnected-(U3-PA8-Pad41) kind unconnected
+net unconnected-(U3-PC13-Pad2) class = Default @ sch clk-4_crystal_pin_loads.kicad_sch note "effective net class"
+net unconnected-(U3-PC13-Pad2) kind unconnected
+part D1 field Description = LED @ sch clk-4_crystal_pin_loads.kicad_sch
+part D1 field Value = "LED red" @ sch clk-4_crystal_pin_loads.kicad_sch
+part D1 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part D1 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part D1 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part D1 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part D1 lib Fixture:LED sheet / symbol Fixture:LED
+part D1 unit 1 sheet / uuid 7ac40062-0000-4000-8000-000000000000 line 275 at 160.02,71.12 rot 0
+part D1 value = text "LED red" @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part D2 field Description = LED @ sch clk-4_crystal_pin_loads.kicad_sch
+part D2 field Value = "LED red" @ sch clk-4_crystal_pin_loads.kicad_sch
+part D2 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part D2 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part D2 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part D2 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part D2 lib Fixture:LED sheet / symbol Fixture:LED
+part D2 unit 1 sheet / uuid 7ac40067-0000-4000-8000-000000000000 line 285 at 180.34,71.12 rot 0
+part D2 value = text "LED red" @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part D3 field Description = LED @ sch clk-4_crystal_pin_loads.kicad_sch
+part D3 field Value = "LED red" @ sch clk-4_crystal_pin_loads.kicad_sch
+part D3 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part D3 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part D3 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part D3 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part D3 lib Fixture:LED sheet / symbol Fixture:LED
+part D3 unit 1 sheet / uuid 7ac4006c-0000-4000-8000-000000000000 line 295 at 160.02,116.84 rot 0
+part D3 value = text "LED red" @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part D4 field Description = LED @ sch clk-4_crystal_pin_loads.kicad_sch
+part D4 field Value = "LED red" @ sch clk-4_crystal_pin_loads.kicad_sch
+part D4 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part D4 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part D4 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part D4 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part D4 lib Fixture:LED sheet / symbol Fixture:LED
+part D4 unit 1 sheet / uuid 7ac40071-0000-4000-8000-000000000000 line 305 at 180.34,116.84 rot 0
+part D4 value = text "LED red" @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch clk-4_crystal_pin_loads.kicad_sch
+part R1 field Value = 1k @ sch clk-4_crystal_pin_loads.kicad_sch
+part R1 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R1 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R1 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R1 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R1 lib Fixture:R sheet / symbol Fixture:R
+part R1 unit 1 sheet / uuid 7ac40044-0000-4000-8000-000000000000 line 215 at 160.02,50.8 rot 0
+part R1 value = text 1k @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch clk-4_crystal_pin_loads.kicad_sch
+part R2 field Value = 100R @ sch clk-4_crystal_pin_loads.kicad_sch
+part R2 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R2 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R2 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R2 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R2 lib Fixture:R sheet / symbol Fixture:R
+part R2 unit 1 sheet / uuid 7ac40049-0000-4000-8000-000000000000 line 225 at 180.34,50.8 rot 0
+part R2 value = qty 100 ohm @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch clk-4_crystal_pin_loads.kicad_sch
+part R3 field Value = 330R @ sch clk-4_crystal_pin_loads.kicad_sch
+part R3 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R3 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R3 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R3 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R3 lib Fixture:R sheet / symbol Fixture:R
+part R3 unit 1 sheet / uuid 7ac4004e-0000-4000-8000-000000000000 line 235 at 200.66,50.8 rot 0
+part R3 value = qty 330 ohm @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch clk-4_crystal_pin_loads.kicad_sch
+part R4 field Value = 1k @ sch clk-4_crystal_pin_loads.kicad_sch
+part R4 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R4 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R4 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R4 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R4 lib Fixture:R sheet / symbol Fixture:R
+part R4 unit 1 sheet / uuid 7ac40053-0000-4000-8000-000000000000 line 245 at 160.02,96.52 rot 0
+part R4 value = text 1k @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch clk-4_crystal_pin_loads.kicad_sch
+part R5 field Value = 10k @ sch clk-4_crystal_pin_loads.kicad_sch
+part R5 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R5 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R5 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R5 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R5 lib Fixture:R sheet / symbol Fixture:R
+part R5 unit 1 sheet / uuid 7ac40058-0000-4000-8000-000000000000 line 255 at 180.34,96.52 rot 0
+part R5 value = text 10k @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part R6 field Description = Resistor @ sch clk-4_crystal_pin_loads.kicad_sch
+part R6 field Value = 330R @ sch clk-4_crystal_pin_loads.kicad_sch
+part R6 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R6 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part R6 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R6 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part R6 lib Fixture:R sheet / symbol Fixture:R
+part R6 unit 1 sheet / uuid 7ac4005d-0000-4000-8000-000000000000 line 265 at 200.66,96.52 rot 0
+part R6 value = qty 330 ohm @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch clk-4_crystal_pin_loads.kicad_sch
+part U1 field Value = STM32F103RCT6 @ sch clk-4_crystal_pin_loads.kicad_sch
+part U1 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part U1 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part U1 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part U1 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part U1 lib Fixture:F103RC sheet / symbol Fixture:F103RC
+part U1 unit 1 sheet / uuid 7ac40009-0000-4000-8000-000000000000 line 138 at 60.96,50.8 rot 0
+part U1 value = text STM32F103RCT6 @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part U2 field Description = Microcontroller @ sch clk-4_crystal_pin_loads.kicad_sch
+part U2 field Value = STM32F103RCT6 @ sch clk-4_crystal_pin_loads.kicad_sch
+part U2 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part U2 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part U2 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part U2 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part U2 lib Fixture:F103RC sheet / symbol Fixture:F103RC
+part U2 unit 1 sheet / uuid 7ac40018-0000-4000-8000-000000000000 line 153 at 60.96,96.52 rot 0
+part U2 value = text STM32F103RCT6 @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part U3 field Description = Microcontroller @ sch clk-4_crystal_pin_loads.kicad_sch
+part U3 field Value = STM32F103RCT6 @ sch clk-4_crystal_pin_loads.kicad_sch
+part U3 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part U3 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part U3 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part U3 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part U3 lib Fixture:F103RC sheet / symbol Fixture:F103RC
+part U3 unit 1 sheet / uuid 7ac40027-0000-4000-8000-000000000000 line 168 at 60.96,142.24 rot 0
+part U3 value = text STM32F103RCT6 @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part U4 field Description = "Sensor IC" @ sch clk-4_crystal_pin_loads.kicad_sch
+part U4 field Value = SENSOR @ sch clk-4_crystal_pin_loads.kicad_sch
+part U4 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part U4 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part U4 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part U4 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part U4 lib Fixture:SENSOR sheet / symbol Fixture:SENSOR
+part U4 unit 1 sheet / uuid 7ac40032-0000-4000-8000-000000000000 line 183 at 124.46,50.8 rot 0
+part U4 value = text SENSOR @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part U5 field Description = "Sensor IC" @ sch clk-4_crystal_pin_loads.kicad_sch
+part U5 field Value = SENSOR @ sch clk-4_crystal_pin_loads.kicad_sch
+part U5 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part U5 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part U5 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part U5 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part U5 lib Fixture:SENSOR sheet / symbol Fixture:SENSOR
+part U5 unit 1 sheet / uuid 7ac40039-0000-4000-8000-000000000000 line 194 at 124.46,96.52 rot 0
+part U5 value = text SENSOR @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+part Y1 field Description = Crystal @ sch clk-4_crystal_pin_loads.kicad_sch
+part Y1 field Value = 32.768kHz @ sch clk-4_crystal_pin_loads.kicad_sch
+part Y1 flag dnp = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part Y1 flag exclude_from_sim = no @ sch clk-4_crystal_pin_loads.kicad_sch
+part Y1 flag in_bom = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part Y1 flag on_board = yes @ sch clk-4_crystal_pin_loads.kicad_sch
+part Y1 lib Fixture:XTAL sheet / symbol Fixture:XTAL
+part Y1 unit 1 sheet / uuid 7ac4003f-0000-4000-8000-000000000000 line 205 at 124.46,142.24 rot 0
+part Y1 value = qty 32768 Hz @ sch clk-4_crystal_pin_loads.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net /GND
+pin D1 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin D1 2 name A unit 1 net /RUN_A
+pin D1 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin D2 1 name K unit 1 net /STATE
+pin D2 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin D2 2 name A unit 1 net /STATE_A
+pin D2 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin D3 1 name K unit 1 net /IDLE
+pin D3 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin D3 2 name A unit 1 net /IDLE_A
+pin D3 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin D4 1 name K unit 1 net /GND
+pin D4 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin D4 2 name A unit 1 net /POWER_A
+pin D4 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R1 1 name "" unit 1 net /RUN
+pin R1 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R1 2 name "" unit 1 net /RUN_A
+pin R1 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R2 1 name "" unit 1 net /+3V3
+pin R2 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R2 2 name "" unit 1 net /STATE_A
+pin R2 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R3 1 name "" unit 1 net /+3V3
+pin R3 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R3 2 name "" unit 1 net /SELECT
+pin R3 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R4 1 name "" unit 1 net /+3V3
+pin R4 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R4 2 name "" unit 1 net /IDLE_A
+pin R4 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R5 1 name "" unit 1 net /SELECT2
+pin R5 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R5 2 name "" unit 1 net /GND
+pin R5 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R6 1 name "" unit 1 net /POWER
+pin R6 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin R6 2 name "" unit 1 net /POWER_A
+pin R6 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U1 1 name VBAT unit 1 net /+3V3
+pin U1 1 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U1 2 name PC13 unit 1 net /RUN
+pin U1 2 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U1 3 name PC14 unit 1 net /STATE
+pin U1 3 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U1 4 name PC15 unit 1 net /SELECT
+pin U1 4 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U1 41 name PA8 unit 1 nc net unconnected-(U1-PA8-Pad41)
+pin U1 41 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U1 63 name VSS unit 1 net /GND
+pin U1 63 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U1 64 name VDD unit 1 net /+3V3
+pin U1 64 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U2 1 name VBAT unit 1 net /+3V3
+pin U2 1 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U2 2 name PC13 unit 1 net /IDLE
+pin U2 2 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U2 3 name PC14 unit 1 net /SELECT2
+pin U2 3 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U2 4 name PC15 unit 1 nc net unconnected-(U2-PC15-Pad4)
+pin U2 4 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U2 41 name PA8 unit 1 net /POWER
+pin U2 41 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U2 63 name VSS unit 1 net /GND
+pin U2 63 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U2 64 name VDD unit 1 net /+3V3
+pin U2 64 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U3 1 name VBAT unit 1 net /+3V3
+pin U3 1 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U3 2 name PC13 unit 1 nc net unconnected-(U3-PC13-Pad2)
+pin U3 2 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U3 3 name PC14 unit 1 net /XIN
+pin U3 3 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U3 4 name PC15 unit 1 net /XOUT
+pin U3 4 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U3 41 name PA8 unit 1 nc net unconnected-(U3-PA8-Pad41)
+pin U3 41 type = bidirectional @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U3 63 name VSS unit 1 net /GND
+pin U3 63 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U3 64 name VDD unit 1 net /+3V3
+pin U3 64 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U4 1 name VDD unit 1 net /+3V3
+pin U4 1 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U4 2 name GND unit 1 net /GND
+pin U4 2 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U4 3 name CS unit 1 net /SELECT
+pin U4 3 type = input @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U5 1 name VDD unit 1 net /+3V3
+pin U5 1 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U5 2 name GND unit 1 net /GND
+pin U5 2 type = power_in @ sch clk-4_crystal_pin_loads.kicad_sch
+pin U5 3 name CS unit 1 net /SELECT2
+pin U5 3 type = input @ sch clk-4_crystal_pin_loads.kicad_sch
+pin Y1 1 name "" unit 1 net /XIN
+pin Y1 1 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+pin Y1 2 name "" unit 1 net /XOUT
+pin Y1 2 type = passive @ sch clk-4_crystal_pin_loads.kicad_sch
+sheet / name "" file clk-4_crystal_pin_loads.kicad_sch uuid /
+source file clk-4_crystal_pin_loads.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:F103RC description Microcontroller
+symbol Fixture:F103RC field Description Microcontroller
+symbol Fixture:F103RC field Reference U
+symbol Fixture:F103RC field Value F103RC
+symbol Fixture:F103RC hash d8e253068fd41800
+symbol Fixture:F103RC pin 1 unit 1 body 1 name VBAT type power_in style line
+symbol Fixture:F103RC pin 2 unit 1 body 1 name PC13 type bidirectional style line
+symbol Fixture:F103RC pin 3 unit 1 body 1 name PC14 type bidirectional style line
+symbol Fixture:F103RC pin 4 unit 1 body 1 name PC15 type bidirectional style line
+symbol Fixture:F103RC pin 41 unit 1 body 1 name PA8 type bidirectional style line
+symbol Fixture:F103RC pin 63 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:F103RC pin 64 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:F103RC units 1
+symbol Fixture:LED description LED
+symbol Fixture:LED field Description LED
+symbol Fixture:LED field Reference D
+symbol Fixture:LED field Value LED
+symbol Fixture:LED hash 5ac53b1eef371a9d
+symbol Fixture:LED pin 1 unit 1 body 1 name K type passive style line
+symbol Fixture:LED pin 2 unit 1 body 1 name A type passive style line
+symbol Fixture:LED units 1
+symbol Fixture:R description Resistor
+symbol Fixture:R field Description Resistor
+symbol Fixture:R field Reference R
+symbol Fixture:R field Value R
+symbol Fixture:R hash 448da3f7f9000746
+symbol Fixture:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:R units 1
+symbol Fixture:SENSOR description "Sensor IC"
+symbol Fixture:SENSOR field Description "Sensor IC"
+symbol Fixture:SENSOR field Reference U
+symbol Fixture:SENSOR field Value SENSOR
+symbol Fixture:SENSOR hash 39b31edb380ac0ce
+symbol Fixture:SENSOR pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:SENSOR pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:SENSOR pin 3 unit 1 body 1 name CS type input style line
+symbol Fixture:SENSOR units 1
+symbol Fixture:SW description "Load switch"
+symbol Fixture:SW field Description "Load switch"
+symbol Fixture:SW field Reference U
+symbol Fixture:SW field Value SW
+symbol Fixture:SW hash 68426f13f9e40d06
+symbol Fixture:SW pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Fixture:SW pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:SW pin 3 unit 1 body 1 name EN type input style line
+symbol Fixture:SW pin 4 unit 1 body 1 name VOUT type output style line
+symbol Fixture:SW units 1
+symbol Fixture:XTAL description Crystal
+symbol Fixture:XTAL field Description Crystal
+symbol Fixture:XTAL field Reference Y
+symbol Fixture:XTAL field Value XTAL
+symbol Fixture:XTAL hash b2a993390ae56481
+symbol Fixture:XTAL pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:XTAL pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:XTAL units 1

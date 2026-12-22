@@ -1,0 +1,80 @@
+# What better_erc finds on rf-5_front_end_controls.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rf-5_front_end_controls"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /LNA_ON", "pin U4.4"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /PA_ON", "pin U4.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /GAIN", "pin U4.5"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U2-CTRL-Pad3)", "pin U2.3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "RF-5"
+subjects = ["pin U2.3"]
+confidence = "estimate"
+
+[[finding]]
+check = "RF-5"
+subjects = ["pin U3.3", "pin U3.4"]
+confidence = "estimate"
+
+[[finding]]
+check = "RF-5"
+subjects = ["pin U4.5"]
+confidence = "estimate"
+
+[[finding]]
+check = "RF-9"
+subjects = ["pin U8.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /GAIN", "pin U4.5"]

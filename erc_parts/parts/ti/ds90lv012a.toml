@@ -1,0 +1,20 @@
+[docs]
+SNLS141E = "Texas Instruments DS90LV012A, DS90LT012A, SNLS141E, March 2024"
+
+[[part]]
+name = "DS90LV012A"
+match = ["DS90LV012A*"]
+
+[[part.pin]]
+names = ["IN+"]
+lvds_input = { pair = "IN-", termination = { min = 90.0, max = 130.0, doc = "SNLS141E section 6.2.1 p. 8" } }
+doc = "SNLS141E table 3-1 p. 3"
+
+[[part]]
+name = "DS90LT012A"
+match = ["DS90LT012A*"]
+
+[[part.pin]]
+names = ["IN+"]
+lvds_input = { pair = "IN-" }
+doc = "SNLS141E table 3-1 p. 3, section 6.2.1 p. 8"

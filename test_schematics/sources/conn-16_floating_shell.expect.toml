@@ -5,6 +5,10 @@ check = "BOM-14"
 subjects = ["board conn-16_floating_shell"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
 check = "CONN-16"
 subjects = ["part J1", "pin J1.MP"]
 
@@ -63,6 +67,10 @@ subjects = ["part J3", "pin J3.8"]
 [[finding]]
 check = "PIN-4"
 subjects = ["net +3V3", "pin J3.4"]
+
+[[finding]]
+check = "SEQ-3"
+subjects = ["net +3V3", "part J3"]
 
 [[finding]]
 check = "TEST-4"

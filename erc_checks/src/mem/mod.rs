@@ -6,6 +6,9 @@ mod mem_10;
 mod mem_11;
 mod mem_3;
 mod mem_4;
+mod mem_5;
+mod mem_6;
+mod mem_7;
 mod mem_8;
 
 use crate::Ctx;

@@ -1,0 +1,118 @@
+# What better_erc finds on clk-16_rtc_without_crystal.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board clk-16_rtc_without_crystal"]
+
+[[finding]]
+check = "CLK-16"
+subjects = ["pin U1.3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V0"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /CELL"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBAT1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBAT2"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V0"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /CELL"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VBAT1"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VBAT2"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net /+3V0", "net /CELL", "part U3"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net /+3V3", "net /VBAT1", "part U1"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net /+3V3", "net /VBAT2", "part U2"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net /CELL", "pin BT3.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net /VBAT1", "pin BT1.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net /VBAT2", "pin BT2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /CELL", "pin BT3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VBAT1", "pin BT1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VBAT2", "pin BT2.1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V0"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /CELL"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBAT1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBAT2"]

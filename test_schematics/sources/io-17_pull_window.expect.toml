@@ -55,6 +55,10 @@ check = "IO-17"
 subjects = ["net /IRQ_STRONG", "part R1", "pin U2.4"]
 
 [[finding]]
+check = "LIB-1"
+subjects = ["part U7"]
+
+[[finding]]
 check = "PIN-1"
 subjects = ["net +5V", "pin J1.1"]
 

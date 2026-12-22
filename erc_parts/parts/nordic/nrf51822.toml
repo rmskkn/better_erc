@@ -1,0 +1,11 @@
+[docs]
+NRF51822-PS = "Nordic Semiconductor nRF51822 Product Specification v3.1"
+
+[[part]]
+name = "nRF51822"
+match = ["NRF51822*"]
+
+[part.figures]
+clock_error_max = { max = 40e-6, doc = "NRF51822-PS table 22 p. 40, Bluetooth Low Energy, with drift, ageing and load error" }
+low_speed_cap_load = { max = 12.5e-12, doc = "NRF51822-PS table 25 p. 42" }
+low_speed_esr = { max = 80e3, doc = "NRF51822-PS table 25 p. 42" }

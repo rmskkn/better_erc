@@ -5,6 +5,9 @@ DS00002165B = "Microchip LAN8720A, LAN8720Ai, DS00002165B, 2016"
 name = "LAN8720A"
 match = ["LAN8720A*"]
 
+[part.figures]
+clock_error_max = { max = 50e-6, doc = "DS00002165B table 5-13 p. 63, total budget" }
+
 [[part.pin]]
 names = ["RXER", "PHYAD0"]
 pull = { side = "down", doc = "DS00002165B table 2-1 p. 7" }
@@ -50,6 +53,11 @@ doc = "DS00002165B table 3-6 p. 28, section 3.7.4.1 p. 29"
 names = ["REFCLKO"]
 rmii_ref_clk = "out"
 doc = "DS00002165B table 2-5 p. 10, table 3-6 p. 28"
+
+[[part.pin]]
+names = ["nRST"]
+held_until_powered = true
+doc = "DS00002165B section 5.5.3 p. 58, table 5-8 p. 59"
 
 [[part.required]]
 pins = ["RBIAS"]

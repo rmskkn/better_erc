@@ -22,3 +22,12 @@ names = [
 reset = "pull_down"
 leakage = 1e-6
 doc = "RP-008373-DS-4 table 1674 p. 1333, table 1683 p. 1336"
+
+[[part.pin]]
+names = ["QSPI_SS"]
+boot_select = true
+doc = "RP-008373-DS-4 table 462 p. 340, section 5.2.8 p. 345, section 1.3 p. 22"
+
+[[part.variant]]
+match = ["RP2354*"]
+figures.flash_in_package = { typ = 2097152.0, doc = "RP-008373-DS-4 section 14.3 p. 1328" }

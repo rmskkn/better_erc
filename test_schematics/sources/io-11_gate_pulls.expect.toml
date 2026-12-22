@@ -25,6 +25,10 @@ check = "DEC-1"
 subjects = ["net +5V"]
 
 [[finding]]
+check = "DRV-19"
+subjects = ["part Q5", "pin U2.4"]
+
+[[finding]]
 check = "DRV-2"
 subjects = ["net /GATE7", "part Q7"]
 

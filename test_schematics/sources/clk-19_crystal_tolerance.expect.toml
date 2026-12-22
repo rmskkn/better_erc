@@ -1,0 +1,94 @@
+# What better_erc finds on clk-19_crystal_tolerance.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board clk-19_crystal_tolerance"]
+
+[[finding]]
+check = "CLK-19"
+subjects = ["part U1", "part Y1"]
+
+[[finding]]
+check = "CLK-19"
+subjects = ["part U3", "part Y3"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_RX3", "pin U3.45", "pin U7.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_RX4", "pin U4.45", "pin U8.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_TX3", "pin U3.46", "pin U7.1"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_TX4", "pin U4.46", "pin U8.1"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J2", "part J6"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.6", "pin U7.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U8", "pin U8.6", "pin U8.7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CANH3", "pin U7.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CANH4", "pin U8.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CANL3", "pin U7.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CANL4", "pin U8.6"]

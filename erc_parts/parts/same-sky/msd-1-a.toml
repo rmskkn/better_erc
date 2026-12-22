@@ -1,0 +1,10 @@
+[docs]
+MSD-1-A = "Same Sky (CUI Devices) MSD-1-A, 1 November 2024"
+
+[[part]]
+name = "MSD-1-A"
+match = ["MSD-1-A*"]
+
+[part.card_detect]
+closes_to = "shell"
+doc = "MSD-1-A p. 3, pin connections and card status"

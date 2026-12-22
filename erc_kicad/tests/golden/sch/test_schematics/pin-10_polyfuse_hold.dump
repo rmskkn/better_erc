@@ -1,0 +1,398 @@
+board pin-10_polyfuse_hold
+label / power +3V3 at 96.52,85.09 net +3V3
+label / power +3V3 at 134.62,53.34 net +3V3
+label / power +3V3 at 187.96,46.99 net +3V3
+label / power +3V3 at 187.96,85.09 net +3V3
+label / power +3V3_A at 187.96,54.61 net +3V3_A
+label / power +3V3_A at 233.68,46.99 net +3V3_A
+label / power +3V3_D at 96.52,92.71 net +3V3_D
+label / power +3V3_D at 142.24,85.09 net +3V3_D
+label / power +3V3_E at 187.96,92.71 net +3V3_E
+label / power +3V3_E at 233.68,85.09 net +3V3_E
+label / power +5V at 88.9,53.34 net +5V
+label / power +5V at 134.62,48.26 net +5V
+label / power +5V at 279.4,46.99 net +5V
+label / power +5V at 279.4,85.09 net +5V
+label / power +5V at 370.84,46.99 net +5V
+label / power +5V at 370.84,85.09 net +5V
+label / power +5V_B at 279.4,54.61 net +5V_B
+label / power +5V_B at 325.12,46.99 net +5V_B
+label / power +5V_C at 50.8,85.09 net +5V_C
+label / power +5V_C at 370.84,54.61 net +5V_C
+label / power +5V_F at 88.9,129.54 net +5V_F
+label / power +5V_F at 279.4,92.71 net +5V_F
+label / power +5V_F at 325.12,85.09 net +5V_F
+label / power +5V_G at 50.8,123.19 net +5V_G
+label / power +5V_G at 370.84,92.71 net +5V_G
+label / power +12V at 50.8,46.99 net +12V
+label / power +12V at 88.9,48.26 net +12V
+label / power +12V at 88.9,124.46 net +12V
+label / power GND at 50.8,54.61 net GND
+label / power GND at 50.8,92.71 net GND
+label / power GND at 50.8,130.81 net GND
+label / power GND at 88.9,50.8 net GND
+label / power GND at 88.9,127 net GND
+label / power GND at 134.62,50.8 net GND
+label / power GND at 142.24,92.71 net GND
+label / power GND at 233.68,54.61 net GND
+label / power GND at 233.68,92.71 net GND
+label / power GND at 325.12,54.61 net GND
+label / power GND at 325.12,92.71 net GND
+net +3V3 class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net +3V3 kind power
+net +3V3_A class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +3V3_D class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net +3V3_D kind power
+net +3V3_E class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net +3V3_E kind power
+net +5V class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net +5V kind power
+net +5V_B class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net +5V_B kind power
+net +5V_C class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net +5V_C kind power
+net +5V_F class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net +5V_F kind power
+net +5V_G class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net +5V_G kind power
+net +12V class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net +12V kind power
+net GND class = Default @ sch pin-10_polyfuse_hold.kicad_sch note "effective net class"
+net GND kind power
+part F1 field Value = MF-MSMF010 @ sch pin-10_polyfuse_hold.kicad_sch
+part F1 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F1 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F1 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F1 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F1 lib Device:Polyfuse sheet / symbol Device:Polyfuse
+part F1 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000028 line 243 at 187.96,50.8 rot 0
+part F1 value = text MF-MSMF010 @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part F2 field Value = MF-MSMF110/16 @ sch pin-10_polyfuse_hold.kicad_sch
+part F2 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F2 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F2 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F2 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F2 lib Device:Polyfuse sheet / symbol Device:Polyfuse
+part F2 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000042 line 287 at 279.4,50.8 rot 0
+part F2 value = text MF-MSMF110/16 @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part F3 field Value = MF-MSMF110/16 @ sch pin-10_polyfuse_hold.kicad_sch
+part F3 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F3 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F3 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F3 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F3 lib Device:Polyfuse sheet / symbol Device:Polyfuse
+part F3 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000056 line 331 at 370.84,50.8 rot 0
+part F3 value = text MF-MSMF110/16 @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part F4 field Value = MF-MSMF020/60 @ sch pin-10_polyfuse_hold.kicad_sch
+part F4 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F4 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F4 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F4 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F4 lib Device:Polyfuse sheet / symbol Device:Polyfuse
+part F4 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000070 line 375 at 96.52,88.9 rot 0
+part F4 value = text MF-MSMF020/60 @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part F5 field Value = MF-MSMF010 @ sch pin-10_polyfuse_hold.kicad_sch
+part F5 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F5 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F5 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F5 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F5 lib Device:Polyfuse sheet / symbol Device:Polyfuse
+part F5 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000084 line 419 at 187.96,88.9 rot 0
+part F5 value = text MF-MSMF010 @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part F6 field Value = MF-MSMF010 @ sch pin-10_polyfuse_hold.kicad_sch
+part F6 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F6 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F6 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F6 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F6 lib Device:Polyfuse sheet / symbol Device:Polyfuse
+part F6 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000098 line 463 at 279.4,88.9 rot 0
+part F6 value = text MF-MSMF010 @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part F7 field Value = 1A @ sch pin-10_polyfuse_hold.kicad_sch
+part F7 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F7 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part F7 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F7 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part F7 lib Device:Fuse sheet / symbol Device:Fuse
+part F7 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000112 line 507 at 370.84,88.9 rot 0
+part F7 value = qty 1 A @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch pin-10_polyfuse_hold.kicad_sch
+part J1 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J1 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J1 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000001 line 161 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part J2 field Value = OUT @ sch pin-10_polyfuse_hold.kicad_sch
+part J2 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J2 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J2 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J2 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000035 line 265 at 233.68,50.8 rot 0
+part J2 value = text OUT @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part J3 field Value = OUT @ sch pin-10_polyfuse_hold.kicad_sch
+part J3 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J3 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J3 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J3 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000049 line 309 at 325.12,50.8 rot 0
+part J3 value = text OUT @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part J4 field Value = OUT @ sch pin-10_polyfuse_hold.kicad_sch
+part J4 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J4 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J4 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J4 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000063 line 353 at 50.8,88.9 rot 0
+part J4 value = text OUT @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part J5 field Value = OUT @ sch pin-10_polyfuse_hold.kicad_sch
+part J5 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J5 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J5 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J5 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000077 line 397 at 142.24,88.9 rot 0
+part J5 value = text OUT @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part J6 field Value = OUT @ sch pin-10_polyfuse_hold.kicad_sch
+part J6 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J6 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J6 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J6 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000091 line 441 at 233.68,88.9 rot 0
+part J6 value = text OUT @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part J7 field Value = OUT @ sch pin-10_polyfuse_hold.kicad_sch
+part J7 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J7 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J7 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J7 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000105 line 485 at 325.12,88.9 rot 0
+part J7 value = text OUT @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part J8 field Value = OUT @ sch pin-10_polyfuse_hold.kicad_sch
+part J8 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J8 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part J8 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J8 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part J8 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J8 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000119 line 529 at 50.8,127 rot 0
+part J8 value = text OUT @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part U1 field Value = L7805 @ sch pin-10_polyfuse_hold.kicad_sch
+part U1 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part U1 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part U1 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part U1 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U1 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000008 line 183 at 96.52,50.8 rot 0
+part U1 value = text L7805 @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part U2 field Value = LDO @ sch pin-10_polyfuse_hold.kicad_sch
+part U2 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part U2 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part U2 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part U2 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U2 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000018 line 213 at 142.24,50.8 rot 0
+part U2 value = text LDO @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+part U3 field Value = L7805 @ sch pin-10_polyfuse_hold.kicad_sch
+part U3 flag dnp = no @ sch pin-10_polyfuse_hold.kicad_sch
+part U3 flag exclude_from_sim = no @ sch pin-10_polyfuse_hold.kicad_sch
+part U3 flag in_bom = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part U3 flag on_board = yes @ sch pin-10_polyfuse_hold.kicad_sch
+part U3 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U3 unit 1 sheet / uuid 3c100000-0000-4000-8000-000000000126 line 551 at 96.52,127 rot 0
+part U3 value = text L7805 @ sch pin-10_polyfuse_hold.kicad_sch note "from the Value field"
+pin F1 1 name "" unit 1 net +3V3
+pin F1 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F1 2 name "" unit 1 net +3V3_A
+pin F1 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F2 1 name "" unit 1 net +5V
+pin F2 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F2 2 name "" unit 1 net +5V_B
+pin F2 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F3 1 name "" unit 1 net +5V
+pin F3 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F3 2 name "" unit 1 net +5V_C
+pin F3 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F4 1 name "" unit 1 net +3V3
+pin F4 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F4 2 name "" unit 1 net +3V3_D
+pin F4 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F5 1 name "" unit 1 net +3V3
+pin F5 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F5 2 name "" unit 1 net +3V3_E
+pin F5 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F6 1 name "" unit 1 net +5V
+pin F6 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F6 2 name "" unit 1 net +5V_F
+pin F6 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F7 1 name "" unit 1 net +5V
+pin F7 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin F7 2 name "" unit 1 net +5V_G
+pin F7 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +3V3_A
+pin J2 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +5V_B
+pin J3 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND
+pin J3 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J4 1 name Pin_1 unit 1 net +5V_C
+pin J4 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J5 1 name Pin_1 unit 1 net +3V3_D
+pin J5 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J5 2 name Pin_2 unit 1 net GND
+pin J5 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J6 1 name Pin_1 unit 1 net +3V3_E
+pin J6 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J6 2 name Pin_2 unit 1 net GND
+pin J6 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J7 1 name Pin_1 unit 1 net +5V_F
+pin J7 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J7 2 name Pin_2 unit 1 net GND
+pin J7 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J8 1 name Pin_1 unit 1 net +5V_G
+pin J8 1 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin J8 2 name Pin_2 unit 1 net GND
+pin J8 2 type = passive @ sch pin-10_polyfuse_hold.kicad_sch
+pin U1 1 name VIN unit 1 net +12V
+pin U1 1 type = power_in @ sch pin-10_polyfuse_hold.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch pin-10_polyfuse_hold.kicad_sch
+pin U1 3 name VOUT unit 1 net +5V
+pin U1 3 type = power_out @ sch pin-10_polyfuse_hold.kicad_sch
+pin U2 1 name VIN unit 1 net +5V
+pin U2 1 type = power_in @ sch pin-10_polyfuse_hold.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch pin-10_polyfuse_hold.kicad_sch
+pin U2 3 name VOUT unit 1 net +3V3
+pin U2 3 type = power_out @ sch pin-10_polyfuse_hold.kicad_sch
+pin U3 1 name VIN unit 1 net +12V
+pin U3 1 type = power_in @ sch pin-10_polyfuse_hold.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch pin-10_polyfuse_hold.kicad_sch
+pin U3 3 name VOUT unit 1 net +5V_F
+pin U3 3 type = power_out @ sch pin-10_polyfuse_hold.kicad_sch
+sheet / name "" file pin-10_polyfuse_hold.kicad_sch uuid /
+source file pin-10_polyfuse_hold.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:Fuse description Fuse
+symbol Device:Fuse field Description Fuse
+symbol Device:Fuse field Reference F
+symbol Device:Fuse field Value Fuse
+symbol Device:Fuse hash 4c2032b7121ecab6
+symbol Device:Fuse pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:Fuse pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:Fuse units 1
+symbol Device:Polyfuse description "Resettable fuse, polymeric positive temperature coefficient"
+symbol Device:Polyfuse field Description "Resettable fuse, polymeric positive temperature coefficient"
+symbol Device:Polyfuse field Reference F
+symbol Device:Polyfuse field Value Polyfuse
+symbol Device:Polyfuse hash 854c42882ab8dea5
+symbol Device:Polyfuse pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:Polyfuse pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:Polyfuse units 1
+symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash 21c208fd1fffd030
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+3V3_D description "Power symbol +3V3_D"
+symbol power:+3V3_D field Description "Power symbol +3V3_D"
+symbol power:+3V3_D field Reference "#PWR"
+symbol power:+3V3_D field Value +3V3_D
+symbol power:+3V3_D hash 62ff7dfd206abec2
+symbol power:+3V3_D pin 1 unit 1 body 1 name +3V3_D type power_in style line
+symbol power:+3V3_D units 1 power global
+symbol power:+3V3_E description "Power symbol +3V3_E"
+symbol power:+3V3_E field Description "Power symbol +3V3_E"
+symbol power:+3V3_E field Reference "#PWR"
+symbol power:+3V3_E field Value +3V3_E
+symbol power:+3V3_E hash 65d2fc438b0eb5a3
+symbol power:+3V3_E pin 1 unit 1 body 1 name +3V3_E type power_in style line
+symbol power:+3V3_E units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+5V_B description "Power symbol +5V_B"
+symbol power:+5V_B field Description "Power symbol +5V_B"
+symbol power:+5V_B field Reference "#PWR"
+symbol power:+5V_B field Value +5V_B
+symbol power:+5V_B hash f27c62048212a979
+symbol power:+5V_B pin 1 unit 1 body 1 name +5V_B type power_in style line
+symbol power:+5V_B units 1 power global
+symbol power:+5V_C description "Power symbol +5V_C"
+symbol power:+5V_C field Description "Power symbol +5V_C"
+symbol power:+5V_C field Reference "#PWR"
+symbol power:+5V_C field Value +5V_C
+symbol power:+5V_C hash 9396b52a27f85c54
+symbol power:+5V_C pin 1 unit 1 body 1 name +5V_C type power_in style line
+symbol power:+5V_C units 1 power global
+symbol power:+5V_F description "Power symbol +5V_F"
+symbol power:+5V_F field Description "Power symbol +5V_F"
+symbol power:+5V_F field Reference "#PWR"
+symbol power:+5V_F field Value +5V_F
+symbol power:+5V_F hash 48cc45243d6f77a5
+symbol power:+5V_F pin 1 unit 1 body 1 name +5V_F type power_in style line
+symbol power:+5V_F units 1 power global
+symbol power:+5V_G description "Power symbol +5V_G"
+symbol power:+5V_G field Description "Power symbol +5V_G"
+symbol power:+5V_G field Reference "#PWR"
+symbol power:+5V_G field Value +5V_G
+symbol power:+5V_G hash 7d36320b5910d5d8
+symbol power:+5V_G pin 1 unit 1 body 1 name +5V_G type power_in style line
+symbol power:+5V_G units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

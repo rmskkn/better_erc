@@ -69,6 +69,10 @@ check = "I2C-14"
 subjects = ["net /SCL_1V8", "net /SCL_3V3", "net /SDA_1V8", "net /SDA_3V3", "part U2"]
 
 [[finding]]
+check = "LVL-5"
+subjects = ["part U8"]
+
+[[finding]]
 check = "LVL-7"
 subjects = ["net +1V8", "net +3V3", "part U2"]
 

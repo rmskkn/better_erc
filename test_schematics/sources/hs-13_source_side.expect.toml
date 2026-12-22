@@ -1,0 +1,303 @@
+# What better_erc finds on hs-13_source_side.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board hs-13_source_side"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /A_HPD", "pin J1.19", "pin U3.2"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /B_HPD", "pin J2.19", "pin U6.2"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /C_HPD", "pin J3.19", "pin U9.2"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /C_SCL", "pin J3.15", "pin U8.14"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /C_SDA", "pin J3.16", "pin U8.15"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /D_HPD", "pin J4.19", "pin U12.2"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /B_SCL_3V3", "net /B_SDA_3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /D_SCL_3V3", "net /D_SDA_3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /B_5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /D_5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /D_5V_LIM"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(J1-+5V-Pad18)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(J5-+5V-Pad18)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /D_5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(J1-+5V-Pad18)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(J5-+5V-Pad18)"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net /B_5V"]
+
+[[finding]]
+check = "HS-13"
+subjects = ["net /A_HPD", "part J1"]
+
+[[finding]]
+check = "HS-13"
+subjects = ["net /A_SCL", "net /A_SDA", "part J1"]
+
+[[finding]]
+check = "HS-13"
+subjects = ["net /B_SCL", "net /B_SDA", "part J2"]
+
+[[finding]]
+check = "HS-13"
+subjects = ["net /C_SCL", "net /C_SDA", "part J3"]
+
+[[finding]]
+check = "HS-13"
+subjects = ["part J1", "pin J1.18"]
+
+[[finding]]
+check = "HS-13"
+subjects = ["part J2", "pin J2.18"]
+
+[[finding]]
+check = "HS-13"
+subjects = ["part J3", "pin J3.18"]
+
+[[finding]]
+check = "I2C-18"
+subjects = ["net /B_SCL", "net /B_SDA"]
+also = ["I2C-1"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /A_HPD", "pin U3.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /E_CK_N", "pin U13.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /E_CK_P", "pin U13.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /E_D0_N", "pin U13.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /E_D0_P", "pin U13.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /E_D1_N", "pin U13.6"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /E_D1_P", "pin U13.5"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /E_D2_N", "pin U13.8"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /E_D2_P", "pin U13.7"]
+also = ["IO-6"]
+
+[[finding]]
+check = "LVL-10"
+subjects = ["net /C_SCL", "net /C_SDA", "part U8"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /B_5V"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /D_5V"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /D_5V_LIM"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J3.18"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(J1-+5V-Pad18)", "part J1"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(J5-+5V-Pad18)", "part J5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U12", "pin U12.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U9", "pin U9.4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /B_5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /D_5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /D_5V_LIM"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(J1-+5V-Pad18)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(J5-+5V-Pad18)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /B_SCL_3V3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /B_SDA_3V3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /D_SCL_3V3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /D_SDA_3V3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /A_HPD_3V3", "pin U3.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /B_HPD_3V3", "pin U6.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /C_HPD_3V3", "pin U9.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /D_HPD_3V3", "pin U12.4"]

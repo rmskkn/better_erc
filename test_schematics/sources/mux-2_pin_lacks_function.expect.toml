@@ -89,6 +89,14 @@ check = "MUX-2"
 subjects = ["pin U10.86"]
 
 [[finding]]
+check = "MUX-7"
+subjects = ["net /CAN1_RXD", "net /CAN3_RXD", "part U1"]
+
+[[finding]]
+check = "MUX-7"
+subjects = ["net /CAN1_TXD", "net /CAN2_TXD", "part U1"]
+
+[[finding]]
 check = "NAME-2"
 subjects = ["net /USB1_D+", "net /USB1_D-", "net /USB2_D+", "net /USB2_D-"]
 

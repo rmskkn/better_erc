@@ -1,0 +1,225 @@
+# What better_erc finds on drv-13_switched_ground.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board drv-13_switched_ground"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J1"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /DATA_A", "pin U1.18", "pin U2.2"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /DATA_D", "pin U1.20", "pin U4.2"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /DATA_E", "pin U5.2", "pin U6.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /DATA_F", "pin U1.43", "pin U7.2"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SWITCHED_3V3"]
+
+[[finding]]
+check = "DBG-9"
+subjects = ["part Q4"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /SWITCHED_3V3"]
+
+[[finding]]
+check = "DRV-13"
+subjects = ["net /RETURN_A", "part U2"]
+
+[[finding]]
+check = "DRV-13"
+subjects = ["net /RETURN_B", "part U3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U2-RXD-Pad3)", "pin U2.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U3-RXD-Pad3)", "pin U3.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U4-RXD-Pad3)", "pin U4.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U5-RXD-Pad3)", "pin U5.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U7-RXD-Pad3)", "pin U7.3"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /ALWAYS_ON", "part Q6"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /EN_A", "part Q1"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /EN_C", "part Q3"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /EN_D", "part Q4"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /EN_E", "part Q5"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /SWITCHED_3V3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J1.1"]
+
+[[finding]]
+check = "SER-5"
+subjects = ["pin U2.3"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-5"
+subjects = ["pin U3.3"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-5"
+subjects = ["pin U4.3"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-5"
+subjects = ["pin U5.3"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-5"
+subjects = ["pin U6.2"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-5"
+subjects = ["pin U7.3"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /RETURN_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /RETURN_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /RETURN_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /RETURN_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SWITCHED_3V3"]
+
+[[finding]]
+check = "WIRE-14"
+subjects = ["net /RETURN_A", "part U2", "pin U2.10"]
+
+[[finding]]
+check = "WIRE-14"
+subjects = ["net /RETURN_B", "part U3", "pin U3.10"]
+
+[[finding]]
+check = "WIRE-14"
+subjects = ["net /RETURN_E", "part U5", "pin U5.10"]
+
+[[finding]]
+check = "WIRE-14"
+subjects = ["net /RETURN_E", "part U6", "pin U6.10"]
+
+[[finding]]
+check = "WIRE-14"
+subjects = ["net /RETURN_F", "part U7", "pin U7.10"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.44"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.2"]
+also = ["TEST-1"]

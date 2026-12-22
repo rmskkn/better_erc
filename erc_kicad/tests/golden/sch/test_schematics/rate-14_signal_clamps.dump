@@ -1,0 +1,390 @@
+board rate-14_signal_clamps
+label / local A3_2 at 297.18,58.42 net /A3_2
+label / local A4_2 at 43.18,109.22 net /A4_2
+label / local B1_1 at 43.18,55.88 net /B1_1
+label / local B1_2 at 43.18,60.96 net /B1_2
+label / local B3_1 at 297.18,55.88 net /B3_1
+label / local B3_2 at 297.18,60.96 net /B3_2
+label / local B4_1 at 43.18,106.68 net /B4_1
+label / local B4_2 at 43.18,111.76 net /B4_2
+label / local IN1 at 43.18,53.34 net /IN1
+label / local IN1 at 101.6,46.99 net /IN1
+label / local IN2 at 43.18,58.42 net /IN2
+label / local IN2 at 152.4,46.99 net /IN2
+label / local IN3 at 195.58,48.26 net /IN3
+label / local IN3 at 254,46.99 net /IN3
+label / local IN4 at 297.18,53.34 net /IN4
+label / local IN4 at 355.6,46.99 net /IN4
+label / local IN5 at 101.6,97.79 net /IN5
+label / local IN5 at 152.4,97.79 net /IN5
+label / local IN5_R at 43.18,104.14 net /IN5_R
+label / local IN5_R at 152.4,105.41 net /IN5_R
+label / local IN6 at 195.58,99.06 net /IN6
+label / local IN6 at 254,97.79 net /IN6
+label / local IN6 at 304.8,97.79 net /IN6
+label / local IN7 at 347.98,99.06 net /IN7
+label / local Y2 at 195.58,50.8 net /Y2
+label / local Y5 at 195.58,101.6 net /Y5
+label / local Y6 at 347.98,101.6 net /Y6
+label / power +3V3 at 43.18,45.72 net +3V3
+label / power +3V3 at 43.18,96.52 net +3V3
+label / power +3V3 at 297.18,45.72 net +3V3
+label / power +5V at 43.18,48.26 net +5V
+label / power +5V at 43.18,99.06 net +5V
+label / power +5V at 50.8,148.59 net +5V
+label / power +5V at 195.58,43.18 net +5V
+label / power +5V at 195.58,93.98 net +5V
+label / power +5V at 297.18,48.26 net +5V
+label / power +5V at 347.98,93.98 net +5V
+label / power GND at 43.18,50.8 net GND
+label / power GND at 43.18,101.6 net GND
+label / power GND at 50.8,156.21 net GND
+label / power GND at 101.6,54.61 net GND
+label / power GND at 101.6,105.41 net GND
+label / power GND at 152.4,54.61 net GND
+label / power GND at 195.58,45.72 net GND
+label / power GND at 195.58,96.52 net GND
+label / power GND at 254,54.61 net GND
+label / power GND at 254,105.41 net GND
+label / power GND at 297.18,50.8 net GND
+label / power GND at 304.8,105.41 net GND
+label / power GND at 347.98,96.52 net GND
+label / power GND at 355.6,54.61 net GND
+net +3V3 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net +5V kind power
+net /A3_2 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /A3_2 kind named
+net /A4_2 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /A4_2 kind named
+net /B1_1 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /B1_1 kind named
+net /B1_2 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /B1_2 kind named
+net /B3_1 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /B3_1 kind named
+net /B3_2 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /B3_2 kind named
+net /B4_1 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /B4_1 kind named
+net /B4_2 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /B4_2 kind named
+net /IN1 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /IN1 kind named
+net /IN2 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /IN2 kind named
+net /IN3 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /IN3 kind named
+net /IN4 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /IN4 kind named
+net /IN5 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /IN5 kind named
+net /IN5_R class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /IN5_R kind named
+net /IN6 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /IN6 kind named
+net /IN7 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /IN7 kind named
+net /Y2 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /Y2 kind named
+net /Y5 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /Y5 kind named
+net /Y6 class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net /Y6 kind named
+net GND class = Default @ sch rate-14_signal_clamps.kicad_sch note "effective net class"
+net GND kind power
+part D1 field Value = MM5Z5V6T1G @ sch rate-14_signal_clamps.kicad_sch
+part D1 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part D1 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part D1 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part D1 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part D1 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D1 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000019 line 136 at 101.6,50.8 rot 0
+part D1 value = text MM5Z5V6T1G @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part D2 field Value = MM5Z5V6T1G @ sch rate-14_signal_clamps.kicad_sch
+part D2 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part D2 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part D2 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part D2 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part D2 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D2 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000025 line 152 at 152.4,50.8 rot 0
+part D2 value = text MM5Z5V6T1G @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part D3 field Value = SMF5.0A @ sch rate-14_signal_clamps.kicad_sch
+part D3 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part D3 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part D3 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part D3 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part D3 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D3 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000042 line 194 at 254,50.8 rot 0
+part D3 value = text SMF5.0A @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part D4 field Value = MM5Z3V6T1G @ sch rate-14_signal_clamps.kicad_sch
+part D4 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part D4 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part D4 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part D4 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part D4 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D4 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000066 line 248 at 355.6,50.8 rot 0
+part D4 value = text MM5Z3V6T1G @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part D5 field Value = MM5Z5V6T1G @ sch rate-14_signal_clamps.kicad_sch
+part D5 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part D5 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part D5 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part D5 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part D5 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D5 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000090 line 302 at 101.6,101.6 rot 0
+part D5 value = text MM5Z5V6T1G @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part D6 field Value = SMF5.0A @ sch rate-14_signal_clamps.kicad_sch
+part D6 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part D6 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part D6 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part D6 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part D6 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D6 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000112 line 354 at 254,101.6 rot 0
+part D6 value = text SMF5.0A @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part D7 field Value = MM5Z3V6T1G @ sch rate-14_signal_clamps.kicad_sch
+part D7 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part D7 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part D7 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part D7 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part D7 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D7 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000118 line 370 at 304.8,101.6 rot 0
+part D7 value = text MM5Z3V6T1G @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part D8 field Value = SMF5.0A @ sch rate-14_signal_clamps.kicad_sch
+part D8 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part D8 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part D8 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part D8 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part D8 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D8 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000135 line 412 at 50.8,152.4 rot 0
+part D8 value = text SMF5.0A @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch rate-14_signal_clamps.kicad_sch
+part R1 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part R1 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part R1 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000096 line 318 at 152.4,101.6 rot 0
+part R1 value = text 1k @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part U1 field Value = TXS0102DCU @ sch rate-14_signal_clamps.kicad_sch
+part U1 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part U1 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part U1 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part U1 lib Logic_LevelTranslator:TXS0102_Dual_Test sheet / symbol Logic_LevelTranslator:TXS0102_Dual_Test
+part U1 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000001 line 98 at 50.8,50.8 rot 0
+part U1 value = text TXS0102DCU @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part U2 field Value = SN74LVC1G17DBVR @ sch rate-14_signal_clamps.kicad_sch
+part U2 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part U2 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part U2 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part U2 lib 74xGxx:SN74LVC1G17 sheet / symbol 74xGxx:SN74LVC1G17
+part U2 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000031 line 168 at 203.2,50.8 rot 0
+part U2 value = text SN74LVC1G17DBVR @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part U3 field Value = TXS0102DCU @ sch rate-14_signal_clamps.kicad_sch
+part U3 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part U3 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part U3 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part U3 lib Logic_LevelTranslator:TXS0102_Dual_Test sheet / symbol Logic_LevelTranslator:TXS0102_Dual_Test
+part U3 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000048 line 210 at 304.8,50.8 rot 0
+part U3 value = text TXS0102DCU @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part U4 field Value = TXS0102DCU @ sch rate-14_signal_clamps.kicad_sch
+part U4 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part U4 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part U4 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part U4 lib Logic_LevelTranslator:TXS0102_Dual_Test sheet / symbol Logic_LevelTranslator:TXS0102_Dual_Test
+part U4 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000072 line 264 at 50.8,101.6 rot 0
+part U4 value = text TXS0102DCU @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part U5 field Value = SN74LVC1G17DBVR @ sch rate-14_signal_clamps.kicad_sch
+part U5 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part U5 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part U5 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part U5 lib 74xGxx:SN74LVC1G17 sheet / symbol 74xGxx:SN74LVC1G17
+part U5 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000101 line 328 at 203.2,101.6 rot 0
+part U5 value = text SN74LVC1G17DBVR @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+part U6 field Value = SN74LVC1G17DBVR @ sch rate-14_signal_clamps.kicad_sch
+part U6 flag dnp = no @ sch rate-14_signal_clamps.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rate-14_signal_clamps.kicad_sch
+part U6 flag in_bom = yes @ sch rate-14_signal_clamps.kicad_sch
+part U6 flag on_board = yes @ sch rate-14_signal_clamps.kicad_sch
+part U6 lib 74xGxx:SN74LVC1G17 sheet / symbol 74xGxx:SN74LVC1G17
+part U6 unit 1 sheet / uuid e0140000-0000-4000-8000-000000000124 line 386 at 355.6,101.6 rot 0
+part U6 value = text SN74LVC1G17DBVR @ sch rate-14_signal_clamps.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net /IN1
+pin D1 1 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D1 2 name A unit 1 net GND
+pin D1 2 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D2 1 name K unit 1 net /IN2
+pin D2 1 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D2 2 name A unit 1 net GND
+pin D2 2 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D3 1 name K unit 1 net /IN3
+pin D3 1 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D3 2 name A unit 1 net GND
+pin D3 2 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D4 1 name K unit 1 net /IN4
+pin D4 1 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D4 2 name A unit 1 net GND
+pin D4 2 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D5 1 name K unit 1 net /IN5
+pin D5 1 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D5 2 name A unit 1 net GND
+pin D5 2 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D6 1 name K unit 1 net /IN6
+pin D6 1 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D6 2 name A unit 1 net GND
+pin D6 2 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D7 1 name K unit 1 net /IN6
+pin D7 1 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D7 2 name A unit 1 net GND
+pin D7 2 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D8 1 name K unit 1 net +5V
+pin D8 1 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin D8 2 name A unit 1 net GND
+pin D8 2 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin R1 1 name "" unit 1 net /IN5
+pin R1 1 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin R1 2 name "" unit 1 net /IN5_R
+pin R1 2 type = passive @ sch rate-14_signal_clamps.kicad_sch
+pin U1 1 name VCCA unit 1 net +3V3
+pin U1 1 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U1 2 name VCCB unit 1 net +5V
+pin U1 2 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U1 3 name GND unit 1 net GND
+pin U1 3 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U1 4 name A1 unit 1 net /IN1
+pin U1 4 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U1 5 name B1 unit 1 net /B1_1
+pin U1 5 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U1 6 name A2 unit 1 net /IN2
+pin U1 6 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U1 7 name B2 unit 1 net /B1_2
+pin U1 7 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U2 2 name A unit 1 net /IN3
+pin U2 2 type = input @ sch rate-14_signal_clamps.kicad_sch
+pin U2 3 name GND unit 1 net GND
+pin U2 3 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U2 4 name Y unit 1 net /Y2
+pin U2 4 type = output @ sch rate-14_signal_clamps.kicad_sch
+pin U2 5 name VCC unit 1 net +5V
+pin U2 5 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U3 1 name VCCA unit 1 net +3V3
+pin U3 1 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U3 2 name VCCB unit 1 net +5V
+pin U3 2 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U3 3 name GND unit 1 net GND
+pin U3 3 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U3 4 name A1 unit 1 net /IN4
+pin U3 4 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U3 5 name B1 unit 1 net /B3_1
+pin U3 5 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U3 6 name A2 unit 1 net /A3_2
+pin U3 6 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U3 7 name B2 unit 1 net /B3_2
+pin U3 7 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U4 1 name VCCA unit 1 net +3V3
+pin U4 1 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U4 2 name VCCB unit 1 net +5V
+pin U4 2 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U4 3 name GND unit 1 net GND
+pin U4 3 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U4 4 name A1 unit 1 net /IN5_R
+pin U4 4 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U4 5 name B1 unit 1 net /B4_1
+pin U4 5 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U4 6 name A2 unit 1 net /A4_2
+pin U4 6 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U4 7 name B2 unit 1 net /B4_2
+pin U4 7 type = bidirectional @ sch rate-14_signal_clamps.kicad_sch
+pin U5 2 name A unit 1 net /IN6
+pin U5 2 type = input @ sch rate-14_signal_clamps.kicad_sch
+pin U5 3 name GND unit 1 net GND
+pin U5 3 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U5 4 name Y unit 1 net /Y5
+pin U5 4 type = output @ sch rate-14_signal_clamps.kicad_sch
+pin U5 5 name VCC unit 1 net +5V
+pin U5 5 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U6 2 name A unit 1 net /IN7
+pin U6 2 type = input @ sch rate-14_signal_clamps.kicad_sch
+pin U6 3 name GND unit 1 net GND
+pin U6 3 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+pin U6 4 name Y unit 1 net /Y6
+pin U6 4 type = output @ sch rate-14_signal_clamps.kicad_sch
+pin U6 5 name VCC unit 1 net +5V
+pin U6 5 type = power_in @ sch rate-14_signal_clamps.kicad_sch
+sheet / name "" file rate-14_signal_clamps.kicad_sch uuid /
+source file rate-14_signal_clamps.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:SN74LVC1G17 description "Single Schmitt-trigger buffer"
+symbol 74xGxx:SN74LVC1G17 field Description "Single Schmitt-trigger buffer"
+symbol 74xGxx:SN74LVC1G17 field Reference U
+symbol 74xGxx:SN74LVC1G17 field Value SN74LVC1G17
+symbol 74xGxx:SN74LVC1G17 hash 41b8691ddd29a9c2
+symbol 74xGxx:SN74LVC1G17 pin 2 unit 1 body 1 name A type input style line
+symbol 74xGxx:SN74LVC1G17 pin 3 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:SN74LVC1G17 pin 4 unit 1 body 1 name Y type output style line
+symbol 74xGxx:SN74LVC1G17 pin 5 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:SN74LVC1G17 units 1
+symbol Device:D_Zener description "Zener diode"
+symbol Device:D_Zener field Description "Zener diode"
+symbol Device:D_Zener field Reference D
+symbol Device:D_Zener field Value D_Zener
+symbol Device:D_Zener hash 871258ea9bdb13d4
+symbol Device:D_Zener pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Zener pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Zener units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Diode:SMAJ5.0A description "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
+symbol Diode:SMAJ5.0A field Description "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
+symbol Diode:SMAJ5.0A field Reference D
+symbol Diode:SMAJ5.0A field Value SMAJ5.0A
+symbol Diode:SMAJ5.0A hash 15709fd207cae869
+symbol Diode:SMAJ5.0A pin 1 unit 1 body 1 name K type passive style line
+symbol Diode:SMAJ5.0A pin 2 unit 1 body 1 name A type passive style line
+symbol Diode:SMAJ5.0A units 1
+symbol Logic_LevelTranslator:TXS0102_Dual_Test description "2-bit bidirectional voltage-level translator, open-drain, test symbol"
+symbol Logic_LevelTranslator:TXS0102_Dual_Test field Description "2-bit bidirectional voltage-level translator, open-drain, test symbol"
+symbol Logic_LevelTranslator:TXS0102_Dual_Test field Reference U
+symbol Logic_LevelTranslator:TXS0102_Dual_Test field Value TXS0102_Dual_Test
+symbol Logic_LevelTranslator:TXS0102_Dual_Test hash 56ab419983f01d7c
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 2 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 3 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 4 unit 1 body 1 name A1 type bidirectional style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 5 unit 1 body 1 name B1 type bidirectional style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 6 unit 1 body 1 name A2 type bidirectional style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 7 unit 1 body 1 name B2 type bidirectional style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

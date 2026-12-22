@@ -1,14 +1,19 @@
 //! `LVL` - logic levels between voltage domains: the rails on each part's supply pins, and the discrete
 //! translators (the BSS138 pair) of [`erc_analysis::i2c`] with the rails of their pull-ups, gates and devices
 
+mod auto_direction;
 mod control_pins;
 pub(crate) mod level_links;
+mod lvl_1;
 mod lvl_10;
+mod lvl_11;
 mod lvl_12;
 mod lvl_13;
 mod lvl_14;
+mod lvl_15;
 mod lvl_2;
 mod lvl_4;
+mod lvl_5;
 mod lvl_7;
 mod lvl_9;
 mod signal_direction;

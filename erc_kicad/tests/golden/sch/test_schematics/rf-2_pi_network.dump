@@ -1,0 +1,488 @@
+board rf-2_pi_network
+label / local FEED_B at 80.01,66.04 net /FEED_B
+label / local FEED_B at 100.33,62.23 net /FEED_B
+label / local FEED_C at 105.41,97.79 net /FEED_C
+label / local FEED_C at 129.54,90.17 net /FEED_C
+label / local FEED_C at 154.94,99.06 net /FEED_C
+label / local FEED_E at 129.54,161.29 net /FEED_E
+label / local FEED_E at 149.86,157.48 net /FEED_E
+label / local FEED_F at 80.01,194.31 net /FEED_F
+label / local FEED_F at 105.41,186.69 net /FEED_F
+label / local FEED_F at 129.54,195.58 net /FEED_F
+label / local MID_E at 80.01,161.29 net /MID_E
+label / local MID_E at 105.41,153.67 net /MID_E
+label / local MID_E at 129.54,153.67 net /MID_E
+label / local RF_A at 49.53,25.4 net /RF_A
+label / local RF_A at 80.01,35.56 net /RF_A
+label / local RF_B at 49.53,57.15 net /RF_B
+label / local RF_B at 80.01,58.42 net /RF_B
+label / local RF_C at 49.53,88.9 net /RF_C
+label / local RF_C at 80.01,90.17 net /RF_C
+label / local RF_C at 105.41,90.17 net /RF_C
+label / local RF_D at 49.53,120.65 net /RF_D
+label / local RF_D at 74.93,125.73 net /RF_D
+label / local RF_E at 49.53,152.4 net /RF_E
+label / local RF_E at 80.01,153.67 net /RF_E
+label / local RF_F at 49.53,185.42 net /RF_F
+label / local RF_F at 80.01,186.69 net /RF_F
+label / local RF_G at 49.53,217.17 net /RF_G
+label / local RF_G at 80.01,227.33 net /RF_G
+label / power +3V3 at 29.21,25.4 net +3V3
+label / power +3V3 at 29.21,57.15 net +3V3
+label / power +3V3 at 29.21,88.9 net +3V3
+label / power +3V3 at 29.21,120.65 net +3V3
+label / power +3V3 at 29.21,152.4 net +3V3
+label / power +3V3 at 29.21,185.42 net +3V3
+label / power +3V3 at 29.21,217.17 net +3V3
+label / power +3V3 at 330.2,35.56 net +3V3
+label / power GND at 29.21,27.94 net GND
+label / power GND at 29.21,59.69 net GND
+label / power GND at 29.21,91.44 net GND
+label / power GND at 29.21,123.19 net GND
+label / power GND at 29.21,154.94 net GND
+label / power GND at 29.21,187.96 net GND
+label / power GND at 29.21,219.71 net GND
+label / power GND at 80.01,97.79 net GND
+label / power GND at 80.01,130.81 net GND
+label / power GND at 105.41,67.31 net GND
+label / power GND at 105.41,161.29 net GND
+label / power GND at 105.41,194.31 net GND
+label / power GND at 129.54,97.79 net GND
+label / power GND at 154.94,162.56 net GND
+label / power GND at 330.2,43.18 net GND
+nc / at 29.21,190.5 pin U6 3
+nc / at 29.21,222.25 pin U7 3
+nc / at 49.53,187.96 pin U6 5
+nc / at 49.53,219.71 pin U7 5
+net +3V3 class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net +3V3 kind power
+net /FEED_B class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /FEED_B kind named
+net /FEED_C class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /FEED_C kind named
+net /FEED_E class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /FEED_E kind named
+net /FEED_F class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /FEED_F kind named
+net /MID_E class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /MID_E kind named
+net /RF_A class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /RF_A kind named
+net /RF_B class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /RF_B kind named
+net /RF_C class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /RF_C kind named
+net /RF_D class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /RF_D kind named
+net /RF_E class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /RF_E kind named
+net /RF_F class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /RF_F kind named
+net /RF_G class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net /RF_G kind named
+net GND class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U6-DIO2-Pad5) class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net unconnected-(U6-DIO2-Pad5) kind unconnected
+net unconnected-(U6-XTA-Pad3) class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net unconnected-(U6-XTA-Pad3) kind unconnected
+net unconnected-(U7-DIO2-Pad5) class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net unconnected-(U7-DIO2-Pad5) kind unconnected
+net unconnected-(U7-XTA-Pad3) class = Default @ sch rf-2_pi_network.kicad_sch note "effective net class"
+net unconnected-(U7-XTA-Pad3) kind unconnected
+part AE1 field Value = Antenna @ sch rf-2_pi_network.kicad_sch
+part AE1 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part AE1 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part AE1 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part AE1 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part AE1 lib Device:Antenna sheet / symbol Device:Antenna
+part AE1 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000017 line 179 at 80.01,30.48 rot 0
+part AE1 value = text Antenna @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part AE2 field Value = Antenna @ sch rf-2_pi_network.kicad_sch
+part AE2 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part AE2 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part AE2 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part AE2 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part AE2 lib Device:Antenna sheet / symbol Device:Antenna
+part AE2 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000066 line 303 at 154.94,93.98 rot 0
+part AE2 value = text Antenna @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part AE3 field Value = Antenna @ sch rf-2_pi_network.kicad_sch
+part AE3 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part AE3 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part AE3 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part AE3 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part AE3 lib Device:Antenna sheet / symbol Device:Antenna
+part AE3 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000139 line 481 at 129.54,190.5 rot 0
+part AE3 value = text Antenna @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part AE4 field Value = Antenna @ sch rf-2_pi_network.kicad_sch
+part AE4 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part AE4 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part AE4 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part AE4 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part AE4 lib Device:Antenna sheet / symbol Device:Antenna
+part AE4 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000155 line 517 at 80.01,222.25 rot 0
+part AE4 value = text Antenna @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part C1 field Value = 100pF @ sch rf-2_pi_network.kicad_sch
+part C1 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part C1 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part C1 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part C1 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000029 line 211 at 80.01,62.23 rot 0
+part C1 value = qty 0.0000000001 F @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part C2 field Value = DNP @ sch rf-2_pi_network.kicad_sch
+part C2 flag dnp = yes @ sch rf-2_pi_network.kicad_sch
+part C2 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part C2 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part C2 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000049 line 261 at 80.01,93.98 rot 0
+part C2 value = text DNP @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part C3 field Value = DNP @ sch rf-2_pi_network.kicad_sch
+part C3 flag dnp = yes @ sch rf-2_pi_network.kicad_sch
+part C3 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part C3 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part C3 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000060 line 287 at 129.54,93.98 rot 0
+part C3 value = text DNP @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part C4 field Value = 1pF @ sch rf-2_pi_network.kicad_sch
+part C4 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part C4 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part C4 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part C4 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000098 line 385 at 105.41,157.48 rot 0
+part C4 value = qty 0.000000000001 F @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part C5 field Value = 1pF @ sch rf-2_pi_network.kicad_sch
+part C5 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part C5 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part C5 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part C5 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000133 line 465 at 105.41,190.5 rot 0
+part C5 value = qty 0.000000000001 F @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part J1 field Value = "+3V3 in" @ sch rf-2_pi_network.kicad_sch
+part J1 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part J1 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part J1 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000001 line 133 at 330.2,39.37 rot 0
+part J1 value = qty 3.3 V @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part J2 field Value = Coaxial @ sch rf-2_pi_network.kicad_sch
+part J2 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part J2 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part J2 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part J2 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part J2 lib Connector:Conn_Coaxial sheet / symbol Connector:Conn_Coaxial
+part J2 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000034 line 221 at 105.41,62.23 rot 0
+part J2 value = text Coaxial @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part J3 field Value = Coaxial @ sch rf-2_pi_network.kicad_sch
+part J3 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part J3 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part J3 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part J3 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part J3 lib Connector:Conn_Coaxial sheet / symbol Connector:Conn_Coaxial
+part J3 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000078 line 335 at 80.01,125.73 rot 0
+part J3 value = text Coaxial @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part J4 field Value = Coaxial @ sch rf-2_pi_network.kicad_sch
+part J4 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part J4 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part J4 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part J4 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part J4 lib Connector:Conn_Coaxial sheet / symbol Connector:Conn_Coaxial
+part J4 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000109 line 411 at 154.94,157.48 rot 0
+part J4 value = text Coaxial @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part L1 field Value = 2.2nH @ sch rf-2_pi_network.kicad_sch
+part L1 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part L1 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part L1 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part L1 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000093 line 375 at 80.01,157.48 rot 0
+part L1 value = qty 0.0000000022 H @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part L2 field Value = 2.2nH @ sch rf-2_pi_network.kicad_sch
+part L2 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part L2 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part L2 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part L2 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000104 line 401 at 129.54,157.48 rot 0
+part L2 value = qty 0.0000000022 H @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part L3 field Value = 3.3nH @ sch rf-2_pi_network.kicad_sch
+part L3 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part L3 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part L3 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part L3 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part L3 lib Device:L sheet / symbol Device:L
+part L3 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000128 line 455 at 80.01,190.5 rot 0
+part L3 value = qty 0.0000000033 H @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part R1 field Value = 0 @ sch rf-2_pi_network.kicad_sch
+part R1 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part R1 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part R1 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000055 line 277 at 105.41,93.98 rot 0
+part R1 value = text 0 @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part U1 field Value = Radio_Module @ sch rf-2_pi_network.kicad_sch
+part U1 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part U1 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part U1 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part U1 lib RF_Fixture:Radio_Module sheet / symbol RF_Fixture:Radio_Module
+part U1 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000008 line 155 at 39.37,30.48 rot 0
+part U1 value = text Radio_Module @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part U2 field Value = Radio_Module @ sch rf-2_pi_network.kicad_sch
+part U2 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part U2 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part U2 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part U2 lib RF_Fixture:Radio_Module sheet / symbol RF_Fixture:Radio_Module
+part U2 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000020 line 187 at 39.37,62.23 rot 0
+part U2 value = text Radio_Module @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part U3 field Value = Radio_Module @ sch rf-2_pi_network.kicad_sch
+part U3 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part U3 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part U3 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part U3 lib RF_Fixture:Radio_Module sheet / symbol RF_Fixture:Radio_Module
+part U3 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000040 line 237 at 39.37,93.98 rot 0
+part U3 value = text Radio_Module @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part U4 field Value = GNSS_Module @ sch rf-2_pi_network.kicad_sch
+part U4 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part U4 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part U4 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part U4 lib RF_Fixture:GNSS_Module sheet / symbol RF_Fixture:GNSS_Module
+part U4 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000069 line 311 at 39.37,125.73 rot 0
+part U4 value = text GNSS_Module @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part U5 field Value = Radio_Module @ sch rf-2_pi_network.kicad_sch
+part U5 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part U5 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part U5 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part U5 lib RF_Fixture:Radio_Module sheet / symbol RF_Fixture:Radio_Module
+part U5 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000084 line 351 at 39.37,157.48 rot 0
+part U5 value = text Radio_Module @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part U6 field Value = Radio_Chip @ sch rf-2_pi_network.kicad_sch
+part U6 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part U6 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part U6 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part U6 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
+part U6 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000115 line 427 at 39.37,190.5 rot 0
+part U6 value = text Radio_Chip @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+part U7 field Value = Radio_Chip @ sch rf-2_pi_network.kicad_sch
+part U7 flag dnp = no @ sch rf-2_pi_network.kicad_sch
+part U7 flag exclude_from_sim = no @ sch rf-2_pi_network.kicad_sch
+part U7 flag in_bom = yes @ sch rf-2_pi_network.kicad_sch
+part U7 flag on_board = yes @ sch rf-2_pi_network.kicad_sch
+part U7 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
+part U7 unit 1 sheet / uuid 4f100002-0000-4000-8000-000000000142 line 489 at 39.37,222.25 rot 0
+part U7 value = text Radio_Chip @ sch rf-2_pi_network.kicad_sch note "from the Value field"
+pin AE1 1 name A unit 1 net /RF_A
+pin AE1 1 type = input @ sch rf-2_pi_network.kicad_sch
+pin AE2 1 name A unit 1 net /FEED_C
+pin AE2 1 type = input @ sch rf-2_pi_network.kicad_sch
+pin AE3 1 name A unit 1 net /FEED_F
+pin AE3 1 type = input @ sch rf-2_pi_network.kicad_sch
+pin AE4 1 name A unit 1 net /RF_G
+pin AE4 1 type = input @ sch rf-2_pi_network.kicad_sch
+pin C1 1 name "" unit 1 net /RF_B
+pin C1 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin C1 2 name "" unit 1 net /FEED_B
+pin C1 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin C2 1 name "" unit 1 net /RF_C
+pin C2 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin C3 1 name "" unit 1 net /FEED_C
+pin C3 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin C4 1 name "" unit 1 net /MID_E
+pin C4 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin C5 1 name "" unit 1 net /FEED_F
+pin C5 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin J2 1 name In unit 1 net /FEED_B
+pin J2 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin J2 2 name Ext unit 1 net GND
+pin J2 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin J3 1 name In unit 1 net /RF_D
+pin J3 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin J3 2 name Ext unit 1 net GND
+pin J3 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin J4 1 name In unit 1 net /FEED_E
+pin J4 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin J4 2 name Ext unit 1 net GND
+pin J4 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin L1 1 name "" unit 1 net /RF_E
+pin L1 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin L1 2 name "" unit 1 net /MID_E
+pin L1 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin L2 1 name "" unit 1 net /MID_E
+pin L2 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin L2 2 name "" unit 1 net /FEED_E
+pin L2 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin L3 1 name "" unit 1 net /RF_F
+pin L3 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin L3 2 name "" unit 1 net /FEED_F
+pin L3 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin R1 1 name "" unit 1 net /RF_C
+pin R1 1 type = passive @ sch rf-2_pi_network.kicad_sch
+pin R1 2 name "" unit 1 net /FEED_C
+pin R1 2 type = passive @ sch rf-2_pi_network.kicad_sch
+pin U1 1 name VCC unit 1 net +3V3
+pin U1 1 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U1 3 name ANT unit 1 net /RF_A
+pin U1 3 type = bidirectional @ sch rf-2_pi_network.kicad_sch
+pin U2 1 name VCC unit 1 net +3V3
+pin U2 1 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U2 3 name ANT unit 1 net /RF_B
+pin U2 3 type = bidirectional @ sch rf-2_pi_network.kicad_sch
+pin U3 1 name VCC unit 1 net +3V3
+pin U3 1 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U3 3 name ANT unit 1 net /RF_C
+pin U3 3 type = bidirectional @ sch rf-2_pi_network.kicad_sch
+pin U4 1 name VCC unit 1 net +3V3
+pin U4 1 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U4 3 name RF_IN unit 1 net /RF_D
+pin U4 3 type = input @ sch rf-2_pi_network.kicad_sch
+pin U5 1 name VCC unit 1 net +3V3
+pin U5 1 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U5 3 name ANT unit 1 net /RF_E
+pin U5 3 type = bidirectional @ sch rf-2_pi_network.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U6 3 name XTA unit 1 nc net unconnected-(U6-XTA-Pad3)
+pin U6 3 type = input @ sch rf-2_pi_network.kicad_sch
+pin U6 4 name RF_IO unit 1 net /RF_F
+pin U6 4 type = bidirectional @ sch rf-2_pi_network.kicad_sch
+pin U6 5 name DIO2 unit 1 nc net unconnected-(U6-DIO2-Pad5)
+pin U6 5 type = bidirectional @ sch rf-2_pi_network.kicad_sch
+pin U7 1 name VDD unit 1 net +3V3
+pin U7 1 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch rf-2_pi_network.kicad_sch
+pin U7 3 name XTA unit 1 nc net unconnected-(U7-XTA-Pad3)
+pin U7 3 type = input @ sch rf-2_pi_network.kicad_sch
+pin U7 4 name RF_IO unit 1 net /RF_G
+pin U7 4 type = bidirectional @ sch rf-2_pi_network.kicad_sch
+pin U7 5 name DIO2 unit 1 nc net unconnected-(U7-DIO2-Pad5)
+pin U7 5 type = bidirectional @ sch rf-2_pi_network.kicad_sch
+sheet / name "" file rf-2_pi_network.kicad_sch uuid /
+source file rf-2_pi_network.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Conn_Coaxial description "Coaxial connector (BNC, SMA, SMB, U.FL)"
+symbol Connector:Conn_Coaxial field Description "Coaxial connector (BNC, SMA, SMB, U.FL)"
+symbol Connector:Conn_Coaxial field Reference J
+symbol Connector:Conn_Coaxial field Value Conn_Coaxial
+symbol Connector:Conn_Coaxial hash 9e8d494c50679ad9
+symbol Connector:Conn_Coaxial pin 1 unit 1 body 1 name In type passive style line
+symbol Connector:Conn_Coaxial pin 2 unit 1 body 1 name Ext type passive style line
+symbol Connector:Conn_Coaxial units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:Antenna description Antenna
+symbol Device:Antenna field Description Antenna
+symbol Device:Antenna field Reference AE
+symbol Device:Antenna field Value Antenna
+symbol Device:Antenna hash 0564631fb4fbd818
+symbol Device:Antenna pin 1 unit 1 body 1 name A type input style line
+symbol Device:Antenna units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol RF_Fixture:GNSS_Module description "GNSS receiver module, test symbol"
+symbol RF_Fixture:GNSS_Module field Description "GNSS receiver module, test symbol"
+symbol RF_Fixture:GNSS_Module field Reference U
+symbol RF_Fixture:GNSS_Module field Value GNSS_Module
+symbol RF_Fixture:GNSS_Module hash 844d2d392b5b24d3
+symbol RF_Fixture:GNSS_Module pin 1 unit 1 body 1 name VCC type power_in style line
+symbol RF_Fixture:GNSS_Module pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_Fixture:GNSS_Module pin 3 unit 1 body 1 name RF_IN type input style line
+symbol RF_Fixture:GNSS_Module units 1
+symbol RF_Fixture:Radio_Chip description "Sub-GHz transceiver chip, test symbol"
+symbol RF_Fixture:Radio_Chip field Description "Sub-GHz transceiver chip, test symbol"
+symbol RF_Fixture:Radio_Chip field Reference U
+symbol RF_Fixture:Radio_Chip field Value Radio_Chip
+symbol RF_Fixture:Radio_Chip hash 9c73cd14513561c9
+symbol RF_Fixture:Radio_Chip pin 1 unit 1 body 1 name VDD type power_in style line
+symbol RF_Fixture:Radio_Chip pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_Fixture:Radio_Chip pin 3 unit 1 body 1 name XTA type input style line
+symbol RF_Fixture:Radio_Chip pin 4 unit 1 body 1 name RF_IO type bidirectional style line
+symbol RF_Fixture:Radio_Chip pin 5 unit 1 body 1 name DIO2 type bidirectional style line
+symbol RF_Fixture:Radio_Chip units 1
+symbol RF_Fixture:Radio_Module description "Wi-Fi and Bluetooth module, test symbol"
+symbol RF_Fixture:Radio_Module field Description "Wi-Fi and Bluetooth module, test symbol"
+symbol RF_Fixture:Radio_Module field Reference U
+symbol RF_Fixture:Radio_Module field Value Radio_Module
+symbol RF_Fixture:Radio_Module hash 1e5635a588363e0a
+symbol RF_Fixture:Radio_Module pin 1 unit 1 body 1 name VCC type power_in style line
+symbol RF_Fixture:Radio_Module pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_Fixture:Radio_Module pin 3 unit 1 body 1 name ANT type bidirectional style line
+symbol RF_Fixture:Radio_Module units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

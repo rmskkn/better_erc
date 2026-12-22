@@ -71,4 +71,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a transceiver with a fail-safe receiver, or at one node of the bus a resistor from A to the supply and one from B to ground
 ```
 
+SER-10 also fires on the test schematics of other checks: `ser-24_unit_loads`.
+
 <!-- berc:generated-end -->

@@ -1,0 +1,236 @@
+board lib-11_diode_polarity
+fp D1 gfx F.CrtYd width 0.05 rect 97.5,98 102.5,102
+fp D1 gfx F.SilkS width 0.1 filled rect 98.5,99.6 98.8,100.4
+fp D1 lib Fixture:D_SOD-523 value SCHOTTKY side front at 100,100 rot 0 mount smd
+fp D1 text F.Fab SCHOTTKY at 100,100 size 1
+fp D1 text F.SilkS D1 at 100,100 size 1
+fp D2 gfx F.CrtYd width 0.05 rect 112.5,98 117.5,102
+fp D2 gfx F.SilkS width 0.1 filled rect 113.5,99.6 113.8,100.4
+fp D2 lib Fixture:D_SOD-523 value TVS_AK side front at 115,100 rot 0 mount smd
+fp D2 text F.Fab TVS_AK at 115,100 size 1
+fp D2 text F.SilkS D2 at 115,100 size 1
+fp D3 gfx F.CrtYd width 0.05 rect 128,97.5 132,102.5
+fp D3 gfx F.SilkS width 0.1 filled rect 129.6,101.2 130.4,101.5
+fp D3 lib Fixture:D_SOD-523 value TVS_AK side front at 130,100 rot 90 mount smd
+fp D3 text F.Fab TVS_AK at 130,100 size 1
+fp D3 text F.SilkS D3 at 130,100 size 1
+fp D4 gfx F.CrtYd width 0.05 rect 142.5,98 147.5,102
+fp D4 gfx F.SilkS width 0.1 filled rect 146.2,99.6 146.5,100.4
+fp D4 lib Fixture:D_SOD-523_Bar2 value TVS_AK side front at 145,100 rot 0 mount smd
+fp D4 text F.Fab TVS_AK at 145,100 size 1
+fp D4 text F.SilkS D4 at 145,100 size 1
+fp D5 gfx F.CrtYd width 0.05 rect 97.5,113 102.5,117
+fp D5 gfx F.SilkS width 0.1 filled rect 98.5,114.6 98.8,115.4
+fp D5 lib Fixture:D_SOD-523 value LED_AK side front at 100,115 rot 0 mount smd
+fp D5 text F.Fab LED_AK at 100,115 size 1
+fp D5 text F.SilkS D5 at 100,115 size 1
+fp D6 gfx F.CrtYd width 0.05 rect 112.5,113 117.5,117
+fp D6 gfx F.SilkS width 0.1 filled rect 113.7,115.6 116.3,115.7
+fp D6 lib Fixture:D_NoBar value TVS_AK side front at 115,115 rot 0 mount smd
+fp D6 text F.Fab TVS_AK at 115,115 size 1
+fp D6 text F.SilkS D6 at 115,115 size 1
+fp D7 gfx F.CrtYd width 0.05 rect 127.5,113 132.5,117
+fp D7 lib Package_TO_SOT_SMD:SOT-23 value SCHOTTKY side front at 130,115 rot 0 mount smd
+fp D7 text F.Fab SCHOTTKY at 130,115 size 1
+fp D7 text F.SilkS D7 at 130,115 size 1
+fp D8 gfx F.CrtYd width 0.05 rect 142.5,113 147.5,117
+fp D8 lib Package_TO_SOT_SMD:SOT-23 value SCHOTTKY_3PIN side front at 145,115 rot 0 mount smd
+fp D8 text F.Fab SCHOTTKY_3PIN at 145,115 size 1
+fp D8 text F.SilkS D8 at 145,115 size 1
+layout file lib-11_diode_polarity.kicad_pcb
+net unconnected-(D1-A-Pad2) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D1-A-Pad2) kind unconnected
+net unconnected-(D1-K-Pad1) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D1-K-Pad1) kind unconnected
+net unconnected-(D2-A-Pad1) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D2-A-Pad1) kind unconnected
+net unconnected-(D2-K-Pad2) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D2-K-Pad2) kind unconnected
+net unconnected-(D3-A-Pad1) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D3-A-Pad1) kind unconnected
+net unconnected-(D3-K-Pad2) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D3-K-Pad2) kind unconnected
+net unconnected-(D4-A-Pad1) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D4-A-Pad1) kind unconnected
+net unconnected-(D4-K-Pad2) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D4-K-Pad2) kind unconnected
+net unconnected-(D5-A-Pad1) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D5-A-Pad1) kind unconnected
+net unconnected-(D5-K-Pad2) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D5-K-Pad2) kind unconnected
+net unconnected-(D6-A-Pad1) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D6-A-Pad1) kind unconnected
+net unconnected-(D6-K-Pad2) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D6-K-Pad2) kind unconnected
+net unconnected-(D7-A-Pad2) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D7-A-Pad2) kind unconnected
+net unconnected-(D7-K-Pad1) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D7-K-Pad1) kind unconnected
+net unconnected-(D8-A-Pad1) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D8-A-Pad1) kind unconnected
+net unconnected-(D8-K-Pad3) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D8-K-Pad3) kind unconnected
+net unconnected-(D8-NC-Pad2) class = Default @ sch lib-11_diode_polarity.kicad_sch note "effective net class"
+net unconnected-(D8-NC-Pad2) kind unconnected
+pad D1 1 kind smd shape rect at 99.3,100 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D1 2 kind smd shape rect at 100.7,100 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D2 1 kind smd shape rect at 114.3,100 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D2 2 kind smd shape rect at 115.7,100 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D3 1 kind smd shape rect at 130,100.7 rot 90 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D3 2 kind smd shape rect at 130,99.3 rot 90 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D4 1 kind smd shape rect at 144.3,100 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D4 2 kind smd shape rect at 145.7,100 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D5 1 kind smd shape rect at 99.3,115 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D5 2 kind smd shape rect at 100.7,115 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D6 1 kind smd shape rect at 114.3,115 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D6 2 kind smd shape rect at 115.7,115 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D7 1 kind smd shape rect at 129,114.05 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D7 2 kind smd shape rect at 129,115.95 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D7 3 kind smd shape rect at 131,115 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D8 1 kind smd shape rect at 144,114.05 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D8 2 kind smd shape rect at 144,115.95 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+pad D8 3 kind smd shape rect at 146,115 rot 0 size 0.6,0.7 layers F.Cu,F.Paste,F.Mask
+part D1 field Footprint = Fixture:D_SOD-523 @ sch lib-11_diode_polarity.kicad_sch
+part D1 field Value = SCHOTTKY @ sch lib-11_diode_polarity.kicad_sch
+part D1 flag dnp = no @ sch lib-11_diode_polarity.kicad_sch
+part D1 flag exclude_from_sim = no @ sch lib-11_diode_polarity.kicad_sch
+part D1 flag in_bom = yes @ sch lib-11_diode_polarity.kicad_sch
+part D1 flag on_board = yes @ sch lib-11_diode_polarity.kicad_sch
+part D1 lib Fixture:SCHOTTKY sheet / symbol Fixture:SCHOTTKY
+part D1 unit 1 sheet / uuid 1b110000-0000-4000-8000-000000000002 line 51 at 50.8,50.8 rot 0
+part D1 value = text SCHOTTKY @ sch lib-11_diode_polarity.kicad_sch note "from the Value field"
+part D2 field Footprint = Fixture:D_SOD-523 @ sch lib-11_diode_polarity.kicad_sch
+part D2 field Value = TVS_AK @ sch lib-11_diode_polarity.kicad_sch
+part D2 flag dnp = no @ sch lib-11_diode_polarity.kicad_sch
+part D2 flag exclude_from_sim = no @ sch lib-11_diode_polarity.kicad_sch
+part D2 flag in_bom = yes @ sch lib-11_diode_polarity.kicad_sch
+part D2 flag on_board = yes @ sch lib-11_diode_polarity.kicad_sch
+part D2 lib Fixture:TVS_AK sheet / symbol Fixture:TVS_AK
+part D2 unit 1 sheet / uuid 1b110000-0000-4000-8000-000000000005 line 58 at 101.6,50.8 rot 0
+part D2 value = text TVS_AK @ sch lib-11_diode_polarity.kicad_sch note "from the Value field"
+part D3 field Footprint = Fixture:D_SOD-523 @ sch lib-11_diode_polarity.kicad_sch
+part D3 field Value = TVS_AK @ sch lib-11_diode_polarity.kicad_sch
+part D3 flag dnp = no @ sch lib-11_diode_polarity.kicad_sch
+part D3 flag exclude_from_sim = no @ sch lib-11_diode_polarity.kicad_sch
+part D3 flag in_bom = yes @ sch lib-11_diode_polarity.kicad_sch
+part D3 flag on_board = yes @ sch lib-11_diode_polarity.kicad_sch
+part D3 lib Fixture:TVS_AK sheet / symbol Fixture:TVS_AK
+part D3 unit 1 sheet / uuid 1b110000-0000-4000-8000-000000000008 line 65 at 152.4,50.8 rot 0
+part D3 value = text TVS_AK @ sch lib-11_diode_polarity.kicad_sch note "from the Value field"
+part D4 field Footprint = Fixture:D_SOD-523_Bar2 @ sch lib-11_diode_polarity.kicad_sch
+part D4 field Value = TVS_AK @ sch lib-11_diode_polarity.kicad_sch
+part D4 flag dnp = no @ sch lib-11_diode_polarity.kicad_sch
+part D4 flag exclude_from_sim = no @ sch lib-11_diode_polarity.kicad_sch
+part D4 flag in_bom = yes @ sch lib-11_diode_polarity.kicad_sch
+part D4 flag on_board = yes @ sch lib-11_diode_polarity.kicad_sch
+part D4 lib Fixture:TVS_AK sheet / symbol Fixture:TVS_AK
+part D4 unit 1 sheet / uuid 1b110000-0000-4000-8000-000000000011 line 72 at 203.2,50.8 rot 0
+part D4 value = text TVS_AK @ sch lib-11_diode_polarity.kicad_sch note "from the Value field"
+part D5 field Footprint = Fixture:D_SOD-523 @ sch lib-11_diode_polarity.kicad_sch
+part D5 field Value = LED_AK @ sch lib-11_diode_polarity.kicad_sch
+part D5 flag dnp = no @ sch lib-11_diode_polarity.kicad_sch
+part D5 flag exclude_from_sim = no @ sch lib-11_diode_polarity.kicad_sch
+part D5 flag in_bom = yes @ sch lib-11_diode_polarity.kicad_sch
+part D5 flag on_board = yes @ sch lib-11_diode_polarity.kicad_sch
+part D5 lib Fixture:LED_AK sheet / symbol Fixture:LED_AK
+part D5 unit 1 sheet / uuid 1b110000-0000-4000-8000-000000000014 line 79 at 50.8,101.6 rot 0
+part D5 value = text LED_AK @ sch lib-11_diode_polarity.kicad_sch note "from the Value field"
+part D6 field Footprint = Fixture:D_NoBar @ sch lib-11_diode_polarity.kicad_sch
+part D6 field Value = TVS_AK @ sch lib-11_diode_polarity.kicad_sch
+part D6 flag dnp = no @ sch lib-11_diode_polarity.kicad_sch
+part D6 flag exclude_from_sim = no @ sch lib-11_diode_polarity.kicad_sch
+part D6 flag in_bom = yes @ sch lib-11_diode_polarity.kicad_sch
+part D6 flag on_board = yes @ sch lib-11_diode_polarity.kicad_sch
+part D6 lib Fixture:TVS_AK sheet / symbol Fixture:TVS_AK
+part D6 unit 1 sheet / uuid 1b110000-0000-4000-8000-000000000017 line 86 at 101.6,101.6 rot 0
+part D6 value = text TVS_AK @ sch lib-11_diode_polarity.kicad_sch note "from the Value field"
+part D7 field Footprint = Package_TO_SOT_SMD:SOT-23 @ sch lib-11_diode_polarity.kicad_sch
+part D7 field Value = SCHOTTKY @ sch lib-11_diode_polarity.kicad_sch
+part D7 flag dnp = no @ sch lib-11_diode_polarity.kicad_sch
+part D7 flag exclude_from_sim = no @ sch lib-11_diode_polarity.kicad_sch
+part D7 flag in_bom = yes @ sch lib-11_diode_polarity.kicad_sch
+part D7 flag on_board = yes @ sch lib-11_diode_polarity.kicad_sch
+part D7 lib Fixture:SCHOTTKY sheet / symbol Fixture:SCHOTTKY
+part D7 unit 1 sheet / uuid 1b110000-0000-4000-8000-000000000020 line 93 at 152.4,101.6 rot 0
+part D7 value = text SCHOTTKY @ sch lib-11_diode_polarity.kicad_sch note "from the Value field"
+part D8 field Footprint = Package_TO_SOT_SMD:SOT-23 @ sch lib-11_diode_polarity.kicad_sch
+part D8 field Value = SCHOTTKY_3PIN @ sch lib-11_diode_polarity.kicad_sch
+part D8 flag dnp = no @ sch lib-11_diode_polarity.kicad_sch
+part D8 flag exclude_from_sim = no @ sch lib-11_diode_polarity.kicad_sch
+part D8 flag in_bom = yes @ sch lib-11_diode_polarity.kicad_sch
+part D8 flag on_board = yes @ sch lib-11_diode_polarity.kicad_sch
+part D8 lib Fixture:SCHOTTKY_3PIN sheet / symbol Fixture:SCHOTTKY_3PIN
+part D8 unit 1 sheet / uuid 1b110000-0000-4000-8000-000000000023 line 100 at 203.2,101.6 rot 0
+part D8 value = text SCHOTTKY_3PIN @ sch lib-11_diode_polarity.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net unconnected-(D1-K-Pad1)
+pin D1 1 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D1 2 name A unit 1 net unconnected-(D1-A-Pad2)
+pin D1 2 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D2 1 name A unit 1 net unconnected-(D2-A-Pad1)
+pin D2 1 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D2 2 name K unit 1 net unconnected-(D2-K-Pad2)
+pin D2 2 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D3 1 name A unit 1 net unconnected-(D3-A-Pad1)
+pin D3 1 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D3 2 name K unit 1 net unconnected-(D3-K-Pad2)
+pin D3 2 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D4 1 name A unit 1 net unconnected-(D4-A-Pad1)
+pin D4 1 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D4 2 name K unit 1 net unconnected-(D4-K-Pad2)
+pin D4 2 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D5 1 name A unit 1 net unconnected-(D5-A-Pad1)
+pin D5 1 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D5 2 name K unit 1 net unconnected-(D5-K-Pad2)
+pin D5 2 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D6 1 name A unit 1 net unconnected-(D6-A-Pad1)
+pin D6 1 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D6 2 name K unit 1 net unconnected-(D6-K-Pad2)
+pin D6 2 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D7 1 name K unit 1 net unconnected-(D7-K-Pad1)
+pin D7 1 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D7 2 name A unit 1 net unconnected-(D7-A-Pad2)
+pin D7 2 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D8 1 name A unit 1 net unconnected-(D8-A-Pad1)
+pin D8 1 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D8 2 name NC unit 1 net unconnected-(D8-NC-Pad2)
+pin D8 2 type = passive @ sch lib-11_diode_polarity.kicad_sch
+pin D8 3 name K unit 1 net unconnected-(D8-K-Pad3)
+pin D8 3 type = passive @ sch lib-11_diode_polarity.kicad_sch
+sheet / name "" file lib-11_diode_polarity.kicad_sch uuid /
+source file lib-11_diode_polarity.kicad_pcb
+source file lib-11_diode_polarity.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:LED_AK description "Light emitting diode"
+symbol Fixture:LED_AK field Description "Light emitting diode"
+symbol Fixture:LED_AK field Reference D
+symbol Fixture:LED_AK field Value LED_AK
+symbol Fixture:LED_AK hash 715ba505eaaacd2c
+symbol Fixture:LED_AK pin 1 unit 1 body 1 name A type passive style line
+symbol Fixture:LED_AK pin 2 unit 1 body 1 name K type passive style line
+symbol Fixture:LED_AK units 1
+symbol Fixture:SCHOTTKY description "Schottky diode"
+symbol Fixture:SCHOTTKY field Description "Schottky diode"
+symbol Fixture:SCHOTTKY field Reference D
+symbol Fixture:SCHOTTKY field Value SCHOTTKY
+symbol Fixture:SCHOTTKY hash 04f225b88c8c2ed7
+symbol Fixture:SCHOTTKY pin 1 unit 1 body 1 name K type passive style line
+symbol Fixture:SCHOTTKY pin 2 unit 1 body 1 name A type passive style line
+symbol Fixture:SCHOTTKY units 1
+symbol Fixture:SCHOTTKY_3PIN description "Schottky diode"
+symbol Fixture:SCHOTTKY_3PIN field Description "Schottky diode"
+symbol Fixture:SCHOTTKY_3PIN field Reference D
+symbol Fixture:SCHOTTKY_3PIN field Value SCHOTTKY_3PIN
+symbol Fixture:SCHOTTKY_3PIN hash 8d2d03bf9afd1fdd
+symbol Fixture:SCHOTTKY_3PIN pin 1 unit 1 body 1 name A type passive style line
+symbol Fixture:SCHOTTKY_3PIN pin 2 unit 1 body 1 name NC type passive style line
+symbol Fixture:SCHOTTKY_3PIN pin 3 unit 1 body 1 name K type passive style line
+symbol Fixture:SCHOTTKY_3PIN units 1
+symbol Fixture:TVS_AK description "Unidirectional TVS diode"
+symbol Fixture:TVS_AK field Description "Unidirectional TVS diode"
+symbol Fixture:TVS_AK field Reference D
+symbol Fixture:TVS_AK field Value TVS_AK
+symbol Fixture:TVS_AK hash 3a651f39653c10e4
+symbol Fixture:TVS_AK pin 1 unit 1 body 1 name A type passive style line
+symbol Fixture:TVS_AK pin 2 unit 1 body 1 name K type passive style line
+symbol Fixture:TVS_AK units 1

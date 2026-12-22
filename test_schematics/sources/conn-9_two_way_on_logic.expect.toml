@@ -1,0 +1,109 @@
+# What better_erc finds on conn-9_two_way_on_logic.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board conn-9_two_way_on_logic"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /IO1", "pin J1.1", "pin U1.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /IO2", "pin J1.2", "pin U1.4"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /IO3", "pin J1.3", "pin U1.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /IO5", "pin J3.1", "pin U3.3"]
+
+[[finding]]
+check = "CONN-9"
+subjects = ["part D1", "part D2", "part U1"]
+
+[[finding]]
+check = "CONN-9"
+subjects = ["part D3", "part U2"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_RX", "pin U3.5", "pin U4.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_TX", "pin U3.4", "pin U4.1"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_CAN"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V_CAN"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /CAN_H", "net /CAN_L", "part D8"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V_CAN", "part U4"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J2.1", "pin J2.2"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J2.1", "pin J2.2"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +5V_CAN", "part U4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_CAN"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

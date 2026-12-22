@@ -8,3 +8,4 @@ match = ["DF3D6.8MS*"]
 # The clamping voltage is stated as a typical value only
 [part.figures]
 standoff = { max = 5.0, doc = "DF3D6.8MS p. 2" }
+line_capacitance = { typ = 0.5e-12, max = 0.9e-12, doc = "DF3D6.8MS p. 2, line to ground" }
