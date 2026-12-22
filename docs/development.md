@@ -113,7 +113,7 @@ A check is one Rust file with its catalogue entry, its page and its test schemat
 4. **Test schematic.** Draw `test_schematics/sources/<id>_<slug>.kicad_sch` with the failing and the correct case. Run the spec test with `BLESS=1` to write its `.expect.toml`, and add a `[[not_run]]` block by hand only where the page says the check must not run without a need.
 5. **Other schematics.** A new check usually fires on other test schematics too: review those new findings in the `BLESS=1` diff.
 6. **Pictures and page.** Run `just netlists` for the schematic's pictures and `just book` for the page's generated parts.
-7. **Records.** Add the check to FEATURES.md and a line to CHANGELOG.md.
+7. **Records.** Add the check's file to `features/`, run `spl features index`, and add a line to CHANGELOG.md.
 
 A complete check, `I2C-10`, which reports SCL and SDA pull-ups of different values:
 

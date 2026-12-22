@@ -49,13 +49,14 @@ fn run() -> Result<(), String> {
     let pictures = docs.join("assets/schematics");
     let root = docs.parent().unwrap_or(Path::new("."));
     let cat = catalogue();
+    let features = feature_files(&root.join("features"))?;
     let sources = Sources {
         registered: erc_checks::meta::registered()
             .iter()
             .map(|c| c.meta().id.to_owned())
             .collect(),
         tested: tested(&runs),
-        partial: status::partial(&read(&root.join("FEATURES.md"))?, cat),
+        partial: status::partial(features.iter().map(String::as_str), cat),
     };
     let mut files = BTreeMap::new();
     let path = docs.join("checks.md");
@@ -106,6 +107,29 @@ fn run() -> Result<(), String> {
     }
     println!("{} of {} files written", changed.len(), files.len());
     Ok(())
+}
+
+/// The texts of the feature files, `<area>/<ID>-<slug>.md` in `folder`
+fn feature_files(folder: &Path) -> Result<Vec<String>, String> {
+    let entries = |dir: &Path| -> Result<Vec<PathBuf>, String> {
+        let mut paths = std::fs::read_dir(dir)
+            .and_then(|es| {
+                es.map(|e| e.map(|e| e.path()))
+                    .collect::<Result<Vec<_>, _>>()
+            })
+            .map_err(|e| format!("{}: {e}", dir.display()))?;
+        paths.sort();
+        Ok(paths)
+    };
+    let mut out = Vec::new();
+    for area in entries(folder)?.iter().filter(|p| p.is_dir()) {
+        for file in entries(area)? {
+            if file.extension().is_some_and(|e| e == "md") {
+                out.push(read(&file)?);
+            }
+        }
+    }
+    Ok(out)
 }
 
 fn read(path: &Path) -> Result<String, String> {

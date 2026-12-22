@@ -46,7 +46,7 @@ Read it from left to right:
 
 The catalogue lists the checks better_erc plans, not only the ones it has, so the counts below show how much of it runs today. The checks arrive tier by tier: each tier has the release that plans to finish it as its goal. The Done column is the share of a row's checks that are done.
 
-<!-- berc:status (written by `just book` from the check registry, the test schematics and FEATURES.md) -->
+<!-- berc:status (written by `just book` from the check registry, the test schematics and features/) -->
 
 Of the 646 checks in the catalogue, better_erc runs 192. By status: 182 done, 10 in progress and 454 planned.
 
