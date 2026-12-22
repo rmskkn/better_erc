@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-22
+
 ### Added
 
 - ANA-8: op-amp input driven beyond its supply with no series resistance.
