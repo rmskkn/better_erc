@@ -47,7 +47,10 @@ fn facts_by_mpn() {
         PartKey::mpn("NOPE-1"),
     ];
     let a = source(&fake).parts(&mpns, &keys::names()).unwrap();
-    assert_eq!(a.unknown_keys, ["inductance", "saturation_current"]);
+    assert_eq!(
+        a.unknown_keys,
+        ["dcr", "inductance", "rated_current", "saturation_current"]
+    );
 
     let r = &a.parts[0];
     assert_eq!((r.mpn.as_str(), r.matched), (RESISTOR, PartMatch::Found));
@@ -112,7 +115,10 @@ fn facts_by_mpn() {
     assert_eq!((u.matched, u.part.as_ref()), (PartMatch::NotFound, None));
     assert_eq!(u.decode.as_ref().unwrap().outcome, "no_scheme");
     assert!(u.facts.is_empty());
-    assert_eq!(u.missing.len(), keys::FACT_KEYS.len() - 2);
+    assert_eq!(
+        u.missing.len(),
+        keys::FACT_KEYS.len() - a.unknown_keys.len()
+    );
 
     let req = &fake.requests()[0];
     assert_eq!(req.path, "/params/by_mpn");
