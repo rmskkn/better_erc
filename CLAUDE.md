@@ -10,7 +10,7 @@ Python prototypes live in `proto/`, each a uv project tested with `uv run pytest
 ## Commands
 
 ```sh
-just test              # cargo test --workspace (erc_kicad's differential test exports the test schematics with kicad-cli first; it compares a sample of the hw boards)
+just test              # nextest, then the doctests (erc_kicad's differential test exports the test schematics with kicad-cli first; it compares a sample of the hw boards)
 just test-full         # the same with every hw board in the differential (30-50 s more): CI and before landing
 just lint              # clippy -D warnings + fmt --check
 just fmt               # cargo fmt --all
