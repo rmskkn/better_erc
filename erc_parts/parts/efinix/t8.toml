@@ -14,3 +14,9 @@ doc = "DST8 table 71 p. 48: no internal pull-up, an external one required"
 names = ["TMS", "TDI"]
 pull = { side = "up", doc = "DST8 table 71 p. 48" }
 doc = "DST8 table 71 p. 48"
+
+[[part.pin]]
+names = ["CRESET_N"]
+pull = { side = "up", doc = "DST8 table 71 p. 48, weak" }
+held_until_powered = true
+doc = "DST8 power up sequence p. 28: held low for tCRESET_N after all power supplies are stable"

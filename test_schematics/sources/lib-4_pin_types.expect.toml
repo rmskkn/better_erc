@@ -13,6 +13,10 @@ check = "DBG-4"
 subjects = ["net +5V"]
 
 [[finding]]
+check = "DBG-5"
+subjects = ["part U3", "pin U3.8"]
+
+[[finding]]
 check = "DBG-7"
 subjects = ["net +5V", "pin U1.4"]
 

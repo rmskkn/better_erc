@@ -1,0 +1,10 @@
+[docs]
+AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
+
+[[part]]
+name = "STM32L4"
+match = ["STM32L4*"]
+
+[part.figures]
+frequency_in = { min = 4e6, max = 48e6, doc = "AN2867 table 6 p. 29" }
+low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "AN2867 table 5 p. 25, low to high drive" }

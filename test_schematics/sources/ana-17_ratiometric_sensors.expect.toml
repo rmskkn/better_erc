@@ -49,6 +49,10 @@ check = "NAME-13"
 subjects = ["net +2V5A"]
 
 [[finding]]
+check = "RAIL-20"
+subjects = ["net +2V5", "pin U1.5"]
+
+[[finding]]
 check = "RAIL-5"
 subjects = ["net +3V3"]
 also = ["RAIL-1"]

@@ -1,0 +1,758 @@
+board lvl-15_mosfet_on_fast_lines
+label / local CLK_1 at 30.48,45.72 net /CLK_1
+label / local CLK_1 at 30.48,83.82 net /CLK_1
+label / local CLK_1 at 33.02,104.14 net /CLK_1
+label / local CLK_2 at 30.48,48.26 net /CLK_2
+label / local CLK_2 at 30.48,124.46 net /CLK_2
+label / local CLK_2 at 33.02,144.78 net /CLK_2
+label / local FAST_CLK at 50.8,121.92 net /FAST_CLK
+label / local FAST_CLK at 53.34,144.78 net /FAST_CLK
+label / local FAST_CLK at 78.74,124.46 net /FAST_CLK
+label / local FLASH_CLK at 50.8,81.28 net /FLASH_CLK
+label / local FLASH_CLK at 53.34,104.14 net /FLASH_CLK
+label / local FLASH_CLK at 78.74,83.82 net /FLASH_CLK
+label / local LED_DATA at 167.64,81.28 net /LED_DATA
+label / local LED_DATA at 170.18,104.14 net /LED_DATA
+label / local LED_DATA at 195.58,81.28 net /LED_DATA
+label / local LED_IN at 30.48,53.34 net /LED_IN
+label / local LED_IN at 147.32,83.82 net /LED_IN
+label / local LED_IN at 149.86,104.14 net /LED_IN
+label / local LOAD_IN at 50.8,48.26 net /LOAD_IN
+label / local LOAD_IN at 205.74,165.1 net /LOAD_IN
+label / local LOAD_IN at 208.28,185.42 net /LOAD_IN
+label / local LOAD_ON at 50.8,45.72 net /LOAD_ON
+label / local LOAD_ON at 205.74,162.56 net /LOAD_ON
+label / local RESET_5V at 167.64,121.92 net /RESET_5V
+label / local RESET_5V at 170.18,144.78 net /RESET_5V
+label / local RESET_5V at 195.58,121.92 net /RESET_5V
+label / local RESET_OUT at 30.48,55.88 net /RESET_OUT
+label / local RESET_OUT at 147.32,124.46 net /RESET_OUT
+label / local RESET_OUT at 149.86,144.78 net /RESET_OUT
+label / local SCK_GATED at 226.06,162.56 net /SCK_GATED
+label / local SCK_GATED at 228.6,185.42 net /SCK_GATED
+label / local SCK_GATED at 254,165.1 net /SCK_GATED
+label / local SCL_3V3 at 30.48,165.1 net /SCL_3V3
+label / local SCL_3V3 at 33.02,185.42 net /SCL_3V3
+label / local SCL_3V3 at 50.8,40.64 net /SCL_3V3
+label / local SCL_5V at 50.8,162.56 net /SCL_5V
+label / local SCL_5V at 53.34,185.42 net /SCL_5V
+label / local SCL_5V at 137.16,167.64 net /SCL_5V
+label / local SDA_3V3 at 50.8,43.18 net /SDA_3V3
+label / local SDA_3V3 at 88.9,165.1 net /SDA_3V3
+label / local SDA_3V3 at 91.44,185.42 net /SDA_3V3
+label / local SDA_5V at 109.22,162.56 net /SDA_5V
+label / local SDA_5V at 111.76,185.42 net /SDA_5V
+label / local SDA_5V at 137.16,170.18 net /SDA_5V
+label / local SPI_CS at 30.48,50.8 net /SPI_CS
+label / power +3V3 at 30.48,40.64 net +3V3
+label / power +3V3 at 30.48,81.28 net +3V3
+label / power +3V3 at 30.48,121.92 net +3V3
+label / power +3V3 at 30.48,162.56 net +3V3
+label / power +3V3 at 33.02,96.52 net +3V3
+label / power +3V3 at 33.02,137.16 net +3V3
+label / power +3V3 at 33.02,177.8 net +3V3
+label / power +3V3 at 88.9,162.56 net +3V3
+label / power +3V3 at 91.44,177.8 net +3V3
+label / power +3V3 at 147.32,81.28 net +3V3
+label / power +3V3 at 147.32,121.92 net +3V3
+label / power +3V3 at 149.86,96.52 net +3V3
+label / power +3V3 at 149.86,137.16 net +3V3
+label / power +3V3 at 208.28,177.8 net +3V3
+label / power +3V3 at 274.32,41.91 net +3V3
+label / power +5V at 53.34,96.52 net +5V
+label / power +5V at 53.34,137.16 net +5V
+label / power +5V at 53.34,177.8 net +5V
+label / power +5V at 99.06,81.28 net +5V
+label / power +5V at 99.06,121.92 net +5V
+label / power +5V at 111.76,177.8 net +5V
+label / power +5V at 137.16,162.56 net +5V
+label / power +5V at 170.18,96.52 net +5V
+label / power +5V at 170.18,137.16 net +5V
+label / power +5V at 195.58,129.54 net +5V
+label / power +5V at 215.9,81.28 net +5V
+label / power +5V at 215.9,121.92 net +5V
+label / power +5V at 228.6,177.8 net +5V
+label / power +5V at 274.32,162.56 net +5V
+label / power +5V at 294.64,41.91 net +5V
+label / power GND at 30.48,43.18 net GND
+label / power GND at 78.74,81.28 net GND
+label / power GND at 78.74,86.36 net GND
+label / power GND at 78.74,121.92 net GND
+label / power GND at 78.74,127 net GND
+label / power GND at 99.06,83.82 net GND
+label / power GND at 99.06,124.46 net GND
+label / power GND at 137.16,165.1 net GND
+label / power GND at 195.58,83.82 net GND
+label / power GND at 195.58,124.46 net GND
+label / power GND at 195.58,127 net GND
+label / power GND at 195.58,132.08 net GND
+label / power GND at 215.9,124.46 net GND
+label / power GND at 254,162.56 net GND
+label / power GND at 254,167.64 net GND
+label / power GND at 274.32,49.53 net GND
+label / power GND at 274.32,165.1 net GND
+label / power GND at 294.64,49.53 net GND
+net +3V3 class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net +5V kind power
+net /CLK_1 class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /CLK_1 kind named
+net /CLK_2 class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /CLK_2 kind named
+net /FAST_CLK class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /FAST_CLK kind named
+net /FLASH_CLK class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /FLASH_CLK kind named
+net /LED_DATA class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /LED_DATA kind named
+net /LED_IN class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /LED_IN kind named
+net /LOAD_IN class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /LOAD_IN kind named
+net /LOAD_ON class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /LOAD_ON kind named
+net /RESET_5V class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /RESET_5V kind named
+net /RESET_OUT class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /RESET_OUT kind named
+net /SCK_GATED class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /SCK_GATED kind named
+net /SCL_3V3 class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /SCL_3V3 kind named
+net /SCL_5V class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /SCL_5V kind named
+net /SDA_3V3 class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /SDA_3V3 kind named
+net /SDA_5V class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /SDA_5V kind named
+net /SPI_CS class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net /SPI_CS kind named
+net GND class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(D1-DOUT-Pad2) class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net unconnected-(D1-DOUT-Pad2) kind unconnected
+net unconnected-(U2-DO-Pad2) class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net unconnected-(U2-DO-Pad2) kind unconnected
+net unconnected-(U3-DO-Pad2) class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net unconnected-(U3-DO-Pad2) kind unconnected
+net unconnected-(U6-DO-Pad2) class = Default @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "effective net class"
+net unconnected-(U6-DO-Pad2) kind unconnected
+part D1 field Value = RGB_Serial_Test @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part D1 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part D1 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part D1 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part D1 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part D1 lib LED:RGB_Serial_Test sheet / symbol LED:RGB_Serial_Test
+part D1 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000098 line 476 at 205.74,86.36 rot 0
+part D1 value = text RGB_Serial_Test @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part J90 field Value = "+3V3 in" @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part J90 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part J90 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part J90 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part J90 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part J90 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J90 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000026 line 289 at 274.32,45.72 rot 0
+part J90 value = qty 3.3 V @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part J91 field Value = "+5V in" @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part J91 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part J91 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part J91 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part J91 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part J91 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J91 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000033 line 311 at 294.64,45.72 rot 0
+part J91 value = qty 5 V @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part Q1 field Value = BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q1 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q1 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q1 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q1 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q1 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000041 line 334 at 40.64,86.36 rot 0
+part Q1 value = text BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part Q2 field Value = BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q2 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q2 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q2 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q2 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q2 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000078 line 426 at 157.48,86.36 rot 0
+part Q2 value = text BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part Q3 field Value = BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q3 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q3 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q3 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q3 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q3 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q3 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000109 line 502 at 40.64,127 rot 0
+part Q3 value = text BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part Q4 field Value = BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q4 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q4 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q4 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q4 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q4 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q4 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000146 line 594 at 157.48,127 rot 0
+part Q4 value = text BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part Q5 field Value = BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q5 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q5 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q5 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q5 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q5 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q5 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000188 line 701 at 40.64,167.64 rot 0
+part Q5 value = text BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part Q6 field Value = BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q6 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q6 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q6 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q6 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q6 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q6 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000209 line 752 at 99.06,167.64 rot 0
+part Q6 value = text BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part Q7 field Value = BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q7 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q7 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q7 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q7 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part Q7 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q7 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000241 line 829 at 215.9,167.64 rot 0
+part Q7 value = text BSS138 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R1 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R1 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R1 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000049 line 352 at 33.02,100.33 rot 0
+part R1 value = text 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R2 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R2 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R2 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000055 line 368 at 53.34,100.33 rot 0
+part R2 value = text 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R3 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R3 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R3 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R3 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000086 line 444 at 149.86,100.33 rot 0
+part R3 value = text 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R4 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R4 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R4 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R4 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000092 line 460 at 170.18,100.33 rot 0
+part R4 value = text 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R5 field Value = 1k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R5 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R5 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R5 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R5 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000117 line 520 at 33.02,140.97 rot 0
+part R5 value = text 1k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R6 field Value = 1k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R6 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R6 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R6 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R6 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000123 line 536 at 53.34,140.97 rot 0
+part R6 value = text 1k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R7 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R7 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R7 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R7 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000154 line 612 at 149.86,140.97 rot 0
+part R7 value = text 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R8 field Value = 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R8 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R8 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R8 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R8 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000160 line 628 at 170.18,140.97 rot 0
+part R8 value = text 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R9 field Value = 4.7k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R9 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R9 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R9 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R9 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000196 line 719 at 33.02,181.61 rot 0
+part R9 value = text 4.7k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R10 field Value = 4.7k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R10 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R10 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R10 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R10 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000202 line 735 at 53.34,181.61 rot 0
+part R10 value = text 4.7k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R11 field Value = 4.7k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R11 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R11 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R11 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R11 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000217 line 770 at 91.44,181.61 rot 0
+part R11 value = text 4.7k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R12 field Value = 4.7k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R12 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R12 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R12 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R12 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000223 line 786 at 111.76,181.61 rot 0
+part R12 value = text 4.7k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R13 field Value = 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R13 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R13 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R13 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R13 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000248 line 841 at 208.28,181.61 rot 0
+part R13 value = text 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part R14 field Value = 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R14 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R14 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R14 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R14 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000254 line 857 at 228.6,181.61 rot 0
+part R14 value = text 10k @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part U1 field Value = STM32G0B1 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U1 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U1 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U1 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U1 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U1 lib MCU_Fixture:MCU_Pins sheet / symbol MCU_Fixture:MCU_Pins
+part U1 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000001 line 249 at 40.64,45.72 rot 0
+part U1 value = text STM32G0B1 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part U2 field Value = SPI_Flash_Test @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U2 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U2 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U2 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U2 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U2 lib Memory_Flash:SPI_Flash_Test sheet / symbol Memory_Flash:SPI_Flash_Test
+part U2 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000061 line 384 at 88.9,86.36 rot 0
+part U2 value = text SPI_Flash_Test @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part U3 field Value = SPI_Flash_Test @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U3 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U3 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U3 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U3 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U3 lib Memory_Flash:SPI_Flash_Test sheet / symbol Memory_Flash:SPI_Flash_Test
+part U3 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000129 line 552 at 88.9,127 rot 0
+part U3 value = text SPI_Flash_Test @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part U4 field Value = SN74AC595PWR @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U4 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U4 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U4 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U4 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U4 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
+part U4 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000166 line 644 at 205.74,127 rot 0
+part U4 value = text SN74AC595PWR @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part U5 field Value = SHT40 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U5 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U5 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U5 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U5 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U5 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U5 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000229 line 802 at 147.32,167.64 rot 0
+part U5 value = text SHT40 @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+part U6 field Value = SPI_Flash_Test @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U6 flag dnp = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U6 flag exclude_from_sim = no @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U6 flag in_bom = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U6 flag on_board = yes @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+part U6 lib Memory_Flash:SPI_Flash_Test sheet / symbol Memory_Flash:SPI_Flash_Test
+part U6 unit 1 sheet / uuid 1a5e0015-0000-4000-8000-000000000260 line 873 at 264.16,167.64 rot 0
+part U6 value = text SPI_Flash_Test @ sch lvl-15_mosfet_on_fast_lines.kicad_sch note "from the Value field"
+pin D1 1 name VDD unit 1 net +5V
+pin D1 1 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin D1 2 name DOUT unit 1 net unconnected-(D1-DOUT-Pad2)
+pin D1 2 type = output @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin D1 3 name VSS unit 1 net GND
+pin D1 3 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin D1 4 name DIN unit 1 net /LED_DATA
+pin D1 4 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin J90 1 name Pin_1 unit 1 net +3V3
+pin J90 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin J90 2 name Pin_2 unit 1 net GND
+pin J90 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin J91 1 name Pin_1 unit 1 net +5V
+pin J91 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin J91 2 name Pin_2 unit 1 net GND
+pin J91 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q1 1 name G unit 1 net +3V3
+pin Q1 1 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q1 2 name S unit 1 net /CLK_1
+pin Q1 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q1 3 name D unit 1 net /FLASH_CLK
+pin Q1 3 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q2 1 name G unit 1 net +3V3
+pin Q2 1 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q2 2 name S unit 1 net /LED_IN
+pin Q2 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q2 3 name D unit 1 net /LED_DATA
+pin Q2 3 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q3 1 name G unit 1 net +3V3
+pin Q3 1 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q3 2 name S unit 1 net /CLK_2
+pin Q3 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q3 3 name D unit 1 net /FAST_CLK
+pin Q3 3 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q4 1 name G unit 1 net +3V3
+pin Q4 1 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q4 2 name S unit 1 net /RESET_OUT
+pin Q4 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q4 3 name D unit 1 net /RESET_5V
+pin Q4 3 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q5 1 name G unit 1 net +3V3
+pin Q5 1 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q5 2 name S unit 1 net /SCL_3V3
+pin Q5 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q5 3 name D unit 1 net /SCL_5V
+pin Q5 3 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q6 1 name G unit 1 net +3V3
+pin Q6 1 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q6 2 name S unit 1 net /SDA_3V3
+pin Q6 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q6 3 name D unit 1 net /SDA_5V
+pin Q6 3 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q7 1 name G unit 1 net /LOAD_ON
+pin Q7 1 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q7 2 name S unit 1 net /LOAD_IN
+pin Q7 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin Q7 3 name D unit 1 net /SCK_GATED
+pin Q7 3 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R1 2 name "" unit 1 net /CLK_1
+pin R1 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R2 1 name "" unit 1 net +5V
+pin R2 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R2 2 name "" unit 1 net /FLASH_CLK
+pin R2 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R3 2 name "" unit 1 net /LED_IN
+pin R3 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R4 1 name "" unit 1 net +5V
+pin R4 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R4 2 name "" unit 1 net /LED_DATA
+pin R4 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R5 2 name "" unit 1 net /CLK_2
+pin R5 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R6 1 name "" unit 1 net +5V
+pin R6 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R6 2 name "" unit 1 net /FAST_CLK
+pin R6 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R7 2 name "" unit 1 net /RESET_OUT
+pin R7 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R8 1 name "" unit 1 net +5V
+pin R8 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R8 2 name "" unit 1 net /RESET_5V
+pin R8 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R9 1 name "" unit 1 net +3V3
+pin R9 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R9 2 name "" unit 1 net /SCL_3V3
+pin R9 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R10 1 name "" unit 1 net +5V
+pin R10 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R10 2 name "" unit 1 net /SCL_5V
+pin R10 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R11 1 name "" unit 1 net +3V3
+pin R11 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R11 2 name "" unit 1 net /SDA_3V3
+pin R11 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R12 1 name "" unit 1 net +5V
+pin R12 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R12 2 name "" unit 1 net /SDA_5V
+pin R12 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R13 1 name "" unit 1 net +3V3
+pin R13 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R13 2 name "" unit 1 net /LOAD_IN
+pin R13 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R14 1 name "" unit 1 net +5V
+pin R14 1 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin R14 2 name "" unit 1 net /SCK_GATED
+pin R14 2 type = passive @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 3 name PA5 unit 1 net /CLK_1
+pin U1 3 type = bidirectional @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 4 name PA4 unit 1 net /CLK_2
+pin U1 4 type = bidirectional @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 5 name PA6 unit 1 net /SPI_CS
+pin U1 5 type = bidirectional @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 6 name PB0 unit 1 net /LED_IN
+pin U1 6 type = bidirectional @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 7 name PB1 unit 1 net /RESET_OUT
+pin U1 7 type = bidirectional @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 8 name PB6 unit 1 net /SCL_3V3
+pin U1 8 type = bidirectional @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 9 name PB7 unit 1 net /SDA_3V3
+pin U1 9 type = bidirectional @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 10 name PB13 unit 1 net /LOAD_ON
+pin U1 10 type = bidirectional @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U1 11 name PB14 unit 1 net /LOAD_IN
+pin U1 11 type = bidirectional @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U2 1 name ~{CS} unit 1 net GND
+pin U2 1 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U2 2 name DO unit 1 net unconnected-(U2-DO-Pad2)
+pin U2 2 type = output @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U2 4 name GND unit 1 net GND
+pin U2 4 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U2 5 name DI unit 1 net GND
+pin U2 5 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U2 6 name CLK unit 1 net /FLASH_CLK
+pin U2 6 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U2 8 name VCC unit 1 net +5V
+pin U2 8 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U3 1 name ~{CS} unit 1 net GND
+pin U3 1 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U3 2 name DO unit 1 net unconnected-(U3-DO-Pad2)
+pin U3 2 type = output @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U3 4 name GND unit 1 net GND
+pin U3 4 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U3 5 name DI unit 1 net GND
+pin U3 5 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U3 6 name CLK unit 1 net /FAST_CLK
+pin U3 6 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U3 8 name VCC unit 1 net +5V
+pin U3 8 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U4 8 name GND unit 1 net GND
+pin U4 8 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U4 10 name ~{SRCLR} unit 1 net +5V
+pin U4 10 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U4 11 name SRCLK unit 1 net GND
+pin U4 11 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U4 12 name RCLK unit 1 net GND
+pin U4 12 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U4 13 name ~{OE} unit 1 net GND
+pin U4 13 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U4 14 name SER unit 1 net /RESET_5V
+pin U4 14 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U4 16 name VCC unit 1 net +5V
+pin U4 16 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U5 1 name VDD unit 1 net +5V
+pin U5 1 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U5 3 name SCL unit 1 net /SCL_5V
+pin U5 3 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U5 4 name SDA unit 1 net /SDA_5V
+pin U5 4 type = bidirectional @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U6 1 name ~{CS} unit 1 net GND
+pin U6 1 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U6 2 name DO unit 1 net unconnected-(U6-DO-Pad2)
+pin U6 2 type = output @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U6 4 name GND unit 1 net GND
+pin U6 4 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U6 5 name DI unit 1 net GND
+pin U6 5 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U6 6 name CLK unit 1 net /SCK_GATED
+pin U6 6 type = input @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+pin U6 8 name VCC unit 1 net +5V
+pin U6 8 type = power_in @ sch lvl-15_mosfet_on_fast_lines.kicad_sch
+sheet / name "" file lvl-15_mosfet_on_fast_lines.kicad_sch uuid /
+source file lvl-15_mosfet_on_fast_lines.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xx:SN74AC595 description "8-bit shift register with output latch"
+symbol 74xx:SN74AC595 field Description "8-bit shift register with output latch"
+symbol 74xx:SN74AC595 field Reference U
+symbol 74xx:SN74AC595 field Value SN74AC595
+symbol 74xx:SN74AC595 hash 7e4d56b948b10586
+symbol 74xx:SN74AC595 pin 8 unit 1 body 1 name GND type power_in style line
+symbol 74xx:SN74AC595 pin 10 unit 1 body 1 name ~{SRCLR} type input style line
+symbol 74xx:SN74AC595 pin 11 unit 1 body 1 name SRCLK type input style line
+symbol 74xx:SN74AC595 pin 12 unit 1 body 1 name RCLK type input style line
+symbol 74xx:SN74AC595 pin 13 unit 1 body 1 name ~{OE} type input style line
+symbol 74xx:SN74AC595 pin 14 unit 1 body 1 name SER type input style line
+symbol 74xx:SN74AC595 pin 16 unit 1 body 1 name VCC type power_in style line
+symbol 74xx:SN74AC595 units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol LED:RGB_Serial_Test description "RGB LED with integrated controller, test symbol"
+symbol LED:RGB_Serial_Test field Description "RGB LED with integrated controller, test symbol"
+symbol LED:RGB_Serial_Test field Reference D
+symbol LED:RGB_Serial_Test field Value RGB_Serial_Test
+symbol LED:RGB_Serial_Test hash 8d21a075fbefa2c0
+symbol LED:RGB_Serial_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol LED:RGB_Serial_Test pin 2 unit 1 body 1 name DOUT type output style line
+symbol LED:RGB_Serial_Test pin 3 unit 1 body 1 name VSS type power_in style line
+symbol LED:RGB_Serial_Test pin 4 unit 1 body 1 name DIN type input style line
+symbol LED:RGB_Serial_Test units 1
+symbol Logic_LevelTranslator:Auto_OE_Test description "2-bit bidirectional voltage-level translator for open-drain and push-pull signals, test symbol"
+symbol Logic_LevelTranslator:Auto_OE_Test field Description "2-bit bidirectional voltage-level translator for open-drain and push-pull signals, test symbol"
+symbol Logic_LevelTranslator:Auto_OE_Test field Reference U
+symbol Logic_LevelTranslator:Auto_OE_Test field Value Auto_OE_Test
+symbol Logic_LevelTranslator:Auto_OE_Test hash 1a3073a586bb0af6
+symbol Logic_LevelTranslator:Auto_OE_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 3 unit 1 body 1 name A1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 4 unit 1 body 1 name A2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 5 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 6 unit 1 body 1 name OE type input style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 7 unit 1 body 1 name B1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 8 unit 1 body 1 name B2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OE_Test units 1
+symbol Logic_LevelTranslator:Auto_PushPull_Test description "2-bit bidirectional voltage-level translator with auto direction sensing, test symbol"
+symbol Logic_LevelTranslator:Auto_PushPull_Test field Description "2-bit bidirectional voltage-level translator with auto direction sensing, test symbol"
+symbol Logic_LevelTranslator:Auto_PushPull_Test field Reference U
+symbol Logic_LevelTranslator:Auto_PushPull_Test field Value Auto_PushPull_Test
+symbol Logic_LevelTranslator:Auto_PushPull_Test hash df69eccf97f5d1e7
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 3 unit 1 body 1 name A1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 4 unit 1 body 1 name A2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 5 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 6 unit 1 body 1 name OE type input style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 7 unit 1 body 1 name B1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 8 unit 1 body 1 name B2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test units 1
+symbol Logic_LevelTranslator:Dir_1T45_Test description "Single-bit dual-supply bus transceiver with a direction pin, test symbol"
+symbol Logic_LevelTranslator:Dir_1T45_Test field Description "Single-bit dual-supply bus transceiver with a direction pin, test symbol"
+symbol Logic_LevelTranslator:Dir_1T45_Test field Reference U
+symbol Logic_LevelTranslator:Dir_1T45_Test field Value Dir_1T45_Test
+symbol Logic_LevelTranslator:Dir_1T45_Test hash 93f4cf0b88d5152e
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 3 unit 1 body 1 name A type bidirectional style line
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 4 unit 1 body 1 name B type bidirectional style line
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 5 unit 1 body 1 name DIR type input style line
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 6 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:Dir_1T45_Test units 1
+symbol Logic_LevelTranslator:Fixed_OE_Test description "4-channel fixed-direction voltage-level translator, test symbol"
+symbol Logic_LevelTranslator:Fixed_OE_Test field Description "4-channel fixed-direction voltage-level translator, test symbol"
+symbol Logic_LevelTranslator:Fixed_OE_Test field Reference U
+symbol Logic_LevelTranslator:Fixed_OE_Test field Value Fixed_OE_Test
+symbol Logic_LevelTranslator:Fixed_OE_Test hash f13808b03669b931
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 3 unit 1 body 1 name A1 type input style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 4 unit 1 body 1 name A2 type input style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 5 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 6 unit 1 body 1 name OE type input style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 7 unit 1 body 1 name B1Y type output style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 8 unit 1 body 1 name B2Y type output style line
+symbol Logic_LevelTranslator:Fixed_OE_Test units 1
+symbol MCU_Fixture:MCU_Pins description "Microcontroller, test symbol"
+symbol MCU_Fixture:MCU_Pins field Description "Microcontroller, test symbol"
+symbol MCU_Fixture:MCU_Pins field Reference U
+symbol MCU_Fixture:MCU_Pins field Value MCU_Pins
+symbol MCU_Fixture:MCU_Pins hash eaf427d5d3963d98
+symbol MCU_Fixture:MCU_Pins pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_Pins pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_Pins pin 3 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 4 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 5 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 6 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 7 unit 1 body 1 name PB1 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 8 unit 1 body 1 name PB6 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 9 unit 1 body 1 name PB7 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 10 unit 1 body 1 name PB13 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 11 unit 1 body 1 name PB14 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins units 1
+symbol Memory_Flash:SPI_Flash_Test description "SPI flash memory, test symbol"
+symbol Memory_Flash:SPI_Flash_Test field Description "SPI flash memory, test symbol"
+symbol Memory_Flash:SPI_Flash_Test field Reference U
+symbol Memory_Flash:SPI_Flash_Test field Value SPI_Flash_Test
+symbol Memory_Flash:SPI_Flash_Test hash b97736634c0b4cd0
+symbol Memory_Flash:SPI_Flash_Test pin 1 unit 1 body 1 name ~{CS} type input style line
+symbol Memory_Flash:SPI_Flash_Test pin 2 unit 1 body 1 name DO type output style line
+symbol Memory_Flash:SPI_Flash_Test pin 4 unit 1 body 1 name GND type power_in style line
+symbol Memory_Flash:SPI_Flash_Test pin 5 unit 1 body 1 name DI type input style line
+symbol Memory_Flash:SPI_Flash_Test pin 6 unit 1 body 1 name CLK type input style line
+symbol Memory_Flash:SPI_Flash_Test pin 8 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:SPI_Flash_Test units 1
+symbol RF_GPS:GNSS_Test description "GNSS receiver module, UART, test symbol"
+symbol RF_GPS:GNSS_Test field Description "GNSS receiver module, UART, test symbol"
+symbol RF_GPS:GNSS_Test field Reference U
+symbol RF_GPS:GNSS_Test field Value GNSS_Test
+symbol RF_GPS:GNSS_Test hash 0c3a12391205f734
+symbol RF_GPS:GNSS_Test pin 1 unit 1 body 1 name VCC type power_in style line
+symbol RF_GPS:GNSS_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_GPS:GNSS_Test pin 3 unit 1 body 1 name TXD type output style line
+symbol RF_GPS:GNSS_Test pin 4 unit 1 body 1 name RXD type input style line
+symbol RF_GPS:GNSS_Test units 1
+symbol Sensor:I2C_Sensor_Test description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Reference U
+symbol Sensor:I2C_Sensor_Test field Value I2C_Sensor_Test
+symbol Sensor:I2C_Sensor_Test hash e19f6152ebd53e1e
+symbol Sensor:I2C_Sensor_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor:I2C_Sensor_Test pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor:I2C_Sensor_Test units 1
+symbol Transistor_FET:BSS138 description "N-channel MOSFET, test symbol"
+symbol Transistor_FET:BSS138 field Description "N-channel MOSFET, test symbol"
+symbol Transistor_FET:BSS138 field Reference Q
+symbol Transistor_FET:BSS138 field Value BSS138
+symbol Transistor_FET:BSS138 hash b8562691505b1f03
+symbol Transistor_FET:BSS138 pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:BSS138 pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:BSS138 pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:BSS138 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

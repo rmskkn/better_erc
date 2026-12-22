@@ -2,10 +2,11 @@
 //! (CFG-2)
 
 use super::nets::toml_key;
-use super::{ProjectFileError, Reader, kind, measure};
+use super::{ProjectFileError, Reader, kind, measure, show};
 use crate::ctx::Config;
 use erc_model::{Design, Unit};
 use serde::{Deserialize, Serialize};
+use std::collections::BTreeSet;
 use toml::Value;
 
 /// Absolute zero, °C: no ambient is below it
@@ -21,6 +22,8 @@ pub struct Intent {
     pub isolation_voltage: Option<f64>,
     /// Firmware is updated in the field
     pub field_updatable: Option<bool>,
+    /// The product knows the time of day, also after its power was off
+    pub keeps_time: Option<bool>,
 }
 
 impl Intent {
@@ -30,6 +33,7 @@ impl Intent {
             "ambient" => self.ambient.is_some(),
             "isolation_voltage" => self.isolation_voltage.is_some(),
             "field_updatable" => self.field_updatable.is_some(),
+            "keeps_time" => self.keeps_time.is_some(),
             _ => false,
         }
     }
@@ -39,6 +43,62 @@ impl Intent {
         self.ambient = other.ambient.or(self.ambient);
         self.isolation_voltage = other.isolation_voltage.or(self.isolation_voltage);
         self.field_updatable = other.field_updatable.or(self.field_updatable);
+        self.keeps_time = other.keeps_time.or(self.keeps_time);
+    }
+}
+
+/// What a USB port is on the bus, as `usb_role` states it
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum UsbRole {
+    Device,
+    Host,
+    /// Host or device, by the plug: On-The-Go
+    Otg,
+}
+
+impl UsbRole {
+    /// The role a name in the project file means
+    pub fn from_name(name: &str) -> Option<UsbRole> {
+        Some(match name {
+            "device" => UsbRole::Device,
+            "host" => UsbRole::Host,
+            "otg" => UsbRole::Otg,
+            _ => return None,
+        })
+    }
+}
+
+/// What a Type-C port carries beside power, as `usb_uses` lists it
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum UsbUse {
+    /// USB 2.0 data on D+ and D-
+    Usb2,
+    /// SuperSpeed lanes
+    Usb3,
+    /// DisplayPort, Thunderbolt or USB4: SuperSpeed lanes and SBU
+    AlternateMode,
+    /// A protocol of the board's own on SBU
+    Sideband,
+}
+
+impl UsbUse {
+    pub const ALL: [UsbUse; 4] = [
+        UsbUse::Usb2,
+        UsbUse::Usb3,
+        UsbUse::AlternateMode,
+        UsbUse::Sideband,
+    ];
+
+    /// The name in the project file
+    pub fn name(self) -> &'static str {
+        match self {
+            UsbUse::Usb2 => "usb2",
+            UsbUse::Usb3 => "usb3",
+            UsbUse::AlternateMode => "alternate_mode",
+            UsbUse::Sideband => "sideband",
+        }
     }
 }
 
@@ -54,8 +114,14 @@ pub struct ConnectorFacts {
     pub contact_current: Option<f64>,
     /// The voltage the connector is rated for, volts
     pub rated_voltage: Option<f64>,
+    /// What a USB port is on the bus
+    pub usb_role: Option<UsbRole>,
+    /// What a Type-C port carries
+    pub usb_uses: Option<BTreeSet<UsbUse>>,
     /// This board ends the bus the connector carries (CAN, RS-485)
     pub bus_end: Option<bool>,
+    /// How many nodes the bus the connector carries has, this board among them
+    pub bus_nodes: Option<u32>,
 }
 
 impl ConnectorFacts {
@@ -65,7 +131,10 @@ impl ConnectorFacts {
         "hot_plug",
         "contact_current",
         "rated_voltage",
+        "usb_role",
+        "usb_uses",
         "bus_end",
+        "bus_nodes",
     ];
 
     /// Whether the project states the fact `key`, one of [`ConnectorFacts::KEYS`]
@@ -75,7 +144,10 @@ impl ConnectorFacts {
             "hot_plug" => self.hot_plug.is_some(),
             "contact_current" => self.contact_current.is_some(),
             "rated_voltage" => self.rated_voltage.is_some(),
+            "usb_role" => self.usb_role.is_some(),
+            "usb_uses" => self.usb_uses.is_some(),
             "bus_end" => self.bus_end.is_some(),
+            "bus_nodes" => self.bus_nodes.is_some(),
             _ => false,
         }
     }
@@ -87,6 +159,11 @@ impl ConnectorFacts {
         self.contact_current = other.contact_current.or(self.contact_current);
         self.rated_voltage = other.rated_voltage.or(self.rated_voltage);
         self.bus_end = other.bus_end.or(self.bus_end);
+        self.usb_role = other.usb_role.or(self.usb_role);
+        if other.usb_uses.is_some() {
+            self.usb_uses.clone_from(&other.usb_uses);
+        }
+        self.bus_nodes = other.bus_nodes.or(self.bus_nodes);
     }
 }
 
@@ -100,6 +177,7 @@ pub(super) fn read(r: &mut Reader, v: &Value, intent: &mut Intent) -> Result<(),
                 intent.isolation_voltage = Some(measure::positive(r, &p, v, Unit::Volt)?);
             }
             "field_updatable" => intent.field_updatable = Some(r.boolean(&p, v)?),
+            "keeps_time" => intent.keeps_time = Some(r.boolean(&p, v)?),
             _ => r.unknown(&p),
         }
     }
@@ -156,12 +234,47 @@ pub(super) fn read_connectors(
                     facts.rated_voltage = Some(measure::positive(r, &p, v, Unit::Volt)?);
                 }
                 "bus_end" => facts.bus_end = Some(r.boolean(&p, v)?),
+                "usb_role" => facts.usb_role = Some(usb_role(r, &p, v)?),
+                "usb_uses" => facts.usb_uses = Some(usb_uses(r, &p, v)?),
+                "bus_nodes" => facts.bus_nodes = Some(nodes(r, &p, v)?),
                 _ => r.unknown(&p),
             }
         }
         config.connectors.insert(reference.clone(), facts);
     }
     Ok(())
+}
+
+/// A count of bus nodes: a whole number, this board among them
+fn nodes(r: &Reader, path: &str, v: &Value) -> Result<u32, ProjectFileError> {
+    v.as_integer()
+        .and_then(|n| u32::try_from(n).ok())
+        .filter(|n| *n >= 1)
+        .ok_or_else(|| r.err(path, format!("a whole number from 1, not {v}")))
+}
+
+/// `"device"`: a word of [`UsbRole::from_name`]
+fn usb_role(r: &Reader, path: &str, v: &Value) -> Result<UsbRole, ProjectFileError> {
+    v.as_str()
+        .and_then(UsbRole::from_name)
+        .ok_or_else(|| r.err(path, format!("device, host or otg, not {}", show(v))))
+}
+
+/// `["usb2", "usb3"]`: the words of [`UsbUse::name`]
+fn usb_uses(r: &Reader, path: &str, v: &Value) -> Result<BTreeSet<UsbUse>, ProjectFileError> {
+    let Value::Array(words) = v else {
+        return Err(r.err(path, format!("an array of words, not {}", kind(v))));
+    };
+    let read = |word: &Value| {
+        UsbUse::ALL
+            .into_iter()
+            .find(|usage| word.as_str() == Some(usage.name()))
+            .ok_or_else(|| {
+                let allowed = "usb2, usb3, alternate_mode or sideband";
+                r.err(path, format!("{allowed}, not {}", show(word)))
+            })
+    };
+    words.iter().map(read).collect()
 }
 
 /// The `[connectors.REF]` entries whose reference the design's own board has no part of, one message each. A linked

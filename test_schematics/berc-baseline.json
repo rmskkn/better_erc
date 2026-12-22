@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "tool": "better_erc 0.11.0",
+  "tool": "better_erc 0.12.0",
   "summary": {
     "boards": [
       {
@@ -20,9 +20,9 @@
     "infos": 0,
     "waived": 0,
     "candidates": 0,
-    "ran": 349,
-    "not_run": 20,
-    "planned": 277
+    "ran": 410,
+    "not_run": 31,
+    "planned": 205
   },
   "checks": [
     {
@@ -32,7 +32,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 720
+      "micros": 752
     },
     {
       "id": "PIN-2",
@@ -48,7 +48,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2
+      "micros": 1
     },
     {
       "id": "PIN-4",
@@ -66,7 +66,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 4
+      "micros": 3
     },
     {
       "id": "PIN-6",
@@ -91,7 +91,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 24
+      "micros": 25
     },
     {
       "id": "PIN-9",
@@ -100,14 +100,17 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 28
+      "micros": 34
     },
     {
       "id": "PIN-10",
       "title": "Polyfuse hold current below the load, or its resistance in series with a supply that needs to be accurate",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "PIN-10",
+      "need": "project file: nets.current",
+      "hint": "no better_erc project file (CFG-2): it would set `nets.current` (the check looks at: the hold current of a resettable fuse and its highest resistance after a trip in the [part data](../../part-database.md), the current that the project file states for the net behind it, the ambient temperature, and the supply voltage)"
     },
     {
       "id": "PIN-11",
@@ -123,21 +126,26 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 3
+      "micros": 5
     },
     {
       "id": "PIN-13",
       "title": "Reverse protection by a series diode on an input over about 1 A: suggest a PMOS ideal diode (dissipation, dropout)",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "PIN-13",
+      "need": "project file: nets.current",
+      "hint": "no better_erc project file (CFG-2): it would set `nets.current` (the check looks at: the diodes in series with a power input of the board, the current that the project file states for the net on either side, and the forward voltage in the [part data](../../part-database.md))"
     },
     {
       "id": "PIN-14",
       "title": "No bulk capacitance where a supply arrives through a long cable or is hot-plugged: inductive overshoot on connection can exceed ratings",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2
     },
     {
       "id": "PIN-15",
@@ -153,7 +161,10 @@
       "title": "No undervoltage lockout on a power input whose source can sag (battery, long cable): regulators restart in a loop and loads see a brown-out",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "PIN-16",
+      "need": "project file: connectors.cable_length",
+      "hint": "no better_erc project file (CFG-2): it would set `connectors.cable_length` (the check looks at: power inputs with a cable of `cable_min` or more in the project file (`cable_length`), the step-down and linear regulators on them, their undervoltage lockout (`uvlo` in the [part data](../../part-database.md)) and what holds their enable)"
     },
     {
       "id": "PIN-17",
@@ -162,7 +173,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 8
     },
     {
       "id": "RAIL-1",
@@ -171,7 +182,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 260
+      "micros": 287
     },
     {
       "id": "RAIL-2",
@@ -180,7 +191,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 6
     },
     {
       "id": "RAIL-3",
@@ -189,7 +200,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 82
+      "micros": 80
     },
     {
       "id": "RAIL-4",
@@ -205,7 +216,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 180
+      "micros": 179
     },
     {
       "id": "RAIL-6",
@@ -282,7 +293,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 74
+      "micros": 73
     },
     {
       "id": "RAIL-15",
@@ -291,7 +302,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 4
+      "micros": 7
     },
     {
       "id": "RAIL-16",
@@ -300,7 +311,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 0
+      "micros": 1
     },
     {
       "id": "RAIL-17",
@@ -327,14 +338,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 189
+      "micros": 185
     },
     {
       "id": "RAIL-20",
       "title": "Reference input (VREF+, REF, VREFIN) without its own decoupling, or sourced from a noisy rail",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 32
     },
     {
       "id": "RAIL-21",
@@ -366,7 +379,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 0
+      "micros": 1
     },
     {
       "id": "RAIL-25",
@@ -382,7 +395,9 @@
       "title": "Asynchronous converter rectifying through a slow diode or a MOSFET body diode instead of a Schottky: losses and reverse recovery",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "DEC-1",
@@ -391,7 +406,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 92
+      "micros": 98
     },
     {
       "id": "DEC-2",
@@ -432,7 +447,9 @@
       "title": "Bulk capacitance on a rail below what its regulator or load needs (sum per rail, derated)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "DEC-7",
@@ -450,14 +467,17 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 13
+      "micros": 14
     },
     {
       "id": "DEC-9",
       "title": "Ferrite bead in series with a high-current rail: saturates, and its DC resistance drops the rail",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "DEC-9",
+      "need": "parts snapshot",
+      "hint": "no parts snapshot beside the project: `berc parts refresh` writes parts.lock.toml (CFG-9) (the check looks at: the current that the project file states for the rail behind a ferrite bead, and the rated current and DC resistance of each of its MPNs in the [parts snapshot](../../parts.md))"
     },
     {
       "id": "DEC-10",
@@ -466,7 +486,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 63
+      "micros": 62
     },
     {
       "id": "DEC-11",
@@ -516,7 +536,9 @@
       "title": "SD card insertion inrush: no power switch or resistor; decoupling after that switch or resistor ≈ SEQ-6",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 16
     },
     {
       "id": "SEQ-4",
@@ -553,7 +575,9 @@
       "title": "Reset of a multi-rail part released by an RC alone, not gated by its rails being valid: no supervisor or PGOOD chain",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "SEQ-9",
@@ -569,7 +593,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1477
+      "micros": 1483
     },
     {
       "id": "GND-2",
@@ -594,7 +618,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1413
+      "micros": 1422
     },
     {
       "id": "GND-5",
@@ -603,7 +627,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1473
+      "micros": 1534
     },
     {
       "id": "GND-6",
@@ -619,7 +643,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 10
+      "micros": 16
     },
     {
       "id": "DRV-1",
@@ -628,7 +652,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 37
+      "micros": 382
     },
     {
       "id": "DRV-2",
@@ -637,14 +661,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 15
+      "micros": 46
     },
     {
       "id": "DRV-3",
       "title": "PWM from MCU or SoC pins driving transistors directly: suggest a driver to protect the pin",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 115
     },
     {
       "id": "DRV-4",
@@ -660,7 +686,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 11
+      "micros": 49
     },
     {
       "id": "DRV-6",
@@ -669,7 +695,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 15
+      "micros": 54
     },
     {
       "id": "DRV-7",
@@ -678,7 +704,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 10
+      "micros": 37
     },
     {
       "id": "DRV-8",
@@ -694,7 +720,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 25
     },
     {
       "id": "DRV-10",
@@ -703,7 +729,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 16
+      "micros": 52
     },
     {
       "id": "DRV-11",
@@ -712,7 +738,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2
+      "micros": 7
     },
     {
       "id": "DRV-12",
@@ -721,14 +747,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 27
     },
     {
       "id": "DRV-13",
       "title": "Low-side switch under a load whose signals are ground-referenced elsewhere: the load's ground floats when off",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 5
     },
     {
       "id": "DRV-14",
@@ -737,7 +765,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 13
+      "micros": 36
     },
     {
       "id": "DRV-15",
@@ -751,7 +779,9 @@
       "title": "Gate driver bootstrap diode or capacitor missing",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 205
     },
     {
       "id": "DRV-17",
@@ -760,7 +790,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 32
     },
     {
       "id": "DRV-18",
@@ -769,14 +799,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1
+      "micros": 3
     },
     {
       "id": "DRV-19",
       "title": "No gate resistor between a gate driver and a MOSFET: ringing and EMI",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 184
     },
     {
       "id": "DRV-20",
@@ -785,7 +817,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 31
+      "micros": 110
     },
     {
       "id": "BAT-1",
@@ -794,7 +826,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 11
+      "micros": 41
     },
     {
       "id": "BAT-2",
@@ -803,7 +835,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 25
     },
     {
       "id": "BAT-3",
@@ -812,7 +844,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1
+      "micros": 3
     },
     {
       "id": "BAT-4",
@@ -821,7 +853,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 25
     },
     {
       "id": "BAT-5",
@@ -837,7 +869,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 27
     },
     {
       "id": "BAT-7",
@@ -853,7 +885,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 57
+      "micros": 201
     },
     {
       "id": "SHORT-2",
@@ -862,7 +894,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 691
+      "micros": 654
     },
     {
       "id": "SHORT-3",
@@ -871,7 +903,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 339
+      "micros": 145
     },
     {
       "id": "SHORT-4",
@@ -880,7 +912,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 290
+      "micros": 109
     },
     {
       "id": "SHORT-5",
@@ -889,7 +921,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1684
+      "micros": 474
     },
     {
       "id": "SHORT-6",
@@ -898,7 +930,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 119
+      "micros": 27
     },
     {
       "id": "SHORT-7",
@@ -907,7 +939,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 302
+      "micros": 90
     },
     {
       "id": "SHORT-8",
@@ -923,7 +955,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 3
     },
     {
       "id": "SHORT-10",
@@ -932,7 +964,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 338
+      "micros": 92
     },
     {
       "id": "SHORT-11",
@@ -941,7 +973,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 158
+      "micros": 44
     },
     {
       "id": "SHORT-12",
@@ -950,7 +982,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 4790
+      "micros": 1238
     },
     {
       "id": "WIRE-1",
@@ -959,7 +991,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 297
+      "micros": 307
     },
     {
       "id": "WIRE-2",
@@ -968,7 +1000,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 103
+      "micros": 105
     },
     {
       "id": "WIRE-3",
@@ -977,7 +1009,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 12
+      "micros": 17
     },
     {
       "id": "WIRE-4",
@@ -986,7 +1018,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 45
+      "micros": 2
     },
     {
       "id": "WIRE-5",
@@ -995,7 +1027,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 116
+      "micros": 165
     },
     {
       "id": "WIRE-6",
@@ -1004,7 +1036,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 12
+      "micros": 20
     },
     {
       "id": "WIRE-7",
@@ -1013,7 +1045,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 0
+      "micros": 941
     },
     {
       "id": "WIRE-8",
@@ -1022,7 +1054,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 19,
-      "micros": 661
+      "micros": 656
     },
     {
       "id": "WIRE-9",
@@ -1031,7 +1063,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 13
+      "micros": 10
     },
     {
       "id": "WIRE-10",
@@ -1040,7 +1072,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 28
+      "micros": 27
     },
     {
       "id": "WIRE-11",
@@ -1049,7 +1081,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2
+      "micros": 3
     },
     {
       "id": "WIRE-12",
@@ -1058,7 +1090,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 29
+      "micros": 33
     },
     {
       "id": "WIRE-13",
@@ -1067,7 +1099,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 72
+      "micros": 70
     },
     {
       "id": "WIRE-14",
@@ -1076,7 +1108,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 401
+      "micros": 404
     },
     {
       "id": "WIRE-15",
@@ -1085,7 +1117,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2927
+      "micros": 7992
     },
     {
       "id": "WIRE-16",
@@ -1094,7 +1126,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 0
+      "micros": 1
     },
     {
       "id": "WIRE-17",
@@ -1103,7 +1135,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 28
     },
     {
       "id": "WIRE-18",
@@ -1112,7 +1144,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 41
+      "micros": 2049
     },
     {
       "id": "BKF-1",
@@ -1182,7 +1214,9 @@
       "title": "Level shifter or buffer whose own pull-ups feed an unpowered target through its outputs",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 12
     },
     {
       "id": "BKF-11",
@@ -1191,7 +1225,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 7
     },
     {
       "id": "BKF-12",
@@ -1207,7 +1241,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 89
+      "micros": 88
     },
     {
       "id": "LEAK-2",
@@ -1239,7 +1273,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 6
     },
     {
       "id": "LEAK-6",
@@ -1262,7 +1296,9 @@
       "title": "Pull-up, divider or other circuitry to a different voltage level (needs IO bank voltage; easy for single supply parts)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 3970
     },
     {
       "id": "LVL-2",
@@ -1271,7 +1307,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 5193
+      "micros": 2114
     },
     {
       "id": "LVL-3",
@@ -1287,14 +1323,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 418
+      "micros": 128
     },
     {
       "id": "LVL-5",
       "title": "Bidirectional level shifter used for unidirectional signals (e.g. USART + boot mode)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 11
     },
     {
       "id": "LVL-6",
@@ -1310,7 +1348,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 4534
+      "micros": 1215
     },
     {
       "id": "LVL-8",
@@ -1326,7 +1364,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 38
+      "micros": 470
     },
     {
       "id": "LVL-10",
@@ -1335,14 +1373,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2152
+      "micros": 2255
     },
     {
       "id": "LVL-11",
       "title": "Edge-accelerated auto-direction shifter (TXS01xx class) driving push-pull signals into a pull-down, a long line or capacitance: the high is held only by its weak pull-up, so SWD, UART and SPI come out slow and low. Use a direction-controlled translator (2T45 class)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 14
     },
     {
       "id": "LVL-12",
@@ -1351,7 +1391,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 10
     },
     {
       "id": "LVL-13",
@@ -1360,7 +1400,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 9
     },
     {
       "id": "LVL-14",
@@ -1369,14 +1409,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 17
+      "micros": 19
     },
     {
       "id": "LVL-15",
       "title": "Single-MOSFET open-drain shifter (BSS138 pair) on a fast push-pull line (SPI over a few MHz, WS2812 data): too slow, use a buffer or a direction-controlled translator",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 482
     },
     {
       "id": "IO-1",
@@ -1385,7 +1427,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 11,
-      "micros": 206
+      "micros": 210
     },
     {
       "id": "IO-2",
@@ -1394,7 +1436,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 69
+      "micros": 73
     },
     {
       "id": "IO-3",
@@ -1403,7 +1445,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 89
+      "micros": 331
     },
     {
       "id": "IO-4",
@@ -1426,7 +1468,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 180
+      "micros": 644
     },
     {
       "id": "IO-7",
@@ -1435,7 +1477,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 26
     },
     {
       "id": "IO-8",
@@ -1444,7 +1486,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 338
+      "micros": 1102
     },
     {
       "id": "IO-9",
@@ -1460,7 +1502,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 164
+      "micros": 259
     },
     {
       "id": "IO-11",
@@ -1469,7 +1511,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 11
+      "micros": 12
     },
     {
       "id": "IO-12",
@@ -1478,7 +1520,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 71
+      "micros": 97
     },
     {
       "id": "IO-13",
@@ -1494,7 +1536,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 72
+      "micros": 74
     },
     {
       "id": "IO-15",
@@ -1503,7 +1545,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 332
+      "micros": 365
     },
     {
       "id": "IO-16",
@@ -1512,7 +1554,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 245
+      "micros": 263
     },
     {
       "id": "IO-17",
@@ -1521,7 +1563,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 132
+      "micros": 138
     },
     {
       "id": "IO-18",
@@ -1551,7 +1593,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 400
+      "micros": 401
     },
     {
       "id": "LOGIC-4",
@@ -1574,7 +1616,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 219
+      "micros": 229
     },
     {
       "id": "LOGIC-7",
@@ -1583,7 +1625,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 88
+      "micros": 89
     },
     {
       "id": "LOGIC-8",
@@ -1592,7 +1634,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 128
+      "micros": 137
     },
     {
       "id": "MUX-1",
@@ -1601,7 +1643,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2405
+      "micros": 2461
     },
     {
       "id": "MUX-2",
@@ -1610,7 +1652,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1896
+      "micros": 1906
     },
     {
       "id": "MUX-3",
@@ -1626,7 +1668,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 22
     },
     {
       "id": "MUX-5",
@@ -1635,7 +1677,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1427
+      "micros": 1843
     },
     {
       "id": "MUX-6",
@@ -1644,21 +1686,25 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 162
+      "micros": 173
     },
     {
       "id": "MUX-7",
       "title": "One peripheral signal on two pins, or two uses of a shared peripheral (USB and CAN on an STM32F103 share one SRAM block)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 313
     },
     {
       "id": "MUX-8",
       "title": "5 V net on a pin that is not 5 V tolerant where the part has tolerant (FT) pins to choose from ≈ LVL-10",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2281
     },
     {
       "id": "BOOT-1",
@@ -1667,7 +1713,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 5,
-      "micros": 47
+      "micros": 56
     },
     {
       "id": "BOOT-2",
@@ -1683,21 +1729,26 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 12
+      "micros": 19
     },
     {
       "id": "BOOT-4",
       "title": "Boot pin wired but ignored by the factory option bytes or fuses (STM32G0 nBOOT_SEL): a programming step must enable it, say so in the bring-up notes",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "BOOT-5",
       "title": "No way to force the ROM bootloader (button, jumper, header pin) on a board updated in the field",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "BOOT-5",
+      "need": "project file: intent.field_updatable",
+      "hint": "no better_erc project file (CFG-2): it would set `intent.field_updatable` (the check looks at: the BOOT0 pin of STM32 MCUs that read it with the option bytes as delivered and QSPI_SS of the RP2350 (vendor pin data), with everything on their nets. Only for a project file that sets `field_updatable = true` under `[intent]`)"
     },
     {
       "id": "BOOT-6",
@@ -1711,21 +1762,27 @@
       "title": "Boot memory on pins or a bus the ROM cannot boot from (QSPI flash on a non-boot CS, SD on a non-boot SDIO instance), or a flash whose command set the ROM's loader does not support",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 4
     },
     {
       "id": "BOOT-8",
       "title": "Part strapped for a configuration that assumes a controller (a hub strapped for SMBus config powers up with every register at zero): fine only if that controller is always there first",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2
     },
     {
       "id": "BOOT-9",
       "title": "Strapping pin shared with a peripheral signal without a series resistor between them: the peripheral loads the strap during the latch window, the strap must win",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "BOOT-10",
@@ -1764,7 +1821,9 @@
       "title": "Crystal pins used as IO: warn about low drive strength",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 752
     },
     {
       "id": "CLK-5",
@@ -1773,7 +1832,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 332
+      "micros": 392
     },
     {
       "id": "CLK-6",
@@ -1782,7 +1841,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 289
+      "micros": 299
     },
     {
       "id": "CLK-7",
@@ -1791,7 +1850,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 305
+      "micros": 327
     },
     {
       "id": "CLK-8",
@@ -1816,21 +1875,25 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 6
     },
     {
       "id": "CLK-11",
       "title": "32.768 kHz crystal with a CL or ESR the low-power oscillator cannot drive",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 6
     },
     {
       "id": "CLK-12",
       "title": "Active oscillator output into a crystal pin without bypass mode or the attenuation the datasheet asks for",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 8
     },
     {
       "id": "CLK-13",
@@ -1848,7 +1911,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 293
+      "micros": 294
     },
     {
       "id": "CLK-15",
@@ -1857,21 +1920,25 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 282
+      "micros": 288
     },
     {
       "id": "CLK-16",
       "title": "RTC in use with VBAT floating, no backup source, or no 32 kHz crystal",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 97
     },
     {
       "id": "CLK-17",
       "title": "External watchdog with no way to disable it for debugging (jumper, DNM resistor)",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 58
     },
     {
       "id": "CLK-18",
@@ -1880,14 +1947,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 295
+      "micros": 302
     },
     {
       "id": "CLK-19",
       "title": "Crystal tolerance vs the interface that uses it: USB HS ±500 ppm, Ethernet ±50 ppm, BLE ±50 ppm or tighter, CAN FD per bit rate",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 15
     },
     {
       "id": "I2C-1",
@@ -1896,7 +1965,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 20
+      "micros": 21
     },
     {
       "id": "I2C-2",
@@ -1905,7 +1974,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 3,
-      "micros": 92
+      "micros": 93
     },
     {
       "id": "I2C-3",
@@ -1914,7 +1983,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 49
+      "micros": 53
     },
     {
       "id": "I2C-4",
@@ -1923,7 +1992,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 76
+      "micros": 65
     },
     {
       "id": "I2C-5",
@@ -1932,7 +2001,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 65
+      "micros": 69
     },
     {
       "id": "I2C-6",
@@ -1941,7 +2010,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 8
     },
     {
       "id": "I2C-7",
@@ -1950,7 +2019,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 65
+      "micros": 77
     },
     {
       "id": "I2C-8",
@@ -1959,7 +2028,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 359
+      "micros": 361
     },
     {
       "id": "I2C-9",
@@ -1968,7 +2037,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 152
+      "micros": 150
     },
     {
       "id": "I2C-10",
@@ -1977,7 +2046,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 134
+      "micros": 133
     },
     {
       "id": "I2C-11",
@@ -2000,7 +2069,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 60
+      "micros": 57
     },
     {
       "id": "I2C-14",
@@ -2018,7 +2087,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 32
+      "micros": 29
     },
     {
       "id": "I2C-16",
@@ -2027,7 +2096,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 22
+      "micros": 23
     },
     {
       "id": "I2C-17",
@@ -2036,7 +2105,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 72
+      "micros": 74
     },
     {
       "id": "I2C-18",
@@ -2045,7 +2114,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 20
+      "micros": 19
     },
     {
       "id": "I2C-19",
@@ -2068,7 +2137,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 63
+      "micros": 62
     },
     {
       "id": "I2C-22",
@@ -2084,7 +2153,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 606
+      "micros": 576
     },
     {
       "id": "SER-2",
@@ -2093,21 +2162,25 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 233
+      "micros": 244
     },
     {
       "id": "SER-3",
       "title": "CAN terminator based on MOSFETs or SSRs",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 531
     },
     {
       "id": "SER-4",
       "title": "LVDS without terminators",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "SER-5",
@@ -2116,7 +2189,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 954
+      "micros": 964
     },
     {
       "id": "SER-6",
@@ -2125,7 +2198,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 453
+      "micros": 465
     },
     {
       "id": "SER-7",
@@ -2134,7 +2207,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 288
+      "micros": 292
     },
     {
       "id": "SER-8",
@@ -2143,7 +2216,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2676
+      "micros": 806
     },
     {
       "id": "SER-9",
@@ -2162,7 +2235,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 653
+      "micros": 187
     },
     {
       "id": "SER-11",
@@ -2171,14 +2244,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 636
+      "micros": 181
     },
     {
       "id": "SER-12",
       "title": "RS-485 A/B or CAN H/L swapped against the connector's documented pinout",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 718
     },
     {
       "id": "SER-13",
@@ -2197,7 +2272,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 33
+      "micros": 9
     },
     {
       "id": "SER-15",
@@ -2206,14 +2281,17 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1905
+      "micros": 531
     },
     {
       "id": "SER-16",
       "title": "CAN FD data rate above the transceiver's class (a classic 1 Mbit/s transceiver on a 5 Mbit/s FD bus)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "SER-16",
+      "need": "project file: nets.speed",
+      "hint": "no better_erc project file (CFG-2): it would set `nets.speed` (the check looks at: the speed the project states for a net of a CAN transceiver, its bus lines, TXD or RXD (`speed` in `[nets.\"NAME\"]`), and the highest bit rate its datasheet specifies it for (`data_rate_max` in the [part database](../../part-database.md)))"
     },
     {
       "id": "SER-17",
@@ -2231,7 +2309,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 235
+      "micros": 869
     },
     {
       "id": "SER-19",
@@ -2240,7 +2318,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 291
+      "micros": 855
     },
     {
       "id": "SER-20",
@@ -2277,7 +2355,10 @@
       "title": "RS-485 unit-load budget exceeded: nodes plus the bias network over 32 UL (256 with 1/8-UL transceivers)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "SER-24",
+      "need": "project file: connectors.bus_nodes",
+      "hint": "no better_erc project file (CFG-2): it would set `connectors.bus_nodes` (the check looks at: the RS-485 transceivers of each bus and their unit load (`unit_load` in the [part database](../../part-database.md)); the resistors on this board from the A and B lines to a rail or ground; the node count the project states for the connector (`connectors.REF.bus_nodes`))"
     },
     {
       "id": "ETH-1",
@@ -2300,7 +2381,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 272
+      "micros": 242
     },
     {
       "id": "ETH-4",
@@ -2318,7 +2399,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 33
+      "micros": 8
     },
     {
       "id": "ETH-6",
@@ -2327,7 +2408,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 30
+      "micros": 31
     },
     {
       "id": "ETH-7",
@@ -2336,7 +2417,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2
+      "micros": 6
     },
     {
       "id": "ETH-8",
@@ -2350,7 +2431,9 @@
       "title": "PHY crystal tolerance above ±50 ppm",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 33
     },
     {
       "id": "ETH-10",
@@ -2394,7 +2477,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 29
+      "micros": 22
     },
     {
       "id": "MEM-2",
@@ -2410,7 +2493,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 13
+      "micros": 17
     },
     {
       "id": "MEM-4",
@@ -2426,21 +2509,28 @@
       "title": "SD card detect wired to the wrong pins (shell instead of the switch pins, or to ground on a socket that signals to VDD)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 6
     },
     {
       "id": "MEM-6",
       "title": "eMMC VCCQ on a different voltage than the host's IO bank, or RST_n without a pull-up",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 16
     },
     {
       "id": "MEM-7",
       "title": "SD host IO voltage vs card mode: UHS needs 1.8 V signalling, a 3.3 V-only host stays at high-speed",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "MEM-7",
+      "need": "project file: nets.speed",
+      "hint": "no better_erc project file (CFG-2): it would set `nets.speed` (the check looks at: the `speed` that the [project file](../../project-file.md#give-a-net-its-current-kind-and-speed) states for the clock and data nets of an SD socket, and the supply of the host pins on them)"
     },
     {
       "id": "MEM-8",
@@ -2449,7 +2539,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 273
+      "micros": 279
     },
     {
       "id": "MEM-9",
@@ -2488,7 +2578,9 @@
       "title": "PCIe, DP: correct AC caps present vs connector or onboard IC",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 853
     },
     {
       "id": "HS-2",
@@ -2511,7 +2603,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 171
+      "micros": 160
     },
     {
       "id": "HS-5",
@@ -2520,7 +2612,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 867
+      "micros": 3901
     },
     {
       "id": "HS-6",
@@ -2529,7 +2621,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 728
+      "micros": 725
     },
     {
       "id": "HS-7",
@@ -2542,10 +2634,12 @@
     },
     {
       "id": "HS-8",
-      "title": "Protection device capacitance too high for the data rate (over ~1 pF on USB 2.0 HS, over ~0.3 pF on USB 3, PCIe, HDMI)",
+      "title": "Protection device capacitance too high for the data rate (over ~4 pF on USB 2.0 HS, ~1.2 pF on HDMI, ~0.5 pF on USB 3 and PCIe)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 730
     },
     {
       "id": "HS-9",
@@ -2563,14 +2657,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 810
+      "micros": 1323
     },
     {
       "id": "HS-11",
       "title": "PCIe sideband missing or unpulled: PERST#, WAKE#, CLKREQ#, REFCLK; PRSNT pins on a card",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 147
     },
     {
       "id": "HS-12",
@@ -2579,14 +2675,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 233
+      "micros": 249
     },
     {
       "id": "HS-13",
       "title": "HDMI: +5V not supplied by the source, DDC without level translation and pull-ups, HPD without its pull",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 6
     },
     {
       "id": "HS-14",
@@ -2602,7 +2700,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 802
+      "micros": 807
     },
     {
       "id": "HS-16",
@@ -2616,14 +2714,18 @@
       "title": "RF port without tuning network",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 335
     },
     {
       "id": "RF-2",
       "title": "RF net to connector without PI network",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 448
     },
     {
       "id": "RF-3",
@@ -2644,21 +2746,27 @@
       "title": "RF switch, LNA or PA control pins floating",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 99
     },
     {
       "id": "RF-6",
       "title": "Radio crystal or TCXO tolerance looser than the radio requires (BLE, LoRa, Wi-Fi each have their own) ≈ CLK-19",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 13
     },
     {
       "id": "RF-7",
       "title": "Module ANT pin wired to an external antenna while the module's onboard antenna is selected (or both)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 321
     },
     {
       "id": "RF-8",
@@ -2672,7 +2780,9 @@
       "title": "Radio with nothing on its RF port (no antenna, connector or load): transmitting into an open can damage the PA",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 303
     },
     {
       "id": "USB-1",
@@ -2697,7 +2807,9 @@
       "title": "Directly exposed Type-C SBU: resistance must be over the \"safe state\" zSBUTermination > 950k",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 16
     },
     {
       "id": "USB-4",
@@ -2706,7 +2818,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 11
+      "micros": 13
     },
     {
       "id": "USB-5",
@@ -2715,7 +2827,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 40
     },
     {
       "id": "USB-6",
@@ -2733,7 +2845,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 14
+      "micros": 12
     },
     {
       "id": "USB-8",
@@ -2760,7 +2872,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 6
     },
     {
       "id": "USB-11",
@@ -2799,7 +2911,9 @@
       "title": "USB 3 SuperSpeed pairs on a Type-C receptacle without an orientation mux (or a PHY that handles both orientations)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 6
     },
     {
       "id": "USB-16",
@@ -2808,28 +2922,35 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 6
     },
     {
       "id": "USB-17",
       "title": "Micro-B / Mini-B ID pin left floating on a port meant to be OTG, or wired on a device-only port",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 6
     },
     {
       "id": "USB-18",
       "title": "CC or SBU protection that clamps inside the normal range (CC sees up to 5.5 V in operation, must clamp before a 20 V VBUS short) or adds more capacitance than cReceiver allows ≈ USB-2",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 12
     },
     {
       "id": "USB-19",
       "title": "Type-C receptacle variant (6, 12, 16 or 24 pin) without the pins the design needs: SBU or TX/RX for an alternate mode, SuperSpeed pairs for USB 3",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "USB-19",
+      "need": "project file: connectors.usb_uses",
+      "hint": "no better_erc project file (CFG-2): it would set `connectors.usb_uses` (the check looks at: the contacts on the symbol of each Type-C receptacle, and what the project file says the port carries (`connectors.REF.usb_uses`))"
     },
     {
       "id": "USB-20",
@@ -2838,14 +2959,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 146
+      "micros": 148
     },
     {
       "id": "CONN-1",
       "title": "No protection on lines going to connectors",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "CONN-2",
@@ -2854,14 +2977,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 88
+      "micros": 87
     },
     {
       "id": "CONN-3",
       "title": "Unipolar protector on a bipolar signal (clamps the negative half)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 4
     },
     {
       "id": "CONN-4",
@@ -2900,14 +3025,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 7
     },
     {
       "id": "CONN-9",
       "title": "Bipolar protector on a unipolar signal: clamps a diode drop later than a unipolar one would",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 13
     },
     {
       "id": "CONN-10",
@@ -2916,21 +3043,26 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 13
+      "micros": 54
     },
     {
       "id": "CONN-11",
       "title": "Connector pin current rating below the current on that pin",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "CONN-11",
+      "need": "project file: nets.current",
+      "hint": "no better_erc project file (CFG-2): it would set `nets.current` (the check looks at: the contact rating of each connector (`contact_current` under `[connectors.REF]` in the project file), the current of each net (`current` under `[nets]`), and the number of contacts on each net)"
     },
     {
       "id": "CONN-12",
       "title": "Connector voltage rating below the net it carries",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 90
     },
     {
       "id": "CONN-13",
@@ -2959,7 +3091,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 28
     },
     {
       "id": "CONN-16",
@@ -2968,7 +3100,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 32
     },
     {
       "id": "CONN-17",
@@ -2977,7 +3109,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 25
     },
     {
       "id": "CONN-18",
@@ -2986,7 +3118,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 24
     },
     {
       "id": "CONN-19",
@@ -2995,7 +3127,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 24
+      "micros": 81
     },
     {
       "id": "CONN-20",
@@ -3011,7 +3143,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 128
+      "micros": 425
     },
     {
       "id": "ANA-2",
@@ -3027,7 +3159,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 35
     },
     {
       "id": "ANA-4",
@@ -3036,7 +3168,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 188
+      "micros": 615
     },
     {
       "id": "ANA-5",
@@ -3045,7 +3177,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1
+      "micros": 8
     },
     {
       "id": "ANA-6",
@@ -3068,7 +3200,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 30
+      "micros": 31
     },
     {
       "id": "ANA-9",
@@ -3077,7 +3209,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1
+      "micros": 2
     },
     {
       "id": "ANA-10",
@@ -3086,7 +3218,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 22
     },
     {
       "id": "ANA-11",
@@ -3095,7 +3227,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 22
     },
     {
       "id": "ANA-12",
@@ -3104,7 +3236,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 22
     },
     {
       "id": "ANA-13",
@@ -3113,7 +3245,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 637
+      "micros": 199
     },
     {
       "id": "ANA-14",
@@ -3122,7 +3254,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 231
+      "micros": 695
     },
     {
       "id": "ANA-15",
@@ -3141,7 +3273,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 30
     },
     {
       "id": "ANA-17",
@@ -3150,7 +3282,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 64
+      "micros": 207
     },
     {
       "id": "ANA-18",
@@ -3173,7 +3305,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 302
+      "micros": 160
     },
     {
       "id": "ANA-21",
@@ -3182,7 +3314,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 24
     },
     {
       "id": "ANA-22",
@@ -3191,7 +3323,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 232
+      "micros": 610
     },
     {
       "id": "ANA-23",
@@ -3221,7 +3353,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 27
     },
     {
       "id": "RATE-1",
@@ -3257,7 +3389,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 27
+      "micros": 23
     },
     {
       "id": "RATE-5",
@@ -3304,7 +3436,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2852
+      "micros": 1
     },
     {
       "id": "RATE-11",
@@ -3313,7 +3445,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 205
+      "micros": 198
     },
     {
       "id": "RATE-12",
@@ -3322,7 +3454,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 201
+      "micros": 19
     },
     {
       "id": "RATE-13",
@@ -3331,14 +3463,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 14
+      "micros": 1
     },
     {
       "id": "RATE-14",
       "title": "TVS clamping voltage above the absolute maximum of the pin it protects ≈ PIN-9",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "RATE-15",
@@ -3362,7 +3496,9 @@
       "title": "Electrolytic or tantalum without voltage derating (50 % for tantalum), or tantalum on a low-impedance rail without surge limiting",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 37
     },
     {
       "id": "RATE-18",
@@ -3376,7 +3512,9 @@
       "title": "Parts on a PD-capable VBUS rated below 22 V: the port can negotiate 20 V",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "RATE-20",
@@ -3390,7 +3528,10 @@
       "title": "Linear regulator dissipation (Vin − Vout) × Iout vs its package (a SOT-23 at 200 °C/W does not do 0.3 W) ≈ RATE-6",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "RATE-21",
+      "need": "project file: nets.current",
+      "hint": "no better_erc project file (CFG-2): it would set `nets.current` (the check looks at: the highest input voltage and the output voltage of each linear regulator, the current that the project file states for its output rail, the ambient temperature, and the thermal resistance and highest junction temperature in the [part data](../../part-database.md))"
     },
     {
       "id": "RATE-22",
@@ -3399,7 +3540,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1
+      "micros": 0
     },
     {
       "id": "RATE-23",
@@ -3415,7 +3556,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1
+      "micros": 0
     },
     {
       "id": "RATE-25",
@@ -3464,7 +3605,9 @@
       "title": "Capacitors in series (supercapacitors, electrolytics) without voltage balancing: leakage mismatch puts most of the voltage on one",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 20
     },
     {
       "id": "PAS-1",
@@ -3767,7 +3910,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2710
+      "micros": 830
     },
     {
       "id": "DBG-2",
@@ -3776,7 +3919,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 161
+      "micros": 145
     },
     {
       "id": "DBG-3",
@@ -3785,7 +3928,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 700
+      "micros": 31
     },
     {
       "id": "DBG-4",
@@ -3794,14 +3937,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 48
+      "micros": 39
     },
     {
       "id": "DBG-5",
       "title": "No error flag LEDs when flags aren't routed to IOs",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 176
     },
     {
       "id": "DBG-6",
@@ -3817,7 +3962,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 332
+      "micros": 313
     },
     {
       "id": "DBG-8",
@@ -3826,14 +3971,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2445
+      "micros": 364
     },
     {
       "id": "DBG-9",
       "title": "Suggest DNM 0R bypasses on power switches",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2
     },
     {
       "id": "DBG-10",
@@ -3842,7 +3989,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 79
+      "micros": 69
     },
     {
       "id": "DBG-11",
@@ -3851,7 +3998,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 337
+      "micros": 333
     },
     {
       "id": "DBG-12",
@@ -3865,7 +4012,9 @@
       "title": "No early power-fail signal on a board that writes storage (SD, eMMC, flash): a comparator on the input ahead of the rail lets firmware stop writing before the rail drops",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 17
     },
     {
       "id": "DBG-14",
@@ -3874,7 +4023,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 150
+      "micros": 148
     },
     {
       "id": "DBG-15",
@@ -3890,7 +4039,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 15
+      "micros": 13
     },
     {
       "id": "DBG-17",
@@ -3899,7 +4048,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 289
+      "micros": 275
     },
     {
       "id": "DBG-18",
@@ -3908,7 +4057,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 14,
-      "micros": 518
+      "micros": 509
     },
     {
       "id": "DBG-19",
@@ -3917,7 +4066,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 1,
-      "micros": 1300
+      "micros": 1345
     },
     {
       "id": "DBG-20",
@@ -3933,7 +4082,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1693
+      "micros": 1614
     },
     {
       "id": "DBG-22",
@@ -3942,14 +4091,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1228
+      "micros": 1247
     },
     {
       "id": "DBG-23",
       "title": "Spare GPIOs not brought to pads or a header for bodges and debug",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 67
     },
     {
       "id": "DBG-24",
@@ -3965,7 +4116,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 6,
-      "micros": 827
+      "micros": 780
     },
     {
       "id": "TEST-2",
@@ -3974,7 +4125,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 31
+      "micros": 26
     },
     {
       "id": "TEST-3",
@@ -3990,7 +4141,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 6,
-      "micros": 41
+      "micros": 49
     },
     {
       "id": "TEST-5",
@@ -3999,7 +4150,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 28,
-      "micros": 1060
+      "micros": 670
     },
     {
       "id": "TEST-6",
@@ -4008,7 +4159,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 104
+      "micros": 98
     },
     {
       "id": "TEST-7",
@@ -4064,7 +4215,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 6,
-      "micros": 337
+      "micros": 331
     },
     {
       "id": "BOM-2",
@@ -4080,7 +4231,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 219
+      "micros": 210
     },
     {
       "id": "BOM-4",
@@ -4089,7 +4240,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 151
+      "micros": 142
     },
     {
       "id": "BOM-5",
@@ -4098,7 +4249,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 358
+      "micros": 351
     },
     {
       "id": "BOM-6",
@@ -4107,7 +4258,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 416
+      "micros": 342
     },
     {
       "id": "BOM-7",
@@ -4123,7 +4274,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 6
     },
     {
       "id": "BOM-9",
@@ -4132,7 +4283,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 321
+      "micros": 312
     },
     {
       "id": "BOM-10",
@@ -4141,7 +4292,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 22
+      "micros": 21
     },
     {
       "id": "BOM-11",
@@ -4150,7 +4301,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 12
+      "micros": 11
     },
     {
       "id": "BOM-12",
@@ -4176,7 +4327,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 405
+      "micros": 384
     },
     {
       "id": "BOM-15",
@@ -4199,7 +4350,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 82
+      "micros": 80
     },
     {
       "id": "BOM-18",
@@ -4242,7 +4393,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 148
+      "micros": 153
     },
     {
       "id": "NAME-1",
@@ -4251,7 +4402,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 71
+      "micros": 63
     },
     {
       "id": "NAME-2",
@@ -4278,7 +4429,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 64
+      "micros": 60
     },
     {
       "id": "NAME-5",
@@ -4287,7 +4438,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 147
+      "micros": 135
     },
     {
       "id": "NAME-6",
@@ -4296,7 +4447,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 64
+      "micros": 62
     },
     {
       "id": "NAME-7",
@@ -4305,7 +4456,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 1499
+      "micros": 1505
     },
     {
       "id": "NAME-8",
@@ -4321,7 +4472,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 61
+      "micros": 72
     },
     {
       "id": "NAME-10",
@@ -4330,7 +4481,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 61
+      "micros": 62
     },
     {
       "id": "NAME-11",
@@ -4348,7 +4499,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 48
+      "micros": 50
     },
     {
       "id": "NAME-13",
@@ -4366,7 +4517,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1876
+      "micros": 257
     },
     {
       "id": "DRAW-2",
@@ -4375,7 +4526,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 132
+      "micros": 44
     },
     {
       "id": "DRAW-3",
@@ -4384,7 +4535,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 4842
+      "micros": 139
     },
     {
       "id": "DRAW-4",
@@ -4393,7 +4544,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1761
+      "micros": 1744
     },
     {
       "id": "DRAW-5",
@@ -4411,7 +4562,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2473
+      "micros": 2495
     },
     {
       "id": "DRAW-7",
@@ -4420,7 +4571,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 12647
+      "micros": 12395
     },
     {
       "id": "DRAW-8",
@@ -4429,7 +4580,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 15
+      "micros": 14
     },
     {
       "id": "DRAW-9",
@@ -4438,7 +4589,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 15887
+      "micros": 15792
     },
     {
       "id": "DRAW-10",
@@ -4447,7 +4598,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 294
+      "micros": 274
     },
     {
       "id": "DRAW-11",
@@ -4456,7 +4607,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 19
+      "micros": 14
     },
     {
       "id": "DRAW-12",
@@ -4465,7 +4616,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 121
+      "micros": 117
     },
     {
       "id": "DRAW-13",
@@ -4497,7 +4648,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 2,
-      "micros": 1575
+      "micros": 129
     },
     {
       "id": "DRAW-17",
@@ -4506,7 +4657,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 1,
-      "micros": 61
+      "micros": 67
     },
     {
       "id": "DRAW-18",
@@ -4522,7 +4673,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 6,
-      "micros": 38
+      "micros": 42
     },
     {
       "id": "DRAW-20",
@@ -4531,7 +4682,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 4
+      "micros": 2
     },
     {
       "id": "DRAW-21",
@@ -4549,7 +4700,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1187
+      "micros": 12
     },
     {
       "id": "DRAW-23",
@@ -4567,7 +4718,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 226
+      "micros": 232
     },
     {
       "id": "DRAW-25",
@@ -4576,7 +4727,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 28
+      "micros": 29
     },
     {
       "id": "DRAW-26",
@@ -4602,7 +4753,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 1,
-      "micros": 290
+      "micros": 285
     },
     {
       "id": "DRAW-29",
@@ -4611,7 +4762,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1682
+      "micros": 1524
     },
     {
       "id": "DRAW-30",
@@ -4620,7 +4771,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2101
+      "micros": 303
     },
     {
       "id": "DRAW-31",
@@ -4636,7 +4787,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 47
+      "micros": 50
     },
     {
       "id": "DRAW-33",
@@ -4652,7 +4803,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 10,
-      "micros": 40576
+      "micros": 39746
     },
     {
       "id": "DRAW-35",
@@ -4661,7 +4812,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 29
+      "micros": 117
     },
     {
       "id": "DRAW-36",
@@ -4670,7 +4821,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 2,
-      "micros": 10906
+      "micros": 12114
     },
     {
       "id": "DRAW-37",
@@ -4693,7 +4844,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 2,
-      "micros": 821701
+      "micros": 817872
     },
     {
       "id": "DRAW-39",
@@ -4702,7 +4853,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 6574
+      "micros": 6400
     },
     {
       "id": "DRAW-41",
@@ -4711,7 +4862,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 5748
+      "micros": 2644
     },
     {
       "id": "DRAW-42",
@@ -4730,7 +4881,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 367
+      "micros": 122
     },
     {
       "id": "DRAW-44",
@@ -4739,7 +4890,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 450
+      "micros": 128
     },
     {
       "id": "DRAW-45",
@@ -4748,7 +4899,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 428
+      "micros": 135
     },
     {
       "id": "DRAW-46",
@@ -4766,7 +4917,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 8
     },
     {
       "id": "DRAW-48",
@@ -4775,7 +4926,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 99
+      "micros": 71
     },
     {
       "id": "DRAW-49",
@@ -4784,7 +4935,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 616
+      "micros": 605
     },
     {
       "id": "DRAW-50",
@@ -4812,7 +4963,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 412
+      "micros": 377
     },
     {
       "id": "DRAW-53",
@@ -4821,7 +4972,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 237
+      "micros": 240
     },
     {
       "id": "DRAW-54",
@@ -4830,7 +4981,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 913
+      "micros": 899
     },
     {
       "id": "DRAW-56",
@@ -4839,7 +4990,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 2,
-      "micros": 22074
+      "micros": 22144
     },
     {
       "id": "DRAW-57",
@@ -4848,7 +4999,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1189
+      "micros": 1205
     },
     {
       "id": "DRAW-58",
@@ -4857,7 +5008,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 4903
+      "micros": 6030
     },
     {
       "id": "DRAW-59",
@@ -4873,7 +5024,9 @@
       "title": "Symbol pin names differ from the same part elsewhere in the database",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 92
     },
     {
       "id": "LIB-2",
@@ -4889,7 +5042,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 9
     },
     {
       "id": "LIB-4",
@@ -4898,7 +5051,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 566
+      "micros": 555
     },
     {
       "id": "LIB-5",
@@ -4907,7 +5060,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 3463
+      "micros": 529
     },
     {
       "id": "LIB-6",
@@ -4916,7 +5069,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 880
+      "micros": 224
     },
     {
       "id": "LIB-7",
@@ -4925,7 +5078,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 27
+      "micros": 22
     },
     {
       "id": "LIB-8",
@@ -4948,14 +5101,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 24
+      "micros": 21
     },
     {
       "id": "LIB-11",
       "title": "Footprint pad to symbol pin mapping wrong for a polarized part (anode and cathode, pin 1 of a diode package) ≈ BOM-8",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 9
     },
     {
       "id": "LIB-12",
@@ -4973,7 +5128,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 241
+      "micros": 281
     },
     {
       "id": "LIB-14",
@@ -4991,7 +5146,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 512
+      "micros": 499
     },
     {
       "id": "LIB-16",
@@ -5000,7 +5155,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 249
+      "micros": 252
     },
     {
       "id": "LIB-17",
@@ -5023,7 +5178,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 8
     },
     {
       "id": "LIB-20",
@@ -5032,7 +5187,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 11
+      "micros": 9
     },
     {
       "id": "LIB-21",
@@ -5069,7 +5224,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 12
+      "micros": 10
     },
     {
       "id": "LIB-26",
@@ -5085,7 +5240,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 14
     },
     {
       "id": "LIB-28",
@@ -5094,7 +5249,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 11
     },
     {
       "id": "LIB-29",
@@ -5103,7 +5258,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 14
+      "micros": 10
     },
     {
       "id": "LIB-30",
@@ -5268,7 +5423,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1
+      "micros": 0
     },
     {
       "id": "LAY-21",
@@ -19879,7 +20034,7 @@
     }
   ],
   "timing": {
-    "checks_micros": 970872,
-    "total_micros": 975106
+    "checks_micros": 1031864,
+    "total_micros": 1036126
   }
 }

@@ -1,0 +1,62 @@
+# What better_erc finds on clk-11_low_speed_crystal.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Y4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Y5"]
+
+[[finding]]
+check = "CLK-11"
+subjects = ["part U1", "part Y1"]
+
+[[finding]]
+check = "CLK-11"
+subjects = ["part U4", "part Y4"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

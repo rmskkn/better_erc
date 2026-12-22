@@ -5,14 +5,6 @@ check = "BOM-14"
 subjects = ["board name-10_active_low_unmarked"]
 
 [[finding]]
-check = "DBG-11"
-subjects = ["net /LINE_A", "pin U4.1", "pin U5.5"]
-
-[[finding]]
-check = "DBG-11"
-subjects = ["net /LINE_B", "pin U4.2", "pin U5.6"]
-
-[[finding]]
 check = "DBG-3"
 subjects = ["part U5"]
 

@@ -1,0 +1,11 @@
+[docs]
+MEM2061 = "Global Connector Technology MEM2061, drawing revision A1, 2 December 2025"
+
+[[part]]
+name = "MEM2061"
+match = ["MEM2061-01*"]
+
+[part.card_detect]
+closes_to = "shell"
+pads = 2
+doc = "MEM2061 p. 1, card detect switch circuit and recommended PCB layout"

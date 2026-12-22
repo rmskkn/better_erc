@@ -1,0 +1,169 @@
+# What better_erc finds on rail-26_slow_rectifiers.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part R3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rail-26_slow_rectifiers"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V_G"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_H"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U7.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW1", "part U1"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW2", "part U2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW3", "part U3"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW4", "part U4"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW5", "part U5"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW6", "part U6"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW7", "part U7"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW8", "part U8"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part D2", "part D4", "part D7"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "RAIL-26"
+subjects = ["net /SW1", "part D1", "part U1"]
+
+[[finding]]
+check = "RAIL-26"
+subjects = ["net /SW3", "part U3"]
+
+[[finding]]
+check = "RAIL-26"
+subjects = ["net /SW5", "part Q5", "part U5"]
+
+[[finding]]
+check = "RAIL-26"
+subjects = ["net /SW7", "part D7", "part U7"]
+
+[[finding]]
+check = "SHORT-1"
+subjects = ["net GND", "part Q5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V_G"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_H"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

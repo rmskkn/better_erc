@@ -45,6 +45,10 @@ check = "DEC-1"
 subjects = ["net +5V"]
 
 [[finding]]
+check = "LIB-1"
+subjects = ["part U1"]
+
+[[finding]]
 check = "LOGIC-6"
 subjects = ["part D1", "part R1", "pin U1.2"]
 confidence = "estimate"

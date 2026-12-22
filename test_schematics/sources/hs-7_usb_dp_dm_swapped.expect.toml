@@ -9,6 +9,14 @@ check = "BOM-14"
 subjects = ["board hs-7_usb_dp_dm_swapped"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
 check = "DBG-3"
 subjects = ["part U1", "part U2"]
 

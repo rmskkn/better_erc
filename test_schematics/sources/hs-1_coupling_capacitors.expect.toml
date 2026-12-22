@@ -1,0 +1,197 @@
+# What better_erc finds on hs-1_coupling_capacitors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board hs-1_coupling_capacitors"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J4"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U11"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "HS-1"
+subjects = ["net /A_BACK_N", "net /A_BACK_P", "part U1", "part U2"]
+
+[[finding]]
+check = "HS-1"
+subjects = ["net /B_RX_N", "net /B_RX_P", "part J1", "part U3"]
+
+[[finding]]
+check = "HS-1"
+subjects = ["net /B_TX_N", "net /B_TX_P", "part J1", "part U3"]
+
+[[finding]]
+check = "HS-1"
+subjects = ["net /D_TX_N", "net /D_TX_P", "part U5", "part U6"]
+
+[[finding]]
+check = "HS-1"
+subjects = ["net /E_TX_N", "net /E_TX_P", "part J3", "part U7"]
+
+[[finding]]
+check = "HS-1"
+subjects = ["net /G_ML_N", "net /G_ML_P", "part J5", "part U9"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["part J1", "pin J1.5", "pin J1.6", "pin J1.7"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["part J2", "pin J2.5", "pin J2.6", "pin J2.7"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["part J7", "pin J7.5", "pin J7.6", "pin J7.7"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["part U1", "pin U1.5", "pin U1.6", "pin U1.7"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["part U2", "pin U2.5", "pin U2.6", "pin U2.7"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["part U5", "pin U5.5", "pin U5.6", "pin U5.7"]
+
+[[finding]]
+check = "HS-11"
+subjects = ["part U6", "pin U6.5", "pin U6.6", "pin U6.7"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /A_RX_N", "pin U2.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /A_RX_P", "pin U2.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /B_RX_N", "pin U3.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /B_RX_P", "pin U3.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /D_BACK_RX_N", "pin U5.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /D_BACK_RX_P", "pin U5.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /D_RX_N", "pin U6.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /D_RX_P", "pin U6.3"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /C_RX_N", "pin U4.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /C_RX_P", "pin U4.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /K_RX_N", "pin U11.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /K_RX_P", "pin U11.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /E_RX_N", "pin J3.B10"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /E_TX_N", "pin J3.A3"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /F_RX_N", "pin J4.B10"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.12"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J2.12"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J7.12"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J3", "pin J3.A5"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J3", "pin J3.B5"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J4", "pin J4.A5"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J4", "pin J4.B5"]
+
+[[finding]]
+check = "USB-15"
+subjects = ["part J3", "part U7"]
+
+[[finding]]
+check = "USB-15"
+subjects = ["part J4", "part U8"]

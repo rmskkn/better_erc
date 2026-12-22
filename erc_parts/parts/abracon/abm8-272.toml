@@ -7,3 +7,8 @@ match = ["ABM8-272*"]
 
 [part.figures]
 cap_load = { typ = 10e-12, doc = "DWG456603 key electrical specifications p. 1" }
+cap_shunt = { max = 3e-12, doc = "DWG456603 key electrical specifications p. 1" }
+esr = { max = 50.0, doc = "DWG456603 key electrical specifications p. 1" }
+frequency_ageing = { max = 5e-6, doc = "DWG456603 key electrical specifications p. 1, first year" }
+frequency_stability = { max = 30e-6, doc = "DWG456603 key electrical specifications p. 1, -40 to 85 °C" }
+frequency_tolerance = { max = 30e-6, doc = "DWG456603 key electrical specifications p. 1" }

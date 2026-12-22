@@ -1,0 +1,629 @@
+board rail-26_slow_rectifiers
+label / local FB_6 at 96.52,130.81 net /FB_6
+label / local FB_6 at 142.24,123.19 net /FB_6
+label / local FB_6 at 363.22,93.98 net /FB_6
+label / local FB_7 at 180.34,134.62 net /FB_7
+label / local FB_7 at 325.12,130.81 net /FB_7
+label / local FB_7 at 370.84,123.19 net /FB_7
+label / local SW1 at 88.9,53.34 net /SW1
+label / local SW1 at 142.24,46.99 net /SW1
+label / local SW1 at 187.96,85.09 net /SW1
+label / local SW2 at 180.34,53.34 net /SW2
+label / local SW2 at 233.68,46.99 net /SW2
+label / local SW2 at 233.68,85.09 net /SW2
+label / local SW3 at 271.78,53.34 net /SW3
+label / local SW3 at 325.12,46.99 net /SW3
+label / local SW4 at 50.8,85.09 net /SW4
+label / local SW4 at 279.4,85.09 net /SW4
+label / local SW4 at 363.22,53.34 net /SW4
+label / local SW5 at 88.9,91.44 net /SW5
+label / local SW5 at 142.24,85.09 net /SW5
+label / local SW5 at 317.5,91.44 net /SW5
+label / local SW6 at 50.8,123.19 net /SW6
+label / local SW6 at 363.22,91.44 net /SW6
+label / local SW7 at 180.34,132.08 net /SW7
+label / local SW7 at 233.68,130.81 net /SW7
+label / local SW7 at 279.4,130.81 net /SW7
+label / local SW8 at 43.18,167.64 net /SW8
+label / local SW8 at 96.52,161.29 net /SW8
+label / local SW8 at 142.24,161.29 net /SW8
+label / power +3V3_F at 50.8,130.81 net +3V3_F
+label / power +3V3_F at 96.52,123.19 net +3V3_F
+label / power +5V_A at 88.9,55.88 net +5V_A
+label / power +5V_A at 142.24,54.61 net +5V_A
+label / power +5V_B at 180.34,55.88 net +5V_B
+label / power +5V_B at 233.68,54.61 net +5V_B
+label / power +5V_B at 363.22,86.36 net +5V_B
+label / power +5V_C at 271.78,55.88 net +5V_C
+label / power +5V_C at 325.12,54.61 net +5V_C
+label / power +5V_D at 50.8,92.71 net +5V_D
+label / power +5V_D at 363.22,55.88 net +5V_D
+label / power +5V_E at 88.9,93.98 net +5V_E
+label / power +5V_E at 142.24,92.71 net +5V_E
+label / power +5V_H at 43.18,170.18 net +5V_H
+label / power +5V_H at 96.52,168.91 net +5V_H
+label / power +12V at 43.18,162.56 net +12V
+label / power +12V at 50.8,46.99 net +12V
+label / power +12V at 88.9,48.26 net +12V
+label / power +12V at 88.9,86.36 net +12V
+label / power +12V at 180.34,48.26 net +12V
+label / power +12V at 180.34,124.46 net +12V
+label / power +12V at 180.34,129.54 net +12V
+label / power +12V at 233.68,123.19 net +12V
+label / power +12V at 271.78,48.26 net +12V
+label / power +12V at 363.22,48.26 net +12V
+label / power +24V_G at 180.34,137.16 net +24V_G
+label / power +24V_G at 279.4,123.19 net +24V_G
+label / power +24V_G at 325.12,123.19 net +24V_G
+label / power GND at 43.18,165.1 net GND
+label / power GND at 50.8,54.61 net GND
+label / power GND at 88.9,50.8 net GND
+label / power GND at 88.9,88.9 net GND
+label / power GND at 142.24,130.81 net GND
+label / power GND at 142.24,168.91 net GND
+label / power GND at 180.34,50.8 net GND
+label / power GND at 180.34,127 net GND
+label / power GND at 187.96,92.71 net GND
+label / power GND at 233.68,92.71 net GND
+label / power GND at 271.78,50.8 net GND
+label / power GND at 279.4,92.71 net GND
+label / power GND at 317.5,86.36 net GND
+label / power GND at 317.5,88.9 net GND
+label / power GND at 363.22,50.8 net GND
+label / power GND at 363.22,88.9 net GND
+label / power GND at 370.84,130.81 net GND
+net +3V3_F class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net +3V3_F kind power
+net +5V_A class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net +5V_A kind power
+net +5V_B class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net +5V_B kind power
+net +5V_C class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net +5V_C kind power
+net +5V_D class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net +5V_D kind power
+net +5V_E class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net +5V_E kind power
+net +5V_H class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net +5V_H kind power
+net +12V class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net +12V kind power
+net +24V_G class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net +24V_G kind power
+net /FB_6 class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net /FB_6 kind named
+net /FB_7 class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net /FB_7 kind named
+net /SW1 class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net /SW1 kind named
+net /SW2 class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net /SW2 kind named
+net /SW3 class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net /SW3 kind named
+net /SW4 class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net /SW4 kind named
+net /SW5 class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net /SW5 kind named
+net /SW6 class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net /SW6 kind named
+net /SW7 class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net /SW7 kind named
+net /SW8 class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net /SW8 kind named
+net GND class = Default @ sch rail-26_slow_rectifiers.kicad_sch note "effective net class"
+net GND kind power
+part D1 field Value = S1M-E3/61T @ sch rail-26_slow_rectifiers.kicad_sch
+part D1 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part D1 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part D1 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part D1 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part D1 lib Device:D sheet / symbol Device:D
+part D1 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000098 line 477 at 187.96,88.9 rot 0
+part D1 value = text S1M-E3/61T @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part D2 field Value = SS34 @ sch rail-26_slow_rectifiers.kicad_sch
+part D2 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part D2 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part D2 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part D2 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part D2 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D2 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000104 line 493 at 233.68,88.9 rot 0
+part D2 value = text SS34 @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part D4 field Value = ES1D-E3/61T @ sch rail-26_slow_rectifiers.kicad_sch
+part D4 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part D4 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part D4 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part D4 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part D4 lib Device:D sheet / symbol Device:D
+part D4 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000110 line 509 at 279.4,88.9 rot 0
+part D4 value = text ES1D-E3/61T @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part D7 field Value = Rectifier @ sch rail-26_slow_rectifiers.kicad_sch
+part D7 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part D7 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part D7 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part D7 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part D7 lib Diode:Rectifier_Test sheet / symbol Diode:Rectifier_Test
+part D7 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000177 line 681 at 279.4,127 rot 0
+part D7 value = text Rectifier @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part D8 field Value = D @ sch rail-26_slow_rectifiers.kicad_sch
+part D8 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part D8 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part D8 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part D8 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part D8 lib Device:D sheet / symbol Device:D
+part D8 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000213 line 777 at 142.24,165.1 rot 0
+part D8 value = text D @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch rail-26_slow_rectifiers.kicad_sch
+part J1 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part J1 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part J1 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000001 line 215 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part L1 field Value = 33u @ sch rail-26_slow_rectifiers.kicad_sch
+part L1 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L1 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L1 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L1 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000020 line 269 at 142.24,50.8 rot 0
+part L1 value = text 33u @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part L2 field Value = 33u @ sch rail-26_slow_rectifiers.kicad_sch
+part L2 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L2 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L2 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L2 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000038 line 317 at 233.68,50.8 rot 0
+part L2 value = text 33u @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part L3 field Value = 33u @ sch rail-26_slow_rectifiers.kicad_sch
+part L3 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L3 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L3 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L3 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L3 lib Device:L sheet / symbol Device:L
+part L3 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000056 line 365 at 325.12,50.8 rot 0
+part L3 value = text 33u @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part L4 field Value = 33u @ sch rail-26_slow_rectifiers.kicad_sch
+part L4 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L4 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L4 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L4 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L4 lib Device:L sheet / symbol Device:L
+part L4 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000074 line 413 at 50.8,88.9 rot 0
+part L4 value = text 33u @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part L5 field Value = 33u @ sch rail-26_slow_rectifiers.kicad_sch
+part L5 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L5 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L5 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L5 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L5 lib Device:L sheet / symbol Device:L
+part L5 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000092 line 461 at 142.24,88.9 rot 0
+part L5 value = text 33u @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part L6 field Value = 1u @ sch rail-26_slow_rectifiers.kicad_sch
+part L6 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L6 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L6 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L6 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L6 lib Device:L sheet / symbol Device:L
+part L6 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000136 line 575 at 50.8,127 rot 0
+part L6 value = text 1u @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part L7 field Value = 22u @ sch rail-26_slow_rectifiers.kicad_sch
+part L7 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L7 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L7 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L7 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L7 lib Device:L sheet / symbol Device:L
+part L7 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000171 line 665 at 233.68,127 rot 0
+part L7 value = text 22u @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part L8 field Value = 33u @ sch rail-26_slow_rectifiers.kicad_sch
+part L8 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L8 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part L8 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L8 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part L8 lib Device:L sheet / symbol Device:L
+part L8 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000207 line 761 at 96.52,165.1 rot 0
+part L8 value = text 33u @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part Q5 field Value = NMOS @ sch rail-26_slow_rectifiers.kicad_sch
+part Q5 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part Q5 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part Q5 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part Q5 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part Q5 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q5 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000116 line 525 at 325.12,88.9 rot 0
+part Q5 value = text NMOS @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part R1 field Value = 45.3k @ sch rail-26_slow_rectifiers.kicad_sch
+part R1 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part R1 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part R1 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000142 line 591 at 96.52,127 rot 0
+part R1 value = text 45.3k @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch rail-26_slow_rectifiers.kicad_sch
+part R2 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part R2 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part R2 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part R2 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000148 line 607 at 142.24,127 rot 0
+part R2 value = text 10k @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part R3 field Value = 230k @ sch rail-26_slow_rectifiers.kicad_sch
+part R3 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part R3 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part R3 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000183 line 697 at 325.12,127 rot 0
+part R3 value = text 230k @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch rail-26_slow_rectifiers.kicad_sch
+part R4 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part R4 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part R4 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part R4 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000189 line 713 at 370.84,127 rot 0
+part R4 value = text 10k @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part U1 field Value = LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch
+part U1 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U1 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U1 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U1 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U1 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000008 line 237 at 96.52,50.8 rot 0
+part U1 value = text LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part U2 field Value = LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch
+part U2 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U2 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U2 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U2 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U2 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000026 line 285 at 187.96,50.8 rot 0
+part U2 value = text LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part U3 field Value = LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch
+part U3 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U3 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U3 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U3 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U3 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000044 line 333 at 279.4,50.8 rot 0
+part U3 value = text LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part U4 field Value = LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch
+part U4 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U4 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U4 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U4 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U4 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000062 line 381 at 370.84,50.8 rot 0
+part U4 value = text LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part U5 field Value = LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch
+part U5 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U5 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U5 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U5 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U5 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000080 line 429 at 96.52,88.9 rot 0
+part U5 value = text LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part U6 field Value = RT5760A @ sch rail-26_slow_rectifiers.kicad_sch
+part U6 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U6 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U6 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U6 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U6 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000125 line 549 at 370.84,88.9 rot 0
+part U6 value = text RT5760A @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part U7 field Value = Boost @ sch rail-26_slow_rectifiers.kicad_sch
+part U7 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U7 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U7 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U7 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U7 lib Regulator_Switching:Boost_EN_Test sheet / symbol Regulator_Switching:Boost_EN_Test
+part U7 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000154 line 623 at 187.96,127 rot 0
+part U7 value = text Boost @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+part U8 field Value = LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch
+part U8 flag dnp = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U8 flag exclude_from_sim = no @ sch rail-26_slow_rectifiers.kicad_sch
+part U8 flag in_bom = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U8 flag on_board = yes @ sch rail-26_slow_rectifiers.kicad_sch
+part U8 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U8 unit 1 sheet / uuid 3c260000-0000-4000-8000-000000000195 line 729 at 50.8,165.1 rot 0
+part U8 value = text LM2596S-5.0 @ sch rail-26_slow_rectifiers.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net /SW1
+pin D1 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin D1 2 name A unit 1 net GND
+pin D1 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin D2 1 name K unit 1 net /SW2
+pin D2 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin D2 2 name A unit 1 net GND
+pin D2 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin D4 1 name K unit 1 net /SW4
+pin D4 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin D4 2 name A unit 1 net GND
+pin D4 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin D7 1 name K unit 1 net +24V_G
+pin D7 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin D7 2 name A unit 1 net /SW7
+pin D7 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin D8 1 name K unit 1 net /SW8
+pin D8 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin D8 2 name A unit 1 net GND
+pin D8 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L1 1 name "" unit 1 net /SW1
+pin L1 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L1 2 name "" unit 1 net +5V_A
+pin L1 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L2 1 name "" unit 1 net /SW2
+pin L2 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L2 2 name "" unit 1 net +5V_B
+pin L2 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L3 1 name "" unit 1 net /SW3
+pin L3 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L3 2 name "" unit 1 net +5V_C
+pin L3 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L4 1 name "" unit 1 net /SW4
+pin L4 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L4 2 name "" unit 1 net +5V_D
+pin L4 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L5 1 name "" unit 1 net /SW5
+pin L5 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L5 2 name "" unit 1 net +5V_E
+pin L5 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L6 1 name "" unit 1 net /SW6
+pin L6 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L6 2 name "" unit 1 net +3V3_F
+pin L6 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L7 1 name "" unit 1 net +12V
+pin L7 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L7 2 name "" unit 1 net /SW7
+pin L7 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L8 1 name "" unit 1 net /SW8
+pin L8 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin L8 2 name "" unit 1 net +5V_H
+pin L8 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin Q5 1 name G unit 1 net GND
+pin Q5 1 type = input @ sch rail-26_slow_rectifiers.kicad_sch
+pin Q5 2 name S unit 1 net GND
+pin Q5 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin Q5 3 name D unit 1 net /SW5
+pin Q5 3 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin R1 1 name "" unit 1 net +3V3_F
+pin R1 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin R1 2 name "" unit 1 net /FB_6
+pin R1 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin R2 1 name "" unit 1 net /FB_6
+pin R2 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin R3 1 name "" unit 1 net +24V_G
+pin R3 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin R3 2 name "" unit 1 net /FB_7
+pin R3 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin R4 1 name "" unit 1 net /FB_7
+pin R4 1 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch rail-26_slow_rectifiers.kicad_sch
+pin U1 1 name VIN unit 1 net +12V
+pin U1 1 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U1 3 name SW unit 1 net /SW1
+pin U1 3 type = output @ sch rail-26_slow_rectifiers.kicad_sch
+pin U1 4 name FB unit 1 net +5V_A
+pin U1 4 type = input @ sch rail-26_slow_rectifiers.kicad_sch
+pin U2 1 name VIN unit 1 net +12V
+pin U2 1 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U2 3 name SW unit 1 net /SW2
+pin U2 3 type = output @ sch rail-26_slow_rectifiers.kicad_sch
+pin U2 4 name FB unit 1 net +5V_B
+pin U2 4 type = input @ sch rail-26_slow_rectifiers.kicad_sch
+pin U3 1 name VIN unit 1 net +12V
+pin U3 1 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U3 3 name SW unit 1 net /SW3
+pin U3 3 type = output @ sch rail-26_slow_rectifiers.kicad_sch
+pin U3 4 name FB unit 1 net +5V_C
+pin U3 4 type = input @ sch rail-26_slow_rectifiers.kicad_sch
+pin U4 1 name VIN unit 1 net +12V
+pin U4 1 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U4 3 name SW unit 1 net /SW4
+pin U4 3 type = output @ sch rail-26_slow_rectifiers.kicad_sch
+pin U4 4 name FB unit 1 net +5V_D
+pin U4 4 type = input @ sch rail-26_slow_rectifiers.kicad_sch
+pin U5 1 name VIN unit 1 net +12V
+pin U5 1 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U5 3 name SW unit 1 net /SW5
+pin U5 3 type = output @ sch rail-26_slow_rectifiers.kicad_sch
+pin U5 4 name FB unit 1 net +5V_E
+pin U5 4 type = input @ sch rail-26_slow_rectifiers.kicad_sch
+pin U6 1 name VIN unit 1 net +5V_B
+pin U6 1 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U6 3 name SW unit 1 net /SW6
+pin U6 3 type = output @ sch rail-26_slow_rectifiers.kicad_sch
+pin U6 4 name FB unit 1 net /FB_6
+pin U6 4 type = input @ sch rail-26_slow_rectifiers.kicad_sch
+pin U7 1 name VIN unit 1 net +12V
+pin U7 1 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U7 3 name EN unit 1 net +12V
+pin U7 3 type = input @ sch rail-26_slow_rectifiers.kicad_sch
+pin U7 4 name SW unit 1 net /SW7
+pin U7 4 type = output @ sch rail-26_slow_rectifiers.kicad_sch
+pin U7 5 name FB unit 1 net /FB_7
+pin U7 5 type = input @ sch rail-26_slow_rectifiers.kicad_sch
+pin U7 6 name VOUT unit 1 net +24V_G
+pin U7 6 type = power_out @ sch rail-26_slow_rectifiers.kicad_sch
+pin U8 1 name VIN unit 1 net +12V
+pin U8 1 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch rail-26_slow_rectifiers.kicad_sch
+pin U8 3 name SW unit 1 net /SW8
+pin U8 3 type = output @ sch rail-26_slow_rectifiers.kicad_sch
+pin U8 4 name FB unit 1 net +5V_H
+pin U8 4 type = input @ sch rail-26_slow_rectifiers.kicad_sch
+sheet / name "" file rail-26_slow_rectifiers.kicad_sch uuid /
+source file rail-26_slow_rectifiers.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:D description Diode
+symbol Device:D field Description Diode
+symbol Device:D field Reference U
+symbol Device:D field Value D
+symbol Device:D hash 20874b3079e962b6
+symbol Device:D pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D units 1
+symbol Device:D_Schottky description "Schottky diode"
+symbol Device:D_Schottky field Description "Schottky diode"
+symbol Device:D_Schottky field Reference D
+symbol Device:D_Schottky field Value D_Schottky
+symbol Device:D_Schottky hash de3e96e56499a158
+symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Schottky units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:Q_NMOS_GSD description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Reference Q
+symbol Device:Q_NMOS_GSD field Value Q_NMOS_GSD
+symbol Device:Q_NMOS_GSD hash 06dd853b5ca1d89f
+symbol Device:Q_NMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Device:Q_NMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Device:Q_NMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Device:Q_NMOS_GSD units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Diode:Rectifier_Test description "1000V 1A General Purpose Rectifier Diode"
+symbol Diode:Rectifier_Test field Description "1000V 1A General Purpose Rectifier Diode"
+symbol Diode:Rectifier_Test field Reference U
+symbol Diode:Rectifier_Test field Value D
+symbol Diode:Rectifier_Test hash 719caf470c08766f
+symbol Diode:Rectifier_Test pin 1 unit 1 body 1 name K type passive style line
+symbol Diode:Rectifier_Test pin 2 unit 1 body 1 name A type passive style line
+symbol Diode:Rectifier_Test units 1
+symbol Regulator_Switching:Boost_EN_Test description "Step-up converter with enable, test symbol"
+symbol Regulator_Switching:Boost_EN_Test field Description "Step-up converter with enable, test symbol"
+symbol Regulator_Switching:Boost_EN_Test field Reference U
+symbol Regulator_Switching:Boost_EN_Test field Value Boost_EN_Test
+symbol Regulator_Switching:Boost_EN_Test hash 0890a46de9b05a2b
+symbol Regulator_Switching:Boost_EN_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Boost_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Boost_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Switching:Boost_EN_Test pin 4 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Boost_EN_Test pin 5 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Boost_EN_Test pin 6 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Switching:Boost_EN_Test units 1
+symbol Regulator_Switching:Buck_Test description "Step-down converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Description "Step-down converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Reference U
+symbol Regulator_Switching:Buck_Test field Value Buck_Test
+symbol Regulator_Switching:Buck_Test hash 81db0e3e9f35e782
+symbol Regulator_Switching:Buck_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_Test pin 3 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_Test pin 4 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_Test units 1
+symbol power:+3V3_F description "Power symbol +3V3_F"
+symbol power:+3V3_F field Description "Power symbol +3V3_F"
+symbol power:+3V3_F field Reference "#PWR"
+symbol power:+3V3_F field Value +3V3_F
+symbol power:+3V3_F hash 4eb73022ea0771e8
+symbol power:+3V3_F pin 1 unit 1 body 1 name +3V3_F type power_in style line
+symbol power:+3V3_F units 1 power global
+symbol power:+5V_A description "Power symbol +5V_A"
+symbol power:+5V_A field Description "Power symbol +5V_A"
+symbol power:+5V_A field Reference "#PWR"
+symbol power:+5V_A field Value +5V_A
+symbol power:+5V_A hash 5e83fa91a5d57efa
+symbol power:+5V_A pin 1 unit 1 body 1 name +5V_A type power_in style line
+symbol power:+5V_A units 1 power global
+symbol power:+5V_B description "Power symbol +5V_B"
+symbol power:+5V_B field Description "Power symbol +5V_B"
+symbol power:+5V_B field Reference "#PWR"
+symbol power:+5V_B field Value +5V_B
+symbol power:+5V_B hash f27c62048212a979
+symbol power:+5V_B pin 1 unit 1 body 1 name +5V_B type power_in style line
+symbol power:+5V_B units 1 power global
+symbol power:+5V_C description "Power symbol +5V_C"
+symbol power:+5V_C field Description "Power symbol +5V_C"
+symbol power:+5V_C field Reference "#PWR"
+symbol power:+5V_C field Value +5V_C
+symbol power:+5V_C hash 9396b52a27f85c54
+symbol power:+5V_C pin 1 unit 1 body 1 name +5V_C type power_in style line
+symbol power:+5V_C units 1 power global
+symbol power:+5V_D description "Power symbol +5V_D"
+symbol power:+5V_D field Description "Power symbol +5V_D"
+symbol power:+5V_D field Reference "#PWR"
+symbol power:+5V_D field Value +5V_D
+symbol power:+5V_D hash 09610d355b20704b
+symbol power:+5V_D pin 1 unit 1 body 1 name +5V_D type power_in style line
+symbol power:+5V_D units 1 power global
+symbol power:+5V_E description "Power symbol +5V_E"
+symbol power:+5V_E field Description "Power symbol +5V_E"
+symbol power:+5V_E field Reference "#PWR"
+symbol power:+5V_E field Value +5V_E
+symbol power:+5V_E hash 2b7783668ef3c16e
+symbol power:+5V_E pin 1 unit 1 body 1 name +5V_E type power_in style line
+symbol power:+5V_E units 1 power global
+symbol power:+5V_H description "Power symbol +5V_H"
+symbol power:+5V_H field Description "Power symbol +5V_H"
+symbol power:+5V_H field Reference "#PWR"
+symbol power:+5V_H field Value +5V_H
+symbol power:+5V_H hash e2c36798428c75c7
+symbol power:+5V_H pin 1 unit 1 body 1 name +5V_H type power_in style line
+symbol power:+5V_H units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:+24V_G description "Power symbol +24V_G"
+symbol power:+24V_G field Description "Power symbol +24V_G"
+symbol power:+24V_G field Reference "#PWR"
+symbol power:+24V_G field Value +24V_G
+symbol power:+24V_G hash 75f36ed38529caef
+symbol power:+24V_G pin 1 unit 1 body 1 name +24V_G type power_in style line
+symbol power:+24V_G units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

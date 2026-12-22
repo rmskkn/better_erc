@@ -49,6 +49,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: tie the shell straight to GND, or to the chassis net in a metal case, as grounds.enclosure states (GND-7)
 ```
 
-CONN-16 also fires on the test schematics of other checks: `gnd-7_chassis_ground`, `lib-31_mount_attribute`, `usb-4_shield`.
+CONN-16 also fires on the test schematics of other checks: `gnd-7_chassis_ground`, `hs-8_line_capacitance`, `lib-31_mount_attribute`, `mem-5_card_detect_switch`, `usb-4_shield`.
 
 <!-- berc:generated-end -->

@@ -1,5 +1,6 @@
 [docs]
 DS13311 = "STMicroelectronics STM32H725, DS13311 Rev. 5"
+RM0468 = "STMicroelectronics STM32H723/733, STM32H725/735 and STM32H730 reference manual, RM0468 Rev 3, December 2021"
 
 [[part]]
 name = "STM32H725"
@@ -8,6 +9,7 @@ match = ["STM32H725*"]
 [part.figures]
 clock_error_can = { max = 0.02, doc = "DS13311 table 40 p. 149, drift over temperature" }
 frequency_in = { min = 4e6, max = 50e6, doc = "DS13311 table 37 p. 146" }
+low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "DS13311 table 38 p. 147, low to high drive" }
 usb_pull_up = { typ = 0.0, doc = "DS13311 table 118 p. 243, embedded" }
 usb_series_resistor = { typ = 0.0, doc = "DS13311 table 118 note 2 p. 243, matching impedance embedded" }
 vin = { min = 1.62, max = 3.6, doc = "DS13311 table 13 p. 116" }
@@ -36,44 +38,59 @@ doc = "DS13311 table 10 p. 114"
 
 [[part.pin]]
 names = [
-    "PA0", "PA1", "PA2", "PA3", "PA4", "PA5", "PA6", "PA7", "PA8", "PA13", "PA14", "PA15", "PB0", "PB1",
-    "PB2", "PB3", "PB4", "PB5", "PB6", "PB7", "PB8", "PB9", "PB10", "PB11", "PB12", "PB13", "PB14",
-    "PB15", "PC0", "PC1", "PC2", "PC3", "PC4", "PC5", "PC6", "PC7", "PC8", "PC9", "PC10", "PC11",
-    "PC12", "PD0", "PD1", "PD2", "PD3", "PD4", "PD5", "PD6", "PD7", "PD8", "PD9", "PD10", "PD11",
-    "PD12", "PD13", "PD14", "PD15", "PE0", "PE1", "PE6", "PE7", "PE8", "PE9", "PE10", "PE11", "PE12",
-    "PE13", "PE14", "PE15", "PF0", "PF1", "PF2", "PF3", "PF4", "PF5", "PF6", "PF7", "PF8", "PF9",
-    "PF10", "PF11", "PF12", "PF13", "PF14", "PF15", "PG0", "PG1", "PG2", "PG3", "PG4", "PG5", "PG6",
-    "PG7", "PG8", "PG9", "PG10", "PG11", "PG12", "PG13", "PG14", "PG15", "PH0", "PH1", "PH2", "PH3",
-    "PH4", "PH5", "PH6", "PH7", "PH8", "PH9", "PH10", "PH11", "PH12", "PH13", "PH14", "PH15", "PJ8",
-    "PJ9", "PJ10", "PJ11", "PK0", "PK1", "PK2",
+    "PA0", "PA1", "PA2", "PA3", "PA6", "PA8", "PA13", "PA14", "PA15", "PB1", "PB2", "PB3", "PB4", "PB5",
+    "PB6", "PB7", "PB8", "PB9", "PB10", "PB11", "PB12", "PB13", "PB14", "PB15", "PC0", "PC1", "PC2", "PC3",
+    "PC6", "PC7", "PC8", "PC9", "PC10", "PC11", "PC12", "PD0", "PD1", "PD2", "PD3", "PD4", "PD5", "PD6",
+    "PD7", "PD8", "PD9", "PD10", "PD11", "PD12", "PD13", "PD14", "PD15", "PE0", "PE1", "PE6", "PE10",
+    "PE11", "PE12", "PE13", "PE14", "PE15", "PF0", "PF1", "PF2", "PF3", "PF4", "PF5", "PF6", "PF7", "PF8",
+    "PF9", "PF10", "PF11", "PF12", "PF13", "PF14", "PF15", "PG0", "PG2", "PG3", "PG4", "PG5", "PG6", "PG7",
+    "PG8", "PG9", "PG10", "PG11", "PG12", "PG13", "PG14", "PG15", "PH0", "PH1", "PH2", "PH3", "PH4", "PH5",
+    "PH6", "PH7", "PH8", "PH9", "PH10", "PH11", "PH12", "PH13", "PH14", "PH15", "PJ8", "PJ9", "PJ10",
+    "PJ11", "PK0", "PK1", "PK2",
 ]
 supply = "VDD"
+abs_max = { above_supply = 4.0 }
 leakage = 250e-9
 sink_current = 8e-3
 current_max = 20e-3
-doc = "DS13311 table 11 p. 115, table 55 p. 159, table 56 p. 162, VDD supplies the I/Os p. 26"
+doc = "DS13311 table 11 p. 115, table 55 p. 159, table 56 p. 162, VDD supplies the I/Os p. 26, table 10 p. 114, pinout table 8 p. 63 to 94"
+
+[[part.pin]]
+names = [
+    "PA4", "PA5", "PA7", "PB0", "PC4", "PC5", "PE7", "PE8", "PE9", "PG1",
+]
+supply = "VDD"
+abs_max = { volts = 4.0 }
+leakage = 250e-9
+sink_current = 8e-3
+current_max = 20e-3
+doc = "DS13311 table 11 p. 115, table 55 p. 159, table 56 p. 162, VDD supplies the I/Os p. 26, table 10 p. 114, pinout table 8 p. 63 to 94"
 
 [[part.pin]]
 names = ["PA0_C", "PA1_C", "PC2_C", "PC3_C"]
 supply = "VDD"
+abs_max = { volts = 4.0 }
 leakage = 250e-9
 sink_current = 1e-3
 current_max = 1e-3
-doc = "DS13311 table 11 p. 115, table 55 p. 159, table 56 p. 162, VDD supplies the I/Os p. 26"
+doc = "DS13311 table 11 p. 115, table 55 p. 159, table 56 p. 162, VDD supplies the I/Os p. 26, table 10 p. 114, pinout table 8 p. 63 to 94"
 
 [[part.pin]]
 names = ["PA9", "PA10", "PA11", "PA12"]
+abs_max = { above_supply = 4.0 }
 leakage = 350e-9
 sink_current = 8e-3
 current_max = 20e-3
-doc = "DS13311 table 11 p. 115, table 55 p. 159, table 56 p. 162"
+doc = "DS13311 table 11 p. 115, table 55 p. 159, table 56 p. 162, table 10 p. 114, pinout table 8 p. 63 to 94"
 
 [[part.pin]]
 names = ["PC13", "PC14", "PC15"]
+abs_max = { above_supply = 4.0 }
 leakage = 250e-9
 sink_current = 3e-3
 current_max = 20e-3
-doc = "DS13311 table 11 p. 115, table 55 p. 159, table 57 p. 163"
+current_source = false
+doc = "DS13311 table 11 p. 115, table 55 p. 159, table 57 p. 163, table 10 p. 114, pinout table 8 p. 63 to 94, RM0468 section 6.4.4 p. 246"
 
 [[part.required]]
 pins = ["VCAP"]

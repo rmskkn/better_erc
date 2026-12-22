@@ -1,0 +1,29 @@
+[docs]
+UBX-17065507 = "u-blox NINA-W10 series, UBX-17065507 R17, May 2025"
+
+[[part]]
+name = "NINA-W101"
+match = ["NINA-W101*"]
+
+[part.radio]
+antenna = "pin"
+ports = ["ANT"]
+doc = "UBX-17065507 section 1.4.1 p. 7, section 2.5.2 p. 12"
+
+[[part]]
+name = "NINA-W102"
+match = ["NINA-W102*"]
+
+[part.radio]
+antenna = "onboard"
+ports = ["ANT"]
+doc = "UBX-17065507 section 1.4.2 p. 7, table of pins p. 18"
+
+[[part]]
+name = "NINA-W106"
+match = ["NINA-W106*"]
+
+[part.radio]
+antenna = "onboard"
+ports = ["ANT"]
+doc = "UBX-17065507 section 1.4.3 p. 7, table of pins p. 18"

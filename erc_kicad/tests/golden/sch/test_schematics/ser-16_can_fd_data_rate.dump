@@ -1,0 +1,402 @@
+board ser-16_can_fd_data_rate
+label / local CAN1_H at 132.08,45.72 net /CAN1_H
+label / local CAN1_L at 132.08,43.18 net /CAN1_L
+label / local CAN1_RX at 132.08,38.1 net /CAN1_RX
+label / local CAN1_TX at 132.08,30.48 net /CAN1_TX
+label / local CAN2_H at 182.88,45.72 net /CAN2_H
+label / local CAN2_L at 182.88,43.18 net /CAN2_L
+label / local CAN2_RX at 182.88,38.1 net /CAN2_RX
+label / local CAN2_TX at 182.88,30.48 net /CAN2_TX
+label / local CAN3_H at 233.68,45.72 net /CAN3_H
+label / local CAN3_L at 233.68,43.18 net /CAN3_L
+label / local CAN3_RX at 233.68,38.1 net /CAN3_RX
+label / local CAN3_TX at 233.68,30.48 net /CAN3_TX
+label / local CAN4_H at 284.48,45.72 net /CAN4_H
+label / local CAN4_L at 284.48,43.18 net /CAN4_L
+label / local CAN4_RX at 284.48,38.1 net /CAN4_RX
+label / local CAN4_TX at 284.48,30.48 net /CAN4_TX
+label / local CAN5_H at 335.28,45.72 net /CAN5_H
+label / local CAN5_L at 335.28,43.18 net /CAN5_L
+label / local CAN5_RX at 335.28,38.1 net /CAN5_RX
+label / local CAN5_TX at 335.28,30.48 net /CAN5_TX
+label / local CAN6_H at 386.08,45.72 net /CAN6_H
+label / local CAN6_L at 386.08,43.18 net /CAN6_L
+label / local CAN6_RX at 386.08,38.1 net /CAN6_RX
+label / local CAN6_TX at 386.08,30.48 net /CAN6_TX
+label / local CAN7_H at 436.88,45.72 net /CAN7_H
+label / local CAN7_L at 436.88,43.18 net /CAN7_L
+label / local CAN7_RX at 436.88,38.1 net /CAN7_RX
+label / local CAN7_TX at 436.88,30.48 net /CAN7_TX
+label / power +3V3 at 88.9,34.29 net +3V3
+label / power +3V3 at 132.08,35.56 net +3V3
+label / power +3V3 at 284.48,40.64 net +3V3
+label / power +3V3 at 436.88,35.56 net +3V3
+label / power +5V at 38.1,34.29 net +5V
+label / power +5V at 182.88,35.56 net +5V
+label / power +5V at 233.68,35.56 net +5V
+label / power +5V at 284.48,35.56 net +5V
+label / power +5V at 335.28,35.56 net +5V
+label / power +5V at 386.08,35.56 net +5V
+label / power GND at 38.1,41.91 net GND
+label / power GND at 88.9,41.91 net GND
+label / power GND at 132.08,33.02 net GND
+label / power GND at 132.08,48.26 net GND
+label / power GND at 182.88,33.02 net GND
+label / power GND at 182.88,48.26 net GND
+label / power GND at 233.68,33.02 net GND
+label / power GND at 233.68,48.26 net GND
+label / power GND at 284.48,33.02 net GND
+label / power GND at 284.48,48.26 net GND
+label / power GND at 335.28,33.02 net GND
+label / power GND at 335.28,48.26 net GND
+label / power GND at 386.08,33.02 net GND
+label / power GND at 386.08,48.26 net GND
+label / power GND at 436.88,33.02 net GND
+label / power GND at 436.88,48.26 net GND
+nc / at 132.08,40.64 pin U1 5
+nc / at 182.88,40.64 pin U2 5
+nc / at 233.68,40.64 pin U3 5
+nc / at 335.28,40.64 pin U5 5
+nc / at 386.08,40.64 pin U6 5
+nc / at 436.88,40.64 pin U7 5
+net +3V3 class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net +5V kind power
+net /CAN1_H class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN1_H kind named
+net /CAN1_L class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN1_L kind named
+net /CAN1_RX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN1_RX kind named
+net /CAN1_TX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN1_TX kind named
+net /CAN2_H class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN2_H kind named
+net /CAN2_L class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN2_L kind named
+net /CAN2_RX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN2_RX kind named
+net /CAN2_TX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN2_TX kind named
+net /CAN3_H class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN3_H kind named
+net /CAN3_L class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN3_L kind named
+net /CAN3_RX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN3_RX kind named
+net /CAN3_TX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN3_TX kind named
+net /CAN4_H class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN4_H kind named
+net /CAN4_L class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN4_L kind named
+net /CAN4_RX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN4_RX kind named
+net /CAN4_TX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN4_TX kind named
+net /CAN5_H class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN5_H kind named
+net /CAN5_L class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN5_L kind named
+net /CAN5_RX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN5_RX kind named
+net /CAN5_TX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN5_TX kind named
+net /CAN6_H class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN6_H kind named
+net /CAN6_L class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN6_L kind named
+net /CAN6_RX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN6_RX kind named
+net /CAN6_TX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN6_TX kind named
+net /CAN7_H class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN7_H kind named
+net /CAN7_L class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN7_L kind named
+net /CAN7_RX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN7_RX kind named
+net /CAN7_TX class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net /CAN7_TX kind named
+net GND class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-Vref-Pad5) class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net unconnected-(U1-Vref-Pad5) kind unconnected
+net unconnected-(U2-NC-Pad5) class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net unconnected-(U2-NC-Pad5) kind unconnected
+net unconnected-(U3-NC-Pad5) class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net unconnected-(U3-NC-Pad5) kind unconnected
+net unconnected-(U5-NC-Pad5) class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net unconnected-(U5-NC-Pad5) kind unconnected
+net unconnected-(U6-NC-Pad5) class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net unconnected-(U6-NC-Pad5) kind unconnected
+net unconnected-(U7-Vref-Pad5) class = Default @ sch ser-16_can_fd_data_rate.kicad_sch note "effective net class"
+net unconnected-(U7-Vref-Pad5) kind unconnected
+part C90 field Value = 100n @ sch ser-16_can_fd_data_rate.kicad_sch
+part C90 flag dnp = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part C90 flag exclude_from_sim = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part C90 flag in_bom = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part C90 flag on_board = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part C90 lib Device:C sheet / symbol Device:C
+part C90 unit 1 sheet / uuid 5e160000-0000-4000-8000-000000000001 line 98 at 38.1,38.1 rot 0
+part C90 value = text 100n @ sch ser-16_can_fd_data_rate.kicad_sch note "from the Value field"
+part C91 field Value = 100n @ sch ser-16_can_fd_data_rate.kicad_sch
+part C91 flag dnp = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part C91 flag exclude_from_sim = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part C91 flag in_bom = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part C91 flag on_board = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part C91 lib Device:C sheet / symbol Device:C
+part C91 unit 1 sheet / uuid 5e160000-0000-4000-8000-000000000008 line 120 at 88.9,38.1 rot 0
+part C91 value = text 100n @ sch ser-16_can_fd_data_rate.kicad_sch note "from the Value field"
+part U1 field Value = SN65HVD230DR @ sch ser-16_can_fd_data_rate.kicad_sch
+part U1 flag dnp = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U1 flag in_bom = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U1 flag on_board = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U1 lib Interface_CAN_LIN:SN65HVD230 sheet / symbol Interface_CAN_LIN:SN65HVD230
+part U1 unit 1 sheet / uuid 5e160000-0000-4000-8000-000000000015 line 142 at 139.7,38.1 rot 0
+part U1 value = text SN65HVD230DR @ sch ser-16_can_fd_data_rate.kicad_sch note "from the Value field"
+part U2 field Value = TCAN1042HDRQ1 @ sch ser-16_can_fd_data_rate.kicad_sch
+part U2 flag dnp = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U2 flag in_bom = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U2 flag on_board = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U2 lib Interface_CAN_LIN:TCAN1042HD sheet / symbol Interface_CAN_LIN:TCAN1042HD
+part U2 unit 1 sheet / uuid 5e160000-0000-4000-8000-000000000035 line 182 at 190.5,38.1 rot 0
+part U2 value = text TCAN1042HDRQ1 @ sch ser-16_can_fd_data_rate.kicad_sch note "from the Value field"
+part U3 field Value = TCAN1042HGDRQ1 @ sch ser-16_can_fd_data_rate.kicad_sch
+part U3 flag dnp = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U3 flag in_bom = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U3 flag on_board = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U3 lib Interface_CAN_LIN:TCAN1042HD sheet / symbol Interface_CAN_LIN:TCAN1042HD
+part U3 unit 1 sheet / uuid 5e160000-0000-4000-8000-000000000055 line 222 at 241.3,38.1 rot 0
+part U3 value = text TCAN1042HGDRQ1 @ sch ser-16_can_fd_data_rate.kicad_sch note "from the Value field"
+part U4 field Value = TCAN1044VDR @ sch ser-16_can_fd_data_rate.kicad_sch
+part U4 flag dnp = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U4 flag in_bom = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U4 flag on_board = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U4 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
+part U4 unit 1 sheet / uuid 5e160000-0000-4000-8000-000000000075 line 262 at 292.1,38.1 rot 0
+part U4 value = text TCAN1044VDR @ sch ser-16_can_fd_data_rate.kicad_sch note "from the Value field"
+part U5 field Value = TCAN1042HDRQ1 @ sch ser-16_can_fd_data_rate.kicad_sch
+part U5 flag dnp = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U5 flag in_bom = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U5 flag on_board = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U5 lib Interface_CAN_LIN:TCAN1042HD sheet / symbol Interface_CAN_LIN:TCAN1042HD
+part U5 unit 1 sheet / uuid 5e160000-0000-4000-8000-000000000096 line 308 at 342.9,38.1 rot 0
+part U5 value = text TCAN1042HDRQ1 @ sch ser-16_can_fd_data_rate.kicad_sch note "from the Value field"
+part U6 field Value = TCAN1042HDRQ1 @ sch ser-16_can_fd_data_rate.kicad_sch
+part U6 flag dnp = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U6 flag in_bom = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U6 flag on_board = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U6 lib Interface_CAN_LIN:TCAN1042HD sheet / symbol Interface_CAN_LIN:TCAN1042HD
+part U6 unit 1 sheet / uuid 5e160000-0000-4000-8000-000000000116 line 348 at 393.7,38.1 rot 0
+part U6 value = text TCAN1042HDRQ1 @ sch ser-16_can_fd_data_rate.kicad_sch note "from the Value field"
+part U7 field Value = SN65HVD230DR @ sch ser-16_can_fd_data_rate.kicad_sch
+part U7 flag dnp = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U7 flag exclude_from_sim = no @ sch ser-16_can_fd_data_rate.kicad_sch
+part U7 flag in_bom = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U7 flag on_board = yes @ sch ser-16_can_fd_data_rate.kicad_sch
+part U7 lib Interface_CAN_LIN:SN65HVD230 sheet / symbol Interface_CAN_LIN:SN65HVD230
+part U7 unit 1 sheet / uuid 5e160000-0000-4000-8000-000000000136 line 388 at 444.5,38.1 rot 0
+part U7 value = text SN65HVD230DR @ sch ser-16_can_fd_data_rate.kicad_sch note "from the Value field"
+pin C90 1 name "" unit 1 net +5V
+pin C90 1 type = passive @ sch ser-16_can_fd_data_rate.kicad_sch
+pin C90 2 name "" unit 1 net GND
+pin C90 2 type = passive @ sch ser-16_can_fd_data_rate.kicad_sch
+pin C91 1 name "" unit 1 net +3V3
+pin C91 1 type = passive @ sch ser-16_can_fd_data_rate.kicad_sch
+pin C91 2 name "" unit 1 net GND
+pin C91 2 type = passive @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U1 1 name D unit 1 net /CAN1_TX
+pin U1 1 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U1 3 name VCC unit 1 net +3V3
+pin U1 3 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U1 4 name R unit 1 net /CAN1_RX
+pin U1 4 type = output @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U1 5 name Vref unit 1 nc net unconnected-(U1-Vref-Pad5)
+pin U1 5 type = output @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U1 6 name CANL unit 1 net /CAN1_L
+pin U1 6 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U1 7 name CANH unit 1 net /CAN1_H
+pin U1 7 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U1 8 name Rs unit 1 net GND
+pin U1 8 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U2 1 name TXD unit 1 net /CAN2_TX
+pin U2 1 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U2 3 name VCC unit 1 net +5V
+pin U2 3 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U2 4 name RXD unit 1 net /CAN2_RX
+pin U2 4 type = output @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U2 5 name NC unit 1 nc net unconnected-(U2-NC-Pad5)
+pin U2 5 type = passive @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U2 6 name CANL unit 1 net /CAN2_L
+pin U2 6 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U2 7 name CANH unit 1 net /CAN2_H
+pin U2 7 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U2 8 name STB unit 1 net GND
+pin U2 8 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U3 1 name TXD unit 1 net /CAN3_TX
+pin U3 1 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U3 3 name VCC unit 1 net +5V
+pin U3 3 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U3 4 name RXD unit 1 net /CAN3_RX
+pin U3 4 type = output @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U3 5 name NC unit 1 nc net unconnected-(U3-NC-Pad5)
+pin U3 5 type = passive @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U3 6 name CANL unit 1 net /CAN3_L
+pin U3 6 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U3 7 name CANH unit 1 net /CAN3_H
+pin U3 7 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U3 8 name STB unit 1 net GND
+pin U3 8 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U4 1 name TXD unit 1 net /CAN4_TX
+pin U4 1 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U4 3 name VCC unit 1 net +5V
+pin U4 3 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U4 4 name RXD unit 1 net /CAN4_RX
+pin U4 4 type = output @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U4 5 name VIO unit 1 net +3V3
+pin U4 5 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U4 6 name CANL unit 1 net /CAN4_L
+pin U4 6 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U4 7 name CANH unit 1 net /CAN4_H
+pin U4 7 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U4 8 name STB unit 1 net GND
+pin U4 8 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U5 1 name TXD unit 1 net /CAN5_TX
+pin U5 1 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U5 3 name VCC unit 1 net +5V
+pin U5 3 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U5 4 name RXD unit 1 net /CAN5_RX
+pin U5 4 type = output @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U5 5 name NC unit 1 nc net unconnected-(U5-NC-Pad5)
+pin U5 5 type = passive @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U5 6 name CANL unit 1 net /CAN5_L
+pin U5 6 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U5 7 name CANH unit 1 net /CAN5_H
+pin U5 7 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U5 8 name STB unit 1 net GND
+pin U5 8 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U6 1 name TXD unit 1 net /CAN6_TX
+pin U6 1 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U6 3 name VCC unit 1 net +5V
+pin U6 3 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U6 4 name RXD unit 1 net /CAN6_RX
+pin U6 4 type = output @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U6 5 name NC unit 1 nc net unconnected-(U6-NC-Pad5)
+pin U6 5 type = passive @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U6 6 name CANL unit 1 net /CAN6_L
+pin U6 6 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U6 7 name CANH unit 1 net /CAN6_H
+pin U6 7 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U6 8 name STB unit 1 net GND
+pin U6 8 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U7 1 name D unit 1 net /CAN7_TX
+pin U7 1 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U7 3 name VCC unit 1 net +3V3
+pin U7 3 type = power_in @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U7 4 name R unit 1 net /CAN7_RX
+pin U7 4 type = output @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U7 5 name Vref unit 1 nc net unconnected-(U7-Vref-Pad5)
+pin U7 5 type = output @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U7 6 name CANL unit 1 net /CAN7_L
+pin U7 6 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U7 7 name CANH unit 1 net /CAN7_H
+pin U7 7 type = bidirectional @ sch ser-16_can_fd_data_rate.kicad_sch
+pin U7 8 name Rs unit 1 net GND
+pin U7 8 type = input @ sch ser-16_can_fd_data_rate.kicad_sch
+sheet / name "" file ser-16_can_fd_data_rate.kicad_sch uuid /
+source file ser-16_can_fd_data_rate.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Interface_CAN_LIN:SN65HVD230 description "CAN bus transceiver, 3.3 V, SOIC-8"
+symbol Interface_CAN_LIN:SN65HVD230 field Description "CAN bus transceiver, 3.3 V, SOIC-8"
+symbol Interface_CAN_LIN:SN65HVD230 field Reference U
+symbol Interface_CAN_LIN:SN65HVD230 field Value SN65HVD230
+symbol Interface_CAN_LIN:SN65HVD230 hash 60bd54dd841e1fce
+symbol Interface_CAN_LIN:SN65HVD230 pin 1 unit 1 body 1 name D type input style line
+symbol Interface_CAN_LIN:SN65HVD230 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:SN65HVD230 pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:SN65HVD230 pin 4 unit 1 body 1 name R type output style line
+symbol Interface_CAN_LIN:SN65HVD230 pin 5 unit 1 body 1 name Vref type output style line
+symbol Interface_CAN_LIN:SN65HVD230 pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:SN65HVD230 pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:SN65HVD230 pin 8 unit 1 body 1 name Rs type input style line
+symbol Interface_CAN_LIN:SN65HVD230 units 1
+symbol Interface_CAN_LIN:TCAN1042HD description "CAN FD transceiver with standby mode, SOIC-8"
+symbol Interface_CAN_LIN:TCAN1042HD field Description "CAN FD transceiver with standby mode, SOIC-8"
+symbol Interface_CAN_LIN:TCAN1042HD field Reference U
+symbol Interface_CAN_LIN:TCAN1042HD field Value TCAN1042HD
+symbol Interface_CAN_LIN:TCAN1042HD hash 54d506844161284e
+symbol Interface_CAN_LIN:TCAN1042HD pin 1 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:TCAN1042HD pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:TCAN1042HD pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:TCAN1042HD pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:TCAN1042HD pin 5 unit 1 body 1 name NC type passive style line
+symbol Interface_CAN_LIN:TCAN1042HD pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1042HD pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1042HD pin 8 unit 1 body 1 name STB type input style line
+symbol Interface_CAN_LIN:TCAN1042HD units 1
+symbol Interface_CAN_LIN:TCAN1044V description "CAN FD transceiver with standby mode and VIO, SOIC-8"
+symbol Interface_CAN_LIN:TCAN1044V field Description "CAN FD transceiver with standby mode and VIO, SOIC-8"
+symbol Interface_CAN_LIN:TCAN1044V field Reference U
+symbol Interface_CAN_LIN:TCAN1044V field Value TCAN1044V
+symbol Interface_CAN_LIN:TCAN1044V hash c994c33a8e6bd12c
+symbol Interface_CAN_LIN:TCAN1044V pin 1 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:TCAN1044V pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:TCAN1044V pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:TCAN1044V pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:TCAN1044V pin 5 unit 1 body 1 name VIO type power_in style line
+symbol Interface_CAN_LIN:TCAN1044V pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1044V pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1044V pin 8 unit 1 body 1 name STB type input style line
+symbol Interface_CAN_LIN:TCAN1044V units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

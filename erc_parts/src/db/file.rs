@@ -4,7 +4,8 @@
 use super::pattern::Pattern;
 use super::{Bound, FIGURES, PartFileError};
 use erc_model::part_data::{
-    Figure, I2cData, PartData, PinData, Required, RequiredKind, RequiredTo,
+    CardDetect, Exclusive, Figure, GateDriver, I2cData, PartData, PinData, RadioData, Required,
+    RequiredKind, RequiredTo,
 };
 use serde::Deserialize;
 use std::collections::BTreeMap;
@@ -27,6 +28,14 @@ struct PartTable {
     required: Vec<Required>,
     #[serde(default)]
     i2c: Option<I2cData>,
+    #[serde(default)]
+    gate_driver: Option<GateDriver>,
+    #[serde(default)]
+    card_detect: Option<CardDetect>,
+    #[serde(default)]
+    radio: Option<RadioData>,
+    #[serde(default)]
+    exclusive: Vec<Exclusive>,
     #[serde(default, rename = "variant")]
     variants: Vec<VariantTable>,
 }
@@ -201,8 +210,33 @@ impl Problems<'_> {
         for (i, required) in part.required.iter().enumerate() {
             self.required(&format!("required[{i}]"), required);
         }
+        for (i, exclusive) in part.exclusive.iter().enumerate() {
+            let key = format!("exclusive[{i}]");
+            if exclusive.peripherals.len() < 2
+                || exclusive.peripherals.iter().any(|p| p.trim().is_empty())
+            {
+                self.add(format!("{key}.peripherals"), "fewer than two names");
+            }
+            if exclusive.share.trim().is_empty() {
+                self.add(format!("{key}.share"), "empty");
+            }
+            self.doc(&key, &exclusive.doc);
+        }
         if let Some(i2c) = &part.i2c {
             self.i2c("i2c", i2c);
+        }
+        if let Some(driver) = &part.gate_driver {
+            self.gate_driver("gate_driver", driver);
+        }
+        if let Some(detect) = &part.card_detect {
+            if detect.pads == 0 {
+                self.add("card_detect.pads", "the contact has no pad");
+            }
+            self.doc("card_detect", &detect.doc);
+        }
+        if let Some(radio) = &part.radio {
+            self.names("radio.ports", &radio.ports);
+            self.doc("radio", &radio.doc);
         }
         let variants = part
             .variants
@@ -228,7 +262,11 @@ impl Problems<'_> {
                 figures: part.figures,
                 pins: part.pins,
                 required: part.required,
+                exclusive: part.exclusive,
                 i2c: part.i2c,
+                gate_driver: part.gate_driver,
+                card_detect: part.card_detect,
+                radio: part.radio,
             },
             variants,
         }
@@ -315,6 +353,17 @@ impl Problems<'_> {
                 self.figure(&format!("{key}.pull.ohms"), ohms);
             }
         }
+        if let Some(input) = &pin.lvds_input {
+            if input.pair.trim().is_empty() {
+                self.add(
+                    format!("{key}.lvds_input.pair"),
+                    "a pin name is missing or empty",
+                );
+            }
+            if let Some(ohms) = &input.termination {
+                self.figure(&format!("{key}.lvds_input.termination"), ohms);
+            }
+        }
         self.doc(key, &pin.doc);
     }
 
@@ -332,6 +381,21 @@ impl Problems<'_> {
             self.figure(&format!("{key}.value"), value);
         }
         self.doc(key, &required.doc);
+    }
+
+    /// Named outputs, and a named pin at each end of a bootstrap capacitor
+    fn gate_driver(&mut self, key: &str, driver: &GateDriver) {
+        self.names(&format!("{key}.outputs"), &driver.outputs);
+        for (i, bootstrap) in driver.bootstraps.iter().enumerate() {
+            let key = format!("{key}.bootstrap[{i}]");
+            for (end, name) in [("pin", &bootstrap.pin), ("switch", &bootstrap.switch)] {
+                if name.trim().is_empty() {
+                    self.add(format!("{key}.{end}"), "a pin name is missing or empty");
+                }
+            }
+            self.doc(&key, &bootstrap.doc);
+        }
+        self.doc(key, &driver.doc);
     }
 
     /// Addresses within 7 bits, strap pins with something to add, named channels
@@ -414,6 +478,7 @@ pub fn ties(entries: &[Entry]) -> BTreeSet<(&str, &str)> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use erc_model::part_data::DetectSwitch;
 
     const FILE: &str = r#"
 [docs]
@@ -543,6 +608,49 @@ resistors = [{ ohms = 4700.0, adds = 4 }]
                 "{key}: {errors:?}"
             );
         }
+    }
+
+    #[test]
+    fn peripherals_that_exclude_each_other() {
+        let table = r#"[[part.exclusive]]
+peripherals = ["USB", "CAN"]
+share = "one SRAM"
+doc = "DS1 p. 5"
+
+[[part.required]]"#;
+        let text = FILE.replacen("[[part.required]]", table, 1);
+        let mut errors = Vec::new();
+        let entries = read("ex.toml", &text, &mut errors);
+        assert_eq!(errors, []);
+        assert_eq!(entries[0].data.exclusive[0].peripherals, ["USB", "CAN"]);
+        let (entries, errors) = errors_of(&text.replacen(", \"CAN\"", "", 1));
+        assert_eq!(entries, 0);
+        assert!(
+            errors[0].starts_with("ex.toml: part.EX100.exclusive[0].peripherals: "),
+            "{errors:?}"
+        );
+    }
+
+    #[test]
+    fn a_card_detect_switch() {
+        let switch = r#"[part.card_detect]
+closes_to = "shell"
+pads = 2
+doc = "DS1 p. 5"
+
+[[part.required]]"#;
+        let text = FILE.replacen("[[part.required]]", switch, 1);
+        let mut errors = Vec::new();
+        let entries = read("ex.toml", &text, &mut errors);
+        assert_eq!(errors, []);
+        let detect = entries[0].data.card_detect.as_ref().unwrap();
+        assert_eq!((detect.closes_to, detect.pads), (DetectSwitch::Shell, 2));
+        let (entries, errors) = errors_of(&text.replacen("pads = 2", "pads = 0", 1));
+        assert_eq!(entries, 0);
+        assert!(
+            errors[0].starts_with("ex.toml: part.EX100.card_detect.pads: "),
+            "{errors:?}"
+        );
     }
 
     #[test]

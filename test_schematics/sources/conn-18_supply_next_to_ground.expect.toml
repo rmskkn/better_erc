@@ -21,6 +21,10 @@ check = "CLK-7"
 subjects = ["net /NRST", "pin U1.5"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J7"]
+
+[[finding]]
 check = "CONN-17"
 subjects = ["part J3", "part J4"]
 
@@ -152,6 +156,10 @@ subjects = ["net +3V3", "pin J7.4"]
 [[finding]]
 check = "PIN-4"
 subjects = ["net +3V3", "pin J8.1"]
+
+[[finding]]
+check = "SEQ-3"
+subjects = ["net +3V3", "part J7"]
 
 [[finding]]
 check = "TEST-4"

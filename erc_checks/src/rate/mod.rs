@@ -7,10 +7,16 @@ mod rate_11;
 pub(crate) mod rate_11_supply;
 mod rate_12;
 mod rate_13;
+mod rate_14;
 mod rate_15;
+mod rate_17;
+pub(crate) mod rate_17_capacitors;
+mod rate_19;
 mod rate_2;
+mod rate_21;
 mod rate_22;
 mod rate_24;
+mod rate_31;
 mod rate_4;
 mod rate_9;
 

@@ -5,6 +5,9 @@ TJA1051 = "NXP Semiconductors TJA1051, Rev. 9, 28 November 2017"
 name = "TJA1051"
 match = ["TJA1051*"]
 
+[part.figures]
+data_rate_max = { max = 5e6, doc = "TJA1051 section 2.1 p. 1" }
+
 [[part.pin]]
 names = ["S", "EN"]
 when_open = "allowed"

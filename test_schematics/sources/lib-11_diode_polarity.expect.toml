@@ -1,0 +1,65 @@
+# What better_erc finds on lib-11_diode_polarity.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lib-11_diode_polarity"]
+
+[[finding]]
+check = "LIB-11"
+subjects = ["part D2", "part D3"]
+
+[[finding]]
+check = "LIB-11"
+subjects = ["part D7"]
+
+[[finding]]
+check = "LIB-16"
+subjects = ["pad D7.3", "part D7"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D1", "part D2", "part D3", "part D5"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D4"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D6"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D7", "part D8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D1", "pin D1.1", "pin D1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D2", "pin D2.1", "pin D2.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D3", "pin D3.1", "pin D3.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D4", "pin D4.1", "pin D4.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D5", "pin D5.1", "pin D5.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D6", "pin D6.1", "pin D6.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D7", "pin D7.1", "pin D7.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D8", "pin D8.1", "pin D8.2", "pin D8.3"]

@@ -1,4 +1,5 @@
-//! Which output drives which input at what voltage, for the checks on signal levels (`LVL-2`, `LVL-10`, `SER-17`).
+//! Which output drives which input at what voltage, for the checks on signal levels (`LVL-1`, `LVL-2`, `LVL-10`,
+//! `SER-17`).
 //!
 //! An output pin and an input pin are linked when only resistors, ferrites, fuses, inductors and shorts lie between
 //! them. The voltage at the input is that of the resistor network with the output at its rail: a series resistor
@@ -138,7 +139,7 @@ fn is_logic(what: Option<PinUse>) -> bool {
 }
 
 /// How a pin takes part in a digital line; `None` for a pin that is no logic pin of an IC
-fn logic_drive(cx: &Ctx, pin: PinId) -> Option<Drive> {
+pub(super) fn logic_drive(cx: &Ctx, pin: PinId) -> Option<Drive> {
     let part = cx.board().pin(pin).part;
     let class = cx.classes().get(part);
     let bus_line = can_line(&cx.board().pin(pin).name).is_some();
@@ -176,7 +177,7 @@ fn is_side_supply(name: &str) -> bool {
 
 /// The supply a pin's levels refer to, with its voltage: what the pin model says, else the supply pin the names
 /// point to. A part with several supplies of different voltages and no such name has none.
-fn rail(cx: &Ctx, pin: PinId) -> Option<Rail> {
+pub(crate) fn rail(cx: &Ctx, pin: PinId) -> Option<Rail> {
     if let Some(rail) = stated_rail(cx, pin) {
         return Some(rail);
     }
@@ -408,19 +409,19 @@ fn eliminate(mut rows: Vec<Vec<f64>>) -> Option<Vec<Vec<f64>>> {
 
 /// The logic pins on a network by how they drive
 #[derive(Default)]
-struct Line {
+pub(super) struct Line {
     /// Outputs that drive both ways
-    outputs: Vec<PinId>,
+    pub outputs: Vec<PinId>,
     /// Pins that may be outputs or inputs
-    either: Vec<PinId>,
+    pub either: Vec<PinId>,
     open_drain: Vec<PinId>,
-    inputs: Vec<PinId>,
+    pub inputs: Vec<PinId>,
     /// SDA or SCL: only ever pulled down, whatever the symbols say
     i2c: bool,
 }
 
 impl Line {
-    fn on(cx: &Ctx, network: &Network) -> Line {
+    pub fn on(cx: &Ctx, network: &Network) -> Line {
         let b = cx.board();
         let mut line = Line {
             i2c: cx
@@ -453,7 +454,7 @@ impl Line {
     }
 
     /// Whether resistors alone make the high level
-    fn pulled(&self) -> bool {
+    pub fn pulled(&self) -> bool {
         self.i2c || self.outputs.is_empty() && !self.open_drain.is_empty()
     }
 

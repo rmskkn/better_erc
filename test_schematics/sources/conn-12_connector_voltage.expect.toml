@@ -1,0 +1,49 @@
+# What better_erc finds on conn-12_connector_voltage.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-12"
+subjects = ["net +48V", "part J1"]
+
+[[finding]]
+check = "CONN-12"
+subjects = ["net +48V", "part J4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +48V"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board conn-12_connector_voltage"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +48V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

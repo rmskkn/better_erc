@@ -1,0 +1,137 @@
+# What better_erc finds on rate-17_tantalum_and_electrolytic.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +9V_IN"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT_1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VIN_F"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net /VIN_F", "part U1"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board rate-17_tantalum_and_electrolytic"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +9V_IN", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +9V_IN", "pin J1.1"]
+
+[[finding]]
+check = "RATE-1"
+subjects = ["item C9 Mpn1", "part C9"]
+
+[[finding]]
+check = "RATE-17"
+subjects = ["part C1"]
+
+[[finding]]
+check = "RATE-17"
+subjects = ["part C3"]
+
+[[finding]]
+check = "RATE-17"
+subjects = ["part C5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +9V_IN"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VIN_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT_1", "pin U1.3"]

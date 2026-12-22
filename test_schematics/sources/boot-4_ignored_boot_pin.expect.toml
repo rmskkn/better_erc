@@ -1,0 +1,184 @@
+# What better_erc finds on boot-4_ignored_boot_pin.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board boot-4_ignored_boot_pin"]
+
+[[finding]]
+check = "BOOT-4"
+subjects = ["pin U1.36"]
+
+[[finding]]
+check = "BOOT-4"
+subjects = ["pin U2.36"]
+
+[[finding]]
+check = "BOOT-4"
+subjects = ["pin U3.36"]
+
+[[finding]]
+check = "BOOT-4"
+subjects = ["pin U4.36"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net unconnected-(U7-PG10-NRST-Pad7)", "pin U7.7"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net unconnected-(U1-PF2-NRST-Pad10)", "pin U1.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net unconnected-(U2-PF2-NRST-Pad10)", "pin U2.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net unconnected-(U3-PF2-NRST-Pad10)", "pin U3.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net unconnected-(U4-PF2-NRST-Pad10)", "pin U4.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net unconnected-(U5-PF2-NRST-Pad10)", "pin U5.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net unconnected-(U6-PF2-NRST-Pad10)", "pin U6.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net unconnected-(U7-PG10-NRST-Pad7)", "pin U7.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /MCU_BOOT0", "pin J2.1", "pin U4.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SEL", "pin J1.2", "pin U2.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWCLK", "pin J3.2", "pin U5.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO", "pin J3.4", "pin U5.35"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-2"
+subjects = ["part J3", "part U5", "pin U5.35"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6", "part U7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "LIB-7"
+subjects = ["part U1", "pin U1.36"]
+
+[[finding]]
+check = "LIB-7"
+subjects = ["part U2", "pin U2.36"]
+
+[[finding]]
+check = "LIB-7"
+subjects = ["part U3", "pin U3.36"]
+
+[[finding]]
+check = "LIB-7"
+subjects = ["part U4", "pin U4.36"]
+
+[[finding]]
+check = "LIB-7"
+subjects = ["part U6", "pin U6.36"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J3.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U1-PA13-SWDIO-Pad35)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U2-PA13-SWDIO-Pad35)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U3-PA13-SWDIO-Pad35)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U4-PA13-SWDIO-Pad35)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U6-PA13-SWDIO-Pad35)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U7-PA13-SWDIO-Pad49)"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.10", "pin U1.30", "pin U1.35"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.10", "pin U2.30", "pin U2.35"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.10", "pin U3.35"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.10", "pin U4.30", "pin U4.35"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.10", "pin U5.30"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.10", "pin U6.30", "pin U6.35"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U7", "pin U7.49", "pin U7.7"]
+also = ["TEST-1"]

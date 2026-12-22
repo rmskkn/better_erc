@@ -8,3 +8,4 @@ match = ["TPD4E1U06*"]
 # The clamping voltage is stated as a typical value only
 [part.figures]
 standoff = { max = 5.5, doc = "SLVSBQ9E table 5.6 p. 5" }
+line_capacitance = { typ = 0.8e-12, max = 1e-12, doc = "SLVSBQ9E table 5.6 p. 5, line to ground at 1 MHz" }

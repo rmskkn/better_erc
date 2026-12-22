@@ -1,0 +1,207 @@
+# What better_erc finds on mem-6_emmc_supply_and_reset.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board mem-6_emmc_supply_and_reset"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /RST6", "pin U6.14"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /RST8", "pin U8.14"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /RST2", "pin U2.14"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /RST6", "pin U6.14"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U3", "part U5", "part U7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /RST8", "pin U8.14"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RST2", "part U2"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RST6", "part U6"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RST8", "part U8"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U2"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E1_CMD", "part U2", "pin U2.4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E1_D0", "part U2", "pin U2.6"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E1_D1", "part U2", "pin U2.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E1_D2", "part U2", "pin U2.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E1_D3", "part U2", "pin U2.9"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E2_CMD", "part U4", "pin U4.4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E2_D0", "part U4", "pin U4.6"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E2_D1", "part U4", "pin U4.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E2_D2", "part U4", "pin U4.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E2_D3", "part U4", "pin U4.9"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E3_CMD", "part U6", "pin U6.4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E3_D0", "part U6", "pin U6.6"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E3_D1", "part U6", "pin U6.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E3_D2", "part U6", "pin U6.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E3_D3", "part U6", "pin U6.9"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E4_CMD", "part U8", "pin U8.4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E4_D0", "part U8", "pin U8.6"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E4_D1", "part U8", "pin U8.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E4_D2", "part U8", "pin U8.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /E4_D3", "part U8", "pin U8.9"]
+
+[[finding]]
+check = "MEM-6"
+subjects = ["net +1V8", "part U1", "part U2"]
+
+[[finding]]
+check = "MEM-6"
+subjects = ["net /RST8", "part U8", "pin U8.14"]
+
+[[finding]]
+check = "MEM-6"
+subjects = ["part U4", "pin U4.14"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST2", "pin U2.14"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST6", "pin U6.14"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST8", "pin U8.14"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +1V8"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST2"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST6"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST8"]

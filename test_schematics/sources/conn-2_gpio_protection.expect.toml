@@ -5,12 +5,20 @@ check = "BOM-14"
 subjects = ["board conn-2_gpio_protection"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
 check = "CONN-2"
 subjects = ["net /IO_A", "pin J1.2", "pin U1.3"]
 
 [[finding]]
 check = "CONN-2"
 subjects = ["net /IO_C", "pin J1.4", "pin U1.5"]
+
+[[finding]]
+check = "CONN-9"
+subjects = ["part D1", "part U1"]
 
 [[finding]]
 check = "DBG-3"

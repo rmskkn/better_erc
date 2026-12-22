@@ -17,6 +17,10 @@ check = "CONN-2"
 subjects = ["net /SWDIO_ISO", "pin J1.1", "pin U3.5"]
 
 [[finding]]
+check = "CONN-9"
+subjects = ["part D1", "part D2", "part U3"]
+
+[[finding]]
 check = "DBG-18"
 subjects = ["net /SCL", "net /SDA"]
 

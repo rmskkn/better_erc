@@ -14,7 +14,7 @@
 //! `PIO0` to `PIO2` stands for any function a PIO program gives the pin.
 
 use crate::mpn::mpns;
-use erc_model::part_data::{McuPin, McuPins, PeripheralSignal, ResetRole};
+use erc_model::part_data::{McuPin, McuPins, OtherPin, OtherPinout, PeripheralSignal, ResetRole};
 use erc_model::{PartId, View};
 use std::collections::{BTreeMap, BTreeSet};
 use std::str::Split;
@@ -446,6 +446,68 @@ fn dedicated_role(chips: &[Candidate], name: &str, number: &str) -> Option<Reset
     (names_role(name, first) && roles.all(|r| r == Some(first))).then_some(first)
 }
 
+/// Words in a pin's name that say it is a supply on some package
+const SUPPLY_WORDS: [&str; 5] = ["VSS", "VDD", "VBAT", "VREF", "GND"];
+
+/// The pins of `part` that are something else on the chips a part number fits than the GPIO the symbol names. A name
+/// with a supply beside the GPIO (`PC6/VSS`) covers a package that has no GPIO there.
+fn other_pins(view: View, part: PartId, chips: &[Candidate]) -> Vec<OtherPin> {
+    let port = |gpio: &str| gpio.trim_end_matches("_C").to_owned();
+    let mut out = Vec::new();
+    for id in &view.board.part(part).pins {
+        let pin = view.board.pin(*id);
+        let Some(gpio) = gpio_name(&pin.name) else {
+            continue;
+        };
+        let has: Vec<Option<&str>> = chips
+            .iter()
+            .filter_map(|chip| chip.positions)
+            .map(|positions| at(positions, &pin.number))
+            .collect();
+        let named = has
+            .iter()
+            .flatten()
+            .any(|gpios| gpios.split('+').any(|g| port(g) == port(gpio)));
+        let Some(first) = has.first().filter(|_| !named) else {
+            continue;
+        };
+        if first.is_none() && SUPPLY_WORDS.iter().any(|w| pin.name.contains(w)) {
+            continue;
+        }
+        out.push(OtherPin {
+            pin: *id,
+            has: first.map(str::to_owned),
+        });
+    }
+    out
+}
+
+/// The part numbers of `part` whose package has another pinout than its symbol: of the MPN fields, or of the Value
+/// when no field names an MCU
+fn other_pinouts(families: &[Family], view: View, part: PartId) -> Vec<OtherPinout> {
+    let known = |text: &&str| part_number(text).is_some();
+    let mut numbers: Vec<&str> = mpns(view, part)
+        .into_iter()
+        .map(|(_, mpn)| mpn)
+        .filter(known)
+        .collect();
+    if numbers.is_empty() {
+        numbers.extend(view.value_text(part).filter(known));
+    }
+    numbers
+        .into_iter()
+        .filter_map(|number| {
+            let chips = candidates(families, &part_number(number)?);
+            let pins = other_pins(view, part, &chips);
+            (!pins.is_empty()).then(|| OtherPinout {
+                part,
+                number: number.to_owned(),
+                pins,
+            })
+        })
+        .collect()
+}
+
 /// The pins of the board's fitted MCUs the vendor data covers (NET-12)
 pub fn mcu_pins(view: View) -> McuPins {
     let named: Vec<(PartId, Names)> = view
@@ -459,6 +521,8 @@ pub fn mcu_pins(view: View) -> McuPins {
     }
     let families: Vec<Family> = DATA.into_iter().flat_map(parse).collect();
     for (part, names) in named {
+        out.other_pinouts
+            .extend(other_pinouts(&families, view, part));
         let chips = chips(&families, &names);
         for id in &view.board.part(part).pins {
             let pin = view.board.pin(*id);

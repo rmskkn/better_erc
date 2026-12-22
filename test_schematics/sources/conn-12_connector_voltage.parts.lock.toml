@@ -1,0 +1,13 @@
+# The parts snapshot of conn-12_connector_voltage.kicad_sch: J4's MPN is rated 50 V
+version = 1
+source = "file parts.toml"
+keys = ["capacitance", "case_eia", "dielectric", "inductance", "power", "rated_voltage", "resistance", "saturation_current", "technology", "tolerance"]
+unknown_keys = []
+
+[[part]]
+mpn = "EX200-02"
+match = "found"
+missing = []
+facts = [
+    { key = "rated_voltage", value = 50.0, unit = "V", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]

@@ -1,0 +1,13 @@
+[docs]
+AO3400A = "Alpha & Omega Semiconductor AO3400A, Rev. 3.1, July 2023"
+
+[[part]]
+name = "AO3400A"
+match = ["AO3400A*"]
+
+[part.figures]
+gate_charge = { typ = 6e-9, max = 7e-9, doc = "AO3400A p. 2, at 4.5 V" }
+vds_max = { max = 30.0, doc = "AO3400A p. 1" }
+vgs_max = { max = 12.0, doc = "AO3400A p. 1" }
+vgs_th = { min = 0.65, typ = 1.05, max = 1.45, doc = "AO3400A p. 2" }
+rds_on_vgs = { min = 2.5, doc = "AO3400A p. 2" }

@@ -6,7 +6,9 @@ name = "USB251xB"
 match = ["USB2512B*", "USB2513B*", "USB2514B*"]
 
 [part.figures]
+clock_error_max = { max = 350e-6, doc = "DS00001692E section 7.1 p. 44, section 7.2 p. 45" }
 usb_pull_up = { typ = 0.0, doc = "DS00001692E section 1.0 p. 4, built in" }
+usb_rate = { max = 480e6, doc = "DS00001692E section 1.0 p. 4, high speed" }
 usb_series_resistor = { typ = 0.0, doc = "DS00001692E section 1.0 p. 4, series terminations built in" }
 
 [[part.pin]]
@@ -24,6 +26,16 @@ doc = "DS00001692E section 5.1.29 p. 29"
 names = ["USBDP_DN1", "USBDM_DN1", "USBDP_DN2", "USBDM_DN2", "USBDP_DN3", "USBDM_DN3", "USBDP_DN4", "USBDM_DN4"]
 polarity_swap = true
 doc = "DS00001692E section 5.1.29 p. 29"
+
+[[part.pin]]
+names = ["CFG_SEL0"]
+strap = { sets = { host_config = "high" } }
+doc = "DS00001692E table 5-1 p. 19"
+
+[[part.pin]]
+names = ["CFG_SEL1"]
+strap = { sets = { host_config = "low" } }
+doc = "DS00001692E table 5-1 p. 19"
 
 [[part.required]]
 pins = ["RBIAS"]

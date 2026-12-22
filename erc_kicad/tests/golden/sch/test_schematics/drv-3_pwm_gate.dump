@@ -1,0 +1,425 @@
+board drv-3_pwm_gate
+label / local +3V3 at 36.83,34.29 net /+3V3
+label / local +12V at 100.33,93.98 net /+12V
+label / local +12V at 100.33,132.08 net /+12V
+label / local +12V at 100.33,170.18 net /+12V
+label / local +12V at 100.33,208.28 net /+12V
+label / local +12V at 125.73,39.37 net /+12V
+label / local +12V at 265.43,93.98 net /+12V
+label / local +12V at 265.43,132.08 net /+12V
+label / local +12V at 265.43,170.18 net /+12V
+label / local FAN at 36.83,173.99 net /FAN
+label / local FAN at 100.33,172.72 net /FAN
+label / local FAN_GATE at 125.73,49.53 net /FAN_GATE
+label / local FAN_GATE at 171.45,40.64 net /FAN_GATE
+label / local FAN_GATE_R at 36.83,168.91 net /FAN_GATE_R
+label / local FAN_GATE_R at 171.45,48.26 net /FAN_GATE_R
+label / local FAN_PWM at 36.83,49.53 net /FAN_PWM
+label / local FAN_PWM at 125.73,44.45 net /FAN_PWM
+label / local GND at 36.83,36.83 net /GND
+label / local GND at 36.83,95.25 net /GND
+label / local GND at 36.83,133.35 net /GND
+label / local GND at 36.83,171.45 net /GND
+label / local GND at 36.83,209.55 net /GND
+label / local GND at 125.73,41.91 net /GND
+label / local GND at 125.73,46.99 net /GND
+label / local GND at 201.93,95.25 net /GND
+label / local GND at 201.93,133.35 net /GND
+label / local GND at 201.93,171.45 net /GND
+label / local HEATER at 36.83,97.79 net /HEATER
+label / local HEATER at 100.33,96.52 net /HEATER
+label / local HEATER_PWM at 36.83,39.37 net /HEATER_PWM
+label / local HEATER_PWM at 36.83,92.71 net /HEATER_PWM
+label / local LAMP at 201.93,173.99 net /LAMP
+label / local LAMP at 265.43,172.72 net /LAMP
+label / local LAMP_ON at 36.83,52.07 net /LAMP_ON
+label / local LAMP_ON at 201.93,168.91 net /LAMP_ON
+label / local LIGHT at 36.83,135.89 net /LIGHT
+label / local LIGHT at 100.33,134.62 net /LIGHT
+label / local LIGHT_PWM at 36.83,44.45 net /LIGHT_PWM
+label / local LIGHT_PWM at 36.83,130.81 net /LIGHT_PWM
+label / local PUMP at 88.9,48.26 net /PUMP
+label / local PUMP at 201.93,92.71 net /PUMP
+label / local PUMP_DRIVE at 36.83,41.91 net /PUMP_DRIVE
+label / local PUMP_DRIVE at 88.9,40.64 net /PUMP_DRIVE
+label / local PUMP_LOW at 201.93,97.79 net /PUMP_LOW
+label / local PUMP_LOW at 265.43,96.52 net /PUMP_LOW
+label / local SPARE at 36.83,212.09 net /SPARE
+label / local SPARE at 100.33,210.82 net /SPARE
+label / local SPARE_PWM at 36.83,54.61 net /SPARE_PWM
+label / local SPARE_PWM at 36.83,207.01 net /SPARE_PWM
+label / local VALVE at 201.93,135.89 net /VALVE
+label / local VALVE at 265.43,134.62 net /VALVE
+label / local VALVE_PWM at 36.83,46.99 net /VALVE_PWM
+label / local VALVE_PWM at 201.93,130.81 net /VALVE_PWM
+net /+3V3 class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /+12V class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /+12V kind named
+net /FAN class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /FAN kind named
+net /FAN_GATE class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /FAN_GATE kind named
+net /FAN_GATE_R class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /FAN_GATE_R kind named
+net /FAN_PWM class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /FAN_PWM kind named
+net /GND class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /GND kind named
+net /HEATER class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /HEATER kind named
+net /HEATER_PWM class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /HEATER_PWM kind named
+net /LAMP class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /LAMP kind named
+net /LAMP_ON class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /LAMP_ON kind named
+net /LIGHT class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /LIGHT kind named
+net /LIGHT_PWM class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /LIGHT_PWM kind named
+net /PUMP class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /PUMP kind named
+net /PUMP_DRIVE class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /PUMP_DRIVE kind named
+net /PUMP_LOW class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /PUMP_LOW kind named
+net /SPARE class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /SPARE kind named
+net /SPARE_PWM class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /SPARE_PWM kind named
+net /VALVE class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /VALVE kind named
+net /VALVE_PWM class = Default @ sch drv-3_pwm_gate.kicad_sch note "effective net class"
+net /VALVE_PWM kind named
+part J1 field Description = "Generic connector, single row" @ sch drv-3_pwm_gate.kicad_sch
+part J1 field Value = Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch
+part J1 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part J1 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part J1 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part J1 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid d3030031-0000-4000-8000-000000000000 line 209 at 120.65,95.25 rot 0
+part J1 value = text Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part J2 field Description = "Generic connector, single row" @ sch drv-3_pwm_gate.kicad_sch
+part J2 field Value = Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch
+part J2 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part J2 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part J2 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part J2 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid d303003d-0000-4000-8000-000000000000 line 230 at 285.75,95.25 rot 0
+part J2 value = text Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part J3 field Description = "Generic connector, single row" @ sch drv-3_pwm_gate.kicad_sch
+part J3 field Value = Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch
+part J3 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part J3 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part J3 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part J3 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid d3030049-0000-4000-8000-000000000000 line 251 at 120.65,133.35 rot 0
+part J3 value = text Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part J4 field Description = "Generic connector, single row" @ sch drv-3_pwm_gate.kicad_sch
+part J4 field Value = Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch
+part J4 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part J4 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part J4 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part J4 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid d3030055-0000-4000-8000-000000000000 line 272 at 285.75,133.35 rot 0
+part J4 value = text Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part J5 field Description = "Generic connector, single row" @ sch drv-3_pwm_gate.kicad_sch
+part J5 field Value = Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch
+part J5 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part J5 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part J5 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part J5 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid d3030061-0000-4000-8000-000000000000 line 293 at 120.65,171.45 rot 0
+part J5 value = text Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part J6 field Description = "Generic connector, single row" @ sch drv-3_pwm_gate.kicad_sch
+part J6 field Value = Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch
+part J6 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part J6 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part J6 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part J6 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid d303006d-0000-4000-8000-000000000000 line 314 at 285.75,171.45 rot 0
+part J6 value = text Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part J7 field Description = "Generic connector, single row" @ sch drv-3_pwm_gate.kicad_sch
+part J7 field Value = Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch
+part J7 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part J7 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part J7 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part J7 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid d3030079-0000-4000-8000-000000000000 line 335 at 120.65,209.55 rot 0
+part J7 value = text Conn_01x02 @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part Q1 field Description = "N-channel MOSFET" @ sch drv-3_pwm_gate.kicad_sch
+part Q1 field Value = IRLZ44N @ sch drv-3_pwm_gate.kicad_sch
+part Q1 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part Q1 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q1 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q1 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q1 unit 1 sheet / uuid d303002a-0000-4000-8000-000000000000 line 198 at 57.15,95.25 rot 0
+part Q1 value = text IRLZ44N @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part Q2 field Description = "N-channel MOSFET" @ sch drv-3_pwm_gate.kicad_sch
+part Q2 field Value = IRLZ44N @ sch drv-3_pwm_gate.kicad_sch
+part Q2 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part Q2 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q2 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q2 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q2 unit 1 sheet / uuid d3030036-0000-4000-8000-000000000000 line 219 at 222.25,95.25 rot 0
+part Q2 value = text IRLZ44N @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part Q3 field Description = "N-channel MOSFET" @ sch drv-3_pwm_gate.kicad_sch
+part Q3 field Value = AO3400A @ sch drv-3_pwm_gate.kicad_sch
+part Q3 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part Q3 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part Q3 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q3 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q3 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q3 unit 1 sheet / uuid d3030042-0000-4000-8000-000000000000 line 240 at 57.15,133.35 rot 0
+part Q3 value = text AO3400A @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part Q4 field Description = "N-channel MOSFET" @ sch drv-3_pwm_gate.kicad_sch
+part Q4 field Value = IRLZ44N @ sch drv-3_pwm_gate.kicad_sch
+part Q4 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part Q4 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part Q4 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q4 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q4 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q4 unit 1 sheet / uuid d303004e-0000-4000-8000-000000000000 line 261 at 222.25,133.35 rot 0
+part Q4 value = text IRLZ44N @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part Q5 field Description = "N-channel MOSFET" @ sch drv-3_pwm_gate.kicad_sch
+part Q5 field Value = IRLZ44N @ sch drv-3_pwm_gate.kicad_sch
+part Q5 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part Q5 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part Q5 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q5 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q5 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q5 unit 1 sheet / uuid d303005a-0000-4000-8000-000000000000 line 282 at 57.15,171.45 rot 0
+part Q5 value = text IRLZ44N @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part Q6 field Description = "N-channel MOSFET" @ sch drv-3_pwm_gate.kicad_sch
+part Q6 field Value = IRLZ44N @ sch drv-3_pwm_gate.kicad_sch
+part Q6 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part Q6 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part Q6 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q6 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q6 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q6 unit 1 sheet / uuid d3030066-0000-4000-8000-000000000000 line 303 at 222.25,171.45 rot 0
+part Q6 value = text IRLZ44N @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part Q7 field Description = "N-channel MOSFET" @ sch drv-3_pwm_gate.kicad_sch
+part Q7 field Value = NMOS @ sch drv-3_pwm_gate.kicad_sch
+part Q7 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part Q7 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part Q7 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q7 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part Q7 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q7 unit 1 sheet / uuid d3030072-0000-4000-8000-000000000000 line 324 at 57.15,209.55 rot 0
+part Q7 value = text NMOS @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch drv-3_pwm_gate.kicad_sch
+part R1 field Value = 10 @ sch drv-3_pwm_gate.kicad_sch
+part R1 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part R1 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part R1 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part R1 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d3030015-0000-4000-8000-000000000000 line 165 at 88.9,44.45 rot 0
+part R1 value = text 10 @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch drv-3_pwm_gate.kicad_sch
+part R2 field Value = 10 @ sch drv-3_pwm_gate.kicad_sch
+part R2 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part R2 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part R2 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part R2 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d3030025-0000-4000-8000-000000000000 line 188 at 171.45,44.45 rot 0
+part R2 value = text 10 @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch drv-3_pwm_gate.kicad_sch
+part U1 field Value = STM32G0B1CETx @ sch drv-3_pwm_gate.kicad_sch
+part U1 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part U1 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part U1 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part U1 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part U1 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U1 unit 1 sheet / uuid d3030002-0000-4000-8000-000000000000 line 148 at 57.15,44.45 rot 0
+part U1 value = text STM32G0B1CETx @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+part U2 field Description = "Single-channel low-side gate driver" @ sch drv-3_pwm_gate.kicad_sch
+part U2 field Value = UCC27517A @ sch drv-3_pwm_gate.kicad_sch
+part U2 flag dnp = no @ sch drv-3_pwm_gate.kicad_sch
+part U2 flag exclude_from_sim = no @ sch drv-3_pwm_gate.kicad_sch
+part U2 flag in_bom = yes @ sch drv-3_pwm_gate.kicad_sch
+part U2 flag on_board = yes @ sch drv-3_pwm_gate.kicad_sch
+part U2 lib Driver_FET:UCC27517A sheet / symbol Driver_FET:UCC27517A
+part U2 unit 1 sheet / uuid d303001a-0000-4000-8000-000000000000 line 175 at 146.05,44.45 rot 0
+part U2 value = text UCC27517A @ sch drv-3_pwm_gate.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /+12V
+pin J1 1 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /HEATER
+pin J1 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /+12V
+pin J2 1 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /PUMP_LOW
+pin J2 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /+12V
+pin J3 1 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /LIGHT
+pin J3 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /+12V
+pin J4 1 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /VALVE
+pin J4 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /+12V
+pin J5 1 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /FAN
+pin J5 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /+12V
+pin J6 1 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /LAMP
+pin J6 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /+12V
+pin J7 1 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin J7 2 name Pin_2 unit 1 net /SPARE
+pin J7 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q1 1 name G unit 1 net /HEATER_PWM
+pin Q1 1 type = input @ sch drv-3_pwm_gate.kicad_sch
+pin Q1 2 name S unit 1 net /GND
+pin Q1 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q1 3 name D unit 1 net /HEATER
+pin Q1 3 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q2 1 name G unit 1 net /PUMP
+pin Q2 1 type = input @ sch drv-3_pwm_gate.kicad_sch
+pin Q2 2 name S unit 1 net /GND
+pin Q2 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q2 3 name D unit 1 net /PUMP_LOW
+pin Q2 3 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q3 1 name G unit 1 net /LIGHT_PWM
+pin Q3 1 type = input @ sch drv-3_pwm_gate.kicad_sch
+pin Q3 2 name S unit 1 net /GND
+pin Q3 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q3 3 name D unit 1 net /LIGHT
+pin Q3 3 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q4 1 name G unit 1 net /VALVE_PWM
+pin Q4 1 type = input @ sch drv-3_pwm_gate.kicad_sch
+pin Q4 2 name S unit 1 net /GND
+pin Q4 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q4 3 name D unit 1 net /VALVE
+pin Q4 3 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q5 1 name G unit 1 net /FAN_GATE_R
+pin Q5 1 type = input @ sch drv-3_pwm_gate.kicad_sch
+pin Q5 2 name S unit 1 net /GND
+pin Q5 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q5 3 name D unit 1 net /FAN
+pin Q5 3 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q6 1 name G unit 1 net /LAMP_ON
+pin Q6 1 type = input @ sch drv-3_pwm_gate.kicad_sch
+pin Q6 2 name S unit 1 net /GND
+pin Q6 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q6 3 name D unit 1 net /LAMP
+pin Q6 3 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q7 1 name G unit 1 net /SPARE_PWM
+pin Q7 1 type = input @ sch drv-3_pwm_gate.kicad_sch
+pin Q7 2 name S unit 1 net /GND
+pin Q7 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin Q7 3 name D unit 1 net /SPARE
+pin Q7 3 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin R1 1 name "" unit 1 net /PUMP_DRIVE
+pin R1 1 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin R1 2 name "" unit 1 net /PUMP
+pin R1 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin R2 1 name "" unit 1 net /FAN_GATE
+pin R2 1 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin R2 2 name "" unit 1 net /FAN_GATE_R
+pin R2 2 type = passive @ sch drv-3_pwm_gate.kicad_sch
+pin U1 6 name VDD unit 1 net /+3V3
+pin U1 6 type = power_in @ sch drv-3_pwm_gate.kicad_sch
+pin U1 7 name VSS unit 1 net /GND
+pin U1 7 type = power_in @ sch drv-3_pwm_gate.kicad_sch
+pin U1 11 name PA0 unit 1 net /HEATER_PWM
+pin U1 11 type = bidirectional @ sch drv-3_pwm_gate.kicad_sch
+pin U1 12 name PA1 unit 1 net /PUMP_DRIVE
+pin U1 12 type = bidirectional @ sch drv-3_pwm_gate.kicad_sch
+pin U1 13 name PA2 unit 1 net /LIGHT_PWM
+pin U1 13 type = bidirectional @ sch drv-3_pwm_gate.kicad_sch
+pin U1 14 name PA3 unit 1 net /VALVE_PWM
+pin U1 14 type = bidirectional @ sch drv-3_pwm_gate.kicad_sch
+pin U1 17 name PA6 unit 1 net /FAN_PWM
+pin U1 17 type = bidirectional @ sch drv-3_pwm_gate.kicad_sch
+pin U1 18 name PA7 unit 1 net /LAMP_ON
+pin U1 18 type = bidirectional @ sch drv-3_pwm_gate.kicad_sch
+pin U1 19 name PB0 unit 1 net /SPARE_PWM
+pin U1 19 type = bidirectional @ sch drv-3_pwm_gate.kicad_sch
+pin U2 1 name VDD unit 1 net /+12V
+pin U2 1 type = power_in @ sch drv-3_pwm_gate.kicad_sch
+pin U2 2 name GND unit 1 net /GND
+pin U2 2 type = power_in @ sch drv-3_pwm_gate.kicad_sch
+pin U2 3 name IN+ unit 1 net /FAN_PWM
+pin U2 3 type = input @ sch drv-3_pwm_gate.kicad_sch
+pin U2 4 name IN- unit 1 net /GND
+pin U2 4 type = input @ sch drv-3_pwm_gate.kicad_sch
+pin U2 5 name OUT unit 1 net /FAN_GATE
+pin U2 5 type = output @ sch drv-3_pwm_gate.kicad_sch
+sheet / name "" file drv-3_pwm_gate.kicad_sch uuid /
+source file drv-3_pwm_gate.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 92c91f30b31bcb77
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description Capacitor
+symbol Device:C field Description Capacitor
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 8bb71927b3a9326e
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Driver_FET:UCC27517A description "Single-channel low-side gate driver"
+symbol Driver_FET:UCC27517A field Description "Single-channel low-side gate driver"
+symbol Driver_FET:UCC27517A field Reference U
+symbol Driver_FET:UCC27517A field Value UCC27517A
+symbol Driver_FET:UCC27517A hash a4493601dd630c9b
+symbol Driver_FET:UCC27517A pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Driver_FET:UCC27517A pin 2 unit 1 body 1 name GND type power_in style line
+symbol Driver_FET:UCC27517A pin 3 unit 1 body 1 name IN+ type input style line
+symbol Driver_FET:UCC27517A pin 4 unit 1 body 1 name IN- type input style line
+symbol Driver_FET:UCC27517A pin 5 unit 1 body 1 name OUT type output style line
+symbol Driver_FET:UCC27517A units 1
+symbol MCU_Fixture:G0 description Microcontroller
+symbol MCU_Fixture:G0 field Description Microcontroller
+symbol MCU_Fixture:G0 field Reference U
+symbol MCU_Fixture:G0 field Value G0
+symbol MCU_Fixture:G0 hash 7cad2e08293ee6a0
+symbol MCU_Fixture:G0 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G0 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G0 pin 11 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:G0 pin 12 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:G0 pin 13 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:G0 pin 14 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:G0 pin 17 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:G0 pin 18 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:G0 pin 19 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_Fixture:G0 units 1
+symbol Transistor_FET:NMOS description "N-channel MOSFET"
+symbol Transistor_FET:NMOS field Description "N-channel MOSFET"
+symbol Transistor_FET:NMOS field Reference Q
+symbol Transistor_FET:NMOS field Value NMOS
+symbol Transistor_FET:NMOS hash aa4d41ded6f4e40f
+symbol Transistor_FET:NMOS pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:NMOS pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:NMOS pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:NMOS units 1

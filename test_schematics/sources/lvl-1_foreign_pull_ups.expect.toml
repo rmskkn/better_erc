@@ -1,0 +1,83 @@
+# What better_erc finds on lvl-1_foreign_pull_ups.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R12", "part R2", "part R4", "part R5", "part R6", "part R9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lvl-1_foreign_pull_ups"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R3", "part R4"]
+
+[[finding]]
+check = "LVL-1"
+subjects = ["net /BUTTON_HIGH", "part U1"]
+
+[[finding]]
+check = "LVL-1"
+subjects = ["net /BUTTON_LOW", "part U6"]
+
+[[finding]]
+check = "LVL-1"
+subjects = ["net /DIVIDED_HIGH", "part U3"]
+
+[[finding]]
+check = "LVL-1"
+subjects = ["net /STATUS", "part U4"]
+
+[[finding]]
+check = "LVL-10"
+subjects = ["net /OD_HIGH", "part U12"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J91.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.4"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U8", "pin U8.4"]
+also = ["TEST-1"]

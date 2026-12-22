@@ -50,6 +50,14 @@ check = "BOM-14"
 subjects = ["board ana-9_capacitive_loads"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
 check = "DBG-10"
 subjects = ["net +3V3"]
 

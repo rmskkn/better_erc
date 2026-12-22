@@ -53,6 +53,9 @@ pub fn from_data(pin: &mut Pin, entry: &PartEntry, data: &PinData) {
     pin.leakage = current(data.leakage);
     pin.sink_current = current(data.sink_current);
     pin.current_max = current(data.current_max);
+    pin.current_source = data
+        .current_source
+        .map(|allowed| Fact::new(allowed, source()).with_note(data.doc.clone()));
     if pin.pull.is_none() {
         pin.pull = data.pull.clone().map(|pull| {
             let doc = pull.doc.clone();

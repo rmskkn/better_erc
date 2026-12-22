@@ -21,6 +21,14 @@ check = "DBG-4"
 subjects = ["net /VOUT_U2"]
 
 [[finding]]
+check = "DBG-5"
+subjects = ["part U1", "pin U1.4"]
+
+[[finding]]
+check = "DBG-5"
+subjects = ["part U2", "pin U2.4"]
+
+[[finding]]
 check = "DBG-7"
 subjects = ["net /EN_U1", "pin U1.3"]
 

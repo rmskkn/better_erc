@@ -71,18 +71,33 @@ pub(super) fn usb_half(cx: &Ctx, pin: PinId) -> Option<Half> {
     if !is_endpoint(class) {
         return None;
     }
-    usb_data(&p.name).or_else(|| {
-        let functions = cx.mcu_pins().pins.get(&pin)?;
-        functions
-            .signals
-            .iter()
-            .filter(|s| s.peripheral.starts_with("USB"))
-            .find_map(|s| match s.signal.as_str() {
-                "DP" => Some(Half::Pos),
-                "DM" => Some(Half::Neg),
-                _ => None,
-            })
-    })
+    usb_data(&p.name)
+        .or_else(|| plain_half(cx, pin))
+        .or_else(|| {
+            let functions = cx.mcu_pins().pins.get(&pin)?;
+            functions
+                .signals
+                .iter()
+                .filter(|s| s.peripheral.starts_with("USB"))
+                .find_map(|s| match s.signal.as_str() {
+                    "DP" => Some(Half::Pos),
+                    "DM" => Some(Half::Neg),
+                    _ => None,
+                })
+        })
+}
+
+/// The line of an IC's pin named `DP` or `DM` alone: USB when the part has both, as `DP` is DisplayPort's name too
+fn plain_half(cx: &Ctx, pin: PinId) -> Option<Half> {
+    let b = cx.board();
+    let p = b.pin(pin);
+    let (half, other) = match p.name.as_str() {
+        "DP" => (Half::Pos, "DM"),
+        "DM" => (Half::Neg, "DP"),
+        _ => return None,
+    };
+    let mut pins = b.part(p.part).pins.iter();
+    pins.any(|q| b.pin(*q).name == other).then_some(half)
 }
 
 /// Whether an element leaves the line it is in one line of the pair, neither driven anew nor rectified

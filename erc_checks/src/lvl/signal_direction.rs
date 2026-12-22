@@ -1,5 +1,5 @@
 //! Which pins on a net certainly drive it and which certainly only listen, for a translator or isolator channel to
-//! be compared with. Shared by `LVL-12` and `LVL-14`.
+//! be compared with. Shared by `LVL-5`, `LVL-11`, `LVL-12`, `LVL-14` and `LVL-15`.
 //!
 //! The direction is the pin's drive on an ordinary IC. A controller's pin goes both ways, so it counts only where
 //! its net's name states one function (`TX`, `RX`, `MOSI`, `MISO`) that the vendor's pin data gives the pin without
@@ -30,6 +30,27 @@ pub(super) struct End {
     pub flow: Option<Flow>,
     /// The function of a controller's pin
     pub function: Option<&'static str>,
+}
+
+impl End {
+    /// Where the pin's direction is known from
+    pub fn source(&self, cx: &Ctx) -> Provenance {
+        if self.function.is_some() {
+            return Provenance::Derived {
+                rule: "the function in the net's name, one the vendor's pin data gives the pin"
+                    .into(),
+            };
+        }
+        cx.pins()
+            .get(self.pin)
+            .and_then(|p| p.drive.as_ref())
+            .map_or_else(
+                || Provenance::Derived {
+                    rule: "the pin's drive".into(),
+                },
+                |d| d.source.clone(),
+            )
+    }
 }
 
 /// A function of a controller's pin by the words of net names
@@ -187,24 +208,50 @@ fn leads_on(cx: &Ctx, nets: &[NetId]) -> bool {
     })
 }
 
+/// The signal at a pin: its nets, and what the other pins on them do
+#[derive(Clone, Debug)]
+pub(super) struct Signal {
+    pub nets: Vec<NetId>,
+    pub ends: Vec<End>,
+}
+
+impl Signal {
+    /// The signal at `pin`, the pins of its own part left out; `None` on a rail or ground, or on no net
+    pub fn at(cx: &Ctx, pin: PinId, series_max: f64) -> Option<Signal> {
+        let b = cx.board();
+        let own = b.pin(pin);
+        let net = own.net.filter(|n| !cx.power().is_power_net(*n))?;
+        let nets = signal_nets(cx, net, series_max);
+        let ends = nets
+            .iter()
+            .flat_map(|n| net_pins(b, *n))
+            .filter(|p| b.pin(*p).part != own.part)
+            .filter_map(|p| end(cx, p))
+            .collect();
+        Some(Signal { nets, ends })
+    }
+
+    /// Whether nothing on the signal could drive it
+    pub fn is_undriven(&self, cx: &Ctx) -> bool {
+        self.ends.iter().all(|e| e.flow == Some(Flow::Listens)) && !leads_on(cx, &self.nets)
+    }
+}
+
 /// The pin that proves a channel end wrong: another driver on the net of an output, or, on the net of an input, a
 /// controller's own input when nothing there could drive
 pub(super) fn against(cx: &Ctx, pin: PinId, output: bool, series_max: f64) -> Option<End> {
-    let b = cx.board();
-    let own = b.pin(pin);
-    let net = own.net.filter(|n| !cx.power().is_power_net(*n))?;
-    let nets = signal_nets(cx, net, series_max);
-    let ends: Vec<End> = nets
-        .iter()
-        .flat_map(|n| net_pins(b, *n))
-        .filter(|p| b.pin(*p).part != own.part)
-        .filter_map(|p| end(cx, p))
-        .collect();
+    let signal = Signal::at(cx, pin, series_max)?;
     if output {
-        return ends.into_iter().find(|e| e.flow == Some(Flow::Drives));
+        return signal
+            .ends
+            .into_iter()
+            .find(|e| e.flow == Some(Flow::Drives));
     }
-    let undriven = ends.iter().all(|e| e.flow == Some(Flow::Listens)) && !leads_on(cx, &nets);
-    ends.into_iter().find(|e| undriven && e.function.is_some())
+    let undriven = signal.is_undriven(cx);
+    signal
+        .ends
+        .into_iter()
+        .find(|e| undriven && e.function.is_some())
 }
 
 /// A channel end that faces the wrong way, with the pin that proves it
@@ -232,20 +279,6 @@ impl Wrong {
 
     /// Where the direction of the pin that proves it is known from
     pub fn source(&self, cx: &Ctx) -> Provenance {
-        if self.by.function.is_some() {
-            return Provenance::Derived {
-                rule: "the function in the net's name, one the vendor's pin data gives the pin"
-                    .into(),
-            };
-        }
-        cx.pins()
-            .get(self.by.pin)
-            .and_then(|p| p.drive.as_ref())
-            .map_or_else(
-                || Provenance::Derived {
-                    rule: "the pin's drive".into(),
-                },
-                |d| d.source.clone(),
-            )
+        self.by.source(cx)
     }
 }

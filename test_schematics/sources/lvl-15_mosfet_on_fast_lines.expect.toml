@@ -1,0 +1,129 @@
+# What better_erc finds on lvl-15_mosfet_on_fast_lines.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R10", "part R11", "part R12", "part R13", "part R14", "part R2", "part R3", "part R4", "part R7", "part R8", "part R9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lvl-15_mosfet_on_fast_lines"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_3V3", "net /SDA_3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_5V", "net /SDA_5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /LOAD_ON", "part Q7"]
+
+[[finding]]
+check = "LVL-15"
+subjects = ["net /FLASH_CLK", "part Q1"]
+confidence = "estimate"
+
+[[finding]]
+check = "LVL-15"
+subjects = ["net /LED_DATA", "part Q2"]
+confidence = "estimate"
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J90.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J91.1"]
+
+[[finding]]
+check = "SER-2"
+subjects = ["pin U2.1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-2"
+subjects = ["pin U3.1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-2"
+subjects = ["pin U6.1"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_3V3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_5V"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_3V3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_5V"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SPI_CS", "pin U1.5"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D1", "pin D1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.2"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.2"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.2"]
+also = ["TEST-1"]

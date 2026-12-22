@@ -49,4 +49,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: drive the chip select from a GPIO, with a pull-up; if the datasheet allows it tied low, waive this
 ```
 
+SER-2 also fires on the test schematics of other checks: `lvl-15_mosfet_on_fast_lines`.
+
 <!-- berc:generated-end -->

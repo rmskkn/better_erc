@@ -1,0 +1,597 @@
+board mux-7_signal_on_two_pins
+label / local +3V3 at 40.64,38.1 net /+3V3
+label / local +3V3 at 40.64,40.64 net /+3V3
+label / local +3V3 at 40.64,83.82 net /+3V3
+label / local +3V3 at 40.64,86.36 net /+3V3
+label / local +3V3 at 40.64,134.62 net /+3V3
+label / local +3V3 at 40.64,137.16 net /+3V3
+label / local +3V3 at 40.64,175.26 net /+3V3
+label / local +3V3 at 40.64,177.8 net /+3V3
+label / local +3V3 at 40.64,215.9 net /+3V3
+label / local +3V3 at 40.64,218.44 net /+3V3
+label / local +3V3 at 104.14,38.1 net /+3V3
+label / local +3V3 at 104.14,58.42 net /+3V3
+label / local +3V3 at 104.14,81.28 net /+3V3
+label / local +3V3 at 104.14,104.14 net /+3V3
+label / local +3V3 at 104.14,218.44 net /+3V3
+label / local +3V3 at 167.64,137.16 net /+3V3
+label / local +3V3 at 190.5,175.26 net /+3V3
+label / local BOOT_LOG at 137.16,181.61 net /BOOT_LOG
+label / local BOOT_LOG at 157.48,181.61 net /BOOT_LOG
+label / local BOOT_LOG at 190.5,180.34 net /BOOT_LOG
+label / local BOOT_LOG_A at 40.64,182.88 net /BOOT_LOG_A
+label / local BOOT_LOG_A at 137.16,173.99 net /BOOT_LOG_A
+label / local BOOT_LOG_B at 40.64,185.42 net /BOOT_LOG_B
+label / local BOOT_LOG_B at 157.48,173.99 net /BOOT_LOG_B
+label / local CAN3_H at 167.64,147.32 net /CAN3_H
+label / local CAN3_L at 167.64,149.86 net /CAN3_L
+label / local CAN3_RX at 40.64,147.32 net /CAN3_RX
+label / local CAN3_RX at 167.64,144.78 net /CAN3_RX
+label / local CAN3_TX at 40.64,149.86 net /CAN3_TX
+label / local CAN3_TX at 167.64,142.24 net /CAN3_TX
+label / local CAN5_H at 104.14,228.6 net /CAN5_H
+label / local CAN5_L at 104.14,231.14 net /CAN5_L
+label / local CAN5_RX at 40.64,228.6 net /CAN5_RX
+label / local CAN5_RX at 104.14,226.06 net /CAN5_RX
+label / local CAN5_TX at 40.64,231.14 net /CAN5_TX
+label / local CAN5_TX at 104.14,223.52 net /CAN5_TX
+label / local CANA_H at 104.14,91.44 net /CANA_H
+label / local CANA_L at 104.14,93.98 net /CANA_L
+label / local CANB_H at 104.14,114.3 net /CANB_H
+label / local CANB_L at 104.14,116.84 net /CANB_L
+label / local FAN1 at 40.64,187.96 net /FAN1
+label / local FAN1 at 104.14,198.12 net /FAN1
+label / local FAN2 at 40.64,190.5 net /FAN2
+label / local FAN2 at 104.14,200.66 net /FAN2
+label / local GND at 40.64,43.18 net /GND
+label / local GND at 40.64,88.9 net /GND
+label / local GND at 40.64,139.7 net /GND
+label / local GND at 40.64,180.34 net /GND
+label / local GND at 40.64,220.98 net /GND
+label / local GND at 104.14,40.64 net /GND
+label / local GND at 104.14,60.96 net /GND
+label / local GND at 104.14,83.82 net /GND
+label / local GND at 104.14,106.68 net /GND
+label / local GND at 104.14,139.7 net /GND
+label / local GND at 104.14,220.98 net /GND
+label / local GND at 167.64,139.7 net /GND
+label / local GND at 190.5,177.8 net /GND
+label / local GPS_RXD at 40.64,48.26 net /GPS_RXD
+label / local GPS_RXD at 104.14,63.5 net /GPS_RXD
+label / local LOG_TX at 40.64,66.04 net /LOG_TX
+label / local MAIN_RXD at 40.64,96.52 net /MAIN_RXD
+label / local MAIN_RXD at 104.14,88.9 net /MAIN_RXD
+label / local MAIN_TXD at 40.64,99.06 net /MAIN_TXD
+label / local MAIN_TXD at 104.14,86.36 net /MAIN_TXD
+label / local MODEM_RXD at 40.64,45.72 net /MODEM_RXD
+label / local MODEM_RXD at 104.14,43.18 net /MODEM_RXD
+label / local SPARE_RXD at 40.64,101.6 net /SPARE_RXD
+label / local SPARE_RXD at 104.14,111.76 net /SPARE_RXD
+label / local SPARE_TXD at 40.64,104.14 net /SPARE_TXD
+label / local SPARE_TXD at 104.14,109.22 net /SPARE_TXD
+label / local USB_D+ at 40.64,144.78 net /USB_D+
+label / local USB_D+ at 104.14,137.16 net /USB_D+
+label / local USB_D- at 40.64,142.24 net /USB_D-
+label / local USB_D- at 104.14,134.62 net /USB_D-
+label / local VBUS at 104.14,132.08 net /VBUS
+nc / at 40.64,50.8 pin U1 47
+nc / at 40.64,53.34 pin U1 48
+nc / at 40.64,55.88 pin U1 38
+nc / at 40.64,58.42 pin U1 39
+nc / at 40.64,60.96 pin U1 30
+nc / at 40.64,63.5 pin U1 17
+nc / at 40.64,91.44 pin U2 45
+nc / at 40.64,93.98 pin U2 29
+nc / at 40.64,106.68 pin U2 30
+nc / at 40.64,109.22 pin U2 17
+nc / at 40.64,111.76 pin U2 13
+nc / at 40.64,223.52 pin U5 44
+nc / at 40.64,226.06 pin U5 45
+net /+3V3 class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /BOOT_LOG class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /BOOT_LOG kind named
+net /BOOT_LOG_A class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /BOOT_LOG_A kind named
+net /BOOT_LOG_B class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /BOOT_LOG_B kind named
+net /CAN3_H class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CAN3_H kind named
+net /CAN3_L class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CAN3_L kind named
+net /CAN3_RX class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CAN3_RX kind named
+net /CAN3_TX class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CAN3_TX kind named
+net /CAN5_H class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CAN5_H kind named
+net /CAN5_L class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CAN5_L kind named
+net /CAN5_RX class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CAN5_RX kind named
+net /CAN5_TX class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CAN5_TX kind named
+net /CANA_H class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CANA_H kind named
+net /CANA_L class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CANA_L kind named
+net /CANB_H class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CANB_H kind named
+net /CANB_L class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /CANB_L kind named
+net /FAN1 class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /FAN1 kind named
+net /FAN2 class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /FAN2 kind named
+net /GND class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /GND kind named
+net /GPS_RXD class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /GPS_RXD kind named
+net /LOG_TX class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /LOG_TX kind named
+net /MAIN_RXD class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /MAIN_RXD kind named
+net /MAIN_TXD class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /MAIN_TXD kind named
+net /MODEM_RXD class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /MODEM_RXD kind named
+net /SPARE_RXD class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /SPARE_RXD kind named
+net /SPARE_TXD class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /SPARE_TXD kind named
+net /USB_D+ class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /USB_D+ kind named
+net /USB_D- class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /USB_D- kind named
+net /VBUS class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net /VBUS kind named
+net unconnected-(U1-PA6-Pad17) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PA6-Pad17) kind unconnected
+net unconnected-(U1-PB8-Pad47) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PB8-Pad47) kind unconnected
+net unconnected-(U1-PB9-Pad48) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PB9-Pad48) kind unconnected
+net unconnected-(U1-PC6-Pad30) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PC6-Pad30) kind unconnected
+net unconnected-(U1-PD0-Pad38) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PD0-Pad38) kind unconnected
+net unconnected-(U1-PD1-Pad39) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U1-PD1-Pad39) kind unconnected
+net unconnected-(U2-PA2-Pad13) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U2-PA2-Pad13) kind unconnected
+net unconnected-(U2-PA6-Pad17) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U2-PA6-Pad17) kind unconnected
+net unconnected-(U2-PA9-Pad29) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U2-PA9-Pad29) kind unconnected
+net unconnected-(U2-PB6-Pad45) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U2-PB6-Pad45) kind unconnected
+net unconnected-(U2-PC6-Pad30) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U2-PC6-Pad30) kind unconnected
+net unconnected-(U5-PA11-Pad44) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U5-PA11-Pad44) kind unconnected
+net unconnected-(U5-PA12-Pad45) class = Default @ sch mux-7_signal_on_two_pins.kicad_sch note "effective net class"
+net unconnected-(U5-PA12-Pad45) kind unconnected
+part J1 field Description = "USB connector" @ sch mux-7_signal_on_two_pins.kicad_sch
+part J1 field Value = USB @ sch mux-7_signal_on_two_pins.kicad_sch
+part J1 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part J1 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part J1 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part J1 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part J1 lib Fixture:USB sheet / symbol Fixture:USB
+part J1 unit 1 sheet / uuid 7a71008d-0000-4000-8000-000000000000 line 365 at 124.46,134.62 rot 0
+part J1 value = text USB @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part J2 field Description = Connector @ sch mux-7_signal_on_two_pins.kicad_sch
+part J2 field Value = CONN @ sch mux-7_signal_on_two_pins.kicad_sch
+part J2 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part J2 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part J2 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part J2 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part J2 lib Fixture:CONN sheet / symbol Fixture:CONN
+part J2 unit 1 sheet / uuid 7a7100b2-0000-4000-8000-000000000000 line 422 at 124.46,198.12 rot 0
+part J2 value = text CONN @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch mux-7_signal_on_two_pins.kicad_sch
+part R1 field Value = 0R @ sch mux-7_signal_on_two_pins.kicad_sch
+part R1 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part R1 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part R1 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part R1 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part R1 lib Fixture:R sheet / symbol Fixture:R
+part R1 unit 1 sheet / uuid 7a7100a1-0000-4000-8000-000000000000 line 391 at 137.16,177.8 rot 0
+part R1 value = qty 0 ohm @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch mux-7_signal_on_two_pins.kicad_sch
+part R2 field Value = 0R @ sch mux-7_signal_on_two_pins.kicad_sch
+part R2 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part R2 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part R2 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part R2 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part R2 lib Fixture:R sheet / symbol Fixture:R
+part R2 unit 1 sheet / uuid 7a7100a6-0000-4000-8000-000000000000 line 401 at 157.48,177.8 rot 0
+part R2 value = qty 0 ohm @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch mux-7_signal_on_two_pins.kicad_sch
+part U1 field Value = STM32G0B1CETx @ sch mux-7_signal_on_two_pins.kicad_sch
+part U1 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U1 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U1 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U1 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U1 lib Fixture:G0B1 sheet / symbol Fixture:G0B1
+part U1 unit 1 sheet / uuid 7a71000e-0000-4000-8000-000000000000 line 230 at 60.96,50.8 rot 0
+part U1 value = text STM32G0B1CETx @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U2 field Description = Microcontroller @ sch mux-7_signal_on_two_pins.kicad_sch
+part U2 field Value = STM32G0B1CETx @ sch mux-7_signal_on_two_pins.kicad_sch
+part U2 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U2 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U2 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U2 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U2 lib Fixture:G0B1 sheet / symbol Fixture:G0B1
+part U2 unit 1 sheet / uuid 7a710027-0000-4000-8000-000000000000 line 250 at 60.96,96.52 rot 0
+part U2 value = text STM32G0B1CETx @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U3 field Description = Microcontroller @ sch mux-7_signal_on_two_pins.kicad_sch
+part U3 field Value = STM32F103RCT6 @ sch mux-7_signal_on_two_pins.kicad_sch
+part U3 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U3 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U3 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U3 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U3 lib Fixture:F103RC sheet / symbol Fixture:F103RC
+part U3 unit 1 sheet / uuid 7a71003b-0000-4000-8000-000000000000 line 270 at 60.96,142.24 rot 0
+part U3 value = text STM32F103RCT6 @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U4 field Description = Microcontroller @ sch mux-7_signal_on_two_pins.kicad_sch
+part U4 field Value = STM32G0B1CETx @ sch mux-7_signal_on_two_pins.kicad_sch
+part U4 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U4 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U4 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U4 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U4 lib Fixture:G0B1_B sheet / symbol Fixture:G0B1_B
+part U4 unit 1 sheet / uuid 7a71004a-0000-4000-8000-000000000000 line 285 at 60.96,182.88 rot 0
+part U4 value = text STM32G0B1CETx @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U5 field Description = Microcontroller @ sch mux-7_signal_on_two_pins.kicad_sch
+part U5 field Value = STM32F103RCT6 @ sch mux-7_signal_on_two_pins.kicad_sch
+part U5 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U5 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U5 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U5 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U5 lib Fixture:F103RC sheet / symbol Fixture:F103RC
+part U5 unit 1 sheet / uuid 7a710059-0000-4000-8000-000000000000 line 300 at 60.96,223.52 rot 0
+part U5 value = text STM32F103RCT6 @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U10 field Description = "Modem IC" @ sch mux-7_signal_on_two_pins.kicad_sch
+part U10 field Value = MODEM @ sch mux-7_signal_on_two_pins.kicad_sch
+part U10 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U10 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U10 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U10 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U10 lib Fixture:MODEM sheet / symbol Fixture:MODEM
+part U10 unit 1 sheet / uuid 7a710064-0000-4000-8000-000000000000 line 315 at 124.46,40.64 rot 0
+part U10 value = text MODEM @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U11 field Description = "Modem IC" @ sch mux-7_signal_on_two_pins.kicad_sch
+part U11 field Value = MODEM @ sch mux-7_signal_on_two_pins.kicad_sch
+part U11 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U11 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U11 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U11 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U11 lib Fixture:MODEM sheet / symbol Fixture:MODEM
+part U11 unit 1 sheet / uuid 7a71006b-0000-4000-8000-000000000000 line 326 at 124.46,60.96 rot 0
+part U11 value = text MODEM @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U12 field Description = "CAN transceiver" @ sch mux-7_signal_on_two_pins.kicad_sch
+part U12 field Value = CAN @ sch mux-7_signal_on_two_pins.kicad_sch
+part U12 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U12 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U12 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U12 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U12 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U12 unit 1 sheet / uuid 7a710075-0000-4000-8000-000000000000 line 337 at 124.46,86.36 rot 0
+part U12 value = text CAN @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U13 field Description = "CAN transceiver" @ sch mux-7_signal_on_two_pins.kicad_sch
+part U13 field Value = CAN @ sch mux-7_signal_on_two_pins.kicad_sch
+part U13 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U13 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U13 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U13 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U13 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U13 unit 1 sheet / uuid 7a710082-0000-4000-8000-000000000000 line 351 at 124.46,109.22 rot 0
+part U13 value = text CAN @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U14 field Description = "CAN transceiver" @ sch mux-7_signal_on_two_pins.kicad_sch
+part U14 field Value = CAN @ sch mux-7_signal_on_two_pins.kicad_sch
+part U14 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U14 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U14 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U14 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U14 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U14 unit 1 sheet / uuid 7a710098-0000-4000-8000-000000000000 line 377 at 187.96,142.24 rot 0
+part U14 value = text CAN @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U15 field Description = "Modem IC" @ sch mux-7_signal_on_two_pins.kicad_sch
+part U15 field Value = MODEM @ sch mux-7_signal_on_two_pins.kicad_sch
+part U15 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U15 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U15 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U15 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U15 lib Fixture:MODEM sheet / symbol Fixture:MODEM
+part U15 unit 1 sheet / uuid 7a7100ac-0000-4000-8000-000000000000 line 411 at 210.82,177.8 rot 0
+part U15 value = text MODEM @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+part U16 field Description = "CAN transceiver" @ sch mux-7_signal_on_two_pins.kicad_sch
+part U16 field Value = CAN @ sch mux-7_signal_on_two_pins.kicad_sch
+part U16 flag dnp = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U16 flag exclude_from_sim = no @ sch mux-7_signal_on_two_pins.kicad_sch
+part U16 flag in_bom = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U16 flag on_board = yes @ sch mux-7_signal_on_two_pins.kicad_sch
+part U16 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U16 unit 1 sheet / uuid 7a7100bb-0000-4000-8000-000000000000 line 432 at 124.46,223.52 rot 0
+part U16 value = text CAN @ sch mux-7_signal_on_two_pins.kicad_sch note "from the Value field"
+pin J1 1 name VBUS unit 1 net /VBUS
+pin J1 1 type = passive @ sch mux-7_signal_on_two_pins.kicad_sch
+pin J1 2 name D- unit 1 net /USB_D-
+pin J1 2 type = passive @ sch mux-7_signal_on_two_pins.kicad_sch
+pin J1 3 name D+ unit 1 net /USB_D+
+pin J1 3 type = passive @ sch mux-7_signal_on_two_pins.kicad_sch
+pin J1 5 name GND unit 1 net /GND
+pin J1 5 type = passive @ sch mux-7_signal_on_two_pins.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /FAN1
+pin J2 1 type = passive @ sch mux-7_signal_on_two_pins.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /FAN2
+pin J2 2 type = passive @ sch mux-7_signal_on_two_pins.kicad_sch
+pin R1 1 name "" unit 1 net /BOOT_LOG_A
+pin R1 1 type = passive @ sch mux-7_signal_on_two_pins.kicad_sch
+pin R1 2 name "" unit 1 net /BOOT_LOG
+pin R1 2 type = passive @ sch mux-7_signal_on_two_pins.kicad_sch
+pin R2 1 name "" unit 1 net /BOOT_LOG_B
+pin R2 1 type = passive @ sch mux-7_signal_on_two_pins.kicad_sch
+pin R2 2 name "" unit 1 net /BOOT_LOG
+pin R2 2 type = passive @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 4 name VBAT unit 1 net /+3V3
+pin U1 4 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 6 name VDD unit 1 net /+3V3
+pin U1 6 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 7 name VSS unit 1 net /GND
+pin U1 7 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 13 name PA2 unit 1 alt PA2/USART2_TX net /LOG_TX
+pin U1 13 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 17 name PA6 unit 1 nc net unconnected-(U1-PA6-Pad17)
+pin U1 17 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 29 name PA9 unit 1 alt PA9/USART1_TX net /GPS_RXD
+pin U1 29 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 30 name PC6 unit 1 nc net unconnected-(U1-PC6-Pad30)
+pin U1 30 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 38 name PD0 unit 1 nc net unconnected-(U1-PD0-Pad38)
+pin U1 38 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 39 name PD1 unit 1 nc net unconnected-(U1-PD1-Pad39)
+pin U1 39 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 45 name PB6 unit 1 alt PB6/USART1_TX net /MODEM_RXD
+pin U1 45 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 47 name PB8 unit 1 nc net unconnected-(U1-PB8-Pad47)
+pin U1 47 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U1 48 name PB9 unit 1 nc net unconnected-(U1-PB9-Pad48)
+pin U1 48 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 4 name VBAT unit 1 net /+3V3
+pin U2 4 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 6 name VDD unit 1 net /+3V3
+pin U2 6 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 7 name VSS unit 1 net /GND
+pin U2 7 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 13 name PA2 unit 1 nc net unconnected-(U2-PA2-Pad13)
+pin U2 13 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 17 name PA6 unit 1 nc net unconnected-(U2-PA6-Pad17)
+pin U2 17 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 29 name PA9 unit 1 nc net unconnected-(U2-PA9-Pad29)
+pin U2 29 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 30 name PC6 unit 1 nc net unconnected-(U2-PC6-Pad30)
+pin U2 30 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 38 name PD0 unit 1 net /SPARE_RXD
+pin U2 38 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 39 name PD1 unit 1 net /SPARE_TXD
+pin U2 39 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 45 name PB6 unit 1 nc net unconnected-(U2-PB6-Pad45)
+pin U2 45 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 47 name PB8 unit 1 net /MAIN_RXD
+pin U2 47 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U2 48 name PB9 unit 1 net /MAIN_TXD
+pin U2 48 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U3 1 name VBAT unit 1 net /+3V3
+pin U3 1 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U3 44 name PA11 unit 1 net /USB_D-
+pin U3 44 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U3 45 name PA12 unit 1 net /USB_D+
+pin U3 45 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U3 61 name PB8 unit 1 net /CAN3_RX
+pin U3 61 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U3 62 name PB9 unit 1 net /CAN3_TX
+pin U3 62 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U3 63 name VSS unit 1 net /GND
+pin U3 63 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U3 64 name VDD unit 1 net /+3V3
+pin U3 64 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U4 4 name VBAT unit 1 net /+3V3
+pin U4 4 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U4 6 name VDD unit 1 net /+3V3
+pin U4 6 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U4 7 name VSS unit 1 net /GND
+pin U4 7 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U4 17 name PA6 unit 1 alt PA6/TIM3_CH1 net /FAN2
+pin U4 17 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U4 29 name PA9 unit 1 alt PA9/USART1_TX net /BOOT_LOG_B
+pin U4 29 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U4 30 name PC6 unit 1 alt PC6/TIM3_CH1 net /FAN1
+pin U4 30 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U4 45 name PB6 unit 1 alt PB6/USART1_TX net /BOOT_LOG_A
+pin U4 45 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U5 1 name VBAT unit 1 net /+3V3
+pin U5 1 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U5 44 name PA11 unit 1 nc net unconnected-(U5-PA11-Pad44)
+pin U5 44 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U5 45 name PA12 unit 1 nc net unconnected-(U5-PA12-Pad45)
+pin U5 45 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U5 61 name PB8 unit 1 net /CAN5_RX
+pin U5 61 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U5 62 name PB9 unit 1 net /CAN5_TX
+pin U5 62 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U5 63 name VSS unit 1 net /GND
+pin U5 63 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U5 64 name VDD unit 1 net /+3V3
+pin U5 64 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U10 1 name VDD unit 1 net /+3V3
+pin U10 1 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U10 2 name GND unit 1 net /GND
+pin U10 2 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U10 3 name RXD unit 1 net /MODEM_RXD
+pin U10 3 type = input @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U11 1 name VDD unit 1 net /+3V3
+pin U11 1 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U11 2 name GND unit 1 net /GND
+pin U11 2 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U11 3 name RXD unit 1 net /GPS_RXD
+pin U11 3 type = input @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U12 1 name TXD unit 1 net /MAIN_TXD
+pin U12 1 type = input @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U12 2 name GND unit 1 net /GND
+pin U12 2 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U12 3 name VCC unit 1 net /+3V3
+pin U12 3 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U12 4 name RXD unit 1 net /MAIN_RXD
+pin U12 4 type = output @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U12 6 name CANL unit 1 net /CANA_L
+pin U12 6 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U12 7 name CANH unit 1 net /CANA_H
+pin U12 7 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U13 1 name TXD unit 1 net /SPARE_TXD
+pin U13 1 type = input @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U13 2 name GND unit 1 net /GND
+pin U13 2 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U13 3 name VCC unit 1 net /+3V3
+pin U13 3 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U13 4 name RXD unit 1 net /SPARE_RXD
+pin U13 4 type = output @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U13 6 name CANL unit 1 net /CANB_L
+pin U13 6 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U13 7 name CANH unit 1 net /CANB_H
+pin U13 7 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U14 1 name TXD unit 1 net /CAN3_TX
+pin U14 1 type = input @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U14 2 name GND unit 1 net /GND
+pin U14 2 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U14 3 name VCC unit 1 net /+3V3
+pin U14 3 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U14 4 name RXD unit 1 net /CAN3_RX
+pin U14 4 type = output @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U14 6 name CANL unit 1 net /CAN3_L
+pin U14 6 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U14 7 name CANH unit 1 net /CAN3_H
+pin U14 7 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U15 1 name VDD unit 1 net /+3V3
+pin U15 1 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U15 2 name GND unit 1 net /GND
+pin U15 2 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U15 3 name RXD unit 1 net /BOOT_LOG
+pin U15 3 type = input @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U16 1 name TXD unit 1 net /CAN5_TX
+pin U16 1 type = input @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U16 2 name GND unit 1 net /GND
+pin U16 2 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U16 3 name VCC unit 1 net /+3V3
+pin U16 3 type = power_in @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U16 4 name RXD unit 1 net /CAN5_RX
+pin U16 4 type = output @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U16 6 name CANL unit 1 net /CAN5_L
+pin U16 6 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+pin U16 7 name CANH unit 1 net /CAN5_H
+pin U16 7 type = bidirectional @ sch mux-7_signal_on_two_pins.kicad_sch
+sheet / name "" file mux-7_signal_on_two_pins.kicad_sch uuid /
+source file mux-7_signal_on_two_pins.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:CAN description "CAN transceiver"
+symbol Fixture:CAN field Description "CAN transceiver"
+symbol Fixture:CAN field Reference U
+symbol Fixture:CAN field Value CAN
+symbol Fixture:CAN hash 3e6ca748f4197ba7
+symbol Fixture:CAN pin 1 unit 1 body 1 name TXD type input style line
+symbol Fixture:CAN pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:CAN pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Fixture:CAN pin 4 unit 1 body 1 name RXD type output style line
+symbol Fixture:CAN pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Fixture:CAN pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Fixture:CAN units 1
+symbol Fixture:CONN description Connector
+symbol Fixture:CONN field Description Connector
+symbol Fixture:CONN field Reference J
+symbol Fixture:CONN field Value CONN
+symbol Fixture:CONN hash 406b90817855c1df
+symbol Fixture:CONN pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Fixture:CONN pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Fixture:CONN units 1
+symbol Fixture:F103RC description Microcontroller
+symbol Fixture:F103RC field Description Microcontroller
+symbol Fixture:F103RC field Reference U
+symbol Fixture:F103RC field Value F103RC
+symbol Fixture:F103RC hash e8a5d8a61cae09c9
+symbol Fixture:F103RC pin 1 unit 1 body 1 name VBAT type power_in style line
+symbol Fixture:F103RC pin 44 unit 1 body 1 name PA11 type bidirectional style line
+symbol Fixture:F103RC pin 45 unit 1 body 1 name PA12 type bidirectional style line
+symbol Fixture:F103RC pin 61 unit 1 body 1 name PB8 type bidirectional style line
+symbol Fixture:F103RC pin 62 unit 1 body 1 name PB9 type bidirectional style line
+symbol Fixture:F103RC pin 63 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:F103RC pin 64 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:F103RC units 1
+symbol Fixture:G0B1 description Microcontroller
+symbol Fixture:G0B1 field Description Microcontroller
+symbol Fixture:G0B1 field Reference U
+symbol Fixture:G0B1 field Value G0B1
+symbol Fixture:G0B1 hash 89ab3b1bb4a141a3
+symbol Fixture:G0B1 pin 4 unit 1 body 1 name VBAT type power_in style line
+symbol Fixture:G0B1 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:G0B1 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:G0B1 pin 13 unit 1 body 1 alt PA2/USART2_TX type bidirectional style line
+symbol Fixture:G0B1 pin 13 unit 1 body 1 name PA2 type bidirectional style line
+symbol Fixture:G0B1 pin 17 unit 1 body 1 alt PA6/TIM3_CH1 type bidirectional style line
+symbol Fixture:G0B1 pin 17 unit 1 body 1 name PA6 type bidirectional style line
+symbol Fixture:G0B1 pin 29 unit 1 body 1 alt PA9/USART1_TX type bidirectional style line
+symbol Fixture:G0B1 pin 29 unit 1 body 1 name PA9 type bidirectional style line
+symbol Fixture:G0B1 pin 30 unit 1 body 1 alt PC6/TIM3_CH1 type bidirectional style line
+symbol Fixture:G0B1 pin 30 unit 1 body 1 name PC6 type bidirectional style line
+symbol Fixture:G0B1 pin 38 unit 1 body 1 name PD0 type bidirectional style line
+symbol Fixture:G0B1 pin 39 unit 1 body 1 name PD1 type bidirectional style line
+symbol Fixture:G0B1 pin 45 unit 1 body 1 alt PB6/USART1_TX type bidirectional style line
+symbol Fixture:G0B1 pin 45 unit 1 body 1 name PB6 type bidirectional style line
+symbol Fixture:G0B1 pin 47 unit 1 body 1 name PB8 type bidirectional style line
+symbol Fixture:G0B1 pin 48 unit 1 body 1 name PB9 type bidirectional style line
+symbol Fixture:G0B1 units 1
+symbol Fixture:G0B1_B description Microcontroller
+symbol Fixture:G0B1_B field Description Microcontroller
+symbol Fixture:G0B1_B field Reference U
+symbol Fixture:G0B1_B field Value G0B1_B
+symbol Fixture:G0B1_B hash 40e36d7e6ff92e6f
+symbol Fixture:G0B1_B pin 4 unit 1 body 1 name VBAT type power_in style line
+symbol Fixture:G0B1_B pin 6 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:G0B1_B pin 7 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:G0B1_B pin 17 unit 1 body 1 alt PA6/TIM3_CH1 type bidirectional style line
+symbol Fixture:G0B1_B pin 17 unit 1 body 1 name PA6 type bidirectional style line
+symbol Fixture:G0B1_B pin 29 unit 1 body 1 alt PA9/USART1_TX type bidirectional style line
+symbol Fixture:G0B1_B pin 29 unit 1 body 1 name PA9 type bidirectional style line
+symbol Fixture:G0B1_B pin 30 unit 1 body 1 alt PC6/TIM3_CH1 type bidirectional style line
+symbol Fixture:G0B1_B pin 30 unit 1 body 1 name PC6 type bidirectional style line
+symbol Fixture:G0B1_B pin 45 unit 1 body 1 alt PB6/USART1_TX type bidirectional style line
+symbol Fixture:G0B1_B pin 45 unit 1 body 1 name PB6 type bidirectional style line
+symbol Fixture:G0B1_B units 1
+symbol Fixture:MODEM description "Modem IC"
+symbol Fixture:MODEM field Description "Modem IC"
+symbol Fixture:MODEM field Reference U
+symbol Fixture:MODEM field Value MODEM
+symbol Fixture:MODEM hash d513cd97320c3750
+symbol Fixture:MODEM pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:MODEM pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:MODEM pin 3 unit 1 body 1 name RXD type input style line
+symbol Fixture:MODEM units 1
+symbol Fixture:R description Resistor
+symbol Fixture:R field Description Resistor
+symbol Fixture:R field Reference R
+symbol Fixture:R field Value R
+symbol Fixture:R hash 448da3f7f9000746
+symbol Fixture:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:R units 1
+symbol Fixture:USB description "USB connector"
+symbol Fixture:USB field Description "USB connector"
+symbol Fixture:USB field Reference J
+symbol Fixture:USB field Value USB
+symbol Fixture:USB hash d16f7ff5fd293c4e
+symbol Fixture:USB pin 1 unit 1 body 1 name VBUS type passive style line
+symbol Fixture:USB pin 2 unit 1 body 1 name D- type passive style line
+symbol Fixture:USB pin 3 unit 1 body 1 name D+ type passive style line
+symbol Fixture:USB pin 5 unit 1 body 1 name GND type passive style line
+symbol Fixture:USB units 1

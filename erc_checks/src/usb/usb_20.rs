@@ -6,6 +6,7 @@ use crate::mux::pin_names;
 use crate::text::pin_list;
 use crate::{Ctx, Finding};
 use erc_analysis::access::series_neighbours;
+use erc_analysis::graph::net_pins;
 use erc_analysis::pull::pulls;
 use erc_model::{NetId, PartId, PinId};
 use std::collections::{BTreeMap, BTreeSet};
@@ -140,6 +141,22 @@ fn strap(cx: &Ctx, dbcc: PinId, own: &BTreeSet<NetId>, other: &BTreeSet<NetId>) 
     }
 }
 
+/// Whether a port protector on the CC line `path` shows Rd to the port while the board is unpowered
+fn shows_rd(cx: &Ctx, path: &BTreeSet<NetId>) -> bool {
+    let b = cx.board();
+    path.iter()
+        .flat_map(|net| net_pins(b, *net))
+        .map(|pin| b.pin(pin))
+        .filter(|pin| cx.fitted(pin.part))
+        .any(|pin| {
+            cx.part_data().get(pin.part).is_some_and(|entry| {
+                entry.data.pins.iter().any(|data| {
+                    data.dead_battery_rd == Some(true) && data.names.contains(&pin.name)
+                })
+            })
+        })
+}
+
 /// What a line of a UCPD wants of its DBCC pin, when the port's role says
 fn wanted(role: &PortRole) -> Option<Strap> {
     if role.sinks {
@@ -196,6 +213,9 @@ impl Check for Usb20 {
                 .filter_map(|i| {
                     let cc = ucpd.cc[i].filter(|_| cc_contact(cx, &paths[i]).is_some())?;
                     let dbcc = ucpd.dbcc[i]?;
+                    if shows_rd(cx, &paths[i]) {
+                        return None;
+                    }
                     Some(Line {
                         cc,
                         dbcc,

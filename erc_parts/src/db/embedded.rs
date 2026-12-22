@@ -15,6 +15,10 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/adi/lt8304.toml"),
     ),
     (
+        "aos/ao3400a.toml",
+        include_str!("../../parts/aos/ao3400a.toml"),
+    ),
+    (
         "aos/ao3401a.toml",
         include_str!("../../parts/aos/ao3401a.toml"),
     ),
@@ -27,12 +31,20 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/aos/aoz1376di.toml"),
     ),
     (
+        "bourns/mf-msmf.toml",
+        include_str!("../../parts/bourns/mf-msmf.toml"),
+    ),
+    (
         "byte-semi/by25q40bs.toml",
         include_str!("../../parts/byte-semi/by25q40bs.toml"),
     ),
     (
         "diodes/2n7002.toml",
         include_str!("../../parts/diodes/2n7002.toml"),
+    ),
+    (
+        "diodes/ap2112.toml",
+        include_str!("../../parts/diodes/ap2112.toml"),
     ),
     (
         "diodes/ap22652.toml",
@@ -62,7 +74,23 @@ pub const FILES: &[(&str, &str)] = &[
         "ecs/ecx-32.toml",
         include_str!("../../parts/ecs/ecx-32.toml"),
     ),
+    (
+        "ecs/ecx-327.toml",
+        include_str!("../../parts/ecs/ecx-327.toml"),
+    ),
+    (
+        "efinix/t8-bga.toml",
+        include_str!("../../parts/efinix/t8-bga.toml"),
+    ),
     ("efinix/t8.toml", include_str!("../../parts/efinix/t8.toml")),
+    (
+        "espressif/esp32-c3.toml",
+        include_str!("../../parts/espressif/esp32-c3.toml"),
+    ),
+    (
+        "gct/mem2061.toml",
+        include_str!("../../parts/gct/mem2061.toml"),
+    ),
     (
         "gigadevice/gd25q128e.toml",
         include_str!("../../parts/gigadevice/gd25q128e.toml"),
@@ -74,6 +102,10 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "infineon/bsc0703ls.toml",
         include_str!("../../parts/infineon/bsc0703ls.toml"),
+    ),
+    (
+        "infineon/irlz44n.toml",
+        include_str!("../../parts/infineon/irlz44n.toml"),
     ),
     (
         "littelfuse/smaj.toml",
@@ -110,6 +142,10 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "microchip/usb3315.toml",
         include_str!("../../parts/microchip/usb3315.toml"),
+    ),
+    (
+        "molex/104031.toml",
+        include_str!("../../parts/molex/104031.toml"),
     ),
     (
         "mps/mie1w0505bglvh.toml",
@@ -176,6 +212,10 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/nexperia/rb751s40.toml"),
     ),
     (
+        "nordic/nrf51822.toml",
+        include_str!("../../parts/nordic/nrf51822.toml"),
+    ),
+    (
         "nxp/pca9685.toml",
         include_str!("../../parts/nxp/pca9685.toml"),
     ),
@@ -228,6 +268,10 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/richtek/rt5760.toml"),
     ),
     (
+        "same-sky/msd-1-a.toml",
+        include_str!("../../parts/same-sky/msd-1-a.toml"),
+    ),
+    (
         "semtech/rclamp0502ba.toml",
         include_str!("../../parts/semtech/rclamp0502ba.toml"),
     ),
@@ -252,12 +296,20 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/st/stm32f103.toml"),
     ),
     (
+        "st/stm32f103xc-xe.toml",
+        include_str!("../../parts/st/stm32f103xc-xe.toml"),
+    ),
+    (
         "st/stm32f30-f37.toml",
         include_str!("../../parts/st/stm32f30-f37.toml"),
     ),
     (
         "st/stm32f405-407.toml",
         include_str!("../../parts/st/stm32f405-407.toml"),
+    ),
+    (
+        "st/stm32f410-f479.toml",
+        include_str!("../../parts/st/stm32f410-f479.toml"),
     ),
     (
         "st/stm32g0b1.toml",
@@ -278,6 +330,14 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "st/stm32h743.toml",
         include_str!("../../parts/st/stm32h743.toml"),
+    ),
+    (
+        "st/stm32wb5mmg.toml",
+        include_str!("../../parts/st/stm32wb5mmg.toml"),
+    ),
+    (
+        "st/stm32l4.toml",
+        include_str!("../../parts/st/stm32l4.toml"),
     ),
     (
         "ti/ads131m04.toml",
@@ -307,12 +367,21 @@ pub const FILES: &[(&str, &str)] = &[
         "ti/drv8833.toml",
         include_str!("../../parts/ti/drv8833.toml"),
     ),
+    (
+        "ti/ds90lv012a.toml",
+        include_str!("../../parts/ti/ds90lv012a.toml"),
+    ),
     ("ti/ina181.toml", include_str!("../../parts/ti/ina181.toml")),
     ("ti/ina199.toml", include_str!("../../parts/ti/ina199.toml")),
     ("ti/ina226.toml", include_str!("../../parts/ti/ina226.toml")),
     ("ti/ina229.toml", include_str!("../../parts/ti/ina229.toml")),
     ("ti/ina240.toml", include_str!("../../parts/ti/ina240.toml")),
     ("ti/ina826.toml", include_str!("../../parts/ti/ina826.toml")),
+    ("ti/lm2596.toml", include_str!("../../parts/ti/lm2596.toml")),
+    (
+        "ti/lm5109b.toml",
+        include_str!("../../parts/ti/lm5109b.toml"),
+    ),
     (
         "ti/lm61460-q1.toml",
         include_str!("../../parts/ti/lm61460-q1.toml"),
@@ -352,6 +421,10 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "ti/sn65hvd72.toml",
         include_str!("../../parts/ti/sn65hvd72.toml"),
+    ),
+    (
+        "ti/sn65lvds2.toml",
+        include_str!("../../parts/ti/sn65lvds2.toml"),
     ),
     (
         "ti/sn74ac595.toml",
@@ -424,6 +497,10 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "ti/tca9548a.toml",
         include_str!("../../parts/ti/tca9548a.toml"),
+    ),
+    (
+        "ti/tcan1042-q1.toml",
+        include_str!("../../parts/ti/tcan1042-q1.toml"),
     ),
     (
         "ti/tcan1044v.toml",
@@ -499,6 +576,14 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/ti/ts5a3359.toml"),
     ),
     (
+        "ti/tusb1210.toml",
+        include_str!("../../parts/ti/tusb1210.toml"),
+    ),
+    (
+        "ti/tusb8041.toml",
+        include_str!("../../parts/ti/tusb8041.toml"),
+    ),
+    (
         "ti/txs0102.toml",
         include_str!("../../parts/ti/txs0102.toml"),
     ),
@@ -517,6 +602,14 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "ti/txu0304.toml",
         include_str!("../../parts/ti/txu0304.toml"),
+    ),
+    (
+        "ti/ucc27211a.toml",
+        include_str!("../../parts/ti/ucc27211a.toml"),
+    ),
+    (
+        "ti/ucc27517a.toml",
+        include_str!("../../parts/ti/ucc27517a.toml"),
     ),
     (
         "toshiba/cus15s40.toml",
@@ -539,9 +632,18 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/toshiba/ssm3k16fv.toml"),
     ),
     (
+        "u-blox/nina-w10.toml",
+        include_str!("../../parts/u-blox/nina-w10.toml"),
+    ),
+    (
         "vishay/2n7002k.toml",
         include_str!("../../parts/vishay/2n7002k.toml"),
     ),
+    (
+        "vishay/es1.toml",
+        include_str!("../../parts/vishay/es1.toml"),
+    ),
+    ("vishay/s1.toml", include_str!("../../parts/vishay/s1.toml")),
     (
         "vishay/si3440dv.toml",
         include_str!("../../parts/vishay/si3440dv.toml"),

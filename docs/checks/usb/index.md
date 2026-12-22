@@ -28,7 +28,7 @@ References used throughout:
 |---|---|---|
 | [`USB-1` Type-C without 5k1](usb-1.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-2` No overvoltage protection on Type-C CC and SBU](usb-2.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`USB-3` Directly exposed Type-C SBU: resistance must be over the "safe state" zSBUTermination > 950k](usb-3.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`USB-3` Directly exposed Type-C SBU: resistance must be over the "safe state" zSBUTermination > 950k](usb-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`USB-4` USB shield not connected, or reaching no ground](usb-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`USB-5` USB device: more than 10 µF on VBUS (the host sees a short at attach)](usb-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`USB-6` USB host port with less than 120 µF bulk on VBUS](usb-6.md) | warning | <span class="berc-dot berc-done">●</span> done |
@@ -40,11 +40,11 @@ References used throughout:
 | [`USB-12` Self-powered USB device without VBUS detection: it must not pull D+ up before VBUS is there](usb-12.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`USB-13` VBUS straight into a sense pin above its rating: a PD-capable VBUS reaches 20 V, a divider is needed](usb-13.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-14` USB hub configuration straps and upstream VBUS detect not wired per its datasheet (non-removable ports, self/bus powered)](usb-14.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`USB-15` USB 3 SuperSpeed pairs on a Type-C receptacle without an orientation mux (or a PHY that handles both orientations)](usb-15.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`USB-15` USB 3 SuperSpeed pairs on a Type-C receptacle without an orientation mux (or a PHY that handles both orientations)](usb-15.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-16` Type-C receptacle with some VBUS or GND pins left unconnected](usb-16.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`USB-17` Micro-B / Mini-B ID pin left floating on a port meant to be OTG, or wired on a device-only port](usb-17.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`USB-18` CC or SBU protection that clamps inside the normal range (CC sees up to 5.5 V in operation, must clamp before a 20 V VBUS short) or adds more capacitance than cReceiver allows ≈ USB-2](usb-18.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`USB-19` Type-C receptacle variant (6, 12, 16 or 24 pin) without the pins the design needs: SBU or TX/RX for an alternate mode, SuperSpeed pairs for USB 3](usb-19.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`USB-17` Micro-B / Mini-B ID pin left floating on a port meant to be OTG, or wired on a device-only port](usb-17.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`USB-18` CC or SBU protection that clamps inside the normal range (CC sees up to 5.5 V in operation, must clamp before a 20 V VBUS short) or adds more capacitance than cReceiver allows ≈ USB-2](usb-18.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`USB-19` Type-C receptacle variant (6, 12, 16 or 24 pin) without the pins the design needs: SBU or TX/RX for an alternate mode, SuperSpeed pairs for USB 3](usb-19.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`USB-20` STM32 UCPD dead-battery pins (DBCC) wired against the port role: open, on another net, strapped low on a sink port or tied to CC on a source-only port ≈ USB-1, USB-8](usb-20.md) | error | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

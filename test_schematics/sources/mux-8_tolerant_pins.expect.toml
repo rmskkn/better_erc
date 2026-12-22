@@ -1,0 +1,121 @@
+# What better_erc finds on mux-8_tolerant_pins.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R2", "part R3", "part R5", "part R6", "part R7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board mux-8_tolerant_pins"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /ALERT", "pin J1.2", "pin U1.33"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /BUSY", "pin J2.1", "pin U2.20"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /FAULT", "pin J1.1", "pin U1.20"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /HALF_DUPLEX", "pin J2.3", "pin U3.16"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /READY", "pin J2.2", "pin U2.33"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /ENC_IN", "pin U5.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /LEVEL", "part R3", "part R4"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net /+5V", "part R3", "part R4"]
+
+[[finding]]
+check = "LVL-1"
+subjects = ["net /BUSY", "part U2"]
+
+[[finding]]
+check = "LVL-1"
+subjects = ["net /FAULT", "part U1"]
+
+[[finding]]
+check = "LVL-1"
+subjects = ["net /HALF_DUPLEX", "part U3"]
+
+[[finding]]
+check = "MUX-8"
+subjects = ["net /+5V", "net /FAULT", "part U1"]
+
+[[finding]]
+check = "MUX-8"
+subjects = ["net /ENCODER", "part U1", "part U5"]
+also = ["LVL-10"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U3", "part U5"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net /+5V", "part U1", "pin U1.22"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]

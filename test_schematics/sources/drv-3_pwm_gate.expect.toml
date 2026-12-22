@@ -1,0 +1,138 @@
+# What better_erc finds on drv-3_pwm_gate.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board drv-3_pwm_gate"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J6"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J7"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DRV-3"
+subjects = ["net /HEATER_PWM", "part Q1"]
+confidence = "estimate"
+
+[[finding]]
+check = "DRV-3"
+subjects = ["net /PUMP", "part Q2"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /HEATER_PWM", "part Q1"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /LAMP_ON", "part Q6"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /LIGHT_PWM", "part Q3"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /PUMP", "part Q2"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /SPARE_PWM", "part Q7"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /VALVE_PWM", "part Q4"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+12V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+12V", "pin J3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+12V", "pin J4.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+12V", "pin J5.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+12V", "pin J6.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+12V", "pin J7.1"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net /+3V3", "part U1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /+3V3", "pin U1.6"]

@@ -82,4 +82,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:641263db4c772398
 ```
 
+BOOT-3 also fires on the test schematics of other checks: `boot-5_no_bootloader_entry`, `boot-7_flash_on_second_select`.
+
 <!-- berc:generated-end -->

@@ -1,0 +1,12 @@
+[docs]
+DST8 = "Efinix Trion T8 Data Sheet, DST8-v5.1, February 2024"
+
+[[part]]
+name = "T8 BGA49, BGA81"
+match = ["T8F49*", "T8F81*"]
+
+[[part.pin]]
+names = ["CRESET_N"]
+pull = { side = "up", doc = "DST8 table 71 p. 48, weak" }
+held_until_powered = true
+doc = "DST8 power up sequence p. 28: held low for tCRESET_N after all power supplies are stable"

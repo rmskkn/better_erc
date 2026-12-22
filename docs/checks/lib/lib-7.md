@@ -53,6 +53,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: name the symbol's pins PB8-BOOT0
 ```
 
-LIB-7 also fires on the test schematics of other checks: `boot-3_wrong_boot_level`, `mux-4_reset_pin_as_gpio`, `mux-5_debug_pins_reused`.
+LIB-7 also fires on the test schematics of other checks: `boot-3_wrong_boot_level`, `boot-4_ignored_boot_pin`, `mux-4_reset_pin_as_gpio`, `mux-5_debug_pins_reused`.
 
 <!-- berc:generated-end -->

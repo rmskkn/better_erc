@@ -33,6 +33,10 @@ check = "IO-1"
 subjects = ["net /NRST_G0", "pin U1.1"]
 
 [[finding]]
+check = "LIB-1"
+subjects = ["part U1"]
+
+[[finding]]
 check = "LIB-15"
 subjects = ["part U1"]
 

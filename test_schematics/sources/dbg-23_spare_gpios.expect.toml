@@ -1,0 +1,69 @@
+# What better_erc finds on dbg-23_spare_gpios.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board dbg-23_spare_gpios"]
+
+[[finding]]
+check = "DBG-23"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U4"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U5"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.4", "pin U1.6"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.5", "pin U2.6"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.4", "pin U3.5", "pin U3.6"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.5", "pin U5.6"]
+also = ["TEST-1"]

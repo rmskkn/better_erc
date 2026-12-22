@@ -1,0 +1,400 @@
+board eth-9_phy_crystal_tolerance
+label / local OSC3 at 33.02,111.76 net /OSC3
+label / local OSC3 at 86.36,110.49 net /OSC3
+label / local OSC4 at 210.82,111.76 net /OSC4
+label / local OSC4 at 264.16,110.49 net /OSC4
+label / local REF_CLK3 at 86.36,118.11 net /REF_CLK3
+label / local REF_CLK3 at 129.54,116.84 net /REF_CLK3
+label / local REF_CLK4 at 264.16,118.11 net /REF_CLK4
+label / local REF_CLK4 at 307.34,116.84 net /REF_CLK4
+label / local XTAL1_1 at 33.02,43.18 net /XTAL1_1
+label / local XTAL1_1 at 129.54,53.34 net /XTAL1_1
+label / local XTAL1_2 at 33.02,48.26 net /XTAL1_2
+label / local XTAL1_2 at 129.54,55.88 net /XTAL1_2
+label / local XTAL2_1 at 210.82,43.18 net /XTAL2_1
+label / local XTAL2_1 at 307.34,53.34 net /XTAL2_1
+label / local XTAL2_2 at 210.82,48.26 net /XTAL2_2
+label / local XTAL2_2 at 307.34,55.88 net /XTAL2_2
+label / local XTAL5_1 at 33.02,170.18 net /XTAL5_1
+label / local XTAL5_1 at 129.54,180.34 net /XTAL5_1
+label / local XTAL5_2 at 33.02,175.26 net /XTAL5_2
+label / local XTAL5_2 at 129.54,182.88 net /XTAL5_2
+label / power +3V3 at 33.02,106.68 net +3V3
+label / power +3V3 at 33.02,114.3 net +3V3
+label / power +3V3 at 129.54,43.18 net +3V3
+label / power +3V3 at 129.54,45.72 net +3V3
+label / power +3V3 at 129.54,48.26 net +3V3
+label / power +3V3 at 129.54,106.68 net +3V3
+label / power +3V3 at 129.54,109.22 net +3V3
+label / power +3V3 at 129.54,111.76 net +3V3
+label / power +3V3 at 129.54,170.18 net +3V3
+label / power +3V3 at 129.54,172.72 net +3V3
+label / power +3V3 at 129.54,175.26 net +3V3
+label / power +3V3 at 210.82,106.68 net +3V3
+label / power +3V3 at 210.82,114.3 net +3V3
+label / power +3V3 at 307.34,43.18 net +3V3
+label / power +3V3 at 307.34,45.72 net +3V3
+label / power +3V3 at 307.34,48.26 net +3V3
+label / power +3V3 at 307.34,106.68 net +3V3
+label / power +3V3 at 307.34,109.22 net +3V3
+label / power +3V3 at 307.34,111.76 net +3V3
+label / power GND at 33.02,45.72 net GND
+label / power GND at 33.02,50.8 net GND
+label / power GND at 33.02,109.22 net GND
+label / power GND at 33.02,172.72 net GND
+label / power GND at 33.02,177.8 net GND
+label / power GND at 129.54,50.8 net GND
+label / power GND at 129.54,114.3 net GND
+label / power GND at 129.54,177.8 net GND
+label / power GND at 210.82,45.72 net GND
+label / power GND at 210.82,50.8 net GND
+label / power GND at 210.82,109.22 net GND
+label / power GND at 307.34,50.8 net GND
+label / power GND at 307.34,114.3 net GND
+nc / at 129.54,58.42 pin U1 12
+nc / at 129.54,60.96 pin U1 13
+nc / at 129.54,119.38 pin U3 4
+nc / at 129.54,121.92 pin U3 12
+nc / at 129.54,124.46 pin U3 13
+nc / at 129.54,185.42 pin U5 12
+nc / at 129.54,187.96 pin U5 13
+nc / at 307.34,58.42 pin U2 12
+nc / at 307.34,60.96 pin U2 13
+nc / at 307.34,119.38 pin U4 4
+nc / at 307.34,121.92 pin U4 12
+nc / at 307.34,124.46 pin U4 13
+net +3V3 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net +3V3 kind power
+net /OSC3 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net /OSC3 kind named
+net /OSC4 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net /OSC4 kind named
+net /REF_CLK3 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net /REF_CLK3 kind named
+net /REF_CLK4 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net /REF_CLK4 kind named
+net /XTAL1_1 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net /XTAL1_1 kind named
+net /XTAL1_2 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net /XTAL1_2 kind named
+net /XTAL2_1 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net /XTAL2_1 kind named
+net /XTAL2_2 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net /XTAL2_2 kind named
+net /XTAL5_1 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net /XTAL5_1 kind named
+net /XTAL5_2 class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net /XTAL5_2 kind named
+net GND class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-MDC-Pad13) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U1-MDC-Pad13) kind unconnected
+net unconnected-(U1-MDIO-Pad12) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U1-MDIO-Pad12) kind unconnected
+net unconnected-(U2-MDC-Pad13) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U2-MDC-Pad13) kind unconnected
+net unconnected-(U2-MDIO-Pad12) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U2-MDIO-Pad12) kind unconnected
+net unconnected-(U3-MDC-Pad13) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U3-MDC-Pad13) kind unconnected
+net unconnected-(U3-MDIO-Pad12) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U3-MDIO-Pad12) kind unconnected
+net unconnected-(U3-XTAL2-Pad4) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U3-XTAL2-Pad4) kind unconnected
+net unconnected-(U4-MDC-Pad13) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U4-MDC-Pad13) kind unconnected
+net unconnected-(U4-MDIO-Pad12) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U4-MDIO-Pad12) kind unconnected
+net unconnected-(U4-XTAL2-Pad4) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U4-XTAL2-Pad4) kind unconnected
+net unconnected-(U5-MDC-Pad13) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U5-MDC-Pad13) kind unconnected
+net unconnected-(U5-MDIO-Pad12) class = Default @ sch eth-9_phy_crystal_tolerance.kicad_sch note "effective net class"
+net unconnected-(U5-MDIO-Pad12) kind unconnected
+part R1 field Value = 33 @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part R1 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part R1 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part R1 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part R1 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000077 line 262 at 86.36,114.3 rot 0
+part R1 value = text 33 @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part R2 field Value = 33 @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part R2 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part R2 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part R2 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part R2 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000115 line 350 at 264.16,114.3 rot 0
+part R2 value = text 33 @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part U1 field Value = LAN8720A @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U1 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U1 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U1 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U1 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U1 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U1 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000012 line 110 at 137.16,50.8 rot 0
+part U1 value = text LAN8720A @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part U2 field Value = LAN8720A @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U2 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U2 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U2 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U2 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U2 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U2 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000044 line 184 at 314.96,50.8 rot 0
+part U2 value = text LAN8720A @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part U3 field Value = LAN8720A @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U3 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U3 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U3 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U3 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U3 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U3 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000082 line 272 at 137.16,114.3 rot 0
+part U3 value = text LAN8720A @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part U4 field Value = LAN8720A @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U4 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U4 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U4 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U4 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U4 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U4 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000120 line 360 at 314.96,114.3 rot 0
+part U4 value = text LAN8720A @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part U5 field Value = LAN8720A @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U5 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U5 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U5 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U5 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part U5 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U5 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000152 line 432 at 137.16,177.8 rot 0
+part U5 value = text LAN8720A @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part X1 field Value = "50MHz 100ppm" @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part X1 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part X1 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part X1 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part X1 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part X1 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
+part X1 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000065 line 230 at 40.64,114.3 rot 0
+part X1 value = qty 50000000 Hz @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part X2 field Value = "50MHz 50ppm" @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part X2 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part X2 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part X2 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part X2 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part X2 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
+part X2 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000103 line 318 at 218.44,114.3 rot 0
+part X2 value = qty 50000000 Hz @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part Y1 field Mpn1 = ECS-250-18-33-TR @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y1 field Value = 25MHz @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y1 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y1 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y1 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y1 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y1 lib Device:Crystal_GND24 sheet / symbol Device:Crystal_GND24
+part Y1 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000001 line 83 at 40.64,50.8 rot 0
+part Y1 value = qty 25000000 Hz @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part Y2 field Stability = ±20ppm @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y2 field Tolerance = ±20ppm @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y2 field Value = 25MHz @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y2 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y2 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y2 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y2 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y2 lib Device:Crystal_GND24 sheet / symbol Device:Crystal_GND24
+part Y2 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000033 line 156 at 218.44,50.8 rot 0
+part Y2 value = qty 25000000 Hz @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+part Y3 field Value = 25MHz @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y3 flag dnp = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y3 flag exclude_from_sim = no @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y3 flag in_bom = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y3 flag on_board = yes @ sch eth-9_phy_crystal_tolerance.kicad_sch
+part Y3 lib Device:Crystal_GND24 sheet / symbol Device:Crystal_GND24
+part Y3 unit 1 sheet / uuid e0090001-0000-4000-8000-000000000141 line 406 at 40.64,177.8 rot 0
+part Y3 value = qty 25000000 Hz @ sch eth-9_phy_crystal_tolerance.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /OSC3
+pin R1 1 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin R1 2 name "" unit 1 net /REF_CLK3
+pin R1 2 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin R2 1 name "" unit 1 net /OSC4
+pin R2 1 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin R2 2 name "" unit 1 net /REF_CLK4
+pin R2 2 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U1 1 name VDD2A unit 1 net +3V3
+pin U1 1 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U1 4 name XTAL2 unit 1 net /XTAL1_2
+pin U1 4 type = output @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U1 5 name XTAL1/CLKIN unit 1 net /XTAL1_1
+pin U1 5 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U1 9 name VDDIO unit 1 net +3V3
+pin U1 9 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U1 12 name MDIO unit 1 nc net unconnected-(U1-MDIO-Pad12)
+pin U1 12 type = bidirectional @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U1 13 name MDC unit 1 nc net unconnected-(U1-MDC-Pad13)
+pin U1 13 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U1 19 name VDD1A unit 1 net +3V3
+pin U1 19 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U1 25 name VSS unit 1 net GND
+pin U1 25 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U2 1 name VDD2A unit 1 net +3V3
+pin U2 1 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U2 4 name XTAL2 unit 1 net /XTAL2_2
+pin U2 4 type = output @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U2 5 name XTAL1/CLKIN unit 1 net /XTAL2_1
+pin U2 5 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U2 9 name VDDIO unit 1 net +3V3
+pin U2 9 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U2 12 name MDIO unit 1 nc net unconnected-(U2-MDIO-Pad12)
+pin U2 12 type = bidirectional @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U2 13 name MDC unit 1 nc net unconnected-(U2-MDC-Pad13)
+pin U2 13 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U2 19 name VDD1A unit 1 net +3V3
+pin U2 19 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U2 25 name VSS unit 1 net GND
+pin U2 25 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U3 1 name VDD2A unit 1 net +3V3
+pin U3 1 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U3 4 name XTAL2 unit 1 nc net unconnected-(U3-XTAL2-Pad4)
+pin U3 4 type = output @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U3 5 name XTAL1/CLKIN unit 1 net /REF_CLK3
+pin U3 5 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U3 9 name VDDIO unit 1 net +3V3
+pin U3 9 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U3 12 name MDIO unit 1 nc net unconnected-(U3-MDIO-Pad12)
+pin U3 12 type = bidirectional @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U3 13 name MDC unit 1 nc net unconnected-(U3-MDC-Pad13)
+pin U3 13 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U3 19 name VDD1A unit 1 net +3V3
+pin U3 19 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U3 25 name VSS unit 1 net GND
+pin U3 25 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U4 1 name VDD2A unit 1 net +3V3
+pin U4 1 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U4 4 name XTAL2 unit 1 nc net unconnected-(U4-XTAL2-Pad4)
+pin U4 4 type = output @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U4 5 name XTAL1/CLKIN unit 1 net /REF_CLK4
+pin U4 5 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U4 9 name VDDIO unit 1 net +3V3
+pin U4 9 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U4 12 name MDIO unit 1 nc net unconnected-(U4-MDIO-Pad12)
+pin U4 12 type = bidirectional @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U4 13 name MDC unit 1 nc net unconnected-(U4-MDC-Pad13)
+pin U4 13 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U4 19 name VDD1A unit 1 net +3V3
+pin U4 19 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U4 25 name VSS unit 1 net GND
+pin U4 25 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U5 1 name VDD2A unit 1 net +3V3
+pin U5 1 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U5 4 name XTAL2 unit 1 net /XTAL5_2
+pin U5 4 type = output @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U5 5 name XTAL1/CLKIN unit 1 net /XTAL5_1
+pin U5 5 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U5 9 name VDDIO unit 1 net +3V3
+pin U5 9 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U5 12 name MDIO unit 1 nc net unconnected-(U5-MDIO-Pad12)
+pin U5 12 type = bidirectional @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U5 13 name MDC unit 1 nc net unconnected-(U5-MDC-Pad13)
+pin U5 13 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U5 19 name VDD1A unit 1 net +3V3
+pin U5 19 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin U5 25 name VSS unit 1 net GND
+pin U5 25 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin X1 1 name EN unit 1 net +3V3
+pin X1 1 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin X1 2 name GND unit 1 net GND
+pin X1 2 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin X1 3 name OUT unit 1 net /OSC3
+pin X1 3 type = output @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin X1 4 name VDD unit 1 net +3V3
+pin X1 4 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin X2 1 name EN unit 1 net +3V3
+pin X2 1 type = input @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin X2 2 name GND unit 1 net GND
+pin X2 2 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin X2 3 name OUT unit 1 net /OSC4
+pin X2 3 type = output @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin X2 4 name VDD unit 1 net +3V3
+pin X2 4 type = power_in @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y1 1 name 1 unit 1 net /XTAL1_1
+pin Y1 1 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y1 2 name 2 unit 1 net GND
+pin Y1 2 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y1 3 name 3 unit 1 net /XTAL1_2
+pin Y1 3 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y1 4 name 4 unit 1 net GND
+pin Y1 4 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y2 1 name 1 unit 1 net /XTAL2_1
+pin Y2 1 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y2 2 name 2 unit 1 net GND
+pin Y2 2 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y2 3 name 3 unit 1 net /XTAL2_2
+pin Y2 3 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y2 4 name 4 unit 1 net GND
+pin Y2 4 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y3 1 name 1 unit 1 net /XTAL5_1
+pin Y3 1 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y3 2 name 2 unit 1 net GND
+pin Y3 2 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y3 3 name 3 unit 1 net /XTAL5_2
+pin Y3 3 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+pin Y3 4 name 4 unit 1 net GND
+pin Y3 4 type = passive @ sch eth-9_phy_crystal_tolerance.kicad_sch
+sheet / name "" file eth-9_phy_crystal_tolerance.kicad_sch uuid /
+source file eth-9_phy_crystal_tolerance.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:Crystal_GND24 description "Four pin crystal, GND on pins 2 and 4"
+symbol Device:Crystal_GND24 field Description "Four pin crystal, GND on pins 2 and 4"
+symbol Device:Crystal_GND24 field Reference Y
+symbol Device:Crystal_GND24 field Value Crystal_GND24
+symbol Device:Crystal_GND24 hash 696600f0461646d2
+symbol Device:Crystal_GND24 pin 1 unit 1 body 1 name 1 type passive style line
+symbol Device:Crystal_GND24 pin 2 unit 1 body 1 name 2 type passive style line
+symbol Device:Crystal_GND24 pin 3 unit 1 body 1 name 3 type passive style line
+symbol Device:Crystal_GND24 pin 4 unit 1 body 1 name 4 type passive style line
+symbol Device:Crystal_GND24 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Ethernet:LAN8720A description "Ethernet PHY, RMII"
+symbol Interface_Ethernet:LAN8720A field Description "Ethernet PHY, RMII"
+symbol Interface_Ethernet:LAN8720A field Reference U
+symbol Interface_Ethernet:LAN8720A field Value LAN8720A
+symbol Interface_Ethernet:LAN8720A hash 3973d5d4804d1e85
+symbol Interface_Ethernet:LAN8720A pin 1 unit 1 body 1 name VDD2A type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 4 unit 1 body 1 name XTAL2 type output style line
+symbol Interface_Ethernet:LAN8720A pin 5 unit 1 body 1 name XTAL1/CLKIN type input style line
+symbol Interface_Ethernet:LAN8720A pin 9 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 12 unit 1 body 1 name MDIO type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 13 unit 1 body 1 name MDC type input style line
+symbol Interface_Ethernet:LAN8720A pin 19 unit 1 body 1 name VDD1A type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 25 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Ethernet:LAN8720A units 1
+symbol Oscillator:ASE_Fixture description "Crystal clock oscillator"
+symbol Oscillator:ASE_Fixture field Description "Crystal clock oscillator"
+symbol Oscillator:ASE_Fixture field Reference X
+symbol Oscillator:ASE_Fixture field Value ASE_Fixture
+symbol Oscillator:ASE_Fixture hash c432d65e8d1fa459
+symbol Oscillator:ASE_Fixture pin 1 unit 1 body 1 name EN type input style line
+symbol Oscillator:ASE_Fixture pin 2 unit 1 body 1 name GND type power_in style line
+symbol Oscillator:ASE_Fixture pin 3 unit 1 body 1 name OUT type output style line
+symbol Oscillator:ASE_Fixture pin 4 unit 1 body 1 name VDD type power_in style line
+symbol Oscillator:ASE_Fixture units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

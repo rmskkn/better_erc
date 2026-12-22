@@ -17,6 +17,18 @@ check = "DBG-4"
 subjects = ["net unconnected-(U3-VCC-Pad8)"]
 
 [[finding]]
+check = "DBG-5"
+subjects = ["part U2", "pin U2.8"]
+
+[[finding]]
+check = "DBG-5"
+subjects = ["part U4", "pin U4.8"]
+
+[[finding]]
+check = "DBG-5"
+subjects = ["part U7", "pin U7.8"]
+
+[[finding]]
 check = "DEC-1"
 subjects = ["net +3V3"]
 

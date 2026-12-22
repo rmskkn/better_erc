@@ -1,0 +1,94 @@
+# What better_erc finds on usb-18_cc_protection.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C2", "part C3", "part C4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board usb-18_cc_protection"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_2", "part J2"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J10", "part J5"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "USB-10"
+subjects = ["part J2", "part R3", "part R4", "pin J2.A5", "pin J2.B5"]
+
+[[finding]]
+check = "USB-18"
+subjects = ["net /CC1_3", "net /CC2_3", "part J3"]
+
+[[finding]]
+check = "USB-18"
+subjects = ["part D1", "part D2", "part D3", "part D4", "part J1"]
+
+[[finding]]
+check = "USB-18"
+subjects = ["part D5", "part J2"]

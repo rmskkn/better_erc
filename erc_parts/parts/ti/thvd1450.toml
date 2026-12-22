@@ -5,6 +5,9 @@ SLLSEY3E = "Texas Instruments THVD1410, THVD1450, THVD1451, THVD1452, SLLSEY3E, 
 name = "THVD1450"
 match = ["THVD1410*", "THVD1450*"]
 
+[part.figures]
+unit_load = { max = 0.125, doc = "SLLSEY3E section 10.2.1.3 p. 23" }
+
 [[part.pin]]
 names = ["DE"]
 when_open = "allowed"

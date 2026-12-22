@@ -3,15 +3,22 @@
 
 mod clk_1;
 mod clk_10;
+mod clk_11;
+mod clk_12;
 mod clk_13;
 mod clk_14;
 mod clk_15;
+mod clk_16;
+mod clk_17;
 mod clk_18;
+mod clk_19;
 mod clk_3;
+mod clk_4;
 mod clk_5;
 mod clk_6;
 mod clk_7;
 mod clk_8;
+pub(crate) mod clk_accuracy;
 mod clk_parts;
 
 use crate::Ctx;
@@ -72,8 +79,16 @@ pub(crate) fn reset_nets(cx: &Ctx) -> BTreeMap<NetId, Vec<PinId>> {
 pub(crate) fn active_low_reset_nets(cx: &Ctx) -> BTreeMap<NetId, Vec<PinId>> {
     reset_nets(cx)
         .into_iter()
-        .filter(|(_, pins)| pins.iter().any(|p| is_active_low(cx, *p)))
+        .filter(|(_, pins)| {
+            pins.iter()
+                .any(|p| is_active_low(cx, *p) && !gives_power_good(cx, *p))
+        })
         .collect()
+}
+
+/// Whether a pin is also the part's own power-good output (`RUN_PG` of a compute module), which the part holds itself
+fn gives_power_good(cx: &Ctx, pin: PinId) -> bool {
+    states(&cx.board().pin(pin).name, PinFunction::PowerGood)
 }
 
 /// The push-pull outputs (pin type `output`) of fitted parts on a net

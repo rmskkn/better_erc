@@ -1,0 +1,20 @@
+[docs]
+SLLS373M = "Texas Instruments SN65LVDS1, SN65LVDS2, SN65LVDT2, SLLS373M, March 2024"
+
+[[part]]
+name = "SN65LVDS2"
+match = ["SN65LVDS2D*"]
+
+[[part.pin]]
+names = ["A"]
+lvds_input = { pair = "B", termination = { min = 90.0, max = 110.0, doc = "SLLS373M section 9.2.1.2.7 p. 22" } }
+doc = "SLLS373M figure of section 5 p. 3"
+
+[[part]]
+name = "SN65LVDT2"
+match = ["SN65LVDT2*"]
+
+[[part.pin]]
+names = ["A"]
+lvds_input = { pair = "B" }
+doc = "SLLS373M section 4 p. 3"

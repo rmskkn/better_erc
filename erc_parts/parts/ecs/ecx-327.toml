@@ -1,0 +1,31 @@
+# 32.768 kHz crystals. The figures are those ST calculated the critical gain with.
+[docs]
+AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
+
+[[part]]
+name = "ECS-.327-34B"
+
+[part.figures]
+cap_shunt = { max = 1.05e-12, doc = "AN2867 table 7 p. 39" }
+esr = { max = 70e3, doc = "AN2867 table 7 p. 39" }
+
+[[part.variant]]
+match = ["ECS-.327-7-34B*"]
+figures.cap_load = { typ = 7e-12, doc = "AN2867 table 7 p. 39" }
+
+[[part.variant]]
+match = ["ECS-.327-9-34B*"]
+figures.cap_load = { typ = 9e-12, doc = "AN2867 table 7 p. 39" }
+
+[[part.variant]]
+match = ["ECS-.327-12.5-34B*", "ECX-.327-CDX-1293*"]
+figures.cap_load = { typ = 12.5e-12, doc = "AN2867 table 7 p. 39" }
+
+[[part]]
+name = "ECS-.327-CDX-1128"
+match = ["ECS-.327-CDX-1128*"]
+
+[part.figures]
+cap_load = { typ = 6e-12, doc = "AN2867 table 7 p. 39" }
+cap_shunt = { max = 2e-12, doc = "AN2867 table 7 p. 39" }
+esr = { max = 60e3, doc = "AN2867 table 7 p. 39" }

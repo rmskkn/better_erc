@@ -7,3 +7,4 @@ match = ["SN65176B*", "SN75176B*"]
 
 [part.figures]
 receiver_threshold = { max = 0.2, doc = "SLLS101I receiver electrical characteristics p. 6" }
+unit_load = { max = 1.0, doc = "SLLS101I receiver electrical characteristics p. 6, line input current 1 mA at 12 V" }

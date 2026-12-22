@@ -1,0 +1,11 @@
+[docs]
+DS13252 = "STMicroelectronics STM32WB5MMG, DS13252 Rev 8, June 2025"
+
+[[part]]
+name = "STM32WB5MMG"
+match = ["STM32WB5MMG*"]
+
+[part.radio]
+antenna = "onboard"
+ports = ["RF_OUT", "ANT_IN"]
+doc = "DS13252 section 3.4 p. 5, section 6.1 p. 10"

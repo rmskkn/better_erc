@@ -118,6 +118,11 @@ fn port(cx: &Ctx, connector: PartId) -> Option<Port> {
     port_of(&words(cx, connector))
 }
 
+/// Whether a connector is a 9-pin D-sub that does not say RS-232
+pub(super) fn is_de9(cx: &Ctx, connector: PartId) -> bool {
+    port(cx, connector) == Some(Port::De9)
+}
+
 fn port_of(words: &[String]) -> Option<Port> {
     let has = |sequence: &[&str]| {
         words

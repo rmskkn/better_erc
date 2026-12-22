@@ -1,0 +1,33 @@
+[docs]
+SNVS124G = "Texas Instruments LM2596, SNVS124G, March 2023"
+
+[[part]]
+name = "LM2596"
+match = ["LM2596S-*", "LM2596T-*"]
+
+[part.figures]
+vin = { min = 4.5, max = 40.0, doc = "SNVS124G table 7.3 p. 5" }
+vin_abs_max = { max = 45.0, doc = "SNVS124G table 7.1 p. 5" }
+iout_max = { max = 3.0, doc = "SNVS124G p. 1" }
+frequency = { min = 110e3, typ = 150e3, max = 173e3, doc = "SNVS124G table 7.9 p. 7" }
+
+[[part.pin]]
+names = ["OUTPUT", "OUT", "SW"]
+external_rectifier = true
+doc = "SNVS124G section 9.1.4 p. 18"
+
+[[part.variant]]
+match = ["LM2596S-ADJ*", "LM2596T-ADJ*"]
+figures.vfb = { min = 1.18, typ = 1.23, max = 1.28, doc = "SNVS124G table 7.8 p. 6" }
+
+[[part.variant]]
+match = ["LM2596S-3.3*", "LM2596T-3.3*"]
+figures.vout = { min = 3.135, typ = 3.3, max = 3.465, doc = "SNVS124G table 7.5 p. 6" }
+
+[[part.variant]]
+match = ["LM2596S-5.0*", "LM2596T-5.0*"]
+figures.vout = { min = 4.75, typ = 5.0, max = 5.25, doc = "SNVS124G table 7.6 p. 6" }
+
+[[part.variant]]
+match = ["LM2596S-12*", "LM2596T-12*"]
+figures.vout = { min = 11.4, typ = 12.0, max = 12.6, doc = "SNVS124G table 7.7 p. 6" }

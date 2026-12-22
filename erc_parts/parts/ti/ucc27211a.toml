@@ -1,0 +1,20 @@
+[docs]
+SLUSBL4D = "Texas Instruments UCC27211A, SLUSBL4D, July 2024"
+
+[[part]]
+name = "UCC27211A"
+match = ["UCC27211A*"]
+
+[part.figures]
+vin = { min = 8.0, typ = 12.0, max = 17.0, doc = "SLUSBL4D table 5.3 p. 4" }
+vin_abs_max = { max = 20.0, doc = "SLUSBL4D table 5.1 p. 4" }
+
+[part.gate_driver]
+outputs = ["HO", "LO"]
+doc = "SLUSBL4D table 4-1 p. 3"
+
+[[part.gate_driver.bootstrap]]
+pin = "HB"
+switch = "HS"
+diode = "internal"
+doc = "SLUSBL4D table 4-1 p. 3, section 6.3.4 p. 13"

@@ -1,0 +1,81 @@
+# What better_erc finds on clk-17_watchdog_wired_hard.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board clk-17_watchdog_wired_hard"]
+
+[[finding]]
+check = "CLK-17"
+subjects = ["part U2", "pin U2.4"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /NRST3", "pin U5.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST1", "pin U1.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST2", "pin U3.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST3", "pin U5.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST4", "pin U7.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /KICK4", "pin J2.1", "pin U7.4"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U3", "part U5", "part U7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /WD_RST3", "pin U6.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST1"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST2"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST3"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST4"]

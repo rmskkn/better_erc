@@ -5,6 +5,9 @@ SLLSFG2 = "Texas Instruments TCAN1044V, SLLSFG2, December 2019"
 name = "TCAN1044V"
 match = ["TCAN1044V*"]
 
+[part.figures]
+data_rate_max = { max = 8e6, doc = "SLLSFG2 section 8.1 p. 14" }
+
 [[part.pin]]
 names = ["VCC"]
 abs_max = { volts = 6.0 }

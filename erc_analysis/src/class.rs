@@ -115,6 +115,7 @@ impl PartClasses {
 const BY_LIBRARY: &str = "class from the library symbol";
 const BY_DESCRIPTION: &str = "class from the symbol's description and keywords";
 const BY_TIES: &str = "class from the net-tie or jumper pad groups";
+const MOTOR_PINS_MAX: usize = 12;
 const BY_PREFIX: &str = "class from the designator prefix";
 
 /// The class of one part from the schematic: library symbol, description and keywords, pad groups, then the
@@ -150,7 +151,11 @@ pub fn classify(board: &Board, part: PartId) -> Fact<PartClass> {
         return derived(class, BY_TIES);
     }
     Fact::new(
-        by_prefix(&p.designator),
+        // A module drawn as `M` has more pins than a motor with its Hall sensors
+        match by_prefix(&p.designator) {
+            PartClass::Motor if p.pins.len() > MOTOR_PINS_MAX => PartClass::Unknown,
+            class => class,
+        },
         Provenance::Assumed {
             rule: BY_PREFIX.into(),
         },
@@ -180,7 +185,7 @@ fn plausible(class: PartClass, designator: &str, pins: usize) -> PartClass {
         PartClass::Battery | PartClass::Switch { .. } if by_prefix(designator) == PartClass::Ic => {
             PartClass::Ic
         }
-        PartClass::Diode { .. }
+        PartClass::Diode { .. } | PartClass::Soc
             if pins > 2 && matches!(by_prefix(designator), PartClass::Connector { .. }) =>
         {
             by_prefix(designator)
@@ -359,6 +364,8 @@ fn by_description(t: &Text) -> Option<PartClass> {
         "application processor",
         "soc",
         "system on chip",
+        "system on module",
+        "compute module",
         "microprocessor",
     ]) {
         P::Soc
@@ -851,6 +858,11 @@ mod tests {
         };
         assert_eq!(plausible(led, "J4", 14), P::Connector { kind: None });
         assert_eq!(plausible(led, "D4", 4), led);
+        assert_eq!(
+            plausible(P::Soc, "J1", 100),
+            P::Connector { kind: None },
+            "a socket for a module"
+        );
         assert_eq!(desc("Buzzer, polarized quartz resonator"), Some(P::Unknown));
     }
 
@@ -1074,6 +1086,7 @@ mod tests {
             "a logic data selector"
         );
         assert_eq!(desc("DC Motor"), Some(P::Motor));
+        assert_eq!(desc("Compute Module 4 on two receptacles"), Some(P::Soc));
         assert_eq!(
             desc("Stepper motor driver"),
             Some(P::Ic),

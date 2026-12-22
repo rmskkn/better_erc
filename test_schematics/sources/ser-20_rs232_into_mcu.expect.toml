@@ -5,6 +5,14 @@ check = "BOM-14"
 subjects = ["board ser-20_rs232_into_mcu"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J5"]
+
+[[finding]]
 check = "CONN-2"
 subjects = ["net /PORT3_A", "pin J3.1", "pin U1.29"]
 

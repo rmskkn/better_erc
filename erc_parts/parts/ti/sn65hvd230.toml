@@ -5,6 +5,9 @@ SLOS346K = "Texas Instruments SN65HVD230, SN65HVD231, SN65HVD232, SLOS346K, Febr
 name = "SN65HVD230"
 match = ["SN65HVD230*", "SN65HVD231*"]
 
+[part.figures]
+data_rate_max = { max = 1e6, doc = "SLOS346K description p. 2" }
+
 [[part.pin]]
 names = ["RS"]
 supply = "VCC"

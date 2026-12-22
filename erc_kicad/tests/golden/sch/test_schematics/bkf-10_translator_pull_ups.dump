@@ -1,0 +1,672 @@
+board bkf-10_translator_pull_ups
+label / local IO_1 at 30.48,45.72 net /IO_1
+label / local IO_1 at 30.48,86.36 net /IO_1
+label / local IO_2 at 30.48,48.26 net /IO_2
+label / local IO_2 at 30.48,88.9 net /IO_2
+label / local IO_3 at 30.48,50.8 net /IO_3
+label / local IO_3 at 147.32,86.36 net /IO_3
+label / local IO_4 at 30.48,53.34 net /IO_4
+label / local IO_4 at 147.32,88.9 net /IO_4
+label / local IO_5 at 30.48,55.88 net /IO_5
+label / local IO_5 at 30.48,127 net /IO_5
+label / local IO_6 at 30.48,58.42 net /IO_6
+label / local IO_6 at 30.48,129.54 net /IO_6
+label / local IO_7 at 30.48,60.96 net /IO_7
+label / local IO_7 at 147.32,127 net /IO_7
+label / local IO_8 at 50.8,40.64 net /IO_8
+label / local IO_8 at 147.32,129.54 net /IO_8
+label / local IO_9 at 30.48,167.64 net /IO_9
+label / local IO_9 at 50.8,43.18 net /IO_9
+label / local IO_10 at 30.48,170.18 net /IO_10
+label / local IO_10 at 50.8,45.72 net /IO_10
+label / local IO_11 at 50.8,53.34 net /IO_11
+label / local IO_11 at 147.32,167.64 net /IO_11
+label / local IO_12 at 50.8,55.88 net /IO_12
+label / local IO_12 at 147.32,170.18 net /IO_12
+label / local OE_3 at 50.8,48.26 net /OE_3
+label / local OE_3 at 147.32,91.44 net /OE_3
+label / local OE_3 at 231.14,90.17 net /OE_3
+label / local OE_4 at 30.48,132.08 net /OE_4
+label / local OE_4 at 50.8,50.8 net /OE_4
+label / local OE_4 at 114.3,123.19 net /OE_4
+label / local TARGET_VCC at 78.74,170.18 net /TARGET_VCC
+label / local TARGET_VCC at 114.3,171.45 net /TARGET_VCC
+label / local U2_B1 at 50.8,86.36 net /U2_B1
+label / local U2_B1 at 78.74,81.28 net /U2_B1
+label / local U2_B2 at 50.8,88.9 net /U2_B2
+label / local U2_B2 at 78.74,83.82 net /U2_B2
+label / local U3_B1 at 167.64,86.36 net /U3_B1
+label / local U3_B1 at 195.58,81.28 net /U3_B1
+label / local U3_B2 at 167.64,88.9 net /U3_B2
+label / local U3_B2 at 195.58,83.82 net /U3_B2
+label / local U4_B1 at 50.8,127 net /U4_B1
+label / local U4_B1 at 78.74,121.92 net /U4_B1
+label / local U4_B2 at 50.8,129.54 net /U4_B2
+label / local U4_B2 at 78.74,124.46 net /U4_B2
+label / local U5_B1 at 167.64,127 net /U5_B1
+label / local U5_B1 at 195.58,121.92 net /U5_B1
+label / local U5_B2 at 167.64,129.54 net /U5_B2
+label / local U5_B2 at 195.58,124.46 net /U5_B2
+label / local U6_B1 at 50.8,167.64 net /U6_B1
+label / local U6_B1 at 78.74,162.56 net /U6_B1
+label / local U6_B2 at 50.8,170.18 net /U6_B2
+label / local U6_B2 at 78.74,165.1 net /U6_B2
+label / local U7_B1 at 167.64,167.64 net /U7_B1
+label / local U7_B1 at 195.58,162.56 net /U7_B1
+label / local U7_B2 at 167.64,170.18 net /U7_B2
+label / local U7_B2 at 195.58,165.1 net /U7_B2
+label / power +1V8 at 30.48,40.64 net +1V8
+label / power +1V8 at 30.48,81.28 net +1V8
+label / power +1V8 at 30.48,91.44 net +1V8
+label / power +1V8 at 30.48,121.92 net +1V8
+label / power +1V8 at 30.48,162.56 net +1V8
+label / power +1V8 at 30.48,172.72 net +1V8
+label / power +1V8 at 147.32,81.28 net +1V8
+label / power +1V8 at 147.32,121.92 net +1V8
+label / power +1V8 at 147.32,132.08 net +1V8
+label / power +1V8 at 147.32,162.56 net +1V8
+label / power +1V8 at 147.32,172.72 net +1V8
+label / power +1V8 at 231.14,82.55 net +1V8
+label / power +1V8 at 294.64,41.91 net +1V8
+label / power +3V3 at 50.8,81.28 net +3V3
+label / power +3V3 at 50.8,121.92 net +3V3
+label / power +3V3 at 50.8,162.56 net +3V3
+label / power +3V3 at 114.3,163.83 net +3V3
+label / power +3V3 at 167.64,81.28 net +3V3
+label / power +3V3 at 167.64,121.92 net +3V3
+label / power +3V3 at 167.64,162.56 net +3V3
+label / power +3V3 at 195.58,129.54 net +3V3
+label / power +3V3 at 274.32,41.91 net +3V3
+label / power GND at 30.48,43.18 net GND
+label / power GND at 30.48,83.82 net GND
+label / power GND at 30.48,124.46 net GND
+label / power GND at 30.48,165.1 net GND
+label / power GND at 78.74,86.36 net GND
+label / power GND at 78.74,127 net GND
+label / power GND at 78.74,167.64 net GND
+label / power GND at 114.3,130.81 net GND
+label / power GND at 147.32,83.82 net GND
+label / power GND at 147.32,124.46 net GND
+label / power GND at 147.32,165.1 net GND
+label / power GND at 195.58,86.36 net GND
+label / power GND at 195.58,127 net GND
+label / power GND at 195.58,167.64 net GND
+label / power GND at 274.32,49.53 net GND
+label / power GND at 294.64,49.53 net GND
+net +1V8 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net +1V8 kind power
+net +3V3 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net +3V3 kind power
+net /IO_1 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_1 kind named
+net /IO_2 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_2 kind named
+net /IO_3 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_3 kind named
+net /IO_4 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_4 kind named
+net /IO_5 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_5 kind named
+net /IO_6 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_6 kind named
+net /IO_7 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_7 kind named
+net /IO_8 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_8 kind named
+net /IO_9 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_9 kind named
+net /IO_10 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_10 kind named
+net /IO_11 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_11 kind named
+net /IO_12 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /IO_12 kind named
+net /OE_3 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /OE_3 kind named
+net /OE_4 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /OE_4 kind named
+net /TARGET_VCC class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /TARGET_VCC kind named
+net /U2_B1 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U2_B1 kind named
+net /U2_B2 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U2_B2 kind named
+net /U3_B1 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U3_B1 kind named
+net /U3_B2 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U3_B2 kind named
+net /U4_B1 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U4_B1 kind named
+net /U4_B2 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U4_B2 kind named
+net /U5_B1 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U5_B1 kind named
+net /U5_B2 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U5_B2 kind named
+net /U6_B1 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U6_B1 kind named
+net /U6_B2 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U6_B2 kind named
+net /U7_B1 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U7_B1 kind named
+net /U7_B2 class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net /U7_B2 kind named
+net GND class = Default @ sch bkf-10_translator_pull_ups.kicad_sch note "effective net class"
+net GND kind power
+part FB1 field Value = 600R @ sch bkf-10_translator_pull_ups.kicad_sch
+part FB1 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part FB1 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part FB1 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part FB1 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part FB1 lib Device:FerriteBead sheet / symbol Device:FerriteBead
+part FB1 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000215 line 698 at 114.3,167.64 rot 0
+part FB1 value = qty 600 ohm @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part J2 field Value = Target @ sch bkf-10_translator_pull_ups.kicad_sch
+part J2 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J2 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J2 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J2 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J2 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J2 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000072 line 390 at 88.9,86.36 rot 0
+part J2 value = text Target @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part J3 field Value = Target @ sch bkf-10_translator_pull_ups.kicad_sch
+part J3 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J3 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J3 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J3 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J3 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J3 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000101 line 449 at 205.74,86.36 rot 0
+part J3 value = text Target @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part J4 field Value = Target @ sch bkf-10_translator_pull_ups.kicad_sch
+part J4 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J4 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J4 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J4 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J4 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J4 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000136 line 524 at 88.9,127 rot 0
+part J4 value = text Target @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part J5 field Value = Target @ sch bkf-10_translator_pull_ups.kicad_sch
+part J5 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J5 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J5 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J5 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J5 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J5 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000172 line 605 at 205.74,127 rot 0
+part J5 value = text Target @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part J6 field Value = Target @ sch bkf-10_translator_pull_ups.kicad_sch
+part J6 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J6 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J6 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J6 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J6 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J6 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000205 line 678 at 88.9,167.64 rot 0
+part J6 value = text Target @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part J7 field Value = Target @ sch bkf-10_translator_pull_ups.kicad_sch
+part J7 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J7 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J7 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J7 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J7 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J7 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000243 line 761 at 205.74,167.64 rot 0
+part J7 value = text Target @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part J90 field Value = "+3V3 in" @ sch bkf-10_translator_pull_ups.kicad_sch
+part J90 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J90 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J90 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J90 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J90 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J90 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000036 line 299 at 274.32,45.72 rot 0
+part J90 value = qty 3.3 V @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part J91 field Value = "+1V8 in" @ sch bkf-10_translator_pull_ups.kicad_sch
+part J91 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J91 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part J91 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J91 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part J91 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J91 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000043 line 321 at 294.64,45.72 rot 0
+part J91 value = qty 1.8 V @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch bkf-10_translator_pull_ups.kicad_sch
+part R1 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part R1 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part R1 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part R1 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000109 line 467 at 231.14,86.36 rot 0
+part R1 value = text 10k @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch bkf-10_translator_pull_ups.kicad_sch
+part R2 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part R2 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part R2 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part R2 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000144 line 542 at 114.3,127 rot 0
+part R2 value = text 10k @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part U1 field Value = STM32G0B1 @ sch bkf-10_translator_pull_ups.kicad_sch
+part U1 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U1 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U1 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U1 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U1 lib MCU_Fixture:MCU_Pins sheet / symbol MCU_Fixture:MCU_Pins
+part U1 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000001 line 249 at 40.64,45.72 rot 0
+part U1 value = text STM32G0B1 @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part U2 field Value = TXS0102 @ sch bkf-10_translator_pull_ups.kicad_sch
+part U2 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U2 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U2 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U2 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U2 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
+part U2 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000051 line 344 at 40.64,86.36 rot 0
+part U2 value = text TXS0102 @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part U3 field Value = TXS0102 @ sch bkf-10_translator_pull_ups.kicad_sch
+part U3 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U3 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U3 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U3 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U3 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
+part U3 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000081 line 409 at 157.48,86.36 rot 0
+part U3 value = text TXS0102 @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part U4 field Value = TXS0102 @ sch bkf-10_translator_pull_ups.kicad_sch
+part U4 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U4 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U4 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U4 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U4 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
+part U4 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000116 line 484 at 40.64,127 rot 0
+part U4 value = text TXS0102 @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part U5 field Value = TXS0102 @ sch bkf-10_translator_pull_ups.kicad_sch
+part U5 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U5 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U5 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U5 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U5 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
+part U5 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000151 line 559 at 157.48,127 rot 0
+part U5 value = text TXS0102 @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part U6 field Value = TXS0102 @ sch bkf-10_translator_pull_ups.kicad_sch
+part U6 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U6 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U6 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U6 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U6 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
+part U6 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000184 line 632 at 40.64,167.64 rot 0
+part U6 value = text TXS0102 @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+part U7 field Value = Auto_PushPull_Test @ sch bkf-10_translator_pull_ups.kicad_sch
+part U7 flag dnp = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U7 flag exclude_from_sim = no @ sch bkf-10_translator_pull_ups.kicad_sch
+part U7 flag in_bom = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U7 flag on_board = yes @ sch bkf-10_translator_pull_ups.kicad_sch
+part U7 lib Logic_LevelTranslator:Auto_PushPull_Test sheet / symbol Logic_LevelTranslator:Auto_PushPull_Test
+part U7 unit 1 sheet / uuid 1a5e0b10-0000-4000-8000-000000000222 line 715 at 157.48,167.64 rot 0
+part U7 value = text Auto_PushPull_Test @ sch bkf-10_translator_pull_ups.kicad_sch note "from the Value field"
+pin FB1 1 name "" unit 1 net +3V3
+pin FB1 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin FB1 2 name "" unit 1 net /TARGET_VCC
+pin FB1 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /U2_B1
+pin J2 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /U2_B2
+pin J2 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J2 3 name Pin_3 unit 1 net GND
+pin J2 3 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /U3_B1
+pin J3 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /U3_B2
+pin J3 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J3 3 name Pin_3 unit 1 net GND
+pin J3 3 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /U4_B1
+pin J4 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /U4_B2
+pin J4 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J4 3 name Pin_3 unit 1 net GND
+pin J4 3 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /U5_B1
+pin J5 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /U5_B2
+pin J5 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J5 3 name Pin_3 unit 1 net GND
+pin J5 3 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J5 4 name Pin_4 unit 1 net +3V3
+pin J5 4 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /U6_B1
+pin J6 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /U6_B2
+pin J6 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J6 3 name Pin_3 unit 1 net GND
+pin J6 3 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J6 4 name Pin_4 unit 1 net /TARGET_VCC
+pin J6 4 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /U7_B1
+pin J7 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J7 2 name Pin_2 unit 1 net /U7_B2
+pin J7 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J7 3 name Pin_3 unit 1 net GND
+pin J7 3 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J90 1 name Pin_1 unit 1 net +3V3
+pin J90 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J90 2 name Pin_2 unit 1 net GND
+pin J90 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J91 1 name Pin_1 unit 1 net +1V8
+pin J91 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin J91 2 name Pin_2 unit 1 net GND
+pin J91 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin R1 1 name "" unit 1 net +1V8
+pin R1 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin R1 2 name "" unit 1 net /OE_3
+pin R1 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin R2 1 name "" unit 1 net /OE_4
+pin R2 1 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 1 name VDD unit 1 net +1V8
+pin U1 1 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 3 name PB0 unit 1 net /IO_1
+pin U1 3 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 4 name PB1 unit 1 net /IO_2
+pin U1 4 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 5 name PB2 unit 1 net /IO_3
+pin U1 5 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 6 name PB10 unit 1 net /IO_4
+pin U1 6 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 7 name PB11 unit 1 net /IO_5
+pin U1 7 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 8 name PB12 unit 1 net /IO_6
+pin U1 8 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 9 name PB13 unit 1 net /IO_7
+pin U1 9 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 10 name PB14 unit 1 net /IO_8
+pin U1 10 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 11 name PB15 unit 1 net /IO_9
+pin U1 11 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 12 name PA8 unit 1 net /IO_10
+pin U1 12 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 13 name PA0 unit 1 net /OE_3
+pin U1 13 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 14 name PA1 unit 1 net /OE_4
+pin U1 14 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 15 name PC6 unit 1 net /IO_11
+pin U1 15 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U1 16 name PC7 unit 1 net /IO_12
+pin U1 16 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U2 1 name VCCA unit 1 net +1V8
+pin U2 1 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U2 3 name A1 unit 1 net /IO_1
+pin U2 3 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U2 4 name A2 unit 1 net /IO_2
+pin U2 4 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U2 5 name VCCB unit 1 net +3V3
+pin U2 5 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U2 6 name OE unit 1 net +1V8
+pin U2 6 type = input @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U2 7 name B1 unit 1 net /U2_B1
+pin U2 7 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U2 8 name B2 unit 1 net /U2_B2
+pin U2 8 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U3 1 name VCCA unit 1 net +1V8
+pin U3 1 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U3 3 name A1 unit 1 net /IO_3
+pin U3 3 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U3 4 name A2 unit 1 net /IO_4
+pin U3 4 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U3 5 name VCCB unit 1 net +3V3
+pin U3 5 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U3 6 name OE unit 1 net /OE_3
+pin U3 6 type = input @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U3 7 name B1 unit 1 net /U3_B1
+pin U3 7 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U3 8 name B2 unit 1 net /U3_B2
+pin U3 8 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U4 1 name VCCA unit 1 net +1V8
+pin U4 1 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U4 3 name A1 unit 1 net /IO_5
+pin U4 3 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U4 4 name A2 unit 1 net /IO_6
+pin U4 4 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U4 5 name VCCB unit 1 net +3V3
+pin U4 5 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U4 6 name OE unit 1 net /OE_4
+pin U4 6 type = input @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U4 7 name B1 unit 1 net /U4_B1
+pin U4 7 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U4 8 name B2 unit 1 net /U4_B2
+pin U4 8 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U5 1 name VCCA unit 1 net +1V8
+pin U5 1 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U5 3 name A1 unit 1 net /IO_7
+pin U5 3 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U5 4 name A2 unit 1 net /IO_8
+pin U5 4 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U5 5 name VCCB unit 1 net +3V3
+pin U5 5 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U5 6 name OE unit 1 net +1V8
+pin U5 6 type = input @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U5 7 name B1 unit 1 net /U5_B1
+pin U5 7 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U5 8 name B2 unit 1 net /U5_B2
+pin U5 8 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U6 1 name VCCA unit 1 net +1V8
+pin U6 1 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U6 3 name A1 unit 1 net /IO_9
+pin U6 3 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U6 4 name A2 unit 1 net /IO_10
+pin U6 4 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U6 5 name VCCB unit 1 net +3V3
+pin U6 5 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U6 6 name OE unit 1 net +1V8
+pin U6 6 type = input @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U6 7 name B1 unit 1 net /U6_B1
+pin U6 7 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U6 8 name B2 unit 1 net /U6_B2
+pin U6 8 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U7 1 name VCCA unit 1 net +1V8
+pin U7 1 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U7 3 name A1 unit 1 net /IO_11
+pin U7 3 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U7 4 name A2 unit 1 net /IO_12
+pin U7 4 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U7 5 name VCCB unit 1 net +3V3
+pin U7 5 type = power_in @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U7 6 name OE unit 1 net +1V8
+pin U7 6 type = input @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U7 7 name B1 unit 1 net /U7_B1
+pin U7 7 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+pin U7 8 name B2 unit 1 net /U7_B2
+pin U7 8 type = bidirectional @ sch bkf-10_translator_pull_ups.kicad_sch
+sheet / name "" file bkf-10_translator_pull_ups.kicad_sch uuid /
+source file bkf-10_translator_pull_ups.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xx:SN74AC595 description "8-bit shift register with output latch"
+symbol 74xx:SN74AC595 field Description "8-bit shift register with output latch"
+symbol 74xx:SN74AC595 field Reference U
+symbol 74xx:SN74AC595 field Value SN74AC595
+symbol 74xx:SN74AC595 hash 7e4d56b948b10586
+symbol 74xx:SN74AC595 pin 8 unit 1 body 1 name GND type power_in style line
+symbol 74xx:SN74AC595 pin 10 unit 1 body 1 name ~{SRCLR} type input style line
+symbol 74xx:SN74AC595 pin 11 unit 1 body 1 name SRCLK type input style line
+symbol 74xx:SN74AC595 pin 12 unit 1 body 1 name RCLK type input style line
+symbol 74xx:SN74AC595 pin 13 unit 1 body 1 name ~{OE} type input style line
+symbol 74xx:SN74AC595 pin 14 unit 1 body 1 name SER type input style line
+symbol 74xx:SN74AC595 pin 16 unit 1 body 1 name VCC type power_in style line
+symbol 74xx:SN74AC595 units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x03 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Reference J
+symbol Connector_Generic:Conn_01x03 field Value Conn_01x03
+symbol Connector_Generic:Conn_01x03 hash 245d5b9c55b9742a
+symbol Connector_Generic:Conn_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x03 units 1
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 3d4317adeefc598f
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:FerriteBead description "Ferrite bead"
+symbol Device:FerriteBead field Description "Ferrite bead"
+symbol Device:FerriteBead field Reference FB
+symbol Device:FerriteBead field Value FerriteBead
+symbol Device:FerriteBead hash 80acd11562c9b610
+symbol Device:FerriteBead pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Logic_LevelTranslator:Auto_OE_Test description "2-bit bidirectional voltage-level translator for open-drain and push-pull signals, test symbol"
+symbol Logic_LevelTranslator:Auto_OE_Test field Description "2-bit bidirectional voltage-level translator for open-drain and push-pull signals, test symbol"
+symbol Logic_LevelTranslator:Auto_OE_Test field Reference U
+symbol Logic_LevelTranslator:Auto_OE_Test field Value Auto_OE_Test
+symbol Logic_LevelTranslator:Auto_OE_Test hash 1a3073a586bb0af6
+symbol Logic_LevelTranslator:Auto_OE_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 3 unit 1 body 1 name A1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 4 unit 1 body 1 name A2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 5 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 6 unit 1 body 1 name OE type input style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 7 unit 1 body 1 name B1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OE_Test pin 8 unit 1 body 1 name B2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OE_Test units 1
+symbol Logic_LevelTranslator:Auto_PushPull_Test description "2-bit bidirectional voltage-level translator with auto direction sensing, test symbol"
+symbol Logic_LevelTranslator:Auto_PushPull_Test field Description "2-bit bidirectional voltage-level translator with auto direction sensing, test symbol"
+symbol Logic_LevelTranslator:Auto_PushPull_Test field Reference U
+symbol Logic_LevelTranslator:Auto_PushPull_Test field Value Auto_PushPull_Test
+symbol Logic_LevelTranslator:Auto_PushPull_Test hash df69eccf97f5d1e7
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 3 unit 1 body 1 name A1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 4 unit 1 body 1 name A2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 5 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 6 unit 1 body 1 name OE type input style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 7 unit 1 body 1 name B1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 8 unit 1 body 1 name B2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test units 1
+symbol Logic_LevelTranslator:Dir_1T45_Test description "Single-bit dual-supply bus transceiver with a direction pin, test symbol"
+symbol Logic_LevelTranslator:Dir_1T45_Test field Description "Single-bit dual-supply bus transceiver with a direction pin, test symbol"
+symbol Logic_LevelTranslator:Dir_1T45_Test field Reference U
+symbol Logic_LevelTranslator:Dir_1T45_Test field Value Dir_1T45_Test
+symbol Logic_LevelTranslator:Dir_1T45_Test hash 93f4cf0b88d5152e
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 3 unit 1 body 1 name A type bidirectional style line
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 4 unit 1 body 1 name B type bidirectional style line
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 5 unit 1 body 1 name DIR type input style line
+symbol Logic_LevelTranslator:Dir_1T45_Test pin 6 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:Dir_1T45_Test units 1
+symbol Logic_LevelTranslator:Fixed_OE_Test description "4-channel fixed-direction voltage-level translator, test symbol"
+symbol Logic_LevelTranslator:Fixed_OE_Test field Description "4-channel fixed-direction voltage-level translator, test symbol"
+symbol Logic_LevelTranslator:Fixed_OE_Test field Reference U
+symbol Logic_LevelTranslator:Fixed_OE_Test field Value Fixed_OE_Test
+symbol Logic_LevelTranslator:Fixed_OE_Test hash f13808b03669b931
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 3 unit 1 body 1 name A1 type input style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 4 unit 1 body 1 name A2 type input style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 5 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 6 unit 1 body 1 name OE type input style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 7 unit 1 body 1 name B1Y type output style line
+symbol Logic_LevelTranslator:Fixed_OE_Test pin 8 unit 1 body 1 name B2Y type output style line
+symbol Logic_LevelTranslator:Fixed_OE_Test units 1
+symbol MCU_Fixture:MCU_Pins description "Microcontroller, test symbol"
+symbol MCU_Fixture:MCU_Pins field Description "Microcontroller, test symbol"
+symbol MCU_Fixture:MCU_Pins field Reference U
+symbol MCU_Fixture:MCU_Pins field Value MCU_Pins
+symbol MCU_Fixture:MCU_Pins hash f0addb781ad08506
+symbol MCU_Fixture:MCU_Pins pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_Pins pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_Pins pin 3 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 4 unit 1 body 1 name PB1 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 5 unit 1 body 1 name PB2 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 6 unit 1 body 1 name PB10 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 7 unit 1 body 1 name PB11 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 8 unit 1 body 1 name PB12 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 9 unit 1 body 1 name PB13 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 10 unit 1 body 1 name PB14 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 11 unit 1 body 1 name PB15 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 12 unit 1 body 1 name PA8 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 13 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 14 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 15 unit 1 body 1 name PC6 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 16 unit 1 body 1 name PC7 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins units 1
+symbol RF_GPS:GNSS_Test description "GNSS receiver module, UART, test symbol"
+symbol RF_GPS:GNSS_Test field Description "GNSS receiver module, UART, test symbol"
+symbol RF_GPS:GNSS_Test field Reference U
+symbol RF_GPS:GNSS_Test field Value GNSS_Test
+symbol RF_GPS:GNSS_Test hash 0c3a12391205f734
+symbol RF_GPS:GNSS_Test pin 1 unit 1 body 1 name VCC type power_in style line
+symbol RF_GPS:GNSS_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_GPS:GNSS_Test pin 3 unit 1 body 1 name TXD type output style line
+symbol RF_GPS:GNSS_Test pin 4 unit 1 body 1 name RXD type input style line
+symbol RF_GPS:GNSS_Test units 1
+symbol Sensor:I2C_Sensor_Test description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Reference U
+symbol Sensor:I2C_Sensor_Test field Value I2C_Sensor_Test
+symbol Sensor:I2C_Sensor_Test hash e19f6152ebd53e1e
+symbol Sensor:I2C_Sensor_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor:I2C_Sensor_Test pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor:I2C_Sensor_Test units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

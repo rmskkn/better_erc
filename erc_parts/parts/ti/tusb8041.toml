@@ -1,0 +1,53 @@
+[docs]
+SLLSEE4E = "Texas Instruments TUSB8041, SLLSEE4E, June 2016"
+
+[[part]]
+name = "TUSB8041"
+match = ["TUSB8041", "TUSB8041RGC*", "TUSB8041IRGC*"]
+
+[[part.pin]]
+names = ["VDD"]
+abs_max = { volts = 1.4 }
+operating_max = { volts = 1.26 }
+doc = "SLLSEE4E section 7.1 p. 9, section 7.3 p. 9"
+
+[[part.pin]]
+names = ["VDD33"]
+abs_max = { volts = 3.8 }
+operating_max = { volts = 3.6 }
+doc = "SLLSEE4E section 7.1 p. 9, section 7.3 p. 9"
+
+[[part.pin]]
+names = ["GRSTz", "GRST"]
+supply = "VDD33"
+vih = { volts = 2.0 }
+vil = { volts = 0.8 }
+pull = { side = "up", doc = "SLLSEE4E section 6 p. 5" }
+doc = "SLLSEE4E section 7.5 p. 10"
+
+[[part.pin]]
+names = ["SMBUSz/SS_SUSPEND", "SMBUSz", "SMBUS"]
+supply = "VDD33"
+vih = { volts = 2.0 }
+vil = { volts = 0.8 }
+pull = { side = "up", doc = "SLLSEE4E section 6 p. 7" }
+strap = { sets = { host_config = "low" } }
+doc = "SLLSEE4E section 7.5 p. 10, SMBus mode section 6 p. 7 and section 8.4.3 p. 15"
+
+[[part.pin]]
+names = ["SCL/SMBCLK"]
+supply = "VDD33"
+vih = { volts = 2.0 }
+vil = { volts = 0.8 }
+pull = { side = "down", doc = "SLLSEE4E section 6 p. 7" }
+strap = { sets = { host_config = "high" } }
+doc = "SLLSEE4E section 7.5 p. 10, the interface is on with both lines high at reset section 8.4.1 p. 15"
+
+[[part.pin]]
+names = ["SDA/SMBDAT"]
+supply = "VDD33"
+vih = { volts = 2.0 }
+vil = { volts = 0.8 }
+pull = { side = "down", doc = "SLLSEE4E section 6 p. 7" }
+strap = { sets = { host_config = "high" } }
+doc = "SLLSEE4E section 7.5 p. 10, the interface is on with both lines high at reset section 8.4.1 p. 15"

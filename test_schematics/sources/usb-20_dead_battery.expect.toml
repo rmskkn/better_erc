@@ -5,6 +5,34 @@ check = "BOM-14"
 subjects = ["board usb-20_dead_battery"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J7"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J8"]
+
+[[finding]]
 check = "CONN-2"
 subjects = ["net /CC1_1", "pin J1.A5", "pin U1.3"]
 
@@ -313,6 +341,41 @@ subjects = ["net /CC1_J2", "part J2", "pin J2.A5"]
 [[finding]]
 check = "USB-1"
 subjects = ["net /CC2_J2", "part J2", "pin J2.B5"]
+
+[[finding]]
+check = "USB-2"
+subjects = ["part J1", "part U1", "pin J1.A5", "pin J1.B5"]
+confidence = "estimate"
+
+[[finding]]
+check = "USB-2"
+subjects = ["part J2", "part U2", "pin J2.A5", "pin J2.B5"]
+confidence = "estimate"
+
+[[finding]]
+check = "USB-2"
+subjects = ["part J3", "part U3", "pin J3.A5", "pin J3.B5"]
+confidence = "estimate"
+
+[[finding]]
+check = "USB-2"
+subjects = ["part J4", "part U4", "pin J4.A5", "pin J4.B5"]
+confidence = "estimate"
+
+[[finding]]
+check = "USB-2"
+subjects = ["part J5", "part U5", "pin J5.A5", "pin J5.B5"]
+confidence = "estimate"
+
+[[finding]]
+check = "USB-2"
+subjects = ["part J7", "part U7", "pin J7.A5", "pin J7.B5"]
+confidence = "estimate"
+
+[[finding]]
+check = "USB-2"
+subjects = ["part J8", "part U8", "pin J8.A5", "pin J8.B5"]
+confidence = "estimate"
 
 [[finding]]
 check = "USB-20"

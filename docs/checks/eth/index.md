@@ -31,7 +31,7 @@ References used throughout:
 | [`ETH-6` RMII REF_CLK direction wrong: both or neither side sources the 50 MHz](eth-6.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`ETH-7` PHY LED pins that double as configuration straps: the LED and its pull set a mode at reset](eth-7.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`ETH-8` MDI pair polarity or pair order against the jack's pinout (Auto-MDIX saves pair swaps, not always polarity)](eth-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`ETH-9` PHY crystal tolerance above ±50 ppm](eth-9.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`ETH-9` PHY crystal tolerance above ±50 ppm](eth-9.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`ETH-10` PoE powered device without isolation of the PD side, or without the classification resistor](eth-10.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`ETH-11` RGMII / RMII lines without the series resistors the PHY's reference design uses](eth-11.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`ETH-12` PHY reset released before its clock is stable, or with no pull at all](eth-12.md) | warning | <span class="berc-dot berc-planned">○</span> planned |

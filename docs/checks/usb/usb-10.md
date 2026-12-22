@@ -43,4 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: Rd on A5 (CC) only; B5 open, or used as VCONN where the design is VCONN-powered
 ```
 
+USB-10 also fires on the test schematics of other checks: `usb-18_cc_protection`.
+
 <!-- berc:generated-end -->

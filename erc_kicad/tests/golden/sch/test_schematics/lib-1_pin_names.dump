@@ -1,0 +1,241 @@
+board lib-1_pin_names
+net unconnected-(U1-GND-Pad2) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U1-GND-Pad2) kind unconnected
+net unconnected-(U1-IN-Pad1) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U1-IN-Pad1) kind unconnected
+net unconnected-(U1-OUT-Pad4) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U1-OUT-Pad4) kind unconnected
+net unconnected-(U1-PG-Pad3) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U1-PG-Pad3) kind unconnected
+net unconnected-(U2-GND-Pad2) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U2-GND-Pad2) kind unconnected
+net unconnected-(U2-IN-Pad1) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U2-IN-Pad1) kind unconnected
+net unconnected-(U2-OUT-Pad4) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U2-OUT-Pad4) kind unconnected
+net unconnected-(U2-PGOOD-Pad3) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U2-PGOOD-Pad3) kind unconnected
+net unconnected-(U3-EN-Pad4) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U3-EN-Pad4) kind unconnected
+net unconnected-(U3-GND-Pad2) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U3-GND-Pad2) kind unconnected
+net unconnected-(U3-VDD-Pad1) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U3-VDD-Pad1) kind unconnected
+net unconnected-(U3-~{RST}-Pad3) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U3-~{RST}-Pad3) kind unconnected
+net unconnected-(U4-GND-Pad2) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U4-GND-Pad2) kind unconnected
+net unconnected-(U4-RST_N-Pad3) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U4-RST_N-Pad3) kind unconnected
+net unconnected-(U4-VDD-Pad1) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U4-VDD-Pad1) kind unconnected
+net unconnected-(U4-en{slash}UVLO-Pad4) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U4-en{slash}UVLO-Pad4) kind unconnected
+net unconnected-(U5-PA8-Pad28) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U5-PA8-Pad28) kind unconnected
+net unconnected-(U5-PA10-Pad32) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U5-PA10-Pad32) kind unconnected
+net unconnected-(U5-PC6-Pad30) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U5-PC6-Pad30) kind unconnected
+net unconnected-(U5-PC7-Pad31) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U5-PC7-Pad31) kind unconnected
+net unconnected-(U6-PA8-Pad28) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U6-PA8-Pad28) kind unconnected
+net unconnected-(U6-PA10-Pad32) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U6-PA10-Pad32) kind unconnected
+net unconnected-(U6-PC6-Pad30) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U6-PC6-Pad30) kind unconnected
+net unconnected-(U6-PC7-Pad31) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U6-PC7-Pad31) kind unconnected
+net unconnected-(U7-PA8-Pad28) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U7-PA8-Pad28) kind unconnected
+net unconnected-(U7-PA10-Pad32) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U7-PA10-Pad32) kind unconnected
+net unconnected-(U7-PC6{slash}VSS-Pad30) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U7-PC6{slash}VSS-Pad30) kind unconnected
+net unconnected-(U7-PC7{slash}VDDIO2-Pad31) class = Default @ sch lib-1_pin_names.kicad_sch note "effective net class"
+net unconnected-(U7-PC7{slash}VDDIO2-Pad31) kind unconnected
+part U1 field Mpn1 = FX1033 @ sch lib-1_pin_names.kicad_sch
+part U1 field Value = REG @ sch lib-1_pin_names.kicad_sch
+part U1 flag dnp = no @ sch lib-1_pin_names.kicad_sch
+part U1 flag exclude_from_sim = no @ sch lib-1_pin_names.kicad_sch
+part U1 flag in_bom = yes @ sch lib-1_pin_names.kicad_sch
+part U1 flag on_board = yes @ sch lib-1_pin_names.kicad_sch
+part U1 lib Fixture:REG_PG sheet / symbol Fixture:REG_PG
+part U1 unit 1 sheet / uuid 1b010000-0000-4000-8000-000000000002 line 84 at 50.8,50.8 rot 0
+part U1 value = text REG @ sch lib-1_pin_names.kicad_sch note "from the Value field"
+part U2 field Mpn1 = FX1033 @ sch lib-1_pin_names.kicad_sch
+part U2 field Value = REG @ sch lib-1_pin_names.kicad_sch
+part U2 flag dnp = no @ sch lib-1_pin_names.kicad_sch
+part U2 flag exclude_from_sim = no @ sch lib-1_pin_names.kicad_sch
+part U2 flag in_bom = yes @ sch lib-1_pin_names.kicad_sch
+part U2 flag on_board = yes @ sch lib-1_pin_names.kicad_sch
+part U2 lib Fixture:REG_PGOOD sheet / symbol Fixture:REG_PGOOD
+part U2 unit 1 sheet / uuid 1b010000-0000-4000-8000-000000000007 line 94 at 101.6,50.8 rot 0
+part U2 value = text REG @ sch lib-1_pin_names.kicad_sch note "from the Value field"
+part U3 field Mpn1 = FX2044 @ sch lib-1_pin_names.kicad_sch
+part U3 field Value = SUP @ sch lib-1_pin_names.kicad_sch
+part U3 flag dnp = no @ sch lib-1_pin_names.kicad_sch
+part U3 flag exclude_from_sim = no @ sch lib-1_pin_names.kicad_sch
+part U3 flag in_bom = yes @ sch lib-1_pin_names.kicad_sch
+part U3 flag on_board = yes @ sch lib-1_pin_names.kicad_sch
+part U3 lib Fixture:SUP_A sheet / symbol Fixture:SUP_A
+part U3 unit 1 sheet / uuid 1b010000-0000-4000-8000-000000000012 line 104 at 152.4,50.8 rot 0
+part U3 value = text SUP @ sch lib-1_pin_names.kicad_sch note "from the Value field"
+part U4 field Mpn1 = FX2044 @ sch lib-1_pin_names.kicad_sch
+part U4 field Value = SUP @ sch lib-1_pin_names.kicad_sch
+part U4 flag dnp = no @ sch lib-1_pin_names.kicad_sch
+part U4 flag exclude_from_sim = no @ sch lib-1_pin_names.kicad_sch
+part U4 flag in_bom = yes @ sch lib-1_pin_names.kicad_sch
+part U4 flag on_board = yes @ sch lib-1_pin_names.kicad_sch
+part U4 lib Fixture:SUP_B sheet / symbol Fixture:SUP_B
+part U4 unit 1 sheet / uuid 1b010000-0000-4000-8000-000000000017 line 114 at 203.2,50.8 rot 0
+part U4 value = text SUP @ sch lib-1_pin_names.kicad_sch note "from the Value field"
+part U5 field Mpn1 = STM32G0B1CET6 @ sch lib-1_pin_names.kicad_sch
+part U5 field Mpn2 = STM32G0B1CET6N @ sch lib-1_pin_names.kicad_sch
+part U5 field Value = MCU @ sch lib-1_pin_names.kicad_sch
+part U5 flag dnp = no @ sch lib-1_pin_names.kicad_sch
+part U5 flag exclude_from_sim = no @ sch lib-1_pin_names.kicad_sch
+part U5 flag in_bom = yes @ sch lib-1_pin_names.kicad_sch
+part U5 flag on_board = yes @ sch lib-1_pin_names.kicad_sch
+part U5 lib Fixture:MCU_STD sheet / symbol Fixture:MCU_STD
+part U5 unit 1 sheet / uuid 1b010000-0000-4000-8000-000000000022 line 124 at 50.8,101.6 rot 0
+part U5 value = text MCU @ sch lib-1_pin_names.kicad_sch note "from the Value field"
+part U6 field Mpn1 = STM32G0B1CET6 @ sch lib-1_pin_names.kicad_sch
+part U6 field Value = MCU @ sch lib-1_pin_names.kicad_sch
+part U6 flag dnp = no @ sch lib-1_pin_names.kicad_sch
+part U6 flag exclude_from_sim = no @ sch lib-1_pin_names.kicad_sch
+part U6 flag in_bom = yes @ sch lib-1_pin_names.kicad_sch
+part U6 flag on_board = yes @ sch lib-1_pin_names.kicad_sch
+part U6 lib Fixture:MCU_STD sheet / symbol Fixture:MCU_STD
+part U6 unit 1 sheet / uuid 1b010000-0000-4000-8000-000000000027 line 135 at 101.6,101.6 rot 0
+part U6 value = text MCU @ sch lib-1_pin_names.kicad_sch note "from the Value field"
+part U7 field Mpn1 = STM32G0B1CET6N @ sch lib-1_pin_names.kicad_sch
+part U7 field Value = MCU @ sch lib-1_pin_names.kicad_sch
+part U7 flag dnp = no @ sch lib-1_pin_names.kicad_sch
+part U7 flag exclude_from_sim = no @ sch lib-1_pin_names.kicad_sch
+part U7 flag in_bom = yes @ sch lib-1_pin_names.kicad_sch
+part U7 flag on_board = yes @ sch lib-1_pin_names.kicad_sch
+part U7 lib Fixture:MCU_BOTH sheet / symbol Fixture:MCU_BOTH
+part U7 unit 1 sheet / uuid 1b010000-0000-4000-8000-000000000032 line 145 at 152.4,101.6 rot 0
+part U7 value = text MCU @ sch lib-1_pin_names.kicad_sch note "from the Value field"
+pin U1 1 name IN unit 1 net unconnected-(U1-IN-Pad1)
+pin U1 1 type = power_in @ sch lib-1_pin_names.kicad_sch
+pin U1 2 name GND unit 1 net unconnected-(U1-GND-Pad2)
+pin U1 2 type = power_in @ sch lib-1_pin_names.kicad_sch
+pin U1 3 name PG unit 1 net unconnected-(U1-PG-Pad3)
+pin U1 3 type = open_collector @ sch lib-1_pin_names.kicad_sch
+pin U1 4 name OUT unit 1 net unconnected-(U1-OUT-Pad4)
+pin U1 4 type = power_out @ sch lib-1_pin_names.kicad_sch
+pin U2 1 name IN unit 1 net unconnected-(U2-IN-Pad1)
+pin U2 1 type = power_in @ sch lib-1_pin_names.kicad_sch
+pin U2 2 name GND unit 1 net unconnected-(U2-GND-Pad2)
+pin U2 2 type = power_in @ sch lib-1_pin_names.kicad_sch
+pin U2 3 name PGOOD unit 1 net unconnected-(U2-PGOOD-Pad3)
+pin U2 3 type = open_collector @ sch lib-1_pin_names.kicad_sch
+pin U2 4 name OUT unit 1 net unconnected-(U2-OUT-Pad4)
+pin U2 4 type = power_out @ sch lib-1_pin_names.kicad_sch
+pin U3 1 name VDD unit 1 net unconnected-(U3-VDD-Pad1)
+pin U3 1 type = power_in @ sch lib-1_pin_names.kicad_sch
+pin U3 2 name GND unit 1 net unconnected-(U3-GND-Pad2)
+pin U3 2 type = power_in @ sch lib-1_pin_names.kicad_sch
+pin U3 3 name ~{RST} unit 1 net unconnected-(U3-~{RST}-Pad3)
+pin U3 3 type = open_collector @ sch lib-1_pin_names.kicad_sch
+pin U3 4 name EN unit 1 net unconnected-(U3-EN-Pad4)
+pin U3 4 type = input @ sch lib-1_pin_names.kicad_sch
+pin U4 1 name VDD unit 1 net unconnected-(U4-VDD-Pad1)
+pin U4 1 type = power_in @ sch lib-1_pin_names.kicad_sch
+pin U4 2 name GND unit 1 net unconnected-(U4-GND-Pad2)
+pin U4 2 type = power_in @ sch lib-1_pin_names.kicad_sch
+pin U4 3 name RST_N unit 1 net unconnected-(U4-RST_N-Pad3)
+pin U4 3 type = open_collector @ sch lib-1_pin_names.kicad_sch
+pin U4 4 name en/UVLO unit 1 net unconnected-(U4-en{slash}UVLO-Pad4)
+pin U4 4 type = input @ sch lib-1_pin_names.kicad_sch
+pin U5 28 name PA8 unit 1 net unconnected-(U5-PA8-Pad28)
+pin U5 28 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U5 30 name PC6 unit 1 net unconnected-(U5-PC6-Pad30)
+pin U5 30 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U5 31 name PC7 unit 1 net unconnected-(U5-PC7-Pad31)
+pin U5 31 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U5 32 name PA10 unit 1 net unconnected-(U5-PA10-Pad32)
+pin U5 32 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U6 28 name PA8 unit 1 net unconnected-(U6-PA8-Pad28)
+pin U6 28 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U6 30 name PC6 unit 1 net unconnected-(U6-PC6-Pad30)
+pin U6 30 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U6 31 name PC7 unit 1 net unconnected-(U6-PC7-Pad31)
+pin U6 31 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U6 32 name PA10 unit 1 net unconnected-(U6-PA10-Pad32)
+pin U6 32 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U7 28 name PA8 unit 1 net unconnected-(U7-PA8-Pad28)
+pin U7 28 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U7 30 name PC6/VSS unit 1 net unconnected-(U7-PC6{slash}VSS-Pad30)
+pin U7 30 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U7 31 name PC7/VDDIO2 unit 1 net unconnected-(U7-PC7{slash}VDDIO2-Pad31)
+pin U7 31 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+pin U7 32 name PA10 unit 1 net unconnected-(U7-PA10-Pad32)
+pin U7 32 type = bidirectional @ sch lib-1_pin_names.kicad_sch
+sheet / name "" file lib-1_pin_names.kicad_sch uuid /
+source file lib-1_pin_names.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:MCU_BOTH description Microcontroller
+symbol Fixture:MCU_BOTH field Description Microcontroller
+symbol Fixture:MCU_BOTH field Reference U
+symbol Fixture:MCU_BOTH field Value MCU_BOTH
+symbol Fixture:MCU_BOTH hash e6da2c82d1060525
+symbol Fixture:MCU_BOTH pin 28 unit 1 body 1 name PA8 type bidirectional style line
+symbol Fixture:MCU_BOTH pin 30 unit 1 body 1 name PC6/VSS type bidirectional style line
+symbol Fixture:MCU_BOTH pin 31 unit 1 body 1 name PC7/VDDIO2 type bidirectional style line
+symbol Fixture:MCU_BOTH pin 32 unit 1 body 1 name PA10 type bidirectional style line
+symbol Fixture:MCU_BOTH units 1
+symbol Fixture:MCU_STD description Microcontroller
+symbol Fixture:MCU_STD field Description Microcontroller
+symbol Fixture:MCU_STD field Reference U
+symbol Fixture:MCU_STD field Value MCU_STD
+symbol Fixture:MCU_STD hash a08257d64108de8b
+symbol Fixture:MCU_STD pin 28 unit 1 body 1 name PA8 type bidirectional style line
+symbol Fixture:MCU_STD pin 30 unit 1 body 1 name PC6 type bidirectional style line
+symbol Fixture:MCU_STD pin 31 unit 1 body 1 name PC7 type bidirectional style line
+symbol Fixture:MCU_STD pin 32 unit 1 body 1 name PA10 type bidirectional style line
+symbol Fixture:MCU_STD units 1
+symbol Fixture:REG_PG description "Linear regulator"
+symbol Fixture:REG_PG field Description "Linear regulator"
+symbol Fixture:REG_PG field Reference U
+symbol Fixture:REG_PG field Value REG_PG
+symbol Fixture:REG_PG hash 1d79ca3f311b4723
+symbol Fixture:REG_PG pin 1 unit 1 body 1 name IN type power_in style line
+symbol Fixture:REG_PG pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:REG_PG pin 3 unit 1 body 1 name PG type open_collector style line
+symbol Fixture:REG_PG pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Fixture:REG_PG units 1
+symbol Fixture:REG_PGOOD description "Linear regulator"
+symbol Fixture:REG_PGOOD field Description "Linear regulator"
+symbol Fixture:REG_PGOOD field Reference U
+symbol Fixture:REG_PGOOD field Value REG_PGOOD
+symbol Fixture:REG_PGOOD hash 2123200a1d55bf71
+symbol Fixture:REG_PGOOD pin 1 unit 1 body 1 name IN type power_in style line
+symbol Fixture:REG_PGOOD pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:REG_PGOOD pin 3 unit 1 body 1 name PGOOD type open_collector style line
+symbol Fixture:REG_PGOOD pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Fixture:REG_PGOOD units 1
+symbol Fixture:SUP_A description "Voltage supervisor"
+symbol Fixture:SUP_A field Description "Voltage supervisor"
+symbol Fixture:SUP_A field Reference U
+symbol Fixture:SUP_A field Value SUP_A
+symbol Fixture:SUP_A hash 1147ac60b8b752f1
+symbol Fixture:SUP_A pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:SUP_A pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:SUP_A pin 3 unit 1 body 1 name ~{RST} type open_collector style line
+symbol Fixture:SUP_A pin 4 unit 1 body 1 name EN type input style line
+symbol Fixture:SUP_A units 1
+symbol Fixture:SUP_B description "Voltage supervisor"
+symbol Fixture:SUP_B field Description "Voltage supervisor"
+symbol Fixture:SUP_B field Reference U
+symbol Fixture:SUP_B field Value SUP_B
+symbol Fixture:SUP_B hash 6741d70c1531fd98
+symbol Fixture:SUP_B pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:SUP_B pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:SUP_B pin 3 unit 1 body 1 name RST_N type open_collector style line
+symbol Fixture:SUP_B pin 4 unit 1 body 1 name en/UVLO type input style line
+symbol Fixture:SUP_B units 1

@@ -5,6 +5,22 @@ check = "BOM-14"
 subjects = ["board conn-8_micro_hdmi_pinout"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J4"]
+
+[[finding]]
 check = "CONN-8"
 subjects = ["net +5V", "net /HPD1", "net /TMDS1_D2+", "part J1"]
 

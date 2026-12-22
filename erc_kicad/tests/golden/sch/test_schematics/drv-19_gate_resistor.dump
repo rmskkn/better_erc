@@ -1,0 +1,450 @@
+board drv-19_gate_resistor
+label / local +3V3 at 227.33,142.24 net /+3V3
+label / local +12V at 36.83,39.37 net /+12V
+label / local +12V at 36.83,90.17 net /+12V
+label / local +12V at 36.83,140.97 net /+12V
+label / local +12V at 227.33,39.37 net /+12V
+label / local +12V at 227.33,91.44 net /+12V
+label / local GATE_2 at 76.2,99.06 net /GATE_2
+label / local GATE_2 at 113.03,92.71 net /GATE_2
+label / local GATE_3 at 76.2,149.86 net /GATE_3
+label / local GATE_3 at 113.03,143.51 net /GATE_3
+label / local GATE_4 at 227.33,49.53 net /GATE_4
+label / local GATE_4 at 266.7,48.26 net /GATE_4
+label / local GATE_4 at 303.53,41.91 net /GATE_4
+label / local GND at 36.83,41.91 net /GND
+label / local GND at 36.83,46.99 net /GND
+label / local GND at 36.83,92.71 net /GND
+label / local GND at 36.83,97.79 net /GND
+label / local GND at 36.83,143.51 net /GND
+label / local GND at 36.83,148.59 net /GND
+label / local GND at 113.03,44.45 net /GND
+label / local GND at 113.03,95.25 net /GND
+label / local GND at 113.03,146.05 net /GND
+label / local GND at 227.33,41.91 net /GND
+label / local GND at 227.33,93.98 net /GND
+label / local GND at 227.33,144.78 net /GND
+label / local GND at 303.53,44.45 net /GND
+label / local GND at 303.53,95.25 net /GND
+label / local GND at 303.53,146.05 net /GND
+label / local IN_1 at 36.83,44.45 net /IN_1
+label / local IN_1 at 360.68,38.1 net /IN_1
+label / local IN_2 at 36.83,95.25 net /IN_2
+label / local IN_2 at 360.68,40.64 net /IN_2
+label / local IN_3 at 36.83,146.05 net /IN_3
+label / local IN_3 at 360.68,43.18 net /IN_3
+label / local IN_4 at 227.33,44.45 net /IN_4
+label / local IN_4 at 360.68,45.72 net /IN_4
+label / local IN_5 at 227.33,96.52 net /IN_5
+label / local IN_5 at 360.68,48.26 net /IN_5
+label / local IN_6 at 227.33,147.32 net /IN_6
+label / local IN_6 at 360.68,50.8 net /IN_6
+label / local LOAD_1 at 113.03,46.99 net /LOAD_1
+label / local LOAD_2 at 113.03,97.79 net /LOAD_2
+label / local LOAD_3 at 113.03,148.59 net /LOAD_3
+label / local LOAD_4 at 303.53,46.99 net /LOAD_4
+label / local LOAD_5 at 303.53,97.79 net /LOAD_5
+label / local LOAD_6 at 303.53,148.59 net /LOAD_6
+label / local OUT_1 at 36.83,49.53 net /OUT_1
+label / local OUT_1 at 113.03,41.91 net /OUT_1
+label / local OUT_2 at 36.83,100.33 net /OUT_2
+label / local OUT_2 at 76.2,91.44 net /OUT_2
+label / local OUT_3 at 36.83,151.13 net /OUT_3
+label / local OUT_3 at 76.2,142.24 net /OUT_3
+label / local OUT_4 at 227.33,46.99 net /OUT_4
+label / local OUT_4 at 266.7,40.64 net /OUT_4
+label / local OUT_5 at 227.33,99.06 net /OUT_5
+label / local OUT_5 at 303.53,92.71 net /OUT_5
+label / local OUT_6 at 227.33,149.86 net /OUT_6
+label / local OUT_6 at 303.53,143.51 net /OUT_6
+net /+3V3 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /+12V class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /+12V kind named
+net /GATE_2 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /GATE_2 kind named
+net /GATE_3 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /GATE_3 kind named
+net /GATE_4 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /GATE_4 kind named
+net /GND class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /GND kind named
+net /IN_1 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /IN_1 kind named
+net /IN_2 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /IN_2 kind named
+net /IN_3 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /IN_3 kind named
+net /IN_4 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /IN_4 kind named
+net /IN_5 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /IN_5 kind named
+net /IN_6 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /IN_6 kind named
+net /LOAD_1 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /LOAD_1 kind named
+net /LOAD_2 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /LOAD_2 kind named
+net /LOAD_3 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /LOAD_3 kind named
+net /LOAD_4 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /LOAD_4 kind named
+net /LOAD_5 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /LOAD_5 kind named
+net /LOAD_6 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /LOAD_6 kind named
+net /OUT_1 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /OUT_1 kind named
+net /OUT_2 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /OUT_2 kind named
+net /OUT_3 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /OUT_3 kind named
+net /OUT_4 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /OUT_4 kind named
+net /OUT_5 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /OUT_5 kind named
+net /OUT_6 class = Default @ sch drv-19_gate_resistor.kicad_sch note "effective net class"
+net /OUT_6 kind named
+part J1 field Description = "Generic connector, single row" @ sch drv-19_gate_resistor.kicad_sch
+part J1 field Value = Conn_01x06 @ sch drv-19_gate_resistor.kicad_sch
+part J1 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part J1 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part J1 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part J1 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part J1 lib Connector_Generic:Conn_01x06 sheet / symbol Connector_Generic:Conn_01x06
+part J1 unit 1 sheet / uuid d3190002-0000-4000-8000-000000000000 line 185 at 381,44.45 rot 0
+part J1 value = text Conn_01x06 @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part Q1 field Description = "N-channel MOSFET" @ sch drv-19_gate_resistor.kicad_sch
+part Q1 field Value = NMOS @ sch drv-19_gate_resistor.kicad_sch
+part Q1 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part Q1 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q1 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q1 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q1 unit 1 sheet / uuid d319001a-0000-4000-8000-000000000000 line 212 at 133.35,44.45 rot 0
+part Q1 value = text NMOS @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part Q2 field Description = "N-channel MOSFET" @ sch drv-19_gate_resistor.kicad_sch
+part Q2 field Value = NMOS @ sch drv-19_gate_resistor.kicad_sch
+part Q2 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part Q2 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q2 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q2 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q2 unit 1 sheet / uuid d3190031-0000-4000-8000-000000000000 line 246 at 133.35,95.25 rot 0
+part Q2 value = text NMOS @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part Q3 field Description = "N-channel MOSFET" @ sch drv-19_gate_resistor.kicad_sch
+part Q3 field Value = NMOS @ sch drv-19_gate_resistor.kicad_sch
+part Q3 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part Q3 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part Q3 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q3 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q3 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q3 unit 1 sheet / uuid d3190048-0000-4000-8000-000000000000 line 280 at 133.35,146.05 rot 0
+part Q3 value = text NMOS @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part Q4 field Description = "N-channel MOSFET" @ sch drv-19_gate_resistor.kicad_sch
+part Q4 field Value = NMOS @ sch drv-19_gate_resistor.kicad_sch
+part Q4 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part Q4 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part Q4 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q4 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q4 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q4 unit 1 sheet / uuid d319005f-0000-4000-8000-000000000000 line 314 at 323.85,44.45 rot 0
+part Q4 value = text NMOS @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part Q5 field Description = "N-channel MOSFET" @ sch drv-19_gate_resistor.kicad_sch
+part Q5 field Value = NMOS @ sch drv-19_gate_resistor.kicad_sch
+part Q5 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part Q5 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part Q5 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q5 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q5 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q5 unit 1 sheet / uuid d319006f-0000-4000-8000-000000000000 line 337 at 323.85,95.25 rot 0
+part Q5 value = text NMOS @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part Q6 field Description = "N-channel MOSFET" @ sch drv-19_gate_resistor.kicad_sch
+part Q6 field Value = NMOS @ sch drv-19_gate_resistor.kicad_sch
+part Q6 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part Q6 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part Q6 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q6 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part Q6 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q6 unit 1 sheet / uuid d319007f-0000-4000-8000-000000000000 line 360 at 323.85,146.05 rot 0
+part Q6 value = text NMOS @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch drv-19_gate_resistor.kicad_sch
+part R1 field Value = 10 @ sch drv-19_gate_resistor.kicad_sch
+part R1 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part R1 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part R1 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part R1 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d319002c-0000-4000-8000-000000000000 line 236 at 76.2,95.25 rot 0
+part R1 value = text 10 @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch drv-19_gate_resistor.kicad_sch
+part R2 field Value = 0 @ sch drv-19_gate_resistor.kicad_sch
+part R2 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part R2 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part R2 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part R2 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d3190043-0000-4000-8000-000000000000 line 270 at 76.2,146.05 rot 0
+part R2 value = text 0 @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch drv-19_gate_resistor.kicad_sch
+part R3 field Value = 10 @ sch drv-19_gate_resistor.kicad_sch
+part R3 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part R3 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part R3 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part R3 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d319005a-0000-4000-8000-000000000000 line 304 at 266.7,44.45 rot 0
+part R3 value = text 10 @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part U1 field Description = "Single-channel low-side gate driver" @ sch drv-19_gate_resistor.kicad_sch
+part U1 field Value = UCC27517A @ sch drv-19_gate_resistor.kicad_sch
+part U1 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part U1 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part U1 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part U1 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part U1 lib Driver_FET:UCC27517A sheet / symbol Driver_FET:UCC27517A
+part U1 unit 1 sheet / uuid d319000f-0000-4000-8000-000000000000 line 199 at 57.15,44.45 rot 0
+part U1 value = text UCC27517A @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part U2 field Description = "Single-channel low-side gate driver" @ sch drv-19_gate_resistor.kicad_sch
+part U2 field Value = UCC27517A @ sch drv-19_gate_resistor.kicad_sch
+part U2 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part U2 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part U2 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part U2 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part U2 lib Driver_FET:UCC27517A sheet / symbol Driver_FET:UCC27517A
+part U2 unit 1 sheet / uuid d3190021-0000-4000-8000-000000000000 line 223 at 57.15,95.25 rot 0
+part U2 value = text UCC27517A @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part U3 field Description = "Single-channel low-side gate driver" @ sch drv-19_gate_resistor.kicad_sch
+part U3 field Value = UCC27517A @ sch drv-19_gate_resistor.kicad_sch
+part U3 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part U3 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part U3 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part U3 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part U3 lib Driver_FET:UCC27517A sheet / symbol Driver_FET:UCC27517A
+part U3 unit 1 sheet / uuid d3190038-0000-4000-8000-000000000000 line 257 at 57.15,146.05 rot 0
+part U3 value = text UCC27517A @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part U4 field Description = "Low-side gate driver with a split output" @ sch drv-19_gate_resistor.kicad_sch
+part U4 field Value = SPLIT_OUTPUT @ sch drv-19_gate_resistor.kicad_sch
+part U4 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part U4 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part U4 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part U4 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part U4 lib Driver_FET:SPLIT_OUTPUT sheet / symbol Driver_FET:SPLIT_OUTPUT
+part U4 unit 1 sheet / uuid d319004f-0000-4000-8000-000000000000 line 291 at 247.65,44.45 rot 0
+part U4 value = text SPLIT_OUTPUT @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part U5 field Description = "Low-side MOSFET driver" @ sch drv-19_gate_resistor.kicad_sch
+part U5 field Value = LOW_SIDE @ sch drv-19_gate_resistor.kicad_sch
+part U5 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part U5 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part U5 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part U5 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part U5 lib Driver_FET:LOW_SIDE sheet / symbol Driver_FET:LOW_SIDE
+part U5 unit 1 sheet / uuid d3190066-0000-4000-8000-000000000000 line 325 at 247.65,95.25 rot 0
+part U5 value = text LOW_SIDE @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+part U6 field Description = "Schmitt-trigger buffer" @ sch drv-19_gate_resistor.kicad_sch
+part U6 field Value = 74LVC1G17 @ sch drv-19_gate_resistor.kicad_sch
+part U6 flag dnp = no @ sch drv-19_gate_resistor.kicad_sch
+part U6 flag exclude_from_sim = no @ sch drv-19_gate_resistor.kicad_sch
+part U6 flag in_bom = yes @ sch drv-19_gate_resistor.kicad_sch
+part U6 flag on_board = yes @ sch drv-19_gate_resistor.kicad_sch
+part U6 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
+part U6 unit 1 sheet / uuid d3190076-0000-4000-8000-000000000000 line 348 at 247.65,146.05 rot 0
+part U6 value = text 74LVC1G17 @ sch drv-19_gate_resistor.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /IN_1
+pin J1 1 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /IN_2
+pin J1 2 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /IN_3
+pin J1 3 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin J1 4 name Pin_4 unit 1 net /IN_4
+pin J1 4 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin J1 5 name Pin_5 unit 1 net /IN_5
+pin J1 5 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin J1 6 name Pin_6 unit 1 net /IN_6
+pin J1 6 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q1 1 name G unit 1 net /OUT_1
+pin Q1 1 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin Q1 2 name S unit 1 net /GND
+pin Q1 2 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q1 3 name D unit 1 net /LOAD_1
+pin Q1 3 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q2 1 name G unit 1 net /GATE_2
+pin Q2 1 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin Q2 2 name S unit 1 net /GND
+pin Q2 2 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q2 3 name D unit 1 net /LOAD_2
+pin Q2 3 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q3 1 name G unit 1 net /GATE_3
+pin Q3 1 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin Q3 2 name S unit 1 net /GND
+pin Q3 2 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q3 3 name D unit 1 net /LOAD_3
+pin Q3 3 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q4 1 name G unit 1 net /GATE_4
+pin Q4 1 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin Q4 2 name S unit 1 net /GND
+pin Q4 2 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q4 3 name D unit 1 net /LOAD_4
+pin Q4 3 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q5 1 name G unit 1 net /OUT_5
+pin Q5 1 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin Q5 2 name S unit 1 net /GND
+pin Q5 2 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q5 3 name D unit 1 net /LOAD_5
+pin Q5 3 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q6 1 name G unit 1 net /OUT_6
+pin Q6 1 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin Q6 2 name S unit 1 net /GND
+pin Q6 2 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin Q6 3 name D unit 1 net /LOAD_6
+pin Q6 3 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin R1 1 name "" unit 1 net /OUT_2
+pin R1 1 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin R1 2 name "" unit 1 net /GATE_2
+pin R1 2 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin R2 1 name "" unit 1 net /OUT_3
+pin R2 1 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin R2 2 name "" unit 1 net /GATE_3
+pin R2 2 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin R3 1 name "" unit 1 net /OUT_4
+pin R3 1 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin R3 2 name "" unit 1 net /GATE_4
+pin R3 2 type = passive @ sch drv-19_gate_resistor.kicad_sch
+pin U1 1 name VDD unit 1 net /+12V
+pin U1 1 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U1 2 name GND unit 1 net /GND
+pin U1 2 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U1 3 name IN+ unit 1 net /IN_1
+pin U1 3 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin U1 4 name IN- unit 1 net /GND
+pin U1 4 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin U1 5 name OUT unit 1 net /OUT_1
+pin U1 5 type = output @ sch drv-19_gate_resistor.kicad_sch
+pin U2 1 name VDD unit 1 net /+12V
+pin U2 1 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U2 2 name GND unit 1 net /GND
+pin U2 2 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U2 3 name IN+ unit 1 net /IN_2
+pin U2 3 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin U2 4 name IN- unit 1 net /GND
+pin U2 4 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin U2 5 name OUT unit 1 net /OUT_2
+pin U2 5 type = output @ sch drv-19_gate_resistor.kicad_sch
+pin U3 1 name VDD unit 1 net /+12V
+pin U3 1 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U3 2 name GND unit 1 net /GND
+pin U3 2 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U3 3 name IN+ unit 1 net /IN_3
+pin U3 3 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin U3 4 name IN- unit 1 net /GND
+pin U3 4 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin U3 5 name OUT unit 1 net /OUT_3
+pin U3 5 type = output @ sch drv-19_gate_resistor.kicad_sch
+pin U4 1 name VDD unit 1 net /+12V
+pin U4 1 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U4 2 name GND unit 1 net /GND
+pin U4 2 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U4 3 name IN unit 1 net /IN_4
+pin U4 3 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin U4 5 name OUTH unit 1 net /OUT_4
+pin U4 5 type = output @ sch drv-19_gate_resistor.kicad_sch
+pin U4 6 name OUTL unit 1 net /GATE_4
+pin U4 6 type = output @ sch drv-19_gate_resistor.kicad_sch
+pin U5 1 name VDD unit 1 net /+12V
+pin U5 1 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U5 2 name GND unit 1 net /GND
+pin U5 2 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U5 3 name IN unit 1 net /IN_5
+pin U5 3 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin U5 5 name OUT unit 1 net /OUT_5
+pin U5 5 type = output @ sch drv-19_gate_resistor.kicad_sch
+pin U6 2 name A unit 1 net /IN_6
+pin U6 2 type = input @ sch drv-19_gate_resistor.kicad_sch
+pin U6 3 name GND unit 1 net /GND
+pin U6 3 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+pin U6 4 name Y unit 1 net /OUT_6
+pin U6 4 type = output @ sch drv-19_gate_resistor.kicad_sch
+pin U6 5 name VCC unit 1 net /+3V3
+pin U6 5 type = power_in @ sch drv-19_gate_resistor.kicad_sch
+sheet / name "" file drv-19_gate_resistor.kicad_sch uuid /
+source file drv-19_gate_resistor.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:74LVC1G17 description "Schmitt-trigger buffer"
+symbol 74xGxx:74LVC1G17 field Description "Schmitt-trigger buffer"
+symbol 74xGxx:74LVC1G17 field Reference U
+symbol 74xGxx:74LVC1G17 field Value 74LVC1G17
+symbol 74xGxx:74LVC1G17 hash 37ca506b84277995
+symbol 74xGxx:74LVC1G17 pin 2 unit 1 body 1 name A type input style line
+symbol 74xGxx:74LVC1G17 pin 3 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:74LVC1G17 pin 4 unit 1 body 1 name Y type output style line
+symbol 74xGxx:74LVC1G17 pin 5 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:74LVC1G17 units 1
+symbol Connector_Generic:Conn_01x06 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x06 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x06 field Reference J
+symbol Connector_Generic:Conn_01x06 field Value Conn_01x06
+symbol Connector_Generic:Conn_01x06 hash 8886becd4edc9465
+symbol Connector_Generic:Conn_01x06 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x06 units 1
+symbol Device:C description Capacitor
+symbol Device:C field Description Capacitor
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 8bb71927b3a9326e
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Driver_FET:LOW_SIDE description "Low-side MOSFET driver"
+symbol Driver_FET:LOW_SIDE field Description "Low-side MOSFET driver"
+symbol Driver_FET:LOW_SIDE field Reference U
+symbol Driver_FET:LOW_SIDE field Value LOW_SIDE
+symbol Driver_FET:LOW_SIDE hash 49f7d51a4474856a
+symbol Driver_FET:LOW_SIDE pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Driver_FET:LOW_SIDE pin 2 unit 1 body 1 name GND type power_in style line
+symbol Driver_FET:LOW_SIDE pin 3 unit 1 body 1 name IN type input style line
+symbol Driver_FET:LOW_SIDE pin 5 unit 1 body 1 name OUT type output style line
+symbol Driver_FET:LOW_SIDE units 1
+symbol Driver_FET:SPLIT_OUTPUT description "Low-side gate driver with a split output"
+symbol Driver_FET:SPLIT_OUTPUT field Description "Low-side gate driver with a split output"
+symbol Driver_FET:SPLIT_OUTPUT field Reference U
+symbol Driver_FET:SPLIT_OUTPUT field Value SPLIT_OUTPUT
+symbol Driver_FET:SPLIT_OUTPUT hash 3e54bf06cffe1f53
+symbol Driver_FET:SPLIT_OUTPUT pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Driver_FET:SPLIT_OUTPUT pin 2 unit 1 body 1 name GND type power_in style line
+symbol Driver_FET:SPLIT_OUTPUT pin 3 unit 1 body 1 name IN type input style line
+symbol Driver_FET:SPLIT_OUTPUT pin 5 unit 1 body 1 name OUTH type output style line
+symbol Driver_FET:SPLIT_OUTPUT pin 6 unit 1 body 1 name OUTL type output style line
+symbol Driver_FET:SPLIT_OUTPUT units 1
+symbol Driver_FET:UCC27517A description "Single-channel low-side gate driver"
+symbol Driver_FET:UCC27517A field Description "Single-channel low-side gate driver"
+symbol Driver_FET:UCC27517A field Reference U
+symbol Driver_FET:UCC27517A field Value UCC27517A
+symbol Driver_FET:UCC27517A hash a4493601dd630c9b
+symbol Driver_FET:UCC27517A pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Driver_FET:UCC27517A pin 2 unit 1 body 1 name GND type power_in style line
+symbol Driver_FET:UCC27517A pin 3 unit 1 body 1 name IN+ type input style line
+symbol Driver_FET:UCC27517A pin 4 unit 1 body 1 name IN- type input style line
+symbol Driver_FET:UCC27517A pin 5 unit 1 body 1 name OUT type output style line
+symbol Driver_FET:UCC27517A units 1
+symbol Transistor_FET:NMOS description "N-channel MOSFET"
+symbol Transistor_FET:NMOS field Description "N-channel MOSFET"
+symbol Transistor_FET:NMOS field Reference Q
+symbol Transistor_FET:NMOS field Value NMOS
+symbol Transistor_FET:NMOS hash aa4d41ded6f4e40f
+symbol Transistor_FET:NMOS pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:NMOS pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:NMOS pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:NMOS units 1

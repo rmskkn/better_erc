@@ -1,0 +1,120 @@
+# What better_erc finds on drv-19_gate_resistor.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board drv-19_gate_resistor"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /IN_6", "pin J1.6", "pin U6.2"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DRV-19"
+subjects = ["part Q1", "pin U1.5"]
+
+[[finding]]
+check = "DRV-19"
+subjects = ["part Q5", "pin U5.5"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_1", "pin U1.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_2", "pin U2.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_3", "pin U3.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_4", "pin U4.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_5", "pin U5.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_6", "pin U6.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net /+3V3", "part U6"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+12V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /+3V3", "pin U6.5"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LOAD_1", "pin Q1.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LOAD_2", "pin Q2.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LOAD_3", "pin Q3.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LOAD_4", "pin Q4.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LOAD_5", "pin Q5.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LOAD_6", "pin Q6.3"]

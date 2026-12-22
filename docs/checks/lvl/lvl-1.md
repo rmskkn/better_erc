@@ -4,11 +4,13 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| error | <span class="berc-dot berc-planned">○</span> planned | mid, depends on NET-5, NET-7, IMP-10 |
+| error | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-5, NET-7, IMP-10 |
+
+**Data it needs:** graph, part classes, values, rails, rail voltages, pin roles, pin thresholds, signal following, part data.
 
 <!-- berc:facts-end -->
 
-**Looks at.** IO bank voltage per pin (easy for single-supply parts).
+**Looks at.** Lines of IC pins with a resistor to a rail: the level that the resistors give while nothing drives, against the absolute maximum, the high threshold and the supply of each pin. Pin data comes from the part database; without a limit for a pin the check is quiet on it.
 
 **What it catches.** A pull-up, pull-down divider, LED or other passive network on a pin that ends on a rail other than the one that powers that pin's IO bank: a 3.3 V pull-up on a 1.8 V pin, a divider from 5 V into a 3.3 V ADC input, a pull-up to the far side's rail on the near side of a translator.
 
@@ -16,11 +18,80 @@
 
 **Example.** A LAN8720A PHY run with VDDIO = 1.8 V, its `nRST` pulled up with 10 kΩ to `+3V3` because the reference schematic used a 3.3 V VDDIO: 150 µA flow into the 1.8 V rail through the input clamp, and the pin sits above VDDIO + 0.3 V for its whole life.
 
-**How to check.** For every resistor (or chain, `NET-2`) from a pin to a rail, compare the rail voltage (`NET-5`) with the supply of that pin's bank. For a single-supply part the bank is the one VDD net; for multi-bank parts (FPGAs, SoCs, MCUs with VDDIO2) the bank of each pin must come from part data (`NET-7`, `IMP-10`).
+**How to check.** For every signal, solve the network of its resistors, ferrites and fuses with each rail at its voltage (`NET-5`). Three results are findings:
+
+- The level is above the absolute maximum of an input or two-way pin, and at least `current_min` (10 µA) can flow into it. A clamp diode on the board behind `clamp_resistor` (100 Ω) or more is accepted.
+- The level is more than `above_supply` (0.3 V) above the supply of a push-pull output, and at least `current_min` flows back: a warning.
+- The level is below the high threshold of an input that nothing else drives. A line with a resistor to ground is not judged this way.
+
+The supply of a pin on a part with several comes from part data (`NET-7`). Not judged: lines of open-drain outputs and I2C (`LVL-2`, `LVL-10`), a driver that is itself too high for the input (`LVL-10`), enables of converters (`RAIL-15`), dividers into an ADC (`ANA-13`, `ANA-20`), and LEDs or other parts that are not resistors.
 
 **Fix.** Pull to the pin's own bank rail; across domains use a translator, an open-drain buffer with the pull-up on the receiving side, or a divider sized for the lower side.
 
 **References.** SCEA035A §3.2; AN4899 §6.2; Wikipedia, Logic level.
 
 <!-- berc:generated (written by `just book`) -->
+
+## Settings
+
+Set them in the project file under `[checks."LVL-1"]`, or for one run with `--set LVL-1.NAME=VALUE`.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `LVL-1.current_min` | 0.00001 A | the least current from the higher rail into the pin's supply that counts |
+| `LVL-1.above_supply` | 0.3 V | how far a pull-up may go above the supply of a push-pull output |
+| `LVL-1.clamp_resistor` | 100 ohm | the least series resistance in front of a clamp diode on the board |
+| `LVL-1.ttl_high` | 2 V | the high threshold taken at most for an input without one in the part data |
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only LVL-1` reports on it.
+
+### `lvl-1_foreign_pull_ups`
+
+<div class="berc-sheet" markdown>
+![The test schematic lvl-1_foreign_pull_ups](../../assets/schematics/lvl-1_foreign_pull_ups.svg#only-light){ width="2558" }
+![The test schematic lvl-1_foreign_pull_ups](../../assets/schematics/lvl-1_foreign_pull_ups-dark.svg#only-dark){ width="2558" }
+</div>
+
+```text
+  error      LVL-1 #tyc     R1 to +5V puts 5 V on U1.14 (SER), above the absolute maximum of 3.8 V
+                            net /BUTTON_HIGH, part U1
+                            related: net +3V3, net +5V, part R1, pin U1.14
+                            +3V3 voltage = 3.3 V (derived voltage from the net name)
+                            +5V voltage = 5 V (derived voltage from the net name)
+                            U1.14 supply = +3V3 (partdb builtin:ti/sn74ac595.toml SN74AC595)
+                            U1.14 absolute maximum = 3.8 V (partdb builtin:ti/sn74ac595.toml SN74AC595)
+                            fix: the resistor to the rail that supplies the pin, or a divider sized for it
+                            input in1:003cdc3e591fea85
+  error      LVL-1 #9hr     R6 to +1V8 puts 1.8 V on U6.14 (SER), below the 2.31 V that the pin needs for a high
+                            net /BUTTON_LOW, part U6
+                            related: net +1V8, net +3V3, part R6, pin U6.14
+                            +1V8 voltage = 1.8 V (derived voltage from the net name)
+                            +3V3 voltage = 3.3 V (derived voltage from the net name)
+                            U6.14 supply = +3V3 (partdb builtin:ti/sn74ac595.toml SN74AC595)
+                            U6.14 high threshold = 2.31 V (partdb builtin:ti/sn74ac595.toml SN74AC595)
+                            fix: the resistor to the rail that supplies the pin
+                            input in1:33c7ec6626bbf078
+  error      LVL-1 #grm     R3 to +5V puts 4.31 V on U3.14 (SER), above the absolute maximum of 3.8 V
+                            net /DIVIDED_HIGH, part U3
+                            related: net +3V3, net +5V, part R3, pin U3.14
+                            +3V3 voltage = 3.3 V (derived voltage from the net name)
+                            +5V voltage = 5 V (derived voltage from the net name)
+                            U3.14 supply = +3V3 (partdb builtin:ti/sn74ac595.toml SN74AC595)
+                            U3.14 absolute maximum = 3.8 V (partdb builtin:ti/sn74ac595.toml SN74AC595)
+                            fix: the resistor to the rail that supplies the pin, or a divider sized for it
+                            input in1:0ab66b69a26fbdc0
+  warning    LVL-1 #fyk     R5 to +5V puts 5 V on U4.4 (Y), above the 3.3 V that supplies this output: while it is high, current flows back into its supply
+                            net /STATUS, part U4
+                            related: net +3V3, net +5V, part R5, pin U4.4
+                            +3V3 voltage = 3.3 V (derived voltage from the net name)
+                            +5V voltage = 5 V (derived voltage from the net name)
+                            U4.4 supply = +3V3 (derived the part's only supply)
+                            fix: the resistor to the rail that supplies the output, an open-drain output, or a translator
+                            input in1:a8a139da08e5d682
+```
+
+LVL-1 also fires on the test schematics of other checks: `mux-8_tolerant_pins`.
+
 <!-- berc:generated-end -->

@@ -148,6 +148,12 @@ pub fn functions(name: &str) -> Vec<NamedFunction> {
             if function == PinFunction::Interrupt && words.iter().any(|w| is_supply_word(w)) {
                 continue;
             }
+            // PCIE_TX_P, ETH_RX_N, SSTX-: one line of a pair, no UART
+            let pair = words.last().is_some_and(|w| matches!(*w, "P" | "N"))
+                || words.iter().any(|w| w.eq_ignore_ascii_case("PCIE"));
+            if function.is_uart() && pair {
+                continue;
+            }
             let instance = words[..i].join("_").to_uppercase();
             let f = NamedFunction { function, instance };
             if !out.contains(&f) {
@@ -281,6 +287,8 @@ mod tests {
             ("RESET_N", &[Reset]),
             ("RST#", &[Reset]),
             ("USART1_TX", &[UartTx]),
+            ("PCIE_TX_P", &[]),
+            ("ETH_RX_N", &[]),
             ("RXD", &[UartRx]),
             ("~{RTS}", &[UartRts]),
             ("SPI2_MISO", &[SpiMiso]),

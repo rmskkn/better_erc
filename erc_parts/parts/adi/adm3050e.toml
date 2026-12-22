@@ -5,6 +5,9 @@ ADM3050E-D = "Analog Devices ADM3050E, Rev. D"
 name = "ADM3050E"
 match = ["ADM3050E*"]
 
+[part.figures]
+data_rate_max = { max = 12e6, doc = "ADM3050E-D timing specifications p. 5" }
+
 [[part.pin]]
 names = ["VDD1", "VDD2"]
 abs_max = { volts = 6.0 }

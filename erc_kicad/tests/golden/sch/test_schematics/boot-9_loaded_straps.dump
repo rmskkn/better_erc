@@ -1,0 +1,486 @@
+board boot-9_loaded_straps
+label / local +3V3 at 36.83,35.56 net /+3V3
+label / local +3V3 at 36.83,86.36 net /+3V3
+label / local +3V3 at 36.83,137.16 net /+3V3
+label / local +3V3 at 82.55,91.44 net /+3V3
+label / local +3V3 at 101.6,91.44 net /+3V3
+label / local +3V3 at 113.03,38.1 net /+3V3
+label / local +3V3 at 113.03,139.7 net /+3V3
+label / local +3V3 at 120.65,91.44 net /+3V3
+label / local +3V3 at 163.83,88.9 net /+3V3
+label / local +3V3 at 233.68,39.37 net /+3V3
+label / local +3V3 at 233.68,90.17 net /+3V3
+label / local +3V3 at 322.58,40.64 net /+3V3
+label / local +3V3 at 347.98,91.44 net /+3V3
+label / local DV_1 at 36.83,45.72 net /DV_1
+label / local DV_1 at 113.03,48.26 net /DV_1
+label / local DV_2 at 36.83,96.52 net /DV_2
+label / local DV_2 at 120.65,99.06 net /DV_2
+label / local DV_2 at 163.83,99.06 net /DV_2
+label / local DV_3 at 36.83,147.32 net /DV_3
+label / local DV_3 at 113.03,149.86 net /DV_3
+label / local ER_1 at 36.83,48.26 net /ER_1
+label / local ER_1 at 113.03,50.8 net /ER_1
+label / local ER_2 at 36.83,99.06 net /ER_2
+label / local ER_2 at 163.83,101.6 net /ER_2
+label / local ER_3 at 36.83,149.86 net /ER_3
+label / local ER_3 at 113.03,152.4 net /ER_3
+label / local GND at 36.83,38.1 net /GND
+label / local GND at 36.83,88.9 net /GND
+label / local GND at 36.83,139.7 net /GND
+label / local GND at 113.03,40.64 net /GND
+label / local GND at 113.03,142.24 net /GND
+label / local GND at 163.83,91.44 net /GND
+label / local GND at 233.68,41.91 net /GND
+label / local GND at 233.68,92.71 net /GND
+label / local GND at 279.4,48.26 net /GND
+label / local GND at 279.4,99.06 net /GND
+label / local GND at 322.58,43.18 net /GND
+label / local GND at 347.98,93.98 net /GND
+label / local NMEA_A at 233.68,49.53 net /NMEA_A
+label / local NMEA_A at 279.4,40.64 net /NMEA_A
+label / local NMEA_A at 322.58,45.72 net /NMEA_A
+label / local NMEA_B at 233.68,100.33 net /NMEA_B
+label / local NMEA_B at 279.4,91.44 net /NMEA_B
+label / local NMEA_B at 298.45,99.06 net /NMEA_B
+label / local NMEA_C at 298.45,91.44 net /NMEA_C
+label / local NMEA_C at 347.98,96.52 net /NMEA_C
+label / local RX0_1 at 36.83,40.64 net /RX0_1
+label / local RX0_1 at 113.03,43.18 net /RX0_1
+label / local RX0_2 at 36.83,91.44 net /RX0_2
+label / local RX0_2 at 82.55,99.06 net /RX0_2
+label / local RX0_2 at 163.83,93.98 net /RX0_2
+label / local RX0_3 at 36.83,142.24 net /RX0_3
+label / local RX0_3 at 113.03,144.78 net /RX0_3
+label / local RX1_1 at 36.83,43.18 net /RX1_1
+label / local RX1_1 at 113.03,45.72 net /RX1_1
+label / local RX1_2 at 36.83,93.98 net /RX1_2
+label / local RX1_2 at 101.6,99.06 net /RX1_2
+label / local RX1_2 at 163.83,96.52 net /RX1_2
+label / local RX1_3 at 36.83,144.78 net /RX1_3
+label / local RX1_3 at 113.03,147.32 net /RX1_3
+net /+3V3 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /DV_1 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /DV_1 kind named
+net /DV_2 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /DV_2 kind named
+net /DV_3 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /DV_3 kind named
+net /ER_1 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /ER_1 kind named
+net /ER_2 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /ER_2 kind named
+net /ER_3 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /ER_3 kind named
+net /GND class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /GND kind named
+net /NMEA_A class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /NMEA_A kind named
+net /NMEA_B class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /NMEA_B kind named
+net /NMEA_C class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /NMEA_C kind named
+net /RX0_1 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /RX0_1 kind named
+net /RX0_2 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /RX0_2 kind named
+net /RX0_3 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /RX0_3 kind named
+net /RX1_1 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /RX1_1 kind named
+net /RX1_2 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /RX1_2 kind named
+net /RX1_3 class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net /RX1_3 kind named
+net unconnected-(U1-MDC-Pad13) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U1-MDC-Pad13) kind unconnected
+net unconnected-(U1-MDIO-Pad12) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U1-MDIO-Pad12) kind unconnected
+net unconnected-(U3-MDC-Pad13) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U3-MDC-Pad13) kind unconnected
+net unconnected-(U3-MDIO-Pad12) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U3-MDIO-Pad12) kind unconnected
+net unconnected-(U5-MDC-Pad13) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U5-MDC-Pad13) kind unconnected
+net unconnected-(U5-MDIO-Pad12) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U5-MDIO-Pad12) kind unconnected
+net unconnected-(U7-PA13-SWDIO-Pad49) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U7-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U7-PG10-NRST-Pad7) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U7-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U8-RXD-Pad3) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U8-RXD-Pad3) kind unconnected
+net unconnected-(U9-PA13-SWDIO-Pad49) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U9-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U9-PG10-NRST-Pad7) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U9-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U10-RXD-Pad3) class = Default @ sch boot-9_loaded_straps.kicad_sch note "effective net class"
+net unconnected-(U10-RXD-Pad3) kind unconnected
+part R1 field Description = Resistor @ sch boot-9_loaded_straps.kicad_sch
+part R1 field Value = 4.7k @ sch boot-9_loaded_straps.kicad_sch
+part R1 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part R1 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part R1 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part R1 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid b009003a-0000-4000-8000-000000000000 line 237 at 82.55,95.25 rot 0
+part R1 value = text 4.7k @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch boot-9_loaded_straps.kicad_sch
+part R2 field Value = 4.7k @ sch boot-9_loaded_straps.kicad_sch
+part R2 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part R2 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part R2 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part R2 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid b009003f-0000-4000-8000-000000000000 line 247 at 101.6,95.25 rot 0
+part R2 value = text 4.7k @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch boot-9_loaded_straps.kicad_sch
+part R3 field Value = 4.7k @ sch boot-9_loaded_straps.kicad_sch
+part R3 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part R3 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part R3 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part R3 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid b0090044-0000-4000-8000-000000000000 line 257 at 120.65,95.25 rot 0
+part R3 value = text 4.7k @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch boot-9_loaded_straps.kicad_sch
+part R4 field Value = 10k @ sch boot-9_loaded_straps.kicad_sch
+part R4 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part R4 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part R4 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part R4 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid b009006e-0000-4000-8000-000000000000 line 310 at 279.4,44.45 rot 0
+part R4 value = text 10k @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch boot-9_loaded_straps.kicad_sch
+part R5 field Value = 1k @ sch boot-9_loaded_straps.kicad_sch
+part R5 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part R5 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part R5 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part R5 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid b0090084-0000-4000-8000-000000000000 line 345 at 279.4,95.25 rot 0
+part R5 value = text 1k @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part R6 field Description = Resistor @ sch boot-9_loaded_straps.kicad_sch
+part R6 field Value = 10k @ sch boot-9_loaded_straps.kicad_sch
+part R6 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part R6 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part R6 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part R6 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid b0090089-0000-4000-8000-000000000000 line 355 at 298.45,95.25 rot 0
+part R6 value = text 10k @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part U1 field Description = "Ethernet PHY with an RMII interface" @ sch boot-9_loaded_straps.kicad_sch
+part U1 field Value = LAN8720A @ sch boot-9_loaded_straps.kicad_sch
+part U1 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part U1 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part U1 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part U1 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part U1 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U1 unit 1 sheet / uuid b0090002-0000-4000-8000-000000000000 line 177 at 57.15,44.45 rot 0
+part U1 value = text LAN8720A @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part U2 field Description = Microcontroller @ sch boot-9_loaded_straps.kicad_sch
+part U2 field Value = RP2350A @ sch boot-9_loaded_straps.kicad_sch
+part U2 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part U2 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part U2 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part U2 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part U2 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
+part U2 unit 1 sheet / uuid b0090011-0000-4000-8000-000000000000 line 193 at 133.35,44.45 rot 0
+part U2 value = text RP2350A @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part U3 field Description = "Ethernet PHY with an RMII interface" @ sch boot-9_loaded_straps.kicad_sch
+part U3 field Value = LAN8720A @ sch boot-9_loaded_straps.kicad_sch
+part U3 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part U3 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part U3 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part U3 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part U3 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U3 unit 1 sheet / uuid b009001e-0000-4000-8000-000000000000 line 207 at 57.15,95.25 rot 0
+part U3 value = text LAN8720A @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part U4 field Description = Microcontroller @ sch boot-9_loaded_straps.kicad_sch
+part U4 field Value = RP2350A @ sch boot-9_loaded_straps.kicad_sch
+part U4 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part U4 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part U4 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part U4 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part U4 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
+part U4 unit 1 sheet / uuid b009002d-0000-4000-8000-000000000000 line 223 at 184.15,95.25 rot 0
+part U4 value = text RP2350A @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part U5 field Description = "Ethernet PHY with an RMII interface" @ sch boot-9_loaded_straps.kicad_sch
+part U5 field Value = LAN8720A @ sch boot-9_loaded_straps.kicad_sch
+part U5 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part U5 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part U5 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part U5 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part U5 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U5 unit 1 sheet / uuid b0090049-0000-4000-8000-000000000000 line 267 at 57.15,146.05 rot 0
+part U5 value = text LAN8720A @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part U6 field Description = Microcontroller @ sch boot-9_loaded_straps.kicad_sch
+part U6 field Value = STM32H743VITx @ sch boot-9_loaded_straps.kicad_sch
+part U6 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part U6 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part U6 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part U6 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part U6 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U6 unit 1 sheet / uuid b0090058-0000-4000-8000-000000000000 line 283 at 133.35,146.05 rot 0
+part U6 value = text STM32H743VITx @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part U7 field Description = Microcontroller @ sch boot-9_loaded_straps.kicad_sch
+part U7 field Value = STM32G474RETx @ sch boot-9_loaded_straps.kicad_sch
+part U7 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part U7 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part U7 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part U7 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part U7 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U7 unit 1 sheet / uuid b0090065-0000-4000-8000-000000000000 line 297 at 254,44.45 rot 0
+part U7 value = text STM32G474RETx @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part U8 field Description = "GNSS receiver module" @ sch boot-9_loaded_straps.kicad_sch
+part U8 field Value = GNSS @ sch boot-9_loaded_straps.kicad_sch
+part U8 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part U8 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part U8 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part U8 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part U8 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U8 unit 1 sheet / uuid b0090073-0000-4000-8000-000000000000 line 320 at 342.9,44.45 rot 0
+part U8 value = text GNSS @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part U9 field Description = Microcontroller @ sch boot-9_loaded_straps.kicad_sch
+part U9 field Value = STM32G474RETx @ sch boot-9_loaded_straps.kicad_sch
+part U9 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part U9 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part U9 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part U9 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part U9 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U9 unit 1 sheet / uuid b009007b-0000-4000-8000-000000000000 line 332 at 254,95.25 rot 0
+part U9 value = text STM32G474RETx @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+part U10 field Description = "GNSS receiver module" @ sch boot-9_loaded_straps.kicad_sch
+part U10 field Value = GNSS @ sch boot-9_loaded_straps.kicad_sch
+part U10 flag dnp = no @ sch boot-9_loaded_straps.kicad_sch
+part U10 flag exclude_from_sim = no @ sch boot-9_loaded_straps.kicad_sch
+part U10 flag in_bom = yes @ sch boot-9_loaded_straps.kicad_sch
+part U10 flag on_board = yes @ sch boot-9_loaded_straps.kicad_sch
+part U10 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U10 unit 1 sheet / uuid b009008e-0000-4000-8000-000000000000 line 365 at 368.3,95.25 rot 0
+part U10 value = text GNSS @ sch boot-9_loaded_straps.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /+3V3
+pin R1 1 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R1 2 name "" unit 1 net /RX0_2
+pin R1 2 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R2 1 name "" unit 1 net /+3V3
+pin R2 1 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R2 2 name "" unit 1 net /RX1_2
+pin R2 2 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R3 1 name "" unit 1 net /+3V3
+pin R3 1 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R3 2 name "" unit 1 net /DV_2
+pin R3 2 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R4 1 name "" unit 1 net /NMEA_A
+pin R4 1 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R4 2 name "" unit 1 net /GND
+pin R4 2 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R5 1 name "" unit 1 net /NMEA_B
+pin R5 1 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R5 2 name "" unit 1 net /GND
+pin R5 2 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R6 1 name "" unit 1 net /NMEA_C
+pin R6 1 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin R6 2 name "" unit 1 net /NMEA_B
+pin R6 2 type = passive @ sch boot-9_loaded_straps.kicad_sch
+pin U1 6 name CRS_DV/MODE2 unit 1 net /DV_1
+pin U1 6 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U1 7 name RXD1/MODE1 unit 1 net /RX1_1
+pin U1 7 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U1 8 name RXD0/MODE0 unit 1 net /RX0_1
+pin U1 8 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U1 9 name VDDIO unit 1 net /+3V3
+pin U1 9 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U1 10 name RXER/PHYAD0 unit 1 net /ER_1
+pin U1 10 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U1 12 name MDIO unit 1 net unconnected-(U1-MDIO-Pad12)
+pin U1 12 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U1 13 name MDC unit 1 net unconnected-(U1-MDC-Pad13)
+pin U1 13 type = input @ sch boot-9_loaded_straps.kicad_sch
+pin U1 25 name VSS unit 1 net /GND
+pin U1 25 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U2 1 name IOVDD unit 1 net /+3V3
+pin U2 1 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U2 2 name GPIO0 unit 1 net /RX0_1
+pin U2 2 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U2 3 name GPIO1 unit 1 net /RX1_1
+pin U2 3 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U2 4 name GPIO2 unit 1 net /DV_1
+pin U2 4 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U2 5 name GPIO3 unit 1 net /ER_1
+pin U2 5 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U2 61 name GND unit 1 net /GND
+pin U2 61 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U3 6 name CRS_DV/MODE2 unit 1 net /DV_2
+pin U3 6 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U3 7 name RXD1/MODE1 unit 1 net /RX1_2
+pin U3 7 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U3 8 name RXD0/MODE0 unit 1 net /RX0_2
+pin U3 8 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U3 9 name VDDIO unit 1 net /+3V3
+pin U3 9 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U3 10 name RXER/PHYAD0 unit 1 net /ER_2
+pin U3 10 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U3 12 name MDIO unit 1 net unconnected-(U3-MDIO-Pad12)
+pin U3 12 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U3 13 name MDC unit 1 net unconnected-(U3-MDC-Pad13)
+pin U3 13 type = input @ sch boot-9_loaded_straps.kicad_sch
+pin U3 25 name VSS unit 1 net /GND
+pin U3 25 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U4 1 name IOVDD unit 1 net /+3V3
+pin U4 1 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U4 2 name GPIO0 unit 1 net /RX0_2
+pin U4 2 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U4 3 name GPIO1 unit 1 net /RX1_2
+pin U4 3 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U4 4 name GPIO2 unit 1 net /DV_2
+pin U4 4 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U4 5 name GPIO3 unit 1 net /ER_2
+pin U4 5 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U4 61 name GND unit 1 net /GND
+pin U4 61 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U5 6 name CRS_DV/MODE2 unit 1 net /DV_3
+pin U5 6 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U5 7 name RXD1/MODE1 unit 1 net /RX1_3
+pin U5 7 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U5 8 name RXD0/MODE0 unit 1 net /RX0_3
+pin U5 8 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U5 9 name VDDIO unit 1 net /+3V3
+pin U5 9 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U5 10 name RXER/PHYAD0 unit 1 net /ER_3
+pin U5 10 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U5 12 name MDIO unit 1 net unconnected-(U5-MDIO-Pad12)
+pin U5 12 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U5 13 name MDC unit 1 net unconnected-(U5-MDC-Pad13)
+pin U5 13 type = input @ sch boot-9_loaded_straps.kicad_sch
+pin U5 25 name VSS unit 1 net /GND
+pin U5 25 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U6 10 name VSS unit 1 net /GND
+pin U6 10 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U6 11 name VDD unit 1 net /+3V3
+pin U6 11 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U6 32 name PA7 unit 1 net /DV_3
+pin U6 32 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U6 33 name PC4 unit 1 net /RX0_3
+pin U6 33 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U6 34 name PC5 unit 1 net /RX1_3
+pin U6 34 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U6 35 name PB0 unit 1 net /ER_3
+pin U6 35 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U7 7 name PG10-NRST unit 1 net unconnected-(U7-PG10-NRST-Pad7)
+pin U7 7 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U7 15 name VSS unit 1 net /GND
+pin U7 15 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U7 16 name VDD unit 1 net /+3V3
+pin U7 16 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U7 49 name PA13-SWDIO unit 1 net unconnected-(U7-PA13-SWDIO-Pad49)
+pin U7 49 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U7 61 name PB8-BOOT0 unit 1 net /NMEA_A
+pin U7 61 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U8 2 name TXD unit 1 net /NMEA_A
+pin U8 2 type = output @ sch boot-9_loaded_straps.kicad_sch
+pin U8 3 name RXD unit 1 net unconnected-(U8-RXD-Pad3)
+pin U8 3 type = input @ sch boot-9_loaded_straps.kicad_sch
+pin U8 8 name VCC unit 1 net /+3V3
+pin U8 8 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U8 10 name GND unit 1 net /GND
+pin U8 10 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U9 7 name PG10-NRST unit 1 net unconnected-(U9-PG10-NRST-Pad7)
+pin U9 7 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U9 15 name VSS unit 1 net /GND
+pin U9 15 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U9 16 name VDD unit 1 net /+3V3
+pin U9 16 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U9 49 name PA13-SWDIO unit 1 net unconnected-(U9-PA13-SWDIO-Pad49)
+pin U9 49 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U9 61 name PB8-BOOT0 unit 1 net /NMEA_B
+pin U9 61 type = bidirectional @ sch boot-9_loaded_straps.kicad_sch
+pin U10 2 name TXD unit 1 net /NMEA_C
+pin U10 2 type = output @ sch boot-9_loaded_straps.kicad_sch
+pin U10 3 name RXD unit 1 net unconnected-(U10-RXD-Pad3)
+pin U10 3 type = input @ sch boot-9_loaded_straps.kicad_sch
+pin U10 8 name VCC unit 1 net /+3V3
+pin U10 8 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+pin U10 10 name GND unit 1 net /GND
+pin U10 10 type = power_in @ sch boot-9_loaded_straps.kicad_sch
+sheet / name "" file boot-9_loaded_straps.kicad_sch uuid /
+source file boot-9_loaded_straps.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description Capacitor
+symbol Device:C field Description Capacitor
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 8bb71927b3a9326e
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Ethernet:LAN8720A description "Ethernet PHY with an RMII interface"
+symbol Interface_Ethernet:LAN8720A field Description "Ethernet PHY with an RMII interface"
+symbol Interface_Ethernet:LAN8720A field Reference U
+symbol Interface_Ethernet:LAN8720A field Value LAN8720A
+symbol Interface_Ethernet:LAN8720A hash a4417b9cb5d3e816
+symbol Interface_Ethernet:LAN8720A pin 6 unit 1 body 1 name CRS_DV/MODE2 type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 7 unit 1 body 1 name RXD1/MODE1 type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 8 unit 1 body 1 name RXD0/MODE0 type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 9 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 10 unit 1 body 1 name RXER/PHYAD0 type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 12 unit 1 body 1 name MDIO type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 13 unit 1 body 1 name MDC type input style line
+symbol Interface_Ethernet:LAN8720A pin 25 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Ethernet:LAN8720A units 1
+symbol MCU_Fixture:G4 description Microcontroller
+symbol MCU_Fixture:G4 field Description Microcontroller
+symbol MCU_Fixture:G4 field Reference U
+symbol MCU_Fixture:G4 field Value G4
+symbol MCU_Fixture:G4 hash 31285c0eae99fe96
+symbol MCU_Fixture:G4 pin 7 unit 1 body 1 name PG10-NRST type bidirectional style line
+symbol MCU_Fixture:G4 pin 15 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G4 pin 16 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G4 pin 49 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G4 pin 61 unit 1 body 1 name PB8-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G4 units 1
+symbol MCU_Fixture:H7 description Microcontroller
+symbol MCU_Fixture:H7 field Description Microcontroller
+symbol MCU_Fixture:H7 field Reference U
+symbol MCU_Fixture:H7 field Value H7
+symbol MCU_Fixture:H7 hash e801b63ae54cfcc0
+symbol MCU_Fixture:H7 pin 10 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:H7 pin 11 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:H7 pin 32 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:H7 pin 33 unit 1 body 1 name PC4 type bidirectional style line
+symbol MCU_Fixture:H7 pin 34 unit 1 body 1 name PC5 type bidirectional style line
+symbol MCU_Fixture:H7 pin 35 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_Fixture:H7 units 1
+symbol MCU_Fixture:RP2350A description Microcontroller
+symbol MCU_Fixture:RP2350A field Description Microcontroller
+symbol MCU_Fixture:RP2350A field Reference U
+symbol MCU_Fixture:RP2350A field Value RP2350A
+symbol MCU_Fixture:RP2350A hash b5efbe8d0bd23343
+symbol MCU_Fixture:RP2350A pin 1 unit 1 body 1 name IOVDD type power_in style line
+symbol MCU_Fixture:RP2350A pin 2 unit 1 body 1 name GPIO0 type bidirectional style line
+symbol MCU_Fixture:RP2350A pin 3 unit 1 body 1 name GPIO1 type bidirectional style line
+symbol MCU_Fixture:RP2350A pin 4 unit 1 body 1 name GPIO2 type bidirectional style line
+symbol MCU_Fixture:RP2350A pin 5 unit 1 body 1 name GPIO3 type bidirectional style line
+symbol MCU_Fixture:RP2350A pin 61 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:RP2350A units 1
+symbol RF_GPS:GNSS description "GNSS receiver module"
+symbol RF_GPS:GNSS field Description "GNSS receiver module"
+symbol RF_GPS:GNSS field Reference U
+symbol RF_GPS:GNSS field Value GNSS
+symbol RF_GPS:GNSS hash a74c7ef1484c9735
+symbol RF_GPS:GNSS pin 2 unit 1 body 1 name TXD type output style line
+symbol RF_GPS:GNSS pin 3 unit 1 body 1 name RXD type input style line
+symbol RF_GPS:GNSS pin 8 unit 1 body 1 name VCC type power_in style line
+symbol RF_GPS:GNSS pin 10 unit 1 body 1 name GND type power_in style line
+symbol RF_GPS:GNSS units 1

@@ -11,3 +11,8 @@ kind = "capacitor"
 to = "ground"
 value = { typ = 0.1e-6, doc = "DS40644 pin descriptions p. 2" }
 doc = "DS40644 pin descriptions p. 2"
+
+[[part.pin]]
+names = ["CC1C", "CC2C"]
+dead_battery_rd = true
+doc = "DS40644 features p. 1, RPD_CCxC p. 5"

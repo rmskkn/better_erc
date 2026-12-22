@@ -5,6 +5,10 @@ check = "BOM-14"
 subjects = ["board mem-1_sd_pull_ups"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
 check = "CONN-2"
 subjects = ["net /SD_CK", "pin J1.5", "pin U1.8"]
 
@@ -61,6 +65,10 @@ check = "MEM-1"
 subjects = ["part J1", "pin J1.1"]
 
 [[finding]]
+check = "MEM-6"
+subjects = ["net +1V8", "part U2", "part U3"]
+
+[[finding]]
 check = "PIN-4"
 subjects = ["net +3V3", "pin J1.4"]
 
@@ -68,6 +76,10 @@ subjects = ["net +3V3", "pin J1.4"]
 check = "RAIL-5"
 subjects = ["net +1V8"]
 also = ["RAIL-1"]
+
+[[finding]]
+check = "SEQ-3"
+subjects = ["net +3V3", "part J1"]
 
 [[finding]]
 check = "TEST-1"

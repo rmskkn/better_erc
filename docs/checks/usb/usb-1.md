@@ -61,6 +61,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one 5.1 kΩ to GND per CC pin, or a PD controller or port protector with dead-battery Rd
 ```
 
-USB-1 also fires on the test schematics of other checks: `hs-12_lane_directions`, `usb-13_vbus_sense`, `usb-20_dead_battery`, `usb-7_two_terminations`.
+USB-1 also fires on the test schematics of other checks: `hs-12_lane_directions`, `hs-1_coupling_capacitors`, `hs-8_line_capacitance`, `rate-19_pd_vbus_ratings`, `usb-13_vbus_sense`, `usb-20_dead_battery`, `usb-3_sbu_pull_downs`, `usb-7_two_terminations`.
 
 <!-- berc:generated-end -->

@@ -1,0 +1,568 @@
+board ser-4_lvds_termination
+label / local LV1_N at 81.28,30.48 net /LV1_N
+label / local LV1_N at 132.08,33.02 net /LV1_N
+label / local LV1_P at 81.28,33.02 net /LV1_P
+label / local LV1_P at 132.08,30.48 net /LV1_P
+label / local LV2_N at 182.88,30.48 net /LV2_N
+label / local LV2_N at 241.3,41.91 net /LV2_N
+label / local LV2_N at 335.28,33.02 net /LV2_N
+label / local LV2_P at 182.88,33.02 net /LV2_P
+label / local LV2_P at 241.3,34.29 net /LV2_P
+label / local LV2_P at 335.28,30.48 net /LV2_P
+label / local LV3_N at 386.08,30.48 net /LV3_N
+label / local LV3_N at 436.88,33.02 net /LV3_N
+label / local LV3_P at 386.08,33.02 net /LV3_P
+label / local LV3_P at 436.88,30.48 net /LV3_P
+label / local LV4_N at 38.1,92.71 net /LV4_N
+label / local LV4_N at 81.28,83.82 net /LV4_N
+label / local LV4_N at 487.68,38.1 net /LV4_N
+label / local LV4_P at 38.1,85.09 net /LV4_P
+label / local LV4_P at 81.28,81.28 net /LV4_P
+label / local LV4_P at 487.68,35.56 net /LV4_P
+label / local LV5_N at 132.08,81.28 net /LV5_N
+label / local LV5_N at 182.88,81.28 net /LV5_N
+label / local LV5_N at 233.68,83.82 net /LV5_N
+label / local LV5_P at 132.08,83.82 net /LV5_P
+label / local LV5_P at 182.88,83.82 net /LV5_P
+label / local LV5_P at 233.68,81.28 net /LV5_P
+label / local LV7_N at 284.48,30.48 net /LV7_N
+label / local LV7_N at 335.28,40.64 net /LV7_N
+label / local LV7_P at 284.48,33.02 net /LV7_P
+label / local LV7_P at 335.28,38.1 net /LV7_P
+label / local RX1 at 81.28,45.72 net /RX1
+label / local RX2 at 182.88,45.72 net /RX2
+label / local RX3 at 386.08,45.72 net /RX3
+label / local RX4 at 487.68,40.64 net /RX4
+label / local RX5 at 132.08,96.52 net /RX5
+label / local RX6 at 182.88,96.52 net /RX6
+label / local RX7 at 284.48,45.72 net /RX7
+label / local RX8 at 284.48,96.52 net /RX8
+label / power +3V3 at 38.1,34.29 net +3V3
+label / power +3V3 at 81.28,48.26 net +3V3
+label / power +3V3 at 132.08,99.06 net +3V3
+label / power +3V3 at 182.88,48.26 net +3V3
+label / power +3V3 at 182.88,99.06 net +3V3
+label / power +3V3 at 284.48,48.26 net +3V3
+label / power +3V3 at 284.48,99.06 net +3V3
+label / power +3V3 at 386.08,48.26 net +3V3
+label / power +3V3 at 487.68,30.48 net +3V3
+label / power GND at 38.1,41.91 net GND
+label / power GND at 81.28,40.64 net GND
+label / power GND at 81.28,86.36 net GND
+label / power GND at 132.08,35.56 net GND
+label / power GND at 132.08,91.44 net GND
+label / power GND at 182.88,40.64 net GND
+label / power GND at 182.88,91.44 net GND
+label / power GND at 233.68,86.36 net GND
+label / power GND at 284.48,40.64 net GND
+label / power GND at 284.48,91.44 net GND
+label / power GND at 335.28,35.56 net GND
+label / power GND at 335.28,43.18 net GND
+label / power GND at 386.08,40.64 net GND
+label / power GND at 436.88,35.56 net GND
+label / power GND at 487.68,33.02 net GND
+nc / at 81.28,35.56 pin U1 3
+nc / at 81.28,38.1 pin U1 4
+nc / at 81.28,43.18 pin U1 6
+nc / at 132.08,86.36 pin U5 3
+nc / at 132.08,88.9 pin U5 4
+nc / at 132.08,93.98 pin U5 6
+nc / at 182.88,35.56 pin U2 3
+nc / at 182.88,38.1 pin U2 4
+nc / at 182.88,43.18 pin U2 6
+nc / at 182.88,86.36 pin U6 3
+nc / at 182.88,88.9 pin U6 4
+nc / at 182.88,93.98 pin U6 6
+nc / at 284.48,35.56 pin U7 3
+nc / at 284.48,38.1 pin U7 4
+nc / at 284.48,43.18 pin U7 6
+nc / at 284.48,81.28 pin U8 1
+nc / at 284.48,83.82 pin U8 2
+nc / at 284.48,86.36 pin U8 3
+nc / at 284.48,88.9 pin U8 4
+nc / at 284.48,93.98 pin U8 6
+nc / at 386.08,35.56 pin U3 3
+nc / at 386.08,38.1 pin U3 4
+nc / at 386.08,43.18 pin U3 6
+net +3V3 class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net +3V3 kind power
+net /LV1_N class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV1_N kind named
+net /LV1_P class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV1_P kind named
+net /LV2_N class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV2_N kind named
+net /LV2_P class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV2_P kind named
+net /LV3_N class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV3_N kind named
+net /LV3_P class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV3_P kind named
+net /LV4_N class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV4_N kind named
+net /LV4_P class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV4_P kind named
+net /LV5_N class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV5_N kind named
+net /LV5_P class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV5_P kind named
+net /LV7_N class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV7_N kind named
+net /LV7_P class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /LV7_P kind named
+net /RX1 class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /RX1 kind named
+net /RX2 class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /RX2 kind named
+net /RX3 class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /RX3 kind named
+net /RX4 class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /RX4 kind named
+net /RX5 class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /RX5 kind named
+net /RX6 class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /RX6 kind named
+net /RX7 class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /RX7 kind named
+net /RX8 class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net /RX8 kind named
+net GND class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-NC-Pad3) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U1-NC-Pad3) kind unconnected
+net unconnected-(U1-NC-Pad4) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U1-NC-Pad4) kind unconnected
+net unconnected-(U1-NC-Pad6) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U1-NC-Pad6) kind unconnected
+net unconnected-(U2-NC-Pad3) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U2-NC-Pad3) kind unconnected
+net unconnected-(U2-NC-Pad4) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U2-NC-Pad4) kind unconnected
+net unconnected-(U2-NC-Pad6) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U2-NC-Pad6) kind unconnected
+net unconnected-(U3-NC-Pad3) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U3-NC-Pad3) kind unconnected
+net unconnected-(U3-NC-Pad4) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U3-NC-Pad4) kind unconnected
+net unconnected-(U3-NC-Pad6) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U3-NC-Pad6) kind unconnected
+net unconnected-(U5-NC-Pad3) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U5-NC-Pad3) kind unconnected
+net unconnected-(U5-NC-Pad4) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U5-NC-Pad4) kind unconnected
+net unconnected-(U5-NC-Pad6) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U5-NC-Pad6) kind unconnected
+net unconnected-(U6-NC-Pad3) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U6-NC-Pad3) kind unconnected
+net unconnected-(U6-NC-Pad4) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U6-NC-Pad4) kind unconnected
+net unconnected-(U6-NC-Pad6) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U6-NC-Pad6) kind unconnected
+net unconnected-(U7-NC-Pad3) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U7-NC-Pad3) kind unconnected
+net unconnected-(U7-NC-Pad4) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U7-NC-Pad4) kind unconnected
+net unconnected-(U7-NC-Pad6) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U7-NC-Pad6) kind unconnected
+net unconnected-(U8-A-Pad2) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U8-A-Pad2) kind unconnected
+net unconnected-(U8-B-Pad1) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U8-B-Pad1) kind unconnected
+net unconnected-(U8-NC-Pad3) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U8-NC-Pad3) kind unconnected
+net unconnected-(U8-NC-Pad4) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U8-NC-Pad4) kind unconnected
+net unconnected-(U8-NC-Pad6) class = Default @ sch ser-4_lvds_termination.kicad_sch note "effective net class"
+net unconnected-(U8-NC-Pad6) kind unconnected
+part C90 field Value = 100n @ sch ser-4_lvds_termination.kicad_sch
+part C90 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part C90 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part C90 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part C90 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part C90 lib Device:C sheet / symbol Device:C
+part C90 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000001 line 123 at 38.1,38.1 rot 0
+part C90 value = text 100n @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part J1 field Value = Screw_Terminal_01x03 @ sch ser-4_lvds_termination.kicad_sch
+part J1 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part J1 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part J1 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part J1 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part J1 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J1 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000027 line 179 at 139.7,38.1 rot 0
+part J1 value = text Screw_Terminal_01x03 @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x06_Pin @ sch ser-4_lvds_termination.kicad_sch
+part J2 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part J2 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part J2 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part J2 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part J2 lib Connector:Conn_01x06_Pin sheet / symbol Connector:Conn_01x06_Pin
+part J2 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000078 line 275 at 342.9,38.1 rot 0
+part J2 value = text Conn_01x06_Pin @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part J3 field Value = Screw_Terminal_01x03 @ sch ser-4_lvds_termination.kicad_sch
+part J3 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part J3 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part J3 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part J3 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part J3 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J3 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000112 line 339 at 444.5,38.1 rot 0
+part J3 value = text Screw_Terminal_01x03 @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part J4 field Value = Screw_Terminal_01x03 @ sch ser-4_lvds_termination.kicad_sch
+part J4 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part J4 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part J4 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part J4 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part J4 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J4 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000138 line 395 at 88.9,88.9 rot 0
+part J4 value = text Screw_Terminal_01x03 @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part J5 field Value = Screw_Terminal_01x03 @ sch ser-4_lvds_termination.kicad_sch
+part J5 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part J5 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part J5 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part J5 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part J5 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J5 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000184 line 481 at 241.3,88.9 rot 0
+part J5 value = text Screw_Terminal_01x03 @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part R2 field Value = 100 @ sch ser-4_lvds_termination.kicad_sch
+part R2 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part R2 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part R2 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000054 line 231 at 241.3,38.1 rot 0
+part R2 value = text 100 @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part R4 field Value = 100 @ sch ser-4_lvds_termination.kicad_sch
+part R4 flag dnp = yes @ sch ser-4_lvds_termination.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part R4 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part R4 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000133 line 385 at 38.1,88.9 rot 0
+part R4 value = text 100 @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part U1 field Value = SN65LVDS2D @ sch ser-4_lvds_termination.kicad_sch
+part U1 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part U1 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part U1 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part U1 lib Interface:SN65LVDS2D sheet / symbol Interface:SN65LVDS2D
+part U1 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000008 line 145 at 88.9,38.1 rot 0
+part U1 value = text SN65LVDS2D @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part U2 field Value = SN65LVDS2D @ sch ser-4_lvds_termination.kicad_sch
+part U2 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part U2 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part U2 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part U2 lib Interface:SN65LVDS2D sheet / symbol Interface:SN65LVDS2D
+part U2 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000035 line 197 at 190.5,38.1 rot 0
+part U2 value = text SN65LVDS2D @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part U3 field Value = SN65LVDT2D @ sch ser-4_lvds_termination.kicad_sch
+part U3 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part U3 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part U3 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part U3 lib Interface:SN65LVDT2D sheet / symbol Interface:SN65LVDT2D
+part U3 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000093 line 305 at 393.7,38.1 rot 0
+part U3 value = text SN65LVDT2D @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part U4 field Value = DS90LV012ATMF @ sch ser-4_lvds_termination.kicad_sch
+part U4 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part U4 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part U4 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part U4 lib Interface:DS90LV012A sheet / symbol Interface:DS90LV012A
+part U4 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000120 line 357 at 495.3,38.1 rot 0
+part U4 value = text DS90LV012ATMF @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part U5 field Value = SN65LVDS2D @ sch ser-4_lvds_termination.kicad_sch
+part U5 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part U5 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part U5 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part U5 lib Interface:SN65LVDS2D sheet / symbol Interface:SN65LVDS2D
+part U5 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000146 line 413 at 139.7,88.9 rot 0
+part U5 value = text SN65LVDS2D @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part U6 field Value = SN65LVDT2D @ sch ser-4_lvds_termination.kicad_sch
+part U6 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part U6 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part U6 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part U6 lib Interface:SN65LVDT2D sheet / symbol Interface:SN65LVDT2D
+part U6 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000165 line 447 at 190.5,88.9 rot 0
+part U6 value = text SN65LVDT2D @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part U7 field Value = SN65LVDS2D @ sch ser-4_lvds_termination.kicad_sch
+part U7 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part U7 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part U7 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part U7 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part U7 lib Interface:SN65LVDS2D sheet / symbol Interface:SN65LVDS2D
+part U7 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000059 line 241 at 292.1,38.1 rot 0
+part U7 value = text SN65LVDS2D @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+part U8 field Value = SN65LVDS2D @ sch ser-4_lvds_termination.kicad_sch
+part U8 flag dnp = no @ sch ser-4_lvds_termination.kicad_sch
+part U8 flag exclude_from_sim = no @ sch ser-4_lvds_termination.kicad_sch
+part U8 flag in_bom = yes @ sch ser-4_lvds_termination.kicad_sch
+part U8 flag on_board = yes @ sch ser-4_lvds_termination.kicad_sch
+part U8 lib Interface:SN65LVDS2D sheet / symbol Interface:SN65LVDS2D
+part U8 unit 1 sheet / uuid 5e040000-0000-4000-8000-000000000192 line 499 at 292.1,88.9 rot 0
+part U8 value = text SN65LVDS2D @ sch ser-4_lvds_termination.kicad_sch note "from the Value field"
+pin C90 1 name "" unit 1 net +3V3
+pin C90 1 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin C90 2 name "" unit 1 net GND
+pin C90 2 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /LV1_P
+pin J1 1 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /LV1_N
+pin J1 2 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J1 3 name Pin_3 unit 1 net GND
+pin J1 3 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /LV2_P
+pin J2 1 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /LV2_N
+pin J2 2 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J2 3 name Pin_3 unit 1 net GND
+pin J2 3 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J2 4 name Pin_4 unit 1 net /LV7_P
+pin J2 4 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J2 5 name Pin_5 unit 1 net /LV7_N
+pin J2 5 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J2 6 name Pin_6 unit 1 net GND
+pin J2 6 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /LV3_P
+pin J3 1 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /LV3_N
+pin J3 2 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J3 3 name Pin_3 unit 1 net GND
+pin J3 3 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /LV4_P
+pin J4 1 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /LV4_N
+pin J4 2 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J4 3 name Pin_3 unit 1 net GND
+pin J4 3 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /LV5_P
+pin J5 1 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /LV5_N
+pin J5 2 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin J5 3 name Pin_3 unit 1 net GND
+pin J5 3 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin R2 1 name "" unit 1 net /LV2_P
+pin R2 1 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin R2 2 name "" unit 1 net /LV2_N
+pin R2 2 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin R4 1 name "" unit 1 net /LV4_P
+pin R4 1 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin R4 2 name "" unit 1 net /LV4_N
+pin R4 2 type = passive @ sch ser-4_lvds_termination.kicad_sch
+pin U1 1 name B unit 1 net /LV1_N
+pin U1 1 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U1 2 name A unit 1 net /LV1_P
+pin U1 2 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U1 3 name NC unit 1 nc net unconnected-(U1-NC-Pad3)
+pin U1 3 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U1 4 name NC unit 1 nc net unconnected-(U1-NC-Pad4)
+pin U1 4 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U1 5 name GND unit 1 net GND
+pin U1 5 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U1 6 name NC unit 1 nc net unconnected-(U1-NC-Pad6)
+pin U1 6 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U1 7 name R unit 1 net /RX1
+pin U1 7 type = output @ sch ser-4_lvds_termination.kicad_sch
+pin U1 8 name VCC unit 1 net +3V3
+pin U1 8 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U2 1 name B unit 1 net /LV2_N
+pin U2 1 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U2 2 name A unit 1 net /LV2_P
+pin U2 2 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U2 3 name NC unit 1 nc net unconnected-(U2-NC-Pad3)
+pin U2 3 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U2 4 name NC unit 1 nc net unconnected-(U2-NC-Pad4)
+pin U2 4 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U2 5 name GND unit 1 net GND
+pin U2 5 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U2 6 name NC unit 1 nc net unconnected-(U2-NC-Pad6)
+pin U2 6 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U2 7 name R unit 1 net /RX2
+pin U2 7 type = output @ sch ser-4_lvds_termination.kicad_sch
+pin U2 8 name VCC unit 1 net +3V3
+pin U2 8 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U3 1 name B unit 1 net /LV3_N
+pin U3 1 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U3 2 name A unit 1 net /LV3_P
+pin U3 2 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U3 3 name NC unit 1 nc net unconnected-(U3-NC-Pad3)
+pin U3 3 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U3 4 name NC unit 1 nc net unconnected-(U3-NC-Pad4)
+pin U3 4 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U3 5 name GND unit 1 net GND
+pin U3 5 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U3 6 name NC unit 1 nc net unconnected-(U3-NC-Pad6)
+pin U3 6 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U3 7 name R unit 1 net /RX3
+pin U3 7 type = output @ sch ser-4_lvds_termination.kicad_sch
+pin U3 8 name VCC unit 1 net +3V3
+pin U3 8 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U4 3 name IN+ unit 1 net /LV4_P
+pin U4 3 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U4 4 name IN- unit 1 net /LV4_N
+pin U4 4 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U4 5 name "TTL OUT" unit 1 net /RX4
+pin U4 5 type = output @ sch ser-4_lvds_termination.kicad_sch
+pin U5 1 name B unit 1 net /LV5_N
+pin U5 1 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U5 2 name A unit 1 net /LV5_P
+pin U5 2 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U5 3 name NC unit 1 nc net unconnected-(U5-NC-Pad3)
+pin U5 3 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U5 4 name NC unit 1 nc net unconnected-(U5-NC-Pad4)
+pin U5 4 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U5 5 name GND unit 1 net GND
+pin U5 5 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U5 6 name NC unit 1 nc net unconnected-(U5-NC-Pad6)
+pin U5 6 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U5 7 name R unit 1 net /RX5
+pin U5 7 type = output @ sch ser-4_lvds_termination.kicad_sch
+pin U5 8 name VCC unit 1 net +3V3
+pin U5 8 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U6 1 name B unit 1 net /LV5_N
+pin U6 1 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U6 2 name A unit 1 net /LV5_P
+pin U6 2 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U6 3 name NC unit 1 nc net unconnected-(U6-NC-Pad3)
+pin U6 3 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U6 4 name NC unit 1 nc net unconnected-(U6-NC-Pad4)
+pin U6 4 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U6 5 name GND unit 1 net GND
+pin U6 5 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U6 6 name NC unit 1 nc net unconnected-(U6-NC-Pad6)
+pin U6 6 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U6 7 name R unit 1 net /RX6
+pin U6 7 type = output @ sch ser-4_lvds_termination.kicad_sch
+pin U6 8 name VCC unit 1 net +3V3
+pin U6 8 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U7 1 name B unit 1 net /LV7_N
+pin U7 1 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U7 2 name A unit 1 net /LV7_P
+pin U7 2 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U7 3 name NC unit 1 nc net unconnected-(U7-NC-Pad3)
+pin U7 3 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U7 4 name NC unit 1 nc net unconnected-(U7-NC-Pad4)
+pin U7 4 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U7 5 name GND unit 1 net GND
+pin U7 5 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U7 6 name NC unit 1 nc net unconnected-(U7-NC-Pad6)
+pin U7 6 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U7 7 name R unit 1 net /RX7
+pin U7 7 type = output @ sch ser-4_lvds_termination.kicad_sch
+pin U7 8 name VCC unit 1 net +3V3
+pin U7 8 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U8 1 name B unit 1 nc net unconnected-(U8-B-Pad1)
+pin U8 1 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U8 2 name A unit 1 nc net unconnected-(U8-A-Pad2)
+pin U8 2 type = input @ sch ser-4_lvds_termination.kicad_sch
+pin U8 3 name NC unit 1 nc net unconnected-(U8-NC-Pad3)
+pin U8 3 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U8 4 name NC unit 1 nc net unconnected-(U8-NC-Pad4)
+pin U8 4 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U8 5 name GND unit 1 net GND
+pin U8 5 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+pin U8 6 name NC unit 1 nc net unconnected-(U8-NC-Pad6)
+pin U8 6 type = no_connect @ sch ser-4_lvds_termination.kicad_sch
+pin U8 7 name R unit 1 net /RX8
+pin U8 7 type = output @ sch ser-4_lvds_termination.kicad_sch
+pin U8 8 name VCC unit 1 net +3V3
+pin U8 8 type = power_in @ sch ser-4_lvds_termination.kicad_sch
+sheet / name "" file ser-4_lvds_termination.kicad_sch uuid /
+source file ser-4_lvds_termination.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Conn_01x06_Pin description "Generic connector, single row, 01x06"
+symbol Connector:Conn_01x06_Pin field Description "Generic connector, single row, 01x06"
+symbol Connector:Conn_01x06_Pin field Reference J
+symbol Connector:Conn_01x06_Pin field Value Conn_01x06_Pin
+symbol Connector:Conn_01x06_Pin hash 2836d96f0c102f6d
+symbol Connector:Conn_01x06_Pin pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector:Conn_01x06_Pin pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector:Conn_01x06_Pin pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector:Conn_01x06_Pin pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector:Conn_01x06_Pin pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector:Conn_01x06_Pin pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector:Conn_01x06_Pin units 1
+symbol Connector:Screw_Terminal_01x03 description "Generic screw terminal, single row"
+symbol Connector:Screw_Terminal_01x03 field Description "Generic screw terminal, single row"
+symbol Connector:Screw_Terminal_01x03 field Reference J
+symbol Connector:Screw_Terminal_01x03 field Value Screw_Terminal_01x03
+symbol Connector:Screw_Terminal_01x03 hash e60a7b9e1e72e58e
+symbol Connector:Screw_Terminal_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector:Screw_Terminal_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector:Screw_Terminal_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector:Screw_Terminal_01x03 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface:DS90LV012A description "LVDS line receiver, SOT-23-5"
+symbol Interface:DS90LV012A field Description "LVDS line receiver, SOT-23-5"
+symbol Interface:DS90LV012A field Reference U
+symbol Interface:DS90LV012A field Value DS90LV012A
+symbol Interface:DS90LV012A hash ebac7ba1f7610d30
+symbol Interface:DS90LV012A pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Interface:DS90LV012A pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface:DS90LV012A pin 3 unit 1 body 1 name IN+ type input style line
+symbol Interface:DS90LV012A pin 4 unit 1 body 1 name IN- type input style line
+symbol Interface:DS90LV012A pin 5 unit 1 body 1 name "TTL OUT" type output style line
+symbol Interface:DS90LV012A units 1
+symbol Interface:SN65LVDS2D description "LVDS line receiver, SOIC-8"
+symbol Interface:SN65LVDS2D field Description "LVDS line receiver, SOIC-8"
+symbol Interface:SN65LVDS2D field Reference U
+symbol Interface:SN65LVDS2D field Value SN65LVDS2D
+symbol Interface:SN65LVDS2D hash 6449706ab7284530
+symbol Interface:SN65LVDS2D pin 1 unit 1 body 1 name B type input style line
+symbol Interface:SN65LVDS2D pin 2 unit 1 body 1 name A type input style line
+symbol Interface:SN65LVDS2D pin 3 unit 1 body 1 name NC type no_connect style line
+symbol Interface:SN65LVDS2D pin 4 unit 1 body 1 name NC type no_connect style line
+symbol Interface:SN65LVDS2D pin 5 unit 1 body 1 name GND type power_in style line
+symbol Interface:SN65LVDS2D pin 6 unit 1 body 1 name NC type no_connect style line
+symbol Interface:SN65LVDS2D pin 7 unit 1 body 1 name R type output style line
+symbol Interface:SN65LVDS2D pin 8 unit 1 body 1 name VCC type power_in style line
+symbol Interface:SN65LVDS2D units 1
+symbol Interface:SN65LVDT2D description "LVDS line receiver with integrated termination, SOIC-8"
+symbol Interface:SN65LVDT2D field Description "LVDS line receiver with integrated termination, SOIC-8"
+symbol Interface:SN65LVDT2D field Reference U
+symbol Interface:SN65LVDT2D field Value SN65LVDT2D
+symbol Interface:SN65LVDT2D hash 3670911a3db79580
+symbol Interface:SN65LVDT2D pin 1 unit 1 body 1 name B type input style line
+symbol Interface:SN65LVDT2D pin 2 unit 1 body 1 name A type input style line
+symbol Interface:SN65LVDT2D pin 3 unit 1 body 1 name NC type no_connect style line
+symbol Interface:SN65LVDT2D pin 4 unit 1 body 1 name NC type no_connect style line
+symbol Interface:SN65LVDT2D pin 5 unit 1 body 1 name GND type power_in style line
+symbol Interface:SN65LVDT2D pin 6 unit 1 body 1 name NC type no_connect style line
+symbol Interface:SN65LVDT2D pin 7 unit 1 body 1 name R type output style line
+symbol Interface:SN65LVDT2D pin 8 unit 1 body 1 name VCC type power_in style line
+symbol Interface:SN65LVDT2D units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

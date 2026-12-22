@@ -5,6 +5,10 @@ check = "BOM-14"
 subjects = ["board ser-1_uart_not_crossed"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
 check = "CONN-2"
 subjects = ["net /LINK5_A", "pin J1.1", "pin U1.46"]
 

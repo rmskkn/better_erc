@@ -1,0 +1,493 @@
+board boot-4_ignored_boot_pin
+label / local +3V3 at 43.18,38.1 net /+3V3
+label / local +3V3 at 43.18,82.55 net /+3V3
+label / local +3V3 at 43.18,127 net /+3V3
+label / local +3V3 at 43.18,171.45 net /+3V3
+label / local +3V3 at 88.9,40.64 net /+3V3
+label / local +3V3 at 106.68,86.36 net /+3V3
+label / local +3V3 at 119.38,133.35 net /+3V3
+label / local +3V3 at 158.75,129.54 net /+3V3
+label / local +3V3 at 208.28,38.1 net /+3V3
+label / local +3V3 at 208.28,82.55 net /+3V3
+label / local +3V3 at 208.28,128.27 net /+3V3
+label / local +3V3 at 254,129.54 net /+3V3
+label / local +3V3 at 265.43,40.64 net /+3V3
+label / local BOOT_KEY at 43.18,48.26 net /BOOT_KEY
+label / local BOOT_KEY at 88.9,48.26 net /BOOT_KEY
+label / local BOOT_KEY at 107.95,40.64 net /BOOT_KEY
+label / local BOOT_READ at 208.28,138.43 net /BOOT_READ
+label / local BOOT_READ at 254,137.16 net /BOOT_READ
+label / local BOOT_READ at 273.05,129.54 net /BOOT_READ
+label / local CLK_LOW at 208.28,92.71 net /CLK_LOW
+label / local CLK_LOW at 254,85.09 net /CLK_LOW
+label / local ENTER at 43.18,137.16 net /ENTER
+label / local ENTER at 88.9,137.16 net /ENTER
+label / local ENTER_FET at 88.9,129.54 net /ENTER_FET
+label / local ENTER_FET at 119.38,135.89 net /ENTER_FET
+label / local GATE at 43.18,139.7 net /GATE
+label / local GATE at 119.38,130.81 net /GATE
+label / local GATE at 158.75,137.16 net /GATE
+label / local GND at 43.18,40.64 net /GND
+label / local GND at 43.18,85.09 net /GND
+label / local GND at 43.18,129.54 net /GND
+label / local GND at 43.18,173.99 net /GND
+label / local GND at 106.68,91.44 net /GND
+label / local GND at 106.68,179.07 net /GND
+label / local GND at 107.95,48.26 net /GND
+label / local GND at 208.28,40.64 net /GND
+label / local GND at 208.28,85.09 net /GND
+label / local GND at 208.28,130.81 net /GND
+label / local GND at 254,92.71 net /GND
+label / local GND at 265.43,45.72 net /GND
+label / local GND at 273.05,137.16 net /GND
+label / local MCU_BOOT0 at 43.18,181.61 net /MCU_BOOT0
+label / local MCU_BOOT0 at 106.68,176.53 net /MCU_BOOT0
+label / local SEL at 43.18,92.71 net /SEL
+label / local SEL at 106.68,88.9 net /SEL
+label / local SWCLK at 208.28,48.26 net /SWCLK
+label / local SWCLK at 265.43,43.18 net /SWCLK
+label / local SWDIO at 208.28,45.72 net /SWDIO
+label / local SWDIO at 265.43,48.26 net /SWDIO
+net /+3V3 class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /BOOT_KEY class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /BOOT_KEY kind named
+net /BOOT_READ class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /BOOT_READ kind named
+net /CLK_LOW class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /CLK_LOW kind named
+net /ENTER class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /ENTER kind named
+net /ENTER_FET class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /ENTER_FET kind named
+net /GATE class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /GATE kind named
+net /GND class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /GND kind named
+net /MCU_BOOT0 class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /MCU_BOOT0 kind named
+net /SEL class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /SEL kind named
+net /SWCLK class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /SWCLK kind named
+net /SWDIO class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net /SWDIO kind named
+net unconnected-(U1-PA13-SWDIO-Pad35) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U1-PA13-SWDIO-Pad35) kind unconnected
+net unconnected-(U1-PC6-Pad30) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U1-PC6-Pad30) kind unconnected
+net unconnected-(U1-PF2-NRST-Pad10) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U1-PF2-NRST-Pad10) kind unconnected
+net unconnected-(U2-PA13-SWDIO-Pad35) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U2-PA13-SWDIO-Pad35) kind unconnected
+net unconnected-(U2-PC6-Pad30) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U2-PC6-Pad30) kind unconnected
+net unconnected-(U2-PF2-NRST-Pad10) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U2-PF2-NRST-Pad10) kind unconnected
+net unconnected-(U3-PA13-SWDIO-Pad35) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U3-PA13-SWDIO-Pad35) kind unconnected
+net unconnected-(U3-PF2-NRST-Pad10) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U3-PF2-NRST-Pad10) kind unconnected
+net unconnected-(U4-PA13-SWDIO-Pad35) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U4-PA13-SWDIO-Pad35) kind unconnected
+net unconnected-(U4-PC6-Pad30) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U4-PC6-Pad30) kind unconnected
+net unconnected-(U4-PF2-NRST-Pad10) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U4-PF2-NRST-Pad10) kind unconnected
+net unconnected-(U5-PC6-Pad30) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U5-PC6-Pad30) kind unconnected
+net unconnected-(U5-PF2-NRST-Pad10) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U5-PF2-NRST-Pad10) kind unconnected
+net unconnected-(U6-PA13-SWDIO-Pad35) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U6-PA13-SWDIO-Pad35) kind unconnected
+net unconnected-(U6-PC6-Pad30) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U6-PC6-Pad30) kind unconnected
+net unconnected-(U6-PF2-NRST-Pad10) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U6-PF2-NRST-Pad10) kind unconnected
+net unconnected-(U7-PA13-SWDIO-Pad49) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U7-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U7-PG10-NRST-Pad7) class = Default @ sch boot-4_ignored_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U7-PG10-NRST-Pad7) kind unconnected
+part J1 field Description = "Generic connector, single row" @ sch boot-4_ignored_boot_pin.kicad_sch
+part J1 field Value = Conn_01x03 @ sch boot-4_ignored_boot_pin.kicad_sch
+part J1 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part J1 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part J1 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part J1 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part J1 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J1 unit 1 sheet / uuid b0040020-0000-4000-8000-000000000000 line 231 at 127,88.9 rot 0
+part J1 value = text Conn_01x03 @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part J2 field Description = "Generic connector, single row" @ sch boot-4_ignored_boot_pin.kicad_sch
+part J2 field Value = Conn_01x02 @ sch boot-4_ignored_boot_pin.kicad_sch
+part J2 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part J2 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part J2 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part J2 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid b004004d-0000-4000-8000-000000000000 line 301 at 127,177.8 rot 0
+part J2 value = text Conn_01x02 @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part J3 field Description = "Generic connector, single row" @ sch boot-4_ignored_boot_pin.kicad_sch
+part J3 field Value = Conn_01x04 @ sch boot-4_ignored_boot_pin.kicad_sch
+part J3 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part J3 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part J3 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part J3 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part J3 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J3 unit 1 sheet / uuid b004005d-0000-4000-8000-000000000000 line 325 at 285.75,44.45 rot 0
+part J3 value = text Conn_01x04 @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part Q1 field Description = "P-channel MOSFET" @ sch boot-4_ignored_boot_pin.kicad_sch
+part Q1 field Value = PMOS @ sch boot-4_ignored_boot_pin.kicad_sch
+part Q1 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part Q1 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part Q1 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part Q1 lib Transistor_FET:PMOS sheet / symbol Transistor_FET:PMOS
+part Q1 unit 1 sheet / uuid b0040037-0000-4000-8000-000000000000 line 266 at 139.7,133.35 rot 0
+part Q1 value = text PMOS @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch boot-4_ignored_boot_pin.kicad_sch
+part R1 field Value = 10k @ sch boot-4_ignored_boot_pin.kicad_sch
+part R1 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part R1 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part R1 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part R1 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid b0040011-0000-4000-8000-000000000000 line 207 at 107.95,44.45 rot 0
+part R1 value = text 10k @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch boot-4_ignored_boot_pin.kicad_sch
+part R2 field Value = 10k @ sch boot-4_ignored_boot_pin.kicad_sch
+part R2 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part R2 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part R2 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part R2 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid b0040032-0000-4000-8000-000000000000 line 256 at 88.9,133.35 rot 0
+part R2 value = text 10k @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch boot-4_ignored_boot_pin.kicad_sch
+part R3 field Value = 100k @ sch boot-4_ignored_boot_pin.kicad_sch
+part R3 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part R3 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part R3 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part R3 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid b004003e-0000-4000-8000-000000000000 line 277 at 158.75,133.35 rot 0
+part R3 value = text 100k @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch boot-4_ignored_boot_pin.kicad_sch
+part R4 field Value = 10k @ sch boot-4_ignored_boot_pin.kicad_sch
+part R4 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part R4 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part R4 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part R4 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid b0040070-0000-4000-8000-000000000000 line 351 at 254,88.9 rot 0
+part R4 value = text 10k @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch boot-4_ignored_boot_pin.kicad_sch
+part R5 field Value = 10k @ sch boot-4_ignored_boot_pin.kicad_sch
+part R5 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part R5 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part R5 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part R5 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid b0040083-0000-4000-8000-000000000000 line 384 at 273.05,133.35 rot 0
+part R5 value = text 10k @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part SW1 field Description = "Push button switch" @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW1 field Value = SW_Push @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW1 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW1 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW1 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid b004000c-0000-4000-8000-000000000000 line 197 at 88.9,44.45 rot 0
+part SW1 value = text SW_Push @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part SW2 field Description = "Push button switch" @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW2 field Value = SW_Push @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW2 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW2 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW2 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW2 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part SW2 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW2 unit 1 sheet / uuid b004007e-0000-4000-8000-000000000000 line 374 at 254,133.35 rot 0
+part SW2 value = text SW_Push @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch boot-4_ignored_boot_pin.kicad_sch
+part U1 field Value = STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch
+part U1 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U1 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U1 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U1 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U1 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U1 unit 1 sheet / uuid b0040002-0000-4000-8000-000000000000 line 183 at 63.5,44.45 rot 0
+part U1 value = text STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part U2 field Description = Microcontroller @ sch boot-4_ignored_boot_pin.kicad_sch
+part U2 field Value = STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch
+part U2 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U2 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U2 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U2 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U2 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U2 unit 1 sheet / uuid b0040016-0000-4000-8000-000000000000 line 217 at 63.5,88.9 rot 0
+part U2 value = text STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part U3 field Description = Microcontroller @ sch boot-4_ignored_boot_pin.kicad_sch
+part U3 field Value = STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch
+part U3 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U3 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U3 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U3 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U3 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U3 unit 1 sheet / uuid b0040027-0000-4000-8000-000000000000 line 242 at 63.5,133.35 rot 0
+part U3 value = text STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part U4 field Description = Microcontroller @ sch boot-4_ignored_boot_pin.kicad_sch
+part U4 field Value = STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch
+part U4 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U4 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U4 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U4 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U4 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U4 unit 1 sheet / uuid b0040043-0000-4000-8000-000000000000 line 287 at 63.5,177.8 rot 0
+part U4 value = text STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part U5 field Description = Microcontroller @ sch boot-4_ignored_boot_pin.kicad_sch
+part U5 field Value = STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch
+part U5 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U5 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U5 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U5 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U5 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U5 unit 1 sheet / uuid b0040052-0000-4000-8000-000000000000 line 311 at 228.6,44.45 rot 0
+part U5 value = text STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part U6 field Description = Microcontroller @ sch boot-4_ignored_boot_pin.kicad_sch
+part U6 field Value = STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch
+part U6 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U6 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U6 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U6 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U6 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U6 unit 1 sheet / uuid b0040066-0000-4000-8000-000000000000 line 337 at 228.6,88.9 rot 0
+part U6 value = text STM32G0B1CETx @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+part U7 field Description = Microcontroller @ sch boot-4_ignored_boot_pin.kicad_sch
+part U7 field Value = STM32G474RETx @ sch boot-4_ignored_boot_pin.kicad_sch
+part U7 flag dnp = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U7 flag exclude_from_sim = no @ sch boot-4_ignored_boot_pin.kicad_sch
+part U7 flag in_bom = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U7 flag on_board = yes @ sch boot-4_ignored_boot_pin.kicad_sch
+part U7 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U7 unit 1 sheet / uuid b0040075-0000-4000-8000-000000000000 line 361 at 228.6,133.35 rot 0
+part U7 value = text STM32G474RETx @ sch boot-4_ignored_boot_pin.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /+3V3
+pin J1 1 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /SEL
+pin J1 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /GND
+pin J1 3 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /MCU_BOOT0
+pin J2 1 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /GND
+pin J2 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /+3V3
+pin J3 1 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /SWCLK
+pin J3 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin J3 3 name Pin_3 unit 1 net /GND
+pin J3 3 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin J3 4 name Pin_4 unit 1 net /SWDIO
+pin J3 4 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin Q1 1 name G unit 1 net /GATE
+pin Q1 1 type = input @ sch boot-4_ignored_boot_pin.kicad_sch
+pin Q1 2 name S unit 1 net /+3V3
+pin Q1 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin Q1 3 name D unit 1 net /ENTER_FET
+pin Q1 3 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin R1 1 name "" unit 1 net /BOOT_KEY
+pin R1 1 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin R1 2 name "" unit 1 net /GND
+pin R1 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin R2 1 name "" unit 1 net /ENTER_FET
+pin R2 1 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin R2 2 name "" unit 1 net /ENTER
+pin R2 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin R3 1 name "" unit 1 net /+3V3
+pin R3 1 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin R3 2 name "" unit 1 net /GATE
+pin R3 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin R4 1 name "" unit 1 net /CLK_LOW
+pin R4 1 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin R4 2 name "" unit 1 net /GND
+pin R4 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin R5 1 name "" unit 1 net /BOOT_READ
+pin R5 1 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin R5 2 name "" unit 1 net /GND
+pin R5 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin SW1 1 name "" unit 1 net /+3V3
+pin SW1 1 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin SW1 2 name "" unit 1 net /BOOT_KEY
+pin SW1 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin SW2 1 name "" unit 1 net /+3V3
+pin SW2 1 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin SW2 2 name "" unit 1 net /BOOT_READ
+pin SW2 2 type = passive @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U1 6 name VDD unit 1 net /+3V3
+pin U1 6 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U1 7 name VSS unit 1 net /GND
+pin U1 7 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U1 10 name PF2-NRST unit 1 net unconnected-(U1-PF2-NRST-Pad10)
+pin U1 10 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U1 30 name PC6 unit 1 net unconnected-(U1-PC6-Pad30)
+pin U1 30 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U1 35 name PA13-SWDIO unit 1 net unconnected-(U1-PA13-SWDIO-Pad35)
+pin U1 35 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U1 36 name PA14-BOOT0 unit 1 net /BOOT_KEY
+pin U1 36 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U2 6 name VDD unit 1 net /+3V3
+pin U2 6 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U2 7 name VSS unit 1 net /GND
+pin U2 7 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U2 10 name PF2-NRST unit 1 net unconnected-(U2-PF2-NRST-Pad10)
+pin U2 10 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U2 30 name PC6 unit 1 net unconnected-(U2-PC6-Pad30)
+pin U2 30 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U2 35 name PA13-SWDIO unit 1 net unconnected-(U2-PA13-SWDIO-Pad35)
+pin U2 35 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U2 36 name PA14-BOOT0 unit 1 net /SEL
+pin U2 36 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U3 6 name VDD unit 1 net /+3V3
+pin U3 6 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U3 7 name VSS unit 1 net /GND
+pin U3 7 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U3 10 name PF2-NRST unit 1 net unconnected-(U3-PF2-NRST-Pad10)
+pin U3 10 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U3 30 name PC6 unit 1 net /GATE
+pin U3 30 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U3 35 name PA13-SWDIO unit 1 net unconnected-(U3-PA13-SWDIO-Pad35)
+pin U3 35 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U3 36 name PA14-BOOT0 unit 1 net /ENTER
+pin U3 36 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U4 6 name VDD unit 1 net /+3V3
+pin U4 6 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U4 7 name VSS unit 1 net /GND
+pin U4 7 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U4 10 name PF2-NRST unit 1 net unconnected-(U4-PF2-NRST-Pad10)
+pin U4 10 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U4 30 name PC6 unit 1 net unconnected-(U4-PC6-Pad30)
+pin U4 30 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U4 35 name PA13-SWDIO unit 1 net unconnected-(U4-PA13-SWDIO-Pad35)
+pin U4 35 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U4 36 name PA14-BOOT0 unit 1 net /MCU_BOOT0
+pin U4 36 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U5 6 name VDD unit 1 net /+3V3
+pin U5 6 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U5 7 name VSS unit 1 net /GND
+pin U5 7 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U5 10 name PF2-NRST unit 1 net unconnected-(U5-PF2-NRST-Pad10)
+pin U5 10 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U5 30 name PC6 unit 1 net unconnected-(U5-PC6-Pad30)
+pin U5 30 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U5 35 name PA13-SWDIO unit 1 net /SWDIO
+pin U5 35 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U5 36 name PA14-BOOT0 unit 1 net /SWCLK
+pin U5 36 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U6 6 name VDD unit 1 net /+3V3
+pin U6 6 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U6 7 name VSS unit 1 net /GND
+pin U6 7 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U6 10 name PF2-NRST unit 1 net unconnected-(U6-PF2-NRST-Pad10)
+pin U6 10 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U6 30 name PC6 unit 1 net unconnected-(U6-PC6-Pad30)
+pin U6 30 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U6 35 name PA13-SWDIO unit 1 net unconnected-(U6-PA13-SWDIO-Pad35)
+pin U6 35 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U6 36 name PA14-BOOT0 unit 1 net /CLK_LOW
+pin U6 36 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U7 7 name PG10-NRST unit 1 net unconnected-(U7-PG10-NRST-Pad7)
+pin U7 7 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U7 15 name VSS unit 1 net /GND
+pin U7 15 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U7 16 name VDD unit 1 net /+3V3
+pin U7 16 type = power_in @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U7 49 name PA13-SWDIO unit 1 net unconnected-(U7-PA13-SWDIO-Pad49)
+pin U7 49 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+pin U7 61 name PB8-BOOT0 unit 1 net /BOOT_READ
+pin U7 61 type = bidirectional @ sch boot-4_ignored_boot_pin.kicad_sch
+sheet / name "" file boot-4_ignored_boot_pin.kicad_sch uuid /
+source file boot-4_ignored_boot_pin.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 92c91f30b31bcb77
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x03 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Reference J
+symbol Connector_Generic:Conn_01x03 field Value Conn_01x03
+symbol Connector_Generic:Conn_01x03 hash 9500ac88c6e39f53
+symbol Connector_Generic:Conn_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x03 units 1
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash a0ae9cc9083d7814
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:C description Capacitor
+symbol Device:C field Description Capacitor
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 8bb71927b3a9326e
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:G0 description Microcontroller
+symbol MCU_Fixture:G0 field Description Microcontroller
+symbol MCU_Fixture:G0 field Reference U
+symbol MCU_Fixture:G0 field Value G0
+symbol MCU_Fixture:G0 hash 1358fc10f871a922
+symbol MCU_Fixture:G0 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G0 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G0 pin 10 unit 1 body 1 name PF2-NRST type bidirectional style line
+symbol MCU_Fixture:G0 pin 30 unit 1 body 1 name PC6 type bidirectional style line
+symbol MCU_Fixture:G0 pin 35 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G0 pin 36 unit 1 body 1 name PA14-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G0 units 1
+symbol MCU_Fixture:G4 description Microcontroller
+symbol MCU_Fixture:G4 field Description Microcontroller
+symbol MCU_Fixture:G4 field Reference U
+symbol MCU_Fixture:G4 field Value G4
+symbol MCU_Fixture:G4 hash 31285c0eae99fe96
+symbol MCU_Fixture:G4 pin 7 unit 1 body 1 name PG10-NRST type bidirectional style line
+symbol MCU_Fixture:G4 pin 15 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G4 pin 16 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G4 pin 49 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G4 pin 61 unit 1 body 1 name PB8-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G4 units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 3694b3651a7123e3
+symbol Switch:SW_Push pin 1 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push units 1
+symbol Transistor_FET:PMOS description "P-channel MOSFET"
+symbol Transistor_FET:PMOS field Description "P-channel MOSFET"
+symbol Transistor_FET:PMOS field Reference Q
+symbol Transistor_FET:PMOS field Value PMOS
+symbol Transistor_FET:PMOS hash 1ed43a328c469a0d
+symbol Transistor_FET:PMOS pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:PMOS pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:PMOS pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:PMOS units 1

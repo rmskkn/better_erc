@@ -56,6 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: draw the symbol from the datasheet's pin table for this package; number an exposed pad one above the last lead
 ```
 
-LIB-5 also fires on the test schematics of other checks: `bom-4_placement`, `bom-4_resistor_arrays`.
+LIB-5 also fires on the test schematics of other checks: `bom-4_placement`, `bom-4_resistor_arrays`, `dbg-23_spare_gpios`.
 
 <!-- berc:generated-end -->

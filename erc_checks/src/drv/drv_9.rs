@@ -19,7 +19,7 @@ static META: CheckMeta = CheckMeta {
 };
 
 /// A solid-state or photo-MOS relay: an LED input, no coil
-fn solid_state(cx: &Ctx, part: PartId) -> bool {
+pub(crate) fn solid_state(cx: &Ctx, part: PartId) -> bool {
     let b = cx.board();
     let p = b.part(part);
     let desc = p

@@ -1,0 +1,394 @@
+# What better_erc finds on pin-14_ringing_inputs.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C11", "part C12", "part C21", "part C22", "part C31", "part C32", "part C41", "part C42", "part C51", "part C52", "part C61", "part C62", "part C63", "part C71", "part C72", "part C81", "part C82", "part C91", "part C92"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board pin-14_ringing_inputs"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_G"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_H"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_G"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_H"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_I"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_I"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V_A", "pin U1.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V_B", "pin U2.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V_C", "pin U3.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V_D", "pin U4.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V_E", "pin U5.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V_F", "pin U6.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V_G", "pin U7.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V_H", "pin U8.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V_I", "pin U9.3"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_A", "part U1"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_B", "part U2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_C", "part U3"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_D", "part U4"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_E", "part U5"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_F", "part U6"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_G", "part U7"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_H", "part U8"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW_I", "part U9"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C12", "part C21", "part C22", "part C31", "part C32", "part C41", "part C43", "part C51", "part C52", "part C61", "part C63", "part C71", "part C72", "part C81", "part C82", "part C91"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R12", "part R21", "part R22", "part R31", "part R32", "part R41", "part R42", "part R51", "part R52", "part R61", "part R63", "part R71", "part R72", "part R81", "part R82", "part R91"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_A", "pin J1.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_B", "pin J2.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_C", "pin J3.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_D", "pin J4.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_E", "pin J5.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_F", "pin J6.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_G", "pin J7.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V_H", "pin J8.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V_I", "pin J9.1"]
+
+[[finding]]
+check = "PIN-14"
+subjects = ["net +12V_A", "pin J1.1"]
+
+[[finding]]
+check = "PIN-14"
+subjects = ["net +12V_B", "pin J2.1"]
+confidence = "estimate"
+
+[[finding]]
+check = "PIN-14"
+subjects = ["net +12V_C", "pin J3.1"]
+
+[[finding]]
+check = "PIN-16"
+subjects = ["net +12V_A", "part U1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_A", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_B", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_C", "pin J3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_D", "pin J4.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_E", "pin J5.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_F", "pin J6.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_G", "pin J7.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V_H", "pin J8.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V_I", "pin J9.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V_A", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V_B", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V_C", "pin J3.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V_D", "pin J4.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V_F", "pin J6.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V_G", "pin J7.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V_H", "pin J8.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V_I", "pin J9.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V_A", "part J1", "part U1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V_B", "part J2", "part U2"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V_C", "part J3", "part U3"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V_E", "part J5", "part U5"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V_F", "part J6", "part U6"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V_G", "part J7", "part U7"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V_H", "part J8", "part U8"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +5V_I", "part J9", "part U9"]
+
+[[finding]]
+check = "PIN-9"
+subjects = ["net +12V_E", "part D1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_G"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_H"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_G"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_H"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_I"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_I"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
