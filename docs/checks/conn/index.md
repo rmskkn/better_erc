@@ -40,11 +40,11 @@ References used throughout:
 | [`CONN-12` Connector voltage rating below the net it carries](conn-12.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`CONN-13` Mating pair pinout not mirrored: board-to-board plug and receptacle, or two boards joined by an FPC, both drawn from the same side](conn-13.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`CONN-14` FPC / FFC contact side (top or bottom) and pin order vs the cable: a same-side cable reverses the pin order](conn-14.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`CONN-15` Debug header pinout against the standard it claims (ARM 10-pin SWD, 20-pin JTAG, Tag-Connect) ≈ LIB-2](conn-15.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`CONN-15` Debug header pinout against the standard it claims (ARM 10-pin SWD, 20-pin JTAG, Tag-Connect) ≈ LIB-2](conn-15.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CONN-16` Connector shell or mounting pins left floating without a decision (ground, chassis, or isolated)](conn-16.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CONN-17` Two identical connectors on one board with incompatible pinouts: a cable fits the wrong one](conn-17.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`CONN-18` Power and ground on adjacent pins where a tilted insertion shorts them; prefer a signal or a gap between](conn-18.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`CONN-19` High voltage and logic on adjacent pins of one connector: creepage and a wrong-pin fault reach the logic](conn-19.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`CONN-18` Power and ground on adjacent pins where a tilted insertion shorts them; prefer a signal or a gap between](conn-18.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`CONN-19` High voltage and logic on adjacent pins of one connector: creepage and a wrong-pin fault reach the logic](conn-19.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`CONN-20` Exposed metal a user can touch (connector shells, button frames, card housings, pot shafts) with no ESD path to chassis or ground](conn-20.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 
 <!-- berc:checks-end -->

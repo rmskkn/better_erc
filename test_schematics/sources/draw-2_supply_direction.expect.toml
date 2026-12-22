@@ -1,0 +1,121 @@
+# What better_erc finds on draw-2_supply_direction.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-2_supply_direction"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net -5V"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-2"
+subjects = ["item power +12V", "sheet /"]
+
+[[finding]]
+check = "DRAW-2"
+subjects = ["item power +1V8", "sheet /"]
+
+[[finding]]
+check = "DRAW-2"
+subjects = ["item power +5V", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Correct: +3V3 points up,...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Fails: +5V lies on its s...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R1.2 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R2.2 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R3.2 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R4.2 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R5.2 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item power PWR_FLAG", "sheet /"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net -5V"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SIG1", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SIG2", "pin R2.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SIG3", "pin R3.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SIG4", "pin R4.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SIG5", "pin R5.2"]

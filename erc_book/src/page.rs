@@ -4,8 +4,10 @@
 
 use crate::status::{Sources, Status};
 use erc_checks::catalogue::{Category, Entry, catalogue};
+use erc_checks::ctx::shared_prefix;
 use erc_checks::meta::{COLOUR, PATHS, Param, TEXT};
 use erc_checks::{Finding, meta};
+use std::collections::BTreeSet;
 use std::fmt::Write;
 
 /// A test schematic the check fires on: its name and the findings of this check there
@@ -105,14 +107,20 @@ fn settings(out: &mut String, id: &str, params: &[Param]) {
         "Set them in the project file under `[checks.\"{id}\"]`, or for one run with `--set {id}.NAME=VALUE`."
     )
     .unwrap();
-    if params.iter().any(|p| p.name.starts_with("drawing.")) {
-        out.push_str(
-            " A name that starts with `drawing.` is shared by several checks and is set under that name alone.",
-        );
+    let shared: BTreeSet<&str> = params
+        .iter()
+        .filter_map(|p| shared_prefix(p.name))
+        .collect();
+    for prefix in shared {
+        write!(
+            out,
+            " A name that starts with `{prefix}` is shared by several checks and is set under that name alone."
+        )
+        .unwrap();
     }
     out.push_str("\n\n| Setting | Default | Meaning |\n|---|---|---|\n");
     for p in params {
-        let name = if p.name.starts_with("drawing.") {
+        let name = if shared_prefix(p.name).is_some() {
             p.name.to_owned()
         } else {
             format!("{id}.{}", p.name)

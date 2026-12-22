@@ -4,10 +4,14 @@ mod i2c_1;
 mod i2c_10;
 mod i2c_18;
 mod i2c_2;
+mod i2c_21;
 mod i2c_3;
 mod i2c_4;
+mod i2c_6;
 mod i2c_7;
+mod i2c_8;
 mod i2c_9;
+mod i2c_capacitance;
 
 use crate::Ctx;
 use erc_analysis::i2c::{BusIdx, I2cBus};

@@ -21,6 +21,10 @@ check = "DBG-4"
 subjects = ["net /+5V"]
 
 [[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-28"
 subjects = ["item label +3V3", "sheet /"]
 
@@ -87,3 +91,19 @@ subjects = ["net /+5V", "pin R11.1"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /IN", "pin U1.3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part K1", "pin K1.3", "pin K1.4"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R10", "pin R10.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R11", "pin R11.2"]

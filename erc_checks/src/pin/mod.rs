@@ -1,9 +1,12 @@
 //! `PIN` - power inputs and outputs of the board: connector and battery pins on rails, told apart by whether a
 //! regulator feeds the rail ([`erc_analysis::feed`])
 
+mod pin_15;
 mod pin_3;
 mod pin_4;
 mod pin_6;
+mod pin_8;
+pub(crate) mod pin_8_standoff;
 
 use crate::Ctx;
 use crate::rail::ground_named;

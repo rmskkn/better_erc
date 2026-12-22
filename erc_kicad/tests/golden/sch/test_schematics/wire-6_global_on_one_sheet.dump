@@ -1,0 +1,167 @@
+board wire-6_global_on_one_sheet
+label /Front/ global FAN_TACH at 127,40.64 shape input net FAN_TACH
+label /Front/ global LED_STAT at 76.2,60.96 shape input net LED_STAT
+label /Front/ global LED_STAT at 101.6,40.64 shape input net LED_STAT
+label /Front/ global UART_TX at 50.8,40.64 shape input net UART_TX
+label /Front/ power +3V3 at 76.2,40.64 net +3V3
+label /Front/ power GND at 50.8,60.96 net GND
+label /Front/ power GND at 101.6,60.96 net GND
+label /Front/ power GND at 127,60.96 net GND
+label /MCU/ global LED_STATUS at 76.2,60.96 shape input net LED_STATUS
+label /MCU/ global LED_STATUS at 101.6,40.64 shape input net LED_STATUS
+label /MCU/ global UART_TX at 50.8,40.64 shape input net UART_TX
+label /MCU/ global VDIV_MID at 127,60.96 shape input net VDIV_MID
+label /MCU/ global VDIV_MID at 152.4,40.64 shape input net VDIV_MID
+label /MCU/ power +3V3 at 76.2,40.64 net +3V3
+label /MCU/ power +3V3 at 127,40.64 net +3V3
+label /MCU/ power GND at 50.8,60.96 net GND
+label /MCU/ power GND at 101.6,60.96 net GND
+label /MCU/ power GND at 152.4,60.96 net GND
+net +3V3 class = Default @ sch wire-6_global_on_one_sheet.kicad_sch note "effective net class"
+net +3V3 kind power
+net FAN_TACH class = Default @ sch wire-6_global_on_one_sheet.kicad_sch note "effective net class"
+net FAN_TACH kind named
+net GND class = Default @ sch wire-6_global_on_one_sheet.kicad_sch note "effective net class"
+net GND kind power
+net LED_STAT class = Default @ sch wire-6_global_on_one_sheet.kicad_sch note "effective net class"
+net LED_STAT kind named
+net LED_STATUS class = Default @ sch wire-6_global_on_one_sheet.kicad_sch note "effective net class"
+net LED_STATUS kind named
+net UART_TX class = Default @ sch wire-6_global_on_one_sheet.kicad_sch note "effective net class"
+net UART_TX kind named
+net VDIV_MID class = Default @ sch wire-6_global_on_one_sheet.kicad_sch note "effective net class"
+net VDIV_MID kind named
+part R101 field Value = 10k @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R101 flag dnp = no @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R101 flag exclude_from_sim = no @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R101 flag in_bom = yes @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R101 flag on_board = yes @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R101 lib Device:R sheet /MCU/ symbol Device:R
+part R101 unit 1 sheet /MCU/ uuid e0601000-0000-4000-8000-000000000001 line 30 at 50.8,50.8 rot 0
+part R101 value = text 10k @ sch wire-6_global_on_one_sheet_mcu.kicad_sch note "from the Value field"
+part R102 field Value = 10k @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R102 flag dnp = no @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R102 flag exclude_from_sim = no @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R102 flag in_bom = yes @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R102 flag on_board = yes @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R102 lib Device:R sheet /MCU/ symbol Device:R
+part R102 unit 1 sheet /MCU/ uuid e0601000-0000-4000-8000-000000000009 line 35 at 76.2,50.8 rot 0
+part R102 value = text 10k @ sch wire-6_global_on_one_sheet_mcu.kicad_sch note "from the Value field"
+part R103 field Value = 10k @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R103 flag dnp = no @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R103 flag exclude_from_sim = no @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R103 flag in_bom = yes @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R103 flag on_board = yes @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R103 lib Device:R sheet /MCU/ symbol Device:R
+part R103 unit 1 sheet /MCU/ uuid e0601000-0000-4000-8000-000000000011 line 40 at 101.6,50.8 rot 0
+part R103 value = text 10k @ sch wire-6_global_on_one_sheet_mcu.kicad_sch note "from the Value field"
+part R104 field Value = 10k @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R104 flag dnp = no @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R104 flag exclude_from_sim = no @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R104 flag in_bom = yes @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R104 flag on_board = yes @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R104 lib Device:R sheet /MCU/ symbol Device:R
+part R104 unit 1 sheet /MCU/ uuid e0601000-0000-4000-8000-000000000019 line 45 at 127,50.8 rot 0
+part R104 value = text 10k @ sch wire-6_global_on_one_sheet_mcu.kicad_sch note "from the Value field"
+part R105 field Value = 10k @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R105 flag dnp = no @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R105 flag exclude_from_sim = no @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R105 flag in_bom = yes @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R105 flag on_board = yes @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+part R105 lib Device:R sheet /MCU/ symbol Device:R
+part R105 unit 1 sheet /MCU/ uuid e0601000-0000-4000-8000-000000000021 line 50 at 152.4,50.8 rot 0
+part R105 value = text 10k @ sch wire-6_global_on_one_sheet_mcu.kicad_sch note "from the Value field"
+part R201 field Value = 10k @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R201 flag dnp = no @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R201 flag exclude_from_sim = no @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R201 flag in_bom = yes @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R201 flag on_board = yes @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R201 lib Device:R sheet /Front/ symbol Device:R
+part R201 unit 1 sheet /Front/ uuid e0602000-0000-4000-8000-000000000001 line 30 at 50.8,50.8 rot 0
+part R201 value = text 10k @ sch wire-6_global_on_one_sheet_front.kicad_sch note "from the Value field"
+part R202 field Value = 10k @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R202 flag dnp = no @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R202 flag exclude_from_sim = no @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R202 flag in_bom = yes @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R202 flag on_board = yes @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R202 lib Device:R sheet /Front/ symbol Device:R
+part R202 unit 1 sheet /Front/ uuid e0602000-0000-4000-8000-000000000009 line 35 at 76.2,50.8 rot 0
+part R202 value = text 10k @ sch wire-6_global_on_one_sheet_front.kicad_sch note "from the Value field"
+part R203 field Value = 10k @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R203 flag dnp = no @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R203 flag exclude_from_sim = no @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R203 flag in_bom = yes @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R203 flag on_board = yes @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R203 lib Device:R sheet /Front/ symbol Device:R
+part R203 unit 1 sheet /Front/ uuid e0602000-0000-4000-8000-000000000011 line 40 at 101.6,50.8 rot 0
+part R203 value = text 10k @ sch wire-6_global_on_one_sheet_front.kicad_sch note "from the Value field"
+part R204 field Value = 10k @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R204 flag dnp = no @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R204 flag exclude_from_sim = no @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R204 flag in_bom = yes @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R204 flag on_board = yes @ sch wire-6_global_on_one_sheet_front.kicad_sch
+part R204 lib Device:R sheet /Front/ symbol Device:R
+part R204 unit 1 sheet /Front/ uuid e0602000-0000-4000-8000-000000000019 line 45 at 127,50.8 rot 0
+part R204 value = text 10k @ sch wire-6_global_on_one_sheet_front.kicad_sch note "from the Value field"
+pin R101 1 name "" unit 1 net UART_TX
+pin R101 1 type = passive @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+pin R101 2 name "" unit 1 net GND
+pin R101 2 type = passive @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+pin R102 1 name "" unit 1 net +3V3
+pin R102 1 type = passive @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+pin R102 2 name "" unit 1 net LED_STATUS
+pin R102 2 type = passive @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+pin R103 1 name "" unit 1 net LED_STATUS
+pin R103 1 type = passive @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+pin R103 2 name "" unit 1 net GND
+pin R103 2 type = passive @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+pin R104 1 name "" unit 1 net +3V3
+pin R104 1 type = passive @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+pin R104 2 name "" unit 1 net VDIV_MID
+pin R104 2 type = passive @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+pin R105 1 name "" unit 1 net VDIV_MID
+pin R105 1 type = passive @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+pin R105 2 name "" unit 1 net GND
+pin R105 2 type = passive @ sch wire-6_global_on_one_sheet_mcu.kicad_sch
+pin R201 1 name "" unit 1 net UART_TX
+pin R201 1 type = passive @ sch wire-6_global_on_one_sheet_front.kicad_sch
+pin R201 2 name "" unit 1 net GND
+pin R201 2 type = passive @ sch wire-6_global_on_one_sheet_front.kicad_sch
+pin R202 1 name "" unit 1 net +3V3
+pin R202 1 type = passive @ sch wire-6_global_on_one_sheet_front.kicad_sch
+pin R202 2 name "" unit 1 net LED_STAT
+pin R202 2 type = passive @ sch wire-6_global_on_one_sheet_front.kicad_sch
+pin R203 1 name "" unit 1 net LED_STAT
+pin R203 1 type = passive @ sch wire-6_global_on_one_sheet_front.kicad_sch
+pin R203 2 name "" unit 1 net GND
+pin R203 2 type = passive @ sch wire-6_global_on_one_sheet_front.kicad_sch
+pin R204 1 name "" unit 1 net FAN_TACH
+pin R204 1 type = passive @ sch wire-6_global_on_one_sheet_front.kicad_sch
+pin R204 2 name "" unit 1 net GND
+pin R204 2 type = passive @ sch wire-6_global_on_one_sheet_front.kicad_sch
+sheet / name "" file wire-6_global_on_one_sheet.kicad_sch uuid /
+sheet /Front/ name Front file wire-6_global_on_one_sheet_front.kicad_sch uuid /e0600000-0000-4000-8000-100000000002 page 3
+sheet /MCU/ name MCU file wire-6_global_on_one_sheet_mcu.kicad_sch uuid /e0600000-0000-4000-8000-100000000001 page 2
+source file wire-6_global_on_one_sheet.kicad_sch
+source file wire-6_global_on_one_sheet_front.kicad_sch
+source file wire-6_global_on_one_sheet_mcu.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7f7587bd4e54ea91
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash cf1f3d11a41471c7
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

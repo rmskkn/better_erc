@@ -1,5 +1,9 @@
 # What better_erc finds on draw-50_note_references.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-50"
 subjects = ["item text box \"See N3\"", "sheet /"]

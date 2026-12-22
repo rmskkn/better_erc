@@ -1,6 +1,10 @@
 # What better_erc finds on short-12_pair_halves_tied.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-11"
+subjects = ["net VBUS", "part J1", "part J3"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board short-12_pair_halves_tied"]
 

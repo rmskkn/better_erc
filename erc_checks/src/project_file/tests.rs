@@ -93,6 +93,19 @@ fn grounds_settings() {
 }
 
 #[test]
+fn i2c_settings() {
+    let p = ProjectFile::parse(
+        "berc.toml",
+        "[i2c]\nbus_speed = \"400k\"\ncable_capacitance = 100\n",
+    )
+    .unwrap();
+    assert_eq!(p.warnings, Vec::<String>::new());
+    assert_eq!(p.config.params.get("i2c.bus_speed"), Some(&1.0));
+    assert_eq!(p.config.params.get("i2c.cable_capacitance"), Some(&100.0));
+    assert!(err("[i2c]\nbus_speed = 400000\n").starts_with("b.berc.toml: i2c.bus_speed: "));
+}
+
+#[test]
 fn note_colours_are_a_table() {
     let p = ProjectFile::parse(
         "berc.toml",

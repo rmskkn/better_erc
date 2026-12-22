@@ -13,6 +13,14 @@ check = "DBG-7"
 subjects = ["net unconnected-(U1-EN-Pad5)", "pin U1.5"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["item title block", "sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-28"
 subjects = ["item label SIG_A", "sheet /"]
 

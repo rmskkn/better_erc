@@ -29,7 +29,7 @@ References used throughout:
 |---|---|---|
 | [`RAIL-1` Power input pins of parts not powered](rail-1.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-2` DC-DC or LDO ref voltage known: find the divider, calculate output, compare with net name or specified voltage ≈ RAIL-3](rail-2.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`RAIL-3` Net name carries a voltage (e.g. `_3V3`) that is wrong](rail-3.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RAIL-3` Net name carries a voltage (e.g. `_3V3`) that is wrong](rail-3.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RAIL-4` Fixed-output regulator whose MPN voltage differs from the net it feeds (a 3.3 V TLV70233 on `+1V8_LDO`) ≈ RAIL-2](rail-4.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`RAIL-5` Power net with loads but no source: no regulator output, connector, switch, ferrite or 0R from a sourced net (`+5V0_FLT` with nothing feeding it) ≈ RAIL-1](rail-5.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-6` Current-limit resistor (ILIM, ISET, RLIM) vs the limit the design states: recompute from the datasheet formula](rail-6.md) | warning | <span class="berc-dot berc-planned">○</span> planned |

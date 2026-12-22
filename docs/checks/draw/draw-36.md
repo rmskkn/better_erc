@@ -156,11 +156,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  suggestion DRAW-36 #xfs   label G4 at x 120.65, off the column at x 119.38 of label G1, label G2, label G3: 1.27 mm
+  suggestion DRAW-36 #xfs   label G4 at x 120.65, off the column at x 119.38 of label G1, label G2, label G3: 1.27 mm (also DRAW-10)
                             sheet /, item label G1, item label G2, item label G3, item label G4
                             fix: put it on their line, or clearly apart
 ```
 
-DRAW-36 also fires on the test schematics of other checks: `draw-40_power_text_clash`, `draw-52_label_islands`, `draw-56_whole_part`.
+DRAW-36 also fires on the test schematics of other checks: `draw-10_label_column`, `draw-40_power_text_clash`, `draw-52_label_islands`, `draw-56_whole_part`.
 
 <!-- berc:generated-end -->

@@ -1,0 +1,66 @@
+board draw-6_doubled_wire
+label / local IN1 at 50.8,30.48 net /IN1
+label / local IN2 at 76.2,30.48 net /IN2
+label / local IN3 at 101.6,30.48 net /IN3
+label / power GND at 50.8,55.88 net GND
+label / power GND at 76.2,55.88 net GND
+label / power GND at 101.6,55.88 net GND
+net /IN1 class = Default @ sch draw-6_doubled_wire.kicad_sch note "effective net class"
+net /IN1 kind named
+net /IN2 class = Default @ sch draw-6_doubled_wire.kicad_sch note "effective net class"
+net /IN2 kind named
+net /IN3 class = Default @ sch draw-6_doubled_wire.kicad_sch note "effective net class"
+net /IN3 kind named
+net GND class = Default @ sch draw-6_doubled_wire.kicad_sch note "effective net class"
+net GND kind power
+part R1 field Value = 10k @ sch draw-6_doubled_wire.kicad_sch
+part R1 flag dnp = no @ sch draw-6_doubled_wire.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-6_doubled_wire.kicad_sch
+part R1 flag in_bom = yes @ sch draw-6_doubled_wire.kicad_sch
+part R1 flag on_board = yes @ sch draw-6_doubled_wire.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d0600000-0000-4000-8000-000000000003 line 22 at 50.8,40.64 rot 0
+part R1 value = text 10k @ sch draw-6_doubled_wire.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-6_doubled_wire.kicad_sch
+part R2 flag dnp = no @ sch draw-6_doubled_wire.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-6_doubled_wire.kicad_sch
+part R2 flag in_bom = yes @ sch draw-6_doubled_wire.kicad_sch
+part R2 flag on_board = yes @ sch draw-6_doubled_wire.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d0600000-0000-4000-8000-00000000000a line 26 at 76.2,40.64 rot 0
+part R2 value = text 10k @ sch draw-6_doubled_wire.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch draw-6_doubled_wire.kicad_sch
+part R3 flag dnp = no @ sch draw-6_doubled_wire.kicad_sch
+part R3 flag exclude_from_sim = no @ sch draw-6_doubled_wire.kicad_sch
+part R3 flag in_bom = yes @ sch draw-6_doubled_wire.kicad_sch
+part R3 flag on_board = yes @ sch draw-6_doubled_wire.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d0600000-0000-4000-8000-000000000011 line 30 at 101.6,40.64 rot 0
+part R3 value = text 10k @ sch draw-6_doubled_wire.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /IN1
+pin R1 1 type = passive @ sch draw-6_doubled_wire.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch draw-6_doubled_wire.kicad_sch
+pin R2 1 name "" unit 1 net /IN2
+pin R2 1 type = passive @ sch draw-6_doubled_wire.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch draw-6_doubled_wire.kicad_sch
+pin R3 1 name "" unit 1 net /IN3
+pin R3 1 type = passive @ sch draw-6_doubled_wire.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch draw-6_doubled_wire.kicad_sch
+sheet / name "" file draw-6_doubled_wire.kicad_sch uuid /
+source file draw-6_doubled_wire.kicad_sch
+source tool kicad
+source version 9.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

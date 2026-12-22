@@ -1,0 +1,59 @@
+# What better_erc finds on wire-8_open_pins.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board wire-8_open_pins"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U1-IN-Pad4)", "pin U1.4"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Net-(U1-GND-Pad1)"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LONE", "pin R2.1"]
+
+[[finding]]
+check = "WIRE-14"
+subjects = ["net Net-(U1-GND-Pad1)", "part U1", "pin U1.1"]
+
+[[finding]]
+check = "WIRE-14"
+subjects = ["net Net-(U1-GND-Pad1)", "part U1", "pin U1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R1", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3"]
+also = ["TEST-1"]

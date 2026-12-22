@@ -1,0 +1,262 @@
+board short-10_clamped_rails
+label / power +5V at 99.06,90.17 net +5V
+label / power +5V at 147.32,82.55 net +5V
+label / power +12V at 91.44,53.34 net +12V
+label / power +12V at 147.32,46.99 net +12V
+label / power +12V at 195.58,46.99 net +12V
+label / power +12V at 243.84,46.99 net +12V
+label / power +12V at 292.1,46.99 net +12V
+label / power +12V at 292.1,82.55 net +12V
+label / power +24V_IN at 50.8,46.99 net +24V_IN
+label / power +24V_IN at 50.8,82.55 net +24V_IN
+label / power +24V_IN at 91.44,48.26 net +24V_IN
+label / power +24V_IN at 99.06,82.55 net +24V_IN
+label / power -12V at 195.58,90.17 net -12V
+label / power -12V at 243.84,90.17 net -12V
+label / power GND at 50.8,54.61 net GND
+label / power GND at 50.8,90.17 net GND
+label / power GND at 91.44,50.8 net GND
+label / power GND at 147.32,54.61 net GND
+label / power GND at 147.32,90.17 net GND
+label / power GND at 195.58,54.61 net GND
+label / power GND at 195.58,82.55 net GND
+label / power GND at 243.84,54.61 net GND
+label / power GND at 243.84,82.55 net GND
+label / power GND at 292.1,54.61 net GND
+label / power GND at 292.1,90.17 net GND
+net +5V class = Default @ sch short-10_clamped_rails.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch short-10_clamped_rails.kicad_sch note "effective net class"
+net +12V kind power
+net +24V_IN class = Default @ sch short-10_clamped_rails.kicad_sch note "effective net class"
+net +24V_IN kind power
+net -12V class = Default @ sch short-10_clamped_rails.kicad_sch note "effective net class"
+net -12V kind power
+net GND class = Default @ sch short-10_clamped_rails.kicad_sch note "effective net class"
+net GND kind power
+part D1 field Value = SMAJ5.0A @ sch short-10_clamped_rails.kicad_sch
+part D1 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part D1 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part D1 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part D1 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part D1 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D1 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000018 line 164 at 147.32,50.8 rot 0
+part D1 value = text SMAJ5.0A @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part D2 field Value = SMAJ12A @ sch short-10_clamped_rails.kicad_sch
+part D2 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part D2 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part D2 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part D2 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part D2 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D2 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000025 line 186 at 195.58,50.8 rot 0
+part D2 value = text SMAJ12A @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part D3 field Value = BZX84C5V6 @ sch short-10_clamped_rails.kicad_sch
+part D3 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part D3 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part D3 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part D3 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part D3 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D3 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000032 line 208 at 243.84,50.8 rot 0
+part D3 value = text BZX84C5V6 @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part D4 field Value = 1N4742A @ sch short-10_clamped_rails.kicad_sch
+part D4 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part D4 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part D4 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part D4 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part D4 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D4 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000039 line 230 at 292.1,50.8 rot 0
+part D4 value = text 1N4742A @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part D5 field Value = SMAJ15A @ sch short-10_clamped_rails.kicad_sch
+part D5 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part D5 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part D5 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part D5 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part D5 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D5 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000046 line 252 at 50.8,86.36 rot 0
+part D5 value = text SMAJ15A @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part D6 field Value = 4V7 @ sch short-10_clamped_rails.kicad_sch
+part D6 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part D6 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part D6 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part D6 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part D6 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D6 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000060 line 296 at 147.32,86.36 rot 0
+part D6 value = qty 4.7 V @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part D7 field Value = SMAJ5.0A @ sch short-10_clamped_rails.kicad_sch
+part D7 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part D7 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part D7 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part D7 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part D7 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D7 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000067 line 318 at 195.58,86.36 rot 0
+part D7 value = text SMAJ5.0A @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part D8 field Value = SMAJ12A @ sch short-10_clamped_rails.kicad_sch
+part D8 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part D8 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part D8 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part D8 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part D8 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D8 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000074 line 340 at 243.84,86.36 rot 0
+part D8 value = text SMAJ12A @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part D9 field Value = SMAJ5.0A @ sch short-10_clamped_rails.kicad_sch
+part D9 flag dnp = yes @ sch short-10_clamped_rails.kicad_sch
+part D9 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part D9 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part D9 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part D9 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D9 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000081 line 362 at 292.1,86.36 rot 0
+part D9 value = text SMAJ5.0A @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part J1 field Value = PWR_IN @ sch short-10_clamped_rails.kicad_sch
+part J1 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part J1 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part J1 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part J1 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part J1 lib Connector:Barrel_Jack sheet / symbol Connector:Barrel_Jack
+part J1 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000001 line 112 at 50.8,50.8 rot 0
+part J1 value = text PWR_IN @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch short-10_clamped_rails.kicad_sch
+part R1 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part R1 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part R1 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part R1 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000053 line 274 at 99.06,86.36 rot 0
+part R1 value = text 1k @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+part U1 field Value = LDO_12V @ sch short-10_clamped_rails.kicad_sch
+part U1 flag dnp = no @ sch short-10_clamped_rails.kicad_sch
+part U1 flag exclude_from_sim = no @ sch short-10_clamped_rails.kicad_sch
+part U1 flag in_bom = yes @ sch short-10_clamped_rails.kicad_sch
+part U1 flag on_board = yes @ sch short-10_clamped_rails.kicad_sch
+part U1 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U1 unit 1 sheet / uuid 8a100001-0000-4000-8000-000000000008 line 134 at 99.06,50.8 rot 0
+part U1 value = text LDO_12V @ sch short-10_clamped_rails.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net +12V
+pin D1 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D1 2 name A unit 1 net GND
+pin D1 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D2 1 name K unit 1 net +12V
+pin D2 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D2 2 name A unit 1 net GND
+pin D2 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D3 1 name K unit 1 net +12V
+pin D3 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D3 2 name A unit 1 net GND
+pin D3 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D4 1 name K unit 1 net +12V
+pin D4 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D4 2 name A unit 1 net GND
+pin D4 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D5 1 name K unit 1 net +24V_IN
+pin D5 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D5 2 name A unit 1 net GND
+pin D5 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D6 1 name K unit 1 net +5V
+pin D6 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D6 2 name A unit 1 net GND
+pin D6 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D7 1 name K unit 1 net GND
+pin D7 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D7 2 name A unit 1 net -12V
+pin D7 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D8 1 name K unit 1 net GND
+pin D8 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D8 2 name A unit 1 net -12V
+pin D8 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D9 1 name K unit 1 net +12V
+pin D9 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin D9 2 name A unit 1 net GND
+pin D9 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin J1 1 name "" unit 1 net +24V_IN
+pin J1 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin J1 2 name "" unit 1 net GND
+pin J1 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin R1 1 name "" unit 1 net +24V_IN
+pin R1 1 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin R1 2 name "" unit 1 net +5V
+pin R1 2 type = passive @ sch short-10_clamped_rails.kicad_sch
+pin U1 1 name VIN unit 1 net +24V_IN
+pin U1 1 type = power_in @ sch short-10_clamped_rails.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch short-10_clamped_rails.kicad_sch
+pin U1 3 name VOUT unit 1 net +12V
+pin U1 3 type = power_out @ sch short-10_clamped_rails.kicad_sch
+sheet / name "" file short-10_clamped_rails.kicad_sch uuid /
+source file short-10_clamped_rails.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Barrel_Jack description "DC Barrel Jack"
+symbol Connector:Barrel_Jack field Description "DC Barrel Jack"
+symbol Connector:Barrel_Jack field Reference J
+symbol Connector:Barrel_Jack field Value Barrel_Jack
+symbol Connector:Barrel_Jack hash 92e8fea2152ccc8f
+symbol Connector:Barrel_Jack pin 1 unit 1 body 1 name "" type passive style line
+symbol Connector:Barrel_Jack pin 2 unit 1 body 1 name "" type passive style line
+symbol Connector:Barrel_Jack units 1
+symbol Device:D_Zener description "Zener diode"
+symbol Device:D_Zener field Description "Zener diode"
+symbol Device:D_Zener field Reference D
+symbol Device:D_Zener field Value D_Zener
+symbol Device:D_Zener hash 871258ea9bdb13d4
+symbol Device:D_Zener pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Zener pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Zener units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Diode:SMAJ5.0A description "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
+symbol Diode:SMAJ5.0A field Description "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
+symbol Diode:SMAJ5.0A field Reference D
+symbol Diode:SMAJ5.0A field Value SMAJ5.0A
+symbol Diode:SMAJ5.0A hash 15709fd207cae869
+symbol Diode:SMAJ5.0A pin 1 unit 1 body 1 name K type passive style line
+symbol Diode:SMAJ5.0A pin 2 unit 1 body 1 name A type passive style line
+symbol Diode:SMAJ5.0A units 1
+symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash 21c208fd1fffd030
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:+24V_IN description "Power symbol +24V_IN"
+symbol power:+24V_IN field Description "Power symbol +24V_IN"
+symbol power:+24V_IN field Reference "#PWR"
+symbol power:+24V_IN field Value +24V_IN
+symbol power:+24V_IN hash 0dc6cce24cf073d1
+symbol power:+24V_IN pin 1 unit 1 body 1 name +24V_IN type power_in style line
+symbol power:+24V_IN units 1 power global
+symbol power:-12V description "Power symbol -12V"
+symbol power:-12V field Description "Power symbol -12V"
+symbol power:-12V field Reference "#PWR"
+symbol power:-12V field Value -12V
+symbol power:-12V hash 60c5268167b3f816
+symbol power:-12V pin 1 unit 1 body 1 name -12V type power_in style line
+symbol power:-12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -63,4 +63,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: correct the value (10 for 10k?) or the wiring; size a real load for its current and power
 ```
 
+SHORT-4 also fires on the test schematics of other checks: `ana-8_input_beyond_supply`.
+
 <!-- berc:generated-end -->

@@ -1,0 +1,225 @@
+# What better_erc finds on rail-3_wrong_voltage_names.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part FB1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U6"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V25_REF"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8_LDO"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8_M"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +2V5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +2V5_REF"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_ADJ"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_BUCK"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +1V8_A", "net +1V8_LDO", "part FB1"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW1", "part U5"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW2", "part U6"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +2V5"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +5V", "part J1", "part U5", "part U6"]
+
+[[finding]]
+check = "RAIL-3"
+subjects = ["net +1V25_REF", "part R3", "part R4"]
+
+[[finding]]
+check = "RAIL-3"
+subjects = ["net +1V8_A", "net +1V8_LDO", "part U1"]
+
+[[finding]]
+check = "RAIL-3"
+subjects = ["net +2V5", "part U3"]
+
+[[finding]]
+check = "RAIL-3"
+subjects = ["net +3V3_BUCK", "part U5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V25_REF"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8_LDO"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8_M"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +2V5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +2V5_REF"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_ADJ"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_BUCK"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

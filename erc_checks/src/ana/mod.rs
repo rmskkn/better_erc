@@ -11,6 +11,8 @@ mod ana_22;
 mod ana_26;
 mod ana_3;
 mod ana_4;
+mod ana_8;
+mod supply_span;
 
 use crate::Ctx;
 use erc_analysis::analog::{AmpUnit, amp_units, sense_pin};

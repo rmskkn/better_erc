@@ -71,19 +71,7 @@ also = ["RAIL-1"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U201", "pin U201.1", "pin U201.10", "pin U201.11", "pin U201.12", "pin U201.13", "pin U201.14", "pin U201.19", "pin U201.2", "pin U201.20", "pin U201.3", "pin U201.4", "pin U201.6", "pin U201.7", "pin U201.8", "pin U201.9"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U202", "pin U202.1", "pin U202.2", "pin U202.3", "pin U202.5"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U203", "pin U203.1", "pin U203.2", "pin U203.3", "pin U203.5"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U204", "pin U204.1", "pin U204.2", "pin U204.3", "pin U204.5"]
+subjects = ["part U201", "pin U201.1", "pin U201.4", "pin U201.6", "pin U201.7"]
 
 [[finding]]
 check = "TEST-4"
@@ -128,3 +116,23 @@ subjects = ["net /I2C3_EN", "pin R205.1"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /I2C4_EN", "pin U201.6"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U201", "pin U201.10", "pin U201.11", "pin U201.12", "pin U201.13", "pin U201.14", "pin U201.19", "pin U201.2", "pin U201.20", "pin U201.3", "pin U201.8", "pin U201.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U202", "pin U202.1", "pin U202.2", "pin U202.3", "pin U202.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U203", "pin U203.1", "pin U203.2", "pin U203.3", "pin U203.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U204", "pin U204.1", "pin U204.2", "pin U204.3", "pin U204.5"]
+also = ["TEST-1"]

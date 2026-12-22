@@ -1,5 +1,6 @@
 //! `ANA-26` Signal on an analog switch or mux pin beyond the switch's supply
 
+use super::supply_span::{net_range, span_text, tolerant};
 use crate::meta::*;
 use crate::text::{designators, pin_list};
 use crate::{Ctx, Finding};
@@ -88,46 +89,18 @@ fn supply_pin(b: &Board, pin: PinId) -> bool {
     )
 }
 
-/// Whether a switch's description says its channels take more than its supply: fault-protected or overvoltage
+/// What a switch's description says when its channels take more than its supply: fault-protected or overvoltage
 /// tolerant parts, and USB data switches, whose I/O pins are commonly 5.5 V tolerant (TS3USB221A); without the
 /// part's absolute maximum such a part is judged below its supply only
-fn tolerant(b: &Board, part: PartId) -> bool {
-    let p = b.part(part);
-    let symbol = p.symbol.map(|s| &b.symbols[s.index()]);
-    let words = [
-        "usb",
-        "tolerant",
-        "fault-protected",
-        "fault protected",
-        "fault protection",
-        "overvoltage",
-        "over-voltage",
-    ];
-    [
-        symbol.map_or("", |s| s.description.as_str()),
-        symbol.map_or("", |s| s.keywords.as_str()),
-        p.field("Description").unwrap_or(""),
-    ]
-    .iter()
-    .any(|t| {
-        let t = t.to_lowercase();
-        words.iter().any(|w| t.contains(w))
-    })
-}
-
-/// The voltage a net carries: the range the project states, else its one voltage, with the source
-fn net_range(cx: &Ctx, net: NetId) -> Option<(f64, f64, Provenance)> {
-    let power = cx.power();
-    if power.is_ground(net) {
-        return None;
-    }
-    let rail = power.rails.get(&net)?;
-    if let Some(r) = &rail.range {
-        return Some((r.value.0, r.value.1, r.source.clone()));
-    }
-    let v = rail.voltage.resolve()?;
-    Some((v.value, v.value, v.source.clone()))
-}
+const TOLERANT: &[&str] = &[
+    "usb",
+    "tolerant",
+    "fault-protected",
+    "fault protected",
+    "fault protection",
+    "overvoltage",
+    "over-voltage",
+];
 
 /// What a channel net sees: its own voltage, or one fitted resistor away from a net with one
 struct Seen {
@@ -196,16 +169,6 @@ fn supply(cx: &Ctx, part: PartId) -> Option<(f64, f64, Vec<NetId>)> {
     (hi > 0.0).then_some((lo, hi, nets))
 }
 
-/// `+12 V`, `−20 V to +20 V`
-fn span_text(lo: f64, hi: f64) -> String {
-    let v = |x: f64| format_si(x, Unit::Volt);
-    if (hi - lo).abs() < 1e-9 {
-        v(hi)
-    } else {
-        format!("{} to {}", v(lo), v(hi))
-    }
-}
-
 impl Check for Ana26 {
     fn meta(&self) -> &'static CheckMeta {
         &META
@@ -213,7 +176,7 @@ impl Check for Ana26 {
 
     /// Each fitted analog switch or multiplexer with a supply of known voltage: a channel pin (COM, NO, NC, S, D,
     /// Y, Z, D+) whose net, or a net one resistor away, carries a voltage beyond the lowest or highest supply by
-    /// more than `margin`; a tolerant part (see [`tolerant`]) only below its lowest supply
+    /// more than `margin`; a tolerant part (see [`TOLERANT`]) only below its lowest supply
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let margin = cx.param(&META, "margin");
@@ -247,7 +210,7 @@ impl Check for Ana26 {
                     by_net.entry(net).or_default().push(*pin);
                 }
             }
-            let tolerant = tolerant(b, part);
+            let tolerant = tolerant(b, part, TOLERANT);
             let u = &b.part(part).designator;
             let supply_text = format!("{} ({})", span_text(lo, hi), net_names(cx, &supplies));
             for (net, pins) in by_net {

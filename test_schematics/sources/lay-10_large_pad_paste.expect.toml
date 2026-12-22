@@ -1,0 +1,118 @@
+# What better_erc finds on lay-10_large_pad_paste.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-10_large_pad_paste"]
+
+[[finding]]
+check = "LAY-10"
+subjects = ["pad H9.1"]
+
+[[finding]]
+check = "LAY-10"
+subjects = ["part H1"]
+
+[[finding]]
+check = "LAY-10"
+subjects = ["part U1", "part U5"]
+
+[[finding]]
+check = "LAY-10"
+subjects = ["part U4"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part D1"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U1", "part U5"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U4"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U1", "part U5"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U4"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D1", "pin D1.1", "pin D1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part H1", "pin H1.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.1", "pin J1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J2", "pin J2.1", "pin J2.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.1", "pin U2.2", "pin U2.3"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.1", "pin U3.2", "pin U3.3"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.1", "pin U4.2", "pin U4.3"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.1", "pin U5.2", "pin U5.3"]
+also = ["TEST-1"]

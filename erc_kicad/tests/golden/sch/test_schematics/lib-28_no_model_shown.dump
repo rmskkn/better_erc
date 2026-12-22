@@ -1,0 +1,290 @@
+board lib-28_no_model_shown
+fp H1 gfx F.CrtYd width 0.05 rect 141.5,111.5 148.5,118.5
+fp H1 lib Fixture:MountingHole_3.2mm_Pad value MountingHole_Pad side front at 145,115 rot 0
+fp H1 text F.Fab MountingHole_Pad at 145,115 size 1
+fp H1 text F.SilkS H1 at 145,115 size 1
+fp J1 gfx F.CrtYd width 0.05 rect 96.5,96.5 103.5,103.5
+fp J1 lib Fixture:Hdr_NoModel value HDR2 side front at 100,100 rot 0 mount smd
+fp J1 text F.Fab HDR2 at 100,100 size 1
+fp J1 text F.SilkS J1 at 100,100 size 1
+fp J2 gfx F.CrtYd width 0.05 rect 111.5,96.5 118.5,103.5
+fp J2 lib Fixture:Hdr_NoModel value HDR2 side front at 115,100 rot 0 mount smd
+fp J2 text F.Fab HDR2 at 115,100 size 1
+fp J2 text F.SilkS J2 at 115,100 size 1
+fp J3 gfx F.CrtYd width 0.05 rect 126.5,96.5 133.5,103.5
+fp J3 lib Fixture:Hdr_Model value HDR2 side front at 130,100 rot 0 mount smd
+fp J3 model ${KIPRJMOD}/Fixture.3dshapes/hdr_5mm.step
+fp J3 text F.Fab HDR2 at 130,100 size 1
+fp J3 text F.SilkS J3 at 130,100 size 1
+fp J4 gfx F.CrtYd width 0.05 rect 141.5,96.5 148.5,103.5
+fp J4 lib Fixture:Hdr_ModelHidden value HDR2 side front at 145,100 rot 0 mount smd
+fp J4 model ${KIPRJMOD}/Fixture.3dshapes/hdr_5mm.step hide
+fp J4 text F.Fab HDR2 at 145,100 size 1
+fp J4 text F.SilkS J4 at 145,100 size 1
+fp J5 gfx F.CrtYd width 0.05 rect 96.5,111.5 103.5,118.5
+fp J5 lib Fixture:Hdr_OneOfTwoHidden value HDR2 side front at 100,115 rot 0 mount smd
+fp J5 model ${KIPRJMOD}/Fixture.3dshapes/hdr_4mm.step hide
+fp J5 model ${KIPRJMOD}/Fixture.3dshapes/hdr_5mm.step
+fp J5 text F.Fab HDR2 at 100,115 size 1
+fp J5 text F.SilkS J5 at 100,115 size 1
+fp J6 gfx F.CrtYd width 0.05 rect 111.5,111.5 118.5,118.5
+fp J6 lib Fixture:Pads_BareCopper value HDR2 side front at 115,115 rot 0 mount smd exclude_from_pos_files exclude_from_bom
+fp J6 text F.Fab HDR2 at 115,115 size 1
+fp J6 text F.SilkS J6 at 115,115 size 1
+fp J7 gfx F.CrtYd width 0.05 rect 126.5,111.5 133.5,118.5
+fp J7 lib Fixture:Holes_NoCopper value HDR2 side front at 130,115 rot 0
+fp J7 text F.Fab HDR2 at 130,115 size 1
+fp J7 text F.SilkS J7 at 130,115 size 1
+fp J8 gfx F.CrtYd width 0.05 rect 96.5,126.5 103.5,133.5
+fp J8 lib Fixture:TC2050-IDC-FP value HDR2 side front at 100,130 rot 0 mount smd
+fp J8 text F.Fab HDR2 at 100,130 size 1
+fp J8 text F.SilkS J8 at 100,130 size 1
+fp TP1 gfx F.CrtYd width 0.05 rect 111.5,126.5 118.5,133.5
+fp TP1 lib Fixture:TestPoint_Pad_D1.5mm value TestPoint side front at 115,130 rot 0 exclude_from_pos_files
+fp TP1 text F.Fab TestPoint at 115,130 size 1
+fp TP1 text F.SilkS TP1 at 115,130 size 1
+fp TP2 gfx F.CrtYd width 0.05 rect 126.5,126.5 133.5,133.5
+fp TP2 lib Fixture:TestPoint_LoopSmd value TestPoint side front at 130,130 rot 0 mount smd
+fp TP2 text F.Fab TestPoint at 130,130 size 1
+fp TP2 text F.SilkS TP2 at 130,130 size 1
+fp TP3 gfx F.CrtYd width 0.05 rect 141.5,126.5 148.5,133.5
+fp TP3 lib Fixture:TestPoint_LoopTht value TestPoint side front at 145,130 rot 0 mount through_hole
+fp TP3 text F.Fab TestPoint at 145,130 size 1
+fp TP3 text F.SilkS TP3 at 145,130 size 1
+layout file lib-28_no_model_shown.kicad_pcb
+net unconnected-(H1-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(H1-Pad1) kind unconnected
+net unconnected-(J1-Pin_1-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_1-Pad1) kind unconnected
+net unconnected-(J1-Pin_2-Pad2) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_2-Pad2) kind unconnected
+net unconnected-(J2-Pin_1-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_1-Pad1) kind unconnected
+net unconnected-(J2-Pin_2-Pad2) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_2-Pad2) kind unconnected
+net unconnected-(J3-Pin_1-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_1-Pad1) kind unconnected
+net unconnected-(J3-Pin_2-Pad2) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_2-Pad2) kind unconnected
+net unconnected-(J4-Pin_1-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J4-Pin_1-Pad1) kind unconnected
+net unconnected-(J4-Pin_2-Pad2) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J4-Pin_2-Pad2) kind unconnected
+net unconnected-(J5-Pin_1-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J5-Pin_1-Pad1) kind unconnected
+net unconnected-(J5-Pin_2-Pad2) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J5-Pin_2-Pad2) kind unconnected
+net unconnected-(J6-Pin_1-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J6-Pin_1-Pad1) kind unconnected
+net unconnected-(J6-Pin_2-Pad2) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J6-Pin_2-Pad2) kind unconnected
+net unconnected-(J7-Pin_1-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J7-Pin_1-Pad1) kind unconnected
+net unconnected-(J7-Pin_2-Pad2) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J7-Pin_2-Pad2) kind unconnected
+net unconnected-(J8-Pin_1-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J8-Pin_1-Pad1) kind unconnected
+net unconnected-(J8-Pin_2-Pad2) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(J8-Pin_2-Pad2) kind unconnected
+net unconnected-(TP1-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(TP1-Pad1) kind unconnected
+net unconnected-(TP2-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(TP2-Pad1) kind unconnected
+net unconnected-(TP3-Pad1) class = Default @ sch lib-28_no_model_shown.kicad_sch note "effective net class"
+net unconnected-(TP3-Pad1) kind unconnected
+pad H1 1 kind thru_hole shape circle at 145,115 rot 0 size 6,6 drill 3.2,3.2 layers *.Cu,*.Mask
+pad J1 1 kind smd shape rect at 98.73,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J1 2 kind smd shape rect at 101.27,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J2 1 kind smd shape rect at 113.73,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J2 2 kind smd shape rect at 116.27,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J3 1 kind smd shape rect at 128.73,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J3 2 kind smd shape rect at 131.27,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J4 1 kind smd shape rect at 143.73,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J4 2 kind smd shape rect at 146.27,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J5 1 kind smd shape rect at 98.73,115 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J5 2 kind smd shape rect at 101.27,115 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J6 1 kind smd shape rect at 113.73,115 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J6 2 kind smd shape rect at 116.27,115 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J7 1 kind np_thru_hole shape circle at 128.73,115 rot 0 size 1,1 drill 1,1 layers *.Cu,*.Mask
+pad J7 2 kind np_thru_hole shape circle at 131.27,115 rot 0 size 1,1 drill 1,1 layers *.Cu,*.Mask
+pad J8 "" kind np_thru_hole shape circle at 100,132 rot 0 size 0.9906,0.9906 drill 0.9906,0.9906 layers *.Cu,*.Mask
+pad J8 1 kind connect shape circle at 98.73,130 rot 0 size 0.7874,0.7874 layers F.Cu,F.Mask
+pad J8 2 kind connect shape circle at 101.27,130 rot 0 size 0.7874,0.7874 layers F.Cu,F.Mask
+pad TP1 1 kind smd shape circle at 115,130 rot 0 size 1.5,1.5 layers F.Cu,F.Mask
+pad TP2 1 kind smd shape rect at 130,130 rot 0 size 3.4,1.8 layers F.Cu,F.Paste,F.Mask
+pad TP3 1 kind thru_hole shape circle at 145,130 rot 0 size 2,2 drill 1,1 layers *.Cu,*.Mask
+part H1 field Footprint = Fixture:MountingHole_3.2mm_Pad @ sch lib-28_no_model_shown.kicad_sch
+part H1 field Value = MountingHole_Pad @ sch lib-28_no_model_shown.kicad_sch
+part H1 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part H1 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part H1 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part H1 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part H1 lib Mechanical:MountingHole_Pad sheet / symbol Mechanical:MountingHole_Pad
+part H1 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000065 line 86 at 150,70 rot 0
+part H1 value = text MountingHole_Pad @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part J1 field Footprint = Fixture:Hdr_NoModel @ sch lib-28_no_model_shown.kicad_sch
+part J1 field Value = HDR2 @ sch lib-28_no_model_shown.kicad_sch
+part J1 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part J1 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part J1 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part J1 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J1 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000002 line 37 at 30,30 rot 0
+part J1 value = text HDR2 @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part J2 field Footprint = Fixture:Hdr_NoModel @ sch lib-28_no_model_shown.kicad_sch
+part J2 field Value = HDR2 @ sch lib-28_no_model_shown.kicad_sch
+part J2 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part J2 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part J2 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part J2 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part J2 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J2 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000011 line 44 at 70,30 rot 0
+part J2 value = text HDR2 @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part J3 field Footprint = Fixture:Hdr_Model @ sch lib-28_no_model_shown.kicad_sch
+part J3 field Value = HDR2 @ sch lib-28_no_model_shown.kicad_sch
+part J3 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part J3 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part J3 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part J3 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part J3 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J3 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000020 line 51 at 110,30 rot 0
+part J3 value = text HDR2 @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part J4 field Footprint = Fixture:Hdr_ModelHidden @ sch lib-28_no_model_shown.kicad_sch
+part J4 field Value = HDR2 @ sch lib-28_no_model_shown.kicad_sch
+part J4 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part J4 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part J4 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part J4 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part J4 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J4 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000029 line 58 at 150,30 rot 0
+part J4 value = text HDR2 @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part J5 field Footprint = Fixture:Hdr_OneOfTwoHidden @ sch lib-28_no_model_shown.kicad_sch
+part J5 field Value = HDR2 @ sch lib-28_no_model_shown.kicad_sch
+part J5 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part J5 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part J5 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part J5 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part J5 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J5 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000038 line 65 at 30,70 rot 0
+part J5 value = text HDR2 @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part J6 field Footprint = Fixture:Pads_BareCopper @ sch lib-28_no_model_shown.kicad_sch
+part J6 field Value = HDR2 @ sch lib-28_no_model_shown.kicad_sch
+part J6 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part J6 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part J6 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part J6 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part J6 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J6 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000047 line 72 at 70,70 rot 0
+part J6 value = text HDR2 @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part J7 field Footprint = Fixture:Holes_NoCopper @ sch lib-28_no_model_shown.kicad_sch
+part J7 field Value = HDR2 @ sch lib-28_no_model_shown.kicad_sch
+part J7 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part J7 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part J7 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part J7 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part J7 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J7 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000056 line 79 at 110,70 rot 0
+part J7 value = text HDR2 @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part J8 field Footprint = Fixture:TC2050-IDC-FP @ sch lib-28_no_model_shown.kicad_sch
+part J8 field Value = HDR2 @ sch lib-28_no_model_shown.kicad_sch
+part J8 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part J8 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part J8 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part J8 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part J8 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J8 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000072 line 92 at 30,110 rot 0
+part J8 value = text HDR2 @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part TP1 field Footprint = Fixture:TestPoint_Pad_D1.5mm @ sch lib-28_no_model_shown.kicad_sch
+part TP1 field Value = TestPoint @ sch lib-28_no_model_shown.kicad_sch
+part TP1 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part TP1 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part TP1 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP1 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000082 line 99 at 70,110 rot 0
+part TP1 value = text TestPoint @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part TP2 field Footprint = Fixture:TestPoint_LoopSmd @ sch lib-28_no_model_shown.kicad_sch
+part TP2 field Value = TestPoint @ sch lib-28_no_model_shown.kicad_sch
+part TP2 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part TP2 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part TP2 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part TP2 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part TP2 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP2 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000089 line 105 at 110,110 rot 0
+part TP2 value = text TestPoint @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+part TP3 field Footprint = Fixture:TestPoint_LoopTht @ sch lib-28_no_model_shown.kicad_sch
+part TP3 field Value = TestPoint @ sch lib-28_no_model_shown.kicad_sch
+part TP3 flag dnp = no @ sch lib-28_no_model_shown.kicad_sch
+part TP3 flag exclude_from_sim = no @ sch lib-28_no_model_shown.kicad_sch
+part TP3 flag in_bom = yes @ sch lib-28_no_model_shown.kicad_sch
+part TP3 flag on_board = yes @ sch lib-28_no_model_shown.kicad_sch
+part TP3 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP3 unit 1 sheet / uuid 1b280000-0000-4000-8000-000000000096 line 111 at 150,110 rot 0
+part TP3 value = text TestPoint @ sch lib-28_no_model_shown.kicad_sch note "from the Value field"
+pin H1 1 name 1 unit 1 net unconnected-(H1-Pad1)
+pin H1 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J1 1 name Pin_1 unit 1 net unconnected-(J1-Pin_1-Pad1)
+pin J1 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J1 2 name Pin_2 unit 1 net unconnected-(J1-Pin_2-Pad2)
+pin J1 2 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J2 1 name Pin_1 unit 1 net unconnected-(J2-Pin_1-Pad1)
+pin J2 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J2 2 name Pin_2 unit 1 net unconnected-(J2-Pin_2-Pad2)
+pin J2 2 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J3 1 name Pin_1 unit 1 net unconnected-(J3-Pin_1-Pad1)
+pin J3 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J3 2 name Pin_2 unit 1 net unconnected-(J3-Pin_2-Pad2)
+pin J3 2 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J4 1 name Pin_1 unit 1 net unconnected-(J4-Pin_1-Pad1)
+pin J4 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J4 2 name Pin_2 unit 1 net unconnected-(J4-Pin_2-Pad2)
+pin J4 2 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J5 1 name Pin_1 unit 1 net unconnected-(J5-Pin_1-Pad1)
+pin J5 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J5 2 name Pin_2 unit 1 net unconnected-(J5-Pin_2-Pad2)
+pin J5 2 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J6 1 name Pin_1 unit 1 net unconnected-(J6-Pin_1-Pad1)
+pin J6 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J6 2 name Pin_2 unit 1 net unconnected-(J6-Pin_2-Pad2)
+pin J6 2 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J7 1 name Pin_1 unit 1 net unconnected-(J7-Pin_1-Pad1)
+pin J7 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J7 2 name Pin_2 unit 1 net unconnected-(J7-Pin_2-Pad2)
+pin J7 2 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J8 1 name Pin_1 unit 1 net unconnected-(J8-Pin_1-Pad1)
+pin J8 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin J8 2 name Pin_2 unit 1 net unconnected-(J8-Pin_2-Pad2)
+pin J8 2 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin TP1 1 name 1 unit 1 net unconnected-(TP1-Pad1)
+pin TP1 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin TP2 1 name 1 unit 1 net unconnected-(TP2-Pad1)
+pin TP2 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+pin TP3 1 name 1 unit 1 net unconnected-(TP3-Pad1)
+pin TP3 1 type = passive @ sch lib-28_no_model_shown.kicad_sch
+sheet / name "" file lib-28_no_model_shown.kicad_sch uuid /
+source file lib-28_no_model_shown.kicad_pcb
+source file lib-28_no_model_shown.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:TestPoint description "test point"
+symbol Connector:TestPoint field Description "test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash bb555c8c72abebdb
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
+symbol Fixture:HDR2 description "Pin header"
+symbol Fixture:HDR2 field Description "Pin header"
+symbol Fixture:HDR2 field Reference J
+symbol Fixture:HDR2 field Value HDR2
+symbol Fixture:HDR2 hash c1fdd6fbe6224157
+symbol Fixture:HDR2 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Fixture:HDR2 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Fixture:HDR2 units 1
+symbol Mechanical:MountingHole_Pad description "Mounting hole with connection"
+symbol Mechanical:MountingHole_Pad field Description "Mounting hole with connection"
+symbol Mechanical:MountingHole_Pad field Reference H
+symbol Mechanical:MountingHole_Pad field Value MountingHole_Pad
+symbol Mechanical:MountingHole_Pad hash 0ba03b2aa18ec9fd
+symbol Mechanical:MountingHole_Pad pin 1 unit 1 body 1 name 1 type passive style line
+symbol Mechanical:MountingHole_Pad units 1

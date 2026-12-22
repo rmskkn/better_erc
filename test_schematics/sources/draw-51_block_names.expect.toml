@@ -5,6 +5,18 @@ check = "BOM-14"
 subjects = ["board draw-51_block_names"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-51"
 subjects = ["item block 1V8 LDO", "part L1", "part U2", "sheet /"]
 
@@ -29,17 +41,29 @@ check = "LIB-15"
 subjects = ["part U4"]
 
 [[finding]]
-check = "TEST-1"
+check = "WIRE-8"
+subjects = ["part L1", "pin L1.1", "pin L1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part L2", "pin L2.1", "pin L2.2"]
+
+[[finding]]
+check = "WIRE-8"
 subjects = ["part U1", "pin U1.1", "pin U1.2"]
+also = ["TEST-1"]
 
 [[finding]]
-check = "TEST-1"
+check = "WIRE-8"
 subjects = ["part U2", "pin U2.1", "pin U2.2"]
+also = ["TEST-1"]
 
 [[finding]]
-check = "TEST-1"
+check = "WIRE-8"
 subjects = ["part U3", "pin U3.1", "pin U3.2"]
+also = ["TEST-1"]
 
 [[finding]]
-check = "TEST-1"
+check = "WIRE-8"
 subjects = ["part U4", "pin U4.1", "pin U4.2"]
+also = ["TEST-1"]

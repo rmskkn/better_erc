@@ -48,6 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: keep one name per net; where two nets are meant to join, join them through a part (a net tie, a 0 ohm resistor, a ferrite)
 ```
 
-WIRE-18 also fires on the test schematics of other checks: `draw-28_label_off_wire`, `draw-41_pin_lead`, `short-12_pair_halves_tied`.
+WIRE-18 also fires on the test schematics of other checks: `draw-28_label_off_wire`, `draw-41_pin_lead`, `short-12_pair_halves_tied`, `wire-3_dangling_labels`.
 
 <!-- berc:generated-end -->

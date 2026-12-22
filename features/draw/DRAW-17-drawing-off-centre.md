@@ -1,6 +1,6 @@
 ---
 id: DRAW-17
 title: Drawing off centre
-status: planned
+status: done
 summary: Drawing not centred on the sheet.
 ---

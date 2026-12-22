@@ -1,0 +1,239 @@
+# What better_erc finds on draw-10_label_column.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-10_label_column"]
+
+[[finding]]
+check = "DRAW-10"
+subjects = ["item label IN1", "item label IN2", "item label IN3", "item label IN4", "item label IN5", "item label IN6", "sheet /"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item label FAR1", "item label IN1", "item label IN2", "item label IN4", "item label IN5", "item label IN6", "sheet /"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item label IN1", "item label IN2", "item label IN3", "item label IN4", "item label IN6", "sheet /"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item label IN3", "item label IN5", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R12 body", "part R12", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R15 body", "part R15", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R16 body", "part R16", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R18 body", "part R18", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R20 body", "part R20", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R22 body", "part R22", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R30 body", "part R30", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R7 body", "part R7", "sheet /"]
+
+[[finding]]
+check = "DRAW-53"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R1 body", "part R1", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R10 body", "part R10", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R11 body", "part R11", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R13 body", "part R13", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R14 body", "part R14", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R17 body", "part R17", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R19 body", "part R19", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R2 body", "part R2", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R21 body", "part R21", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R23 body", "part R23", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R24 body", "part R24", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R25 body", "part R25", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R26 body", "part R26", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R27 body", "part R27", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R28 body", "part R28", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R29 body", "part R29", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R3 body", "part R3", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R4 body", "part R4", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R5 body", "part R5", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R6 body", "part R6", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R8 body", "part R8", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R9 body", "part R9", "sheet /"]
+also = ["DRAW-52"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /AX1", "part R21", "part R22"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /AX2", "part R23", "part R24"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /AX3", "part R25", "part R26"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /AX4", "part R27", "part R28"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /AX5", "part R29", "part R30"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /DUO1", "part R17", "part R18"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /DUO2", "part R19", "part R20"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /FAR1", "part R13", "part R15"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /FAR2", "part R14", "part R16"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /IN1", "part R1", "part R7"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /IN2", "part R2", "part R8"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /IN3", "part R3", "part R9"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /IN4", "part R10", "part R4"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /IN5", "part R11", "part R5"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /IN6", "part R12", "part R6"]

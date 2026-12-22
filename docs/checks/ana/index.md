@@ -34,7 +34,7 @@ References used throughout:
 | [`ANA-5` Reference or bias input (REF, VBIAS) fed from a divider: divider impedance vs the pin's input current shifts the reference](ana-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`ANA-6` Op-amp input common-mode range vs the signal: a signal at a rail on a non-rail-to-rail input](ana-6.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`ANA-7` Op-amp output swing vs what the next stage needs: an output expected at 0 V on a single-supply part that stops 50 mV short](ana-7.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`ANA-8` Op-amp input driven beyond its supply with no series resistance: phase reversal on older parts, damage on all](ana-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`ANA-8` Op-amp input driven beyond its supply with no series resistance: phase reversal on older parts, damage on all](ana-8.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`ANA-9` Op-amp driving a capacitive load (an ADC input, a long line) without an isolation resistor](ana-9.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`ANA-10` Op-amp with no feedback path, or feedback into the non-inverting input (a comparator by accident)](ana-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-11` Unused op-amp channel left floating: wire it as a buffer to mid-rail or ground](ana-11.md) | warning | <span class="berc-dot berc-done">●</span> done |

@@ -1,0 +1,291 @@
+board lay-8_fiducials
+fp FID1 lib Fiducial:Fiducial_1mm_Mask2mm value Fiducial side front at 100,100 rot 0 mount smd
+fp FID1 text F.Fab Fiducial at 100,102.5 size 1
+fp FID1 text F.SilkS FID1 at 100,97.5 size 1
+fp FID2 lib Fiducial:Fiducial_1mm_Mask2mm value Fiducial side front at 180,160 rot 0 mount smd
+fp FID2 text F.Fab Fiducial at 180,162.5 size 1
+fp FID2 text F.SilkS FID2 at 180,157.5 size 1
+fp FID3 lib Fiducial:Fiducial_1mm_Mask2mm value Fiducial side back at 100,100 rot 0 mount smd
+fp FID3 text B.Fab Fiducial at 100,102.5 size 1 mirrored
+fp FID3 text B.SilkS FID3 at 100,97.5 size 1 mirrored
+fp FID4 lib Fiducial:Fiducial_1mm_Mask2mm value Fiducial side back at 180,160 rot 0 mount smd
+fp FID4 text B.Fab Fiducial at 180,162.5 size 1 mirrored
+fp FID4 text B.SilkS FID4 at 180,157.5 size 1 mirrored
+fp FID5 lib Fiducial:Fiducial_1mm_Mask2mm value Fiducial side back at 100,160 rot 0 mount smd
+fp FID5 text B.Fab Fiducial at 100,162.5 size 1 mirrored
+fp FID5 text B.SilkS FID5 at 100,157.5 size 1 mirrored
+fp FID6 lib Fiducial:Fiducial_0.5mm_Mask1mm_Local value Fiducial side front at 164,126 rot 0 mount smd
+fp FID6 text F.Fab Fiducial at 164,128.5 size 1
+fp FID6 text F.SilkS FID6 at 164,123.5 size 1
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side back at 140,110 rot 0 mount smd
+fp R1 text B.Fab 10k at 140,112.5 size 1 mirrored
+fp R1 text B.SilkS R1 at 140,107.5 size 1 mirrored
+fp U1 lib Package_DFN_QFN:DFN-8_2x2mm_P0.4mm value IC8 side front at 130,130 rot 0 mount smd
+fp U1 text F.Fab IC8 at 130,132.5 size 1
+fp U1 text F.SilkS U1 at 130,127.5 size 1
+fp U2 lib Package_DFN_QFN:DFN-8_2x2mm_P0.4mm value IC8 side front at 160,130 rot 0 mount smd
+fp U2 text F.Fab IC8 at 160,132.5 size 1
+fp U2 text F.SilkS U2 at 160,127.5 size 1
+fp U3 lib Package_SO:SOIC-8_3.9x4.9mm_P1.27mm value IC8 side front at 130,150 rot 0 mount smd
+fp U3 text F.Fab IC8 at 130,152.5 size 1
+fp U3 text F.SilkS U3 at 130,147.5 size 1
+layout file lay-8_fiducials.kicad_pcb
+net unconnected-(R1-Pad1) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(R1-Pad1) kind unconnected
+net unconnected-(R1-Pad2) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(R1-Pad2) kind unconnected
+net unconnected-(U1-GND-Pad8) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U1-GND-Pad8) kind unconnected
+net unconnected-(U1-IO1-Pad2) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U1-IO1-Pad2) kind unconnected
+net unconnected-(U1-IO2-Pad3) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U1-IO2-Pad3) kind unconnected
+net unconnected-(U1-IO3-Pad4) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U1-IO3-Pad4) kind unconnected
+net unconnected-(U1-IO4-Pad5) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U1-IO4-Pad5) kind unconnected
+net unconnected-(U1-IO5-Pad6) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U1-IO5-Pad6) kind unconnected
+net unconnected-(U1-IO6-Pad7) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U1-IO6-Pad7) kind unconnected
+net unconnected-(U1-VDD-Pad1) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U1-VDD-Pad1) kind unconnected
+net unconnected-(U2-GND-Pad8) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U2-GND-Pad8) kind unconnected
+net unconnected-(U2-IO1-Pad2) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U2-IO1-Pad2) kind unconnected
+net unconnected-(U2-IO2-Pad3) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U2-IO2-Pad3) kind unconnected
+net unconnected-(U2-IO3-Pad4) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U2-IO3-Pad4) kind unconnected
+net unconnected-(U2-IO4-Pad5) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U2-IO4-Pad5) kind unconnected
+net unconnected-(U2-IO5-Pad6) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U2-IO5-Pad6) kind unconnected
+net unconnected-(U2-IO6-Pad7) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U2-IO6-Pad7) kind unconnected
+net unconnected-(U2-VDD-Pad1) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U2-VDD-Pad1) kind unconnected
+net unconnected-(U3-GND-Pad8) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U3-GND-Pad8) kind unconnected
+net unconnected-(U3-IO1-Pad2) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U3-IO1-Pad2) kind unconnected
+net unconnected-(U3-IO2-Pad3) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U3-IO2-Pad3) kind unconnected
+net unconnected-(U3-IO3-Pad4) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U3-IO3-Pad4) kind unconnected
+net unconnected-(U3-IO4-Pad5) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U3-IO4-Pad5) kind unconnected
+net unconnected-(U3-IO5-Pad6) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U3-IO5-Pad6) kind unconnected
+net unconnected-(U3-IO6-Pad7) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U3-IO6-Pad7) kind unconnected
+net unconnected-(U3-VDD-Pad1) class = Default @ sch lay-8_fiducials.kicad_sch note "effective net class"
+net unconnected-(U3-VDD-Pad1) kind unconnected
+pad FID1 "" kind smd shape circle at 100,100 rot 0 size 1,1 layers F.Cu,F.Mask prop pad_prop_fiducial_glob
+pad FID2 "" kind smd shape circle at 180,160 rot 0 size 1,1 layers F.Cu,F.Mask prop pad_prop_fiducial_glob
+pad FID3 "" kind smd shape circle at 100,100 rot 0 size 1,1 layers B.Cu,B.Mask prop pad_prop_fiducial_glob
+pad FID4 "" kind smd shape circle at 180,160 rot 0 size 1,1 layers B.Cu,B.Mask prop pad_prop_fiducial_glob
+pad FID5 "" kind smd shape circle at 100,160 rot 0 size 1,1 layers B.Cu,B.Mask prop pad_prop_fiducial_glob
+pad FID6 "" kind smd shape circle at 164,126 rot 0 size 1,1 layers F.Cu,F.Mask prop pad_prop_fiducial_loc
+pad R1 1 kind smd shape rect at 140.825,110 rot 0 size 0.8,0.95 layers B.Cu,B.Paste,B.Mask
+pad R1 2 kind smd shape rect at 139.175,110 rot 0 size 0.8,0.95 layers B.Cu,B.Paste,B.Mask
+pad U1 1 kind smd shape rect at 129.05,129.4 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U1 2 kind smd shape rect at 129.05,129.8 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U1 3 kind smd shape rect at 129.05,130.2 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U1 4 kind smd shape rect at 129.05,130.6 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U1 5 kind smd shape rect at 130.95,130.6 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U1 6 kind smd shape rect at 130.95,130.2 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U1 7 kind smd shape rect at 130.95,129.8 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U1 8 kind smd shape rect at 130.95,129.4 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U2 1 kind smd shape rect at 159.05,129.4 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U2 2 kind smd shape rect at 159.05,129.8 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U2 3 kind smd shape rect at 159.05,130.2 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U2 4 kind smd shape rect at 159.05,130.6 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U2 5 kind smd shape rect at 160.95,130.6 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U2 6 kind smd shape rect at 160.95,130.2 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U2 7 kind smd shape rect at 160.95,129.8 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U2 8 kind smd shape rect at 160.95,129.4 rot 0 size 0.8,0.22 layers F.Cu,F.Paste,F.Mask
+pad U3 1 kind smd shape rect at 127.525,148.095 rot 0 size 0.8,0.6985 layers F.Cu,F.Paste,F.Mask
+pad U3 2 kind smd shape rect at 127.525,149.365 rot 0 size 0.8,0.6985 layers F.Cu,F.Paste,F.Mask
+pad U3 3 kind smd shape rect at 127.525,150.635 rot 0 size 0.8,0.6985 layers F.Cu,F.Paste,F.Mask
+pad U3 4 kind smd shape rect at 127.525,151.905 rot 0 size 0.8,0.6985 layers F.Cu,F.Paste,F.Mask
+pad U3 5 kind smd shape rect at 132.475,151.905 rot 0 size 0.8,0.6985 layers F.Cu,F.Paste,F.Mask
+pad U3 6 kind smd shape rect at 132.475,150.635 rot 0 size 0.8,0.6985 layers F.Cu,F.Paste,F.Mask
+pad U3 7 kind smd shape rect at 132.475,149.365 rot 0 size 0.8,0.6985 layers F.Cu,F.Paste,F.Mask
+pad U3 8 kind smd shape rect at 132.475,148.095 rot 0 size 0.8,0.6985 layers F.Cu,F.Paste,F.Mask
+part FID1 field Footprint = Fiducial:Fiducial_1mm_Mask2mm @ sch lay-8_fiducials.kicad_sch
+part FID1 field Value = Fiducial @ sch lay-8_fiducials.kicad_sch
+part FID1 flag dnp = no @ sch lay-8_fiducials.kicad_sch
+part FID1 flag exclude_from_sim = no @ sch lay-8_fiducials.kicad_sch
+part FID1 flag in_bom = yes @ sch lay-8_fiducials.kicad_sch
+part FID1 flag on_board = yes @ sch lay-8_fiducials.kicad_sch
+part FID1 lib Mechanical:Fiducial sheet / symbol Mechanical:Fiducial
+part FID1 unit 1 sheet / uuid 1a080000-0000-4000-8000-000000000002 line 41 at 25.4,152.4 rot 0
+part FID1 value = text Fiducial @ sch lay-8_fiducials.kicad_sch note "from the Value field"
+part FID2 field Footprint = Fiducial:Fiducial_1mm_Mask2mm @ sch lay-8_fiducials.kicad_sch
+part FID2 field Value = Fiducial @ sch lay-8_fiducials.kicad_sch
+part FID2 flag dnp = no @ sch lay-8_fiducials.kicad_sch
+part FID2 flag exclude_from_sim = no @ sch lay-8_fiducials.kicad_sch
+part FID2 flag in_bom = yes @ sch lay-8_fiducials.kicad_sch
+part FID2 flag on_board = yes @ sch lay-8_fiducials.kicad_sch
+part FID2 lib Mechanical:Fiducial sheet / symbol Mechanical:Fiducial
+part FID2 unit 1 sheet / uuid 1a080000-0000-4000-8000-000000000007 line 46 at 45.72,152.4 rot 0
+part FID2 value = text Fiducial @ sch lay-8_fiducials.kicad_sch note "from the Value field"
+part FID3 field Footprint = Fiducial:Fiducial_1mm_Mask2mm @ sch lay-8_fiducials.kicad_sch
+part FID3 field Value = Fiducial @ sch lay-8_fiducials.kicad_sch
+part FID3 flag dnp = no @ sch lay-8_fiducials.kicad_sch
+part FID3 flag exclude_from_sim = no @ sch lay-8_fiducials.kicad_sch
+part FID3 flag in_bom = yes @ sch lay-8_fiducials.kicad_sch
+part FID3 flag on_board = yes @ sch lay-8_fiducials.kicad_sch
+part FID3 lib Mechanical:Fiducial sheet / symbol Mechanical:Fiducial
+part FID3 unit 1 sheet / uuid 1a080000-0000-4000-8000-000000000012 line 51 at 66.04,152.4 rot 0
+part FID3 value = text Fiducial @ sch lay-8_fiducials.kicad_sch note "from the Value field"
+part FID4 field Footprint = Fiducial:Fiducial_1mm_Mask2mm @ sch lay-8_fiducials.kicad_sch
+part FID4 field Value = Fiducial @ sch lay-8_fiducials.kicad_sch
+part FID4 flag dnp = no @ sch lay-8_fiducials.kicad_sch
+part FID4 flag exclude_from_sim = no @ sch lay-8_fiducials.kicad_sch
+part FID4 flag in_bom = yes @ sch lay-8_fiducials.kicad_sch
+part FID4 flag on_board = yes @ sch lay-8_fiducials.kicad_sch
+part FID4 lib Mechanical:Fiducial sheet / symbol Mechanical:Fiducial
+part FID4 unit 1 sheet / uuid 1a080000-0000-4000-8000-000000000017 line 56 at 86.36,152.4 rot 0
+part FID4 value = text Fiducial @ sch lay-8_fiducials.kicad_sch note "from the Value field"
+part FID5 field Footprint = Fiducial:Fiducial_1mm_Mask2mm @ sch lay-8_fiducials.kicad_sch
+part FID5 field Value = Fiducial @ sch lay-8_fiducials.kicad_sch
+part FID5 flag dnp = no @ sch lay-8_fiducials.kicad_sch
+part FID5 flag exclude_from_sim = no @ sch lay-8_fiducials.kicad_sch
+part FID5 flag in_bom = yes @ sch lay-8_fiducials.kicad_sch
+part FID5 flag on_board = yes @ sch lay-8_fiducials.kicad_sch
+part FID5 lib Mechanical:Fiducial sheet / symbol Mechanical:Fiducial
+part FID5 unit 1 sheet / uuid 1a080000-0000-4000-8000-000000000022 line 61 at 106.68,152.4 rot 0
+part FID5 value = text Fiducial @ sch lay-8_fiducials.kicad_sch note "from the Value field"
+part FID6 field Footprint = Fiducial:Fiducial_0.5mm_Mask1mm_Local @ sch lay-8_fiducials.kicad_sch
+part FID6 field Value = Fiducial @ sch lay-8_fiducials.kicad_sch
+part FID6 flag dnp = no @ sch lay-8_fiducials.kicad_sch
+part FID6 flag exclude_from_sim = no @ sch lay-8_fiducials.kicad_sch
+part FID6 flag in_bom = yes @ sch lay-8_fiducials.kicad_sch
+part FID6 flag on_board = yes @ sch lay-8_fiducials.kicad_sch
+part FID6 lib Mechanical:Fiducial sheet / symbol Mechanical:Fiducial
+part FID6 unit 1 sheet / uuid 1a080000-0000-4000-8000-000000000027 line 66 at 127,152.4 rot 0
+part FID6 value = text Fiducial @ sch lay-8_fiducials.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-8_fiducials.kicad_sch
+part R1 field Value = 10k @ sch lay-8_fiducials.kicad_sch
+part R1 flag dnp = no @ sch lay-8_fiducials.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-8_fiducials.kicad_sch
+part R1 flag in_bom = yes @ sch lay-8_fiducials.kicad_sch
+part R1 flag on_board = yes @ sch lay-8_fiducials.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a080000-0000-4000-8000-000000000092 line 110 at 203.2,50.8 rot 0
+part R1 value = text 10k @ sch lay-8_fiducials.kicad_sch note "from the Value field"
+part U1 field Footprint = Package_DFN_QFN:DFN-8_2x2mm_P0.4mm @ sch lay-8_fiducials.kicad_sch
+part U1 field Value = IC8 @ sch lay-8_fiducials.kicad_sch
+part U1 flag dnp = no @ sch lay-8_fiducials.kicad_sch
+part U1 flag exclude_from_sim = no @ sch lay-8_fiducials.kicad_sch
+part U1 flag in_bom = yes @ sch lay-8_fiducials.kicad_sch
+part U1 flag on_board = yes @ sch lay-8_fiducials.kicad_sch
+part U1 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U1 unit 1 sheet / uuid 1a080000-0000-4000-8000-000000000032 line 71 at 50.8,50.8 rot 0
+part U1 value = text IC8 @ sch lay-8_fiducials.kicad_sch note "from the Value field"
+part U2 field Footprint = Package_DFN_QFN:DFN-8_2x2mm_P0.4mm @ sch lay-8_fiducials.kicad_sch
+part U2 field Value = IC8 @ sch lay-8_fiducials.kicad_sch
+part U2 flag dnp = no @ sch lay-8_fiducials.kicad_sch
+part U2 flag exclude_from_sim = no @ sch lay-8_fiducials.kicad_sch
+part U2 flag in_bom = yes @ sch lay-8_fiducials.kicad_sch
+part U2 flag on_board = yes @ sch lay-8_fiducials.kicad_sch
+part U2 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U2 unit 1 sheet / uuid 1a080000-0000-4000-8000-000000000052 line 84 at 101.6,50.8 rot 0
+part U2 value = text IC8 @ sch lay-8_fiducials.kicad_sch note "from the Value field"
+part U3 field Footprint = Package_SO:SOIC-8_3.9x4.9mm_P1.27mm @ sch lay-8_fiducials.kicad_sch
+part U3 field Value = IC8 @ sch lay-8_fiducials.kicad_sch
+part U3 flag dnp = no @ sch lay-8_fiducials.kicad_sch
+part U3 flag exclude_from_sim = no @ sch lay-8_fiducials.kicad_sch
+part U3 flag in_bom = yes @ sch lay-8_fiducials.kicad_sch
+part U3 flag on_board = yes @ sch lay-8_fiducials.kicad_sch
+part U3 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U3 unit 1 sheet / uuid 1a080000-0000-4000-8000-000000000072 line 97 at 152.4,50.8 rot 0
+part U3 value = text IC8 @ sch lay-8_fiducials.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net unconnected-(R1-Pad1)
+pin R1 1 type = passive @ sch lay-8_fiducials.kicad_sch
+pin R1 2 name "" unit 1 net unconnected-(R1-Pad2)
+pin R1 2 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U1 1 name VDD unit 1 net unconnected-(U1-VDD-Pad1)
+pin U1 1 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U1 2 name IO1 unit 1 net unconnected-(U1-IO1-Pad2)
+pin U1 2 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U1 3 name IO2 unit 1 net unconnected-(U1-IO2-Pad3)
+pin U1 3 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U1 4 name IO3 unit 1 net unconnected-(U1-IO3-Pad4)
+pin U1 4 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U1 5 name IO4 unit 1 net unconnected-(U1-IO4-Pad5)
+pin U1 5 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U1 6 name IO5 unit 1 net unconnected-(U1-IO5-Pad6)
+pin U1 6 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U1 7 name IO6 unit 1 net unconnected-(U1-IO6-Pad7)
+pin U1 7 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U1 8 name GND unit 1 net unconnected-(U1-GND-Pad8)
+pin U1 8 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U2 1 name VDD unit 1 net unconnected-(U2-VDD-Pad1)
+pin U2 1 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U2 2 name IO1 unit 1 net unconnected-(U2-IO1-Pad2)
+pin U2 2 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U2 3 name IO2 unit 1 net unconnected-(U2-IO2-Pad3)
+pin U2 3 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U2 4 name IO3 unit 1 net unconnected-(U2-IO3-Pad4)
+pin U2 4 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U2 5 name IO4 unit 1 net unconnected-(U2-IO4-Pad5)
+pin U2 5 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U2 6 name IO5 unit 1 net unconnected-(U2-IO5-Pad6)
+pin U2 6 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U2 7 name IO6 unit 1 net unconnected-(U2-IO6-Pad7)
+pin U2 7 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U2 8 name GND unit 1 net unconnected-(U2-GND-Pad8)
+pin U2 8 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U3 1 name VDD unit 1 net unconnected-(U3-VDD-Pad1)
+pin U3 1 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U3 2 name IO1 unit 1 net unconnected-(U3-IO1-Pad2)
+pin U3 2 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U3 3 name IO2 unit 1 net unconnected-(U3-IO2-Pad3)
+pin U3 3 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U3 4 name IO3 unit 1 net unconnected-(U3-IO3-Pad4)
+pin U3 4 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U3 5 name IO4 unit 1 net unconnected-(U3-IO4-Pad5)
+pin U3 5 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U3 6 name IO5 unit 1 net unconnected-(U3-IO5-Pad6)
+pin U3 6 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U3 7 name IO6 unit 1 net unconnected-(U3-IO6-Pad7)
+pin U3 7 type = passive @ sch lay-8_fiducials.kicad_sch
+pin U3 8 name GND unit 1 net unconnected-(U3-GND-Pad8)
+pin U3 8 type = passive @ sch lay-8_fiducials.kicad_sch
+sheet / name "" file lay-8_fiducials.kicad_sch uuid /
+source file lay-8_fiducials.kicad_pcb
+source file lay-8_fiducials.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Fixture:IC8 description "Integrated circuit"
+symbol Fixture:IC8 field Description "Integrated circuit"
+symbol Fixture:IC8 field Reference U
+symbol Fixture:IC8 field Value IC8
+symbol Fixture:IC8 hash 9498f7eedca9d96a
+symbol Fixture:IC8 pin 1 unit 1 body 1 name VDD type passive style line
+symbol Fixture:IC8 pin 2 unit 1 body 1 name IO1 type passive style line
+symbol Fixture:IC8 pin 3 unit 1 body 1 name IO2 type passive style line
+symbol Fixture:IC8 pin 4 unit 1 body 1 name IO3 type passive style line
+symbol Fixture:IC8 pin 5 unit 1 body 1 name IO4 type passive style line
+symbol Fixture:IC8 pin 6 unit 1 body 1 name IO5 type passive style line
+symbol Fixture:IC8 pin 7 unit 1 body 1 name IO6 type passive style line
+symbol Fixture:IC8 pin 8 unit 1 body 1 name GND type passive style line
+symbol Fixture:IC8 units 1
+symbol Mechanical:Fiducial description "Fiducial marker"
+symbol Mechanical:Fiducial field Description "Fiducial marker"
+symbol Mechanical:Fiducial field Reference FID
+symbol Mechanical:Fiducial field Value Fiducial
+symbol Mechanical:Fiducial hash 44909b64f1e4b2dd
+symbol Mechanical:Fiducial units 1

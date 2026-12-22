@@ -34,17 +34,19 @@ subjects = ["net +3V3"]
 also = ["RAIL-1"]
 
 [[finding]]
-check = "TEST-1"
-subjects = ["part U1", "pin U1.22"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U3", "pin U3.15", "pin U3.16", "pin U3.17", "pin U3.18", "pin U3.19", "pin U3.20", "pin U3.21", "pin U3.22"]
-
-[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.22"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.15", "pin U3.16", "pin U3.17", "pin U3.18", "pin U3.19", "pin U3.20", "pin U3.21", "pin U3.22"]
+also = ["TEST-1"]

@@ -106,6 +106,36 @@ impl DrawnPin {
         let (dx, dy) = self.outward.step();
         Pt::new(self.at.x - dx * self.length, self.at.y - dy * self.length)
     }
+
+    /// The pin numbers it stands for: several for a stacked pin (`[1,3-5]`)
+    pub fn numbers(&self) -> Vec<String> {
+        stacked_numbers(&self.number)
+    }
+}
+
+/// Pin numbers of a stacked pin (`[1,2,5-7]`), or the number itself
+pub fn stacked_numbers(number: &str) -> Vec<String> {
+    let Some(inner) = number.strip_prefix('[').and_then(|n| n.strip_suffix(']')) else {
+        return vec![number.to_string()];
+    };
+    let mut out = Vec::new();
+    for part in inner.split(',') {
+        let part = part.trim();
+        if let Some((a, b)) = part.split_once('-')
+            && let (Ok(a), Ok(b)) = (a.parse::<u64>(), b.parse::<u64>())
+            && a <= b
+            && b - a < 10_000
+        {
+            out.extend((a..=b).map(|n| n.to_string()));
+        } else if !part.is_empty() {
+            out.push(part.to_string());
+        }
+    }
+    if out.is_empty() {
+        vec![number.to_string()]
+    } else {
+        out
+    }
 }
 
 /// A field of a placed symbol

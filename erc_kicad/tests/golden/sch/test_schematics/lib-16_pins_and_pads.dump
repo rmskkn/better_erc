@@ -1,0 +1,192 @@
+board lib-16_pins_and_pads
+fp J1 gfx F.CrtYd width 0.05 rect 97.5,113 102.5,117
+fp J1 lib Fixture:Header_1x02_MountingPad value HDR2 side front at 100,115 rot 0 mount smd
+fp J1 text F.Fab HDR2 at 100,115 size 1
+fp J1 text F.SilkS J1 at 100,115 size 1
+fp U1 gfx F.CrtYd width 0.05 rect 97.5,98 102.5,102
+fp U1 lib Package_TO_SOT_SMD:SOT-23 value LDO5 side front at 100,100 rot 0 mount smd
+fp U1 text F.Fab LDO5 at 100,100 size 1
+fp U1 text F.SilkS U1 at 100,100 size 1
+fp U2 gfx F.CrtYd width 0.05 rect 112.5,98 117.5,102
+fp U2 lib Package_TO_SOT_SMD:SOT-23-5 value LDO5 side front at 115,100 rot 0 mount smd
+fp U2 text F.Fab LDO5 at 115,100 size 1
+fp U2 text F.SilkS U2 at 115,100 size 1
+fp U3 gfx F.CrtYd width 0.05 rect 127.5,98 132.5,102
+fp U3 lib Fixture:DFN-3-1EP value IC3 side front at 130,100 rot 0 mount smd
+fp U3 text F.Fab IC3 at 130,100 size 1
+fp U3 text F.SilkS U3 at 130,100 size 1
+fp U4 gfx F.CrtYd width 0.05 rect 142.5,98 147.5,102
+fp U4 lib Fixture:DFN-2-1EP value IC3 side front at 145,100 rot 0 mount smd
+fp U4 text F.Fab IC3 at 145,100 size 1
+fp U4 text F.SilkS U4 at 145,100 size 1
+label / local LDO_OUT at 43.18,55.88 net /LDO_OUT
+label / local LDO_OUT at 43.18,96.52 net /LDO_OUT
+layout file lib-16_pins_and_pads.kicad_pcb
+net /LDO_OUT class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net /LDO_OUT kind named
+net unconnected-(J1-Pin_2-Pad2) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_2-Pad2) kind unconnected
+net unconnected-(U1-EN-Pad3) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U1-EN-Pad3) kind unconnected
+net unconnected-(U1-GND-Pad2) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U1-GND-Pad2) kind unconnected
+net unconnected-(U1-IN-Pad1) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U1-IN-Pad1) kind unconnected
+net unconnected-(U1-NC-Pad4) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U1-NC-Pad4) kind unconnected
+net unconnected-(U2-EN-Pad3) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U2-EN-Pad3) kind unconnected
+net unconnected-(U2-GND-Pad2) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U2-GND-Pad2) kind unconnected
+net unconnected-(U2-IN-Pad1) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U2-IN-Pad1) kind unconnected
+net unconnected-(U2-NC-Pad4) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U2-NC-Pad4) kind unconnected
+net unconnected-(U2-OUT-Pad5) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U2-OUT-Pad5) kind unconnected
+net unconnected-(U3-GND-Pad3) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U3-GND-Pad3) kind unconnected
+net unconnected-(U3-IO-Pad2) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U3-IO-Pad2) kind unconnected
+net unconnected-(U3-VDD-Pad1) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U3-VDD-Pad1) kind unconnected
+net unconnected-(U4-GND-Pad3) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U4-GND-Pad3) kind unconnected
+net unconnected-(U4-IO-Pad2) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U4-IO-Pad2) kind unconnected
+net unconnected-(U4-VDD-Pad1) class = Default @ sch lib-16_pins_and_pads.kicad_sch note "effective net class"
+net unconnected-(U4-VDD-Pad1) kind unconnected
+pad J1 1 kind smd shape rect at 99.5,114 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad J1 2 kind smd shape rect at 100.5,114 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad J1 MP #2 kind smd shape rect at 102,116 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad J1 MP kind smd shape rect at 98,116 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 1 kind smd shape rect at 99,99.05 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 2 kind smd shape rect at 99,100.95 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 3 kind smd shape rect at 101,100 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 1 kind smd shape rect at 114,99.05 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 2 kind smd shape rect at 114,100 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 3 kind smd shape rect at 114,100.95 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 4 kind smd shape rect at 116,100.95 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U2 5 kind smd shape rect at 116,99.05 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 "" kind smd shape rect at 130,100 rot 0 size 0.6,1.2 layers F.Paste
+pad U3 1 kind smd shape rect at 129,99.35 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 2 kind smd shape rect at 129,100.65 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 3 kind smd shape rect at 131,100 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U3 4 kind smd shape rect at 130,100 rot 0 size 0.8,1.6 layers F.Cu,F.Paste,F.Mask
+pad U4 1 kind smd shape rect at 144,100 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U4 2 kind smd shape rect at 146,100 rot 0 size 0.6,0.6 layers F.Cu,F.Paste,F.Mask
+pad U4 EP kind smd shape rect at 145,100 rot 0 size 0.8,1.6 layers F.Cu,F.Paste,F.Mask
+part J1 field Footprint = Fixture:Header_1x02_MountingPad @ sch lib-16_pins_and_pads.kicad_sch
+part J1 field Value = HDR2 @ sch lib-16_pins_and_pads.kicad_sch
+part J1 flag dnp = no @ sch lib-16_pins_and_pads.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lib-16_pins_and_pads.kicad_sch
+part J1 flag in_bom = yes @ sch lib-16_pins_and_pads.kicad_sch
+part J1 flag on_board = yes @ sch lib-16_pins_and_pads.kicad_sch
+part J1 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J1 unit 1 sheet / uuid 1b160000-0000-4000-8000-000000000022 line 79 at 50.8,101.6 rot 0
+part J1 value = text HDR2 @ sch lib-16_pins_and_pads.kicad_sch note "from the Value field"
+part U1 field Footprint = Package_TO_SOT_SMD:SOT-23 @ sch lib-16_pins_and_pads.kicad_sch
+part U1 field Value = LDO5 @ sch lib-16_pins_and_pads.kicad_sch
+part U1 flag dnp = no @ sch lib-16_pins_and_pads.kicad_sch
+part U1 flag exclude_from_sim = no @ sch lib-16_pins_and_pads.kicad_sch
+part U1 flag in_bom = yes @ sch lib-16_pins_and_pads.kicad_sch
+part U1 flag on_board = yes @ sch lib-16_pins_and_pads.kicad_sch
+part U1 lib Fixture:LDO5 sheet / symbol Fixture:LDO5
+part U1 unit 1 sheet / uuid 1b160000-0000-4000-8000-000000000002 line 43 at 50.8,50.8 rot 0
+part U1 value = text LDO5 @ sch lib-16_pins_and_pads.kicad_sch note "from the Value field"
+part U2 field Footprint = Package_TO_SOT_SMD:SOT-23-5 @ sch lib-16_pins_and_pads.kicad_sch
+part U2 field Value = LDO5 @ sch lib-16_pins_and_pads.kicad_sch
+part U2 flag dnp = no @ sch lib-16_pins_and_pads.kicad_sch
+part U2 flag exclude_from_sim = no @ sch lib-16_pins_and_pads.kicad_sch
+part U2 flag in_bom = yes @ sch lib-16_pins_and_pads.kicad_sch
+part U2 flag on_board = yes @ sch lib-16_pins_and_pads.kicad_sch
+part U2 lib Fixture:LDO5 sheet / symbol Fixture:LDO5
+part U2 unit 1 sheet / uuid 1b160000-0000-4000-8000-000000000008 line 53 at 101.6,50.8 rot 0
+part U2 value = text LDO5 @ sch lib-16_pins_and_pads.kicad_sch note "from the Value field"
+part U3 field Footprint = Fixture:DFN-3-1EP @ sch lib-16_pins_and_pads.kicad_sch
+part U3 field Value = IC3 @ sch lib-16_pins_and_pads.kicad_sch
+part U3 flag dnp = no @ sch lib-16_pins_and_pads.kicad_sch
+part U3 flag exclude_from_sim = no @ sch lib-16_pins_and_pads.kicad_sch
+part U3 flag in_bom = yes @ sch lib-16_pins_and_pads.kicad_sch
+part U3 flag on_board = yes @ sch lib-16_pins_and_pads.kicad_sch
+part U3 lib Fixture:IC3 sheet / symbol Fixture:IC3
+part U3 unit 1 sheet / uuid 1b160000-0000-4000-8000-000000000014 line 63 at 152.4,50.8 rot 0
+part U3 value = text IC3 @ sch lib-16_pins_and_pads.kicad_sch note "from the Value field"
+part U4 field Footprint = Fixture:DFN-2-1EP @ sch lib-16_pins_and_pads.kicad_sch
+part U4 field Value = IC3 @ sch lib-16_pins_and_pads.kicad_sch
+part U4 flag dnp = no @ sch lib-16_pins_and_pads.kicad_sch
+part U4 flag exclude_from_sim = no @ sch lib-16_pins_and_pads.kicad_sch
+part U4 flag in_bom = yes @ sch lib-16_pins_and_pads.kicad_sch
+part U4 flag on_board = yes @ sch lib-16_pins_and_pads.kicad_sch
+part U4 lib Fixture:IC3 sheet / symbol Fixture:IC3
+part U4 unit 1 sheet / uuid 1b160000-0000-4000-8000-000000000018 line 71 at 203.2,50.8 rot 0
+part U4 value = text IC3 @ sch lib-16_pins_and_pads.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /LDO_OUT
+pin J1 1 type = passive @ sch lib-16_pins_and_pads.kicad_sch
+pin J1 2 name Pin_2 unit 1 net unconnected-(J1-Pin_2-Pad2)
+pin J1 2 type = passive @ sch lib-16_pins_and_pads.kicad_sch
+pin U1 1 name IN unit 1 net unconnected-(U1-IN-Pad1)
+pin U1 1 type = power_in @ sch lib-16_pins_and_pads.kicad_sch
+pin U1 2 name GND unit 1 net unconnected-(U1-GND-Pad2)
+pin U1 2 type = power_in @ sch lib-16_pins_and_pads.kicad_sch
+pin U1 3 name EN unit 1 net unconnected-(U1-EN-Pad3)
+pin U1 3 type = input @ sch lib-16_pins_and_pads.kicad_sch
+pin U1 4 name NC unit 1 nc net unconnected-(U1-NC-Pad4)
+pin U1 4 type = no_connect @ sch lib-16_pins_and_pads.kicad_sch
+pin U1 5 name OUT unit 1 net /LDO_OUT
+pin U1 5 type = power_out @ sch lib-16_pins_and_pads.kicad_sch
+pin U2 1 name IN unit 1 net unconnected-(U2-IN-Pad1)
+pin U2 1 type = power_in @ sch lib-16_pins_and_pads.kicad_sch
+pin U2 2 name GND unit 1 net unconnected-(U2-GND-Pad2)
+pin U2 2 type = power_in @ sch lib-16_pins_and_pads.kicad_sch
+pin U2 3 name EN unit 1 net unconnected-(U2-EN-Pad3)
+pin U2 3 type = input @ sch lib-16_pins_and_pads.kicad_sch
+pin U2 4 name NC unit 1 nc net unconnected-(U2-NC-Pad4)
+pin U2 4 type = no_connect @ sch lib-16_pins_and_pads.kicad_sch
+pin U2 5 name OUT unit 1 net unconnected-(U2-OUT-Pad5)
+pin U2 5 type = power_out @ sch lib-16_pins_and_pads.kicad_sch
+pin U3 1 name VDD unit 1 net unconnected-(U3-VDD-Pad1)
+pin U3 1 type = power_in @ sch lib-16_pins_and_pads.kicad_sch
+pin U3 2 name IO unit 1 net unconnected-(U3-IO-Pad2)
+pin U3 2 type = bidirectional @ sch lib-16_pins_and_pads.kicad_sch
+pin U3 3 name GND unit 1 net unconnected-(U3-GND-Pad3)
+pin U3 3 type = power_in @ sch lib-16_pins_and_pads.kicad_sch
+pin U4 1 name VDD unit 1 net unconnected-(U4-VDD-Pad1)
+pin U4 1 type = power_in @ sch lib-16_pins_and_pads.kicad_sch
+pin U4 2 name IO unit 1 net unconnected-(U4-IO-Pad2)
+pin U4 2 type = bidirectional @ sch lib-16_pins_and_pads.kicad_sch
+pin U4 3 name GND unit 1 net unconnected-(U4-GND-Pad3)
+pin U4 3 type = power_in @ sch lib-16_pins_and_pads.kicad_sch
+sheet / name "" file lib-16_pins_and_pads.kicad_sch uuid /
+source file lib-16_pins_and_pads.kicad_pcb
+source file lib-16_pins_and_pads.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:HDR2 description "Pin header"
+symbol Fixture:HDR2 field Description "Pin header"
+symbol Fixture:HDR2 field Reference J
+symbol Fixture:HDR2 field Value HDR2
+symbol Fixture:HDR2 hash c1fdd6fbe6224157
+symbol Fixture:HDR2 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Fixture:HDR2 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Fixture:HDR2 units 1
+symbol Fixture:IC3 description "Integrated circuit"
+symbol Fixture:IC3 field Description "Integrated circuit"
+symbol Fixture:IC3 field Reference U
+symbol Fixture:IC3 field Value IC3
+symbol Fixture:IC3 hash 6f15e4bca5e251b7
+symbol Fixture:IC3 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:IC3 pin 2 unit 1 body 1 name IO type bidirectional style line
+symbol Fixture:IC3 pin 3 unit 1 body 1 name GND type power_in style line
+symbol Fixture:IC3 units 1
+symbol Fixture:LDO5 description "Linear regulator"
+symbol Fixture:LDO5 field Description "Linear regulator"
+symbol Fixture:LDO5 field Reference U
+symbol Fixture:LDO5 field Value LDO5
+symbol Fixture:LDO5 hash 7b680e87992deacb
+symbol Fixture:LDO5 pin 1 unit 1 body 1 name IN type power_in style line
+symbol Fixture:LDO5 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:LDO5 pin 3 unit 1 body 1 name EN type input style line
+symbol Fixture:LDO5 pin 4 unit 1 body 1 name NC type no_connect style line
+symbol Fixture:LDO5 pin 5 unit 1 body 1 name OUT type power_out style line
+symbol Fixture:LDO5 units 1

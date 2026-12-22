@@ -9,6 +9,10 @@ check = "DBG-4"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-28"
 subjects = ["item label SIG", "sheet /"]
 

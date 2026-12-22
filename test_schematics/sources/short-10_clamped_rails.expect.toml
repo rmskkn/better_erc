@@ -1,0 +1,69 @@
+# What better_erc finds on short-10_clamped_rails.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board short-10_clamped_rails"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V_IN"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net -12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +24V_IN"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board short-10_clamped_rails"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +24V_IN", "pin J1.1"]
+
+[[finding]]
+check = "PIN-8"
+subjects = ["net +24V_IN", "part D5"]
+
+[[finding]]
+check = "SHORT-10"
+subjects = ["net +12V", "part D1"]
+
+[[finding]]
+check = "SHORT-10"
+subjects = ["net +12V", "part D3"]
+
+[[finding]]
+check = "SHORT-10"
+subjects = ["net -12V", "part D7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V_IN"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net -12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

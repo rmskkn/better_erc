@@ -5,7 +5,7 @@ use super::{location, sheet_subject};
 use crate::meta::*;
 use crate::{Ctx, Finding};
 use erc_analysis::scene::Scene;
-use erc_model::PartId;
+use erc_model::{LabelKind, NetId, PartId};
 use std::collections::BTreeSet;
 
 pub struct Draw52;
@@ -69,6 +69,24 @@ fn island(
     (labelled.len() >= 2).then_some(labelled)
 }
 
+/// The nets of the local and global labels on these ties
+fn label_nets(cx: &Ctx, scene: &Scene, ties: &BTreeSet<usize>) -> BTreeSet<NetId> {
+    let g = scene.geometry;
+    ties.iter()
+        .flat_map(|t| &scene.ties[*t].labels)
+        .map(|l| &g.labels[*l])
+        .filter(|l| matches!(l.kind, LabelKind::Local | LabelKind::Global))
+        .filter_map(|drawn| {
+            let mut labels = cx.board().labels.iter();
+            labels
+                .find(|l| {
+                    Some(l.sheet) == scene.sheet && l.kind == drawn.kind && l.at == Some(drawn.at)
+                })?
+                .net
+        })
+        .collect()
+}
+
 fn finding(
     cx: &Ctx,
     scene: &Scene,
@@ -101,6 +119,7 @@ fn finding(
         .finding(&META)
         .subject(sheet)
         .parts(ids.iter().copied())
+        .related_nets(label_nets(cx, scene, labels))
         .location(location(scene, first, first.rect.center()));
     for i in &items {
         f = f.scene_item(sheet, i);

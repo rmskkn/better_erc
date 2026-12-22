@@ -1,0 +1,202 @@
+board wire-7_flag_on_wired_pin
+label / local SPARE at 81.28,53.34 net /SPARE
+label / local TRACE at 147.32,41.91 net /TRACE
+label / power +3V3 at 86.36,93.98 net +3V3
+label / power +3V3 at 172.72,40.64 net +3V3
+label / power GND at 35.56,68.58 net GND
+label / power GND at 78.74,99.06 net GND
+label / power GND at 106.68,58.42 net GND
+label / power GND at 106.68,116.84 net GND
+label / power GND at 121.92,58.42 net GND
+label / power GND at 147.32,58.42 net GND
+label / power GND at 172.72,55.88 net GND
+nc / at 45.72,50.8
+nc / at 45.72,53.34 pin J1 2
+nc / at 73.66,50.8 pin J2 1
+nc / at 81.28,53.34 pin J2 2
+nc / at 86.36,109.22
+nc / at 93.98,99.06
+nc / at 93.98,104.14 pin U1 5
+nc / at 106.68,40.64
+nc / at 147.32,38.1 pin R4 1
+nc / at 172.72,55.88
+net +3V3 class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net +3V3 kind power
+net /SPARE class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net /SPARE kind named
+net /TRACE class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net /TRACE kind named
+net GND class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-Pin_1-Pad1) class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_1-Pad1) kind unconnected
+net unconnected-(J1-Pin_2-Pad2) class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_2-Pad2) kind unconnected
+net unconnected-(J2-Pin_1-Pad1) class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_1-Pad1) kind unconnected
+net unconnected-(R2-Pad1) class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net unconnected-(R2-Pad1) kind unconnected
+net unconnected-(R6-Pad1) class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net unconnected-(R6-Pad1) kind unconnected
+net unconnected-(U1-GND-Pad1) class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net unconnected-(U1-GND-Pad1) kind unconnected
+net unconnected-(U1-NC-Pad5) class = Default @ sch wire-7_flag_on_wired_pin.kicad_sch note "effective net class"
+net unconnected-(U1-NC-Pad5) kind unconnected
+part J1 field Value = Conn_01x02 @ sch wire-7_flag_on_wired_pin.kicad_sch
+part J1 flag dnp = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part J1 flag exclude_from_sim = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part J1 flag in_bom = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part J1 flag on_board = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid e7700000-0000-4000-8000-000000000002 line 51 at 50.8,50.8 rot 0
+part J1 value = text Conn_01x02 @ sch wire-7_flag_on_wired_pin.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x02 @ sch wire-7_flag_on_wired_pin.kicad_sch
+part J2 flag dnp = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part J2 flag exclude_from_sim = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part J2 flag in_bom = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part J2 flag on_board = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid e7700000-0000-4000-8000-00000000000f line 59 at 86.36,50.8 rot 0
+part J2 value = text Conn_01x02 @ sch wire-7_flag_on_wired_pin.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R1 flag dnp = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R1 flag in_bom = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R1 flag on_board = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid e7700000-0000-4000-8000-000000000005 line 52 at 35.56,60.96 rot 0
+part R1 value = text 10k @ sch wire-7_flag_on_wired_pin.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R2 flag dnp = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R2 flag exclude_from_sim = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R2 flag in_bom = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R2 flag on_board = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid e7700000-0000-4000-8000-000000000016 line 64 at 106.68,50.8 rot 0
+part R2 value = text 10k @ sch wire-7_flag_on_wired_pin.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R3 flag dnp = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R3 flag exclude_from_sim = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R3 flag in_bom = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R3 flag on_board = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid e7700000-0000-4000-8000-000000000019 line 65 at 121.92,50.8 rot 0
+part R3 value = text 10k @ sch wire-7_flag_on_wired_pin.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R4 flag dnp = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R4 flag exclude_from_sim = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R4 flag in_bom = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R4 flag on_board = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid e7700000-0000-4000-8000-000000000026 line 74 at 147.32,50.8 rot 0
+part R4 value = text 10k @ sch wire-7_flag_on_wired_pin.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R5 flag dnp = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R5 flag exclude_from_sim = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R5 flag in_bom = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R5 flag on_board = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid e7700000-0000-4000-8000-00000000002f line 80 at 172.72,50.8 rot 0
+part R5 value = text 10k @ sch wire-7_flag_on_wired_pin.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R6 flag dnp = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R6 flag exclude_from_sim = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R6 flag in_bom = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R6 flag on_board = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid e7700000-0000-4000-8000-000000000046 line 91 at 106.68,109.22 rot 0
+part R6 value = text 10k @ sch wire-7_flag_on_wired_pin.kicad_sch note "from the Value field"
+part U1 field Value = Driver @ sch wire-7_flag_on_wired_pin.kicad_sch
+part U1 flag dnp = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part U1 flag exclude_from_sim = no @ sch wire-7_flag_on_wired_pin.kicad_sch
+part U1 flag in_bom = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part U1 flag on_board = yes @ sch wire-7_flag_on_wired_pin.kicad_sch
+part U1 lib Fixture:Driver sheet / symbol Fixture:Driver
+part U1 unit 1 sheet / uuid e7700000-0000-4000-8000-000000000038 line 85 at 86.36,101.6 rot 0
+part U1 value = text Driver @ sch wire-7_flag_on_wired_pin.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 nc net unconnected-(J1-Pin_1-Pad1)
+pin J1 1 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin J1 2 name Pin_2 unit 1 nc net unconnected-(J1-Pin_2-Pad2)
+pin J1 2 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin J2 1 name Pin_1 unit 1 nc net unconnected-(J2-Pin_1-Pad1)
+pin J2 1 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin J2 2 name Pin_2 unit 1 nc net /SPARE
+pin J2 2 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R1 1 name "" unit 1 nc net unconnected-(J1-Pin_1-Pad1)
+pin R1 1 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R1 2 name "" unit 1 nc net GND
+pin R1 2 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R2 1 name "" unit 1 nc net unconnected-(R2-Pad1)
+pin R2 1 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R2 2 name "" unit 1 nc net GND
+pin R2 2 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R3 1 name "" unit 1 nc net unconnected-(R2-Pad1)
+pin R3 1 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R3 2 name "" unit 1 nc net GND
+pin R3 2 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R4 1 name "" unit 1 nc net /TRACE
+pin R4 1 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R4 2 name "" unit 1 nc net GND
+pin R4 2 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R5 2 name "" unit 1 nc net GND
+pin R5 2 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R6 1 name "" unit 1 nc net unconnected-(R6-Pad1)
+pin R6 1 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin R6 2 name "" unit 1 nc net GND
+pin R6 2 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin U1 1 name GND unit 1 nc net unconnected-(U1-GND-Pad1)
+pin U1 1 type = power_in @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin U1 2 name GND unit 1 nc net unconnected-(U1-GND-Pad1)
+pin U1 2 type = passive @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin U1 3 name OUT unit 1 nc net unconnected-(R6-Pad1)
+pin U1 3 type = output @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin U1 4 name IN unit 1 nc net GND
+pin U1 4 type = input @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin U1 5 name NC unit 1 nc net unconnected-(U1-NC-Pad5)
+pin U1 5 type = no_connect @ sch wire-7_flag_on_wired_pin.kicad_sch
+pin U1 6 name VDD unit 1 net +3V3
+pin U1 6 type = power_in @ sch wire-7_flag_on_wired_pin.kicad_sch
+sheet / name "" file wire-7_flag_on_wired_pin.kicad_sch uuid /
+source file wire-7_flag_on_wired_pin.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 4985abd619884438
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7f7587bd4e54ea91
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Fixture:Driver description "Line driver IC"
+symbol Fixture:Driver field Description "Line driver IC"
+symbol Fixture:Driver field Reference U
+symbol Fixture:Driver field Value Driver
+symbol Fixture:Driver hash 9a2e25d9c7ebbfcd
+symbol Fixture:Driver pin 1 unit 1 body 1 name GND type power_in style line
+symbol Fixture:Driver pin 2 unit 1 body 1 name GND type passive style line
+symbol Fixture:Driver pin 3 unit 1 body 1 name OUT type output style line
+symbol Fixture:Driver pin 4 unit 1 body 1 name IN type input style line
+symbol Fixture:Driver pin 5 unit 1 body 1 name NC type no_connect style line
+symbol Fixture:Driver pin 6 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:Driver units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash cf1f3d11a41471c7
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

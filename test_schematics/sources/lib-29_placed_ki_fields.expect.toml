@@ -32,13 +32,16 @@ check = "LIB-29"
 subjects = ["part U3"]
 
 [[finding]]
-check = "TEST-1"
+check = "WIRE-8"
 subjects = ["part U1", "pin U1.1"]
+also = ["TEST-1"]
 
 [[finding]]
-check = "TEST-1"
+check = "WIRE-8"
 subjects = ["part U2", "pin U2.1"]
+also = ["TEST-1"]
 
 [[finding]]
-check = "TEST-1"
+check = "WIRE-8"
 subjects = ["part U3", "pin U3.1"]
+also = ["TEST-1"]

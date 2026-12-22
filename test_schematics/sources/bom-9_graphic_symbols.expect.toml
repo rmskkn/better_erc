@@ -7,3 +7,11 @@ subjects = ["board bom-9_graphic_symbols"]
 [[finding]]
 check = "BOM-9"
 subjects = ["part R1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R1", "pin R1.1", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R2", "pin R2.1", "pin R2.2"]

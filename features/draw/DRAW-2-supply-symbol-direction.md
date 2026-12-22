@@ -1,6 +1,6 @@
 ---
 id: DRAW-2
 title: Supply symbol direction
-status: planned
+status: done
 summary: Positive supply symbol not pointing up.
 ---

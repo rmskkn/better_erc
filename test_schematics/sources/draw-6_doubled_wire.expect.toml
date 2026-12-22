@@ -1,0 +1,53 @@
+# What better_erc finds on draw-6_doubled_wire.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-6_doubled_wire"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label IN1", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label IN2", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label IN3", "sheet /"]
+
+[[finding]]
+check = "DRAW-6"
+subjects = ["item wire of GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-6"
+subjects = ["item wire of IN2", "sheet /"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN1", "pin R1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN2", "pin R2.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN3", "pin R3.1"]

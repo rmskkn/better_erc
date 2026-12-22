@@ -44,6 +44,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a ferrite or small inductor with a bulk capacitor, damped (an electrolytic or a series R) so the LC does not ring
 ```
 
-PIN-6 also fires on the test schematics of other checks: `leak-1_rail_dividers`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `rail-18_parallel_regulators`.
+PIN-6 also fires on the test schematics of other checks: `leak-1_rail_dividers`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `rail-18_parallel_regulators`, `rail-3_wrong_voltage_names`.
 
 <!-- berc:generated-end -->

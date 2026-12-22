@@ -1,0 +1,21 @@
+# The parts snapshot of pin-15_fuse_voltage.kicad_sch: F5 is a 16 V polyfuse on 24 V
+version = 1
+source = "file parts.toml"
+keys = ["capacitance", "case_eia", "dielectric", "inductance", "power", "rated_voltage", "resistance", "saturation_current", "technology", "tolerance"]
+unknown_keys = []
+
+[[part]]
+mpn = "MF-MSMF020/60"
+match = "found"
+missing = []
+facts = [
+    { key = "rated_voltage", value = 60.0, unit = "V", source = "manual", rank = 100, at = "2026-12-22T00:00:00Z" },
+]
+
+[[part]]
+mpn = "MF-MSMF110/16"
+match = "found"
+missing = []
+facts = [
+    { key = "rated_voltage", value = 16.0, unit = "V", source = "manual", rank = 100, at = "2026-12-22T00:00:00Z" },
+]

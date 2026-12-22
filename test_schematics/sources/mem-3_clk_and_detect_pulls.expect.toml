@@ -89,13 +89,14 @@ check = "PIN-4"
 subjects = ["net +3V3", "pin J2.4"]
 
 [[finding]]
-check = "TEST-1"
-subjects = ["part U1", "pin U1.10"]
-
-[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.10"]
+also = ["TEST-1"]

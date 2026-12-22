@@ -262,7 +262,7 @@ const PEG_WORDS: &[&str] = &[
 const THERMAL_VIA_DRILL_MAX_NM: i64 = 500_000;
 
 /// `SH`, `S1`, `MP2`, `shield`: a peg word with digits after it, or a pin name that is one
-fn peg_name(text: &str) -> bool {
+pub fn peg_name(text: &str) -> bool {
     let base = text.trim_end_matches(|c: char| c.is_ascii_digit());
     PEG_WORDS.iter().any(|w| base.eq_ignore_ascii_case(w))
 }
@@ -272,7 +272,7 @@ fn on_copper(pad: &Pad) -> bool {
 }
 
 /// `pt` lies inside the pad's rectangle (its rotation counted the way KiCad turns pads, y down)
-fn inside(pad: &Pad, pt: erc_model::layout::Pt) -> bool {
+pub fn inside(pad: &Pad, pt: erc_model::layout::Pt) -> bool {
     let (dx, dy) = ((pt.x - pad.at.x) as f64, (pt.y - pad.at.y) as f64);
     let (sin, cos) = pad.rotation.to_radians().sin_cos();
     let (lx, ly) = (dx * cos - dy * sin, dx * sin + dy * cos);

@@ -1,6 +1,10 @@
 # What better_erc finds on hs-7_usb_dp_dm_swapped.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-11"
+subjects = ["net VBUS", "part J1", "part J2"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board hs-7_usb_dp_dm_swapped"]
 
@@ -44,3 +48,7 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net VBUS"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.A8", "pin J1.B8"]

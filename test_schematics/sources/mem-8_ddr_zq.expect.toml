@@ -82,13 +82,14 @@ subjects = ["net +1V35"]
 also = ["RAIL-1"]
 
 [[finding]]
-check = "TEST-1"
-subjects = ["part U8", "pin U8.3"]
-
-[[finding]]
 check = "TEST-4"
 subjects = ["net +1V35"]
 
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U8", "pin U8.3"]
+also = ["TEST-1"]

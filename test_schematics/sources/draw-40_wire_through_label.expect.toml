@@ -9,6 +9,18 @@ check = "DBG-4"
 subjects = ["net +3V3_LDO"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-28"
 subjects = ["item label FF", "sheet /"]
 
@@ -19,3 +31,7 @@ subjects = ["part U1", "pin U1.1"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +3V3_LDO"]
+
+[[finding]]
+check = "WIRE-3"
+subjects = ["item label FF", "sheet /"]

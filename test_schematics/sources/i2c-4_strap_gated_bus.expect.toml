@@ -30,10 +30,6 @@ subjects = ["net /+3V3"]
 also = ["RAIL-1"]
 
 [[finding]]
-check = "TEST-1"
-subjects = ["part U1", "pin U1.6"]
-
-[[finding]]
 check = "TEST-4"
 subjects = ["net /+3V3"]
 
@@ -48,3 +44,8 @@ subjects = ["net /I2C_SCL"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /I2C_SDA"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.6"]
+also = ["TEST-1"]

@@ -46,10 +46,6 @@ subjects = ["net +5V = sensor-board/+5V"]
 also = ["RAIL-1"]
 
 [[finding]]
-check = "TEST-1"
-subjects = ["part U4", "pin U4.3", "pin U4.4", "pin U4.5", "pin U4.6", "pin U4.7"]
-
-[[finding]]
 check = "TEST-4"
 subjects = ["net +5V = sensor-board/+5V"]
 
@@ -60,3 +56,8 @@ subjects = ["net /3V3_SENSOR = sensor-board/+3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND = sensor-board/GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.3", "pin U4.4", "pin U4.5", "pin U4.6", "pin U4.7"]
+also = ["TEST-1"]

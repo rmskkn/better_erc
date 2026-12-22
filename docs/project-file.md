@@ -22,7 +22,7 @@ With this, the checks that compare ratings or levels against a rail voltage can 
 | `[nets]` | the voltage of a net |
 | `[derating]` | how far below its rating a part must work |
 | `[checks]` | checks to skip, severities and thresholds |
-| `[drawing]`, `[grounds]` | settings shared by several checks and tools |
+| `[drawing]`, `[grounds]`, `[i2c]` | settings shared by several checks and tools |
 | `[report]` | the units messages are written in |
 | `[parts]` | where the parts snapshot lives; pin roles of a part, see [Part internals](part-internals.md) |
 | `[internals]` | connector pinouts and modules of your own, and boards linked to this one, see [Part internals](part-internals.md) |
@@ -92,9 +92,9 @@ min_pull_up = 2200
 
 A threshold given on the command line with `--set ID.NAME=VALUE` wins over the file. A check ID the catalogue does not have is a warning in the report.
 
-## Shared drawing and grounding settings
+## Shared settings
 
-Some settings are used by several checks and tools at once, so they have names of their own instead of a check ID. They go in the `[drawing]` and `[grounds]` tables, nested by their dotted names: `[drawing.fields] hide_defaults = "always"` sets `drawing.fields.hide_defaults`.
+Some settings are used by several checks and tools at once, so they have names of their own instead of a check ID. They go in the `[drawing]`, `[grounds]` and `[i2c]` tables, nested by their dotted names: `[drawing.fields] hide_defaults = "always"` sets `drawing.fields.hide_defaults`.
 
 ```toml
 [drawing]
@@ -109,6 +109,10 @@ caution = "rgb(194, 194, 0)"
 
 [grounds]
 enclosure = "metal_chassis"
+
+[i2c]
+bus_speed = "400k"
+cable_capacitance = 100
 ```
 
 The settings you are most likely to set:
@@ -121,8 +125,10 @@ The settings you are most likely to set:
 | `drawing.fields.rating_rounding_max` | the most, in percent, that a rounded `Voltage` or `Power` text may differ from the rating it states ([BOM-12](checks/bom/bom-12.md)); default 1 |
 | `drawing.note.colour.KIND` | a note kind's box colour for [DRAW-32](checks/draw/draw-32.md), over a legend box on a sheet; kinds are `todo`, `information`, `caution`, `debug`, `critical`, `layout`, `cost` and `ref` |
 | `grounds.enclosure` | `none` (default), `metal_ground` or `metal_chassis`: what [GND-7](checks/gnd/gnd-7.md) expects connector shells and mounting holes to bond to |
+| `i2c.bus_speed` | `100k` (default), `400k` or `1M`: the rise time and capacitance limits [I2C-8](checks/i2c/i2c-8.md) and [I2C-21](checks/i2c/i2c-21.md) hold the buses to |
+| `i2c.cable_capacitance` | capacitance in pF of the cable, and of what is behind it, on a bus that reaches a connector; default 0 |
 
-The [DRAW checks overview](checks/draw/index.md) lists every `drawing.*` setting with its default. `--set NAME=VALUE` on the command line wins over the file here too.
+The [DRAW checks overview](checks/draw/index.md) lists every `drawing.*` setting with its default, the [I2C checks overview](checks/i2c/index.md#shared-settings) every `i2c.*` one. `--set NAME=VALUE` on the command line wins over the file here too.
 
 ## Report units and the parts snapshot
 

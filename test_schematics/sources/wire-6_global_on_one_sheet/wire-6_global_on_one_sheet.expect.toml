@@ -1,0 +1,65 @@
+# What better_erc finds on wire-6_global_on_one_sheet.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board wire-6_global_on_one_sheet"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net LED_STAT", "part R202", "part R203"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net LED_STATUS", "part R102", "part R103"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net VDIV_MID", "part R104", "part R105"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R102", "part R103"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R104", "part R105"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R202", "part R203"]
+
+[[finding]]
+check = "NAME-6"
+subjects = ["board wire-6_global_on_one_sheet"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R101", "part R201"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net FAN_TACH", "pin R204.1"]
+
+[[finding]]
+check = "WIRE-6"
+subjects = ["label LED_STAT", "net LED_STAT"]
+
+[[finding]]
+check = "WIRE-6"
+subjects = ["label LED_STATUS", "net LED_STATUS"]
+
+[[finding]]
+check = "WIRE-6"
+subjects = ["label VDIV_MID", "net VDIV_MID"]

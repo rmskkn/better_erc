@@ -8,7 +8,8 @@
 //!   buffer or isolator whose other side is another bus), discrete translators (a FET per line to another bus, the
 //!   BSS138 pair, with the nets of their gates), ties (a resistor, 0 Ω or a few ohms, a ferrite, net tie or
 //!   jumper per line, to another bus, or to an unnamed pair of nets that becomes an ad-hoc bus named
-//!   `<bus>_to_<part>`), or unknown.
+//!   `<bus>_to_<part>`), or unknown. A resistor from a line to a supply or a ground is a pull, not a tie, also when
+//!   the other line's goes elsewhere (SCL to `+3V3`, SDA to an enable GPIO that reads a strap).
 //! - Only fitted parts count: the buses are found on a [`View`], so a pull-up made DNP in the variant checked is
 //!   no pull-up.
 //! - Buses joined by ties form a direct segment (one electrical bus: one pull-up pair wanted); buses joined by
@@ -20,7 +21,8 @@ use crate::class::{PartClass, PartClasses};
 use crate::graph::{
     net_chains, net_degree, net_parts, part_nets, part_nets_except_pins, parts_connected,
 };
-use erc_model::{Board, NetId, PartId, View};
+use crate::power::{NameRole, read_name};
+use erc_model::{Board, NetId, NetKind, PartId, View};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -210,6 +212,16 @@ impl Recogniser<'_> {
         parts
     }
 
+    /// Whether a net is a supply or a ground, by its name or a power symbol on it: never a line of a bus
+    fn is_supply(&self, net: NetId) -> bool {
+        let net = self.board.net(net);
+        net.kind == NetKind::Power
+            || matches!(
+                read_name(&net.name, false).role,
+                NameRole::Rail(_) | NameRole::Ground(_)
+            )
+    }
+
     /// The net of a part's pin named `G` or `GATE`
     fn gate(&self, part: PartId) -> Option<NetId> {
         self.board
@@ -393,6 +405,9 @@ impl Recogniser<'_> {
                     else {
                         continue;
                     };
+                    if self.is_supply(other_side) || self.is_supply(far_complement) {
+                        continue;
+                    }
                     let (scl, sda) = if is_scl {
                         (other_side, far_complement)
                     } else {

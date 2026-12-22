@@ -78,19 +78,19 @@ subjects = ["net unconnected-(U2-VCC-Pad5)", "part U2"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.4"]
+subjects = ["part U1", "pin U1.1", "pin U1.2"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U2", "pin U2.1", "pin U2.2", "pin U2.3", "pin U2.4", "pin U2.5"]
+subjects = ["part U2", "pin U2.1", "pin U2.2"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U3", "pin U3.1", "pin U3.2", "pin U3.3", "pin U3.4", "pin U3.5"]
+subjects = ["part U3", "pin U3.1", "pin U3.2"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U4", "pin U4.1", "pin U4.2", "pin U4.3", "pin U4.4", "pin U4.5"]
+subjects = ["part U4", "pin U4.1", "pin U4.2", "pin U4.3", "pin U4.5"]
 
 [[finding]]
 check = "TEST-4"
@@ -103,3 +103,27 @@ subjects = ["net VCC"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net unconnected-(U2-VCC-Pad5)"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R1", "pin R1.1", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.4"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.3", "pin U2.4", "pin U2.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.3", "pin U3.4", "pin U3.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.4"]
+also = ["TEST-1"]

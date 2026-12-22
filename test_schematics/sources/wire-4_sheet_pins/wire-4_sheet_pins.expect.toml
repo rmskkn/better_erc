@@ -1,0 +1,57 @@
+# What better_erc finds on wire-4_sheet_pins.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board wire-4_sheet_pins"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R101", "part R103", "part R12", "part R201", "part R3"]
+
+[[finding]]
+check = "NAME-6"
+subjects = ["board wire-4_sheet_pins"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R1", "part R101"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R103", "part R3"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R12", "part R202"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /FAULT", "pin R2.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /MOTOR_L/nFAULT", "pin R102.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /MOTOR_R/DIAG", "pin R203.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /MOTOR_R/EN", "pin R201.1"]
+
+[[finding]]
+check = "WIRE-4"
+subjects = ["label EN", "sheet /MOTOR_R/"]
+
+[[finding]]
+check = "WIRE-4"
+subjects = ["label FAULT", "sheet /MOTOR_L/"]
+
+[[finding]]
+check = "WIRE-4"
+subjects = ["label nFAULT", "sheet /MOTOR_L/"]

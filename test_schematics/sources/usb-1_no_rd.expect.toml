@@ -1,6 +1,10 @@
 # What better_erc finds on usb-1_no_rd.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-11"
+subjects = ["net VBUS", "part J1", "part J2"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board usb-1_no_rd"]
 
@@ -52,3 +56,19 @@ subjects = ["net /CC1_J1", "part J1", "pin J1.A5"]
 [[finding]]
 check = "USB-1"
 subjects = ["net /CC2_J1", "part J1", "pin J1.B5"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.A8", "pin J1.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J2", "pin J2.A6", "pin J2.A7", "pin J2.A8", "pin J2.B6", "pin J2.B7", "pin J2.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J3", "pin J3.A6", "pin J3.A7", "pin J3.A8", "pin J3.B6", "pin J3.B7", "pin J3.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J4", "pin J4.A6", "pin J4.A7", "pin J4.A8", "pin J4.B6", "pin J4.B7", "pin J4.B8"]

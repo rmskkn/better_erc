@@ -43,6 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a DNM (or fitted) 10 kΩ to the reader's IO rail, and a test point
 ```
 
-DBG-8 also fires on the test schematics of other checks: `drv-9_relay_flyback`, `io-15_no_connect_flag`, `io-15_open_drain_flags`, `io-8_fet_switched_pull`, `io-8_internal_pulls`, `io-8_series_pull`, `io-8_switched_pull`, `logic-7_fan_tach`, `logic-7_mcu_open_drain_receiver`, `logic-7_open_drain`, `logic-8_polarity`.
+DBG-8 also fires on the test schematics of other checks: `conn-15_debug_pinouts`, `conn-19_high_voltage_next_to_logic`, `drv-9_relay_flyback`, `io-15_no_connect_flag`, `io-15_open_drain_flags`, `io-8_fet_switched_pull`, `io-8_internal_pulls`, `io-8_series_pull`, `io-8_switched_pull`, `logic-7_fan_tach`, `logic-7_mcu_open_drain_receiver`, `logic-7_open_drain`, `logic-8_polarity`.
 
 <!-- berc:generated-end -->

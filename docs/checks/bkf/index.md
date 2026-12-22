@@ -34,7 +34,7 @@ References used throughout:
 | [`BKF-8` I2C device on a rail that can be off (backfeed should catch this)](bkf-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`BKF-9` Pins on a connector that an external device can drive while this board is unpowered: op-amp and MCU input clamps, pull-up PMOS body diodes and ESD diodes feed the rails. Needs powered-off-safe inputs, large series resistance or back-to-back switches](bkf-9.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`BKF-10` Level shifter or buffer whose own pull-ups feed an unpowered target through its outputs](bkf-10.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`BKF-11` USB VBUS joined to a system rail without a diode or switch on a board that can also be externally powered or act as host](bkf-11.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`BKF-11` USB VBUS joined to a system rail without a diode or switch on a board that can also be externally powered or act as host](bkf-11.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`BKF-12` Pull-up from a rail that can be off onto a bus that stays on: the bus feeds the off rail through the resistor and drags low ≈ BKF-7](bkf-12.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 
 <!-- berc:checks-end -->

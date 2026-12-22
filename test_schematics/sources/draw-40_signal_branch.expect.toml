@@ -17,6 +17,18 @@ check = "DEC-1"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-32"
 subjects = ["item text \"DRAW-40: R2 loops round ...\"", "sheet /"]
 
@@ -67,3 +79,11 @@ subjects = ["net GND"]
 [[finding]]
 check = "WIRE-13"
 subjects = ["net Net-(U1-OUT)", "pin U1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R2", "pin R2.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R3", "pin R3.1"]

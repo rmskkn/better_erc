@@ -92,3 +92,19 @@ subjects = ["net GND"]
 [[finding]]
 check = "WIRE-14"
 subjects = ["net /DDC1_SDA", "part J1", "pin J1.16"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.10", "pin J1.11", "pin J1.12", "pin J1.13", "pin J1.14", "pin J1.2", "pin J1.4", "pin J1.5", "pin J1.6", "pin J1.7", "pin J1.8", "pin J1.9"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J2", "pin J2.10", "pin J2.11", "pin J2.12", "pin J2.13", "pin J2.14", "pin J2.2", "pin J2.4", "pin J2.5", "pin J2.6", "pin J2.7", "pin J2.8", "pin J2.9"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J3", "pin J3.10", "pin J3.11", "pin J3.12", "pin J3.13", "pin J3.14", "pin J3.15", "pin J3.2", "pin J3.4", "pin J3.6", "pin J3.7", "pin J3.8", "pin J3.9"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J4", "pin J4.10", "pin J4.11", "pin J4.12", "pin J4.13", "pin J4.14", "pin J4.2", "pin J4.4", "pin J4.5", "pin J4.6", "pin J4.7", "pin J4.8", "pin J4.9"]

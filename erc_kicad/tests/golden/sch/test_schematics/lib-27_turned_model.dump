@@ -1,0 +1,137 @@
+board lib-27_turned_model
+fp J1 gfx F.CrtYd width 0.05 rect 96.5,96.5 103.5,103.5
+fp J1 lib Fixture:Hdr_Turned45 value HDR2 side front at 100,100 rot 0 mount smd
+fp J1 model ${KIPRJMOD}/Fixture.3dshapes/hdr_5mm.step rotate 0 0 45
+fp J1 text F.Fab HDR2 at 100,100 size 1
+fp J1 text F.SilkS J1 at 100,100 size 1
+fp J2 gfx F.CrtYd width 0.05 rect 111.5,96.5 118.5,103.5
+fp J2 lib Fixture:Hdr_Turned45 value HDR2 side front at 115,100 rot 0 mount smd
+fp J2 model ${KIPRJMOD}/Fixture.3dshapes/hdr_5mm.step rotate 0 0 45
+fp J2 text F.Fab HDR2 at 115,100 size 1
+fp J2 text F.SilkS J2 at 115,100 size 1
+fp J3 gfx F.CrtYd width 0.05 rect 126.5,96.5 133.5,103.5
+fp J3 lib Fixture:Hdr_RightAngles value HDR2 side front at 130,100 rot 0 mount smd
+fp J3 model ${KIPRJMOD}/Fixture.3dshapes/hdr_5mm.step rotate -90 0 270
+fp J3 text F.Fab HDR2 at 130,100 size 1
+fp J3 text F.SilkS J3 at 130,100 size 1
+fp J4 gfx F.CrtYd width 0.05 rect 141.5,96.5 148.5,103.5
+fp J4 lib Fixture:Hdr_ShellTilted value HDR2 side front at 145,100 rot 0 mount smd
+fp J4 model ${KIPRJMOD}/Fixture.3dshapes/hdr_5mm.step
+fp J4 model ${KIPRJMOD}/Fixture.3dshapes/hdr_shell.step rotate 89.5 0 0
+fp J4 text F.Fab HDR2 at 145,100 size 1
+fp J4 text F.SilkS J4 at 145,100 size 1
+fp J5 gfx F.CrtYd width 0.05 rect 96.5,111.5 103.5,118.5
+fp J5 lib Fixture:Hdr_HiddenTurned value HDR2 side front at 100,115 rot 0 mount smd
+fp J5 model ${KIPRJMOD}/Fixture.3dshapes/hdr_4mm.step rotate 0 0 45 hide
+fp J5 model ${KIPRJMOD}/Fixture.3dshapes/hdr_5mm.step
+fp J5 text F.Fab HDR2 at 100,115 size 1
+fp J5 text F.SilkS J5 at 100,115 size 1
+layout file lib-27_turned_model.kicad_pcb
+net unconnected-(J1-Pin_1-Pad1) class = Default @ sch lib-27_turned_model.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_1-Pad1) kind unconnected
+net unconnected-(J1-Pin_2-Pad2) class = Default @ sch lib-27_turned_model.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_2-Pad2) kind unconnected
+net unconnected-(J2-Pin_1-Pad1) class = Default @ sch lib-27_turned_model.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_1-Pad1) kind unconnected
+net unconnected-(J2-Pin_2-Pad2) class = Default @ sch lib-27_turned_model.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_2-Pad2) kind unconnected
+net unconnected-(J3-Pin_1-Pad1) class = Default @ sch lib-27_turned_model.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_1-Pad1) kind unconnected
+net unconnected-(J3-Pin_2-Pad2) class = Default @ sch lib-27_turned_model.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_2-Pad2) kind unconnected
+net unconnected-(J4-Pin_1-Pad1) class = Default @ sch lib-27_turned_model.kicad_sch note "effective net class"
+net unconnected-(J4-Pin_1-Pad1) kind unconnected
+net unconnected-(J4-Pin_2-Pad2) class = Default @ sch lib-27_turned_model.kicad_sch note "effective net class"
+net unconnected-(J4-Pin_2-Pad2) kind unconnected
+net unconnected-(J5-Pin_1-Pad1) class = Default @ sch lib-27_turned_model.kicad_sch note "effective net class"
+net unconnected-(J5-Pin_1-Pad1) kind unconnected
+net unconnected-(J5-Pin_2-Pad2) class = Default @ sch lib-27_turned_model.kicad_sch note "effective net class"
+net unconnected-(J5-Pin_2-Pad2) kind unconnected
+pad J1 1 kind smd shape rect at 98.73,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J1 2 kind smd shape rect at 101.27,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J2 1 kind smd shape rect at 113.73,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J2 2 kind smd shape rect at 116.27,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J3 1 kind smd shape rect at 128.73,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J3 2 kind smd shape rect at 131.27,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J4 1 kind smd shape rect at 143.73,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J4 2 kind smd shape rect at 146.27,100 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J5 1 kind smd shape rect at 98.73,115 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+pad J5 2 kind smd shape rect at 101.27,115 rot 0 size 1,2 layers F.Cu,F.Paste,F.Mask
+part J1 field Footprint = Fixture:Hdr_Turned45 @ sch lib-27_turned_model.kicad_sch
+part J1 field Value = HDR2 @ sch lib-27_turned_model.kicad_sch
+part J1 flag dnp = no @ sch lib-27_turned_model.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lib-27_turned_model.kicad_sch
+part J1 flag in_bom = yes @ sch lib-27_turned_model.kicad_sch
+part J1 flag on_board = yes @ sch lib-27_turned_model.kicad_sch
+part J1 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J1 unit 1 sheet / uuid 1b270000-0000-4000-8000-000000000002 line 17 at 30,30 rot 0
+part J1 value = text HDR2 @ sch lib-27_turned_model.kicad_sch note "from the Value field"
+part J2 field Footprint = Fixture:Hdr_Turned45 @ sch lib-27_turned_model.kicad_sch
+part J2 field Value = HDR2 @ sch lib-27_turned_model.kicad_sch
+part J2 flag dnp = no @ sch lib-27_turned_model.kicad_sch
+part J2 flag exclude_from_sim = no @ sch lib-27_turned_model.kicad_sch
+part J2 flag in_bom = yes @ sch lib-27_turned_model.kicad_sch
+part J2 flag on_board = yes @ sch lib-27_turned_model.kicad_sch
+part J2 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J2 unit 1 sheet / uuid 1b270000-0000-4000-8000-000000000011 line 24 at 70,30 rot 0
+part J2 value = text HDR2 @ sch lib-27_turned_model.kicad_sch note "from the Value field"
+part J3 field Footprint = Fixture:Hdr_RightAngles @ sch lib-27_turned_model.kicad_sch
+part J3 field Value = HDR2 @ sch lib-27_turned_model.kicad_sch
+part J3 flag dnp = no @ sch lib-27_turned_model.kicad_sch
+part J3 flag exclude_from_sim = no @ sch lib-27_turned_model.kicad_sch
+part J3 flag in_bom = yes @ sch lib-27_turned_model.kicad_sch
+part J3 flag on_board = yes @ sch lib-27_turned_model.kicad_sch
+part J3 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J3 unit 1 sheet / uuid 1b270000-0000-4000-8000-000000000020 line 31 at 110,30 rot 0
+part J3 value = text HDR2 @ sch lib-27_turned_model.kicad_sch note "from the Value field"
+part J4 field Footprint = Fixture:Hdr_ShellTilted @ sch lib-27_turned_model.kicad_sch
+part J4 field Value = HDR2 @ sch lib-27_turned_model.kicad_sch
+part J4 flag dnp = no @ sch lib-27_turned_model.kicad_sch
+part J4 flag exclude_from_sim = no @ sch lib-27_turned_model.kicad_sch
+part J4 flag in_bom = yes @ sch lib-27_turned_model.kicad_sch
+part J4 flag on_board = yes @ sch lib-27_turned_model.kicad_sch
+part J4 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J4 unit 1 sheet / uuid 1b270000-0000-4000-8000-000000000029 line 38 at 150,30 rot 0
+part J4 value = text HDR2 @ sch lib-27_turned_model.kicad_sch note "from the Value field"
+part J5 field Footprint = Fixture:Hdr_HiddenTurned @ sch lib-27_turned_model.kicad_sch
+part J5 field Value = HDR2 @ sch lib-27_turned_model.kicad_sch
+part J5 flag dnp = no @ sch lib-27_turned_model.kicad_sch
+part J5 flag exclude_from_sim = no @ sch lib-27_turned_model.kicad_sch
+part J5 flag in_bom = yes @ sch lib-27_turned_model.kicad_sch
+part J5 flag on_board = yes @ sch lib-27_turned_model.kicad_sch
+part J5 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J5 unit 1 sheet / uuid 1b270000-0000-4000-8000-000000000038 line 45 at 30,70 rot 0
+part J5 value = text HDR2 @ sch lib-27_turned_model.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net unconnected-(J1-Pin_1-Pad1)
+pin J1 1 type = passive @ sch lib-27_turned_model.kicad_sch
+pin J1 2 name Pin_2 unit 1 net unconnected-(J1-Pin_2-Pad2)
+pin J1 2 type = passive @ sch lib-27_turned_model.kicad_sch
+pin J2 1 name Pin_1 unit 1 net unconnected-(J2-Pin_1-Pad1)
+pin J2 1 type = passive @ sch lib-27_turned_model.kicad_sch
+pin J2 2 name Pin_2 unit 1 net unconnected-(J2-Pin_2-Pad2)
+pin J2 2 type = passive @ sch lib-27_turned_model.kicad_sch
+pin J3 1 name Pin_1 unit 1 net unconnected-(J3-Pin_1-Pad1)
+pin J3 1 type = passive @ sch lib-27_turned_model.kicad_sch
+pin J3 2 name Pin_2 unit 1 net unconnected-(J3-Pin_2-Pad2)
+pin J3 2 type = passive @ sch lib-27_turned_model.kicad_sch
+pin J4 1 name Pin_1 unit 1 net unconnected-(J4-Pin_1-Pad1)
+pin J4 1 type = passive @ sch lib-27_turned_model.kicad_sch
+pin J4 2 name Pin_2 unit 1 net unconnected-(J4-Pin_2-Pad2)
+pin J4 2 type = passive @ sch lib-27_turned_model.kicad_sch
+pin J5 1 name Pin_1 unit 1 net unconnected-(J5-Pin_1-Pad1)
+pin J5 1 type = passive @ sch lib-27_turned_model.kicad_sch
+pin J5 2 name Pin_2 unit 1 net unconnected-(J5-Pin_2-Pad2)
+pin J5 2 type = passive @ sch lib-27_turned_model.kicad_sch
+sheet / name "" file lib-27_turned_model.kicad_sch uuid /
+source file lib-27_turned_model.kicad_pcb
+source file lib-27_turned_model.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:HDR2 description "Pin header"
+symbol Fixture:HDR2 field Description "Pin header"
+symbol Fixture:HDR2 field Reference J
+symbol Fixture:HDR2 field Value HDR2
+symbol Fixture:HDR2 hash c1fdd6fbe6224157
+symbol Fixture:HDR2 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Fixture:HDR2 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Fixture:HDR2 units 1

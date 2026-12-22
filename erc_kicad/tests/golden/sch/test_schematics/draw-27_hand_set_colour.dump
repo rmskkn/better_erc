@@ -1,0 +1,70 @@
+board draw-27_hand_set_colour
+label / local COLD at 60.96,76.2 net /COLD
+label / local HOT at 60.96,50.8 net /HOT
+label / local PLAIN at 162.56,50.8 net /PLAIN
+net /COLD class = Default @ sch draw-27_hand_set_colour.kicad_sch note "effective net class"
+net /COLD kind named
+net /HOT class = Default @ sch draw-27_hand_set_colour.kicad_sch note "effective net class"
+net /HOT kind named
+net /PLAIN class = Default @ sch draw-27_hand_set_colour.kicad_sch note "effective net class"
+net /PLAIN kind named
+net Net-(R3-Pad2) class = Default @ sch draw-27_hand_set_colour.kicad_sch note "effective net class"
+net Net-(R3-Pad2) kind auto
+part R1 field Value = 10k @ sch draw-27_hand_set_colour.kicad_sch
+part R1 flag dnp = no @ sch draw-27_hand_set_colour.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-27_hand_set_colour.kicad_sch
+part R1 flag in_bom = yes @ sch draw-27_hand_set_colour.kicad_sch
+part R1 flag on_board = yes @ sch draw-27_hand_set_colour.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d2700000-0000-4000-8000-000000000001 line 14 at 50.8,63.5 rot 0
+part R1 value = text 10k @ sch draw-27_hand_set_colour.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-27_hand_set_colour.kicad_sch
+part R2 flag dnp = no @ sch draw-27_hand_set_colour.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-27_hand_set_colour.kicad_sch
+part R2 flag in_bom = yes @ sch draw-27_hand_set_colour.kicad_sch
+part R2 flag on_board = yes @ sch draw-27_hand_set_colour.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d2700000-0000-4000-8000-000000000004 line 15 at 101.6,63.5 rot 0
+part R2 value = text 10k @ sch draw-27_hand_set_colour.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch draw-27_hand_set_colour.kicad_sch
+part R3 flag dnp = no @ sch draw-27_hand_set_colour.kicad_sch
+part R3 flag exclude_from_sim = no @ sch draw-27_hand_set_colour.kicad_sch
+part R3 flag in_bom = yes @ sch draw-27_hand_set_colour.kicad_sch
+part R3 flag on_board = yes @ sch draw-27_hand_set_colour.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d2700000-0000-4000-8000-00000000000f line 24 at 152.4,63.5 rot 0
+part R3 value = text 10k @ sch draw-27_hand_set_colour.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch draw-27_hand_set_colour.kicad_sch
+part R4 flag dnp = no @ sch draw-27_hand_set_colour.kicad_sch
+part R4 flag exclude_from_sim = no @ sch draw-27_hand_set_colour.kicad_sch
+part R4 flag in_bom = yes @ sch draw-27_hand_set_colour.kicad_sch
+part R4 flag on_board = yes @ sch draw-27_hand_set_colour.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid d2700000-0000-4000-8000-000000000012 line 25 at 203.2,63.5 rot 0
+part R4 value = text 10k @ sch draw-27_hand_set_colour.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /HOT
+pin R1 1 type = passive @ sch draw-27_hand_set_colour.kicad_sch
+pin R1 2 name "" unit 1 net /COLD
+pin R1 2 type = passive @ sch draw-27_hand_set_colour.kicad_sch
+pin R2 1 name "" unit 1 net /HOT
+pin R2 1 type = passive @ sch draw-27_hand_set_colour.kicad_sch
+pin R2 2 name "" unit 1 net /COLD
+pin R2 2 type = passive @ sch draw-27_hand_set_colour.kicad_sch
+pin R3 1 name "" unit 1 net /PLAIN
+pin R3 1 type = passive @ sch draw-27_hand_set_colour.kicad_sch
+pin R3 2 name "" unit 1 net Net-(R3-Pad2)
+pin R3 2 type = passive @ sch draw-27_hand_set_colour.kicad_sch
+pin R4 1 name "" unit 1 net /PLAIN
+pin R4 1 type = passive @ sch draw-27_hand_set_colour.kicad_sch
+pin R4 2 name "" unit 1 net Net-(R3-Pad2)
+pin R4 2 type = passive @ sch draw-27_hand_set_colour.kicad_sch
+sheet / name "" file draw-27_hand_set_colour.kicad_sch uuid /
+source file draw-27_hand_set_colour.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1

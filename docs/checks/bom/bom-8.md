@@ -56,4 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: turn the LED round in the schematic, and check the footprint's pad 1 against the datasheet's cathode mark
 ```
 
+BOM-8 also fires on the test schematics of other checks: `leak-5_battery_leds`.
+
 <!-- berc:generated-end -->

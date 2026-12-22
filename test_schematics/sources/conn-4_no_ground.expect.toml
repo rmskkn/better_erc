@@ -93,3 +93,7 @@ subjects = ["net /CAN2_RX", "pin U2.4"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /CAN2_TX", "pin U2.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J3", "pin J3.1", "pin J3.2"]

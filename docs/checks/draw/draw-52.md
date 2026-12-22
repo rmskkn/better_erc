@@ -35,6 +35,6 @@ Set them in the project file under `[checks."DRAW-52"]`, or for one run with `--
 | `DRAW-52.parts_max` | 3 | most parts wired to each other that still make an island; a larger group is a circuit of its own |
 | `DRAW-52.pins_max` | 4 | most drawn pins a symbol of an island has: an IC with a label on every pin is a hub, not an island |
 
-DRAW-52 also fires on the test schematics of other checks: `draw-28_label_off_wire`, `draw-36_loop_and_stub_labels`, `draw-57_repeated_circuit`.
+DRAW-52 also fires on the test schematics of other checks: `draw-10_label_column`, `draw-27_hand_set_colour`, `draw-28_label_off_wire`, `draw-36_loop_and_stub_labels`, `draw-4_t_without_junction`, `draw-57_repeated_circuit`.
 
 <!-- berc:generated-end -->

@@ -76,10 +76,6 @@ subjects = ["net /SENSE", "part U2", "part U3", "part U4", "part U5", "part U6",
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U2", "pin U2.1"]
-
-[[finding]]
-check = "TEST-1"
 subjects = ["part U4", "pin U4.1"]
 
 [[finding]]
@@ -105,3 +101,8 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net unconnected-(U2-VCC-Pad1)"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.1"]
+also = ["TEST-1"]

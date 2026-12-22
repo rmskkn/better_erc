@@ -1,0 +1,99 @@
+# What better_erc finds on ana-8_input_beyond_supply.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-22"
+subjects = ["net /IN4A", "part R4", "part R5"]
+
+[[finding]]
+check = "ANA-8"
+subjects = ["part U1", "pin U1.3"]
+
+[[finding]]
+check = "ANA-8"
+subjects = ["part U1", "pin U1.5"]
+
+[[finding]]
+check = "ANA-8"
+subjects = ["part U2", "pin U2.5"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R4", "part R5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ana-8_input_beyond_supply"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +15V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BIPOLAR"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +15V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /PROBE", "pin U4.5"]
+also = ["IO-6"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +12V", "part R4", "part R5"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board ana-8_input_beyond_supply"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +15V", "part U3"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-4"
+subjects = ["net +12V", "net GND", "part R4", "part R5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +15V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BIPOLAR"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

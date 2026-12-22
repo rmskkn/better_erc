@@ -9,6 +9,18 @@ check = "DBG-4"
 subjects = ["net +5V"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-40"
 subjects = ["item wire of +5V (R1.1)", "sheet /"]
 
@@ -22,13 +34,14 @@ check = "NAME-7"
 subjects = ["board draw-40_power_sideways"]
 
 [[finding]]
-check = "TEST-1"
-subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3", "pin U1.4", "pin U1.6", "pin U1.7"]
-
-[[finding]]
 check = "TEST-4"
 subjects = ["net +5V"]
 
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3", "pin U1.4", "pin U1.6", "pin U1.7"]
+also = ["TEST-1"]

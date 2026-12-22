@@ -1,0 +1,406 @@
+board leak-7_battery_dividers
+label / local DIV1 at 104.14,27.94 net /DIV1
+label / local DIV1 at 241.3,34.29 net /DIV1
+label / local DIV1 at 284.48,26.67 net /DIV1
+label / local DIV2 at 25.4,72.39 net /DIV2
+label / local DIV2 at 327.66,34.29 net /DIV2
+label / local DIV2 at 370.84,26.67 net /DIV2
+label / local DIV2_F at 25.4,80.01 net /DIV2_F
+label / local DIV2_F at 104.14,30.48 net /DIV2_F
+label / local DIV3 at 68.58,80.01 net /DIV3
+label / local DIV3 at 111.76,72.39 net /DIV3
+label / local DIV3 at 147.32,27.94 net /DIV3
+label / local DIV4 at 147.32,30.48 net /DIV4
+label / local DIV4 at 154.94,80.01 net /DIV4
+label / local DIV4 at 198.12,72.39 net /DIV4
+label / local DIV4_EN at 190.5,27.94 net /DIV4_EN
+label / local DIV4_EN at 236.22,76.2 net /DIV4_EN
+label / local DIV4_K at 198.12,80.01 net /DIV4_K
+label / local DIV4_K at 243.84,71.12 net /DIV4_K
+label / local DIV5 at 284.48,80.01 net /DIV5
+label / local DIV5 at 327.66,72.39 net /DIV5
+label / local DIV5 at 365.76,68.58 net /DIV5
+label / local DIV6 at 25.4,125.73 net /DIV6
+label / local DIV6 at 68.58,118.11 net /DIV6
+label / local DIV6 at 190.5,30.48 net /DIV6
+label / power +3V3 at 25.4,118.11 net +3V3
+label / power +3V3 at 60.96,27.94 net +3V3
+label / power +3V3 at 104.14,22.86 net +3V3
+label / power +3V3 at 147.32,22.86 net +3V3
+label / power +3V3 at 190.5,22.86 net +3V3
+label / power +BATT at 25.4,26.67 net +BATT
+label / power +BATT at 60.96,22.86 net +BATT
+label / power +BATT at 68.58,72.39 net +BATT
+label / power +BATT at 154.94,72.39 net +BATT
+label / power +BATT at 241.3,26.67 net +BATT
+label / power +BATT at 284.48,72.39 net +BATT
+label / power +BATT at 327.66,26.67 net +BATT
+label / power GND at 25.4,34.29 net GND
+label / power GND at 60.96,25.4 net GND
+label / power GND at 68.58,125.73 net GND
+label / power GND at 104.14,25.4 net GND
+label / power GND at 111.76,80.01 net GND
+label / power GND at 147.32,25.4 net GND
+label / power GND at 190.5,25.4 net GND
+label / power GND at 243.84,81.28 net GND
+label / power GND at 284.48,34.29 net GND
+label / power GND at 327.66,80.01 net GND
+label / power GND at 365.76,71.12 net GND
+label / power GND at 370.84,34.29 net GND
+net +3V3 class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net +3V3 kind power
+net +BATT class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net +BATT kind power
+net /DIV1 class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net /DIV1 kind named
+net /DIV2 class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net /DIV2 kind named
+net /DIV2_F class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net /DIV2_F kind named
+net /DIV3 class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net /DIV3 kind named
+net /DIV4 class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net /DIV4 kind named
+net /DIV4_EN class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net /DIV4_EN kind named
+net /DIV4_K class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net /DIV4_K kind named
+net /DIV5 class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net /DIV5 kind named
+net /DIV6 class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net /DIV6 kind named
+net GND class = Default @ sch leak-7_battery_dividers.kicad_sch note "effective net class"
+net GND kind power
+part BT1 field Value = Li-ion @ sch leak-7_battery_dividers.kicad_sch
+part BT1 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part BT1 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part BT1 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part BT1 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part BT1 lib Device:Battery_Cell sheet / symbol Device:Battery_Cell
+part BT1 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000001 line 106 at 25.4,30.48 rot 0
+part BT1 value = text Li-ion @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part J1 field Value = GAUGE @ sch leak-7_battery_dividers.kicad_sch
+part J1 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part J1 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part J1 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part J1 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000123 line 418 at 370.84,76.2 rot 0
+part J1 value = text GAUGE @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part Q1 field Value = 2N7002 @ sch leak-7_battery_dividers.kicad_sch
+part Q1 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part Q1 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part Q1 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part Q1 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q1 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000103 line 368 at 241.3,76.2 rot 0
+part Q1 value = text 2N7002 @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R1 field Value = 100k @ sch leak-7_battery_dividers.kicad_sch
+part R1 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R1 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R1 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R1 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000051 line 236 at 241.3,30.48 rot 0
+part R1 value = text 100k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R2 field Value = 100k @ sch leak-7_battery_dividers.kicad_sch
+part R2 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R2 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R2 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R2 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000057 line 252 at 284.48,30.48 rot 0
+part R2 value = text 100k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch leak-7_battery_dividers.kicad_sch
+part R3 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R3 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R3 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R3 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000063 line 268 at 327.66,30.48 rot 0
+part R3 value = text 10k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch leak-7_battery_dividers.kicad_sch
+part R4 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R4 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R4 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R4 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000069 line 284 at 370.84,30.48 rot 0
+part R4 value = text 10k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R5 field Value = 1k @ sch leak-7_battery_dividers.kicad_sch
+part R5 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R5 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R5 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R5 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000075 line 300 at 25.4,76.2 rot 0
+part R5 value = text 1k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R6 field Value = 2M2 @ sch leak-7_battery_dividers.kicad_sch
+part R6 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R6 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R6 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R6 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000080 line 310 at 68.58,76.2 rot 0
+part R6 value = text 2M2 @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R7 field Value = 2M2 @ sch leak-7_battery_dividers.kicad_sch
+part R7 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R7 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R7 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R7 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000086 line 326 at 111.76,76.2 rot 0
+part R7 value = text 2M2 @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R8 field Value = 100k @ sch leak-7_battery_dividers.kicad_sch
+part R8 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R8 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R8 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R8 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000092 line 342 at 154.94,76.2 rot 0
+part R8 value = text 100k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R9 field Value = 100k @ sch leak-7_battery_dividers.kicad_sch
+part R9 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R9 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R9 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R9 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000098 line 358 at 198.12,76.2 rot 0
+part R9 value = text 100k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R10 field Value = 100k @ sch leak-7_battery_dividers.kicad_sch
+part R10 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R10 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R10 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R10 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000111 line 386 at 284.48,76.2 rot 0
+part R10 value = text 100k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R11 field Value = 100k @ sch leak-7_battery_dividers.kicad_sch
+part R11 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R11 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R11 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R11 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000117 line 402 at 327.66,76.2 rot 0
+part R11 value = text 100k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R12 field Value = 47k @ sch leak-7_battery_dividers.kicad_sch
+part R12 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R12 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R12 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R12 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000129 line 434 at 25.4,121.92 rot 0
+part R12 value = text 47k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part R13 field Value = 47k @ sch leak-7_battery_dividers.kicad_sch
+part R13 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part R13 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part R13 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part R13 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000135 line 450 at 68.58,121.92 rot 0
+part R13 value = text 47k @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part U1 field Value = LDO @ sch leak-7_battery_dividers.kicad_sch
+part U1 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part U1 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part U1 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part U1 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part U1 lib Regulator_Linear:LDO sheet / symbol Regulator_Linear:LDO
+part U1 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000008 line 128 at 68.58,30.48 rot 0
+part U1 value = text LDO @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part U2 field Value = MCU_IO @ sch leak-7_battery_dividers.kicad_sch
+part U2 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part U2 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part U2 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part U2 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part U2 lib MCU_Fixture:MCU_IO sheet / symbol MCU_Fixture:MCU_IO
+part U2 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000018 line 158 at 111.76,30.48 rot 0
+part U2 value = text MCU_IO @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part U3 field Value = MCU_IO @ sch leak-7_battery_dividers.kicad_sch
+part U3 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part U3 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part U3 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part U3 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part U3 lib MCU_Fixture:MCU_IO sheet / symbol MCU_Fixture:MCU_IO
+part U3 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000029 line 184 at 154.94,30.48 rot 0
+part U3 value = text MCU_IO @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+part U4 field Value = MCU_IO @ sch leak-7_battery_dividers.kicad_sch
+part U4 flag dnp = no @ sch leak-7_battery_dividers.kicad_sch
+part U4 flag exclude_from_sim = no @ sch leak-7_battery_dividers.kicad_sch
+part U4 flag in_bom = yes @ sch leak-7_battery_dividers.kicad_sch
+part U4 flag on_board = yes @ sch leak-7_battery_dividers.kicad_sch
+part U4 lib MCU_Fixture:MCU_IO sheet / symbol MCU_Fixture:MCU_IO
+part U4 unit 1 sheet / uuid 1ea70007-0000-4000-8000-000000000040 line 210 at 198.12,30.48 rot 0
+part U4 value = text MCU_IO @ sch leak-7_battery_dividers.kicad_sch note "from the Value field"
+pin BT1 1 name + unit 1 net +BATT
+pin BT1 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin BT1 2 name - unit 1 net GND
+pin BT1 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /DIV5
+pin J1 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin Q1 1 name G unit 1 net /DIV4_EN
+pin Q1 1 type = input @ sch leak-7_battery_dividers.kicad_sch
+pin Q1 2 name S unit 1 net GND
+pin Q1 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin Q1 3 name D unit 1 net /DIV4_K
+pin Q1 3 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R1 1 name "" unit 1 net +BATT
+pin R1 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R1 2 name "" unit 1 net /DIV1
+pin R1 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R2 1 name "" unit 1 net /DIV1
+pin R2 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R3 1 name "" unit 1 net +BATT
+pin R3 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R3 2 name "" unit 1 net /DIV2
+pin R3 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R4 1 name "" unit 1 net /DIV2
+pin R4 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R5 1 name "" unit 1 net /DIV2
+pin R5 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R5 2 name "" unit 1 net /DIV2_F
+pin R5 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R6 1 name "" unit 1 net +BATT
+pin R6 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R6 2 name "" unit 1 net /DIV3
+pin R6 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R7 1 name "" unit 1 net /DIV3
+pin R7 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R8 1 name "" unit 1 net +BATT
+pin R8 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R8 2 name "" unit 1 net /DIV4
+pin R8 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R9 1 name "" unit 1 net /DIV4
+pin R9 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R9 2 name "" unit 1 net /DIV4_K
+pin R9 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R10 1 name "" unit 1 net +BATT
+pin R10 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R10 2 name "" unit 1 net /DIV5
+pin R10 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R11 1 name "" unit 1 net /DIV5
+pin R11 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R11 2 name "" unit 1 net GND
+pin R11 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R12 1 name "" unit 1 net +3V3
+pin R12 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R12 2 name "" unit 1 net /DIV6
+pin R12 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R13 1 name "" unit 1 net /DIV6
+pin R13 1 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin R13 2 name "" unit 1 net GND
+pin R13 2 type = passive @ sch leak-7_battery_dividers.kicad_sch
+pin U1 1 name VI unit 1 net +BATT
+pin U1 1 type = power_in @ sch leak-7_battery_dividers.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch leak-7_battery_dividers.kicad_sch
+pin U1 3 name VO unit 1 net +3V3
+pin U1 3 type = power_out @ sch leak-7_battery_dividers.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch leak-7_battery_dividers.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch leak-7_battery_dividers.kicad_sch
+pin U2 3 name PA0 unit 1 net /DIV1
+pin U2 3 type = bidirectional @ sch leak-7_battery_dividers.kicad_sch
+pin U2 4 name PA1 unit 1 net /DIV2_F
+pin U2 4 type = bidirectional @ sch leak-7_battery_dividers.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch leak-7_battery_dividers.kicad_sch
+pin U3 2 name VSS unit 1 net GND
+pin U3 2 type = power_in @ sch leak-7_battery_dividers.kicad_sch
+pin U3 3 name PA0 unit 1 net /DIV3
+pin U3 3 type = bidirectional @ sch leak-7_battery_dividers.kicad_sch
+pin U3 4 name PA1 unit 1 net /DIV4
+pin U3 4 type = bidirectional @ sch leak-7_battery_dividers.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch leak-7_battery_dividers.kicad_sch
+pin U4 2 name VSS unit 1 net GND
+pin U4 2 type = power_in @ sch leak-7_battery_dividers.kicad_sch
+pin U4 3 name PA0 unit 1 net /DIV4_EN
+pin U4 3 type = bidirectional @ sch leak-7_battery_dividers.kicad_sch
+pin U4 4 name PA1 unit 1 net /DIV6
+pin U4 4 type = bidirectional @ sch leak-7_battery_dividers.kicad_sch
+sheet / name "" file leak-7_battery_dividers.kicad_sch uuid /
+source file leak-7_battery_dividers.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 9d5a102eadbd54ad
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:Battery_Cell description "Single-cell battery"
+symbol Device:Battery_Cell field Description "Single-cell battery"
+symbol Device:Battery_Cell field Reference BT
+symbol Device:Battery_Cell field Value Battery_Cell
+symbol Device:Battery_Cell hash dc8745f430c99df8
+symbol Device:Battery_Cell pin 1 unit 1 body 1 name + type passive style line
+symbol Device:Battery_Cell pin 2 unit 1 body 1 name - type passive style line
+symbol Device:Battery_Cell units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_IO description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO field Reference U
+symbol MCU_Fixture:MCU_IO field Value MCU_IO
+symbol MCU_Fixture:MCU_IO hash 9ee09c8327612571
+symbol MCU_Fixture:MCU_IO pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO units 1
+symbol Regulator_Linear:LDO description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Reference U
+symbol Regulator_Linear:LDO field Value LDO
+symbol Regulator_Linear:LDO hash 689b53487341f293
+symbol Regulator_Linear:LDO pin 1 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:LDO pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO pin 3 unit 1 body 1 name VO type power_out style line
+symbol Regulator_Linear:LDO units 1
+symbol Transistor_FET:2N7002 description "N-Channel MOSFET"
+symbol Transistor_FET:2N7002 field Description "N-Channel MOSFET"
+symbol Transistor_FET:2N7002 field Reference Q
+symbol Transistor_FET:2N7002 field Value 2N7002
+symbol Transistor_FET:2N7002 hash 30249cdd9253f9c6
+symbol Transistor_FET:2N7002 pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:2N7002 pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:2N7002 pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:2N7002 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+BATT description "Power symbol +BATT"
+symbol power:+BATT field Description "Power symbol +BATT"
+symbol power:+BATT field Reference "#PWR"
+symbol power:+BATT field Value +BATT
+symbol power:+BATT hash a314f4b9927a0654
+symbol power:+BATT pin 1 unit 1 body 1 name +BATT type power_in style line
+symbol power:+BATT units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

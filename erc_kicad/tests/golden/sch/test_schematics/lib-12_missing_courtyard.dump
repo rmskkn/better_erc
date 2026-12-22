@@ -1,0 +1,220 @@
+board lib-12_missing_courtyard
+fp E1 lib Fixture:SparkGap_Copper value SPARK_GAP side front at 130,115 rot 0 exclude_from_bom
+fp E1 text F.Fab SPARK_GAP at 130,115 size 1
+fp E1 text F.SilkS E1 at 130,115 size 1
+fp J1 lib Fixture:Header_NoCourtyard value HDR2 side front at 100,100 rot 0 mount through_hole
+fp J1 text F.Fab HDR2 at 100,100 size 1
+fp J1 text F.SilkS J1 at 100,100 size 1
+fp J2 gfx F.CrtYd width 0.05 rect 113.2,98.2 116.8,104.35
+fp J2 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value HDR2 side front at 115,100 rot 0 mount through_hole
+fp J2 text F.Fab HDR2 at 115,100 size 1
+fp J2 text F.SilkS J2 at 115,100 size 1
+fp J3 gfx F.CrtYd width 0.05 line 128.2,98.2 131.8,98.2
+fp J3 gfx F.CrtYd width 0.05 line 131.8,98.2 131.8,104.35
+fp J3 gfx F.CrtYd width 0.05 line 131.8,104.35 128.2,104.35
+fp J3 lib Fixture:Header_OpenCourtyard value HDR2 side front at 130,100 rot 0 mount through_hole
+fp J3 text F.Fab HDR2 at 130,100 size 1
+fp J3 text F.SilkS J3 at 130,100 size 1
+fp J4 lib Fixture:Header_CourtyardWaived value HDR2 side front at 145,100 rot 0 mount through_hole allow_missing_courtyard
+fp J4 text F.Fab HDR2 at 145,100 size 1
+fp J4 text F.SilkS J4 at 145,100 size 1
+fp J5 gfx F.CrtYd width 0.05 line 98.2,113.2 101.8,113.2
+fp J5 gfx F.CrtYd width 0.05 line 98.2,119.35 98.2,113.21
+fp J5 gfx F.CrtYd width 0.05 line 101.8,113.2 101.8,119.35
+fp J5 gfx F.CrtYd width 0.05 line 101.8,119.35 98.2,119.35
+fp J5 lib Fixture:Header_CourtyardLines value HDR2 side front at 100,115 rot 0 mount through_hole
+fp J5 text F.Fab HDR2 at 100,115 size 1
+fp J5 text F.SilkS J5 at 100,115 size 1
+fp J6 gfx B.CrtYd width 0.05 arc 113.2,117.54 115,119.34 116.8,117.54
+fp J6 gfx B.CrtYd width 0.05 arc 116.8,115 115,113.2 113.2,115
+fp J6 gfx B.CrtYd width 0.05 line 113.2,115 113.2,117.54
+fp J6 gfx B.CrtYd width 0.05 line 116.8,117.54 116.8,115
+fp J6 lib Fixture:Header_CourtyardArcs value HDR2 side front at 115,115 rot 0 mount through_hole
+fp J6 text F.Fab HDR2 at 115,115 size 1
+fp J6 text F.SilkS J6 at 115,115 size 1
+fp NT1 lib Fixture:NetTie-2 value NET_TIE side front at 145,115 rot 0
+fp NT1 text F.Fab NET_TIE at 145,115 size 1
+fp NT1 text F.SilkS NT1 at 145,115 size 1
+fp NT1 tie 1 2
+layout file lib-12_missing_courtyard.kicad_pcb
+net unconnected-(E1-Pad1) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(E1-Pad1) kind unconnected
+net unconnected-(E1-Pad2) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(E1-Pad2) kind unconnected
+net unconnected-(J1-Pin_1-Pad1) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_1-Pad1) kind unconnected
+net unconnected-(J1-Pin_2-Pad2) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_2-Pad2) kind unconnected
+net unconnected-(J2-Pin_1-Pad1) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_1-Pad1) kind unconnected
+net unconnected-(J2-Pin_2-Pad2) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_2-Pad2) kind unconnected
+net unconnected-(J3-Pin_1-Pad1) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_1-Pad1) kind unconnected
+net unconnected-(J3-Pin_2-Pad2) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_2-Pad2) kind unconnected
+net unconnected-(J4-Pin_1-Pad1) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J4-Pin_1-Pad1) kind unconnected
+net unconnected-(J4-Pin_2-Pad2) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J4-Pin_2-Pad2) kind unconnected
+net unconnected-(J5-Pin_1-Pad1) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J5-Pin_1-Pad1) kind unconnected
+net unconnected-(J5-Pin_2-Pad2) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J5-Pin_2-Pad2) kind unconnected
+net unconnected-(J6-Pin_1-Pad1) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J6-Pin_1-Pad1) kind unconnected
+net unconnected-(J6-Pin_2-Pad2) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(J6-Pin_2-Pad2) kind unconnected
+net unconnected-(NT1-Pad1) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(NT1-Pad1) kind unconnected
+net unconnected-(NT1-Pad2) class = Default @ sch lib-12_missing_courtyard.kicad_sch note "effective net class"
+net unconnected-(NT1-Pad2) kind unconnected
+pad E1 1 kind smd shape rect at 129.675,115 rot 0 size 0.5,0.5 layers F.Cu
+pad E1 2 kind smd shape rect at 130.325,115 rot 0 size 0.5,0.5 layers F.Cu
+pad J1 1 kind thru_hole shape rect at 100,100 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J1 2 kind thru_hole shape oval at 100,102.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J2 1 kind thru_hole shape rect at 115,100 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J2 2 kind thru_hole shape oval at 115,102.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J3 1 kind thru_hole shape rect at 130,100 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J3 2 kind thru_hole shape oval at 130,102.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J4 1 kind thru_hole shape rect at 145,100 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J4 2 kind thru_hole shape oval at 145,102.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J5 1 kind thru_hole shape rect at 100,115 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J5 2 kind thru_hole shape oval at 100,117.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J6 1 kind thru_hole shape rect at 115,115 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J6 2 kind thru_hole shape oval at 115,117.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad NT1 1 kind smd shape rect at 144.675,115 rot 0 size 0.5,0.5 layers F.Cu
+pad NT1 2 kind smd shape rect at 145.325,115 rot 0 size 0.5,0.5 layers F.Cu
+part E1 field Footprint = Fixture:SparkGap_Copper @ sch lib-12_missing_courtyard.kicad_sch
+part E1 field Value = SPARK_GAP @ sch lib-12_missing_courtyard.kicad_sch
+part E1 flag dnp = no @ sch lib-12_missing_courtyard.kicad_sch
+part E1 flag exclude_from_sim = no @ sch lib-12_missing_courtyard.kicad_sch
+part E1 flag in_bom = yes @ sch lib-12_missing_courtyard.kicad_sch
+part E1 flag on_board = yes @ sch lib-12_missing_courtyard.kicad_sch
+part E1 lib Fixture:SPARK_GAP sheet / symbol Fixture:SPARK_GAP
+part E1 unit 1 sheet / uuid 1b120001-0000-4000-8000-000000000001 line 81 at 152.4,101.6 rot 0
+part E1 value = text SPARK_GAP @ sch lib-12_missing_courtyard.kicad_sch note "from the Value field"
+part J1 field Footprint = Fixture:Header_NoCourtyard @ sch lib-12_missing_courtyard.kicad_sch
+part J1 field Value = HDR2 @ sch lib-12_missing_courtyard.kicad_sch
+part J1 flag dnp = no @ sch lib-12_missing_courtyard.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lib-12_missing_courtyard.kicad_sch
+part J1 flag in_bom = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J1 flag on_board = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J1 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J1 unit 1 sheet / uuid 1b120000-0000-4000-8000-000000000002 line 39 at 50.8,50.8 rot 0
+part J1 value = text HDR2 @ sch lib-12_missing_courtyard.kicad_sch note "from the Value field"
+part J2 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lib-12_missing_courtyard.kicad_sch
+part J2 field Value = HDR2 @ sch lib-12_missing_courtyard.kicad_sch
+part J2 flag dnp = no @ sch lib-12_missing_courtyard.kicad_sch
+part J2 flag exclude_from_sim = no @ sch lib-12_missing_courtyard.kicad_sch
+part J2 flag in_bom = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J2 flag on_board = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J2 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J2 unit 1 sheet / uuid 1b120000-0000-4000-8000-000000000005 line 46 at 101.6,50.8 rot 0
+part J2 value = text HDR2 @ sch lib-12_missing_courtyard.kicad_sch note "from the Value field"
+part J3 field Footprint = Fixture:Header_OpenCourtyard @ sch lib-12_missing_courtyard.kicad_sch
+part J3 field Value = HDR2 @ sch lib-12_missing_courtyard.kicad_sch
+part J3 flag dnp = no @ sch lib-12_missing_courtyard.kicad_sch
+part J3 flag exclude_from_sim = no @ sch lib-12_missing_courtyard.kicad_sch
+part J3 flag in_bom = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J3 flag on_board = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J3 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J3 unit 1 sheet / uuid 1b120000-0000-4000-8000-000000000008 line 53 at 152.4,50.8 rot 0
+part J3 value = text HDR2 @ sch lib-12_missing_courtyard.kicad_sch note "from the Value field"
+part J4 field Footprint = Fixture:Header_CourtyardWaived @ sch lib-12_missing_courtyard.kicad_sch
+part J4 field Value = HDR2 @ sch lib-12_missing_courtyard.kicad_sch
+part J4 flag dnp = no @ sch lib-12_missing_courtyard.kicad_sch
+part J4 flag exclude_from_sim = no @ sch lib-12_missing_courtyard.kicad_sch
+part J4 flag in_bom = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J4 flag on_board = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J4 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J4 unit 1 sheet / uuid 1b120000-0000-4000-8000-000000000011 line 60 at 203.2,50.8 rot 0
+part J4 value = text HDR2 @ sch lib-12_missing_courtyard.kicad_sch note "from the Value field"
+part J5 field Footprint = Fixture:Header_CourtyardLines @ sch lib-12_missing_courtyard.kicad_sch
+part J5 field Value = HDR2 @ sch lib-12_missing_courtyard.kicad_sch
+part J5 flag dnp = no @ sch lib-12_missing_courtyard.kicad_sch
+part J5 flag exclude_from_sim = no @ sch lib-12_missing_courtyard.kicad_sch
+part J5 flag in_bom = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J5 flag on_board = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J5 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J5 unit 1 sheet / uuid 1b120000-0000-4000-8000-000000000014 line 67 at 50.8,101.6 rot 0
+part J5 value = text HDR2 @ sch lib-12_missing_courtyard.kicad_sch note "from the Value field"
+part J6 field Footprint = Fixture:Header_CourtyardArcs @ sch lib-12_missing_courtyard.kicad_sch
+part J6 field Value = HDR2 @ sch lib-12_missing_courtyard.kicad_sch
+part J6 flag dnp = no @ sch lib-12_missing_courtyard.kicad_sch
+part J6 flag exclude_from_sim = no @ sch lib-12_missing_courtyard.kicad_sch
+part J6 flag in_bom = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J6 flag on_board = yes @ sch lib-12_missing_courtyard.kicad_sch
+part J6 lib Fixture:HDR2 sheet / symbol Fixture:HDR2
+part J6 unit 1 sheet / uuid 1b120000-0000-4000-8000-000000000017 line 74 at 101.6,101.6 rot 0
+part J6 value = text HDR2 @ sch lib-12_missing_courtyard.kicad_sch note "from the Value field"
+part NT1 field Footprint = Fixture:NetTie-2 @ sch lib-12_missing_courtyard.kicad_sch
+part NT1 field Value = NET_TIE @ sch lib-12_missing_courtyard.kicad_sch
+part NT1 flag dnp = no @ sch lib-12_missing_courtyard.kicad_sch
+part NT1 flag exclude_from_sim = no @ sch lib-12_missing_courtyard.kicad_sch
+part NT1 flag in_bom = yes @ sch lib-12_missing_courtyard.kicad_sch
+part NT1 flag on_board = yes @ sch lib-12_missing_courtyard.kicad_sch
+part NT1 lib Fixture:NET_TIE sheet / symbol Fixture:NET_TIE
+part NT1 unit 1 sheet / uuid 1b120001-0000-4000-8000-000000000009 line 88 at 203.2,101.6 rot 0
+part NT1 value = text NET_TIE @ sch lib-12_missing_courtyard.kicad_sch note "from the Value field"
+pin E1 1 name 1 unit 1 net unconnected-(E1-Pad1)
+pin E1 1 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin E1 2 name 2 unit 1 net unconnected-(E1-Pad2)
+pin E1 2 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J1 1 name Pin_1 unit 1 net unconnected-(J1-Pin_1-Pad1)
+pin J1 1 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J1 2 name Pin_2 unit 1 net unconnected-(J1-Pin_2-Pad2)
+pin J1 2 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J2 1 name Pin_1 unit 1 net unconnected-(J2-Pin_1-Pad1)
+pin J2 1 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J2 2 name Pin_2 unit 1 net unconnected-(J2-Pin_2-Pad2)
+pin J2 2 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J3 1 name Pin_1 unit 1 net unconnected-(J3-Pin_1-Pad1)
+pin J3 1 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J3 2 name Pin_2 unit 1 net unconnected-(J3-Pin_2-Pad2)
+pin J3 2 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J4 1 name Pin_1 unit 1 net unconnected-(J4-Pin_1-Pad1)
+pin J4 1 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J4 2 name Pin_2 unit 1 net unconnected-(J4-Pin_2-Pad2)
+pin J4 2 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J5 1 name Pin_1 unit 1 net unconnected-(J5-Pin_1-Pad1)
+pin J5 1 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J5 2 name Pin_2 unit 1 net unconnected-(J5-Pin_2-Pad2)
+pin J5 2 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J6 1 name Pin_1 unit 1 net unconnected-(J6-Pin_1-Pad1)
+pin J6 1 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin J6 2 name Pin_2 unit 1 net unconnected-(J6-Pin_2-Pad2)
+pin J6 2 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin NT1 1 name 1 unit 1 net unconnected-(NT1-Pad1)
+pin NT1 1 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+pin NT1 2 name 2 unit 1 net unconnected-(NT1-Pad2)
+pin NT1 2 type = passive @ sch lib-12_missing_courtyard.kicad_sch
+sheet / name "" file lib-12_missing_courtyard.kicad_sch uuid /
+source file lib-12_missing_courtyard.kicad_pcb
+source file lib-12_missing_courtyard.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:HDR2 description "Pin header"
+symbol Fixture:HDR2 field Description "Pin header"
+symbol Fixture:HDR2 field Reference J
+symbol Fixture:HDR2 field Value HDR2
+symbol Fixture:HDR2 hash c1fdd6fbe6224157
+symbol Fixture:HDR2 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Fixture:HDR2 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Fixture:HDR2 units 1
+symbol Fixture:NET_TIE description "Net tie"
+symbol Fixture:NET_TIE field Description "Net tie"
+symbol Fixture:NET_TIE field Reference NT
+symbol Fixture:NET_TIE field Value NET_TIE
+symbol Fixture:NET_TIE hash 27654a0999d3172c
+symbol Fixture:NET_TIE pin 1 unit 1 body 1 name 1 type passive style line
+symbol Fixture:NET_TIE pin 2 unit 1 body 1 name 2 type passive style line
+symbol Fixture:NET_TIE units 1
+symbol Fixture:SPARK_GAP description "Spark gap in copper"
+symbol Fixture:SPARK_GAP field Description "Spark gap in copper"
+symbol Fixture:SPARK_GAP field Reference E
+symbol Fixture:SPARK_GAP field Value SPARK_GAP
+symbol Fixture:SPARK_GAP hash 1addac1080c0ef1b
+symbol Fixture:SPARK_GAP pin 1 unit 1 body 1 name 1 type passive style line
+symbol Fixture:SPARK_GAP pin 2 unit 1 body 1 name 2 type passive style line
+symbol Fixture:SPARK_GAP units 1

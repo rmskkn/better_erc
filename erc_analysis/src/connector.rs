@@ -50,6 +50,16 @@ pub fn is_plug(board: &Board, part: PartId) -> bool {
     words.contains(&"plug") && !words.contains(&"receptacle")
 }
 
+/// Whether a footprint name is a Tag-Connect one (`Tag-Connect_TC2030-IDC-FP`, `TC2050-IDC-NL`): pads and holes a
+/// probe cable is pressed on, with no part mounted
+pub fn is_tag_connect(footprint: &str) -> bool {
+    let name = footprint.to_lowercase();
+    name.contains("tag-connect")
+        || name
+            .split(|c: char| !c.is_ascii_alphanumeric())
+            .any(|word| word.starts_with("tc20"))
+}
+
 /// What a Type-C contact is for
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash)]
 pub enum TypeCPin {
@@ -161,6 +171,22 @@ mod tests {
         }
         for (number, name) in [("1", "VBUS"), ("S1", "SDA"), ("S", "~"), ("2", "SHDN")] {
             assert!(!is_shell_pin(&pin(number, name)), "{number} {name}");
+        }
+    }
+
+    #[test]
+    fn tag_connect_footprints() {
+        for name in [
+            "Connector:Tag-Connect_TC2050-IDC-FP_2x05_P1.27mm_Vertical",
+            "Fixture:TC2030-IDC-NL",
+        ] {
+            assert!(is_tag_connect(name), "{name}");
+        }
+        for name in [
+            "Connector_PinHeader_1.27mm:PinHeader_2x05",
+            "Package_SO:LTC2050",
+        ] {
+            assert!(!is_tag_connect(name), "{name}");
         }
     }
 

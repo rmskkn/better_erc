@@ -4,11 +4,13 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| suggestion | <span class="berc-dot berc-planned">○</span> planned | mid, depends on VIEW-11, NET-5 |
+| suggestion | <span class="berc-dot berc-done">●</span> done | mid, depends on VIEW-11, NET-5 |
+
+**Data it needs:** graph, part classes, rails.
 
 <!-- berc:facts-end -->
 
-**Looks at.** Connector pin geometry, power and ground nets.
+**Looks at.** The rails and grounds on the pins of pin headers and sockets (by the footprint name), with the pin positions from the rows and columns in that name.
 
 **What it catches.** A supply pin directly next to a ground pin, where a plug inserted at an angle or shifted by one pin, a probe that slips, or a solder bridge shorts the supply.
 
@@ -16,11 +18,36 @@
 
 **Example.** B153A's J101: +3V3 on pin 5 right next to GND on pin 6. A jumper wire one pin off, or a probe slipping while measuring 3.3 V, shorts the board's only logic rail. On B200A's J102, +5V0_OUT on 29 faces GND on 30; the polyfuse limits it, but only after the rail has dipped.
 
-**How to check.** From the connector geometry (`VIEW-11`), neighbours of each power pin in the same row and across rows; report a ground (or another rail) next to a power net (`NET-5`).
+**How to check.** From the rows and columns, take the neighbours of each supply pin in its row and straight across the rows; report a ground among them. The check is quiet where no other order is possible or chosen: a header that carries only supply and ground, a connector whose kind or named symbol pins fix the pinout (USB, HDMI, SD, card edges), one whose `Internals` say what it mates with, and a standard debug header (`CONN-15`). Shrouded and keyed connectors are not reported, nor are two different rails next to each other.
 
-**Fix.** A signal or a spare pin between supply and ground, a shrouded or keyed connector, or a fuse or current limit on the supply.
+**Fix.** A signal or a spare pin between supply and ground, or a shrouded or keyed connector. A fuse or a current limit on the supply keeps the damage small, but the rail still dips; waive the finding where that is enough.
 
 **References.** Catalogue `CONN-7`; Ott §2.16 (pin assignment in ribbon cables).
 
 <!-- berc:generated (written by `just book`) -->
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only CONN-18` reports on it.
+
+### `conn-18_supply_next_to_ground`
+
+<div class="berc-sheet" markdown>
+![The test schematic conn-18_supply_next_to_ground](../../assets/schematics/conn-18_supply_next_to_ground.svg#only-light){ width="2221" }
+![The test schematic conn-18_supply_next_to_ground](../../assets/schematics/conn-18_supply_next_to_ground-dark.svg#only-dark){ width="2221" }
+</div>
+
+```text
+  suggestion CONN-18 #tfj   header J1 has +3V3 on pin 1 next to GND on pin 2: a plug tilted or one pin off, or a probe that slips, shorts the supply
+                            part J1
+                            related: net +3V3, net GND, pin J1.1, pin J1.2
+                            fix: a signal or a spare pin between supply and ground, or a shrouded, keyed connector
+  suggestion CONN-18 #fem   header J4 has +3V3 on pin 3 next to GND on pin 4: a plug tilted or one pin off, or a probe that slips, shorts the supply
+                            part J4
+                            related: net +3V3, net GND, pin J4.3, pin J4.4
+                            fix: a signal or a spare pin between supply and ground, or a shrouded, keyed connector
+```
+
+CONN-18 also fires on the test schematics of other checks: `bom-4_resistor_arrays`, `conn-15_debug_pinouts`, `conn-19_high_voltage_next_to_logic`, `i2c-6_coarse_connectors`.
+
 <!-- berc:generated-end -->

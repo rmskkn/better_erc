@@ -11,9 +11,74 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- ANA-8: op-amp input driven beyond its supply with no series resistance.
+- BKF-11: USB VBUS joined to a system rail.
+- CONN-15: debug header pinout against the standard it claims.
+- CONN-18: power and ground on adjacent pins.
+- CONN-19: high voltage and logic on adjacent pins.
+- DRAW-1: ground symbol not pointing down (rotated or mirrored).
+- DRAW-2: positive supply symbol not pointing up (negative rails pointing down are right).
+- DRAW-3: symbol pin, wire end, label anchor or sheet pin off the 1.27 mm connection grid.
+- DRAW-4: wire end or pin on another wire without a junction.
+- DRAW-5: diagonal wire segment.
+- DRAW-6: wire drawn on top of another wire, or of zero length (left over after a drag).
+- DRAW-8: reference or value reading vertically: the fields of a rotated part turned with it instead of being placed horizontally.
+- DRAW-10: labels stacked next to each other but not aligned (anchors a grid step or two apart).
+- DRAW-13: hierarchical sheet symbol with input pins on its right side or output pins on its left.
+- DRAW-16: drawing fills too little of the sheet, or runs into the frame or title block.
+- DRAW-17: drawing not centred on the sheet.
+- DRAW-19: title block without a title, revision or date, or with a text variable that does not resolve.
+- DRAW-20: sheets of one project with different revisions in their title blocks.
+- DRAW-21: sheets of one project on mixed paper sizes, or a sheet larger than A3.
+- DRAW-22: reference designator hidden on a placed part (power symbols, logos and mounting holes aside).
+- DRAW-23: value or field says DNP while the part's DNP attribute is not set.
+- DRAW-24: text smaller than 1.27 mm (fields, labels, pin names, notes): unreadable on a print of the sheet's paper size.
+- DRAW-25: hierarchical sheet without a meaningful name (`Sheet1`, `Untitled`), or two sheets with the same title.
+- DRAW-27: colour set by hand on wires, labels or text: it carries meaning a black and white print loses.
+- I2C-6: I2C over a coarse connector.
+- I2C-8: pull-up too weak for the bus speed.
+- I2C-21: bus capacitance over 400 pF.
+- LAY-7: test points without their net name on the silk.
+- LAY-8: no fiducials on a machine-assembled board.
+- LAY-10: large pads with a full paste aperture.
+- LAY-20: pin-1 orientation differs between connectors of one type.
+- LEAK-5: indicator LED permanently on a battery rail.
+- LEAK-7: battery measurement divider always connected.
+- LIB-12: footprint without a courtyard.
+- LIB-13: units of one part disagree.
+- LIB-16: pin without a pad, pad without a pin.
+- LIB-20: placed footprint overrides the symbol's own `Footprint`.
+- LIB-25: 3D model scaled.
+- LIB-27: 3D model turned by an odd angle.
+- LIB-28: footprint with no 3D model shown.
+- PIN-8: TVS standoff voltage below the input's operating maximum.
+- PIN-15: fuse voltage rating below the supply voltage.
+- RAIL-3: net name carries a voltage that is wrong.
+- SHORT-10: TVS or zener with standoff voltage below the net voltage.
+- USB-6: USB host port with less than 120 µF bulk on VBUS.
+- USB-8: CC resistors against the port role.
+- WIRE-3: label not attached to a wire or pin.
+- WIRE-4: hierarchical sheet pin without a matching label.
+- WIRE-5: power symbol and a signal label with the same name.
+- WIRE-6: global label used on one sheet only.
+- WIRE-7: no-connect flag on a pin that also has a wire.
+- WIRE-8: unconnected pin without a no-connect flag.
+- WIRE-12: same label text in different scopes.
+- RPT-6: voltage dividers and their ratios are recognised; the report is still to come.
+
 ### Changed
 
 - The feature tracker is one file per feature under `features/`; `FEATURES.md` is the index generated from them.
+- `berc check` shows drawing-style findings last, under a `Drawing style` heading; Markdown folds them.
+- TEST-1 no longer repeats the pins WIRE-8 reports.
+
+### Fixed
+
+- Footprint review draws solder paste openings on non-square and paste-only pads as KiCad does.
+- I2C checks no longer take pull-ups to a rail and an enable net for a tie to another bus.
+- DRAW-52 lists the nets its message names.
 
 ## [0.9.2] - 2026-12-21
 

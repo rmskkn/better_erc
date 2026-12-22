@@ -1,0 +1,33 @@
+# What better_erc finds on draw-20_mixed_revisions.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-20_mixed_revisions"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /Connectors/"]
+
+[[finding]]
+check = "DRAW-20"
+subjects = ["sheet /Power/"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net Net-(R1-Pad2)", "part R1", "part R2"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R1", "part R2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

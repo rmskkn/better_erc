@@ -7,7 +7,10 @@ mod usb_11;
 mod usb_16;
 mod usb_20;
 mod usb_4;
+mod usb_6;
+mod usb_8;
 mod usb_9;
+pub(crate) mod usb_vbus;
 
 use crate::Ctx;
 use crate::text::designators;
