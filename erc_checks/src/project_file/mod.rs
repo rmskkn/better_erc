@@ -1,6 +1,7 @@
 //! The better_erc project file (CFG-2): `<name>.berc.toml` next to `<name>.kicad_pro`, else `berc.toml` in the
-//! same directory, committed with the design. It states what the schematic cannot: net voltages, derating
-//! factors, check settings, and the findings accepted for this project (waivers).
+//! same directory, committed with the design. It states what the schematic cannot: net voltages and currents, what
+//! the design is for, what its connectors meet, derating factors, check settings, and the findings accepted for this
+//! project (waivers).
 //!
 //! [`ProjectFile::parse`] reads it into a typed [`ProjectFile`]: the [`Config`] a run uses and the
 //! [`Waiver`]s applied after it. A wrong value is a [`ProjectFileError`] naming the file and the key; a key this
@@ -11,6 +12,15 @@
 //! voltage = 3.3
 //! [nets.VBAT]
 //! voltage = { min = 3.0, max = 4.2, nominal = 3.7 }
+//! current = "1.5 A"
+//! kind = "battery"
+//!
+//! [intent]
+//! ambient = { min = -20, max = 60 }
+//!
+//! [connectors.J1]
+//! cable_length = "2 m"
+//! hot_plug = true
 //!
 //! [derating]
 //! ceramic_capacitor_v = 2.0
@@ -53,8 +63,11 @@
 //! ```
 
 pub mod derating;
+pub mod intent;
 mod links;
+mod measure;
 pub mod nets;
+pub mod part_files;
 pub mod waiver;
 
 use crate::catalogue::catalogue;
@@ -62,8 +75,8 @@ use crate::ctx::Config;
 use crate::meta::Severity;
 use crate::units::Units;
 use derating::{Derating, SetError};
-use erc_model::Time;
-use nets::{NetFacts, NetVoltage, toml_key};
+use erc_model::{Time, Unit};
+use nets::{NetFacts, NetUse, NetVoltage, toml_key};
 use std::collections::BTreeMap;
 use std::fmt;
 use toml::{Table, Value};
@@ -80,7 +93,7 @@ pub const FALLBACK_NAME: &str = "berc.toml";
 pub struct ProjectFile {
     /// The file name, relative to the project directory
     pub file: String,
-    /// Nets, derating and check settings, for the run
+    /// Nets, intent, connectors, derating and check settings, for the run
     pub config: Config,
     pub waivers: Vec<Waiver>,
     /// The parts snapshot's settings (CFG-9)
@@ -215,6 +228,11 @@ impl Reader {
             .ok_or_else(|| self.err(key, format!("a string, not {}", kind(v))))
     }
 
+    fn boolean(&self, key: &str, v: &Value) -> Result<bool, ProjectFileError> {
+        v.as_bool()
+            .ok_or_else(|| self.err(key, format!("true or false, not {}", kind(v))))
+    }
+
     /// A date: a TOML date (`2026-11-25`) or a string of one
     fn date(&self, key: &str, v: &Value) -> Result<Time, ProjectFileError> {
         let bad = || self.err(key, format!("a date like 2026-11-25, not {}", show(v)));
@@ -271,6 +289,8 @@ impl ProjectFile {
         for (key, v) in &table {
             match key.as_str() {
                 "nets" => read_nets(&mut r, v, &mut config.nets)?,
+                "intent" => intent::read(&mut r, v, &mut config.intent)?,
+                "connectors" => intent::read_connectors(&mut r, v, &mut config)?,
                 "derating" => read_derating(&mut r, v, &mut config.derating)?,
                 "checks" => read_checks(&mut r, v, &mut config)?,
                 table @ ("drawing" | "grounds" | "i2c") => {
@@ -306,6 +326,19 @@ fn read_nets(
             let path = format!("{prefix}.{key}");
             match key.as_str() {
                 "voltage" => facts.voltage = Some(read_voltage(r, &path, v)?),
+                "current" => {
+                    facts.current = Some(measure::positive(r, &path, v, Unit::Ampere)?);
+                }
+                "kind" => {
+                    let name = r.string(&path, v)?;
+                    facts.kind = Some(NetUse::from_name(name).ok_or_else(|| {
+                        r.err(
+                            &path,
+                            format!("battery, usb, external or analog, not {name:?}"),
+                        )
+                    })?);
+                }
+                "speed" => facts.speed = Some(measure::speed(r, &path, v)?),
                 _ => r.unknown(&path),
             }
         }

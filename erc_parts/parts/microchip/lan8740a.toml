@@ -1,0 +1,32 @@
+[docs]
+"LAN8740A-1.1" = "SMSC (Microchip) LAN8740A, LAN8740Ai, Rev. 1.1, 10 May 2013"
+
+[[part]]
+name = "LAN8740A"
+match = ["LAN8740A*"]
+
+[[part.pin]]
+names = ["VDDIO", "VDD1A", "VDD2A"]
+abs_max = { volts = 3.6 }
+operating_max = { volts = 3.6 }
+doc = "LAN8740A-1.1 section 5.1 p. 124, section 5.2 p. 125"
+
+[[part.pin]]
+names = ["VDDCR"]
+abs_max = { volts = 1.5 }
+operating_max = { volts = 1.26 }
+doc = "LAN8740A-1.1 section 5.1 p. 124, section 5.2 p. 125"
+
+[[part.required]]
+pins = ["RBIAS"]
+kind = "resistor"
+to = "ground"
+value = { min = 11979.0, typ = 12100.0, max = 12221.0, doc = "LAN8740A-1.1 p. 18, 1 %" }
+doc = "LAN8740A-1.1 p. 18"
+
+[[part.required]]
+pins = ["VDDCR"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 1e-6, doc = "LAN8740A-1.1 table 2.7 p. 18, 1 µF beside 470 pF" }
+doc = "LAN8740A-1.1 table 2.7 p. 18, 1 µF beside 470 pF"

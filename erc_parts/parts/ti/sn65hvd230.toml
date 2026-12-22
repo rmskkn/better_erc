@@ -1,0 +1,14 @@
+[docs]
+SLOS346K = "Texas Instruments SN65HVD230, SN65HVD231, SN65HVD232, SLOS346K, February 2011"
+
+[[part]]
+name = "SN65HVD230"
+match = ["SN65HVD230*", "SN65HVD231*"]
+
+[[part.pin]]
+names = ["RS"]
+supply = "VCC"
+operating_max = { of_supply = 1.0 }
+vih = { of_supply = 0.75 }
+vil = { volts = 1.0 }
+doc = "SLOS346K table 6 p. 3, recommended conditions p. 6"

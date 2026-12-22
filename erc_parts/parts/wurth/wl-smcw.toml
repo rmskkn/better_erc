@@ -1,0 +1,9 @@
+[docs]
+150060BS75000 = "Würth Elektronik 150060BS75000 WL-SMCW, Rev. 002.009, February 2019"
+
+[[part]]
+name = "150060BS75000"
+match = ["150060BS75000*"]
+
+[part.figures]
+forward_voltage = { typ = 3.2, max = 3.5, doc = "150060BS75000 electrical and optical properties p. 2, at 20 mA" }

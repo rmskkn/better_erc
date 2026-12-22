@@ -1,0 +1,36 @@
+[docs]
+GD25Q128E = "GigaDevice GD25Q128E, Rev. 1.2, November 2021"
+
+[[part]]
+name = "GD25Q128E"
+match = ["GD25Q128E*"]
+
+[part.figures]
+vin = { min = 2.7, max = 3.6, doc = "GD25Q128E section 8.5 p. 42" }
+vin_abs_max = { max = 4.2, doc = "GD25Q128E section 8.3 p. 40" }
+
+[[part.pin]]
+names = ["CS"]
+supply = "VCC"
+abs_max = { above_supply = 0.4 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.2 }
+when_open = "forbidden"
+doc = "GD25Q128E sections 8.3 p. 40 and 8.5 p. 42, open pin p. 5 note 1"
+
+[[part.pin]]
+names = ["WP", "HOLD", "IO2", "IO3"]
+supply = "VCC"
+abs_max = { above_supply = 0.4 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.2 }
+when_open = "forbidden"
+doc = "GD25Q128E sections 8.3 p. 40 and 8.5 p. 42, open pin p. 5 note 2"
+
+[[part.pin]]
+names = ["SCLK", "SI", "SO", "IO0", "IO1"]
+supply = "VCC"
+abs_max = { above_supply = 0.4 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.2 }
+doc = "GD25Q128E sections 8.3 p. 40 and 8.5 p. 42"

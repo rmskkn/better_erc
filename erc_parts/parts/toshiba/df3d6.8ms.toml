@@ -1,0 +1,10 @@
+[docs]
+"DF3D6.8MS" = "Toshiba DF3D6.8MS, Rev. 4.0.A, 2014-10-16"
+
+[[part]]
+name = "DF3D6.8MS"
+match = ["DF3D6.8MS*"]
+
+# The clamping voltage is stated as a typical value only
+[part.figures]
+standoff = { max = 5.0, doc = "DF3D6.8MS p. 2" }

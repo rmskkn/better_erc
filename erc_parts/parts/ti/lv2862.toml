@@ -1,0 +1,42 @@
+[docs]
+SNVSA49B = "Texas Instruments LV2862, SNVSA49B, June 2023"
+
+[[part]]
+name = "LV2862"
+match = ["LV2862*"]
+
+[part.figures]
+vin = { min = 4.0, max = 60.0, doc = "SNVSA49B table 6.3 p. 4" }
+vin_abs_max = { max = 65.0, doc = "SNVSA49B table 6.1 p. 4" }
+vfb = { min = 0.74, typ = 0.765, max = 0.79, doc = "SNVSA49B table 6.5 p. 5" }
+iout_max = { max = 0.6, doc = "SNVSA49B p. 1" }
+
+[[part.pin]]
+names = ["SHDN"]
+abs_max = { volts = 65.0 }
+operating_max = { volts = 60.0 }
+vih = { volts = 1.38 }
+when_open = "allowed"
+pull = { side = "up", doc = "SNVSA49B p. 3, a current source" }
+doc = "SNVSA49B tables 6.1 and 6.3 p. 4, table 6.5 p. 5, open pin p. 3"
+
+[[part.pin]]
+names = ["FB"]
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.0 }
+doc = "SNVSA49B tables 6.1 and 6.3 p. 4"
+
+[[part.required]]
+pins = ["CB"]
+kind = "capacitor"
+to = { pin = "SW" }
+value = { min = 0.1e-6, max = 1e-6, doc = "SNVSA49B section 8.2.2.5.1 p. 13" }
+doc = "SNVSA49B p. 3"
+
+[[part.variant]]
+match = ["LV2862X*"]
+figures.frequency = { min = 560e3, typ = 770e3, max = 980e3, doc = "SNVSA49B table 6.5 p. 5" }
+
+[[part.variant]]
+match = ["LV2862Y*"]
+figures.frequency = { min = 1785e3, typ = 2100e3, max = 2415e3, doc = "SNVSA49B table 6.5 p. 5" }

@@ -1,0 +1,9 @@
+[docs]
+RP-008371-DS-3 = "Raspberry Pi RP2040 Datasheet, RP-008371-DS-3, release 14"
+
+[[part]]
+name = "RP2040"
+match = ["RP2040*"]
+
+[part.figures]
+frequency_in = { min = 1e6, max = 15e6, doc = "RP-008371-DS-3 section 2.16.1 p. 211" }

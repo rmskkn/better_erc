@@ -19,7 +19,9 @@ With this, the checks that compare ratings or levels against a rail voltage can 
 
 | Table | What it holds |
 |---|---|
-| `[nets]` | the voltage of a net |
+| `[nets]` | the voltage, current, kind, and speed of a net |
+| `[intent]` | what the design is for: its ambient temperature, isolation voltage, and field updates |
+| `[connectors]` | what a connector meets: its cable, hot plugging, and ratings |
 | `[derating]` | how far below its rating a part must work |
 | `[checks]` | checks to skip, severities and thresholds |
 | `[drawing]`, `[grounds]`, `[i2c]` | settings shared by several checks and tools |
@@ -27,6 +29,8 @@ With this, the checks that compare ratings or levels against a rail voltage can 
 | `[parts]` | where the parts snapshot lives; pin roles of a part, see [Part internals](part-internals.md) |
 | `[internals]` | connector pinouts and modules of your own, and boards linked to this one, see [Part internals](part-internals.md) |
 | `[[waiver]]` | findings accepted on this design, see [Waivers](waivers.md) |
+
+Datasheet facts of your own parts go in separate files, see [Part files of the project](#part-files-of-the-project).
 
 The sections below take them one at a time.
 
@@ -45,6 +49,70 @@ Each net gets a table under `[nets]`, keyed by the net's name as the schematic h
 A net with a voltage counts as a rail in the power analysis. When the voltage is 0 V and the name reads as a ground, it counts as a ground instead.
 
 The project file's voltage ranks above the one the name gives (`+3V3` reads as 3.3 V). Both are kept, and a finding names the source it used, such as `nets."+3V3".voltage`. A net name that no board has is listed as a note in the report.
+
+## Give a net its current, kind, and speed
+
+A voltage does not say how much current a net carries, where its power comes from, or how fast its signal is. The same `[nets]` table states these facts, each on its own or beside a voltage:
+
+```toml
+[nets.VIN]
+voltage = { min = 9, max = 36 }
+current = "1.5 A"
+kind = "external"
+
+[nets."/SPI/SCK"]
+speed = "5M"
+```
+
+| Key | Value |
+|---|---|
+| `current` | the largest current the net carries: a number in amperes, or a text with its unit, such as `"500 mA"` |
+| `kind` | `battery`, `usb`, `external` (power from outside the board), or `analog` (a signal that noise and leakage matter on) |
+| `speed` | the clock or bit rate of the signal: a number in hertz, or a text such as `"400k"`, `"5 MHz"`, or `"2 Mbit/s"` |
+
+A net of the kind `battery`, `usb`, or `external` counts as a rail even without a voltage, unless its name reads as a ground. A current, a speed, or the kind `analog` does not make a net a rail.
+
+In a text, `M` is mega and `m` is milli. A speed below 1 Hz is refused, so `"5m"` written for `"5M"` does not pass unnoticed.
+
+## Say what the design is for
+
+Some limits depend on where the product works, which no schematic shows. The `[intent]` table states it:
+
+```toml
+[intent]
+ambient = { min = -20, max = 60 }
+isolation_voltage = "1500 V"
+field_updatable = true
+```
+
+| Key | Value |
+|---|---|
+| `ambient` | the range of temperatures around the board, in °C, with both `min` and `max` |
+| `isolation_voltage` | the voltage an isolation barrier must hold, in volts RMS |
+| `field_updatable` | `true` when the firmware is updated after the product has shipped |
+
+No key has a default. A check that needs one you have not set is listed as not run, with the key it needs.
+
+## Say what a connector meets
+
+A connector symbol does not show the cable that plugs into it or what the contacts can carry. Each connector gets a table under `[connectors]`, keyed by its reference:
+
+```toml
+[connectors.J1]
+cable_length = "2 m"
+hot_plug = true
+contact_current = "3 A"
+rated_voltage = "60 V"
+bus_end = true
+```
+
+| Key | Value |
+|---|---|
+| `cable_length` | the length of the cable: a number in metres, or a text in `m`, `cm`, or `mm`; 0 for a connector that mates without a cable |
+| `hot_plug` | `true` when the connector is plugged with the power on |
+| `contact_current` | the current each contact is rated for: a number in amperes, or a text with its unit |
+| `rated_voltage` | the voltage the connector is rated for: a number in volts, or a text with its unit |
+| `bus_end` | `true` when this board is an end of the bus the connector carries, such as CAN or RS-485 |
 
 ## Set the rating margins
 
@@ -146,6 +214,19 @@ The [parts snapshot](parts.md) is `parts.lock.toml` in the project directory. To
 lock = "data/parts.lock.toml"
 ```
 
+## Part files of the project
+
+Part data are facts from a datasheet, such as the input range of a regulator. To add part data of your own, put TOML files in a directory named `parts` beside the project file:
+
+```text
+board.kicad_pro
+board.berc.toml
+parts/
+  regulators.toml
+```
+
+`berc check` reads every `.toml` file directly in that directory, and needs no entry in the project file for it. It skips hidden files, subdirectories, and files ending in `.lock.toml`, because a parts snapshot may be kept there. A project has at most 256 part files of at most 4 MiB each; more files or a larger one stop the run.
+
 ## Pin roles of connectors and modules
 
 A part's symbol field `Internals` names the connector pinout or the module it is; `[parts.REF]` sets pin roles by reference, and `[internals.NAME]` defines a pinout of your own. For a connector linked to another board, `[parts.REF]` also says how the pins pair: `map`, `mate` for a connector that mates more than one way, or `cable` for a flat cable. [Part internals](part-internals.md) describes them.
@@ -167,7 +248,7 @@ berc: error: board.berc.toml: derating.resistor_p: a factor from 1 to 10, not 0.
 A key better_erc does not know is only a warning, so a file written for a newer version still works with an older one. The warning shows under the report's notes:
 
 ```text
-  project board.berc.toml: unknown key `intent`, ignored
+  project board.berc.toml: unknown key `intent.vibration`, ignored
 ```
 
 ## An example
@@ -177,6 +258,14 @@ A key better_erc does not know is only a warning, so a file written for a newer 
 voltage = 3.3
 [nets.VBAT]
 voltage = { min = 3.0, max = 4.2, nominal = 3.7 }
+current = "1.5 A"
+kind = "battery"
+
+[intent]
+ambient = { min = -20, max = 60 }
+
+[connectors.J5]
+cable_length = "30 cm"
 
 [derating]
 ceramic_capacitor_v = 2.0

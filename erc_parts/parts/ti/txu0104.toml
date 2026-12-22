@@ -1,0 +1,27 @@
+[docs]
+SCES937B = "Texas Instruments TXU0104, SCES937B, February 2025"
+
+[[part]]
+name = "TXU0104"
+match = ["TXU0104*"]
+
+[[part.pin]]
+names = ["VCCA", "VCCB"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+doc = "SCES937B table 5.1 p. 6, table 5.3 p. 7"
+
+[[part.pin]]
+names = ["A1", "A2", "A3", "A4"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "allowed"
+pull = { side = "down", doc = "SCES937B p. 1" }
+fail_safe = true
+doc = "SCES937B table 5.1 p. 6, table 5.3 p. 7, power-down current p. 9"
+
+[[part.pin]]
+names = ["OE"]
+abs_max = { volts = 6.5 }
+when_open = "allowed"
+doc = "SCES937B table 5.1 p. 6, open pin p. 21"

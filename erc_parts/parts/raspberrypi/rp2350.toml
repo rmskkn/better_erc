@@ -1,0 +1,21 @@
+[docs]
+"RP-008373-DS-4" = "Raspberry Pi RP2350 Datasheet, RP-008373-DS-4, release 9, 19 November 2026"
+
+[[part]]
+name = "RP2350"
+match = ["RP2350*", "RP2354*"]
+
+[part.figures]
+frequency_in = { min = 1e6, max = 50e6, doc = "RP-008373-DS-4 section 8.2 p. 507" }
+
+[[part.pin]]
+names = [
+    "GPIO0", "GPIO1", "GPIO2", "GPIO3", "GPIO4", "GPIO5", "GPIO6", "GPIO7",
+    "GPIO8", "GPIO9", "GPIO10", "GPIO11", "GPIO12", "GPIO13", "GPIO14", "GPIO15",
+    "GPIO16", "GPIO17", "GPIO18", "GPIO19", "GPIO20", "GPIO21", "GPIO22", "GPIO23",
+    "GPIO24", "GPIO25", "GPIO26", "GPIO27", "GPIO28", "GPIO29", "GPIO30", "GPIO31",
+    "GPIO32", "GPIO33", "GPIO34", "GPIO35", "GPIO36", "GPIO37", "GPIO38", "GPIO39",
+    "GPIO40", "GPIO41", "GPIO42", "GPIO43", "GPIO44", "GPIO45", "GPIO46", "GPIO47",
+]
+reset = "pull_down"
+doc = "RP-008373-DS-4 table 1674 p. 1333"

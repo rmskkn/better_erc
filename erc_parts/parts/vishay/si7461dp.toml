@@ -1,0 +1,12 @@
+[docs]
+VISHAY-72567 = "Vishay Siliconix Si7461DP, 72567 Rev. J"
+
+[[part]]
+name = "SI7461DP"
+match = ["SI7461DP*"]
+
+[part.figures]
+vds_max = { max = 60.0, doc = "VISHAY-72567 p. 1" }
+vgs_max = { max = 20.0, doc = "VISHAY-72567 p. 1" }
+vgs_th = { min = 1.0, max = 3.0, doc = "VISHAY-72567 p. 2" }
+rds_on_vgs = { min = 4.5, doc = "VISHAY-72567 p. 2" }

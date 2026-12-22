@@ -1,0 +1,41 @@
+[docs]
+SCES640L = "Texas Instruments TXS0102, SCES640L, January 2026"
+
+[[part]]
+name = "TXS0102"
+match = ["TXS0102*"]
+
+[[part.pin]]
+names = ["VCCA"]
+abs_max = { volts = 4.6 }
+operating_max = { volts = 3.6 }
+doc = "SCES640L table 5.1 p. 4, table 5.3 p. 5"
+
+[[part.pin]]
+names = ["VCCB"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+doc = "SCES640L table 5.1 p. 4, table 5.3 p. 5"
+
+[[part.pin]]
+names = ["A1", "A2"]
+supply = "VCCA"
+abs_max = { volts = 4.6 }
+pull = { side = "up", doc = "SCES640L section 7.3.5 p. 17, 10 kΩ" }
+doc = "SCES640L table 5.1 p. 4, pull-up p. 17"
+
+[[part.pin]]
+names = ["B1", "B2"]
+supply = "VCCB"
+abs_max = { volts = 6.5 }
+pull = { side = "up", doc = "SCES640L section 7.3.5 p. 17, 10 kΩ" }
+doc = "SCES640L table 5.1 p. 4, pull-up p. 17"
+
+[[part.pin]]
+names = ["OE"]
+supply = "VCCA"
+operating_max = { volts = 5.5 }
+vih = { of_supply = 0.65 }
+vil = { of_supply = 0.35 }
+when_open = "forbidden"
+doc = "SCES640L table 5.3 p. 5"

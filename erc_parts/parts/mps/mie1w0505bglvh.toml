@@ -1,0 +1,25 @@
+[docs]
+MIE1W0505BGLVH = "Monolithic Power Systems MIE1W0505BGLVH, Rev. 1.0, 28 June 2024"
+
+[[part]]
+name = "MIE1W0505BGLVH"
+match = ["MIE1W0505BGLVH*"]
+
+# The output is 5 V or 3.3 V by the VSEL pin
+[part.figures]
+vin = { min = 3.0, max = 5.5, doc = "MIE1W0505BGLVH p. 3" }
+vin_abs_max = { max = 6.5, doc = "MIE1W0505BGLVH p. 3" }
+
+[[part.pin]]
+names = ["EN"]
+abs_max = { volts = 6.5 }
+vih = { volts = 2.0 }
+vil = { volts = 0.4 }
+when_open = "forbidden"
+doc = "MIE1W0505BGLVH p. 3, thresholds p. 4"
+
+[[part.pin]]
+names = ["VSEL"]
+abs_max = { volts = 6.5 }
+when_open = "allowed"
+doc = "MIE1W0505BGLVH p. 3"

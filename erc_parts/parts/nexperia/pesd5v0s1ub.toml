@@ -1,0 +1,12 @@
+[docs]
+PESD5V0S1UB = "Nexperia PESD5V0S1UB, v.6, 14 September 2026"
+
+[[part]]
+name = "PESD5V0S1UB"
+match = ["PESD5V0S1UB*"]
+
+[part.figures]
+standoff = { max = 5.0, doc = "PESD5V0S1UB p. 4" }
+clamp_current = { max = 15.0, doc = "PESD5V0S1UB p. 4" }
+clamp_pulse = { max = 20e-6, doc = "PESD5V0S1UB p. 4, 8/20 µs" }
+clamp_voltage = { max = 20.0, doc = "PESD5V0S1UB p. 4, 15 A 8/20 µs" }

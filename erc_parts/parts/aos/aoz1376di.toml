@@ -1,0 +1,43 @@
+[docs]
+AOZ1376DI = "Alpha & Omega Semiconductor AOZ1376DI, Rev. 2.3, December 2019"
+
+[[part]]
+name = "AOZ1376DI"
+match = ["AOZ1376DI*"]
+
+[part.figures]
+vin = { min = 3.4, max = 22.0, doc = "AOZ1376DI p. 3" }
+vin_abs_max = { max = 28.0, doc = "AOZ1376DI p. 3" }
+iout_max = { max = 5.0, doc = "AOZ1376DI p. 3" }
+
+[[part.pin]]
+names = ["VOUT"]
+abs_max = { volts = 28.0 }
+doc = "AOZ1376DI p. 3"
+
+[[part.pin]]
+names = ["ENB"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+vih = { volts = 1.4 }
+vil = { volts = 0.6 }
+pull = { side = "down", doc = "AOZ1376DI p. 3, 10 µA at 1.8 V" }
+doc = "AOZ1376DI p. 3"
+
+[[part.pin]]
+names = ["FLTB"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+doc = "AOZ1376DI p. 3"
+
+[[part.required]]
+pins = ["SS"]
+kind = "capacitor"
+to = "ground"
+doc = "AOZ1376DI p. 2"
+
+[[part.required]]
+pins = ["POVP"]
+kind = "resistor"
+to = "ground"
+doc = "AOZ1376DI p. 2"

@@ -6,7 +6,7 @@ edition.workspace = true
 version.workspace = true
 rust-version.workspace = true
 license.workspace = true
-include.workspace = true
+include = ["**/*.rs", "Cargo.toml", "data/**", "parts/**"]
 
 [features]
 # The mx3 part store as a part source (`mx3::Mx3Source`): its HTTP client, reqwest with rustls

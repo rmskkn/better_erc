@@ -1,0 +1,19 @@
+[docs]
+SCLS380L = "Texas Instruments SN74AHCT1G126, SCLS380L, March 2024"
+
+[[part]]
+name = "SN74AHCT1G126"
+match = ["SN74AHCT1G126*"]
+
+[part.figures]
+vin = { min = 4.5, max = 5.5, doc = "SCLS380L table 5.3 p. 4" }
+vin_abs_max = { max = 7.0, doc = "SCLS380L table 5.1 p. 4" }
+
+[[part.pin]]
+names = ["A", "OE"]
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.5 }
+vih = { volts = 2.0 }
+vil = { volts = 0.8 }
+when_open = "forbidden"
+doc = "SCLS380L tables 5.1 and 5.3 p. 4"

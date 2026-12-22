@@ -1,0 +1,20 @@
+[docs]
+SLUSE14B = "Texas Instruments BQ76942, SLUSE14B, December 2021"
+
+[[part]]
+name = "BQ76942"
+match = ["BQ76942*"]
+
+[[part.required]]
+pins = ["REG18"]
+kind = "capacitor"
+to = "ground"
+value = { min = 1.8e-6, typ = 2.2e-6, max = 22e-6, doc = "SLUSE14B table 7.10 p. 12" }
+doc = "SLUSE14B table 7.10 p. 12"
+
+[[part.required]]
+pins = ["CP1"]
+kind = "capacitor"
+to = { pin = "BAT" }
+value = { min = 100e-9, typ = 470e-9, max = 2200e-9, doc = "SLUSE14B p. 19" }
+doc = "SLUSE14B p. 42"

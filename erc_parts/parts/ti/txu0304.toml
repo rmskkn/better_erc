@@ -1,0 +1,27 @@
+[docs]
+SCES935A = "Texas Instruments TXU0304, SCES935A, November 2021"
+
+[[part]]
+name = "TXU0304"
+match = ["TXU0304*"]
+
+[[part.pin]]
+names = ["VCCA", "VCCB"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+doc = "SCES935A table 7.1 p. 5, table 7.3 p. 6"
+
+[[part.pin]]
+names = ["A1", "A2", "A3", "B4"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "allowed"
+pull = { side = "down", doc = "SCES935A p. 1" }
+fail_safe = true
+doc = "SCES935A table 7.1 p. 5, table 7.3 p. 6, power-down current p. 8"
+
+[[part.pin]]
+names = ["OE"]
+abs_max = { volts = 6.5 }
+when_open = "allowed"
+doc = "SCES935A table 7.1 p. 5, open pin p. 20"

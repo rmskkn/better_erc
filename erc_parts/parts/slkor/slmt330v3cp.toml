@@ -1,0 +1,12 @@
+[docs]
+SLMT330V3CP = "Slkor SLMT330V3CP, Rev. 2, 6 August 2025"
+
+[[part]]
+name = "SLMT330V3CP"
+match = ["SLMT330V3CP*"]
+
+[part.figures]
+vds_max = { max = 30.0, doc = "SLMT330V3CP p. 1" }
+vgs_max = { max = 20.0, doc = "SLMT330V3CP p. 1" }
+vgs_th = { min = 1.0, typ = 1.5, max = 2.4, doc = "SLMT330V3CP p. 2" }
+rds_on_vgs = { min = 4.5, doc = "SLMT330V3CP p. 2" }

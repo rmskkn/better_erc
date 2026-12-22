@@ -1,0 +1,21 @@
+[docs]
+SLYS023A = "Texas Instruments INA229, SLYS023A, May 2022"
+
+[[part]]
+name = "INA229"
+match = ["INA229*"]
+
+[part.figures]
+vin = { min = 2.7, max = 5.5, doc = "SLYS023A table 6.3 p. 4" }
+vin_abs_max = { max = 6.0, doc = "SLYS023A table 6.1 p. 3" }
+
+[[part.pin]]
+names = ["IN+", "IN-", "VBUS"]
+abs_max = { volts = 85.0 }
+doc = "SLYS023A table 6.1 p. 3"
+
+[[part.pin]]
+names = ["MOSI", "MISO", "SCLK", "ALERT"]
+supply = "VS"
+abs_max = { above_supply = 0.3 }
+doc = "SLYS023A table 6.1 p. 3"

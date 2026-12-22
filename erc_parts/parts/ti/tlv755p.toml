@@ -1,0 +1,83 @@
+[docs]
+SBVS320D = "Texas Instruments TLV755P, SBVS320D, September 2024"
+
+[[part]]
+name = "TLV755P"
+match = ["TLV755*"]
+
+[part.figures]
+vin = { min = 1.45, max = 5.5, doc = "SBVS320D table 5.3 p. 4" }
+vin_abs_max = { max = 6.0, doc = "SBVS320D table 5.1 p. 4" }
+output_cap = { min = 1e-6, max = 200e-6, doc = "SBVS320D table 5.3 p. 4" }
+iout_max = { max = 0.5, doc = "SBVS320D table 5.3 p. 4" }
+
+[[part.pin]]
+names = ["EN"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+vih = { volts = 1.0 }
+vil = { volts = 0.3 }
+doc = "SBVS320D tables 5.1 and 5.3 p. 4, table 5.5 p. 6"
+
+[[part.required]]
+pins = ["IN"]
+kind = "capacitor"
+to = "ground"
+value = { min = 1e-6, doc = "SBVS320D table 5.3 p. 4" }
+doc = "SBVS320D table 5.3 p. 4"
+
+[[part.variant]]
+match = ["TLV75510P*"]
+figures.vout = { typ = 1.0, doc = "SBVS320D naming p. 23, orderable parts p. 25" }
+
+[[part.variant]]
+match = ["TLV75511P*"]
+figures.vout = { typ = 1.1, doc = "SBVS320D naming p. 23, orderable parts p. 26" }
+
+[[part.variant]]
+match = ["TLV75512P*"]
+figures.vout = { typ = 1.2, doc = "SBVS320D naming p. 23, orderable parts p. 26" }
+
+[[part.variant]]
+match = ["TLV75515P*"]
+figures.vout = { typ = 1.5, doc = "SBVS320D naming p. 23, orderable parts p. 26" }
+
+[[part.variant]]
+match = ["TLV75518P*"]
+figures.vout = { typ = 1.8, doc = "SBVS320D naming p. 23, orderable parts p. 26" }
+figures.dropout = { typ = 0.325, max = 0.4, doc = "SBVS320D table 5.5 p. 6, 125 °C" }
+
+[[part.variant]]
+match = ["TLV75519P*"]
+figures.vout = { typ = 1.9, doc = "SBVS320D naming p. 23, orderable parts p. 27" }
+figures.dropout = { typ = 0.325, max = 0.4, doc = "SBVS320D table 5.5 p. 6, 125 °C" }
+
+[[part.variant]]
+match = ["TLV75525P*"]
+figures.vout = { typ = 2.5, doc = "SBVS320D naming p. 23, orderable parts p. 27" }
+figures.dropout = { typ = 0.25, max = 0.325, doc = "SBVS320D table 5.5 p. 6, 125 °C" }
+
+[[part.variant]]
+match = ["TLV75528P*"]
+figures.vout = { typ = 2.8, doc = "SBVS320D naming p. 23, orderable parts p. 28" }
+figures.dropout = { typ = 0.25, max = 0.325, doc = "SBVS320D table 5.5 p. 6, 125 °C" }
+
+[[part.variant]]
+match = ["TLV75529P*"]
+figures.vout = { typ = 2.9, doc = "SBVS320D naming p. 23, orderable parts p. 28" }
+figures.dropout = { typ = 0.25, max = 0.325, doc = "SBVS320D table 5.5 p. 6, 125 °C" }
+
+[[part.variant]]
+match = ["TLV75530P*"]
+figures.vout = { typ = 3.0, doc = "SBVS320D naming p. 23, orderable parts p. 28" }
+figures.dropout = { typ = 0.25, max = 0.325, doc = "SBVS320D table 5.5 p. 6, 125 °C" }
+
+[[part.variant]]
+match = ["TLV75532P*"]
+figures.vout = { typ = 3.2, doc = "SBVS320D naming p. 23, orderable parts p. 28" }
+figures.dropout = { typ = 0.25, max = 0.325, doc = "SBVS320D table 5.5 p. 6, 125 °C" }
+
+[[part.variant]]
+match = ["TLV75533P*"]
+figures.vout = { typ = 3.3, doc = "SBVS320D naming p. 23, orderable parts p. 28" }
+figures.dropout = { typ = 0.15, max = 0.238, doc = "SBVS320D table 5.5 p. 6, 125 °C" }

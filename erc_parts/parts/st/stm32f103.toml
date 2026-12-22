@@ -1,0 +1,10 @@
+[docs]
+DocID13587 = "STMicroelectronics STM32F103x8 and STM32F103xB, DocID13587 Rev 17, August 2015"
+
+[[part]]
+name = "STM32F103x8/xB"
+match = ["STM32F103?[8B]*"]
+
+[part.figures]
+clock_error_can = { max = 0.025, doc = "DocID13587 table 24 p. 56, factory-calibrated HSI, -40 to 105 °C" }
+clock_error_usb = { max = 0.025, doc = "DocID13587 table 24 p. 56, factory-calibrated HSI, -40 to 105 °C" }

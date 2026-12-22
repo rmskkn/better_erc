@@ -184,6 +184,8 @@ impl Feeds {
                         }
                         PartClass::Connector { .. } => Some(SourceKind::Connector),
                         PartClass::Battery => Some(SourceKind::Battery),
+                        // A contact passes on what the other side brings, whatever its symbol says
+                        PartClass::AnalogSwitch => None,
                         _ if power_out => Some(SourceKind::PowerOut),
                         _ => None,
                     },

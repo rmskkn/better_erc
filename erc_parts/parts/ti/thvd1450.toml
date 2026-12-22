@@ -1,0 +1,18 @@
+[docs]
+SLLSEY3E = "Texas Instruments THVD1410, THVD1450, THVD1451, THVD1452, SLLSEY3E, May 2019"
+
+[[part]]
+name = "THVD1450"
+match = ["THVD1410*", "THVD1450*"]
+
+[[part.pin]]
+names = ["DE"]
+when_open = "allowed"
+pull = { side = "down", ohms = { typ = 2e6, doc = "SLLSEY3E p. 5" }, doc = "SLLSEY3E p. 5" }
+doc = "SLLSEY3E table 1 p. 19"
+
+[[part.pin]]
+names = ["RE"]
+when_open = "allowed"
+pull = { side = "up", ohms = { typ = 2e6, doc = "SLLSEY3E p. 5" }, doc = "SLLSEY3E p. 5" }
+doc = "SLLSEY3E table 2 p. 19"

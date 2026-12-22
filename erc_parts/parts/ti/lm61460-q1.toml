@@ -1,0 +1,60 @@
+[docs]
+SNVSB70F = "Texas Instruments LM61460-Q1, SNVSB70F, June 2021"
+
+[[part]]
+name = "LM61460-Q1"
+match = ["LM61460A*"]
+
+[part.figures]
+vin = { min = 3.0, max = 36.0, doc = "SNVSB70F table 8.3 p. 5, after start-up" }
+vin_abs_max = { max = 42.0, doc = "SNVSB70F table 8.1 p. 5" }
+iout_max = { max = 6.0, doc = "SNVSB70F table 8.3 p. 5" }
+
+[[part.pin]]
+names = ["EN/SYNC"]
+abs_max = { volts = 42.0 }
+when_open = "forbidden"
+doc = "SNVSB70F table 8.1 p. 5, open pin p. 4"
+
+[[part.pin]]
+names = ["BIAS"]
+abs_max = { volts = 16.0 }
+doc = "SNVSB70F table 8.1 p. 5"
+
+[[part.pin]]
+names = ["FB"]
+abs_max = { volts = 16.0 }
+when_open = "forbidden"
+doc = "SNVSB70F table 8.1 p. 5, open pin p. 4"
+
+[[part.pin]]
+names = ["RT"]
+abs_max = { volts = 5.5 }
+when_open = "forbidden"
+doc = "SNVSB70F table 8.1 p. 5, open pin p. 4"
+
+[[part.pin]]
+names = ["PGOOD"]
+abs_max = { volts = 20.0 }
+doc = "SNVSB70F table 8.1 p. 5"
+
+[[part.required]]
+pins = ["VCC"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 1e-6, doc = "SNVSB70F p. 4" }
+doc = "SNVSB70F p. 4"
+
+[[part.required]]
+pins = ["CBOOT"]
+kind = "capacitor"
+to = { pin = "SW" }
+value = { typ = 100e-9, doc = "SNVSB70F p. 4" }
+doc = "SNVSB70F p. 4"
+
+[[part.required]]
+pins = ["RT"]
+kind = "resistor"
+to = "ground"
+value = { min = 5.76e3, max = 66.5e3, doc = "SNVSB70F p. 4" }
+doc = "SNVSB70F p. 4"

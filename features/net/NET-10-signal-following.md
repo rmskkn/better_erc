@@ -1,6 +1,9 @@
 ---
 id: NET-10
 title: Signal following
-status: planned
-summary: Follow a signal through resistors, translators, isolators, capacitors, FETs.
+status: done
+summary: "Follows a signal through resistors, capacitors, FETs, diodes, switches, translators, isolators and connectors."
+code:
+  - erc_analysis/src/conduction.rs
+  - erc_analysis/src/conduction
 ---

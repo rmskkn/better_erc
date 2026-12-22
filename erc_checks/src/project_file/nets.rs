@@ -13,6 +13,74 @@ use serde::{Deserialize, Serialize};
 pub struct NetFacts {
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub voltage: Option<NetVoltage>,
+    /// The largest current the net carries, amperes
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub current: Option<f64>,
+    /// What the net is, where its name and parts do not say
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub kind: Option<NetUse>,
+    /// The bit rate or clock of the signal, hertz
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub speed: Option<f64>,
+}
+
+impl NetFacts {
+    /// The keys of a `[nets."NAME"]` table
+    pub const KEYS: &'static [&'static str] = &["voltage", "current", "kind", "speed"];
+
+    /// Whether the project states the fact `key`, one of [`NetFacts::KEYS`]
+    pub fn sets(&self, key: &str) -> bool {
+        match key {
+            "voltage" => self.voltage.is_some(),
+            "current" => self.current.is_some(),
+            "kind" => self.kind.is_some(),
+            "speed" => self.speed.is_some(),
+            _ => false,
+        }
+    }
+
+    /// `other` over this: the facts it states win, the rest stay
+    pub fn overlay(&mut self, other: &NetFacts) {
+        self.voltage = other.voltage.or(self.voltage);
+        self.current = other.current.or(self.current);
+        self.kind = other.kind.or(self.kind);
+        self.speed = other.speed.or(self.speed);
+    }
+}
+
+/// What a net is, as `kind` states it
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum NetUse {
+    Battery,
+    Usb,
+    /// Power from outside the board
+    External,
+    /// A signal noise and leakage matter on
+    Analog,
+}
+
+impl NetUse {
+    /// The use a name in the project file means
+    pub fn from_name(name: &str) -> Option<NetUse> {
+        Some(match name {
+            "battery" => NetUse::Battery,
+            "usb" => NetUse::Usb,
+            "external" => NetUse::External,
+            "analog" => NetUse::Analog,
+            _ => return None,
+        })
+    }
+
+    /// The rail a net of this use is, `named` when its name says which; `None` for a signal
+    fn rail(self, named: Option<RailKind>) -> Option<RailKind> {
+        match self {
+            NetUse::Battery => Some(RailKind::Battery),
+            NetUse::Usb => Some(RailKind::Usb),
+            NetUse::External => Some(named.unwrap_or(RailKind::Supply)),
+            NetUse::Analog => None,
+        }
+    }
 }
 
 /// A net's voltage: one value, or a range with an optional nominal value, in volts
@@ -45,8 +113,10 @@ impl NetVoltage {
     }
 }
 
-/// The project's nets as a source for the power analysis: a net with a voltage is a rail (of the kind its name
-/// says, a supply otherwise), or a ground when the voltage is 0 V and the name reads as one
+/// The project's nets as a source for the power analysis: a net with a voltage is a rail (of its stated `kind`, else
+/// the kind its name says, a supply otherwise), or a ground when the voltage is 0 V and the name reads as one or nothing
+/// says a rail. Without a voltage, a `kind` that is a source of power makes it a rail unless the name reads as a
+/// ground; a current or speed alone says nothing here.
 pub struct ProjectNets<'c> {
     pub config: &'c Config,
 }
@@ -55,28 +125,46 @@ impl NetSource for ProjectNets<'_> {
     fn net(&self, board: &Board, net: NetId) -> Option<NetDecl> {
         // A joined net of linked boards takes what the project states about its first member (NET-13)
         let name = erc_model::system::primary_name(&board.net(net).name);
-        let v = self.config.nets.get(name)?.voltage?;
-        let file = self.config.file.clone().unwrap_or_default();
-        let source = Provenance::ProjectFile {
-            file,
-            key: format!("nets.{}.voltage", toml_key(name)),
+        let facts = self.config.nets.get(name)?;
+        let source = |key: &str| Provenance::ProjectFile {
+            file: self.config.file.clone().unwrap_or_default(),
+            key: format!("nets.{}.{key}", toml_key(name)),
         };
-        let read = read_name(name, false);
-        let role = match read.role {
-            NameRole::Ground(kind) if v.peak() == 0.0 => DeclaredRole::Ground(kind),
-            NameRole::Rail(kind) => DeclaredRole::Rail(kind),
-            _ if v.peak() == 0.0 => DeclaredRole::Ground(GroundKind::Signal),
-            _ => DeclaredRole::Rail(RailKind::Supply),
+        let read = read_name(name, false).role;
+        let named = match read {
+            NameRole::Rail(kind) => Some(kind),
+            _ => None,
         };
-        let ground = matches!(role, DeclaredRole::Ground(_));
+        let stated = facts.kind.and_then(|k| k.rail(named));
+        let Some(v) = facts.voltage else {
+            return match (stated, read) {
+                (None, _) | (_, NameRole::Ground(_)) => None,
+                (Some(kind), _) => Some(NetDecl {
+                    role: Fact::new(DeclaredRole::Rail(kind), source("kind")),
+                    voltage: None,
+                    range: None,
+                }),
+            };
+        };
+        let rail = stated.or(named);
+        if v.peak() == 0.0 && (rail.is_none() || matches!(read, NameRole::Ground(_))) {
+            let kind = match read {
+                NameRole::Ground(kind) => kind,
+                _ => GroundKind::Signal,
+            };
+            return Some(NetDecl {
+                role: Fact::new(DeclaredRole::Ground(kind), source("voltage")),
+                voltage: None,
+                range: None,
+            });
+        }
+        let kind = rail.unwrap_or(RailKind::Supply);
+        let range = (v.min, v.max);
+        let from = if stated.is_some() { "kind" } else { "voltage" };
         Some(NetDecl {
-            role: Fact::new(role, source.clone()),
-            voltage: if ground {
-                None
-            } else {
-                v.nominal.map(|n| Fact::new(n, source.clone()))
-            },
-            range: (!ground && v.is_range()).then(|| Fact::new((v.min, v.max), source)),
+            role: Fact::new(DeclaredRole::Rail(kind), source(from)),
+            voltage: v.nominal.map(|n| Fact::new(n, source("voltage"))),
+            range: v.is_range().then(|| Fact::new(range, source("voltage"))),
         })
     }
 }

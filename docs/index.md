@@ -32,4 +32,4 @@ $ berc check hw/board
 - [Part facts](parts.md), [placing fields](place-fields.md), [footprint review](footprint-review.md) and [reviewing footprints in the app](footprint-review-app.md): the parts snapshot and the tools built on it.
 - [Probe access](probe-access.md): where a hand probe reaches each net of a board.
 - [Where a net goes](net-lookup.md): one net or one part, with its pins, the passives behind it, and its rails.
-- [The check engine](engine.md), [the board model](model.md), [the importers](importers.md), [signal levels](signal-levels.md) and [developing better_erc](development.md): how better_erc works inside, and how to add a check.
+- [The check engine](engine.md), [the board model](model.md), [the importers](importers.md), [signal levels](signal-levels.md), [the part database](part-database.md) and [developing better_erc](development.md): how better_erc works inside, and how to add a check.

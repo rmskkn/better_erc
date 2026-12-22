@@ -1,0 +1,20 @@
+[docs]
+SLLSEC6E = "Texas Instruments DP83848-EP, SLLSEC6E, June 2019"
+
+[[part]]
+name = "DP83848-EP"
+match = ["DP83848MPTB*", "DP83848MPHP*"]
+
+[[part.required]]
+pins = ["RBIAS"]
+kind = "resistor"
+to = "ground"
+value = { min = 4821.3, typ = 4870.0, max = 4918.7, doc = "SLLSEC6E p. 11, 1 %" }
+doc = "SLLSEC6E p. 11"
+
+[[part.required]]
+pins = ["PFBOUT"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 10e-6, doc = "SLLSEC6E p. 11, p. 77, with 0.1 µF in parallel" }
+doc = "SLLSEC6E p. 11, p. 77"

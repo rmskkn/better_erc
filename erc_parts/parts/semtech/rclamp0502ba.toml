@@ -1,0 +1,12 @@
+[docs]
+RCLAMP0502BA = "Semtech RClamp0502BA, Rev. 4.0, 6 June 2017"
+
+[[part]]
+name = "RClamp0502BA"
+match = ["RCLAMP0502BA*"]
+
+[part.figures]
+standoff = { max = 5.0, doc = "RCLAMP0502BA p. 2" }
+clamp_current = { max = 5.0, doc = "RCLAMP0502BA p. 2" }
+clamp_pulse = { max = 20e-6, doc = "RCLAMP0502BA p. 2, 8/20 µs" }
+clamp_voltage = { max = 25.0, doc = "RCLAMP0502BA p. 2, 5 A 8/20 µs between pins 1 and 2; 22 V from either to pin 3" }

@@ -1,0 +1,32 @@
+[docs]
+DS44123 = "Diodes Incorporated AP64060, AP64062, DS44123 Rev. 4, May 2025"
+
+[[part]]
+name = "AP64060"
+match = ["AP64060W*"]
+
+[part.figures]
+vin = { min = 4.5, max = 40.0, doc = "DS44123 p. 4" }
+vin_abs_max = { max = 42.0, doc = "DS44123 p. 4, continuous" }
+vfb = { min = 0.784, typ = 0.8, max = 0.816, doc = "DS44123 p. 5" }
+frequency = { typ = 2e6, doc = "DS44123 p. 5" }
+iout_max = { max = 0.6, doc = "DS44123 p. 1" }
+
+[[part.pin]]
+names = ["EN"]
+abs_max = { volts = 42.0 }
+vih = { volts = 1.25 }
+vil = { volts = 1.03 }
+doc = "DS44123 p. 4 and 5"
+
+[[part.pin]]
+names = ["FB"]
+abs_max = { volts = 6.0 }
+doc = "DS44123 p. 4"
+
+[[part.required]]
+pins = ["BST"]
+kind = "capacitor"
+to = { pin = "SW" }
+value = { typ = 100e-9, doc = "DS44123 p. 3" }
+doc = "DS44123 p. 3"

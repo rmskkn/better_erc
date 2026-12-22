@@ -1,0 +1,33 @@
+[docs]
+SLVSEC6D = "Texas Instruments TPS62840, TPS62841, TPS62842, TPS62849, SLVSEC6D, March 2020"
+
+[[part]]
+name = "TPS62840"
+match = ["TPS6284[0129]*"]
+
+[part.figures]
+vin = { min = 1.8, max = 6.5, doc = "SLVSEC6D section 7.3 p. 6" }
+vin_abs_max = { max = 7.0, doc = "SLVSEC6D section 7.1 p. 6" }
+frequency = { typ = 1.8e6, doc = "SLVSEC6D section 7.5 p. 8, forced PWM" }
+iout_max = { max = 0.75, doc = "SLVSEC6D p. 1" }
+
+[[part.pin]]
+names = ["EN", "STOP"]
+abs_max = { volts = 6.5 }
+vih = { volts = 1.1 }
+vil = { volts = 0.4 }
+pull = { side = "down", ohms = { min = 200e3, typ = 450e3, doc = "SLVSEC6D section 7.5 p. 7" }, doc = "SLVSEC6D p. 5, until the pin is high" }
+doc = "SLVSEC6D section 7.1 p. 6, section 7.5 p. 7"
+
+[[part.pin]]
+names = ["MODE"]
+abs_max = { volts = 6.5 }
+vih = { volts = 1.1 }
+vil = { volts = 0.4 }
+when_open = "forbidden"
+doc = "SLVSEC6D section 7.1 p. 6, section 7.5 p. 7, open pin p. 5"
+
+[[part.pin]]
+names = ["VOS"]
+abs_max = { volts = 3.7 }
+doc = "SLVSEC6D section 7.1 p. 6"

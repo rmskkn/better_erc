@@ -1,0 +1,12 @@
+[docs]
+DS11303 = "Diodes Incorporated 2N7002, DS11303 Rev. 33"
+
+[[part]]
+name = "2N7002 (Diodes)"
+match = ["2N7002-7*", "2N7002-13*"]
+
+[part.figures]
+vds_max = { max = 60.0, doc = "DS11303 p. 2" }
+vgs_max = { max = 20.0, doc = "DS11303 p. 2" }
+vgs_th = { min = 1.0, max = 2.5, doc = "DS11303 p. 2" }
+rds_on_vgs = { min = 5.0, doc = "DS11303 p. 2" }

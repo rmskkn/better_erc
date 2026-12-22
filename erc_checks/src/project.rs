@@ -12,7 +12,8 @@ use crate::report::Note;
 use crate::report::{Render, Report, SCHEMA_VERSION};
 use erc_import::Registry;
 use erc_model::{
-    Confidence, DirFiles, Files, ImportError, ImportOptions, Imported, MemFiles, Source, Time,
+    BoardId, Confidence, DirFiles, Files, ImportError, ImportOptions, Imported, MemFiles, Source,
+    Time,
 };
 use erc_parts::{LockError, PartsLock};
 use serde::{Deserialize, Serialize};
@@ -487,6 +488,19 @@ impl Project {
                 )));
             }
         }
+        notes.extend(
+            project_file::intent::absent_connectors(config, &self.imported.design)
+                .into_iter()
+                .map(note),
+        );
+        let mut part_errors: Vec<String> = (0..self.imported.design.boards.len())
+            .map(|i| Ctx::new(&self.imported.design, BoardId::from_index(i), None, config))
+            .flat_map(|cx| cx.part_data().errors.clone())
+            .map(|e| e.to_string())
+            .collect();
+        part_errors.sort();
+        part_errors.dedup();
+        notes.extend(part_errors.into_iter().map(note));
         for o in waivers {
             let w = &o.waiver;
             let what = format!(

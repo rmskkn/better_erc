@@ -1,0 +1,22 @@
+[docs]
+W25Q128JV-I = "Winbond W25Q128JV, Revision I, 23 August 2021"
+
+[[part]]
+name = "W25Q128JV"
+match = ["W25Q128JV*"]
+
+[part.figures]
+vin = { min = 2.7, max = 3.6, doc = "W25Q128JV-I section 9.2 p. 61" }
+vin_abs_max = { max = 4.6, doc = "W25Q128JV-I section 9.1 p. 61" }
+
+[[part.pin]]
+names = ["CS", "CLK", "DI", "DO", "WP", "HOLD", "IO0", "IO1", "IO2", "IO3"]
+supply = "VCC"
+abs_max = { above_supply = 0.4 }
+doc = "W25Q128JV-I section 9.1 p. 61"
+
+[[part.pin]]
+names = ["RESET"]
+pull = { side = "up", doc = "W25Q128JV-I section 6.4 p. 12" }
+when_open = "allowed"
+doc = "W25Q128JV-I section 6.4 p. 12"

@@ -1,0 +1,58 @@
+[docs]
+SBVS310C = "Texas Instruments TLV743P, SBVS310C, June 2019"
+
+[[part]]
+name = "TLV743P"
+match = ["TLV743*"]
+
+[part.figures]
+vin = { min = 1.4, max = 5.5, doc = "SBVS310C table 6.3 p. 5" }
+vin_abs_max = { max = 6.0, doc = "SBVS310C table 6.1 p. 5" }
+output_cap = { typ = 1e-6, doc = "SBVS310C p. 1" }
+iout_max = { max = 0.3, doc = "SBVS310C table 6.3 p. 5" }
+
+[[part.pin]]
+names = ["EN"]
+supply = "IN"
+abs_max = { above_supply = 0.3 }
+operating_max = { of_supply = 1.0 }
+vih = { volts = 0.9 }
+vil = { volts = 0.35 }
+doc = "SBVS310C tables 6.1 and 6.3 p. 5, table 6.5 p. 6"
+
+[[part.variant]]
+match = ["TLV74310P*"]
+figures.vout = { typ = 1.0, doc = "SBVS310C naming p. 20, orderable parts p. 25" }
+
+[[part.variant]]
+match = ["TLV74311P*"]
+figures.vout = { typ = 1.1, doc = "SBVS310C naming p. 20, orderable parts p. 25" }
+
+[[part.variant]]
+match = ["TLV74312P*"]
+figures.vout = { typ = 1.2, doc = "SBVS310C naming p. 20, orderable parts p. 25" }
+
+[[part.variant]]
+match = ["TLV74315P*"]
+figures.vout = { typ = 1.5, doc = "SBVS310C naming p. 20, orderable parts p. 25" }
+
+[[part.variant]]
+match = ["TLV74318P*"]
+figures.vout = { typ = 1.8, doc = "SBVS310C naming p. 20, orderable parts p. 25" }
+
+[[part.variant]]
+match = ["TLV74325P*"]
+figures.vout = { typ = 2.5, doc = "SBVS310C naming p. 20, orderable parts p. 25" }
+
+[[part.variant]]
+match = ["TLV74328P*"]
+figures.vout = { typ = 2.8, doc = "SBVS310C naming p. 20, orderable parts p. 26" }
+
+[[part.variant]]
+match = ["TLV74330P*"]
+figures.vout = { typ = 3.0, doc = "SBVS310C naming p. 20, orderable parts p. 26" }
+
+[[part.variant]]
+match = ["TLV74333P*"]
+figures.vout = { typ = 3.3, doc = "SBVS310C naming p. 20, orderable parts p. 26" }
+figures.dropout = { typ = 0.125, max = 0.27, doc = "SBVS310C table 6.5 p. 6, 125 °C" }

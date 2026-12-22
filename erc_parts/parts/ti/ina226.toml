@@ -1,0 +1,26 @@
+[docs]
+SBOS547C = "Texas Instruments INA226, SBOS547C, August 2026"
+
+[[part]]
+name = "INA226"
+match = ["INA226*"]
+
+[part.figures]
+vin = { min = 2.7, max = 5.5, doc = "SBOS547C table 5.5 p. 6" }
+vin_abs_max = { max = 6.0, doc = "SBOS547C table 5.1 p. 4" }
+
+[[part.pin]]
+names = ["IN+", "IN-", "VBUS"]
+abs_max = { volts = 40.0 }
+doc = "SBOS547C table 5.1 p. 4"
+
+[[part.pin]]
+names = ["SDA"]
+abs_max = { volts = 6.0 }
+doc = "SBOS547C table 5.1 p. 4"
+
+[[part.pin]]
+names = ["SCL"]
+supply = "VS"
+abs_max = { above_supply = 0.3 }
+doc = "SBOS547C table 5.1 p. 4"

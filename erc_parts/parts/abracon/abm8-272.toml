@@ -1,0 +1,9 @@
+[docs]
+DWG456603 = "Abracon ABM8-272-T3, drawing 456603 Rev. B, September 2024"
+
+[[part]]
+name = "ABM8-272"
+match = ["ABM8-272*"]
+
+[part.figures]
+cap_load = { typ = 10e-12, doc = "DWG456603 key electrical specifications p. 1" }

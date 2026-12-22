@@ -1,5 +1,10 @@
+use super::intent::{ConnectorFacts, Intent, absent_connectors};
 use super::*;
 use crate::finding::input_hash;
+use crate::{Availability, Ctx, Need};
+use erc_analysis::power::RailKind;
+use erc_model::{Board, BoardId, Design, Provenance};
+use std::path::PathBuf;
 
 const FULL: &str = r#"
 [nets."+3V3"]
@@ -125,16 +130,18 @@ fn note_colours_are_a_table() {
 fn unknown_keys_warn() {
     let p = ProjectFile::parse(
         "b.berc.toml",
-        "[intent]\nvibration = true\n[derating]\nresistr_p = 2\n[nets.X]\ncurrent = 1\n[drawing]\nnope = 1\n",
+        "[intent]\nvibration = true\n[derating]\nresistr_p = 2\n[nets.X]\ncolour = 1\n[drawing]\nnope = 1\n[connectors.J1]\nmates = 1\n[later]\n",
     )
     .unwrap();
     assert_eq!(
         p.warnings,
         [
+            "b.berc.toml: unknown key `connectors.J1.mates`, ignored",
             "b.berc.toml: unknown key `derating.resistr_p`, ignored",
             "b.berc.toml: unknown key `drawing.nope`, ignored",
-            "b.berc.toml: unknown key `intent`, ignored",
-            "b.berc.toml: unknown key `nets.X.current`, ignored",
+            "b.berc.toml: unknown key `intent.vibration`, ignored",
+            "b.berc.toml: unknown key `later`, ignored",
+            "b.berc.toml: unknown key `nets.X.colour`, ignored",
         ]
     );
 }
@@ -470,4 +477,367 @@ fn position_link_mistakes() {
         err("[links.head]\nbreakout = \"b\"\nboard = \"d\"\ntolerance_mm = 20"),
         "b.berc.toml: links.head.tolerance_mm: 0 to 10 mm, not 20"
     );
+}
+
+fn config(text: &str) -> Config {
+    let f = ProjectFile::parse("b.berc.toml", text).expect("parses");
+    assert_eq!(f.warnings, Vec::<String>::new());
+    f.config
+}
+
+#[test]
+fn net_currents_kinds_and_speeds() {
+    let c = config(
+        r#"
+[nets."+5V"]
+current = "1.5 A"
+voltage = 5
+[nets.VIN]
+current = 2
+kind = "external"
+[nets.CLK]
+speed = "5M"
+[nets.SDA]
+speed = "400k"
+[nets.TX]
+speed = "2 Mbit/s"
+[nets.RX]
+speed = 115200
+kind = "analog"
+"#,
+    );
+    assert_eq!(
+        c.nets["+5V"],
+        NetFacts {
+            voltage: Some(NetVoltage::fixed(5.0)),
+            current: Some(1.5),
+            ..NetFacts::default()
+        }
+    );
+    assert_eq!(
+        c.nets["VIN"],
+        NetFacts {
+            current: Some(2.0),
+            kind: Some(NetUse::External),
+            ..NetFacts::default()
+        }
+    );
+    let speed = |n: &str| c.nets[n].speed;
+    assert_eq!(speed("CLK"), Some(5e6));
+    assert_eq!(speed("SDA"), Some(400e3));
+    assert_eq!(speed("TX"), Some(2e6));
+    assert_eq!(speed("RX"), Some(115_200.0));
+    assert_eq!(c.nets["RX"].kind, Some(NetUse::Analog));
+}
+
+#[test]
+fn net_fact_mistakes() {
+    let current = "amperes above 0, a number or a text like \"1.5 A\"";
+    for (given, told) in [
+        ("\"5 V\"", "\"5 V\""),
+        ("\"2 A 1%\"", "\"2 A 1%\""),
+        ("0", "0"),
+        ("-1", "-1"),
+        ("true", "a boolean"),
+    ] {
+        assert_eq!(
+            err(&format!("[nets.X]\ncurrent = {given}\n")),
+            format!("b.berc.toml: nets.X.current: {current}, not {told}")
+        );
+    }
+    assert_eq!(
+        err("[nets.X]\nkind = \"mains\"\n"),
+        "b.berc.toml: nets.X.kind: battery, usb, external or analog, not \"mains\""
+    );
+    // Milli, not mega
+    assert_eq!(
+        err("[nets.X]\nspeed = \"5m\"\n"),
+        "b.berc.toml: nets.X.speed: hertz or bit/s from 1, a number or a text like \"400k\" or \"5 MHz\", not \"5m\""
+    );
+}
+
+#[test]
+fn intent_and_connectors() {
+    let c = config(
+        r#"
+[intent]
+ambient = { min = -20, max = 60.5 }
+isolation_voltage = "1.5 kV"
+field_updatable = true
+[connectors.J1]
+cable_length = "30 cm"
+hot_plug = true
+contact_current = "500 mA"
+rated_voltage = 60
+bus_end = false
+[connectors.J2]
+cable_length = 0
+"#,
+    );
+    assert_eq!(
+        c.intent,
+        Intent {
+            ambient: Some((-20.0, 60.5)),
+            isolation_voltage: Some(1500.0),
+            field_updatable: Some(true),
+        }
+    );
+    assert_eq!(
+        c.connectors["J1"],
+        ConnectorFacts {
+            cable_length: Some(0.3),
+            hot_plug: Some(true),
+            contact_current: Some(0.5),
+            rated_voltage: Some(60.0),
+            bus_end: Some(false),
+        }
+    );
+    assert_eq!(c.connectors["J2"].cable_length, Some(0.0));
+}
+
+#[test]
+fn intent_and_connector_mistakes() {
+    for (text, told) in [
+        (
+            "[intent]\nambient = 60\n",
+            "intent.ambient: a range in °C, { min, max }, not an integer",
+        ),
+        (
+            "[intent]\nambient = { max = 60 }\n",
+            "intent.ambient: a range needs both min and max",
+        ),
+        (
+            "[intent]\nambient = { min = 60, max = -20 }\n",
+            "intent.ambient: min 60 °C is above max -20 °C",
+        ),
+        (
+            "[intent]\nambient = { min = -300, max = 20 }\n",
+            "intent.ambient: at least -273.15 °C, not -300",
+        ),
+        (
+            "[intent]\nisolation_voltage = \"2 A\"\n",
+            "intent.isolation_voltage: volts above 0, a number or a text like \"60 V\", not \"2 A\"",
+        ),
+        (
+            "[intent]\nfield_updatable = \"yes\"\n",
+            "intent.field_updatable: true or false, not a string",
+        ),
+        (
+            "[connectors.J1]\ncable_length = \"2 ft\"\n",
+            "connectors.J1.cable_length: metres from 0, a number or a text like \"2 m\" or \"30 cm\", not \"2 ft\"",
+        ),
+        (
+            "[connectors.J1]\nhot_plug = 1\n",
+            "connectors.J1.hot_plug: true or false, not an integer",
+        ),
+        (
+            "[connectors]\nJ1 = 1\n",
+            "connectors.J1: a table, not an integer",
+        ),
+    ] {
+        assert_eq!(err(text), format!("b.berc.toml: {told}"));
+    }
+}
+
+#[test]
+fn keys_a_need_may_name() {
+    let c = config(
+        "[nets.\"+5V\"]\ncurrent = 1\n[intent]\nambient = { min = 0, max = 40 }\n[connectors.J1]\nhot_plug = false\n",
+    );
+    for key in [
+        "nets",
+        "nets.+5V",
+        "nets.+5V.current",
+        "nets.\"+5V\".current",
+        "nets.current",
+        "intent",
+        "intent.ambient",
+        "connectors",
+        "connectors.J1",
+        "connectors.J1.hot_plug",
+        "connectors.hot_plug",
+    ] {
+        assert!(c.sets(key), "{key}");
+    }
+    for key in [
+        "nets.+5V.voltage",
+        "nets.+3V3.current",
+        "nets.voltage",
+        "intent.isolation_voltage",
+        "connectors.J2",
+        "connectors.J1.cable_length",
+        "connectors.cable_length",
+    ] {
+        assert!(!c.sets(key), "{key}");
+    }
+    assert!(!Config::default().sets("intent"));
+}
+
+#[test]
+fn overlay_merges_fact_by_fact() {
+    let mut c = config(
+        "[nets.VIN]\nvoltage = 12\ncurrent = 1\n[intent]\nfield_updatable = true\n[connectors.J1]\nhot_plug = true\n",
+    );
+    c.part_files.insert("a.toml".into(), "old".into());
+    c.part_files.insert("b.toml".into(), "kept".into());
+    let mut over = config(
+        "[nets.VIN]\ncurrent = 3\n[nets.VBAT]\nkind = \"battery\"\n[intent]\nisolation_voltage = 1500\n[connectors.J1]\ncable_length = 2\n",
+    );
+    over.part_files.insert("a.toml".into(), "new".into());
+    c.overlay(&over);
+    assert_eq!(c.nets["VIN"].voltage, Some(NetVoltage::fixed(12.0)));
+    assert_eq!(c.nets["VIN"].current, Some(3.0));
+    assert_eq!(c.nets["VBAT"].kind, Some(NetUse::Battery));
+    assert_eq!(c.intent.field_updatable, Some(true));
+    assert_eq!(c.intent.isolation_voltage, Some(1500.0));
+    assert_eq!(c.connectors["J1"].hot_plug, Some(true));
+    assert_eq!(c.connectors["J1"].cable_length, Some(2.0));
+    assert_eq!(c.part_files["a.toml"], "new");
+    assert_eq!(c.part_files["b.toml"], "kept");
+}
+
+/// The power analysis: a current alone changes nothing, a kind that is a source of power makes a rail
+#[test]
+fn net_kinds_reach_the_power_analysis() {
+    let design = crate::testing::design("ana-26_switch_supply");
+    let board = &design.boards[0];
+    let index = board
+        .nets
+        .iter()
+        .position(|n| n.name == "/MEAS")
+        .expect("the net is on the sheet");
+    let net = erc_model::NetId::from_index(index);
+    let power = |text: &str| {
+        let c = config(text);
+        Ctx::new(&design, BoardId(0), None, &c).power().clone()
+    };
+    let plain = power("");
+    let current = power("[nets.\"/MEAS\"]\ncurrent = 1\n");
+    assert_eq!(current.rails, plain.rails);
+    assert_eq!(current.grounds, plain.grounds);
+    let analog = power("[nets.\"/MEAS\"]\nkind = \"analog\"\n");
+    assert_eq!(analog.rails, plain.rails);
+
+    let battery = power("[nets.\"/MEAS\"]\nkind = \"battery\"\n");
+    let rail = &battery.rails[&net];
+    assert_eq!((rail.kind, rail.volts()), (RailKind::Battery, None));
+    assert_eq!(
+        rail.signals[0].source,
+        Provenance::ProjectFile {
+            file: "b.berc.toml".into(),
+            key: "nets.\"/MEAS\".kind".into()
+        }
+    );
+    let both = power("[nets.\"/MEAS\"]\nkind = \"usb\"\nvoltage = 5\n");
+    let rail = &both.rails[&net];
+    assert_eq!((rail.kind, rail.volts()), (RailKind::Usb, Some(5.0)));
+}
+
+#[test]
+fn connectors_no_board_has() {
+    let design = crate::testing::design("ana-26_switch_supply");
+    let there = &design.boards[0].parts[0].designator;
+    let mut c = config("[connectors.J99]\nhot_plug = true\n");
+    c.connectors
+        .insert(there.clone(), ConnectorFacts::default());
+    assert_eq!(
+        absent_connectors(&c, &design),
+        ["connectors.J99: no board has a part J99"]
+    );
+}
+
+#[test]
+fn availability_follows_the_analyses() {
+    const NEEDS: [Need; 5] = [
+        Need::Conduction,
+        Need::PinRoles,
+        Need::PinThresholds,
+        Need::PinFunctions,
+        Need::PartDb,
+    ];
+    let c = config("[intent]\nambient = { min = 0, max = 40 }\n");
+    let empty = Design::single(Board::default());
+    let cx = Ctx::new(&empty, BoardId(0), None, &c);
+    for need in NEEDS {
+        assert!(
+            matches!(cx.availability(need), Availability::Missing { .. }),
+            "{need:?}"
+        );
+    }
+    let design = crate::testing::design("ana-26_switch_supply");
+    let cx = Ctx::new(&design, BoardId(0), None, &c);
+    for need in [
+        Need::Conduction,
+        Need::PinRoles,
+        Need::PinThresholds,
+        Need::Project("intent.ambient"),
+    ] {
+        assert_eq!(cx.availability(need), Availability::Available, "{need:?}");
+    }
+    assert_eq!(
+        cx.availability(Need::Project("nets.current")),
+        Availability::Missing {
+            why: "b.berc.toml does not set `nets.current`".into()
+        }
+    );
+}
+
+/// A project directory of its own under the system's temporary directory, gone at the end of the test
+struct Scratch(PathBuf);
+
+impl Scratch {
+    fn new(name: &str) -> Scratch {
+        let dir = std::env::temp_dir().join(format!("berc-{name}-{}", std::process::id()));
+        std::fs::create_dir_all(dir.join(part_files::DIR)).unwrap();
+        Scratch(dir)
+    }
+
+    fn part(&self, name: &str, text: &str) {
+        std::fs::write(self.0.join(part_files::DIR).join(name), text).unwrap();
+    }
+}
+
+impl Drop for Scratch {
+    fn drop(&mut self) {
+        std::fs::remove_dir_all(&self.0).ok();
+    }
+}
+
+#[test]
+fn part_files_are_read() {
+    let dir = Scratch::new("part-files");
+    dir.part("buck.toml", "a = 1\n");
+    dir.part("board.parts.lock.toml", "the snapshot, not a part file");
+    dir.part(".hidden.toml", "");
+    dir.part("notes.md", "");
+    std::fs::create_dir(dir.0.join("parts/folder.toml")).unwrap();
+    let mut c = Config::default();
+    c.read_paths(&dir.0).unwrap();
+    let read: Vec<(&str, &str)> = c
+        .part_files
+        .iter()
+        .map(|(k, v)| (k.as_str(), v.as_str()))
+        .collect();
+    assert_eq!(read, [("buck.toml", "a = 1\n")]);
+
+    let mut none = Config::default();
+    none.read_paths(&dir.0.join("parts")).unwrap();
+    assert!(none.part_files.is_empty(), "no parts directory there");
+}
+
+#[test]
+fn part_files_have_limits() {
+    let dir = Scratch::new("part-files-large");
+    let large = std::fs::File::create(dir.0.join("parts/large.toml")).unwrap();
+    large.set_len(FILE_SIZE_BYTES_MAX + 1).unwrap();
+    let e = Config::default().read_paths(&dir.0).unwrap_err();
+    assert!(e.starts_with("parts: "), "{e}");
+    assert!(e.ends_with("large.toml: larger than 4 MiB"), "{e}");
+
+    let dir = Scratch::new("part-files-many");
+    for i in 0..=part_files::FILES_MAX {
+        dir.part(&format!("p{i}.toml"), "");
+    }
+    let e = Config::default().read_paths(&dir.0).unwrap_err();
+    assert!(e.ends_with("more than 256 part files"), "{e}");
 }

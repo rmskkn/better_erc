@@ -1,0 +1,20 @@
+[docs]
+SCPS201F = "Texas Instruments TCA9535, SCPS201F, September 2026"
+
+[[part]]
+name = "TCA9535"
+match = ["TCA9535*"]
+
+[part.figures]
+vin = { min = 1.65, max = 5.5, doc = "SCPS201F table 5.3 p. 6" }
+vin_abs_max = { max = 6.0, doc = "SCPS201F table 5.1 p. 5" }
+
+[[part.pin]]
+names = ["A0", "A1", "A2"]
+supply = "VCC"
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+when_open = "forbidden"
+doc = "SCPS201F table 5.1 p. 5, table 5.3 p. 6, open pin section 6.3.2 p. 17"

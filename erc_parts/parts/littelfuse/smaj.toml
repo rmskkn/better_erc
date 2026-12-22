@@ -1,0 +1,239 @@
+# 400 W TVS diodes that several makers sell under one part number. The clamping voltage is at the rated
+# 10/1000 µs pulse current. Above 85 V the makers differ, so those parts are absent.
+
+[docs]
+LITTELFUSE-SMAJ = "Littelfuse SMAJ series, revised 12/02/25"
+
+[[part]]
+name = "SMAJ"
+
+[part.figures]
+clamp_pulse = { max = 1e-3, doc = "LITTELFUSE-SMAJ p. 2, 10/1000 µs" }
+
+[[part.variant]]
+match = ["SMAJ5.0[AC]*"]
+figures.standoff = { max = 5.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 43.5, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 9.2, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ6.0[AC]*"]
+figures.standoff = { max = 6.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 38.8, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 10.3, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ6.5[AC]*"]
+figures.standoff = { max = 6.5, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 35.7, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 11.2, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ7.0[AC]*"]
+figures.standoff = { max = 7.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 33.3, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 12.0, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ7.5[AC]*"]
+figures.standoff = { max = 7.5, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 31.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 12.9, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ8.0[AC]*"]
+figures.standoff = { max = 8.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 29.4, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 13.6, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ8.5[AC]*"]
+figures.standoff = { max = 8.5, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 27.8, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 14.4, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ9.0[AC]*"]
+figures.standoff = { max = 9.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 26.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 15.4, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ10[AC]*"]
+figures.standoff = { max = 10.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 23.5, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 17.0, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ11[AC]*"]
+figures.standoff = { max = 11.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 22.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 18.2, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ12[AC]*"]
+figures.standoff = { max = 12.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 20.1, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 19.9, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ13[AC]*"]
+figures.standoff = { max = 13.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 18.6, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 21.5, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ14[AC]*"]
+figures.standoff = { max = 14.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 17.2, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 23.2, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ15[AC]*"]
+figures.standoff = { max = 15.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 16.4, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 24.4, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ16[AC]*"]
+figures.standoff = { max = 16.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 15.4, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 26.0, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ17[AC]*"]
+figures.standoff = { max = 17.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 14.5, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 27.6, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ18[AC]*"]
+figures.standoff = { max = 18.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 13.7, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 29.2, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ20[AC]*"]
+figures.standoff = { max = 20.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 12.3, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 32.4, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ22[AC]*"]
+figures.standoff = { max = 22.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 11.3, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 35.5, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ24[AC]*"]
+figures.standoff = { max = 24.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 10.3, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 38.9, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ26[AC]*"]
+figures.standoff = { max = 26.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 9.5, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 42.1, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ28[AC]*"]
+figures.standoff = { max = 28.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 8.8, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 45.4, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ30[AC]*"]
+figures.standoff = { max = 30.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 8.3, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 48.4, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ33[AC]*"]
+figures.standoff = { max = 33.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 7.5, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 53.3, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ36[AC]*"]
+figures.standoff = { max = 36.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 6.9, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 58.1, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ40[AC]*"]
+figures.standoff = { max = 40.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 6.2, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 64.5, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ43[AC]*"]
+figures.standoff = { max = 43.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 5.8, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 69.4, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ45[AC]*"]
+figures.standoff = { max = 45.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 5.5, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 72.7, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ48[AC]*"]
+figures.standoff = { max = 48.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 5.2, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 77.4, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ51[AC]*"]
+figures.standoff = { max = 51.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 4.9, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 82.4, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ54[AC]*"]
+figures.standoff = { max = 54.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 4.6, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 87.1, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ58[AC]*"]
+figures.standoff = { max = 58.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 4.3, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 93.6, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ60[AC]*"]
+figures.standoff = { max = 60.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 4.1, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 96.8, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ64[AC]*"]
+figures.standoff = { max = 64.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 3.9, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 103.0, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ70[AC]*"]
+figures.standoff = { max = 70.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 3.5, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 113.0, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ75[AC]*"]
+figures.standoff = { max = 75.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 3.3, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 121.0, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ78[AC]*"]
+figures.standoff = { max = 78.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 3.2, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 126.0, doc = "LITTELFUSE-SMAJ p. 2" }
+
+[[part.variant]]
+match = ["SMAJ85[AC]*"]
+figures.standoff = { max = 85.0, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_current = { max = 2.9, doc = "LITTELFUSE-SMAJ p. 2" }
+figures.clamp_voltage = { max = 137.0, doc = "LITTELFUSE-SMAJ p. 2" }

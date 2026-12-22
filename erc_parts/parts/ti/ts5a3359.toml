@@ -1,0 +1,23 @@
+[docs]
+SCDS214F = "Texas Instruments TS5A3359, SCDS214F, December 2021"
+
+[[part]]
+name = "TS5A3359"
+match = ["TS5A3359*"]
+
+[part.figures]
+vin = { min = 1.65, max = 5.5, doc = "SCDS214F table 6.3 p. 4" }
+vin_abs_max = { max = 6.5, doc = "SCDS214F table 6.1 p. 4" }
+
+[[part.pin]]
+names = ["COM", "NO0", "NO1", "NO2"]
+supply = "VCC"
+abs_max = { above_supply = 0.5 }
+operating_max = { of_supply = 1.0 }
+doc = "SCDS214F tables 6.1 and 6.3 p. 4"
+
+[[part.pin]]
+names = ["IN1", "IN2"]
+abs_max = { volts = 6.5 }
+when_open = "forbidden"
+doc = "SCDS214F table 6.1 p. 4, unused inputs p. 6"

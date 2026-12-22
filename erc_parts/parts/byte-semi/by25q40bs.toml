@@ -1,0 +1,28 @@
+[docs]
+BY25Q40BS = "BYTe Semiconductor BY25Q40BS, Rev. 2.3"
+
+[[part]]
+name = "BY25Q40BS"
+match = ["BY25Q40BS*"]
+
+[part.figures]
+vin = { min = 2.7, max = 3.6, doc = "BY25Q40BS section 8.2 p. 69" }
+vin_abs_max = { max = 4.0, doc = "BY25Q40BS section 8.1 p. 69" }
+
+[[part.pin]]
+names = ["CS"]
+abs_max = { volts = 4.0 }
+when_open = "forbidden"
+doc = "BY25Q40BS section 8.1 p. 69, open pin p. 12"
+
+[[part.pin]]
+names = ["SCLK", "SI", "SO", "IO0", "IO1"]
+abs_max = { volts = 4.0 }
+doc = "BY25Q40BS section 8.1 p. 69"
+
+[[part.pin]]
+names = ["WP", "HOLD", "IO2", "IO3"]
+abs_max = { volts = 4.0 }
+when_open = "allowed"
+pull = { side = "up", doc = "BY25Q40BS table 1 p. 7" }
+doc = "BY25Q40BS section 8.1 p. 69, open pin p. 7"

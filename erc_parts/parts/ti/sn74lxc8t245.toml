@@ -1,0 +1,29 @@
+[docs]
+SCES916A = "Texas Instruments SN74LXC8T245, SCES916A, March 2023"
+
+[[part]]
+name = "SN74LXC8T245"
+match = ["SN74LXC8T245*"]
+
+[[part.pin]]
+names = ["VCCA", "VCCB"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+doc = "SCES916A table 6.1 p. 4, table 6.3 p. 5"
+
+[[part.pin]]
+names = ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "B1", "B2", "B3", "B4", "B5", "B6", "B7", "B8"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "allowed"
+fail_safe = true
+doc = "SCES916A table 6.1 p. 4, table 6.3 p. 5, power-down current p. 7"
+
+[[part.pin]]
+names = ["DIR", "OE"]
+supply = "VCCA"
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "allowed"
+pull = { side = "down", doc = "SCES916A p. 1" }
+doc = "SCES916A table 6.1 p. 4, table 6.3 p. 5"

@@ -1,0 +1,20 @@
+[docs]
+AN4488 = "STMicroelectronics STM32F4xxxx hardware development, AN4488 Rev. 7"
+
+[[part]]
+name = "STM32F405, STM32F407"
+match = ["STM32F405*", "STM32F407*"]
+
+[[part.required]]
+pins = ["VCAP1"]
+kind = "capacitor"
+to = "ground"
+value = { min = 100e-9, typ = 2.2e-6, doc = "AN4488 section 2.2 p. 9, 100 nF where the regulator is bypassed p. 7" }
+doc = "AN4488 section 2.2 p. 9"
+
+[[part.required]]
+pins = ["VCAP2"]
+kind = "capacitor"
+to = "ground"
+value = { min = 100e-9, typ = 2.2e-6, doc = "AN4488 section 2.2 p. 9, 100 nF where the regulator is bypassed p. 7" }
+doc = "AN4488 section 2.2 p. 9"

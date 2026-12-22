@@ -1,0 +1,12 @@
+[docs]
+DS31447 = "Diodes Incorporated DMP3098L, DS31447 Rev. 8"
+
+[[part]]
+name = "DMP3098L"
+match = ["DMP3098L-*"]
+
+[part.figures]
+vds_max = { max = 30.0, doc = "DS31447 p. 2" }
+vgs_max = { max = 20.0, doc = "DS31447 p. 2" }
+vgs_th = { min = 1.0, typ = 1.8, max = 2.1, doc = "DS31447 p. 2" }
+rds_on_vgs = { min = 4.5, doc = "DS31447 p. 2" }
