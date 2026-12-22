@@ -9,9 +9,41 @@ check = "BOM-14"
 subjects = ["board draw-48_block_notes"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["item title block", "sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-48"
 subjects = ["item block Charge pump", "sheet /"]
 
 [[finding]]
 check = "DRAW-48"
 subjects = ["item block Filter", "sheet /"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R1", "pin R1.1", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R2", "pin R2.1", "pin R2.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R3", "pin R3.1", "pin R3.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R4", "pin R4.1", "pin R4.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R5", "pin R5.1", "pin R5.2"]

@@ -89,6 +89,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: give them room: move one, or set the drawing.clearance margins
 ```
 
-DRAW-34 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-36_unrealisable`, `draw-40_part_placement`, `draw-41_pin_lead`, `draw-52_label_islands`, `draw-53_label_share`, `draw-54_scattered_parts`, `draw-56_whole_part`, `draw-56_wire_would_do`, `draw-9_text_overlap`.
+DRAW-34 also fires on the test schematics of other checks: `draw-11_vertical_label`, `draw-36_unrealisable`, `draw-3_off_grid`, `draw-40_part_placement`, `draw-41_pin_lead`, `draw-4_t_without_junction`, `draw-52_label_islands`, `draw-53_label_share`, `draw-54_scattered_parts`, `draw-56_whole_part`, `draw-56_wire_would_do`, `draw-9_text_overlap`.
 
 <!-- berc:generated-end -->

@@ -1,0 +1,18 @@
+(kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0")
+(uuid "e0600000-0000-4000-8000-000000000000")
+(paper "A4")
+(lib_symbols
+
+)
+(text "LED_STATUS on the MCU sheet and LED_STAT on the front sheet never meet; VDIV_MID stays on the MCU sheet" (exclude_from_sim no) (at 25.4 25.4 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e0600000-0000-4000-8000-000000000001"))
+(text "Quiet: UART_TX is on both sheets; FAN_TACH has one pin (WIRE-1)" (exclude_from_sim no) (at 25.4 30.48 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e0600000-0000-4000-8000-000000000002"))
+(sheet (at 50.8 50.8) (size 25.4 15.24) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid "e0600000-0000-4000-8000-100000000001")
+(property "Sheetname" "MCU" (at 50.8 50.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+(property "Sheetfile" "wire-6_global_on_one_sheet_mcu.kicad_sch" (at 50.8 66.54 0) (effects (font (size 1.27 1.27)) (justify left top)))
+(instances (project "wire-6_global_on_one_sheet" (path "/e0600000-0000-4000-8000-000000000000" (page "2")))))
+(sheet (at 101.6 50.8) (size 25.4 15.24) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid "e0600000-0000-4000-8000-100000000002")
+(property "Sheetname" "Front" (at 101.6 50.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+(property "Sheetfile" "wire-6_global_on_one_sheet_front.kicad_sch" (at 101.6 66.54 0) (effects (font (size 1.27 1.27)) (justify left top)))
+(instances (project "wire-6_global_on_one_sheet" (path "/e0600000-0000-4000-8000-000000000000" (page "3")))))
+(sheet_instances (path "/" (page "1")))
+)

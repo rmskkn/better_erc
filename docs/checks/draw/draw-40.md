@@ -166,6 +166,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: redraw the tie the cheaper way
 ```
 
-DRAW-40 also fires on the test schematics of other checks: `draw-30_symbols_per_pin_group`, `draw-41_pin_lead`.
+DRAW-40 also fires on the test schematics of other checks: `draw-22_hidden_reference`, `draw-23_dnp_text`, `draw-24_small_text`, `draw-30_symbols_per_pin_group`, `draw-41_pin_lead`, `draw-8_vertical_fields`.
 
 <!-- berc:generated-end -->

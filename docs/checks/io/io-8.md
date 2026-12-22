@@ -99,6 +99,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: an external pull-up to the reader's IO rail, or the internal one in the firmware's pin setup and the programmer report
 ```
 
-IO-8 also fires on the test schematics of other checks: `io-1_drive_sources`, `logic-7_mcu_open_drain_receiver`, `logic-7_open_drain`.
+IO-8 also fires on the test schematics of other checks: `conn-15_debug_pinouts`, `conn-19_high_voltage_next_to_logic`, `io-1_drive_sources`, `logic-7_mcu_open_drain_receiver`, `logic-7_open_drain`.
 
 <!-- berc:generated-end -->

@@ -243,14 +243,6 @@ check = "TEST-1"
 subjects = ["part U15", "pin U15.3"]
 
 [[finding]]
-check = "TEST-1"
-subjects = ["part U5", "pin U5.5"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U6", "pin U6.5", "pin U6.6"]
-
-[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 
@@ -335,6 +327,10 @@ check = "USB-20"
 subjects = ["part U5", "pin U5.5"]
 
 [[finding]]
+check = "USB-8"
+subjects = ["part J2", "part R21"]
+
+[[finding]]
 check = "WIRE-1"
 subjects = ["net /V3_1", "pin U11.3"]
 
@@ -345,3 +341,41 @@ subjects = ["net /V3_2", "pin U12.3"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /V3_5", "pin U15.3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.A6", "pin J1.A7", "pin J1.A8", "pin J1.B6", "pin J1.B7", "pin J1.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J2", "pin J2.A6", "pin J2.A7", "pin J2.A8", "pin J2.B6", "pin J2.B7", "pin J2.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J3", "pin J3.A6", "pin J3.A7", "pin J3.A8", "pin J3.B6", "pin J3.B7", "pin J3.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J4", "pin J4.A6", "pin J4.A7", "pin J4.A8", "pin J4.B6", "pin J4.B7", "pin J4.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J5", "pin J5.A6", "pin J5.A7", "pin J5.A8", "pin J5.B6", "pin J5.B7", "pin J5.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J7", "pin J7.A6", "pin J7.A7", "pin J7.A8", "pin J7.B6", "pin J7.B7", "pin J7.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J8", "pin J8.A6", "pin J8.A7", "pin J8.A8", "pin J8.B6", "pin J8.B7", "pin J8.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.5", "pin U6.6"]
+also = ["TEST-1"]

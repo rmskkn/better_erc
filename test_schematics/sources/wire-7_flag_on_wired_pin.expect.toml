@@ -1,0 +1,54 @@
+# What better_erc finds on wire-7_flag_on_wired_pin.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board wire-7_flag_on_wired_pin"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R2", "part R3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net unconnected-(R6-Pad1)", "pin U1.3"]
+
+[[finding]]
+check = "WIRE-7"
+subjects = ["net GND", "pin R5.2"]
+
+[[finding]]
+check = "WIRE-7"
+subjects = ["pin J1.1"]
+
+[[finding]]
+check = "WIRE-7"
+subjects = ["pin J2.2"]
+
+[[finding]]
+check = "WIRE-7"
+subjects = ["pin R2.1"]
+
+[[finding]]
+check = "WIRE-7"
+subjects = ["pin U1.3"]

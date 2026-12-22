@@ -9,12 +9,32 @@ check = "DBG-4"
 subjects = ["net +5V"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-28"
 subjects = ["item label ACROSS", "sheet /"]
 
 [[finding]]
+check = "DRAW-3"
+subjects = ["item wire of +5V", "sheet /"]
+
+[[finding]]
 check = "DRAW-34"
 subjects = ["item label ACROSS", "item wire of ACROSS", "sheet /"]
+
+[[finding]]
+check = "DRAW-4"
+subjects = ["item R5.2 pin", "item wire of GND", "sheet /"]
 
 [[finding]]
 check = "DRAW-40"
@@ -75,3 +95,7 @@ subjects = ["net /TEE", "pin R5.1"]
 [[finding]]
 check = "WIRE-18"
 subjects = ["item power +5V", "item power GND", "sheet /"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R5", "pin R5.2"]

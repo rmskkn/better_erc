@@ -1,0 +1,137 @@
+# What better_erc finds on draw-3_off_grid.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-3_off_grid"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /POWER"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /Child/"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /Child/"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /Child/"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label GOOD", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label MID", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label POWER", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SHIFTED", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SIGA", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label SIGB", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label STB", "sheet /"]
+
+[[finding]]
+check = "DRAW-3"
+subjects = ["item R2 body", "part R2", "sheet /"]
+
+[[finding]]
+check = "DRAW-3"
+subjects = ["item label MID", "sheet /"]
+
+[[finding]]
+check = "DRAW-3"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-3"
+subjects = ["item sheet Child pin B", "sheet /"]
+
+[[finding]]
+check = "DRAW-3"
+subjects = ["item wire of STB", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item R3.1 pin", "item wire of STB", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item label MID", "item wire of MID", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item label SIGB", "item wire of SIGB", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board draw-3_off_grid"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /POWER"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /GOOD", "pin R1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /MID", "pin R4.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /POWER", "pin R5.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SHIFTED", "pin R2.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SIGA", "pin R6.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SIGB", "pin R6.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R3", "pin R3.1"]

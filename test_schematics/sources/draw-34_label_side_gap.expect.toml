@@ -9,12 +9,32 @@ check = "DBG-4"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-34"
 subjects = ["item label TAP", "item wire of TAP", "sheet /"]
 
 [[finding]]
 check = "DRAW-34"
 subjects = ["item label VMID", "item wire of VMID", "sheet /"]
+
+[[finding]]
+check = "DRAW-8"
+subjects = ["item R6 Reference", "item R6 Value", "sheet /"]
+
+[[finding]]
+check = "DRAW-8"
+subjects = ["item R7 Reference", "item R7 Value", "sheet /"]
 
 [[finding]]
 check = "IO-16"

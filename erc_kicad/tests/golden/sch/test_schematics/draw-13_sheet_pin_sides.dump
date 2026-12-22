@@ -1,0 +1,172 @@
+board draw-13_sheet_pin_sides
+label "/Output left/" hierarchical BUS at 101.6,45.72 shape bidirectional net /BUS3
+label "/Output left/" hierarchical IN at 50.8,45.72 shape input net /IN3
+label "/Output left/" hierarchical OUT at 101.6,60.96 shape output net /OUT3
+label / local BUS1 at 91.44,60.96 net /BUS1
+label / local BUS2 at 111.76,60.96 net /BUS2
+label / local BUS3 at 243.84,55.88 net /BUS3
+label / local BUS4 at 35.56,104.14 net /BUS4
+label / local IN1 at 35.56,55.88 net /IN1
+label / local IN2 at 167.64,55.88 net /IN2
+label / local IN3 at 187.96,55.88 net /IN3
+label / local IN4 at 78.74,93.98 net /IN4
+label / local OUT1 at 91.44,55.88 net /OUT1
+label / local OUT2 at 111.76,55.88 net /OUT2
+label / local OUT3 at 187.96,60.96 net /OUT3
+label / local OUT4 at 78.74,124.46 net /OUT4
+label / sheet_pin BUS at 50.8,104.14 shape bidirectional child /Stacked/ net /BUS4
+label / sheet_pin BUS at 76.2,60.96 shape bidirectional child /Forward/ net /BUS1
+label / sheet_pin BUS at 127,60.96 shape bidirectional child /Backwards/ net /BUS2
+label / sheet_pin BUS at 228.6,55.88 shape bidirectional child "/Output left/" net /BUS3
+label / sheet_pin IN at 50.8,55.88 shape input child /Forward/ net /IN1
+label / sheet_pin IN at 63.5,99.06 shape input child /Stacked/ net /IN4
+label / sheet_pin IN at 152.4,55.88 shape input child /Backwards/ net /IN2
+label / sheet_pin IN at 203.2,55.88 shape input child "/Output left/" net /IN3
+label / sheet_pin OUT at 63.5,119.38 shape output child /Stacked/ net /OUT4
+label / sheet_pin OUT at 76.2,55.88 shape output child /Forward/ net /OUT1
+label / sheet_pin OUT at 127,55.88 shape output child /Backwards/ net /OUT2
+label / sheet_pin OUT at 203.2,60.96 shape output child "/Output left/" net /OUT3
+label /Backwards/ hierarchical BUS at 101.6,45.72 shape bidirectional net /BUS2
+label /Backwards/ hierarchical IN at 50.8,45.72 shape input net /IN2
+label /Backwards/ hierarchical OUT at 101.6,60.96 shape output net /OUT2
+label /Forward/ hierarchical BUS at 101.6,45.72 shape bidirectional net /BUS1
+label /Forward/ hierarchical IN at 50.8,45.72 shape input net /IN1
+label /Forward/ hierarchical OUT at 101.6,60.96 shape output net /OUT1
+label /Stacked/ hierarchical BUS at 101.6,45.72 shape bidirectional net /BUS4
+label /Stacked/ hierarchical IN at 50.8,45.72 shape input net /IN4
+label /Stacked/ hierarchical OUT at 101.6,60.96 shape output net /OUT4
+net /BUS1 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /BUS1 kind named
+net /BUS2 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /BUS2 kind named
+net /BUS3 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /BUS3 kind named
+net /BUS4 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /BUS4 kind named
+net /IN1 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /IN1 kind named
+net /IN2 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /IN2 kind named
+net /IN3 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /IN3 kind named
+net /IN4 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /IN4 kind named
+net /OUT1 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /OUT1 kind named
+net /OUT2 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /OUT2 kind named
+net /OUT3 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /OUT3 kind named
+net /OUT4 class = Default @ sch draw-13_sheet_pin_sides.kicad_sch note "effective net class"
+net /OUT4 kind named
+part R101 field Value = 1k @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R101 flag dnp = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R101 flag exclude_from_sim = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R101 flag in_bom = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R101 flag on_board = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R101 lib Device:R sheet /Forward/ symbol Device:R
+part R101 unit 1 sheet /Forward/ uuid d1301000-0000-4000-8000-000000000003 line 14 at 63.5,50.8 rot 0
+part R101 value = text 1k @ sch draw-13_sheet_pin_sides_filter.kicad_sch note "from the Value field"
+part R102 field Value = 10k @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R102 flag dnp = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R102 flag exclude_from_sim = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R102 flag in_bom = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R102 flag on_board = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R102 lib Device:R sheet /Forward/ symbol Device:R
+part R102 unit 1 sheet /Forward/ uuid d1301000-0000-4000-8000-00000000000c line 21 at 88.9,50.8 rot 0
+part R102 value = text 10k @ sch draw-13_sheet_pin_sides_filter.kicad_sch note "from the Value field"
+part R201 field Value = 1k @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R201 flag dnp = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R201 flag exclude_from_sim = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R201 flag in_bom = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R201 flag on_board = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R201 lib Device:R sheet /Backwards/ symbol Device:R
+part R201 unit 1 sheet /Backwards/ uuid d1301000-0000-4000-8000-000000000003 line 14 at 63.5,50.8 rot 0
+part R201 value = text 1k @ sch draw-13_sheet_pin_sides_filter.kicad_sch note "from the Value field"
+part R202 field Value = 10k @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R202 flag dnp = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R202 flag exclude_from_sim = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R202 flag in_bom = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R202 flag on_board = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R202 lib Device:R sheet /Backwards/ symbol Device:R
+part R202 unit 1 sheet /Backwards/ uuid d1301000-0000-4000-8000-00000000000c line 21 at 88.9,50.8 rot 0
+part R202 value = text 10k @ sch draw-13_sheet_pin_sides_filter.kicad_sch note "from the Value field"
+part R301 field Value = 1k @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R301 flag dnp = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R301 flag exclude_from_sim = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R301 flag in_bom = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R301 flag on_board = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R301 lib Device:R sheet "/Output left/" symbol Device:R
+part R301 unit 1 sheet "/Output left/" uuid d1301000-0000-4000-8000-000000000003 line 14 at 63.5,50.8 rot 0
+part R301 value = text 1k @ sch draw-13_sheet_pin_sides_filter.kicad_sch note "from the Value field"
+part R302 field Value = 10k @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R302 flag dnp = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R302 flag exclude_from_sim = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R302 flag in_bom = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R302 flag on_board = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R302 lib Device:R sheet "/Output left/" symbol Device:R
+part R302 unit 1 sheet "/Output left/" uuid d1301000-0000-4000-8000-00000000000c line 21 at 88.9,50.8 rot 0
+part R302 value = text 10k @ sch draw-13_sheet_pin_sides_filter.kicad_sch note "from the Value field"
+part R401 field Value = 1k @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R401 flag dnp = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R401 flag exclude_from_sim = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R401 flag in_bom = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R401 flag on_board = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R401 lib Device:R sheet /Stacked/ symbol Device:R
+part R401 unit 1 sheet /Stacked/ uuid d1301000-0000-4000-8000-000000000003 line 14 at 63.5,50.8 rot 0
+part R401 value = text 1k @ sch draw-13_sheet_pin_sides_filter.kicad_sch note "from the Value field"
+part R402 field Value = 10k @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R402 flag dnp = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R402 flag exclude_from_sim = no @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R402 flag in_bom = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R402 flag on_board = yes @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+part R402 lib Device:R sheet /Stacked/ symbol Device:R
+part R402 unit 1 sheet /Stacked/ uuid d1301000-0000-4000-8000-00000000000c line 21 at 88.9,50.8 rot 0
+part R402 value = text 10k @ sch draw-13_sheet_pin_sides_filter.kicad_sch note "from the Value field"
+pin R101 1 name "" unit 1 net /IN1
+pin R101 1 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R101 2 name "" unit 1 net /OUT1
+pin R101 2 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R102 1 name "" unit 1 net /BUS1
+pin R102 1 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R102 2 name "" unit 1 net /OUT1
+pin R102 2 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R201 1 name "" unit 1 net /IN2
+pin R201 1 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R201 2 name "" unit 1 net /OUT2
+pin R201 2 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R202 1 name "" unit 1 net /BUS2
+pin R202 1 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R202 2 name "" unit 1 net /OUT2
+pin R202 2 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R301 1 name "" unit 1 net /IN3
+pin R301 1 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R301 2 name "" unit 1 net /OUT3
+pin R301 2 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R302 1 name "" unit 1 net /BUS3
+pin R302 1 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R302 2 name "" unit 1 net /OUT3
+pin R302 2 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R401 1 name "" unit 1 net /IN4
+pin R401 1 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R401 2 name "" unit 1 net /OUT4
+pin R401 2 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R402 1 name "" unit 1 net /BUS4
+pin R402 1 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+pin R402 2 name "" unit 1 net /OUT4
+pin R402 2 type = passive @ sch draw-13_sheet_pin_sides_filter.kicad_sch
+sheet "/Output left/" name "Output left" file draw-13_sheet_pin_sides_filter.kicad_sch uuid /d1300000-0000-4000-8000-100000000003 page 4
+sheet / name "" file draw-13_sheet_pin_sides.kicad_sch uuid /
+sheet /Backwards/ name Backwards file draw-13_sheet_pin_sides_filter.kicad_sch uuid /d1300000-0000-4000-8000-100000000002 page 3
+sheet /Forward/ name Forward file draw-13_sheet_pin_sides_filter.kicad_sch uuid /d1300000-0000-4000-8000-100000000001 page 2
+sheet /Stacked/ name Stacked file draw-13_sheet_pin_sides_filter.kicad_sch uuid /d1300000-0000-4000-8000-100000000004 page 5
+source file draw-13_sheet_pin_sides.kicad_sch
+source file draw-13_sheet_pin_sides_filter.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1

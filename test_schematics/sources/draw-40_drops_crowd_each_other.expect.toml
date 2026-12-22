@@ -9,6 +9,18 @@ check = "DBG-4"
 subjects = ["net +3V3_LDO"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-40"
 subjects = ["item wire of +3V3_LDO (R3.1, R4.1)", "sheet /"]
 

@@ -1,6 +1,18 @@
 # What better_erc finds on draw-49_placeholders.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-32"
 subjects = ["item text \"Ripple 20 mV\"", "sheet /"]
 
@@ -23,3 +35,11 @@ subjects = ["item text box \"Information:\"", "sheet /"]
 [[finding]]
 check = "DRAW-49"
 subjects = ["part R1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R1", "pin R1.1", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R2", "pin R2.1", "pin R2.2"]

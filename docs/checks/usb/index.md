@@ -31,9 +31,9 @@ References used throughout:
 | [`USB-3` Directly exposed Type-C SBU: resistance must be over the "safe state" zSBUTermination > 950k](usb-3.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`USB-4` USB shield not connected, or reaching no ground](usb-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`USB-5` USB device: more than 10 µF on VBUS (the host sees a short at attach)](usb-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`USB-6` USB host port with less than 120 µF bulk on VBUS](usb-6.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`USB-6` USB host port with less than 120 µF bulk on VBUS](usb-6.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`USB-7` More than one Rd or Rp source on a CC line: a fixed Rd next to a PD controller's own Rd, or two Rp; two in parallel are out of spec and break PD](usb-7.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`USB-8` CC resistors against the port role: Rp on a sink, Rd on a source, Rp on the receptacle side of a pass-through where the plug side needs it](usb-8.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`USB-8` CC resistors against the port role: Rp on a sink, Rd on a source, Rp on the receptacle side of a pass-through where the plug side needs it](usb-8.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`USB-9` CC1 and CC2 tied together on a receptacle: orientation detection and PD are gone, and a cable's VCONN lands on the device](usb-9.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-10` Plug or captive cable with Rd on both CC pins: one is CC, the other is VCONN](usb-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-11` Type-C receptacle with USB 2.0 wired to one orientation only: A6/B6 and A7/B7 must be joined](usb-11.md) | error | <span class="berc-dot berc-done">●</span> done |

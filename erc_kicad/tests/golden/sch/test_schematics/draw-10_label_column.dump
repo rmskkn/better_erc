@@ -1,0 +1,491 @@
+board draw-10_label_column
+label / local AX1 at 55.88,142.24 net /AX1
+label / local AX1 at 172.72,142.24 net /AX1
+label / local AX2 at 55.88,147.32 net /AX2
+label / local AX2 at 172.72,147.32 net /AX2
+label / local AX3 at 55.88,152.4 net /AX3
+label / local AX3 at 172.72,152.4 net /AX3
+label / local AX4 at 59.69,157.48 net /AX4
+label / local AX4 at 172.72,157.48 net /AX4
+label / local AX5 at 59.69,162.56 net /AX5
+label / local AX5 at 172.72,162.56 net /AX5
+label / local BX1 at 96.52,142.24 net /BX1
+label / local BX1 at 132.08,142.24 net /BX1
+label / local BX2 at 96.52,147.32 net /BX2
+label / local BX2 at 132.08,147.32 net /BX2
+label / local BX3 at 96.52,152.4 net /BX3
+label / local BX3 at 132.08,152.4 net /BX3
+label / local BX4 at 96.52,157.48 net /BX4
+label / local BX4 at 132.08,157.48 net /BX4
+label / local BX5 at 96.52,162.56 net /BX5
+label / local BX5 at 132.08,162.56 net /BX5
+label / local DUO1 at 96.52,121.92 net /DUO1
+label / local DUO1 at 132.08,121.92 net /DUO1
+label / local DUO2 at 96.52,127 net /DUO2
+label / local DUO2 at 132.08,127 net /DUO2
+label / local FAR1 at 55.88,91.44 net /FAR1
+label / local FAR1 at 172.72,91.44 net /FAR1
+label / local FAR2 at 58.42,106.68 net /FAR2
+label / local FAR2 at 172.72,96.52 net /FAR2
+label / local IN1 at 55.88,50.8 net /IN1
+label / local IN1 at 172.72,50.8 net /IN1
+label / local IN2 at 55.88,55.88 net /IN2
+label / local IN2 at 172.72,55.88 net /IN2
+label / local IN3 at 58.42,60.96 net /IN3
+label / local IN3 at 172.72,60.96 net /IN3
+label / local IN4 at 55.88,66.04 net /IN4
+label / local IN4 at 172.72,66.04 net /IN4
+label / local IN5 at 57.15,71.12 net /IN5
+label / local IN5 at 172.72,71.12 net /IN5
+label / local IN6 at 55.88,76.2 net /IN6
+label / local IN6 at 172.72,76.2 net /IN6
+label / local OUT1 at 96.52,50.8 net /OUT1
+label / local OUT1 at 132.08,50.8 net /OUT1
+label / local OUT2 at 96.52,55.88 net /OUT2
+label / local OUT2 at 132.08,55.88 net /OUT2
+label / local OUT3 at 96.52,60.96 net /OUT3
+label / local OUT3 at 132.08,60.96 net /OUT3
+label / local OUT4 at 96.52,66.04 net /OUT4
+label / local OUT4 at 132.08,66.04 net /OUT4
+label / local OUT5 at 96.52,71.12 net /OUT5
+label / local OUT5 at 132.08,71.12 net /OUT5
+label / local OUT6 at 96.52,76.2 net /OUT6
+label / local OUT6 at 132.08,76.2 net /OUT6
+label / local TWO1 at 55.88,121.92 net /TWO1
+label / local TWO1 at 172.72,121.92 net /TWO1
+label / local TWO2 at 58.42,127 net /TWO2
+label / local TWO2 at 172.72,127 net /TWO2
+label / local WIDE1 at 96.52,91.44 net /WIDE1
+label / local WIDE1 at 127,91.44 net /WIDE1
+label / local WIDE2 at 96.52,106.68 net /WIDE2
+label / local WIDE2 at 137.16,96.52 net /WIDE2
+net /AX1 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /AX1 kind named
+net /AX2 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /AX2 kind named
+net /AX3 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /AX3 kind named
+net /AX4 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /AX4 kind named
+net /AX5 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /AX5 kind named
+net /BX1 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /BX1 kind named
+net /BX2 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /BX2 kind named
+net /BX3 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /BX3 kind named
+net /BX4 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /BX4 kind named
+net /BX5 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /BX5 kind named
+net /DUO1 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /DUO1 kind named
+net /DUO2 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /DUO2 kind named
+net /FAR1 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /FAR1 kind named
+net /FAR2 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /FAR2 kind named
+net /IN1 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /IN1 kind named
+net /IN2 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /IN2 kind named
+net /IN3 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /IN3 kind named
+net /IN4 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /IN4 kind named
+net /IN5 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /IN5 kind named
+net /IN6 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /IN6 kind named
+net /OUT1 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /OUT1 kind named
+net /OUT2 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /OUT2 kind named
+net /OUT3 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /OUT3 kind named
+net /OUT4 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /OUT4 kind named
+net /OUT5 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /OUT5 kind named
+net /OUT6 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /OUT6 kind named
+net /TWO1 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /TWO1 kind named
+net /TWO2 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /TWO2 kind named
+net /WIDE1 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /WIDE1 kind named
+net /WIDE2 class = Default @ sch draw-10_label_column.kicad_sch note "effective net class"
+net /WIDE2 kind named
+part R1 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R1 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R1 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R1 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000001 line 14 at 76.2,50.8 rot 90
+part R1 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R2 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R2 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R2 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000008 line 19 at 76.2,55.88 rot 90
+part R2 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R3 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R3 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R3 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R3 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d1000000-0000-4000-8000-00000000000f line 24 at 76.2,60.96 rot 90
+part R3 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R4 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R4 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R4 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R4 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000016 line 29 at 76.2,66.04 rot 90
+part R4 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R5 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R5 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R5 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R5 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid d1000000-0000-4000-8000-00000000001d line 34 at 76.2,71.12 rot 90
+part R5 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R6 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R6 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R6 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R6 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000024 line 39 at 76.2,76.2 rot 90
+part R6 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R7 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R7 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R7 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R7 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid d1000000-0000-4000-8000-00000000002b line 44 at 152.4,50.8 rot 90
+part R7 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R8 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R8 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R8 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R8 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R8 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000032 line 49 at 152.4,55.88 rot 90
+part R8 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R9 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R9 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R9 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R9 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R9 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000039 line 54 at 152.4,60.96 rot 90
+part R9 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R10 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R10 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R10 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R10 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R10 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000040 line 59 at 152.4,66.04 rot 90
+part R10 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R11 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R11 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R11 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R11 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R11 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000047 line 64 at 152.4,71.12 rot 90
+part R11 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R12 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R12 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R12 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R12 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R12 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid d1000000-0000-4000-8000-00000000004e line 69 at 152.4,76.2 rot 90
+part R12 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R13 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R13 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R13 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R13 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R13 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000055 line 74 at 76.2,91.44 rot 90
+part R13 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R14 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R14 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R14 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R14 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R14 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid d1000000-0000-4000-8000-00000000005c line 79 at 76.2,106.68 rot 90
+part R14 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R15 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R15 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R15 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R15 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R15 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R15 lib Device:R sheet / symbol Device:R
+part R15 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000063 line 84 at 152.4,91.44 rot 90
+part R15 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R16 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R16 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R16 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R16 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R16 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R16 lib Device:R sheet / symbol Device:R
+part R16 unit 1 sheet / uuid d1000000-0000-4000-8000-00000000006a line 89 at 152.4,96.52 rot 90
+part R16 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R17 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R17 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R17 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R17 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R17 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R17 lib Device:R sheet / symbol Device:R
+part R17 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000071 line 94 at 76.2,121.92 rot 90
+part R17 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R18 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R18 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R18 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R18 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R18 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R18 lib Device:R sheet / symbol Device:R
+part R18 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000078 line 99 at 152.4,121.92 rot 90
+part R18 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R19 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R19 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R19 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R19 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R19 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R19 lib Device:R sheet / symbol Device:R
+part R19 unit 1 sheet / uuid d1000000-0000-4000-8000-00000000007f line 104 at 76.2,127 rot 90
+part R19 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R20 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R20 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R20 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R20 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R20 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R20 lib Device:R sheet / symbol Device:R
+part R20 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000086 line 109 at 152.4,127 rot 90
+part R20 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R21 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R21 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R21 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R21 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R21 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R21 lib Device:R sheet / symbol Device:R
+part R21 unit 1 sheet / uuid d1000000-0000-4000-8000-00000000008d line 114 at 76.2,142.24 rot 90
+part R21 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R22 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R22 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R22 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R22 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R22 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R22 lib Device:R sheet / symbol Device:R
+part R22 unit 1 sheet / uuid d1000000-0000-4000-8000-000000000094 line 119 at 152.4,142.24 rot 90
+part R22 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R23 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R23 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R23 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R23 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R23 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R23 lib Device:R sheet / symbol Device:R
+part R23 unit 1 sheet / uuid d1000000-0000-4000-8000-00000000009b line 124 at 76.2,147.32 rot 90
+part R23 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R24 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R24 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R24 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R24 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R24 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R24 lib Device:R sheet / symbol Device:R
+part R24 unit 1 sheet / uuid d1000000-0000-4000-8000-0000000000a2 line 129 at 152.4,147.32 rot 90
+part R24 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R25 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R25 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R25 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R25 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R25 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R25 lib Device:R sheet / symbol Device:R
+part R25 unit 1 sheet / uuid d1000000-0000-4000-8000-0000000000a9 line 134 at 76.2,152.4 rot 90
+part R25 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R26 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R26 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R26 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R26 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R26 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R26 lib Device:R sheet / symbol Device:R
+part R26 unit 1 sheet / uuid d1000000-0000-4000-8000-0000000000b0 line 139 at 152.4,152.4 rot 90
+part R26 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R27 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R27 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R27 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R27 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R27 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R27 lib Device:R sheet / symbol Device:R
+part R27 unit 1 sheet / uuid d1000000-0000-4000-8000-0000000000b7 line 144 at 76.2,157.48 rot 90
+part R27 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R28 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R28 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R28 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R28 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R28 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R28 lib Device:R sheet / symbol Device:R
+part R28 unit 1 sheet / uuid d1000000-0000-4000-8000-0000000000be line 149 at 152.4,157.48 rot 90
+part R28 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R29 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R29 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R29 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R29 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R29 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R29 lib Device:R sheet / symbol Device:R
+part R29 unit 1 sheet / uuid d1000000-0000-4000-8000-0000000000c5 line 154 at 76.2,162.56 rot 90
+part R29 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+part R30 field Value = 10k @ sch draw-10_label_column.kicad_sch
+part R30 flag dnp = no @ sch draw-10_label_column.kicad_sch
+part R30 flag exclude_from_sim = no @ sch draw-10_label_column.kicad_sch
+part R30 flag in_bom = yes @ sch draw-10_label_column.kicad_sch
+part R30 flag on_board = yes @ sch draw-10_label_column.kicad_sch
+part R30 lib Device:R sheet / symbol Device:R
+part R30 unit 1 sheet / uuid d1000000-0000-4000-8000-0000000000cc line 159 at 152.4,162.56 rot 90
+part R30 value = text 10k @ sch draw-10_label_column.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /IN1
+pin R1 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R1 2 name "" unit 1 net /OUT1
+pin R1 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R2 1 name "" unit 1 net /IN2
+pin R2 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R2 2 name "" unit 1 net /OUT2
+pin R2 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R3 1 name "" unit 1 net /IN3
+pin R3 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R3 2 name "" unit 1 net /OUT3
+pin R3 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R4 1 name "" unit 1 net /IN4
+pin R4 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R4 2 name "" unit 1 net /OUT4
+pin R4 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R5 1 name "" unit 1 net /IN5
+pin R5 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R5 2 name "" unit 1 net /OUT5
+pin R5 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R6 1 name "" unit 1 net /IN6
+pin R6 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R6 2 name "" unit 1 net /OUT6
+pin R6 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R7 1 name "" unit 1 net /OUT1
+pin R7 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R7 2 name "" unit 1 net /IN1
+pin R7 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R8 1 name "" unit 1 net /OUT2
+pin R8 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R8 2 name "" unit 1 net /IN2
+pin R8 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R9 1 name "" unit 1 net /OUT3
+pin R9 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R9 2 name "" unit 1 net /IN3
+pin R9 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R10 1 name "" unit 1 net /OUT4
+pin R10 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R10 2 name "" unit 1 net /IN4
+pin R10 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R11 1 name "" unit 1 net /OUT5
+pin R11 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R11 2 name "" unit 1 net /IN5
+pin R11 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R12 1 name "" unit 1 net /OUT6
+pin R12 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R12 2 name "" unit 1 net /IN6
+pin R12 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R13 1 name "" unit 1 net /FAR1
+pin R13 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R13 2 name "" unit 1 net /WIDE1
+pin R13 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R14 1 name "" unit 1 net /FAR2
+pin R14 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R14 2 name "" unit 1 net /WIDE2
+pin R14 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R15 1 name "" unit 1 net /WIDE1
+pin R15 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R15 2 name "" unit 1 net /FAR1
+pin R15 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R16 1 name "" unit 1 net /WIDE2
+pin R16 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R16 2 name "" unit 1 net /FAR2
+pin R16 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R17 1 name "" unit 1 net /TWO1
+pin R17 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R17 2 name "" unit 1 net /DUO1
+pin R17 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R18 1 name "" unit 1 net /DUO1
+pin R18 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R18 2 name "" unit 1 net /TWO1
+pin R18 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R19 1 name "" unit 1 net /TWO2
+pin R19 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R19 2 name "" unit 1 net /DUO2
+pin R19 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R20 1 name "" unit 1 net /DUO2
+pin R20 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R20 2 name "" unit 1 net /TWO2
+pin R20 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R21 1 name "" unit 1 net /AX1
+pin R21 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R21 2 name "" unit 1 net /BX1
+pin R21 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R22 1 name "" unit 1 net /BX1
+pin R22 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R22 2 name "" unit 1 net /AX1
+pin R22 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R23 1 name "" unit 1 net /AX2
+pin R23 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R23 2 name "" unit 1 net /BX2
+pin R23 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R24 1 name "" unit 1 net /BX2
+pin R24 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R24 2 name "" unit 1 net /AX2
+pin R24 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R25 1 name "" unit 1 net /AX3
+pin R25 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R25 2 name "" unit 1 net /BX3
+pin R25 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R26 1 name "" unit 1 net /BX3
+pin R26 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R26 2 name "" unit 1 net /AX3
+pin R26 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R27 1 name "" unit 1 net /AX4
+pin R27 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R27 2 name "" unit 1 net /BX4
+pin R27 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R28 1 name "" unit 1 net /BX4
+pin R28 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R28 2 name "" unit 1 net /AX4
+pin R28 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R29 1 name "" unit 1 net /AX5
+pin R29 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R29 2 name "" unit 1 net /BX5
+pin R29 2 type = passive @ sch draw-10_label_column.kicad_sch
+pin R30 1 name "" unit 1 net /BX5
+pin R30 1 type = passive @ sch draw-10_label_column.kicad_sch
+pin R30 2 name "" unit 1 net /AX5
+pin R30 2 type = passive @ sch draw-10_label_column.kicad_sch
+sheet / name "" file draw-10_label_column.kicad_sch uuid /
+source file draw-10_label_column.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1

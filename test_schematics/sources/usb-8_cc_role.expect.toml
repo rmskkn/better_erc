@@ -1,0 +1,226 @@
+# What better_erc finds on usb-8_cc_role.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board usb-8_cc_role"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /3V3_1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /3V3_3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /3V3_6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_6"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U2.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U4.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U5.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VBUS_6"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /3V3_1"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /3V3_3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /3V3_6"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J6", "part J61"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R12", "part R21", "part R22", "part R31", "part R32", "part R41", "part R42", "part R51", "part R52", "part R61"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VBUS_1", "pin J1.A4", "pin J1.A9", "pin J1.B4", "pin J1.B9"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VBUS_3", "pin J3.A4", "pin J3.A9", "pin J3.B4", "pin J3.B9"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VBUS_6", "pin J6.A4", "pin J6.A9", "pin J6.B4", "pin J6.B9"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VBUS_6", "pin J61.1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /3V3_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /3V3_3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /3V3_6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "USB-8"
+subjects = ["part J1", "part R11", "part R12"]
+
+[[finding]]
+check = "USB-8"
+subjects = ["part J2", "part R21", "part R22"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /3V3_1", "pin U1.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /3V3_3", "pin U3.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /3V3_6", "pin U6.3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.A6", "pin J1.A7", "pin J1.A8", "pin J1.B6", "pin J1.B7", "pin J1.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J2", "pin J2.A6", "pin J2.A7", "pin J2.A8", "pin J2.B6", "pin J2.B7", "pin J2.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J3", "pin J3.A6", "pin J3.A7", "pin J3.A8", "pin J3.B6", "pin J3.B7", "pin J3.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J4", "pin J4.A6", "pin J4.A7", "pin J4.A8", "pin J4.B6", "pin J4.B7", "pin J4.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J5", "pin J5.A6", "pin J5.A7", "pin J5.A8", "pin J5.B6", "pin J5.B7", "pin J5.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J6", "pin J6.A6", "pin J6.A7", "pin J6.A8", "pin J6.B6", "pin J6.B7", "pin J6.B8"]

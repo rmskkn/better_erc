@@ -1,0 +1,313 @@
+# What better_erc finds on usb-6_host_bulk.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C3", "part C5", "part C7", "part C71"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C11", "part C4", "part C51"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board usb-6_host_bulk"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /3V3_6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /5V_1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /5V_2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /5V_4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /5V_5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /5V_7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_7"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /5V_1", "pin U1.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /5V_2", "pin U2.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /5V_2", "pin U3.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /5V_4", "pin U4.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /5V_5", "pin U5.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /5V_7", "pin U7.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /5V_2"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /5V_4"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net /5V_1", "part U1"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net /5V_5", "part U5"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net /5V_7", "part U7"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /5V_1"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /5V_2"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /5V_4"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /5V_5"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net /5V_7"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C11", "part C51", "part C7", "part C71"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R19", "part R28", "part R29", "part R38", "part R39", "part R48", "part R49", "part R51", "part R52", "part R58", "part R59", "part R61", "part R62", "part R68", "part R69", "part R71", "part R72", "part R78"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board usb-6_host_bulk"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VBUS_6", "pin J6.A4", "pin J6.A9", "pin J6.B4", "pin J6.B9"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net /5V_4", "part U4"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /5V_1"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /5V_2"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /5V_5"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /5V_7"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /3V3_6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /5V_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /5V_2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /5V_4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /5V_5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /5V_7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "USB-6"
+subjects = ["net /VBUS_1", "part J1"]
+
+[[finding]]
+check = "USB-6"
+subjects = ["net /VBUS_2", "net /VBUS_3", "part J2", "part J3"]
+
+[[finding]]
+check = "USB-6"
+subjects = ["net /VBUS_7", "part J7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /3V3_6", "pin U6.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDM_1", "pin R19.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDM_2", "pin R29.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDM_3", "pin R39.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDM_4", "pin R49.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDM_5", "pin R59.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDM_6", "pin R69.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDM_7", "pin R79.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDP_1", "pin R18.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDP_2", "pin R28.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDP_3", "pin R38.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDP_4", "pin R48.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDP_5", "pin R58.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDP_6", "pin R68.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /HDP_7", "pin R78.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J5", "pin J5.A8", "pin J5.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J6", "pin J6.A8", "pin J6.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J7", "pin J7.A8", "pin J7.B8"]

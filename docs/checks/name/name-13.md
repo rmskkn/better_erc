@@ -37,6 +37,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: name it +<voltage>_<source or group>, like +3V3_LDO
 ```
 
-NAME-13 also fires on the test schematics of other checks: `dbg-10_crowded_rail`, `dec-1_no_decoupling`, `dec-4_ferrite_beads`, `drv-14_fan_header`, `i2c-4_pull_up_to_signal`, `i2c-7_segments`, `lvl-7_several_rails`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `rail-18_bluepill_regulator`, `rail-18_parallel_regulators`, `rail-19_unfiltered_analog_supply`, `rail-1_unpowered_pins`, `rail-5_diode_feed`, `rail-5_unsourced_rail`, `test-2_duplicate_test_points`, `test-4_rail_test_points`, `wire-2_similar_names`.
+NAME-13 also fires on the test schematics of other checks: `bkf-11_vbus_on_rail`, `dbg-10_crowded_rail`, `dec-1_no_decoupling`, `dec-4_ferrite_beads`, `drv-14_fan_header`, `i2c-4_pull_up_to_signal`, `i2c-7_segments`, `lvl-7_several_rails`, `pin-15_fuse_voltage`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `pin-8_tvs_standoff`, `rail-18_bluepill_regulator`, `rail-18_parallel_regulators`, `rail-19_unfiltered_analog_supply`, `rail-1_unpowered_pins`, `rail-3_wrong_voltage_names`, `rail-5_diode_feed`, `rail-5_unsourced_rail`, `test-2_duplicate_test_points`, `test-4_rail_test_points`, `usb-6_host_bulk`, `usb-8_cc_role`, `wire-12_two_scopes`, `wire-2_similar_names`.
 
 <!-- berc:generated-end -->

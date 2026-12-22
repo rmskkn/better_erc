@@ -13,12 +13,36 @@ check = "DEC-1"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-32"
 subjects = ["item text \"DRAW-40: U603 moves with...\"", "sheet /"]
 
 [[finding]]
 check = "DRAW-40"
 subjects = ["item U603 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-8"
+subjects = ["item R609 Reference", "sheet /"]
+
+[[finding]]
+check = "DRAW-8"
+subjects = ["item R610 Reference", "sheet /"]
+
+[[finding]]
+check = "DRAW-8"
+subjects = ["item R611 Reference", "sheet /"]
+
+[[finding]]
+check = "DRAW-8"
+subjects = ["item R612 Reference", "sheet /"]
 
 [[finding]]
 check = "IO-1"

@@ -1,0 +1,189 @@
+board pin-15_fuse_voltage
+label / power +24V at 50.8,90.17 net +24V
+label / power +24V at 99.06,90.17 net +24V
+label / power +24V at 292.1,54.61 net +24V
+label / power +24V_IN at 50.8,82.55 net +24V_IN
+label / power +24V_IN at 99.06,82.55 net +24V_IN
+label / power +24V_IN at 243.84,46.99 net +24V_IN
+label / power +24V_IN at 292.1,46.99 net +24V_IN
+label / power +48V at 99.06,54.61 net +48V
+label / power +48V at 147.32,54.61 net +48V
+label / power +48V at 195.58,54.61 net +48V
+label / power +48V_IN at 50.8,46.99 net +48V_IN
+label / power +48V_IN at 99.06,46.99 net +48V_IN
+label / power +48V_IN at 147.32,46.99 net +48V_IN
+label / power +48V_IN at 195.58,46.99 net +48V_IN
+label / power GND at 50.8,54.61 net GND
+label / power GND at 243.84,54.61 net GND
+net +24V class = Default @ sch pin-15_fuse_voltage.kicad_sch note "effective net class"
+net +24V kind power
+net +24V_IN class = Default @ sch pin-15_fuse_voltage.kicad_sch note "effective net class"
+net +24V_IN kind power
+net +48V class = Default @ sch pin-15_fuse_voltage.kicad_sch note "effective net class"
+net +48V kind power
+net +48V_IN class = Default @ sch pin-15_fuse_voltage.kicad_sch note "effective net class"
+net +48V_IN kind power
+net GND class = Default @ sch pin-15_fuse_voltage.kicad_sch note "effective net class"
+net GND kind power
+part F1 field Value = "5A 32V" @ sch pin-15_fuse_voltage.kicad_sch
+part F1 flag dnp = no @ sch pin-15_fuse_voltage.kicad_sch
+part F1 flag exclude_from_sim = no @ sch pin-15_fuse_voltage.kicad_sch
+part F1 flag in_bom = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F1 flag on_board = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F1 lib Device:Fuse sheet / symbol Device:Fuse
+part F1 unit 1 sheet / uuid 8a150001-0000-4000-8000-000000000008 line 111 at 99.06,50.8 rot 0
+part F1 value = qty 5 A @ sch pin-15_fuse_voltage.kicad_sch note "from the Value field"
+part F2 field Value = 5A @ sch pin-15_fuse_voltage.kicad_sch
+part F2 field Voltage = 32V @ sch pin-15_fuse_voltage.kicad_sch
+part F2 flag dnp = no @ sch pin-15_fuse_voltage.kicad_sch
+part F2 flag exclude_from_sim = no @ sch pin-15_fuse_voltage.kicad_sch
+part F2 flag in_bom = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F2 flag on_board = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F2 lib Device:Fuse sheet / symbol Device:Fuse
+part F2 unit 1 sheet / uuid 8a150001-0000-4000-8000-000000000015 line 133 at 147.32,50.8 rot 0
+part F2 value = qty 5 A @ sch pin-15_fuse_voltage.kicad_sch note "from the Value field"
+part F3 field Value = "5A 63V" @ sch pin-15_fuse_voltage.kicad_sch
+part F3 flag dnp = no @ sch pin-15_fuse_voltage.kicad_sch
+part F3 flag exclude_from_sim = no @ sch pin-15_fuse_voltage.kicad_sch
+part F3 flag in_bom = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F3 flag on_board = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F3 lib Device:Fuse sheet / symbol Device:Fuse
+part F3 unit 1 sheet / uuid 8a150001-0000-4000-8000-000000000022 line 156 at 195.58,50.8 rot 0
+part F3 value = qty 5 A @ sch pin-15_fuse_voltage.kicad_sch note "from the Value field"
+part F4 field Mpn1 = MF-MSMF020/60 @ sch pin-15_fuse_voltage.kicad_sch
+part F4 field Value = 200mA @ sch pin-15_fuse_voltage.kicad_sch
+part F4 flag dnp = no @ sch pin-15_fuse_voltage.kicad_sch
+part F4 flag exclude_from_sim = no @ sch pin-15_fuse_voltage.kicad_sch
+part F4 flag in_bom = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F4 flag on_board = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F4 lib Device:Polyfuse sheet / symbol Device:Polyfuse
+part F4 unit 1 sheet / uuid 8a150001-0000-4000-8000-000000000036 line 200 at 292.1,50.8 rot 0
+part F4 value = qty 0.2 A @ sch pin-15_fuse_voltage.kicad_sch note "from the Value field"
+part F5 field Mpn1 = MF-MSMF110/16 @ sch pin-15_fuse_voltage.kicad_sch
+part F5 field Value = 1.1A @ sch pin-15_fuse_voltage.kicad_sch
+part F5 flag dnp = no @ sch pin-15_fuse_voltage.kicad_sch
+part F5 flag exclude_from_sim = no @ sch pin-15_fuse_voltage.kicad_sch
+part F5 flag in_bom = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F5 flag on_board = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F5 lib Device:Polyfuse sheet / symbol Device:Polyfuse
+part F5 unit 1 sheet / uuid 8a150001-0000-4000-8000-000000000043 line 223 at 50.8,86.36 rot 0
+part F5 value = qty 1.1 A @ sch pin-15_fuse_voltage.kicad_sch note "from the Value field"
+part F6 field Value = 3A @ sch pin-15_fuse_voltage.kicad_sch
+part F6 flag dnp = no @ sch pin-15_fuse_voltage.kicad_sch
+part F6 flag exclude_from_sim = no @ sch pin-15_fuse_voltage.kicad_sch
+part F6 flag in_bom = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F6 flag on_board = yes @ sch pin-15_fuse_voltage.kicad_sch
+part F6 lib Device:Fuse sheet / symbol Device:Fuse
+part F6 unit 1 sheet / uuid 8a150001-0000-4000-8000-000000000050 line 246 at 99.06,86.36 rot 0
+part F6 value = qty 3 A @ sch pin-15_fuse_voltage.kicad_sch note "from the Value field"
+part J1 field Value = PWR_48V @ sch pin-15_fuse_voltage.kicad_sch
+part J1 flag dnp = no @ sch pin-15_fuse_voltage.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pin-15_fuse_voltage.kicad_sch
+part J1 flag in_bom = yes @ sch pin-15_fuse_voltage.kicad_sch
+part J1 flag on_board = yes @ sch pin-15_fuse_voltage.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 8a150001-0000-4000-8000-000000000001 line 89 at 50.8,50.8 rot 0
+part J1 value = text PWR_48V @ sch pin-15_fuse_voltage.kicad_sch note "from the Value field"
+part J2 field Value = PWR_24V @ sch pin-15_fuse_voltage.kicad_sch
+part J2 flag dnp = no @ sch pin-15_fuse_voltage.kicad_sch
+part J2 flag exclude_from_sim = no @ sch pin-15_fuse_voltage.kicad_sch
+part J2 flag in_bom = yes @ sch pin-15_fuse_voltage.kicad_sch
+part J2 flag on_board = yes @ sch pin-15_fuse_voltage.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 8a150001-0000-4000-8000-000000000029 line 178 at 243.84,50.8 rot 0
+part J2 value = text PWR_24V @ sch pin-15_fuse_voltage.kicad_sch note "from the Value field"
+pin F1 1 name "" unit 1 net +48V_IN
+pin F1 1 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F1 2 name "" unit 1 net +48V
+pin F1 2 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F2 1 name "" unit 1 net +48V_IN
+pin F2 1 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F2 2 name "" unit 1 net +48V
+pin F2 2 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F3 1 name "" unit 1 net +48V_IN
+pin F3 1 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F3 2 name "" unit 1 net +48V
+pin F3 2 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F4 1 name "" unit 1 net +24V_IN
+pin F4 1 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F4 2 name "" unit 1 net +24V
+pin F4 2 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F5 1 name "" unit 1 net +24V_IN
+pin F5 1 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F5 2 name "" unit 1 net +24V
+pin F5 2 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F6 1 name "" unit 1 net +24V_IN
+pin F6 1 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin F6 2 name "" unit 1 net +24V
+pin F6 2 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +48V_IN
+pin J1 1 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +24V_IN
+pin J2 1 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch pin-15_fuse_voltage.kicad_sch
+sheet / name "" file pin-15_fuse_voltage.kicad_sch uuid /
+source file pin-15_fuse_voltage.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:Fuse description Fuse
+symbol Device:Fuse field Description Fuse
+symbol Device:Fuse field Reference F
+symbol Device:Fuse field Value Fuse
+symbol Device:Fuse hash 4c2032b7121ecab6
+symbol Device:Fuse pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:Fuse pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:Fuse units 1
+symbol Device:Polyfuse description "Resettable fuse, polymeric positive temperature coefficient"
+symbol Device:Polyfuse field Description "Resettable fuse, polymeric positive temperature coefficient"
+symbol Device:Polyfuse field Reference F
+symbol Device:Polyfuse field Value Polyfuse
+symbol Device:Polyfuse hash 854c42882ab8dea5
+symbol Device:Polyfuse pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:Polyfuse pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:Polyfuse units 1
+symbol power:+24V description "Power symbol +24V"
+symbol power:+24V field Description "Power symbol +24V"
+symbol power:+24V field Reference "#PWR"
+symbol power:+24V field Value +24V
+symbol power:+24V hash 62e37999fe76aae9
+symbol power:+24V pin 1 unit 1 body 1 name +24V type power_in style line
+symbol power:+24V units 1 power global
+symbol power:+24V_IN description "Power symbol +24V_IN"
+symbol power:+24V_IN field Description "Power symbol +24V_IN"
+symbol power:+24V_IN field Reference "#PWR"
+symbol power:+24V_IN field Value +24V_IN
+symbol power:+24V_IN hash 0dc6cce24cf073d1
+symbol power:+24V_IN pin 1 unit 1 body 1 name +24V_IN type power_in style line
+symbol power:+24V_IN units 1 power global
+symbol power:+48V description "Power symbol +48V"
+symbol power:+48V field Description "Power symbol +48V"
+symbol power:+48V field Reference "#PWR"
+symbol power:+48V field Value +48V
+symbol power:+48V hash bd8dfa3dca457663
+symbol power:+48V pin 1 unit 1 body 1 name +48V type power_in style line
+symbol power:+48V units 1 power global
+symbol power:+48V_IN description "Power symbol +48V_IN"
+symbol power:+48V_IN field Description "Power symbol +48V_IN"
+symbol power:+48V_IN field Reference "#PWR"
+symbol power:+48V_IN field Value +48V_IN
+symbol power:+48V_IN hash e6328606b2040f8b
+symbol power:+48V_IN pin 1 unit 1 body 1 name +48V_IN type power_in style line
+symbol power:+48V_IN units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -59,4 +59,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a short lead line, then numbered items of one fact each
 ```
 
+DRAW-47 also fires on the test schematics of other checks: `draw-16_fill_and_frame`.
+
 <!-- berc:generated-end -->

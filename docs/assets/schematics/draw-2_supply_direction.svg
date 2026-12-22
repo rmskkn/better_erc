@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="187.27mm" height="45.24mm" viewBox="2174 1464 18727 4524" stroke-linecap="round" stroke-linejoin="round" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="169">
+<style>.a{fill:none;stroke:#C8141C;stroke-width:15.24}.b{fill:#4A4A4A;text-anchor:middle}.c{fill:none;stroke:#C8141C;stroke-width:25.4}.d{fill:none;stroke:#966C00;stroke-width:15.24}.e{fill:#1A1A1A;text-anchor:middle}.f{fill:#1A1A1A}.g{fill:none;stroke:#5A5A5A;stroke-width:15.24}.h{fill:#2E2E2E;stroke:none}</style>
+<circle class="h" cx="4064" cy="4318" r="46"/>
+<path class="a" d="M16434 4191l76 127 76-127m-76-127v254M12776 4191l-76 127-76-127m76-127v254m7696-127-76 127-76-127m76-127v254m-17018 0v127l102 64-102 63-102-63 102-64M8509 3988l127 76-127 76m-127-76h254M3988 3683l76-127 76 127m-76 127v-254"/>
+<path class="d" d="M11684 4826v-254m0 762v254M7874 4826v-254m0 762v254M19304 4826v-254m0 762v254M4064 4826v-254m0 762v254M15494 4826v-254m0 762v254"/>
+<path class="c" d="M11582 4826h203v508h-203zm-3810 0h203v508h-203zm11430 0h203v508h-203zm-15240 0h203v508h-203zm11430 0h203v508h-203z"/>
+<path class="g" d="M14224 5588h1270m-8890 0h1270m0-1016v-508m7620 508v-1016h1016M7874 4064h508m8128-508v508M11684 3556h1016v508m-1016 508v-1016M10414 5588h1270M20320 3556v508M19304 3556h1016M19304 4572v-1016M18034 5588h1270M4064 4572v-254M2794 5588h1270m0-1270h-762m762 0v-508"/>
+<g transform="scale(1.15 1)">
+<text x="14357" y="4572" class="b">+1V8</text>
+<text x="11043" y="4572" class="b">+12V</text>
+<text x="10498" y="5017" class="e">R3</text>
+<text x="10540" y="5271" class="b">10k</text>
+<text x="17670" y="4572" textLength="354" lengthAdjust="spacingAndGlyphs" class="b">-5V</text>
+<text x="7185" y="5017" class="e">R2</text>
+<text x="7227" y="5271" class="b">10k</text>
+<text x="17124" y="5017" class="e">R5</text>
+<text x="17166" y="5271" class="b">10k</text>
+<text x="2871" y="4826" textLength="838" lengthAdjust="spacingAndGlyphs" class="b">PWR_FLAG</text>
+<text x="3872" y="5017" class="e">R1</text>
+<text x="3914" y="5271" class="b">10k</text>
+<text x="7730" y="4128" class="b">+5V</text>
+<text x="13811" y="5017" class="e">R4</text>
+<text x="13853" y="5271" class="b">10k</text>
+<text x="3534" y="3429" class="b">+3V3</text>
+<text x="2430" y="5553" class="f">SIG1</text>
+<text x="12369" y="5553" class="f">SIG4</text>
+<text x="9056" y="5553" class="f">SIG3</text>
+<text x="5743" y="5553" class="f">SIG2</text>
+<text x="15682" y="5553" class="f">SIG5</text>
+<text x="2209" y="2007" textLength="7290" lengthAdjust="spacingAndGlyphs" class="f">Fails: +5V lies on its side, +12V hangs upside down, +1V8 is mirrored upside down.</text>
+<text x="2209" y="2515" textLength="6875" lengthAdjust="spacingAndGlyphs" class="f">Correct: +3V3 points up, -5V points down, and a PWR_FLAG may point any way.</text>
+</g>
+</svg>

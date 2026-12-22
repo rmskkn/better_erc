@@ -112,11 +112,11 @@ subjects = ["part U3", "pin U3.1", "pin U3.2"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U4", "pin U4.10", "pin U4.6", "pin U4.7", "pin U4.9"]
+subjects = ["part U4", "pin U4.7"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U5", "pin U5.4", "pin U5.6"]
+subjects = ["part U5", "pin U5.4"]
 
 [[finding]]
 check = "TEST-4"
@@ -185,3 +185,13 @@ subjects = ["net /MEAS", "pin U1.4"]
 [[finding]]
 check = "WIRE-14"
 subjects = ["net -15V", "part U3", "pin U3.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.10", "pin U4.6", "pin U4.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.6"]
+also = ["TEST-1"]

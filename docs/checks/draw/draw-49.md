@@ -55,4 +55,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: fill in the field, or clear it
 ```
 
+DRAW-49 also fires on the test schematics of other checks: `draw-27_hand_set_colour`.
+
 <!-- berc:generated-end -->

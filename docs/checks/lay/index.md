@@ -26,10 +26,10 @@ References used throughout:
 | [`LAY-4` Check stackup](lay-4.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`LAY-5` Stitching vias](lay-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`LAY-6` Polarized part or IC without a pin-1 / polarity mark on the silk](lay-6.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`LAY-7` Test points without their net name on the silk](lay-7.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`LAY-8` No fiducials (three global, local ones at fine-pitch parts) on a machine-assembled board](lay-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`LAY-7` Test points without their net name on the silk](lay-7.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`LAY-8` No fiducials (three global, local ones at fine-pitch parts) on a machine-assembled board](lay-8.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`LAY-9` No tooling holes or panel rails planned](lay-9.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`LAY-10` Large pads (exposed pads, screw pads, big THT) with a full paste aperture: window-pane it](lay-10.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`LAY-10` Large pads (exposed pads, screw pads, big THT) with a full paste aperture: window-pane it](lay-10.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`LAY-11` Small parts (0402 and under) packed too closely for hand assembly where hand assembly is planned](lay-11.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`LAY-12` Big THT pads or connector pins into a plane without thermal relief: hard to solder](lay-12.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`LAY-13` Track barely touching a via or pad it should connect to (DRC passes, the connection is a sliver)](lay-13.md) | error | <span class="berc-dot berc-planned">○</span> planned |
@@ -39,7 +39,7 @@ References used throughout:
 | [`LAY-17` Decoupling capacitor far from the pin it serves](lay-17.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`LAY-18` No keepout under the antenna or around the crystal](lay-18.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`LAY-19` Assembly drawing without the marking codes of parts that are hard to tell apart](lay-19.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`LAY-20` Pin-1 orientation differs between connectors of one type on the board](lay-20.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`LAY-20` Pin-1 orientation differs between connectors of one type on the board](lay-20.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`LAY-21` Silk without revision, date code or a blank for serial and assembly revision](lay-21.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`LAY-22` Copper or parts too close to the board edge or a V-score line (copper under 0.5 mm, parts under 3 mm)](lay-22.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`LAY-23` Silk over pads or vias, text too small for the fab, bottom text not mirrored](lay-23.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |

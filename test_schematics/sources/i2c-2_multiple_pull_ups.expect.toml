@@ -84,19 +84,7 @@ also = ["RAIL-1"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U501", "pin U501.1", "pin U501.10", "pin U501.11", "pin U501.12", "pin U501.13", "pin U501.14", "pin U501.19", "pin U501.2", "pin U501.20", "pin U501.3", "pin U501.4", "pin U501.6", "pin U501.7", "pin U501.8", "pin U501.9"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U502", "pin U502.1", "pin U502.2", "pin U502.3", "pin U502.5"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U503", "pin U503.1", "pin U503.2", "pin U503.3", "pin U503.5"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U506", "pin U506.1", "pin U506.2", "pin U506.3", "pin U506.5"]
+subjects = ["part U501", "pin U501.1", "pin U501.4"]
 
 [[finding]]
 check = "TEST-4"
@@ -133,3 +121,23 @@ subjects = ["net /SDA1_3V3"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA_U7"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U501", "pin U501.10", "pin U501.11", "pin U501.12", "pin U501.13", "pin U501.14", "pin U501.19", "pin U501.2", "pin U501.20", "pin U501.3", "pin U501.6", "pin U501.7", "pin U501.8", "pin U501.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U502", "pin U502.1", "pin U502.2", "pin U502.3", "pin U502.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U503", "pin U503.1", "pin U503.2", "pin U503.3", "pin U503.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U506", "pin U506.1", "pin U506.2", "pin U506.3", "pin U506.5"]
+also = ["TEST-1"]

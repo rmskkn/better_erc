@@ -53,6 +53,14 @@ check = "DEC-10"
 subjects = ["net +12V"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["item title block", "sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-28"
 subjects = ["item label D_N", "sheet /"]
 
@@ -243,10 +251,6 @@ check = "SHORT-3"
 subjects = ["net /D_N", "net /D_P", "part J2", "part R5"]
 
 [[finding]]
-check = "TEST-1"
-subjects = ["part U4", "pin U4.2"]
-
-[[finding]]
 check = "TEST-4"
 subjects = ["net +12V"]
 
@@ -265,3 +269,8 @@ subjects = ["net /VCC"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.2"]
+also = ["TEST-1"]

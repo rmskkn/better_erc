@@ -32,6 +32,7 @@ pub mod short_id;
 pub mod units;
 
 mod ana;
+mod bkf;
 mod bom;
 mod clk;
 mod component;
@@ -45,6 +46,7 @@ mod gnd;
 mod hs;
 mod i2c;
 mod io;
+mod lay;
 mod leak;
 #[path = "lib/mod.rs"]
 mod library;

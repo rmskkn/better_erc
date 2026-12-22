@@ -170,35 +170,11 @@ also = ["RAIL-1"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U401", "pin U401.1", "pin U401.10", "pin U401.11", "pin U401.13", "pin U401.14", "pin U401.2", "pin U401.3", "pin U401.4", "pin U401.6", "pin U401.7", "pin U401.8", "pin U401.9"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U402", "pin U402.1", "pin U402.2", "pin U402.3", "pin U402.5"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U403", "pin U403.1", "pin U403.2", "pin U403.3", "pin U403.5"]
+subjects = ["part U401", "pin U401.1", "pin U401.4", "pin U401.6", "pin U401.7"]
 
 [[finding]]
 check = "TEST-1"
 subjects = ["part U404", "pin U404.8"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U405", "pin U405.1", "pin U405.2", "pin U405.3", "pin U405.5"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U406", "pin U406.1", "pin U406.2", "pin U406.3", "pin U406.5"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U407", "pin U407.1", "pin U407.2", "pin U407.3", "pin U407.5"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U408", "pin U408.1", "pin U408.2", "pin U408.3", "pin U408.5"]
 
 [[finding]]
 check = "TEST-4"
@@ -275,3 +251,38 @@ subjects = ["net /SCL_NOT_I2C", "pin U401.6"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /SDATA_SMTH_ELSE", "pin U401.7"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U401", "pin U401.10", "pin U401.11", "pin U401.13", "pin U401.14", "pin U401.2", "pin U401.3", "pin U401.8", "pin U401.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U402", "pin U402.1", "pin U402.2", "pin U402.3", "pin U402.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U403", "pin U403.1", "pin U403.2", "pin U403.3", "pin U403.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U405", "pin U405.1", "pin U405.2", "pin U405.3", "pin U405.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U406", "pin U406.1", "pin U406.2", "pin U406.3", "pin U406.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U407", "pin U407.1", "pin U407.2", "pin U407.3", "pin U407.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U408", "pin U408.1", "pin U408.2", "pin U408.3", "pin U408.5"]
+also = ["TEST-1"]

@@ -1,0 +1,347 @@
+board ana-8_input_beyond_supply
+label / local BIPOLAR at 20.32,114.3 net /BIPOLAR
+label / local BIPOLAR at 25.4,72.39 net /BIPOLAR
+label / local IN1B at 104.14,22.86 net /IN1B
+label / local IN1B at 198.12,34.29 net /IN1B
+label / local IN2A at 233.68,27.94 net /IN2A
+label / local IN2A at 370.84,34.29 net /IN2A
+label / local IN2B at 25.4,80.01 net /IN2B
+label / local IN2B at 276.86,22.86 net /IN2B
+label / local IN4A at 190.5,73.66 net /IN4A
+label / local IN4A at 327.66,80.01 net /IN4A
+label / local IN4A at 370.84,72.39 net /IN4A
+label / local OUT1A at 60.96,22.86 net /OUT1A
+label / local OUT1A at 60.96,25.4 net /OUT1A
+label / local OUT1B at 104.14,25.4 net /OUT1B
+label / local OUT1B at 104.14,27.94 net /OUT1B
+label / local OUT2A at 233.68,22.86 net /OUT2A
+label / local OUT2A at 233.68,25.4 net /OUT2A
+label / local OUT2B at 276.86,25.4 net /OUT2B
+label / local OUT2B at 276.86,27.94 net /OUT2B
+label / local OUT3A at 60.96,68.58 net /OUT3A
+label / local OUT3A at 60.96,71.12 net /OUT3A
+label / local OUT3B at 104.14,71.12 net /OUT3B
+label / local OUT3B at 104.14,73.66 net /OUT3B
+label / local OUT4A at 190.5,68.58 net /OUT4A
+label / local OUT4A at 190.5,71.12 net /OUT4A
+label / local OUT4B at 233.68,71.12 net /OUT4B
+label / local OUT4B at 233.68,73.66 net /OUT4B
+label / local PROBE at 63.5,114.3 net /PROBE
+label / local PROBE at 233.68,68.58 net /PROBE
+label / power +5V at 147.32,25.4 net +5V
+label / power +5V at 276.86,71.12 net +5V
+label / power +5V at 320.04,25.4 net +5V
+label / power +12V at 20.32,22.86 net +12V
+label / power +12V at 60.96,27.94 net +12V
+label / power +12V at 60.96,73.66 net +12V
+label / power +12V at 104.14,68.58 net +12V
+label / power +12V at 198.12,26.67 net +12V
+label / power +12V at 327.66,72.39 net +12V
+label / power +12V at 370.84,26.67 net +12V
+label / power +15V at 147.32,71.12 net +15V
+label / power GND at 20.32,25.4 net GND
+label / power GND at 20.32,116.84 net GND
+label / power GND at 63.5,116.84 net GND
+label / power GND at 147.32,22.86 net GND
+label / power GND at 147.32,68.58 net GND
+label / power GND at 276.86,68.58 net GND
+label / power GND at 320.04,22.86 net GND
+label / power GND at 370.84,80.01 net GND
+net +5V class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net +12V kind power
+net +15V class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net +15V kind power
+net /BIPOLAR class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /BIPOLAR kind named
+net /IN1B class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /IN1B kind named
+net /IN2A class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /IN2A kind named
+net /IN2B class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /IN2B kind named
+net /IN4A class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /IN4A kind named
+net /OUT1A class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /OUT1A kind named
+net /OUT1B class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /OUT1B kind named
+net /OUT2A class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /OUT2A kind named
+net /OUT2B class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /OUT2B kind named
+net /OUT3A class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /OUT3A kind named
+net /OUT3B class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /OUT3B kind named
+net /OUT4A class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /OUT4A kind named
+net /OUT4B class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /OUT4B kind named
+net /PROBE class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net /PROBE kind named
+net GND class = Default @ sch ana-8_input_beyond_supply.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Value = SUPPLY @ sch ana-8_input_beyond_supply.kicad_sch
+part J1 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part J1 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part J1 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part J1 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000001 line 89 at 25.4,30.48 rot 0
+part J1 value = text SUPPLY @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part J2 field Value = BIPOLAR @ sch ana-8_input_beyond_supply.kicad_sch
+part J2 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part J2 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part J2 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part J2 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000124 line 387 at 25.4,121.92 rot 0
+part J2 value = text BIPOLAR @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part J3 field Value = PROBE @ sch ana-8_input_beyond_supply.kicad_sch
+part J3 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part J3 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part J3 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part J3 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000130 line 403 at 68.58,121.92 rot 0
+part J3 value = text PROBE @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part R1 field Value = 100 @ sch ana-8_input_beyond_supply.kicad_sch
+part R1 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part R1 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part R1 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000030 line 163 at 198.12,30.48 rot 0
+part R1 value = text 100 @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch ana-8_input_beyond_supply.kicad_sch
+part R2 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part R2 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part R2 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000057 line 225 at 370.84,30.48 rot 0
+part R2 value = text 10k @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part R3 field Value = 0R @ sch ana-8_input_beyond_supply.kicad_sch
+part R3 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part R3 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part R3 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000063 line 241 at 25.4,76.2 rot 0
+part R3 value = qty 0 ohm @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part R4 field Value = 100 @ sch ana-8_input_beyond_supply.kicad_sch
+part R4 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part R4 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part R4 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000112 line 355 at 327.66,76.2 rot 0
+part R4 value = text 100 @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part R5 field Value = 47 @ sch ana-8_input_beyond_supply.kicad_sch
+part R5 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part R5 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part R5 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part R5 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000118 line 371 at 370.84,76.2 rot 0
+part R5 value = text 47 @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part U1 field Value = LM358 @ sch ana-8_input_beyond_supply.kicad_sch
+part U1 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part U1 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part U1 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part U1 lib Amplifier_Operational:LM358 sheet / symbol Amplifier_Operational:LM358
+part U1 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000008 line 111 at 68.58,30.48 rot 0
+part U1 unit 2 sheet / uuid a0800008-0000-4000-8000-000000000016 line 129 at 111.76,30.48 rot 0
+part U1 unit 3 sheet / uuid a0800008-0000-4000-8000-000000000023 line 141 at 154.94,30.48 rot 0
+part U1 value = text LM358 @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part U2 field Value = LM358 @ sch ana-8_input_beyond_supply.kicad_sch
+part U2 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part U2 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part U2 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part U2 lib Amplifier_Operational:LM358 sheet / symbol Amplifier_Operational:LM358
+part U2 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000036 line 179 at 241.3,30.48 rot 0
+part U2 unit 2 sheet / uuid a0800008-0000-4000-8000-000000000043 line 191 at 284.48,30.48 rot 0
+part U2 unit 3 sheet / uuid a0800008-0000-4000-8000-000000000050 line 203 at 327.66,30.48 rot 0
+part U2 value = text LM358 @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part U3 field Value = LM358 @ sch ana-8_input_beyond_supply.kicad_sch
+part U3 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part U3 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part U3 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part U3 lib Amplifier_Operational:LM358 sheet / symbol Amplifier_Operational:LM358
+part U3 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000068 line 251 at 68.58,76.2 rot 0
+part U3 unit 2 sheet / uuid a0800008-0000-4000-8000-000000000076 line 269 at 111.76,76.2 rot 0
+part U3 unit 3 sheet / uuid a0800008-0000-4000-8000-000000000084 line 287 at 154.94,76.2 rot 0
+part U3 value = text LM358 @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+part U4 field Value = LM358 @ sch ana-8_input_beyond_supply.kicad_sch
+part U4 flag dnp = no @ sch ana-8_input_beyond_supply.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ana-8_input_beyond_supply.kicad_sch
+part U4 flag in_bom = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part U4 flag on_board = yes @ sch ana-8_input_beyond_supply.kicad_sch
+part U4 lib Amplifier_Operational:LM358 sheet / symbol Amplifier_Operational:LM358
+part U4 unit 1 sheet / uuid a0800008-0000-4000-8000-000000000091 line 309 at 198.12,76.2 rot 0
+part U4 unit 2 sheet / uuid a0800008-0000-4000-8000-000000000098 line 321 at 241.3,76.2 rot 0
+part U4 unit 3 sheet / uuid a0800008-0000-4000-8000-000000000105 line 333 at 284.48,76.2 rot 0
+part U4 value = text LM358 @ sch ana-8_input_beyond_supply.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /BIPOLAR
+pin J2 1 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /PROBE
+pin J3 1 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND
+pin J3 2 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin R1 1 name "" unit 1 net +12V
+pin R1 1 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin R1 2 name "" unit 1 net /IN1B
+pin R1 2 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin R2 1 name "" unit 1 net +12V
+pin R2 1 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin R2 2 name "" unit 1 net /IN2A
+pin R2 2 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin R3 1 name "" unit 1 net /BIPOLAR
+pin R3 1 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin R3 2 name "" unit 1 net /IN2B
+pin R3 2 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin R4 1 name "" unit 1 net +12V
+pin R4 1 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin R4 2 name "" unit 1 net /IN4A
+pin R4 2 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin R5 1 name "" unit 1 net /IN4A
+pin R5 1 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch ana-8_input_beyond_supply.kicad_sch
+pin U1 1 name "" unit 1 net /OUT1A
+pin U1 1 type = output @ sch ana-8_input_beyond_supply.kicad_sch
+pin U1 2 name - unit 1 net /OUT1A
+pin U1 2 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U1 3 name + unit 1 net +12V
+pin U1 3 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U1 4 name V- unit 3 net GND
+pin U1 4 type = power_in @ sch ana-8_input_beyond_supply.kicad_sch
+pin U1 5 name + unit 2 net /IN1B
+pin U1 5 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U1 6 name - unit 2 net /OUT1B
+pin U1 6 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U1 7 name "" unit 2 net /OUT1B
+pin U1 7 type = output @ sch ana-8_input_beyond_supply.kicad_sch
+pin U1 8 name V+ unit 3 net +5V
+pin U1 8 type = power_in @ sch ana-8_input_beyond_supply.kicad_sch
+pin U2 1 name "" unit 1 net /OUT2A
+pin U2 1 type = output @ sch ana-8_input_beyond_supply.kicad_sch
+pin U2 2 name - unit 1 net /OUT2A
+pin U2 2 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U2 3 name + unit 1 net /IN2A
+pin U2 3 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U2 4 name V- unit 3 net GND
+pin U2 4 type = power_in @ sch ana-8_input_beyond_supply.kicad_sch
+pin U2 5 name + unit 2 net /IN2B
+pin U2 5 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U2 6 name - unit 2 net /OUT2B
+pin U2 6 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U2 7 name "" unit 2 net /OUT2B
+pin U2 7 type = output @ sch ana-8_input_beyond_supply.kicad_sch
+pin U2 8 name V+ unit 3 net +5V
+pin U2 8 type = power_in @ sch ana-8_input_beyond_supply.kicad_sch
+pin U3 1 name "" unit 1 net /OUT3A
+pin U3 1 type = output @ sch ana-8_input_beyond_supply.kicad_sch
+pin U3 2 name - unit 1 net /OUT3A
+pin U3 2 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U3 3 name + unit 1 net +12V
+pin U3 3 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U3 4 name V- unit 3 net GND
+pin U3 4 type = power_in @ sch ana-8_input_beyond_supply.kicad_sch
+pin U3 5 name + unit 2 net +12V
+pin U3 5 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U3 6 name - unit 2 net /OUT3B
+pin U3 6 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U3 7 name "" unit 2 net /OUT3B
+pin U3 7 type = output @ sch ana-8_input_beyond_supply.kicad_sch
+pin U3 8 name V+ unit 3 net +15V
+pin U3 8 type = power_in @ sch ana-8_input_beyond_supply.kicad_sch
+pin U4 1 name "" unit 1 net /OUT4A
+pin U4 1 type = output @ sch ana-8_input_beyond_supply.kicad_sch
+pin U4 2 name - unit 1 net /OUT4A
+pin U4 2 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U4 3 name + unit 1 net /IN4A
+pin U4 3 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U4 4 name V- unit 3 net GND
+pin U4 4 type = power_in @ sch ana-8_input_beyond_supply.kicad_sch
+pin U4 5 name + unit 2 net /PROBE
+pin U4 5 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U4 6 name - unit 2 net /OUT4B
+pin U4 6 type = input @ sch ana-8_input_beyond_supply.kicad_sch
+pin U4 7 name "" unit 2 net /OUT4B
+pin U4 7 type = output @ sch ana-8_input_beyond_supply.kicad_sch
+pin U4 8 name V+ unit 3 net +5V
+pin U4 8 type = power_in @ sch ana-8_input_beyond_supply.kicad_sch
+sheet / name "" file ana-8_input_beyond_supply.kicad_sch uuid /
+source file ana-8_input_beyond_supply.kicad_sch
+source tool kicad
+source version 8.0
+symbol Amplifier_Operational:LM358 description "Low-power, dual operational amplifiers"
+symbol Amplifier_Operational:LM358 field Description "Low-power, dual operational amplifiers"
+symbol Amplifier_Operational:LM358 field Reference U
+symbol Amplifier_Operational:LM358 field Value LM358
+symbol Amplifier_Operational:LM358 hash d83eba24a81318bd
+symbol Amplifier_Operational:LM358 pin 1 unit 1 body 1 name "" type output style line
+symbol Amplifier_Operational:LM358 pin 2 unit 1 body 1 name - type input style line
+symbol Amplifier_Operational:LM358 pin 3 unit 1 body 1 name + type input style line
+symbol Amplifier_Operational:LM358 pin 4 unit 3 body 1 name V- type power_in style line
+symbol Amplifier_Operational:LM358 pin 5 unit 2 body 1 name + type input style line
+symbol Amplifier_Operational:LM358 pin 6 unit 2 body 1 name - type input style line
+symbol Amplifier_Operational:LM358 pin 7 unit 2 body 1 name "" type output style line
+symbol Amplifier_Operational:LM358 pin 8 unit 3 body 1 name V+ type power_in style line
+symbol Amplifier_Operational:LM358 units 3
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 9d5a102eadbd54ad
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:+15V description "Power symbol +15V"
+symbol power:+15V field Description "Power symbol +15V"
+symbol power:+15V field Reference "#PWR"
+symbol power:+15V field Value +15V
+symbol power:+15V hash 8994c0dd57e536a5
+symbol power:+15V pin 1 unit 1 body 1 name +15V type power_in style line
+symbol power:+15V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -56,6 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: move them to the common case size unless a power, voltage or DC-bias rating needs it
 ```
 
-BOM-3 also fires on the test schematics of other checks: `bom-1_different_parts`, `bom-4_resistor_arrays`, `lib-6_package_vs_footprint`, `rate-1_capacitor_voltage`, `rate-2_resistor_power`, `test-8_pogo_needles`.
+BOM-3 also fires on the test schematics of other checks: `bom-1_different_parts`, `bom-4_resistor_arrays`, `conn-18_supply_next_to_ground`, `lay-7_test_point_names`, `lib-12_missing_courtyard`, `lib-25_scaled_model`, `lib-27_turned_model`, `lib-28_no_model_shown`, `lib-6_package_vs_footprint`, `rate-1_capacitor_voltage`, `rate-2_resistor_power`, `test-8_pogo_needles`.
 
 <!-- berc:generated-end -->

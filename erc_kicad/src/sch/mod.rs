@@ -14,6 +14,7 @@ pub(crate) mod parse;
 use crate::notes::Notes;
 use crate::sexpr::{self, Sexp};
 use connect::{Item, NameKind};
+use erc_model::geometry::stacked_numbers;
 use erc_model::*;
 use parse::{SchFile, SchLabelKind, VariantOverride};
 use std::collections::HashMap;
@@ -213,31 +214,6 @@ fn join(base: &str, rel: &str) -> String {
         }
     }
     parts.join("/")
-}
-
-/// Pin numbers of a stacked pin (`[1,2,5-7]`), or the number itself
-pub(crate) fn stacked_numbers(number: &str) -> Vec<String> {
-    let Some(inner) = number.strip_prefix('[').and_then(|n| n.strip_suffix(']')) else {
-        return vec![number.to_string()];
-    };
-    let mut out = Vec::new();
-    for part in inner.split(',') {
-        let part = part.trim();
-        if let Some((a, b)) = part.split_once('-')
-            && let (Ok(a), Ok(b)) = (a.parse::<u64>(), b.parse::<u64>())
-            && a <= b
-            && b - a < 10_000
-        {
-            out.extend((a..=b).map(|n| n.to_string()));
-        } else if !part.is_empty() {
-            out.push(part.to_string());
-        }
-    }
-    if out.is_empty() {
-        vec![number.to_string()]
-    } else {
-        out
-    }
 }
 
 /// The KiCad major version that writes a schematic format version

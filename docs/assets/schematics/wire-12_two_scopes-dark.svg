@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166.04mm" height="124.56mm" viewBox="2162 1464 16604 12456" stroke-linecap="round" stroke-linejoin="round" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="169">
+<style>.a{fill:#161617;stroke:#161617;stroke-width:.01}.b{fill:none;stroke:#ECECEC;stroke-width:15.24}.c{fill:#50BFBE;text-anchor:end}.d{fill:none;stroke:#50BFBE;stroke-width:15.24}.e{fill:#F24C44}.f{fill:#9A9A9A}.g{fill:none;stroke:#F24C44;stroke-width:15.24}.h{fill:#D0D0D0;text-anchor:middle}.i{fill:none;stroke:#F24C44;stroke-width:25.4}.j{fill:none;stroke:#E8C452;stroke-width:15.24}.k{fill:#ECECEC;text-anchor:middle}.l{fill:#B494ED;text-anchor:end}.m{fill:none;stroke:#B494ED;stroke-width:15.24}.n{fill:#ECECEC}.o{fill:none;stroke:#9A9A9A;stroke-width:15.24}</style>
+<defs>
+<g id="a">
+<g transform="scale(1.15 1)">
+<text x="64" y="-317" class="h">+3V3</text>
+</g>
+</g>
+</defs>
+<path class="a" d="M5080 10160h2540v1524h-2540z"/>
+<path class="b" d="M5080 10160h2540v1524h-2540z"/>
+<path class="d" d="M7620 10922l-63-63h-64v127h64z"/>
+<path class="g" d="M10160 12954v127h127l-127 127-127-127h127M17704 4445l76-127 76 127m-76 127v-254M15240 6604v127h127l-127 127-127-127h127M5004 4445l76-127 76 127m-76 127v-254m7544 127 76-127 76 127m-76 127v-254M7544 4445l76-127 76 127m-76 127v-254m2464 127 76-127 76 127m-76 127v-254"/>
+<path class="j" d="M17780 5334v-254m0 762v254M15240 5334v-254m0 762v254M12700 5334v-254m0 762v254M10160 5334v-254m0 762v254m0 5588v-254m0 762v254M7620 5334v-254m0 762v254M5080 5334v-254m0 762v254"/>
+<path class="i" d="M17678 5334h203v508h-203zm-2540 0h203v508h-203zm-2540 0h203v508h-203zm-2540 0h203v508h-203zm0 6350h203v508h-203zM7518 5334h203v508h-203zm-2540 0h203v508h-203z"/>
+<path class="m" d="M5080 6604l-127 111v490h127 127v-490zm12700 0-127 111v454h127 127v-454zm-10160 0-127 111v914h127 127v-914zm2540 0-127 111v684h127 127v-684z"/>
+<path class="o" d="M7620 5080v-508M17780 6096v508m0-1524v-508M15240 6096v508m0-1524v-508M10160 6096v508m0-1524v-508m2540 1524v508m0-1524v-508m-2540 6350v508M7620 10922h2540m0 1524v508M5080 5080v-508m0 1524v508M7620 6096v508"/>
+<use href="#a" x="17780" y="4572"/>
+<use href="#a" x="5080" y="4572"/>
+<use href="#a" x="12700" y="4572"/>
+<use href="#a" x="7620" y="4572"/>
+<g transform="scale(1.15 1)">
+<text x="6499" y="10986" class="c">ALERT</text>
+<text x="4417" y="10110" class="e">Sensor</text>
+<text x="4417" y="11861" textLength="3630" lengthAdjust="spacingAndGlyphs" class="f">File: wire-12_two_scopes_sensor.kicad_sch</text>
+<text x="8847" y="13526" class="h">GND</text>
+<text x="15799" y="5525" class="k">R7</text>
+<text x="15841" y="5779" class="h">10k</text>
+<text x="13264" y="7176" class="h">GND</text>
+<text x="13590" y="5525" class="k">R6</text>
+<text x="13632" y="5779" class="h">10k</text>
+<text x="11382" y="5525" class="k">R5</text>
+<text x="11423" y="5779" class="h">10k</text>
+<text x="9173" y="5525" class="k">R3</text>
+<text x="9215" y="5779" class="h">10k</text>
+<text x="9173" y="11875" class="k">R4</text>
+<text x="9215" y="12129" class="h">10k</text>
+<text x="6964" y="5525" class="k">R2</text>
+<text x="7006" y="5779" class="h">10k</text>
+<text x="4756" y="5525" class="k">R1</text>
+<text x="4797" y="5779" class="h">10k</text>
+<text x="8899" y="4255" class="h">+3V3</text>
+<text x="15461" y="6315" class="n">IRQ</text>
+<text x="13252" y="4537" class="n">LED</text>
+<text x="11043" y="6569" class="n">LED</text>
+<text x="2209" y="2007" textLength="9499" lengthAdjust="spacingAndGlyphs" class="f">SDA is global here and local on the sensor sheet, +3V3 a symbol here and a local label there: two nets each</text>
+<text x="2209" y="3023" textLength="8290" lengthAdjust="spacingAndGlyphs" class="f">Quiet: UART_TX is global on both sheets, LED local on both, IRQ is local and global on one wire</text>
+<text x="2209" y="2515" textLength="10341" lengthAdjust="spacingAndGlyphs" class="f">The sheet pin ALERT is not on the net of the global label ALERT beside it; RESET is joined by name on the sensor sheet</text>
+</g>
+<g transform="rotate(-90) scale(1.15 1)">
+<text x="-5867" y="5152" class="l">SDA</text>
+<text x="-5867" y="17852" class="l">IRQ</text>
+<text x="-5867" y="7692" textLength="696" lengthAdjust="spacingAndGlyphs" class="l">UART_TX</text>
+<text x="-5867" y="10232" class="l">ALERT</text>
+</g>
+</svg>

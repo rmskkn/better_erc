@@ -12,6 +12,23 @@ References used throughout:
 - **Wikipedia, I²C** · a readable overview with the reserved-address table and the SMBus differences. [en.wikipedia.org/wiki/I²C](https://en.wikipedia.org/wiki/I%C2%B2C)
 - **AoE3** · Horowitz & Hill, *The Art of Electronics*, 3rd ed. (Cambridge, 2015), chapter 14 (serial buses).
 
+## Shared settings
+
+[I2C-8](i2c-8.md) and [I2C-21](i2c-21.md) judge the same estimate of a line's capacitance against the limits of one bus speed. Their settings go in the `[i2c]` table of the [project file](../../project-file.md), once for the board, or on the command line as `--set i2c.NAME=VALUE`:
+
+```toml
+[i2c]
+bus_speed = "400k"
+cable_capacitance = 100
+```
+
+| Setting | Default | What it does |
+|---|---|---|
+| `i2c.bus_speed` | `100k` | `100k`, `400k` or `1M`: the SCL frequency of the buses, which sets the longest rise time (1000, 300 or 120 ns) and the most capacitance on a line (400 pF, 550 pF at `1M`) |
+| `i2c.pin_capacitance` | 10 pF | assumed capacitance of an IC or transistor pin on a line |
+| `i2c.trace_capacitance` | 1.5 pF/cm | assumed capacitance of the routed trace, counted when the board file is there |
+| `i2c.cable_capacitance` | 0 pF | capacitance of the cable, and of what is behind it, on each line of a bus that reaches a connector |
+
 ## Checks
 
 <!-- berc:checks (written by `just book`) -->
@@ -23,9 +40,9 @@ References used throughout:
 | [`I2C-3` Pull-up from two series resistors to nowhere (part of I2C-1)](i2c-3.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-4` Pull-up to a non-rail net (resistor with only two pins connected)?](i2c-4.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-5` I2C address collision (needs addresses in the library, maybe AI can pull them out)](i2c-5.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`I2C-6` I2C going to a connector that isn't FPC or fine pitch B2B: suggest another interface, keep I2C on board?](i2c-6.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`I2C-6` I2C going to a connector that isn't FPC or fine pitch B2B: suggest another interface, keep I2C on board?](i2c-6.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-7` Series tie resistor on an I2C line too high (over 100 Ω)](i2c-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`I2C-8` Pull-up too weak for the bus speed: Rp > tr_max / (0.847 · Cb), tr (30-70 %) max 1000 ns at 100k, 300 ns at 400k, 120 ns at 1M; Cb estimated from the pins on the net (or a project setting). Measured on a bench: ~135 pF per line, 10k gives 1170 ns (fails 100k), 2.2k 277 ns (meets 400k), 1M needs ≤ 1.05k](i2c-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`I2C-8` Pull-up too weak for the bus speed: Rp > tr_max / (0.847 · Cb), tr (30-70 %) max 1000 ns at 100k, 300 ns at 400k, 120 ns at 1M; Cb estimated from the pins on the net (or a project setting). Measured on a bench: ~135 pF per line, 10k gives 1170 ns (fails 100k), 2.2k 277 ns (meets 400k), 1M needs ≤ 1.05k](i2c-8.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-9` Pull-up value outside the recommended range (2.2k-10k): too strong for the sink current (3 mA, 20 mA in Fm+), too weak for the edges ≈ I2C-8](i2c-9.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-10` SCL and SDA pull-ups of different value](i2c-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-11` I2C device whose supply can be off while the bus is on, without fail-safe (Ioff) inputs: it feeds itself through its ESD diodes and clamps both lines to ~0.6 V, the whole bus is dead ≈ BKF-8](i2c-11.md) | error | <span class="berc-dot berc-planned">○</span> planned |
@@ -38,7 +55,7 @@ References used throughout:
 | [`I2C-18` Bus segment behind a translator, isolator, buffer or mux with no pull-ups of its own ≈ I2C-1](i2c-18.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-19` Pull-ups of a segment to a rail that can be off while the rest of the bus is on ≈ BKF-12](i2c-19.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`I2C-20` Device that stretches the clock for its conversions on a master known not to support stretching (BCM2835 and its errata)](i2c-20.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`I2C-21` Estimated bus capacitance over 400 pF (long cable, many devices): needs a buffer or a slower mode ≈ I2C-8](i2c-21.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`I2C-21` Estimated bus capacitance over 400 pF (long cable, many devices): needs a buffer or a slower mode ≈ I2C-8](i2c-21.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-22` Several masters on one bus: all controllers must support multi-master arbitration, and the firmware must handle bus-busy](i2c-22.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 
 <!-- berc:checks-end -->

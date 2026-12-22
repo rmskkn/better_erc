@@ -86,10 +86,6 @@ subjects = ["net +5V0_USB", "part J1", "part U1"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U2", "pin U2.3", "pin U2.4"]
-
-[[finding]]
-check = "TEST-1"
 subjects = ["part U3", "pin U3.4"]
 
 [[finding]]
@@ -127,3 +123,8 @@ subjects = ["net GND"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /EN_EXT", "pin U3.4"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.3", "pin U2.4"]
+also = ["TEST-1"]

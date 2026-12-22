@@ -1,0 +1,53 @@
+# What better_erc finds on leak-5_battery_leds.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board leak-5_battery_leds"]
+
+[[finding]]
+check = "BOM-8"
+subjects = ["net +BATT", "net GND", "part D9"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +BATT"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /LED4_G", "part Q1"]
+
+[[finding]]
+check = "LEAK-5"
+subjects = ["net +BATT", "part D1"]
+
+[[finding]]
+check = "LEAK-5"
+subjects = ["net /VSYS", "part D2"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +BATT", "pin BT1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +BATT"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBAT_SW"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VSYS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

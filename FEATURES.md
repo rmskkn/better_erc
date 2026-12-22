@@ -81,10 +81,13 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [PIN-3 Unswitched rail on a connector](features/pin/PIN-3-unswitched-rail-on-a.md): Connector handing out a rail with no load switch or eFuse.
 - ✅ [PIN-4 Power input without a fuse](features/pin/PIN-4-power-input-without-a.md): Power input reaching power pins with no fuse.
 - ✅ [PIN-6 Power input without a filter](features/pin/PIN-6-power-input-without-a.md): Power input to a switching regulator with no input filter.
+- ✅ [PIN-8 TVS standoff voltage below the input's operating maximum](features/pin/PIN-8-tvs-standoff-voltage-below-the.md): TVS standoff voltage below the input's operating maximum.
+- ✅ [PIN-15 Fuse voltage rating below the supply voltage](features/pin/PIN-15-fuse-voltage-rating-below-the.md): Fuse voltage rating below the supply voltage.
 
 ## Checks: Rails and regulators (`RAIL`)
 
 - ✅ [RAIL-1 Unsourced power pins](features/rail/RAIL-1-unsourced-power-pins.md): Power-input pins on an unconnected, signal or unsourced net.
+- 🚧 [RAIL-3 Net name carries a voltage that is wrong](features/rail/RAIL-3-net-name-carries-a-voltage.md): Net name carries a voltage that is wrong.
 - ✅ [RAIL-5 Rail without a source](features/rail/RAIL-5-rail-without-a-source.md): Rail with power-input pins and no source.
 - ✅ [RAIL-18 Rail with several regulators](features/rail/RAIL-18-rail-with-several-regulators.md): Rail driven by two or more regulators.
 - ✅ [RAIL-19 Unfiltered analog supply](features/rail/RAIL-19-unfiltered-analog-supply.md): Analog supply pin on the digital supply net with no filter.
@@ -127,6 +130,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [SHORT-5 Supply pin on a ground](features/short/SHORT-5-supply-pin-on-a.md): Supply pin on a ground, or ground pin on a positive rail.
 - 🚧 [SHORT-6 IO pin on a rail](features/short/SHORT-6-io-pin-on-a.md): Bidirectional or tri-state IC pin straight on a rail or ground.
 - ✅ [SHORT-7 IO pins tied together](features/short/SHORT-7-io-pins-tied-together.md): IO pins of MCUs, SoCs, FPGAs tied together.
+- ✅ [SHORT-10 TVS or zener with standoff voltage below the net voltage](features/short/SHORT-10-tvs-or-zener-with-standoff.md): Power to ground through a TVS or zener that conducts at the net's voltage.
 - ✅ [SHORT-11 Two push-pull outputs](features/short/SHORT-11-two-push-pull-outputs.md): Two push-pull outputs on one net.
 - ✅ [SHORT-12 Shorted differential pair](features/short/SHORT-12-shorted-differential-pair.md): Both halves of a differential pair on one net.
 
@@ -134,14 +138,27 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - ✅ [WIRE-1 Labelled single-pin net](features/wire/WIRE-1-labelled-single-pin-net.md): Labelled net with a single pin.
 - ✅ [WIRE-2 Nearly equal net names](features/wire/WIRE-2-nearly-equal-net-names.md): Net names equal after normalising case, separators and markers.
+- ✅ [WIRE-3 Label not attached to a wire or pin](features/wire/WIRE-3-label-not-attached-to-a.md): Label not attached to a wire or pin.
+- ✅ [WIRE-4 Hierarchical sheet pin without a matching label](features/wire/WIRE-4-hierarchical-sheet-pin-without-a.md): Hierarchical sheet pin without a matching label inside the sheet, or unconnected on the parent.
+- ✅ [WIRE-5 Power symbol and a signal label with the same name](features/wire/WIRE-5-power-symbol-and-a-signal.md): Power symbol and a signal label with the same name: the signal is silently on the rail.
+- ✅ [WIRE-6 Global label used on one sheet only](features/wire/WIRE-6-global-label-used-on-one.md): Global label used on one sheet only.
+- ✅ [WIRE-7 No-connect flag on a pin that also has a wire](features/wire/WIRE-7-no-connect-flag-on-a.md): No-connect flag on a pin that also has a wire.
+- ✅ [WIRE-8 Unconnected pin without a no-connect flag](features/wire/WIRE-8-unconnected-pin-without-a-no.md): Unconnected pin without a no-connect flag.
 - ✅ [WIRE-11 Large auto-named net](features/wire/WIRE-11-large-auto-named-net.md): Large or multi-sheet auto-named net.
+- ✅ [WIRE-12 Same label text in different scopes](features/wire/WIRE-12-same-label-text-in-different.md): Same label text in different scopes.
 - ✅ [WIRE-13 Output without an input](features/wire/WIRE-13-output-without-an-input.md): Output whose net reaches no input.
 - ✅ [WIRE-14 Ground pin on another net](features/wire/WIRE-14-ground-pin-on-another.md): Ground-named pin on a net that is no ground.
 - ✅ [WIRE-18 Two names on one wire](features/wire/WIRE-18-two-names-on-one.md): Wire carrying two different net names (`+12V` wired to `+12V_F1`).
 
+## Checks: Backfeed between power domains (`BKF`)
+
+- ✅ [BKF-11 USB VBUS joined to a system rail](features/bkf/BKF-11-usb-vbus-joined-to-a.md): USB VBUS joined to a system rail with a supply of its own.
+
 ## Checks: Leakage and low power (`LEAK`)
 
 - ✅ [LEAK-1 Divider current](features/leak/LEAK-1-divider-current.md): Resistor divider from a rail to ground drawing too much current.
+- ✅ [LEAK-5 Indicator LED permanently on a battery rail](features/leak/LEAK-5-indicator-led-permanently-on-a.md): Indicator LED permanently on a battery rail.
+- ✅ [LEAK-7 Battery measurement divider always connected](features/leak/LEAK-7-battery-measurement-divider-always-connected.md): Battery measurement divider always connected.
 
 ## Checks: Logic levels and IO banks (`LVL`)
 
@@ -186,10 +203,13 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [I2C-2 Redundant pull-ups](features/i2c/I2C-2-redundant-pull-ups.md): Redundant pull-ups on one bus or segment.
 - ✅ [I2C-3 Pull-up to nowhere](features/i2c/I2C-3-pull-up-to-nowhere.md): Pull-up through series resistors to nowhere.
 - ✅ [I2C-4 Pull-up to no rail](features/i2c/I2C-4-pull-up-to-no.md): Pull-up pair to a net that is no rail, or to an unsourced rail.
+- ✅ [I2C-6 I2C over a coarse connector](features/i2c/I2C-6-i2c-over-a-coarse-connector.md): I2C over a coarse connector.
 - ✅ [I2C-7 Series resistor too high](features/i2c/I2C-7-series-resistor-too-high.md): Series tie resistor too high.
+- ✅ [I2C-8 Pull-up too weak for the bus speed](features/i2c/I2C-8-pull-up-too-weak-for.md): Pull-up too weak for the bus speed.
 - ✅ [I2C-9 Pull-up value range](features/i2c/I2C-9-pull-up-value-range.md): Pull-up outside the 2.2k-10k window, or not readable.
 - ✅ [I2C-10 Unequal pull-ups](features/i2c/I2C-10-unequal-pull-ups.md): SCL and SDA pull-ups differ.
 - ✅ [I2C-18 Segment without pull-ups](features/i2c/I2C-18-segment-without-pull-ups.md): Segment behind a translator, buffer or isolator without its own pull-ups (muxes not recognised yet).
+- ✅ [I2C-21 Bus capacitance over 400 pF](features/i2c/I2C-21-bus-capacitance-over-400-pf.md): Bus capacitance over 400 pF.
 
 ## Checks: UART, SPI, CAN, RS-485, LVDS and whole-bus checks (`SER`)
 
@@ -217,6 +237,8 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - ✅ [USB-1 CC pin without Rd](features/usb/USB-1-cc-pin-without-rd.md): Type-C CC pin without its 5.1 kΩ pull-down.
 - ✅ [USB-4 Shell bonding](features/usb/USB-4-shell-bonding.md): USB shell unconnected or badly bonded.
+- ✅ [USB-6 USB host port with less than 120 µF bulk on VBUS](features/usb/USB-6-usb-host-port-with-less.md): USB host port with little bulk capacitance on VBUS.
+- 🚧 [USB-8 CC resistors against the port role](features/usb/USB-8-cc-resistors-against-the-port.md): CC resistors against the port's role.
 - ✅ [USB-9 CC pins tied together](features/usb/USB-9-cc-pins-tied-together.md): Type-C CC1 and CC2 tied together.
 - ✅ [USB-10 Plug with two pull-downs](features/usb/USB-10-plug-with-two-pull.md): Type-C plug with pull-downs on both CC and VCONN.
 - ✅ [USB-11 One-orientation data rows](features/usb/USB-11-one-orientation-data-rows.md): Type-C data rows not joined: works in one orientation only.
@@ -231,13 +253,17 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [CONN-10 Too few grounds](features/conn/CONN-10-too-few-grounds.md): Connector with too few grounds for its signals.
 - ✅ [CONN-13 Clashing mated supplies](features/conn/CONN-13-clashing-mated-supplies.md): Mated pins of linked boards whose supplies clash, every orientation.
 - ✅ [CONN-14 Flat cable pin order](features/conn/CONN-14-flat-cable-pin-order.md): Flat cable pin order from cable type, contact and board sides.
+- ✅ [CONN-15 Debug header pinout against the standard it claims](features/conn/CONN-15-debug-header-pinout-against-the.md): Debug header pinout against the standard it claims.
 - ✅ [CONN-16 Floating connector shell](features/conn/CONN-16-floating-connector-shell.md): Connector shell or mounting pins floating.
 - ✅ [CONN-17 Look-alike connectors](features/conn/CONN-17-look-alike-connectors.md): Look-alike connectors with clashing pinouts.
+- ✅ [CONN-18 Power and ground on adjacent pins](features/conn/CONN-18-power-and-ground-on-adjacent.md): Power and ground on adjacent pins.
+- ✅ [CONN-19 High voltage and logic on adjacent pins](features/conn/CONN-19-high-voltage-and-logic-on.md): High voltage and logic on adjacent pins of one connector.
 
 ## Checks: Analog and sensing (`ANA`)
 
 - ✅ [ANA-3 Shunt without a filter](features/ana/ANA-3-shunt-without-a-filter.md): Shunt into a current-sense amplifier with no filter.
 - ✅ [ANA-4 Shunt Kelvin sensing](features/ana/ANA-4-shunt-kelvin-sensing.md): Shunt end on a rail or ground: suggest a net tie for Kelvin sensing.
+- 🚧 [ANA-8 Op-amp input driven beyond its supply with no series resistance](features/ana/ANA-8-op-amp-input-driven-beyond.md): Op-amp input driven beyond its supply with no series resistance.
 - ✅ [ANA-10 Op-amp feedback](features/ana/ANA-10-op-amp-feedback.md): Op-amp with no feedback, or feedback only to the non-inverting input.
 - ✅ [ANA-11 Unused op-amp channel](features/ana/ANA-11-unused-op-amp-channel.md): Unused op-amp channel left floating or badly tied.
 - ✅ [ANA-12 Comparator without hysteresis](features/ana/ANA-12-comparator-without-hysteresis.md): Comparator with no hysteresis.
@@ -309,33 +335,33 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 ## Checks: Drawing style (`DRAW`)
 
-- 📋 [DRAW-1 Ground symbol direction](features/draw/DRAW-1-ground-symbol-direction.md): Ground symbol not pointing down.
-- 📋 [DRAW-2 Supply symbol direction](features/draw/DRAW-2-supply-symbol-direction.md): Positive supply symbol not pointing up.
-- 📋 [DRAW-3 Off-grid items](features/draw/DRAW-3-off-grid-items.md): Pin, wire end, label or sheet pin off the 1.27 mm grid.
-- 📋 [DRAW-4 T without a junction](features/draw/DRAW-4-t-without-a-junction.md): Wire end or pin on the middle of a wire without a junction.
-- 📋 [DRAW-5 Diagonal wire](features/draw/DRAW-5-diagonal-wire.md): Diagonal wire segment.
-- 📋 [DRAW-6 Overlapping wire](features/draw/DRAW-6-overlapping-wire.md): Wire on top of another wire, or of zero length.
+- ✅ [DRAW-1 Ground symbol direction](features/draw/DRAW-1-ground-symbol-direction.md): Ground symbol not pointing down.
+- ✅ [DRAW-2 Supply symbol direction](features/draw/DRAW-2-supply-symbol-direction.md): Positive supply symbol not pointing up.
+- ✅ [DRAW-3 Off-grid items](features/draw/DRAW-3-off-grid-items.md): Pin, wire end, label or sheet pin off the 1.27 mm grid.
+- ✅ [DRAW-4 T without a junction](features/draw/DRAW-4-t-without-a-junction.md): Wire end or pin on the middle of a wire without a junction.
+- ✅ [DRAW-5 Diagonal wire](features/draw/DRAW-5-diagonal-wire.md): Diagonal wire segment.
+- ✅ [DRAW-6 Overlapping wire](features/draw/DRAW-6-overlapping-wire.md): Wire on top of another wire, or of zero length.
 - ✅ [DRAW-7 Wire through an item](features/draw/DRAW-7-wire-through-an-item.md): Wire through a symbol body, a field or a label.
-- 📋 [DRAW-8 Vertical fields](features/draw/DRAW-8-vertical-fields.md): Reference or value reading vertically on a rotated part.
+- ✅ [DRAW-8 Vertical fields](features/draw/DRAW-8-vertical-fields.md): Reference or value reading vertically on a rotated part.
 - ✅ [DRAW-9 Overlapping text](features/draw/DRAW-9-overlapping-text.md): Text overlapping text, a symbol body or a wire.
-- 📋 [DRAW-10 Unaligned labels](features/draw/DRAW-10-unaligned-labels.md): Stacked labels not aligned.
+- ✅ [DRAW-10 Unaligned labels](features/draw/DRAW-10-unaligned-labels.md): Stacked labels not aligned.
 - ✅ [DRAW-11 Vertical label](features/draw/DRAW-11-vertical-label.md): Net label written vertically where it fits horizontally: on its wire, or on a stub of one bend.
 - ✅ [DRAW-12 Turned symbol](features/draw/DRAW-12-turned-symbol.md): Mirrored or turned symbol with its inputs facing right and outputs left.
-- 📋 [DRAW-13 Sheet pin sides](features/draw/DRAW-13-sheet-pin-sides.md): Sheet symbol with inputs on the right or outputs on the left.
+- ✅ [DRAW-13 Sheet pin sides](features/draw/DRAW-13-sheet-pin-sides.md): Sheet symbol with inputs on the right or outputs on the left.
 - 📋 [DRAW-14 Connector inside the sheet](features/draw/DRAW-14-connector-inside-the-sheet.md): Connector not at the sheet's edge.
 - 📋 [DRAW-15 Distant decoupling capacitor](features/draw/DRAW-15-distant-decoupling-capacitor.md): Decoupling capacitor drawn far from its pin.
-- 📋 [DRAW-16 Sheet fill](features/draw/DRAW-16-sheet-fill.md): Drawing fills too little of the sheet, or runs into the frame or title block.
-- 📋 [DRAW-17 Drawing off centre](features/draw/DRAW-17-drawing-off-centre.md): Drawing not centred on the sheet.
+- ✅ [DRAW-16 Sheet fill](features/draw/DRAW-16-sheet-fill.md): Drawing fills too little of the sheet, or runs into the frame or title block.
+- ✅ [DRAW-17 Drawing off centre](features/draw/DRAW-17-drawing-off-centre.md): Drawing not centred on the sheet.
 - 📋 [DRAW-18 Dense sheet](features/draw/DRAW-18-dense-sheet.md): Sheet too dense for its paper size.
-- 📋 [DRAW-19 Title block](features/draw/DRAW-19-title-block.md): Title block without title, revision or date, or an unresolved variable.
-- 📋 [DRAW-20 Differing revisions](features/draw/DRAW-20-differing-revisions.md): Sheets with different revisions.
-- 📋 [DRAW-21 Paper sizes](features/draw/DRAW-21-paper-sizes.md): Mixed paper sizes, or a sheet larger than A3.
-- 📋 [DRAW-22 Hidden designator](features/draw/DRAW-22-hidden-designator.md): Reference designator hidden on a placed part.
-- 📋 [DRAW-23 DNP text without the attribute](features/draw/DRAW-23-dnp-text-without-the.md): DNP in the value or a field without the DNP attribute.
-- 📋 [DRAW-24 Small text](features/draw/DRAW-24-small-text.md): Text smaller than 1.27 mm.
-- 📋 [DRAW-25 Sheet names](features/draw/DRAW-25-sheet-names.md): Sheet without a meaningful name, or two sheets with one title.
+- ✅ [DRAW-19 Title block](features/draw/DRAW-19-title-block.md): Title block without title, revision or date, or an unresolved variable.
+- ✅ [DRAW-20 Differing revisions](features/draw/DRAW-20-differing-revisions.md): Sheets with different revisions.
+- ✅ [DRAW-21 Paper sizes](features/draw/DRAW-21-paper-sizes.md): Mixed paper sizes, or a sheet larger than A3.
+- ✅ [DRAW-22 Hidden designator](features/draw/DRAW-22-hidden-designator.md): Reference designator hidden on a placed part.
+- ✅ [DRAW-23 DNP text without the attribute](features/draw/DRAW-23-dnp-text-without-the.md): DNP in the value or a field without the DNP attribute.
+- ✅ [DRAW-24 Small text](features/draw/DRAW-24-small-text.md): Text smaller than 1.27 mm.
+- ✅ [DRAW-25 Sheet names](features/draw/DRAW-25-sheet-names.md): Sheet without a meaningful name, or two sheets with one title.
 - 📋 [DRAW-26 Calculation notes](features/draw/DRAW-26-calculation-notes.md): Calculated parts without a note giving the calculation (candidates only).
-- 📋 [DRAW-27 Hand-set colours](features/draw/DRAW-27-hand-set-colours.md): Colour set by hand on wires, labels or text (off by default).
+- ✅ [DRAW-27 Hand-set colours](features/draw/DRAW-27-hand-set-colours.md): Colour set by hand on wires, labels or text (off by default).
 - ✅ [DRAW-28 Label off its wire](features/draw/DRAW-28-label-off-its-wire.md): Label not lying on its wire, or justified against its side.
 - ✅ [DRAW-29 Pin joined to pin](features/draw/DRAW-29-pin-joined-to-pin.md): Pin joined directly to another pin.
 - ✅ [DRAW-30 Repeated power symbols](features/draw/DRAW-30-repeated-power-symbols.md): Several power symbols of one rail on one pin group of a part.
@@ -372,11 +398,25 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - ✅ [LIB-3 MOSFET pin names](features/lib/LIB-3-mosfet-pin-names.md): MOSFET pins not named G, D, S.
 - ✅ [LIB-6 Package against footprint](features/lib/LIB-6-package-against-footprint.md): `Package` field and MPN case against the footprint's chip case.
+- ✅ [LIB-12 Footprint without a courtyard](features/lib/LIB-12-footprint-without-a-courtyard.md): Footprint without a courtyard.
+- ✅ [LIB-13 Units of one part disagree](features/lib/LIB-13-units-of-one-part-disagree.md): Units of one multi-unit symbol with different footprints, values or power nets.
 - ✅ [LIB-14 Unplaced unit](features/lib/LIB-14-unplaced-unit.md): Unit of a multi-unit symbol not placed.
 - ✅ [LIB-15 IC without power pins](features/lib/LIB-15-ic-without-power-pins.md): IC symbol without power pins.
+- ✅ [LIB-16 Pin without a pad, pad without a pin](features/lib/LIB-16-pin-without-a-pad-pad.md): Symbol pin without a footprint pad, pad without a pin, or a pin mapped to a pad twice.
 - ✅ [LIB-19 Ungrouped hidden pin](features/lib/LIB-19-ungrouped-hidden-pin.md): Hidden pin not grouped with a visible pin of the same meaning.
+- ✅ [LIB-20 Placed footprint overrides the symbol's own `Footprint`](features/lib/LIB-20-placed-footprint-overrides-the-symbol.md): Board places a footprint other than the one its symbol's `Footprint` field names.
+- ✅ [LIB-25 3D model scaled](features/lib/LIB-25-3d-model-scaled.md): 3D model scaled.
+- ✅ [LIB-27 3D model turned by an odd angle](features/lib/LIB-27-3d-model-turned-by-an.md): 3D model turned by an odd angle.
+- ✅ [LIB-28 Footprint with no 3D model shown](features/lib/LIB-28-footprint-with-no-3d-model.md): Footprint with no 3D model shown.
 - ✅ [LIB-29 Leftover ki_ field](features/lib/LIB-29-leftover-ki-field.md): Placed symbol carrying a `ki_` field.
 - ✅ [LIB-31 Mount attribute against pads](features/lib/LIB-31-mount-attribute-against-pads.md): SMD or through-hole attribute that disagrees with the pads.
+
+## Checks: Layout, placement and fabrication (`LAY`)
+
+- ✅ [LAY-7 Test points without their net name on the silk](features/lay/LAY-7-test-points-without-their-net.md): Test points without their net name on the silk.
+- ✅ [LAY-8 No fiducials on a machine-assembled board](features/lay/LAY-8-no-fiducials-on-a-machine.md): No fiducials (three global, local ones at fine-pitch parts) on a machine-assembled board.
+- ✅ [LAY-10 Large pads with a full paste aperture](features/lay/LAY-10-large-pads-with-a-full.md): Large pads (exposed pads, screw pads, big THT) with a full paste aperture.
+- ✅ [LAY-20 Pin-1 orientation differs between connectors of one type](features/lay/LAY-20-pin-1-orientation-differs-between.md): Pin-1 orientation differs between connectors of one type on the board.
 
 ## Configuration and waivers (`CFG`)
 
@@ -399,7 +439,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [RPT-3 DC-DC report](features/rpt/RPT-3-dc-dc-report.md): DC-DC: input and output caps, inductor value, saturation current.
 - 📋 [RPT-4 MOSFET losses](features/rpt/RPT-4-mosfet-losses.md): DC-DC power MOSFET losses.
 - 📋 [RPT-5 Rail sensitivity](features/rpt/RPT-5-rail-sensitivity.md): Rail sensitivity, such as a battery on 3V3 going down to 3 V or lower.
-- 📋 [RPT-6 Voltage dividers](features/rpt/RPT-6-voltage-dividers.md): Voltage dividers: ratios, coefficients, multi-resistor HV dividers with max voltage.
+- 🚧 [RPT-6 Voltage dividers](features/rpt/RPT-6-voltage-dividers.md): Voltage dividers: ratios, coefficients, multi-resistor HV dividers with max voltage.
 - 📋 [RPT-7 Divider bandwidth](features/rpt/RPT-7-divider-bandwidth.md): Divider with a cap: bandwidth.
 - 📋 [RPT-8 Zener across a divider](features/rpt/RPT-8-zener-across-a-divider.md): Zener in parallel with a voltage divider: offset graph.
 - 📋 [RPT-9 Filter characteristics](features/rpt/RPT-9-filter-characteristics.md): Filter characteristics.

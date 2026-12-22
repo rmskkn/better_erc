@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="219.25mm" height="50.32mm" viewBox="2174 1972 21925 5032" stroke-linecap="round" stroke-linejoin="round" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="169">
+<style>.a{fill:none;stroke:#F24C44;stroke-width:15.24}.b{fill:#D0D0D0;text-anchor:middle}.c{fill:none;stroke:#F24C44;stroke-width:25.4}.d{fill:none;stroke:#E8C452;stroke-width:15.24}.e{fill:#ECECEC;text-anchor:middle}.f{fill:#ECECEC}.g{fill:none;stroke:#9A9A9A;stroke-width:15.24}.h{fill:#9A9A9A}</style>
+<defs>
+<g id="a">
+<g transform="scale(1.15 1)">
+<text x="0" y="508" class="b">GND</text>
+</g>
+</g>
+</defs>
+<path class="a" d="M23114 6096v127h-127l127 127 127-127h-127M12700 6096v-127h-127l127-127 127 127h-127M8382 6096h127v-127l127 127-127 127v-127m-4445 0v127h127l-127 127-127-127h127M16510 6096v-127h127l-127-127-127 127h127m2794 127v127h-127l127 127 127-127h-127"/>
+<path class="d" d="M11684 4826v-254m0 762v254M4064 4826v-254m0 762v254M7874 4826v-254m0 762v254m7620-762v-254m0 762v254m7620-762v-254m0 762v254M19304 4826v-254m0 762v254"/>
+<path class="c" d="M11582 4826h203v508h-203zm-7620 0h203v508h-203zm3810 0h203v508h-203zm7620 0h203v508h-203zm7620 0h203v508h-203zm-3810 0h203v508h-203z"/>
+<path class="g" d="M4064 5588v508M19304 5588v508m-2794 508v-508M15494 5588v1016M18034 4572h1270m-5080 0h1270m0 2032h1016m-3810 0v-508m-1016 508h1016M11684 5588v1016M7874 6096h508M7874 5588v508M23114 5588v508M21844 4572h1270m-20320 0h1270m6350 0h1270m-5080 0h1270"/>
+<use href="#a" x="23114" y="6096"/>
+<use href="#a" x="4064" y="6096"/>
+<use href="#a" x="19304" y="6096"/>
+<g transform="scale(1.15 1)">
+<text x="11043" y="5715" class="b">PGND</text>
+<text x="10498" y="5017" class="e">R3</text>
+<text x="10540" y="5271" class="b">10k</text>
+<text x="7730" y="6159" class="b">AGND</text>
+<text x="3872" y="5017" class="e">R1</text>
+<text x="3914" y="5271" class="b">10k</text>
+<text x="7185" y="5017" class="e">R2</text>
+<text x="7227" y="5271" class="b">10k</text>
+<text x="13811" y="5017" class="e">R4</text>
+<text x="13853" y="5271" class="b">10k</text>
+<text x="14357" y="5715" class="b">DGND</text>
+<text x="20437" y="5017" class="e">R6</text>
+<text x="20479" y="5271" class="b">10k</text>
+<text x="17124" y="5017" class="e">R5</text>
+<text x="17166" y="5271" class="b">10k</text>
+<text x="18995" y="4537" class="f">SIG6</text>
+<text x="15682" y="4537" class="f">SIG5</text>
+<text x="9056" y="4537" class="f">SIG3</text>
+<text x="5743" y="4537" class="f">SIG2</text>
+<text x="12369" y="4537" class="f">SIG4</text>
+<text x="2430" y="4537" class="f">SIG1</text>
+<text x="2209" y="2515" textLength="7049" lengthAdjust="spacingAndGlyphs" class="h">Fails: AGND lies on its side, PGND is upside down, DGND is mirrored upside down.</text>
+<text x="2209" y="3023" textLength="9283" lengthAdjust="spacingAndGlyphs" class="h">Correct: GND as the library draws it, mirrored left to right, and turned then mirrored back to pointing down.</text>
+</g>
+</svg>

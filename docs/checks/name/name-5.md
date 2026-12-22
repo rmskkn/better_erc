@@ -47,6 +47,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: re-annotate before the first release; afterwards keep gaps and note removals in the change list
 ```
 
-NAME-5 also fires on the test schematics of other checks: `ana-16_gain_resistor_range`, `draw-40_part_placement`, `draw-52_label_islands`, `draw-57_cells_in_a_row`, `draw-7_wire_through_body`, `drv-14_fan_connector`, `i2c-2_multiple_pull_ups`, `logic-7_fan_tach`, `lvl-4_translator_pull_ups`, `mem-8_ddr_zq`, `name-12_designators`, `name-6_per_sheet_designators`, `rail-5_zener_shunt`, `ser-14_can_split_termination`, `short-4_low_resistance`, `short-5_fixture_short`, `usb-20_dead_battery`.
+NAME-5 also fires on the test schematics of other checks: `ana-16_gain_resistor_range`, `bkf-11_vbus_on_rail`, `draw-40_part_placement`, `draw-52_label_islands`, `draw-57_cells_in_a_row`, `draw-7_wire_through_body`, `drv-14_fan_connector`, `i2c-21_bus_capacitance`, `i2c-2_multiple_pull_ups`, `i2c-6_coarse_connectors`, `logic-7_fan_tach`, `lvl-4_translator_pull_ups`, `mem-8_ddr_zq`, `name-12_designators`, `name-6_per_sheet_designators`, `rail-5_zener_shunt`, `ser-14_can_split_termination`, `short-4_low_resistance`, `short-5_fixture_short`, `usb-20_dead_battery`, `usb-6_host_bulk`, `usb-8_cc_role`, `wire-12_two_scopes`, `wire-4_sheet_pins`.
 
 <!-- berc:generated-end -->

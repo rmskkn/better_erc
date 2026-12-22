@@ -20,6 +20,9 @@
 //! - [`package`]: a part's package from its footprint: case size, SMD or through-hole, board side.
 //! - [`names`]: the name grammar beyond power: active-low markers, differential halves, numbered families, GPIO
 //!   numbers and UART lines of pin names, names normalised for comparison.
+//! - [`divider`]: resistive voltage dividers with their ratios.
+//! - [`fixed_output`]: the output voltage a regulator's part number states.
+//! - [`i2c_capacitance`]: the estimated capacitance of an I2C bus segment.
 //! - [`drawing`]: labels with their scopes, sheet pins, no-connect flags.
 //!
 //! Each analysis is computed once per board and run (the check engine keeps them in its context) and is plain
@@ -29,10 +32,13 @@ pub mod access;
 pub mod analog;
 pub mod class;
 pub mod connector;
+pub mod divider;
 pub mod drawing;
 pub mod feed;
+pub mod fixed_output;
 pub mod graph;
 pub mod i2c;
+pub mod i2c_capacitance;
 pub mod interface;
 pub mod internal_pull;
 pub mod names;

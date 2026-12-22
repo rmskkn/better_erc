@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "tool": "better_erc 0.8.5",
+  "tool": "better_erc 0.9.2",
   "summary": {
     "boards": [
       {
@@ -15,14 +15,14 @@
     ],
     "variant": null,
     "errors": 9,
-    "warnings": 41,
-    "suggestions": 106,
+    "warnings": 60,
+    "suggestions": 105,
     "infos": 0,
     "waived": 0,
     "candidates": 0,
-    "ran": 177,
-    "not_run": 15,
-    "planned": 454
+    "ran": 228,
+    "not_run": 17,
+    "planned": 401
   },
   "checks": [
     {
@@ -46,7 +46,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 23
+      "micros": 306
     },
     {
       "id": "PIN-4",
@@ -85,7 +85,9 @@
       "title": "TVS standoff voltage below the input's operating maximum: it conducts in normal operation and burns",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 92
     },
     {
       "id": "PIN-9",
@@ -134,7 +136,9 @@
       "title": "Fuse voltage rating below the supply voltage (32 V DC fuses on a 48 V input)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 77
     },
     {
       "id": "PIN-16",
@@ -157,7 +161,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 994
+      "micros": 860
     },
     {
       "id": "RAIL-2",
@@ -171,7 +175,9 @@
       "title": "Net name carries a voltage (e.g. `_3V3`) that is wrong",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 227
     },
     {
       "id": "RAIL-4",
@@ -187,7 +193,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 778
+      "micros": 570
     },
     {
       "id": "RAIL-6",
@@ -280,7 +286,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 4
     },
     {
       "id": "RAIL-19",
@@ -289,7 +295,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 741
+      "micros": 601
     },
     {
       "id": "RAIL-20",
@@ -347,7 +353,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 494
+      "micros": 104
     },
     {
       "id": "DEC-2",
@@ -370,7 +376,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 33
+      "micros": 7
     },
     {
       "id": "DEC-5",
@@ -393,7 +399,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 26
+      "micros": 6
     },
     {
       "id": "DEC-8",
@@ -402,7 +408,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 54
+      "micros": 13
     },
     {
       "id": "DEC-9",
@@ -418,7 +424,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 318
+      "micros": 97
     },
     {
       "id": "DEC-11",
@@ -427,7 +433,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 29
+      "micros": 13
     },
     {
       "id": "DEC-12",
@@ -436,7 +442,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 27
+      "micros": 8
     },
     {
       "id": "DEC-13",
@@ -480,7 +486,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 4
+      "micros": 2
     },
     {
       "id": "SEQ-6",
@@ -531,7 +537,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 7
     },
     {
       "id": "GND-4",
@@ -561,7 +567,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 65
+      "micros": 17
     },
     {
       "id": "DRV-1",
@@ -598,7 +604,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 39
+      "micros": 11
     },
     {
       "id": "DRV-6",
@@ -607,7 +613,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 71
+      "micros": 20
     },
     {
       "id": "DRV-7",
@@ -616,7 +622,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 39
+      "micros": 11
     },
     {
       "id": "DRV-8",
@@ -632,7 +638,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 26
+      "micros": 6
     },
     {
       "id": "DRV-10",
@@ -655,7 +661,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 26
+      "micros": 6
     },
     {
       "id": "DRV-13",
@@ -671,7 +677,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 61
+      "micros": 10
     },
     {
       "id": "DRV-15",
@@ -694,7 +700,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 40
+      "micros": 8
     },
     {
       "id": "DRV-18",
@@ -773,7 +779,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 251
+      "micros": 85
     },
     {
       "id": "SHORT-2",
@@ -782,7 +788,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 828
+      "micros": 236
     },
     {
       "id": "SHORT-3",
@@ -791,7 +797,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 405
+      "micros": 135
     },
     {
       "id": "SHORT-4",
@@ -800,7 +806,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 353
+      "micros": 91
     },
     {
       "id": "SHORT-5",
@@ -809,7 +815,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 7311
+      "micros": 472
     },
     {
       "id": "SHORT-6",
@@ -818,7 +824,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 89
+      "micros": 27
     },
     {
       "id": "SHORT-7",
@@ -827,7 +833,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 304
+      "micros": 426
     },
     {
       "id": "SHORT-8",
@@ -848,7 +854,9 @@
       "title": "Power to ground through a TVS or zener whose standoff voltage is below the net voltage",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 94
     },
     {
       "id": "SHORT-11",
@@ -857,7 +865,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 159
+      "micros": 164
     },
     {
       "id": "SHORT-12",
@@ -866,7 +874,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 3473
+      "micros": 4749
     },
     {
       "id": "WIRE-1",
@@ -875,7 +883,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 973
+      "micros": 289
     },
     {
       "id": "WIRE-2",
@@ -884,49 +892,61 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 300
+      "micros": 306
     },
     {
       "id": "WIRE-3",
       "title": "Label not attached to a wire or pin (dangling, offset by a grid step)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 32
     },
     {
       "id": "WIRE-4",
       "title": "Hierarchical sheet pin without a matching label inside the sheet, or unconnected on the parent",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 8
     },
     {
       "id": "WIRE-5",
       "title": "Power symbol and a signal label with the same name: the signal is silently on the rail",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 367
     },
     {
       "id": "WIRE-6",
       "title": "Global label used on one sheet only, where a local label was meant (or the other end is misspelled)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 73
     },
     {
       "id": "WIRE-7",
       "title": "No-connect flag on a pin that also has a wire",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1849
     },
     {
       "id": "WIRE-8",
-      "title": "Unconnected pin without a no-connect flag: not decided, or forgotten",
+      "title": "Unconnected pin without a no-connect flag: not decided, or forgotten ≈ TEST-1",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 19,
+      "micros": 639
     },
     {
       "id": "WIRE-9",
@@ -949,14 +969,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2874
+      "micros": 3
     },
     {
       "id": "WIRE-12",
       "title": "Same label text in different scopes (a local and a global label, a sheet pin and a global label): joined in one tool, separate in another, and the designer assumes one of the two",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 32
     },
     {
       "id": "WIRE-13",
@@ -965,7 +987,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 329
+      "micros": 68
     },
     {
       "id": "WIRE-14",
@@ -974,7 +996,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1339
+      "micros": 515
     },
     {
       "id": "WIRE-15",
@@ -1004,7 +1026,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 12809
+      "micros": 1660
     },
     {
       "id": "BKF-1",
@@ -1081,7 +1103,9 @@
       "title": "USB VBUS joined to a system rail without a diode or switch on a board that can also be externally powered or act as host",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 8
     },
     {
       "id": "BKF-12",
@@ -1097,7 +1121,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 237
+      "micros": 89
     },
     {
       "id": "LEAK-2",
@@ -1125,7 +1149,9 @@
       "title": "Indicator LED permanently on a battery rail",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 8
     },
     {
       "id": "LEAK-6",
@@ -1139,7 +1165,9 @@
       "title": "Battery measurement divider always connected: suggest a switched divider or a high-side switch ≈ LEAK-1",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "LVL-1",
@@ -1169,7 +1197,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 474
+      "micros": 137
     },
     {
       "id": "LVL-5",
@@ -1192,7 +1220,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 6956
+      "micros": 1249
     },
     {
       "id": "LVL-8",
@@ -1208,7 +1236,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 137
+      "micros": 3117
     },
     {
       "id": "LVL-10",
@@ -1259,7 +1287,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 11,
-      "micros": 661
+      "micros": 257
     },
     {
       "id": "IO-2",
@@ -1296,7 +1324,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 718
+      "micros": 163
     },
     {
       "id": "IO-7",
@@ -1305,7 +1333,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 26
+      "micros": 7
     },
     {
       "id": "IO-8",
@@ -1314,7 +1342,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1273
+      "micros": 350
     },
     {
       "id": "IO-9",
@@ -1330,7 +1358,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 616
+      "micros": 157
     },
     {
       "id": "IO-11",
@@ -1339,7 +1367,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 45
+      "micros": 15
     },
     {
       "id": "IO-12",
@@ -1369,7 +1397,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1208
+      "micros": 329
     },
     {
       "id": "IO-16",
@@ -1378,7 +1406,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 982
+      "micros": 244
     },
     {
       "id": "IO-17",
@@ -1415,7 +1443,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 3767
+      "micros": 405
     },
     {
       "id": "LOGIC-4",
@@ -1445,7 +1473,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 375
+      "micros": 93
     },
     {
       "id": "LOGIC-8",
@@ -1454,7 +1482,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 617
+      "micros": 134
     },
     {
       "id": "MUX-1",
@@ -1463,7 +1491,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 11615
+      "micros": 5533
     },
     {
       "id": "MUX-2",
@@ -1605,7 +1633,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 38
+      "micros": 6
     },
     {
       "id": "CLK-4",
@@ -1621,7 +1649,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 1678
+      "micros": 328
     },
     {
       "id": "CLK-6",
@@ -1630,7 +1658,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1121
+      "micros": 297
     },
     {
       "id": "CLK-7",
@@ -1639,7 +1667,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 4472
+      "micros": 315
     },
     {
       "id": "CLK-8",
@@ -1690,7 +1718,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 991
+      "micros": 295
     },
     {
       "id": "CLK-15",
@@ -1699,7 +1727,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2219
+      "micros": 286
     },
     {
       "id": "CLK-16",
@@ -1722,7 +1750,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1076
+      "micros": 295
     },
     {
       "id": "CLK-19",
@@ -1738,7 +1766,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 61
+      "micros": 20
     },
     {
       "id": "I2C-2",
@@ -1747,7 +1775,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 3,
-      "micros": 2023
+      "micros": 90
     },
     {
       "id": "I2C-3",
@@ -1756,7 +1784,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 204
+      "micros": 48
     },
     {
       "id": "I2C-4",
@@ -1765,7 +1793,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 281
+      "micros": 68
     },
     {
       "id": "I2C-5",
@@ -1779,7 +1807,9 @@
       "title": "I2C going to a connector that isn't FPC or fine pitch B2B: suggest another interface, keep I2C on board?",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "I2C-7",
@@ -1788,14 +1818,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 5364
+      "micros": 73
     },
     {
       "id": "I2C-8",
       "title": "Pull-up too weak for the bus speed: Rp > tr_max / (0.847 · Cb), tr (30-70 %) max 1000 ns at 100k, 300 ns at 400k, 120 ns at 1M; Cb estimated from the pins on the net (or a project setting). Measured on a bench: ~135 pF per line, 10k gives 1170 ns (fails 100k), 2.2k 277 ns (meets 400k), 1M needs ≤ 1.05k",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 352
     },
     {
       "id": "I2C-9",
@@ -1804,7 +1836,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 658
+      "micros": 148
     },
     {
       "id": "I2C-10",
@@ -1813,7 +1845,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 3400
+      "micros": 132
     },
     {
       "id": "I2C-11",
@@ -1871,7 +1903,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 54
+      "micros": 20
     },
     {
       "id": "I2C-19",
@@ -1892,7 +1924,9 @@
       "title": "Estimated bus capacitance over 400 pF (long cable, many devices): needs a buffer or a slower mode ≈ I2C-8",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 59
     },
     {
       "id": "I2C-22",
@@ -1999,7 +2033,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 61
+      "micros": 8
     },
     {
       "id": "SER-15",
@@ -2092,7 +2126,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 982
+      "micros": 3253
     },
     {
       "id": "ETH-4",
@@ -2178,7 +2212,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 62
+      "micros": 17
     },
     {
       "id": "MEM-2",
@@ -2194,7 +2228,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 49
+      "micros": 13
     },
     {
       "id": "MEM-4",
@@ -2231,7 +2265,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 3952
+      "micros": 257
     },
     {
       "id": "MEM-9",
@@ -2247,7 +2281,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 22
+      "micros": 6
     },
     {
       "id": "MEM-11",
@@ -2291,7 +2325,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 450
+      "micros": 156
     },
     {
       "id": "HS-5",
@@ -2314,7 +2348,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 35
+      "micros": 6
     },
     {
       "id": "HS-8",
@@ -2330,7 +2364,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 26
+      "micros": 6
     },
     {
       "id": "HS-10",
@@ -2374,7 +2408,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 7135
+      "micros": 807
     },
     {
       "id": "HS-16",
@@ -2453,7 +2487,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 35
+      "micros": 30
     },
     {
       "id": "USB-2",
@@ -2476,7 +2510,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 43
+      "micros": 40
     },
     {
       "id": "USB-5",
@@ -2490,7 +2524,9 @@
       "title": "USB host port with less than 120 µF bulk on VBUS",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "USB-7",
@@ -2504,7 +2540,9 @@
       "title": "CC resistors against the port role: Rp on a sink, Rd on a source, Rp on the receptacle side of a pass-through where the plug side needs it",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 15
     },
     {
       "id": "USB-9",
@@ -2513,7 +2551,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 97
+      "micros": 28
     },
     {
       "id": "USB-10",
@@ -2522,7 +2560,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1047
+      "micros": 6
     },
     {
       "id": "USB-11",
@@ -2531,7 +2569,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 109
+      "micros": 24
     },
     {
       "id": "USB-12",
@@ -2568,7 +2606,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 25
+      "micros": 6
     },
     {
       "id": "USB-17",
@@ -2598,7 +2636,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 614
+      "micros": 146
     },
     {
       "id": "CONN-1",
@@ -2614,7 +2652,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 382
+      "micros": 83
     },
     {
       "id": "CONN-3",
@@ -2630,7 +2668,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 45
+      "micros": 9
     },
     {
       "id": "CONN-5",
@@ -2660,7 +2698,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 27
+      "micros": 6
     },
     {
       "id": "CONN-9",
@@ -2676,7 +2714,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 62
+      "micros": 13
     },
     {
       "id": "CONN-11",
@@ -2717,7 +2755,9 @@
       "title": "Debug header pinout against the standard it claims (ARM 10-pin SWD, 20-pin JTAG, Tag-Connect) ≈ LIB-2",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "CONN-16",
@@ -2726,7 +2766,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 36
+      "micros": 8
     },
     {
       "id": "CONN-17",
@@ -2735,21 +2775,25 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 29
+      "micros": 8
     },
     {
       "id": "CONN-18",
       "title": "Power and ground on adjacent pins where a tilted insertion shorts them; prefer a signal or a gap between",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 5
     },
     {
       "id": "CONN-19",
       "title": "High voltage and logic on adjacent pins of one connector: creepage and a wrong-pin fault reach the logic",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 70
     },
     {
       "id": "CONN-20",
@@ -2779,7 +2823,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 34
+      "micros": 11
     },
     {
       "id": "ANA-4",
@@ -2788,7 +2832,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 648
+      "micros": 198
     },
     {
       "id": "ANA-5",
@@ -2816,7 +2860,9 @@
       "title": "Op-amp input driven beyond its supply with no series resistance: phase reversal on older parts, damage on all",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 24
     },
     {
       "id": "ANA-9",
@@ -2832,7 +2878,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 27
+      "micros": 7
     },
     {
       "id": "ANA-11",
@@ -2841,7 +2887,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 23
+      "micros": 6
     },
     {
       "id": "ANA-12",
@@ -2850,7 +2896,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 24
+      "micros": 6
     },
     {
       "id": "ANA-13",
@@ -2880,7 +2926,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 30
+      "micros": 7
     },
     {
       "id": "ANA-17",
@@ -2917,7 +2963,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 23
+      "micros": 5
     },
     {
       "id": "ANA-22",
@@ -2926,7 +2972,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 781
+      "micros": 190
     },
     {
       "id": "ANA-23",
@@ -2956,7 +3002,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 30
+      "micros": 6
     },
     {
       "id": "RATE-1",
@@ -3488,7 +3534,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 3500
+      "micros": 850
     },
     {
       "id": "DBG-2",
@@ -3497,7 +3543,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2894
+      "micros": 144
     },
     {
       "id": "DBG-3",
@@ -3506,7 +3552,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 117
+      "micros": 50
     },
     {
       "id": "DBG-4",
@@ -3515,7 +3561,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 161
+      "micros": 44
     },
     {
       "id": "DBG-5",
@@ -3538,7 +3584,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 1130
+      "micros": 321
     },
     {
       "id": "DBG-8",
@@ -3547,7 +3593,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 3130
+      "micros": 364
     },
     {
       "id": "DBG-9",
@@ -3563,7 +3609,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 278
+      "micros": 69
     },
     {
       "id": "DBG-11",
@@ -3572,7 +3618,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1130
+      "micros": 327
     },
     {
       "id": "DBG-12",
@@ -3595,7 +3641,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 512
+      "micros": 149
     },
     {
       "id": "DBG-15",
@@ -3611,7 +3657,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 60
+      "micros": 12
     },
     {
       "id": "DBG-17",
@@ -3620,7 +3666,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 754
+      "micros": 277
     },
     {
       "id": "DBG-18",
@@ -3629,7 +3675,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 14,
-      "micros": 1746
+      "micros": 499
     },
     {
       "id": "DBG-19",
@@ -3679,8 +3725,8 @@
       "severity": "suggestion",
       "tier": "easy",
       "status": "ran",
-      "findings": 20,
-      "micros": 1673
+      "findings": 6,
+      "micros": 823
     },
     {
       "id": "TEST-2",
@@ -3689,7 +3735,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 78
+      "micros": 29
     },
     {
       "id": "TEST-3",
@@ -3705,7 +3751,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 6,
-      "micros": 123
+      "micros": 43
     },
     {
       "id": "TEST-5",
@@ -3714,7 +3760,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 28,
-      "micros": 1985
+      "micros": 3698
     },
     {
       "id": "TEST-6",
@@ -3777,7 +3823,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 6,
-      "micros": 989
+      "micros": 331
     },
     {
       "id": "BOM-2",
@@ -3793,7 +3839,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 575
+      "micros": 224
     },
     {
       "id": "BOM-4",
@@ -3802,7 +3848,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 417
+      "micros": 160
     },
     {
       "id": "BOM-5",
@@ -3811,7 +3857,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1429
+      "micros": 360
     },
     {
       "id": "BOM-6",
@@ -3820,7 +3866,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1577
+      "micros": 335
     },
     {
       "id": "BOM-7",
@@ -3836,7 +3882,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 38
+      "micros": 6
     },
     {
       "id": "BOM-9",
@@ -3845,7 +3891,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1384
+      "micros": 326
     },
     {
       "id": "BOM-10",
@@ -3854,7 +3900,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 90
+      "micros": 22
     },
     {
       "id": "BOM-11",
@@ -3863,7 +3909,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 91
+      "micros": 13
     },
     {
       "id": "BOM-12",
@@ -3889,7 +3935,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 1353
+      "micros": 402
     },
     {
       "id": "BOM-15",
@@ -3912,7 +3958,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 307
+      "micros": 82
     },
     {
       "id": "BOM-18",
@@ -3955,7 +4001,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 464
+      "micros": 152
     },
     {
       "id": "NAME-1",
@@ -3964,7 +4010,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 173
+      "micros": 596
     },
     {
       "id": "NAME-2",
@@ -3973,7 +4019,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 154
+      "micros": 45
     },
     {
       "id": "NAME-3",
@@ -3989,7 +4035,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 205
+      "micros": 64
     },
     {
       "id": "NAME-5",
@@ -3998,7 +4044,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 492
+      "micros": 158
     },
     {
       "id": "NAME-6",
@@ -4007,7 +4053,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 217
+      "micros": 67
     },
     {
       "id": "NAME-7",
@@ -4016,7 +4062,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 7515
+      "micros": 1833
     },
     {
       "id": "NAME-8",
@@ -4032,7 +4078,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 3153
+      "micros": 65
     },
     {
       "id": "NAME-10",
@@ -4041,7 +4087,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 271
+      "micros": 67
     },
     {
       "id": "NAME-11",
@@ -4050,7 +4096,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 813
+      "micros": 143
     },
     {
       "id": "NAME-12",
@@ -4059,7 +4105,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 159
+      "micros": 47
     },
     {
       "id": "NAME-13",
@@ -4068,49 +4114,61 @@
       "tier": "mid",
       "status": "ran",
       "findings": 2,
-      "micros": 40
+      "micros": 16
     },
     {
       "id": "DRAW-1",
       "title": "Ground symbol not pointing down (rotated or mirrored)",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 273
     },
     {
       "id": "DRAW-2",
       "title": "Positive supply symbol not pointing up (negative rails pointing down are right)",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 48
     },
     {
       "id": "DRAW-3",
       "title": "Symbol pin, wire end, label anchor or sheet pin off the 1.27 mm connection grid ≈ WIRE-3",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 133
     },
     {
       "id": "DRAW-4",
       "title": "Wire end or pin on the middle of another wire without a junction: drawn as a T, not connected ≈ WIRE-15",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1728
     },
     {
       "id": "DRAW-5",
       "title": "Diagonal wire segment",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 14
     },
     {
       "id": "DRAW-6",
       "title": "Wire drawn on top of another wire, or of zero length (left over after a drag)",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2498
     },
     {
       "id": "DRAW-7",
@@ -4119,14 +4177,16 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 54678
+      "micros": 13864
     },
     {
       "id": "DRAW-8",
       "title": "Reference or value reading vertically: the fields of a rotated part turned with it instead of being placed horizontally",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 22
     },
     {
       "id": "DRAW-9",
@@ -4135,14 +4195,16 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 55786
+      "micros": 17914
     },
     {
       "id": "DRAW-10",
       "title": "Labels stacked next to each other but not aligned (anchors a grid step or two apart)",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 405
     },
     {
       "id": "DRAW-11",
@@ -4151,7 +4213,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 6856
+      "micros": 16
     },
     {
       "id": "DRAW-12",
@@ -4160,14 +4222,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 257
+      "micros": 114
     },
     {
       "id": "DRAW-13",
       "title": "Hierarchical sheet symbol with input pins on its right side or output pins on its left",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 8
     },
     {
       "id": "DRAW-14",
@@ -4188,14 +4252,18 @@
       "title": "Drawing fills too little of the sheet (paper too big for it) or runs into the frame or the title block",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 2,
+      "micros": 125
     },
     {
       "id": "DRAW-17",
       "title": "Drawing not centred on the sheet",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 1,
+      "micros": 75
     },
     {
       "id": "DRAW-18",
@@ -4209,49 +4277,63 @@
       "title": "Title block without a title, revision or date, or with a text variable that does not resolve",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 6,
+      "micros": 41
     },
     {
       "id": "DRAW-20",
       "title": "Sheets of one project with different revisions in their title blocks",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 3
     },
     {
       "id": "DRAW-21",
       "title": "Sheets of one project on mixed paper sizes, or a sheet larger than A3",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 4,
+      "micros": 44
     },
     {
       "id": "DRAW-22",
       "title": "Reference designator hidden on a placed part (power symbols, logos and mounting holes aside)",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 15
     },
     {
       "id": "DRAW-23",
       "title": "Value or a field says DNP, NF or DNF while the part's DNP attribute is not set: the sheet, the BOM and the placement files disagree ≈ BOM-13",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 133
     },
     {
       "id": "DRAW-24",
       "title": "Text smaller than 1.27 mm (fields, labels, pin names, notes): unreadable on a print of the sheet's paper size",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 225
     },
     {
       "id": "DRAW-25",
       "title": "Hierarchical sheet without a meaningful name (`Sheet1`, `Untitled`), or two sheets with the same title",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 32
     },
     {
       "id": "DRAW-26",
@@ -4265,7 +4347,10 @@
       "title": "Colour set by hand on wires, labels or text: it carries meaning a black and white print loses",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "DRAW-27",
+      "need": "project file: drawing.print",
+      "hint": "no better_erc project file (CFG-2): it would set `drawing.print` (the check looks at: the schematic drawing (geometry): colours set on wires, buses, labels and free text, when the project prints in black and white (`drawing.print`))"
     },
     {
       "id": "DRAW-28",
@@ -4274,7 +4359,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 1,
-      "micros": 6450
+      "micros": 299
     },
     {
       "id": "DRAW-29",
@@ -4283,7 +4368,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 9501
+      "micros": 1556
     },
     {
       "id": "DRAW-30",
@@ -4292,7 +4377,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 4422
+      "micros": 865
     },
     {
       "id": "DRAW-31",
@@ -4308,7 +4393,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 6835
+      "micros": 102
     },
     {
       "id": "DRAW-33",
@@ -4324,7 +4409,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 10,
-      "micros": 119595
+      "micros": 57473
     },
     {
       "id": "DRAW-35",
@@ -4333,7 +4418,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 99
+      "micros": 32
     },
     {
       "id": "DRAW-36",
@@ -4342,7 +4427,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 2,
-      "micros": 32454
+      "micros": 6702
     },
     {
       "id": "DRAW-37",
@@ -4365,7 +4450,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 2,
-      "micros": 2328195
+      "micros": 850685
     },
     {
       "id": "DRAW-39",
@@ -4374,7 +4459,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 25031
+      "micros": 11226
     },
     {
       "id": "DRAW-41",
@@ -4383,7 +4468,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 15680
+      "micros": 14925
     },
     {
       "id": "DRAW-42",
@@ -4402,7 +4487,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 285
+      "micros": 132
     },
     {
       "id": "DRAW-44",
@@ -4411,7 +4496,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 9644
+      "micros": 128
     },
     {
       "id": "DRAW-45",
@@ -4420,7 +4505,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 3531
+      "micros": 2143
     },
     {
       "id": "DRAW-46",
@@ -4438,7 +4523,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 6309
+      "micros": 20
     },
     {
       "id": "DRAW-48",
@@ -4447,7 +4532,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 255
+      "micros": 204
     },
     {
       "id": "DRAW-49",
@@ -4456,7 +4541,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2105
+      "micros": 5439
     },
     {
       "id": "DRAW-50",
@@ -4475,7 +4560,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 34
+      "micros": 31
     },
     {
       "id": "DRAW-52",
@@ -4484,7 +4569,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 9952
+      "micros": 1211
     },
     {
       "id": "DRAW-53",
@@ -4493,7 +4578,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 6792
+      "micros": 794
     },
     {
       "id": "DRAW-54",
@@ -4502,7 +4587,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 12723
+      "micros": 6147
     },
     {
       "id": "DRAW-56",
@@ -4511,7 +4596,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 2,
-      "micros": 77933
+      "micros": 23047
     },
     {
       "id": "DRAW-57",
@@ -4520,7 +4605,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 6134
+      "micros": 1877
     },
     {
       "id": "DRAW-58",
@@ -4529,7 +4614,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 25476
+      "micros": 4749
     },
     {
       "id": "DRAW-59",
@@ -4538,7 +4623,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 2
     },
     {
       "id": "LIB-1",
@@ -4561,7 +4646,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 59
+      "micros": 9
     },
     {
       "id": "LIB-4",
@@ -4584,7 +4669,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 603
+      "micros": 235
     },
     {
       "id": "LIB-7",
@@ -4626,14 +4711,18 @@
       "title": "Footprint without a courtyard ≈ LAY-3",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 27
     },
     {
       "id": "LIB-13",
       "title": "Units of one multi-unit symbol with different footprints, values or power nets",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 264
     },
     {
       "id": "LIB-14",
@@ -4642,7 +4731,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 22
+      "micros": 7
     },
     {
       "id": "LIB-15",
@@ -4651,14 +4740,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1355
+      "micros": 500
     },
     {
       "id": "LIB-16",
       "title": "Symbol pin without a footprint pad, pad without a pin, or a pin mapped to a pad twice",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 225
     },
     {
       "id": "LIB-17",
@@ -4681,14 +4772,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 37
+      "micros": 10
     },
     {
       "id": "LIB-20",
       "title": "Board places a footprint other than the one its symbol's own `Footprint` field names (a library migration half done, or a deliberate per-instance override)",
       "severity": "info",
       "tier": "easy",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 10
     },
     {
       "id": "LIB-21",
@@ -4723,7 +4816,9 @@
       "title": "3D model scaled (a scale other than 1): drawn at a size the package is not",
       "severity": "warning",
       "tier": "easy",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 25
     },
     {
       "id": "LIB-26",
@@ -4737,14 +4832,18 @@
       "title": "3D model turned by an angle that is not a multiple of 90°",
       "severity": "warning",
       "tier": "easy",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 10
     },
     {
       "id": "LIB-28",
       "title": "Footprint with copper pads and no 3D model shown (none, or every one hidden)",
       "severity": "suggestion",
       "tier": "easy",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 10
     },
     {
       "id": "LIB-29",
@@ -4753,7 +4852,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 50
+      "micros": 17
     },
     {
       "id": "LIB-30",
@@ -4769,7 +4868,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 49
+      "micros": 10
     },
     {
       "id": "LAY-1",
@@ -4818,14 +4917,19 @@
       "title": "Test points without their net name on the silk",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "LAY-8",
       "title": "No fiducials (three global, local ones at fine-pitch parts) on a machine-assembled board",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "LAY-8",
+      "need": "project file: LAY-8.assembly",
+      "hint": "no better_erc project file (CFG-2): it would set `LAY-8.assembly` (the check looks at: fiducial footprints, the SMD parts on each side and their pad pitch, the assembly mode from the project (`assembly` of `LAY-8`))"
     },
     {
       "id": "LAY-9",
@@ -4839,7 +4943,9 @@
       "title": "Large pads (exposed pads, screw pads, big THT) with a full paste aperture: window-pane it",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "LAY-11",
@@ -4909,7 +5015,9 @@
       "title": "Pin-1 orientation differs between connectors of one type on the board",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "LAY-21",
@@ -6791,6 +6899,1906 @@
       ],
       "also": [],
       "short_id": "db0"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              43
+            ]
+          },
+          "kind": "part",
+          "name": "U201"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              94
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              95
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              100
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.8"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              101
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.9"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              102
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.10"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              103
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.11"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              104
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.12"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              105
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.13"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              106
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.14"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              111
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.19"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              112
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.20"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U201.2 (PF0), U201.3 (PF1), U201.8 (PA2), U201.9 (PA3), U201.10 (PA4), U201.11 (PA5), U201.12 (PA6), U201.13 (PA7), U201.14 (PB1), U201.19 (PA13) and U201.20 (PA14) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U201|pin U201.10|pin U201.11|pin U201.12|pin U201.13|pin U201.14|pin U201.19|pin U201.2|pin U201.20|pin U201.3|pin U201.8|pin U201.9",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-1_no_pull_ups.kicad_sch",
+          "what": "symbol U201",
+          "line": 1912,
+          "at": [
+            49.53,
+            97.79
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "y7p"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              44
+            ]
+          },
+          "kind": "part",
+          "name": "U202"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              113
+            ]
+          },
+          "kind": "pin",
+          "name": "U202.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              114
+            ]
+          },
+          "kind": "pin",
+          "name": "U202.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              115
+            ]
+          },
+          "kind": "pin",
+          "name": "U202.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              117
+            ]
+          },
+          "kind": "pin",
+          "name": "U202.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U202.1 (IO0), U202.2 (IO1), U202.3 (IO2) and U202.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U202|pin U202.1|pin U202.2|pin U202.3|pin U202.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-1_no_pull_ups.kicad_sch",
+          "what": "symbol U202",
+          "line": 2102,
+          "at": [
+            107.95,
+            100.33
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "zes"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              45
+            ]
+          },
+          "kind": "part",
+          "name": "U203"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              121
+            ]
+          },
+          "kind": "pin",
+          "name": "U203.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              122
+            ]
+          },
+          "kind": "pin",
+          "name": "U203.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              123
+            ]
+          },
+          "kind": "pin",
+          "name": "U203.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              125
+            ]
+          },
+          "kind": "pin",
+          "name": "U203.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U203.1 (IO0), U203.2 (IO1), U203.3 (IO2) and U203.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U203|pin U203.1|pin U203.2|pin U203.3|pin U203.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-1_no_pull_ups.kicad_sch",
+          "what": "symbol U203",
+          "line": 2189,
+          "at": [
+            172.72,
+            100.33
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "6hc"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              46
+            ]
+          },
+          "kind": "part",
+          "name": "U204"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              129
+            ]
+          },
+          "kind": "pin",
+          "name": "U204.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              130
+            ]
+          },
+          "kind": "pin",
+          "name": "U204.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              131
+            ]
+          },
+          "kind": "pin",
+          "name": "U204.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              133
+            ]
+          },
+          "kind": "pin",
+          "name": "U204.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U204.1 (IO0), U204.2 (IO1), U204.3 (IO2) and U204.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U204|pin U204.1|pin U204.2|pin U204.3|pin U204.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-1_no_pull_ups.kicad_sch",
+          "what": "symbol U204",
+          "line": 1627,
+          "at": [
+            243.84,
+            100.33
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "e39"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              47
+            ]
+          },
+          "kind": "part",
+          "name": "U301"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              138
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              139
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              142
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.6"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              143
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.7"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              144
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.8"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              145
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.9"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              146
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.10"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              147
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.11"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              148
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.12"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              149
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.13"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              150
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.14"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              155
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.19"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              156
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.20"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U301.2 (PF0), U301.3 (PF1), U301.6 (PA0), U301.7 (PA1), U301.8 (PA2), U301.9 (PA3), U301.10 (PA4), U301.11 (PA5), U301.12 (PA6), U301.13 (PA7), U301.14 (PB1), U301.19 (PA13) and U301.20 (PA14) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U301|pin U301.10|pin U301.11|pin U301.12|pin U301.13|pin U301.14|pin U301.19|pin U301.2|pin U301.20|pin U301.3|pin U301.6|pin U301.7|pin U301.8|pin U301.9",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-9_non_standard_pull_ups.kicad_sch",
+          "what": "symbol U301",
+          "line": 1366,
+          "at": [
+            73.66,
+            68.58
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "bjm"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              48
+            ]
+          },
+          "kind": "part",
+          "name": "U302"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              157
+            ]
+          },
+          "kind": "pin",
+          "name": "U302.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              158
+            ]
+          },
+          "kind": "pin",
+          "name": "U302.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              159
+            ]
+          },
+          "kind": "pin",
+          "name": "U302.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              161
+            ]
+          },
+          "kind": "pin",
+          "name": "U302.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U302.1 (IO0), U302.2 (IO1), U302.3 (IO2) and U302.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U302|pin U302.1|pin U302.2|pin U302.3|pin U302.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-9_non_standard_pull_ups.kicad_sch",
+          "what": "symbol U302",
+          "line": 1625,
+          "at": [
+            152.4,
+            71.12
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "80s"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              49
+            ]
+          },
+          "kind": "part",
+          "name": "U401"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              166
+            ]
+          },
+          "kind": "pin",
+          "name": "U401.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              167
+            ]
+          },
+          "kind": "pin",
+          "name": "U401.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              172
+            ]
+          },
+          "kind": "pin",
+          "name": "U401.8"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              173
+            ]
+          },
+          "kind": "pin",
+          "name": "U401.9"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              174
+            ]
+          },
+          "kind": "pin",
+          "name": "U401.10"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              175
+            ]
+          },
+          "kind": "pin",
+          "name": "U401.11"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              177
+            ]
+          },
+          "kind": "pin",
+          "name": "U401.13"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              178
+            ]
+          },
+          "kind": "pin",
+          "name": "U401.14"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U401.2 (PF0), U401.3 (PF1), U401.8 (PA2), U401.9 (PA3), U401.10 (PA4), U401.11 (PA5), U401.13 (PA7) and U401.14 (PB1) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U401|pin U401.10|pin U401.11|pin U401.13|pin U401.14|pin U401.2|pin U401.3|pin U401.8|pin U401.9",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "symbol U401",
+          "line": 5878,
+          "at": [
+            87.63,
+            73.66
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "kek"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              50
+            ]
+          },
+          "kind": "part",
+          "name": "U402"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              185
+            ]
+          },
+          "kind": "pin",
+          "name": "U402.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              186
+            ]
+          },
+          "kind": "pin",
+          "name": "U402.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              187
+            ]
+          },
+          "kind": "pin",
+          "name": "U402.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              189
+            ]
+          },
+          "kind": "pin",
+          "name": "U402.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U402.1 (IO0), U402.2 (IO1), U402.3 (IO2) and U402.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U402|pin U402.1|pin U402.2|pin U402.3|pin U402.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "symbol U402",
+          "line": 6347,
+          "at": [
+            190.5,
+            83.82
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "z7y"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              51
+            ]
+          },
+          "kind": "part",
+          "name": "U403"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              193
+            ]
+          },
+          "kind": "pin",
+          "name": "U403.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              194
+            ]
+          },
+          "kind": "pin",
+          "name": "U403.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              195
+            ]
+          },
+          "kind": "pin",
+          "name": "U403.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              197
+            ]
+          },
+          "kind": "pin",
+          "name": "U403.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U403.1 (IO0), U403.2 (IO1), U403.3 (IO2) and U403.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U403|pin U403.1|pin U403.2|pin U403.3|pin U403.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "symbol U403",
+          "line": 5229,
+          "at": [
+            210.82,
+            116.84
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "3jk"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              53
+            ]
+          },
+          "kind": "part",
+          "name": "U405"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              209
+            ]
+          },
+          "kind": "pin",
+          "name": "U405.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              210
+            ]
+          },
+          "kind": "pin",
+          "name": "U405.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              211
+            ]
+          },
+          "kind": "pin",
+          "name": "U405.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              213
+            ]
+          },
+          "kind": "pin",
+          "name": "U405.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U405.1 (IO0), U405.2 (IO1), U405.3 (IO2) and U405.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U405|pin U405.1|pin U405.2|pin U405.3|pin U405.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "symbol U405",
+          "line": 3700,
+          "at": [
+            276.86,
+            154.94
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "a9b"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              54
+            ]
+          },
+          "kind": "part",
+          "name": "U406"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              217
+            ]
+          },
+          "kind": "pin",
+          "name": "U406.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              218
+            ]
+          },
+          "kind": "pin",
+          "name": "U406.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              219
+            ]
+          },
+          "kind": "pin",
+          "name": "U406.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              221
+            ]
+          },
+          "kind": "pin",
+          "name": "U406.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U406.1 (IO0), U406.2 (IO1), U406.3 (IO2) and U406.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U406|pin U406.1|pin U406.2|pin U406.3|pin U406.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "symbol U406",
+          "line": 5514,
+          "at": [
+            288.29,
+            57.15
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "t9f"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              55
+            ]
+          },
+          "kind": "part",
+          "name": "U407"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              225
+            ]
+          },
+          "kind": "pin",
+          "name": "U407.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              226
+            ]
+          },
+          "kind": "pin",
+          "name": "U407.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              227
+            ]
+          },
+          "kind": "pin",
+          "name": "U407.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              229
+            ]
+          },
+          "kind": "pin",
+          "name": "U407.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U407.1 (IO0), U407.2 (IO1), U407.3 (IO2) and U407.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U407|pin U407.1|pin U407.2|pin U407.3|pin U407.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "symbol U407",
+          "line": 4467,
+          "at": [
+            289.56,
+            201.93
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "dx9"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              56
+            ]
+          },
+          "kind": "part",
+          "name": "U408"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              233
+            ]
+          },
+          "kind": "pin",
+          "name": "U408.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              234
+            ]
+          },
+          "kind": "pin",
+          "name": "U408.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              235
+            ]
+          },
+          "kind": "pin",
+          "name": "U408.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              237
+            ]
+          },
+          "kind": "pin",
+          "name": "U408.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U408.1 (IO0), U408.2 (IO1), U408.3 (IO2) and U408.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U408|pin U408.1|pin U408.2|pin U408.3|pin U408.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "symbol U408",
+          "line": 3547,
+          "at": [
+            233.68,
+            248.92
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "dmd"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              57
+            ]
+          },
+          "kind": "part",
+          "name": "U501"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              242
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              243
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              246
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.6"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              247
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.7"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              248
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.8"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              249
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.9"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              250
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.10"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              251
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.11"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              252
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.12"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              253
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.13"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              254
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.14"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              259
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.19"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              260
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.20"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U501.2 (PF0), U501.3 (PF1), U501.6 (PA0), U501.7 (PA1), U501.8 (PA2), U501.9 (PA3), U501.10 (PA4), U501.11 (PA5), U501.12 (PA6), U501.13 (PA7), U501.14 (PB1), U501.19 (PA13) and U501.20 (PA14) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U501|pin U501.10|pin U501.11|pin U501.12|pin U501.13|pin U501.14|pin U501.19|pin U501.2|pin U501.20|pin U501.3|pin U501.6|pin U501.7|pin U501.8|pin U501.9",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "symbol U501",
+          "line": 4018,
+          "at": [
+            48.26,
+            60.96
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "tzt"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              58
+            ]
+          },
+          "kind": "part",
+          "name": "U502"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              261
+            ]
+          },
+          "kind": "pin",
+          "name": "U502.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              262
+            ]
+          },
+          "kind": "pin",
+          "name": "U502.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              263
+            ]
+          },
+          "kind": "pin",
+          "name": "U502.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              265
+            ]
+          },
+          "kind": "pin",
+          "name": "U502.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U502.1 (IO0), U502.2 (IO1), U502.3 (IO2) and U502.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U502|pin U502.1|pin U502.2|pin U502.3|pin U502.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "symbol U502",
+          "line": 4340,
+          "at": [
+            151.13,
+            71.12
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "vza"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              59
+            ]
+          },
+          "kind": "part",
+          "name": "U503"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              269
+            ]
+          },
+          "kind": "pin",
+          "name": "U503.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              270
+            ]
+          },
+          "kind": "pin",
+          "name": "U503.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              271
+            ]
+          },
+          "kind": "pin",
+          "name": "U503.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              273
+            ]
+          },
+          "kind": "pin",
+          "name": "U503.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U503.1 (IO0), U503.2 (IO1), U503.3 (IO2) and U503.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U503|pin U503.1|pin U503.2|pin U503.3|pin U503.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "symbol U503",
+          "line": 3027,
+          "at": [
+            204.47,
+            104.14
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "n9n"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              60
+            ]
+          },
+          "kind": "part",
+          "name": "U506"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              277
+            ]
+          },
+          "kind": "pin",
+          "name": "U506.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              278
+            ]
+          },
+          "kind": "pin",
+          "name": "U506.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              279
+            ]
+          },
+          "kind": "pin",
+          "name": "U506.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              281
+            ]
+          },
+          "kind": "pin",
+          "name": "U506.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U506.1 (IO0), U506.2 (IO1), U506.3 (IO2) and U506.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U506|pin U506.1|pin U506.2|pin U506.3|pin U506.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "symbol U506",
+          "line": 3532,
+          "at": [
+            248.92,
+            44.45
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "csy"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              61
+            ]
+          },
+          "kind": "part",
+          "name": "U601"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              286
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              287
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              290
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.6"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              291
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.7"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              292
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.8"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              293
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.9"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              294
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.10"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              295
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.11"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              296
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.12"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              297
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.13"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              298
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.14"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              303
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.19"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              304
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.20"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U601.2 (PF0), U601.3 (PF1), U601.6 (PA0), U601.7 (PA1), U601.8 (PA2), U601.9 (PA3), U601.10 (PA4), U601.11 (PA5), U601.12 (PA6), U601.13 (PA7), U601.14 (PB1), U601.19 (PA13) and U601.20 (PA14) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U601|pin U601.10|pin U601.11|pin U601.12|pin U601.13|pin U601.14|pin U601.19|pin U601.2|pin U601.20|pin U601.3|pin U601.6|pin U601.7|pin U601.8|pin U601.9",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-10_non_equal_pull_ups.kicad_sch",
+          "what": "symbol U601",
+          "line": 1723,
+          "at": [
+            68.58,
+            63.5
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "907"
+    },
+    {
+      "check": "WIRE-8",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              62
+            ]
+          },
+          "kind": "part",
+          "name": "U602"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              305
+            ]
+          },
+          "kind": "pin",
+          "name": "U602.1"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              306
+            ]
+          },
+          "kind": "pin",
+          "name": "U602.2"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              307
+            ]
+          },
+          "kind": "pin",
+          "name": "U602.3"
+        },
+        {
+          "subject": {
+            "Pin": [
+              0,
+              309
+            ]
+          },
+          "kind": "pin",
+          "name": "U602.5"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U602.1 (IO0), U602.2 (IO1), U602.3 (IO2) and U602.5 (IO3) have no connection and no no-connect flag: left open on purpose, or forgotten",
+      "facts": [],
+      "fingerprint": "WIRE-8:part U602|pin U602.1|pin U602.2|pin U602.3|pin U602.5",
+      "explain": "docs/checks/wire/wire-8.md",
+      "fix": "connect the pin, or put a no-connect flag on it once the datasheet allows it to float",
+      "locations": [
+        {
+          "file": "i2c-10_non_equal_pull_ups.kicad_sch",
+          "what": "symbol U602",
+          "line": 1501,
+          "at": [
+            147.32,
+            66.04
+          ]
+        }
+      ],
+      "also": [
+        "TEST-1"
+      ],
+      "short_id": "2s1"
     },
     {
       "check": "LVL-7",
@@ -12488,26 +14496,6 @@
           "subject": {
             "Pin": [
               0,
-              94
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              95
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
               96
             ]
           },
@@ -12533,103 +14521,13 @@
           },
           "kind": "pin",
           "name": "U201.7"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              100
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.8"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              101
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.9"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              102
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.10"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              103
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.11"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              104
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.12"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              105
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.13"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              106
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.14"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              111
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.19"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              112
-            ]
-          },
-          "kind": "pin",
-          "name": "U201.20"
         }
       ],
       "variant": null,
       "state": null,
-      "message": "U201: 15 pins unconnected, no test point can reach them: U201.1 BOOT0 (input), U201.2 PF0 (bidirectional), U201.3 PF1 (bidirectional), U201.4 NRST (input), U201.6 PA0 (bidirectional), U201.7 PA1 (bidirectional), U201.8 PA2 (bidirectional), U201.9 PA3 (bidirectional), U201.10 PA4 (bidirectional), U201.11 PA5 (bidirectional), U201.12 PA6 (bidirectional), U201.13 PA7 (bidirectional), U201.14 PB1 (bidirectional), U201.19 PA13 (bidirectional), U201.20 PA14 (bidirectional)",
+      "message": "U201: 4 pins unconnected, no test point can reach them: U201.1 BOOT0 (input), U201.4 NRST (input), U201.6 PA0 (bidirectional), U201.7 PA1 (bidirectional)",
       "facts": [],
-      "fingerprint": "TEST-1:part U201|pin U201.1|pin U201.10|pin U201.11|pin U201.12|pin U201.13|pin U201.14|pin U201.19|pin U201.2|pin U201.20|pin U201.3|pin U201.4|pin U201.6|pin U201.7|pin U201.8|pin U201.9",
+      "fingerprint": "TEST-1:part U201|pin U201.1|pin U201.4|pin U201.6|pin U201.7",
       "explain": "docs/checks/test/test-1.md",
       "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
       "locations": [
@@ -12644,241 +14542,7 @@
         }
       ],
       "also": [],
-      "short_id": "hw0"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              44
-            ]
-          },
-          "kind": "part",
-          "name": "U202"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              113
-            ]
-          },
-          "kind": "pin",
-          "name": "U202.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              114
-            ]
-          },
-          "kind": "pin",
-          "name": "U202.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              115
-            ]
-          },
-          "kind": "pin",
-          "name": "U202.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              117
-            ]
-          },
-          "kind": "pin",
-          "name": "U202.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U202: 4 pins unconnected, no test point can reach them: U202.1 IO0 (bidirectional), U202.2 IO1 (bidirectional), U202.3 IO2 (bidirectional), U202.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U202|pin U202.1|pin U202.2|pin U202.3|pin U202.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-1_no_pull_ups.kicad_sch",
-          "what": "symbol U202",
-          "line": 2102,
-          "at": [
-            107.95,
-            100.33
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "bp3"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              45
-            ]
-          },
-          "kind": "part",
-          "name": "U203"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              121
-            ]
-          },
-          "kind": "pin",
-          "name": "U203.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              122
-            ]
-          },
-          "kind": "pin",
-          "name": "U203.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              123
-            ]
-          },
-          "kind": "pin",
-          "name": "U203.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              125
-            ]
-          },
-          "kind": "pin",
-          "name": "U203.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U203: 4 pins unconnected, no test point can reach them: U203.1 IO0 (bidirectional), U203.2 IO1 (bidirectional), U203.3 IO2 (bidirectional), U203.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U203|pin U203.1|pin U203.2|pin U203.3|pin U203.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-1_no_pull_ups.kicad_sch",
-          "what": "symbol U203",
-          "line": 2189,
-          "at": [
-            172.72,
-            100.33
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "twe"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              46
-            ]
-          },
-          "kind": "part",
-          "name": "U204"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              129
-            ]
-          },
-          "kind": "pin",
-          "name": "U204.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              130
-            ]
-          },
-          "kind": "pin",
-          "name": "U204.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              131
-            ]
-          },
-          "kind": "pin",
-          "name": "U204.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              133
-            ]
-          },
-          "kind": "pin",
-          "name": "U204.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U204: 4 pins unconnected, no test point can reach them: U204.1 IO0 (bidirectional), U204.2 IO1 (bidirectional), U204.3 IO2 (bidirectional), U204.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U204|pin U204.1|pin U204.2|pin U204.3|pin U204.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-1_no_pull_ups.kicad_sch",
-          "what": "symbol U204",
-          "line": 1627,
-          "at": [
-            243.84,
-            100.33
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "qxf"
+      "short_id": "ak0"
     },
     {
       "check": "TEST-1",
@@ -12910,148 +14574,18 @@
           "subject": {
             "Pin": [
               0,
-              138
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              139
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
               140
             ]
           },
           "kind": "pin",
           "name": "U301.4"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              142
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.6"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              143
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.7"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              144
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.8"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              145
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.9"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              146
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.10"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              147
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.11"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              148
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.12"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              149
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.13"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              150
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.14"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              155
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.19"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              156
-            ]
-          },
-          "kind": "pin",
-          "name": "U301.20"
         }
       ],
       "variant": null,
       "state": null,
-      "message": "U301: 15 pins unconnected, no test point can reach them: U301.1 BOOT0 (input), U301.2 PF0 (bidirectional), U301.3 PF1 (bidirectional), U301.4 NRST (input), U301.6 PA0 (bidirectional), U301.7 PA1 (bidirectional), U301.8 PA2 (bidirectional), U301.9 PA3 (bidirectional), U301.10 PA4 (bidirectional), U301.11 PA5 (bidirectional), U301.12 PA6 (bidirectional), U301.13 PA7 (bidirectional), U301.14 PB1 (bidirectional), U301.19 PA13 (bidirectional), U301.20 PA14 (bidirectional)",
+      "message": "U301: 2 pins unconnected, no test point can reach them: U301.1 BOOT0 (input), U301.4 NRST (input)",
       "facts": [],
-      "fingerprint": "TEST-1:part U301|pin U301.1|pin U301.10|pin U301.11|pin U301.12|pin U301.13|pin U301.14|pin U301.19|pin U301.2|pin U301.20|pin U301.3|pin U301.4|pin U301.6|pin U301.7|pin U301.8|pin U301.9",
+      "fingerprint": "TEST-1:part U301|pin U301.1|pin U301.4",
       "explain": "docs/checks/test/test-1.md",
       "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
       "locations": [
@@ -13066,85 +14600,7 @@
         }
       ],
       "also": [],
-      "short_id": "j9r"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              48
-            ]
-          },
-          "kind": "part",
-          "name": "U302"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              157
-            ]
-          },
-          "kind": "pin",
-          "name": "U302.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              158
-            ]
-          },
-          "kind": "pin",
-          "name": "U302.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              159
-            ]
-          },
-          "kind": "pin",
-          "name": "U302.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              161
-            ]
-          },
-          "kind": "pin",
-          "name": "U302.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U302: 4 pins unconnected, no test point can reach them: U302.1 IO0 (bidirectional), U302.2 IO1 (bidirectional), U302.3 IO2 (bidirectional), U302.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U302|pin U302.1|pin U302.2|pin U302.3|pin U302.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-9_non_standard_pull_ups.kicad_sch",
-          "what": "symbol U302",
-          "line": 1625,
-          "at": [
-            152.4,
-            71.12
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "3h2"
+      "short_id": "n06"
     },
     {
       "check": "TEST-1",
@@ -13176,26 +14632,6 @@
           "subject": {
             "Pin": [
               0,
-              166
-            ]
-          },
-          "kind": "pin",
-          "name": "U401.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              167
-            ]
-          },
-          "kind": "pin",
-          "name": "U401.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
               168
             ]
           },
@@ -13221,73 +14657,13 @@
           },
           "kind": "pin",
           "name": "U401.7"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              172
-            ]
-          },
-          "kind": "pin",
-          "name": "U401.8"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              173
-            ]
-          },
-          "kind": "pin",
-          "name": "U401.9"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              174
-            ]
-          },
-          "kind": "pin",
-          "name": "U401.10"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              175
-            ]
-          },
-          "kind": "pin",
-          "name": "U401.11"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              177
-            ]
-          },
-          "kind": "pin",
-          "name": "U401.13"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              178
-            ]
-          },
-          "kind": "pin",
-          "name": "U401.14"
         }
       ],
       "variant": null,
       "state": null,
-      "message": "U401: 12 pins unconnected, no test point can reach them: U401.1 BOOT0 (input), U401.2 PF0 (bidirectional), U401.3 PF1 (bidirectional), U401.4 NRST (input), U401.6 PA0 (bidirectional), U401.7 PA1 (bidirectional), U401.8 PA2 (bidirectional), U401.9 PA3 (bidirectional), U401.10 PA4 (bidirectional), U401.11 PA5 (bidirectional), U401.13 PA7 (bidirectional), U401.14 PB1 (bidirectional)",
+      "message": "U401: 4 pins unconnected, no test point can reach them: U401.1 BOOT0 (input), U401.4 NRST (input), U401.6 PA0 (bidirectional), U401.7 PA1 (bidirectional)",
       "facts": [],
-      "fingerprint": "TEST-1:part U401|pin U401.1|pin U401.10|pin U401.11|pin U401.13|pin U401.14|pin U401.2|pin U401.3|pin U401.4|pin U401.6|pin U401.7|pin U401.8|pin U401.9",
+      "fingerprint": "TEST-1:part U401|pin U401.1|pin U401.4|pin U401.6|pin U401.7",
       "explain": "docs/checks/test/test-1.md",
       "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
       "locations": [
@@ -13302,163 +14678,7 @@
         }
       ],
       "also": [],
-      "short_id": "wmw"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              50
-            ]
-          },
-          "kind": "part",
-          "name": "U402"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              185
-            ]
-          },
-          "kind": "pin",
-          "name": "U402.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              186
-            ]
-          },
-          "kind": "pin",
-          "name": "U402.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              187
-            ]
-          },
-          "kind": "pin",
-          "name": "U402.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              189
-            ]
-          },
-          "kind": "pin",
-          "name": "U402.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U402: 4 pins unconnected, no test point can reach them: U402.1 IO0 (bidirectional), U402.2 IO1 (bidirectional), U402.3 IO2 (bidirectional), U402.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U402|pin U402.1|pin U402.2|pin U402.3|pin U402.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-7_segments.kicad_sch",
-          "what": "symbol U402",
-          "line": 6347,
-          "at": [
-            190.5,
-            83.82
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "8sf"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              51
-            ]
-          },
-          "kind": "part",
-          "name": "U403"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              193
-            ]
-          },
-          "kind": "pin",
-          "name": "U403.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              194
-            ]
-          },
-          "kind": "pin",
-          "name": "U403.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              195
-            ]
-          },
-          "kind": "pin",
-          "name": "U403.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              197
-            ]
-          },
-          "kind": "pin",
-          "name": "U403.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U403: 4 pins unconnected, no test point can reach them: U403.1 IO0 (bidirectional), U403.2 IO1 (bidirectional), U403.3 IO2 (bidirectional), U403.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U403|pin U403.1|pin U403.2|pin U403.3|pin U403.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-7_segments.kicad_sch",
-          "what": "symbol U403",
-          "line": 5229,
-          "at": [
-            210.82,
-            116.84
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "hrt"
+      "short_id": "2x6"
     },
     {
       "check": "TEST-1",
@@ -13518,318 +14738,6 @@
           "subject": {
             "Part": [
               0,
-              53
-            ]
-          },
-          "kind": "part",
-          "name": "U405"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              209
-            ]
-          },
-          "kind": "pin",
-          "name": "U405.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              210
-            ]
-          },
-          "kind": "pin",
-          "name": "U405.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              211
-            ]
-          },
-          "kind": "pin",
-          "name": "U405.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              213
-            ]
-          },
-          "kind": "pin",
-          "name": "U405.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U405: 4 pins unconnected, no test point can reach them: U405.1 IO0 (bidirectional), U405.2 IO1 (bidirectional), U405.3 IO2 (bidirectional), U405.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U405|pin U405.1|pin U405.2|pin U405.3|pin U405.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-7_segments.kicad_sch",
-          "what": "symbol U405",
-          "line": 3700,
-          "at": [
-            276.86,
-            154.94
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "jn9"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              54
-            ]
-          },
-          "kind": "part",
-          "name": "U406"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              217
-            ]
-          },
-          "kind": "pin",
-          "name": "U406.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              218
-            ]
-          },
-          "kind": "pin",
-          "name": "U406.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              219
-            ]
-          },
-          "kind": "pin",
-          "name": "U406.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              221
-            ]
-          },
-          "kind": "pin",
-          "name": "U406.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U406: 4 pins unconnected, no test point can reach them: U406.1 IO0 (bidirectional), U406.2 IO1 (bidirectional), U406.3 IO2 (bidirectional), U406.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U406|pin U406.1|pin U406.2|pin U406.3|pin U406.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-7_segments.kicad_sch",
-          "what": "symbol U406",
-          "line": 5514,
-          "at": [
-            288.29,
-            57.15
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "cyd"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              55
-            ]
-          },
-          "kind": "part",
-          "name": "U407"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              225
-            ]
-          },
-          "kind": "pin",
-          "name": "U407.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              226
-            ]
-          },
-          "kind": "pin",
-          "name": "U407.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              227
-            ]
-          },
-          "kind": "pin",
-          "name": "U407.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              229
-            ]
-          },
-          "kind": "pin",
-          "name": "U407.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U407: 4 pins unconnected, no test point can reach them: U407.1 IO0 (bidirectional), U407.2 IO1 (bidirectional), U407.3 IO2 (bidirectional), U407.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U407|pin U407.1|pin U407.2|pin U407.3|pin U407.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-7_segments.kicad_sch",
-          "what": "symbol U407",
-          "line": 4467,
-          "at": [
-            289.56,
-            201.93
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "a6s"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              56
-            ]
-          },
-          "kind": "part",
-          "name": "U408"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              233
-            ]
-          },
-          "kind": "pin",
-          "name": "U408.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              234
-            ]
-          },
-          "kind": "pin",
-          "name": "U408.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              235
-            ]
-          },
-          "kind": "pin",
-          "name": "U408.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              237
-            ]
-          },
-          "kind": "pin",
-          "name": "U408.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U408: 4 pins unconnected, no test point can reach them: U408.1 IO0 (bidirectional), U408.2 IO1 (bidirectional), U408.3 IO2 (bidirectional), U408.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U408|pin U408.1|pin U408.2|pin U408.3|pin U408.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-7_segments.kicad_sch",
-          "what": "symbol U408",
-          "line": 3547,
-          "at": [
-            233.68,
-            248.92
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "qrs"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
               57
             ]
           },
@@ -13850,148 +14758,18 @@
           "subject": {
             "Pin": [
               0,
-              242
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              243
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
               244
             ]
           },
           "kind": "pin",
           "name": "U501.4"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              246
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.6"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              247
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.7"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              248
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.8"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              249
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.9"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              250
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.10"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              251
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.11"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              252
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.12"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              253
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.13"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              254
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.14"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              259
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.19"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              260
-            ]
-          },
-          "kind": "pin",
-          "name": "U501.20"
         }
       ],
       "variant": null,
       "state": null,
-      "message": "U501: 15 pins unconnected, no test point can reach them: U501.1 BOOT0 (input), U501.2 PF0 (bidirectional), U501.3 PF1 (bidirectional), U501.4 NRST (input), U501.6 PA0 (bidirectional), U501.7 PA1 (bidirectional), U501.8 PA2 (bidirectional), U501.9 PA3 (bidirectional), U501.10 PA4 (bidirectional), U501.11 PA5 (bidirectional), U501.12 PA6 (bidirectional), U501.13 PA7 (bidirectional), U501.14 PB1 (bidirectional), U501.19 PA13 (bidirectional), U501.20 PA14 (bidirectional)",
+      "message": "U501: 2 pins unconnected, no test point can reach them: U501.1 BOOT0 (input), U501.4 NRST (input)",
       "facts": [],
-      "fingerprint": "TEST-1:part U501|pin U501.1|pin U501.10|pin U501.11|pin U501.12|pin U501.13|pin U501.14|pin U501.19|pin U501.2|pin U501.20|pin U501.3|pin U501.4|pin U501.6|pin U501.7|pin U501.8|pin U501.9",
+      "fingerprint": "TEST-1:part U501|pin U501.1|pin U501.4",
       "explain": "docs/checks/test/test-1.md",
       "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
       "locations": [
@@ -14006,241 +14784,7 @@
         }
       ],
       "also": [],
-      "short_id": "mj0"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              58
-            ]
-          },
-          "kind": "part",
-          "name": "U502"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              261
-            ]
-          },
-          "kind": "pin",
-          "name": "U502.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              262
-            ]
-          },
-          "kind": "pin",
-          "name": "U502.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              263
-            ]
-          },
-          "kind": "pin",
-          "name": "U502.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              265
-            ]
-          },
-          "kind": "pin",
-          "name": "U502.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U502: 4 pins unconnected, no test point can reach them: U502.1 IO0 (bidirectional), U502.2 IO1 (bidirectional), U502.3 IO2 (bidirectional), U502.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U502|pin U502.1|pin U502.2|pin U502.3|pin U502.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-2_multiple_pull_ups.kicad_sch",
-          "what": "symbol U502",
-          "line": 4340,
-          "at": [
-            151.13,
-            71.12
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "hpx"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              59
-            ]
-          },
-          "kind": "part",
-          "name": "U503"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              269
-            ]
-          },
-          "kind": "pin",
-          "name": "U503.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              270
-            ]
-          },
-          "kind": "pin",
-          "name": "U503.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              271
-            ]
-          },
-          "kind": "pin",
-          "name": "U503.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              273
-            ]
-          },
-          "kind": "pin",
-          "name": "U503.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U503: 4 pins unconnected, no test point can reach them: U503.1 IO0 (bidirectional), U503.2 IO1 (bidirectional), U503.3 IO2 (bidirectional), U503.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U503|pin U503.1|pin U503.2|pin U503.3|pin U503.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-2_multiple_pull_ups.kicad_sch",
-          "what": "symbol U503",
-          "line": 3027,
-          "at": [
-            204.47,
-            104.14
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "31r"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              60
-            ]
-          },
-          "kind": "part",
-          "name": "U506"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              277
-            ]
-          },
-          "kind": "pin",
-          "name": "U506.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              278
-            ]
-          },
-          "kind": "pin",
-          "name": "U506.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              279
-            ]
-          },
-          "kind": "pin",
-          "name": "U506.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              281
-            ]
-          },
-          "kind": "pin",
-          "name": "U506.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U506: 4 pins unconnected, no test point can reach them: U506.1 IO0 (bidirectional), U506.2 IO1 (bidirectional), U506.3 IO2 (bidirectional), U506.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U506|pin U506.1|pin U506.2|pin U506.3|pin U506.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-2_multiple_pull_ups.kicad_sch",
-          "what": "symbol U506",
-          "line": 3532,
-          "at": [
-            248.92,
-            44.45
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "630"
+      "short_id": "12q"
     },
     {
       "check": "TEST-1",
@@ -14272,148 +14816,18 @@
           "subject": {
             "Pin": [
               0,
-              286
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              287
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
               288
             ]
           },
           "kind": "pin",
           "name": "U601.4"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              290
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.6"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              291
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.7"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              292
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.8"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              293
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.9"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              294
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.10"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              295
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.11"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              296
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.12"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              297
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.13"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              298
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.14"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              303
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.19"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              304
-            ]
-          },
-          "kind": "pin",
-          "name": "U601.20"
         }
       ],
       "variant": null,
       "state": null,
-      "message": "U601: 15 pins unconnected, no test point can reach them: U601.1 BOOT0 (input), U601.2 PF0 (bidirectional), U601.3 PF1 (bidirectional), U601.4 NRST (input), U601.6 PA0 (bidirectional), U601.7 PA1 (bidirectional), U601.8 PA2 (bidirectional), U601.9 PA3 (bidirectional), U601.10 PA4 (bidirectional), U601.11 PA5 (bidirectional), U601.12 PA6 (bidirectional), U601.13 PA7 (bidirectional), U601.14 PB1 (bidirectional), U601.19 PA13 (bidirectional), U601.20 PA14 (bidirectional)",
+      "message": "U601: 2 pins unconnected, no test point can reach them: U601.1 BOOT0 (input), U601.4 NRST (input)",
       "facts": [],
-      "fingerprint": "TEST-1:part U601|pin U601.1|pin U601.10|pin U601.11|pin U601.12|pin U601.13|pin U601.14|pin U601.19|pin U601.2|pin U601.20|pin U601.3|pin U601.4|pin U601.6|pin U601.7|pin U601.8|pin U601.9",
+      "fingerprint": "TEST-1:part U601|pin U601.1|pin U601.4",
       "explain": "docs/checks/test/test-1.md",
       "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
       "locations": [
@@ -14428,85 +14842,7 @@
         }
       ],
       "also": [],
-      "short_id": "rjz"
-    },
-    {
-      "check": "TEST-1",
-      "severity": "suggestion",
-      "confidence": "certain",
-      "board": "test_schematics",
-      "subjects": [
-        {
-          "subject": {
-            "Part": [
-              0,
-              62
-            ]
-          },
-          "kind": "part",
-          "name": "U602"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              305
-            ]
-          },
-          "kind": "pin",
-          "name": "U602.1"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              306
-            ]
-          },
-          "kind": "pin",
-          "name": "U602.2"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              307
-            ]
-          },
-          "kind": "pin",
-          "name": "U602.3"
-        },
-        {
-          "subject": {
-            "Pin": [
-              0,
-              309
-            ]
-          },
-          "kind": "pin",
-          "name": "U602.5"
-        }
-      ],
-      "variant": null,
-      "state": null,
-      "message": "U602: 4 pins unconnected, no test point can reach them: U602.1 IO0 (bidirectional), U602.2 IO1 (bidirectional), U602.3 IO2 (bidirectional), U602.5 IO3 (bidirectional)",
-      "facts": [],
-      "fingerprint": "TEST-1:part U602|pin U602.1|pin U602.2|pin U602.3|pin U602.5",
-      "explain": "docs/checks/test/test-1.md",
-      "fix": "a test point on outputs and spare pins worth observing; a no-connect flag on the rest",
-      "locations": [
-        {
-          "file": "i2c-10_non_equal_pull_ups.kicad_sch",
-          "what": "symbol U602",
-          "line": 1501,
-          "at": [
-            147.32,
-            66.04
-          ]
-        }
-      ],
-      "also": [],
-      "short_id": "7hm"
+      "short_id": "p6n"
     },
     {
       "check": "TEST-4",
@@ -17385,6 +17721,584 @@
       "short_id": "c3w"
     },
     {
+      "check": "DRAW-16",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              0
+            ]
+          },
+          "kind": "sheet",
+          "name": "/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the circuit covers 2 % of the A3 sheet inside its frame, less than 30 %: 49.53 mm by 36.14 mm",
+      "facts": [],
+      "fingerprint": "DRAW-16:sheet /",
+      "explain": "docs/checks/draw/draw-16.md",
+      "fix": "take a smaller paper, or give the circuit more room",
+      "locations": [
+        {
+          "file": "test_schematics.kicad_sch",
+          "what": "sheet /",
+          "at": null
+        }
+      ],
+      "also": [],
+      "short_id": "3r4"
+    },
+    {
+      "check": "DRAW-16",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              1
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C20: I2C no pull-ups/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the circuit covers 27 % of the A4 sheet inside its frame, less than 30 %: 231.43 mm by 59.69 mm",
+      "facts": [],
+      "fingerprint": "DRAW-16:sheet /C20: I2C no pull-ups/",
+      "explain": "docs/checks/draw/draw-16.md",
+      "fix": "take a smaller paper, or give the circuit more room",
+      "locations": [
+        {
+          "file": "i2c-1_no_pull_ups.kicad_sch",
+          "what": "sheet /C20: I2C no pull-ups/",
+          "at": null
+        }
+      ],
+      "also": [],
+      "short_id": "ty1"
+    },
+    {
+      "check": "DRAW-17",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              0
+            ]
+          },
+          "kind": "sheet",
+          "name": "/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the circuit's centre at x 38.74 y 34.58 is 171.27 mm left of and 97.92 mm above the centre of the A3 sheet",
+      "facts": [],
+      "fingerprint": "DRAW-17:sheet /",
+      "explain": "docs/checks/draw/draw-17.md",
+      "fix": "move the circuit to the middle of the sheet",
+      "locations": [
+        {
+          "file": "test_schematics.kicad_sch",
+          "what": "sheet /",
+          "at": null
+        }
+      ],
+      "also": [],
+      "short_id": "4bp"
+    },
+    {
+      "check": "DRAW-19",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              0
+            ]
+          },
+          "kind": "sheet",
+          "name": "/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the title block has no title, no revision and no date",
+      "facts": [],
+      "fingerprint": "DRAW-19:sheet /",
+      "explain": "docs/checks/draw/draw-19.md",
+      "fix": "fill in the title block in the page settings",
+      "locations": [
+        {
+          "file": "test_schematics.kicad_sch",
+          "what": "sheet /",
+          "at": null
+        }
+      ],
+      "also": [],
+      "short_id": "hy8"
+    },
+    {
+      "check": "DRAW-19",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              5
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C107: I2C multiple pull-ups/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the title block has no title, no revision and no date",
+      "facts": [],
+      "fingerprint": "DRAW-19:sheet /C107: I2C multiple pull-ups/",
+      "explain": "docs/checks/draw/draw-19.md",
+      "fix": "fill in the title block in the page settings",
+      "locations": [
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "sheet /C107: I2C multiple pull-ups/",
+          "at": null
+        }
+      ],
+      "also": [],
+      "short_id": "hm8"
+    },
+    {
+      "check": "DRAW-19",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              1
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C20: I2C no pull-ups/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the title block has no title, no revision and no date",
+      "facts": [],
+      "fingerprint": "DRAW-19:sheet /C20: I2C no pull-ups/",
+      "explain": "docs/checks/draw/draw-19.md",
+      "fix": "fill in the title block in the page settings",
+      "locations": [
+        {
+          "file": "i2c-1_no_pull_ups.kicad_sch",
+          "what": "sheet /C20: I2C no pull-ups/",
+          "at": null
+        }
+      ],
+      "also": [],
+      "short_id": "rfw"
+    },
+    {
+      "check": "DRAW-19",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              2
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C20: I2C non equal pull-ups/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the title block has no title, no revision and no date",
+      "facts": [],
+      "fingerprint": "DRAW-19:sheet /C20: I2C non equal pull-ups/",
+      "explain": "docs/checks/draw/draw-19.md",
+      "fix": "fill in the title block in the page settings",
+      "locations": [
+        {
+          "file": "i2c-10_non_equal_pull_ups.kicad_sch",
+          "what": "sheet /C20: I2C non equal pull-ups/",
+          "at": null
+        }
+      ],
+      "also": [],
+      "short_id": "zeg"
+    },
+    {
+      "check": "DRAW-19",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              3
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C20: I2C non standard pull-ups/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the title block has no title, no revision and no date",
+      "facts": [],
+      "fingerprint": "DRAW-19:sheet /C20: I2C non standard pull-ups/",
+      "explain": "docs/checks/draw/draw-19.md",
+      "fix": "fill in the title block in the page settings",
+      "locations": [
+        {
+          "file": "i2c-9_non_standard_pull_ups.kicad_sch",
+          "what": "sheet /C20: I2C non standard pull-ups/",
+          "at": null
+        }
+      ],
+      "also": [],
+      "short_id": "efh"
+    },
+    {
+      "check": "DRAW-19",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              4
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C22: I2C Segments/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the title block has no title, no revision and no date",
+      "facts": [],
+      "fingerprint": "DRAW-19:sheet /C22: I2C Segments/",
+      "explain": "docs/checks/draw/draw-19.md",
+      "fix": "fill in the title block in the page settings",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "sheet /C22: I2C Segments/",
+          "at": null
+        }
+      ],
+      "also": [],
+      "short_id": "edb"
+    },
+    {
+      "check": "DRAW-21",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              5
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C107: I2C multiple pull-ups/"
+        }
+      ],
+      "related": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              0
+            ]
+          },
+          "kind": "sheet",
+          "name": "/"
+        },
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              4
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C22: I2C Segments/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the paper is A4, but A3 on / and /C22: I2C Segments/",
+      "facts": [],
+      "fingerprint": "DRAW-21:sheet /C107: I2C multiple pull-ups/",
+      "explain": "docs/checks/draw/draw-21.md",
+      "fix": "set one paper size for every sheet in the page settings",
+      "locations": [
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "sheet /C107: I2C multiple pull-ups/",
+          "at": null
+        },
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "sheet /C22: I2C Segments/",
+          "at": null,
+          "related": "sheet /C22: I2C Segments/"
+        },
+        {
+          "file": "test_schematics.kicad_sch",
+          "what": "sheet /",
+          "at": null,
+          "related": "sheet /"
+        }
+      ],
+      "also": [],
+      "short_id": "zda"
+    },
+    {
+      "check": "DRAW-21",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              1
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C20: I2C no pull-ups/"
+        }
+      ],
+      "related": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              0
+            ]
+          },
+          "kind": "sheet",
+          "name": "/"
+        },
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              4
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C22: I2C Segments/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the paper is A4, but A3 on / and /C22: I2C Segments/",
+      "facts": [],
+      "fingerprint": "DRAW-21:sheet /C20: I2C no pull-ups/",
+      "explain": "docs/checks/draw/draw-21.md",
+      "fix": "set one paper size for every sheet in the page settings",
+      "locations": [
+        {
+          "file": "i2c-1_no_pull_ups.kicad_sch",
+          "what": "sheet /C20: I2C no pull-ups/",
+          "at": null
+        },
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "sheet /C22: I2C Segments/",
+          "at": null,
+          "related": "sheet /C22: I2C Segments/"
+        },
+        {
+          "file": "test_schematics.kicad_sch",
+          "what": "sheet /",
+          "at": null,
+          "related": "sheet /"
+        }
+      ],
+      "also": [],
+      "short_id": "9w9"
+    },
+    {
+      "check": "DRAW-21",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              2
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C20: I2C non equal pull-ups/"
+        }
+      ],
+      "related": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              0
+            ]
+          },
+          "kind": "sheet",
+          "name": "/"
+        },
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              4
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C22: I2C Segments/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the paper is A5, but A3 on / and /C22: I2C Segments/",
+      "facts": [],
+      "fingerprint": "DRAW-21:sheet /C20: I2C non equal pull-ups/",
+      "explain": "docs/checks/draw/draw-21.md",
+      "fix": "set one paper size for every sheet in the page settings",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "sheet /C22: I2C Segments/",
+          "at": null,
+          "related": "sheet /C22: I2C Segments/"
+        },
+        {
+          "file": "i2c-10_non_equal_pull_ups.kicad_sch",
+          "what": "sheet /C20: I2C non equal pull-ups/",
+          "at": null
+        },
+        {
+          "file": "test_schematics.kicad_sch",
+          "what": "sheet /",
+          "at": null,
+          "related": "sheet /"
+        }
+      ],
+      "also": [],
+      "short_id": "22m"
+    },
+    {
+      "check": "DRAW-21",
+      "severity": "suggestion",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              3
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C20: I2C non standard pull-ups/"
+        }
+      ],
+      "related": [
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              0
+            ]
+          },
+          "kind": "sheet",
+          "name": "/"
+        },
+        {
+          "subject": {
+            "Sheet": [
+              0,
+              4
+            ]
+          },
+          "kind": "sheet",
+          "name": "/C22: I2C Segments/"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "the paper is A5, but A3 on / and /C22: I2C Segments/",
+      "facts": [],
+      "fingerprint": "DRAW-21:sheet /C20: I2C non standard pull-ups/",
+      "explain": "docs/checks/draw/draw-21.md",
+      "fix": "set one paper size for every sheet in the page settings",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "sheet /C22: I2C Segments/",
+          "at": null,
+          "related": "sheet /C22: I2C Segments/"
+        },
+        {
+          "file": "i2c-9_non_standard_pull_ups.kicad_sch",
+          "what": "sheet /C20: I2C non standard pull-ups/",
+          "at": null
+        },
+        {
+          "file": "test_schematics.kicad_sch",
+          "what": "sheet /",
+          "at": null,
+          "related": "sheet /"
+        }
+      ],
+      "also": [],
+      "short_id": "m52"
+    },
+    {
       "check": "DRAW-28",
       "severity": "suggestion",
       "confidence": "certain",
@@ -18417,7 +19331,7 @@
     }
   ],
   "timing": {
-    "checks_micros": 2372039,
-    "total_micros": 2380032
+    "checks_micros": 876012,
+    "total_micros": 880322
   }
 }

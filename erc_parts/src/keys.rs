@@ -44,7 +44,7 @@ pub const FACT_KEYS: &[FactKey] = &[
     FactKey {
         key: "rated_voltage",
         unit: "V",
-        used_by: &["RATE-1", "RATE-9"],
+        used_by: &["PIN-15", "RATE-1", "RATE-9"],
     },
     FactKey {
         key: "resistance",

@@ -32,3 +32,7 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part Y1", "pin Y1.2", "pin Y1.4"]

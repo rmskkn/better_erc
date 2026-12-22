@@ -1,0 +1,56 @@
+# What better_erc finds on lay-8_fiducials.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-8_fiducials"]
+
+[[finding]]
+check = "LAY-8"
+subjects = ["board lay-8_fiducials"]
+
+[[finding]]
+check = "LAY-8"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part R1"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U1", "part U2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part R1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U1", "part U2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R1", "pin R1.1", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3", "pin U1.4", "pin U1.5", "pin U1.6", "pin U1.7", "pin U1.8"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.1", "pin U2.2", "pin U2.3", "pin U2.4", "pin U2.5", "pin U2.6", "pin U2.7", "pin U2.8"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.1", "pin U3.2", "pin U3.3", "pin U3.4", "pin U3.5", "pin U3.6", "pin U3.7", "pin U3.8"]
+also = ["TEST-1"]

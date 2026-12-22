@@ -1,0 +1,45 @@
+# What better_erc finds on draw-27_hand_set_colour.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-27_hand_set_colour"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-27"
+subjects = ["item colour rgb(0, 0, 255)", "sheet /"]
+
+[[finding]]
+check = "DRAW-27"
+subjects = ["item colour rgb(255, 0, 0)", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Check polarity\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-49"
+subjects = ["item text \"TODO: fit R4\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R1 body", "item R2 body", "part R1", "part R2", "sheet /"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /COLD", "part R1", "part R2"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net /PLAIN", "part R3", "part R4"]

@@ -80,10 +80,6 @@ subjects = ["net +3V3"]
 also = ["RAIL-1"]
 
 [[finding]]
-check = "TEST-1"
-subjects = ["part U1", "pin U1.7"]
-
-[[finding]]
 check = "TEST-4"
 subjects = ["net +12V"]
 
@@ -102,3 +98,8 @@ subjects = ["net /PWM3", "pin J3.4"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /PWM4", "pin J4.4"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.7"]
+also = ["TEST-1"]

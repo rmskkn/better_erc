@@ -59,3 +59,15 @@ subjects = ["net GND = sensor/GND"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /INT", "pin U1.6"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J2", "pin J2.3", "pin J2.4"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.10", "pin U1.11", "pin U1.12", "pin U1.13", "pin U1.14", "pin U1.19", "pin U1.2", "pin U1.20", "pin U1.3", "pin U1.7", "pin U1.8", "pin U1.9"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.2", "pin U1.3", "pin U1.5"]

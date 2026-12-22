@@ -54,11 +54,11 @@ subjects = ["part U2", "pin U2.2"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U3", "pin U3.1", "pin U3.3", "pin U3.5"]
+subjects = ["part U3", "pin U3.1", "pin U3.5"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U4", "pin U4.1", "pin U4.3"]
+subjects = ["part U4", "pin U4.1"]
 
 [[finding]]
 check = "TEST-4"
@@ -83,3 +83,23 @@ subjects = ["net Net-(U1-EP)", "part U1", "pin U1.6"]
 [[finding]]
 check = "WIRE-14"
 subjects = ["net Net-(U2-GND)", "part U2", "pin U2.3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.3", "pin U1.6", "pin U1.7"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.1", "pin U2.3"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.3"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.3"]
+also = ["TEST-1"]

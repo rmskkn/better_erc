@@ -114,11 +114,11 @@ subjects = ["net unconnected-(U2C-V--Pad4)", "part U2"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3", "pin U1.4", "pin U1.8"]
+subjects = ["part U1", "pin U1.2", "pin U1.3"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U2", "pin U2.1", "pin U2.2", "pin U2.3", "pin U2.4", "pin U2.5", "pin U2.6", "pin U2.7", "pin U2.8"]
+subjects = ["part U2", "pin U2.2", "pin U2.3", "pin U2.5", "pin U2.6"]
 
 [[finding]]
 check = "TEST-4"
@@ -143,3 +143,13 @@ subjects = ["net unconnected-(U3C-V+-Pad8)"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net unconnected-(U3C-V--Pad4)"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.1", "pin U1.4", "pin U1.8"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.1", "pin U2.4", "pin U2.7", "pin U2.8"]
+also = ["TEST-1"]

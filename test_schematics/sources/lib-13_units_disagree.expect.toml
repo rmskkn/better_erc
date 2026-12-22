@@ -1,0 +1,293 @@
+# What better_erc finds on lib-13_units_disagree.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-11"
+subjects = ["part U1", "pin U1.2", "pin U1.3"]
+
+[[finding]]
+check = "ANA-11"
+subjects = ["part U1", "pin U1.5", "pin U1.6"]
+
+[[finding]]
+check = "ANA-11"
+subjects = ["part U2", "pin U2.2", "pin U2.3"]
+
+[[finding]]
+check = "ANA-11"
+subjects = ["part U2", "pin U2.5", "pin U2.6"]
+
+[[finding]]
+check = "ANA-11"
+subjects = ["part U3", "pin U3.2", "pin U3.3"]
+
+[[finding]]
+check = "ANA-11"
+subjects = ["part U3", "pin U3.5", "pin U3.6"]
+
+[[finding]]
+check = "ANA-11"
+subjects = ["part U4", "pin U4.2", "pin U4.3"]
+
+[[finding]]
+check = "ANA-11"
+subjects = ["part U4", "pin U4.5", "pin U4.6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lib-13_units_disagree"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U1C-V+-Pad8)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U1C-V--Pad4)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U2C-V+-Pad8)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U2C-V--Pad4)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U3C-V+-Pad8)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U3C-V--Pad4)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U4C-V+-Pad8)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U4C-V--Pad4)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U1C-V+-Pad8)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U1C-V--Pad4)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U2C-V+-Pad8)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U2C-V--Pad4)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U3C-V+-Pad8)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U3C-V--Pad4)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U4C-V+-Pad8)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U4C-V--Pad4)"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U1A-+INA-Pad3)", "pin U1.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U1A--INA-Pad2)", "pin U1.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U1B-+INB-Pad5)", "pin U1.5"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U1B--INB-Pad6)", "pin U1.6"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U2A-+INA-Pad3)", "pin U2.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U2A--INA-Pad2)", "pin U2.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U2B-+INB-Pad5)", "pin U2.5"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U2B--INB-Pad6)", "pin U2.6"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U3A-+INA-Pad3)", "pin U3.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U3A--INA-Pad2)", "pin U3.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U3B-+INB-Pad5)", "pin U3.5"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U3B--INB-Pad6)", "pin U3.6"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U4A-+INA-Pad3)", "pin U4.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U4A--INA-Pad2)", "pin U4.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U4B-+INB-Pad5)", "pin U4.5"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U4B--INB-Pad6)", "pin U4.6"]
+
+[[finding]]
+check = "LIB-13"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-13"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net unconnected-(U1C-V+-Pad8)", "net unconnected-(U1C-V--Pad4)", "part U1"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net unconnected-(U2C-V+-Pad8)", "net unconnected-(U2C-V--Pad4)", "part U2"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net unconnected-(U3C-V+-Pad8)", "net unconnected-(U3C-V--Pad4)", "part U3"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net unconnected-(U4C-V+-Pad8)", "net unconnected-(U4C-V--Pad4)", "part U4"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board lib-13_units_disagree"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U1C-V+-Pad8)", "part U1"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U1C-V--Pad4)", "part U1"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U2C-V+-Pad8)", "part U2"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U2C-V--Pad4)", "part U2"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U3C-V+-Pad8)", "part U3"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U3C-V--Pad4)", "part U3"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U4C-V+-Pad8)", "part U4"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U4C-V--Pad4)", "part U4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.2", "pin U1.3", "pin U1.5", "pin U1.6"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.2", "pin U2.3", "pin U2.5", "pin U2.6"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.2", "pin U3.3", "pin U3.5", "pin U3.6"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.2", "pin U4.3", "pin U4.5", "pin U4.6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U1C-V+-Pad8)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U1C-V--Pad4)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U2C-V+-Pad8)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U2C-V--Pad4)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U3C-V+-Pad8)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U3C-V--Pad4)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U4C-V+-Pad8)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U4C-V--Pad4)"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.1", "pin U1.4", "pin U1.7", "pin U1.8"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.1", "pin U2.4", "pin U2.7", "pin U2.8"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.1", "pin U3.4", "pin U3.7", "pin U3.8"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.1", "pin U4.4", "pin U4.7", "pin U4.8"]
+also = ["TEST-1"]

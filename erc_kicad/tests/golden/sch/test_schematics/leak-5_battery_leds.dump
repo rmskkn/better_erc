@@ -1,0 +1,514 @@
+board leak-5_battery_leds
+label / local LED1_A at 198.12,34.29 net /LED1_A
+label / local LED1_A at 241.3,26.67 net /LED1_A
+label / local LED2_K at 327.66,34.29 net /LED2_K
+label / local LED2_K at 370.84,26.67 net /LED2_K
+label / local LED3_A at 25.4,80.01 net /LED3_A
+label / local LED3_A at 68.58,72.39 net /LED3_A
+label / local LED3_K at 68.58,80.01 net /LED3_K
+label / local LED3_K at 104.14,27.94 net /LED3_K
+label / local LED4_A at 111.76,80.01 net /LED4_A
+label / local LED4_A at 154.94,72.39 net /LED4_A
+label / local LED4_G at 104.14,30.48 net /LED4_G
+label / local LED4_G at 193.04,76.2 net /LED4_G
+label / local LED4_K at 154.94,80.01 net /LED4_K
+label / local LED4_K at 200.66,71.12 net /LED4_K
+label / local LED5_A at 284.48,80.01 net /LED5_A
+label / local LED5_A at 327.66,72.39 net /LED5_A
+label / local LED6_A at 25.4,118.11 net /LED6_A
+label / local LED6_A at 370.84,80.01 net /LED6_A
+label / local LED7_A at 68.58,125.73 net /LED7_A
+label / local LED7_A at 111.76,118.11 net /LED7_A
+label / local LED8_A at 154.94,125.73 net /LED8_A
+label / local LED8_A at 198.12,118.11 net /LED8_A
+label / local LED8_A at 241.3,118.11 net /LED8_A
+label / local LED8_IO at 147.32,27.94 net /LED8_IO
+label / local LED8_IO at 241.3,125.73 net /LED8_IO
+label / local LED9_K at 284.48,125.73 net /LED9_K
+label / local LED9_K at 327.66,125.73 net /LED9_K
+label / local VBAT_SW at 241.3,80.01 net /VBAT_SW
+label / local VBAT_SW at 284.48,72.39 net /VBAT_SW
+label / local VSYS at 284.48,34.29 net /VSYS
+label / local VSYS at 327.66,26.67 net /VSYS
+label / power +3V3 at 60.96,27.94 net +3V3
+label / power +3V3 at 104.14,22.86 net +3V3
+label / power +3V3 at 147.32,22.86 net +3V3
+label / power +3V3 at 370.84,72.39 net +3V3
+label / power +BATT at 25.4,26.67 net +BATT
+label / power +BATT at 25.4,72.39 net +BATT
+label / power +BATT at 60.96,22.86 net +BATT
+label / power +BATT at 68.58,118.11 net +BATT
+label / power +BATT at 111.76,72.39 net +BATT
+label / power +BATT at 154.94,118.11 net +BATT
+label / power +BATT at 198.12,26.67 net +BATT
+label / power +BATT at 241.3,72.39 net +BATT
+label / power +BATT at 284.48,26.67 net +BATT
+label / power +BATT at 284.48,118.11 net +BATT
+label / power GND at 25.4,34.29 net GND
+label / power GND at 25.4,125.73 net GND
+label / power GND at 60.96,25.4 net GND
+label / power GND at 104.14,25.4 net GND
+label / power GND at 111.76,125.73 net GND
+label / power GND at 147.32,25.4 net GND
+label / power GND at 198.12,125.73 net GND
+label / power GND at 200.66,81.28 net GND
+label / power GND at 241.3,34.29 net GND
+label / power GND at 327.66,80.01 net GND
+label / power GND at 327.66,118.11 net GND
+label / power GND at 370.84,34.29 net GND
+nc / at 147.32,30.48 pin U3 4
+net +3V3 class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net +3V3 kind power
+net +BATT class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net +BATT kind power
+net /LED1_A class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED1_A kind named
+net /LED2_K class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED2_K kind named
+net /LED3_A class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED3_A kind named
+net /LED3_K class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED3_K kind named
+net /LED4_A class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED4_A kind named
+net /LED4_G class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED4_G kind named
+net /LED4_K class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED4_K kind named
+net /LED5_A class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED5_A kind named
+net /LED6_A class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED6_A kind named
+net /LED7_A class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED7_A kind named
+net /LED8_A class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED8_A kind named
+net /LED8_IO class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED8_IO kind named
+net /LED9_K class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /LED9_K kind named
+net /VBAT_SW class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /VBAT_SW kind named
+net /VSYS class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net /VSYS kind named
+net GND class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U3-PA1-Pad4) class = Default @ sch leak-5_battery_leds.kicad_sch note "effective net class"
+net unconnected-(U3-PA1-Pad4) kind unconnected
+part BT1 field Value = Li-ion @ sch leak-5_battery_leds.kicad_sch
+part BT1 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part BT1 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part BT1 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part BT1 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part BT1 lib Device:Battery_Cell sheet / symbol Device:Battery_Cell
+part BT1 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000001 line 128 at 25.4,30.48 rot 0
+part BT1 value = text Li-ion @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part D1 field Value = LED @ sch leak-5_battery_leds.kicad_sch
+part D1 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part D1 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part D1 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part D1 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part D1 lib Device:LED sheet / symbol Device:LED
+part D1 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000046 line 248 at 241.3,30.48 rot 0
+part D1 value = text LED @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part D2 field Value = LED @ sch leak-5_battery_leds.kicad_sch
+part D2 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part D2 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part D2 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part D2 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part D2 lib Device:LED sheet / symbol Device:LED
+part D2 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000058 line 280 at 327.66,30.48 rot 0
+part D2 value = text LED @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part D3 field Value = LED @ sch leak-5_battery_leds.kicad_sch
+part D3 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part D3 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part D3 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part D3 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part D3 lib Device:LED sheet / symbol Device:LED
+part D3 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000075 line 322 at 68.58,76.2 rot 0
+part D3 value = text LED @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part D4 field Value = LED @ sch leak-5_battery_leds.kicad_sch
+part D4 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part D4 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part D4 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part D4 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part D4 lib Device:LED sheet / symbol Device:LED
+part D4 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000086 line 348 at 154.94,76.2 rot 0
+part D4 value = text LED @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part D5 field Value = LED @ sch leak-5_battery_leds.kicad_sch
+part D5 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part D5 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part D5 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part D5 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part D5 lib Device:LED sheet / symbol Device:LED
+part D5 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000110 line 402 at 327.66,76.2 rot 0
+part D5 value = text LED @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part D6 field Value = LED @ sch leak-5_battery_leds.kicad_sch
+part D6 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part D6 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part D6 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part D6 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part D6 lib Device:LED sheet / symbol Device:LED
+part D6 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000122 line 434 at 25.4,121.92 rot 0
+part D6 value = text LED @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part D7 field Value = LED @ sch leak-5_battery_leds.kicad_sch
+part D7 flag dnp = yes @ sch leak-5_battery_leds.kicad_sch
+part D7 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part D7 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part D7 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part D7 lib Device:LED sheet / symbol Device:LED
+part D7 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000134 line 466 at 111.76,121.92 rot 0
+part D7 value = text LED @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part D8 field Value = LED @ sch leak-5_battery_leds.kicad_sch
+part D8 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part D8 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part D8 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part D8 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part D8 lib Device:LED sheet / symbol Device:LED
+part D8 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000146 line 498 at 198.12,121.92 rot 0
+part D8 value = text LED @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part D9 field Value = LED @ sch leak-5_battery_leds.kicad_sch
+part D9 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part D9 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part D9 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part D9 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part D9 lib Device:LED sheet / symbol Device:LED
+part D9 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000163 line 540 at 327.66,121.92 rot 0
+part D9 value = text LED @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part F1 field Value = 500mA @ sch leak-5_battery_leds.kicad_sch
+part F1 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part F1 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part F1 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part F1 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part F1 lib Device:Polyfuse sheet / symbol Device:Polyfuse
+part F1 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000052 line 264 at 284.48,30.48 rot 0
+part F1 value = qty 0.5 A @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part Q1 field Value = 2N7002 @ sch leak-5_battery_leds.kicad_sch
+part Q1 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part Q1 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part Q1 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part Q1 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q1 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000091 line 358 at 198.12,76.2 rot 0
+part Q1 value = text 2N7002 @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch leak-5_battery_leds.kicad_sch
+part R1 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part R1 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part R1 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part R1 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000040 line 232 at 198.12,30.48 rot 0
+part R1 value = text 1k @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part R2 field Value = 1k @ sch leak-5_battery_leds.kicad_sch
+part R2 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part R2 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part R2 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part R2 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000063 line 290 at 370.84,30.48 rot 0
+part R2 value = text 1k @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part R3 field Value = 1k @ sch leak-5_battery_leds.kicad_sch
+part R3 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part R3 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part R3 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part R3 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000069 line 306 at 25.4,76.2 rot 0
+part R3 value = text 1k @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part R4 field Value = 1k @ sch leak-5_battery_leds.kicad_sch
+part R4 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part R4 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part R4 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part R4 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000080 line 332 at 111.76,76.2 rot 0
+part R4 value = text 1k @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part R5 field Value = 1k @ sch leak-5_battery_leds.kicad_sch
+part R5 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part R5 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part R5 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part R5 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000105 line 392 at 284.48,76.2 rot 0
+part R5 value = text 1k @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part R6 field Value = 1k @ sch leak-5_battery_leds.kicad_sch
+part R6 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part R6 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part R6 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part R6 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000116 line 418 at 370.84,76.2 rot 0
+part R6 value = text 1k @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part R7 field Value = 1k @ sch leak-5_battery_leds.kicad_sch
+part R7 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part R7 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part R7 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part R7 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000128 line 450 at 68.58,121.92 rot 0
+part R7 value = text 1k @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part R8 field Value = 100k @ sch leak-5_battery_leds.kicad_sch
+part R8 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part R8 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part R8 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part R8 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000140 line 482 at 154.94,121.92 rot 0
+part R8 value = text 100k @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part R9 field Value = 1k @ sch leak-5_battery_leds.kicad_sch
+part R9 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part R9 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part R9 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part R9 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000157 line 524 at 284.48,121.92 rot 0
+part R9 value = text 1k @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part R10 field Value = 330 @ sch leak-5_battery_leds.kicad_sch
+part R10 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part R10 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part R10 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part R10 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000152 line 514 at 241.3,121.92 rot 0
+part R10 value = text 330 @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part SW1 field Value = SW_Push @ sch leak-5_battery_leds.kicad_sch
+part SW1 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part SW1 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part SW1 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000099 line 376 at 241.3,76.2 rot 0
+part SW1 value = text SW_Push @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part U1 field Value = LDO @ sch leak-5_battery_leds.kicad_sch
+part U1 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part U1 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part U1 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part U1 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part U1 lib Regulator_Linear:LDO sheet / symbol Regulator_Linear:LDO
+part U1 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000008 line 150 at 68.58,30.48 rot 0
+part U1 value = text LDO @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part U2 field Value = MCU_IO @ sch leak-5_battery_leds.kicad_sch
+part U2 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part U2 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part U2 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part U2 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part U2 lib MCU_Fixture:MCU_IO sheet / symbol MCU_Fixture:MCU_IO
+part U2 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000018 line 180 at 111.76,30.48 rot 0
+part U2 value = text MCU_IO @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+part U3 field Value = MCU_IO @ sch leak-5_battery_leds.kicad_sch
+part U3 flag dnp = no @ sch leak-5_battery_leds.kicad_sch
+part U3 flag exclude_from_sim = no @ sch leak-5_battery_leds.kicad_sch
+part U3 flag in_bom = yes @ sch leak-5_battery_leds.kicad_sch
+part U3 flag on_board = yes @ sch leak-5_battery_leds.kicad_sch
+part U3 lib MCU_Fixture:MCU_IO sheet / symbol MCU_Fixture:MCU_IO
+part U3 unit 1 sheet / uuid 1ea50005-0000-4000-8000-000000000029 line 206 at 154.94,30.48 rot 0
+part U3 value = text MCU_IO @ sch leak-5_battery_leds.kicad_sch note "from the Value field"
+pin BT1 1 name + unit 1 net +BATT
+pin BT1 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin BT1 2 name - unit 1 net GND
+pin BT1 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D1 1 name A unit 1 net /LED1_A
+pin D1 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D1 2 name K unit 1 net GND
+pin D1 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D2 1 name A unit 1 net /VSYS
+pin D2 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D2 2 name K unit 1 net /LED2_K
+pin D2 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D3 1 name A unit 1 net /LED3_A
+pin D3 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D3 2 name K unit 1 net /LED3_K
+pin D3 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D4 1 name A unit 1 net /LED4_A
+pin D4 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D4 2 name K unit 1 net /LED4_K
+pin D4 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D5 1 name A unit 1 net /LED5_A
+pin D5 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D5 2 name K unit 1 net GND
+pin D5 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D6 1 name A unit 1 net /LED6_A
+pin D6 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D6 2 name K unit 1 net GND
+pin D6 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D7 1 name A unit 1 net /LED7_A
+pin D7 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D7 2 name K unit 1 net GND
+pin D7 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D8 1 name A unit 1 net /LED8_A
+pin D8 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D8 2 name K unit 1 net GND
+pin D8 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D9 1 name A unit 1 net GND
+pin D9 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin D9 2 name K unit 1 net /LED9_K
+pin D9 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin F1 1 name "" unit 1 net +BATT
+pin F1 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin F1 2 name "" unit 1 net /VSYS
+pin F1 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin Q1 1 name G unit 1 net /LED4_G
+pin Q1 1 type = input @ sch leak-5_battery_leds.kicad_sch
+pin Q1 2 name S unit 1 net GND
+pin Q1 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin Q1 3 name D unit 1 net /LED4_K
+pin Q1 3 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R1 1 name "" unit 1 net +BATT
+pin R1 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R1 2 name "" unit 1 net /LED1_A
+pin R1 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R2 1 name "" unit 1 net /LED2_K
+pin R2 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R3 1 name "" unit 1 net +BATT
+pin R3 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R3 2 name "" unit 1 net /LED3_A
+pin R3 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R4 1 name "" unit 1 net +BATT
+pin R4 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R4 2 name "" unit 1 net /LED4_A
+pin R4 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R5 1 name "" unit 1 net /VBAT_SW
+pin R5 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R5 2 name "" unit 1 net /LED5_A
+pin R5 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R6 2 name "" unit 1 net /LED6_A
+pin R6 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R7 1 name "" unit 1 net +BATT
+pin R7 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R7 2 name "" unit 1 net /LED7_A
+pin R7 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R8 1 name "" unit 1 net +BATT
+pin R8 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R8 2 name "" unit 1 net /LED8_A
+pin R8 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R9 1 name "" unit 1 net +BATT
+pin R9 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R9 2 name "" unit 1 net /LED9_K
+pin R9 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R10 1 name "" unit 1 net /LED8_A
+pin R10 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin R10 2 name "" unit 1 net /LED8_IO
+pin R10 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin SW1 1 name 1 unit 1 net +BATT
+pin SW1 1 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin SW1 2 name 2 unit 1 net /VBAT_SW
+pin SW1 2 type = passive @ sch leak-5_battery_leds.kicad_sch
+pin U1 1 name VI unit 1 net +BATT
+pin U1 1 type = power_in @ sch leak-5_battery_leds.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch leak-5_battery_leds.kicad_sch
+pin U1 3 name VO unit 1 net +3V3
+pin U1 3 type = power_out @ sch leak-5_battery_leds.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch leak-5_battery_leds.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch leak-5_battery_leds.kicad_sch
+pin U2 3 name PA0 unit 1 net /LED3_K
+pin U2 3 type = bidirectional @ sch leak-5_battery_leds.kicad_sch
+pin U2 4 name PA1 unit 1 net /LED4_G
+pin U2 4 type = bidirectional @ sch leak-5_battery_leds.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch leak-5_battery_leds.kicad_sch
+pin U3 2 name VSS unit 1 net GND
+pin U3 2 type = power_in @ sch leak-5_battery_leds.kicad_sch
+pin U3 3 name PA0 unit 1 net /LED8_IO
+pin U3 3 type = bidirectional @ sch leak-5_battery_leds.kicad_sch
+pin U3 4 name PA1 unit 1 nc net unconnected-(U3-PA1-Pad4)
+pin U3 4 type = bidirectional @ sch leak-5_battery_leds.kicad_sch
+sheet / name "" file leak-5_battery_leds.kicad_sch uuid /
+source file leak-5_battery_leds.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:Battery_Cell description "Single-cell battery"
+symbol Device:Battery_Cell field Description "Single-cell battery"
+symbol Device:Battery_Cell field Reference BT
+symbol Device:Battery_Cell field Value Battery_Cell
+symbol Device:Battery_Cell hash dc8745f430c99df8
+symbol Device:Battery_Cell pin 1 unit 1 body 1 name + type passive style line
+symbol Device:Battery_Cell pin 2 unit 1 body 1 name - type passive style line
+symbol Device:Battery_Cell units 1
+symbol Device:LED description "Light emitting diode"
+symbol Device:LED field Description "Light emitting diode"
+symbol Device:LED field Reference D
+symbol Device:LED field Value LED
+symbol Device:LED hash 4f27c4b7e9002133
+symbol Device:LED pin 1 unit 1 body 1 name A type passive style line
+symbol Device:LED pin 2 unit 1 body 1 name K type passive style line
+symbol Device:LED units 1
+symbol Device:Polyfuse description "Resettable fuse, polymeric positive temperature coefficient"
+symbol Device:Polyfuse field Description "Resettable fuse, polymeric positive temperature coefficient"
+symbol Device:Polyfuse field Reference F
+symbol Device:Polyfuse field Value Polyfuse
+symbol Device:Polyfuse hash 854c42882ab8dea5
+symbol Device:Polyfuse pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:Polyfuse pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:Polyfuse units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_IO description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO field Reference U
+symbol MCU_Fixture:MCU_IO field Value MCU_IO
+symbol MCU_Fixture:MCU_IO hash 9ee09c8327612571
+symbol MCU_Fixture:MCU_IO pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO units 1
+symbol Regulator_Linear:LDO description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Reference U
+symbol Regulator_Linear:LDO field Value LDO
+symbol Regulator_Linear:LDO hash 689b53487341f293
+symbol Regulator_Linear:LDO pin 1 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:LDO pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO pin 3 unit 1 body 1 name VO type power_out style line
+symbol Regulator_Linear:LDO units 1
+symbol Switch:SW_Push description "Push button switch, generic, two pins"
+symbol Switch:SW_Push field Description "Push button switch, generic, two pins"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash b034fc69a532597f
+symbol Switch:SW_Push pin 1 unit 1 body 1 name 1 type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name 2 type passive style line
+symbol Switch:SW_Push units 1
+symbol Transistor_FET:2N7002 description "N-Channel MOSFET"
+symbol Transistor_FET:2N7002 field Description "N-Channel MOSFET"
+symbol Transistor_FET:2N7002 field Reference Q
+symbol Transistor_FET:2N7002 field Value 2N7002
+symbol Transistor_FET:2N7002 hash 30249cdd9253f9c6
+symbol Transistor_FET:2N7002 pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:2N7002 pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:2N7002 pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:2N7002 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+BATT description "Power symbol +BATT"
+symbol power:+BATT field Description "Power symbol +BATT"
+symbol power:+BATT field Reference "#PWR"
+symbol power:+BATT field Value +BATT
+symbol power:+BATT hash a314f4b9927a0654
+symbol power:+BATT pin 1 unit 1 body 1 name +BATT type power_in style line
+symbol power:+BATT units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

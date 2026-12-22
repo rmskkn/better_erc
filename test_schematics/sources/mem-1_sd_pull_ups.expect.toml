@@ -71,15 +71,7 @@ also = ["RAIL-1"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U1", "pin U1.10", "pin U1.5", "pin U1.9"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U2", "pin U2.10", "pin U2.9"]
-
-[[finding]]
-check = "TEST-1"
-subjects = ["part U3", "pin U3.10", "pin U3.11", "pin U3.12", "pin U3.13"]
+subjects = ["part U1", "pin U1.5"]
 
 [[finding]]
 check = "TEST-4"
@@ -96,3 +88,22 @@ subjects = ["net GND"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /SD_D2", "pin U1.5"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.10", "pin U1.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.10", "pin U2.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.10", "pin U3.11", "pin U3.12", "pin U3.13"]
+also = ["TEST-1"]

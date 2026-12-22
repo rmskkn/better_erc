@@ -1,0 +1,181 @@
+board wire-4_sheet_pins
+label / power GND at 35.56,86.36 net GND
+label / power GND at 48.26,71.12 net GND
+label / power GND at 60.96,55.88 net GND
+label / power GND at 137.16,71.12 net GND
+label / sheet_pin DIAG at 76.2,76.2 shape output child /MOTOR_L/ net /MOTOR_L/DIAG
+label / sheet_pin DIAG at 165.1,76.2 shape output child /MOTOR_R/ net /MOTOR_R/DIAG
+label / sheet_pin EN at 76.2,45.72 shape input child /MOTOR_L/ net /MOTOR_L/EN
+label / sheet_pin EN at 165.1,45.72 shape input child /MOTOR_R/ net /MOTOR_R/EN dangling
+label / sheet_pin FAULT at 76.2,60.96 shape output child /MOTOR_L/ net /FAULT
+label / sheet_pin nFAULT at 165.1,60.96 shape output child /MOTOR_R/ net /MOTOR_R/nFAULT
+label /MOTOR_L/ hierarchical DIAG at 101.6,40.64 shape input net /MOTOR_L/DIAG
+label /MOTOR_L/ hierarchical EN at 50.8,40.64 shape input net /MOTOR_L/EN
+label /MOTOR_L/ hierarchical nFAULT at 76.2,40.64 shape input net /MOTOR_L/nFAULT
+label /MOTOR_L/ power GND at 50.8,55.88 net GND
+label /MOTOR_L/ power GND at 76.2,55.88 net GND
+label /MOTOR_L/ power GND at 101.6,55.88 net GND
+label /MOTOR_R/ hierarchical DIAG at 101.6,40.64 shape input net /MOTOR_R/DIAG
+label /MOTOR_R/ hierarchical EN at 50.8,40.64 shape input net /MOTOR_R/EN
+label /MOTOR_R/ hierarchical nFAULT at 76.2,40.64 shape input net /MOTOR_R/nFAULT
+label /MOTOR_R/ power GND at 50.8,55.88 net GND
+label /MOTOR_R/ power GND at 76.2,55.88 net GND
+label /MOTOR_R/ power GND at 101.6,55.88 net GND
+nc / at 165.1,76.2
+net /FAULT class = Default @ pro wire-4_sheet_pins.kicad_pro note "effective net class"
+net /FAULT kind named
+net /MOTOR_L/DIAG class = Default @ pro wire-4_sheet_pins.kicad_pro note "effective net class"
+net /MOTOR_L/DIAG kind named
+net /MOTOR_L/EN class = Default @ pro wire-4_sheet_pins.kicad_pro note "effective net class"
+net /MOTOR_L/EN kind named
+net /MOTOR_L/nFAULT class = Default @ pro wire-4_sheet_pins.kicad_pro note "effective net class"
+net /MOTOR_L/nFAULT kind named
+net /MOTOR_R/DIAG class = Default @ pro wire-4_sheet_pins.kicad_pro note "effective net class"
+net /MOTOR_R/DIAG kind named
+net /MOTOR_R/EN class = Default @ pro wire-4_sheet_pins.kicad_pro note "effective net class"
+net /MOTOR_R/EN kind named
+net /MOTOR_R/nFAULT class = Default @ pro wire-4_sheet_pins.kicad_pro note "effective net class"
+net /MOTOR_R/nFAULT kind named
+net GND class = Default @ pro wire-4_sheet_pins.kicad_pro note "effective net class"
+net GND kind power
+part R1 field Value = 10k @ sch wire-4_sheet_pins.kicad_sch
+part R1 flag dnp = no @ sch wire-4_sheet_pins.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-4_sheet_pins.kicad_sch
+part R1 flag in_bom = yes @ sch wire-4_sheet_pins.kicad_sch
+part R1 flag on_board = yes @ sch wire-4_sheet_pins.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid e4400000-0000-4000-8000-000000000006 line 30 at 60.96,50.8 rot 0
+part R1 value = text 10k @ sch wire-4_sheet_pins.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch wire-4_sheet_pins.kicad_sch
+part R2 flag dnp = no @ sch wire-4_sheet_pins.kicad_sch
+part R2 flag exclude_from_sim = no @ sch wire-4_sheet_pins.kicad_sch
+part R2 flag in_bom = yes @ sch wire-4_sheet_pins.kicad_sch
+part R2 flag on_board = yes @ sch wire-4_sheet_pins.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid e4400000-0000-4000-8000-00000000000c line 33 at 48.26,66.04 rot 0
+part R2 value = text 10k @ sch wire-4_sheet_pins.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch wire-4_sheet_pins.kicad_sch
+part R3 flag dnp = no @ sch wire-4_sheet_pins.kicad_sch
+part R3 flag exclude_from_sim = no @ sch wire-4_sheet_pins.kicad_sch
+part R3 flag in_bom = yes @ sch wire-4_sheet_pins.kicad_sch
+part R3 flag on_board = yes @ sch wire-4_sheet_pins.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid e4400000-0000-4000-8000-000000000012 line 36 at 35.56,81.28 rot 0
+part R3 value = text 10k @ sch wire-4_sheet_pins.kicad_sch note "from the Value field"
+part R12 field Value = 10k @ sch wire-4_sheet_pins.kicad_sch
+part R12 flag dnp = no @ sch wire-4_sheet_pins.kicad_sch
+part R12 flag exclude_from_sim = no @ sch wire-4_sheet_pins.kicad_sch
+part R12 flag in_bom = yes @ sch wire-4_sheet_pins.kicad_sch
+part R12 flag on_board = yes @ sch wire-4_sheet_pins.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid e4400000-0000-4000-8000-00000000001c line 46 at 137.16,66.04 rot 0
+part R12 value = text 10k @ sch wire-4_sheet_pins.kicad_sch note "from the Value field"
+part R101 field Value = 10k @ sch wire-4_sheet_pins_driver.kicad_sch
+part R101 flag dnp = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R101 flag exclude_from_sim = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R101 flag in_bom = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R101 flag on_board = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R101 lib Device:R sheet /MOTOR_L/ symbol Device:R
+part R101 unit 1 sheet /MOTOR_L/ uuid e4410000-0000-4000-8000-000000000001 line 22 at 50.8,50.8 rot 0
+part R101 value = text 10k @ sch wire-4_sheet_pins_driver.kicad_sch note "from the Value field"
+part R102 field Value = 10k @ sch wire-4_sheet_pins_driver.kicad_sch
+part R102 flag dnp = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R102 flag exclude_from_sim = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R102 flag in_bom = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R102 flag on_board = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R102 lib Device:R sheet /MOTOR_L/ symbol Device:R
+part R102 unit 1 sheet /MOTOR_L/ uuid e4410000-0000-4000-8000-000000000008 line 26 at 76.2,50.8 rot 0
+part R102 value = text 10k @ sch wire-4_sheet_pins_driver.kicad_sch note "from the Value field"
+part R103 field Value = 10k @ sch wire-4_sheet_pins_driver.kicad_sch
+part R103 flag dnp = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R103 flag exclude_from_sim = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R103 flag in_bom = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R103 flag on_board = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R103 lib Device:R sheet /MOTOR_L/ symbol Device:R
+part R103 unit 1 sheet /MOTOR_L/ uuid e4410000-0000-4000-8000-00000000000f line 30 at 101.6,50.8 rot 0
+part R103 value = text 10k @ sch wire-4_sheet_pins_driver.kicad_sch note "from the Value field"
+part R201 field Value = 10k @ sch wire-4_sheet_pins_driver.kicad_sch
+part R201 flag dnp = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R201 flag exclude_from_sim = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R201 flag in_bom = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R201 flag on_board = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R201 lib Device:R sheet /MOTOR_R/ symbol Device:R
+part R201 unit 1 sheet /MOTOR_R/ uuid e4410000-0000-4000-8000-000000000001 line 22 at 50.8,50.8 rot 0
+part R201 value = text 10k @ sch wire-4_sheet_pins_driver.kicad_sch note "from the Value field"
+part R202 field Value = 10k @ sch wire-4_sheet_pins_driver.kicad_sch
+part R202 flag dnp = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R202 flag exclude_from_sim = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R202 flag in_bom = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R202 flag on_board = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R202 lib Device:R sheet /MOTOR_R/ symbol Device:R
+part R202 unit 1 sheet /MOTOR_R/ uuid e4410000-0000-4000-8000-000000000008 line 26 at 76.2,50.8 rot 0
+part R202 value = text 10k @ sch wire-4_sheet_pins_driver.kicad_sch note "from the Value field"
+part R203 field Value = 10k @ sch wire-4_sheet_pins_driver.kicad_sch
+part R203 flag dnp = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R203 flag exclude_from_sim = no @ sch wire-4_sheet_pins_driver.kicad_sch
+part R203 flag in_bom = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R203 flag on_board = yes @ sch wire-4_sheet_pins_driver.kicad_sch
+part R203 lib Device:R sheet /MOTOR_R/ symbol Device:R
+part R203 unit 1 sheet /MOTOR_R/ uuid e4410000-0000-4000-8000-00000000000f line 30 at 101.6,50.8 rot 0
+part R203 value = text 10k @ sch wire-4_sheet_pins_driver.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /MOTOR_L/EN
+pin R1 1 type = passive @ sch wire-4_sheet_pins.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch wire-4_sheet_pins.kicad_sch
+pin R2 1 name "" unit 1 net /FAULT
+pin R2 1 type = passive @ sch wire-4_sheet_pins.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch wire-4_sheet_pins.kicad_sch
+pin R3 1 name "" unit 1 net /MOTOR_L/DIAG
+pin R3 1 type = passive @ sch wire-4_sheet_pins.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch wire-4_sheet_pins.kicad_sch
+pin R12 1 name "" unit 1 net /MOTOR_R/nFAULT
+pin R12 1 type = passive @ sch wire-4_sheet_pins.kicad_sch
+pin R12 2 name "" unit 1 net GND
+pin R12 2 type = passive @ sch wire-4_sheet_pins.kicad_sch
+pin R101 1 name "" unit 1 net /MOTOR_L/EN
+pin R101 1 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R101 2 name "" unit 1 net GND
+pin R101 2 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R102 1 name "" unit 1 net /MOTOR_L/nFAULT
+pin R102 1 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R102 2 name "" unit 1 net GND
+pin R102 2 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R103 1 name "" unit 1 net /MOTOR_L/DIAG
+pin R103 1 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R103 2 name "" unit 1 net GND
+pin R103 2 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R201 1 name "" unit 1 net /MOTOR_R/EN
+pin R201 1 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R201 2 name "" unit 1 net GND
+pin R201 2 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R202 1 name "" unit 1 net /MOTOR_R/nFAULT
+pin R202 1 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R202 2 name "" unit 1 net GND
+pin R202 2 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R203 1 name "" unit 1 net /MOTOR_R/DIAG
+pin R203 1 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+pin R203 2 name "" unit 1 net GND
+pin R203 2 type = passive @ sch wire-4_sheet_pins_driver.kicad_sch
+sheet / name "" file wire-4_sheet_pins.kicad_sch uuid /
+sheet /MOTOR_L/ name MOTOR_L file wire-4_sheet_pins_driver.kicad_sch uuid /e4400000-0000-4000-8000-000000000002 page 2
+sheet /MOTOR_R/ name MOTOR_R file wire-4_sheet_pins_driver.kicad_sch uuid /e4400000-0000-4000-8000-000000000018 page 3
+source file wire-4_sheet_pins.kicad_pro
+source file wire-4_sheet_pins.kicad_sch
+source file wire-4_sheet_pins_driver.kicad_sch
+source tool kicad
+source version 9.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7f7587bd4e54ea91
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

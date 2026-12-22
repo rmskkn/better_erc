@@ -437,6 +437,10 @@ impl Availability {
                     )),
                 }
             }
+            // A setting given with --set, without a project file
+            Need::Project(key) if declared(key).is_ok() && cx.config.sets(key) => {
+                Availability::Available
+            }
             Need::Project(key) => match &cx.config.file {
                 None => Availability::Missing {
                     why: format!("no better_erc project file (CFG-2): it would set `{key}`"),
@@ -450,12 +454,17 @@ impl Availability {
     }
 }
 
-/// The prefixes of the settings several checks share, each a table of the project file (`[drawing]`, `[grounds]`)
-const SHARED: &[&str] = &["drawing.", "grounds."];
+/// The prefixes of the settings several checks share, each a table of the project file (`[drawing]`, `[grounds]`, `[i2c]`)
+const SHARED: &[&str] = &["drawing.", "grounds.", "i2c."];
+
+/// The prefix of a setting shared by several checks (`drawing.`), `None` for one check's own setting
+pub fn shared_prefix(name: &str) -> Option<&'static str> {
+    SHARED.iter().copied().find(|p| name.starts_with(p))
+}
 
 /// Whether a setting is shared by several checks rather than one check's own
 fn shared(name: &str) -> bool {
-    SHARED.iter().any(|p| name.starts_with(p))
+    shared_prefix(name).is_some()
 }
 
 /// The key of a threshold in [`Config::params`]

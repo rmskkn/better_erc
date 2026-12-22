@@ -66,6 +66,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: 10 kΩ (up to 47 kΩ) from CMD and every DAT line to the card's VDD (SD) or VCCQ (eMMC), near the socket
 ```
 
-MEM-1 also fires on the test schematics of other checks: `conn-16_floating_shell`.
+MEM-1 also fires on the test schematics of other checks: `conn-16_floating_shell`, `conn-18_supply_next_to_ground`.
 
 <!-- berc:generated-end -->

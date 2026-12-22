@@ -5,6 +5,18 @@ check = "BOM-14"
 subjects = ["board draw-29_pin_on_pin"]
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-29"
 subjects = ["item R1.2 pin", "item R2.1 pin", "sheet /"]
 
@@ -13,5 +25,21 @@ check = "DRAW-29"
 subjects = ["item R3.2 pin", "item R4.1 pin", "sheet /"]
 
 [[finding]]
+check = "DRAW-3"
+subjects = ["item R4 body", "part R4", "sheet /"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R1", "pin R1.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R3", "pin R3.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R5", "pin R5.1"]

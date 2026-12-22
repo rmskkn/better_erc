@@ -1,9 +1,49 @@
 # What better_erc finds on draw-36_turned_parts.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-3"
+subjects = ["item TP4 body", "part TP4", "sheet /"]
+
+[[finding]]
 check = "DRAW-36"
 subjects = ["item TP3 body", "item TP4 body", "sheet /"]
 
 [[finding]]
 check = "DRAW-36"
 subjects = ["item TP5 body", "item TP6 body", "sheet /"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part TP1", "pin TP1.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part TP2", "pin TP2.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part TP3", "pin TP3.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part TP4", "pin TP4.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part TP5", "pin TP5.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part TP6", "pin TP6.1"]

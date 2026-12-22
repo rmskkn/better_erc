@@ -5,6 +5,10 @@ check = "BOM-14"
 subjects = ["board draw-39_bundle_as_labels"]
 
 [[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
 check = "DRAW-39"
 subjects = ["item bus D[0..3]", "sheet /"]
 
@@ -23,9 +27,11 @@ subjects = ["part U2"]
 confidence = "estimate"
 
 [[finding]]
-check = "TEST-1"
+check = "WIRE-8"
 subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3", "pin U1.4"]
+also = ["TEST-1"]
 
 [[finding]]
-check = "TEST-1"
+check = "WIRE-8"
 subjects = ["part U2", "pin U2.1", "pin U2.2", "pin U2.3", "pin U2.4"]
+also = ["TEST-1"]

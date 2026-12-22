@@ -1,6 +1,10 @@
 # What better_erc finds on usb-11_one_orientation.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-11"
+subjects = ["net VBUS", "part J1", "part J2", "part J3", "part J4"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board usb-11_one_orientation"]
 
@@ -44,3 +48,19 @@ subjects = ["net /USB4_DM", "net /USB4_DM_B", "part J4", "pin J4.A7", "pin J4.B7
 [[finding]]
 check = "USB-11"
 subjects = ["net /USB_DP", "part J1", "pin J1.A6", "pin J1.B6"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.A8", "pin J1.B6", "pin J1.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J2", "pin J2.A8", "pin J2.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J3", "pin J3.A8", "pin J3.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J4", "pin J4.A8", "pin J4.B8"]

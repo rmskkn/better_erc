@@ -50,6 +50,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: wire the parts of each function to each other; keep labels for links between sections and sheets
 ```
 
-DRAW-53 also fires on the test schematics of other checks: `draw-57_cells_in_a_row`.
+DRAW-53 also fires on the test schematics of other checks: `draw-10_label_column`, `draw-57_cells_in_a_row`.
 
 <!-- berc:generated-end -->

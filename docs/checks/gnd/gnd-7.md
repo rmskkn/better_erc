@@ -42,11 +42,11 @@ With `metal_chassis`, better_erc also counts the bonds between each chassis net 
 
 ## Settings
 
-Set them in the project file under `[checks."GND-7"]`, or for one run with `--set GND-7.NAME=VALUE`.
+Set them in the project file under `[checks."GND-7"]`, or for one run with `--set GND-7.NAME=VALUE`. A name that starts with `grounds.` is shared by several checks and is set under that name alone.
 
 | Setting | Default | Meaning |
 |---|---|---|
-| `GND-7.grounds.enclosure` | `none` | none: plastic or no case, shields straight to GND; metal_ground: metal case bonded to GND, shields and case bonds straight to GND; metal_chassis: metal case on a chassis net, shields and case bonds straight to chassis, chassis joined to GND |
+| `grounds.enclosure` | `none` | none: plastic or no case, shields straight to GND; metal_ground: metal case bonded to GND, shields and case bonds straight to GND; metal_chassis: metal case on a chassis net, shields and case bonds straight to chassis, chassis joined to GND |
 
 ## Test schematics
 

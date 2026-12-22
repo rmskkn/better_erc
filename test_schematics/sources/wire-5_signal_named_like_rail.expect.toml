@@ -1,0 +1,95 @@
+# What better_erc finds on wire-5_signal_named_like_rail.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board wire-5_signal_named_like_rail"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBAT"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VMOT"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VSYS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net VMOT"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net VMOT"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-1"
+subjects = ["net VBAT", "part R1"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +3V3", "part U1", "pin U1.4"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net VBAT", "part U1", "pin U1.3"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net VBUS", "part U2", "pin U2.4"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net VSYS", "part U2", "pin U2.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBAT"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VMOT"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VSYS"]
+
+[[finding]]
+check = "WIRE-5"
+subjects = ["label VBAT", "net VBAT", "pin U1.3"]

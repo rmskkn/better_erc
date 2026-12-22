@@ -1,0 +1,145 @@
+# What better_erc finds on draw-4_t_without_junction.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-4_t_without_junction"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label NETA", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label NETB", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label NETC", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label NETD", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label TOPA", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label TOPB", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label TOPC", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label TOPD", "sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label TOPE", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item label NETE", "item wire of NETE", "sheet /"]
+
+[[finding]]
+check = "DRAW-4"
+subjects = ["item R7.2 pin", "item wire of NETD", "sheet /"]
+
+[[finding]]
+check = "DRAW-4"
+subjects = ["item wire of NETA", "item wire of R1.2", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R10.1 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R2.1 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R4.1 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R6.1 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R7.2 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R8.1 pin", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R10 body", "item R9 body", "part R10", "part R9", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R3 body", "item R4 body", "part R3", "part R4", "sheet /"]
+
+[[finding]]
+check = "DRAW-52"
+subjects = ["item R7 body", "item R8 body", "part R7", "part R8", "sheet /"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /NETA", "pin R2.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /NETC", "pin R6.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /NETD", "pin R8.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TOPA", "pin R1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TOPB", "pin R3.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TOPC", "pin R5.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TOPD", "pin R7.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TOPE", "pin R9.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R1", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R7", "pin R7.2"]

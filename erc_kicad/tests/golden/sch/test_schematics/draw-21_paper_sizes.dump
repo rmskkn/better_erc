@@ -1,0 +1,63 @@
+board draw-21_paper_sizes
+label / power +3V3 at 50.8,114.3 net +3V3
+label / power GND at 50.8,143.51 net GND
+net +3V3 class = Default @ sch draw-21_paper_sizes.kicad_sch note "effective net class"
+net +3V3 kind power
+net GND class = Default @ sch draw-21_paper_sizes.kicad_sch note "effective net class"
+net GND kind power
+net Net-(R1-Pad2) class = Default @ sch draw-21_paper_sizes.kicad_sch note "effective net class"
+net Net-(R1-Pad2) kind auto
+part R1 field Value = 10k @ sch draw-21_paper_sizes.kicad_sch
+part R1 flag dnp = no @ sch draw-21_paper_sizes.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-21_paper_sizes.kicad_sch
+part R1 flag in_bom = yes @ sch draw-21_paper_sizes.kicad_sch
+part R1 flag on_board = yes @ sch draw-21_paper_sizes.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d2100000-0000-4000-8000-000000000009 line 46 at 50.8,121.92 rot 0
+part R1 value = text 10k @ sch draw-21_paper_sizes.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-21_paper_sizes.kicad_sch
+part R2 flag dnp = no @ sch draw-21_paper_sizes.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-21_paper_sizes.kicad_sch
+part R2 flag in_bom = yes @ sch draw-21_paper_sizes.kicad_sch
+part R2 flag on_board = yes @ sch draw-21_paper_sizes.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d2100000-0000-4000-8000-00000000000d line 48 at 50.8,135.89 rot 0
+part R2 value = text 10k @ sch draw-21_paper_sizes.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch draw-21_paper_sizes.kicad_sch
+pin R1 2 name "" unit 1 net Net-(R1-Pad2)
+pin R1 2 type = passive @ sch draw-21_paper_sizes.kicad_sch
+pin R2 1 name "" unit 1 net Net-(R1-Pad2)
+pin R2 1 type = passive @ sch draw-21_paper_sizes.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch draw-21_paper_sizes.kicad_sch
+sheet / name "" file draw-21_paper_sizes.kicad_sch uuid / rev B
+sheet /Connectors/ name Connectors file draw-21_paper_sizes_connectors.kicad_sch uuid /d2100000-0000-4000-8000-000000000003 page 3 rev B
+sheet /MCU/ name MCU file draw-21_paper_sizes_mcu.kicad_sch uuid /d2100000-0000-4000-8000-000000000002 page 2 rev B
+sheet /Mechanical/ name Mechanical file draw-21_paper_sizes_mechanical.kicad_sch uuid /d2100000-0000-4000-8000-000000000005 page 5 rev B
+sheet /Power/ name Power file draw-21_paper_sizes_power.kicad_sch uuid /d2100000-0000-4000-8000-000000000004 page 4 rev B
+source file draw-21_paper_sizes.kicad_sch
+source file draw-21_paper_sizes_connectors.kicad_sch
+source file draw-21_paper_sizes_mcu.kicad_sch
+source file draw-21_paper_sizes_mechanical.kicad_sch
+source file draw-21_paper_sizes_power.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 2a23d9851bf58643
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 4adb5df2ff58b301
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

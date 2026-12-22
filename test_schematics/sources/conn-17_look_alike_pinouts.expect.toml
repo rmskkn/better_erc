@@ -57,6 +57,14 @@ check = "DBG-4"
 subjects = ["net +5V"]
 
 [[finding]]
+check = "I2C-6"
+subjects = ["net /SCL", "net /SDA", "part J5"]
+
+[[finding]]
+check = "I2C-6"
+subjects = ["net /SCL2", "net /SDA2", "part J9"]
+
+[[finding]]
 check = "PIN-4"
 subjects = ["net +3V3", "pin J5.2"]
 

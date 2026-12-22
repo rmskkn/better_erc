@@ -41,12 +41,32 @@ check = "DEC-1"
 subjects = ["net VDD"]
 
 [[finding]]
+check = "DRAW-1"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-1"
+subjects = ["item power GND", "sheet /"]
+
+[[finding]]
 check = "DRAW-12"
 subjects = ["item U2 body", "sheet /"]
 
 [[finding]]
 check = "DRAW-12"
 subjects = ["item U3 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-2"
+subjects = ["item power VDD", "sheet /"]
+
+[[finding]]
+check = "DRAW-2"
+subjects = ["item power VDD", "sheet /"]
 
 [[finding]]
 check = "IO-1"

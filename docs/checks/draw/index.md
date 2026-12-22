@@ -20,6 +20,9 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | `drawing.clearance.spacing` | tight | `tight`: two parts' bodies, pins and fields need only the packed margin between them; `sparse`: their own margins |
 | `drawing.clearance.packed` | 0.127 mm | margin around a part's body, pins and fields against another part's, in tight spacing |
 | `drawing.section_gap` | 10 mm | gap that separates two sections (`DRAW-31`, `DRAW-16`) |
+| `drawing.frame.margin` | 12 mm | from the edge of the paper to the inner line of the frame (`DRAW-16`) |
+| `drawing.frame.title_width`, `.title_height` | 108 mm, 32 mm | size of the title block in the bottom right corner of the frame (`DRAW-16`) |
+| `drawing.print` | unset | `colour` or `black_and_white`: how the schematic is printed; `DRAW-27` runs only when it is set |
 | `drawing.arrange.places_max` | 4 | most places (parts, sheet symbols, ports) a net may reach on its sheet and still be drawn as a wire or a bus between blocks (`berc arrange`, `DRAW-39`, `DRAW-58`) |
 | `drawing.arrange.bus_members` | 3 | fewest nets running between the same blocks that make a bus (`berc arrange`, `DRAW-39`, `DRAW-58`) |
 | `drawing.arrange.starts` | 8 | placements the arrangement of a sheet starts from (`berc arrange`, `DRAW-39`, `DRAW-58`) |
@@ -65,33 +68,33 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 
 | Check | Severity | Status |
 |---|---|---|
-| [`DRAW-1` Ground symbol not pointing down (rotated or mirrored)](draw-1.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-2` Positive supply symbol not pointing up (negative rails pointing down are right)](draw-2.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-3` Symbol pin, wire end, label anchor or sheet pin off the 1.27 mm connection grid ≈ WIRE-3](draw-3.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-4` Wire end or pin on the middle of another wire without a junction: drawn as a T, not connected ≈ WIRE-15](draw-4.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-5` Diagonal wire segment](draw-5.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-6` Wire drawn on top of another wire, or of zero length (left over after a drag)](draw-6.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-1` Ground symbol not pointing down (rotated or mirrored)](draw-1.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-2` Positive supply symbol not pointing up (negative rails pointing down are right)](draw-2.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-3` Symbol pin, wire end, label anchor or sheet pin off the 1.27 mm connection grid ≈ WIRE-3](draw-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-4` Wire end or pin on the middle of another wire without a junction: drawn as a T, not connected ≈ WIRE-15](draw-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-5` Diagonal wire segment](draw-5.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-6` Wire drawn on top of another wire, or of zero length (left over after a drag)](draw-6.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-7` Wire running through a symbol body, a field or a label](draw-7.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DRAW-8` Reference or value reading vertically: the fields of a rotated part turned with it instead of being placed horizontally](draw-8.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-8` Reference or value reading vertically: the fields of a rotated part turned with it instead of being placed horizontally](draw-8.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-9` Text overlapping other text, a symbol body or a wire (fields, labels, notes)](draw-9.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DRAW-10` Labels stacked next to each other but not aligned (anchors a grid step or two apart)](draw-10.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-10` Labels stacked next to each other but not aligned (anchors a grid step or two apart)](draw-10.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-11` Net label written vertically where a horizontal wire stub would carry it](draw-11.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-12` Symbol placed so its inputs face right and its outputs left (pin types as drawn, after rotation and mirror), against the sheet's left-to-right flow](draw-12.md) | info | <span class="berc-dot berc-done">●</span> done |
-| [`DRAW-13` Hierarchical sheet symbol with input pins on its right side or output pins on its left](draw-13.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-13` Hierarchical sheet symbol with input pins on its right side or output pins on its left](draw-13.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-14` Connector drawn in the middle of the circuit instead of at the sheet's edge, with its protection beside it](draw-14.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DRAW-15` Decoupling capacitor drawn far from the power pin it serves, or on another sheet ≈ LAY-17](draw-15.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-16` Drawing fills too little of the sheet (paper too big for it) or runs into the frame or the title block](draw-16.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-17` Drawing not centred on the sheet](draw-17.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-16` Drawing fills too little of the sheet (paper too big for it) or runs into the frame or the title block](draw-16.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-17` Drawing not centred on the sheet](draw-17.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-18` Sheet too dense to read at its paper size: split it](draw-18.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-19` Title block without a title, revision or date, or with a text variable that does not resolve](draw-19.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-20` Sheets of one project with different revisions in their title blocks](draw-20.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-21` Sheets of one project on mixed paper sizes, or a sheet larger than A3](draw-21.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-22` Reference designator hidden on a placed part (power symbols, logos and mounting holes aside)](draw-22.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-23` Value or a field says DNP, NF or DNF while the part's DNP attribute is not set: the sheet, the BOM and the placement files disagree ≈ BOM-13](draw-23.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-24` Text smaller than 1.27 mm (fields, labels, pin names, notes): unreadable on a print of the sheet's paper size](draw-24.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-25` Hierarchical sheet without a meaningful name (`Sheet1`, `Untitled`), or two sheets with the same title](draw-25.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-19` Title block without a title, revision or date, or with a text variable that does not resolve](draw-19.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-20` Sheets of one project with different revisions in their title blocks](draw-20.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-21` Sheets of one project on mixed paper sizes, or a sheet larger than A3](draw-21.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-22` Reference designator hidden on a placed part (power symbols, logos and mounting holes aside)](draw-22.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-23` Value or a field says DNP, NF or DNF while the part's DNP attribute is not set: the sheet, the BOM and the placement files disagree ≈ BOM-13](draw-23.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-24` Text smaller than 1.27 mm (fields, labels, pin names, notes): unreadable on a print of the sheet's paper size](draw-24.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`DRAW-25` Hierarchical sheet without a meaningful name (`Sheet1`, `Untitled`), or two sheets with the same title](draw-25.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-26` Sheet with calculated parts (feedback divider, current-set resistor, filter, timing) and no note that gives the calculation or the reason](draw-26.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-27` Colour set by hand on wires, labels or text: it carries meaning a black and white print loses](draw-27.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-27` Colour set by hand on wires, labels or text: it carries meaning a black and white print loses](draw-27.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-28` Label not lying on its wire: text hanging off the stub's end, or justified against its side (left of a block left-justified, right of it right-justified)](draw-28.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-29` Pin joined directly to another pin, with no wire between them](draw-29.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-30` Several power or ground symbols of one rail on one pin group of a part (adjacent pins on one side), instead of the pins wired together to one symbol](draw-30.md) | suggestion | <span class="berc-dot berc-done">●</span> done |

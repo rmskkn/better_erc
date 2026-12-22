@@ -27,6 +27,9 @@
 //! [grounds]
 //! enclosure = "metal_chassis"
 //!
+//! [i2c]
+//! bus_speed = "400k"
+//!
 //! [parts]
 //! lock = "parts.lock.toml"
 //!
@@ -270,7 +273,9 @@ impl ProjectFile {
                 "nets" => read_nets(&mut r, v, &mut config.nets)?,
                 "derating" => read_derating(&mut r, v, &mut config.derating)?,
                 "checks" => read_checks(&mut r, v, &mut config)?,
-                table @ ("drawing" | "grounds") => read_settings(&mut r, table, v, &mut config)?,
+                table @ ("drawing" | "grounds" | "i2c") => {
+                    read_settings(&mut r, table, v, &mut config)?;
+                }
                 "waiver" => waivers = read_waivers(&mut r, v)?,
                 "parts" => parts = read_parts(&mut r, v, &mut config)?,
                 "internals" => read_internals(&mut r, v, &mut config)?,
@@ -743,7 +748,7 @@ fn setting_text(r: &Reader, path: &str, v: &Value) -> Result<String, ProjectFile
     }
 }
 
-/// A shared setting table (`[drawing]`, `[grounds]`), flattened to its dotted keys (`drawing.fields.hide_defaults`)
+/// A shared setting table (`[drawing]`, `[grounds]`, `[i2c]`), flattened to its dotted keys (`drawing.fields.hide_defaults`)
 fn read_settings(
     r: &mut Reader,
     path: &str,

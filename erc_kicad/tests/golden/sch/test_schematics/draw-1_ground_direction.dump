@@ -1,0 +1,120 @@
+board draw-1_ground_direction
+label / local SIG1 at 27.94,45.72 net /SIG1
+label / local SIG2 at 66.04,45.72 net /SIG2
+label / local SIG3 at 104.14,45.72 net /SIG3
+label / local SIG4 at 142.24,45.72 net /SIG4
+label / local SIG5 at 180.34,45.72 net /SIG5
+label / local SIG6 at 218.44,45.72 net /SIG6
+label / power AGND at 83.82,60.96 net AGND
+label / power DGND at 165.1,60.96 net DGND
+label / power GND at 40.64,60.96 net GND
+label / power GND at 193.04,60.96 net GND
+label / power GND at 231.14,60.96 net GND
+label / power PGND at 127,60.96 net PGND
+net /SIG1 class = Default @ sch draw-1_ground_direction.kicad_sch note "effective net class"
+net /SIG1 kind named
+net /SIG2 class = Default @ sch draw-1_ground_direction.kicad_sch note "effective net class"
+net /SIG2 kind named
+net /SIG3 class = Default @ sch draw-1_ground_direction.kicad_sch note "effective net class"
+net /SIG3 kind named
+net /SIG4 class = Default @ sch draw-1_ground_direction.kicad_sch note "effective net class"
+net /SIG4 kind named
+net /SIG5 class = Default @ sch draw-1_ground_direction.kicad_sch note "effective net class"
+net /SIG5 kind named
+net /SIG6 class = Default @ sch draw-1_ground_direction.kicad_sch note "effective net class"
+net /SIG6 kind named
+net AGND class = Default @ sch draw-1_ground_direction.kicad_sch note "effective net class"
+net AGND kind power
+net DGND class = Default @ sch draw-1_ground_direction.kicad_sch note "effective net class"
+net DGND kind power
+net GND class = Default @ sch draw-1_ground_direction.kicad_sch note "effective net class"
+net GND kind power
+net PGND class = Default @ sch draw-1_ground_direction.kicad_sch note "effective net class"
+net PGND kind power
+part R1 field Value = 10k @ sch draw-1_ground_direction.kicad_sch
+part R1 flag dnp = no @ sch draw-1_ground_direction.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-1_ground_direction.kicad_sch
+part R1 flag in_bom = yes @ sch draw-1_ground_direction.kicad_sch
+part R1 flag on_board = yes @ sch draw-1_ground_direction.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d1010000-0000-4000-8000-000000000005 line 24 at 40.64,50.8 rot 0
+part R1 value = text 10k @ sch draw-1_ground_direction.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-1_ground_direction.kicad_sch
+part R2 flag dnp = no @ sch draw-1_ground_direction.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-1_ground_direction.kicad_sch
+part R2 flag in_bom = yes @ sch draw-1_ground_direction.kicad_sch
+part R2 flag on_board = yes @ sch draw-1_ground_direction.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d1010000-0000-4000-8000-00000000000d line 29 at 78.74,50.8 rot 0
+part R2 value = text 10k @ sch draw-1_ground_direction.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch draw-1_ground_direction.kicad_sch
+part R3 flag dnp = no @ sch draw-1_ground_direction.kicad_sch
+part R3 flag exclude_from_sim = no @ sch draw-1_ground_direction.kicad_sch
+part R3 flag in_bom = yes @ sch draw-1_ground_direction.kicad_sch
+part R3 flag on_board = yes @ sch draw-1_ground_direction.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d1010000-0000-4000-8000-000000000016 line 35 at 116.84,50.8 rot 0
+part R3 value = text 10k @ sch draw-1_ground_direction.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch draw-1_ground_direction.kicad_sch
+part R4 flag dnp = no @ sch draw-1_ground_direction.kicad_sch
+part R4 flag exclude_from_sim = no @ sch draw-1_ground_direction.kicad_sch
+part R4 flag in_bom = yes @ sch draw-1_ground_direction.kicad_sch
+part R4 flag on_board = yes @ sch draw-1_ground_direction.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid d1010000-0000-4000-8000-000000000020 line 42 at 154.94,50.8 rot 0
+part R4 value = text 10k @ sch draw-1_ground_direction.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch draw-1_ground_direction.kicad_sch
+part R5 flag dnp = no @ sch draw-1_ground_direction.kicad_sch
+part R5 flag exclude_from_sim = no @ sch draw-1_ground_direction.kicad_sch
+part R5 flag in_bom = yes @ sch draw-1_ground_direction.kicad_sch
+part R5 flag on_board = yes @ sch draw-1_ground_direction.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid d1010000-0000-4000-8000-00000000002a line 49 at 193.04,50.8 rot 0
+part R5 value = text 10k @ sch draw-1_ground_direction.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch draw-1_ground_direction.kicad_sch
+part R6 flag dnp = no @ sch draw-1_ground_direction.kicad_sch
+part R6 flag exclude_from_sim = no @ sch draw-1_ground_direction.kicad_sch
+part R6 flag in_bom = yes @ sch draw-1_ground_direction.kicad_sch
+part R6 flag on_board = yes @ sch draw-1_ground_direction.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid d1010000-0000-4000-8000-000000000032 line 54 at 231.14,50.8 rot 0
+part R6 value = text 10k @ sch draw-1_ground_direction.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /SIG1
+pin R1 1 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R2 1 name "" unit 1 net /SIG2
+pin R2 1 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R2 2 name "" unit 1 net AGND
+pin R2 2 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R3 1 name "" unit 1 net /SIG3
+pin R3 1 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R3 2 name "" unit 1 net PGND
+pin R3 2 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R4 1 name "" unit 1 net /SIG4
+pin R4 1 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R4 2 name "" unit 1 net DGND
+pin R4 2 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R5 1 name "" unit 1 net /SIG5
+pin R5 1 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R6 1 name "" unit 1 net /SIG6
+pin R6 1 type = passive @ sch draw-1_ground_direction.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch draw-1_ground_direction.kicad_sch
+sheet / name "" file draw-1_ground_direction.kicad_sch uuid /
+source file draw-1_ground_direction.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

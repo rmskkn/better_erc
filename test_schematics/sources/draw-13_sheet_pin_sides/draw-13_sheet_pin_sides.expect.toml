@@ -1,0 +1,81 @@
+# What better_erc finds on draw-13_sheet_pin_sides.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-13_sheet_pin_sides"]
+
+[[finding]]
+check = "DRAW-13"
+subjects = ["item sheet Backwards", "sheet /"]
+
+[[finding]]
+check = "DRAW-13"
+subjects = ["item sheet Output left", "sheet /"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /Backwards/"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /Backwards/"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /Backwards/"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Correct: Forward has its...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Fails: Backwards has its...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R101.1 pin", "sheet /Backwards/"]
+
+[[finding]]
+check = "DRAW-41"
+subjects = ["item R102.1 pin", "sheet /Backwards/"]
+
+[[finding]]
+check = "NAME-6"
+subjects = ["board draw-13_sheet_pin_sides"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /BUS1", "pin R102.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /BUS2", "pin R202.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /BUS3", "pin R302.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /BUS4", "pin R402.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN1", "pin R101.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN2", "pin R201.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN3", "pin R301.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN4", "pin R401.1"]

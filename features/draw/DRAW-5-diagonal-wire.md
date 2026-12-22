@@ -1,6 +1,6 @@
 ---
 id: DRAW-5
 title: Diagonal wire
-status: planned
+status: done
 summary: Diagonal wire segment.
 ---

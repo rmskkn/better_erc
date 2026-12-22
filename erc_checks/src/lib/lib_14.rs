@@ -18,7 +18,7 @@ static META: CheckMeta = CheckMeta {
 };
 
 /// `A` for unit 1, `B` for 2: KiCad's letters when the symbol names no unit
-fn unit_name(names: &[(u32, String)], unit: u32) -> String {
+pub(super) fn unit_name(names: &[(u32, String)], unit: u32) -> String {
     names
         .iter()
         .find(|(u, _)| *u == unit)

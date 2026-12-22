@@ -1,0 +1,481 @@
+board i2c-21_bus_capacitance
+label / local SCL1 at 43.18,48.26 net /SCL1
+label / local SCL1 at 50.8,118.11 net /SCL1
+label / local SCL1 at 147.32,54.61 net /SCL1
+label / local SCL1 at 187.96,88.9 net /SCL1
+label / local SCL2 at 43.18,53.34 net /SCL2
+label / local SCL2 at 147.32,118.11 net /SCL2
+label / local SCL2 at 236.22,88.9 net /SCL2
+label / local SCL2 at 243.84,54.61 net /SCL2
+label / local SCL3 at 43.18,58.42 net /SCL3
+label / local SCL3 at 238.76,124.46 net /SCL3
+label / local SCL3 at 284.48,88.9 net /SCL3
+label / local SCL3 at 332.74,88.9 net /SCL3
+label / local SCL3 at 340.36,54.61 net /SCL3
+label / local SCL4 at 91.44,48.26 net /SCL4
+label / local SCL4 at 99.06,90.17 net /SCL4
+label / local SCL4 at 287.02,124.46 net /SCL4
+label / local SDA1 at 43.18,50.8 net /SDA1
+label / local SDA1 at 99.06,118.11 net /SDA1
+label / local SDA1 at 187.96,91.44 net /SDA1
+label / local SDA1 at 195.58,54.61 net /SDA1
+label / local SDA2 at 43.18,55.88 net /SDA2
+label / local SDA2 at 195.58,118.11 net /SDA2
+label / local SDA2 at 236.22,91.44 net /SDA2
+label / local SDA2 at 292.1,54.61 net /SDA2
+label / local SDA3 at 43.18,60.96 net /SDA3
+label / local SDA3 at 50.8,90.17 net /SDA3
+label / local SDA3 at 238.76,127 net /SDA3
+label / local SDA3 at 284.48,91.44 net /SDA3
+label / local SDA3 at 332.74,91.44 net /SDA3
+label / local SDA4 at 91.44,50.8 net /SDA4
+label / local SDA4 at 147.32,90.17 net /SDA4
+label / local SDA4 at 287.02,127 net /SDA4
+label / power +3V3 at 43.18,43.18 net +3V3
+label / power +3V3 at 50.8,82.55 net +3V3
+label / power +3V3 at 50.8,153.67 net +3V3
+label / power +3V3 at 91.44,43.18 net +3V3
+label / power +3V3 at 99.06,82.55 net +3V3
+label / power +3V3 at 147.32,46.99 net +3V3
+label / power +3V3 at 147.32,82.55 net +3V3
+label / power +3V3 at 187.96,83.82 net +3V3
+label / power +3V3 at 195.58,46.99 net +3V3
+label / power +3V3 at 236.22,83.82 net +3V3
+label / power +3V3 at 238.76,119.38 net +3V3
+label / power +3V3 at 243.84,46.99 net +3V3
+label / power +3V3 at 284.48,83.82 net +3V3
+label / power +3V3 at 287.02,119.38 net +3V3
+label / power +3V3 at 292.1,46.99 net +3V3
+label / power +3V3 at 332.74,83.82 net +3V3
+label / power +3V3 at 340.36,46.99 net +3V3
+label / power +3V3 at 340.36,118.11 net +3V3
+label / power GND at 43.18,45.72 net GND
+label / power GND at 50.8,125.73 net GND
+label / power GND at 50.8,161.29 net GND
+label / power GND at 91.44,45.72 net GND
+label / power GND at 99.06,125.73 net GND
+label / power GND at 147.32,125.73 net GND
+label / power GND at 187.96,86.36 net GND
+label / power GND at 195.58,125.73 net GND
+label / power GND at 236.22,86.36 net GND
+label / power GND at 238.76,121.92 net GND
+label / power GND at 284.48,86.36 net GND
+label / power GND at 287.02,121.92 net GND
+label / power GND at 332.74,86.36 net GND
+label / power GND at 340.36,125.73 net GND
+net +3V3 class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net +3V3 kind power
+net /SCL1 class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net /SCL1 kind named
+net /SCL2 class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net /SCL2 kind named
+net /SCL3 class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net /SCL3 kind named
+net /SCL4 class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net /SCL4 kind named
+net /SDA1 class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net /SDA1 kind named
+net /SDA2 class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net /SDA2 kind named
+net /SDA3 class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net /SDA3 kind named
+net /SDA4 class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net /SDA4 kind named
+net GND class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U2-PA2-Pad5) class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net unconnected-(U2-PA2-Pad5) kind unconnected
+net unconnected-(U2-PA3-Pad6) class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net unconnected-(U2-PA3-Pad6) kind unconnected
+net unconnected-(U2-PA4-Pad7) class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net unconnected-(U2-PA4-Pad7) kind unconnected
+net unconnected-(U2-PA5-Pad8) class = Default @ sch i2c-21_bus_capacitance.kicad_sch note "effective net class"
+net unconnected-(U2-PA5-Pad8) kind unconnected
+part C1 field Value = 470p @ sch i2c-21_bus_capacitance.kicad_sch
+part C1 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part C1 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part C1 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part C1 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000127 line 398 at 50.8,121.92 rot 0
+part C1 value = text 470p @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part C2 field Value = 470p @ sch i2c-21_bus_capacitance.kicad_sch
+part C2 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part C2 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part C2 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part C2 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000133 line 414 at 99.06,121.92 rot 0
+part C2 value = text 470p @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part C3 field Value = 100p @ sch i2c-21_bus_capacitance.kicad_sch
+part C3 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part C3 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part C3 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part C3 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000139 line 430 at 147.32,121.92 rot 0
+part C3 value = text 100p @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part C4 field Value = 100p @ sch i2c-21_bus_capacitance.kicad_sch
+part C4 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part C4 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part C4 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part C4 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000145 line 446 at 195.58,121.92 rot 0
+part C4 value = text 100p @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part C5 field Value = 100n @ sch i2c-21_bus_capacitance.kicad_sch
+part C5 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part C5 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part C5 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part C5 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000180 line 536 at 50.8,157.48 rot 0
+part C5 value = text 100n @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part J1 field Value = CABLE @ sch i2c-21_bus_capacitance.kicad_sch
+part J1 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part J1 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part J1 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part J1 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part J1 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J1 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000151 line 462 at 243.84,121.92 rot 0
+part J1 value = text CABLE @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part J2 field Value = CABLE @ sch i2c-21_bus_capacitance.kicad_sch
+part J2 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part J2 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part J2 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part J2 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000162 line 488 at 292.1,121.92 rot 0
+part J2 value = text CABLE @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part J9 field Value = PWR @ sch i2c-21_bus_capacitance.kicad_sch
+part J9 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part J9 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part J9 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part J9 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part J9 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J9 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000173 line 514 at 340.36,121.92 rot 0
+part J9 value = text PWR @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part R1 field Value = 2.2k @ sch i2c-21_bus_capacitance.kicad_sch
+part R1 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R1 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R1 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R1 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000035 line 166 at 147.32,50.8 rot 0
+part R1 value = text 2.2k @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part R2 field Value = 2.2k @ sch i2c-21_bus_capacitance.kicad_sch
+part R2 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R2 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R2 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R2 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000041 line 182 at 195.58,50.8 rot 0
+part R2 value = text 2.2k @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part R3 field Value = 2.2k @ sch i2c-21_bus_capacitance.kicad_sch
+part R3 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R3 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R3 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R3 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000047 line 198 at 243.84,50.8 rot 0
+part R3 value = text 2.2k @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part R4 field Value = 2.2k @ sch i2c-21_bus_capacitance.kicad_sch
+part R4 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R4 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R4 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R4 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000053 line 214 at 292.1,50.8 rot 0
+part R4 value = text 2.2k @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part R5 field Value = 2.2k @ sch i2c-21_bus_capacitance.kicad_sch
+part R5 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R5 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R5 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R5 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000059 line 230 at 340.36,50.8 rot 0
+part R5 value = text 2.2k @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part R6 field Value = 2.2k @ sch i2c-21_bus_capacitance.kicad_sch
+part R6 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R6 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R6 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R6 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000065 line 246 at 50.8,86.36 rot 0
+part R6 value = text 2.2k @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part R7 field Value = 2.2k @ sch i2c-21_bus_capacitance.kicad_sch
+part R7 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R7 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R7 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R7 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000071 line 262 at 99.06,86.36 rot 0
+part R7 value = text 2.2k @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part R8 field Value = 2.2k @ sch i2c-21_bus_capacitance.kicad_sch
+part R8 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R8 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part R8 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R8 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000077 line 278 at 147.32,86.36 rot 0
+part R8 value = text 2.2k @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part U1 field Value = STM32 @ sch i2c-21_bus_capacitance.kicad_sch
+part U1 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U1 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U1 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U1 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U1 lib MCU_Test:MCU_Generic8 sheet / symbol MCU_Test:MCU_Generic8
+part U1 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000001 line 102 at 50.8,50.8 rot 0
+part U1 value = text STM32 @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part U2 field Value = STM32 @ sch i2c-21_bus_capacitance.kicad_sch
+part U2 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U2 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U2 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U2 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U2 lib MCU_Test:MCU_Generic8 sheet / symbol MCU_Test:MCU_Generic8
+part U2 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000020 line 136 at 99.06,50.8 rot 0
+part U2 value = text STM32 @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part U3 field Value = SHT40 @ sch i2c-21_bus_capacitance.kicad_sch
+part U3 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U3 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U3 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U3 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U3 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U3 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000083 line 294 at 195.58,86.36 rot 0
+part U3 value = text SHT40 @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part U4 field Value = SHT40 @ sch i2c-21_bus_capacitance.kicad_sch
+part U4 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U4 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U4 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U4 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U4 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U4 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000094 line 320 at 243.84,86.36 rot 0
+part U4 value = text SHT40 @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part U5 field Value = SHT40 @ sch i2c-21_bus_capacitance.kicad_sch
+part U5 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U5 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U5 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U5 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U5 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U5 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000105 line 346 at 292.1,86.36 rot 0
+part U5 value = text SHT40 @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+part U6 field Value = TMP117 @ sch i2c-21_bus_capacitance.kicad_sch
+part U6 flag dnp = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U6 flag exclude_from_sim = no @ sch i2c-21_bus_capacitance.kicad_sch
+part U6 flag in_bom = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U6 flag on_board = yes @ sch i2c-21_bus_capacitance.kicad_sch
+part U6 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U6 unit 1 sheet / uuid 12c21001-0000-4000-8000-000000000116 line 372 at 340.36,86.36 rot 0
+part U6 value = text TMP117 @ sch i2c-21_bus_capacitance.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /SCL1
+pin C1 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin C2 1 name "" unit 1 net /SDA1
+pin C2 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin C3 1 name "" unit 1 net /SCL2
+pin C3 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin C4 1 name "" unit 1 net /SDA2
+pin C4 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin C5 1 name "" unit 1 net +3V3
+pin C5 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /SCL3
+pin J1 3 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin J1 4 name Pin_4 unit 1 net /SDA3
+pin J1 4 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +3V3
+pin J2 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /SCL4
+pin J2 3 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin J2 4 name Pin_4 unit 1 net /SDA4
+pin J2 4 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin J9 1 name Pin_1 unit 1 net +3V3
+pin J9 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin J9 2 name Pin_2 unit 1 net GND
+pin J9 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R1 2 name "" unit 1 net /SCL1
+pin R1 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R2 2 name "" unit 1 net /SDA1
+pin R2 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R3 2 name "" unit 1 net /SCL2
+pin R3 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R4 2 name "" unit 1 net /SDA2
+pin R4 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R5 2 name "" unit 1 net /SCL3
+pin R5 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R6 2 name "" unit 1 net /SDA3
+pin R6 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R7 2 name "" unit 1 net /SCL4
+pin R7 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin R8 2 name "" unit 1 net /SDA4
+pin R8 2 type = passive @ sch i2c-21_bus_capacitance.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U1 3 name PA0 unit 1 net /SCL1
+pin U1 3 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U1 4 name PA1 unit 1 net /SDA1
+pin U1 4 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U1 5 name PA2 unit 1 net /SCL2
+pin U1 5 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U1 6 name PA3 unit 1 net /SDA2
+pin U1 6 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U1 7 name PA4 unit 1 net /SCL3
+pin U1 7 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U1 8 name PA5 unit 1 net /SDA3
+pin U1 8 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U2 3 name PA0 unit 1 net /SCL4
+pin U2 3 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U2 4 name PA1 unit 1 net /SDA4
+pin U2 4 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U2 5 name PA2 unit 1 net unconnected-(U2-PA2-Pad5)
+pin U2 5 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U2 6 name PA3 unit 1 net unconnected-(U2-PA3-Pad6)
+pin U2 6 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U2 7 name PA4 unit 1 net unconnected-(U2-PA4-Pad7)
+pin U2 7 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U2 8 name PA5 unit 1 net unconnected-(U2-PA5-Pad8)
+pin U2 8 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U3 3 name SCL unit 1 net /SCL1
+pin U3 3 type = input @ sch i2c-21_bus_capacitance.kicad_sch
+pin U3 4 name SDA unit 1 net /SDA1
+pin U3 4 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U4 3 name SCL unit 1 net /SCL2
+pin U4 3 type = input @ sch i2c-21_bus_capacitance.kicad_sch
+pin U4 4 name SDA unit 1 net /SDA2
+pin U4 4 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U5 3 name SCL unit 1 net /SCL3
+pin U5 3 type = input @ sch i2c-21_bus_capacitance.kicad_sch
+pin U5 4 name SDA unit 1 net /SDA3
+pin U5 4 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch i2c-21_bus_capacitance.kicad_sch
+pin U6 3 name SCL unit 1 net /SCL3
+pin U6 3 type = input @ sch i2c-21_bus_capacitance.kicad_sch
+pin U6 4 name SDA unit 1 net /SDA3
+pin U6 4 type = bidirectional @ sch i2c-21_bus_capacitance.kicad_sch
+sheet / name "" file i2c-21_bus_capacitance.kicad_sch uuid /
+source file i2c-21_bus_capacitance.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 9c9b71d5af45b433
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Test:MCU_Generic8 description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Generic8 field Description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Generic8 field Reference U
+symbol MCU_Test:MCU_Generic8 field Value MCU_Generic8
+symbol MCU_Test:MCU_Generic8 hash 7baff662acb1c3d9
+symbol MCU_Test:MCU_Generic8 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Test:MCU_Generic8 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Test:MCU_Generic8 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 pin 8 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 units 1
+symbol Sensor:I2C_Sensor_Test description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Reference U
+symbol Sensor:I2C_Sensor_Test field Value I2C_Sensor_Test
+symbol Sensor:I2C_Sensor_Test hash 72ea6e3ddb608455
+symbol Sensor:I2C_Sensor_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor:I2C_Sensor_Test pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor:I2C_Sensor_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

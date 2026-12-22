@@ -47,10 +47,6 @@ also = ["RAIL-1"]
 
 [[finding]]
 check = "TEST-1"
-subjects = ["part U1", "pin U1.5", "pin U1.6"]
-
-[[finding]]
-check = "TEST-1"
 subjects = ["part U2", "pin U2.4"]
 
 [[finding]]
@@ -72,3 +68,8 @@ subjects = ["net /OUT2", "pin U2.4"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /OUT3", "pin U3.4"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.5", "pin U1.6"]
+also = ["TEST-1"]

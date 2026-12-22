@@ -235,6 +235,45 @@ fn merging_keeps_counts_exit_code_and_machine_formats() {
     assert!(!md_full.contains("more of the same"));
 }
 
+/// The style checks' findings come after all others under their own heading, folded in Markdown; JSON keeps one list
+#[test]
+fn style_findings_are_a_group_of_their_own() {
+    let p = sources().join("test_schematics.kicad_sch");
+    let args = ["check", p.to_str().unwrap()];
+    let v = json(&berc(&[&args[..], &["--format", "json"]].concat()));
+    let style = v["findings"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter(|f| better_erc::checks::is_style(f["check"].as_str().unwrap()))
+        .count();
+    assert!(style > 0);
+    let is_style_line = |l: &&str| {
+        l.split_whitespace()
+            .nth(1)
+            .is_some_and(better_erc::checks::is_style)
+    };
+    let text = stdout(&berc(&args));
+    let (before, group) = text
+        .split_once(&format!("\nDrawing style ({style})\n"))
+        .unwrap_or_else(|| panic!("no group of {style}: {text}"));
+    assert_eq!(before.lines().find(is_style_line), None);
+    let group = group.split("\n\n").next().unwrap();
+    assert!(group.lines().any(|l| is_style_line(&l)), "{group}");
+    assert!(
+        group
+            .lines()
+            .filter(|l| is_finding_line(l))
+            .all(|l| is_style_line(&l)),
+        "{group}"
+    );
+    let md = stdout(&berc(&[&args[..], &["--format", "md"]].concat()));
+    assert!(
+        md.contains(&format!("<summary>Drawing style ({style})</summary>")),
+        "{md}"
+    );
+}
+
 /// Without a path, `berc check`, `berc place-fields` and `berc fields sync` take the design in the current
 /// directory
 #[test]
@@ -438,8 +477,8 @@ fn sarif_is_structurally_valid() {
     let driver = &run["tool"]["driver"];
     assert_eq!(driver["name"], "better_erc");
     let rules = driver["rules"].as_array().unwrap();
-    // A rule per check that ran: the eight I2C checks
-    assert_eq!(rules.len(), 8);
+    // A rule per check that ran: the eleven I2C checks
+    assert_eq!(rules.len(), 11);
     for r in rules {
         let id = r["id"].as_str().unwrap();
         assert!(

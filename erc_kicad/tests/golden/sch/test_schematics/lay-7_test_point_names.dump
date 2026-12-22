@@ -1,0 +1,199 @@
+board lay-7_test_point_names
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 160,130 rot 0 mount smd
+fp R1 text F.Fab 10k at 160,132.5 size 1
+fp R1 text F.SilkS R1 at 160,127.5 size 1
+fp TP1 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 100,100 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP1 text F.Fab TestPoint at 100,102.5 size 1
+fp TP1 text F.SilkS TP1 at 100,97.5 size 1
+fp TP2 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 115,100 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP2 text F.Fab TestPoint at 115,102.5 size 1
+fp TP2 text F.SilkS TP2 at 115,97.5 size 1
+fp TP3 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 130,100 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP3 text F.Fab TestPoint at 130,102.5 size 1
+fp TP3 text F.SilkS ${NET_NAME(1)} at 130,101.8 size 1
+fp TP3 text F.SilkS TP3 at 130,97.5 size 1
+fp TP4 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 145,100 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP4 text F.Fab TestPoint at 145,102.5 size 1
+fp TP4 text F.Fab VBUS at 145,101.8 size 1
+fp TP4 text F.SilkS TP4 at 145,97.5 size 1
+fp TP5 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 100,130 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP5 text F.Fab TestPoint at 100,132.5 size 1
+fp TP5 text F.SilkS TP5 at 100,127.5 size 1
+fp TP6 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 115,130 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP6 text F.Fab TestPoint at 115,132.5 size 1
+fp TP6 text F.SilkS TP6 at 115,127.5 size 1
+fp TP7 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side back at 130,130 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP7 text B.Fab TestPoint at 130,132.5 size 1 mirrored
+fp TP7 text B.SilkS TP7 at 130,127.5 size 1 mirrored
+fp TP8 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 145,130 rot 0 exclude_from_pos_files exclude_from_bom
+fp TP8 text F.Fab TestPoint at 145,132.5 size 1
+fp TP8 text F.SilkS TP8 at 145,127.5 size 1
+label / local +3V3 at 50.8,101.6 net /+3V3
+label / local BOOT0 at 76.2,101.6 net /BOOT0
+label / local NRST at 76.2,50.8 net /NRST
+label / local SWCLK at 25.4,50.8 net /SWCLK
+label / local SWCLK at 127,109.22 net /SWCLK
+label / local SWDIO at 50.8,50.8 net /SWDIO
+label / local UART_TX at 25.4,101.6 net /UART_TX
+label / local VBUS at 101.6,50.8 net /VBUS
+layout file lay-7_test_point_names.kicad_pcb
+net /+3V3 class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /BOOT0 class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
+net /BOOT0 kind named
+net /NRST class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
+net /NRST kind named
+net /SWCLK class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
+net /SWCLK kind named
+net /SWDIO class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
+net /SWDIO kind named
+net /UART_TX class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
+net /UART_TX kind named
+net /VBUS class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
+net /VBUS kind named
+net Net-(R1-Pad1) class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
+net Net-(R1-Pad1) kind auto
+pad R1 1 kind smd shape rect at 159.175,130 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net Net-(R1-Pad1)
+pad R1 2 kind smd shape rect at 160.825,130 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /SWCLK
+pad TP1 1 kind smd shape circle at 100,100 rot 0 size 1,1 layers F.Cu,F.Mask net /SWCLK
+pad TP2 1 kind smd shape circle at 115,100 rot 0 size 1,1 layers F.Cu,F.Mask net /SWDIO
+pad TP3 1 kind smd shape circle at 130,100 rot 0 size 1,1 layers F.Cu,F.Mask net /NRST
+pad TP4 1 kind smd shape circle at 145,100 rot 0 size 1,1 layers F.Cu,F.Mask net /VBUS
+pad TP5 1 kind smd shape circle at 100,130 rot 0 size 1,1 layers F.Cu,F.Mask net /UART_TX
+pad TP6 1 kind smd shape circle at 115,130 rot 0 size 1,1 layers F.Cu,F.Mask net /+3V3
+pad TP7 1 kind smd shape circle at 130,130 rot 0 size 1,1 layers B.Cu,B.Mask net /BOOT0
+pad TP8 1 kind smd shape circle at 145,130 rot 0 size 1,1 layers F.Cu,F.Mask net Net-(R1-Pad1)
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-7_test_point_names.kicad_sch
+part R1 field Value = 10k @ sch lay-7_test_point_names.kicad_sch
+part R1 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part R1 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part R1 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000059 line 82 at 127,105.41 rot 0
+part R1 value = text 10k @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+part TP1 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch lay-7_test_point_names.kicad_sch
+part TP1 field Value = TestPoint @ sch lay-7_test_point_names.kicad_sch
+part TP1 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part TP1 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part TP1 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP1 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000002 line 27 at 25.4,50.8 rot 0
+part TP1 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+part TP2 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch lay-7_test_point_names.kicad_sch
+part TP2 field Value = TestPoint @ sch lay-7_test_point_names.kicad_sch
+part TP2 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part TP2 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part TP2 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part TP2 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part TP2 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP2 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000009 line 34 at 50.8,50.8 rot 0
+part TP2 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+part TP3 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch lay-7_test_point_names.kicad_sch
+part TP3 field Value = TestPoint @ sch lay-7_test_point_names.kicad_sch
+part TP3 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part TP3 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part TP3 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part TP3 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part TP3 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP3 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000016 line 41 at 76.2,50.8 rot 0
+part TP3 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+part TP4 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch lay-7_test_point_names.kicad_sch
+part TP4 field Value = TestPoint @ sch lay-7_test_point_names.kicad_sch
+part TP4 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part TP4 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part TP4 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part TP4 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part TP4 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP4 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000024 line 48 at 101.6,50.8 rot 0
+part TP4 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+part TP5 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch lay-7_test_point_names.kicad_sch
+part TP5 field Value = TestPoint @ sch lay-7_test_point_names.kicad_sch
+part TP5 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part TP5 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part TP5 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part TP5 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part TP5 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP5 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000032 line 55 at 25.4,101.6 rot 0
+part TP5 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+part TP6 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch lay-7_test_point_names.kicad_sch
+part TP6 field Value = TestPoint @ sch lay-7_test_point_names.kicad_sch
+part TP6 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part TP6 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part TP6 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part TP6 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part TP6 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP6 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000039 line 62 at 50.8,101.6 rot 0
+part TP6 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+part TP7 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch lay-7_test_point_names.kicad_sch
+part TP7 field Value = TestPoint @ sch lay-7_test_point_names.kicad_sch
+part TP7 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part TP7 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part TP7 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part TP7 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part TP7 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP7 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000046 line 69 at 76.2,101.6 rot 0
+part TP7 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+part TP8 field Footprint = TestPoint:TestPoint_Pad_D1.0mm @ sch lay-7_test_point_names.kicad_sch
+part TP8 field Value = TestPoint @ sch lay-7_test_point_names.kicad_sch
+part TP8 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part TP8 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part TP8 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part TP8 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part TP8 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP8 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000053 line 76 at 101.6,101.6 rot 0
+part TP8 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+pcbnet /+3V3
+pcbnet /BOOT0
+pcbnet /NRST
+pcbnet /SWCLK
+pcbnet /SWDIO
+pcbnet /UART_TX
+pcbnet /VBUS
+pcbnet Net-(R1-Pad1)
+pin R1 1 name "" unit 1 net Net-(R1-Pad1)
+pin R1 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin R1 2 name "" unit 1 net /SWCLK
+pin R1 2 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin TP1 1 name 1 unit 1 net /SWCLK
+pin TP1 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin TP2 1 name 1 unit 1 net /SWDIO
+pin TP2 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin TP3 1 name 1 unit 1 net /NRST
+pin TP3 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin TP4 1 name 1 unit 1 net /VBUS
+pin TP4 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin TP5 1 name 1 unit 1 net /UART_TX
+pin TP5 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin TP6 1 name 1 unit 1 net /+3V3
+pin TP6 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin TP7 1 name 1 unit 1 net /BOOT0
+pin TP7 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin TP8 1 name 1 unit 1 net Net-(R1-Pad1)
+pin TP8 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+sheet / name "" file lay-7_test_point_names.kicad_sch uuid /
+source file lay-7_test_point_names.kicad_pcb
+source file lay-7_test_point_names.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:TestPoint description "test point"
+symbol Connector:TestPoint field Description "test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash 456cfa667c76b537
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+text F.SilkS 3.3V at 115,132 size 1
+text F.SilkS BOOT0 at 130,132 size 1
+text F.SilkS SWDIO at 115,102 size 1
+text F.SilkS TX at 100,132 size 1
+text F.SilkS VBUS at 165,100 size 1

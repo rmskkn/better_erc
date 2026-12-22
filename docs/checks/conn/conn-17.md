@@ -48,4 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: the same power and ground positions on every connector of a type, or different connector types, keyings or colours for different functions
 ```
 
+CONN-17 also fires on the test schematics of other checks: `conn-15_debug_pinouts`, `conn-18_supply_next_to_ground`, `conn-19_high_voltage_next_to_logic`.
+
 <!-- berc:generated-end -->

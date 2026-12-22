@@ -49,6 +49,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: add the project's active-low marker to the net name (NAME-1)
 ```
 
-NAME-10 also fires on the test schematics of other checks: `clk-14_push_pull_reset`, `clk-15_shared_reset`, `clk-5_reset_pull_ups`, `clk-7_reset_capacitors`, `dbg-8_open_drain_pull_ups`, `io-15_no_connect_flag`, `io-15_open_drain_flags`, `logic-8_polarity`, `mem-10_ddr_reset_cke`.
+NAME-10 also fires on the test schematics of other checks: `clk-14_push_pull_reset`, `clk-15_shared_reset`, `clk-5_reset_pull_ups`, `clk-7_reset_capacitors`, `conn-15_debug_pinouts`, `dbg-8_open_drain_pull_ups`, `io-15_no_connect_flag`, `io-15_open_drain_flags`, `logic-8_polarity`, `mem-10_ddr_reset_cke`.
 
 <!-- berc:generated-end -->
