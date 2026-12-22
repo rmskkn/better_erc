@@ -14,13 +14,13 @@
 
 **Why it matters.** The symbol is usually shared across the voltage options and the value field is copied from the BOM, so the sheet reads "1V8" next to a 3.3 V part and nothing looks wrong. Every part on the rail gets the wrong supply.
 
-**Example.** The same miss on two boards: B153A U802 and B200A U1602 are TLV70233 (3.3 V) on `+1V8_LDO`. On B200A every "1.8 V" IO and I2C level was ~3.2 V; both rev B change lists swap to a TLV70218.
+**Example.** A TLV70233 (3.3 V) feeds a `+1V8` net. Fed from a 3.3 V rail, it puts out about 3.2 V, and every "1.8 V" IO and I2C level on the board is at that voltage. The part for this net is the TLV70218.
 
 **How to check.** Decode the voltage from the MPN with the family's nomenclature (TLV702xx: "XX is nominal output voltage"), compare with the output net's voltage (`NET-5`), and check every MPN option of the BOM line, not only the first.
 
 **Fix.** Order the right voltage option, and put the voltage in the symbol's value so the sheet shows it.
 
-**References.** TLV702 §11.1.2 Device Nomenclature; B153 and B200 rev B change lists.
+**References.** TLV702 §11.1.2 Device Nomenclature.
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

@@ -14,13 +14,13 @@
 
 **Why it matters.** Without a mark, the person or the inspection camera that checks orientation has nothing to compare against: rotated ICs and reversed diodes pass inspection and the board is dead or burns at first power. Marks hidden under the part body are just as useless after placement. Since the mark lives in the library footprint, every board that uses the footprint inherits the gap; `LAY-6` checks the board, this check fixes it at the source.
 
-**Example.** On B125A U3 and U12 had their pin-1 text on a mechanical layer only, so the assembled board showed nothing; on B135B D201 and D601/D603 needed a clear and consistent pin-1 mark; on B153A the ISOM optocoupler had no pin-1 mark at all, and the rev B change list asks for bigger marks with text across the board.
+**Example.** An IC has its pin-1 text on a mechanical layer only, so the assembled board shows nothing; diodes on the same board use inconsistent pin-1 marks; an optocoupler has no pin-1 mark at all.
 
 **How to check.** For footprints of polarized parts, look for silk graphics near pad 1 (or the cathode pad) outside the part body, and a pin-1 feature on the fab layer. A heuristic, so it reports candidates for review.
 
 **Fix.** Add the mark per KLC F5.1 (a filled chevron for SMD, a bar for diodes, `+` for polarized capacitors, placed so it stays visible after assembly) and the bevel or arrow on the fab layer per F5.2.
 
-**References.** KLC F5.1 (silkscreen: polarity marking / pin-1 designator), F5.2 (fabrication layer: pin-1 location); B125 rev B, B135 rev C and B153 rev B change lists.
+**References.** KLC F5.1 (silkscreen: polarity marking / pin-1 designator), F5.2 (fabrication layer: pin-1 location).
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

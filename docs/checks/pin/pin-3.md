@@ -16,7 +16,7 @@
 
 **Why it matters.** Whatever is plugged in can short the pin: a miswired cable, a dead adapter card, a probe slip. The short pulls down the rail the MCU runs on, so the board browns out instead of reporting the fault, and a polyfuse takes from milliseconds to seconds to trip, which is long enough to reset everything and sometimes to latch a regulator off.
 
-**Example.** B200A J102 pin 1 `+3V3_OUT` is the `+3V3_DCDC` rail through polyfuse F102, pin 29 `+5V0_OUT` is VBUS through F101 (SMD1206B010, 100 mA hold, 300 mA trip). A short on pin 1 drags the MCU's own 3.3 V down until F102 heats up. Load switches were considered for rev B and dropped for lack of space; switching and current sense go on an optional power adapter instead (change list, 14 Oct 2026). That is a decision, and the check exists so it is made on purpose.
+**Example.** A header's 3.3 V output pin is the board's own `+3V3` rail through a polyfuse with 100 mA hold and 300 mA trip current. A short on the pin drags the MCU's 3.3 V down until the polyfuse heats up. A current-limited load switch avoids that but takes board space. Leaving it out is a decision, and the check exists so it is made on purpose.
 
 **How to check.** A connector pin on a rail of the power structure (`NET-5`) that also feeds on-board loads, where the path from the pin to the rail contains no IC (load switch, eFuse, current-limited switch): a graph query. Report the polyfuse-only case at a lower severity.
 

@@ -16,13 +16,13 @@
 
 **Why it matters.** An LED has a steep exponential I-V curve: on a voltage source the current is set only by the source's internal resistance and the LED's own, both small and unspecified. The LED or the pin driving it is overloaded, and the brightness varies wildly between parts.
 
-**Example.** A red LED from a 3.3 V GPIO straight to ground: the pin sources its short-circuit current into a 2 V LED. On B200A the status LED D102 has 33 Ω in series to GPIO38 (active low); on B153A the two status LEDs have 1 kΩ each.
+**Example.** A red LED from a 3.3 V GPIO straight to ground: the pin sources its short-circuit current into a 2 V LED. The same LED with 1 kΩ in series is fine.
 
 **How to check.** LEDs (by class) whose chain has no resistor and no part of a current-regulator class.
 
 **Fix.** A series resistor (V − Vf) / I, or an LED driver.
 
-**References.** Wikipedia, LED circuit "Basic circuit", "Series resistor"; B200A review notes §11 (D102), B153A review notes §11 (LED pins).
+**References.** Wikipedia, LED circuit "Basic circuit", "Series resistor".
 
 <!-- berc:generated (written by `just book`) -->
 

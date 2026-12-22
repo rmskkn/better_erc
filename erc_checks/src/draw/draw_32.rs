@@ -118,7 +118,7 @@ const KINDS: [Kind; 9] = [
         alias: Some("Info"),
         setting: INFORMATION,
         default: Some((110, 110, 110)),
-        // b125's grey, which drops to 2.1:1 on the dark theme
+        // this grey, which drops to 2.1:1 on the dark theme
         earlier: &[(72, 72, 72)],
     },
     Kind {
@@ -581,7 +581,7 @@ pub(super) mod tests {
         assert_eq!(
             fingerprints_of(&Draw32, &earlier),
             Vec::<String>::new(),
-            "b125's grey is still Information by default"
+            "this grey is still Information by default"
         );
         let other = sheet(&[text_box(1, "Other grey", (40, 40, 40))]);
         assert_eq!(

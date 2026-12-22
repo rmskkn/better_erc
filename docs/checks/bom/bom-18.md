@@ -14,13 +14,13 @@
 
 **Why it matters.** The typical application is what the vendor tested. Leaving a part out can be right (the EVK covers options the design does not use), but it must be a decision; unexplained omissions are where a part that "should work" does not.
 
-**Example.** B153A's hub filter capacitors C306 (CRFILT) and C310 (PLLFILT), 1 µF: fitted in the Main variant, DNP in Plus "as on the Microchip hub EVK", while the vendor's checklist asks for 1 µF; the review left it as an open question to double-check.
+**Example.** A USB hub's filter capacitors on CRFILT and PLLFILT, 1 µF, are fitted in one variant and DNP in another, as on the vendor's evaluation board, while the vendor's checklist asks for 1 µF. With no reason stated, a reviewer cannot tell which is right.
 
 **How to check.** A comparison against the typical application, done by a person or an LLM from the datasheet; better_erc can list a part's pins and what hangs on them next to the datasheet's circuit.
 
 **Fix.** Fit the part, or write the reason on the sheet next to it.
 
-**References.** The part's datasheet (typical application) and evaluation board schematic; B153A schematic review §6 (C306/C310); catalogue `RAIL-16`.
+**References.** The part's datasheet (typical application) and evaluation board schematic; catalogue `RAIL-16`.
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

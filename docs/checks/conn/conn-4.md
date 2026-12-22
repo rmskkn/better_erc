@@ -16,7 +16,7 @@
 
 **Why it matters.** Every signal current needs a return path. Without a ground pin the return takes whatever path is left: the shield, the mains earth of two power supplies, the USB cable of the laptop that is also plugged in. The loop is large, the ground offset is undefined, and single-ended signals are read against a reference that moves. Even differential buses need it: CAN and RS-485 receivers have a limited common-mode range, and the 0 V wire is what keeps the nodes inside it.
 
-**Example.** A CAN node with a 2-pin terminal for CAN_H and CAN_L only, on a machine where the nodes are powered from different supplies: the common mode drifts by volts as motors start, and the node drops off the bus. The de facto DE-9 pinout carries CAN_GND on pin 3 for this reason (our B135B uses DE-9 for CAN).
+**Example.** A CAN node with a 2-pin terminal for CAN_H and CAN_L only, on a machine where the nodes are powered from different supplies: the common mode drifts by volts as motors start, and the node drops off the bus. The de facto DE-9 pinout carries CAN_GND on pin 3 for this reason.
 
 **How to check.** A connector (by designator class) whose pins carry nets but none of them a ground (`NET-5`); connectors that are isolated by design (relay contacts, a photo-MOS output, an isolated sensor input) are waived.
 

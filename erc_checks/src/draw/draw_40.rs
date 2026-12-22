@@ -1105,7 +1105,7 @@ mod tests {
         );
     }
 
-    /// Two drops 7.62 mm apart would place two `+3V3_LDO` symbols whose texts overlap (b153b D904, D905): that
+    /// Two drops 7.62 mm apart would place two `+3V3_LDO` symbols whose texts overlap: that
     /// redraw is no candidate. The same pair 15.24 mm apart keeps it.
     #[test]
     fn the_drops_clear_each_other() {

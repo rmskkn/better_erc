@@ -16,13 +16,13 @@
 
 **Why it matters.** A TVS clamps fast transients, but it clamps at its breakdown voltage, above the pin's supply: a sustained overvoltage (a short to a neighbouring 12 V pin, a miswired cable, the other board powered first) then drives current straight into the pin's own clamp diodes. MCUs allow only a few milliamps of injected current: the STM32G0B1 allows −5 mA per pin, no positive injection at all on its FT pins and 25 mA summed over the chip (DS13560 Table 22). A series resistor turns a volt of overdrive into a small, legal current and also slows the edges that leave the board.
 
-**Example.** On B153A the USB-C plug pins A2 and B2 (TX1+, TX2+) go straight to PB13 and PB5 with an ESD array only, no series resistor and no OVP. A damaged cable or a bit of debris that bridges them to VBUS (up to 20 V once PD has negotiated) puts that voltage on the MCU pin with only the ESD array to stop it. On the same board the header lines IO7-IO10 have 255 Ω, a 5V6 Zener on the MCU side and a 12 V TVS at the connector: a 12 V fault there drives about 25 mA into the Zener, not into the MCU.
+**Example.** The USB-C plug contacts A2 and B2 (TX1+, TX2+) go straight to two GPIOs of an STM32G0B1 with an ESD array only, no series resistor and no overvoltage protection. A damaged cable or a bit of debris that bridges them to VBUS (up to 20 V once PD has negotiated) puts that voltage on the MCU pin with only the ESD array to stop it. A line with 255 Ω in series, a 5V6 Zener on the MCU side and a 12 V TVS at the connector is the safe form: a 12 V fault there drives about 25 mA into the Zener, not into the MCU.
 
 **How to check.** Pins of ICs (MCU, logic, transceiver logic side) on a net that also has a connector pin, with no resistor, ferrite or buffer between them (`find_chains`). Pins of interfaces that cannot take a series resistor (USB, Ethernet, high-speed lanes) are exempt by net class.
 
 **Fix.** 100 Ω-1 kΩ in series near the connector, behind the TVS; size it from the worst fault voltage and the pin's injection limit, and check it against the signal's speed and the receiver's input current. A buffer or a translator with Ioff for lines that need drive.
 
-**References.** DS13560 Table 22 (IINJ(PIN), ∑IINJ(PIN)); SSZB130 §2.1; Ott §15.6 (hardening sensitive circuits); B153A hardware notes §5 (plug A2/B2).
+**References.** DS13560 Table 22 (IINJ(PIN), ∑IINJ(PIN)); SSZB130 §2.1; Ott §15.6 (hardening sensitive circuits).
 
 <!-- berc:generated (written by `just book`) -->
 

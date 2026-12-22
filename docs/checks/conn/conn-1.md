@@ -14,7 +14,7 @@
 
 **Why it matters.** A connector is where the outside world touches the board: a charged person or cable (IEC 61000-4-2: 8 kV contact discharge at the top level), a cable plugged in live, a wrong cable, a short to a neighbouring supply. On-chip ESD structures are rated for handling during assembly (a few hundred volts to 2 kV HBM), not for a system-level strike; the strike either kills the pin outright or weakens it so it leaks and fails months later. The board passes every bench test and fails in the field.
 
-**Example.** An STM32 UART on a 4-pin JST to an external GPS module, TX and RX wired straight from the MCU to the connector: the first touch of the cable end by a user in a dry office takes out the RX pin. On our B200A every line of J102 has a 12 V TVS and a spark gap at the connector, a 255 Ω series resistor and a 5V6 Zener behind it; that is what the check looks for.
+**Example.** An STM32 UART on a 4-pin JST to an external GPS module, TX and RX wired straight from the MCU to the connector: the first touch of the cable end by a user in a dry office takes out the RX pin. A protected line has a 12 V TVS and a spark gap at the connector, a 255 Ω series resistor and a 5V6 Zener behind it; that is what the check looks for.
 
 **How to check.** For each connector pin, the net and the nets one series resistor or ferrite away (`find_chains`): is there a part of a protection class (TVS, ESD array, Zener, steering diodes) with its other end on a ground or rail? The class comes from the library or the MPN (`CFG-2` maps unknown parts); grounds, shields and internal board-to-board links can be waived per connector.
 

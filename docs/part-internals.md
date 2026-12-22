@@ -178,12 +178,12 @@ A signal on ground is not a clash, because a detect or strap pin does that on pu
 A test fixture's needles join the board under test by position, not through a connector. A position link under `[links.NAME]` places the board on the breakout that carries the needles. better_erc reads both boards' `.kicad_pcb` files, finds the board pad under each needle and joins the two nets like a mated pin pair:
 
 ```toml
-[internals.b153b]
-project = "../../b153_portwright/source/b153b"
+[internals.dut]
+project = "../../sensor_board/sensor_board"
 
 [links.head]
 breakout = "fixture_breakout"   # the board with the needles
-board = "b153b"                 # the board the needles press on
+board = "dut"                   # the board the needles press on
 at = [120.0, 80.0]              # where the board's origin lands on the breakout, mm
 rotation = 180                  # degrees, counter-clockwise as KiCad shows it
 side = "bottom"                 # the board's side that faces the needles

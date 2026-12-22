@@ -16,7 +16,7 @@
 
 **Why it matters.** The assembler buys by MPN; the reviewer reads the value. A mismatch passes every review that looks at only one of them, and the assembled board has the wrong part. Passive MPNs encode their parameters in a documented scheme (Yageo's `RC0603FR-0713K7L` is 0603, ±1 %, 13.7 kΩ), so the check can be mechanical.
 
-**Example.** B200A's analog dividers were drawn 13.7 kΩ and assembled with 13.3 kΩ (R201, R203, ...): the 0-5 V range scales by 0.668 instead of 0.661 and the ADC clips at ~4.94 V; the change list asks "bad MPN? why wasn't it caught?". B153A's SBU pull-ups R219/R222 should be 3.3 kΩ and were fitted with 13.3 kΩ ("wrong second resistor choice"); B135B's C405, C509, C511 and C512 had MPN errors.
+**Example.** Analog dividers are drawn with 13.7 kΩ / 26.7 kΩ and assembled with 13.3 kΩ, because the MPN is wrong: the 0-5 V range scales by 0.668 instead of 0.661 and the 3.3 V ADC clips at ~4.94 V. In the same way, a pull-up drawn as 3.3 kΩ gets fitted with 13.3 kΩ.
 
 **How to check.** Decode the MPN per vendor family (Yageo RC, Panasonic ERJ, Samsung CL, Murata GRM, ...), compare value, tolerance, voltage and case size with the fields and the footprint; check every alternate MPN of a part too.
 
@@ -44,15 +44,15 @@ A voltage or power field states a rating when its text equals the rating, or rou
 
 For example, `63mW` states 62.5 mW (1/16 W, which datasheets label 63 mW), because the two are 0.8 % apart. `62mW` does not, because 62.5 mW rounds to 63. A coarse text fails the second condition. Examples are `0.1W` for 62.5 mW, `1W` for 500 mW and `6V` for 6.3 V. Each is a finding that names the text to write. A fraction such as `1/16W` is not rounded.
 
-One dielectric covers another when it spans at least the same temperatures with at most the same capacitance change (`X7R` covers `X5R`, any class 1 code such as `C0G` covers any class 2). A display miss is one finding on the field (`item R911 Power`) that names the value to write; `Package` is `LIB-6`'s. What the circuit needs of the rating is the `RATE` checks' (`Vworking`, `Vreq_min`).
+One dielectric covers another when it spans at least the same temperatures with at most the same capacitance change (`X7R` covers `X5R`, any class 1 code such as `C0G` covers any class 2). A display miss is one finding on the field (`item R1 Power`) that names the value to write; `Package` is `LIB-6`'s. What the circuit needs of the rating is the `RATE` checks' (`Vworking`, `Vreq_min`).
 
 A requirement miss is one finding per part and MPN field (`item C4 Mpn2`) naming the margin. Every finding carries the hash of the inputs it rests on (the fields, the MPNs' facts), so a [waiver](../../project-file.md) pinned to it goes stale when any of them changes. A fact the snapshot lacks is never a pass: the part gets one `info` finding naming each MPN and fact not checked, or the MPN the part source does not know. An MPN the snapshot does not list is `BOM-20`'s.
 
-Example findings, from B153B: `R911: Power states 167 mW, the lowest rating of its MPNs is 63 mW (Mpn2 RL0402FR-070R47L): write Power 63mW`; C807 states `Voltage` 10V, the lowest rating of its two MPNs, and passes.
+An example finding: `R1: Power states 167 mW, the lowest rating of its MPNs is 63 mW (Mpn2 RL0402FR-070R47L): write Power 63mW`. A capacitor that states `Voltage` 10V, the lowest rating of its two MPNs, passes.
 
 **Fix.** Correct the MPN (and its alternates); keep MPNs generated from the value, not typed. For a display field, write the value the finding names, or drop the MPN that is worse than the rest.
 
-**References.** Yageo RC_L "Ordering information - global part number"; B200 rev B change list (R201, R314); B200A schematic review §0 and §7; B153 rev B change list (R219, R222); B135 rev C change list (C405, C509).
+**References.** Yageo RC_L "Ordering information - global part number".
 
 <!-- berc:generated (written by `just book`) -->
 

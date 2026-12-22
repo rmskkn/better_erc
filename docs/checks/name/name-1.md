@@ -16,7 +16,7 @@
 
 **Why it matters.** A reader has to know every convention to see the polarity, and a tool must recognise all of them; a mix also hides the nets that carry no marker at all (`NAME-10`). Picking one is cheap and makes polarity mistakes (`LOGIC-8`) visible at a glance.
 
-**Example.** `~HUB_RESET`, `SPI_CS_N` and `nPWR_FAULT` on one board: three spellings, and a search for active-low nets finds a third of them.
+**Example.** `~RESET`, `SPI_CS_N` and `nPWR_FAULT` on one board: three spellings, and a search for active-low nets finds a third of them.
 
 **How to check.** Classify net names by marker style (overbar markup, `_N`/`_n` suffix, `n` prefix, `#` suffix); more than one style in a project is a finding, listed by style.
 

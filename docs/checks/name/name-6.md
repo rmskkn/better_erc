@@ -14,7 +14,7 @@
 
 **What it catches.** A multi-sheet design numbered across the whole project instead of per sheet (R1xx on sheet 1, R2xx on sheet 2, ...), and, where per-sheet numbering is used, parts whose number does not match their sheet.
 
-**Why it matters.** Per-sheet numbers tell anyone holding the board or the BOM where in the schematic a part lives: R607 is on sheet 6. Revisions also stay stable: adding a part on sheet 3 does not shift the numbers on sheet 5. Our boards number this way (B200A's MCU sheet holds U1801-U1803, R1802 and R1807).
+**Why it matters.** Per-sheet numbers tell anyone holding the board or the BOM where in the schematic a part lives: R607 is on sheet 6. Revisions also stay stable: adding a part on sheet 3 does not shift the numbers on sheet 5.
 
 **Example.** A part moved from sheet 2 to sheet 7 keeps R214; a reviewer looks for it on sheet 2.
 

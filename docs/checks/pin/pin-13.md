@@ -14,7 +14,7 @@
 
 **Why it matters.** The diode drops its forward voltage at the full load current: 0.4-0.7 V at a few amperes is watts of heat in a small package and that much headroom taken from the regulator behind it, which on a low input (a cranking battery, 5 V USB) can be the difference between regulating and not.
 
-**Example.** TI's comparison: a 2 A load through a series diode dissipates about 1.4 W. The same 2 A through a PMOS of 20 mΩ drops 40 mV and dissipates 80 mW. B153A's diode-OR (D801/D802, 1N5819W) is fine as it is: it only carries the input current of the 3.3 V buck, a few hundred milliamperes at most.
+**Example.** TI's comparison: a 2 A load through a series diode dissipates about 1.4 W. The same 2 A through a PMOS of 20 mΩ drops 40 mV and dissipates 80 mW. A 1N5819W diode-OR that only carries the input current of a small 3.3 V buck, a few hundred milliamperes at most, is fine as it is.
 
 **How to check.** A series diode on an input (`PIN-1`), its forward voltage from the MPN, the input current from the project or a consumption report (`CFG-2`, `RPT-2`); suggest above 1 A or a project limit on dissipation.
 

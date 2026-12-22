@@ -14,13 +14,13 @@
 
 **Why it matters.** Power switches are where bring-up gets stuck: the control signal comes from firmware that does not run yet, the part trips on inrush, or its current limit is set wrong (`RAIL-6`). A bypass footprint lets the downstream circuit be brought up while the switch is debugged, and keeps a board usable when the switch was the mistake.
 
-**Example.** B153A's header supply `VBUS_SW` goes through Q102; a hard turn-on into a capacitive load reset the hub until a 10 Ω resistor in the wire cured it (`SEQ-6`). A footprint across Q102 would have allowed the bench test of the load without the switch.
+**Example.** The 5 V supply of a header goes through a MOSFET switch on a USB hub board. A hard turn-on into a capacitive load resets the hub until a 10 Ω resistor in the wire cures it (`SEQ-6`). A footprint across the MOSFET allows the bench test of the load without the switch.
 
 **How to check.** Parts recognised as power switches between two rails (`NET-5`), and whether a resistor footprint connects the same two nets.
 
 **Fix.** A DNM 0 Ω (sized for the current, 0805 or larger) or a solder jumper across the switch.
 
-**References.** B153 rev B change list (soft start on `VBUS_SW`); the switch's datasheet (current limit and turn-on slew).
+**References.** The switch's datasheet (current limit and turn-on slew).
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

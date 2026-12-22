@@ -8,7 +8,7 @@ References used throughout:
 - **SLVA477** · TI, *Basic Calculation of a Buck Converter's Power Stage*, Rev. C. [ti.com/lit/an/slva477](https://www.ti.com/lit/an/slva477/slva477.pdf)
 - **SLVA118** · TI, *Linear Regulator Design Guide for LDOs* (Digital Designer's Guide to Linear Voltage Regulators and Thermal Management), Rev. A (2008). [ti.com/lit/an/slva118](https://www.ti.com/lit/an/slva118/slva118.pdf)
 - **SPRA953** · TI, *Semiconductor and IC Package Thermal Metrics*, Rev. D (2024). [ti.com/lit/an/spra953](https://www.ti.com/lit/an/spra953/spra953.pdf)
-- **TLV702** · TI, *TLV702 300-mA, Low-IQ, Low-Dropout Regulator*, datasheet SLVSAG6D: the LDO used on B153A and B200A. [ti.com/lit/ds/symlink/tlv702](https://www.ti.com/lit/ds/symlink/tlv702.pdf)
+- **TLV702** · TI, *TLV702 300-mA, Low-IQ, Low-Dropout Regulator*, datasheet SLVSAG6D. [ti.com/lit/ds/symlink/tlv702](https://www.ti.com/lit/ds/symlink/tlv702.pdf)
 - **Wikipedia, Ceramic capacitor** · class 2 temperature codes (X7R, X5R, Y5V) and "Voltage dependence of capacitance". [en.wikipedia.org/wiki/Ceramic_capacitor](https://en.wikipedia.org/wiki/Ceramic_capacitor)
 - **Wikipedia, Derating** · a short overview. [en.wikipedia.org/wiki/Derating](https://en.wikipedia.org/wiki/Derating)
 - **AoE3** · Horowitz & Hill, *The Art of Electronics*, 3rd ed. (Cambridge, 2015), chapter 9 (voltage regulation and power conversion).

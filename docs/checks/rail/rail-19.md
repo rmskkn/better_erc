@@ -16,7 +16,7 @@
 
 **Why it matters.** The digital rail carries the switching noise of the MCU core, the buck ripple and the IO edges; the ADC, PLL or analog front end sees it as noise on its supply and, when the supply is the reference, as noise on every reading.
 
-**Example.** B200A: `+3V3_VDDA` is `+3V3_DCDC` through R1802 0 Ω with 4.7 µF + 100 nF. The RP2350 ADC uses ADC_AVDD as its reference (the B200A notes: "the ADC reference is the 3.3 V rail"), so the buck's 2.2 MHz ripple goes into every conversion. The datasheet separates ADC_AVDD "to allow noise filtering"; its hardware guide uses an RC filter (33 Ω, 4.7 µF) for the even more sensitive VREG_AVDD.
+**Example.** An RP2350's `+3V3_VDDA` is the buck's `+3V3` through 0 Ω with 4.7 µF + 100 nF. The RP2350 ADC uses ADC_AVDD as its reference, so the buck's 2.2 MHz ripple goes into every conversion. The datasheet separates ADC_AVDD "to allow noise filtering"; its hardware guide uses an RC filter (33 Ω, 4.7 µF) for the even more sensitive VREG_AVDD.
 
 **How to check.** Analog supply pins by name; walk back to the source rail; a path with only 0 Ω or nothing is the finding. The finding points at each analog supply pin it names, the rail and any 0 Ω part on the path, so an editor highlights the pins themselves.
 

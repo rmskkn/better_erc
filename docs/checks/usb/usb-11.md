@@ -16,7 +16,7 @@
 
 **Why it matters.** The plug carries D+/D− on one side only (B6/B7 "should not be present in the plug"), so which receptacle row is live depends on how the plug is turned. With only one row wired, USB works in one orientation and not after flipping the cable, the exact failure Type-C was meant to remove. The two rows are shorted on the board, close to the receptacle, with a stub of no more than 3.5 mm.
 
-**Example.** B153A's receptacle J401 joins both rows to the hub upstream port, as it should. Its plug J501 uses A6/A7 only, which is correct for a plug: the check must look at receptacles, not plugs.
+**Example.** A receptacle has A6 and A7 wired to the USB hub, and B6 and B7 left open: the board enumerates with the plug one way up and not the other. A plug that uses A6/A7 only is correct: the check must look at receptacles, not plugs.
 
 **How to check.** For each Type-C receptacle, A6 and B6 on one net, A7 and B7 on one net (directly, through 0 Ω, or through a part that joins them by design, such as a mux).
 

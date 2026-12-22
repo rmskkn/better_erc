@@ -14,7 +14,7 @@
 
 **Why it matters.** Reduced receptacles are popular because they are cheaper and easier to solder, but the missing contacts are simply not there: a signal routed to them in the schematic ends on a pin the footprint lacks or on a pad nothing mates with. It shows up only when the alternate mode or the SuperSpeed link never comes up.
 
-**Example.** A power-only receptacle (GCT USB4125 class, VBUS, GND, CC1, CC2) chosen for a board that also needs USB 2.0 for firmware updates; or a 16-pin USB 2.0 receptacle (GCT USB4105 class) on a board that routes a DisplayPort alternate mode. B153A uses its receptacle's SBU pins for SWD, which a 16-pin USB 2.0 receptacle still has.
+**Example.** A power-only receptacle (GCT USB4125 class, VBUS, GND, CC1, CC2) chosen for a board that also needs USB 2.0 for firmware updates; or a 16-pin USB 2.0 receptacle (GCT USB4105 class) on a board that routes a DisplayPort alternate mode. A board that uses SBU for a sideband such as SWD can keep a 16-pin USB 2.0 receptacle, which still has those pins.
 
 **How to check.** From the footprint or the part library, which contacts exist; compare with the nets the design puts on that connector (SBU, SuperSpeed pins, D+/D−) and with the project's list of interfaces on the port.
 

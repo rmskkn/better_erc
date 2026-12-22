@@ -14,7 +14,7 @@
 
 **Why it matters.** Too small: the ripple current is large, peak current reaches the switch limit before the rated load, and the output ripple grows. Too large: slow transient response, and for current-mode parts with internal slope compensation, subharmonic oscillation. A saturating inductor is a short at the peak.
 
-**Example.** The AP64060's Table 1 gives 8.2 µH at 3.3 V for the 2 MHz AP64060 and 10 µH for the 1.2 MHz AP64062; B153A fits 10 µH on the AP64060, the value of the slower sibling (in range here, but the kind of copy `RAIL-23` is about). B200A's RT5760 at 2.2 MHz uses 1 µH.
+**Example.** The AP64060's Table 1 gives 8.2 µH at 3.3 V for the 2 MHz AP64060 and 10 µH for the 1.2 MHz AP64062. A board with 10 µH on the AP64060 has the value of the slower sibling (in range here, but the kind of copy `RAIL-23` is about).
 
 **How to check.** L = Vout · (Vin − Vout) / (Vin · ΔIL · fSW) with ΔIL of 20-40 % of the load, against the fitted value; peak current Iout + ΔIL / 2 against the inductor's Isat (`RPT-3`).
 

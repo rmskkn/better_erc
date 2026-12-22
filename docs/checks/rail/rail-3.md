@@ -18,13 +18,11 @@
 
 **Why it matters.** People and firmware trust the name. A rail named 1.8 V that is 3.3 V gets connected to 1.8 V parts in the next revision, and the test plan measures against the wrong value. When the name is right and the part is wrong, the same comparison finds the real bug (`RAIL-4`).
 
-**Example.** On B200A `+1V8_LDO` sits at about 3.2 V (a 3.3 V LDO in dropout from 3.32 V); the firmware offered "1.8 V" IO levels that were really 3.2 V until the review caught it.
+**Example.** A `+1V8` net is fed by a 3.3 V LDO that runs in dropout from a 3.32 V rail, so it sits at about 3.2 V. Firmware that trusts the name offers "1.8 V" IO levels that are really 3.2 V.
 
 **How to check.** Parse the voltage from the name (`NET-5` already does), take the source's voltage from the regulator's part number or the divider's resistors, report a difference beyond the tolerance.
 
 **Fix.** Fix the part (usually) or rename the net; never both without deciding which was meant.
-
-**References.** B200A review notes §0, B200 rev B change list.
 
 <!-- berc:generated (written by `just book`) -->
 

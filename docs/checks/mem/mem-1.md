@@ -16,7 +16,7 @@
 
 **Why it matters.** CMD and DAT are open-drain during card identification and tri-stated whenever no card drives them: with no card inserted, between commands, and on the data lines the host does not use in 1-bit mode. Floating lines pick up noise, read as random start bits, and a DAT line floating low looks like a card stuck busy. The SD specification asks the host to pull up all of DAT0-3 even in 1-bit mode; DAT3 doubles as card detect and must not float either. Host-internal pull-ups exist on some controllers, but they are weak, firmware-dependent, and not on during the boot ROM.
 
-**Example.** On B125A the micro-SD socket J1 (GCT MEM2061) connects `SDMMC_CMD` and `SDMMC_D0`-`D3` straight to the STM32H7 with nothing else on the nets: each is a two-pin net. The board relied on the MCU's internal pulls; the rev B change list carries "SDIO pull-ups; test with and without". B200A got it right: 10 kΩ on CMD, D0-D3 and DET (hw_b200a.md §11).
+**Example.** A micro-SD socket connects `SDMMC_CMD` and `SDMMC_D0`-`D3` straight to an STM32H7 with nothing else on the nets: each is a two-pin net. The board then relies on the MCU's internal pulls. External 10 kΩ pull-ups on CMD and D0-D3 remove that dependence.
 
 **How to check.** Find the card side by pin function (CMD, DAT0-DAT7 on the socket or eMMC symbol), walk each line through series resistors, and look for a resistor to a rail (`NET-5`). Accept 10-100 kΩ; a host whose internal pull-ups the project declares as enough turns it into a note.
 

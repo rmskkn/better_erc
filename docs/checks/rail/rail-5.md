@@ -16,13 +16,13 @@
 
 **Why it matters.** KiCad's ERC only knows pin types: one PWR_FLAG on the net, or a symbol pin typed power output, silences it. A ferrite or 0 Ω deleted while tidying the sheet leaves a named rail that looks fine and powers nothing; the parts on it then back-power through their IO pins.
 
-**Example.** On B200A `+5V0_FLT` (V+ of the two TLV9004 op-amps U201/U202, C201, C202) has no source in the schematic and none on the PCB: the tracks join the four pads to each other only. All eight analog channels read garbage and the op-amp inputs are back-powered from the IO pins (rework 1: a ferrite from `+5V0_USBIN`).
+**Example.** The positive supply net of two quad op-amps has no source in the schematic and none on the PCB: its tracks join the supply pins and the decoupling capacitors to each other only. All the analog channels read garbage, and the op-amp inputs are back-powered from the IO pins. The missing link is a ferrite from the 5 V input.
 
-**How to check.** Walk each rail back through two-pin series parts (ferrites, 0 Ω, fuses, switches) until a source is found (`NET-5` needs sources and ties for this); a rail with loads and no source is the finding. A resistor above `max_feed` stops the walk, except into a rail a zener holds to ground: a series resistor with a zener shunt (`+VAUX` through 330 Ω, a 5.1 V zener on `+V_OPA`) is a shunt regulator, and the rail is sourced. A zener alone, with no resistor from a sourced rail, sources nothing. A diode whose anode sits on a rail with a voltage sources its cathode's net: a reverse-protection or diode-OR feed (a 1N4148 from `+12V` into an LDO's input) is a source even when nothing on the sheet reaches `+12V`, which is that rail's own finding. The diode passes power only from anode to cathode, and the cathode's net gets no voltage of its own (it sits a diode drop below the rail). `RAIL-1` reads sources the same way.
+**How to check.** Walk each rail back through two-pin series parts (ferrites, 0 Ω, fuses, switches) until a source is found (`NET-5` needs sources and ties for this); a rail with loads and no source is the finding. A resistor above `max_feed` stops the walk, except into a rail a zener holds to ground: a series resistor with a zener shunt (a supply through 330 Ω, a 5.1 V zener on the rail) is a shunt regulator, and the rail is sourced. A zener alone, with no resistor from a sourced rail, sources nothing. A diode whose anode sits on a rail with a voltage sources its cathode's net: a reverse-protection or diode-OR feed (a 1N4148 from `+12V` into an LDO's input) is a source even when nothing on the sheet reaches `+12V`, which is that rail's own finding. The diode passes power only from anode to cathode, and the cathode's net gets no voltage of its own (it sits a diode drop below the rail). `RAIL-1` reads sources the same way.
 
 **Fix.** Add the missing link; put a test point on every rail so bring-up measures it first.
 
-**References.** KiCad ERC "Power pins and power flags"; B200A review notes §0; B200 rev B change list.
+**References.** KiCad ERC "Power pins and power flags".
 
 <!-- berc:generated (written by `just book`) -->
 

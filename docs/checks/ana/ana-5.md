@@ -14,7 +14,7 @@
 
 **Why it matters.** In a difference amplifier or current-sense amplifier the REF pin is the bottom of an internal resistor network, so current flows in or out of it, and that current depends on the input common-mode voltage. A divider's Thevenin resistance turns it into a reference shift, which appears 1:1 at the output as an offset; the resistance in series with REF also unbalances the internal network and degrades common-mode rejection. A capacitor on the divider removes noise, not this DC error.
 
-**Example.** On B153A the INA181A2 REF comes from R603/R604 1 kΩ / 1 kΩ off 3.3 V with 4.7 µF: 500 Ω source resistance. The datasheet gives more than 500 kΩ from each input to REF; with the inputs on a USB VBUS of 5 to 20 V, the current into REF is roughly 7 to 37 µA, a shift of a few mV to about 18 mV, which at 0.25 V/A reads as 15 to 70 mA of current that is not there and moves with the PD voltage. The INA181 datasheet asks for a buffered reference for exactly this reason.
+**Example.** An INA181A2 takes its REF from a 1 kΩ / 1 kΩ divider off 3.3 V with 4.7 µF: 500 Ω source resistance. The datasheet gives more than 500 kΩ from each input to REF; with the inputs on a USB VBUS of 5 to 20 V, the current into REF is roughly 7 to 37 µA, a shift of a few mV to about 18 mV. With a 5 mΩ shunt (0.25 V/A) this reads as 15 to 70 mA of current that is not there and moves with the PD voltage. The INA181 datasheet asks for a buffered reference for exactly this reason.
 
 **How to check.** Pins of the reference class (by name and part data) whose net is the midpoint of two resistors between a rail and ground, with no op-amp output on it; compute the Thevenin resistance (`RPT-6`) and multiply by the pin's input current from the part data.
 

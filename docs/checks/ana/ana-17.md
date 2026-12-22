@@ -14,7 +14,7 @@
 
 **Why it matters.** A divider's output is a fraction of its excitation; an ADC reports the input as a fraction of its reference. When both are the same voltage the rail drops out and only the ratio is measured (ratiometric). When they are different, every percent the rail moves becomes a percent of error: a 3.3 V regulator with 2 % tolerance and ripple is a 2 % error on a temperature that should be exact.
 
-**Example.** B200A measures 0-5 V signals through a × 0.661 divider into the RP2350 ADC, whose reference is `+3V3_VDDA`, the buck output through a 0 Ω resistor: the absolute reading inherits the buck's tolerance and ripple. A thermistor divider from the same 3.3 V would cancel it; an absolute measurement needs a reference IC. On B153A the INA181 REF divider runs from the same 3.3 V as VDDA, so its mid-scale offset is ratiometric, as the board notes say.
+**Example.** A board measures 0-5 V signals through a × 0.661 divider into an RP2350 ADC, whose reference is the 3.3 V buck output through a 0 Ω resistor: the absolute reading inherits the buck's tolerance and ripple. A thermistor divider from the same 3.3 V would cancel it; an absolute measurement needs a reference IC. An INA181 whose REF divider runs from the same 3.3 V as the ADC's VDDA has a ratiometric mid-scale offset.
 
 **How to check.** For each ADC pin, the top of the divider in front of it (`NET-5`) against the ADC's reference source: the VREF+ pin's net, or VDDA for parts that use it (part data, `IMP-9`).
 

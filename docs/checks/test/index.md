@@ -8,7 +8,6 @@ References used throughout:
 - **XJTAG DFT** · XJTAG, *Design for Test (DFT) Guidelines for improving JTAG testability* (testing through connectors, loopbacks). [xjtag.com/about-jtag/design-for-test-guidelines](https://www.xjtag.com/about-jtag/design-for-test-guidelines/)
 - **Altium testpoint rules** · Altium, *Testpoint Rule Types* (fabrication and assembly test point style and usage rules, an example of what a layout tool can enforce). [altium.com/documentation/altium-designer/pcb/design-rule-types/testpoint](https://www.altium.com/documentation/altium-designer/pcb/design-rule-types/testpoint)
 - **Wikipedia, Test point** and **Wikipedia, In-circuit testing** · readable overviews of test points, bed-of-nails and flying-probe testers. [en.wikipedia.org/wiki/Test_point](https://en.wikipedia.org/wiki/Test_point), [en.wikipedia.org/wiki/In-circuit_test](https://en.wikipedia.org/wiki/In-circuit_test)
-- Our test plans: B200A `doc/test_plan_b200a.md` (loopback harness, test points per block), B135B `doc/test_plan.md` (signals per test point).
 
 ## Checks
 

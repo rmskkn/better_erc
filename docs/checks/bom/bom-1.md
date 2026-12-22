@@ -16,7 +16,7 @@
 
 **Why it matters.** Every distinct value is a BOM line, a feeder on the pick-and-place machine, a reel to stock and a chance for the wrong reel. Where the exact value does not matter (pull-ups, LED resistors, series terminations, bulk decoupling), merging them is free. Where it does matter (dividers, filters) the finding is noise and is waived.
 
-**Example.** B125A's assembly notes ask to consolidate the 39 Ω and 33 Ω of R48 and R49, and C40, C52 and C53; B135B's change list asks the same for C301/C307, C506/C510 and a lone 49.9 Ω.
+**Example.** A board has one 33 Ω and one 39 Ω series resistor of the same size and rating. If either value works in both places, the BOM loses a line.
 
 **How to check.** Collect values per class (`IMP-6`), find pairs one step apart in the E24 or E96 grid and report them with their designators; a role filter (pull-up, series, decoupling) cuts the noise. better_erc (`erc_checks/src/bom/bom_1.rs`) takes the distinct values of the fitted resistors and of the fitted capacitors and reports two values one step apart in the smallest series that has both (`ESeries::steps`): 33 Ω and 39 Ω in E12, 4.7 kΩ and 5.1 kΩ in E24, 4.99 kΩ and 5.11 kΩ in E96, 1 µF and 2.2 µF in E3, with the parts of both. The role filter waits for pin roles (`NET-7`); until then every pair is listed and the ones in dividers and filters are waived.
 
@@ -24,7 +24,7 @@ Two values can become one only if one part can replace both. better_erc therefor
 
 **Fix.** Pick one value where the circuit allows; leave dividers and filters alone.
 
-**References.** E series (step sizes per series); B125 rev B change list ("From the VB125A assembly"); B135 rev C change list.
+**References.** E series (step sizes per series).
 
 <!-- berc:generated (written by `just book`) -->
 

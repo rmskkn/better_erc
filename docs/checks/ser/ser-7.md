@@ -16,7 +16,7 @@
 
 **Why it matters.** Unlike UART, the controller and the transceiver are not peers: the transceiver's `TXD` is an input that takes the controller's TX, its `RXD` an output to the controller's RX. Crossed, the MCU drives the transceiver's output and listens to nothing; with `TXD` floating the transceiver sits recessive (its internal pull-up) and the node is silent. Designers used to UART cross them out of habit.
 
-**Example.** An STM32G0B1 `FDCAN1_TX` (PB9) to a TCAN1042 `RXD` pin: two outputs fight on one net, the controller never sees its own frames back and goes bus-off. B153A's SBU modes show how easy this is to get wrong on paper: the mode table on the MCU sheet (SBU1 = FDCAN1_RX, SBU2 = FDCAN1_TX) had to be corrected at the 5 Oct 2026 review.
+**Example.** An STM32G0B1 `FDCAN1_TX` (PB9) to a TCAN1042 `RXD` pin: two outputs fight on one net, the controller never sees its own frames back and goes bus-off.
 
 **How to check.** better_erc (`erc_checks/src/ser/ser_7.rs`) takes each IC with `CANH` and `CANL` pins as a transceiver and follows its `TXD` and `RXD` through series resistors, jumpers and isolators to the controller. The controller's pin has the CAN functions of the vendor's data (`NET-12`); for a part without data, its names decide (`CAN1_TX`, `TXCAN`). A `TXD` on a pin that can only be CAN RX, or an `RXD` on a pin that can only be CAN TX, is a finding. A line that reaches several controller pins, and a pin with both functions or none, are not judged; a pin without any CAN function is `MUX-2`'s.
 

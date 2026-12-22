@@ -16,13 +16,13 @@
 
 **Why it matters.** ISO 11898-2 wants exactly two 120 Ω terminations, one at each end of the line: about 60 Ω seen by every driver. A missing one leaves reflections; an extra one in the middle drops the load to 40 Ω, the differential dominant voltage drops and margins shrink, and with three or four "helpfully terminated" nodes the bus stops working. TI's TCAN1042 note: place terminations so two always exist, even when nodes are removed.
 
-**Example.** B125 needs a bigger termination resistor in rev B: the split pair is 2 × 60.4 Ω in 0603. A dominant bit puts only ~1 V on each half, but a wiring fault (CAN_H on a 24 V supply wire) drives the transceiver's short circuit current through them, and TI asks to size the termination's power rating for exactly that case.
+**Example.** A CAN adapter with a split termination of 2 × 60.4 Ω in 0603. A dominant bit puts only ~1 V on each half, but a wiring fault (CAN_H on a 24 V supply wire) drives the transceiver's short circuit current through them, and TI asks to size the termination's power rating for exactly that case: the board needs bigger resistors.
 
 **How to check.** Search the ways from CANH to CANL: a resistor or two halves is a fixed termination, one behind a jumper, switch, relay, header or transistor is selectable and fits either place. Compare with the project's statement (`CFG-2`). The check is not run when no connector states `bus_end`; a bus whose connectors state nothing gets a note, not a finding.
 
 **Fix.** Switchable termination (relay, jumper, DIP switch) on nodes that can be anywhere; fixed termination only on nodes that are always at an end. Rate the resistors for the bus fault current.
 
-**References.** TCAN1042H §10.2.2.1 (CAN Termination), §9.3.6 (short-circuit current and termination power rating); SLOA101 §5; B125 rev B change list; ISO 11898-2:2016.
+**References.** TCAN1042H §10.2.2.1 (CAN Termination), §9.3.6 (short-circuit current and termination power rating); SLOA101 §5; ISO 11898-2:2016.
 
 <!-- berc:generated (written by `just book`) -->
 

@@ -18,7 +18,7 @@
 
 **Why it matters.** USB 2.0 has no polarity inversion (SLLA414 §2.1). With D+ and D- crossed, a full-speed device's pull-up appears on D-, so the host sees a low-speed device and the first full-speed packet fails; a high-speed device never gets past the chirp. A USB-C receptacle adds a trap: A6/A7 and B6/B7 must be joined D+ to D+ and D- to D-.
 
-**Example.** B153A port 2 (plug to the device under test) and port 4 (USB over SBU) are wired crossed: plug D+ reaches `USBDM_DN2`, SBU1 reaches `USBDM_DN4`. The hub can undo it in software (see `HS-2`), so on B153A this is a warning; the same wiring on an MCU's own USB pins would be a dead port.
+**Example.** A downstream port of a USB2514B hub is wired crossed: the connector's D+ reaches `USBDM_DN2`. The hub can undo it in software (see `HS-2`), so there this is a warning; the same wiring on an MCU's own USB pins would be a dead port.
 
 **How to check.** Match pin names on both ends (D+/DP/USBDP vs D-/DM/USBDM, connector pins A6/B6 = D+, A7/B7 = D-), following series two-pin parts with `find_chains`; analog switches such as a TS3USB221A in the path need signal following (`NET-10`). Downgrade to a warning when the part has a swap feature (library).
 

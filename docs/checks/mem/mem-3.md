@@ -18,7 +18,7 @@
 
 **Why it matters.** CLK is always driven push-pull by the host; a pull-up does nothing useful there but adds load and a stub on the fastest line of the bus, and it is the usual sign that a resistor array was copied over all six lines. CD and WP are bare mechanical switches to ground or the shell: without a pull the input floats whenever the switch is open, so the firmware sees cards appear and vanish, or reads a write-protected card as writable.
 
-**Example.** A board uses two 4 × 10 kΩ arrays to "pull up the SD bus" and so covers CMD, CLK, DAT0-DAT3, CD and WP, with CLK on one of them; a later revision fixes the CLK but forgets the CD pull, and a Hirose DM3AT socket's detect switch, open with no card, leaves the MCU input floating. B200A shows the intended pattern: 33 Ω series on CLK, no pull-up there, 10 kΩ on DET (hw_b200a.md §11).
+**Example.** Two 4 × 10 kΩ resistor arrays pull up every line of an SD socket, CLK included. Or the opposite: a Hirose DM3AT socket's detect switch, open with no card, has no pull and leaves the MCU input floating. The intended pattern is 33 Ω in series on CLK with no pull-up there, and 10 kΩ on DET.
 
 **How to check.** A resistor from the CLK net to a rail (not counting a series resistor); a socket pin whose function is CD, DET or WP with no resistor to a rail and no MCU pin that the project marks as pulled.
 

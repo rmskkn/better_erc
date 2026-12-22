@@ -16,7 +16,7 @@
 
 **Why it matters.** A metal shell is the first thing an ESD strike or a cable shield touches; floating, it discharges into whatever trace is closest instead of a defined path, and a cable shield ending on it shields nothing. Some connectors also use the shell as part of a circuit: microSD sockets whose card-detect switch closes against the shell.
 
-**Example.** B125's change list for rev B: the microSD card detect goes from both side pins to the shell, not to GND, so the shell has to be tied to ground for detect to read at all. USB and DE-9 shells (B135B's CAN shield) need the same decision for ESD and shielding.
+**Example.** The card-detect switch of some microSD sockets closes against the shell, not against a GND pin, so the shell has to be tied to ground for detect to read at all. USB and DE-9 shells need the same decision for ESD and shielding.
 
 **How to check.** Connector pins named or typed as shield, shell, mounting or `MP` that are unconnected or alone on their net; a waiver records "isolated on purpose".
 

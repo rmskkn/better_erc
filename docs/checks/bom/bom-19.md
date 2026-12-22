@@ -20,7 +20,7 @@
 
 **Fix.** Bring the odd part in line with its siblings, or write on the sheet why it differs.
 
-**References.** Catalogue `BOM-3`, `PAS-40`, `PAS-41`; Roman, 23 Oct 2026.
+**References.** Catalogue `BOM-3`, `PAS-40`, `PAS-41`.
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

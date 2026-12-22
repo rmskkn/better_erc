@@ -14,7 +14,7 @@
 
 **Why it matters.** As the source sags, the regulator runs out of headroom and its output follows the input down; the MCU sees a slow brown-out and may write corrupt flash. With a high-impedance source the regulator turning on pulls the input below its threshold, turns off, lets it recover and turns on again: a restart loop that looks like a firmware crash. Hysteresis bigger than the drop at turn-on is what stops it.
 
-**Example.** A board on 3 m of thin cable from a 12 V supply: at turn-on the load current drops 1.5 V across the cable, the buck's UVLO hysteresis is only 0.3 V, and the board chatters on and off until the bulk capacitors happen to carry it through. B153A's AP64060 has its EN tied to VIN, so only its internal UVLO (about 3.8 V) defines when it starts: enough for USB, a decision to revisit if the board ever ran from a cable or a battery.
+**Example.** A board on 3 m of thin cable from a 12 V supply: at turn-on the load current drops 1.5 V across the cable, the buck's UVLO hysteresis is only 0.3 V, and the board chatters on and off until the bulk capacitors happen to carry it through. An AP64060 with its EN tied to VIN has only its internal UVLO (about 3.8 V) to define when it starts: enough for a USB supply, a decision to revisit if the board ever runs from a cable or a battery.
 
 **How to check.** Which sources can sag is a project setting (battery, cable length: `CFG-2`); the regulator's UVLO threshold and hysteresis come from part data (`NET-7`), an EN divider from the netlist. Flag inputs where the threshold is below the lowest safe input or the hysteresis below the expected drop.
 

@@ -16,7 +16,7 @@
 
 **Why it matters.** A button to GND on a GPIO with no external pull-up works only with the internal pull-up enabled; nothing in the schematic tells the firmware writer. Some parts make internal pulls unusable: on the RP2350 A2, an input with only the pad pull-down can latch at about 2.2 V (erratum E9), so a button to 3.3 V needs an external pull-down of 8.2 kΩ or less.
 
-**Example.** B200A rev A's user button SW101 connects GPIO22 to 3.3 V with no external pull-down: the internal one is needed, and E9 makes it unreliable; rev A got a 6 kΩ rework resistor, rev B an external pull-down.
+**Example.** A user button SW1 connects an RP2350 GPIO to 3.3 V with no external pull-down: the internal one is needed, and E9 makes it unreliable. An external pull-down of 8.2 kΩ or less fixes it.
 
 **How to check.** Switch to a rail with no opposite pull on the input side: add an entry "needs internal pull-up/down" to the programmer report (`RPT-13`), and an error where the part's errata rule internal pulls out. better_erc (`erc_checks/src/io/io_8.rs`) also reports an open-drain pin (pin type; no flag or I2C line) on a net with an MCU pin and no pull-up. A controller's own open-drain pin whose net reaches no logic input (only passives, connectors and test points on the net and behind one series resistor, as in `LOGIC-7`) switches a resistor or leaves the board: it needs no pull and is left out.
 
@@ -31,7 +31,7 @@ A switched pull-up holds the net high only while it is switched on. `IO-8`, `IO-
 
 **Fix.** Either an external pull, or a line in the programmer report and the firmware's pin setup.
 
-**References.** RP2350 §D.5.1 (RP2350-E9); B200 rev B change list; Ganssle part 2 (RC debouncer).
+**References.** RP2350 §D.5.1 (RP2350-E9); Ganssle part 2 (RC debouncer).
 
 <!-- berc:generated (written by `just book`) -->
 

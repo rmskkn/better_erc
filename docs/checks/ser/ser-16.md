@@ -14,7 +14,7 @@
 
 **Why it matters.** The data phase of CAN FD needs short, symmetrical loop delays and tight bit symmetry; a transceiver specified only for 1 Mbit/s has neither. Frames with fast data phases fail CRC intermittently, depending on cable length and temperature, and the arbitration phase (still at 500 kbit/s or 1 Mbit/s) keeps working, so the bus looks healthy.
 
-**Example.** The TCAN1042 family: all variants are specified for 2 Mbit/s CAN FD, only the "G" variants (TCAN1042HG, TCAN1042HGV) for 5 Mbit/s; an SN65HVD230 is designed for up to 1 Mbit/s. The MPN suffix decides, so a BOM substitution can silently downgrade the bus. The ADM3050E on B125/B135 is rated to 12 Mbit/s.
+**Example.** The TCAN1042 family: all variants are specified for 2 Mbit/s CAN FD, only the "G" variants (TCAN1042HG, TCAN1042HGV) for 5 Mbit/s; an SN65HVD230 is designed for up to 1 Mbit/s. The MPN suffix decides, so a BOM substitution can silently downgrade the bus. The ADM3050E is rated to 12 Mbit/s.
 
 **How to check.** Decode the transceiver's rate class from its MPN (part data), compare with the project's CAN FD data rate (`CFG-2`).
 

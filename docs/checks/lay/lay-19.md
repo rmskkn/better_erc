@@ -14,13 +14,13 @@
 
 **Why it matters.** A SOT-23 carries a two- or three-letter code, not the part number. If three different SOT-23 ICs sit next to each other, the person who checks the assembly (or reworks a board) cannot tell from the drawing which one belongs where, and swapped parts survive inspection.
 
-**Example.** B135B: the assembly drawing needed the marking codes of U301 (`LHV`), U302 (`LFAT`) and U402 (`AOT`) so the board could be checked by eye (rev C change list).
+**Example.** A board has three ICs in small SOT-23 style packages, and the assembly drawing gives only their designators. With the marking code of each part on the drawing, the board can be checked by eye.
 
 **How to check.** better_erc can list candidates: parts that share a package but have different MPNs, with the marking codes from the part database. Whether the drawing shows them is a document review.
 
 **Fix.** Put the marking codes on the assembly drawing's fab layer next to the parts, or in a table on the drawing.
 
-**References.** B135 rev C change list (marking codes on the assembly drawing); KLC F5.2 (fabrication layer content).
+**References.** KLC F5.2 (fabrication layer content).
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

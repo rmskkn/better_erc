@@ -14,7 +14,7 @@
 
 **Why it matters.** Below the minimum on-time the converter cannot make the pulse it needs: it skips pulses, the ripple grows and the frequency drops into audible or EMI-sensitive bands. Above the maximum duty cycle it falls out of regulation.
 
-**Example.** The AP64060 on B153A runs at 2 MHz with a 60 ns minimum on-time; 3.3 V out needs D = 0.165 at 20 V (82 ns, fine) but only 41 ns at the 40 V on the sheet note: above about 27 V input the part cannot hold its frequency. B153A's input stops at 20 V (USB PD), so the board is safe; a 24 V industrial input would not be. A 24 V to 1 V buck at 2 MHz needs 21 ns, below almost every part.
+**Example.** An AP64060 runs at 2 MHz with a 60 ns minimum on-time; 3.3 V out needs D = 0.165 at 20 V (82 ns, fine) but only 41 ns at 40 V: above about 27 V input the part cannot hold its frequency. A board whose input stops at 20 V (USB PD) is safe; one with an input up to the part's 40 V maximum is not. A 24 V to 1 V buck at 2 MHz needs 21 ns, below almost every part.
 
 **How to check.** From Vin range (`CFG-2`), Vout and fSW, compute the on-time at Vin(max) and duty cycle at Vin(min); compare with tON_MIN and D(max) from the part data.
 

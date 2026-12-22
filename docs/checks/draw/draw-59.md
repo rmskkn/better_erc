@@ -12,7 +12,7 @@
 
 **Looks at.** The schematic drawing (geometry), labels and buses.
 
-**What it catches.** A bus that comes into a sheet and breaks out into net labels in a corner, each label picked up at one place elsewhere on the sheet. A typical case is a bus from a sheet pin, `CTL{SUPPLY_CTL}`, whose entries end in the labels `CTL.EN`, `CTL.VSET`, `CTL.ISET` and `CTL.MON_VBUS`, each of which reappears once beside the part it drives.
+**What it catches.** A bus that comes into a sheet and breaks out into net labels in a corner, each label picked up at one place elsewhere on the sheet. A typical case is a bus from a sheet pin, `CTL{MOTOR}`, whose entries end in the labels `CTL.EN`, `CTL.DIR`, `CTL.PWM` and `CTL.FAULT`, each of which reappears once beside the part it drives.
 
 **Why it matters.** Every member is drawn twice and joined by name, so the reader searches the sheet for each label's twin. A bus earns its place where its members travel together to many places ([DRAW-39](draw-39.md)). Once inside the sheet, a member that goes to one place reads best as a wire from its bus entry to that pin.
 

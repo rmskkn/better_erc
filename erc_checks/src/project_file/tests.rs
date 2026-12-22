@@ -419,7 +419,7 @@ fn position_links() {
         r#"
 [links.head]
 breakout = "fixture_breakout"
-board = "b153b"
+board = "dut"
 at = [120.0, 80]
 rotation = 180
 side = "top"
@@ -437,7 +437,7 @@ board = "dut"
         f.config.positions["head"],
         PositionDef {
             breakout: "fixture_breakout".into(),
-            board: "b153b".into(),
+            board: "dut".into(),
             at_mm: (120.0, 80.0),
             rotation_deg: 180.0,
             side: Side::Front,

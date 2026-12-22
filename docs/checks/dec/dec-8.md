@@ -16,7 +16,7 @@
 
 **Why it matters.** The series part is there to stop current spikes from crossing; with the capacitors on the wrong side the pin's spikes now go *through* the filter impedance, so the pin sees more noise than with no filter at all. It happens when a filter is inserted into an existing net and the capacitors keep the old net name.
 
-**Example.** B200A does it right: `+3V3_VDDA` is `+3V3_DCDC` through R1802 0 Ω, with 4.7 µF and 100 nF on the VDDA side. Rename the capacitors' net back to `+3V3_DCDC` and VDDA has nothing local: that is the case the check flags.
+**Example.** The right form: `+3V3A` is `+3V3` through a 0 Ω resistor, with 4.7 µF and 100 nF on the `+3V3A` side, at the VDDA pin. Rename the capacitors' net back to `+3V3` and VDDA has nothing local: that is the case the check flags.
 
 **How to check.** For each two-pin series part between two rail nets (`NET-5`), the net that holds power-input pins must also hold at least one capacitor to ground.
 

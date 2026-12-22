@@ -14,7 +14,7 @@
 
 **Why it matters.** Outside the common-mode range the input stage runs out of headroom: the gain collapses, the offset grows by orders of magnitude, and some parts invert their output (`ANA-8`). The circuit looks right on paper because the op-amp symbol has no range on it.
 
-**Example.** An LM358 on 3.3 V as a high-side current-sense difference amplifier with the inputs at 3.3 V: the LM358 is specified for a common-mode voltage from V− to V+ − 2 V, so 1.3 V is the top of its range and the amplifier reads garbage. On B200A the TLV9004 followers are rail-to-rail input (V− − 0.1 V to V+ + 0.1 V), so their 0-5 V inputs are in range on a 5 V supply, once the supply is there.
+**Example.** An LM358 on 3.3 V as a high-side current-sense difference amplifier with the inputs at 3.3 V: the LM358 is specified for a common-mode voltage from V− to V+ − 2 V, so 1.3 V is the top of its range and the amplifier reads garbage. A TLV9004 follower has a rail-to-rail input (V− − 0.1 V to V+ + 0.1 V), so a 0-5 V input is in range on a 5 V supply.
 
 **How to check.** For each op-amp input, the possible voltage range of its net (rails, dividers, signals from connectors with ranges from the project, `CFG-2`), against the part's common-mode range from the library. Getting the range of an arbitrary signal needs signal following and transfer functions (`NET-10`, `RPT-10`); the clear cases (an input on a rail net, or on the high side of a shunt on a rail) come out of the netlist.
 

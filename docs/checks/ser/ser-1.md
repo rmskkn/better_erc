@@ -14,7 +14,7 @@
 
 **Why it matters.** UART is point to point and each side names its pins from its own view: TX is an output, RX an input. TX to TX puts two push-pull outputs against each other (both idle high, so it often survives, but every start bit is a short) and leaves both receivers without a driver. The link is simply dead, and the only fix on a built board is two cut traces and two wires.
 
-**Example.** An ESP32-C3 module next to a GPS receiver (u-blox MAX-M10S): the schematic nets are named `GPS_TX`/`GPS_RX` from the MCU's view on one sheet and from the GPS's view on the other, and the two `GPS_TX` labels join U1 TXD0 to the GPS TXD. On B153A the SBU lines carry UART in either orientation, so the MCU sheet lists both pairings (SBU1 = USART3_TX, or USART1_RX through a net tie): exactly the kind of table where one wrong row crosses nothing.
+**Example.** An ESP32-C3 module next to a GPS receiver (u-blox MAX-M10S): the schematic nets are named `GPS_TX`/`GPS_RX` from the MCU's view on one sheet and from the GPS's view on the other, and the two `GPS_TX` labels join U1 TXD0 to the GPS TXD.
 
 **How to check.** Find UART pins by their role (pin name or alternate function, `NET-7`, `NET-12`); a net with two UART outputs, or two UART inputs and no output, is the finding. A USB-UART bridge, a transceiver (RS-232, RS-485) or a connector counts as the other side; a connector needs its documented direction (`CFG-2`).
 

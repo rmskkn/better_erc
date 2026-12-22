@@ -16,13 +16,11 @@
 
 **Why it matters.** Firmware loves consecutive pins: a PIO program, a port write, a DMA to a GPIO register moves a block of pins at once. One swapped pair forces a lookup table or breaks the block, and the swap is invisible on the sheet unless the names and the pins are compared.
 
-**Example.** On B200A IO0-IO3 sit on GPIO12-GPIO15 and IO6-IO7 on GPIO18-GPIO19, but IO4 is on GPIO17 and IO5 on GPIO16: swapped against GPIO order, which matters for PIO programs that use consecutive pins. The rev B change list puts them back in order.
+**Example.** IO0-IO3 sit on GPIO12-GPIO15 and IO6-IO7 on GPIO18-GPIO19, but IO4 is on GPIO17 and IO5 on GPIO16: swapped against GPIO order, which matters on an RP2350 for PIO programs that use consecutive pins.
 
 **How to check.** For net families with a numeric index, map each to the GPIO number of the MCU pin it reaches (from the pin name); report families whose GPIO numbers are monotonic except for a swap.
 
 **Fix.** Swap the nets at the MCU (or rename them) so the order matches.
-
-**References.** B200A schematic review §6 (IO4/IO5 swapped against GPIO order); B200 rev B change list.
 
 <!-- berc:generated (written by `just book`) -->
 

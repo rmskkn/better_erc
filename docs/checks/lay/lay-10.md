@@ -16,13 +16,13 @@
 
 **Why it matters.** A full aperture on a large pad prints far more solder than the joint needs. In reflow the excess floats the part (opens on the small pins around an exposed pad), voids, and squeezes out to bridge neighbours. TI's guidance for QFN exposed pads is 50 to 70 % paste coverage; a 1:1 aperture "results in excessive metal volume that can float the part".
 
-**Example.** B156A's screw pads printed with full paste wetted up and almost shorted to their neighbours (rev B: less paste). On B135B the big pad of D604 needed its solder amount checked, and B153A's hub wanted a little more paste on its pad: the paste on large pads is a choice to make per part, not a default.
+**Example.** Screw pads printed with full paste wet up and almost short to their neighbours; less paste fixes it. The exposed pad of another part can need a little more paste instead: the paste on large pads is a choice to make per part, not a default.
 
 **How to check.** For copper pads of `area` or more, read the paste layer: the pad's own opening, sized by the paste margin and ratio of the pad, its footprint or the board, or a paste-only pad inside it. One opening over more than `coverage` of the pad is a finding, one per library footprint over all its placements; two or more openings are a window pane. Left out: parts with two equal pads (chip parts, diodes, power inductors), where the solder pulls both ends alike, the mounting and shield tabs of connectors (`MP`, `MP1`, `SH1`), and parts that are not fitted.
 
 **Fix.** Window-pane apertures for 50 to 70 % coverage on exposed pads (per the part's datasheet when it gives one), reduced and split apertures on screw and shield pads; no paste over thermal vias of 0.3 mm or larger unless the datasheet says so.
 
-**References.** SLUA271 §4.4 (exposed-pad stencil design); KLC F4.4 (no paste over thermal vias of 0.3 mm or larger); B156 rev B and B135 rev C change lists.
+**References.** SLUA271 §4.4 (exposed-pad stencil design); KLC F4.4 (no paste over thermal vias of 0.3 mm or larger).
 
 <!-- berc:generated (written by `just book`) -->
 

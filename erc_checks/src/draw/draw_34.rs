@@ -82,8 +82,8 @@ mod tests {
         );
     }
 
-    /// A wire of the label's own net that passes the start of its text, at a tee under it, needs the text's margin
-    /// (b201a Supply A, CTL.MON_VBUS); a label one step along, or a wire that turns at the anchor from below, does not
+    /// A wire of the label's own net that passes the start of its text, at a tee under it, needs the text's margin;
+    /// a label one step along, or a wire that turns at the anchor from below, does not
     #[test]
     fn a_wire_passing_a_labels_text_keeps_its_margin() {
         assert_eq!(

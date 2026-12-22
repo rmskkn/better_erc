@@ -16,11 +16,11 @@
 
 **Why it matters.** Two sources tied together are never at exactly the same voltage: the higher one drives current into the lower. USB VBUS pushed into a battery charges it with no control; one supply pushed into another's output drives it backwards; a host's VBUS pushed into a second host's port is a USB compliance failure and can damage either.
 
-**Example.** B153A runs from either of two VBUS (receptacle and plug) and does it right: `+VIN_SUM` is `+V1` through D801 or `+V2` through D802, both 1N5819W Schottkys, so neither port ever feeds the other. Drop the diodes and the computer's VBUS is wired straight to the device under test's VBUS.
+**Example.** A board runs from either of two USB ports. With each VBUS going through its own 1N5819W Schottky to a common `+VIN` rail, neither port ever feeds the other. Drop the diodes and the VBUS of one port is wired straight to the VBUS of the other.
 
 **How to check.** A power input is a battery, a barrel jack or a USB port (a Type-A receptacle left out) that no supply on the board feeds, or any other connector whose rail leads to a converter and that nothing on the board feeds. A rail that another board regulates, a second connector further along the same input, and the AC inputs of a diode bridge do not count. Follow from each source to the others. A diode passes one way only; a transistor, switch or jumper on the way counts as the control that is needed. Two sources that reach each other are a finding. So is a battery that another source reaches through a diode, as nothing limits its charge. Left out: two batteries (cells in parallel), two terminal blocks (one passes the supply on), and headers, which may be outputs. A USB port joined directly to another supply is `BKF-11`'s, and two regulator outputs are `RAIL-18`'s.
 
-**Fix.** Schottky diodes for small currents (as on B153A), an ideal-diode controller (LM74700-Q1, LM5050) or a power-mux IC where the drop matters, a charger with power path for battery plus external supply (`BAT-3`).
+**Fix.** Schottky diodes for small currents, an ideal-diode controller (LM74700-Q1, LM5050) or a power-mux IC where the drop matters, a charger with power path for battery plus external supply (`BAT-3`).
 
 **References.** SLVAE57 §3 (ORing power supplies), §8 (ORing with ideal-diode controllers); LM74700-Q1 §10.2 (OR-ing application configuration); `RAIL-18` for two regulator outputs.
 

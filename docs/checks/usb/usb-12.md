@@ -14,7 +14,7 @@
 
 **Why it matters.** The spec forbids a device to power its pull-up unless VBUS is there, and requires it removed within 10 s when VBUS goes. A self-powered device that keeps its pull-up on drives current into an unpowered host's D+ (back-powering its PHY), confuses hubs about attach and detach, and never sees a disconnect, so it does not re-enumerate when plugged back in.
 
-**Example.** B153A's hub U301 has VBUS_DET tied high through R307, so it "always thinks the upstream is attached". But the board runs from either side's VBUS through a diode-OR: a device under test that feeds its own VBUS powers the board through D802, and once configured the hub can pull D+ up on the receptacle with no host VBUS present.
+**Example.** A board with a USB hub ties the hub's VBUS_DET high, so the hub always takes the upstream port as attached. The board can also be powered from its downstream side, through a diode-OR of the two VBUS nets: a device that feeds its own VBUS powers the board, and once configured the hub can pull D+ up on the upstream port with no host VBUS present.
 
 **How to check.** For each USB device port, in every power state where the device is on and the port's VBUS is not: is the pull-up (internal to the PHY or external) still powered? The controller's VBUS-sense pin must be connected to VBUS (through a divider, `USB-13`), not to a rail.
 

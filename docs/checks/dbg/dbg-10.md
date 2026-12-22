@@ -16,13 +16,13 @@
 
 **Why it matters.** When the rail is shorted or draws too much, there is no way to find the culprit short of lifting parts; with a 0 Ω per branch each load can be isolated and its current measured. The same footprint also becomes the place for a ferrite if one branch turns out noisy, and lets one block be left unpowered in a variant.
 
-**Example.** On B200A the analog buffer rail `+5V0_FLT` had no source: probably a ferrite or 0 Ω from `+5V0_USBIN` went missing, and the rework had to add one between two pads that were never there (`RAIL-5`). A design with a branch footprint per block makes that both visible in the schematic and trivial to bodge.
+**Example.** The supply rail of a board's analog buffers has no source: the ferrite or 0 Ω that should feed it from the 5 V input is missing, and the rework has to add one between two pads that were never there (`RAIL-5`). A design with a branch footprint per block makes that both visible in the schematic and trivial to bodge.
 
 **How to check.** Count supply pins of distinct parts on each rail; above a threshold (say five parts, or several functional blocks) with no series part per branch is a finding.
 
 **Fix.** A 0 Ω (or ferrite, or solder jumper) at the start of each block's branch.
 
-**References.** Ott, *Electromagnetic Compatibility Engineering*, chapter 11 (decoupling and power distribution); B200A schematic review §0.
+**References.** Ott, *Electromagnetic Compatibility Engineering*, chapter 11 (decoupling and power distribution).
 
 <!-- berc:generated (written by `just book`) -->
 

@@ -18,7 +18,7 @@ Two passives are loads themselves. An inductor or ferrite bead into a rail takes
 
 **Why it matters.** An output that drives nothing is a function that was designed and then lost on the way: the consumer was deleted, renamed (`WIRE-1`), or sits on another sheet behind a broken sheet pin (`WIRE-4`). Sometimes it is on purpose (a spare kept for rework), and then the review should say so.
 
-**Example.** On B200A the last shift register's serial output `EX4_QH_CHK` (U1404 QH') goes to TP1401 only: the MCU cannot read the 32-bit chain back to verify it loaded. A deliberate choice there, and exactly the kind of net this check lists for a decision.
+**Example.** The serial output of the last shift register in a 32-bit chain goes to a test point only: the MCU cannot read the chain back to verify that it loaded. It may be a deliberate choice, and it is exactly the kind of net this check lists for a decision.
 
 **How to check.** For each output pin, follow the net through series resistors (`NET-10`) and list nets where no other pin is an input, bidirectional or an IC pin of unknown type.
 

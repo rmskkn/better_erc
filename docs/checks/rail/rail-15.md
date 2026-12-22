@@ -18,7 +18,7 @@
 
 **Why it matters.** Many regulators have a low-voltage EN (6 V, or Vin + 0.3 V) even when Vin goes much higher; tying EN to Vin is a habit copied from parts whose EN is high-voltage. Above the rating the pin breaks down; below VIH the part never starts or starts at random.
 
-**Example.** The AP64060 on B153A has EN tied to VIN: fine, its EN "is a high-voltage pin and can be directly connected to VIN". The same tie on a TLV702 is out of rating above 6 V (EN max is VIN + 0.3 V or 6 V, whichever is smaller); an AOZ1375DI (EN max 6 V) tied to a 20 V VBUS breaks down.
+**Example.** An AP64060 with EN tied to VIN is fine, its EN "is a high-voltage pin and can be directly connected to VIN". The same tie on a TLV702 is out of rating above 6 V (EN max is VIN + 0.3 V or 6 V, whichever is smaller); an AOZ1375DI (EN max 6 V) tied to a 20 V VBUS breaks down.
 
 **How to check.** The voltage at the EN pin (the rail from `NET-5` through the resistors in front of the pin, or the driving pin's supply) against the part's EN absolute maximum and VIH (`NET-7`). A maximum relative to the supply (VIN + 0.3 V) is taken with that supply at its own maximum.
 

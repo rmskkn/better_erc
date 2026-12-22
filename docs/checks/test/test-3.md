@@ -14,13 +14,13 @@
 
 **Why it matters.** Connector pins are where boards fail: bent contacts, cracked solder joints, ESD-damaged protection. If every pin reaches something the firmware can drive or read, a passive loopback plug turns production test into a firmware run, and field units can self-test. A pin the board cannot see needs a fixture with instruments, or is never tested.
 
-**Example.** B200A's test plan uses a loopback harness on J102: TX to RX, RTS to CTS, MOSI to MISO, IO0 to IO4 and so on, each pair driven at every level and read back by the partner. Pins that only feed a passive divider or a connector-to-connector pass-through would fall out of that test.
+**Example.** A production test uses a loopback harness on the field connector: TX to RX, RTS to CTS, MOSI to MISO, one IO to another, each pair driven at every level and read back by the partner. Pins that only feed a passive divider or a connector-to-connector pass-through fall out of that test.
 
 **How to check.** Mark harness connectors in the project (`CFG-2`), then follow each pin through series resistors, protection, translators and buffers (`NET-10`) to a pin the MCU can use as input or output (`NET-12`); report pins with no such path.
 
 **Fix.** Route an observing path (a GPIO through a resistor, an ADC divider) to pins that lack one, or pair them in the pinout so a loopback plug joins an output to an input.
 
-**References.** XJTAG DFT "Extend 1149.x testing through connectors" (loopbacks for signals the tester cannot reach); B200A test plan §C (bench and loopback harness), P5 GIO-10.
+**References.** XJTAG DFT "Extend 1149.x testing through connectors" (loopbacks for signals the tester cannot reach).
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

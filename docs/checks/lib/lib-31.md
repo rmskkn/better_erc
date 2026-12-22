@@ -16,7 +16,7 @@
 
 **Why it matters.** The attribute decides whether the footprint goes into the pick-and-place and position files, and how the assembly house quotes the board. KiCad's own DRC compares the attribute with the pads, counting every plated through-hole pad without a fabrication property, so libraries often mark a QFN with thermal vias through-hole to keep it quiet. The board then looks like it needs a through-hole soldering step it does not have (`BOM-3`).
 
-**Example.** b153b: U201, U202, U301, U401 and U501 are QFNs whose thermal vias are through-hole pads of the exposed pad's number, and J401 and J501 are SMD USB-C connectors with through-hole shell pegs. All seven are marked through-hole; only the pin headers J701 and J702 are.
+**Example.** A board has QFNs whose thermal vias are through-hole pads of the exposed pad's number, and SMD USB-C connectors with through-hole shell pegs. All of them are marked through-hole; only the board's pin headers are.
 
 **How to check.** Each placed footprint's pads (`erc_analysis::package::PadMount`) against its attribute, one finding per library footprint with all its parts. Footprints with no attribute or no soldered pad are not looked at.
 

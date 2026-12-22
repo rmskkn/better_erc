@@ -18,7 +18,7 @@
 
 **Why it matters.** An open-drain PG without a pull-up is always low (or floating): a sequencer waiting on it never releases the next rail, an MCU reads "power bad" forever. Pulled to the rail it is meant to sequence, it can never go high.
 
-**Example.** B200A's RT5760 PG goes only to a test point TP1602; fine as long as nothing uses it, but the BOM also allows the RT5760C/D, which have no PG pin at all (pin 6 is NC). Using PG later means both a pull-up and pinning the BOM to the A/B variants.
+**Example.** An RT5760's PG goes only to a test point: fine as long as nothing uses it. If the BOM also allows the RT5760C/D, those have no PG pin at all (pin 6 is NC). Using PG later means both a pull-up and pinning the BOM to the A/B variants.
 
 **How to check.** Look for a resistor from each PG or PGOOD line to a rail. The check follows the line through resistors, diodes, transistors and switches. It reports a line without a way to a rail if a controller's port, a logic input, a transistor's gate or base, or an input that must not be left open according to the part database reads it.
 

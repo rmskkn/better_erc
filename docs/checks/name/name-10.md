@@ -16,7 +16,7 @@
 
 **Why it matters.** The net name is what the firmware engineer reads; `HUB_RESET` invites "drive high to reset". It is also what `LOGIC-8` checks for polarity mismatches: a net with no marker cannot be checked.
 
-**Example.** B153A names the hub's active-low reset net `~HUB_RESET`, so the firmware drives it high to run the hub by name alone; B200A's 595 output enable is `EXP.~OE`. A net `HUB_RESET` on the same pin would read the other way.
+**Example.** A hub's active-low reset net is named `~RESET`, so the name alone says that the firmware drives it high to run the hub. A net `RESET` on the same pin would read the other way.
 
 **How to check.** Nets on at least one pin with an active-low name, whose net name has no marker in any of the project's styles (`NAME-1`).
 

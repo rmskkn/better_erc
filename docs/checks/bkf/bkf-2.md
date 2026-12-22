@@ -14,13 +14,13 @@
 
 **Why it matters.** The protection diodes of the off side do not care about pin direction. Whatever holds the net high (an output, a pull-up, a bus) feeds the off rail through them, limited only by the series resistance. On the off side the rail creeps up to a level where some parts run and others do not.
 
-**Example.** On B200A the analog buffer's supply `+5V0_FLT` had no source at all (a ferrite from `+5V0_USBIN` went missing). The eight followers' inputs sit on the IO, UART RX and I2C lines through 255 Ω to 1.25 kΩ, so whatever the device under test drove high powered the two TLV9004s through their input clamps.
+**Example.** The 5 V supply of an analog input buffer has no source at all, because a ferrite from the USB 5 V rail is missing. The followers' inputs sit on external IO, UART RX and I2C lines through 255 Ω to 1.25 kΩ, so whatever the connected device drives high powers the TLV9004 buffers through their input clamps.
 
 **How to check.** For each power state, nets with pins of an on domain and an off domain; report the path (pin, series resistance) and the current it allows.
 
 **Fix.** Keep the two domains on together, isolate with Ioff buffers or switches, or add enough series resistance that the clamp current stays below what the off rail's leakage drains (and below the part's injection limit).
 
-**References.** SLAA689 §1, §3.1.2 "Power Supplies With Limited Current-Sinking Capability" (injected current lifts the rail); AN4899 §6.2 "Cross-voltage domains leakage", §6.3 "Voltage protection when no VDD is supplied"; B200A review notes §0 (`+5V0_FLT` without a source).
+**References.** SLAA689 §1, §3.1.2 "Power Supplies With Limited Current-Sinking Capability" (injected current lifts the rail); AN4899 §6.2 "Cross-voltage domains leakage", §6.3 "Voltage protection when no VDD is supplied".
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

@@ -16,7 +16,7 @@
 
 **Why it matters.** With OE floating the outputs are enabled or not by chance, and a floating OE draws extra supply current (SCEA044 §5). Enabled while one rail is still ramping, a translator can glitch its outputs or pass the other side's state as a wrong level. TI asks for OE pulled to GND and enabled only once VCCA and VCCB are stable (TXS0102 §8.3).
 
-**Example.** B153A does it right: the TXS0102's OE is on PB2 with a 10 kΩ pull-down (R213), so the shifter is off through reset and while the MCU is halted. The same part with OE tied to VCCA would enable the instant 3.3 V is up, before V_SBU is selected.
+**Example.** Done right, a TXS0102's OE is on an MCU GPIO with a 10 kΩ pull-down, so the shifter is off through reset and while the MCU is halted. The same part with OE tied to VCCA would enable the instant 3.3 V is up, before the supply of its B side is selected.
 
 **How to check.** The output enable needs a pull to the disabled level or a driver valid at reset. For one held active, follow both supplies back through their converters: a converter whose enable a controller commands makes its rail come up later. This half reports only parts with an entry in the part database, and not those whose signal pins the entry calls safe without a supply. Two rails that both come up by themselves, in an unknown order, are not reported.
 

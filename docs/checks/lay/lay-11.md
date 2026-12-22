@@ -14,13 +14,11 @@
 
 **Why it matters.** Machine placement is happy with 0.2 mm gaps; a person with an iron is not. Dense clusters on a hand-built prototype take hours, bridge, and get damaged in rework. The extra space costs little on most boards.
 
-**Example.** The B125A assembly notes: spread out 0402s for hand assembly where possible, and add it to the layout guidelines.
+**Example.** A prototype meant for hand assembly has its 0402 resistors and capacitors in a tight cluster around an IC, although there is free board area beside them. Spreading them out makes room for the iron and the tweezers.
 
 **How to check.** For boards marked as hand-assembled, find pairs of small passives whose courtyard gap is below a set distance (around 0.5 mm) and report clusters.
 
 **Fix.** Spread the parts where the layout allows; use 0603 where density is not the constraint.
-
-**References.** B125 rev B change list (0402 spacing for hand assembly).
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

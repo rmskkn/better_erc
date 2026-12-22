@@ -20,7 +20,7 @@
 
 **Fix.** Wire peripheral resets to a GPIO, or put the peripherals on a load switch the MCU controls; make SCL a pin the firmware can bit-bang for the nine-clock recovery.
 
-**References.** UM10204 §3.1.16 (bus clear); catalogue `IO-13`; B153 rev B change list (hub reset kept across an MCU reset, the reverse case).
+**References.** UM10204 §3.1.16 (bus clear); catalogue `IO-13`.
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

@@ -16,7 +16,7 @@
 
 **Why it matters.** Above Vds(max) the FET avalanches: it may survive a few events, then fails short, which for a power switch means the load is always on or the supply is shorted. Inductive loads and hot-plugged inputs add spikes above the steady voltage. Load switches on USB-C VBUS must block whatever the port can negotiate.
 
-**Example.** On B153A the switch Q102 that puts the receptacle VBUS on header pin 10 is an SLMT330V3CP in the BOM (the value field says SSM3J35); VBUS can be 20 V after PD negotiation, and the schematic review flagged its Vds rating against 20 V as a point to check.
+**Example.** A MOSFET switches the VBUS of a USB-C receptacle onto a header pin. VBUS can be 20 V after PD negotiation, so a MOSFET rated 20 V has no margin: with the default derating of 1.25 it needs at least 25 V, in practice a 30 V part.
 
 **How to check.** The voltage to block is the largest difference between the two ends when the transistor is off, and either end may also be at 0 V: a load behind a switch that is off, or a rail that is not up yet. That voltage times `derating.mosfet_vds` (1.25 unless the project file sets it) must not exceed the rating.
 
@@ -24,7 +24,7 @@ The check says nothing about a drain that a divider, a lower rail, a zener or a 
 
 **Fix.** A FET with a higher Vds rating; a clamp (TVS, snubber, freewheeling diode) for inductive spikes.
 
-**References.** B153A schematic review notes (Q102, Vds for 20 V); Wikipedia, USB hardware "USB Power Delivery" (fixed supplies up to 20 V); AoE3 chapter 3 (FETs).
+**References.** Wikipedia, USB hardware "USB Power Delivery" (fixed supplies up to 20 V); AoE3 chapter 3 (FETs).
 
 <!-- berc:generated (written by `just book`) -->
 

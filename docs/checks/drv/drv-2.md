@@ -16,7 +16,7 @@
 
 **Why it matters.** An N-channel high-side FET needs its gate a few volts *above* the rail to be fully on; driven from logic it becomes a source follower and the load sees the gate voltage minus VGS(th), with the FET burning the rest. A P-channel FET turns off only when its gate reaches the source voltage: a 3.3 V GPIO on the gate of a PMOS on 12 V leaves VGS at −8.7 V, on for good, and the 12 V flows into the GPIO through any gate-source resistor.
 
-**Example.** A PMOS load switch on 12 V with its gate wired straight to a 3.3 V MCU pin: the load is always on, and the MCU pin clamps the gate through its protection diode. The working form is the one on B153A, where the MCU drives Q101 and Q101 pulls the gate of the VBUS switch Q102 down.
+**Example.** A PMOS load switch on 12 V with its gate wired straight to a 3.3 V MCU pin: the load is always on, and the MCU pin clamps the gate through its protection diode. In the working form the MCU drives a small transistor, which pulls the gate of the PMOS down.
 
 **How to check.** FETs whose source is on a rail and whose drain feeds a load; compare the gate net's levels with the source voltage per channel type. A P-channel FET is reported when no level brings VGS below the lowest VGS(th) of the part data; without that figure it is not judged. An N-channel FET between a rail and a load is reported when its gate never gets above the rail by VGS(th), or, without part data, never above the rail at all. A gate net with a level that is not known is not judged.
 

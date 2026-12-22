@@ -20,7 +20,7 @@
 
 **Fix.** Keep VBAT or the backup domain powered, add a small FRAM/EEPROM where a log must survive power cycles, and reserve flash pages for it.
 
-**References.** AN4989 §6 (exception handling: where the faulting state comes from); the MCU's reference manual (reset and backup domain); B200A change list (flash sized for A/B images and introspection).
+**References.** AN4989 §6 (exception handling: where the faulting state comes from); the MCU's reference manual (reset and backup domain).
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

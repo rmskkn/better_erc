@@ -14,7 +14,7 @@
 
 **Why it matters.** Adjacent pins and the tracks that leave them are coupled by a few hundred fF to a few pF. Every edge on the neighbour injects a charge into the high-impedance node; the ADC sees spikes or an offset that correlates with the digital activity, and no amount of filtering behind the pin removes what couples in at the pin.
 
-**Example.** On B153A (STM32G0B1, LQFP48) the INA181 output `AN0` is on PB0, pin 19, between PA7 (the button ladder, pin 18) and PB1 (pin 20), which is tied to header pin 1 and can run a UART or SPI on PB3. With a fast signal on PB1 the current reading picks up its edges; with the button ladder next to it the neighbour is quiet.
+**Example.** On an STM32G0B1 in LQFP48, an INA181 output goes to PB0, pin 19, between PA7 (pin 18) and PB1 (pin 20). With a fast signal on PB1, such as a UART or SPI line, the current reading picks up its edges; with a button ladder on PA7 that neighbour is quiet.
 
 **How to check.** For each analog pin in use, look up its neighbours by pin number in the package (and the diagonal ones on a BGA, which needs the ball map) and classify their nets: clocks, PWM, buses by name or net class, switching nodes (`NET-6`). The adjacency is in the netlist; the function of the pins needs part data.
 

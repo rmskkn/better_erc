@@ -14,7 +14,7 @@
 
 **Why it matters.** The standard allows SBU on a port without USB4 or an alternate mode to be either open or weakly pulled down, no stronger than 950 kΩ, "functionally equivalent to an open circuit". The partner may use SBU for liquid detection or try an alternate mode, and a strong pull-down looks like a load or like liquid. A port that uses SBU for its own purpose must also meet the USB Safe State (0-1.5 V common mode) while switching.
 
-**Example.** On B153A the receptacle SBU1 goes (through the DPO2036 footprint) to PA14 `SWCLK_BOOT0`, which carries a 100 kΩ pull-down R209 for BOOT0, plus the STM32's own SWCLK pull-down: well under 950 kΩ, on a host-facing port that never enters an alternate mode. B200A leaves SBU unconnected, which is compliant.
+**Example.** A receptacle's SBU1 goes to PA14 of an STM32 (SWCLK and BOOT0), which carries a 100 kΩ pull-down for BOOT0 plus the STM32's own SWCLK pull-down: well under 950 kΩ, on a host-facing port that never enters an alternate mode. SBU left unconnected is compliant.
 
 **How to check.** For each SBU net, the resistance to ground through resistors (and the pin's pull from the part data, where it has one); flag anything below 950 kΩ unless the project says the port enters an alternate mode.
 

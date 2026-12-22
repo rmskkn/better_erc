@@ -14,7 +14,7 @@
 
 **Why it matters.** Even a "5 V-tolerant" STM32 pin is only tolerant up to about VDD + 4 V *while powered*; with the MCU off, 5 V on it exceeds the absolute maximum. A PD sink's VBUS goes to 20 V (21.5 V in transitions) once a contract is made, and an overvoltage-protected switch upstream may only cut at 24 V. A divider that gives 3.6 V at 5 V gives 14 V at 20 V.
 
-**Example.** AN4879's recommended divider for 5 V VBUS sensing (33 kΩ to VBUS, 82 kΩ to GND, ratio 0.71) copied onto a PD sink: 20 V gives 14.3 V on PA9. B153A's AN1 measures the receptacle VBUS through 10 kΩ / 1.62 kΩ (÷7.17): 2.8 V at 20 V, and still 3.35 V at the 24 V OVP threshold of its VBUS switch, right at the analog limit (`ANA-20`).
+**Example.** AN4879's recommended divider for 5 V VBUS sensing (33 kΩ to VBUS, 82 kΩ to GND, ratio 0.71) copied onto a PD sink: 20 V gives 14.3 V on PA9. A divider of 10 kΩ / 1.62 kΩ (÷7.17) fits a PD port: 2.8 V at 20 V, and still 3.35 V if an upstream switch cuts only at 24 V, right at the analog limit (`ANA-20`).
 
 **How to check.** Nets from VBUS to IC pins through resistors: compute the ratio (`RPT-6`), take the highest VBUS from the project or from a PD controller on the port, compare with the pin's rating with the part unpowered.
 

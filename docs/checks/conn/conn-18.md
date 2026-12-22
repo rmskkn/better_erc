@@ -16,7 +16,7 @@
 
 **Why it matters.** A tilted insertion into an unshrouded header, or a jumper wire one pin off, shorts the two nearest pins. Supply next to ground makes that short a dead short of the supply; a signal or a spare pin between them turns it into a recoverable fault.
 
-**Example.** B153A's J101: +3V3 on pin 5 right next to GND on pin 6. A jumper wire one pin off, or a probe slipping while measuring 3.3 V, shorts the board's only logic rail. On B200A's J102, +5V0_OUT on 29 faces GND on 30; the polyfuse limits it, but only after the rail has dipped.
+**Example.** A 1×12 header has +3V3 on pin 5 right next to GND on pin 6. A jumper wire one pin off, or a probe slipping while measuring 3.3 V, shorts the board's only logic rail. On a 2×15 header, a 5 V output on pin 29 faces GND on pin 30; a polyfuse limits the short, but only after the rail has dipped.
 
 **How to check.** From the rows and columns, take the neighbours of each supply pin in its row and straight across the rows; report a ground among them. The check is quiet where no other order is possible or chosen: a header that carries only supply and ground, a connector whose kind or named symbol pins fix the pinout (USB, HDMI, SD, card edges), one whose `Internals` say what it mates with, and a standard debug header (`CONN-15`). Shrouded and keyed connectors are not reported, nor are two different rails next to each other.
 
