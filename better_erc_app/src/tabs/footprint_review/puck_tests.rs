@@ -4,8 +4,8 @@
 //! every slot names its action and key, and the calibrate step stops both while it measures.
 //!
 //! Time is the harness's own (0.05 s a frame). The client reads the socket on its own thread, so before a frame
-//! the test waits until the client holds what was sent (its axes, its held buttons): the frame then sees all of
-//! it at once, whatever the host's load.
+//! the test waits until the event it sent has come out of the client: the frame then sees all of it at once,
+//! whatever the host's load.
 
 #![cfg(unix)]
 
@@ -67,29 +67,30 @@ fn mouse<'a>(h: &'a Harness<'static, FootprintReview>) -> &'a SpaceMouse {
     h.state().rt.puck.mouse.as_ref().expect("the client runs")
 }
 
-/// Waits (real time, for the client's thread) until `cond` holds of the client
-fn until(h: &Harness<'static, FootprintReview>, what: &str, cond: impl Fn(&SpaceMouse) -> bool) {
+/// Sends `event` and waits (real time, for the client's thread) until the client hands it out; the next frame gets
+/// it. The client's axes and held buttons change before their event is handed out, so a wait on those could end
+/// with the event still to come, in some later frame
+fn send(h: &mut Harness<'static, FootprintReview>, fake: &FakeSpacenavd, event: Event) {
+    fake.send(event);
     let deadline = Instant::now() + GUARD;
-    while !cond(mouse(h)) {
-        assert!(Instant::now() < deadline, "never happened: {what}");
-        std::thread::sleep(Duration::from_millis(1));
+    let mut events = Vec::new();
+    while !events.contains(&event) {
+        assert!(Instant::now() < deadline, "never arrived: {event:?}");
+        std::thread::yield_now();
+        events.extend(mouse(h).poll());
     }
+    h.state_mut().rt.puck.arrived.extend(events);
 }
 
-/// The puck held at `axes`, then one frame. A deflection the client holds already is not sent again: the wait is
-/// on the client's axes, which a repeat leaves as they are, so its event would arrive in some later frame
+/// The puck held at `axes`, then one frame
 fn push(h: &mut Harness<'static, FootprintReview>, fake: &FakeSpacenavd, axes: [i32; 6]) {
-    if mouse(h).axes() != axes {
-        fake.send(Event::motion(axes));
-        until(h, "the motion arrived", |m| m.axes() == axes);
-    }
+    send(h, fake, Event::motion(axes));
     h.step();
 }
 
 /// A button down or up, then one frame
 fn button(h: &mut Harness<'static, FootprintReview>, fake: &FakeSpacenavd, n: i32, down: bool) {
-    fake.send(Event::button(n, down));
-    until(h, "the button arrived", |m| m.held().contains(&n) == down);
+    send(h, fake, Event::button(n, down));
     h.step();
 }
 

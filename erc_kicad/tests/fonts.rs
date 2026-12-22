@@ -4,7 +4,7 @@
 //! system's fonts. Skipped with a message when kicad-cli or a system copy of IBM Plex Sans is missing.
 
 use erc_model::geometry::SheetGeometry;
-use erc_model::{DirFiles, ImportOptions};
+use erc_model::{DirFiles, Files, ImportOptions, MemFiles};
 use std::path::{Path, PathBuf};
 use std::process::Command;
 
@@ -23,7 +23,15 @@ fn opts(default_font: Option<&str>) -> ImportOptions {
 }
 
 fn sheet(file: &str, opts: &ImportOptions) -> (SheetGeometry, Vec<erc_model::ImportNote>) {
-    let imported = erc_kicad::project::read(&DirFiles(fixtures()), file, opts).unwrap();
+    sheet_of(&DirFiles(fixtures()), file, opts)
+}
+
+fn sheet_of(
+    files: &dyn Files,
+    file: &str,
+    opts: &ImportOptions,
+) -> (SheetGeometry, Vec<erc_model::ImportNote>) {
+    let imported = erc_kicad::project::read(files, file, opts).unwrap();
     let mut geometry = imported.design.boards[0].geometry.clone().unwrap();
     (geometry.sheets.remove(0), imported.notes)
 }
@@ -136,22 +144,31 @@ fn widths_match_kicad_output() {
 }
 
 /// Without a default font, and with KiCad's own name for it, texts are measured in the stroke font; a family the
-/// system does not have is the stroke font too, said once in a note
+/// system does not have is the stroke font too, said once in a note. The text with a face of its own names the
+/// font shipped with the tests here, so no font of the system is needed
 #[test]
 fn stroke_font_unless_an_outline_one_is_named() {
-    let (stroke, notes) = sheet("fonts.kicad_sch", &opts(None));
-    let (named, _) = sheet("fonts.kicad_sch", &opts(Some("KiCad Font")));
+    const FILE: &str = "fonts.kicad_sch";
+    let text = std::fs::read_to_string(fixtures().join(FILE)).unwrap();
+    let own_face = "(face \"DejaVu Sans\")";
+    assert!(text.contains(own_face), "the fixture's own face changed");
+    let shipped = text.replace(own_face, &format!("(face \"{PLEX}\")"));
+    let files = MemFiles::default().with(FILE, shipped);
+    let read = |default_font: Option<&str>| sheet_of(&files, FILE, &opts(default_font));
+
+    let (stroke, notes) = read(None);
+    let (named, _) = read(Some("KiCad Font"));
     assert_eq!(widths(&stroke), widths(&named));
     assert!(
         notes.iter().all(|n| !n.at.starts_with("font ")),
         "{notes:?}"
     );
-    let (plex, _) = sheet("fonts.kicad_sch", &opts(Some(PLEX)));
+    let (plex, _) = read(Some(PLEX));
     let width = |s: &SheetGeometry, t: &str| widths(s).into_iter().find(|w| w.0 == t).unwrap().1;
     assert!(width(&plex, "User switch") < width(&stroke, "User switch") * 0.9);
     assert_eq!(width(&plex, "Stroke face"), width(&stroke, "Stroke face"));
 
-    let (missing, notes) = sheet("fonts.kicad_sch", &opts(Some("No Such Family")));
+    let (missing, notes) = read(Some("No Such Family"));
     assert_eq!(widths(&missing), widths(&stroke));
     let font_notes: Vec<_> = notes.iter().filter(|n| n.at.starts_with("font ")).collect();
     assert_eq!(font_notes.len(), 1, "{notes:?}");

@@ -50,4 +50,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: set one paper size for every sheet in the page settings
 ```
 
+DRAW-21 also fires on the test schematics of other checks: `draw-18_dense_sheet`.
+
 <!-- berc:generated-end -->

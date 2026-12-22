@@ -958,3 +958,35 @@ fn a_sheet_placed_twice_is_edited_once() {
     assert_eq!(placed.written, [dir.join("channel.kicad_sch")]);
     assert_eq!(placed.after.draw_9_fields, 0);
 }
+
+/// One UUID on two symbols of a file, as a script that copies symbols leaves them: each keeps its own fields
+#[test]
+fn symbols_sharing_a_uuid_keep_their_own_fields() {
+    let dir = scratch("place_shared_uuid");
+    let shared = schematic().replace(
+        "a0000000-0000-4000-8000-000000000003",
+        "a0000000-0000-4000-8000-000000000002",
+    );
+    let sheet = dir.join("channel.kicad_sch");
+    std::fs::write(dir.join("place.kicad_sch"), two_copies()).unwrap();
+    std::fs::write(dir.join("place.kicad_pro"), "{}").unwrap();
+    std::fs::write(&sheet, shared).unwrap();
+    let write = PlaceOptions {
+        write: true,
+        ..PlaceOptions::default()
+    };
+    let first = place(&dir, &write).unwrap();
+    let planned: Vec<&str> = first
+        .plan
+        .symbols
+        .iter()
+        .map(|s| s.reference.as_str())
+        .collect();
+    assert_eq!(planned, ["R1", "R2", "R3"]);
+    assert_eq!(first.after.draw_9_fields, 0);
+
+    let once = std::fs::read_to_string(&sheet).unwrap();
+    let second = place(&dir, &write).unwrap();
+    assert!(second.written.is_empty(), "{:?}", second.plan);
+    assert_eq!(std::fs::read_to_string(&sheet).unwrap(), once);
+}

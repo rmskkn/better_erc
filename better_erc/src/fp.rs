@@ -15,10 +15,11 @@ mod check;
 pub mod group;
 mod library;
 pub mod model;
-pub mod outline;
 pub mod pairs;
 pub mod reviewed;
 mod todo;
+pub use erc_analysis::outline;
+
 pub use accept::{
     AcceptError, AcceptRun, AcceptWhat, Covers, SymbolEditError, Written, accept, date_of,
     set_symbol_footprint, sheets_and_symbols, today,

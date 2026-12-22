@@ -172,7 +172,12 @@ impl Value {
     /// unit, never the letter alone), then the tolerance, ratings and dielectric after it. Text that does not
     /// start with a number stays text, with no warnings.
     pub fn read(text: &str, unit: Option<Unit>) -> Reading {
-        let Some((q, warnings, rest)) = parse_head(text, unit) else {
+        // `0Ω` saved in a character set without the sign; at zero no multiplier can be lost with it
+        let head = match text.trim() {
+            "0?" if unit == Some(Unit::Ohm) => "0Ω",
+            _ => text,
+        };
+        let Some((q, warnings, rest)) = parse_head(head, unit) else {
             return Reading {
                 value: Value::Text(text.to_string()),
                 step: None,
@@ -674,6 +679,18 @@ mod tests {
         let (v, w) = Value::parse_as("4,7k", Unit::Ohm);
         assert_eq!(v.quantity().map(|q| q.value), Some(4700.0));
         assert_eq!(w, vec![ValueWarning::DecimalComma]);
+    }
+
+    #[test]
+    fn an_ohm_sign_lost_after_a_zero() {
+        let read = |text| Value::parse_as(text, Unit::Ohm);
+        let (zero, warnings) = read("0?");
+        assert_eq!(zero.quantity().map(|q| q.value), Some(0.0));
+        assert_eq!(warnings, vec![]);
+        for unclear in ["10?", "?R", "?"] {
+            assert_eq!(read(unclear).0.quantity(), None, "{unclear}");
+        }
+        assert_eq!(Value::parse_as("0?", Unit::Farad).0.quantity(), None);
     }
 
     #[test]

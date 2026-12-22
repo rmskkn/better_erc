@@ -9,15 +9,20 @@
 //! checks that name it. A part's report ([`PartReport`]) gives its fields and each pin with its net and the net's
 //! other ends.
 //!
+//! [`parts`] gives the reports of every part of a design with the design read once, the library side of `berc parts
+//! list` over many designs ([`PartsReport`]).
+//!
 //! Nothing here reads KiCad itself: the design is opened as `berc check` opens it, and every role comes from
 //! [`erc_analysis`]. The checks run only for [`LookupOptions::findings`].
 
 mod art;
+mod list;
 mod net;
 mod part;
 mod resolve;
 mod text;
 
+pub use list::{DesignParts, PartsReport, parts};
 pub use net::{Branch, BranchRole, Divider, FarNet, NetName, NetReport, OnSheet, PartRails, net};
 pub use part::{PartPin, PartReport, part};
 pub use resolve::Target;
@@ -369,7 +374,10 @@ struct Opened {
 impl Opened {
     fn open(path: &Path) -> Result<Opened, LookupError> {
         let project = Project::open(path).map_err(LookupError::Check)?;
-        let config = project.config(&Config::default());
+        let mut config = project.config(&Config::default());
+        config
+            .read_part_files(&project.dir)
+            .map_err(|message| LookupError::Check(CheckError::Setting(message)))?;
         Ok(Opened { project, config })
     }
 

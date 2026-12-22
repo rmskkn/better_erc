@@ -21,6 +21,11 @@ check = "BOM-14"
 subjects = ["board mux-6_analog_on_digital_pin"]
 
 [[finding]]
+check = "BOM-16"
+subjects = ["part R7", "part R8"]
+confidence = "estimate"
+
+[[finding]]
 check = "DBG-3"
 subjects = ["part U1", "part U2"]
 

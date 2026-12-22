@@ -1,6 +1,7 @@
 //! `BKF-11` USB VBUS joined to a system rail with a supply of its own
 
 use crate::meta::*;
+use crate::pin::power_input::terminal_blocks;
 use crate::text::{and_list, designators};
 use crate::usb::usb_vbus::{cc_pulls, joined, power_inputs, regulators};
 use crate::usb::vbus_nets;
@@ -52,8 +53,8 @@ impl Check for Bkf11 {
     }
 
     /// The USB device ports by the nets their VBUS is joined to with no diode, switch or jumper: another supply on
-    /// those nets (a regulator's output, a barrel jack, a battery, a second device port) is a finding, one per group
-    /// of joined nets
+    /// those nets (a regulator's output, a barrel jack, a battery, a terminal block that brings a supply in, a second
+    /// device port) is a finding, one per group of joined nets
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         // Joined nets are the same set from every port on them, so the set is the group's key
@@ -74,6 +75,7 @@ impl Check for Bkf11 {
         for (nets, ports) in groups {
             let mut supplies = regulators(cx, &nets);
             supplies.extend(power_inputs(cx, &nets));
+            supplies.extend(terminal_blocks(cx, &nets));
             if supplies.is_empty() && ports.len() < 2 {
                 continue;
             }
@@ -124,5 +126,12 @@ mod tests {
                 "BKF-11:net /VBUS_4|part J4|part J5"
             ]
         );
+    }
+
+    #[test]
+    fn terminal_block_that_brings_a_supply_in() {
+        // J2 is a terminal block on J1's VBUS, which feeds a regulator; J3 on the regulator's output hands power out
+        let found = crate::testing::fingerprints(&super::Bkf11, "bkf-11_terminal_block");
+        assert_eq!(found, ["BKF-11:net /VBUS|part J1|part J2"], "{found:?}");
     }
 }

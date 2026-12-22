@@ -433,6 +433,18 @@ mod tests {
     }
 
     #[test]
+    fn two_resistors_in_series_below_the_tap() {
+        let b = board(&[
+            ("R1", "30k", "+12V", "/ADC"),
+            ("R2", "9k1", "/ADC", "/LOW"),
+            ("R3", "900", "/LOW", "GND"),
+        ]);
+        let d = at(&b, "/ADC").unwrap();
+        close(d.ratio(), 0.25);
+        assert!(d.branches.is_empty());
+    }
+
+    #[test]
     fn a_series_resistor_is_a_branch() {
         let b = board(&[
             ("R1", "10k", "+5V", "/MID"),

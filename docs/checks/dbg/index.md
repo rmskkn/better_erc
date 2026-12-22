@@ -28,7 +28,7 @@ References used throughout:
 | [`DBG-3` No LEDs on the board at all: suggest at least one for debug](dbg-3.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-4` No power rail LEDs](dbg-4.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-5` No error flag LEDs when flags aren't routed to IOs](dbg-5.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DBG-6` Power rails not monitored by an ADC](dbg-6.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DBG-6` Power rails not monitored by an ADC](dbg-6.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`DBG-7` Suggest DNM pull-up and down on EN pins](dbg-7.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-8` Suggest DNM pull-ups on open drain pins; test point detector should highlight those nets](dbg-8.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-9` Suggest DNM 0R bypasses on power switches](dbg-9.md) | suggestion | <span class="berc-dot berc-done">●</span> done |

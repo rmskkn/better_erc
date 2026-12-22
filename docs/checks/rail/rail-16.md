@@ -40,27 +40,49 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  error      RAIL-16 #5f3   U3.7 (SS) is wired to GND; the datasheet asks for a capacitor to ground
+  error      RAIL-16 #5f3   U3.7 (SS) is wired to GND; the datasheet asks for a capacitor of at most 1.5 nF to ground
                             net GND, pin U3.7
-                            required at SS = a capacitor to ground (AOZ1375DI p. 2) (partdb builtin:aos/aoz1375di.toml AOZ1375DI)
+                            required at SS = a capacitor of at most 1.5 nF to ground (AOZ1375DI p. 13) (partdb builtin:aos/aoz1375di.toml AOZ1375DI)
                             fix: the part from the datasheet's typical application, with the value its design procedure gives
-                            input in1:7263f56108be6c56
+                            input in1:15e0ea3b79d06cc1
   error      RAIL-16 #qb8   R7 at U7.6 (RT): 100 kΩ; the datasheet asks for a resistor of 5.76 kΩ to 66.5 kΩ to ground
                             part R7, pin U7.6
                             required at RT = a resistor of 5.76 kΩ to 66.5 kΩ to ground (SNVSB70F p. 4) (partdb builtin:ti/lm61460-q1.toml LM61460-Q1)
                             R7 = 100 kΩ (sch rail-16_soft_start_and_timing.kicad_sch)
                             fix: the part from the datasheet's typical application, with the value its design procedure gives
                             input in1:78714b4548e5771a
-  error      RAIL-16 #gb4   U2.7 (SS) is connected to nothing; the datasheet asks for a capacitor to ground
+  error      RAIL-16 #gb4   U2.7 (SS) is connected to nothing; the datasheet asks for a capacitor of at most 1.5 nF to ground
                             pin U2.7
-                            required at SS = a capacitor to ground (AOZ1375DI p. 2) (partdb builtin:aos/aoz1375di.toml AOZ1375DI)
+                            required at SS = a capacitor of at most 1.5 nF to ground (AOZ1375DI p. 13) (partdb builtin:aos/aoz1375di.toml AOZ1375DI)
                             fix: the part from the datasheet's typical application, with the value its design procedure gives
-                            input in1:7263f56108be6c56
+                            input in1:15e0ea3b79d06cc1
   error      RAIL-16 #veq   U6.6 (RT) is connected to nothing; the datasheet asks for a resistor of 5.76 kΩ to 66.5 kΩ to ground
                             pin U6.6
                             required at RT = a resistor of 5.76 kΩ to 66.5 kΩ to ground (SNVSB70F p. 4) (partdb builtin:ti/lm61460-q1.toml LM61460-Q1)
                             fix: the part from the datasheet's typical application, with the value its design procedure gives
                             input in1:92de6dab4853e84e
+```
+
+### `rail-16_soft_start_maximum`
+
+<div class="berc-sheet" markdown>
+![The test schematic rail-16_soft_start_maximum](../../assets/schematics/rail-16_soft_start_maximum.svg#only-light){ width="2532" }
+![The test schematic rail-16_soft_start_maximum](../../assets/schematics/rail-16_soft_start_maximum-dark.svg#only-dark){ width="2532" }
+</div>
+
+```text
+  error      RAIL-16 #y2b   C2 at U2.7 (SS): 2.2 nF; the datasheet asks for a capacitor of at most 1.5 nF to ground
+                            part C2, pin U2.7
+                            required at SS = a capacitor of at most 1.5 nF to ground (AOZ1375DI p. 13) (partdb builtin:aos/aoz1375di.toml AOZ1375DI)
+                            C2 = 2.2 nF (sch rail-16_soft_start_maximum.kicad_sch)
+                            fix: the part from the datasheet's typical application, with the value its design procedure gives
+                            input in1:1a1f1c533bbb34b1
+  error      RAIL-16 #nc7   C3 and C4 at U3.7 (SS): 2 nF; the datasheet asks for a capacitor of at most 1.5 nF to ground
+                            part C3, part C4, pin U3.7
+                            required at SS = a capacitor of at most 1.5 nF to ground (AOZ1375DI p. 13) (partdb builtin:aos/aoz1375di.toml AOZ1375DI)
+                            C3 and C4 = 2 nF (derived the parts at the pin taken together)
+                            fix: the part from the datasheet's typical application, with the value its design procedure gives
+                            input in1:5e729baea3e1d7f9
 ```
 
 RAIL-16 also fires on the test schematics of other checks: `rail-17_open_mode_pins`.

@@ -48,6 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a ferrite or a small RC with the decoupling on the pin side, or a separate LDO; keep a 0 Ω footprint as the option
 ```
 
-RAIL-19 also fires on the test schematics of other checks: `ana-13_adc_full_scale`, `ana-15_shunt_range`, `ana-1_adc_source_resistance`, `ana-20_analog_input_rating`, `dec-13_set_resistors`, `dec-7_regulator_caps`, `eth-4_phy_address`, `gnd-3_split_ground_joints`, `i2c-10_non_equal_pull_ups`, `i2c-1_no_pull_ups`, `i2c-1_pull_ups_on_linked_board`, `i2c-2_multiple_pull_ups`, `i2c-7_segments`, `i2c-9_non_standard_pull_ups`, `lvl-7_several_rails`, `short-5_fixture_short`, `usb-13_vbus_sense`, `usb-2_side_contacts`.
+RAIL-19 also fires on the test schematics of other checks: `ana-13_adc_full_scale`, `ana-15_shunt_range`, `ana-1_adc_source_resistance`, `ana-20_analog_input_rating`, `bom-16_precision_tolerance`, `bom-19_odd_one_out`, `dbg-6_unmeasured_rails`, `dec-13_set_resistors`, `dec-7_regulator_caps`, `eth-4_phy_address`, `gnd-3_split_ground_joints`, `i2c-10_non_equal_pull_ups`, `i2c-1_no_pull_ups`, `i2c-1_pull_ups_on_linked_board`, `i2c-2_multiple_pull_ups`, `i2c-7_segments`, `i2c-9_non_standard_pull_ups`, `lvl-7_several_rails`, `short-5_fixture_short`, `usb-13_vbus_sense`, `usb-2_side_contacts`.
 
 <!-- berc:generated-end -->

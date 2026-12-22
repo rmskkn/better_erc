@@ -19,9 +19,11 @@ names = [
     "GPIO32", "GPIO33", "GPIO34", "GPIO35", "GPIO36", "GPIO37", "GPIO38", "GPIO39",
     "GPIO40", "GPIO41", "GPIO42", "GPIO43", "GPIO44", "GPIO45", "GPIO46", "GPIO47",
 ]
+supply = "IOVDD"
+vil = { volts = 0.8 }
 reset = "pull_down"
 leakage = 1e-6
-doc = "RP-008373-DS-4 table 1674 p. 1333, table 1683 p. 1336"
+doc = "RP-008373-DS-4 table 1674 p. 1333, table 1683 p. 1337, VIL at IOVDD = 3.3 V"
 
 [[part.pin]]
 names = ["QSPI_SS"]

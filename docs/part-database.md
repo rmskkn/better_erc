@@ -45,6 +45,13 @@ figures.vout = { min = 3.234, typ = 3.3, max = 3.366, doc = "DS1234 table 6.5 p.
 
 Each `[[part]]` table is an entry. Only `name` is always required, and no two entries have the same name. An entry with variants may leave out `match`.
 
+`class` states what kind of part the entry describes, such as `class = "load switch"`. It wins over what the symbol says and over the designator, so give it where a symbol often has no telling description. The values are `"analog switch"`, `"comparator"`, `"FPGA"`, `"IC"`, `"isolator"`, `"load switch"`, `"MCU"`, `"op-amp"`, `"oscillator"`, `"SoC"`, `"solid-state relay"`, and these, alone or with a kind in front, as in `"buck regulator"`:
+
+- `"regulator"`: `LDO`, `buck`, `boost`, `buck-boost`, `charger`
+- `"translator"`: `pass-FET`, `auto-direction`, `direction-pin`, `buffer`
+- `"memory"`: `flash`, `EEPROM`, `SRAM`, `DRAM`, `FRAM`
+- `"transceiver"`: `CAN`, `LIN`, `RS-485`, `RS-232`, `USB`, `Ethernet PHY`
+
 All values are in SI base units: volts, amperes, farads, ohms, hertz, seconds. Ratings of P-channel MOSFETs are magnitudes, without a sign.
 
 ### The source of each value
@@ -94,6 +101,8 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `hold_current_85` | A | `max` | The same at 85 °C, from the derating table |
 | `inductance` | H | | The recommended inductor of a converter |
 | `iout_max` | A | `max` | The rated output current of a regulator or a switch |
+| `isolation_dc` | V | `max` | The DC voltage that the isolation barrier of a part withstands for one minute, if the datasheet gives no RMS voltage |
+| `isolation_rms` | V | `max` | The RMS voltage that the isolation barrier of a part withstands for one minute (VISO). Do not use the higher voltage of a one-second production test |
 | `junction_max` | °C | `max` | A regulator's highest junction temperature |
 | `line_capacitance` | F | `max` | The capacitance that a TVS or an ESD array puts on one line, to ground |
 | `low_speed_cap_load` | F | `max` | The highest load capacitance of a 32.768 kHz crystal that an MCU's low-speed oscillator drives |
@@ -109,6 +118,7 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `receiver_threshold` | V | `max` | The differential input voltage above which a bus receiver certainly reads high: below 0 V for an RS-485 receiver that is fail-safe on an idle bus |
 | `ref_ohms` | Ω | | The resistance between an amplifier's reference pin and each of its inputs |
 | `ref_source_ohms` | Ω | `max` | The highest source resistance that the datasheet allows at an amplifier's reference pin |
+| `reset_delay` | s | | How long an MCU holds itself in reset after its supply has risen: 250e-6 for 250 µs. The pins that select the boot memory are read after it |
 | `reverse_recovery` | s | | A diode's reverse recovery time |
 | `reverse_voltage_max` | V | `max` | The reverse voltage that a diode or an LED is rated for: the DC rating if the datasheet also gives a higher peak rating |
 | `ripple_ratio` | | | The recommended peak-to-peak ripple current of the inductor, as a fraction of `iout_max` |
@@ -134,7 +144,7 @@ For a part with several supplies that have different limits, describe each suppl
 
 ## Pins
 
-Each `[[part.pin]]` table describes one pin, or several pins with the same limits.
+Each `[[part.pin]]` table describes one pin, or several pins with the same limits. Several tables may name the same pin, for example one with the limits of all GPIOs and one with the pull-up of a few of them. The pin then has the keys of all these tables, but no key may be given twice for one pin.
 
 | Key | Meaning |
 |---|---|
@@ -160,6 +170,7 @@ Each `[[part.pin]]` table describes one pin, or several pins with the same limit
 | `sink_current` | The highest current that the pin sinks with its low level still at 0.4 V or less, in amperes |
 | `current_max` | The absolute maximum of the pin's output current, in amperes, the lower of sink and source |
 | `current_source` | `false` if the datasheet says that the pin must not be used as a current source, such as for an LED |
+| `rf_dc` | What the datasheet says of DC at an RF pin: `"blocked"` if the part has the series capacitor inside, `"must_block"` if the pin needs one on the board, `"block_or_zero"` if it needs one or a line held at 0 V, `"supplied"` if the part takes its supply through the pin over a choke and needs a capacitor towards the next part |
 
 A level has one of three forms: `{ volts = 6.0 }`, `{ of_supply = 0.7 }` for 0.7 × VCC, or `{ above_supply = 0.3 }` for VCC + 0.3 V.
 
@@ -284,6 +295,24 @@ Each `[[part.gate_driver.bootstrap]]` table describes one high side that runs fr
 
 Do not list this capacitor under `[[part.required]]` as well, or it is reported twice.
 
+## Fuel gauges
+
+`[part.fuel_gauge]` tells where a battery fuel gauge expects its external sense resistor. Leave it out for a gauge that has the resistor inside or works in either lead.
+
+```toml
+[part.fuel_gauge]
+battery_pin = "SRP"
+load_pin = "SRN"
+leg = "high_side"
+doc = "DS2345 section 6 p. 4"
+```
+
+| Key | Meaning |
+|---|---|
+| `battery_pin` | The sense input at the battery's end of the resistor |
+| `load_pin` | The sense input at the other end |
+| `leg` | `"high_side"` for a resistor between the battery's positive terminal and the load, `"low_side"` for one between the negative terminal and the ground of the board |
+
 ## Required parts
 
 Each `[[part.required]]` table describes a part that the datasheet requires at a pin.
@@ -318,7 +347,9 @@ Several makers sell parts under the same short name, such as 2N7002, with differ
 2. If all MPN fields are empty, it takes the Value field.
 3. If the Value contains no digit, it takes the name of the library symbol.
 
-Value and symbol name are not used when an MPN field is filled, because symbols are often drawn for a similar part.
+The symbol name is not used when an MPN field is filled, because symbols are often drawn for a similar part.
+
+Some order codes do not name the part: `SC1510-A4` is an RP2350. If no MPN matches an entry, better_erc therefore looks up the Value, provided that it contains a digit. If the symbol names a maker beside an MPN, such as in `Mfg1`, the entry is used only if its `[docs]` name that maker too. Otherwise a second source could get the limits of another maker's part.
 
 The first part number that matches an entry decides. If it matches several entries, the pattern with the most literal characters before its first `*`, `?` or `[` wins. If two patterns are equal in this respect, neither entry is used and an error is reported.
 
@@ -345,6 +376,8 @@ The following are mistakes:
 - A `doc` without a place in the document
 - A figure without a value, without its required value, or with its values out of order
 - An empty pin name, or `vil` above `vih`
+- A key given for the same pin by two `[[part.pin]]` tables
+- A class that is not known
 - A tie with a value
 - An I2C address above 0x7F, or a strap pin that adds nothing for any connection
 - A pattern that is not valid, or an entry without any pattern

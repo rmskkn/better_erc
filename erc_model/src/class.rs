@@ -42,7 +42,10 @@ pub enum PartClass {
     Switch {
         kind: Option<SwitchKind>,
     },
+    /// A relay with a coil
     Relay,
+    /// A solid-state relay, photorelay or photo-MOS: an LED switches it, it has no coil and no gate
+    SolidStateRelay,
     /// A DC, stepper or brushless motor: an inductive load (DRV-14)
     Motor,
     /// A solenoid, valve or other coil actuator: an inductive load (DRV-14)
@@ -245,6 +248,7 @@ impl PartClass {
             PartClass::TestPoint => "test point",
             PartClass::Switch { .. } => "switch",
             PartClass::Relay => "relay",
+            PartClass::SolidStateRelay => "solid-state relay",
             PartClass::Motor => "motor",
             PartClass::Solenoid => "solenoid",
             PartClass::Crystal => "crystal",
@@ -378,6 +382,71 @@ impl PartClass {
             Some(k) => format!("{k} {}", self.name()),
             None => self.name().to_string(),
         }
+    }
+
+    /// The class that [`PartClass::describe`] writes as `text`, among those a part file may state: the kinds of IC,
+    /// whose symbols often say nothing of what they are
+    pub fn stated(text: &str) -> Option<PartClass> {
+        PartClass::stated_classes().find(|c| c.describe() == text)
+    }
+
+    /// Every class a part file may state
+    pub fn stated_classes() -> impl Iterator<Item = PartClass> {
+        use MemoryKind as M;
+        use RegulatorKind as R;
+        use TransceiverKind as T;
+        use TranslatorClass as L;
+        let plain = [
+            PartClass::AnalogSwitch,
+            PartClass::Comparator,
+            PartClass::Fpga,
+            PartClass::Ic,
+            PartClass::Isolator,
+            PartClass::LoadSwitch,
+            PartClass::Mcu,
+            PartClass::Opamp,
+            PartClass::Oscillator,
+            PartClass::Soc,
+            PartClass::SolidStateRelay,
+        ];
+        let regulators = [
+            None,
+            Some(R::Ldo),
+            Some(R::Buck),
+            Some(R::Boost),
+            Some(R::BuckBoost),
+            Some(R::Charger),
+        ];
+        let translators = [
+            None,
+            Some(L::PassFet),
+            Some(L::AutoDirection),
+            Some(L::DirectionPin),
+            Some(L::Buffer),
+        ];
+        let memories = [
+            None,
+            Some(M::Flash),
+            Some(M::Eeprom),
+            Some(M::Sram),
+            Some(M::Dram),
+            Some(M::Fram),
+        ];
+        let transceivers = [
+            None,
+            Some(T::Can),
+            Some(T::Lin),
+            Some(T::Rs485),
+            Some(T::Rs232),
+            Some(T::Usb),
+            Some(T::EthPhy),
+        ];
+        plain
+            .into_iter()
+            .chain(regulators.map(|kind| PartClass::Regulator { kind }))
+            .chain(translators.map(|class| PartClass::Translator { class }))
+            .chain(memories.map(|kind| PartClass::Memory { kind }))
+            .chain(transceivers.map(|kind| PartClass::Transceiver { kind }))
     }
 
     /// The unit a bare number in the Value field is read in (`10k` on a resistor is 10 kΩ, `100n` on a
@@ -515,6 +584,19 @@ impl std::fmt::Display for PartClass {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn stated_by_name() {
+        for class in PartClass::stated_classes() {
+            assert_eq!(PartClass::stated(&class.describe()), Some(class));
+            assert!(class.is_ic() || class == PartClass::SolidStateRelay);
+        }
+        assert_eq!(
+            PartClass::stated("load switch"),
+            Some(PartClass::LoadSwitch)
+        );
+        assert_eq!(PartClass::stated("resistor"), None);
+    }
 
     #[test]
     fn names_and_units() {

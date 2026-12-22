@@ -51,7 +51,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   error      LOGIC-6 #v13   U1.2 (PA0) sources 50 mA through D1 and R1 to GND, above its absolute maximum of 25 mA (estimate)
                             part D1, part R1, pin U1.2
                             related: net +3V3, net GND
-                            U1.2 maximum current = 25 mA (DS9773 table 19 p. 44, table 46 p. 62, table 47 p. 64, VDD supplies the I/Os p. 13) (partdb builtin:st/stm32f030.toml STM32F030)
+                            U1.2 maximum current = 25 mA (DS9773 table 18 p. 43, table 19 p. 44, table 46 p. 62, table 47 p. 64, pinout table 11 p. 28 to 33, VDD supplies the I/Os p. 13) (partdb builtin:st/stm32f030.toml STM32F030)
                             +3V3 voltage = 3.3 V (sch logic-6_pin_currents.kicad_sch)
                             D1 forward voltage = 2.2 V (assumed highest usual forward voltage by colour (red), LOGIC-6 default)
                             fix: a larger series resistor, or a transistor or driver between the pin and the load
@@ -59,7 +59,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   error      LOGIC-6 #p8g   U1.5 (PA3) sources 46.809 mA through D3, D4, R4 and R5 to GND, above its absolute maximum of 25 mA (estimate)
                             part D3, part D4, part R4, part R5, pin U1.5
                             related: net +3V3, net GND
-                            U1.5 maximum current = 25 mA (DS9773 table 19 p. 44, table 46 p. 62, table 47 p. 64, VDD supplies the I/Os p. 13) (partdb builtin:st/stm32f030.toml STM32F030)
+                            U1.5 maximum current = 25 mA (DS9773 table 18 p. 43, table 19 p. 44, table 46 p. 62, table 47 p. 64, pinout table 11 p. 28 to 33, VDD supplies the I/Os p. 13) (partdb builtin:st/stm32f030.toml STM32F030)
                             +3V3 voltage = 3.3 V (sch logic-6_pin_currents.kicad_sch)
                             D3 forward voltage = 2.2 V (assumed highest usual forward voltage by colour (red), LOGIC-6 default)
                             D4 forward voltage = 2.2 V (assumed highest usual forward voltage by colour (red), LOGIC-6 default)
@@ -68,7 +68,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   error      LOGIC-6 #6m0   U1.4 (PA2) sinks 33 mA through R3 from +3V3, above its absolute maximum of 25 mA
                             part R3, pin U1.4
                             related: net +3V3
-                            U1.4 maximum current = 25 mA (DS9773 table 19 p. 44, table 46 p. 62, table 47 p. 64, VDD supplies the I/Os p. 13) (partdb builtin:st/stm32f030.toml STM32F030)
+                            U1.4 maximum current = 25 mA (DS9773 table 18 p. 43, table 19 p. 44, table 46 p. 62, table 47 p. 64, pinout table 11 p. 28 to 33, VDD supplies the I/Os p. 13) (partdb builtin:st/stm32f030.toml STM32F030)
                             +3V3 voltage = 3.3 V (sch logic-6_pin_currents.kicad_sch)
                             fix: a larger series resistor, or a transistor or driver between the pin and the load
                             input in1:e0f1e12b3f637429

@@ -5,6 +5,7 @@
 use crate::catalogue::{catalogue, needs_text, order_key};
 use crate::ctx::{Availability, Config, Ctx};
 use crate::finding::{Confidence, Finding, NotRun};
+use crate::libraries::Libraries;
 use crate::meta::{Check, Need, Scope, Severity, registered};
 use crate::report::{BoardSummary, CheckStatus, Note, Report, Status, Summary, Timing};
 use crate::short_id;
@@ -27,6 +28,8 @@ pub struct RunOptions {
     pub config: Config,
     /// The project's parts snapshot (CFG-9)
     pub parts: Option<Arc<PartsLock>>,
+    /// The libraries behind the design's own boards, when they are to be read ([`crate::libraries`])
+    pub libraries: Option<Arc<dyn Libraries>>,
 }
 
 /// Why a run could not start
@@ -93,6 +96,8 @@ pub fn run_with(
 ) -> Result<Report, RunError> {
     let start = Instant::now();
     let selected = select(checks, opts)?;
+    // Boards linked to the design come after its own
+    let own_boards = design.boards.len();
     let (linked, link_notes) = crate::link::apply(design, &opts.config);
     let (placed, needle_notes) = crate::needles::apply(&linked, &opts.config);
     let (design, internals_notes) = crate::internals::apply(&placed, &opts.config);
@@ -140,6 +145,7 @@ pub fn run_with(
     run_boards(
         &selected,
         design,
+        own_boards,
         &variants,
         opts,
         &mut outcomes,
@@ -253,10 +259,12 @@ pub fn run_with(
 }
 
 /// Runs `selected` on each board of `design`; with boards joined through connectors, the electrical checks run
-/// once on the system as one board and their findings map back to the boards' items (NET-13)
+/// once on the system as one board and their findings map back to the boards' items (NET-13). The first `own_boards`
+/// are the design's, the others linked to it
 fn run_boards(
     selected: &[&'static dyn Check],
     design: &Design,
+    own_boards: usize,
     variants: &[Option<erc_model::VariantId>],
     opts: &RunOptions,
     outcomes: &mut BTreeMap<&'static str, Outcome>,
@@ -275,7 +283,9 @@ fn run_boards(
             })
             .collect();
         let cx = Ctx::new(design, BoardId::from_index(bi), variants[bi], &opts.config)
-            .with_parts(opts.parts.as_deref());
+            .with_parts(opts.parts.as_deref())
+            // A linked board has a project directory, and libraries, of its own
+            .with_libraries(opts.libraries.as_deref().filter(|_| bi < own_boards));
         let found = pass(&cx, &here, &board.name, outcomes, notes);
         add(outcomes, found);
     }
@@ -424,6 +434,15 @@ fn pass(
                 message: format!("{need}: {have} of {of} parts have {what}; checks ran on those"),
             });
         }
+    }
+    // Here and not by the first check that asks: the STEP mesher works on the thread pool the checks run on, so
+    // checks waiting for the models would keep it from finishing them
+    let reads_models = |c: &&dyn Check| {
+        let needs = c.meta().needs;
+        needs.contains(&Need::Libraries) && needs.contains(&Need::Layout)
+    };
+    if runnable.iter().any(reads_models) {
+        cx.footprint_models();
     }
     let found = runnable
         .par_iter()

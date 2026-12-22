@@ -1,9 +1,9 @@
 //! `TEST-5` Bring-up bus (UART, I2C, SPI, SWD) without test points
 
+use crate::dbg::probe_points::{MIN_CONNECTOR_PITCH, PassedOver, note, probed, with_passed_over};
 use crate::dbg::{buses, named_pins, programmable};
 use crate::meta::*;
 use crate::{Ctx, Finding};
-use erc_analysis::access::reach;
 use erc_analysis::pin_name::PinFunction;
 use erc_model::NetId;
 use std::collections::BTreeMap;
@@ -18,7 +18,7 @@ static META: CheckMeta = CheckMeta {
     scope: Scope::Board,
     needs: &[Need::Graph, Need::PartClasses],
     overlaps: &[],
-    params: &[],
+    params: &[MIN_CONNECTOR_PITCH],
 };
 
 impl Check for Test5 {
@@ -26,9 +26,9 @@ impl Check for Test5 {
         &META
     }
 
-    /// Every line of a bring-up bus with no test point or connector pin on it or one series part away: the
-    /// UART TX/RX and SWDIO/SWCLK pins of MCUs, SoCs and FPGAs by name, the I2C buses (NET-4) and the SPI buses
-    /// by pin names
+    /// Every line of a bring-up bus with no test point or pin of a connector a probe goes to, on it or one series
+    /// part away: the UART TX/RX and SWDIO/SWCLK pins of MCUs, SoCs and FPGAs by name, the I2C buses (NET-4) and the
+    /// SPI buses by pin names
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         // Each line with what it belongs to, and the net that names its bus (an SPI bus by its clock)
@@ -57,16 +57,18 @@ impl Check for Test5 {
         }
         let mut out = Vec::new();
         for (net, (what, naming)) in lines {
-            if !reach(cx.view(), cx.classes(), cx.power(), net).is_empty() {
+            let mut passed_over = PassedOver::new();
+            if probed(cx, &META, net, &mut passed_over) {
                 continue;
             }
             out.push(
-                cx.finding(&META)
+                with_passed_over(cx, &META, cx.finding(&META), &passed_over)
                     .net(net)
                     .related_nets(naming)
                     .message(format!(
-                        "{} ({what}) has no test point or header pin",
-                        b.net(net).name
+                        "{} ({what}) has no test point or header pin{}",
+                        b.net(net).name,
+                        note(cx, &passed_over)
                     ))
                     .fix("a test point per line plus a nearby ground; on SWD also NRST")
                     .build(),
@@ -89,6 +91,21 @@ mod tests {
                 "TEST-5:net /SDA",
                 "TEST-5:net /SWCLK",
                 "TEST-5:net /UART_RX"
+            ],
+            "{found:?}"
+        );
+    }
+
+    #[test]
+    fn fine_pitch_connectors_are_no_access() {
+        let found = crate::testing::fingerprints(&super::Test5, "i2c-6_coarse_connectors");
+        assert_eq!(
+            found,
+            [
+                "TEST-5:net /SCL2",
+                "TEST-5:net /SCL3",
+                "TEST-5:net /SDA2",
+                "TEST-5:net /SDA3"
             ],
             "{found:?}"
         );

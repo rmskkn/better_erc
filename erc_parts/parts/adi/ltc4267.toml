@@ -1,0 +1,11 @@
+[docs]
+4267fc = "Linear Technology (Analog Devices) LTC4267, 4267fc, power over Ethernet interface with switching regulator"
+
+[[part]]
+name = "LTC4267"
+match = ["LTC4267", "LTC4267[CI]*"]
+
+[part.figures]
+feedback_bias = { typ = 10e-9, max = 50e-9, doc = "4267fc electrical characteristics p. 3" }
+frequency = { min = 180e3, typ = 200e3, max = 240e3, doc = "4267fc electrical characteristics p. 3" }
+vfb = { min = 0.780, typ = 0.800, max = 0.812, doc = "4267fc electrical characteristics p. 3" }

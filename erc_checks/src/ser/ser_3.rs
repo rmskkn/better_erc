@@ -2,7 +2,6 @@
 
 use super::bus_termination::{Bus, Ohms, Way, buses, is_connector, unread, ways};
 use super::bus_transceiver::{can_lines, can_transceivers};
-use crate::drv::drv_9::solid_state;
 use crate::meta::*;
 use crate::text::designators;
 use crate::{Ctx, Finding};
@@ -88,8 +87,8 @@ fn opens(cx: &Ctx, part: PartId) -> Opens {
         | PartClass::Transistor
         | PartClass::AnalogSwitch
         | PartClass::LoadSwitch
-        | PartClass::Isolator => Opens::Semiconductor,
-        _ if solid_state(cx, part) => Opens::Semiconductor,
+        | PartClass::Isolator
+        | PartClass::SolidStateRelay => Opens::Semiconductor,
         PartClass::Ic | PartClass::Unknown => Opens::Unclear,
         _ if is_connector(cx, part) => Opens::Unclear,
         _ => Opens::No,

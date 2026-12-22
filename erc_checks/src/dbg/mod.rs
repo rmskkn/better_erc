@@ -17,11 +17,13 @@ mod dbg_23;
 mod dbg_3;
 mod dbg_4;
 mod dbg_5;
+mod dbg_6;
 mod dbg_7;
 mod dbg_8;
 mod dbg_9;
 pub(crate) mod debug_pins;
 mod power_paths;
+pub(crate) mod probe_points;
 
 use crate::Ctx;
 use erc_analysis::access::{Reach, reach};

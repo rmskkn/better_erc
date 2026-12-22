@@ -113,6 +113,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [RAIL-19 Unfiltered analog supply](features/rail/RAIL-19-unfiltered-analog-supply.md): Analog supply pin on the digital supply net with no filter.
 - ✅ [RAIL-20 Reference input without its own decoupling, or from a noisy rail](features/rail/RAIL-20-reference-input-without-its-own.md): Reference input without its own decoupling, or from a noisy rail.
 - ✅ [RAIL-22 Inductor value outside the datasheet range](features/rail/RAIL-22-inductor-value-outside-the-datasheet.md): Inductor value outside the datasheet range.
+- 🚧 [RAIL-23 Regulator symbol shared by siblings with different VFB or Vout](features/rail/RAIL-23-regulator-symbol-shared-by-siblings.md): Regulator symbol shared by siblings with different VFB or Vout.
 - ✅ [RAIL-24 Regulator EN pin floating on a part without an internal pull](features/rail/RAIL-24-regulator-en-pin-floating-on.md): Regulator EN pin floating on a part without an internal pull.
 - ✅ [RAIL-25 Input range below the regulator's minimum Vin or UVLO](features/rail/RAIL-25-input-range-below-the-regulator.md): Input range below the regulator's minimum Vin or UVLO.
 - ✅ [RAIL-26 Asynchronous converter rectifying through a slow diode or a body diode](features/rail/RAIL-26-asynchronous-converter-rectifying-through-a.md): Asynchronous converter rectifying through a slow diode or a body diode.
@@ -139,14 +140,18 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [BAT-3 Charger without power path while the system load sits on the battery](features/bat/BAT-3-charger-without-power-path-while.md): Charger without power path while the system load sits on the battery.
 - ✅ [BAT-4 Primary cell with a path that can charge it](features/bat/BAT-4-primary-cell-with-a-path.md): Primary cell with a path that can charge it.
 - ✅ [BAT-6 Regulator or boost running from a battery without undervoltage lockout](features/bat/BAT-6-regulator-or-boost-running-from.md): Regulator or boost running from a battery without undervoltage lockout.
+- 🚧 [BAT-7 Fuel gauge sense resistor not in the leg the gauge expects](features/bat/BAT-7-fuel-gauge-sense-resistor-not.md): Fuel gauge sense resistor not in the leg the gauge expects.
 
 ## Checks: Radio front ends (`RF`)
 
 - ✅ [RF-1 RF port without tuning network](features/rf/RF-1-rf-port-without-tuning-network.md): RF port without tuning network.
 - ✅ [RF-2 RF net to connector without PI network](features/rf/RF-2-rf-net-to-connector-without.md): RF net to connector without PI network.
+- 🚧 [RF-3 Suggest DC block caps between RF parts](features/rf/RF-3-suggest-dc-block-caps-between.md): Suggest DC block caps between RF parts.
+- 🚧 [RF-4 Suggest an inline RF test connector](features/rf/RF-4-suggest-an-inline-rf-test.md): Suggest an inline RF test connector.
 - ✅ [RF-5 RF switch, LNA or PA control pins floating](features/rf/RF-5-rf-switch-lna-or-pa.md): RF switch, LNA or PA control pins floating.
 - ✅ [RF-6 Radio crystal or TCXO tolerance looser than the radio requires](features/rf/RF-6-radio-crystal-or-tcxo-tolerance.md): Radio crystal or TCXO tolerance looser than the radio requires.
 - 🚧 [RF-7 Module ANT pin wired to an external antenna while the onboard antenna is selected](features/rf/RF-7-module-ant-pin-wired-to.md): Module ANT pin wired to an external antenna while the module's onboard antenna is selected (or both).
+- 🚧 [RF-8 DC present on an RF port that cannot take it](features/rf/RF-8-dc-present-on-an-rf.md): DC present on an RF port that cannot take it.
 - 🚧 [RF-9 Radio with nothing on its RF port](features/rf/RF-9-radio-with-nothing-on-its.md): Radio with nothing on its RF port.
 
 ## Checks: Sequencing, enables, inrush, discharge (`SEQ`)
@@ -159,9 +164,11 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 ## Checks: Grounds and isolation (`GND`)
 
 - ✅ [GND-1 Split grounds without an isolated circuit](features/gnd/GND-1-split-grounds-without-an-isolated.md): Split grounds without an isolated circuit.
+- 🚧 [GND-2 Suggest a Y cap between isolated grounds](features/gnd/GND-2-suggest-a-y-cap-between.md): Suggest a Y cap between isolated grounds.
 - ✅ [GND-3 Analog ground joints](features/gnd/GND-3-analog-ground-joints.md): Analog ground joined to other grounds by zero or several parts.
 - ✅ [GND-4 Net crossing an isolation barrier](features/gnd/GND-4-net-crossing-an-isolation-barrier.md): Net crossing an isolation barrier.
 - ✅ [GND-5 Non-isolated part or structure spanning the barrier](features/gnd/GND-5-non-isolated-part-or-structure.md): Non-isolated part or structure spanning the isolation barrier.
+- 🚧 [GND-6 Isolation rating vs the voltage the barrier must hold](features/gnd/GND-6-isolation-rating-vs-the-voltage.md): Isolation rating vs the voltage the barrier must hold.
 - ✅ [GND-7 Chassis ground](features/gnd/GND-7-chassis-ground.md): Chassis ground floating, or shell pins straight on signal ground.
 
 ## Checks: MOSFETs, switches and drivers (`DRV`)
@@ -183,6 +190,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [DRV-18 LED forward voltage above its rail](features/drv/DRV-18-led-forward-voltage-above-its.md): LED forward voltage above its rail.
 - ✅ [DRV-19 No gate resistor between a gate driver and a MOSFET](features/drv/DRV-19-no-gate-resistor-between-a.md): No gate resistor between a gate driver and a MOSFET.
 - ✅ [DRV-20 RDS(on) only specified at a gate voltage above the drive available](features/drv/DRV-20-rds-on-only-specified-at.md): RDS(on) only specified at a gate voltage above the drive available.
+- 🚧 [DRV-21 MOSFET gate held near its threshold in a steady state](features/drv/DRV-21-mosfet-gate-held-near-its.md): MOSFET gate held near its threshold in a steady state.
 
 ## Checks: Shorts and net collisions (`SHORT`)
 
@@ -193,6 +201,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [SHORT-5 Supply pin on a ground](features/short/SHORT-5-supply-pin-on-a.md): Supply pin on a ground, or ground pin on a positive rail.
 - 🚧 [SHORT-6 IO pin on a rail](features/short/SHORT-6-io-pin-on-a.md): Bidirectional or tri-state IC pin straight on a rail or ground.
 - ✅ [SHORT-7 IO pins tied together](features/short/SHORT-7-io-pins-tied-together.md): IO pins of MCUs, SoCs, FPGAs tied together.
+- 🚧 [SHORT-8 Direct connections to battery and other high-energy nets](features/short/SHORT-8-direct-connections-to-battery-and.md): Direct connections to battery and other high-energy nets.
 - ✅ [SHORT-9 Power to ground through a forward-biased diode or a body diode](features/short/SHORT-9-power-to-ground-through-a.md): Power to ground through a forward-biased diode or a MOSFET body diode.
 - ✅ [SHORT-10 TVS or zener with standoff voltage below the net voltage](features/short/SHORT-10-tvs-or-zener-with-standoff.md): Power to ground through a TVS or zener that conducts at the net's voltage.
 - ✅ [SHORT-11 Two push-pull outputs](features/short/SHORT-11-two-push-pull-outputs.md): Two push-pull outputs on one net.
@@ -235,6 +244,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - ✅ [LVL-1 Pull-up, divider or other circuitry to a different voltage level](features/lvl/LVL-1-pull-up-divider-or-other.md): Pull-up or divider to a voltage the pin on it is not made for.
 - ✅ [LVL-2 1V8 output to 3V3 input and similar: compare thresholds](features/lvl/LVL-2-1v8-output-to-3v3-input.md): An output's high level below what the input it drives reads as high.
+- 🚧 [LVL-3 I2C thresholds may allow skipping a translator](features/lvl/LVL-3-i2c-thresholds-may-allow-skipping.md): I2C thresholds may allow skipping a translator.
 - ✅ [LVL-4 BSS138 shifter pull-ups](features/lvl/LVL-4-bss138-shifter-pull-ups.md): BSS138-pair shifter pulled to wrong rails.
 - 🚧 [LVL-5 Bidirectional level shifter used for unidirectional signals](features/lvl/LVL-5-bidirectional-level-shifter-used-for.md): Auto-direction level shifter on signals that go one way.
 - ✅ [LVL-7 Several supplies without bank data](features/lvl/LVL-7-several-supplies-without-bank.md): Part with power-input pins on several rails and no bank data.
@@ -288,6 +298,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [BOOT-7 Boot memory on pins or a bus the ROM cannot boot from](features/boot/BOOT-7-boot-memory-on-pins-or.md): Boot memory on pins or a bus the ROM cannot boot from.
 - ✅ [BOOT-8 Part strapped for a configuration that assumes a controller](features/boot/BOOT-8-part-strapped-for-a-configuration.md): Part strapped for a configuration that assumes a controller.
 - 🚧 [BOOT-9 Strapping pin shared with a peripheral signal without a series resistor](features/boot/BOOT-9-strapping-pin-shared-with-a.md): Strapping pin shared with a peripheral signal without a series resistor.
+- 🚧 [BOOT-11 Strapping pin that settles only after the reset releases](features/boot/BOOT-11-strapping-pin-that-settles-only.md): Strapping pin that settles only after the reset releases.
 
 ## Checks: Clocks and reset (`CLK`)
 
@@ -476,6 +487,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [DBG-3 Board without an LED](features/dbg/DBG-3-board-without-an-led.md): Board with an MCU, SoC or FPGA and no LED.
 - ✅ [DBG-4 Rail without a power LED](features/dbg/DBG-4-rail-without-a-power.md): Rail with no power LED.
 - ✅ [DBG-5 No error flag LEDs when flags aren't routed to IOs](features/dbg/DBG-5-no-error-flag-leds-when.md): No error flag LEDs when flags aren't routed to IOs.
+- 🚧 [DBG-6 Power rails not monitored by an ADC](features/dbg/DBG-6-power-rails-not-monitored-by.md): Power rails not monitored by an ADC.
 - ✅ [DBG-7 Enable pin options](features/dbg/DBG-7-enable-pin-options.md): Enable pin without resistor footprints to both levels.
 - ✅ [DBG-8 Open drain without a pull-up footprint](features/dbg/DBG-8-open-drain-without-a.md): Open-drain output with no pull-up footprint.
 - ✅ [DBG-9 Suggest DNM 0R bypasses on power switches](features/dbg/DBG-9-suggest-dnm-0r-bypasses-on.md): Suggest DNM 0R bypasses on power switches.
@@ -512,7 +524,9 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [BOM-11 One value, two packages](features/bom/BOM-11-one-value-two-packages.md): One value in two packages.
 - ✅ [BOM-12 MPN data against fields](features/bom/BOM-12-mpn-data-against-fields.md): MPN data from the parts snapshot against the value, tolerance and rating fields.
 - ✅ [BOM-14 Missing MPN](features/bom/BOM-14-missing-mpn.md): Fitted part without an MPN.
+- 🚧 [BOM-16 Tolerance missing or loose on a part in a precision role](features/bom/BOM-16-tolerance-missing-or-loose-on.md): Tolerance missing or loose on a part in a precision role.
 - ✅ [BOM-17 One MPN, several values](features/bom/BOM-17-one-mpn-several-values.md): One MPN with different values.
+- 🚧 [BOM-19 Odd one out within a circuit block](features/bom/BOM-19-odd-one-out-within-a.md): Odd one out within a circuit block.
 - ✅ [BOM-20 MPN not in the snapshot](features/bom/BOM-20-mpn-not-in-the.md): MPN not in the parts snapshot.
 - ✅ [BOM-21 MPN with an unsettled maker](features/bom/BOM-21-mpn-with-an-unsettled.md): MPN whose maker is not settled.
 - ✅ [BOM-22 Maker without an MPN](features/bom/BOM-22-maker-without-an-mpn.md): Maker field without its MPN field.
@@ -526,6 +540,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [NAME-5 Designator gaps](features/name/NAME-5-designator-gaps.md): Gaps in designator series on a first revision.
 - ✅ [NAME-6 Designator outside its series](features/name/NAME-6-designator-outside-its-series.md): Parts outside their sheet's designator series.
 - ✅ [NAME-7 Rail names in strict mode](features/name/NAME-7-rail-names-in-strict.md): No rail named `+xVy` in strict mode.
+- 🚧 [NAME-8 Fixed-voltage name on a net that is not fixed](features/name/NAME-8-fixed-voltage-name-on-a.md): Fixed-voltage name on a net that is not fixed.
 - ✅ [NAME-9 Net family out of order](features/name/NAME-9-net-family-out-of.md): Numbered net family out of order against an IC's GPIO numbers.
 - ✅ [NAME-10 Active-low net without a marker](features/name/NAME-10-active-low-net-without.md): Net on an active-low pin without a marker.
 - 🚧 [NAME-11 Negative rail without a sign](features/name/NAME-11-negative-rail-without-a.md): Negative rail named without a clear sign.
@@ -547,11 +562,11 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [DRAW-11 Vertical label](features/draw/DRAW-11-vertical-label.md): Net label written vertically where it fits horizontally: on its wire, or on a stub of one bend.
 - ✅ [DRAW-12 Turned symbol](features/draw/DRAW-12-turned-symbol.md): Mirrored or turned symbol with its inputs facing right and outputs left.
 - ✅ [DRAW-13 Sheet pin sides](features/draw/DRAW-13-sheet-pin-sides.md): Sheet symbol with inputs on the right or outputs on the left.
-- 📋 [DRAW-14 Connector inside the sheet](features/draw/DRAW-14-connector-inside-the-sheet.md): Connector not at the sheet's edge.
-- 📋 [DRAW-15 Distant decoupling capacitor](features/draw/DRAW-15-distant-decoupling-capacitor.md): Decoupling capacitor drawn far from its pin.
+- 🚧 [DRAW-14 Connector inside the sheet](features/draw/DRAW-14-connector-inside-the-sheet.md): Connector not at the sheet's edge.
+- ✅ [DRAW-15 Distant decoupling capacitor](features/draw/DRAW-15-distant-decoupling-capacitor.md): Decoupling capacitor drawn far from its pin.
 - ✅ [DRAW-16 Sheet fill](features/draw/DRAW-16-sheet-fill.md): Drawing fills too little of the sheet, or runs into the frame or title block.
 - ✅ [DRAW-17 Drawing off centre](features/draw/DRAW-17-drawing-off-centre.md): Drawing not centred on the sheet.
-- 📋 [DRAW-18 Dense sheet](features/draw/DRAW-18-dense-sheet.md): Sheet too dense for its paper size.
+- ✅ [DRAW-18 Dense sheet](features/draw/DRAW-18-dense-sheet.md): Sheet too dense for its paper size.
 - ✅ [DRAW-19 Title block](features/draw/DRAW-19-title-block.md): Title block without title, revision or date, or an unresolved variable.
 - ✅ [DRAW-20 Differing revisions](features/draw/DRAW-20-differing-revisions.md): Sheets with different revisions.
 - ✅ [DRAW-21 Paper sizes](features/draw/DRAW-21-paper-sizes.md): Mixed paper sizes, or a sheet larger than A3.
@@ -608,9 +623,14 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [LIB-14 Unplaced unit](features/lib/LIB-14-unplaced-unit.md): Unit of a multi-unit symbol not placed.
 - ✅ [LIB-15 IC without power pins](features/lib/LIB-15-ic-without-power-pins.md): IC symbol without power pins.
 - ✅ [LIB-16 Pin without a pad, pad without a pin](features/lib/LIB-16-pin-without-a-pad-pad.md): Symbol pin without a footprint pad, pad without a pin, or a pin mapped to a pad twice.
+- 🚧 [LIB-17 Symbol or footprint link out of date](features/lib/LIB-17-symbol-or-footprint-link-out.md): Symbol or footprint link out of date.
 - ✅ [LIB-19 Ungrouped hidden pin](features/lib/LIB-19-ungrouped-hidden-pin.md): Hidden pin not grouped with a visible pin of the same meaning.
 - ✅ [LIB-20 Placed footprint overrides the symbol's own `Footprint`](features/lib/LIB-20-placed-footprint-overrides-the-symbol.md): Board places a footprint other than the one its symbol's `Footprint` field names.
+- 🚧 [LIB-22 3D model file missing or unreadable](features/lib/LIB-22-3d-model-file-missing-or.md): 3D model file missing or unreadable.
+- 🚧 [LIB-23 3D model out of the courtyard](features/lib/LIB-23-3d-model-out-of-the.md): 3D model out of the courtyard.
+- 🚧 [LIB-24 Copper pad with no lead of the 3D model over it](features/lib/LIB-24-copper-pad-with-no-lead.md): Copper pad with no lead of the 3D model over it.
 - ✅ [LIB-25 3D model scaled](features/lib/LIB-25-3d-model-scaled.md): 3D model scaled.
+- 🚧 [LIB-26 3D model file not in millimetres](features/lib/LIB-26-3d-model-file-not-in.md): 3D model file not in millimetres.
 - ✅ [LIB-27 3D model turned by an odd angle](features/lib/LIB-27-3d-model-turned-by-an.md): 3D model turned by an odd angle.
 - ✅ [LIB-28 Footprint with no 3D model shown](features/lib/LIB-28-footprint-with-no-3d-model.md): Footprint with no 3D model shown.
 - ✅ [LIB-29 Leftover ki_ field](features/lib/LIB-29-leftover-ki-field.md): Placed symbol carrying a `ki_` field.
@@ -618,10 +638,14 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 ## Checks: Layout, placement and fabrication (`LAY`)
 
+- 🚧 [LAY-1 Schematic and layout match](features/lay/LAY-1-schematic-and-layout-match.md): Schematic and layout match.
 - ✅ [LAY-7 Test points without their net name on the silk](features/lay/LAY-7-test-points-without-their-net.md): Test points without their net name on the silk.
 - ✅ [LAY-8 No fiducials on a machine-assembled board](features/lay/LAY-8-no-fiducials-on-a-machine.md): No fiducials (three global, local ones at fine-pitch parts) on a machine-assembled board.
+- 🚧 [LAY-9 No tooling holes or panel rails planned](features/lay/LAY-9-no-tooling-holes-or-panel.md): No tooling holes or panel rails planned.
 - ✅ [LAY-10 Large pads with a full paste aperture](features/lay/LAY-10-large-pads-with-a-full.md): Large pads (exposed pads, screw pads, big THT) with a full paste aperture.
+- 🚧 [LAY-12 Big THT pads into a plane without thermal relief](features/lay/LAY-12-big-tht-pads-into-a.md): Big THT pads or connector pins into a plane without thermal relief.
 - ✅ [LAY-20 Pin-1 orientation differs between connectors of one type](features/lay/LAY-20-pin-1-orientation-differs-between.md): Pin-1 orientation differs between connectors of one type on the board.
+- 🚧 [LAY-21 Silk without revision, date code or serial blank](features/lay/LAY-21-silk-without-revision-date-code.md): Silk without revision, date code or a blank for serial and assembly revision.
 
 ## Configuration and waivers (`CFG`)
 
@@ -745,6 +769,8 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [TOOL-24 Check guidance](features/tool/TOOL-24-check-guidance.md): `berc check` guidance: a text report with open findings, on a pipe, ends with a note to fix every finding, drawing ones included, and waive only what is right.
 - 🚧 [TOOL-25 Placer](features/tool/TOOL-25-placer.md): Placer, cluster pass: each anchor's decoupling, switcher, crystal, ESD and pin parts placed by a priority cascade, grouped beside the board, escape-checked on 1 and 2 layers ([proto/placer](proto/placer/README.md)).
 - ✅ [TOOL-26 Net and part lookup](features/tool/TOOL-26-net-and-part-lookup.md): `berc net` and `berc part`: a net's names, pins, passives as a tree with roles, divider and rails, `--sch` the net drawn top to bottom in the terminal; a part's pins and nets ([docs/net-lookup.md](docs/net-lookup.md)).
+- ✅ [TOOL-27 Parts list](features/tool/TOOL-27-parts-list.md): `berc parts list`: every part of one or more designs with symbol, class, MPNs and footprint, as JSON with each pin's net, type, use and no-connect flag ([docs/net-lookup.md](docs/net-lookup.md)).
+- ✅ [TOOL-28 Compare two berc versions](features/tool/TOOL-28-compare-two-berc-versions.md): `berc checks compare --against BERC`: findings gone and added per design and check between two berc versions ([docs/development.md](docs/development.md)).
 
 ## Code generation (`GEN`)
 

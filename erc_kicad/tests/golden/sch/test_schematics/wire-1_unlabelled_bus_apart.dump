@@ -1,0 +1,129 @@
+board wire-1_unlabelled_bus_apart
+label / local {LINK} at 88.9,66.04
+label / local {LINK} at 88.9,96.52
+label / sheet_pin {LINK} at 76.2,35.56 shape bidirectional child /Controller/
+label / sheet_pin {LINK} at 76.2,66.04 shape bidirectional child /Meter/
+label / sheet_pin {LINK} at 76.2,96.52 shape bidirectional child /Panel/
+label / sheet_pin {LINK} at 127,35.56 shape bidirectional child /Expander/
+label /Controller/ hierarchical {LINK} at 50.8,38.1 shape bidirectional
+label /Controller/ local SIG_A at 58.42,53.34 net /Controller/SIG_A
+label /Controller/ local SIG_CS at 58.42,68.58 net /Controller/SIG_CS
+label /Controller/ power GND at 99.06,53.34 net GND
+label /Controller/ power GND at 99.06,68.58 net GND
+label /Expander/ hierarchical {LINK} at 50.8,38.1 shape bidirectional
+label /Expander/ local SIG_A at 58.42,53.34 net /Controller/SIG_A
+label /Expander/ power GND at 99.06,53.34 net GND
+label /Meter/ hierarchical {LINK} at 50.8,38.1 shape bidirectional
+label /Meter/ local SIG_A at 58.42,53.34 net /SIG_A
+label /Meter/ local SIG_CS at 58.42,68.58 net /SIG_CS
+label /Meter/ power GND at 99.06,53.34 net GND
+label /Meter/ power GND at 99.06,68.58 net GND
+label /Panel/ hierarchical {LINK} at 50.8,38.1 shape bidirectional
+label /Panel/ local SIG_A at 58.42,53.34 net /SIG_A
+label /Panel/ power GND at 99.06,53.34 net GND
+net /Controller/SIG_A class = Default @ pro wire-1_unlabelled_bus_apart.kicad_pro note "effective net class"
+net /Controller/SIG_A kind named
+net /Controller/SIG_CS class = Default @ pro wire-1_unlabelled_bus_apart.kicad_pro note "effective net class"
+net /Controller/SIG_CS kind named
+net /SIG_A class = Default @ pro wire-1_unlabelled_bus_apart.kicad_pro note "effective net class"
+net /SIG_A kind named
+net /SIG_CS class = Default @ pro wire-1_unlabelled_bus_apart.kicad_pro note "effective net class"
+net /SIG_CS kind named
+net GND class = Default @ pro wire-1_unlabelled_bus_apart.kicad_pro note "effective net class"
+net GND kind power
+part R1 field Value = 10k @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+part R1 flag dnp = no @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+part R1 flag in_bom = yes @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+part R1 flag on_board = yes @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+part R1 lib Device:R sheet /Controller/ symbol Device:R
+part R1 unit 1 sheet /Controller/ uuid 729e0887-ce23-5009-be3f-b92e35e58e41 line 13 at 93.98,53.34 rot 90
+part R1 value = text 10k @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+part R2 flag dnp = no @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+part R2 flag exclude_from_sim = no @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+part R2 flag in_bom = yes @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+part R2 flag on_board = yes @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+part R2 lib Device:R sheet /Controller/ symbol Device:R
+part R2 unit 1 sheet /Controller/ uuid 77b46149-c9e8-5974-b6d9-3db7779a1acb line 19 at 93.98,68.58 rot 90
+part R2 value = text 10k @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch wire-1_unlabelled_bus_apart_expander.kicad_sch
+part R3 flag dnp = no @ sch wire-1_unlabelled_bus_apart_expander.kicad_sch
+part R3 flag exclude_from_sim = no @ sch wire-1_unlabelled_bus_apart_expander.kicad_sch
+part R3 flag in_bom = yes @ sch wire-1_unlabelled_bus_apart_expander.kicad_sch
+part R3 flag on_board = yes @ sch wire-1_unlabelled_bus_apart_expander.kicad_sch
+part R3 lib Device:R sheet /Expander/ symbol Device:R
+part R3 unit 1 sheet /Expander/ uuid ec74bda0-e758-54ec-aaf0-7d99f0b273d5 line 13 at 93.98,53.34 rot 90
+part R3 value = text 10k @ sch wire-1_unlabelled_bus_apart_expander.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+part R4 flag dnp = no @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+part R4 flag exclude_from_sim = no @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+part R4 flag in_bom = yes @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+part R4 flag on_board = yes @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+part R4 lib Device:R sheet /Meter/ symbol Device:R
+part R4 unit 1 sheet /Meter/ uuid 1fc8939e-a1bc-5f61-995b-55f17cadca27 line 13 at 93.98,53.34 rot 90
+part R4 value = text 10k @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+part R5 flag dnp = no @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+part R5 flag exclude_from_sim = no @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+part R5 flag in_bom = yes @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+part R5 flag on_board = yes @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+part R5 lib Device:R sheet /Meter/ symbol Device:R
+part R5 unit 1 sheet /Meter/ uuid 982ab058-e23c-5c1a-9c78-724b6d794ee6 line 19 at 93.98,68.58 rot 90
+part R5 value = text 10k @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch wire-1_unlabelled_bus_apart_panel.kicad_sch
+part R6 flag dnp = no @ sch wire-1_unlabelled_bus_apart_panel.kicad_sch
+part R6 flag exclude_from_sim = no @ sch wire-1_unlabelled_bus_apart_panel.kicad_sch
+part R6 flag in_bom = yes @ sch wire-1_unlabelled_bus_apart_panel.kicad_sch
+part R6 flag on_board = yes @ sch wire-1_unlabelled_bus_apart_panel.kicad_sch
+part R6 lib Device:R sheet /Panel/ symbol Device:R
+part R6 unit 1 sheet /Panel/ uuid cc0194af-720f-5357-900a-ad05c611c0d6 line 13 at 93.98,53.34 rot 90
+part R6 value = text 10k @ sch wire-1_unlabelled_bus_apart_panel.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /Controller/SIG_A
+pin R1 1 type = passive @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+pin R2 1 name "" unit 1 net /Controller/SIG_CS
+pin R2 1 type = passive @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch wire-1_unlabelled_bus_apart_controller.kicad_sch
+pin R3 1 name "" unit 1 net /Controller/SIG_A
+pin R3 1 type = passive @ sch wire-1_unlabelled_bus_apart_expander.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch wire-1_unlabelled_bus_apart_expander.kicad_sch
+pin R4 1 name "" unit 1 net /SIG_A
+pin R4 1 type = passive @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+pin R5 1 name "" unit 1 net /SIG_CS
+pin R5 1 type = passive @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch wire-1_unlabelled_bus_apart_meter.kicad_sch
+pin R6 1 name "" unit 1 net /SIG_A
+pin R6 1 type = passive @ sch wire-1_unlabelled_bus_apart_panel.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch wire-1_unlabelled_bus_apart_panel.kicad_sch
+sheet / name "" file wire-1_unlabelled_bus_apart.kicad_sch uuid /
+sheet /Controller/ name Controller file wire-1_unlabelled_bus_apart_controller.kicad_sch uuid /78dbf541-eaa1-5165-bd51-f9942859b87e page 2
+sheet /Expander/ name Expander file wire-1_unlabelled_bus_apart_expander.kicad_sch uuid /454af3f0-d547-5d06-b986-8e97aa2033c9 page 3
+sheet /Meter/ name Meter file wire-1_unlabelled_bus_apart_meter.kicad_sch uuid /b847bb90-398d-57b8-8054-4f0cc9af68f6 page 4
+sheet /Panel/ name Panel file wire-1_unlabelled_bus_apart_panel.kicad_sch uuid /38c2f746-4eb0-5950-9c41-3ee7c52dd386 page 5
+source file wire-1_unlabelled_bus_apart.kicad_pro
+source file wire-1_unlabelled_bus_apart.kicad_sch
+source file wire-1_unlabelled_bus_apart_controller.kicad_sch
+source file wire-1_unlabelled_bus_apart_expander.kicad_sch
+source file wire-1_unlabelled_bus_apart_meter.kicad_sch
+source file wire-1_unlabelled_bus_apart_panel.kicad_sch
+source tool kicad
+source version 9.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

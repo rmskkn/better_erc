@@ -1,0 +1,340 @@
+board rail-23_sibling_voltages
+label / local FB3 at 40.64,101.6 net /FB3
+label / local FB3 at 91.44,95.25 net /FB3
+label / local FB3 at 91.44,102.87 net /FB3
+label / local FB4 at 218.44,101.6 net /FB4
+label / local FB4 at 269.24,95.25 net /FB4
+label / local FB4 at 269.24,102.87 net /FB4
+label / local SW3 at 40.64,99.06 net /SW3
+label / local SW3 at 71.12,95.25 net /SW3
+label / local SW4 at 218.44,99.06 net /SW4
+label / local SW4 at 248.92,95.25 net /SW4
+label / power +1V8 at 129.54,53.34 net +1V8
+label / power +2V5 at 307.34,53.34 net +2V5
+label / power +3V3 at 218.44,53.34 net +3V3
+label / power +3V3_A at 71.12,102.87 net +3V3_A
+label / power +3V3_A at 91.44,87.63 net +3V3_A
+label / power +3V3_B at 248.92,102.87 net +3V3_B
+label / power +3V3_B at 269.24,87.63 net +3V3_B
+label / power +5V at 40.64,50.8 net +5V
+label / power +5V at 40.64,93.98 net +5V
+label / power +5V at 129.54,48.26 net +5V
+label / power +5V at 218.44,48.26 net +5V
+label / power +5V at 307.34,48.26 net +5V
+label / power +12V at 71.12,50.8 net +12V
+label / power +12V at 218.44,93.98 net +12V
+label / power GND at 40.64,53.34 net GND
+label / power GND at 40.64,96.52 net GND
+label / power GND at 71.12,53.34 net GND
+label / power GND at 91.44,110.49 net GND
+label / power GND at 129.54,50.8 net GND
+label / power GND at 218.44,50.8 net GND
+label / power GND at 218.44,96.52 net GND
+label / power GND at 269.24,110.49 net GND
+label / power GND at 307.34,50.8 net GND
+net +1V8 class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net +1V8 kind power
+net +2V5 class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net +2V5 kind power
+net +3V3 class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net +3V3 kind power
+net +3V3_A class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +3V3_B class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net +3V3_B kind power
+net +5V class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net +12V kind power
+net /FB3 class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net /FB3 kind named
+net /FB4 class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net /FB4 kind named
+net /SW3 class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net /SW3 kind named
+net /SW4 class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net /SW4 kind named
+net GND class = Default @ sch rail-23_sibling_voltages.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Value = Supply @ sch rail-23_sibling_voltages.kicad_sch
+part J1 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part J1 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part J1 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-000000000002 line 160 at 50.8,50.8 rot 0
+part J1 value = text Supply @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part J2 field Value = Supply @ sch rail-23_sibling_voltages.kicad_sch
+part J2 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part J2 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part J2 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part J2 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-000000000009 line 182 at 81.28,50.8 rot 0
+part J2 value = text Supply @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part L3 field Value = 4.7u @ sch rail-23_sibling_voltages.kicad_sch
+part L3 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part L3 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part L3 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part L3 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part L3 lib Device:L sheet / symbol Device:L
+part L3 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-00000000003d line 331 at 71.12,99.06 rot 0
+part L3 value = text 4.7u @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part L4 field Value = 4.7u @ sch rail-23_sibling_voltages.kicad_sch
+part L4 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part L4 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part L4 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part L4 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part L4 lib Device:L sheet / symbol Device:L
+part L4 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-00000000005b line 408 at 248.92,99.06 rot 0
+part L4 value = text 4.7u @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part R1 field Value = 69.8k @ sch rail-23_sibling_voltages.kicad_sch
+part R1 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part R1 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part R1 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-000000000043 line 347 at 91.44,91.44 rot 0
+part R1 value = text 69.8k @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part R2 field Value = 22.1k @ sch rail-23_sibling_voltages.kicad_sch
+part R2 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part R2 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part R2 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part R2 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-000000000049 line 363 at 91.44,106.68 rot 0
+part R2 value = text 22.1k @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part R3 field Value = 69.8k @ sch rail-23_sibling_voltages.kicad_sch
+part R3 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part R3 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part R3 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-000000000061 line 424 at 269.24,91.44 rot 0
+part R3 value = text 69.8k @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part R4 field Value = 22.1k @ sch rail-23_sibling_voltages.kicad_sch
+part R4 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part R4 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part R4 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part R4 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-000000000067 line 440 at 269.24,106.68 rot 0
+part R4 value = text 22.1k @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part U1 field Mpn1 = TLV70218DBVR @ sch rail-23_sibling_voltages.kicad_sch
+part U1 field Value = TLV70233 @ sch rail-23_sibling_voltages.kicad_sch
+part U1 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part U1 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part U1 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part U1 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U1 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-000000000011 line 205 at 139.7,50.8 rot 0
+part U1 value = text TLV70233 @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part U2 field Mpn1 = TLV70233DBVR @ sch rail-23_sibling_voltages.kicad_sch
+part U2 field Mpn2 = AP2112K-3.3TRG1 @ sch rail-23_sibling_voltages.kicad_sch
+part U2 field Value = LDO @ sch rail-23_sibling_voltages.kicad_sch
+part U2 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part U2 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part U2 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part U2 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U2 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-00000000001c line 237 at 228.6,50.8 rot 0
+part U2 value = text LDO @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part U3 field Mpn1 = AP64060WU-7 @ sch rail-23_sibling_voltages.kicad_sch
+part U3 field Mpn2 = RT5760AHGH6F @ sch rail-23_sibling_voltages.kicad_sch
+part U3 field Value = Buck @ sch rail-23_sibling_voltages.kicad_sch
+part U3 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part U3 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part U3 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part U3 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U3 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-000000000032 line 303 at 50.8,99.06 rot 0
+part U3 value = text Buck @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part U4 field Mpn1 = AP64060WU-7 @ sch rail-23_sibling_voltages.kicad_sch
+part U4 field Mpn2 = EXB0000 @ sch rail-23_sibling_voltages.kicad_sch
+part U4 field Value = Buck @ sch rail-23_sibling_voltages.kicad_sch
+part U4 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part U4 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part U4 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part U4 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U4 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-000000000050 line 380 at 228.6,99.06 rot 0
+part U4 value = text Buck @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+part U5 field Mpn1 = TLV70225DBVR @ sch rail-23_sibling_voltages.kicad_sch
+part U5 field Mpn2 = TLV70228DBVR @ sch rail-23_sibling_voltages.kicad_sch
+part U5 field Value = LDO @ sch rail-23_sibling_voltages.kicad_sch
+part U5 flag dnp = no @ sch rail-23_sibling_voltages.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rail-23_sibling_voltages.kicad_sch
+part U5 flag in_bom = yes @ sch rail-23_sibling_voltages.kicad_sch
+part U5 flag on_board = yes @ sch rail-23_sibling_voltages.kicad_sch
+part U5 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U5 unit 1 sheet / uuid 5b1e5a23-0000-4000-8000-000000000027 line 270 at 317.5,50.8 rot 0
+part U5 value = text LDO @ sch rail-23_sibling_voltages.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +12V
+pin J2 1 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin L3 1 name "" unit 1 net /SW3
+pin L3 1 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin L3 2 name "" unit 1 net +3V3_A
+pin L3 2 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin L4 1 name "" unit 1 net /SW4
+pin L4 1 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin L4 2 name "" unit 1 net +3V3_B
+pin L4 2 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin R1 1 name "" unit 1 net +3V3_A
+pin R1 1 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin R1 2 name "" unit 1 net /FB3
+pin R1 2 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin R2 1 name "" unit 1 net /FB3
+pin R2 1 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin R3 1 name "" unit 1 net +3V3_B
+pin R3 1 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin R3 2 name "" unit 1 net /FB4
+pin R3 2 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin R4 1 name "" unit 1 net /FB4
+pin R4 1 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch rail-23_sibling_voltages.kicad_sch
+pin U1 1 name VIN unit 1 net +5V
+pin U1 1 type = power_in @ sch rail-23_sibling_voltages.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rail-23_sibling_voltages.kicad_sch
+pin U1 3 name VOUT unit 1 net +1V8
+pin U1 3 type = power_out @ sch rail-23_sibling_voltages.kicad_sch
+pin U2 1 name VIN unit 1 net +5V
+pin U2 1 type = power_in @ sch rail-23_sibling_voltages.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rail-23_sibling_voltages.kicad_sch
+pin U2 3 name VOUT unit 1 net +3V3
+pin U2 3 type = power_out @ sch rail-23_sibling_voltages.kicad_sch
+pin U3 1 name VIN unit 1 net +5V
+pin U3 1 type = power_in @ sch rail-23_sibling_voltages.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rail-23_sibling_voltages.kicad_sch
+pin U3 3 name SW unit 1 net /SW3
+pin U3 3 type = output @ sch rail-23_sibling_voltages.kicad_sch
+pin U3 4 name FB unit 1 net /FB3
+pin U3 4 type = input @ sch rail-23_sibling_voltages.kicad_sch
+pin U4 1 name VIN unit 1 net +12V
+pin U4 1 type = power_in @ sch rail-23_sibling_voltages.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rail-23_sibling_voltages.kicad_sch
+pin U4 3 name SW unit 1 net /SW4
+pin U4 3 type = output @ sch rail-23_sibling_voltages.kicad_sch
+pin U4 4 name FB unit 1 net /FB4
+pin U4 4 type = input @ sch rail-23_sibling_voltages.kicad_sch
+pin U5 1 name VIN unit 1 net +5V
+pin U5 1 type = power_in @ sch rail-23_sibling_voltages.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch rail-23_sibling_voltages.kicad_sch
+pin U5 3 name VOUT unit 1 net +2V5
+pin U5 3 type = power_out @ sch rail-23_sibling_voltages.kicad_sch
+sheet / name "" file rail-23_sibling_voltages.kicad_sch uuid /
+source file rail-23_sibling_voltages.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash d7cf7561910e7e08
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash 202e71751be3bfbe
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 465e43fc073de719
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash 5906fbf6f70af6ab
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol Regulator_Switching:Buck_Test description "Step-down converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Description "Step-down converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Reference U
+symbol Regulator_Switching:Buck_Test field Value Buck_Test
+symbol Regulator_Switching:Buck_Test hash 33a0a7d5b33c953d
+symbol Regulator_Switching:Buck_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_Test pin 3 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_Test pin 4 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_Test units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+2V5 description "Power symbol +2V5"
+symbol power:+2V5 field Description "Power symbol +2V5"
+symbol power:+2V5 field Reference "#PWR"
+symbol power:+2V5 field Value +2V5
+symbol power:+2V5 hash 403ea52283798fd8
+symbol power:+2V5 pin 1 unit 1 body 1 name +2V5 type power_in style line
+symbol power:+2V5 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+3V3_B description "Power symbol +3V3_B"
+symbol power:+3V3_B field Description "Power symbol +3V3_B"
+symbol power:+3V3_B field Reference "#PWR"
+symbol power:+3V3_B field Value +3V3_B
+symbol power:+3V3_B hash 9c6019b51f184efc
+symbol power:+3V3_B pin 1 unit 1 body 1 name +3V3_B type power_in style line
+symbol power:+3V3_B units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

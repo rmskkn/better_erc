@@ -126,7 +126,7 @@ fn spanned(cx: &Ctx, isolation: &Isolation, edge: &Edge) -> Option<Span> {
 /// Whether a part belongs across the barrier: a bleed resistor (or one whose value does not read), a safety rated
 /// capacitor, a capacitor between the two grounds unless it states a low voltage, and a capacitor or clamp to the
 /// chassis
-fn deliberate(cx: &Ctx, edge: &Edge) -> bool {
+pub(super) fn deliberate(cx: &Ctx, edge: &Edge) -> bool {
     let grounds = [edge.a, edge.b].map(|n| cx.power().is_ground(n));
     let to_chassis = [edge.a, edge.b]
         .iter()
@@ -149,7 +149,7 @@ fn deliberate(cx: &Ctx, edge: &Edge) -> bool {
 }
 
 /// The voltage a capacitor states, in its value or its `Voltage` field
-fn rated_voltage(cx: &Ctx, part: PartId) -> Option<f64> {
+pub(super) fn rated_voltage(cx: &Ctx, part: PartId) -> Option<f64> {
     let in_value = cx.values().get(part).ratings.iter();
     in_value
         .filter(|r| r.unit == Unit::Volt)
@@ -159,7 +159,7 @@ fn rated_voltage(cx: &Ctx, part: PartId) -> Option<f64> {
 }
 
 /// Whether a field of the part says it is a safety capacitor: `Y1`, `X1Y2`, `Y rated`, `class Y`, `safety`
-fn safety_rated(cx: &Ctx, part: PartId) -> bool {
+pub(super) fn safety_rated(cx: &Ctx, part: PartId) -> bool {
     let fields = &cx.board().part(part).fields;
     fields.iter().any(|f| {
         let text = cx.view().field(part, &f.name).unwrap_or("").to_uppercase();

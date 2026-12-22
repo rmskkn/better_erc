@@ -96,7 +96,7 @@ fn texts(cx: &Ctx, part: PartId) -> Vec<(String, Provenance)> {
 }
 
 /// A lithium cell on the board
-pub(super) struct Cell {
+pub(crate) struct Cell {
     pub part: PartId,
     /// The text that names its type, and where that is from
     pub kind: String,
@@ -129,7 +129,7 @@ fn cell(cx: &Ctx, part: PartId) -> Option<Cell> {
 }
 
 /// Lithium cells that share a terminal, or a pack that plugs into the board
-pub(super) struct Pack {
+pub(crate) struct Pack {
     /// Empty for a pack that plugs in
     pub cells: Vec<Cell>,
     /// The connectors or battery parts of no stated type on a charger's battery net
@@ -142,7 +142,7 @@ pub(super) struct Pack {
 
 /// What guards a pack against overcharge, deep discharge and a short
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub(super) enum Protection {
+pub(crate) enum Protection {
     /// A protector on the board, or the pack's own by the project or the cell's text
     Present,
     Missing,
@@ -264,9 +264,14 @@ pub(super) fn chargers(cx: &Ctx) -> Vec<(PartId, NetId)> {
         .collect()
 }
 
+/// Whether the project says that the packs of the design protect themselves
+pub(crate) fn states_protected_packs(cx: &Ctx) -> bool {
+    cx.choice(&bat_1::META, bat_1::PACK) == "protected"
+}
+
 /// The lithium cells of the board by the terminals they share, then the packs that plug into the battery net of a
 /// charger
-pub(super) fn packs(cx: &Ctx) -> Vec<Pack> {
+pub(crate) fn packs(cx: &Ctx) -> Vec<Pack> {
     let b = cx.board();
     let mut packs: Vec<Pack> = Vec::new();
     for part in cx.view().fitted_components() {

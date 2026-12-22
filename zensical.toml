@@ -70,7 +70,7 @@ nav = [
             { "RAIL-1 Power input pins of parts not powered" = "checks/rail/rail-1.md" },
             { "RAIL-2 DC-DC or LDO ref voltage known: find the divider, calculate output, compare with net name or specified voltage ≈ RAIL-3" = "checks/rail/rail-2.md" },
             { "RAIL-3 Net name carries a voltage (e.g. `_3V3`) that is wrong" = "checks/rail/rail-3.md" },
-            { "RAIL-4 Fixed-output regulator whose MPN voltage differs from the net it feeds (a 3.3 V TLV70233 on `+1V8`) ≈ RAIL-2" = "checks/rail/rail-4.md" },
+            { "RAIL-4 Fixed-output regulator whose MPN voltage differs from the net it feeds (a 3.3 V TLV70233 on `+1V8`) ≈ RAIL-3" = "checks/rail/rail-4.md" },
             { "RAIL-5 Power net with loads but no source: no regulator output, connector, switch, ferrite or 0R from a sourced net (`+5V_F` with nothing feeding it) ≈ RAIL-1" = "checks/rail/rail-5.md" },
             { "RAIL-6 Current-limit resistor (ILIM, ISET, RLIM) vs the limit the design states: recompute from the datasheet formula" = "checks/rail/rail-6.md" },
             { "RAIL-7 Feedback divider impedance outside the datasheet range: too high for the FB bias current and noise, too low for the quiescent budget" = "checks/rail/rail-7.md" },
@@ -154,6 +154,7 @@ nav = [
             { "DRV-18 LED forward voltage above its rail (a white or blue LED on 1.8 V, two in series on 3.3 V): never lights" = "checks/drv/drv-18.md" },
             { "DRV-19 No gate resistor between a gate driver and a MOSFET: ringing and EMI" = "checks/drv/drv-19.md" },
             { "DRV-20 Rds(on) only specified at a gate voltage above the drive available (a 10 V-rated FET driven at 3.3 V) ≈ DRV-1" = "checks/drv/drv-20.md" },
+            { "DRV-21 MOSFET gate held near its threshold in a steady state (a divider or a weak pull-down behind a switch): neither off nor on, it leaks into the strap or enable it drives" = "checks/drv/drv-21.md" },
         ] },
         { "Batteries and chargers" = [
             "checks/bat/index.md",
@@ -299,6 +300,7 @@ nav = [
             { "BOOT-8 Part strapped for a configuration that assumes a controller (a hub strapped for SMBus config powers up with every register at zero): fine only if that controller is always there first" = "checks/boot/boot-8.md" },
             { "BOOT-9 Strapping pin shared with a peripheral signal without a series resistor between them: the peripheral loads the strap during the latch window, the strap must win" = "checks/boot/boot-9.md" },
             { "BOOT-10 FPGA configuration pins (mode select MSEL/CFG, nCONFIG/PROGRAM_B, nSTATUS/INIT_B, CONF_DONE/DONE, PUDC_B, nCE/nCEO) floating or without the pull-ups and pull-downs the configuration guide requires" = "checks/boot/boot-10.md" },
+            { "BOOT-11 Strapping pin that settles only after the reset releases: a capacitor on it, or on the gate of the transistor that sets it, still holds the other level when the chip reads it" = "checks/boot/boot-11.md" },
         ] },
         { "Clocks and reset" = [
             "checks/clk/index.md",
@@ -755,7 +757,7 @@ nav = [
             { "LIB-14 Unit of a multi-unit symbol not placed: an unused gate or amplifier whose inputs float ≈ ANA-11" = "checks/lib/lib-14.md" },
             { "LIB-15 Symbol with no power pins at all (hidden, or forgotten): the part is never checked for power ≈ WIRE-10" = "checks/lib/lib-15.md" },
             { "LIB-16 Symbol pin without a footprint pad, pad without a pin, or a pin mapped to a pad twice" = "checks/lib/lib-16.md" },
-            { "LIB-17 Placed symbol differs from its library copy, or its footprint link is broken or fails the symbol's footprint filter" = "checks/lib/lib-17.md" },
+            { "LIB-17 Placed symbol differs from its library copy, or its footprint link is broken" = "checks/lib/lib-17.md" },
             { "LIB-18 Footprint built from a bottom-view drawing: the pinout is mirrored (regulators, transistors and connectors most often)" = "checks/lib/lib-18.md" },
             { "LIB-19 Hidden symbol pin that is not grouped with a visible pin of the same meaning (an N.C. or a signal pin hidden under GND, a supply pin joining its net by name); strict: every hidden pin ≈ WIRE-10" = "checks/lib/lib-19.md" },
             { "LIB-20 Board places a footprint other than the one its symbol's own `Footprint` field names (a library migration half done, or a deliberate per-instance override)" = "checks/lib/lib-20.md" },

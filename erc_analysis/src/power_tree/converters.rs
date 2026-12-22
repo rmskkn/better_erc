@@ -239,6 +239,7 @@ fn direct_kind(
         _ if beside_switching => ConverterKind::Linear,
         Some(k) => kind_of(k),
         None if switching_library(&library(src, part))
+            || has_frequency(src, part)
             || roles.bootstrap
             || !roles.switch.is_empty() =>
         {
@@ -246,6 +247,12 @@ fn direct_kind(
         }
         None => ConverterKind::Linear,
     }
+}
+
+/// Whether the part data gives a switching frequency: a controller with its transistor outside has no switching pin
+fn has_frequency(src: Sources, part: PartId) -> bool {
+    let entry = src.data.get(&part);
+    entry.is_some_and(|e| e.data.figures.contains_key("frequency"))
 }
 
 fn kind_of(kind: RegulatorKind) -> ConverterKind {

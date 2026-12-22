@@ -82,6 +82,9 @@ pub(super) struct Puck {
     pub socket: Option<PathBuf>,
     #[cfg(unix)]
     mouse: Option<ve_spacemouse::SpaceMouse>,
+    /// Events a test took from the client as it waited for them: the next frame sees them first
+    #[cfg(all(test, unix))]
+    arrived: Vec<Event>,
     /// The deflection this frame
     pub axes: Axes,
     /// The window lost its focus since the puck last reported: spacenavd sends to the focused window only, so the
@@ -103,6 +106,8 @@ impl Default for Puck {
             socket: cfg!(unix).then(|| PathBuf::from("/var/run/spnav.sock")),
             #[cfg(unix)]
             mouse: None,
+            #[cfg(all(test, unix))]
+            arrived: Vec::new(),
             axes: Axes::default(),
             stale: false,
             pie: PieState::default(),
@@ -127,6 +132,8 @@ impl Puck {
                 self.mouse = Some(mouse.with_repaint(ctx));
             }
             if let Some((events, axes)) = self.mouse.as_ref().map(|m| (m.poll(), m.axes())) {
+                #[cfg(test)]
+                let events = [std::mem::take(&mut self.arrived), events].concat();
                 self.see_focus(ctx, &events);
                 self.axes = if self.stale { Axes::default() } else { axes };
                 return events;

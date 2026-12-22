@@ -4,7 +4,7 @@ use super::{led_ends, leds};
 use crate::meta::*;
 use crate::{Ctx, Finding};
 use erc_analysis::graph::net_pins;
-use erc_analysis::power::PowerSignal;
+use erc_analysis::power::{PowerSignal, RailKind};
 use erc_model::{NetId, PartClass};
 use std::collections::BTreeSet;
 
@@ -27,13 +27,17 @@ impl Check for Dbg4 {
     }
 
     /// Every rail with no fitted LED between it and a ground, directly or through a resistor at either end; an IC's
-    /// regulator filter pin (a rail by its name alone, with only that IC and capacitors on it) is left out
+    /// regulator filter pin (a rail by its name alone, with only that IC and capacitors on it) and a reference (`VREF`,
+    /// `AREF`), which an LED would pull off its value, are left out
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let power = cx.power();
         let ends: Vec<_> = leds(cx).into_iter().map(|l| led_ends(cx, l)).collect();
         let mut out = Vec::new();
-        for rail in power.rails.keys() {
+        for (rail, info) in &power.rails {
+            if info.kind == RailKind::Reference {
+                continue;
+            }
             let shown = ends.iter().any(|e| {
                 e.len() == 2
                     && ((e[0].contains(rail) && e[1].iter().any(|n| power.is_ground(*n)))
@@ -87,6 +91,22 @@ mod tests {
         assert_eq!(
             found,
             ["DBG-4:net +3V3", "DBG-4:net /+1V8", "DBG-4:net /+5V_S"],
+            "{found:?}"
+        );
+    }
+
+    #[test]
+    fn references_need_no_led() {
+        let found = crate::testing::fingerprints(&super::Dbg4, "rail-20_reference_inputs");
+        // Right: VREF_A, VREF_D and AREF_E are references by name
+        assert_eq!(
+            found,
+            [
+                "DBG-4:net +3V3",
+                "DBG-4:net +3V3_F",
+                "DBG-4:net +5V",
+                "DBG-4:net /REF_A"
+            ],
             "{found:?}"
         );
     }

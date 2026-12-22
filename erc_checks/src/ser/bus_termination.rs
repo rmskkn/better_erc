@@ -370,6 +370,7 @@ fn may_switch(cx: &Ctx, part: PartId, lines: &[BTreeSet<NetId>; 2]) -> bool {
     let b = cx.board();
     match cx.classes().get(part) {
         PartClass::Relay
+        | PartClass::SolidStateRelay
         | PartClass::Switch { .. }
         | PartClass::AnalogSwitch
         | PartClass::LoadSwitch

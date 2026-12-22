@@ -73,4 +73,18 @@ mod tests {
             "{found:?}"
         );
     }
+
+    #[test]
+    fn soft_start_capacitor_above_the_maximum() {
+        // The datasheet of all three allows less than 1.5 nF: C2 has 2.2 nF, C3 and C4 have 2 nF together. Right: C1
+        let found = crate::testing::fingerprints(&super::Rail16, "rail-16_soft_start_maximum");
+        assert_eq!(
+            found,
+            [
+                "RAIL-16:part C2|pin U2.7",
+                "RAIL-16:part C3|part C4|pin U3.7",
+            ],
+            "{found:?}"
+        );
+    }
 }

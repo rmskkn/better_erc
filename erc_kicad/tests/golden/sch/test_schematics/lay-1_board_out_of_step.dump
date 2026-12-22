@@ -1,0 +1,254 @@
+board lay-1_board_out_of_step
+fp C2 lib Capacitor_SMD:C_0603_1608Metric value 10nF side front at 115,110 rot 0 mount smd
+fp C2 text F.Fab 10nF at 115,112.5 size 1
+fp C2 text F.SilkS C2 at 115,107.5 size 1
+fp H9 lib MountingHole:MountingHole_3.2mm_M3_Pad value MountingHole side front at 130,115 rot 0 board_only exclude_from_pos_files exclude_from_bom
+fp H9 text F.Fab MountingHole at 130,117.5 size 1
+fp H9 text F.SilkS H9 at 130,112.5 size 1
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 115,100 rot 0 mount smd
+fp R1 text F.Fab 10k at 115,102.5 size 1
+fp R1 text F.SilkS R1 at 115,97.5 size 1
+fp R2 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,100 rot 0 mount smd
+fp R2 text F.Fab 10k at 120,102.5 size 1
+fp R2 text F.SilkS R2 at 120,97.5 size 1
+fp R3 lib Resistor_SMD:R_0603_1608Metric value 1k side front at 125,100 rot 0 mount smd
+fp R3 text F.Fab 1k at 125,102.5 size 1
+fp R3 text F.SilkS R3 at 125,97.5 size 1
+fp R4 lib Resistor_SMD:R_0603_1608Metric value 22k side front at 130,100 rot 0 mount smd
+fp R4 text F.Fab 22k at 130,102.5 size 1
+fp R4 text F.SilkS R4 at 130,97.5 size 1
+fp R5 lib Resistor_SMD:R_0603_1608Metric value 22k side front at 135,100 rot 0 mount smd
+fp R5 text F.Fab 22k at 135,102.5 size 1
+fp R5 text F.SilkS R5 at 135,97.5 size 1
+fp R9 lib Resistor_SMD:R_0603_1608Metric value 330 side front at 140,100 rot 0 mount smd
+fp R9 text F.Fab 330 at 140,102.5 size 1
+fp R9 text F.SilkS R9 at 140,97.5 size 1
+fp U1 lib Package_SO:SOIC-8_3.9x4.9mm_P1.27mm value IC8 side front at 100,100 rot 0 mount smd
+fp U1 text F.Fab IC8 at 100,102.5 size 1
+fp U1 text F.SilkS U1 at 100,97.5 size 1
+label / local EN at 43.18,43.18 net /EN
+label / local EN at 152.4,46.99 net /EN
+label / local EN at 203.2,48.26 net /EN
+label / local GND at 43.18,50.8 net /GND
+label / local GND at 127,54.61 net /GND
+label / local GND at 152.4,74.93 net /GND
+label / local GND at 177.8,53.34 net /GND
+label / local GND at 203.2,53.34 net /GND
+label / local IN_A at 43.18,35.56 net /IN_A
+label / local IN_A at 76.2,54.61 net /IN_A
+label / local IN_B at 43.18,38.1 net /IN_B
+label / local IN_B at 101.6,54.61 net /IN_B
+label / local OUT at 43.18,40.64 net /OUT
+label / local OUT at 127,46.99 net /OUT
+label / local VMAIN at 43.18,33.02 net /VMAIN
+label / local VMAIN at 76.2,46.99 net /VMAIN
+label / local VMAIN at 101.6,46.99 net /VMAIN
+label / local VMAIN at 177.8,48.26 net /VMAIN
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 37 F.SilkS user user F.Silkscreen
+layer 39 F.Mask user
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-1_board_out_of_step.kicad_pcb
+net /EN class = Default @ sch lay-1_board_out_of_step.kicad_sch note "effective net class"
+net /EN kind named
+net /GND class = Default @ sch lay-1_board_out_of_step.kicad_sch note "effective net class"
+net /GND kind named
+net /IN_A class = Default @ sch lay-1_board_out_of_step.kicad_sch note "effective net class"
+net /IN_A kind named
+net /IN_B class = Default @ sch lay-1_board_out_of_step.kicad_sch note "effective net class"
+net /IN_B kind named
+net /OUT class = Default @ sch lay-1_board_out_of_step.kicad_sch note "effective net class"
+net /OUT kind named
+net /VMAIN class = Default @ sch lay-1_board_out_of_step.kicad_sch note "effective net class"
+net /VMAIN kind named
+net Net-(R4-Pad2) class = Default @ sch lay-1_board_out_of_step.kicad_sch note "effective net class"
+net Net-(R4-Pad2) kind auto
+net unconnected-(U1-IO5-Pad6) class = Default @ sch lay-1_board_out_of_step.kicad_sch note "effective net class"
+net unconnected-(U1-IO5-Pad6) kind unconnected
+net unconnected-(U1-IO6-Pad7) class = Default @ sch lay-1_board_out_of_step.kicad_sch note "effective net class"
+net unconnected-(U1-IO6-Pad7) kind unconnected
+pad C2 1 kind smd shape rect at 114.175,110 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /OUT
+pad C2 2 kind smd shape rect at 115.825,110 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad H9 1 kind thru_hole shape circle at 130,115 rot 0 size 6.4,6.4 drill 3.2,3.2 layers *.Cu,*.Mask net /GND
+pad R1 1 kind smd shape rect at 114.175,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /VOLD
+pad R1 2 kind smd shape rect at 115.825,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /IN_A
+pad R2 1 kind smd shape rect at 119.175,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /VOLD
+pad R2 2 kind smd shape rect at 120.825,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /IN_B
+pad R3 1 kind smd shape rect at 124.175,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R3 2 kind smd shape rect at 125.825,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad R4 1 kind smd shape rect at 129.175,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /EN
+pad R4 2 kind smd shape rect at 130.825,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net Net-(R5-Pad1)
+pad R5 1 kind smd shape rect at 134.175,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net Net-(R5-Pad1)
+pad R5 2 kind smd shape rect at 135.825,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad R9 1 kind smd shape rect at 139.175,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R9 2 kind smd shape rect at 140.825,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad U1 1 kind smd shape rect at 97.525,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /VOLD
+pad U1 2 kind smd shape rect at 97.525,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /IN_B
+pad U1 3 kind smd shape rect at 97.525,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /IN_A
+pad U1 4 kind smd shape rect at 97.525,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /OUT
+pad U1 5 kind smd shape rect at 102.475,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /EN
+pad U1 6 kind smd shape rect at 102.475,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net unconnected-(U1-IO5-Pad6)
+pad U1 7 kind smd shape rect at 102.475,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /IO6_OLD
+pad U1 8 kind smd shape rect at 102.475,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask net /GND
+part C1 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch lay-1_board_out_of_step.kicad_sch
+part C1 field Value = 100nF @ sch lay-1_board_out_of_step.kicad_sch
+part C1 flag dnp = no @ sch lay-1_board_out_of_step.kicad_sch
+part C1 flag exclude_from_sim = no @ sch lay-1_board_out_of_step.kicad_sch
+part C1 flag in_bom = yes @ sch lay-1_board_out_of_step.kicad_sch
+part C1 flag on_board = yes @ sch lay-1_board_out_of_step.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 1a010000-0000-4000-8000-000000000041 line 108 at 177.8,50.8 rot 0
+part C1 value = qty 0.0000001 F @ sch lay-1_board_out_of_step.kicad_sch note "from the Value field"
+part C2 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch lay-1_board_out_of_step.kicad_sch
+part C2 field Value = 10nF @ sch lay-1_board_out_of_step.kicad_sch
+part C2 flag dnp = no @ sch lay-1_board_out_of_step.kicad_sch
+part C2 flag exclude_from_sim = no @ sch lay-1_board_out_of_step.kicad_sch
+part C2 flag in_bom = yes @ sch lay-1_board_out_of_step.kicad_sch
+part C2 flag on_board = yes @ sch lay-1_board_out_of_step.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 1a010000-0000-4000-8000-000000000046 line 117 at 203.2,50.8 rot 0
+part C2 value = qty 0.00000001 F @ sch lay-1_board_out_of_step.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-1_board_out_of_step.kicad_sch
+part R1 field Value = 4.7k @ sch lay-1_board_out_of_step.kicad_sch
+part R1 flag dnp = no @ sch lay-1_board_out_of_step.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-1_board_out_of_step.kicad_sch
+part R1 flag in_bom = yes @ sch lay-1_board_out_of_step.kicad_sch
+part R1 flag on_board = yes @ sch lay-1_board_out_of_step.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a010000-0000-4000-8000-000000000017 line 64 at 76.2,50.8 rot 0
+part R1 value = text 4.7k @ sch lay-1_board_out_of_step.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-1_board_out_of_step.kicad_sch
+part R2 field Value = 4.7k @ sch lay-1_board_out_of_step.kicad_sch
+part R2 flag dnp = no @ sch lay-1_board_out_of_step.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lay-1_board_out_of_step.kicad_sch
+part R2 flag in_bom = yes @ sch lay-1_board_out_of_step.kicad_sch
+part R2 flag on_board = yes @ sch lay-1_board_out_of_step.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1a010000-0000-4000-8000-000000000022 line 73 at 101.6,50.8 rot 0
+part R2 value = text 4.7k @ sch lay-1_board_out_of_step.kicad_sch note "from the Value field"
+part R3 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-1_board_out_of_step.kicad_sch
+part R3 field Value = 1k @ sch lay-1_board_out_of_step.kicad_sch
+part R3 flag dnp = no @ sch lay-1_board_out_of_step.kicad_sch
+part R3 flag exclude_from_sim = no @ sch lay-1_board_out_of_step.kicad_sch
+part R3 flag in_bom = yes @ sch lay-1_board_out_of_step.kicad_sch
+part R3 flag on_board = yes @ sch lay-1_board_out_of_step.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1a010000-0000-4000-8000-000000000027 line 82 at 127,50.8 rot 0
+part R3 value = text 1k @ sch lay-1_board_out_of_step.kicad_sch note "from the Value field"
+part R4 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-1_board_out_of_step.kicad_sch
+part R4 field Value = 22k @ sch lay-1_board_out_of_step.kicad_sch
+part R4 flag dnp = no @ sch lay-1_board_out_of_step.kicad_sch
+part R4 flag exclude_from_sim = no @ sch lay-1_board_out_of_step.kicad_sch
+part R4 flag in_bom = yes @ sch lay-1_board_out_of_step.kicad_sch
+part R4 flag on_board = yes @ sch lay-1_board_out_of_step.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 1a010000-0000-4000-8000-000000000032 line 91 at 152.4,50.8 rot 0
+part R4 value = text 22k @ sch lay-1_board_out_of_step.kicad_sch note "from the Value field"
+part R5 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-1_board_out_of_step.kicad_sch
+part R5 field Value = 22k @ sch lay-1_board_out_of_step.kicad_sch
+part R5 flag dnp = no @ sch lay-1_board_out_of_step.kicad_sch
+part R5 flag exclude_from_sim = no @ sch lay-1_board_out_of_step.kicad_sch
+part R5 flag in_bom = yes @ sch lay-1_board_out_of_step.kicad_sch
+part R5 flag on_board = yes @ sch lay-1_board_out_of_step.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 1a010000-0000-4000-8000-000000000036 line 99 at 152.4,71.12 rot 0
+part R5 value = text 22k @ sch lay-1_board_out_of_step.kicad_sch note "from the Value field"
+part U1 field Footprint = Package_SO:SOIC-8_3.9x4.9mm_P1.27mm @ sch lay-1_board_out_of_step.kicad_sch
+part U1 field Value = IC8 @ sch lay-1_board_out_of_step.kicad_sch
+part U1 flag dnp = no @ sch lay-1_board_out_of_step.kicad_sch
+part U1 flag exclude_from_sim = no @ sch lay-1_board_out_of_step.kicad_sch
+part U1 flag in_bom = yes @ sch lay-1_board_out_of_step.kicad_sch
+part U1 flag on_board = yes @ sch lay-1_board_out_of_step.kicad_sch
+part U1 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U1 unit 1 sheet / uuid 1a010000-0000-4000-8000-000000000002 line 45 at 50.8,50.8 rot 0
+part U1 value = text IC8 @ sch lay-1_board_out_of_step.kicad_sch note "from the Value field"
+pcbnet /EN
+pcbnet /GND
+pcbnet /IN_A
+pcbnet /IN_B
+pcbnet /IO6_OLD
+pcbnet /OUT
+pcbnet /VOLD
+pcbnet Net-(R5-Pad1)
+pcbnet unconnected-(U1-IO5-Pad6)
+pin C1 1 name "" unit 1 net /VMAIN
+pin C1 1 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin C1 2 name "" unit 1 net /GND
+pin C1 2 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin C2 1 name "" unit 1 net /EN
+pin C2 1 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin C2 2 name "" unit 1 net /GND
+pin C2 2 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin R1 1 name "" unit 1 net /VMAIN
+pin R1 1 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin R1 2 name "" unit 1 net /IN_A
+pin R1 2 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin R2 1 name "" unit 1 net /VMAIN
+pin R2 1 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin R2 2 name "" unit 1 net /IN_B
+pin R2 2 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin R3 1 name "" unit 1 net /OUT
+pin R3 1 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin R3 2 name "" unit 1 net /GND
+pin R3 2 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin R4 1 name "" unit 1 net /EN
+pin R4 1 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin R4 2 name "" unit 1 net Net-(R4-Pad2)
+pin R4 2 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin R5 1 name "" unit 1 net Net-(R4-Pad2)
+pin R5 1 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin R5 2 name "" unit 1 net /GND
+pin R5 2 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin U1 1 name VDD unit 1 net /VMAIN
+pin U1 1 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin U1 2 name IO1 unit 1 net /IN_A
+pin U1 2 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin U1 3 name IO2 unit 1 net /IN_B
+pin U1 3 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin U1 4 name IO3 unit 1 net /OUT
+pin U1 4 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin U1 5 name IO4 unit 1 net /EN
+pin U1 5 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin U1 6 name IO5 unit 1 net unconnected-(U1-IO5-Pad6)
+pin U1 6 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin U1 7 name IO6 unit 1 net unconnected-(U1-IO6-Pad7)
+pin U1 7 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+pin U1 8 name GND unit 1 net /GND
+pin U1 8 type = passive @ sch lay-1_board_out_of_step.kicad_sch
+sheet / name "" file lay-1_board_out_of_step.kicad_sch uuid /
+source file lay-1_board_out_of_step.kicad_pcb
+source file lay-1_board_out_of_step.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash cacf0181348c1ab1
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Fixture:IC8 description "Integrated circuit"
+symbol Fixture:IC8 field Description "Integrated circuit"
+symbol Fixture:IC8 field Reference U
+symbol Fixture:IC8 field Value IC8
+symbol Fixture:IC8 hash 9498f7eedca9d96a
+symbol Fixture:IC8 pin 1 unit 1 body 1 name VDD type passive style line
+symbol Fixture:IC8 pin 2 unit 1 body 1 name IO1 type passive style line
+symbol Fixture:IC8 pin 3 unit 1 body 1 name IO2 type passive style line
+symbol Fixture:IC8 pin 4 unit 1 body 1 name IO3 type passive style line
+symbol Fixture:IC8 pin 5 unit 1 body 1 name IO4 type passive style line
+symbol Fixture:IC8 pin 6 unit 1 body 1 name IO5 type passive style line
+symbol Fixture:IC8 pin 7 unit 1 body 1 name IO6 type passive style line
+symbol Fixture:IC8 pin 8 unit 1 body 1 name GND type passive style line
+symbol Fixture:IC8 units 1

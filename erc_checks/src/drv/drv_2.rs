@@ -48,7 +48,7 @@ impl Check for Drv2 {
 
 /// A P-channel MOSFET that its drivers leave above its lowest threshold in every state. One that they hold at a
 /// single level is not switched at all (an open drain without a pull-up, `IO-11`'s).
-fn never_off(cx: &Ctx, gate: &GateDrive) -> Option<Finding> {
+pub(super) fn never_off(cx: &Ctx, gate: &GateDrive) -> Option<Finding> {
     let vgs = gate.vgs(cx).filter(|_| gate.complete)?;
     let rated = rated(cx, gate.part, "vgs_th")?;
     let threshold = rated.figure.min?;

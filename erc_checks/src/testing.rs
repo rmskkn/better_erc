@@ -22,6 +22,12 @@ pub fn with_project(schematic: &str) -> RunOptions {
             .unwrap();
         opts.config.overlay(&project.config);
     }
+    if crate::libraries::asked(&opts.config) {
+        // The case's own library tables and models, never those of the PC
+        opts.libraries = Some(std::sync::Arc::new(
+            crate::kicad_libraries::KicadLibraries::with_config(&case_dir(schematic), None),
+        ));
+    }
     opts
 }
 

@@ -148,6 +148,7 @@ A `Need` is the contract between a check and the design. A check declares its ne
 | `ColourTheme` (`colour-theme`) | a KiCad colour theme was given (`--theme`) |
 | `EcadProject` (`ecad-project`) | a KiCad project file was read with the schematics |
 | `PartsLock` (`parts-lock`) | a [parts snapshot](parts.md) is beside the project |
+| `Libraries` (`libraries`) | the setting `libraries.read` is `yes` and the design is a KiCad one; not for a board linked to the project |
 | `MultiBoard` (`multi-board`) | the design joins boards through connectors |
 | `Project(key)` (`project:KEY`) | the run sets the setting `key`; for a path setting such as `drawing.notes`, its files were read |
 

@@ -12,6 +12,7 @@ adc_source_ohms = { max = 1150.0, doc = "DS12110 table 174 p. 273, silicon rev V
 clock_error_can = { max = 0.02, doc = "DS12110 table 37 p. 128, drift over temperature" }
 frequency_in = { min = 4e6, max = 48e6, doc = "DS12110 table 34 p. 125" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "DS12110 table 35 p. 126, low to high drive" }
+reset_delay = { typ = 377e-6, doc = "DS12110 table 17 p. 107, tRSTTEMPO" }
 usb_pull_up = { typ = 0.0, doc = "DS12110 table 102 p. 199, embedded" }
 usb_series_resistor = { typ = 0.0, doc = "DS12110 table 102 note 2 p. 199, matching impedance embedded" }
 vin = { min = 1.62, max = 3.6, doc = "DS12110 table 14 p. 105" }
@@ -109,6 +110,14 @@ sink_current = 3e-3
 current_max = 20e-3
 current_source = false
 doc = "DS12110 table 12 p. 104, table 50 p. 137, table 52 p. 140, table 11 p. 103, pinout table 9 p. 64 to 88, RM0433 section 6.4.4 p. 266"
+
+[[part.pin]]
+names = ["NRST"]
+supply = "VDD"
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+pull = { side = "up", ohms = { min = 30e3, typ = 40e3, max = 50e3, doc = "DS12110 table 55 p. 144" }, doc = "DS12110 table 55 p. 144" }
+doc = "DS12110 table 50 p. 136"
 
 [[part.required]]
 pins = ["VCAP"]

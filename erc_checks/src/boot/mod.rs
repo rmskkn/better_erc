@@ -1,6 +1,7 @@
 //! `BOOT` - Boot configuration
 
 mod boot_1;
+mod boot_11;
 mod boot_3;
 mod boot_4;
 mod boot_5;

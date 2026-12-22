@@ -5,6 +5,10 @@ check = "BOM-14"
 subjects = ["board wire-14_ground_pin_not_ground"]
 
 [[finding]]
+check = "BOM-16"
+subjects = ["part R1", "part R2", "part R3", "part R4"]
+
+[[finding]]
 check = "DBG-4"
 subjects = ["net +12V"]
 

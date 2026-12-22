@@ -1,10 +1,10 @@
 ---
 name: berc-board-tools
-description: Use when reviewing KiCad file changes in git with `berc textconv`, comparing two designs' nets or placements with `berc diff`, or finding which nets a hand probe reaches with `berc probe-access`.
+description: Use when reviewing KiCad file changes in git with `berc textconv`, comparing two designs' nets or placements with `berc diff`, finding which nets a hand probe reaches with `berc probe-access`, or listing the parts and pins of designs as JSON with `berc parts list`.
 ---
 # berc board tools
 
-Three commands beside the checks.
+Four commands beside the checks.
 
 ## Readable git diffs of KiCad files
 
@@ -47,6 +47,15 @@ berc probe-access hw/board --passive-size-min 0603 --part-pitch-min 1.27 --conne
 
 Needs `.kicad_pcb`. Counts test points and connectors (fitted or not), pads marked `pad_prop_testpoint`, two-terminal passives 0402 and up, leads of other parts at 0.65 mm pitch or more. Never counts USB, HDMI, RJ45, card, FPC/FFC and coax connectors, pads under QFN/DFN/SON/LGA/BGA/CSP bodies, or enclosed thermal pads. One series resistor, ferrite, net tie or jumper away counts as `series` (net tie counts as direct). Run on layout before ordering boards; nets with `-` on both sides need test point or opened via.
 
+## List parts and pins
+
+```sh
+berc parts list hw/board                                   # one line per part
+berc parts list hw/*/*.kicad_pro --format json > parts.json   # many designs, each part with its pins
+```
+
+JSON (schema 1): `designs[].parts[]`, each entry same as `berc part REF --json`: `reference`, `value`, `class`, `symbol`, `mpns`, `footprint`, `dnp`, `pins[]` with `pin`, `name`, `etype`, `net`, `use` (`supply`, `chip_select`, ...), `active_low`, `no_connect`. Use one call, never `berc part` in a loop. Design that fails to read has `error`, exit code 2, others still listed.
+
 ## Where to read more
 
-- `docs/git-diffs.md`, `docs/probe-access.md`, `berc diff --help`
+- `docs/net-lookup.md`, `docs/git-diffs.md`, `docs/probe-access.md`, `berc diff --help`

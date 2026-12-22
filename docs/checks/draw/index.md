@@ -81,11 +81,11 @@ These checks read the drawing, not the netlist: positions, angles, fields, text,
 | [`DRAW-11` Net label written vertically where a horizontal wire stub would carry it](draw-11.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-12` Symbol placed so its inputs face right and its outputs left (pin types as drawn, after rotation and mirror), against the sheet's left-to-right flow](draw-12.md) | info | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-13` Hierarchical sheet symbol with input pins on its right side or output pins on its left](draw-13.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DRAW-14` Connector drawn in the middle of the circuit instead of at the sheet's edge, with its protection beside it](draw-14.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`DRAW-15` Decoupling capacitor drawn far from the power pin it serves, or on another sheet ≈ LAY-17](draw-15.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-14` Connector drawn in the middle of the circuit instead of at the sheet's edge, with its protection beside it](draw-14.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`DRAW-15` Decoupling capacitor drawn far from the power pin it serves, or on another sheet ≈ LAY-17](draw-15.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-16` Drawing fills too little of the sheet (paper too big for it) or runs into the frame or the title block](draw-16.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-17` Drawing not centred on the sheet](draw-17.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DRAW-18` Sheet too dense to read at its paper size: split it](draw-18.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DRAW-18` Sheet too dense to read at its paper size: split it](draw-18.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-19` Title block without a title, revision or date, or with a text variable that does not resolve](draw-19.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-20` Sheets of one project with different revisions in their title blocks](draw-20.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`DRAW-21` Sheets of one project on mixed paper sizes, or a sheet larger than A3](draw-21.md) | suggestion | <span class="berc-dot berc-done">●</span> done |

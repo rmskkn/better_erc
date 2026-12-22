@@ -193,6 +193,13 @@ impl Package {
         Some(p)
     }
 
+    /// The pad pitch the footprint name gives (`PinHeader_1x04_P2.54mm_Vertical`), mm
+    pub fn pitch_mm(&self) -> Option<f64> {
+        self.name
+            .split('_')
+            .find_map(|t| t.strip_prefix('P')?.strip_suffix("mm")?.parse().ok())
+    }
+
     /// The case size when there is one, else the footprint name: what tells two packages of one value apart
     pub fn short(&self) -> &str {
         self.size.unwrap_or(&self.name)
@@ -368,6 +375,16 @@ mod tests {
         assert_eq!(CaseSize::parse("2512").map(CaseSize::length_mm), Some(6.3));
         assert!(CaseSize::all().all(|c| c.length_mm() > 0.0));
         assert_eq!(CaseSize::parse("0403"), None);
+    }
+
+    #[test]
+    fn pitches_in_footprint_names() {
+        let pitch = |f: &str| Package::from_footprint(f).unwrap().pitch_mm();
+        assert_eq!(
+            pitch("Connector_FFC-FPC:Hirose_FH12-4S-1SH_1x04-1MP_P1.00mm_Horizontal"),
+            Some(1.0)
+        );
+        assert_eq!(pitch("Connector_USB:USB_C_Plug"), None);
     }
 
     #[test]

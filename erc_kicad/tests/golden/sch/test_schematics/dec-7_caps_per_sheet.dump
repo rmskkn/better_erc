@@ -1,0 +1,264 @@
+board dec-7_caps_per_sheet
+label / power +3V3 at 30.48,40.64 net +3V3
+label / power +3V3 at 30.48,45.72 net +3V3
+label / power +3V3 at 99.06,41.91 net +3V3
+label / power +3V3 at 109.22,41.91 net +3V3
+label / power +3V3 at 157.48,41.91 net +3V3
+label / power +5V at 172.72,41.91 net +5V
+label / power GND at 30.48,43.18 net GND
+label / power GND at 99.06,49.53 net GND
+label / power GND at 109.22,49.53 net GND
+label / power GND at 157.48,49.53 net GND
+label / power GND at 172.72,49.53 net GND
+label /Sensors/ local HALL at 50.8,40.64 net /Sensors/HALL
+label /Sensors/ local HALL at 88.9,45.72 net /Sensors/HALL
+label /Sensors/ local HALL_5V at 109.22,45.72 net /Sensors/HALL_5V
+label /Sensors/ local HALL_5V at 157.48,41.91 net /Sensors/HALL_5V
+label /Sensors/ power +3V3 at 30.48,40.64 net +3V3
+label /Sensors/ power +3V3 at 88.9,43.18 net +3V3
+label /Sensors/ power +5V at 109.22,40.64 net +5V
+label /Sensors/ power GND at 30.48,43.18 net GND
+label /Sensors/ power GND at 88.9,40.64 net GND
+label /Sensors/ power GND at 157.48,49.53 net GND
+net +3V3 class = Default @ sch dec-7_caps_per_sheet.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch dec-7_caps_per_sheet.kicad_sch note "effective net class"
+net +5V kind power
+net /Sensors/HALL class = Default @ sch dec-7_caps_per_sheet.kicad_sch note "effective net class"
+net /Sensors/HALL kind named
+net /Sensors/HALL_5V class = Default @ sch dec-7_caps_per_sheet.kicad_sch note "effective net class"
+net /Sensors/HALL_5V kind named
+net GND class = Default @ sch dec-7_caps_per_sheet.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U2-SO-Pad4) class = Default @ sch dec-7_caps_per_sheet.kicad_sch note "effective net class"
+net unconnected-(U2-SO-Pad4) kind unconnected
+part C1 field Value = 100n @ sch dec-7_caps_per_sheet.kicad_sch
+part C1 flag dnp = no @ sch dec-7_caps_per_sheet.kicad_sch
+part C1 flag exclude_from_sim = no @ sch dec-7_caps_per_sheet.kicad_sch
+part C1 flag in_bom = yes @ sch dec-7_caps_per_sheet.kicad_sch
+part C1 flag on_board = yes @ sch dec-7_caps_per_sheet.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid dec75001-0000-4000-8000-000000000013 line 175 at 99.06,45.72 rot 0
+part C1 value = text 100n @ sch dec-7_caps_per_sheet.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch dec-7_caps_per_sheet.kicad_sch
+part C2 flag dnp = no @ sch dec-7_caps_per_sheet.kicad_sch
+part C2 flag exclude_from_sim = no @ sch dec-7_caps_per_sheet.kicad_sch
+part C2 flag in_bom = yes @ sch dec-7_caps_per_sheet.kicad_sch
+part C2 flag on_board = yes @ sch dec-7_caps_per_sheet.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid dec75001-0000-4000-8000-000000000020 line 197 at 109.22,45.72 rot 0
+part C2 value = text 100n @ sch dec-7_caps_per_sheet.kicad_sch note "from the Value field"
+part J1 field Value = "+3V3 in" @ sch dec-7_caps_per_sheet.kicad_sch
+part J1 flag dnp = no @ sch dec-7_caps_per_sheet.kicad_sch
+part J1 flag exclude_from_sim = no @ sch dec-7_caps_per_sheet.kicad_sch
+part J1 flag in_bom = yes @ sch dec-7_caps_per_sheet.kicad_sch
+part J1 flag on_board = yes @ sch dec-7_caps_per_sheet.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid dec75001-0000-4000-8000-000000000027 line 219 at 157.48,45.72 rot 0
+part J1 value = qty 3.3 V @ sch dec-7_caps_per_sheet.kicad_sch note "from the Value field"
+part J2 field Value = "+5V in" @ sch dec-7_caps_per_sheet.kicad_sch
+part J2 flag dnp = no @ sch dec-7_caps_per_sheet.kicad_sch
+part J2 flag exclude_from_sim = no @ sch dec-7_caps_per_sheet.kicad_sch
+part J2 flag in_bom = yes @ sch dec-7_caps_per_sheet.kicad_sch
+part J2 flag on_board = yes @ sch dec-7_caps_per_sheet.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid dec75001-0000-4000-8000-000000000034 line 241 at 172.72,45.72 rot 0
+part J2 value = qty 5 V @ sch dec-7_caps_per_sheet.kicad_sch note "from the Value field"
+part J3 field Value = Out @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part J3 flag dnp = no @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part J3 flag exclude_from_sim = no @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part J3 flag in_bom = yes @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part J3 flag on_board = yes @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet /Sensors/ symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet /Sensors/ uuid dec75002-0000-4000-8000-000000000026 line 217 at 157.48,45.72 rot 0
+part J3 value = text Out @ sch dec-7_caps_per_sheet_sensors.kicad_sch note "from the Value field"
+part U1 field Value = Hall_Test @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part U1 flag dnp = no @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part U1 flag exclude_from_sim = no @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part U1 flag in_bom = yes @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part U1 flag on_board = yes @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part U1 lib Sensor:Hall_Test sheet /Sensors/ symbol Sensor:Hall_Test
+part U1 unit 1 sheet /Sensors/ uuid dec75002-0000-4000-8000-000000000002 line 158 at 40.64,45.72 rot 0
+part U1 value = text Hall_Test @ sch dec-7_caps_per_sheet_sensors.kicad_sch note "from the Value field"
+part U2 field Value = Flash_Test @ sch dec-7_caps_per_sheet.kicad_sch
+part U2 flag dnp = no @ sch dec-7_caps_per_sheet.kicad_sch
+part U2 flag exclude_from_sim = no @ sch dec-7_caps_per_sheet.kicad_sch
+part U2 flag in_bom = yes @ sch dec-7_caps_per_sheet.kicad_sch
+part U2 flag on_board = yes @ sch dec-7_caps_per_sheet.kicad_sch
+part U2 lib Memory_Flash:Flash_Test sheet / symbol Memory_Flash:Flash_Test
+part U2 unit 1 sheet / uuid dec75001-0000-4000-8000-000000000002 line 144 at 40.64,45.72 rot 0
+part U2 value = text Flash_Test @ sch dec-7_caps_per_sheet.kicad_sch note "from the Value field"
+part U3 field Value = Pass_Test @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part U3 flag dnp = no @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part U3 flag exclude_from_sim = no @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part U3 flag in_bom = yes @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part U3 flag on_board = yes @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+part U3 lib Logic_LevelTranslator:Pass_Test sheet /Sensors/ symbol Logic_LevelTranslator:Pass_Test
+part U3 unit 1 sheet /Sensors/ uuid dec75002-0000-4000-8000-000000000012 line 183 at 99.06,45.72 rot 0
+part U3 value = text Pass_Test @ sch dec-7_caps_per_sheet_sensors.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +3V3
+pin C1 1 type = passive @ sch dec-7_caps_per_sheet.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch dec-7_caps_per_sheet.kicad_sch
+pin C2 1 name "" unit 1 net +3V3
+pin C2 1 type = passive @ sch dec-7_caps_per_sheet.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch dec-7_caps_per_sheet.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch dec-7_caps_per_sheet.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch dec-7_caps_per_sheet.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +5V
+pin J2 1 type = passive @ sch dec-7_caps_per_sheet.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch dec-7_caps_per_sheet.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /Sensors/HALL_5V
+pin J3 1 type = passive @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND
+pin J3 2 type = passive @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+pin U1 3 name OUT unit 1 net /Sensors/HALL
+pin U1 3 type = output @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+pin U2 1 name VCC unit 1 net +3V3
+pin U2 1 type = power_in @ sch dec-7_caps_per_sheet.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch dec-7_caps_per_sheet.kicad_sch
+pin U2 3 name VCC unit 1 net +3V3
+pin U2 3 type = power_in @ sch dec-7_caps_per_sheet.kicad_sch
+pin U2 4 name SO unit 1 net unconnected-(U2-SO-Pad4)
+pin U2 4 type = output @ sch dec-7_caps_per_sheet.kicad_sch
+pin U3 1 name GND unit 1 net GND
+pin U3 1 type = power_in @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+pin U3 2 name VREF_A unit 1 net +3V3
+pin U3 2 type = power_in @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+pin U3 3 name A1 unit 1 net /Sensors/HALL
+pin U3 3 type = bidirectional @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+pin U3 6 name B1 unit 1 net /Sensors/HALL_5V
+pin U3 6 type = bidirectional @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+pin U3 7 name VREF_B unit 1 net +5V
+pin U3 7 type = power_in @ sch dec-7_caps_per_sheet_sensors.kicad_sch
+sheet / name "" file dec-7_caps_per_sheet.kicad_sch uuid /
+sheet /Sensors/ name Sensors file dec-7_caps_per_sheet_sensors.kicad_sch uuid /dec75001-0000-4000-8000-000000000041 page 2
+source file dec-7_caps_per_sheet.kicad_sch
+source file dec-7_caps_per_sheet_sensors.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Barrel_Jack description "DC barrel jack"
+symbol Connector:Barrel_Jack field Description "DC barrel jack"
+symbol Connector:Barrel_Jack field Reference J
+symbol Connector:Barrel_Jack field Value Barrel_Jack
+symbol Connector:Barrel_Jack hash 25eed80a12eee142
+symbol Connector:Barrel_Jack pin 1 unit 1 body 1 name VIN type passive style line
+symbol Connector:Barrel_Jack pin 2 unit 1 body 1 name GND type passive style line
+symbol Connector:Barrel_Jack units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D_Schottky description "Schottky diode"
+symbol Device:D_Schottky field Description "Schottky diode"
+symbol Device:D_Schottky field Reference D
+symbol Device:D_Schottky field Value D_Schottky
+symbol Device:D_Schottky hash 6464b201e05e61de
+symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Schottky units 1
+symbol Device:FerriteBead description "Ferrite bead"
+symbol Device:FerriteBead field Description "Ferrite bead"
+symbol Device:FerriteBead field Reference FB
+symbol Device:FerriteBead field Value FerriteBead
+symbol Device:FerriteBead hash 80acd11562c9b610
+symbol Device:FerriteBead pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Logic_LevelTranslator:Pass_Test description "Dual bidirectional I2C bus voltage-level translator, test symbol"
+symbol Logic_LevelTranslator:Pass_Test field Description "Dual bidirectional I2C bus voltage-level translator, test symbol"
+symbol Logic_LevelTranslator:Pass_Test field Reference U
+symbol Logic_LevelTranslator:Pass_Test field Value Pass_Test
+symbol Logic_LevelTranslator:Pass_Test hash b6b016fed81540e4
+symbol Logic_LevelTranslator:Pass_Test pin 1 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Pass_Test pin 2 unit 1 body 1 name VREF_A type power_in style line
+symbol Logic_LevelTranslator:Pass_Test pin 3 unit 1 body 1 name A1 type bidirectional style line
+symbol Logic_LevelTranslator:Pass_Test pin 6 unit 1 body 1 name B1 type bidirectional style line
+symbol Logic_LevelTranslator:Pass_Test pin 7 unit 1 body 1 name VREF_B type power_in style line
+symbol Logic_LevelTranslator:Pass_Test units 1
+symbol Memory_Flash:Flash_Test description "Flash memory, test symbol"
+symbol Memory_Flash:Flash_Test field Description "Flash memory, test symbol"
+symbol Memory_Flash:Flash_Test field Reference U
+symbol Memory_Flash:Flash_Test field Value Flash_Test
+symbol Memory_Flash:Flash_Test hash 7ff4fbc3abe9d766
+symbol Memory_Flash:Flash_Test pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:Flash_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Memory_Flash:Flash_Test pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:Flash_Test pin 4 unit 1 body 1 name SO type output style line
+symbol Memory_Flash:Flash_Test units 1
+symbol Regulator_Linear:LDO_Test description "LDO regulator, fixed output, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "LDO regulator, fixed output, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash af59baf5605af92c
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol Sensor:Hall_Test description "Hall sensor, test symbol"
+symbol Sensor:Hall_Test field Description "Hall sensor, test symbol"
+symbol Sensor:Hall_Test field Reference U
+symbol Sensor:Hall_Test field Value Hall_Test
+symbol Sensor:Hall_Test hash 4af38e4eab4a3705
+symbol Sensor:Hall_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor:Hall_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor:Hall_Test pin 3 unit 1 body 1 name OUT type output style line
+symbol Sensor:Hall_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -1,0 +1,25 @@
+[docs]
+DS12992 = "STMicroelectronics STM32G031, DS12992 Rev. 4"
+
+[[part]]
+name = "STM32G031"
+match = ["STM32G031*"]
+
+[part.figures]
+reset_delay = { typ = 250e-6, max = 400e-6, doc = "DS12992 table 23 p. 47, tRSTTEMPO" }
+vin = { min = 1.7, max = 3.6, doc = "DS12992 table 21 p. 46" }
+vin_abs_max = { max = 4.0, doc = "DS12992 table 18 p. 45" }
+
+[[part.pin]]
+names = ["VDD", "VDD/VDDA", "VBAT"]
+abs_max = { volts = 4.0 }
+operating_max = { volts = 3.6 }
+doc = "DS12992 table 18 p. 45, table 21 p. 46"
+
+[[part.pin]]
+names = ["PF2", "NRST"]
+supply = "VDD"
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+pull = { side = "up", ohms = { min = 25e3, typ = 40e3, max = 55e3, doc = "DS12992 table 56 p. 76" }, doc = "DS12992 table 56 p. 76" }
+doc = "DS12992 table 56 p. 76"

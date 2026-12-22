@@ -114,7 +114,11 @@ impl Context {
         }
         let vague = matches!(
             self.class,
-            PartClass::Switch { .. } | PartClass::Battery | PartClass::Relay | PartClass::Motor
+            PartClass::Switch { .. }
+                | PartClass::Battery
+                | PartClass::Relay
+                | PartClass::SolidStateRelay
+                | PartClass::Motor
         );
         if self.family != Family::Generic && !vague {
             return self.family;

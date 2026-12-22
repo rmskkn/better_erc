@@ -18,7 +18,7 @@
 
 **Example.** A header's 3.3 V output pin is the board's own `+3V3` rail through a polyfuse with 100 mA hold and 300 mA trip current. A short on the pin drags the MCU's 3.3 V down until the polyfuse heats up. A current-limited load switch avoids that but takes board space. Leaving it out is a decision, and the check exists so it is made on purpose.
 
-**How to check.** A connector pin on a rail of the power structure (`NET-5`) that also feeds on-board loads, where the path from the pin to the rail contains no IC (load switch, eFuse, current-limited switch): a graph query. Report the polyfuse-only case at a lower severity.
+**How to check.** A connector pin on a rail of the power structure (`NET-5`) that also feeds on-board loads, where the path from the pin to the rail contains no IC (load switch, eFuse, current-limited switch): a graph query. The message lists only the parts in series between the pin and the supply that feeds the rail. Report the polyfuse-only case at a lower severity.
 
 **Fix.** A current-limited load switch or eFuse per output (TPS2553, TPS25947 class), with its fault output read by the MCU; or a separate regulator for the outputs so a short does not touch the board's own rail.
 
@@ -29,6 +29,20 @@
 ## Test schematics
 
 Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only PIN-3` reports on it.
+
+### `pin-3_series_parts`
+
+<div class="berc-sheet" markdown>
+![The test schematic pin-3_series_parts](../../assets/schematics/pin-3_series_parts.svg#only-light){ width="2153" }
+![The test schematic pin-3_series_parts](../../assets/schematics/pin-3_series_parts-dark.svg#only-dark){ width="2153" }
+</div>
+
+```text
+  warning    PIN-3 #cqc     J2.1 (Pin_1) hands /5V_EXT out to the connector through FB1 only: a short there pulls down the rail U1 run from
+                            net /5V_EXT, pin J2.1
+                            related: part FB1, part U1
+                            fix: a current-limited load switch or eFuse per output (TPS2553, TPS25947 class) with its fault output read by the MCU, or a separate regulator for the outputs
+```
 
 ### `pin-3_unprotected_outputs`
 
@@ -46,12 +60,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             net +3V3_OUT, pin J2.1
                             related: part F2, part U2, part U3
                             fix: a current-limited load switch or eFuse per output (TPS2553, TPS25947 class) with its fault output read by the MCU, or a separate regulator for the outputs
-  suggestion PIN-3 #fzd     J2.2 (Pin_2) hands +5V0_OUT out to the connector through F3 only: a short there pulls down the rail U1 and U4 run from
+  suggestion PIN-3 #fzd     J2.2 (Pin_2) hands +5V0_OUT out to the connector through F1 and F3 only: a short there pulls down the rail U1 and U4 run from
                             net +5V0_OUT, pin J2.2
-                            related: part F3, part U1, part U4
+                            related: part F1, part F3, part U1, part U4
                             fix: a current-limited load switch or eFuse per output (TPS2553, TPS25947 class) with its fault output read by the MCU, or a separate regulator for the outputs
 ```
 
-PIN-3 also fires on the test schematics of other checks: `bat-3_load_on_battery`, `conn-11_contact_current`, `dbg-13_card_without_warning`, `dbg-13_watched_input`, `pin-10_polyfuse_hold`, `pin-12_joined_sources`, `pin-13_series_diode`, `rail-26_slow_rectifiers`, `seq-3_card_supply`, `wire-14_ground_pin_not_ground`.
+PIN-3 also fires on the test schematics of other checks: `bat-3_load_on_battery`, `bat-6_low_lockout`, `bkf-11_terminal_block`, `conn-11_contact_current`, `dbg-13_card_without_warning`, `dbg-13_watched_input`, `name-8_moving_rails`, `pin-10_polyfuse_hold`, `pin-12_joined_sources`, `pin-13_series_diode`, `rail-26_slow_rectifiers`, `seq-3_card_supply`, `wire-14_ground_pin_not_ground`.
 
 <!-- berc:generated-end -->

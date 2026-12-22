@@ -61,6 +61,17 @@ cx.finding(&META)
 
 `test_schematics/cases/tests/schematics.rs` runs every check on every test schematic. Findings must match sidecar exactly, both directions; `[[not_run]]` entries are subset; DRAW findings compared only on `draw-*` schematics. Also fails on schematic without sidecar, name not starting with catalogue id, registered check no schematic shows firing. Check counts as done in catalogue only when test schematic proves it.
 
+## Compare findings with an older berc
+
+After changing a check or an analysis, compare on real designs; tests do not show side effects there:
+
+```sh
+berc checks compare --against ~/old/berc hw/*/*.kicad_pro                # gone and added per design, counts per check
+berc checks compare --against ~/old/berc hw/a hw/b --only I2C --format json
+```
+
+Matches by board and fingerprint. Exit 0 same, 1 differs, 2 usage error or design not checked. `berc parts list DESIGNS... --format json` gives classes, MPNs and pin uses to try a rule on before writing it. Details: `docs/development.md`.
+
 ## Other areas
 
 For KiCad reader, importers, analyses, signal levels or book, read [references/other-areas.md](references/other-areas.md).

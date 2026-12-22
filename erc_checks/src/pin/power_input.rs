@@ -98,6 +98,15 @@ pub(super) fn power_inputs(cx: &Ctx) -> Vec<PowerInput> {
         .collect()
 }
 
+/// The terminal blocks that bring a supply in on one of `nets`
+pub(crate) fn terminal_blocks(cx: &Ctx, nets: &BTreeSet<NetId>) -> BTreeSet<PartId> {
+    power_inputs(cx)
+        .into_iter()
+        .filter(|i| i.kind == InputKind::TerminalBlock && nets.contains(&i.port.net))
+        .map(|i| i.port.part)
+        .collect()
+}
+
 /// The nets a supply is made on: the outputs of converters, load switches and other parts with a power output. A
 /// charger's is the battery it charges, and an analog switch only passes a voltage on.
 fn made_on_board(cx: &Ctx) -> BTreeSet<NetId> {

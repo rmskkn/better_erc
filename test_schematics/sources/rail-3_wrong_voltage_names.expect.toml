@@ -65,6 +65,10 @@ check = "BOM-14"
 subjects = ["part U6"]
 
 [[finding]]
+check = "BOM-16"
+subjects = ["part R1", "part R2"]
+
+[[finding]]
 check = "DBG-10"
 subjects = ["net +5V"]
 
@@ -151,6 +155,10 @@ subjects = ["net +5V", "pin J1.1"]
 [[finding]]
 check = "PIN-6"
 subjects = ["net +5V", "part J1", "part U5", "part U6"]
+
+[[finding]]
+check = "RAIL-23"
+subjects = ["part U7"]
 
 [[finding]]
 check = "RAIL-26"

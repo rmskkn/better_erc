@@ -136,3 +136,79 @@ After the arrow come the other ends of the pin's net: `REF.PIN` for ICs, connect
 `--json` (or `--format json`) prints the report as JSON with a `schema` version. The fields carry the same names as the text sections: `names`, `pins`, `tree`, `divider`, `rails`, `cross_rail`, and `findings`. Each branch of the tree holds its `far` net with its `ends` and its own `branches`.
 
 In Rust, `better_erc::lookup::net` and `better_erc::lookup::part` return the same reports.
+
+## Listing every part
+
+`berc parts list` lists the parts of one or more designs, one line per part with its value, class, symbol, MPNs, footprint, and number of pins:
+
+```console
+$ berc parts list hw/board
+hw/board (9 parts)
+  C1  100n   capacitor  Fixture:C    2 pins
+  R4  100K   resistor   Fixture:R    2 pins  DNP
+  U1  STM32  MCU        Fixture:MCU  4 pins
+...
+```
+
+With `--format json`, every part also has its pins. The command reads each design once and runs no check, so a script that needs the parts of many boards makes one call instead of one per part:
+
+```sh
+berc parts list hw/*/*.kicad_pro --format json > parts.json
+```
+
+```json
+{
+  "schema": 1,
+  "designs": [
+    {
+      "path": "hw/board",
+      "parts": [
+        {
+          "schema": 1,
+          "board": "board",
+          "reference": "U1",
+          "value": "STM32",
+          "class": "MCU",
+          "symbol": "Fixture:MCU",
+          "mpns": [["Mpn1", "STM32G031F8P6"]],
+          "footprint": "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm",
+          "sheets": ["/"],
+          "dnp": false,
+          "rails": ["+3V3"],
+          "pins": [
+            { "pin": "1", "name": "VDD", "etype": "power_in", "use": "supply", "net": "+3V3",
+              "power": { "kind": "rail", "volts": 3.3 }, "others": [] },
+            { "pin": "5", "name": "PA2", "etype": "bidirectional", "use": "gpio", "net": null,
+              "no_connect": true, "others": [] }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+Each entry of `parts` is the report that `berc part --json` gives for that part. Parts that are not fitted are listed with `dnp` true. Power symbols are not parts and are left out.
+
+| Field | Meaning |
+|---|---|
+| `designs[].path` | the path given on the command line |
+| `designs[].error` | why the design could not be read; its `parts` are then empty. Absent when it was read |
+| `class` | the part's class with its kind, such as `MCU` or `ferrite bead` |
+| `symbol` | the library symbol, `Library:Name` |
+| `mpns` | each MPN field with its value |
+| `footprint` | the Footprint field; absent when it is empty |
+| `pins[].etype` | the electrical type under KiCad's name, or `null` when the design has none |
+| `pins[].use` | what the pin is for, as the checks read it from the part data, the pin's name, and its type; absent when nothing says, and on parts that are not fitted |
+| `pins[].active_low` | for a use with an active level, whether that level is low; absent for other uses |
+| `pins[].net` | the net's full name, or `null` |
+| `pins[].no_connect` | true when a no-connect flag sits on the pin; absent when none does |
+| `pins[].others` | the other ends of a signal net, as in the text report |
+
+The uses are `supply`, `ground`, `power_output`, `switch_node`, `bootstrap`, `enable`, `output_enable`, `reset`, `chip_select`, `write_protect`, `hold`, `standby`, `power_good`, `interrupt`, `strap`, `address`, `mode`, `direction`, `feedback`, `compensation`, `soft_start`, `setting`, `internal_supply`, `reference`, `sense`, `analog_input`, `analog_output`, `crystal_in`, `crystal_out`, `clock_in`, `clock_out`, `thermistor`, `data`, `gpio`, `gate`, `drain`, `source`, `base`, `collector`, `emitter`, `anode`, `cathode`, `channel`, `exposed_pad`, and `no_connect`. `enable`, `output_enable`, `reset`, `chip_select`, `write_protect`, `hold`, and `standby` have an `active_low`.
+
+`schema` changes when a field changes meaning or goes away. New fields and new uses may appear without it.
+
+`--variant` marks the parts that the variant does not fit. `--jobs` sets how many designs are read at a time, 4 by default. The exit code is 2 when a design could not be read; the others are still listed.
+
+In Rust, `better_erc::lookup::parts` returns the same list for one design.

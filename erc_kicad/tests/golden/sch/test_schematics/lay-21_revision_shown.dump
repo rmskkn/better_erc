@@ -1,0 +1,52 @@
+board lay-21_revision_shown
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,110 rot 0 mount smd
+fp R1 text F.Fab 10k at 120,112.5 size 1
+fp R1 text F.SilkS R1 at 120,107.5 size 1
+fp R1 text F.SilkS XY12C at 120,111.8 size 1
+gfx Edge.Cuts width 0.1 line 100,100 140,100
+gfx Edge.Cuts width 0.1 line 100,130 100,100
+gfx Edge.Cuts width 0.1 line 140,100 140,130
+gfx Edge.Cuts width 0.1 line 140,130 100,130
+gfx F.SilkS width 0.15 rect 120,118 135,123
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 37 F.SilkS user user F.Silkscreen
+layer 39 F.Mask user
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-21_revision_shown.kicad_pcb
+net unconnected-(R1-Pad1) class = Default @ sch lay-21_revision_shown.kicad_sch note "effective net class"
+net unconnected-(R1-Pad1) kind unconnected
+net unconnected-(R1-Pad2) class = Default @ sch lay-21_revision_shown.kicad_sch note "effective net class"
+net unconnected-(R1-Pad2) kind unconnected
+pad R1 1 kind smd shape rect at 119.175,110 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R1 2 kind smd shape rect at 120.825,110 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-21_revision_shown.kicad_sch
+part R1 field Value = 10k @ sch lay-21_revision_shown.kicad_sch
+part R1 flag dnp = no @ sch lay-21_revision_shown.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-21_revision_shown.kicad_sch
+part R1 flag in_bom = yes @ sch lay-21_revision_shown.kicad_sch
+part R1 flag on_board = yes @ sch lay-21_revision_shown.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a211000-0000-4000-8000-000000000002 line 17 at 50.8,50.8 rot 0
+part R1 value = text 10k @ sch lay-21_revision_shown.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net unconnected-(R1-Pad1)
+pin R1 1 type = passive @ sch lay-21_revision_shown.kicad_sch
+pin R1 2 name "" unit 1 net unconnected-(R1-Pad2)
+pin R1 2 type = passive @ sch lay-21_revision_shown.kicad_sch
+sheet / name "" file lay-21_revision_shown.kicad_sch uuid /
+source file lay-21_revision_shown.kicad_pcb
+source file lay-21_revision_shown.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+text F.Mask "May 2026" at 110,128 size 1
+text F.SilkS "Widget ${REVISION}" at 110,125 size 1
+text F.SilkS Widget at 110,105 size 1

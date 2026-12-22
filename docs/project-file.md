@@ -24,7 +24,7 @@ With this, the checks that compare ratings or levels against a rail voltage can 
 | `[connectors]` | what a connector meets: its cable, hot plugging, and ratings |
 | `[derating]` | how far below its rating a part must work |
 | `[checks]` | checks to skip, severities and thresholds |
-| `[drawing]`, `[grounds]`, `[i2c]` | settings shared by several checks and tools |
+| `[drawing]`, `[grounds]`, `[i2c]`, `[libraries]` | settings shared by several checks and tools |
 | `[report]` | the units messages are written in |
 | `[parts]` | where the parts snapshot lives; pin roles of a part, see [Part internals](part-internals.md) |
 | `[internals]` | connector pinouts and modules of your own, and boards linked to this one, see [Part internals](part-internals.md) |
@@ -168,7 +168,7 @@ A threshold given on the command line with `--set ID.NAME=VALUE` wins over the f
 
 ## Shared settings
 
-Some settings are used by several checks and tools at once, so they have names of their own instead of a check ID. They go in the `[drawing]`, `[grounds]` and `[i2c]` tables, nested by their dotted names: `[drawing.fields] hide_defaults = "always"` sets `drawing.fields.hide_defaults`.
+Some settings are used by several checks and tools at once, so they have names of their own instead of a check ID. They go in the `[drawing]`, `[grounds]`, `[i2c]` and `[libraries]` tables, nested by their dotted names: `[drawing.fields] hide_defaults = "always"` sets `drawing.fields.hide_defaults`.
 
 ```toml
 [drawing]
@@ -187,6 +187,9 @@ enclosure = "metal_chassis"
 [i2c]
 bus_speed = "400k"
 cable_capacitance = 100
+
+[libraries]
+read = "yes"
 ```
 
 The settings you are most likely to set:
@@ -201,6 +204,7 @@ The settings you are most likely to set:
 | `grounds.enclosure` | `none` (default), `metal_ground` or `metal_chassis`: what [GND-7](checks/gnd/gnd-7.md) expects connector shells and mounting holes to bond to |
 | `i2c.bus_speed` | `100k` (default), `400k` or `1M`: the rise time and capacitance limits [I2C-8](checks/i2c/i2c-8.md) and [I2C-21](checks/i2c/i2c-21.md) hold the buses to |
 | `i2c.cable_capacitance` | capacitance in pF of the cable, and of what is behind it, on a bus that reaches a connector; default 0 |
+| `libraries.read` | `no` (default) or `yes`: read the KiCad libraries and 3D model files installed on the PC, for [LIB-17](checks/lib/lib-17.md), [LIB-22](checks/lib/lib-22.md), [LIB-23](checks/lib/lib-23.md), [LIB-24](checks/lib/lib-24.md) and [LIB-26](checks/lib/lib-26.md). What they find depends on what is installed, and the models of a large board take up to a minute to read |
 
 The [DRAW checks overview](checks/draw/index.md) lists every `drawing.*` setting with its default, the [I2C checks overview](checks/i2c/index.md#shared-settings) every `i2c.*` one. `--set NAME=VALUE` on the command line wins over the file here too.
 

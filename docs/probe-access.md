@@ -2,7 +2,7 @@
 
 During bring-up you want to put a probe on a net, and the board is already built. `berc probe-access` lists every net of a board with where a hand probe reaches it, from the top and from the bottom: test points, connector pins, the pads of ordinary parts, and vias. Run it on a layout before ordering boards, to find the nets you could not reach.
 
-The `DBG` and `TEST` checks ask for a test point or a connector on important nets. Probe access counts more than they do, because a hand probe also touches the pads of a resistor or a SOIC.
+The `DBG` and `TEST` checks ask for a test point or a connector on important nets; `DBG-14`, `DBG-18` and `TEST-5` use the connector rule below. Probe access counts more than they do, because a hand probe also touches the pads of a resistor or a SOIC.
 
 ## A first run
 

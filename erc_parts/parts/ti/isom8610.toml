@@ -1,0 +1,9 @@
+[docs]
+SLLSFW0C = "Texas Instruments ISOM8610, SLLSFW0C, May 2026"
+
+[[part]]
+name = "ISOM8610"
+match = ["ISOM8610*"]
+
+[part.figures]
+isolation_rms = { max = 3750.0, doc = "SLLSFW0C section 5.6 p. 6, UL 1577, 60 s" }

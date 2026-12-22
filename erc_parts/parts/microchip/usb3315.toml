@@ -5,7 +5,7 @@
 
 [[part]]
 name = "USB3315"
-match = ["USB3315C*"]
+match = ["USB3315", "USB3315C*"]
 
 [part.figures]
 clock_error_max = { max = 500e-6, doc = "USB3315-2.1 table 4.2 p. 15, REFCLK frequency accuracy" }

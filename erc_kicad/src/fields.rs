@@ -6,7 +6,7 @@ use crate::sch::geom::upright_field;
 use crate::sexpr::ParseError;
 use erc_model::Pt;
 use erc_model::geometry::HAlign;
-use erc_model::layout::Nm;
+use erc_model::layout::{Nm, mm_to_nm};
 use std::fmt;
 
 /// What happens to one field of a placed symbol
@@ -14,6 +14,8 @@ use std::fmt;
 pub struct FieldPlace {
     /// The UUID of the placed symbol
     pub symbol: String,
+    /// Where the symbol stands: tells symbols apart in a file that gives one UUID to several
+    pub symbol_at: Pt,
     /// The field's name (`Reference`, `Value`, `Power`)
     pub field: String,
     pub change: FieldChange,
@@ -36,6 +38,8 @@ pub enum PlaceError {
     NotSchematic,
     /// No placed symbol with this UUID
     NoSymbol(String),
+    /// Several placed symbols have this UUID, so the one to edit is not known
+    SharedUuid(String),
     /// The symbol has no such field, or the field has no `(at ...)` or `(effects ...)` to write
     NoField {
         symbol: String,
@@ -51,6 +55,12 @@ impl fmt::Display for PlaceError {
             PlaceError::Parse(e) => e.fmt(f),
             PlaceError::NotSchematic => f.write_str("not a schematic"),
             PlaceError::NoSymbol(s) => write!(f, "no placed symbol {s}"),
+            PlaceError::SharedUuid(s) => {
+                write!(
+                    f,
+                    "several placed symbols have the UUID {s}: give each its own"
+                )
+            }
             PlaceError::NoField { symbol, field } => {
                 write!(f, "symbol {symbol} has no field {field} to edit")
             }
@@ -75,11 +85,15 @@ pub fn place_fields(text: &str, places: &[FieldPlace]) -> Result<String, PlaceEr
     let tree = Tree::parse(text).map_err(PlaceError::Parse)?;
     let sch = tree.root("kicad_sch").ok_or(PlaceError::NotSchematic)?;
     let mut edits = Edits::new();
-    let mut unflagged: Vec<&str> = Vec::new();
+    // Where each symbol whose flag is gone starts in the text
+    let mut unflagged: Vec<usize> = Vec::new();
     for p in places {
         let sym = tree
             .children(sch, "symbol")
-            .find(|s| uuid(&tree, s).as_deref() == Some(p.symbol.as_str()))
+            .find(|s| {
+                uuid(&tree, s).as_deref() == Some(p.symbol.as_str())
+                    && position(&tree, s) == p.symbol_at
+            })
             .ok_or_else(|| PlaceError::NoSymbol(p.symbol.clone()))?;
         let no_field = || PlaceError::NoField {
             symbol: p.symbol.clone(),
@@ -111,10 +125,10 @@ pub fn place_fields(text: &str, places: &[FieldPlace]) -> Result<String, PlaceEr
             }
             FieldChange::Hide => hide(&tree, prop, at, effects, &mut edits),
         }
-        if !unflagged.contains(&p.symbol.as_str())
+        if !unflagged.contains(&sym.span.start)
             && let Some(flag) = tree.child(sym, "fields_autoplaced")
         {
-            unflagged.push(&p.symbol);
+            unflagged.push(sym.span.start);
             edits.replace(removal(&tree, sym, flag), "");
         }
     }
@@ -151,10 +165,15 @@ pub fn edit_values(text: &str, edits: &[ValueEdit]) -> Result<String, PlaceError
     // New fields of one symbol go in together, in the order given
     let mut added: Vec<(&Node, Vec<String>)> = Vec::new();
     for e in edits {
-        let sym = tree
+        let mut same = tree
             .children(sch, "symbol")
-            .find(|s| uuid(&tree, s).as_deref() == Some(e.symbol.as_str()))
+            .filter(|s| uuid(&tree, s).as_deref() == Some(e.symbol.as_str()));
+        let sym = same
+            .next()
             .ok_or_else(|| PlaceError::NoSymbol(e.symbol.clone()))?;
+        if same.next().is_some() {
+            return Err(PlaceError::SharedUuid(e.symbol.clone()));
+        }
         let no_field = || PlaceError::NoField {
             symbol: e.symbol.clone(),
             field: e.field.clone(),
@@ -262,6 +281,17 @@ fn uuid(tree: &Tree, sym: &Node) -> Option<String> {
         .map(|u| u.into_owned())
 }
 
+/// Where the placed symbol stands, read as the drawing's geometry reads it
+fn position(tree: &Tree, sym: &Node) -> Pt {
+    let at = tree.child(sym, "at");
+    let nm = |i: usize| {
+        at.and_then(|a| tree.arg(a, i))
+            .and_then(|v| v.parse::<f64>().ok())
+            .map_or(0, mm_to_nm)
+    };
+    Pt::new(nm(0), nm(1))
+}
+
 /// `(hide yes)` where the file keeps it: on the property (KiCad 9 and newer, which write `show_name` and
 /// `do_not_autoplace` there too) or in its effects (KiCad 8); an old `(hide no)` is turned
 fn hide(tree: &Tree, prop: &Node, at: &Node, effects: &Node, edits: &mut Edits) {
@@ -347,6 +377,7 @@ mod tests {
     fn place(field: &str, x: f64, halign: HAlign) -> FieldPlace {
         FieldPlace {
             symbol: "u1".into(),
+            symbol_at: Pt::new(10_000_000, 20_000_000),
             field: field.into(),
             change: FieldChange::Move {
                 at: Pt::new((x * 1e6) as i64, 21_270_000),
@@ -383,6 +414,7 @@ mod tests {
     fn hidden(field: &str) -> FieldPlace {
         FieldPlace {
             symbol: "u1".into(),
+            symbol_at: Pt::new(10_000_000, 20_000_000),
             field: field.into(),
             change: FieldChange::Hide,
         }
@@ -408,6 +440,46 @@ mod tests {
         let shown = nine.replace("(show_name no)", "(hide no)");
         let out = place_fields(&shown, &[hidden("Value")]).unwrap();
         assert!(out.contains("(at 3 4 90)\n\t\t\t(hide yes)\n"), "{out}");
+    }
+
+    /// `SCH` with a second symbol of the same UUID, R2 at another place
+    fn twins() -> String {
+        let start = SCH.find("\t(symbol").unwrap();
+        let end = SCH.rfind(")\n").unwrap();
+        let second = SCH[start..end]
+            .replace("(at 10 20 90)", "(at 50 20 90)")
+            .replace("\"R1\"", "\"R2\"");
+        format!("{}{second}{}", &SCH[..end], &SCH[end..])
+    }
+
+    /// One UUID on two symbols: a move goes to the symbol at the place it names, a value is refused
+    #[test]
+    fn a_shared_uuid_names_no_symbol_alone() {
+        let text = twins();
+        let second = FieldPlace {
+            symbol_at: Pt::new(50_000_000, 20_000_000),
+            ..hidden("Value")
+        };
+        let out = place_fields(&text, &[second]).unwrap();
+        let r2 = text.find("(at 50 20 90)").unwrap();
+        assert_eq!(out[..r2], text[..r2]);
+        assert_eq!(out[r2..].matches("(hide yes)").count(), 1);
+
+        let both = [
+            hidden("Value"),
+            FieldPlace {
+                symbol_at: Pt::new(50_000_000, 20_000_000),
+                ..hidden("Value")
+            },
+        ];
+        let out = place_fields(&text, &both).unwrap();
+        assert_eq!(out.matches("(hide yes)").count(), 2);
+        assert!(!out.contains("fields_autoplaced"), "{out}");
+
+        assert_eq!(
+            edit_values(&text, &[put("Value", "2k2")]),
+            Err(PlaceError::SharedUuid("u1".into()))
+        );
     }
 
     fn put(field: &str, v: &str) -> ValueEdit {

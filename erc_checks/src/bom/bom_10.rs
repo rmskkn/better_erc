@@ -17,7 +17,13 @@ static META: CheckMeta = CheckMeta {
     scope: Scope::Board,
     needs: &[Need::Graph, Need::PartClasses, Need::Values],
     overlaps: &[],
-    params: &[],
+    params: &[Param {
+        name: "max_shunt",
+        default: 1.0,
+        unit: "ohm",
+        doc: "a resistor below this value is a current shunt, sold in round values (5 mΩ) too: it is held to no E-series",
+        choices: &[],
+    }],
 };
 
 /// What is odd about a value's notation
@@ -54,7 +60,7 @@ impl Check for Bom10 {
     }
 
     /// Resistors, capacitors and inductors: a value that does not read in the class's unit, odd notation, or a
-    /// value in no E-series (E3..E192)
+    /// value in no E-series (E3..E192), which a shunt may have
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let classes = cx.classes();
@@ -76,8 +82,9 @@ impl Check for Bom10 {
                 odd.push(format!("does not read as {}", quantity_name(unit)));
             } else {
                 odd.extend(v.warnings.iter().map(|w| describe(w, class.name())));
-                if v.series_applies() && v.series.is_none() {
-                    let value = v.value.unwrap_or_default();
+                let value = v.value.unwrap_or_default();
+                let shunt = class.is_resistor() && value < cx.param(&META, "max_shunt");
+                if v.series_applies() && v.series.is_none() && !shunt {
                     let nearest: Vec<String> = [ESeries::E24, ESeries::E96]
                         .into_iter()
                         .filter_map(|s| {
@@ -124,7 +131,7 @@ mod tests {
     fn notation_parse_errors_and_series() {
         // R4 `10x`, R5 `4.7  k`, R6 `4r7`, R7 `10kR`, R11 `5k` (no E-series), R13 `4k7 Ohm`, C2 `4.8n` (no
         // E-series), C3 `4,7u`, L2 `10x`; R1 `4k7`, R12 `4k99` (E96), C1 `100n 50V X7R`, L1 `10u` are fine, R2
-        // empty, R3/R9/R10 placeholders, R8 `DNP`
+        // empty, R3/R9/R10 placeholders, R8 `DNP`, R14 `5m` a shunt
         assert_eq!(
             crate::testing::fingerprints(&super::Bom10, "bom-10_values"),
             [

@@ -9,6 +9,10 @@ check = "BOM-14"
 subjects = ["board pin-14_ringing_inputs"]
 
 [[finding]]
+check = "BOM-16"
+subjects = ["part R11", "part R12", "part R21", "part R22", "part R31", "part R32", "part R41", "part R42", "part R51", "part R52", "part R61", "part R62", "part R71", "part R72", "part R81", "part R82", "part R91", "part R92"]
+
+[[finding]]
 check = "DBG-4"
 subjects = ["net +12V_A"]
 

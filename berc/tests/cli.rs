@@ -2,6 +2,8 @@
 
 use std::process::Command;
 
+#[path = "cli/compare.rs"]
+mod compare;
 #[path = "cli/lookup.rs"]
 mod lookup;
 
@@ -74,7 +76,10 @@ fn help_lists_each_command_with_its_about() {
         ("diff", "Compare two designs"),
         ("checks", "The check catalogue"),
         ("fp", "Footprint review: the review hash of a footprint"),
-        ("parts", "The parts snapshot"),
+        (
+            "parts",
+            "The parts of designs as a list, and the parts snapshot",
+        ),
         ("fields", "The display fields of resistors and capacitors"),
         ("usage", "How often each command ran on this PC"),
         (

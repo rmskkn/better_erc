@@ -1,0 +1,757 @@
+board boot-11_late_straps
+label / local GATE5 at 99.06,115.57 net /GATE5
+label / local GATE5 at 147.32,107.95 net /GATE5
+label / local GATE5 at 187.96,104.14 net /GATE5
+label / local GATE5 at 340.36,107.95 net /GATE5
+label / local GATE6 at 99.06,151.13 net /GATE6
+label / local GATE6 at 147.32,151.13 net /GATE6
+label / local GATE6 at 187.96,139.7 net /GATE6
+label / local GATE6 at 340.36,143.51 net /GATE6
+label / local GATE7 at 99.06,186.69 net /GATE7
+label / local GATE7 at 147.32,179.07 net /GATE7
+label / local GATE7 at 187.96,175.26 net /GATE7
+label / local GATE7 at 340.36,179.07 net /GATE7
+label / local HIGH5 at 187.96,109.22 net /HIGH5
+label / local HIGH5 at 243.84,107.95 net /HIGH5
+label / local HIGH6 at 187.96,144.78 net /HIGH6
+label / local HIGH6 at 243.84,143.51 net /HIGH6
+label / local HIGH7 at 187.96,180.34 net /HIGH7
+label / local HIGH7 at 243.84,179.07 net /HIGH7
+label / local NRST2 at 175.26,40.64 net /NRST2
+label / local NRST2 at 340.36,36.83 net /NRST2
+label / local STRAP1 at 30.48,45.72 net /STRAP1
+label / local STRAP1 at 99.06,36.83 net /STRAP1
+label / local STRAP1 at 147.32,44.45 net /STRAP1
+label / local STRAP2 at 175.26,45.72 net /STRAP2
+label / local STRAP2 at 243.84,36.83 net /STRAP2
+label / local STRAP2 at 292.1,44.45 net /STRAP2
+label / local STRAP3 at 30.48,81.28 net /STRAP3
+label / local STRAP3 at 99.06,72.39 net /STRAP3
+label / local STRAP3 at 147.32,72.39 net /STRAP3
+label / local STRAP3 at 195.58,80.01 net /STRAP3
+label / local STRAP4 at 223.52,81.28 net /STRAP4
+label / local STRAP4 at 292.1,80.01 net /STRAP4
+label / local STRAP4 at 340.36,72.39 net /STRAP4
+label / local STRAP5 at 30.48,116.84 net /STRAP5
+label / local STRAP5 at 243.84,115.57 net /STRAP5
+label / local STRAP5 at 292.1,107.95 net /STRAP5
+label / local STRAP6 at 30.48,152.4 net /STRAP6
+label / local STRAP6 at 243.84,151.13 net /STRAP6
+label / local STRAP6 at 292.1,143.51 net /STRAP6
+label / local STRAP7 at 30.48,186.69 net /STRAP7
+label / local STRAP7 at 243.84,186.69 net /STRAP7
+label / local STRAP7 at 292.1,179.07 net /STRAP7
+label / local STRAP8 at 30.48,223.52 net /STRAP8
+label / local STRAP8 at 99.06,214.63 net /STRAP8
+label / local STRAP8 at 147.32,222.25 net /STRAP8
+label / power +3V3 at 30.48,35.56 net +3V3
+label / power +3V3 at 30.48,71.12 net +3V3
+label / power +3V3 at 30.48,106.68 net +3V3
+label / power +3V3 at 30.48,142.24 net +3V3
+label / power +3V3 at 30.48,176.53 net +3V3
+label / power +3V3 at 30.48,213.36 net +3V3
+label / power +3V3 at 99.06,107.95 net +3V3
+label / power +3V3 at 99.06,143.51 net +3V3
+label / power +3V3 at 99.06,179.07 net +3V3
+label / power +3V3 at 147.32,36.83 net +3V3
+label / power +3V3 at 147.32,143.51 net +3V3
+label / power +3V3 at 147.32,214.63 net +3V3
+label / power +3V3 at 175.26,35.56 net +3V3
+label / power +3V3 at 187.96,106.68 net +3V3
+label / power +3V3 at 187.96,142.24 net +3V3
+label / power +3V3 at 187.96,177.8 net +3V3
+label / power +3V3 at 195.58,72.39 net +3V3
+label / power +3V3 at 223.52,71.12 net +3V3
+label / power +3V3 at 292.1,36.83 net +3V3
+label / power +3V3 at 292.1,72.39 net +3V3
+label / power GND at 30.48,38.1 net GND
+label / power GND at 30.48,73.66 net GND
+label / power GND at 30.48,109.22 net GND
+label / power GND at 30.48,144.78 net GND
+label / power GND at 30.48,179.07 net GND
+label / power GND at 30.48,215.9 net GND
+label / power GND at 99.06,44.45 net GND
+label / power GND at 99.06,80.01 net GND
+label / power GND at 99.06,222.25 net GND
+label / power GND at 147.32,80.01 net GND
+label / power GND at 147.32,115.57 net GND
+label / power GND at 147.32,186.69 net GND
+label / power GND at 175.26,38.1 net GND
+label / power GND at 223.52,73.66 net GND
+label / power GND at 243.84,44.45 net GND
+label / power GND at 292.1,115.57 net GND
+label / power GND at 292.1,151.13 net GND
+label / power GND at 292.1,186.69 net GND
+label / power GND at 340.36,44.45 net GND
+label / power GND at 340.36,80.01 net GND
+label / power GND at 340.36,115.57 net GND
+label / power GND at 340.36,151.13 net GND
+label / power GND at 340.36,186.69 net GND
+nc / at 30.48,40.64 pin U1 7
+nc / at 30.48,43.18 pin U1 37
+nc / at 30.48,76.2 pin U3 7
+nc / at 30.48,78.74 pin U3 37
+nc / at 30.48,111.76 pin U5 7
+nc / at 30.48,114.3 pin U5 37
+nc / at 30.48,147.32 pin U6 7
+nc / at 30.48,149.86 pin U6 37
+nc / at 30.48,181.61 pin U7 6
+nc / at 30.48,184.15 pin U7 24
+nc / at 30.48,189.23 pin U7 20
+nc / at 30.48,218.44 pin U8 7
+nc / at 30.48,220.98 pin U8 37
+nc / at 175.26,43.18 pin U2 37
+nc / at 223.52,76.2 pin U4 7
+nc / at 223.52,78.74 pin U4 37
+net +3V3 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net +3V3 kind power
+net /GATE5 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /GATE5 kind named
+net /GATE6 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /GATE6 kind named
+net /GATE7 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /GATE7 kind named
+net /HIGH5 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /HIGH5 kind named
+net /HIGH6 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /HIGH6 kind named
+net /HIGH7 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /HIGH7 kind named
+net /NRST2 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /NRST2 kind named
+net /STRAP1 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /STRAP1 kind named
+net /STRAP2 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /STRAP2 kind named
+net /STRAP3 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /STRAP3 kind named
+net /STRAP4 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /STRAP4 kind named
+net /STRAP5 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /STRAP5 kind named
+net /STRAP6 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /STRAP6 kind named
+net /STRAP7 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /STRAP7 kind named
+net /STRAP8 class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net /STRAP8 kind named
+net GND class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA13-SWDIO-Pad37) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U1-PA13-SWDIO-Pad37) kind unconnected
+net unconnected-(U1-PG10-NRST-Pad7) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U1-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U2-PA13-SWDIO-Pad37) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U2-PA13-SWDIO-Pad37) kind unconnected
+net unconnected-(U3-PA13-SWDIO-Pad37) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U3-PA13-SWDIO-Pad37) kind unconnected
+net unconnected-(U3-PG10-NRST-Pad7) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U3-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U4-PA13-SWDIO-Pad37) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U4-PA13-SWDIO-Pad37) kind unconnected
+net unconnected-(U4-PG10-NRST-Pad7) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U4-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U5-PA13-SWDIO-Pad37) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U5-PA13-SWDIO-Pad37) kind unconnected
+net unconnected-(U5-PG10-NRST-Pad7) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U5-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U6-PA13-SWDIO-Pad37) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U6-PA13-SWDIO-Pad37) kind unconnected
+net unconnected-(U6-PG10-NRST-Pad7) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U6-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U7-PA13-SWDIO-Pad24) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U7-PA13-SWDIO-Pad24) kind unconnected
+net unconnected-(U7-PC6-Pad20) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U7-PC6-Pad20) kind unconnected
+net unconnected-(U7-PF2-NRST-Pad6) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U7-PF2-NRST-Pad6) kind unconnected
+net unconnected-(U8-PA13-SWDIO-Pad37) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U8-PA13-SWDIO-Pad37) kind unconnected
+net unconnected-(U8-PG10-NRST-Pad7) class = Default @ sch boot-11_late_straps.kicad_sch note "effective net class"
+net unconnected-(U8-PG10-NRST-Pad7) kind unconnected
+part C1 field Value = 100n @ sch boot-11_late_straps.kicad_sch
+part C1 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part C1 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part C1 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part C1 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000020 line 150 at 147.32,40.64 rot 0
+part C1 value = text 100n @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch boot-11_late_straps.kicad_sch
+part C2 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part C2 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part C2 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part C2 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000045 line 210 at 292.1,40.64 rot 0
+part C2 value = text 100n @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part C3 field Value = 100n @ sch boot-11_late_straps.kicad_sch
+part C3 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part C3 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part C3 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part C3 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000076 line 286 at 147.32,76.2 rot 0
+part C3 value = text 100n @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part C4 field Value = 100n @ sch boot-11_late_straps.kicad_sch
+part C4 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part C4 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part C4 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part C4 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000107 line 362 at 340.36,76.2 rot 0
+part C4 value = text 100n @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part C5 field Value = 100n @ sch boot-11_late_straps.kicad_sch
+part C5 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part C5 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part C5 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part C5 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000132 line 422 at 147.32,111.76 rot 0
+part C5 value = text 100n @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part C6 field Value = 100n @ sch boot-11_late_straps.kicad_sch
+part C6 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part C6 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part C6 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part C6 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000182 line 542 at 147.32,147.32 rot 0
+part C6 value = text 100n @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part C7 field Value = 100n @ sch boot-11_late_straps.kicad_sch
+part C7 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part C7 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part C7 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part C7 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000234 line 664 at 147.32,182.88 rot 0
+part C7 value = text 100n @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part C8 field Value = 100n @ sch boot-11_late_straps.kicad_sch
+part C8 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part C8 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part C8 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part C8 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000284 line 784 at 147.32,218.44 rot 0
+part C8 value = text 100n @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part C12 field Value = 100n @ sch boot-11_late_straps.kicad_sch
+part C12 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part C12 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part C12 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part C12 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000051 line 226 at 340.36,40.64 rot 0
+part C12 value = text 100n @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part Q1 field Value = AO3401A @ sch boot-11_late_straps.kicad_sch
+part Q1 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part Q1 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part Q1 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part Q1 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
+part Q1 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000138 line 438 at 195.58,111.76 rot 0
+part Q1 value = text AO3401A @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part Q2 field Value = AO3401A @ sch boot-11_late_straps.kicad_sch
+part Q2 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part Q2 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part Q2 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part Q2 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
+part Q2 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000188 line 558 at 195.58,147.32 rot 0
+part Q2 value = text AO3401A @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part Q3 field Value = AO3401A @ sch boot-11_late_straps.kicad_sch
+part Q3 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part Q3 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part Q3 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part Q3 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part Q3 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
+part Q3 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000240 line 680 at 195.58,182.88 rot 0
+part Q3 value = text AO3401A @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch boot-11_late_straps.kicad_sch
+part R1 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R1 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R1 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R1 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000014 line 134 at 99.06,40.64 rot 0
+part R1 value = text 10k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch boot-11_late_straps.kicad_sch
+part R2 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R2 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R2 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R2 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000039 line 194 at 243.84,40.64 rot 0
+part R2 value = text 10k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch boot-11_late_straps.kicad_sch
+part R3 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R3 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R3 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R3 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000070 line 270 at 99.06,76.2 rot 0
+part R3 value = text 10k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch boot-11_late_straps.kicad_sch
+part R4 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R4 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R4 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R4 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000101 line 346 at 292.1,76.2 rot 0
+part R4 value = text 10k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch boot-11_late_straps.kicad_sch
+part R5 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R5 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R5 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R5 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000126 line 406 at 99.06,111.76 rot 0
+part R5 value = text 10k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch boot-11_late_straps.kicad_sch
+part R6 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R6 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R6 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R6 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000146 line 456 at 243.84,111.76 rot 0
+part R6 value = text 10k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R7 field Value = 100k @ sch boot-11_late_straps.kicad_sch
+part R7 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R7 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R7 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R7 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000151 line 466 at 292.1,111.76 rot 0
+part R7 value = text 100k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R8 field Value = 10k @ sch boot-11_late_straps.kicad_sch
+part R8 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R8 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R8 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R8 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000176 line 526 at 99.06,147.32 rot 0
+part R8 value = text 10k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R9 field Value = 10k @ sch boot-11_late_straps.kicad_sch
+part R9 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R9 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R9 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R9 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000196 line 576 at 243.84,147.32 rot 0
+part R9 value = text 10k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R10 field Value = 100k @ sch boot-11_late_straps.kicad_sch
+part R10 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R10 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R10 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R10 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000201 line 586 at 292.1,147.32 rot 0
+part R10 value = text 100k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R11 field Value = 10k @ sch boot-11_late_straps.kicad_sch
+part R11 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R11 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R11 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R11 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000228 line 648 at 99.06,182.88 rot 0
+part R11 value = text 10k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R12 field Value = 10k @ sch boot-11_late_straps.kicad_sch
+part R12 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R12 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R12 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R12 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000248 line 698 at 243.84,182.88 rot 0
+part R12 value = text 10k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R13 field Value = 100k @ sch boot-11_late_straps.kicad_sch
+part R13 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R13 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R13 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R13 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000253 line 708 at 292.1,182.88 rot 0
+part R13 value = text 100k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part R14 field Value = 1k @ sch boot-11_late_straps.kicad_sch
+part R14 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part R14 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part R14 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part R14 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000278 line 768 at 99.06,218.44 rot 0
+part R14 value = text 1k @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part SW1 field Value = SW_Push @ sch boot-11_late_straps.kicad_sch
+part SW1 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part SW1 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part SW1 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000082 line 302 at 195.58,76.2 rot 0
+part SW1 value = text SW_Push @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part SW2 field Value = SW_Push @ sch boot-11_late_straps.kicad_sch
+part SW2 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part SW2 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part SW2 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part SW2 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part SW2 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW2 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000157 line 482 at 340.36,111.76 rot 0
+part SW2 value = text SW_Push @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part SW3 field Value = SW_Push @ sch boot-11_late_straps.kicad_sch
+part SW3 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part SW3 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part SW3 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part SW3 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part SW3 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW3 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000207 line 602 at 340.36,147.32 rot 0
+part SW3 value = text SW_Push @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part SW4 field Value = SW_Push @ sch boot-11_late_straps.kicad_sch
+part SW4 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part SW4 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part SW4 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part SW4 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part SW4 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW4 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000259 line 724 at 340.36,182.88 rot 0
+part SW4 value = text SW_Push @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part U1 field Value = STM32G431CBTx @ sch boot-11_late_straps.kicad_sch
+part U1 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part U1 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part U1 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part U1 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part U1 lib MCU_Fixture:G4_LQFP48 sheet / symbol MCU_Fixture:G4_LQFP48
+part U1 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000001 line 106 at 50.8,40.64 rot 0
+part U1 value = text STM32G431CBTx @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part U2 field Value = STM32G431CBTx @ sch boot-11_late_straps.kicad_sch
+part U2 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part U2 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part U2 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part U2 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part U2 lib MCU_Fixture:G4_LQFP48 sheet / symbol MCU_Fixture:G4_LQFP48
+part U2 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000026 line 166 at 195.58,40.64 rot 0
+part U2 value = text STM32G431CBTx @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part U3 field Value = STM32G431CBTx @ sch boot-11_late_straps.kicad_sch
+part U3 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part U3 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part U3 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part U3 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part U3 lib MCU_Fixture:G4_LQFP48 sheet / symbol MCU_Fixture:G4_LQFP48
+part U3 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000057 line 242 at 50.8,76.2 rot 0
+part U3 value = text STM32G431CBTx @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part U4 field Value = STM32G431CBTx @ sch boot-11_late_straps.kicad_sch
+part U4 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part U4 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part U4 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part U4 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part U4 lib MCU_Fixture:G4_LQFP48 sheet / symbol MCU_Fixture:G4_LQFP48
+part U4 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000088 line 318 at 243.84,76.2 rot 0
+part U4 value = text STM32G431CBTx @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part U5 field Value = STM32G431CBTx @ sch boot-11_late_straps.kicad_sch
+part U5 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part U5 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part U5 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part U5 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part U5 lib MCU_Fixture:G4_LQFP48 sheet / symbol MCU_Fixture:G4_LQFP48
+part U5 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000113 line 378 at 50.8,111.76 rot 0
+part U5 value = text STM32G431CBTx @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part U6 field Value = STM32G431CBTx @ sch boot-11_late_straps.kicad_sch
+part U6 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part U6 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part U6 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part U6 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part U6 lib MCU_Fixture:G4_LQFP48 sheet / symbol MCU_Fixture:G4_LQFP48
+part U6 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000163 line 498 at 50.8,147.32 rot 0
+part U6 value = text STM32G431CBTx @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part U7 field Value = STM32G031K8Tx @ sch boot-11_late_straps.kicad_sch
+part U7 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part U7 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part U7 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part U7 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part U7 lib MCU_Fixture:G0_LQFP32 sheet / symbol MCU_Fixture:G0_LQFP32
+part U7 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000213 line 618 at 50.8,182.88 rot 0
+part U7 value = text STM32G031K8Tx @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+part U8 field Value = STM32G431CBTx @ sch boot-11_late_straps.kicad_sch
+part U8 flag dnp = no @ sch boot-11_late_straps.kicad_sch
+part U8 flag exclude_from_sim = no @ sch boot-11_late_straps.kicad_sch
+part U8 flag in_bom = yes @ sch boot-11_late_straps.kicad_sch
+part U8 flag on_board = yes @ sch boot-11_late_straps.kicad_sch
+part U8 lib MCU_Fixture:G4_LQFP48 sheet / symbol MCU_Fixture:G4_LQFP48
+part U8 unit 1 sheet / uuid b0110001-0000-4000-8000-000000000265 line 740 at 50.8,218.44 rot 0
+part U8 value = text STM32G431CBTx @ sch boot-11_late_straps.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +3V3
+pin C1 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C1 2 name "" unit 1 net /STRAP1
+pin C1 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C2 1 name "" unit 1 net +3V3
+pin C2 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C2 2 name "" unit 1 net /STRAP2
+pin C2 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C3 1 name "" unit 1 net /STRAP3
+pin C3 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C4 1 name "" unit 1 net /STRAP4
+pin C4 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C5 1 name "" unit 1 net /GATE5
+pin C5 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C6 1 name "" unit 1 net +3V3
+pin C6 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C6 2 name "" unit 1 net /GATE6
+pin C6 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C7 1 name "" unit 1 net /GATE7
+pin C7 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C7 2 name "" unit 1 net GND
+pin C7 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C8 1 name "" unit 1 net +3V3
+pin C8 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C8 2 name "" unit 1 net /STRAP8
+pin C8 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C12 1 name "" unit 1 net /NRST2
+pin C12 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin C12 2 name "" unit 1 net GND
+pin C12 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin Q1 1 name G unit 1 net /GATE5
+pin Q1 1 type = input @ sch boot-11_late_straps.kicad_sch
+pin Q1 2 name S unit 1 net +3V3
+pin Q1 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin Q1 3 name D unit 1 net /HIGH5
+pin Q1 3 type = passive @ sch boot-11_late_straps.kicad_sch
+pin Q2 1 name G unit 1 net /GATE6
+pin Q2 1 type = input @ sch boot-11_late_straps.kicad_sch
+pin Q2 2 name S unit 1 net +3V3
+pin Q2 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin Q2 3 name D unit 1 net /HIGH6
+pin Q2 3 type = passive @ sch boot-11_late_straps.kicad_sch
+pin Q3 1 name G unit 1 net /GATE7
+pin Q3 1 type = input @ sch boot-11_late_straps.kicad_sch
+pin Q3 2 name S unit 1 net +3V3
+pin Q3 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin Q3 3 name D unit 1 net /HIGH7
+pin Q3 3 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R1 1 name "" unit 1 net /STRAP1
+pin R1 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R2 1 name "" unit 1 net /STRAP2
+pin R2 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R3 1 name "" unit 1 net /STRAP3
+pin R3 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R4 2 name "" unit 1 net /STRAP4
+pin R4 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R5 2 name "" unit 1 net /GATE5
+pin R5 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R6 1 name "" unit 1 net /HIGH5
+pin R6 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R6 2 name "" unit 1 net /STRAP5
+pin R6 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R7 1 name "" unit 1 net /STRAP5
+pin R7 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R8 2 name "" unit 1 net /GATE6
+pin R8 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R9 1 name "" unit 1 net /HIGH6
+pin R9 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R9 2 name "" unit 1 net /STRAP6
+pin R9 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R10 1 name "" unit 1 net /STRAP6
+pin R10 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R10 2 name "" unit 1 net GND
+pin R10 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R11 1 name "" unit 1 net +3V3
+pin R11 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R11 2 name "" unit 1 net /GATE7
+pin R11 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R12 1 name "" unit 1 net /HIGH7
+pin R12 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R12 2 name "" unit 1 net /STRAP7
+pin R12 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R13 1 name "" unit 1 net /STRAP7
+pin R13 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R13 2 name "" unit 1 net GND
+pin R13 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R14 1 name "" unit 1 net /STRAP8
+pin R14 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin R14 2 name "" unit 1 net GND
+pin R14 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin SW1 1 name "" unit 1 net +3V3
+pin SW1 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin SW1 2 name "" unit 1 net /STRAP3
+pin SW1 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin SW2 1 name "" unit 1 net /GATE5
+pin SW2 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin SW2 2 name "" unit 1 net GND
+pin SW2 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin SW3 1 name "" unit 1 net /GATE6
+pin SW3 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin SW3 2 name "" unit 1 net GND
+pin SW3 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin SW4 1 name "" unit 1 net /GATE7
+pin SW4 1 type = passive @ sch boot-11_late_straps.kicad_sch
+pin SW4 2 name "" unit 1 net GND
+pin SW4 2 type = passive @ sch boot-11_late_straps.kicad_sch
+pin U1 7 name PG10-NRST unit 1 nc net unconnected-(U1-PG10-NRST-Pad7)
+pin U1 7 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U1 37 name PA13-SWDIO unit 1 nc net unconnected-(U1-PA13-SWDIO-Pad37)
+pin U1 37 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U1 45 name PB8-BOOT0 unit 1 net /STRAP1
+pin U1 45 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U1 47 name VSS unit 1 net GND
+pin U1 47 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U1 48 name VDD unit 1 net +3V3
+pin U1 48 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U2 7 name PG10-NRST unit 1 net /NRST2
+pin U2 7 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U2 37 name PA13-SWDIO unit 1 nc net unconnected-(U2-PA13-SWDIO-Pad37)
+pin U2 37 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U2 45 name PB8-BOOT0 unit 1 net /STRAP2
+pin U2 45 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U2 47 name VSS unit 1 net GND
+pin U2 47 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U2 48 name VDD unit 1 net +3V3
+pin U2 48 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U3 7 name PG10-NRST unit 1 nc net unconnected-(U3-PG10-NRST-Pad7)
+pin U3 7 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U3 37 name PA13-SWDIO unit 1 nc net unconnected-(U3-PA13-SWDIO-Pad37)
+pin U3 37 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U3 45 name PB8-BOOT0 unit 1 net /STRAP3
+pin U3 45 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U3 47 name VSS unit 1 net GND
+pin U3 47 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U3 48 name VDD unit 1 net +3V3
+pin U3 48 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U4 7 name PG10-NRST unit 1 nc net unconnected-(U4-PG10-NRST-Pad7)
+pin U4 7 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U4 37 name PA13-SWDIO unit 1 nc net unconnected-(U4-PA13-SWDIO-Pad37)
+pin U4 37 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U4 45 name PB8-BOOT0 unit 1 net /STRAP4
+pin U4 45 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U4 47 name VSS unit 1 net GND
+pin U4 47 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U4 48 name VDD unit 1 net +3V3
+pin U4 48 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U5 7 name PG10-NRST unit 1 nc net unconnected-(U5-PG10-NRST-Pad7)
+pin U5 7 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U5 37 name PA13-SWDIO unit 1 nc net unconnected-(U5-PA13-SWDIO-Pad37)
+pin U5 37 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U5 45 name PB8-BOOT0 unit 1 net /STRAP5
+pin U5 45 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U5 47 name VSS unit 1 net GND
+pin U5 47 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U5 48 name VDD unit 1 net +3V3
+pin U5 48 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U6 7 name PG10-NRST unit 1 nc net unconnected-(U6-PG10-NRST-Pad7)
+pin U6 7 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U6 37 name PA13-SWDIO unit 1 nc net unconnected-(U6-PA13-SWDIO-Pad37)
+pin U6 37 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U6 45 name PB8-BOOT0 unit 1 net /STRAP6
+pin U6 45 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U6 47 name VSS unit 1 net GND
+pin U6 47 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U6 48 name VDD unit 1 net +3V3
+pin U6 48 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U7 4 name VDD unit 1 net +3V3
+pin U7 4 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U7 5 name VSS unit 1 net GND
+pin U7 5 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U7 6 name PF2-NRST unit 1 nc net unconnected-(U7-PF2-NRST-Pad6)
+pin U7 6 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U7 20 name PC6 unit 1 nc net unconnected-(U7-PC6-Pad20)
+pin U7 20 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U7 24 name PA13-SWDIO unit 1 nc net unconnected-(U7-PA13-SWDIO-Pad24)
+pin U7 24 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U7 25 name PA14-BOOT0 unit 1 net /STRAP7
+pin U7 25 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U8 7 name PG10-NRST unit 1 nc net unconnected-(U8-PG10-NRST-Pad7)
+pin U8 7 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U8 37 name PA13-SWDIO unit 1 nc net unconnected-(U8-PA13-SWDIO-Pad37)
+pin U8 37 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U8 45 name PB8-BOOT0 unit 1 net /STRAP8
+pin U8 45 type = bidirectional @ sch boot-11_late_straps.kicad_sch
+pin U8 47 name VSS unit 1 net GND
+pin U8 47 type = power_in @ sch boot-11_late_straps.kicad_sch
+pin U8 48 name VDD unit 1 net +3V3
+pin U8 48 type = power_in @ sch boot-11_late_straps.kicad_sch
+sheet / name "" file boot-11_late_straps.kicad_sch uuid /
+source file boot-11_late_straps.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description Capacitor
+symbol Device:C field Description Capacitor
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 8bb71927b3a9326e
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:G0_LQFP32 description Microcontroller
+symbol MCU_Fixture:G0_LQFP32 field Description Microcontroller
+symbol MCU_Fixture:G0_LQFP32 field Reference U
+symbol MCU_Fixture:G0_LQFP32 field Value G0_LQFP32
+symbol MCU_Fixture:G0_LQFP32 hash dd4c5551f1ce4e14
+symbol MCU_Fixture:G0_LQFP32 pin 4 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G0_LQFP32 pin 5 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G0_LQFP32 pin 6 unit 1 body 1 name PF2-NRST type bidirectional style line
+symbol MCU_Fixture:G0_LQFP32 pin 20 unit 1 body 1 name PC6 type bidirectional style line
+symbol MCU_Fixture:G0_LQFP32 pin 24 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G0_LQFP32 pin 25 unit 1 body 1 name PA14-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G0_LQFP32 units 1
+symbol MCU_Fixture:G4_LQFP48 description Microcontroller
+symbol MCU_Fixture:G4_LQFP48 field Description Microcontroller
+symbol MCU_Fixture:G4_LQFP48 field Reference U
+symbol MCU_Fixture:G4_LQFP48 field Value G4_LQFP48
+symbol MCU_Fixture:G4_LQFP48 hash 1fe6e7449acd8f8d
+symbol MCU_Fixture:G4_LQFP48 pin 7 unit 1 body 1 name PG10-NRST type bidirectional style line
+symbol MCU_Fixture:G4_LQFP48 pin 37 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G4_LQFP48 pin 45 unit 1 body 1 name PB8-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G4_LQFP48 pin 47 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G4_LQFP48 pin 48 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G4_LQFP48 units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 3694b3651a7123e3
+symbol Switch:SW_Push pin 1 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push units 1
+symbol Transistor_FET:AO3401A description "P-Channel MOSFET"
+symbol Transistor_FET:AO3401A field Description "P-Channel MOSFET"
+symbol Transistor_FET:AO3401A field Reference Q
+symbol Transistor_FET:AO3401A field Value AO3401A
+symbol Transistor_FET:AO3401A hash 133a2d1fb1569028
+symbol Transistor_FET:AO3401A pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:AO3401A pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:AO3401A pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:AO3401A units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

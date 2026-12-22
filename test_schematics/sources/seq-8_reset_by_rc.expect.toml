@@ -5,6 +5,10 @@ check = "BOM-14"
 subjects = ["board seq-8_reset_by_rc"]
 
 [[finding]]
+check = "BOM-16"
+subjects = ["part R101", "part R102"]
+
+[[finding]]
 check = "DBG-10"
 subjects = ["net +1V2"]
 

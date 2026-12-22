@@ -4,11 +4,14 @@
 
 use super::*;
 use crate::context::Loaded;
+use crate::settings::FootprintReviewSettings;
 use crate::tabs::TabKind;
+use crate::tabs::footprint_review::FootprintReview;
 use egui::vec2;
 use egui_kittest::Harness;
 use egui_kittest::kittest::Queryable;
 use std::path::Path;
+use std::sync::Arc;
 
 /// A test design with I2C buses and power rails, so the tabs have something to show
 fn design() -> Context {
@@ -22,7 +25,8 @@ fn design() -> Context {
     cx
 }
 
-/// The app with one tab: a footprint review is not initialised, its settings would come from this PC's files
+/// The app with one tab. A footprint review is the tests' one, not initialised: its settings would come from this
+/// PC's files, and its SpaceMouse client, on this PC's socket, would wake frames on its own timing
 fn app_with(kind: TabKind, cx: &Context) -> BetterErcApp {
     let tab = match kind {
         TabKind::PcbDataImport => Tab::PcbDataImport(Default::default()),
@@ -30,7 +34,10 @@ fn app_with(kind: TabKind, cx: &Context) -> BetterErcApp {
         TabKind::I2C => Tab::I2C(Default::default()),
         TabKind::Style => Tab::Style(Default::default()),
         TabKind::Inputs => Tab::Inputs(Default::default()),
-        TabKind::FootprintReview => Tab::FootprintReview(Default::default()),
+        TabKind::FootprintReview => Tab::FootprintReview(Box::new(FootprintReview::with(
+            FootprintReviewSettings::default(),
+            Arc::new(|_: &str| {}),
+        ))),
     };
     let mut tiles = egui_tiles::Tiles::default();
     let mut tab = tab;

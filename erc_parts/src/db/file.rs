@@ -2,10 +2,12 @@
 //! costs one entry and is reported with its key.
 
 use super::pattern::Pattern;
+use super::pin_merge;
 use super::{Bound, FIGURES, PartFileError};
+use erc_model::PartClass;
 use erc_model::part_data::{
-    CardDetect, Exclusive, Figure, GateDriver, I2cData, PartData, PinData, RadioData, Required,
-    RequiredKind, RequiredTo,
+    CardDetect, Exclusive, Figure, FuelGauge, GateDriver, I2cData, PartData, PinData, RadioData,
+    Required, RequiredKind, RequiredTo,
 };
 use serde::Deserialize;
 use std::collections::BTreeMap;
@@ -21,6 +23,8 @@ struct PartTable {
     #[serde(default, rename = "match")]
     patterns: Vec<String>,
     #[serde(default)]
+    class: Option<String>,
+    #[serde(default)]
     figures: BTreeMap<String, Figure>,
     #[serde(default, rename = "pin")]
     pins: Vec<PinData>,
@@ -30,6 +34,8 @@ struct PartTable {
     i2c: Option<I2cData>,
     #[serde(default)]
     gate_driver: Option<GateDriver>,
+    #[serde(default)]
+    fuel_gauge: Option<FuelGauge>,
     #[serde(default)]
     card_detect: Option<CardDetect>,
     #[serde(default)]
@@ -61,6 +67,8 @@ pub struct Variant {
 pub struct Entry {
     pub file: String,
     pub name: String,
+    /// The texts of the file's `[docs]`, which name the maker
+    pub docs: Vec<String>,
     /// Its own patterns, without those of its variants
     pub patterns: Vec<Pattern>,
     pub data: PartData,
@@ -153,6 +161,7 @@ pub fn read(file: &str, text: &str, errors: &mut Vec<PartFileError>) -> Vec<Entr
     for (i, value) in parts.into_iter().enumerate() {
         let name = value.get("name").and_then(Value::as_str);
         let key = name.map_or_else(|| format!("part[{i}]"), |n| format!("part.{n}"));
+        let pin_tables = pin_merge::tables(&value);
         let part: PartTable = match value.try_into() {
             Ok(part) => part,
             Err(e) => {
@@ -168,7 +177,7 @@ pub fn read(file: &str, text: &str, errors: &mut Vec<PartFileError>) -> Vec<Entr
             docs: &docs,
             found: Vec::new(),
         };
-        let entry = problems.entry(file, part);
+        let entry = problems.entry(file, part, &pin_tables);
         if problems.found.is_empty() {
             out.push(entry);
         }
@@ -195,7 +204,7 @@ impl Problems<'_> {
         self.found.push((key.into(), message.into()));
     }
 
-    fn entry(&mut self, file: &str, part: PartTable) -> Entry {
+    fn entry(&mut self, file: &str, part: PartTable, pin_tables: &[toml::Table]) -> Entry {
         if part.name.trim().is_empty() {
             self.add("name", "empty");
         }
@@ -203,10 +212,15 @@ impl Problems<'_> {
             self.add("match", "no pattern: the entry matches no part");
         }
         let patterns = self.patterns("match", &part.patterns);
+        let class = part.class.as_deref().and_then(|text| self.class(text));
         self.figures("figures", &part.figures);
         for (i, pin) in part.pins.iter().enumerate() {
             self.pin(&format!("pin[{i}]"), pin);
         }
+        let pins = pin_merge::merge(pin_tables).unwrap_or_else(|mistakes| {
+            self.found.extend(mistakes);
+            Vec::new()
+        });
         for (i, required) in part.required.iter().enumerate() {
             self.required(&format!("required[{i}]"), required);
         }
@@ -227,6 +241,9 @@ impl Problems<'_> {
         }
         if let Some(driver) = &part.gate_driver {
             self.gate_driver("gate_driver", driver);
+        }
+        if let Some(gauge) = &part.fuel_gauge {
+            self.fuel_gauge("fuel_gauge", gauge);
         }
         if let Some(detect) = &part.card_detect {
             if detect.pads == 0 {
@@ -257,19 +274,34 @@ impl Problems<'_> {
         Entry {
             file: file.to_owned(),
             name: part.name,
+            docs: self.docs.values().cloned().collect(),
             patterns,
             data: PartData {
+                class,
                 figures: part.figures,
-                pins: part.pins,
+                pins,
                 required: part.required,
                 exclusive: part.exclusive,
                 i2c: part.i2c,
                 gate_driver: part.gate_driver,
+                fuel_gauge: part.fuel_gauge,
                 card_detect: part.card_detect,
                 radio: part.radio,
             },
             variants,
         }
+    }
+
+    fn class(&mut self, text: &str) -> Option<PartClass> {
+        let class = PartClass::stated(text);
+        if class.is_none() {
+            let known: Vec<String> = PartClass::stated_classes().map(|c| c.describe()).collect();
+            self.add(
+                "class",
+                format!("unknown class `{text}`, known are {}", known.join(", ")),
+            );
+        }
+        class
     }
 
     fn patterns(&mut self, key: &str, texts: &[String]) -> Vec<Pattern> {
@@ -398,6 +430,19 @@ impl Problems<'_> {
         self.doc(key, &driver.doc);
     }
 
+    /// A named pin at each end of the sense resistor
+    fn fuel_gauge(&mut self, key: &str, gauge: &FuelGauge) {
+        for (end, name) in [
+            ("battery_pin", &gauge.battery_pin),
+            ("load_pin", &gauge.load_pin),
+        ] {
+            if name.trim().is_empty() {
+                self.add(format!("{key}.{end}"), "a pin name is missing or empty");
+            }
+        }
+        self.doc(key, &gauge.doc);
+    }
+
     /// Addresses within 7 bits, strap pins with something to add, named channels
     fn i2c(&mut self, key: &str, i2c: &I2cData) {
         for (i, strap) in i2c.straps.iter().enumerate() {
@@ -478,7 +523,7 @@ pub fn ties(entries: &[Entry]) -> BTreeSet<(&str, &str)> {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use erc_model::part_data::DetectSwitch;
+    use erc_model::part_data::{DetectSwitch, SenseLeg};
 
     const FILE: &str = r#"
 [docs]
@@ -563,6 +608,45 @@ figures.vout = { typ = 3.3, doc = "DS1 ordering p. 12" }
                 "{key}: {errors:?}"
             );
         }
+    }
+
+    #[test]
+    fn a_stated_class() {
+        let with = |class: &str| {
+            let line = format!("name = \"EX100\"\nclass = \"{class}\"\n");
+            FILE.replacen("name = \"EX100\"\n", &line, 1)
+        };
+        let mut errors = Vec::new();
+        let entries = read("ex.toml", &with("load switch"), &mut errors);
+        assert_eq!(errors, []);
+        assert_eq!(entries[0].data.class, Some(PartClass::LoadSwitch));
+        let (entries, errors) = errors_of(&with("switch for loads"));
+        assert_eq!(entries, 0);
+        assert!(
+            errors[0].starts_with("ex.toml: part.EX100.class: "),
+            "{errors:?}"
+        );
+    }
+
+    #[test]
+    fn a_pin_in_two_tables() {
+        let second = |key: &str| {
+            let table = format!("[[part.pin]]\nnames = [\"EN\"]\n{key}\ndoc = \"DS1 p. 5\"\n\n");
+            FILE.replacen("[[part.required]]", &format!("{table}[[part.required]]"), 1)
+        };
+        let mut errors = Vec::new();
+        let entries = read("ex.toml", &second("fail_safe = true"), &mut errors);
+        assert_eq!(errors, []);
+        let [pin] = &entries[0].data.pins[..] else {
+            panic!("{:?}", entries[0].data.pins);
+        };
+        assert!(pin.vih.is_some() && pin.fail_safe == Some(true));
+        let (entries, errors) = errors_of(&second("vih = { volts = 1.2 }"));
+        assert_eq!(entries, 0);
+        assert!(
+            errors[0].starts_with("ex.toml: part.EX100.pin[1].vih: "),
+            "{errors:?}"
+        );
     }
 
     #[test]
@@ -654,6 +738,32 @@ doc = "DS1 p. 5"
     }
 
     #[test]
+    fn a_fuel_gauge() {
+        let gauge = r#"[part.fuel_gauge]
+battery_pin = "SRP"
+load_pin = "SRN"
+leg = "low_side"
+doc = "DS1 p. 5"
+
+[[part.required]]"#;
+        let text = FILE.replacen("[[part.required]]", gauge, 1);
+        let mut errors = Vec::new();
+        let entries = read("ex.toml", &text, &mut errors);
+        assert_eq!(errors, []);
+        let gauge = entries[0].data.fuel_gauge.as_ref().unwrap();
+        assert_eq!(
+            (gauge.battery_pin.as_str(), gauge.leg),
+            ("SRP", SenseLeg::LowSide)
+        );
+        let (entries, errors) = errors_of(&text.replacen("\"SRN\"", "\"\"", 1));
+        assert_eq!(entries, 0);
+        assert!(
+            errors[0].starts_with("ex.toml: part.EX100.fuel_gauge.load_pin: "),
+            "{errors:?}"
+        );
+    }
+
+    #[test]
     fn one_mistake_costs_one_entry() {
         let second = "\n[[part]]\nname = \"EX200\"\nmatch = [\"EX200*\"]\nfigure = 1\n";
         let (entries, errors) = errors_of(&format!("{FILE}{second}"));
@@ -668,6 +778,7 @@ doc = "DS1 p. 5"
         let entry = |name: &str, pattern: &str| Entry {
             file: "ex.toml".to_owned(),
             name: name.to_owned(),
+            docs: Vec::new(),
             patterns: vec![Pattern::parse(pattern).unwrap()],
             data: PartData::default(),
             variants: Vec::new(),

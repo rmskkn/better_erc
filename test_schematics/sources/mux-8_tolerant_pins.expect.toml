@@ -9,6 +9,11 @@ check = "BOM-14"
 subjects = ["board mux-8_tolerant_pins"]
 
 [[finding]]
+check = "BOM-16"
+subjects = ["part R3", "part R4"]
+confidence = "estimate"
+
+[[finding]]
 check = "CONN-2"
 subjects = ["net /ALERT", "pin J1.2", "pin U1.33"]
 

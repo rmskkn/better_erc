@@ -33,8 +33,8 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 ### `lib-3_mosfet_pin_names`
 
 <div class="berc-sheet" markdown>
-![The test schematic lib-3_mosfet_pin_names](../../assets/schematics/lib-3_mosfet_pin_names.svg#only-light){ width="420" }
-![The test schematic lib-3_mosfet_pin_names](../../assets/schematics/lib-3_mosfet_pin_names-dark.svg#only-dark){ width="420" }
+![The test schematic lib-3_mosfet_pin_names](../../assets/schematics/lib-3_mosfet_pin_names.svg#only-light){ width="661" }
+![The test schematic lib-3_mosfet_pin_names](../../assets/schematics/lib-3_mosfet_pin_names-dark.svg#only-dark){ width="661" }
 </div>
 
 ```text

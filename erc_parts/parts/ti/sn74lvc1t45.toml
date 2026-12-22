@@ -12,6 +12,16 @@ operating_max = { volts = 5.5 }
 doc = "SCES515N table 5.1 p. 4, table 5.3 p. 4"
 
 [[part.pin]]
+names = ["A"]
+supply = "VCCA"
+doc = "SCES515N table 4-2 p. 3, table 5.3 p. 4 and 5"
+
+[[part.pin]]
+names = ["B"]
+supply = "VCCB"
+doc = "SCES515N table 4-2 p. 3, table 5.3 p. 4 and 5"
+
+[[part.pin]]
 names = ["A", "B"]
 abs_max = { volts = 6.5 }
 operating_max = { volts = 5.5 }

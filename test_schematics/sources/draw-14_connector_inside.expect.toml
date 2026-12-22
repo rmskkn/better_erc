@@ -1,0 +1,77 @@
+# What better_erc finds on draw-14_connector_inside.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-14_connector_inside"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRAW-14"
+subjects = ["item J1 body", "part J1", "sheet /"]
+
+[[finding]]
+check = "DRAW-14"
+subjects = ["part D1", "part J4", "sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Another circuit beyond t...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Circuit in front of the ...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Own circuit behind the c...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Protection beside the co...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Protection far from the ...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Protection of another co...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-34"
+subjects = ["item power GND", "item text \"Protection beside the co...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item J1 body", "item R1 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item J3 body", "item R3 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item D2 Value", "item power GND", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item D4 Value", "item power GND", "sheet /"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /LINE_3", "pin J3.1"]

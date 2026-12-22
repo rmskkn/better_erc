@@ -73,7 +73,7 @@ inventory::submit!(Registered(&Lib3));
 mod tests {
     #[test]
     fn unnamed_pins() {
-        // Q2's pins are G, S, D
+        // Q2's pins are G, S, D; U1 is a photorelay, whose description names a MOSFET
         assert_eq!(
             crate::testing::fingerprints(&super::Lib3, "lib-3_mosfet_pin_names"),
             ["LIB-3:part Q1"]

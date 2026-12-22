@@ -622,9 +622,11 @@ struct Runtime {
     reloaded: Option<String>,
     /// The datasheet is read again on the next frame
     reload_pdf: bool,
-    /// Each frame ends with the PDF reader done with what it asked (tests: its replies would otherwise come in on
-    /// its thread over any number of frames), and the threads wake no frame: the UI asks for the next one itself
-    /// when it takes a reply in, so how many frames a step takes never hangs on a thread's timing
+    /// The worker threads' replies are taken in at one point each, waited for there, so what a frame shows and how
+    /// many frames a step takes never hang on a thread's timing (tests): the PDF reader's at the end of the frame
+    /// only, the MPN lookup's in the frame that asks, the MPN fetch's and the 3D model's at the start of the next.
+    /// The library search's alone are taken in when they are there: a test with a searcher waits for them itself.
+    /// The threads wake no frame, the UI asks for the next one when it takes a reply in
     #[cfg(test)]
     sync_pdf: bool,
 }
@@ -773,6 +775,15 @@ impl TabUi for FootprintReview {
         {
             pdf.wait_idle(ui.ctx());
         }
+    }
+}
+
+/// A worker thread's reply when it is there, or (`wait`) once it is
+fn reply_of<T>(replies: &Receiver<T>, wait: bool) -> Option<T> {
+    if wait {
+        replies.recv().ok()
+    } else {
+        replies.try_recv().ok()
     }
 }
 
@@ -1016,8 +1027,11 @@ impl FootprintReview {
                 }
             }
         }
+        let wakes = self.threads_wake();
         if let Some(pdf) = &mut self.rt.pdf {
-            pdf.poll(ctx);
+            if wakes {
+                pdf.poll(ctx);
+            }
             if self.rt.page_hits.is_none() && pdf.texts_done() {
                 let hits = pdf.find_pages(&self.rt.settings.page_search_words);
                 if self.rt.auto_page

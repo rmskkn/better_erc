@@ -1,10 +1,13 @@
 //! `GND` - grounds: the split grounds, chassis and shields of [`erc_analysis::power`] and the parts joining them
 
 mod gnd_1;
+mod gnd_2;
 mod gnd_3;
 mod gnd_4;
 mod gnd_5;
+mod gnd_6;
 mod gnd_7;
+mod iso_spans;
 mod isolation;
 
 pub(crate) use crate::text::designators;

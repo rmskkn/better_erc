@@ -14,7 +14,7 @@
 //! Every file is read once per [`SymbolLibraries`] or [`FootprintLibraries`]; make a new one to see changes.
 
 use crate::sexpr;
-use erc_model::{ImportNote, LocalFootprint};
+use erc_model::{ImportNote, LocalFootprint, SymbolDef};
 use std::collections::HashMap;
 use std::fmt;
 use std::path::{Path, PathBuf};
@@ -185,7 +185,9 @@ impl KicadVars {
                 }
             }
         }
-        set.insert("KIPRJMOD".into(), dir.to_string_lossy().into_owned());
+        // Absolute, as KiCad has it: a relative one would be taken against the project directory once more
+        let project = std::path::absolute(Path::new(".").join(dir)).unwrap_or_else(|_| dir.into());
+        set.insert("KIPRJMOD".into(), project.to_string_lossy().into_owned());
         let mut stock = HashMap::new();
         if let Some(data) = stock_data_dirs().first() {
             for (var, sub) in [
@@ -203,8 +205,20 @@ impl KicadVars {
         KicadVars { set, stock }
     }
 
-    /// The value of `name`: the environment, then KiCad's settings and `KIPRJMOD`, then the stock libraries
+    /// The value of `name`: the environment, then KiCad's settings and `KIPRJMOD`, then the stock libraries. A
+    /// library directory of a KiCad version nothing sets (`KICAD6_3DMODEL_DIR` in an old board) is the newest
+    /// version's that is set, as KiCad reads it.
     pub fn get(&self, name: &str) -> Option<String> {
+        self.exact(name).or_else(|| {
+            let base = versioned(name)?;
+            VERSIONS
+                .iter()
+                .find_map(|v| self.exact(&format!("KICAD{v}_{base}")))
+        })
+    }
+
+    /// The value of `name` under that very name
+    fn exact(&self, name: &str) -> Option<String> {
         std::env::var(name)
             .ok()
             .or_else(|| self.set.get(name).cloned())
@@ -215,6 +229,23 @@ impl KicadVars {
     pub fn expand(&self, uri: &str) -> Option<String> {
         expand(uri, &|v| self.get(v))
     }
+}
+
+/// What a variable names in every KiCad version: `3DMODEL_DIR` for `KICAD6_3DMODEL_DIR` and for KiCad 5's
+/// `KISYS3DMOD`; `None` for any other variable
+fn versioned(name: &str) -> Option<&'static str> {
+    match name {
+        "KISYS3DMOD" => return Some("3DMODEL_DIR"),
+        "KICAD_SYMBOL_DIR" => return Some("SYMBOL_DIR"),
+        _ => {}
+    }
+    let (version, base) = name.strip_prefix("KICAD")?.split_once('_')?;
+    if version.is_empty() || !version.bytes().all(|b| b.is_ascii_digit()) {
+        return None;
+    }
+    ["SYMBOL_DIR", "FOOTPRINT_DIR", "3DMODEL_DIR", "3RD_PARTY"]
+        .into_iter()
+        .find(|known| *known == base)
 }
 
 /// Why a library, or something in one, was not found
@@ -410,6 +441,17 @@ fn split_id(lib_id: &str) -> Result<(&str, &str), LibError> {
         .ok_or_else(|| LibError::NoNickname(lib_id.to_string()))
 }
 
+/// A library's error with the nickname its table gives it, not the one its file name suggests
+fn under_nick(e: LibError, nick: &str) -> LibError {
+    match e {
+        LibError::Unreadable { path, .. } => LibError::Unreadable {
+            nick: nick.to_string(),
+            path,
+        },
+        e => e,
+    }
+}
+
 /// One symbol library on disk: a `.kicad_sym` file, or a KiCad 9+ `.kicad_symdir` directory with one `.kicad_sym`
 /// per symbol named after it. Every file is read once.
 #[derive(Clone, Debug)]
@@ -534,6 +576,31 @@ impl SymbolLibrary {
         let text = self.text(&path).ok_or_else(|| unreadable(&path))?;
         crate::symlib::symbol_fields(&text, name).ok_or_else(|| not_found(&path))
     }
+
+    /// Symbol `name` as a schematic embeds it, a derived symbol with its parent's pins
+    /// ([`crate::symlib::symbol_def`])
+    pub fn symbol(&mut self, name: &str) -> Result<SymbolDef, LibError> {
+        let path = self.path.clone();
+        let there = if self.is_dir() {
+            path.is_dir()
+        } else {
+            self.text(&path).is_some()
+        };
+        if !there {
+            return Err(LibError::Unreadable {
+                nick: self.default_nickname(),
+                path,
+            });
+        }
+        crate::symlib::symbol_def(name, |n| {
+            let file = self.file_of(n)?;
+            self.text(&file)
+        })
+        .ok_or_else(|| LibError::NotFound {
+            name: format!("symbol {name}"),
+            path,
+        })
+    }
 }
 
 /// The symbol libraries of a project: the fields of a library symbol by its `Lib:Name`
@@ -584,13 +651,14 @@ impl SymbolLibraries {
     pub fn fields(&mut self, lib_id: &str) -> Result<Vec<(String, String)>, LibError> {
         let (nick, name) = split_id(lib_id)?;
         let lib = self.library(nick)?;
-        lib.fields(name).map_err(|e| match e {
-            LibError::Unreadable { path, .. } => LibError::Unreadable {
-                nick: nick.to_string(),
-                path,
-            },
-            e => e,
-        })
+        lib.fields(name).map_err(|e| under_nick(e, nick))
+    }
+
+    /// Library symbol `lib_id` (`Lib:Name`) as a schematic embeds it ([`SymbolLibrary::symbol`])
+    pub fn symbol(&mut self, lib_id: &str) -> Result<SymbolDef, LibError> {
+        let (nick, name) = split_id(lib_id)?;
+        let lib = self.library(nick)?;
+        lib.symbol(name).map_err(|e| under_nick(e, nick))
     }
 
     /// The file that holds library symbol `lib_id` (`Lib:Name`) and its name there, to write it
@@ -681,7 +749,8 @@ impl FootprintLibraries {
         self.read[lib_id].as_ref().map_err(Clone::clone)
     }
 
-    fn read_footprint(&self, lib_id: &str) -> Result<LibFootprint, LibError> {
+    /// The `.kicad_mod` file of `lib_id` (`Lib:Name`), checked to exist but not read
+    pub fn find(&self, lib_id: &str) -> Result<PathBuf, LibError> {
         let (nick, name) = split_id(lib_id)?;
         let dir = self.tables.path(nick)?;
         if !dir.is_dir() {
@@ -691,9 +760,20 @@ impl FootprintLibraries {
             });
         }
         let path = dir.join(format!("{name}.kicad_mod"));
-        let text = std::fs::read_to_string(&path).map_err(|_| LibError::NotFound {
-            name: format!("footprint {name}"),
-            path: dir.clone(),
+        if !path.is_file() {
+            return Err(LibError::NotFound {
+                name: format!("footprint {name}"),
+                path: dir,
+            });
+        }
+        Ok(path)
+    }
+
+    fn read_footprint(&self, lib_id: &str) -> Result<LibFootprint, LibError> {
+        let path = self.find(lib_id)?;
+        let text = std::fs::read_to_string(&path).map_err(|e| LibError::Invalid {
+            path: path.clone(),
+            message: e.to_string(),
         })?;
         let (footprint, notes) =
             crate::footprint::read(&text, &path.to_string_lossy()).map_err(|e| {
@@ -810,6 +890,64 @@ mod tests {
                 .names()
                 .is_none()
         );
+        std::fs::remove_dir_all(&dir).unwrap();
+    }
+
+    /// An old board's `KICAD6_3DMODEL_DIR` is the newest version's directory that is set; a variable that names no
+    /// library directory has no such stand-in
+    #[test]
+    fn library_directories_of_another_version() {
+        let set = [("KICAD8_3DMODEL_DIR", "/eight"), ("MY_DIR", "/mine")];
+        let vars = KicadVars {
+            set: set
+                .iter()
+                .map(|(k, v)| (k.to_string(), v.to_string()))
+                .collect(),
+            stock: HashMap::new(),
+        };
+        assert_eq!(vars.get("KICAD1_3DMODEL_DIR").as_deref(), Some("/eight"));
+        assert_eq!(vars.get("MY_DIR").as_deref(), Some("/mine"));
+        assert_eq!(vars.get("KICAD1_NO_SUCH_DIR"), None);
+        let project = KicadVars::new(Path::new("boards/one"), None);
+        let dir = PathBuf::from(&project.set["KIPRJMOD"]);
+        assert!(dir.is_absolute() && dir.ends_with("boards/one"), "{dir:?}");
+        assert_eq!(versioned("KISYS3DMOD"), Some("3DMODEL_DIR"));
+        assert_eq!(versioned("KICAD_3DMODEL_DIR"), None);
+        assert_eq!(versioned("KICADX_SYMBOL_DIR"), None);
+    }
+
+    /// A derived symbol comes with its parent's pins, and `~` in a file older than KiCad 10 is an empty name
+    #[test]
+    fn a_library_symbol_as_a_schematic_embeds_it() {
+        let dir = std::env::temp_dir().join(format!("erc-symdef-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let flat = dir.join("Flat.kicad_sym");
+        std::fs::write(
+            &flat,
+            r#"(kicad_symbol_lib (version 20231120)
+  (symbol "Base" (property "Value" "Base")
+    (symbol "Base_1_1"
+      (pin input line (at 0 0 0) (length 2.54) (name "~") (number "1"))
+      (pin power_in line (at 0 5 0) (length 2.54) (name "VDD") (number "2"))))
+  (symbol "Derived" (extends "Base") (property "Value" "Derived")))
+"#,
+        )
+        .unwrap();
+        let mut lib = SymbolLibrary::new(&flat);
+        let s = lib.symbol("Derived").unwrap();
+        let pins: Vec<(&str, &str, u32)> = s
+            .pins
+            .iter()
+            .map(|p| (p.number.as_str(), p.name.as_str(), p.unit))
+            .collect();
+        assert_eq!(pins, [("1", "", 1), ("2", "VDD", 1)]);
+        assert_eq!(s.fields, [("Value".to_owned(), "Derived".to_owned())]);
+        assert!(matches!(lib.symbol("None"), Err(LibError::NotFound { .. })));
+        assert!(matches!(
+            SymbolLibrary::new(&dir.join("None.kicad_sym")).symbol("Base"),
+            Err(LibError::Unreadable { .. })
+        ));
         std::fs::remove_dir_all(&dir).unwrap();
     }
 }

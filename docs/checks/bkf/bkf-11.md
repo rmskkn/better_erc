@@ -18,7 +18,7 @@
 
 **Example.** A data logger powered from a 5 V barrel jack with the USB-C receptacle's VBUS tied to the same `+5V`: plugged into a laptop, both supplies drive VBUS; with the laptop asleep, the logger powers the laptop's port.
 
-**How to check.** Take the nets joined to VBUS through fuses, ferrites, inductors, net ties and resistors up to 100 Ω. A diode, transistor, switch, load switch or jumper on the way ends the search. Another supply on those nets is a finding: a regulator's output, a barrel jack, a battery, or the VBUS of another device port. A regulator that takes its input from the same nets is no supply. A port with its ID pin grounded or with a pull-up (Rp) on CC is a host and is left out, and so is a Type-C port with no resistor on CC, whose role is not known. Pin headers and terminal blocks are not counted: they may hand power out.
+**How to check.** Take the nets joined to VBUS through fuses, ferrites, inductors, net ties and resistors up to 100 Ω. A diode, transistor, switch, load switch or jumper on the way ends the search. Another supply on those nets is a finding: a regulator's output, a barrel jack, a battery, a terminal block, or the VBUS of another device port. A terminal block counts when nothing on the board feeds its net and the net leads to a converter. A regulator that takes its input from the same nets is no supply. A port with its ID pin grounded or with a pull-up (Rp) on CC is a host and is left out, and so is a Type-C port with no resistor on CC, whose role is not known. Pin headers are not counted: they may hand power out.
 
 **Fix.** An ideal-diode or load switch between VBUS and the rail (or a power-path controller), VBUS sensing through a divider for "attached", and the D+ pull-up derived from VBUS.
 
@@ -29,6 +29,19 @@
 ## Test schematics
 
 Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only BKF-11` reports on it.
+
+### `bkf-11_terminal_block`
+
+<div class="berc-sheet" markdown>
+![The test schematic bkf-11_terminal_block](../../assets/schematics/bkf-11_terminal_block.svg#only-light){ width="2174" }
+![The test schematic bkf-11_terminal_block](../../assets/schematics/bkf-11_terminal_block-dark.svg#only-dark){ width="2174" }
+</div>
+
+```text
+  warning    BKF-11 #s86    VBUS of USB device port J1 (/VBUS) is joined to the supply from J2 with no diode or switch: the board feeds the host's VBUS
+                            net /VBUS, part J1, part J2
+                            fix: an ideal diode, a Schottky diode or a load switch with reverse blocking between VBUS and the rail, or a power multiplexer
+```
 
 ### `bkf-11_vbus_on_rail`
 

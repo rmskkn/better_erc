@@ -57,6 +57,14 @@ check = "DBG-10"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "DBG-18"
+subjects = ["net /SCL2", "net /SDA2"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL3", "net /SDA3"]
+
+[[finding]]
 check = "DBG-3"
 subjects = ["part U1", "part U2"]
 
@@ -131,6 +139,22 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL2"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA2"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA3"]
 
 [[finding]]
 check = "WIRE-8"

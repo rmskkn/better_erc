@@ -1,0 +1,53 @@
+# What better_erc finds on lib-23_model_off_courtyard.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lib-23_model_off_courtyard"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part J3"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part J4"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part J5"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J5"]
+
+[[finding]]
+check = "LIB-17"
+subjects = ["part J1", "part J2", "part J3", "part J4", "part J5"]
+
+[[finding]]
+check = "LIB-17"
+subjects = ["part J1", "part J2", "part J3", "part J4", "part J5"]
+
+[[finding]]
+check = "LIB-23"
+subjects = ["part J1", "part J2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.1", "pin J1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J2", "pin J2.1", "pin J2.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J3", "pin J3.1", "pin J3.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J4", "pin J4.1", "pin J4.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J5", "pin J5.1", "pin J5.2"]

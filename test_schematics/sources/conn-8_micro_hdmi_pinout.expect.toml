@@ -29,6 +29,22 @@ check = "CONN-8"
 subjects = ["net +5V", "net /HPD2", "net /TMDS2_D2+", "part J2"]
 
 [[finding]]
+check = "DBG-18"
+subjects = ["net /DDC1_SCL", "net /DDC1_SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /DDC2_SCL", "net /DDC2_SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /DDC3_SCL", "net /DDC3_SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /DDC4_SCL", "net /DDC4_SDA"]
+
+[[finding]]
 check = "DBG-4"
 subjects = ["net +3V3"]
 
@@ -104,6 +120,38 @@ subjects = ["net +5V"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /DDC1_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /DDC1_SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /DDC2_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /DDC2_SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /DDC3_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /DDC3_SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /DDC4_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /DDC4_SDA"]
 
 [[finding]]
 check = "WIRE-14"

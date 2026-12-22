@@ -17,7 +17,7 @@ const ADC_PATH_PARTS_MAX: usize = 3;
 const MCU_REFERENCES: [&str; 3] = ["VREF+", "ADC_AVDD", "VDDA"];
 
 /// The DC resistance of a series part: a resistor's value, 0 for a winding, a ferrite, a fuse or a short
-pub(super) fn series_ohms(edge: &Edge) -> Option<f64> {
+pub(crate) fn series_ohms(edge: &Edge) -> Option<f64> {
     match edge.element {
         Element::Resistor(ohms) => ohms,
         Element::Inductor | Element::Ferrite | Element::Short | Element::Fuse => Some(0.0),
@@ -28,7 +28,7 @@ pub(super) fn series_ohms(edge: &Edge) -> Option<f64> {
 /// The nets `start` reaches over at most `ohms_max`, itself included, each with the least resistance on the way. `ohms`
 /// gives the resistance of a part and `None` for one that is not passed. A ground ends the way, and so does a rail
 /// unless `past_rails`.
-pub(super) fn joined(
+pub(crate) fn joined(
     cx: &Ctx,
     start: NetId,
     ohms_max: f64,
@@ -70,7 +70,7 @@ pub(super) fn level(cx: &Ctx, net: NetId, ohms_max: f64) -> Option<f64> {
 }
 
 /// One channel of a current-sense amplifier
-pub(super) struct SenseAmp {
+pub(crate) struct SenseAmp {
     pub part: PartId,
     pub pos: PinId,
     pub neg: PinId,
@@ -90,7 +90,7 @@ struct Channel {
 
 /// The current-sense amplifiers and monitors: the fitted ICs with a pair of sense inputs. Regulators, chargers and load
 /// switches have a class of their own and are left out.
-pub(super) fn sense_amps(cx: &Ctx) -> Vec<SenseAmp> {
+pub(crate) fn sense_amps(cx: &Ctx) -> Vec<SenseAmp> {
     cx.view()
         .fitted_components()
         .filter(|p| cx.classes().is(*p, PartClass::Ic))
@@ -154,7 +154,7 @@ fn channels(cx: &Ctx, part: PartId) -> Vec<SenseAmp> {
 
 /// An ADC input and what it measures against
 #[derive(Clone, Copy)]
-pub(super) struct AdcInput {
+pub(crate) struct AdcInput {
     pub pin: PinId,
     /// The pin the ADC takes its reference from
     pub reference: PinId,
@@ -162,7 +162,7 @@ pub(super) struct AdcInput {
 }
 
 /// The ADC inputs that read `net`, directly or through series parts and analog switches
-pub(super) fn adc_inputs(cx: &Ctx, net: NetId) -> Vec<AdcInput> {
+pub(crate) fn adc_inputs(cx: &Ctx, net: NetId) -> Vec<AdcInput> {
     let b = cx.board();
     let power = cx.power();
     let graph = cx.conduction();

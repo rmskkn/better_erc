@@ -54,6 +54,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one end was meant for another net: rename the label on that side
 ```
 
-SHORT-2 also fires on the test schematics of other checks: `draw-10_label_column`, `draw-11_vertical_label`, `draw-16_fill_and_frame`, `draw-17_off_centre`, `draw-22_hidden_reference`, `draw-27_hand_set_colour`, `draw-34_label_side_gap`, `draw-36_port_section`, `draw-59_bus_breakout_labels`, `draw-8_vertical_fields`, `wire-12_two_scopes`, `wire-15_ambiguous_joins`, `wire-16_bus_members`, `wire-17_silenced_rules`, `wire-1_bus_member_named_deeper`, `wire-1_bus_member_named_on_root`, `wire-4_sheet_pins`, `wire-6_global_on_one_sheet`, `wire-7_flag_on_wired_pin`.
+SHORT-2 also fires on the test schematics of other checks: `draw-10_label_column`, `draw-11_vertical_label`, `draw-16_fill_and_frame`, `draw-17_off_centre`, `draw-22_hidden_reference`, `draw-27_hand_set_colour`, `draw-34_label_side_gap`, `draw-36_port_section`, `draw-59_bus_breakout_labels`, `draw-8_vertical_fields`, `wire-12_two_scopes`, `wire-15_ambiguous_joins`, `wire-16_bus_members`, `wire-17_silenced_rules`, `wire-1_bus_member_named_deeper`, `wire-1_bus_member_named_on_root`, `wire-1_unlabelled_bus_apart`, `wire-4_sheet_pins`, `wire-6_global_on_one_sheet`, `wire-7_flag_on_wired_pin`.
 
 <!-- berc:generated-end -->

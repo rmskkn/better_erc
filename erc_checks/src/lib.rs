@@ -22,8 +22,13 @@ pub mod engine;
 pub mod fields_sync;
 pub mod finding;
 pub mod internals;
+#[cfg(feature = "import")]
+pub mod kicad_libraries;
+pub mod libraries;
 pub mod link;
 pub mod meta;
+#[cfg(feature = "import")]
+pub mod model3d;
 pub mod needles;
 mod package_pins;
 #[cfg(feature = "import")]

@@ -7,6 +7,7 @@ match = ["MIE1W0505BGLVH*"]
 
 # The output is 5 V or 3.3 V by the VSEL pin
 [part.figures]
+isolation_rms = { max = 2500.0, doc = "MIE1W0505BGLVH p. 4, 60 s" }
 vin = { min = 3.0, max = 5.5, doc = "MIE1W0505BGLVH p. 3" }
 vin_abs_max = { max = 6.5, doc = "MIE1W0505BGLVH p. 3" }
 

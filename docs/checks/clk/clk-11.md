@@ -55,7 +55,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   warning    CLK-11 #4j3    crystal Y1 is more than the low-speed oscillator of U1 at U1.3 (PC14-OSC32_IN) and U1.4 (PC15-OSC32_OUT) drives: critical gain of 2.18 µA/V where it takes at most 1.5 µA/V; it may not start, or stop in the cold
                             part U1, part Y1
                             related: pin U1.3, pin U1.4
-                            U1 highest critical gain = 1.5 µA/V (partdb builtin:st/stm32f410-f479.toml STM32F410 to STM32F479)
+                            U1 highest critical gain = 1.5 µA/V (partdb builtin:st/stm32f411.toml STM32F411)
                             Y1 CL = 12.5 pF (partdb builtin:ecs/ecx-327.toml ECS-.327-34B)
                             Y1 ESR = 70 kΩ (partdb builtin:ecs/ecx-327.toml ECS-.327-34B)
                             Y1 C0 = 1.05 pF (partdb builtin:ecs/ecx-327.toml ECS-.327-34B)

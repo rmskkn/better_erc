@@ -13,13 +13,15 @@ pub(crate) mod drv_18;
 mod drv_19;
 mod drv_2;
 mod drv_20;
+mod drv_21;
+pub(crate) mod drv_21_rest;
 mod drv_3;
 mod drv_5;
 mod drv_6;
 mod drv_7;
 pub(crate) mod drv_9;
 mod drv_driver;
-mod drv_gate;
+pub(crate) mod drv_gate;
 
 use crate::Ctx;
 use erc_analysis::graph::{net_pins, series_paths};

@@ -1,0 +1,188 @@
+board lay-12_solid_pads
+fp C1 lib Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm value 100nF side front at 120,105 rot 0 mount through_hole
+fp C1 text F.Fab 100nF at 120,107.5 size 1
+fp C1 text F.SilkS C1 at 120,102.5 size 1
+fp H1 lib MountingHole:MountingHole_3.2mm_M3_Pad value M3 side front at 135,125 rot 0 exclude_from_pos_files exclude_from_bom
+fp H1 text F.Fab M3 at 135,127.5 size 1
+fp H1 text F.SilkS H1 at 135,122.5 size 1
+fp J1 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 105,105 rot 0 mount through_hole
+fp J1 text F.Fab Conn_01x02 at 105,107.5 size 1
+fp J1 text F.SilkS J1 at 105,102.5 size 1
+fp J2 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 110,105 rot 0 mount through_hole
+fp J2 text F.Fab Conn_01x02 at 110,107.5 size 1
+fp J2 text F.SilkS J2 at 110,102.5 size 1
+fp J3 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 115,105 rot 0 mount through_hole zone-connect 2
+fp J3 text F.Fab Conn_01x02 at 115,107.5 size 1
+fp J3 text F.SilkS J3 at 115,102.5 size 1
+fp J4 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 155,105 rot 0 mount through_hole
+fp J4 text F.Fab Conn_01x02 at 155,107.5 size 1
+fp J4 text F.SilkS J4 at 155,102.5 size 1
+fp J5 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 125,115 rot 0 mount through_hole
+fp J5 text F.Fab Conn_01x02 at 125,117.5 size 1
+fp J5 text F.SilkS J5 at 125,112.5 size 1
+label / local AUX at 119.38,48.26 net /AUX
+label / local GND at 43.18,50.8 net /GND
+label / local GND at 68.58,50.8 net /GND
+label / local GND at 144.78,50.8 net /GND
+label / local GND at 177.8,53.34 net /GND
+label / local GND at 203.2,53.34 net /GND
+label / local OUT at 93.98,50.8 net /OUT
+label / local OUT at 119.38,50.8 net /OUT
+label / local OUT at 144.78,48.26 net /OUT
+label / local VMAIN at 43.18,48.26 net /VMAIN
+label / local VMAIN at 68.58,48.26 net /VMAIN
+label / local VMAIN at 93.98,48.26 net /VMAIN
+label / local VMAIN at 177.8,48.26 net /VMAIN
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 37 F.SilkS user user F.Silkscreen
+layer 39 F.Mask user
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-12_solid_pads.kicad_pcb
+net /AUX class = Default @ sch lay-12_solid_pads.kicad_sch note "effective net class"
+net /AUX kind named
+net /GND class = Default @ sch lay-12_solid_pads.kicad_sch note "effective net class"
+net /GND kind named
+net /OUT class = Default @ sch lay-12_solid_pads.kicad_sch note "effective net class"
+net /OUT kind named
+net /VMAIN class = Default @ sch lay-12_solid_pads.kicad_sch note "effective net class"
+net /VMAIN kind named
+pad C1 1 kind thru_hole shape circle at 120,105 rot 0 size 1.2,1.2 drill 0.6,0.6 layers *.Cu,*.Mask net /VMAIN
+pad C1 2 kind thru_hole shape circle at 122.5,105 rot 0 size 1.2,1.2 drill 0.6,0.6 layers *.Cu,*.Mask net /GND
+pad H1 1 kind thru_hole shape circle at 135,125 rot 0 size 6.4,6.4 drill 3.2,3.2 layers *.Cu,*.Mask net /GND
+pad J1 1 kind thru_hole shape rect at 105,105 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /VMAIN
+pad J1 2 kind thru_hole shape oval at 105,107.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /GND
+pad J2 1 kind thru_hole shape rect at 110,105 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /VMAIN
+pad J2 2 kind thru_hole shape oval at 110,107.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /GND zone-connect 1
+pad J3 1 kind thru_hole shape rect at 115,105 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /VMAIN
+pad J3 2 kind thru_hole shape oval at 115,107.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /OUT
+pad J4 1 kind thru_hole shape rect at 155,105 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /AUX
+pad J4 2 kind thru_hole shape oval at 155,107.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /OUT
+pad J5 1 kind thru_hole shape rect at 125,115 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /OUT
+pad J5 2 kind thru_hole shape oval at 125,117.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /GND
+part C1 field Footprint = Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm @ sch lay-12_solid_pads.kicad_sch
+part C1 field Value = 100nF @ sch lay-12_solid_pads.kicad_sch
+part C1 flag dnp = no @ sch lay-12_solid_pads.kicad_sch
+part C1 flag exclude_from_sim = no @ sch lay-12_solid_pads.kicad_sch
+part C1 flag in_bom = yes @ sch lay-12_solid_pads.kicad_sch
+part C1 flag on_board = yes @ sch lay-12_solid_pads.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 1a120000-0000-4000-8000-000000000027 line 83 at 177.8,50.8 rot 0
+part C1 value = qty 0.0000001 F @ sch lay-12_solid_pads.kicad_sch note "from the Value field"
+part H1 field Footprint = MountingHole:MountingHole_3.2mm_M3_Pad @ sch lay-12_solid_pads.kicad_sch
+part H1 field Value = M3 @ sch lay-12_solid_pads.kicad_sch
+part H1 flag dnp = no @ sch lay-12_solid_pads.kicad_sch
+part H1 flag exclude_from_sim = no @ sch lay-12_solid_pads.kicad_sch
+part H1 flag in_bom = yes @ sch lay-12_solid_pads.kicad_sch
+part H1 flag on_board = yes @ sch lay-12_solid_pads.kicad_sch
+part H1 lib Mechanical:MountingHole_Pad sheet / symbol Mechanical:MountingHole_Pad
+part H1 unit 1 sheet / uuid 1a120000-0000-4000-8000-000000000032 line 92 at 203.2,50.8 rot 0
+part H1 value = text M3 @ sch lay-12_solid_pads.kicad_sch note "from the Value field"
+part J1 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-12_solid_pads.kicad_sch
+part J1 field Value = Conn_01x02 @ sch lay-12_solid_pads.kicad_sch
+part J1 flag dnp = no @ sch lay-12_solid_pads.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lay-12_solid_pads.kicad_sch
+part J1 flag in_bom = yes @ sch lay-12_solid_pads.kicad_sch
+part J1 flag on_board = yes @ sch lay-12_solid_pads.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 1a120000-0000-4000-8000-000000000002 line 38 at 50.8,50.8 rot 0
+part J1 value = text Conn_01x02 @ sch lay-12_solid_pads.kicad_sch note "from the Value field"
+part J2 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-12_solid_pads.kicad_sch
+part J2 field Value = Conn_01x02 @ sch lay-12_solid_pads.kicad_sch
+part J2 flag dnp = no @ sch lay-12_solid_pads.kicad_sch
+part J2 flag exclude_from_sim = no @ sch lay-12_solid_pads.kicad_sch
+part J2 flag in_bom = yes @ sch lay-12_solid_pads.kicad_sch
+part J2 flag on_board = yes @ sch lay-12_solid_pads.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 1a120000-0000-4000-8000-000000000007 line 47 at 76.2,50.8 rot 0
+part J2 value = text Conn_01x02 @ sch lay-12_solid_pads.kicad_sch note "from the Value field"
+part J3 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-12_solid_pads.kicad_sch
+part J3 field Value = Conn_01x02 @ sch lay-12_solid_pads.kicad_sch
+part J3 flag dnp = no @ sch lay-12_solid_pads.kicad_sch
+part J3 flag exclude_from_sim = no @ sch lay-12_solid_pads.kicad_sch
+part J3 flag in_bom = yes @ sch lay-12_solid_pads.kicad_sch
+part J3 flag on_board = yes @ sch lay-12_solid_pads.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 1a120000-0000-4000-8000-000000000012 line 56 at 101.6,50.8 rot 0
+part J3 value = text Conn_01x02 @ sch lay-12_solid_pads.kicad_sch note "from the Value field"
+part J4 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-12_solid_pads.kicad_sch
+part J4 field Value = Conn_01x02 @ sch lay-12_solid_pads.kicad_sch
+part J4 flag dnp = no @ sch lay-12_solid_pads.kicad_sch
+part J4 flag exclude_from_sim = no @ sch lay-12_solid_pads.kicad_sch
+part J4 flag in_bom = yes @ sch lay-12_solid_pads.kicad_sch
+part J4 flag on_board = yes @ sch lay-12_solid_pads.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 1a120000-0000-4000-8000-000000000017 line 65 at 127,50.8 rot 0
+part J4 value = text Conn_01x02 @ sch lay-12_solid_pads.kicad_sch note "from the Value field"
+part J5 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-12_solid_pads.kicad_sch
+part J5 field Value = Conn_01x02 @ sch lay-12_solid_pads.kicad_sch
+part J5 flag dnp = no @ sch lay-12_solid_pads.kicad_sch
+part J5 flag exclude_from_sim = no @ sch lay-12_solid_pads.kicad_sch
+part J5 flag in_bom = yes @ sch lay-12_solid_pads.kicad_sch
+part J5 flag on_board = yes @ sch lay-12_solid_pads.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid 1a120000-0000-4000-8000-000000000022 line 74 at 152.4,50.8 rot 0
+part J5 value = text Conn_01x02 @ sch lay-12_solid_pads.kicad_sch note "from the Value field"
+pcbnet /AUX
+pcbnet /GND
+pcbnet /OUT
+pcbnet /VMAIN
+pin C1 1 name "" unit 1 net /VMAIN
+pin C1 1 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin C1 2 name "" unit 1 net /GND
+pin C1 2 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin H1 1 name 1 unit 1 net /GND
+pin H1 1 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /VMAIN
+pin J1 1 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /GND
+pin J1 2 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /VMAIN
+pin J2 1 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /GND
+pin J2 2 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /VMAIN
+pin J3 1 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /OUT
+pin J3 2 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /AUX
+pin J4 1 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /OUT
+pin J4 2 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /OUT
+pin J5 1 type = passive @ sch lay-12_solid_pads.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /GND
+pin J5 2 type = passive @ sch lay-12_solid_pads.kicad_sch
+sheet / name "" file lay-12_solid_pads.kicad_sch uuid /
+source file lay-12_solid_pads.kicad_pcb
+source file lay-12_solid_pads.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 6643239f633e14ea
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash cacf0181348c1ab1
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Mechanical:MountingHole_Pad description "Mounting hole with connection"
+symbol Mechanical:MountingHole_Pad field Description "Mounting hole with connection"
+symbol Mechanical:MountingHole_Pad field Reference H
+symbol Mechanical:MountingHole_Pad field Value MountingHole_Pad
+symbol Mechanical:MountingHole_Pad hash c68f0734db463e9b
+symbol Mechanical:MountingHole_Pad pin 1 unit 1 body 1 name 1 type passive style line
+symbol Mechanical:MountingHole_Pad units 1
+zone net /AUX layers B.Cu priority 0 connect solid clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 150,100 160,100 160,110 150,110
+zone net /GND layers B.Cu priority 0 connect solid clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 100,100 140,100 140,130 100,130
+zone net /OUT layers B.Cu priority 1 connect solid clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 122,112 128,112 128,121 122,121
+zone net /VMAIN layers F.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 100,100 140,100 140,130 100,130

@@ -9,6 +9,10 @@ check = "BOM-14"
 subjects = ["board rail-26_slow_rectifiers"]
 
 [[finding]]
+check = "BOM-16"
+subjects = ["part R1", "part R2", "part R3", "part R4"]
+
+[[finding]]
 check = "DBG-10"
 subjects = ["net +12V"]
 

@@ -1,0 +1,985 @@
+board draw-18_dense_sheet
+label /Dense/ local DENSE_A1 at 20.32,17.78 net /Dense/DENSE_A1
+label /Dense/ local DENSE_A2 at 20.32,35.56 net /Dense/DENSE_A2
+label /Dense/ local DENSE_A3 at 20.32,53.34 net /Dense/DENSE_A3
+label /Dense/ local DENSE_A4 at 20.32,71.12 net /Dense/DENSE_A4
+label /Dense/ local DENSE_A5 at 20.32,88.9 net /Dense/DENSE_A5
+label /Dense/ local DENSE_B1 at 20.32,27.94 net /Dense/DENSE_B1
+label /Dense/ local DENSE_B2 at 20.32,45.72 net /Dense/DENSE_B2
+label /Dense/ local DENSE_B3 at 20.32,63.5 net /Dense/DENSE_B3
+label /Dense/ local DENSE_B4 at 20.32,81.28 net /Dense/DENSE_B4
+label /Dense/ local DENSE_B5 at 20.32,99.06 net /Dense/DENSE_B5
+label /Rows/ local ROWS_A1 at 30.48,30.48 net /Rows/ROWS_A1
+label /Rows/ local ROWS_A2 at 30.48,45.72 net /Rows/ROWS_A2
+label /Rows/ local ROWS_B1 at 30.48,40.64 net /Rows/ROWS_B1
+label /Rows/ local ROWS_B2 at 30.48,55.88 net /Rows/ROWS_B2
+label /Sparse/ local SPARSE_A1 at 30.48,30.48 net /Sparse/SPARSE_A1
+label /Sparse/ local SPARSE_A2 at 30.48,55.88 net /Sparse/SPARSE_A2
+label /Sparse/ local SPARSE_B1 at 30.48,40.64 net /Sparse/SPARSE_B1
+label /Sparse/ local SPARSE_B2 at 30.48,66.04 net /Sparse/SPARSE_B2
+net /Dense/DENSE_A1 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Dense/DENSE_A1 kind named
+net /Dense/DENSE_A2 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Dense/DENSE_A2 kind named
+net /Dense/DENSE_A3 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Dense/DENSE_A3 kind named
+net /Dense/DENSE_A4 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Dense/DENSE_A4 kind named
+net /Dense/DENSE_A5 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Dense/DENSE_A5 kind named
+net /Dense/DENSE_B1 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Dense/DENSE_B1 kind named
+net /Dense/DENSE_B2 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Dense/DENSE_B2 kind named
+net /Dense/DENSE_B3 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Dense/DENSE_B3 kind named
+net /Dense/DENSE_B4 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Dense/DENSE_B4 kind named
+net /Dense/DENSE_B5 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Dense/DENSE_B5 kind named
+net /Rows/ROWS_A1 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Rows/ROWS_A1 kind named
+net /Rows/ROWS_A2 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Rows/ROWS_A2 kind named
+net /Rows/ROWS_B1 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Rows/ROWS_B1 kind named
+net /Rows/ROWS_B2 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Rows/ROWS_B2 kind named
+net /Sparse/SPARSE_A1 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Sparse/SPARSE_A1 kind named
+net /Sparse/SPARSE_A2 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Sparse/SPARSE_A2 kind named
+net /Sparse/SPARSE_B1 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Sparse/SPARSE_B1 kind named
+net /Sparse/SPARSE_B2 class = Default @ sch draw-18_dense_sheet.kicad_sch note "effective net class"
+net /Sparse/SPARSE_B2 kind named
+part R1 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R1 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R1 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R1 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R1 lib Device:R sheet /Dense/ symbol Device:R
+part R1 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-01000000000f line 28 at 20.32,22.86 rot 0
+part R1 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R2 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R2 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R2 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R2 lib Device:R sheet /Dense/ symbol Device:R
+part R2 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000012 line 35 at 40.64,22.86 rot 0
+part R2 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R3 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R3 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R3 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R3 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R3 lib Device:R sheet /Dense/ symbol Device:R
+part R3 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000017 line 44 at 60.96,22.86 rot 0
+part R3 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R4 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R4 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R4 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R4 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R4 lib Device:R sheet /Dense/ symbol Device:R
+part R4 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-01000000001c line 53 at 81.28,22.86 rot 0
+part R4 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R5 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R5 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R5 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R5 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R5 lib Device:R sheet /Dense/ symbol Device:R
+part R5 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000021 line 62 at 101.6,22.86 rot 0
+part R5 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R6 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R6 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R6 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R6 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R6 lib Device:R sheet /Dense/ symbol Device:R
+part R6 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000026 line 71 at 121.92,22.86 rot 0
+part R6 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R7 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R7 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R7 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R7 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R7 lib Device:R sheet /Dense/ symbol Device:R
+part R7 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-01000000002b line 80 at 142.24,22.86 rot 0
+part R7 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R8 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R8 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R8 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R8 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R8 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R8 lib Device:R sheet /Dense/ symbol Device:R
+part R8 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000030 line 89 at 162.56,22.86 rot 0
+part R8 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R9 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R9 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R9 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R9 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R9 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R9 lib Device:R sheet /Dense/ symbol Device:R
+part R9 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000043 line 112 at 20.32,40.64 rot 0
+part R9 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R10 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R10 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R10 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R10 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R10 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R10 lib Device:R sheet /Dense/ symbol Device:R
+part R10 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000046 line 119 at 40.64,40.64 rot 0
+part R10 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R11 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R11 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R11 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R11 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R11 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R11 lib Device:R sheet /Dense/ symbol Device:R
+part R11 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-01000000004b line 128 at 60.96,40.64 rot 0
+part R11 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R12 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R12 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R12 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R12 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R12 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R12 lib Device:R sheet /Dense/ symbol Device:R
+part R12 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000050 line 137 at 81.28,40.64 rot 0
+part R12 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R13 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R13 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R13 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R13 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R13 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R13 lib Device:R sheet /Dense/ symbol Device:R
+part R13 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000055 line 146 at 101.6,40.64 rot 0
+part R13 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R14 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R14 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R14 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R14 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R14 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R14 lib Device:R sheet /Dense/ symbol Device:R
+part R14 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-01000000005a line 155 at 121.92,40.64 rot 0
+part R14 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R15 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R15 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R15 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R15 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R15 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R15 lib Device:R sheet /Dense/ symbol Device:R
+part R15 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-01000000005f line 164 at 142.24,40.64 rot 0
+part R15 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R16 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R16 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R16 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R16 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R16 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R16 lib Device:R sheet /Dense/ symbol Device:R
+part R16 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000064 line 173 at 162.56,40.64 rot 0
+part R16 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R17 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R17 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R17 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R17 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R17 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R17 lib Device:R sheet /Dense/ symbol Device:R
+part R17 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000077 line 196 at 20.32,58.42 rot 0
+part R17 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R18 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R18 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R18 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R18 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R18 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R18 lib Device:R sheet /Dense/ symbol Device:R
+part R18 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-01000000007a line 203 at 40.64,58.42 rot 0
+part R18 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R19 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R19 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R19 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R19 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R19 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R19 lib Device:R sheet /Dense/ symbol Device:R
+part R19 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-01000000007f line 212 at 60.96,58.42 rot 0
+part R19 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R20 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R20 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R20 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R20 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R20 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R20 lib Device:R sheet /Dense/ symbol Device:R
+part R20 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000084 line 221 at 81.28,58.42 rot 0
+part R20 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R21 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R21 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R21 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R21 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R21 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R21 lib Device:R sheet /Dense/ symbol Device:R
+part R21 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000089 line 230 at 101.6,58.42 rot 0
+part R21 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R22 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R22 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R22 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R22 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R22 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R22 lib Device:R sheet /Dense/ symbol Device:R
+part R22 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-01000000008e line 239 at 121.92,58.42 rot 0
+part R22 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R23 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R23 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R23 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R23 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R23 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R23 lib Device:R sheet /Dense/ symbol Device:R
+part R23 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000093 line 248 at 142.24,58.42 rot 0
+part R23 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R24 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R24 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R24 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R24 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R24 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R24 lib Device:R sheet /Dense/ symbol Device:R
+part R24 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000098 line 257 at 162.56,58.42 rot 0
+part R24 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R25 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R25 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R25 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R25 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R25 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R25 lib Device:R sheet /Dense/ symbol Device:R
+part R25 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000ab line 280 at 20.32,76.2 rot 0
+part R25 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R26 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R26 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R26 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R26 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R26 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R26 lib Device:R sheet /Dense/ symbol Device:R
+part R26 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000ae line 287 at 40.64,76.2 rot 0
+part R26 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R27 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R27 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R27 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R27 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R27 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R27 lib Device:R sheet /Dense/ symbol Device:R
+part R27 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000b3 line 296 at 60.96,76.2 rot 0
+part R27 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R28 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R28 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R28 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R28 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R28 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R28 lib Device:R sheet /Dense/ symbol Device:R
+part R28 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000b8 line 305 at 81.28,76.2 rot 0
+part R28 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R29 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R29 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R29 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R29 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R29 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R29 lib Device:R sheet /Dense/ symbol Device:R
+part R29 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000bd line 314 at 101.6,76.2 rot 0
+part R29 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R30 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R30 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R30 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R30 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R30 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R30 lib Device:R sheet /Dense/ symbol Device:R
+part R30 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000c2 line 323 at 121.92,76.2 rot 0
+part R30 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R31 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R31 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R31 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R31 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R31 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R31 lib Device:R sheet /Dense/ symbol Device:R
+part R31 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000c7 line 332 at 142.24,76.2 rot 0
+part R31 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R32 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R32 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R32 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R32 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R32 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R32 lib Device:R sheet /Dense/ symbol Device:R
+part R32 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000cc line 341 at 162.56,76.2 rot 0
+part R32 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R33 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R33 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R33 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R33 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R33 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R33 lib Device:R sheet /Dense/ symbol Device:R
+part R33 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000df line 364 at 20.32,93.98 rot 0
+part R33 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R34 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R34 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R34 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R34 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R34 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R34 lib Device:R sheet /Dense/ symbol Device:R
+part R34 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000e2 line 371 at 40.64,93.98 rot 0
+part R34 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R35 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R35 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R35 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R35 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R35 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R35 lib Device:R sheet /Dense/ symbol Device:R
+part R35 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000e7 line 380 at 60.96,93.98 rot 0
+part R35 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R36 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R36 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R36 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R36 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R36 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R36 lib Device:R sheet /Dense/ symbol Device:R
+part R36 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000ec line 389 at 81.28,93.98 rot 0
+part R36 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R37 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R37 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R37 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R37 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R37 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R37 lib Device:R sheet /Dense/ symbol Device:R
+part R37 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000f1 line 398 at 101.6,93.98 rot 0
+part R37 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R38 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R38 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R38 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R38 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R38 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R38 lib Device:R sheet /Dense/ symbol Device:R
+part R38 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000f6 line 407 at 121.92,93.98 rot 0
+part R38 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R39 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R39 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R39 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R39 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R39 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R39 lib Device:R sheet /Dense/ symbol Device:R
+part R39 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-0100000000fb line 416 at 142.24,93.98 rot 0
+part R39 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R40 field Value = 10k @ sch draw-18_dense_sheet_dense.kicad_sch
+part R40 flag dnp = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R40 flag exclude_from_sim = no @ sch draw-18_dense_sheet_dense.kicad_sch
+part R40 flag in_bom = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R40 flag on_board = yes @ sch draw-18_dense_sheet_dense.kicad_sch
+part R40 lib Device:R sheet /Dense/ symbol Device:R
+part R40 unit 1 sheet /Dense/ uuid d1800000-0000-4000-8000-010000000100 line 425 at 162.56,93.98 rot 0
+part R40 value = text 10k @ sch draw-18_dense_sheet_dense.kicad_sch note "from the Value field"
+part R101 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R101 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R101 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R101 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R101 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R101 lib Device:R sheet /Rows/ symbol Device:R
+part R101 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-02000000001b line 40 at 30.48,35.56 rot 0
+part R101 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R102 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R102 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R102 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R102 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R102 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R102 lib Device:R sheet /Rows/ symbol Device:R
+part R102 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-02000000001e line 47 at 40.64,35.56 rot 0
+part R102 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R103 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R103 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R103 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R103 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R103 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R103 lib Device:R sheet /Rows/ symbol Device:R
+part R103 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000023 line 56 at 50.8,35.56 rot 0
+part R103 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R104 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R104 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R104 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R104 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R104 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R104 lib Device:R sheet /Rows/ symbol Device:R
+part R104 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000028 line 65 at 60.96,35.56 rot 0
+part R104 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R105 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R105 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R105 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R105 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R105 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R105 lib Device:R sheet /Rows/ symbol Device:R
+part R105 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-02000000002d line 74 at 71.12,35.56 rot 0
+part R105 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R106 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R106 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R106 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R106 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R106 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R106 lib Device:R sheet /Rows/ symbol Device:R
+part R106 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000032 line 83 at 81.28,35.56 rot 0
+part R106 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R107 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R107 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R107 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R107 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R107 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R107 lib Device:R sheet /Rows/ symbol Device:R
+part R107 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000037 line 92 at 91.44,35.56 rot 0
+part R107 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R108 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R108 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R108 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R108 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R108 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R108 lib Device:R sheet /Rows/ symbol Device:R
+part R108 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-02000000003c line 101 at 101.6,35.56 rot 0
+part R108 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R109 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R109 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R109 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R109 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R109 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R109 lib Device:R sheet /Rows/ symbol Device:R
+part R109 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000041 line 110 at 111.76,35.56 rot 0
+part R109 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R110 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R110 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R110 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R110 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R110 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R110 lib Device:R sheet /Rows/ symbol Device:R
+part R110 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000046 line 119 at 121.92,35.56 rot 0
+part R110 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R111 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R111 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R111 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R111 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R111 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R111 lib Device:R sheet /Rows/ symbol Device:R
+part R111 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-02000000004b line 128 at 132.08,35.56 rot 0
+part R111 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R112 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R112 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R112 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R112 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R112 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R112 lib Device:R sheet /Rows/ symbol Device:R
+part R112 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000050 line 137 at 142.24,35.56 rot 0
+part R112 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R113 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R113 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R113 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R113 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R113 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R113 lib Device:R sheet /Rows/ symbol Device:R
+part R113 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000055 line 146 at 152.4,35.56 rot 0
+part R113 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R114 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R114 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R114 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R114 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R114 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R114 lib Device:R sheet /Rows/ symbol Device:R
+part R114 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-02000000005a line 155 at 162.56,35.56 rot 0
+part R114 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R115 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R115 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R115 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R115 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R115 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R115 lib Device:R sheet /Rows/ symbol Device:R
+part R115 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000079 line 190 at 30.48,50.8 rot 0
+part R115 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R116 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R116 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R116 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R116 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R116 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R116 lib Device:R sheet /Rows/ symbol Device:R
+part R116 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-02000000007c line 197 at 40.64,50.8 rot 0
+part R116 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R117 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R117 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R117 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R117 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R117 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R117 lib Device:R sheet /Rows/ symbol Device:R
+part R117 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000081 line 206 at 50.8,50.8 rot 0
+part R117 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R118 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R118 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R118 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R118 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R118 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R118 lib Device:R sheet /Rows/ symbol Device:R
+part R118 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000086 line 215 at 60.96,50.8 rot 0
+part R118 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R119 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R119 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R119 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R119 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R119 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R119 lib Device:R sheet /Rows/ symbol Device:R
+part R119 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-02000000008b line 224 at 71.12,50.8 rot 0
+part R119 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R120 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R120 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R120 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R120 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R120 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R120 lib Device:R sheet /Rows/ symbol Device:R
+part R120 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000090 line 233 at 81.28,50.8 rot 0
+part R120 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R121 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R121 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R121 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R121 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R121 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R121 lib Device:R sheet /Rows/ symbol Device:R
+part R121 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-020000000095 line 242 at 91.44,50.8 rot 0
+part R121 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R122 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R122 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R122 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R122 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R122 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R122 lib Device:R sheet /Rows/ symbol Device:R
+part R122 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-02000000009a line 251 at 101.6,50.8 rot 0
+part R122 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R123 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R123 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R123 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R123 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R123 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R123 lib Device:R sheet /Rows/ symbol Device:R
+part R123 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-02000000009f line 260 at 111.76,50.8 rot 0
+part R123 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R124 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R124 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R124 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R124 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R124 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R124 lib Device:R sheet /Rows/ symbol Device:R
+part R124 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-0200000000a4 line 269 at 121.92,50.8 rot 0
+part R124 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R125 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R125 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R125 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R125 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R125 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R125 lib Device:R sheet /Rows/ symbol Device:R
+part R125 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-0200000000a9 line 278 at 132.08,50.8 rot 0
+part R125 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R126 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R126 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R126 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R126 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R126 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R126 lib Device:R sheet /Rows/ symbol Device:R
+part R126 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-0200000000ae line 287 at 142.24,50.8 rot 0
+part R126 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R127 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R127 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R127 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R127 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R127 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R127 lib Device:R sheet /Rows/ symbol Device:R
+part R127 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-0200000000b3 line 296 at 152.4,50.8 rot 0
+part R127 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R128 field Value = 10k @ sch draw-18_dense_sheet_rows.kicad_sch
+part R128 flag dnp = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R128 flag exclude_from_sim = no @ sch draw-18_dense_sheet_rows.kicad_sch
+part R128 flag in_bom = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R128 flag on_board = yes @ sch draw-18_dense_sheet_rows.kicad_sch
+part R128 lib Device:R sheet /Rows/ symbol Device:R
+part R128 unit 1 sheet /Rows/ uuid d1800000-0000-4000-8000-0200000000b8 line 305 at 162.56,50.8 rot 0
+part R128 value = text 10k @ sch draw-18_dense_sheet_rows.kicad_sch note "from the Value field"
+part R201 field Value = 10k @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R201 flag dnp = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R201 flag exclude_from_sim = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R201 flag in_bom = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R201 flag on_board = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R201 lib Device:R sheet /Sparse/ symbol Device:R
+part R201 unit 1 sheet /Sparse/ uuid d1800000-0000-4000-8000-030000000007 line 20 at 30.48,35.56 rot 0
+part R201 value = text 10k @ sch draw-18_dense_sheet_sparse.kicad_sch note "from the Value field"
+part R202 field Value = 10k @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R202 flag dnp = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R202 flag exclude_from_sim = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R202 flag in_bom = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R202 flag on_board = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R202 lib Device:R sheet /Sparse/ symbol Device:R
+part R202 unit 1 sheet /Sparse/ uuid d1800000-0000-4000-8000-03000000000a line 27 at 66.04,35.56 rot 0
+part R202 value = text 10k @ sch draw-18_dense_sheet_sparse.kicad_sch note "from the Value field"
+part R203 field Value = 10k @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R203 flag dnp = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R203 flag exclude_from_sim = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R203 flag in_bom = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R203 flag on_board = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R203 lib Device:R sheet /Sparse/ symbol Device:R
+part R203 unit 1 sheet /Sparse/ uuid d1800000-0000-4000-8000-03000000000f line 36 at 101.6,35.56 rot 0
+part R203 value = text 10k @ sch draw-18_dense_sheet_sparse.kicad_sch note "from the Value field"
+part R204 field Value = 10k @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R204 flag dnp = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R204 flag exclude_from_sim = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R204 flag in_bom = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R204 flag on_board = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R204 lib Device:R sheet /Sparse/ symbol Device:R
+part R204 unit 1 sheet /Sparse/ uuid d1800000-0000-4000-8000-030000000014 line 45 at 137.16,35.56 rot 0
+part R204 value = text 10k @ sch draw-18_dense_sheet_sparse.kicad_sch note "from the Value field"
+part R205 field Value = 10k @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R205 flag dnp = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R205 flag exclude_from_sim = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R205 flag in_bom = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R205 flag on_board = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R205 lib Device:R sheet /Sparse/ symbol Device:R
+part R205 unit 1 sheet /Sparse/ uuid d1800000-0000-4000-8000-03000000001f line 60 at 30.48,60.96 rot 0
+part R205 value = text 10k @ sch draw-18_dense_sheet_sparse.kicad_sch note "from the Value field"
+part R206 field Value = 10k @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R206 flag dnp = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R206 flag exclude_from_sim = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R206 flag in_bom = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R206 flag on_board = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R206 lib Device:R sheet /Sparse/ symbol Device:R
+part R206 unit 1 sheet /Sparse/ uuid d1800000-0000-4000-8000-030000000022 line 67 at 66.04,60.96 rot 0
+part R206 value = text 10k @ sch draw-18_dense_sheet_sparse.kicad_sch note "from the Value field"
+part R207 field Value = 10k @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R207 flag dnp = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R207 flag exclude_from_sim = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R207 flag in_bom = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R207 flag on_board = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R207 lib Device:R sheet /Sparse/ symbol Device:R
+part R207 unit 1 sheet /Sparse/ uuid d1800000-0000-4000-8000-030000000027 line 76 at 101.6,60.96 rot 0
+part R207 value = text 10k @ sch draw-18_dense_sheet_sparse.kicad_sch note "from the Value field"
+part R208 field Value = 10k @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R208 flag dnp = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R208 flag exclude_from_sim = no @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R208 flag in_bom = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R208 flag on_board = yes @ sch draw-18_dense_sheet_sparse.kicad_sch
+part R208 lib Device:R sheet /Sparse/ symbol Device:R
+part R208 unit 1 sheet /Sparse/ uuid d1800000-0000-4000-8000-03000000002c line 85 at 137.16,60.96 rot 0
+part R208 value = text 10k @ sch draw-18_dense_sheet_sparse.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /Dense/DENSE_A1
+pin R1 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R1 2 name "" unit 1 net /Dense/DENSE_B1
+pin R1 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R2 1 name "" unit 1 net /Dense/DENSE_A1
+pin R2 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R2 2 name "" unit 1 net /Dense/DENSE_B1
+pin R2 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R3 1 name "" unit 1 net /Dense/DENSE_A1
+pin R3 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R3 2 name "" unit 1 net /Dense/DENSE_B1
+pin R3 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R4 1 name "" unit 1 net /Dense/DENSE_A1
+pin R4 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R4 2 name "" unit 1 net /Dense/DENSE_B1
+pin R4 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R5 1 name "" unit 1 net /Dense/DENSE_A1
+pin R5 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R5 2 name "" unit 1 net /Dense/DENSE_B1
+pin R5 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R6 1 name "" unit 1 net /Dense/DENSE_A1
+pin R6 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R6 2 name "" unit 1 net /Dense/DENSE_B1
+pin R6 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R7 1 name "" unit 1 net /Dense/DENSE_A1
+pin R7 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R7 2 name "" unit 1 net /Dense/DENSE_B1
+pin R7 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R8 1 name "" unit 1 net /Dense/DENSE_A1
+pin R8 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R8 2 name "" unit 1 net /Dense/DENSE_B1
+pin R8 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R9 1 name "" unit 1 net /Dense/DENSE_A2
+pin R9 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R9 2 name "" unit 1 net /Dense/DENSE_B2
+pin R9 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R10 1 name "" unit 1 net /Dense/DENSE_A2
+pin R10 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R10 2 name "" unit 1 net /Dense/DENSE_B2
+pin R10 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R11 1 name "" unit 1 net /Dense/DENSE_A2
+pin R11 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R11 2 name "" unit 1 net /Dense/DENSE_B2
+pin R11 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R12 1 name "" unit 1 net /Dense/DENSE_A2
+pin R12 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R12 2 name "" unit 1 net /Dense/DENSE_B2
+pin R12 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R13 1 name "" unit 1 net /Dense/DENSE_A2
+pin R13 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R13 2 name "" unit 1 net /Dense/DENSE_B2
+pin R13 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R14 1 name "" unit 1 net /Dense/DENSE_A2
+pin R14 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R14 2 name "" unit 1 net /Dense/DENSE_B2
+pin R14 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R15 1 name "" unit 1 net /Dense/DENSE_A2
+pin R15 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R15 2 name "" unit 1 net /Dense/DENSE_B2
+pin R15 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R16 1 name "" unit 1 net /Dense/DENSE_A2
+pin R16 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R16 2 name "" unit 1 net /Dense/DENSE_B2
+pin R16 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R17 1 name "" unit 1 net /Dense/DENSE_A3
+pin R17 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R17 2 name "" unit 1 net /Dense/DENSE_B3
+pin R17 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R18 1 name "" unit 1 net /Dense/DENSE_A3
+pin R18 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R18 2 name "" unit 1 net /Dense/DENSE_B3
+pin R18 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R19 1 name "" unit 1 net /Dense/DENSE_A3
+pin R19 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R19 2 name "" unit 1 net /Dense/DENSE_B3
+pin R19 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R20 1 name "" unit 1 net /Dense/DENSE_A3
+pin R20 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R20 2 name "" unit 1 net /Dense/DENSE_B3
+pin R20 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R21 1 name "" unit 1 net /Dense/DENSE_A3
+pin R21 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R21 2 name "" unit 1 net /Dense/DENSE_B3
+pin R21 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R22 1 name "" unit 1 net /Dense/DENSE_A3
+pin R22 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R22 2 name "" unit 1 net /Dense/DENSE_B3
+pin R22 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R23 1 name "" unit 1 net /Dense/DENSE_A3
+pin R23 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R23 2 name "" unit 1 net /Dense/DENSE_B3
+pin R23 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R24 1 name "" unit 1 net /Dense/DENSE_A3
+pin R24 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R24 2 name "" unit 1 net /Dense/DENSE_B3
+pin R24 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R25 1 name "" unit 1 net /Dense/DENSE_A4
+pin R25 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R25 2 name "" unit 1 net /Dense/DENSE_B4
+pin R25 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R26 1 name "" unit 1 net /Dense/DENSE_A4
+pin R26 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R26 2 name "" unit 1 net /Dense/DENSE_B4
+pin R26 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R27 1 name "" unit 1 net /Dense/DENSE_A4
+pin R27 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R27 2 name "" unit 1 net /Dense/DENSE_B4
+pin R27 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R28 1 name "" unit 1 net /Dense/DENSE_A4
+pin R28 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R28 2 name "" unit 1 net /Dense/DENSE_B4
+pin R28 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R29 1 name "" unit 1 net /Dense/DENSE_A4
+pin R29 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R29 2 name "" unit 1 net /Dense/DENSE_B4
+pin R29 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R30 1 name "" unit 1 net /Dense/DENSE_A4
+pin R30 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R30 2 name "" unit 1 net /Dense/DENSE_B4
+pin R30 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R31 1 name "" unit 1 net /Dense/DENSE_A4
+pin R31 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R31 2 name "" unit 1 net /Dense/DENSE_B4
+pin R31 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R32 1 name "" unit 1 net /Dense/DENSE_A4
+pin R32 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R32 2 name "" unit 1 net /Dense/DENSE_B4
+pin R32 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R33 1 name "" unit 1 net /Dense/DENSE_A5
+pin R33 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R33 2 name "" unit 1 net /Dense/DENSE_B5
+pin R33 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R34 1 name "" unit 1 net /Dense/DENSE_A5
+pin R34 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R34 2 name "" unit 1 net /Dense/DENSE_B5
+pin R34 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R35 1 name "" unit 1 net /Dense/DENSE_A5
+pin R35 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R35 2 name "" unit 1 net /Dense/DENSE_B5
+pin R35 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R36 1 name "" unit 1 net /Dense/DENSE_A5
+pin R36 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R36 2 name "" unit 1 net /Dense/DENSE_B5
+pin R36 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R37 1 name "" unit 1 net /Dense/DENSE_A5
+pin R37 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R37 2 name "" unit 1 net /Dense/DENSE_B5
+pin R37 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R38 1 name "" unit 1 net /Dense/DENSE_A5
+pin R38 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R38 2 name "" unit 1 net /Dense/DENSE_B5
+pin R38 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R39 1 name "" unit 1 net /Dense/DENSE_A5
+pin R39 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R39 2 name "" unit 1 net /Dense/DENSE_B5
+pin R39 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R40 1 name "" unit 1 net /Dense/DENSE_A5
+pin R40 1 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R40 2 name "" unit 1 net /Dense/DENSE_B5
+pin R40 2 type = passive @ sch draw-18_dense_sheet_dense.kicad_sch
+pin R101 1 name "" unit 1 net /Rows/ROWS_A1
+pin R101 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R101 2 name "" unit 1 net /Rows/ROWS_B1
+pin R101 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R102 1 name "" unit 1 net /Rows/ROWS_A1
+pin R102 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R102 2 name "" unit 1 net /Rows/ROWS_B1
+pin R102 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R103 1 name "" unit 1 net /Rows/ROWS_A1
+pin R103 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R103 2 name "" unit 1 net /Rows/ROWS_B1
+pin R103 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R104 1 name "" unit 1 net /Rows/ROWS_A1
+pin R104 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R104 2 name "" unit 1 net /Rows/ROWS_B1
+pin R104 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R105 1 name "" unit 1 net /Rows/ROWS_A1
+pin R105 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R105 2 name "" unit 1 net /Rows/ROWS_B1
+pin R105 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R106 1 name "" unit 1 net /Rows/ROWS_A1
+pin R106 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R106 2 name "" unit 1 net /Rows/ROWS_B1
+pin R106 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R107 1 name "" unit 1 net /Rows/ROWS_A1
+pin R107 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R107 2 name "" unit 1 net /Rows/ROWS_B1
+pin R107 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R108 1 name "" unit 1 net /Rows/ROWS_A1
+pin R108 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R108 2 name "" unit 1 net /Rows/ROWS_B1
+pin R108 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R109 1 name "" unit 1 net /Rows/ROWS_A1
+pin R109 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R109 2 name "" unit 1 net /Rows/ROWS_B1
+pin R109 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R110 1 name "" unit 1 net /Rows/ROWS_A1
+pin R110 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R110 2 name "" unit 1 net /Rows/ROWS_B1
+pin R110 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R111 1 name "" unit 1 net /Rows/ROWS_A1
+pin R111 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R111 2 name "" unit 1 net /Rows/ROWS_B1
+pin R111 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R112 1 name "" unit 1 net /Rows/ROWS_A1
+pin R112 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R112 2 name "" unit 1 net /Rows/ROWS_B1
+pin R112 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R113 1 name "" unit 1 net /Rows/ROWS_A1
+pin R113 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R113 2 name "" unit 1 net /Rows/ROWS_B1
+pin R113 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R114 1 name "" unit 1 net /Rows/ROWS_A1
+pin R114 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R114 2 name "" unit 1 net /Rows/ROWS_B1
+pin R114 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R115 1 name "" unit 1 net /Rows/ROWS_A2
+pin R115 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R115 2 name "" unit 1 net /Rows/ROWS_B2
+pin R115 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R116 1 name "" unit 1 net /Rows/ROWS_A2
+pin R116 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R116 2 name "" unit 1 net /Rows/ROWS_B2
+pin R116 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R117 1 name "" unit 1 net /Rows/ROWS_A2
+pin R117 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R117 2 name "" unit 1 net /Rows/ROWS_B2
+pin R117 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R118 1 name "" unit 1 net /Rows/ROWS_A2
+pin R118 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R118 2 name "" unit 1 net /Rows/ROWS_B2
+pin R118 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R119 1 name "" unit 1 net /Rows/ROWS_A2
+pin R119 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R119 2 name "" unit 1 net /Rows/ROWS_B2
+pin R119 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R120 1 name "" unit 1 net /Rows/ROWS_A2
+pin R120 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R120 2 name "" unit 1 net /Rows/ROWS_B2
+pin R120 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R121 1 name "" unit 1 net /Rows/ROWS_A2
+pin R121 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R121 2 name "" unit 1 net /Rows/ROWS_B2
+pin R121 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R122 1 name "" unit 1 net /Rows/ROWS_A2
+pin R122 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R122 2 name "" unit 1 net /Rows/ROWS_B2
+pin R122 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R123 1 name "" unit 1 net /Rows/ROWS_A2
+pin R123 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R123 2 name "" unit 1 net /Rows/ROWS_B2
+pin R123 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R124 1 name "" unit 1 net /Rows/ROWS_A2
+pin R124 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R124 2 name "" unit 1 net /Rows/ROWS_B2
+pin R124 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R125 1 name "" unit 1 net /Rows/ROWS_A2
+pin R125 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R125 2 name "" unit 1 net /Rows/ROWS_B2
+pin R125 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R126 1 name "" unit 1 net /Rows/ROWS_A2
+pin R126 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R126 2 name "" unit 1 net /Rows/ROWS_B2
+pin R126 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R127 1 name "" unit 1 net /Rows/ROWS_A2
+pin R127 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R127 2 name "" unit 1 net /Rows/ROWS_B2
+pin R127 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R128 1 name "" unit 1 net /Rows/ROWS_A2
+pin R128 1 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R128 2 name "" unit 1 net /Rows/ROWS_B2
+pin R128 2 type = passive @ sch draw-18_dense_sheet_rows.kicad_sch
+pin R201 1 name "" unit 1 net /Sparse/SPARSE_A1
+pin R201 1 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R201 2 name "" unit 1 net /Sparse/SPARSE_B1
+pin R201 2 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R202 1 name "" unit 1 net /Sparse/SPARSE_A1
+pin R202 1 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R202 2 name "" unit 1 net /Sparse/SPARSE_B1
+pin R202 2 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R203 1 name "" unit 1 net /Sparse/SPARSE_A1
+pin R203 1 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R203 2 name "" unit 1 net /Sparse/SPARSE_B1
+pin R203 2 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R204 1 name "" unit 1 net /Sparse/SPARSE_A1
+pin R204 1 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R204 2 name "" unit 1 net /Sparse/SPARSE_B1
+pin R204 2 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R205 1 name "" unit 1 net /Sparse/SPARSE_A2
+pin R205 1 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R205 2 name "" unit 1 net /Sparse/SPARSE_B2
+pin R205 2 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R206 1 name "" unit 1 net /Sparse/SPARSE_A2
+pin R206 1 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R206 2 name "" unit 1 net /Sparse/SPARSE_B2
+pin R206 2 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R207 1 name "" unit 1 net /Sparse/SPARSE_A2
+pin R207 1 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R207 2 name "" unit 1 net /Sparse/SPARSE_B2
+pin R207 2 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R208 1 name "" unit 1 net /Sparse/SPARSE_A2
+pin R208 1 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+pin R208 2 name "" unit 1 net /Sparse/SPARSE_B2
+pin R208 2 type = passive @ sch draw-18_dense_sheet_sparse.kicad_sch
+sheet / name "" file draw-18_dense_sheet.kicad_sch uuid /
+sheet /Dense/ name Dense file draw-18_dense_sheet_dense.kicad_sch uuid /d1800000-0000-4000-8000-100000000001 page 2
+sheet /Rows/ name Rows file draw-18_dense_sheet_rows.kicad_sch uuid /d1800000-0000-4000-8000-100000000002 page 3
+sheet /Sparse/ name Sparse file draw-18_dense_sheet_sparse.kicad_sch uuid /d1800000-0000-4000-8000-100000000003 page 4
+source file draw-18_dense_sheet.kicad_sch
+source file draw-18_dense_sheet_dense.kicad_sch
+source file draw-18_dense_sheet_rows.kicad_sch
+source file draw-18_dense_sheet_sparse.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7f7587bd4e54ea91
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1

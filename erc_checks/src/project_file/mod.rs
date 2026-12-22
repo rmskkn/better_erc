@@ -40,6 +40,9 @@
 //! [i2c]
 //! bus_speed = "400k"
 //!
+//! [libraries]
+//! read = "yes"
+//!
 //! [parts]
 //! lock = "parts.lock.toml"
 //!
@@ -293,7 +296,7 @@ impl ProjectFile {
                 "connectors" => intent::read_connectors(&mut r, v, &mut config)?,
                 "derating" => read_derating(&mut r, v, &mut config.derating)?,
                 "checks" => read_checks(&mut r, v, &mut config)?,
-                table @ ("drawing" | "grounds" | "i2c") => {
+                table @ ("drawing" | "grounds" | "i2c" | "libraries") => {
                     read_settings(&mut r, table, v, &mut config)?;
                 }
                 "waiver" => waivers = read_waivers(&mut r, v)?,
@@ -781,7 +784,7 @@ fn setting_text(r: &Reader, path: &str, v: &Value) -> Result<String, ProjectFile
     }
 }
 
-/// A shared setting table (`[drawing]`, `[grounds]`, `[i2c]`), flattened to its dotted keys (`drawing.fields.hide_defaults`)
+/// A shared setting table (`[drawing]`, `[grounds]`, `[i2c]`, `[libraries]`), flattened to its dotted keys (`drawing.fields.hide_defaults`)
 fn read_settings(
     r: &mut Reader,
     path: &str,

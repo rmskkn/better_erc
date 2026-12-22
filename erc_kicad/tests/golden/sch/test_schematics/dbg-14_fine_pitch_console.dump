@@ -1,0 +1,110 @@
+board dbg-14_fine_pitch_console
+label / local CONSOLE_RX at 67.38,30 net /CONSOLE_RX
+label / local CONSOLE_RX at 112.38,30 net /CONSOLE_RX
+label / local CONSOLE_TX at 67.38,27.46 net /CONSOLE_TX
+label / local CONSOLE_TX at 112.38,27.46 net /CONSOLE_TX
+label / power +3V3 at 24.92,22.38 net +3V3
+label / power +3V3 at 67.38,22.38 net +3V3
+label / power +3V3 at 112.38,22.38 net +3V3
+label / power GND at 24.92,24.92 net GND
+label / power GND at 67.38,24.92 net GND
+label / power GND at 112.38,24.92 net GND
+net +3V3 class = Default @ sch dbg-14_fine_pitch_console.kicad_sch note "effective net class"
+net +3V3 kind power
+net /CONSOLE_RX class = Default @ sch dbg-14_fine_pitch_console.kicad_sch note "effective net class"
+net /CONSOLE_RX kind named
+net /CONSOLE_TX class = Default @ sch dbg-14_fine_pitch_console.kicad_sch note "effective net class"
+net /CONSOLE_TX kind named
+net GND class = Default @ sch dbg-14_fine_pitch_console.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Value = PWR @ sch dbg-14_fine_pitch_console.kicad_sch
+part J1 flag dnp = no @ sch dbg-14_fine_pitch_console.kicad_sch
+part J1 flag exclude_from_sim = no @ sch dbg-14_fine_pitch_console.kicad_sch
+part J1 flag in_bom = yes @ sch dbg-14_fine_pitch_console.kicad_sch
+part J1 flag on_board = yes @ sch dbg-14_fine_pitch_console.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid db910014-0000-4000-8000-000000000001 line 63 at 30,30 rot 0
+part J1 value = text PWR @ sch dbg-14_fine_pitch_console.kicad_sch note "from the Value field"
+part J2 field Footprint = Connector_FFC-FPC:Hirose_FH12-4S-0.5SH_1x04-1MP_P0.50mm_Horizontal @ sch dbg-14_fine_pitch_console.kicad_sch
+part J2 field Value = CONSOLE @ sch dbg-14_fine_pitch_console.kicad_sch
+part J2 flag dnp = no @ sch dbg-14_fine_pitch_console.kicad_sch
+part J2 flag exclude_from_sim = no @ sch dbg-14_fine_pitch_console.kicad_sch
+part J2 flag in_bom = yes @ sch dbg-14_fine_pitch_console.kicad_sch
+part J2 flag on_board = yes @ sch dbg-14_fine_pitch_console.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid db910014-0000-4000-8000-000000000019 line 111 at 117.46,24.92 rot 0
+part J2 value = text CONSOLE @ sch dbg-14_fine_pitch_console.kicad_sch note "from the Value field"
+part U1 field Value = MCU_UART @ sch dbg-14_fine_pitch_console.kicad_sch
+part U1 flag dnp = no @ sch dbg-14_fine_pitch_console.kicad_sch
+part U1 flag exclude_from_sim = no @ sch dbg-14_fine_pitch_console.kicad_sch
+part U1 flag in_bom = yes @ sch dbg-14_fine_pitch_console.kicad_sch
+part U1 flag on_board = yes @ sch dbg-14_fine_pitch_console.kicad_sch
+part U1 lib MCU_Fixture:MCU_UART sheet / symbol MCU_Fixture:MCU_UART
+part U1 unit 1 sheet / uuid db910014-0000-4000-8000-000000000008 line 85 at 75,30 rot 0
+part U1 value = text MCU_UART @ sch dbg-14_fine_pitch_console.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch dbg-14_fine_pitch_console.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch dbg-14_fine_pitch_console.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +3V3
+pin J2 1 type = passive @ sch dbg-14_fine_pitch_console.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch dbg-14_fine_pitch_console.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /CONSOLE_TX
+pin J2 3 type = passive @ sch dbg-14_fine_pitch_console.kicad_sch
+pin J2 4 name Pin_4 unit 1 net /CONSOLE_RX
+pin J2 4 type = passive @ sch dbg-14_fine_pitch_console.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch dbg-14_fine_pitch_console.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch dbg-14_fine_pitch_console.kicad_sch
+pin U1 3 name PA9/USART1_TX unit 1 net /CONSOLE_TX
+pin U1 3 type = bidirectional @ sch dbg-14_fine_pitch_console.kicad_sch
+pin U1 4 name PA10/USART1_RX unit 1 net /CONSOLE_RX
+pin U1 4 type = bidirectional @ sch dbg-14_fine_pitch_console.kicad_sch
+sheet / name "" file dbg-14_fine_pitch_console.kicad_sch uuid /
+source file dbg-14_fine_pitch_console.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 9d5a102eadbd54ad
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 9c9b71d5af45b433
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol MCU_Fixture:MCU_UART description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_UART field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_UART field Reference U
+symbol MCU_Fixture:MCU_UART field Value MCU_UART
+symbol MCU_Fixture:MCU_UART hash b226805bd6750c54
+symbol MCU_Fixture:MCU_UART pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_UART pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_UART pin 3 unit 1 body 1 name PA9/USART1_TX type bidirectional style line
+symbol MCU_Fixture:MCU_UART pin 4 unit 1 body 1 name PA10/USART1_RX type bidirectional style line
+symbol MCU_Fixture:MCU_UART units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

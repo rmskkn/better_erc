@@ -1,4 +1,4 @@
-//! `berc net` and `berc part` on `tests/fixtures/lookup`: a divider into an MCU pin, a net through a series
+//! `berc net`, `berc part` and `berc parts list` on `tests/fixtures/lookup`: a divider into an MCU pin, a net through a series
 //! resistor and a hierarchical label to a part on another rail, a DNP pull-down, and a divider from a net named
 //! like a rail that a hub's output drives. The text and JSON are compared with
 //! goldens beside the fixture; `BLESS=1 cargo test -p berc --test cli lookup` rewrites them.
@@ -124,6 +124,42 @@ fn part_pins() {
     assert!(
         stderr.starts_with("berc: error: R matches 6 of them"),
         "{stderr}"
+    );
+}
+
+/// `berc parts list` gives each part as `berc part` does, with pin uses; a design that does not open fails alone
+#[test]
+fn parts_of_designs() {
+    let json = shown(&["parts", "list", &design(), "--format", "json"]);
+    let report: serde_json::Value = serde_json::from_str(&json).expect("JSON");
+    assert_eq!(report["schema"], 1);
+    let parts = report["designs"][0]["parts"].as_array().expect("parts");
+    let part = |reference: &str| {
+        parts
+            .iter()
+            .find(|p| p["reference"] == reference)
+            .expect("the part is listed")
+    };
+    let u1 = part("U1");
+    assert_eq!(u1["symbol"], "Fixture:MCU");
+    assert_eq!(u1["pins"][0]["use"], "supply");
+    assert_eq!(u1["pins"][1]["use"], "ground");
+    assert_eq!(part("R4")["dnp"], true);
+    let alone = shown(&["part", "U1", &design(), "--json"]);
+    let alone: serde_json::Value = serde_json::from_str(&alone).expect("JSON");
+    assert_eq!(*u1, alone);
+
+    let out = berc(&["parts", "list", "/nonexistent/board", &design()]);
+    assert_eq!(out.status.code(), Some(2));
+    let text = String::from_utf8(out.stdout).expect("UTF-8 output");
+    assert!(text.starts_with("/nonexistent/board  not read: "), "{text}");
+    let lines: Vec<&str> = text.lines().map(str::trim).collect();
+    assert!(lines.iter().any(|l| l.starts_with("U1 ")), "{text}");
+    assert!(
+        lines
+            .iter()
+            .any(|l| l.starts_with("R4 ") && l.ends_with("DNP")),
+        "{text}"
     );
 }
 

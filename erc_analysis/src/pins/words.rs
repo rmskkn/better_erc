@@ -156,6 +156,8 @@ fn select_word(word: &str, low: bool, context: &Context) -> Option<Reading> {
         }
         "CE" if context.spi => usually_low(select),
         "WP" if memory && context.spi => usually_low(PinUse::WriteProtect { active_low: true }),
+        // The write control of an I2C EEPROM is barred as it takes writes while low: high protects the memory
+        "WC" if memory => Some(Reading::sure(PinUse::WriteProtect { active_low: false })),
         "HOLD" if memory && context.spi => usually_low(PinUse::Hold { active_low: true }),
         "OE" if memory => usually_low(PinUse::OutputEnable { active_low: true }),
         _ => None,

@@ -1,0 +1,25 @@
+[docs]
+DS12589 = "STMicroelectronics STM32G431, DS12589 Rev. 6"
+
+[[part]]
+name = "STM32G431"
+match = ["STM32G431*"]
+
+[part.figures]
+reset_delay = { typ = 250e-6, max = 400e-6, doc = "DS12589 table 19 p. 72, tRSTTEMPO" }
+vin = { min = 1.71, max = 3.6, doc = "DS12589 table 17 p. 71" }
+vin_abs_max = { max = 4.0, doc = "DS12589 table 14 p. 69" }
+
+[[part.pin]]
+names = ["VDD", "VDDA", "VBAT"]
+abs_max = { volts = 4.0 }
+operating_max = { volts = 3.6 }
+doc = "DS12589 table 14 p. 69, table 17 p. 71"
+
+[[part.pin]]
+names = ["PG10", "NRST"]
+supply = "VDD"
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+pull = { side = "up", ohms = { min = 25e3, typ = 40e3, max = 55e3, doc = "DS12589 table 57 p. 116" }, doc = "DS12589 table 57 p. 116" }
+doc = "DS12589 table 57 p. 116"

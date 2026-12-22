@@ -5,8 +5,9 @@
 mod embedded;
 mod file;
 mod pattern;
+mod pin_merge;
 
-use crate::mpn::mpns;
+use crate::mpn::{mpn_entries, mpns};
 use erc_model::PartId;
 use erc_model::part_data::PartEntry;
 use erc_model::view::View;
@@ -259,6 +260,18 @@ pub const FIGURES: &[FigureKey] = &[
         "the output current a regulator or switch is rated for",
     ),
     key(
+        "isolation_dc",
+        "V",
+        Bound::Max,
+        "the DC voltage an isolation barrier withstands for one minute, where the datasheet gives no RMS one",
+    ),
+    key(
+        "isolation_rms",
+        "V",
+        Bound::Max,
+        "the RMS voltage an isolation barrier withstands for one minute (VISO)",
+    ),
+    key(
         "junction_max",
         "°C",
         Bound::Max,
@@ -347,6 +360,12 @@ pub const FIGURES: &[FigureKey] = &[
         "Ω",
         Bound::Max,
         "the highest source resistance the datasheet allows at an amplifier's reference pin",
+    ),
+    key(
+        "reset_delay",
+        "s",
+        Bound::Any,
+        "how long an MCU holds itself in reset after its supply has risen",
     ),
     key(
         "reverse_recovery",
@@ -541,6 +560,30 @@ impl<'a> Database<'a> {
     }
 }
 
+/// Whether an entry's documents are of this maker (`Raspberry Pi`); a name of one or two letters tells too little
+fn is_of_maker(entry: &Entry, maker: &str) -> bool {
+    let plain = |text: &str| {
+        text.chars()
+            .filter(char::is_ascii_alphanumeric)
+            .collect::<String>()
+            .to_ascii_lowercase()
+    };
+    let maker = plain(maker);
+    maker.len() > 2 && entry.docs.iter().any(|d| plain(d).contains(&maker))
+}
+
+/// The entry of a Value beside MPNs that have none: some order codes do not name the part (`SC1510-A4` is an
+/// RP2350). Every maker beside the MPNs has to be the entry's, or it would describe another maker's part.
+fn by_value<'a>(database: &Database<'a>, value: &str, makers: &[&str]) -> Option<&'a Entry> {
+    if !value.contains(|c: char| c.is_ascii_digit()) {
+        return None;
+    }
+    match database.find(value) {
+        Found::One(entry) if makers.iter().all(|m| is_of_maker(entry, m)) => Some(entry),
+        Found::One(_) | Found::Nothing | Found::Tie(..) => None,
+    }
+}
+
 /// The part numbers a part is looked up by, the best first: its MPN fields; without one its Value; without a Value
 /// that could be a part number its symbol's library name. A symbol is often drawn for another part than the one
 /// fitted, so its name never speaks against a number on the part.
@@ -575,6 +618,24 @@ fn project_entries(project: &ProjectParts, errors: &mut Vec<PartFileError>) -> V
     out
 }
 
+/// The entry of each part number, `None` for one that no entry or several match: for a part that names several, of
+/// which [`BoardParts`] keeps the first
+pub fn entries_of(project: &ProjectParts, numbers: &[&str]) -> Vec<Option<PartEntry>> {
+    let own = project_entries(project, &mut Vec::new());
+    let database = Database::new(&own, &builtin().0);
+    numbers
+        .iter()
+        .map(|number| match database.find(number) {
+            Found::One(entry) => Some(PartEntry {
+                file: entry.file.clone(),
+                entry: entry.name.clone(),
+                data: entry.data_of(number),
+            }),
+            Found::Nothing | Found::Tie(..) => None,
+        })
+        .collect()
+}
+
 impl BoardParts {
     /// The entry of every fitted part that one matches
     pub fn of(view: View, project: &ProjectParts) -> BoardParts {
@@ -584,8 +645,18 @@ impl BoardParts {
         let database = Database::new(&own, builtin);
         let mut entries = BTreeMap::new();
         for part in view.fitted_components() {
-            for number in part_numbers(view, part) {
-                match database.find(number) {
+            let mut found = part_numbers(view, part)
+                .into_iter()
+                .map(|number| (number, database.find(number)))
+                .find(|(_, found)| !matches!(found, Found::Nothing));
+            if found.is_none() {
+                let mpns = mpn_entries(view, part);
+                let makers: Vec<&str> = mpns.iter().filter_map(|m| Some(m.maker?.1)).collect();
+                let value = view.value_text(part).unwrap_or_default().trim();
+                found = by_value(&database, value, &makers).map(|e| (value, Found::One(e)));
+            }
+            if let Some((number, found)) = found {
+                match found {
                     Found::Nothing => {}
                     Found::One(entry) => {
                         entries.insert(
@@ -596,7 +667,6 @@ impl BoardParts {
                                 data: entry.data_of(number),
                             },
                         );
-                        break;
                     }
                     Found::Tie(a, b) => {
                         let tie = PartFileError {
@@ -610,7 +680,6 @@ impl BoardParts {
                         if !errors.contains(&tie) {
                             errors.push(tie);
                         }
-                        break;
                     }
                 }
             }
@@ -720,6 +789,30 @@ mod tests {
         assert_eq!(found(&database, "EX10033"), None, "the entry is replaced");
         assert_eq!(found(&database, "EX10018").as_deref(), Some("A"));
         assert_eq!(found(&database, "EX200").as_deref(), Some("C"));
+    }
+
+    #[test]
+    fn the_figures_of_each_number() {
+        let entries = entries_of(&BTreeMap::new(), &["TLV70218DBVR", "TLV70233DBVR", "none"]);
+        let outputs: Vec<Option<f64>> = entries
+            .iter()
+            .map(|e| e.as_ref()?.data.figures.get("vout")?.typ)
+            .collect();
+        assert_eq!(outputs, [Some(1.8), Some(3.3), None]);
+    }
+
+    #[test]
+    fn a_value_beside_an_order_code() {
+        let mut ex = entry("A", "EX100*");
+        ex.docs = vec!["Example Semi EX100, DS1 Rev. 3".to_owned()];
+        let builtin = [ex];
+        let database = Database::new(&[], &builtin);
+        let found = |value, makers: &[&str]| by_value(&database, value, makers).is_some();
+        assert!(found("EX100B", &[]));
+        assert!(found("EX100B", &["Example-Semi"]));
+        assert!(!found("EX100B", &["Example Semi", "Other Maker"]));
+        assert!(!found("EX100B", &["EX"]), "too short to tell");
+        assert!(!found("EX200", &[]));
     }
 
     #[test]

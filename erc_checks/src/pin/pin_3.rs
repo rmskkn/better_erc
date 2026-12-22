@@ -1,9 +1,9 @@
 //! `PIN-3` Power outputs on connectors from nets used on board
 
-use super::{Way, designators, loads_on, pin_list, ports, power_path};
+use super::{Port, Way, designators, input_kind, loads_on, pin_list, ports, power_path};
 use crate::meta::*;
 use crate::{Ctx, Finding};
-use erc_analysis::feed::LinkKind;
+use erc_analysis::feed::{LinkKind, SourceKind};
 use erc_model::{NetId, PartId};
 use std::collections::BTreeSet;
 
@@ -19,6 +19,47 @@ static META: CheckMeta = CheckMeta {
     overlaps: &[],
     params: &[],
 };
+
+/// The parts in series between the port and the supply it hands out, by the shortest way; a converter's own inductor
+/// belongs to the supply. The supply is a regulator, load switch or power output, else the power connector or battery
+/// whose rail is passed on. `None` when no supply reaches the port.
+fn supply_path(cx: &Ctx, port: &Port) -> Option<Vec<PartId>> {
+    let feeds = cx.feeds();
+    let made = |net: NetId| {
+        feeds.sources_on(net).iter().any(|s| {
+            matches!(
+                s.kind,
+                SourceKind::Regulator | SourceKind::LoadSwitch | SourceKind::PowerOut
+            )
+        })
+    };
+    let brought_in = |net: NetId| {
+        feeds
+            .sources_on(net)
+            .iter()
+            .any(|s| s.part != port.part && input_kind(cx.classes().get(s.part)))
+    };
+    let shortest = |is_supply: &dyn Fn(NetId) -> bool| {
+        feeds
+            .sources
+            .keys()
+            .copied()
+            .filter(|net| is_supply(*net))
+            .filter_map(|net| feeds.reach([net], &power_path).remove(&port.net))
+            .min_by_key(Vec::len)
+    };
+    let switching = &cx.power().switching_nodes;
+    let own_inductor = |part: PartId| {
+        feeds.links.iter().any(|l| {
+            l.part == part
+                && l.kind == LinkKind::Inductor
+                && (switching.contains(&l.a) || switching.contains(&l.b))
+        })
+    };
+    let mut path = shortest(&made).or_else(|| shortest(&brought_in))?;
+    path.retain(|p| !own_inductor(*p));
+    Some(path)
+}
 
 impl Check for Pin3 {
     fn meta(&self) -> &'static CheckMeta {
@@ -50,20 +91,17 @@ impl Check for Pin3 {
                         .any(|l| l.part == *p && l.kind == LinkKind::Fuse)
                 })
             });
-            let between: BTreeSet<PartId> = load_nets
-                .iter()
-                .flat_map(|n| region[n].iter().copied())
-                .collect();
-            let path = if between.is_empty() {
-                "directly".to_string()
-            } else {
-                format!("through {} only", designators(cx, between.iter().copied()))
+            let supply = supply_path(cx, &port);
+            let path = match &supply {
+                Some(parts) if parts.is_empty() => "directly".to_owned(),
+                Some(parts) => format!("through {} only", designators(cx, parts.iter().copied())),
+                None => "with no load switch".to_owned(),
             };
             let mut f = cx
                 .finding(&META)
                 .pins(port.pins.iter().copied())
                 .net(port.net)
-                .related_parts(between.iter().copied())
+                .related_parts(supply.into_iter().flatten())
                 .related_parts(loads.iter().map(|p| b.pin(*p).part))
                 .message(format!(
                     "{} hands {} out to the connector {path}: a short there pulls down the rail {} run from",
@@ -96,6 +134,21 @@ mod tests {
                 "PIN-3:net +5V0_OUT|pin J2.2"
             ],
             "{found:?}"
+        );
+    }
+
+    #[test]
+    fn the_parts_from_the_supply_to_the_port() {
+        // The jack feeds the header through FB1 and the regulator through D1, which is not on the way to the header
+        let report = crate::testing::report_with(
+            &super::Pin3,
+            "pin-3_series_parts",
+            &crate::RunOptions::default(),
+        );
+        let messages: Vec<&str> = report.findings.iter().map(|f| f.message.as_str()).collect();
+        assert!(
+            matches!(messages[..], [m] if m.contains("connector through FB1 only")),
+            "{messages:?}"
         );
     }
 }

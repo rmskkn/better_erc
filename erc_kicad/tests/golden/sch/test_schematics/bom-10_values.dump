@@ -71,13 +71,17 @@ net unconnected-(R13-Pad1) class = Default @ sch bom-10_values.kicad_sch note "e
 net unconnected-(R13-Pad1) kind unconnected
 net unconnected-(R13-Pad2) class = Default @ sch bom-10_values.kicad_sch note "effective net class"
 net unconnected-(R13-Pad2) kind unconnected
+net unconnected-(R14-Pad1) class = Default @ sch bom-10_values.kicad_sch note "effective net class"
+net unconnected-(R14-Pad1) kind unconnected
+net unconnected-(R14-Pad2) class = Default @ sch bom-10_values.kicad_sch note "effective net class"
+net unconnected-(R14-Pad2) kind unconnected
 part C1 field Value = "100n 50V X7R" @ sch bom-10_values.kicad_sch
 part C1 flag dnp = no @ sch bom-10_values.kicad_sch
 part C1 flag exclude_from_sim = no @ sch bom-10_values.kicad_sch
 part C1 flag in_bom = yes @ sch bom-10_values.kicad_sch
 part C1 flag on_board = yes @ sch bom-10_values.kicad_sch
 part C1 lib Fixture:C sheet / symbol Fixture:C
-part C1 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000010 line 255 at 75,80 rot 0
+part C1 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000010 line 263 at 75,80 rot 0
 part C1 value = text "100n 50V X7R" @ sch bom-10_values.kicad_sch note "from the Value field"
 part C2 field Value = 4.8n @ sch bom-10_values.kicad_sch
 part C2 flag dnp = no @ sch bom-10_values.kicad_sch
@@ -85,7 +89,7 @@ part C2 flag exclude_from_sim = no @ sch bom-10_values.kicad_sch
 part C2 flag in_bom = yes @ sch bom-10_values.kicad_sch
 part C2 flag on_board = yes @ sch bom-10_values.kicad_sch
 part C2 lib Fixture:C sheet / symbol Fixture:C
-part C2 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000013 line 263 at 90,80 rot 0
+part C2 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000013 line 271 at 90,80 rot 0
 part C2 value = text 4.8n @ sch bom-10_values.kicad_sch note "from the Value field"
 part C3 field Value = 4,7u @ sch bom-10_values.kicad_sch
 part C3 flag dnp = no @ sch bom-10_values.kicad_sch
@@ -93,7 +97,7 @@ part C3 flag exclude_from_sim = no @ sch bom-10_values.kicad_sch
 part C3 flag in_bom = yes @ sch bom-10_values.kicad_sch
 part C3 flag on_board = yes @ sch bom-10_values.kicad_sch
 part C3 lib Fixture:C sheet / symbol Fixture:C
-part C3 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000016 line 271 at 105,80 rot 0
+part C3 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000016 line 279 at 105,80 rot 0
 part C3 value = text 4,7u @ sch bom-10_values.kicad_sch note "from the Value field"
 part L1 field Value = 10u @ sch bom-10_values.kicad_sch
 part L1 flag dnp = no @ sch bom-10_values.kicad_sch
@@ -101,7 +105,7 @@ part L1 flag exclude_from_sim = no @ sch bom-10_values.kicad_sch
 part L1 flag in_bom = yes @ sch bom-10_values.kicad_sch
 part L1 flag on_board = yes @ sch bom-10_values.kicad_sch
 part L1 lib Fixture:L sheet / symbol Fixture:L
-part L1 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000019 line 279 at 120,80 rot 0
+part L1 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000019 line 287 at 120,80 rot 0
 part L1 value = text 10u @ sch bom-10_values.kicad_sch note "from the Value field"
 part L2 field Value = 10x @ sch bom-10_values.kicad_sch
 part L2 flag dnp = no @ sch bom-10_values.kicad_sch
@@ -109,7 +113,7 @@ part L2 flag exclude_from_sim = no @ sch bom-10_values.kicad_sch
 part L2 flag in_bom = yes @ sch bom-10_values.kicad_sch
 part L2 flag on_board = yes @ sch bom-10_values.kicad_sch
 part L2 lib Fixture:L sheet / symbol Fixture:L
-part L2 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000022 line 287 at 135,80 rot 0
+part L2 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000022 line 295 at 135,80 rot 0
 part L2 value = text 10x @ sch bom-10_values.kicad_sch note "from the Value field"
 part R1 field Description = Resistor @ sch bom-10_values.kicad_sch
 part R1 field Value = 4k7 @ sch bom-10_values.kicad_sch
@@ -214,7 +218,7 @@ part R12 flag exclude_from_sim = no @ sch bom-10_values.kicad_sch
 part R12 flag in_bom = yes @ sch bom-10_values.kicad_sch
 part R12 flag on_board = yes @ sch bom-10_values.kicad_sch
 part R12 lib Fixture:R sheet / symbol Fixture:R
-part R12 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000004 line 239 at 45,80 rot 0
+part R12 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000004 line 247 at 45,80 rot 0
 part R12 value = text 4k99 @ sch bom-10_values.kicad_sch note "from the Value field"
 part R13 field Value = "4k7 Ohm" @ sch bom-10_values.kicad_sch
 part R13 flag dnp = no @ sch bom-10_values.kicad_sch
@@ -222,8 +226,16 @@ part R13 flag exclude_from_sim = no @ sch bom-10_values.kicad_sch
 part R13 flag in_bom = yes @ sch bom-10_values.kicad_sch
 part R13 flag on_board = yes @ sch bom-10_values.kicad_sch
 part R13 lib Fixture:R sheet / symbol Fixture:R
-part R13 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000007 line 247 at 60,80 rot 0
+part R13 unit 1 sheet / uuid 5717e100-0000-4000-8000-000000000007 line 255 at 60,80 rot 0
 part R13 value = text "4k7 Ohm" @ sch bom-10_values.kicad_sch note "from the Value field"
+part R14 field Value = 5m @ sch bom-10_values.kicad_sch
+part R14 flag dnp = no @ sch bom-10_values.kicad_sch
+part R14 flag exclude_from_sim = no @ sch bom-10_values.kicad_sch
+part R14 flag in_bom = yes @ sch bom-10_values.kicad_sch
+part R14 flag on_board = yes @ sch bom-10_values.kicad_sch
+part R14 lib Fixture:R sheet / symbol Fixture:R
+part R14 unit 1 sheet / uuid 5717e200-0000-4000-8000-000000000001 line 239 at 30,95 rot 0
+part R14 value = text 5m @ sch bom-10_values.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net unconnected-(C1-Pad1)
 pin C1 1 type = passive @ sch bom-10_values.kicad_sch
 pin C1 2 name "" unit 1 net unconnected-(C1-Pad2)
@@ -296,6 +308,10 @@ pin R13 1 name "" unit 1 net unconnected-(R13-Pad1)
 pin R13 1 type = passive @ sch bom-10_values.kicad_sch
 pin R13 2 name "" unit 1 net unconnected-(R13-Pad2)
 pin R13 2 type = passive @ sch bom-10_values.kicad_sch
+pin R14 1 name "" unit 1 net unconnected-(R14-Pad1)
+pin R14 1 type = passive @ sch bom-10_values.kicad_sch
+pin R14 2 name "" unit 1 net unconnected-(R14-Pad2)
+pin R14 2 type = passive @ sch bom-10_values.kicad_sch
 sheet / name "" file bom-10_values.kicad_sch uuid /
 source file bom-10_values.kicad_sch
 source tool kicad
