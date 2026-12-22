@@ -1,0 +1,159 @@
+# What better_erc finds on lvl-12_direction_pins.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lvl-12_direction_pins"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J4"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /EXT_4", "pin U11.4", "pin U4.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /GNSS2_TXD", "pin U11.3", "pin U9.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /GNSS_RXD", "pin U10.4", "pin U6.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /GNSS_TXD", "pin U10.3", "pin U5.4"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U2-DIR-Pad5)", "pin U2.5"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U9-DIR-Pad5)", "pin U9.5"]
+
+[[finding]]
+check = "IO-14"
+subjects = ["net unconnected-(U2-DIR-Pad5)", "pin U2.5"]
+
+[[finding]]
+check = "LVL-12"
+subjects = ["net /GNSS_TXD", "net /USART1_RX", "pin U5.5"]
+confidence = "estimate"
+
+[[finding]]
+check = "LVL-12"
+subjects = ["net /USART1_TX", "pin U4.5"]
+confidence = "estimate"
+
+[[finding]]
+check = "LVL-12"
+subjects = ["pin U2.5"]
+
+[[finding]]
+check = "LVL-12"
+subjects = ["pin U3.5"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U2"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U3"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U4"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U5"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U6"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U7"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U8"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U9"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /GNSS2_TXD", "pin U11.3"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /GNSS_RXD", "pin U10.4"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /GNSS_TXD", "pin U10.3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U9", "pin U9.5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

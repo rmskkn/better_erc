@@ -1,0 +1,18 @@
+[docs]
+SCES351Y = "Texas Instruments SN74LVC1G17, SCES351Y, October 2025"
+
+[[part]]
+name = "SN74LVC1G17"
+match = ["SN74LVC1G17*"]
+
+[part.figures]
+vin = { min = 1.65, max = 5.5, doc = "SCES351Y table 5.3 p. 5" }
+vin_abs_max = { max = 6.5, doc = "SCES351Y table 5.1 p. 4" }
+
+[[part.pin]]
+names = ["A"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "forbidden"
+fail_safe = true
+doc = "SCES351Y table 5.1 p. 4, table 5.3 p. 5, power-down current p. 6"

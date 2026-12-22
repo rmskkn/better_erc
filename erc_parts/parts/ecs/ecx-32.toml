@@ -1,0 +1,25 @@
+[docs]
+ECX-32 = "ECS ECX-32 SMD crystal, Rev. 2021"
+
+[[part]]
+name = "ECX-32"
+
+[[part.variant]]
+match = ["ECS-???-8-33*"]
+figures.cap_load = { typ = 8e-12, doc = "ECX-32 part numbering guide p. 1" }
+
+[[part.variant]]
+match = ["ECS-???-10-33*"]
+figures.cap_load = { typ = 10e-12, doc = "ECX-32 part numbering guide p. 1" }
+
+[[part.variant]]
+match = ["ECS-???-12-33*"]
+figures.cap_load = { typ = 12e-12, doc = "ECX-32 part numbering guide p. 1" }
+
+[[part.variant]]
+match = ["ECS-???-18-33*"]
+figures.cap_load = { typ = 18e-12, doc = "ECX-32 part numbering guide p. 1" }
+
+[[part.variant]]
+match = ["ECS-???-20-33*"]
+figures.cap_load = { typ = 20e-12, doc = "ECX-32 part numbering guide p. 1" }

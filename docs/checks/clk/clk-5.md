@@ -59,6 +59,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: 10 kΩ to the part's IO rail, with a capacitor to ground (CLK-7)
 ```
 
-CLK-5 also fires on the test schematics of other checks: `conn-15_debug_pinouts`, `conn-18_supply_next_to_ground`, `conn-19_high_voltage_next_to_logic`, `dbg-17_swd_without_reset`, `i2c-10_non_equal_pull_ups`, `i2c-1_no_pull_ups`, `i2c-2_multiple_pull_ups`, `i2c-7_segments`, `i2c-9_non_standard_pull_ups`.
+CLK-5 also fires on the test schematics of other checks: `conn-15_debug_pinouts`, `conn-18_supply_next_to_ground`, `conn-19_high_voltage_next_to_logic`, `dbg-17_swd_without_reset`, `i2c-10_non_equal_pull_ups`, `i2c-1_no_pull_ups`, `i2c-2_multiple_pull_ups`, `i2c-7_segments`, `i2c-9_non_standard_pull_ups`, `mem-4_flash_control_pins`.
 
 <!-- berc:generated-end -->

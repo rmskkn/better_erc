@@ -14,6 +14,9 @@
 //!   and CKE, MIPI and multi-gigabit lanes.
 //! - [`internal_pull`]: permanent internal pulls of known parts (STM32G0B1 NRST, USB2514B PRTPWR).
 //! - [`pin_name`]: the debug, bus and control functions a pin name states (`PA13/JTMS-SWDIO`, `USART1_TX`).
+//! - [`pins`]: what each pin of a fitted part is for, how it drives, its supply and its levels.
+//! - [`power_tree`]: converters with their enables, rail voltages with what set them, the parts each rail feeds.
+//! - [`conduction`]: which nets conduct to which, through which parts.
 //! - [`pull`]: the fitted pull-up and pull-down resistors on a net.
 //! - [`power`]: rails and grounds by name grammar, power symbols and pins, ground groups, switching nodes.
 //! - [`supply`]: power-input pins on a net and the capacitors from it to a ground.
@@ -31,6 +34,7 @@
 pub mod access;
 pub mod analog;
 pub mod class;
+pub mod conduction;
 pub mod connector;
 pub mod divider;
 pub mod drawing;
@@ -44,7 +48,9 @@ pub mod internal_pull;
 pub mod names;
 pub mod package;
 pub mod pin_name;
+pub mod pins;
 pub mod power;
+pub mod power_tree;
 pub mod pull;
 pub mod scene;
 pub mod supply;

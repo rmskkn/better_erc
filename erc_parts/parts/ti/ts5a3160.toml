@@ -1,0 +1,24 @@
+[docs]
+SCDS216E = "Texas Instruments TS5A3160, SCDS216E, November 2017"
+
+[[part]]
+name = "TS5A3160"
+match = ["TS5A3160*"]
+
+[part.figures]
+vin = { min = 1.65, max = 5.5, doc = "SCDS216E table 6.3 p. 4" }
+vin_abs_max = { max = 6.5, doc = "SCDS216E table 6.1 p. 4" }
+
+[[part.pin]]
+names = ["COM", "NO", "NC"]
+supply = "V+"
+abs_max = { above_supply = 0.5 }
+operating_max = { of_supply = 1.0 }
+doc = "SCDS216E tables 6.1 and 6.3 p. 4"
+
+[[part.pin]]
+names = ["IN"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "forbidden"
+doc = "SCDS216E tables 6.1 and 6.3 p. 4, unused inputs p. 5"

@@ -46,6 +46,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: place a series RC footprint from the node to ground (across the low side); size it from the measured ring frequency (AN11160)
 ```
 
-DRV-7 also fires on the test schematics of other checks: `drv-6_back_to_back`, `hs-9_choke_on_lanes`, `io-16_pull_up_and_down`, `leak-1_rail_dividers`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `rail-18_parallel_regulators`, `rail-3_wrong_voltage_names`, `test-4_bootstrap_nodes`, `wire-13_passive_loads`, `wire-14_ground_pin_not_ground`.
+DRV-7 also fires on the test schematics of other checks: `drv-6_back_to_back`, `hs-9_choke_on_lanes`, `io-16_pull_up_and_down`, `leak-1_rail_dividers`, `name-3_unnamed_voltage`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `pin-9_tvs_clamp`, `rail-11_feedback_sense_point`, `rail-14_power_good_pull_ups`, `rail-18_parallel_regulators`, `rail-25_low_input`, `rail-2_divider_output`, `rail-3_wrong_voltage_names`, `rate-12_regulator_input`, `seq-2_enable_loops`, `test-4_bootstrap_nodes`, `wire-13_passive_loads`, `wire-14_ground_pin_not_ground`.
 
 <!-- berc:generated-end -->

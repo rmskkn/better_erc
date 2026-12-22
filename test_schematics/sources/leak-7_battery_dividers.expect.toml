@@ -50,6 +50,10 @@ subjects = ["net +BATT", "part R3", "part R4"]
 also = ["LEAK-1"]
 
 [[finding]]
+check = "PIN-1"
+subjects = ["net +BATT", "pin BT1.1"]
+
+[[finding]]
 check = "PIN-4"
 subjects = ["net +BATT", "pin BT1.1"]
 

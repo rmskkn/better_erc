@@ -1,0 +1,27 @@
+[docs]
+SCES940A = "Texas Instruments TXU0101, SCES940A, May 2024"
+
+[[part]]
+name = "TXU0101"
+match = ["TXU0101*"]
+
+[[part.pin]]
+names = ["VCCA", "VCCB"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+doc = "SCES940A table 5.1 p. 4, table 5.3 p. 5"
+
+[[part.pin]]
+names = ["A"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "allowed"
+pull = { side = "down", doc = "SCES940A p. 1" }
+fail_safe = true
+doc = "SCES940A table 5.1 p. 4, table 5.3 p. 5, power-down current p. 7"
+
+[[part.pin]]
+names = ["OE"]
+abs_max = { volts = 6.5 }
+when_open = "allowed"
+doc = "SCES940A table 5.1 p. 4, open pin p. 19"

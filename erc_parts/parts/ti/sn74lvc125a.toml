@@ -1,0 +1,17 @@
+[docs]
+SCAS290T = "Texas Instruments SN74LVC125A, SCAS290T, September 2024"
+
+[[part]]
+name = "SN74LVC125A"
+match = ["SN74LVC125A*"]
+
+[part.figures]
+vin = { min = 1.65, max = 3.6, doc = "SCAS290T table 5.3 p. 5" }
+vin_abs_max = { max = 6.5, doc = "SCAS290T table 5.1 p. 4" }
+
+[[part.pin]]
+names = ["1A", "2A", "3A", "4A", "1OE", "2OE", "3OE", "4OE"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "forbidden"
+doc = "SCAS290T table 5.1 p. 4, table 5.3 p. 5"

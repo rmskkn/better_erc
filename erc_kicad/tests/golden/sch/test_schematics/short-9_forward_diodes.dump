@@ -1,0 +1,356 @@
+board short-9_forward_diodes
+label / local GATE1 at 91.44,114.3 net /GATE1
+label / local GATE1 at 147.32,120.65 net /GATE1
+label / local GATE2 at 187.96,114.3 net /GATE2
+label / local GATE2 at 243.84,120.65 net /GATE2
+label / local VSYS at 50.8,80.01 net /VSYS
+label / local VSYS at 292.1,80.01 net /VSYS
+label / power +3V3 at 91.44,116.84 net +3V3
+label / power +3V3 at 139.7,53.34 net +3V3
+label / power +3V3 at 187.96,119.38 net +3V3
+label / power +3V3 at 195.58,87.63 net +3V3
+label / power +3V3 at 292.1,46.99 net +3V3
+label / power +4V2 at 50.8,113.03 net +4V2
+label / power +4V2 at 243.84,80.01 net +4V2
+label / power +5V at 50.8,87.63 net +5V
+label / power +5V at 91.44,53.34 net +5V
+label / power +5V at 91.44,119.38 net +5V
+label / power +5V at 99.06,87.63 net +5V
+label / power +5V at 139.7,48.26 net +5V
+label / power +5V at 147.32,80.01 net +5V
+label / power +5V at 147.32,113.03 net +5V
+label / power +5V at 187.96,116.84 net +5V
+label / power +5V at 195.58,80.01 net +5V
+label / power +5V at 243.84,87.63 net +5V
+label / power +5V at 243.84,113.03 net +5V
+label / power +5V at 292.1,54.61 net +5V
+label / power +12V at 50.8,46.99 net +12V
+label / power +12V at 91.44,48.26 net +12V
+label / power +12V at 195.58,54.61 net +12V
+label / power +12V at 243.84,46.99 net +12V
+label / power GND at 50.8,54.61 net GND
+label / power GND at 50.8,120.65 net GND
+label / power GND at 91.44,50.8 net GND
+label / power GND at 99.06,80.01 net GND
+label / power GND at 139.7,50.8 net GND
+label / power GND at 147.32,87.63 net GND
+label / power GND at 195.58,46.99 net GND
+label / power GND at 243.84,54.61 net GND
+label / power GND at 292.1,87.63 net GND
+net +3V3 class = Default @ sch short-9_forward_diodes.kicad_sch note "effective net class"
+net +3V3 kind power
+net +4V2 class = Default @ sch short-9_forward_diodes.kicad_sch note "effective net class"
+net +4V2 kind power
+net +5V class = Default @ sch short-9_forward_diodes.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch short-9_forward_diodes.kicad_sch note "effective net class"
+net +12V kind power
+net /GATE1 class = Default @ sch short-9_forward_diodes.kicad_sch note "effective net class"
+net /GATE1 kind named
+net /GATE2 class = Default @ sch short-9_forward_diodes.kicad_sch note "effective net class"
+net /GATE2 kind named
+net /VSYS class = Default @ sch short-9_forward_diodes.kicad_sch note "effective net class"
+net /VSYS kind named
+net GND class = Default @ sch short-9_forward_diodes.kicad_sch note "effective net class"
+net GND kind power
+part D1 field Value = D_Schottky @ sch short-9_forward_diodes.kicad_sch
+part D1 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part D1 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part D1 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part D1 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part D1 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D1 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000030 line 208 at 195.58,50.8 rot 0
+part D1 value = text D_Schottky @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part D2 field Value = D_Schottky @ sch short-9_forward_diodes.kicad_sch
+part D2 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part D2 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part D2 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part D2 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part D2 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D2 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000037 line 230 at 243.84,50.8 rot 0
+part D2 value = text D_Schottky @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part D3 field Value = D_Schottky @ sch short-9_forward_diodes.kicad_sch
+part D3 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part D3 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part D3 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part D3 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part D3 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D3 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000044 line 252 at 292.1,50.8 rot 0
+part D3 value = text D_Schottky @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part D4 field Value = D_Schottky @ sch short-9_forward_diodes.kicad_sch
+part D4 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part D4 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part D4 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part D4 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part D4 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D4 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000051 line 274 at 50.8,83.82 rot 0
+part D4 value = text D_Schottky @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part D5 field Value = D_Zener @ sch short-9_forward_diodes.kicad_sch
+part D5 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part D5 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part D5 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part D5 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part D5 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D5 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000057 line 290 at 99.06,83.82 rot 0
+part D5 value = text D_Zener @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part D6 field Value = D_Zener @ sch short-9_forward_diodes.kicad_sch
+part D6 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part D6 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part D6 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part D6 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part D6 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D6 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000064 line 312 at 147.32,83.82 rot 0
+part D6 value = text D_Zener @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part D7 field Value = D_Schottky @ sch short-9_forward_diodes.kicad_sch
+part D7 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part D7 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part D7 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part D7 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part D7 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D7 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000071 line 334 at 195.58,83.82 rot 0
+part D7 value = text D_Schottky @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part D8 field Value = D_Schottky @ sch short-9_forward_diodes.kicad_sch
+part D8 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part D8 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part D8 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part D8 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part D8 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D8 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000078 line 356 at 243.84,83.82 rot 0
+part D8 value = text D_Schottky @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch short-9_forward_diodes.kicad_sch
+part J1 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part J1 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part J1 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part J1 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000003 line 126 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part Q1 field Value = Q_PMOS_GSD @ sch short-9_forward_diodes.kicad_sch
+part Q1 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part Q1 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part Q1 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part Q1 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
+part Q1 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000098 line 416 at 99.06,116.84 rot 0
+part Q1 value = text Q_PMOS_GSD @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part Q2 field Value = Q_PMOS_GSD @ sch short-9_forward_diodes.kicad_sch
+part Q2 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part Q2 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part Q2 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part Q2 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
+part Q2 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000113 line 456 at 195.58,116.84 rot 0
+part Q2 value = text Q_PMOS_GSD @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch short-9_forward_diodes.kicad_sch
+part R1 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part R1 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part R1 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part R1 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000085 line 378 at 292.1,83.82 rot 0
+part R1 value = text 10k @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch short-9_forward_diodes.kicad_sch
+part R2 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part R2 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part R2 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part R2 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000091 line 394 at 50.8,116.84 rot 0
+part R2 value = text 10k @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch short-9_forward_diodes.kicad_sch
+part R3 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part R3 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part R3 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part R3 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000107 line 440 at 147.32,116.84 rot 0
+part R3 value = text 10k @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch short-9_forward_diodes.kicad_sch
+part R4 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part R4 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part R4 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part R4 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000122 line 480 at 243.84,116.84 rot 0
+part R4 value = text 10k @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part U1 field Value = LDO_Test @ sch short-9_forward_diodes.kicad_sch
+part U1 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part U1 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part U1 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part U1 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part U1 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U1 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000010 line 148 at 99.06,50.8 rot 0
+part U1 value = text LDO_Test @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+part U2 field Value = LDO_Test @ sch short-9_forward_diodes.kicad_sch
+part U2 flag dnp = no @ sch short-9_forward_diodes.kicad_sch
+part U2 flag exclude_from_sim = no @ sch short-9_forward_diodes.kicad_sch
+part U2 flag in_bom = yes @ sch short-9_forward_diodes.kicad_sch
+part U2 flag on_board = yes @ sch short-9_forward_diodes.kicad_sch
+part U2 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U2 unit 1 sheet / uuid 50900000-0000-4000-8000-000000000020 line 178 at 147.32,50.8 rot 0
+part U2 value = text LDO_Test @ sch short-9_forward_diodes.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net GND
+pin D1 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D1 2 name A unit 1 net +12V
+pin D1 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D2 1 name K unit 1 net +12V
+pin D2 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D2 2 name A unit 1 net GND
+pin D2 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D3 1 name K unit 1 net +3V3
+pin D3 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D3 2 name A unit 1 net +5V
+pin D3 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D4 1 name K unit 1 net /VSYS
+pin D4 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D4 2 name A unit 1 net +5V
+pin D4 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D5 1 name K unit 1 net GND
+pin D5 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D5 2 name A unit 1 net +5V
+pin D5 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D6 1 name K unit 1 net +5V
+pin D6 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D6 2 name A unit 1 net GND
+pin D6 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D7 1 name K unit 1 net +5V
+pin D7 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D7 2 name A unit 1 net +3V3
+pin D7 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D8 1 name K unit 1 net +4V2
+pin D8 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin D8 2 name A unit 1 net +5V
+pin D8 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin Q1 1 name G unit 1 net /GATE1
+pin Q1 1 type = input @ sch short-9_forward_diodes.kicad_sch
+pin Q1 2 name S unit 1 net +3V3
+pin Q1 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin Q1 3 name D unit 1 net +5V
+pin Q1 3 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin Q2 1 name G unit 1 net /GATE2
+pin Q2 1 type = input @ sch short-9_forward_diodes.kicad_sch
+pin Q2 2 name S unit 1 net +5V
+pin Q2 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin Q2 3 name D unit 1 net +3V3
+pin Q2 3 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin R1 1 name "" unit 1 net /VSYS
+pin R1 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin R2 1 name "" unit 1 net +4V2
+pin R2 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin R3 1 name "" unit 1 net +5V
+pin R3 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin R3 2 name "" unit 1 net /GATE1
+pin R3 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin R4 1 name "" unit 1 net +5V
+pin R4 1 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin R4 2 name "" unit 1 net /GATE2
+pin R4 2 type = passive @ sch short-9_forward_diodes.kicad_sch
+pin U1 1 name VIN unit 1 net +12V
+pin U1 1 type = power_in @ sch short-9_forward_diodes.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch short-9_forward_diodes.kicad_sch
+pin U1 3 name VOUT unit 1 net +5V
+pin U1 3 type = power_out @ sch short-9_forward_diodes.kicad_sch
+pin U2 1 name VIN unit 1 net +5V
+pin U2 1 type = power_in @ sch short-9_forward_diodes.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch short-9_forward_diodes.kicad_sch
+pin U2 3 name VOUT unit 1 net +3V3
+pin U2 3 type = power_out @ sch short-9_forward_diodes.kicad_sch
+sheet / name "" file short-9_forward_diodes.kicad_sch uuid /
+source file short-9_forward_diodes.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:D_Schottky description "Schottky diode"
+symbol Device:D_Schottky field Description "Schottky diode"
+symbol Device:D_Schottky field Reference D
+symbol Device:D_Schottky field Value D_Schottky
+symbol Device:D_Schottky hash 6555ff281469d822
+symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Schottky units 1
+symbol Device:D_Zener description "Zener diode"
+symbol Device:D_Zener field Description "Zener diode"
+symbol Device:D_Zener field Reference D
+symbol Device:D_Zener field Value D_Zener
+symbol Device:D_Zener hash 871258ea9bdb13d4
+symbol Device:D_Zener pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Zener pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Zener units 1
+symbol Device:Q_PMOS_GSD description "P-MOSFET transistor, gate/source/drain"
+symbol Device:Q_PMOS_GSD field Description "P-MOSFET transistor, gate/source/drain"
+symbol Device:Q_PMOS_GSD field Reference Q
+symbol Device:Q_PMOS_GSD field Value Q_PMOS_GSD
+symbol Device:Q_PMOS_GSD hash 41c7ea549151bc17
+symbol Device:Q_PMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Device:Q_PMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Device:Q_PMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Device:Q_PMOS_GSD units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash 21c208fd1fffd030
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+4V2 description "Power symbol +4V2"
+symbol power:+4V2 field Description "Power symbol +4V2"
+symbol power:+4V2 field Reference "#PWR"
+symbol power:+4V2 field Value +4V2
+symbol power:+4V2 hash 194f67c2f5fda0e1
+symbol power:+4V2 pin 1 unit 1 body 1 name +4V2 type power_in style line
+symbol power:+4V2 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

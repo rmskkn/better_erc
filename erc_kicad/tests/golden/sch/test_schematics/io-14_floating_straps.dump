@@ -1,0 +1,369 @@
+board io-14_floating_straps
+label / local A1 at 22.86,33.02 net /A1
+label / local A2 at 71.12,33.02 net /A2
+label / local A3 at 119.38,33.02 net /A3
+label / local A7 at 22.86,73.66 net /A7
+label / local A8 at 71.12,73.66 net /A8
+label / local B1 at 22.86,35.56 net /B1
+label / local B2 at 71.12,35.56 net /B2
+label / local B3 at 119.38,35.56 net /B3
+label / local B7 at 22.86,76.2 net /B7
+label / local B8 at 71.12,76.2 net /B8
+label / local COM4 at 167.64,30.48 net /COM4
+label / local COM5 at 215.9,30.48 net /COM5
+label / local DIR_DRIVEN at 22.86,71.12 net /DIR_DRIVEN
+label / local DIR_DRIVEN at 312.42,27.94 net /DIR_DRIVEN
+label / local DIR_NO_DATA at 71.12,71.12 net /DIR_NO_DATA
+label / local DIR_OPEN at 22.86,30.48 net /DIR_OPEN
+label / local DIR_PULLED_INSIDE at 119.38,30.48 net /DIR_PULLED_INSIDE
+label / local IN_OPEN at 167.64,27.94 net /IN_OPEN
+label / local IN_PULLED at 215.9,27.94 net /IN_PULLED
+label / local IN_PULLED at 271.78,26.67 net /IN_PULLED
+label / local NC4 at 167.64,35.56 net /NC4
+label / local NC5 at 215.9,35.56 net /NC5
+label / local NO4 at 167.64,33.02 net /NO4
+label / local NO5 at 215.9,33.02 net /NO5
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,25.4 net +3V3
+label / power +3V3 at 22.86,63.5 net +3V3
+label / power +3V3 at 22.86,66.04 net +3V3
+label / power +3V3 at 71.12,22.86 net +3V3
+label / power +3V3 at 71.12,25.4 net +3V3
+label / power +3V3 at 71.12,63.5 net +3V3
+label / power +3V3 at 71.12,66.04 net +3V3
+label / power +3V3 at 119.38,22.86 net +3V3
+label / power +3V3 at 119.38,25.4 net +3V3
+label / power +3V3 at 167.64,22.86 net +3V3
+label / power +3V3 at 215.9,22.86 net +3V3
+label / power +3V3 at 312.42,22.86 net +3V3
+label / power GND at 22.86,27.94 net GND
+label / power GND at 22.86,68.58 net GND
+label / power GND at 71.12,27.94 net GND
+label / power GND at 71.12,30.48 net GND
+label / power GND at 71.12,68.58 net GND
+label / power GND at 119.38,27.94 net GND
+label / power GND at 167.64,25.4 net GND
+label / power GND at 215.9,25.4 net GND
+label / power GND at 271.78,34.29 net GND
+label / power GND at 312.42,25.4 net GND
+nc / at 312.42,30.48 pin U6 4
+nc / at 312.42,33.02 pin U6 5
+nc / at 312.42,35.56 pin U6 6
+nc / at 312.42,38.1 pin U6 7
+net +3V3 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net +3V3 kind power
+net /A1 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /A1 kind named
+net /A2 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /A2 kind named
+net /A3 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /A3 kind named
+net /A7 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /A7 kind named
+net /A8 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /A8 kind named
+net /B1 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /B1 kind named
+net /B2 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /B2 kind named
+net /B3 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /B3 kind named
+net /B7 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /B7 kind named
+net /B8 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /B8 kind named
+net /COM4 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /COM4 kind named
+net /COM5 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /COM5 kind named
+net /DIR_DRIVEN class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /DIR_DRIVEN kind named
+net /DIR_NO_DATA class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /DIR_NO_DATA kind named
+net /DIR_OPEN class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /DIR_OPEN kind named
+net /DIR_PULLED_INSIDE class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /DIR_PULLED_INSIDE kind named
+net /IN_OPEN class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /IN_OPEN kind named
+net /IN_PULLED class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /IN_PULLED kind named
+net /NC4 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /NC4 kind named
+net /NC5 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /NC5 kind named
+net /NO4 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /NO4 kind named
+net /NO5 class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net /NO5 kind named
+net GND class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U6-PA1-Pad4) class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net unconnected-(U6-PA1-Pad4) kind unconnected
+net unconnected-(U6-PA2-Pad5) class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net unconnected-(U6-PA2-Pad5) kind unconnected
+net unconnected-(U6-PA3-Pad6) class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net unconnected-(U6-PA3-Pad6) kind unconnected
+net unconnected-(U6-PA4-Pad7) class = Default @ sch io-14_floating_straps.kicad_sch note "effective net class"
+net unconnected-(U6-PA4-Pad7) kind unconnected
+part R1 field Value = 10k @ sch io-14_floating_straps.kicad_sch
+part R1 flag dnp = no @ sch io-14_floating_straps.kicad_sch
+part R1 flag exclude_from_sim = no @ sch io-14_floating_straps.kicad_sch
+part R1 flag in_bom = yes @ sch io-14_floating_straps.kicad_sch
+part R1 flag on_board = yes @ sch io-14_floating_straps.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 3253da49-0000-4000-8000-000000000080 line 287 at 271.78,30.48 rot 0
+part R1 value = text 10k @ sch io-14_floating_straps.kicad_sch note "from the Value field"
+part U1 field Value = SN74LVC1T45DCKR @ sch io-14_floating_straps.kicad_sch
+part U1 flag dnp = no @ sch io-14_floating_straps.kicad_sch
+part U1 flag exclude_from_sim = no @ sch io-14_floating_straps.kicad_sch
+part U1 flag in_bom = yes @ sch io-14_floating_straps.kicad_sch
+part U1 flag on_board = yes @ sch io-14_floating_straps.kicad_sch
+part U1 lib Logic_LevelTranslator:SN74LVC1T45 sheet / symbol Logic_LevelTranslator:SN74LVC1T45
+part U1 unit 1 sheet / uuid 3253da49-0000-4000-8000-000000000001 line 113 at 30.48,30.48 rot 0
+part U1 value = text SN74LVC1T45DCKR @ sch io-14_floating_straps.kicad_sch note "from the Value field"
+part U2 field Value = SN74LVC1T45DCKR @ sch io-14_floating_straps.kicad_sch
+part U2 flag dnp = no @ sch io-14_floating_straps.kicad_sch
+part U2 flag exclude_from_sim = no @ sch io-14_floating_straps.kicad_sch
+part U2 flag in_bom = yes @ sch io-14_floating_straps.kicad_sch
+part U2 flag on_board = yes @ sch io-14_floating_straps.kicad_sch
+part U2 lib Logic_LevelTranslator:SN74LVC1T45 sheet / symbol Logic_LevelTranslator:SN74LVC1T45
+part U2 unit 1 sheet / uuid 3253da49-0000-4000-8000-000000000017 line 149 at 78.74,30.48 rot 0
+part U2 value = text SN74LVC1T45DCKR @ sch io-14_floating_straps.kicad_sch note "from the Value field"
+part U3 field Value = SN74LXC1T45DCKR @ sch io-14_floating_straps.kicad_sch
+part U3 flag dnp = no @ sch io-14_floating_straps.kicad_sch
+part U3 flag exclude_from_sim = no @ sch io-14_floating_straps.kicad_sch
+part U3 flag in_bom = yes @ sch io-14_floating_straps.kicad_sch
+part U3 flag on_board = yes @ sch io-14_floating_straps.kicad_sch
+part U3 lib Logic_LevelTranslator:SN74LXC1T45 sheet / symbol Logic_LevelTranslator:SN74LXC1T45
+part U3 unit 1 sheet / uuid 3253da49-0000-4000-8000-000000000034 line 191 at 127,30.48 rot 0
+part U3 value = text SN74LXC1T45DCKR @ sch io-14_floating_straps.kicad_sch note "from the Value field"
+part U4 field Value = TS5A3160DCKR @ sch io-14_floating_straps.kicad_sch
+part U4 flag dnp = no @ sch io-14_floating_straps.kicad_sch
+part U4 flag exclude_from_sim = no @ sch io-14_floating_straps.kicad_sch
+part U4 flag in_bom = yes @ sch io-14_floating_straps.kicad_sch
+part U4 flag on_board = yes @ sch io-14_floating_straps.kicad_sch
+part U4 lib Analog_Switch:TS5A3160 sheet / symbol Analog_Switch:TS5A3160
+part U4 unit 1 sheet / uuid 3253da49-0000-4000-8000-000000000050 line 227 at 175.26,30.48 rot 0
+part U4 value = text TS5A3160DCKR @ sch io-14_floating_straps.kicad_sch note "from the Value field"
+part U5 field Value = TS5A3160DCKR @ sch io-14_floating_straps.kicad_sch
+part U5 flag dnp = no @ sch io-14_floating_straps.kicad_sch
+part U5 flag exclude_from_sim = no @ sch io-14_floating_straps.kicad_sch
+part U5 flag in_bom = yes @ sch io-14_floating_straps.kicad_sch
+part U5 flag on_board = yes @ sch io-14_floating_straps.kicad_sch
+part U5 lib Analog_Switch:TS5A3160 sheet / symbol Analog_Switch:TS5A3160
+part U5 unit 1 sheet / uuid 3253da49-0000-4000-8000-000000000065 line 257 at 223.52,30.48 rot 0
+part U5 value = text TS5A3160DCKR @ sch io-14_floating_straps.kicad_sch note "from the Value field"
+part U6 field Value = MCU_IO4 @ sch io-14_floating_straps.kicad_sch
+part U6 flag dnp = no @ sch io-14_floating_straps.kicad_sch
+part U6 flag exclude_from_sim = no @ sch io-14_floating_straps.kicad_sch
+part U6 flag in_bom = yes @ sch io-14_floating_straps.kicad_sch
+part U6 flag on_board = yes @ sch io-14_floating_straps.kicad_sch
+part U6 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U6 unit 1 sheet / uuid 3253da49-0000-4000-8000-000000000086 line 303 at 320.04,30.48 rot 0
+part U6 value = text MCU_IO4 @ sch io-14_floating_straps.kicad_sch note "from the Value field"
+part U7 field Value = SN74LVC1T45DCKR @ sch io-14_floating_straps.kicad_sch
+part U7 flag dnp = no @ sch io-14_floating_straps.kicad_sch
+part U7 flag exclude_from_sim = no @ sch io-14_floating_straps.kicad_sch
+part U7 flag in_bom = yes @ sch io-14_floating_straps.kicad_sch
+part U7 flag on_board = yes @ sch io-14_floating_straps.kicad_sch
+part U7 lib Logic_LevelTranslator:SN74LVC1T45 sheet / symbol Logic_LevelTranslator:SN74LVC1T45
+part U7 unit 1 sheet / uuid 3253da49-0000-4000-8000-000000000103 line 335 at 30.48,71.12 rot 0
+part U7 value = text SN74LVC1T45DCKR @ sch io-14_floating_straps.kicad_sch note "from the Value field"
+part U8 field Value = T45_Test @ sch io-14_floating_straps.kicad_sch
+part U8 flag dnp = no @ sch io-14_floating_straps.kicad_sch
+part U8 flag exclude_from_sim = no @ sch io-14_floating_straps.kicad_sch
+part U8 flag in_bom = yes @ sch io-14_floating_straps.kicad_sch
+part U8 flag on_board = yes @ sch io-14_floating_straps.kicad_sch
+part U8 lib Logic_LevelTranslator:T45_Test sheet / symbol Logic_LevelTranslator:T45_Test
+part U8 unit 1 sheet / uuid 3253da49-0000-4000-8000-000000000119 line 371 at 78.74,71.12 rot 0
+part U8 value = text T45_Test @ sch io-14_floating_straps.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /IN_PULLED
+pin R1 1 type = passive @ sch io-14_floating_straps.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch io-14_floating_straps.kicad_sch
+pin U1 1 name VCCA unit 1 net +3V3
+pin U1 1 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U1 3 name A unit 1 net /A1
+pin U1 3 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U1 4 name B unit 1 net /B1
+pin U1 4 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U1 5 name DIR unit 1 net /DIR_OPEN
+pin U1 5 type = input @ sch io-14_floating_straps.kicad_sch
+pin U1 6 name VCCB unit 1 net +3V3
+pin U1 6 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U2 1 name VCCA unit 1 net +3V3
+pin U2 1 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U2 3 name A unit 1 net /A2
+pin U2 3 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U2 4 name B unit 1 net /B2
+pin U2 4 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U2 5 name DIR unit 1 net GND
+pin U2 5 type = input @ sch io-14_floating_straps.kicad_sch
+pin U2 6 name VCCB unit 1 net +3V3
+pin U2 6 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U3 1 name VCCA unit 1 net +3V3
+pin U3 1 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U3 3 name A unit 1 net /A3
+pin U3 3 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U3 4 name B unit 1 net /B3
+pin U3 4 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U3 5 name DIR unit 1 net /DIR_PULLED_INSIDE
+pin U3 5 type = input @ sch io-14_floating_straps.kicad_sch
+pin U3 6 name VCCB unit 1 net +3V3
+pin U3 6 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U4 1 name NO unit 1 net /NO4
+pin U4 1 type = passive @ sch io-14_floating_straps.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U4 3 name NC unit 1 net /NC4
+pin U4 3 type = passive @ sch io-14_floating_straps.kicad_sch
+pin U4 4 name COM unit 1 net /COM4
+pin U4 4 type = passive @ sch io-14_floating_straps.kicad_sch
+pin U4 5 name V+ unit 1 net +3V3
+pin U4 5 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U4 6 name IN unit 1 net /IN_OPEN
+pin U4 6 type = input @ sch io-14_floating_straps.kicad_sch
+pin U5 1 name NO unit 1 net /NO5
+pin U5 1 type = passive @ sch io-14_floating_straps.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U5 3 name NC unit 1 net /NC5
+pin U5 3 type = passive @ sch io-14_floating_straps.kicad_sch
+pin U5 4 name COM unit 1 net /COM5
+pin U5 4 type = passive @ sch io-14_floating_straps.kicad_sch
+pin U5 5 name V+ unit 1 net +3V3
+pin U5 5 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U5 6 name IN unit 1 net /IN_PULLED
+pin U5 6 type = input @ sch io-14_floating_straps.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U6 2 name VSS unit 1 net GND
+pin U6 2 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U6 3 name PA0 unit 1 net /DIR_DRIVEN
+pin U6 3 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U6 4 name PA1 unit 1 nc net unconnected-(U6-PA1-Pad4)
+pin U6 4 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U6 5 name PA2 unit 1 nc net unconnected-(U6-PA2-Pad5)
+pin U6 5 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U6 6 name PA3 unit 1 nc net unconnected-(U6-PA3-Pad6)
+pin U6 6 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U6 7 name PA4 unit 1 nc net unconnected-(U6-PA4-Pad7)
+pin U6 7 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U7 1 name VCCA unit 1 net +3V3
+pin U7 1 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U7 3 name A unit 1 net /A7
+pin U7 3 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U7 4 name B unit 1 net /B7
+pin U7 4 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U7 5 name DIR unit 1 net /DIR_DRIVEN
+pin U7 5 type = input @ sch io-14_floating_straps.kicad_sch
+pin U7 6 name VCCB unit 1 net +3V3
+pin U7 6 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U8 1 name VCCA unit 1 net +3V3
+pin U8 1 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch io-14_floating_straps.kicad_sch
+pin U8 3 name A unit 1 net /A8
+pin U8 3 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U8 4 name B unit 1 net /B8
+pin U8 4 type = bidirectional @ sch io-14_floating_straps.kicad_sch
+pin U8 5 name DIR unit 1 net /DIR_NO_DATA
+pin U8 5 type = input @ sch io-14_floating_straps.kicad_sch
+pin U8 6 name VCCB unit 1 net +3V3
+pin U8 6 type = power_in @ sch io-14_floating_straps.kicad_sch
+sheet / name "" file io-14_floating_straps.kicad_sch uuid /
+source file io-14_floating_straps.kicad_sch
+source tool kicad
+source version 8.0
+symbol Analog_Switch:TS5A3160 description "SPDT analog switch"
+symbol Analog_Switch:TS5A3160 field Description "SPDT analog switch"
+symbol Analog_Switch:TS5A3160 field Reference U
+symbol Analog_Switch:TS5A3160 field Value TS5A3160
+symbol Analog_Switch:TS5A3160 hash 25f21708430286ef
+symbol Analog_Switch:TS5A3160 pin 1 unit 1 body 1 name NO type passive style line
+symbol Analog_Switch:TS5A3160 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Analog_Switch:TS5A3160 pin 3 unit 1 body 1 name NC type passive style line
+symbol Analog_Switch:TS5A3160 pin 4 unit 1 body 1 name COM type passive style line
+symbol Analog_Switch:TS5A3160 pin 5 unit 1 body 1 name V+ type power_in style line
+symbol Analog_Switch:TS5A3160 pin 6 unit 1 body 1 name IN type input style line
+symbol Analog_Switch:TS5A3160 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Logic_LevelTranslator:SN74LVC1T45 description "Single-bit dual-supply bus transceiver"
+symbol Logic_LevelTranslator:SN74LVC1T45 field Description "Single-bit dual-supply bus transceiver"
+symbol Logic_LevelTranslator:SN74LVC1T45 field Reference U
+symbol Logic_LevelTranslator:SN74LVC1T45 field Value SN74LVC1T45
+symbol Logic_LevelTranslator:SN74LVC1T45 hash 26a8f339e09040d0
+symbol Logic_LevelTranslator:SN74LVC1T45 pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:SN74LVC1T45 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:SN74LVC1T45 pin 3 unit 1 body 1 name A type bidirectional style line
+symbol Logic_LevelTranslator:SN74LVC1T45 pin 4 unit 1 body 1 name B type bidirectional style line
+symbol Logic_LevelTranslator:SN74LVC1T45 pin 5 unit 1 body 1 name DIR type input style line
+symbol Logic_LevelTranslator:SN74LVC1T45 pin 6 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:SN74LVC1T45 units 1
+symbol Logic_LevelTranslator:SN74LXC1T45 description "Single-bit dual-supply bus transceiver, inputs with pull-downs"
+symbol Logic_LevelTranslator:SN74LXC1T45 field Description "Single-bit dual-supply bus transceiver, inputs with pull-downs"
+symbol Logic_LevelTranslator:SN74LXC1T45 field Reference U
+symbol Logic_LevelTranslator:SN74LXC1T45 field Value SN74LXC1T45
+symbol Logic_LevelTranslator:SN74LXC1T45 hash 1ae408f6f26d41d0
+symbol Logic_LevelTranslator:SN74LXC1T45 pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:SN74LXC1T45 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:SN74LXC1T45 pin 3 unit 1 body 1 name A type bidirectional style line
+symbol Logic_LevelTranslator:SN74LXC1T45 pin 4 unit 1 body 1 name B type bidirectional style line
+symbol Logic_LevelTranslator:SN74LXC1T45 pin 5 unit 1 body 1 name DIR type input style line
+symbol Logic_LevelTranslator:SN74LXC1T45 pin 6 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:SN74LXC1T45 units 1
+symbol Logic_LevelTranslator:T45_Test description "Single-bit translator without part data"
+symbol Logic_LevelTranslator:T45_Test field Description "Single-bit translator without part data"
+symbol Logic_LevelTranslator:T45_Test field Reference U
+symbol Logic_LevelTranslator:T45_Test field Value T45_Test
+symbol Logic_LevelTranslator:T45_Test hash 4fa056ffdfef4c60
+symbol Logic_LevelTranslator:T45_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:T45_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:T45_Test pin 3 unit 1 body 1 name A type bidirectional style line
+symbol Logic_LevelTranslator:T45_Test pin 4 unit 1 body 1 name B type bidirectional style line
+symbol Logic_LevelTranslator:T45_Test pin 5 unit 1 body 1 name DIR type input style line
+symbol Logic_LevelTranslator:T45_Test pin 6 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:T45_Test units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

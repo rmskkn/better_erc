@@ -1,0 +1,382 @@
+//! The termination of a bus between its two lines, and what the project states of the node's place on the bus.
+
+use super::bus_transceiver::{terminates_itself, wired};
+use crate::{Ctx, Finding};
+use erc_analysis::conduction::Element;
+use erc_analysis::graph::net_pins;
+use erc_model::{NetId, PartClass, PartId, Provenance};
+use std::collections::{BTreeMap, BTreeSet};
+
+/// The most parts on a way from one line to the other: a relay contact, two halves and the contact back, and two more
+const PARTS_MAX: usize = 6;
+/// The most steps of the search, so a part with hundreds of pins on a line cannot stall it
+const STEPS_MAX: usize = 20_000;
+
+/// A bus as this board carries it
+pub(super) struct Bus {
+    pub transceivers: Vec<PartId>,
+    /// The nets of the high line and of the low line, over the parts in series with them
+    pub lines: [BTreeSet<NetId>; 2],
+    /// The connectors that carry both lines
+    connectors: Vec<PartId>,
+}
+
+/// The place on the bus the project states for a connector
+#[derive(Clone, Copy)]
+pub(super) struct Place {
+    pub connector: PartId,
+    pub end: bool,
+}
+
+/// What joins the lines of a bus
+pub(super) enum Termination {
+    /// Always: the parts and their resistance
+    Fixed {
+        parts: Vec<PartId>,
+        ohms: f64,
+    },
+    /// Through a switch, a jumper, a relay, a header or the transceiver itself, or by a value that does not read
+    Selectable,
+    None,
+}
+
+/// The resistances that count as a termination and as a part in series
+#[derive(Clone, Copy)]
+pub(super) struct Ohms {
+    pub min: f64,
+    pub max: f64,
+    pub series_max: f64,
+}
+
+/// The buses of `transceivers`, those on the same nets together. One whose two lines meet is left out.
+pub(super) fn buses(
+    cx: &Ctx,
+    transceivers: Vec<PartId>,
+    lines: fn(&Ctx, PartId) -> Option<[NetId; 2]>,
+    ohms: Ohms,
+) -> Vec<Bus> {
+    let mut by_lines: BTreeMap<[BTreeSet<NetId>; 2], Vec<PartId>> = BTreeMap::new();
+    for part in transceivers {
+        let Some(nets) = lines(cx, part) else {
+            continue;
+        };
+        if nets.iter().any(|n| cx.power().is_power_net(*n)) {
+            continue;
+        }
+        let nets = nets.map(|n| wired(cx, n, ohms.series_max));
+        if nets[0].is_disjoint(&nets[1]) {
+            by_lines.entry(nets).or_default().push(part);
+        }
+    }
+    by_lines
+        .into_iter()
+        .map(|(lines, transceivers)| {
+            let on = |line: &BTreeSet<NetId>| -> BTreeSet<PartId> {
+                line.iter()
+                    .flat_map(|n| net_pins(cx.board(), *n))
+                    .map(|p| cx.board().pin(p).part)
+                    .filter(|p| cx.fitted(*p) && is_connector(cx, *p))
+                    .collect()
+            };
+            let connectors = on(&lines[0])
+                .intersection(&on(&lines[1]))
+                .copied()
+                .collect();
+            Bus {
+                transceivers,
+                lines,
+                connectors,
+            }
+        })
+        .collect()
+}
+
+fn is_connector(cx: &Ctx, part: PartId) -> bool {
+    let class = cx.classes().get(part);
+    class.is_connector() || class == PartClass::Mated
+}
+
+impl Bus {
+    /// The place the project states for a connector of the bus (`connectors.REF.bus_end`); an end wins over a middle.
+    /// A bus with connectors and no statement is noted, for `check` is quiet on it.
+    pub fn place(&self, cx: &Ctx, check: &str) -> Option<Place> {
+        let b = cx.board();
+        let stated: Vec<Place> = self
+            .connectors
+            .iter()
+            .filter_map(|c| {
+                let facts = cx.config().connectors.get(&b.part(*c).designator)?;
+                Some(Place {
+                    connector: *c,
+                    end: facts.bus_end?,
+                })
+            })
+            .collect();
+        let place = stated.iter().find(|p| p.end).or(stated.first()).copied();
+        if let (None, Some(first)) = (place, self.connectors.first()) {
+            cx.note(format!(
+                "{check}: the project file does not say whether this board ends the bus on {0}: set `connectors.{0}.bus_end`",
+                b.part(*first).designator
+            ));
+        }
+        place
+    }
+
+    pub fn termination(&self, cx: &Ctx, ohms: Ohms) -> Termination {
+        if self.transceivers.iter().any(|t| terminates_itself(cx, *t)) {
+            return Termination::Selectable;
+        }
+        let ways = ways(cx, &self.lines, ohms);
+        let fixed = ways
+            .iter()
+            .filter(|w| w.fixed && w.ohms >= ohms.min)
+            .min_by_key(|w| w.parts.len());
+        match fixed {
+            Some(way) => Termination::Fixed {
+                parts: way.parts.clone(),
+                ohms: way.ohms,
+            },
+            None if ways.is_empty() => Termination::None,
+            None => Termination::Selectable,
+        }
+    }
+
+    /// The resistors between the lines that are not fitted
+    pub fn unfitted(&self, cx: &Ctx) -> Vec<PartId> {
+        let b = cx.board();
+        let [high, low] = &self.lines;
+        cx.components()
+            .filter(|p| !cx.fitted(*p) && cx.classes().get(*p).is_resistor())
+            .filter(|p| {
+                let nets: Vec<NetId> = b
+                    .part(*p)
+                    .pins
+                    .iter()
+                    .filter_map(|q| b.pin(*q).net)
+                    .collect();
+                nets.iter().any(|n| high.contains(n)) && nets.iter().any(|n| low.contains(n))
+            })
+            .collect()
+    }
+}
+
+/// The project's statement of the place as a finding's fact: its name, value and source
+pub(super) fn stated(cx: &Ctx, place: Place) -> (String, bool, Provenance) {
+    let reference = &cx.board().part(place.connector).designator;
+    let key = format!("connectors.{reference}.bus_end");
+    let file = cx.config().file.clone().unwrap_or_default();
+    (
+        format!("{reference} ends the bus"),
+        place.end,
+        Provenance::ProjectFile { file, key },
+    )
+}
+
+/// The finding of a bus end without a termination
+pub(super) fn missing(
+    cx: &Ctx,
+    meta: &'static crate::meta::CheckMeta,
+    bus: &Bus,
+    place: Place,
+    bus_name: &str,
+    fix: &str,
+) -> Finding {
+    let b = cx.board();
+    let connector = &b.part(place.connector).designator;
+    let unfitted = bus.unfitted(cx);
+    let tail = if unfitted.is_empty() {
+        String::new()
+    } else {
+        let names = crate::text::designators(cx, unfitted.iter().copied());
+        format!("; {names} between the lines is not fitted")
+    };
+    let (name, value, source) = stated(cx, place);
+    cx.finding(meta)
+        .parts(bus.transceivers.iter().copied())
+        .part(place.connector)
+        .related_nets(bus.lines.iter().flatten().copied())
+        .related_parts(unfitted)
+        .message(format!(
+            "{bus_name} bus of {} on {connector}: this board ends the bus, but no termination joins its lines{tail}",
+            crate::text::designators(cx, bus.transceivers.iter().copied()),
+        ))
+        .fact(name, value, source)
+        .fix(fix)
+        .build()
+}
+
+/// A way from the high line to the low line through a resistance
+struct Way {
+    parts: Vec<PartId>,
+    ohms: f64,
+    /// Nothing on it opens, and every value reads
+    fixed: bool,
+}
+
+/// A step along a way: over a part to its net
+struct Step {
+    part: PartId,
+    to: NetId,
+    /// `None` when the value does not read
+    ohms: Option<f64>,
+    fixed: bool,
+    /// Over a part whose contacts no source pairs
+    unpaired: bool,
+}
+
+struct Walk {
+    nets: Vec<NetId>,
+    way: Way,
+    /// The one unpaired part it passed, and how often
+    unpaired: Option<(PartId, usize)>,
+}
+
+/// The ways between the lines with half the least termination or more, up to the largest. An unread value makes a way
+/// that is not fixed.
+fn ways(cx: &Ctx, lines: &[BTreeSet<NetId>; 2], ohms: Ohms) -> Vec<Way> {
+    let [high, low] = lines;
+    let mut open: Vec<Walk> = high
+        .iter()
+        .map(|net| Walk {
+            nets: vec![*net],
+            way: Way {
+                parts: Vec::new(),
+                ohms: 0.0,
+                fixed: true,
+            },
+            unpaired: None,
+        })
+        .collect();
+    let paired: BTreeSet<PartId> = cx.conduction().edges.iter().map(|e| e.part).collect();
+    let mut out = Vec::new();
+    for _ in 0..STEPS_MAX {
+        let Some(walk) = open.pop() else { break };
+        let Some(&net) = walk.nets.last() else {
+            continue;
+        };
+        for step in steps(cx, net, lines, &paired) {
+            if high.contains(&step.to)
+                || walk.nets.contains(&step.to)
+                || cx.power().is_power_net(step.to)
+            {
+                continue;
+            }
+            let unpaired = match (step.unpaired, walk.unpaired) {
+                (false, before) => before,
+                (true, None) => Some((step.part, 1)),
+                // Out through one contact of a relay and back through the other
+                (true, Some((part, 1))) if part == step.part => Some((part, 2)),
+                (true, Some(_)) => continue,
+            };
+            let mut parts = walk.way.parts.clone();
+            parts.push(step.part);
+            let way = Way {
+                parts,
+                ohms: walk.way.ohms + step.ohms.unwrap_or(0.0),
+                fixed: walk.way.fixed && step.fixed && step.ohms.is_some(),
+            };
+            if way.ohms > ohms.max {
+                continue;
+            }
+            if low.contains(&step.to) {
+                if way.ohms >= ohms.min / 2.0 || unread(cx, &way.parts) {
+                    out.push(way);
+                }
+            } else if way.parts.len() < PARTS_MAX {
+                let mut nets = walk.nets.clone();
+                nets.push(step.to);
+                open.push(Walk {
+                    nets,
+                    way,
+                    unpaired,
+                });
+            }
+        }
+    }
+    out
+}
+
+/// Whether the value of a resistor among `parts` does not read
+fn unread(cx: &Ctx, parts: &[PartId]) -> bool {
+    parts
+        .iter()
+        .any(|p| cx.classes().get(*p).is_resistor() && cx.values().get(*p).value.is_none())
+}
+
+/// The nets one part away from `net` that a termination may lead over
+fn steps(
+    cx: &Ctx,
+    net: NetId,
+    lines: &[BTreeSet<NetId>; 2],
+    paired: &BTreeSet<PartId>,
+) -> Vec<Step> {
+    let b = cx.board();
+    let mut out: Vec<Step> = cx
+        .conduction()
+        .edges_at(net)
+        .filter_map(|e| {
+            let (ohms, fixed) = match e.element {
+                Element::Resistor(ohms) => (ohms, true),
+                Element::Inductor
+                | Element::Ferrite
+                | Element::Short
+                | Element::Fuse
+                | Element::Capacitor(_) => {
+                    (Some(0.0), cx.classes().get(e.part) != PartClass::Jumper)
+                }
+                Element::Switch | Element::PassGate | Element::Transistor { .. } => {
+                    (Some(0.0), false)
+                }
+                _ => return None,
+            };
+            Some(Step {
+                part: e.part,
+                to: e.far(net),
+                ohms,
+                fixed,
+                unpaired: false,
+            })
+        })
+        .collect();
+    let entered: BTreeSet<PartId> = net_pins(b, net).map(|p| b.pin(p).part).collect();
+    for part in entered {
+        if !cx.fitted(part) || paired.contains(&part) || !may_switch(cx, part, lines) {
+            continue;
+        }
+        let nets: BTreeSet<NetId> = b
+            .part(part)
+            .pins
+            .iter()
+            .filter_map(|p| b.pin(*p).net)
+            .collect();
+        out.extend(nets.into_iter().map(|to| Step {
+            part,
+            to,
+            ohms: Some(0.0),
+            fixed: false,
+            unpaired: true,
+        }));
+    }
+    out
+}
+
+/// A part that may switch a termination though its contacts are not paired: a relay, a switch, a header for a jumper,
+/// an IC. An IC on both lines is a transceiver or a protection array.
+fn may_switch(cx: &Ctx, part: PartId, lines: &[BTreeSet<NetId>; 2]) -> bool {
+    let b = cx.board();
+    match cx.classes().get(part) {
+        PartClass::Relay
+        | PartClass::Switch { .. }
+        | PartClass::AnalogSwitch
+        | PartClass::LoadSwitch
+        | PartClass::Isolator
+        | PartClass::Jumper
+        | PartClass::Connector { .. }
+        | PartClass::Mated => true,
+        PartClass::Ic | PartClass::Unknown => !lines.iter().all(|line| {
+            let mut pins = b.part(part).pins.iter();
+            pins.any(|p| b.pin(*p).net.is_some_and(|n| line.contains(&n)))
+        }),
+        _ => false,
+    }
+}

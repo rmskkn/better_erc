@@ -1,0 +1,401 @@
+board drv-18_led_forward_voltage
+label / local BOOST10 at 76.2,154.94 net /BOOST10
+label / local BOOST10 at 358.14,105.41 net /BOOST10
+label / local LED1 at 38.1,54.61 net /LED1
+label / local LED1 at 83.82,54.61 net /LED1
+label / local LED2 at 129.54,54.61 net /LED2
+label / local LED2 at 175.26,54.61 net /LED2
+label / local LED3 at 175.26,46.99 net /LED3
+label / local LED3 at 220.98,54.61 net /LED3
+label / local LED4 at 266.7,54.61 net /LED4
+label / local LED4 at 312.42,54.61 net /LED4
+label / local LED5 at 38.1,105.41 net /LED5
+label / local LED5 at 358.14,54.61 net /LED5
+label / local LED6 at 83.82,105.41 net /LED6
+label / local LED6 at 129.54,105.41 net /LED6
+label / local LED7 at 175.26,97.79 net /LED7
+label / local LED7 at 220.98,105.41 net /LED7
+label / local LED9 at 266.7,105.41 net /LED9
+label / local LED9 at 312.42,105.41 net /LED9
+label / local PWM5 at 30.48,152.4 net /PWM5
+label / local PWM5 at 358.14,46.99 net /PWM5
+label / local PWM6 at 30.48,154.94 net /PWM6
+label / local PWM6 at 83.82,97.79 net /PWM6
+label / local SINK8 at 121.92,154.94 net /SINK8
+label / local SINK8 at 220.98,97.79 net /SINK8
+label / power +1V8 at 38.1,46.99 net +1V8
+label / power +1V8 at 266.7,97.79 net +1V8
+label / power +2V5 at 30.48,147.32 net +2V5
+label / power +3V3 at 76.2,149.86 net +3V3
+label / power +3V3 at 129.54,46.99 net +3V3
+label / power +3V3 at 266.7,46.99 net +3V3
+label / power +5V at 121.92,149.86 net +5V
+label / power +5V at 175.26,105.41 net +5V
+label / power GND at 30.48,149.86 net GND
+label / power GND at 38.1,97.79 net GND
+label / power GND at 76.2,152.4 net GND
+label / power GND at 83.82,46.99 net GND
+label / power GND at 121.92,152.4 net GND
+label / power GND at 129.54,97.79 net GND
+label / power GND at 220.98,46.99 net GND
+label / power GND at 312.42,46.99 net GND
+label / power GND at 312.42,97.79 net GND
+label / power GND at 358.14,97.79 net GND
+nc / at 30.48,157.48 pin U1 5
+nc / at 30.48,160.02 pin U1 6
+net +1V8 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net +1V8 kind power
+net +2V5 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net +2V5 kind power
+net +3V3 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net +5V kind power
+net /BOOST10 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /BOOST10 kind named
+net /LED1 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /LED1 kind named
+net /LED2 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /LED2 kind named
+net /LED3 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /LED3 kind named
+net /LED4 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /LED4 kind named
+net /LED5 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /LED5 kind named
+net /LED6 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /LED6 kind named
+net /LED7 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /LED7 kind named
+net /LED9 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /LED9 kind named
+net /PWM5 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /PWM5 kind named
+net /PWM6 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /PWM6 kind named
+net /SINK8 class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net /SINK8 kind named
+net GND class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA2-Pad5) class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net unconnected-(U1-PA2-Pad5) kind unconnected
+net unconnected-(U1-PA3-Pad6) class = Default @ sch drv-18_led_forward_voltage.kicad_sch note "effective net class"
+net unconnected-(U1-PA3-Pad6) kind unconnected
+part D1 field Value = white @ sch drv-18_led_forward_voltage.kicad_sch
+part D1 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D1 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D1 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D1 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D1 lib Device:LED sheet / symbol Device:LED
+part D1 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000007 line 121 at 83.82,50.8 rot 0
+part D1 value = text white @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part D2 field Value = red @ sch drv-18_led_forward_voltage.kicad_sch
+part D2 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D2 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D2 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D2 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D2 lib Device:LED sheet / symbol Device:LED
+part D2 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000019 line 153 at 175.26,50.8 rot 0
+part D2 value = text red @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part D3 field Value = red @ sch drv-18_led_forward_voltage.kicad_sch
+part D3 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D3 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D3 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D3 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D3 lib Device:LED sheet / symbol Device:LED
+part D3 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000024 line 163 at 220.98,50.8 rot 0
+part D3 value = text red @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part D4 field Mpn1 = 150060BS75000 @ sch drv-18_led_forward_voltage.kicad_sch
+part D4 field Value = 150060BS75000 @ sch drv-18_led_forward_voltage.kicad_sch
+part D4 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D4 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D4 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D4 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D4 lib Device:LED sheet / symbol Device:LED
+part D4 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000036 line 195 at 312.42,50.8 rot 0
+part D4 value = text 150060BS75000 @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part D5 field Mpn1 = 150060BS75000 @ sch drv-18_led_forward_voltage.kicad_sch
+part D5 field Value = 150060BS75000 @ sch drv-18_led_forward_voltage.kicad_sch
+part D5 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D5 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D5 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D5 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D5 lib Device:LED sheet / symbol Device:LED
+part D5 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000047 line 222 at 38.1,101.6 rot 0
+part D5 value = text 150060BS75000 @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part D6 field Value = red @ sch drv-18_led_forward_voltage.kicad_sch
+part D6 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D6 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D6 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D6 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D6 lib Device:LED sheet / symbol Device:LED
+part D6 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000058 line 249 at 129.54,101.6 rot 0
+part D6 value = text red @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part D7 field Value = green @ sch drv-18_led_forward_voltage.kicad_sch
+part D7 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D7 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D7 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D7 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D7 lib Device:LED sheet / symbol Device:LED
+part D7 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000064 line 265 at 175.26,101.6 rot 0
+part D7 value = text green @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part D8 field Value = green @ sch drv-18_led_forward_voltage.kicad_sch
+part D8 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D8 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D8 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D8 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D8 lib Device:LED sheet / symbol Device:LED
+part D8 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000070 line 281 at 220.98,101.6 rot 0
+part D8 value = text green @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part D9 field Value = LED @ sch drv-18_led_forward_voltage.kicad_sch
+part D9 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D9 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D9 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D9 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D9 lib Device:LED sheet / symbol Device:LED
+part D9 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000081 line 307 at 312.42,101.6 rot 0
+part D9 value = text LED @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part D10 field Value = white @ sch drv-18_led_forward_voltage.kicad_sch
+part D10 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D10 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part D10 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D10 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part D10 lib Device:LED sheet / symbol Device:LED
+part D10 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000087 line 323 at 358.14,101.6 rot 0
+part D10 value = text white @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part R1 field Value = 100 @ sch drv-18_led_forward_voltage.kicad_sch
+part R1 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R1 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R1 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R1 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000001 line 105 at 38.1,50.8 rot 0
+part R1 value = text 100 @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part R2 field Value = 100 @ sch drv-18_led_forward_voltage.kicad_sch
+part R2 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R2 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R2 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R2 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000013 line 137 at 129.54,50.8 rot 0
+part R2 value = text 100 @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part R3 field Value = 33 @ sch drv-18_led_forward_voltage.kicad_sch
+part R3 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R3 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R3 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R3 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000030 line 179 at 266.7,50.8 rot 0
+part R3 value = text 33 @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part R4 field Value = 33 @ sch drv-18_led_forward_voltage.kicad_sch
+part R4 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R4 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R4 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R4 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000042 line 212 at 358.14,50.8 rot 0
+part R4 value = text 33 @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part R5 field Value = 330 @ sch drv-18_led_forward_voltage.kicad_sch
+part R5 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R5 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R5 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R5 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000053 line 239 at 83.82,101.6 rot 0
+part R5 value = text 330 @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part R6 field Value = 100 @ sch drv-18_led_forward_voltage.kicad_sch
+part R6 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R6 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part R6 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R6 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000075 line 291 at 266.7,101.6 rot 0
+part R6 value = text 100 @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part U1 field Value = MCU_Generic @ sch drv-18_led_forward_voltage.kicad_sch
+part U1 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part U1 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part U1 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part U1 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part U1 lib MCU_Test:MCU_Generic sheet / symbol MCU_Test:MCU_Generic
+part U1 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000093 line 339 at 38.1,152.4 rot 0
+part U1 value = text MCU_Generic @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part U2 field Value = CC_Driver @ sch drv-18_led_forward_voltage.kicad_sch
+part U2 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part U2 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part U2 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part U2 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part U2 lib Driver_LED:CC_Driver sheet / symbol Driver_LED:CC_Driver
+part U2 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000108 line 369 at 83.82,152.4 rot 0
+part U2 value = text CC_Driver @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+part U3 field Value = CC_Driver @ sch drv-18_led_forward_voltage.kicad_sch
+part U3 flag dnp = no @ sch drv-18_led_forward_voltage.kicad_sch
+part U3 flag exclude_from_sim = no @ sch drv-18_led_forward_voltage.kicad_sch
+part U3 flag in_bom = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part U3 flag on_board = yes @ sch drv-18_led_forward_voltage.kicad_sch
+part U3 lib Driver_LED:CC_Driver sheet / symbol Driver_LED:CC_Driver
+part U3 unit 1 sheet / uuid d0180001-0000-4000-8000-000000000117 line 393 at 129.54,152.4 rot 0
+part U3 value = text CC_Driver @ sch drv-18_led_forward_voltage.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net GND
+pin D1 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D1 2 name A unit 1 net /LED1
+pin D1 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D2 1 name K unit 1 net /LED3
+pin D2 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D2 2 name A unit 1 net /LED2
+pin D2 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D3 1 name K unit 1 net GND
+pin D3 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D3 2 name A unit 1 net /LED3
+pin D3 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D4 1 name K unit 1 net GND
+pin D4 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D4 2 name A unit 1 net /LED4
+pin D4 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D5 1 name K unit 1 net GND
+pin D5 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D5 2 name A unit 1 net /LED5
+pin D5 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D6 1 name K unit 1 net GND
+pin D6 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D6 2 name A unit 1 net /LED6
+pin D6 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D7 1 name K unit 1 net /LED7
+pin D7 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D7 2 name A unit 1 net +5V
+pin D7 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D8 1 name K unit 1 net /SINK8
+pin D8 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D8 2 name A unit 1 net /LED7
+pin D8 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D9 1 name K unit 1 net GND
+pin D9 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D9 2 name A unit 1 net /LED9
+pin D9 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D10 1 name K unit 1 net GND
+pin D10 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin D10 2 name A unit 1 net /BOOST10
+pin D10 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R1 1 name "" unit 1 net +1V8
+pin R1 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R1 2 name "" unit 1 net /LED1
+pin R1 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R2 2 name "" unit 1 net /LED2
+pin R2 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R3 2 name "" unit 1 net /LED4
+pin R3 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R4 1 name "" unit 1 net /PWM5
+pin R4 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R4 2 name "" unit 1 net /LED5
+pin R4 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R5 1 name "" unit 1 net /PWM6
+pin R5 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R5 2 name "" unit 1 net /LED6
+pin R5 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R6 1 name "" unit 1 net +1V8
+pin R6 1 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin R6 2 name "" unit 1 net /LED9
+pin R6 2 type = passive @ sch drv-18_led_forward_voltage.kicad_sch
+pin U1 1 name VDD unit 1 net +2V5
+pin U1 1 type = power_in @ sch drv-18_led_forward_voltage.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch drv-18_led_forward_voltage.kicad_sch
+pin U1 3 name PA0 unit 1 net /PWM5
+pin U1 3 type = bidirectional @ sch drv-18_led_forward_voltage.kicad_sch
+pin U1 4 name PA1 unit 1 net /PWM6
+pin U1 4 type = bidirectional @ sch drv-18_led_forward_voltage.kicad_sch
+pin U1 5 name PA2 unit 1 nc net unconnected-(U1-PA2-Pad5)
+pin U1 5 type = bidirectional @ sch drv-18_led_forward_voltage.kicad_sch
+pin U1 6 name PA3 unit 1 nc net unconnected-(U1-PA3-Pad6)
+pin U1 6 type = bidirectional @ sch drv-18_led_forward_voltage.kicad_sch
+pin U2 1 name VIN unit 1 net +3V3
+pin U2 1 type = power_in @ sch drv-18_led_forward_voltage.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch drv-18_led_forward_voltage.kicad_sch
+pin U2 3 name LED unit 1 net /BOOST10
+pin U2 3 type = output @ sch drv-18_led_forward_voltage.kicad_sch
+pin U3 1 name VIN unit 1 net +5V
+pin U3 1 type = power_in @ sch drv-18_led_forward_voltage.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch drv-18_led_forward_voltage.kicad_sch
+pin U3 3 name LED unit 1 net /SINK8
+pin U3 3 type = output @ sch drv-18_led_forward_voltage.kicad_sch
+sheet / name "" file drv-18_led_forward_voltage.kicad_sch uuid /
+source file drv-18_led_forward_voltage.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:LED description "Light emitting diode"
+symbol Device:LED field Description "Light emitting diode"
+symbol Device:LED field Reference D
+symbol Device:LED field Value LED
+symbol Device:LED hash c4732379a7696cb3
+symbol Device:LED pin 1 unit 1 body 1 name K type passive style line
+symbol Device:LED pin 2 unit 1 body 1 name A type passive style line
+symbol Device:LED units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Driver_LED:CC_Driver description "Constant current LED driver, test symbol"
+symbol Driver_LED:CC_Driver field Description "Constant current LED driver, test symbol"
+symbol Driver_LED:CC_Driver field Reference U
+symbol Driver_LED:CC_Driver field Value CC_Driver
+symbol Driver_LED:CC_Driver hash 494938015937af38
+symbol Driver_LED:CC_Driver pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Driver_LED:CC_Driver pin 2 unit 1 body 1 name GND type power_in style line
+symbol Driver_LED:CC_Driver pin 3 unit 1 body 1 name LED type output style line
+symbol Driver_LED:CC_Driver units 1
+symbol MCU_Test:MCU_Generic description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Generic field Description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Generic field Reference U
+symbol MCU_Test:MCU_Generic field Value MCU_Generic
+symbol MCU_Test:MCU_Generic hash 0bf76a84752c3321
+symbol MCU_Test:MCU_Generic pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Test:MCU_Generic pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Test:MCU_Generic pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Test:MCU_Generic pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Test:MCU_Generic pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Test:MCU_Generic pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Test:MCU_Generic units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+2V5 description "Power symbol +2V5"
+symbol power:+2V5 field Description "Power symbol +2V5"
+symbol power:+2V5 field Reference "#PWR"
+symbol power:+2V5 field Value +2V5
+symbol power:+2V5 hash 403ea52283798fd8
+symbol power:+2V5 pin 1 unit 1 body 1 name +2V5 type power_in style line
+symbol power:+2V5 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

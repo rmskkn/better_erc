@@ -1,0 +1,36 @@
+[docs]
+8304FA = "Linear Technology LT8304, LT8304-1, 8304fa, Rev. A"
+
+[[part]]
+name = "LT8304"
+match = ["LT8304*"]
+
+[part.figures]
+vin = { min = 3.0, max = 100.0, doc = "8304FA p. 3" }
+vin_abs_max = { max = 100.0, doc = "8304FA p. 2" }
+
+[[part.pin]]
+names = ["EN/UVLO"]
+supply = "VIN"
+abs_max = { of_supply = 1.0 }
+when_open = "forbidden"
+doc = "8304FA p. 2, unused pin to VIN p. 7"
+
+[[part.pin]]
+names = ["INTVCC", "RREF", "TC"]
+abs_max = { volts = 4.0 }
+doc = "8304FA p. 2"
+
+[[part.required]]
+pins = ["INTVCC"]
+kind = "capacitor"
+to = "ground"
+value = { min = 1e-6, doc = "8304FA p. 7" }
+doc = "8304FA p. 7"
+
+[[part.required]]
+pins = ["RREF"]
+kind = "resistor"
+to = "ground"
+value = { min = 9.09e3, typ = 10e3, max = 11.0e3, doc = "8304FA p. 7" }
+doc = "8304FA p. 7"

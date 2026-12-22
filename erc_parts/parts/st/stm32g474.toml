@@ -1,0 +1,30 @@
+[docs]
+DS12288 = "STMicroelectronics STM32G474, DS12288 Rev. 6"
+
+[[part]]
+name = "STM32G474"
+match = ["STM32G474*"]
+
+[part.figures]
+clock_error_can = { max = 0.02, doc = "DS12288 table 43 p. 120, drift over temperature" }
+frequency_in = { min = 4e6, max = 48e6, doc = "DS12288 table 41 p. 117" }
+vin = { min = 1.71, max = 3.6, doc = "DS12288 table 17 p. 84" }
+vin_abs_max = { max = 4.0, doc = "DS12288 table 14 p. 82" }
+
+[[part.pin]]
+names = ["VDD", "VDDA", "VBAT"]
+abs_max = { volts = 4.0 }
+operating_max = { volts = 3.6 }
+doc = "DS12288 table 14 p. 82, table 17 p. 84"
+
+[[part.pin]]
+names = ["VREF+"]
+abs_max = { volts = 4.0 }
+doc = "DS12288 table 14 p. 82"
+
+[[part.required]]
+pins = ["VREF+"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 1e-6, doc = "DS12288 figure 16 p. 81, 1 µF beside 100 nF" }
+doc = "DS12288 figure 16 p. 81, 1 µF beside 100 nF"

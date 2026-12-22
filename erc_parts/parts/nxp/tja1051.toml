@@ -1,0 +1,12 @@
+[docs]
+TJA1051 = "NXP Semiconductors TJA1051, Rev. 9, 28 November 2017"
+
+[[part]]
+name = "TJA1051"
+match = ["TJA1051*"]
+
+[[part.pin]]
+names = ["S", "EN"]
+when_open = "allowed"
+pull = { side = "down", doc = "TJA1051 section 7.2.2 p. 6" }
+doc = "TJA1051 section 7.2.2 p. 6"

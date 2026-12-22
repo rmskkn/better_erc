@@ -1,0 +1,38 @@
+[docs]
+DS41186 = "Diodes Incorporated AP22652, AP22653, AP22652A, AP22653A, DS41186 Rev. 5, March 2026"
+
+[[part]]
+name = "AP22652/AP22653"
+match = ["AP2265[23]*"]
+
+[part.figures]
+vin = { min = 3.0, max = 5.5, doc = "DS41186 p. 4" }
+vin_abs_max = { max = 6.0, doc = "DS41186 p. 4" }
+iout_max = { max = 2.1, doc = "DS41186 p. 4" }
+
+[[part.pin]]
+names = ["EN"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+vih = { volts = 1.5 }
+vil = { volts = 0.4 }
+doc = "DS41186 p. 4"
+
+[[part.pin]]
+names = ["OUT", "FAULT"]
+abs_max = { volts = 6.0 }
+doc = "DS41186 p. 4"
+
+[[part.required]]
+pins = ["IN"]
+kind = "capacitor"
+to = "ground"
+value = { min = 0.1e-6, doc = "DS41186 p. 4" }
+doc = "DS41186 p. 2"
+
+[[part.required]]
+pins = ["ILIM"]
+kind = "resistor"
+to = "ground"
+value = { min = 10e3, max = 210e3, doc = "DS41186 p. 4" }
+doc = "DS41186 p. 2"

@@ -7,5 +7,4 @@ code:
   - erc_checks/src/project_file
 ---
 
-Missing: currents, net kinds, bus speeds, power states, connectors, `[parts.map]`, `[pins.map]`, `[intent]`, directive
-labels, `berc init`.
+Missing: power states, `[parts.map]`, `[pins.map]`, directive labels, `berc init`.

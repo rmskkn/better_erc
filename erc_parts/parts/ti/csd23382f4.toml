@@ -1,0 +1,12 @@
+[docs]
+SLPS453E = "Texas Instruments CSD23382F4, SLPS453E"
+
+[[part]]
+name = "CSD23382F4"
+match = ["CSD23382F4*"]
+
+[part.figures]
+vds_max = { max = 12.0, doc = "SLPS453E p. 1" }
+vgs_max = { max = 8.0, doc = "SLPS453E p. 1" }
+vgs_th = { min = 0.5, typ = 0.8, max = 1.1, doc = "SLPS453E p. 3" }
+rds_on_vgs = { min = 1.8, doc = "SLPS453E p. 3" }

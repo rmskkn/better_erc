@@ -1,0 +1,16 @@
+[docs]
+SCASE93A = "Texas Instruments SN74LVC595A, SCASE93A, October 2025"
+
+[[part]]
+name = "SN74LVC595A"
+match = ["SN74LVC595A*"]
+
+[part.figures]
+vin = { min = 1.1, max = 3.6, doc = "SCASE93A table 5.3 p. 5" }
+vin_abs_max = { max = 6.5, doc = "SCASE93A table 5.1 p. 4" }
+
+[[part.pin]]
+names = ["SER", "SRCLK", "RCLK", "SRCLR", "OE"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+doc = "SCASE93A table 5.1 p. 4, table 5.3 p. 5"

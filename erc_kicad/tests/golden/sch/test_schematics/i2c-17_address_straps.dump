@@ -1,0 +1,374 @@
+board i2c-17_address_straps
+label / local A0_OPEN at 167.64,33.02 net /A0_OPEN
+label / local A0_PULLED at 215.9,33.02 net /A0_PULLED
+label / local A0_PULLED at 271.78,26.67 net /A0_PULLED
+label / local ADDR_BOTH at 22.86,73.66 net /ADDR_BOTH
+label / local ADDR_BOTH at 312.42,33.02 net /ADDR_BOTH
+label / local EE_A0 at 215.9,73.66 net /EE_A0
+label / local SCL at 22.86,27.94 net /SCL
+label / local SCL at 22.86,68.58 net /SCL
+label / local SCL at 71.12,68.58 net /SCL
+label / local SCL at 78.74,34.29 net /SCL
+label / local SCL at 119.38,68.58 net /SCL
+label / local SCL at 167.64,27.94 net /SCL
+label / local SCL at 167.64,68.58 net /SCL
+label / local SCL at 215.9,27.94 net /SCL
+label / local SCL at 215.9,68.58 net /SCL
+label / local SCL at 312.42,27.94 net /SCL
+label / local SDA at 22.86,30.48 net /SDA
+label / local SDA at 22.86,71.12 net /SDA
+label / local SDA at 71.12,71.12 net /SDA
+label / local SDA at 119.38,71.12 net /SDA
+label / local SDA at 127,34.29 net /SDA
+label / local SDA at 167.64,30.48 net /SDA
+label / local SDA at 167.64,71.12 net /SDA
+label / local SDA at 167.64,73.66 net /SDA
+label / local SDA at 215.9,30.48 net /SDA
+label / local SDA at 215.9,71.12 net /SDA
+label / local SDA at 312.42,30.48 net /SDA
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,63.5 net +3V3
+label / power +3V3 at 71.12,63.5 net +3V3
+label / power +3V3 at 78.74,26.67 net +3V3
+label / power +3V3 at 119.38,63.5 net +3V3
+label / power +3V3 at 127,26.67 net +3V3
+label / power +3V3 at 167.64,22.86 net +3V3
+label / power +3V3 at 167.64,38.1 net +3V3
+label / power +3V3 at 167.64,63.5 net +3V3
+label / power +3V3 at 215.9,22.86 net +3V3
+label / power +3V3 at 215.9,35.56 net +3V3
+label / power +3V3 at 215.9,38.1 net +3V3
+label / power +3V3 at 215.9,63.5 net +3V3
+label / power +3V3 at 271.78,34.29 net +3V3
+label / power +3V3 at 312.42,22.86 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 22.86,66.04 net GND
+label / power GND at 71.12,66.04 net GND
+label / power GND at 71.12,73.66 net GND
+label / power GND at 119.38,66.04 net GND
+label / power GND at 167.64,25.4 net GND
+label / power GND at 167.64,35.56 net GND
+label / power GND at 167.64,66.04 net GND
+label / power GND at 215.9,25.4 net GND
+label / power GND at 215.9,66.04 net GND
+label / power GND at 215.9,76.2 net GND
+label / power GND at 215.9,78.74 net GND
+label / power GND at 312.42,25.4 net GND
+nc / at 22.86,33.02 pin U9 5
+nc / at 22.86,35.56 pin U9 6
+nc / at 22.86,38.1 pin U9 7
+nc / at 119.38,73.66 pin U7 5
+net +3V3 class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net +3V3 kind power
+net /A0_OPEN class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net /A0_OPEN kind named
+net /A0_PULLED class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net /A0_PULLED kind named
+net /ADDR_BOTH class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net /ADDR_BOTH kind named
+net /EE_A0 class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net /EE_A0 kind named
+net /SCL class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net /SCL kind named
+net /SDA class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net /SDA kind named
+net GND class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U7-ADDR-Pad5) class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net unconnected-(U7-ADDR-Pad5) kind unconnected
+net unconnected-(U9-PA2-Pad5) class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net unconnected-(U9-PA2-Pad5) kind unconnected
+net unconnected-(U9-PA3-Pad6) class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net unconnected-(U9-PA3-Pad6) kind unconnected
+net unconnected-(U9-PA4-Pad7) class = Default @ sch i2c-17_address_straps.kicad_sch note "effective net class"
+net unconnected-(U9-PA4-Pad7) kind unconnected
+part R1 field Value = 4.7k @ sch i2c-17_address_straps.kicad_sch
+part R1 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part R1 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part R1 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part R1 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000018 line 131 at 78.74,30.48 rot 0
+part R1 value = text 4.7k @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part R2 field Value = 4.7k @ sch i2c-17_address_straps.kicad_sch
+part R2 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part R2 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part R2 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part R2 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000024 line 147 at 127,30.48 rot 0
+part R2 value = text 4.7k @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch i2c-17_address_straps.kicad_sch
+part R3 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part R3 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part R3 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part R3 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000068 line 251 at 271.78,30.48 rot 0
+part R3 value = text 10k @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part U1 field Value = TCA9535PWR @ sch i2c-17_address_straps.kicad_sch
+part U1 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part U1 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part U1 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part U1 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part U1 lib Interface_Expansion:TCA9535 sheet / symbol Interface_Expansion:TCA9535
+part U1 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000030 line 163 at 175.26,30.48 rot 0
+part U1 value = text TCA9535PWR @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part U2 field Value = TCA9535PWR @ sch i2c-17_address_straps.kicad_sch
+part U2 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part U2 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part U2 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part U2 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part U2 lib Interface_Expansion:TCA9535 sheet / symbol Interface_Expansion:TCA9535
+part U2 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000049 line 207 at 223.52,30.48 rot 0
+part U2 value = text TCA9535PWR @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part U3 field Value = Temp @ sch i2c-17_address_straps.kicad_sch
+part U3 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part U3 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part U3 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part U3 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part U3 lib Sensor_Fixture:Temp sheet / symbol Sensor_Fixture:Temp
+part U3 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000074 line 267 at 320.04,30.48 rot 0
+part U3 value = text Temp @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part U4 field Value = Temp @ sch i2c-17_address_straps.kicad_sch
+part U4 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part U4 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part U4 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part U4 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part U4 lib Sensor_Fixture:Temp sheet / symbol Sensor_Fixture:Temp
+part U4 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000087 line 295 at 30.48,71.12 rot 0
+part U4 value = text Temp @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part U5 field Value = Temp @ sch i2c-17_address_straps.kicad_sch
+part U5 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part U5 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part U5 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part U5 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part U5 lib Sensor_Fixture:Temp sheet / symbol Sensor_Fixture:Temp
+part U5 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000100 line 323 at 78.74,71.12 rot 0
+part U5 value = text Temp @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part U6 field Value = EEPROM_Test @ sch i2c-17_address_straps.kicad_sch
+part U6 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part U6 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part U6 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part U6 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part U6 lib Memory_EEPROM:EEPROM_Test sheet / symbol Memory_EEPROM:EEPROM_Test
+part U6 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000140 line 413 at 223.52,71.12 rot 0
+part U6 value = text EEPROM_Test @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part U7 field Value = Temp @ sch i2c-17_address_straps.kicad_sch
+part U7 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part U7 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part U7 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part U7 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part U7 lib Sensor_Fixture:Temp sheet / symbol Sensor_Fixture:Temp
+part U7 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000114 line 357 at 127,71.12 rot 0
+part U7 value = text Temp @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part U8 field Value = Temp @ sch i2c-17_address_straps.kicad_sch
+part U8 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part U8 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part U8 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part U8 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part U8 lib Sensor_Fixture:Temp sheet / symbol Sensor_Fixture:Temp
+part U8 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000127 line 385 at 175.26,71.12 rot 0
+part U8 value = text Temp @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+part U9 field Value = MCU_IO4 @ sch i2c-17_address_straps.kicad_sch
+part U9 flag dnp = no @ sch i2c-17_address_straps.kicad_sch
+part U9 flag exclude_from_sim = no @ sch i2c-17_address_straps.kicad_sch
+part U9 flag in_bom = yes @ sch i2c-17_address_straps.kicad_sch
+part U9 flag on_board = yes @ sch i2c-17_address_straps.kicad_sch
+part U9 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U9 unit 1 sheet / uuid 979b8506-0000-4000-8000-000000000001 line 99 at 30.48,30.48 rot 0
+part U9 value = text MCU_IO4 @ sch i2c-17_address_straps.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch i2c-17_address_straps.kicad_sch
+pin R1 2 name "" unit 1 net /SCL
+pin R1 2 type = passive @ sch i2c-17_address_straps.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch i2c-17_address_straps.kicad_sch
+pin R2 2 name "" unit 1 net /SDA
+pin R2 2 type = passive @ sch i2c-17_address_straps.kicad_sch
+pin R3 1 name "" unit 1 net /A0_PULLED
+pin R3 1 type = passive @ sch i2c-17_address_straps.kicad_sch
+pin R3 2 name "" unit 1 net +3V3
+pin R3 2 type = passive @ sch i2c-17_address_straps.kicad_sch
+pin U1 2 name A1 unit 1 net GND
+pin U1 2 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U1 3 name A2 unit 1 net +3V3
+pin U1 3 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U1 12 name GND unit 1 net GND
+pin U1 12 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U1 21 name A0 unit 1 net /A0_OPEN
+pin U1 21 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U1 22 name SCL unit 1 net /SCL
+pin U1 22 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U1 23 name SDA unit 1 net /SDA
+pin U1 23 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U1 24 name VCC unit 1 net +3V3
+pin U1 24 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U2 2 name A1 unit 1 net +3V3
+pin U2 2 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U2 3 name A2 unit 1 net +3V3
+pin U2 3 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U2 12 name GND unit 1 net GND
+pin U2 12 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U2 21 name A0 unit 1 net /A0_PULLED
+pin U2 21 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U2 22 name SCL unit 1 net /SCL
+pin U2 22 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U2 23 name SDA unit 1 net /SDA
+pin U2 23 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U2 24 name VCC unit 1 net +3V3
+pin U2 24 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U3 3 name SCL unit 1 net /SCL
+pin U3 3 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U3 4 name SDA unit 1 net /SDA
+pin U3 4 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U3 5 name ADDR unit 1 net /ADDR_BOTH
+pin U3 5 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U4 3 name SCL unit 1 net /SCL
+pin U4 3 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U4 4 name SDA unit 1 net /SDA
+pin U4 4 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U4 5 name ADDR unit 1 net /ADDR_BOTH
+pin U4 5 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U5 3 name SCL unit 1 net /SCL
+pin U5 3 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U5 4 name SDA unit 1 net /SDA
+pin U5 4 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U5 5 name ADDR unit 1 net GND
+pin U5 5 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U6 1 name A0 unit 1 net /EE_A0
+pin U6 1 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U6 2 name A1 unit 1 net GND
+pin U6 2 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U6 3 name A2 unit 1 net GND
+pin U6 3 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U6 4 name GND unit 1 net GND
+pin U6 4 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U6 5 name SDA unit 1 net /SDA
+pin U6 5 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U6 6 name SCL unit 1 net /SCL
+pin U6 6 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U6 8 name VCC unit 1 net +3V3
+pin U6 8 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U7 1 name VDD unit 1 net +3V3
+pin U7 1 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U7 3 name SCL unit 1 net /SCL
+pin U7 3 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U7 4 name SDA unit 1 net /SDA
+pin U7 4 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U7 5 name ADDR unit 1 nc net unconnected-(U7-ADDR-Pad5)
+pin U7 5 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U8 1 name VDD unit 1 net +3V3
+pin U8 1 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U8 3 name SCL unit 1 net /SCL
+pin U8 3 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U8 4 name SDA unit 1 net /SDA
+pin U8 4 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U8 5 name ADDR unit 1 net /SDA
+pin U8 5 type = input @ sch i2c-17_address_straps.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U9 2 name VSS unit 1 net GND
+pin U9 2 type = power_in @ sch i2c-17_address_straps.kicad_sch
+pin U9 3 name PA0 unit 1 net /SCL
+pin U9 3 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U9 4 name PA1 unit 1 net /SDA
+pin U9 4 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U9 5 name PA2 unit 1 nc net unconnected-(U9-PA2-Pad5)
+pin U9 5 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U9 6 name PA3 unit 1 nc net unconnected-(U9-PA3-Pad6)
+pin U9 6 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+pin U9 7 name PA4 unit 1 nc net unconnected-(U9-PA4-Pad7)
+pin U9 7 type = bidirectional @ sch i2c-17_address_straps.kicad_sch
+sheet / name "" file i2c-17_address_straps.kicad_sch uuid /
+source file i2c-17_address_straps.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Expansion:TCA9535 description "16-bit I2C-bus and SMBus IO port, address and bus pins"
+symbol Interface_Expansion:TCA9535 field Description "16-bit I2C-bus and SMBus IO port, address and bus pins"
+symbol Interface_Expansion:TCA9535 field Reference U
+symbol Interface_Expansion:TCA9535 field Value TCA9535
+symbol Interface_Expansion:TCA9535 hash e48c9664c05235bc
+symbol Interface_Expansion:TCA9535 pin 2 unit 1 body 1 name A1 type input style line
+symbol Interface_Expansion:TCA9535 pin 3 unit 1 body 1 name A2 type input style line
+symbol Interface_Expansion:TCA9535 pin 12 unit 1 body 1 name GND type power_in style line
+symbol Interface_Expansion:TCA9535 pin 21 unit 1 body 1 name A0 type input style line
+symbol Interface_Expansion:TCA9535 pin 22 unit 1 body 1 name SCL type input style line
+symbol Interface_Expansion:TCA9535 pin 23 unit 1 body 1 name SDA type bidirectional style line
+symbol Interface_Expansion:TCA9535 pin 24 unit 1 body 1 name VCC type power_in style line
+symbol Interface_Expansion:TCA9535 units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol Memory_EEPROM:EEPROM_Test description "I2C EEPROM"
+symbol Memory_EEPROM:EEPROM_Test field Description "I2C EEPROM"
+symbol Memory_EEPROM:EEPROM_Test field Reference U
+symbol Memory_EEPROM:EEPROM_Test field Value EEPROM_Test
+symbol Memory_EEPROM:EEPROM_Test hash 6dcdd55e75941d58
+symbol Memory_EEPROM:EEPROM_Test pin 1 unit 1 body 1 name A0 type input style line
+symbol Memory_EEPROM:EEPROM_Test pin 2 unit 1 body 1 name A1 type input style line
+symbol Memory_EEPROM:EEPROM_Test pin 3 unit 1 body 1 name A2 type input style line
+symbol Memory_EEPROM:EEPROM_Test pin 4 unit 1 body 1 name GND type power_in style line
+symbol Memory_EEPROM:EEPROM_Test pin 5 unit 1 body 1 name SDA type bidirectional style line
+symbol Memory_EEPROM:EEPROM_Test pin 6 unit 1 body 1 name SCL type input style line
+symbol Memory_EEPROM:EEPROM_Test pin 8 unit 1 body 1 name VCC type power_in style line
+symbol Memory_EEPROM:EEPROM_Test units 1
+symbol Sensor_Fixture:Temp description "Temperature sensor with an address input"
+symbol Sensor_Fixture:Temp field Description "Temperature sensor with an address input"
+symbol Sensor_Fixture:Temp field Reference U
+symbol Sensor_Fixture:Temp field Value Temp
+symbol Sensor_Fixture:Temp hash e25de0000bfa5ed3
+symbol Sensor_Fixture:Temp pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor_Fixture:Temp pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Fixture:Temp pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor_Fixture:Temp pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor_Fixture:Temp pin 5 unit 1 body 1 name ADDR type input style line
+symbol Sensor_Fixture:Temp units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -5,17 +5,23 @@
 use crate::finding::FindingBuilder;
 use crate::meta::{COLOUR, CheckMeta, Need, PATHS, Severity, TEXT};
 use crate::project_file::derating::Derating;
+use crate::project_file::intent::{ConnectorFacts, Intent};
 use crate::project_file::nets::{NetFacts, ProjectNets};
+use crate::project_file::part_files;
 use crate::units::Units;
+use erc_analysis::conduction::Conduction;
 use erc_analysis::drawing::Drawing;
+use erc_analysis::pins::Pins;
+use erc_analysis::power_tree::PowerTree;
 use erc_analysis::scene::Scene;
 use erc_analysis::{Feeds, I2cBuses, PartClasses, Power, PowerOptions, Values};
 use erc_model::geometry::{Colour, Theme};
+use erc_model::part_data::McuPins;
 use erc_model::{Board, BoardId, Design, PartId, Provenance, VariantId, View};
 use erc_parts::PartsLock;
+use erc_parts::db::BoardParts;
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
-use std::io::Read;
 use std::path::Path;
 use std::sync::{Mutex, OnceLock};
 
@@ -40,6 +46,15 @@ pub struct Config {
     /// Derating factors per part class and technology
     #[serde(default)]
     pub derating: Derating,
+    /// The project's own part database files (`parts/*.toml`), text by file name; [`Config::read_paths`] fills it
+    #[serde(default)]
+    pub part_files: BTreeMap<String, String>,
+    /// What the project states about its connectors, by reference (CFG-2)
+    #[serde(default)]
+    pub connectors: BTreeMap<String, ConnectorFacts>,
+    /// What the design is for (CFG-2)
+    #[serde(default)]
+    pub intent: Intent,
     /// The files each path setting names (`drawing.notes`), relative to the project directory, as given
     #[serde(default)]
     pub paths: BTreeMap<String, Vec<String>>,
@@ -67,27 +82,27 @@ pub struct Config {
     pub positions: BTreeMap<String, crate::needles::PositionDef>,
 }
 
-/// The largest file a path setting may name
-const PATH_FILE_BYTES_MAX: u64 = 4 << 20;
-
 impl Config {
-    /// Whether the project sets `key`: a section (`nets`), a net (`nets.+3V3`) or a net's fact
-    /// (`nets.+3V3.voltage`)
+    /// Whether the project sets `key`: a section (`nets`, `connectors`, `intent`), an entry (`nets.+3V3`,
+    /// `connectors.J1`), its fact (`nets.+3V3.voltage`, `intent.ambient`), or that fact of any entry
+    /// (`nets.voltage`, `connectors.cable_length`)
     pub fn sets(&self, key: &str) -> bool {
         match key.split_once('.') {
-            None if key == "nets" => !self.nets.is_empty(),
-            None if key == "links" => !self.positions.is_empty(),
-            None => false,
-            Some(("nets", rest)) => {
-                let (name, fact) = match rest.rsplit_once('.') {
-                    Some((n, "voltage")) => (n, Some("voltage")),
-                    _ => (rest, None),
-                };
-                let name = name.trim_matches('"');
-                self.nets
-                    .get(name)
-                    .is_some_and(|n| fact.is_none() || n.voltage.is_some())
-            }
+            None => match key {
+                "nets" => !self.nets.is_empty(),
+                "links" => !self.positions.is_empty(),
+                "connectors" => !self.connectors.is_empty(),
+                "intent" => self.intent != Intent::default(),
+                _ => false,
+            },
+            Some(("nets", rest)) => entry_sets(&self.nets, rest, NetFacts::KEYS, NetFacts::sets),
+            Some(("connectors", rest)) => entry_sets(
+                &self.connectors,
+                rest,
+                ConnectorFacts::KEYS,
+                ConnectorFacts::sets,
+            ),
+            Some(("intent", fact)) => self.intent.sets(fact),
             Some(_) => {
                 self.params.contains_key(key)
                     || self.paths.contains_key(key)
@@ -96,8 +111,8 @@ impl Config {
         }
     }
 
-    /// `other` over this: its settings, path settings and their files, severities, disabled checks, themes, nets and
-    /// set derating factors win
+    /// `other` over this: its settings, path settings and their files, part files, severities, disabled checks, themes
+    /// and set derating factors win; nets, connectors and the intent merge fact by fact
     pub fn overlay(&mut self, other: &Config) {
         if other.file.is_some() {
             self.file.clone_from(&other.file);
@@ -108,8 +123,18 @@ impl Config {
             .extend(other.params.iter().map(|(k, v)| (k.clone(), *v)));
         self.disabled.extend(other.disabled.iter().cloned());
         self.themes.extend(other.themes.iter().cloned());
-        self.nets
-            .extend(other.nets.iter().map(|(k, v)| (k.clone(), v.clone())));
+        for (name, facts) in &other.nets {
+            self.nets.entry(name.clone()).or_default().overlay(facts);
+        }
+        for (reference, facts) in &other.connectors {
+            self.connectors
+                .entry(reference.clone())
+                .or_default()
+                .overlay(facts);
+        }
+        self.intent.overlay(&other.intent);
+        self.part_files
+            .extend(other.part_files.iter().map(|(k, v)| (k.clone(), v.clone())));
         self.derating.overlay(&other.derating);
         self.paths
             .extend(other.paths.iter().map(|(k, v)| (k.clone(), v.clone())));
@@ -206,28 +231,39 @@ impl Config {
         self.text(key).and_then(Colour::parse)
     }
 
-    /// Reads the files the path settings name, relative to `dir`, into [`Config::files`]
+    /// Reads the files the path settings name, relative to `dir`, into [`Config::files`], and the part files of its
+    /// `parts/` directory into [`Config::part_files`]
     ///
     /// # Errors
     ///
-    /// A file that cannot be read, is not UTF-8 or is larger than 4 MiB.
+    /// A file that cannot be read, is not UTF-8 or is larger than 4 MiB; too many part files.
     pub fn read_paths(&mut self, dir: &Path) -> Result<(), String> {
         for (key, paths) in &self.paths {
             for path in paths {
-                let full = dir.join(path);
-                let why = |e: &dyn std::fmt::Display| format!("{key}: {}: {e}", full.display());
-                let file = std::fs::File::open(&full).map_err(|e| why(&e))?;
-                let mut text = String::new();
-                file.take(PATH_FILE_BYTES_MAX + 1)
-                    .read_to_string(&mut text)
-                    .map_err(|e| why(&e))?;
-                if text.len() as u64 > PATH_FILE_BYTES_MAX {
-                    return Err(why(&"larger than 4 MiB"));
-                }
+                let text = part_files::read_text(key, &dir.join(path))?;
                 self.files.insert(path.clone(), text);
             }
         }
+        self.part_files.extend(part_files::read(dir)?);
         Ok(())
+    }
+}
+
+/// Whether `rest` of a key names an entry (`J1`, quoted or not), a fact of one (`J1.hot_plug`) or a fact any entry
+/// states (`hot_plug`)
+fn entry_sets<T>(
+    entries: &BTreeMap<String, T>,
+    rest: &str,
+    facts: &[&str],
+    sets: impl Fn(&T, &str) -> bool,
+) -> bool {
+    let entry = |name: &str| entries.get(name.trim_matches('"'));
+    if facts.contains(&rest) && entries.values().any(|e| sets(e, rest)) {
+        return true;
+    }
+    match rest.rsplit_once('.') {
+        Some((name, fact)) if facts.contains(&fact) => entry(name).is_some_and(|e| sets(e, fact)),
+        _ => entry(rest).is_some(),
     }
 }
 
@@ -286,7 +322,8 @@ impl Availability {
             }
         };
         match need {
-            Need::Graph => {
+            // Following a signal needs parts to follow it through
+            Need::Graph | Need::Conduction => {
                 if components.is_empty() {
                     missing("the design has no parts")
                 } else {
@@ -406,13 +443,10 @@ impl Availability {
                     }
                 }
             }
-            Need::PinRoles | Need::PinThresholds => {
-                missing("pin roles are not derived yet (NET-7)")
+            Need::PinRoles | Need::PinThresholds | Need::PinFunctions | Need::PartDb => {
+                pin_and_part_data(need, cx, &components)
             }
-            Need::PinFunctions => missing("pin functions are not known yet (NET-12)"),
             Need::PowerStates => missing("power states need the project file (NET-8, CFG-2)"),
-            Need::Conduction => missing("signal following is not built yet (NET-10)"),
-            Need::PartDb => missing("no part data: the part database is not built yet (CFG-5)"),
             Need::PartsLock => {
                 if cx.parts.is_some() {
                     Availability::Available
@@ -454,6 +488,33 @@ impl Availability {
     }
 }
 
+/// Whether the pin model, the vendor's MCU pin data or the part database knows anything of the board
+fn pin_and_part_data(need: Need, cx: &Ctx, components: &[PartId]) -> Availability {
+    let (known, why) = match need {
+        Need::PinFunctions => (
+            !cx.mcu_pins().pins.is_empty(),
+            "no MCU the vendor pin data covers: give the MCU's full part number in its value or MPN field (NET-12)",
+        ),
+        Need::PartDb => (
+            !cx.part_data().entries.is_empty(),
+            "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5)",
+        ),
+        _ => {
+            let (board, pins) = (cx.board(), cx.pins());
+            let mut all = components.iter().flat_map(|p| &board.part(*p).pins);
+            (
+                all.any(|pin| pins.what(*pin).is_some()),
+                "no pin of a fitted part says what it is for: name the symbols' pins as the datasheet does, or set roles under `[parts.REF.pins]` in the project file (NET-7)",
+            )
+        }
+    };
+    if known {
+        Availability::Available
+    } else {
+        Availability::Missing { why: why.into() }
+    }
+}
+
 /// The prefixes of the settings several checks share, each a table of the project file (`[drawing]`, `[grounds]`, `[i2c]`)
 const SHARED: &[&str] = &["drawing.", "grounds.", "i2c."];
 
@@ -488,6 +549,11 @@ pub struct Ctx<'a> {
     values: OnceLock<Values>,
     power: OnceLock<Power>,
     feeds: OnceLock<Feeds>,
+    part_data: OnceLock<BoardParts>,
+    mcu_pins: OnceLock<McuPins>,
+    pins: OnceLock<Pins>,
+    power_tree: OnceLock<PowerTree>,
+    conduction: OnceLock<Conduction>,
     i2c: OnceLock<I2cBuses>,
     drawing: OnceLock<Drawing>,
     scenes: OnceLock<Vec<Scene<'a>>>,
@@ -513,6 +579,11 @@ impl<'a> Ctx<'a> {
             values: OnceLock::new(),
             power: OnceLock::new(),
             feeds: OnceLock::new(),
+            part_data: OnceLock::new(),
+            mcu_pins: OnceLock::new(),
+            pins: OnceLock::new(),
+            power_tree: OnceLock::new(),
+            conduction: OnceLock::new(),
             i2c: OnceLock::new(),
             drawing: OnceLock::new(),
             scenes: OnceLock::new(),
@@ -611,6 +682,59 @@ impl<'a> Ctx<'a> {
     pub fn feeds(&self) -> &Feeds {
         self.feeds
             .get_or_init(|| Feeds::of(self.view(), self.classes(), self.values(), self.power()))
+    }
+
+    /// The part database's entries for the parts of the board (CFG-5)
+    pub fn part_data(&self) -> &BoardParts {
+        self.part_data
+            .get_or_init(|| BoardParts::of(self.view(), &self.config.part_files))
+    }
+
+    /// What the vendor's data says the pins of the board's MCUs can do (NET-12)
+    pub fn mcu_pins(&self) -> &McuPins {
+        self.mcu_pins
+            .get_or_init(|| erc_parts::db::mcu_pins(self.view()))
+    }
+
+    /// What each pin of the fitted parts is for and what it stands (NET-7)
+    pub fn pins(&self) -> &Pins {
+        self.pins.get_or_init(|| {
+            Pins::of(
+                self.view(),
+                self.classes(),
+                self.power(),
+                &self.part_data().entries,
+                self.mcu_pins(),
+            )
+        })
+    }
+
+    /// Converters with their enables, rail voltages with their sources, and the parts each rail feeds (NET-5)
+    pub fn power_tree(&self) -> &PowerTree {
+        self.power_tree.get_or_init(|| {
+            PowerTree::of(
+                self.view(),
+                self.classes(),
+                self.values(),
+                self.power(),
+                self.feeds(),
+                self.pins(),
+                &self.part_data().entries,
+            )
+        })
+    }
+
+    /// Which nets conduct to which through which parts (NET-10)
+    pub fn conduction(&self) -> &Conduction {
+        self.conduction.get_or_init(|| {
+            Conduction::of(
+                self.view(),
+                self.classes(),
+                self.values(),
+                self.power(),
+                self.pins(),
+            )
+        })
     }
 
     /// The I2C buses of the parts fitted in the variant checked (Need::Graph, Need::PartClasses)

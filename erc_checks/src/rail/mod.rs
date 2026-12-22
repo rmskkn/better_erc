@@ -1,11 +1,23 @@
 //! `RAIL` - power rails: what feeds them and what they feed, on the rails of [`erc_analysis::power`] and the
 //! sources and links of [`erc_analysis::feed`]
 
+pub(crate) mod enable_net;
 mod rail_1;
+mod rail_10;
+mod rail_11;
+mod rail_14;
+mod rail_15;
+mod rail_16;
+mod rail_17;
 mod rail_18;
 mod rail_19;
+mod rail_2;
+mod rail_24;
+mod rail_25;
 mod rail_3;
 mod rail_5;
+mod rail_9;
+mod rail_input;
 
 use crate::Ctx;
 use crate::meta::{CheckMeta, Param};

@@ -21,6 +21,14 @@ check = "DBG-4"
 subjects = ["net /VOUT_U2"]
 
 [[finding]]
+check = "DBG-7"
+subjects = ["net /EN_U1", "pin U1.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_U2", "pin U2.3"]
+
+[[finding]]
 check = "DEC-1"
 subjects = ["net /VIN_U1"]
 
@@ -85,6 +93,14 @@ check = "DRAW-40"
 subjects = ["item wire of GND (R1.2, R2.2, R3.2)", "sheet /"]
 
 [[finding]]
+check = "IO-1"
+subjects = ["net /EN_U1", "pin U1.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /EN_U2", "pin U2.3"]
+
+[[finding]]
 check = "NAME-7"
 subjects = ["board draw-24_small_text"]
 
@@ -95,6 +111,14 @@ subjects = ["net /VIN_U1", "part U1"]
 [[finding]]
 check = "RAIL-1"
 subjects = ["net /VIN_U2", "part U2"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3", "pin U1.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.1", "pin U2.2", "pin U2.3", "pin U2.4"]
 
 [[finding]]
 check = "TEST-4"

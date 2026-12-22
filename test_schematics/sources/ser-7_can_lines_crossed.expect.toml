@@ -1,0 +1,130 @@
+# What better_erc finds on ser-7_can_lines_crossed.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ser-7_can_lines_crossed"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN1_RX", "pin U1.47", "pin U2.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN1_TX", "pin U1.48", "pin U2.1"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN3_A", "pin U5.3", "pin U6.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN3_B", "pin U5.4", "pin U6.1"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN4_RX", "pin U7.4", "pin U8.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN4_TX", "pin U7.3", "pin U8.1"]
+
+[[finding]]
+check = "DBG-14"
+subjects = ["part U5"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U3", "part U5"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-7"
+subjects = ["net /CAN2_RXD", "net /CAN2_TXD", "part U1", "part U3"]
+
+[[finding]]
+check = "SER-7"
+subjects = ["net /CAN3_A", "net /CAN3_B", "part U5", "part U6"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.6", "pin U2.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.6", "pin U3.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.6", "pin U6.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U8", "pin U8.6", "pin U8.7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CAN3_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CAN3_B"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN1_H", "pin U2.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN1_L", "pin U2.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN2_H", "pin U3.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN2_L", "pin U3.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN3_H", "pin U6.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN3_L", "pin U6.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN4_H", "pin U8.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN4_L", "pin U8.6"]

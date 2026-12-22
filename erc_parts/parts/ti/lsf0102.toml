@@ -1,0 +1,12 @@
+[docs]
+SDLS972B = "Texas Instruments LSF0102, SDLS972B, April 2024"
+
+[[part]]
+name = "LSF0102"
+match = ["LSF0102*"]
+
+[[part.pin]]
+names = ["Vref_A", "Vref_B", "EN", "A1", "A2", "B1", "B2"]
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.5 }
+doc = "SDLS972B table 5.1 p. 5, table 5.3 p. 5"

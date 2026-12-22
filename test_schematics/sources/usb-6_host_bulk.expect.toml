@@ -129,6 +129,10 @@ check = "NAME-13"
 subjects = ["net /5V_7"]
 
 [[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_6", "part J6"]
+
+[[finding]]
 check = "NAME-5"
 subjects = ["part C11", "part C51", "part C7", "part C71"]
 
@@ -142,6 +146,10 @@ subjects = ["board usb-6_host_bulk"]
 
 [[finding]]
 check = "PIN-4"
+subjects = ["net /VBUS_6", "pin J6.A4", "pin J6.A9", "pin J6.B4", "pin J6.B9"]
+
+[[finding]]
+check = "PIN-5"
 subjects = ["net /VBUS_6", "pin J6.A4", "pin J6.A9", "pin J6.B4", "pin J6.B9"]
 
 [[finding]]

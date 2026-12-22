@@ -1,0 +1,23 @@
+[docs]
+DS13560 = "STMicroelectronics STM32G0B1, DS13560 Rev. 6"
+
+[[part]]
+name = "STM32G0B1"
+match = ["STM32G0B1*"]
+
+[part.figures]
+clock_error_can = { max = 0.02, doc = "DS13560 table 44 p. 86, drift over temperature" }
+frequency_in = { min = 4e6, max = 48e6, doc = "DS13560 table 42 p. 83" }
+vin = { min = 1.7, max = 3.6, doc = "DS13560 table 24 p. 67" }
+vin_abs_max = { max = 4.0, doc = "DS13560 table 21 p. 66" }
+
+[[part.pin]]
+names = ["VDD", "VDD/VDDA", "VDDIO2", "VBAT"]
+abs_max = { volts = 4.0 }
+operating_max = { volts = 3.6 }
+doc = "DS13560 table 21 p. 66, table 24 p. 67"
+
+[[part.pin]]
+names = ["VREF+"]
+abs_max = { volts = 4.0 }
+doc = "DS13560 table 21 p. 66"

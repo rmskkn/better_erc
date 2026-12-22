@@ -1,0 +1,12 @@
+[docs]
+VISHAY-72380 = "Vishay Siliconix Si3440DV, 72380 Rev. D"
+
+[[part]]
+name = "SI3440DV"
+match = ["SI3440DV*"]
+
+[part.figures]
+vds_max = { max = 150.0, doc = "VISHAY-72380 p. 1" }
+vgs_max = { max = 20.0, doc = "VISHAY-72380 p. 1" }
+vgs_th = { min = 2.0, max = 4.0, doc = "VISHAY-72380 p. 2" }
+rds_on_vgs = { min = 6.0, doc = "VISHAY-72380 p. 1" }

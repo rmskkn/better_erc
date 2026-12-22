@@ -47,6 +47,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: name both halves in one style
 ```
 
-NAME-2 also fires on the test schematics of other checks: `ana-3_shunt_filters`, `hs-15_mipi_lane_parts`, `hs-4_pair_asymmetry`, `hs-9_choke_on_lanes`.
+NAME-2 also fires on the test schematics of other checks: `ana-3_shunt_filters`, `clk-1_usb_can_without_crystal`, `hs-15_mipi_lane_parts`, `hs-4_pair_asymmetry`, `hs-9_choke_on_lanes`, `mux-2_pin_lacks_function`.
 
 <!-- berc:generated-end -->

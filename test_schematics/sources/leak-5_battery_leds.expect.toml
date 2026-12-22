@@ -29,6 +29,10 @@ check = "LEAK-5"
 subjects = ["net /VSYS", "part D2"]
 
 [[finding]]
+check = "PIN-1"
+subjects = ["net +BATT", "pin BT1.1"]
+
+[[finding]]
 check = "PIN-4"
 subjects = ["net +BATT", "pin BT1.1"]
 

@@ -53,11 +53,23 @@ check = "DEC-1"
 subjects = ["net +5V"]
 
 [[finding]]
+check = "IO-3"
+subjects = ["net /EN_U3", "pin U3.4"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.2"]
+
+[[finding]]
 check = "PIN-4"
 subjects = ["net +3V3", "pin J1.1"]
 
 [[finding]]
 check = "PIN-4"
+subjects = ["net +5V", "pin J1.2"]
+
+[[finding]]
+check = "PIN-5"
 subjects = ["net +5V", "pin J1.2"]
 
 [[finding]]

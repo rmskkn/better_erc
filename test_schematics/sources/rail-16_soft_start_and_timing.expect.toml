@@ -1,0 +1,93 @@
+# What better_erc finds on rail-16_soft_start_and_timing.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rail-16_soft_start_and_timing"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C1", "part C4"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R5", "part R7"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board rail-16_soft_start_and_timing"]
+
+[[finding]]
+check = "RAIL-16"
+subjects = ["net GND", "pin U3.7"]
+
+[[finding]]
+check = "RAIL-16"
+subjects = ["part R7", "pin U7.6"]
+
+[[finding]]
+check = "RAIL-16"
+subjects = ["pin U2.7"]
+
+[[finding]]
+check = "RAIL-16"
+subjects = ["pin U6.6"]
+
+[[finding]]
+check = "RAIL-17"
+subjects = ["pin U6.6"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +12V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net VBUS"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.7"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.6"]
+also = ["TEST-1"]

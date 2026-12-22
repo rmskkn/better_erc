@@ -1,0 +1,39 @@
+[docs]
+ADM3050E-D = "Analog Devices ADM3050E, Rev. D"
+
+[[part]]
+name = "ADM3050E"
+match = ["ADM3050E*"]
+
+[[part.pin]]
+names = ["VDD1", "VDD2"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+doc = "ADM3050E-D table 7 p. 10, table 10 p. 11"
+
+[[part.pin]]
+names = ["TXD"]
+supply = "VDD1"
+abs_max = { above_supply = 0.5 }
+vih = { of_supply = 0.65 }
+vil = { of_supply = 0.35 }
+doc = "ADM3050E-D table 7 p. 10, levels p. 4"
+
+[[part.pin]]
+names = ["CANH", "CANL"]
+abs_max = { volts = 40.0 }
+doc = "ADM3050E-D table 7 p. 10"
+
+[[part.required]]
+pins = ["VDD1"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 0.1e-6, doc = "ADM3050E-D table 10 p. 11" }
+doc = "ADM3050E-D table 10 p. 11"
+
+[[part.required]]
+pins = ["VDD2"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 0.1e-6, doc = "ADM3050E-D table 10 p. 11" }
+doc = "ADM3050E-D table 10 p. 11"

@@ -1,6 +1,9 @@
 //! `CLK` - clocks and reset: crystal case pads, reset inputs without a pull-up or capacitor, reset buttons, push-pull
 //! drivers on reset lines, shared resets, clock fan-out; reset and clock pins by name ([`erc_analysis::pin_name`])
 
+mod clk_1;
+mod clk_10;
+mod clk_13;
 mod clk_14;
 mod clk_15;
 mod clk_18;
@@ -8,6 +11,8 @@ mod clk_3;
 mod clk_5;
 mod clk_6;
 mod clk_7;
+mod clk_8;
+mod clk_parts;
 
 use crate::Ctx;
 use erc_analysis::pin_name::{PinFunction, active_low, states};

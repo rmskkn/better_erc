@@ -1,0 +1,446 @@
+//! The part database (CFG-5): datasheet facts per part, from TOML files embedded in the binary and the project's
+//! own `parts/` directory. An entry is matched by part number, never by a check. The format is described in
+//! `docs/part-database.md`.
+
+mod embedded;
+mod file;
+mod pattern;
+
+use crate::mpn::mpns;
+use erc_model::PartId;
+use erc_model::part_data::PartEntry;
+use erc_model::view::View;
+use file::Entry;
+use std::collections::BTreeMap;
+use std::fmt;
+use std::sync::OnceLock;
+
+/// Which field of a figure is always given
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Bound {
+    /// Whichever the datasheet states
+    Any,
+    /// `min`: a lowest value
+    Min,
+    /// `max`: a limit
+    Max,
+}
+
+/// A figure key an entry may use
+#[derive(Clone, Copy, Debug)]
+pub struct FigureKey {
+    pub key: &'static str,
+    /// SI base unit (`V`, `A`, `F`, `Ω`, `Hz`, `s`), empty for a ratio
+    pub unit: &'static str,
+    /// The field every figure of this key fills, so that a check reads it there
+    pub bound: Bound,
+    pub doc: &'static str,
+}
+
+const fn key(key: &'static str, unit: &'static str, bound: Bound, doc: &'static str) -> FigureKey {
+    FigureKey {
+        key,
+        unit,
+        bound,
+        doc,
+    }
+}
+
+/// Every figure key, sorted
+pub const FIGURES: &[FigureKey] = &[
+    key(
+        "cap_load",
+        "F",
+        Bound::Any,
+        "a crystal's specified load capacitance CL",
+    ),
+    key(
+        "clamp_current",
+        "A",
+        Bound::Max,
+        "the pulse current a TVS's clamping voltage is given at",
+    ),
+    key(
+        "clamp_pulse",
+        "s",
+        Bound::Max,
+        "the time that pulse takes to fall to half its peak",
+    ),
+    key(
+        "clamp_voltage",
+        "V",
+        Bound::Max,
+        "a TVS's clamping voltage at its rated pulse current",
+    ),
+    key(
+        "clock_error_can",
+        "",
+        Bound::Max,
+        "the error of the best internal clock an MCU can run CAN from, as a fraction",
+    ),
+    key(
+        "clock_error_usb",
+        "",
+        Bound::Max,
+        "the error of the best internal clock an MCU can run USB from, clock recovery included, as a fraction",
+    ),
+    key(
+        "dropout",
+        "V",
+        Bound::Any,
+        "a linear regulator's dropout at its full load",
+    ),
+    key(
+        "forward_voltage",
+        "V",
+        Bound::Any,
+        "a diode's or LED's forward voltage",
+    ),
+    key(
+        "frequency",
+        "Hz",
+        Bound::Any,
+        "a converter's switching frequency",
+    ),
+    key(
+        "frequency_in",
+        "Hz",
+        Bound::Any,
+        "the crystal frequencies an oscillator takes",
+    ),
+    key(
+        "iout_max",
+        "A",
+        Bound::Max,
+        "the output current a regulator or switch is rated for",
+    ),
+    key(
+        "output_cap",
+        "F",
+        Bound::Any,
+        "the output capacitance a regulator is stable with",
+    ),
+    key(
+        "rds_on_vgs",
+        "V",
+        Bound::Min,
+        "the lowest gate voltage the on-resistance is specified at",
+    ),
+    key(
+        "standoff",
+        "V",
+        Bound::Max,
+        "a TVS's reverse stand-off (working) voltage",
+    ),
+    key(
+        "vds_max",
+        "V",
+        Bound::Max,
+        "a MOSFET's drain-source rating, as a magnitude",
+    ),
+    key("vfb", "V", Bound::Any, "a regulator's feedback reference"),
+    key(
+        "vgs_max",
+        "V",
+        Bound::Max,
+        "a MOSFET's gate-source rating, as a magnitude",
+    ),
+    key(
+        "vgs_th",
+        "V",
+        Bound::Any,
+        "a MOSFET's gate threshold, as a magnitude",
+    ),
+    key("vin", "V", Bound::Any, "the recommended supply range"),
+    key(
+        "vin_abs_max",
+        "V",
+        Bound::Max,
+        "the absolute maximum of the supply input",
+    ),
+    key("vout", "V", Bound::Any, "a fixed regulator's output"),
+];
+
+/// A mistake in a part file: the entry it is in is not used
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct PartFileError {
+    pub file: String,
+    /// Where in the file (`part.TLV702.figures.vin`); empty when the file is not TOML
+    pub key: String,
+    pub message: String,
+}
+
+impl fmt::Display for PartFileError {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "{}: ", self.file)?;
+        if !self.key.is_empty() {
+            write!(f, "{}: ", self.key)?;
+        }
+        f.write_str(&self.message)
+    }
+}
+
+impl std::error::Error for PartFileError {}
+
+/// The database entries of a board's parts
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct BoardParts {
+    pub entries: BTreeMap<PartId, PartEntry>,
+    /// The mistakes in the part files, and the part numbers two entries match equally well
+    pub errors: Vec<PartFileError>,
+}
+
+/// The files an entry may come from beside the embedded ones: name and text
+pub type ProjectParts = BTreeMap<String, String>;
+
+/// The embedded entries, read once; [`PartFileError`]s of the embedded files, none in a tested build
+fn builtin() -> &'static (Vec<Entry>, Vec<PartFileError>) {
+    static BUILTIN: OnceLock<(Vec<Entry>, Vec<PartFileError>)> = OnceLock::new();
+    BUILTIN.get_or_init(|| {
+        let mut errors = Vec::new();
+        let entries = embedded::FILES
+            .iter()
+            .flat_map(|(name, text)| file::read(&format!("builtin:{name}"), text, &mut errors))
+            .collect();
+        (entries, errors)
+    })
+}
+
+/// The project's entries laid over the embedded ones: an entry replaces the embedded one of its name
+struct Database<'a> {
+    own: &'a [Entry],
+    builtin: Vec<&'a Entry>,
+}
+
+/// What a part number finds
+enum Found<'a> {
+    Nothing,
+    One(&'a Entry),
+    Tie(&'a Entry, &'a Entry),
+}
+
+impl<'a> Database<'a> {
+    fn new(own: &'a [Entry], builtin: &'a [Entry]) -> Database<'a> {
+        Database {
+            own,
+            builtin: builtin
+                .iter()
+                .filter(|b| !own.iter().any(|o| o.name == b.name))
+                .collect(),
+        }
+    }
+
+    /// The entry with the longest literal prefix, a project's before an embedded one
+    fn find(&self, number: &str) -> Found<'a> {
+        let own = self.own.iter().map(|e| (e, true));
+        let builtin = self.builtin.iter().map(|e| (*e, false));
+        let mut fits: Vec<((usize, bool), &'a Entry)> = own
+            .chain(builtin)
+            .filter_map(|(e, own)| Some(((e.matches(number)?, own), e)))
+            .collect();
+        fits.sort_by_key(|(rank, _)| std::cmp::Reverse(*rank));
+        match fits.as_slice() {
+            [] => Found::Nothing,
+            [(a, first), (b, second), ..] if a == b => Found::Tie(first, second),
+            [(_, first), ..] => Found::One(first),
+        }
+    }
+}
+
+/// The part numbers a part is looked up by, the best first: its MPN fields; without one its Value; without a Value
+/// that could be a part number its symbol's library name. A symbol is often drawn for another part than the one
+/// fitted, so its name never speaks against a number on the part.
+fn part_numbers<'a>(view: View<'a>, part: PartId) -> Vec<&'a str> {
+    let mpns: Vec<&str> = mpns(view, part).into_iter().map(|(_, m)| m).collect();
+    if !mpns.is_empty() {
+        return mpns;
+    }
+    let value = view.value_text(part).unwrap_or_default().trim();
+    if value.contains(|c: char| c.is_ascii_digit()) {
+        return vec![value];
+    }
+    let lib_id = view.board.part(part).lib_id.as_str();
+    vec![lib_id.rsplit_once(':').map_or(lib_id, |(_, name)| name)]
+}
+
+/// The entries of the project's files, each name once
+fn project_entries(project: &ProjectParts, errors: &mut Vec<PartFileError>) -> Vec<Entry> {
+    let mut out: Vec<Entry> = Vec::new();
+    for (name, text) in project {
+        for entry in file::read(name, text, errors) {
+            match out.iter().find(|e| e.name == entry.name) {
+                Some(first) => errors.push(PartFileError {
+                    file: entry.file,
+                    key: format!("part.{}", entry.name),
+                    message: format!("{} already has an entry of this name", first.file),
+                }),
+                None => out.push(entry),
+            }
+        }
+    }
+    out
+}
+
+impl BoardParts {
+    /// The entry of every fitted part that one matches
+    pub fn of(view: View, project: &ProjectParts) -> BoardParts {
+        let (builtin, builtin_errors) = builtin();
+        let mut errors = builtin_errors.clone();
+        let own = project_entries(project, &mut errors);
+        let database = Database::new(&own, builtin);
+        let mut entries = BTreeMap::new();
+        for part in view.fitted_components() {
+            for number in part_numbers(view, part) {
+                match database.find(number) {
+                    Found::Nothing => {}
+                    Found::One(entry) => {
+                        entries.insert(
+                            part,
+                            PartEntry {
+                                file: entry.file.clone(),
+                                entry: entry.name.clone(),
+                                data: entry.data_of(number),
+                            },
+                        );
+                        break;
+                    }
+                    Found::Tie(a, b) => {
+                        let tie = PartFileError {
+                            file: a.file.clone(),
+                            key: format!("part.{}.match", a.name),
+                            message: format!(
+                                "`{number}` fits {} of {} equally well: neither is used",
+                                b.name, b.file
+                            ),
+                        };
+                        if !errors.contains(&tie) {
+                            errors.push(tie);
+                        }
+                        break;
+                    }
+                }
+            }
+        }
+        BoardParts { entries, errors }
+    }
+
+    pub fn get(&self, part: PartId) -> Option<&PartEntry> {
+        self.entries.get(&part)
+    }
+}
+
+pub use crate::mcu::mcu_pins;
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::collections::BTreeSet;
+    use std::path::Path;
+
+    fn entry(name: &str, pattern: &str) -> Entry {
+        let text = format!("[[part]]\nname = \"{name}\"\nmatch = [\"{pattern}\"]\n");
+        let mut errors = Vec::new();
+        let mut entries = file::read("test.toml", &text, &mut errors);
+        assert_eq!(errors, []);
+        entries.remove(0)
+    }
+
+    fn found(database: &Database, number: &str) -> Option<String> {
+        match database.find(number) {
+            Found::One(e) => Some(e.name.clone()),
+            Found::Nothing | Found::Tie(..) => None,
+        }
+    }
+
+    #[test]
+    fn figures_sorted() {
+        assert!(FIGURES.windows(2).all(|w| w[0].key < w[1].key));
+    }
+
+    #[test]
+    fn embedded_files_have_no_mistakes() {
+        let (entries, errors) = builtin();
+        let errors: Vec<String> = errors.iter().map(ToString::to_string).collect();
+        assert_eq!(errors, Vec::<String>::new());
+        assert_eq!(file::ties(entries), BTreeSet::new());
+        let names: BTreeSet<&str> = entries.iter().map(|e| e.name.as_str()).collect();
+        assert_eq!(names.len(), entries.len(), "an entry name used twice");
+    }
+
+    #[test]
+    fn embedded_variants_do_not_tie() {
+        for e in &builtin().0 {
+            for (i, a) in e.variants.iter().enumerate() {
+                for b in &e.variants[i + 1..] {
+                    for p in &a.patterns {
+                        assert!(
+                            !b.patterns
+                                .iter()
+                                .any(|q| p.literal == q.literal && p.overlaps(q)),
+                            "{}: `{}`",
+                            e.name,
+                            p.text
+                        );
+                    }
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn every_file_is_embedded() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("parts");
+        let mut on_disk = BTreeSet::new();
+        for maker in std::fs::read_dir(&root).unwrap() {
+            let maker = maker.unwrap().path();
+            for file in std::fs::read_dir(&maker).unwrap() {
+                let file = file.unwrap().path();
+                let name = file.strip_prefix(&root).unwrap();
+                on_disk.insert(name.to_str().unwrap().replace('\\', "/"));
+            }
+        }
+        let listed: BTreeSet<String> = embedded::FILES
+            .iter()
+            .map(|(name, _)| (*name).to_owned())
+            .collect();
+        assert_eq!(listed, on_disk);
+    }
+
+    #[test]
+    fn the_longest_literal_prefix_wins() {
+        let builtin = [entry("A", "EX100*"), entry("B", "EX1003*")];
+        let database = Database::new(&[], &builtin);
+        assert_eq!(found(&database, "EX10033").as_deref(), Some("B"));
+        assert_eq!(found(&database, "EX10018").as_deref(), Some("A"));
+        let tied = [entry("A", "EX100*"), entry("B", "EX100?3")];
+        let database = Database::new(&[], &tied);
+        assert!(matches!(database.find("EX10033"), Found::Tie(..)));
+        assert_eq!(found(&database, "EX10018").as_deref(), Some("A"));
+    }
+
+    #[test]
+    fn project_entries_lie_over_the_embedded() {
+        let builtin = [entry("A", "EX100*"), entry("B", "EX200*")];
+        let own = [entry("A", "EX1001*"), entry("C", "EX200*")];
+        let database = Database::new(&own, &builtin);
+        assert_eq!(found(&database, "EX10033"), None, "the entry is replaced");
+        assert_eq!(found(&database, "EX10018").as_deref(), Some("A"));
+        assert_eq!(found(&database, "EX200").as_deref(), Some("C"));
+    }
+
+    #[test]
+    fn a_name_in_two_project_files() {
+        let text = "[[part]]\nname = \"A\"\nmatch = [\"EX100*\"]\n".to_owned();
+        let project = BTreeMap::from([
+            ("a.toml".to_owned(), text.clone()),
+            ("b.toml".to_owned(), text),
+        ]);
+        let mut errors = Vec::new();
+        assert_eq!(project_entries(&project, &mut errors).len(), 1);
+        let errors: Vec<String> = errors.iter().map(ToString::to_string).collect();
+        assert_eq!(
+            errors,
+            ["b.toml: part.A: a.toml already has an entry of this name"]
+        );
+    }
+}

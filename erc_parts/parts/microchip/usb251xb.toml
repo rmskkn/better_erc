@@ -1,0 +1,19 @@
+[docs]
+DS00001692E = "Microchip USB251xB, USB251xBi, DS00001692E, 2023"
+
+[[part]]
+name = "USB251xB"
+match = ["USB2512B*", "USB2513B*", "USB2514B*"]
+
+[[part.pin]]
+names = ["VDD33", "VDDA33"]
+abs_max = { volts = 4.6 }
+operating_max = { volts = 3.6 }
+doc = "DS00001692E section 6.1 p. 39, section 6.2 p. 39"
+
+[[part.required]]
+pins = ["RBIAS"]
+kind = "resistor"
+to = "ground"
+value = { min = 11880.0, typ = 12000.0, max = 12120.0, doc = "DS00001692E table 3-2 p. 12, 1 %" }
+doc = "DS00001692E table 3-2 p. 12"

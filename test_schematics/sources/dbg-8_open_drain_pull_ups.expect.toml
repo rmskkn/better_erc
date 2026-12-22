@@ -33,7 +33,15 @@ check = "NAME-10"
 subjects = ["net /PMIC_IRQ", "pin U2.3"]
 
 [[finding]]
+check = "PIN-1"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
 check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
 subjects = ["net +3V3", "pin J1.1"]
 
 [[finding]]

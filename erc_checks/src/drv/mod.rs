@@ -1,13 +1,20 @@
 //! `DRV` - drivers and switches: transistors by their pin names (G, D, S; B, C, E), relays, inductive loads and
 //! LEDs by class, on the graph and the rails of [`erc_analysis::power`]
 
+mod drv_1;
+mod drv_10;
+mod drv_11;
 mod drv_12;
 mod drv_14;
 mod drv_17;
+mod drv_18;
+mod drv_2;
+mod drv_20;
 mod drv_5;
 mod drv_6;
 mod drv_7;
 mod drv_9;
+mod drv_gate;
 
 use crate::Ctx;
 use erc_analysis::graph::{net_pins, series_paths};

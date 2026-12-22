@@ -1,0 +1,40 @@
+[docs]
+DS13311 = "STMicroelectronics STM32H725, DS13311 Rev. 5"
+
+[[part]]
+name = "STM32H725"
+match = ["STM32H725*"]
+
+[part.figures]
+clock_error_can = { max = 0.02, doc = "DS13311 table 40 p. 149, drift over temperature" }
+frequency_in = { min = 4e6, max = 50e6, doc = "DS13311 table 37 p. 146" }
+vin = { min = 1.62, max = 3.6, doc = "DS13311 table 13 p. 116" }
+vin_abs_max = { max = 4.0, doc = "DS13311 table 10 p. 114" }
+
+[[part.pin]]
+names = ["VDD", "VDDLDO", "VDDSMPS", "VDDA", "VDD33USB"]
+abs_max = { volts = 4.0 }
+operating_max = { volts = 3.6 }
+doc = "DS13311 table 10 p. 114, table 13 p. 116"
+
+[[part.pin]]
+names = ["VBAT"]
+abs_max = { volts = 4.0 }
+doc = "DS13311 table 10 p. 114"
+
+[[part.pin]]
+names = ["VDD50USB"]
+operating_max = { volts = 5.5 }
+doc = "DS13311 table 13 p. 116"
+
+[[part.pin]]
+names = ["BOOT0"]
+abs_max = { volts = 9.0 }
+doc = "DS13311 table 10 p. 114"
+
+[[part.required]]
+pins = ["VCAP"]
+kind = "capacitor"
+to = "ground"
+value = { min = 100e-9, typ = 2.2e-6, doc = "DS13311 table 15 p. 119, 100 nF where the regulator is bypassed" }
+doc = "DS13311 table 15 p. 119, 100 nF where the regulator is bypassed"

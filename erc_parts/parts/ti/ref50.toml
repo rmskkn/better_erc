@@ -1,0 +1,30 @@
+[docs]
+SBOS410O = "Texas Instruments REF50, REF50E, SBOS410O, October 2025"
+
+[[part]]
+name = "REF50xxA, REF50xxI"
+match = ["REF50??A*", "REF50??I*"]
+
+[part.figures]
+vin_abs_max = { max = 18.0, doc = "SBOS410O table 6.1 p. 5" }
+
+[[part.required]]
+pins = ["VOUT"]
+kind = "capacitor"
+to = "ground"
+value = { min = 1e-6, max = 50e-6, doc = "SBOS410O section 8.4.1, figure 8-6 p. 26" }
+doc = "SBOS410O section 8.4.1 p. 26"
+
+[[part]]
+name = "REF50xxE"
+match = ["REF50??E*"]
+
+[part.figures]
+vin_abs_max = { max = 48.0, doc = "SBOS410O table 6.1 p. 5" }
+
+[[part.required]]
+pins = ["VOUT"]
+kind = "capacitor"
+to = "ground"
+value = { min = 1e-6, max = 100e-6, doc = "SBOS410O section 8.4.1, figure 8-6 p. 26" }
+doc = "SBOS410O section 8.4.1 p. 26"

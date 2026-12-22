@@ -131,10 +131,12 @@ pub fn classify(board: &Board, part: PartId) -> Fact<PartClass> {
         p.field("Description").unwrap_or(""),
         name,
     ));
-    if let Some(class) = by_library(lib, name) {
+    let described = by_description(&text);
+    let own = own_library(lib).filter(|_| described != Some(PartClass::LoadSwitch));
+    if let Some(class) = by_library(own.unwrap_or(lib), name) {
         return derived(refine(class, &text), BY_LIBRARY);
     }
-    if let Some(class) = by_description(&text) {
+    if let Some(class) = described.map(|c| plausible(c, &p.designator, p.pins.len())) {
         return derived(refine(class, &text), BY_DESCRIPTION);
     }
     let jumper_pins =
@@ -155,13 +157,42 @@ pub fn classify(board: &Board, part: PartId) -> Fact<PartClass> {
     )
 }
 
+/// The KiCad library that a library of one's own is named after: `Acme_Transformer` holds transformers
+fn own_library(lib: &str) -> Option<&'static str> {
+    [
+        "Converter_DCDC",
+        "Isolator",
+        "Regulator_Switching",
+        "Transformer",
+    ]
+    .into_iter()
+    .find(|known| {
+        lib.strip_suffix(known)
+            .is_some_and(|vendor| vendor.ends_with('_'))
+    })
+}
+
+/// A described class the part itself speaks against: an oscillator has a supply, so two pins make a crystal; an IC
+/// (`U`) whose text mentions a battery or a switch is neither
+fn plausible(class: PartClass, designator: &str, pins: usize) -> PartClass {
+    match class {
+        PartClass::Oscillator if pins == 2 => PartClass::Crystal,
+        PartClass::Battery | PartClass::Switch { .. } if by_prefix(designator) == PartClass::Ic => {
+            PartClass::Ic
+        }
+        c => c,
+    }
+}
+
 /// Lower-case text with a word-boundary search: `led` is found in `LED_Small` and `green LED`, not in
 /// `isolated`
 struct Text(String);
 
 impl Text {
+    /// Rail names are left out: a buffer "on +3V3_LDO" is no regulator
     fn new(s: &str) -> Text {
-        Text(s.to_lowercase())
+        let words = s.split_whitespace().filter(|w| !w.starts_with('+'));
+        Text(words.collect::<Vec<_>>().join(" ").to_lowercase())
     }
 
     /// `phrase` (lower case) in the text, not inside a longer word
@@ -230,7 +261,8 @@ fn by_library(lib: &str, name: &str) -> Option<PartClass> {
         "Regulator_Linear" => PartClass::Regulator {
             kind: Some(RegulatorKind::Ldo),
         },
-        "Regulator_Switching" => PartClass::Regulator { kind: None },
+        "Regulator_Switching" | "Converter_DCDC" => PartClass::Regulator { kind: None },
+        "Transformer" => PartClass::Transformer,
         "Logic_LevelTranslator" => PartClass::Translator { class: None },
         "Isolator" => PartClass::Isolator,
         "Amplifier_Operational" => PartClass::Opamp,
@@ -301,171 +333,174 @@ fn analog_switch(t: &Text) -> bool {
 /// MOSFET, a `crystal oscillator` no crystal, a `load switch` no switch)
 fn by_description(t: &Text) -> Option<PartClass> {
     use PartClass as P;
-    Some(
-        if t.any(&[
-            "translator",
-            "level shifter",
-            "level-shifter",
-            "level translator",
-        ]) || t.any(&["bus buffer", "bus repeater", "i2c repeater"])
-        {
-            P::Translator { class: None }
-        } else if t.any(&["isolator", "digital isolator"]) {
-            P::Isolator
-        } else if t.any(&["microcontroller", "mcu"]) {
-            P::Mcu
-        } else if t.has("fpga") {
-            P::Fpga
-        } else if t.any(&[
-            "application processor",
-            "soc",
-            "system on chip",
-            "microprocessor",
-        ]) {
-            P::Soc
-        } else if analog_switch(t) {
-            P::AnalogSwitch
-        } else if t.has("driver") {
-            // Gate, LED, motor, relay drivers are ICs, not the part they drive
-            P::Ic
-        } else if t.any(&[
-            "load switch",
-            "efuse",
-            "e-fuse",
-            "power switch",
-            "power distribution switch",
-        ]) {
-            P::LoadSwitch
-        } else if t.any(&[
-            "ldo",
-            "low dropout",
-            "low-dropout",
-            "linear regulator",
-            "voltage regulator",
-            "buck",
-            "step-down",
-            "step down",
-            "boost",
-            "step-up",
-            "step up",
-            "dc-dc",
-            "dc/dc",
-            "switching regulator",
-            "charger",
-        ]) {
-            P::Regulator { kind: None }
-        } else if t.any(&[
-            "can transceiver",
-            "can bus transceiver",
-            "lin transceiver",
-            "rs-485",
-            "rs485",
-            "rs-232",
-            "rs232",
-            "ethernet phy",
-            "ethernet transceiver",
-            "usb phy",
-            "usb transceiver",
-        ]) {
-            P::Transceiver { kind: None }
-        } else if t.any(&["operational amplifier", "op-amp", "opamp", "op amp"]) {
-            P::Opamp
-        } else if t.has("comparator") {
-            P::Comparator
-        } else if t.any(&[
-            "eeprom",
-            "flash memory",
-            "nor flash",
-            "nand flash",
-            "sram",
-            "sdram",
-            "ddr",
-            "ddr3",
-            "ddr4",
-            "lpddr4",
-            "fram",
-            "memory",
-        ]) {
-            P::Memory { kind: None }
-        } else if t.any(&[
-            "mosfet",
-            "n-channel",
-            "p-channel",
-            "n channel",
-            "p channel",
-            "nmos",
-            "pmos",
-        ]) {
-            P::Mosfet { channel: None }
-        } else if t.any(&["npn", "pnp", "bipolar transistor", "bjt"]) {
-            P::Bjt { polarity: None }
-        } else if t.has("oscillator") {
-            P::Oscillator
-        } else if t.any(&["crystal", "resonator"]) {
-            P::Crystal
-        } else if t.has("relay") {
-            P::Relay
-        } else if t.any(&["motor", "stepper", "brushless"]) {
-            P::Motor
-        } else if t.any(&["solenoid", "solenoid valve", "valve"]) {
-            P::Solenoid
-        } else if t.has("transformer") {
-            P::Transformer
-        } else if t.has("thermistor") {
-            // Before the fuse branch: a PTC thermistor's keywords say "PTC" too, and it is a sensor, not a fuse
-            P::Thermistor { kind: None }
-        } else if t.any(&["polyfuse", "ptc", "resettable fuse", "fuse"]) {
-            P::Fuse { kind: None }
-        } else if t.any(&["battery cell", "battery holder", "coin cell", "battery"]) {
-            P::Battery
-        } else if t.any(&[
-            "zener",
-            "tvs",
-            "transient voltage",
-            "esd protection",
-            "schottky",
-            "rectifier",
-            "diode",
-            "led",
-            "light emitting",
-        ]) {
-            P::Diode { kind: None }
-        } else if t.has("resistor") && !t.any(&["array", "network"]) {
-            P::Resistor
-        } else if t.has("capacitor") {
-            P::Capacitor {
-                polarized: polarized(t),
-            }
-        } else if t.any(&["ferrite", "ferrite bead"]) {
-            P::FerriteBead
-        } else if t.has("inductor") {
-            P::Inductor
-        } else if t.any(&["net tie", "nettie"]) {
-            P::NetTie
-        } else if t.any(&["jumper", "solder jumper"]) {
-            P::Jumper
-        } else if t.any(&["test point", "testpoint"]) {
-            P::TestPoint
-        } else if t.any(&["mounting hole"]) {
-            P::MountingHole
-        } else if t.has("fiducial") {
-            P::Fiducial
-        } else if t.any(&[
-            "connector",
-            "receptacle",
-            "plug",
-            "jack",
-            "pin header",
-            "socket",
-            "terminal block",
-        ]) {
-            P::Connector { kind: None }
-        } else if t.any(&["switch", "push button", "pushbutton", "tactile"]) {
-            P::Switch { kind: None }
-        } else {
-            return None;
-        },
-    )
+    Some(if t.has("buzzer") {
+        // KiCad's keywords call it a resonator
+        P::Unknown
+    } else if t.any(&[
+        "translator",
+        "level shifter",
+        "level-shifter",
+        "level translator",
+    ]) || t.any(&["bus buffer", "bus repeater", "i2c repeater"])
+    {
+        P::Translator { class: None }
+    } else if t.any(&["isolator", "digital isolator"]) {
+        P::Isolator
+    } else if t.any(&["microcontroller", "mcu"]) {
+        P::Mcu
+    } else if t.has("fpga") {
+        P::Fpga
+    } else if t.any(&[
+        "application processor",
+        "soc",
+        "system on chip",
+        "microprocessor",
+    ]) {
+        P::Soc
+    } else if analog_switch(t) {
+        P::AnalogSwitch
+    } else if t.has("driver") {
+        // Gate, LED, motor, relay drivers are ICs, not the part they drive
+        P::Ic
+    } else if t.any(&[
+        "load switch",
+        "efuse",
+        "e-fuse",
+        "power switch",
+        "power distribution switch",
+        "protection switch",
+    ]) || (t.has("bidirectional switch") && t.any(&["latch-off", "auto-restart"]))
+    {
+        P::LoadSwitch
+    } else if t.any(&[
+        "ldo",
+        "low dropout",
+        "low-dropout",
+        "linear regulator",
+        "voltage regulator",
+        "buck",
+        "step-down",
+        "step down",
+        "boost",
+        "step-up",
+        "step up",
+        "dc-dc",
+        "dc/dc",
+        "switching regulator",
+        "charger",
+    ]) {
+        P::Regulator { kind: None }
+    } else if t.any(&[
+        "can transceiver",
+        "can bus transceiver",
+        "lin transceiver",
+        "rs-485",
+        "rs485",
+        "rs-232",
+        "rs232",
+        "ethernet phy",
+        "ethernet transceiver",
+        "usb phy",
+        "usb transceiver",
+    ]) {
+        P::Transceiver { kind: None }
+    } else if t.any(&["operational amplifier", "op-amp", "opamp", "op amp"]) {
+        P::Opamp
+    } else if t.has("comparator") {
+        P::Comparator
+    } else if t.any(&[
+        "eeprom",
+        "flash memory",
+        "nor flash",
+        "nand flash",
+        "sram",
+        "sdram",
+        "ddr",
+        "ddr3",
+        "ddr4",
+        "lpddr4",
+        "fram",
+        "memory",
+    ]) {
+        P::Memory { kind: None }
+    } else if t.any(&[
+        "mosfet",
+        "n-channel",
+        "p-channel",
+        "n channel",
+        "p channel",
+        "nmos",
+        "pmos",
+    ]) {
+        P::Mosfet { channel: None }
+    } else if t.any(&["npn", "pnp", "bipolar transistor", "bjt"]) {
+        P::Bjt { polarity: None }
+    } else if t.has("oscillator") {
+        P::Oscillator
+    } else if t.any(&["crystal", "resonator"]) {
+        P::Crystal
+    } else if t.has("relay") {
+        P::Relay
+    } else if t.any(&["motor", "stepper", "brushless"]) {
+        P::Motor
+    } else if t.any(&["solenoid", "solenoid valve", "valve"]) {
+        P::Solenoid
+    } else if t.has("transformer") {
+        P::Transformer
+    } else if t.has("thermistor") {
+        // Before the fuse branch: a PTC thermistor's keywords say "PTC" too, and it is a sensor, not a fuse
+        P::Thermistor { kind: None }
+    } else if t.any(&["polyfuse", "ptc", "resettable fuse", "fuse"]) {
+        P::Fuse { kind: None }
+    } else if t.any(&["battery cell", "battery holder", "coin cell", "battery"]) {
+        P::Battery
+    } else if t.any(&[
+        "zener",
+        "tvs",
+        "transient voltage",
+        "esd protection",
+        "schottky",
+        "rectifier",
+        "diode",
+        "led",
+        "light emitting",
+    ]) {
+        P::Diode { kind: None }
+    } else if t.has("resistor") && !t.any(&["array", "network"]) {
+        P::Resistor
+    } else if t.has("capacitor") {
+        P::Capacitor {
+            polarized: polarized(t),
+        }
+    } else if t.any(&["ferrite", "ferrite bead"]) {
+        P::FerriteBead
+    } else if t.has("inductor") {
+        P::Inductor
+    } else if t.any(&["net tie", "nettie"]) {
+        P::NetTie
+    } else if t.any(&["jumper", "solder jumper"]) {
+        P::Jumper
+    } else if t.any(&["test point", "testpoint"]) {
+        P::TestPoint
+    } else if t.any(&["mounting hole"]) {
+        P::MountingHole
+    } else if t.has("fiducial") {
+        P::Fiducial
+    } else if t.any(&[
+        "connector",
+        "receptacle",
+        "plug",
+        "jack",
+        "pin header",
+        "socket",
+        "terminal block",
+    ]) {
+        P::Connector { kind: None }
+    } else if t.any(&["switch", "push button", "pushbutton", "tactile"]) {
+        P::Switch { kind: None }
+    } else {
+        return None;
+    })
 }
 
 fn polarized(t: &Text) -> bool {
@@ -791,6 +826,25 @@ mod tests {
     }
 
     #[test]
+    fn libraries_of_ones_own() {
+        assert_eq!(own_library("Acme_Transformer"), Some("Transformer"));
+        assert_eq!(own_library("Acme_Converter_DCDC"), Some("Converter_DCDC"));
+        assert_eq!(own_library("Transformer"), None);
+        assert_eq!(own_library("Acme_Device"), None);
+        assert_eq!(lib("Transformer:750315125", ""), Some(P::Transformer));
+    }
+
+    #[test]
+    fn texts_the_part_speaks_against() {
+        assert_eq!(plausible(P::Oscillator, "X1", 2), P::Crystal);
+        assert_eq!(plausible(P::Oscillator, "X1", 4), P::Oscillator);
+        assert_eq!(plausible(P::Battery, "U3", 5), P::Ic);
+        assert_eq!(plausible(P::Battery, "BT1", 2), P::Battery);
+        assert_eq!(plausible(P::Switch { kind: None }, "U3", 8), P::Ic);
+        assert_eq!(desc("Buzzer, polarized quartz resonator"), Some(P::Unknown));
+    }
+
+    #[test]
     fn words() {
         let t = Text::new("Isolated DC-DC, controlled; green LED_Small");
         assert!(t.has("led"));
@@ -1036,6 +1090,15 @@ mod tests {
             desc("2.5 A load switch with reverse current blocking"),
             Some(P::LoadSwitch)
         );
+        assert_eq!(
+            desc("20 V 20 mΩ protection switch, auto-restart"),
+            Some(P::LoadSwitch)
+        );
+        assert_eq!(
+            desc("23V 18mΩ Bidirectional Switch with RB, latch-off"),
+            Some(P::LoadSwitch)
+        );
+        assert_eq!(desc("PWM buffer on +3V3_LDO: drives the pump"), None);
         assert_eq!(
             desc("Tactile switch, SPST"),
             Some(P::Switch {

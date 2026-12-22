@@ -1,0 +1,51 @@
+[docs]
+SNVSAZ1A = "Texas Instruments LV14360, SNVSAZ1A, September 2020"
+
+[[part]]
+name = "LV14360"
+match = ["LV14360*"]
+
+[part.figures]
+vin = { min = 4.3, max = 60.0, doc = "SNVSAZ1A table 7.3 p. 4" }
+vin_abs_max = { max = 65.0, doc = "SNVSAZ1A table 7.1 p. 4" }
+vfb = { min = 0.746, typ = 0.75, max = 0.754, doc = "SNVSAZ1A table 7.5 p. 6, 25 °C" }
+
+[[part.pin]]
+names = ["EN"]
+abs_max = { volts = 65.0 }
+operating_max = { volts = 60.0 }
+vih = { volts = 1.38 }
+when_open = "allowed"
+pull = { side = "up", doc = "SNVSAZ1A p. 3, a current source" }
+doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4, table 7.5 p. 5, open pin p. 3"
+
+[[part.pin]]
+names = ["FB"]
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.0 }
+doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4"
+
+[[part.pin]]
+names = ["PGOOD"]
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.0 }
+doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4"
+
+[[part.pin]]
+names = ["SS"]
+abs_max = { volts = 5.0 }
+operating_max = { volts = 3.0 }
+doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4"
+
+[[part.pin]]
+names = ["RT/SYNC"]
+abs_max = { volts = 3.6 }
+operating_max = { volts = 3.3 }
+doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4"
+
+[[part.required]]
+pins = ["BOOT"]
+kind = "capacitor"
+to = { pin = "SW" }
+value = { typ = 0.1e-6, doc = "SNVSAZ1A p. 3" }
+doc = "SNVSAZ1A p. 3"

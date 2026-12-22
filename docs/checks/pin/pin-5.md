@@ -4,11 +4,13 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| warning | <span class="berc-dot berc-planned">○</span> planned | mid, depends on NET-5, NET-7 |
+| warning | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-5, NET-7 |
+
+**Data it needs:** graph, part classes, values, rails, signal following.
 
 <!-- berc:facts-end -->
 
-**Looks at.** Power inputs, TVS and clamp parts identified from the MPN or library.
+**Looks at.** Power inputs except batteries, and the TVSs, zeners, load switches and eFuses on every net their supply gets to before a converter.
 
 **What it catches.** A power input without a TVS, clamp or overvoltage-protection switch near the connector.
 
@@ -16,11 +18,40 @@
 
 **Example.** A 12 V vehicle input straight into a 40 V buck: an unsuppressed load dump (ISO 16750-2) rises far above 40 V for hundreds of milliseconds and destroys it. On B153A and B200A, VBUS has an SMF-series TVS at the receptacle; the cases where its values are wrong are `PIN-8` and `PIN-9`.
 
-**How to check.** On each input (`NET-5`), look for a part the library classes as TVS, zener clamp or OVP switch from the input net to ground before the first regulator. A plain diode or zener needs the MPN to tell it from a TVS, so this needs the part class, not just the `D` designator.
+**How to check.** A power input is a battery, a barrel jack or a USB port (a Type-A receptacle left out) that no supply on the board feeds, or any other connector whose rail leads to a converter and that nothing on the board feeds. A rail that another board regulates, a second connector further along the same input, and the AC inputs of a diode bridge do not count. Any TVS or zener from one of the nets the supply gets to and a ground is enough, also behind the fuse, ferrite or series diode. So is a load switch or eFuse on them. A diode whose kind the symbol does not say, and a two-terminal part of no known class (a varistor, a spark gap), count as a clamp too. Whether the clamp fits the input is `PIN-8` and `PIN-9`.
 
 **Fix.** A TVS whose standoff is above the input's maximum and whose clamp is below the protected part's absolute maximum (`PIN-8`, `PIN-9`); for slow overvoltage (a wrong adapter) an OVP switch or eFuse that disconnects.
 
 **References.** SLVA862A §3.5 (overvoltage protection), §3.9 (surge protection); LM74700-Q1 §10.1.1.3 (selection of TVS diodes for 12 V battery protection); Wikipedia, Transient-voltage-suppression diode; ISO 7637-2 (road vehicles, electrical transient conduction along supply lines) and ISO 16750-2 (road vehicles, electrical loads: load dump), by title.
 
 <!-- berc:generated (written by `just book`) -->
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only PIN-5` reports on it.
+
+### `pin-5_unclamped_inputs`
+
+<div class="berc-sheet" markdown>
+![The test schematic pin-5_unclamped_inputs](../../assets/schematics/pin-5_unclamped_inputs.svg#only-light){ width="2187" }
+![The test schematic pin-5_unclamped_inputs](../../assets/schematics/pin-5_unclamped_inputs-dark.svg#only-dark){ width="2187" }
+</div>
+
+```text
+  warning    PIN-5 #4zf     power comes in on J1.1 (Pin_1) (+12V_A) and reaches U1 with no TVS, clamp or overvoltage switch on the way
+                            net +12V_A, pin J1.1
+                            related: part U1
+                            fix: a TVS from the input to ground at the connector, its standoff voltage above the highest input (PIN-8) and its clamping voltage below what the parts behind it stand (PIN-9)
+  warning    PIN-5 #vz7     power comes in on J3.1 (+12V_C) and reaches U3 with no TVS, clamp or overvoltage switch on the way
+                            net +12V_C, pin J3.1
+                            related: part U3
+                            fix: a TVS from the input to ground at the connector, its standoff voltage above the highest input (PIN-8) and its clamping voltage below what the parts behind it stand (PIN-9)
+  warning    PIN-5 #dyz     power comes in on J2.A9 (VBUS) (+5V_USB) and reaches U2 with no TVS, clamp or overvoltage switch on the way
+                            net +5V_USB, pin J2.A9
+                            related: part U2
+                            fix: a TVS from the input to ground at the connector, its standoff voltage above the highest input (PIN-8) and its clamping voltage below what the parts behind it stand (PIN-9)
+```
+
+PIN-5 also fires on the test schematics of other checks: `bat-4_primary_cells`, `bkf-11_vbus_on_rail`, `dbg-4_power_leds`, `dbg-7_enable_pulls`, `dbg-8_open_drain_pull_ups`, `dec-4_ferrite_beads`, `drv-11_body_diodes`, `drv-7_half_bridge_snubber`, `i2c-1_pull_ups_on_linked_board`, `leak-1_rail_dividers`, `lvl-7_several_rails`, `name-3_unnamed_voltage`, `pin-12_joined_sources`, `pin-17_reverse_switch_gates`, `pin-1_reversed_inputs`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `rail-11_feedback_sense_point`, `rail-14_power_good_pull_ups`, `rail-15_enable_levels`, `rail-17_open_mode_pins`, `rail-18_bluepill_regulator`, `rail-18_parallel_regulators`, `rail-19_unfiltered_analog_supply`, `rail-24_open_enables`, `rail-25_low_input`, `rail-2_divider_output`, `rail-3_wrong_voltage_names`, `rail-5_unsourced_rail`, `rail-9_no_headroom`, `seq-2_enable_loops`, `short-5_fixture_short`, `short-9_forward_diodes`, `test-4_rail_test_points`, `usb-20_dead_battery`, `usb-6_host_bulk`, `usb-8_cc_role`.
+
 <!-- berc:generated-end -->

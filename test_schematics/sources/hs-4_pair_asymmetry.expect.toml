@@ -53,6 +53,10 @@ check = "NAME-2"
 subjects = ["net /CAN2_H", "net /CAN2_L", "net /CAN3_H", "net /CAN3_L", "net /CAN_H", "net /CAN_L", "net /USB_DM", "net /USB_DP"]
 
 [[finding]]
+check = "NAME-3"
+subjects = ["net VBUS", "part J1"]
+
+[[finding]]
 check = "RAIL-5"
 subjects = ["net +3V3"]
 also = ["RAIL-1"]

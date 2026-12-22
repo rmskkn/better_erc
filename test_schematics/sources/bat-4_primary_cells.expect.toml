@@ -1,0 +1,61 @@
+# What better_erc finds on bat-4_primary_cells.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BAT-4"
+subjects = ["net +3V0", "part BT2"]
+
+[[finding]]
+check = "BAT-4"
+subjects = ["net /VB1", "part BT1"]
+
+[[finding]]
+check = "BAT-4"
+subjects = ["net /VB6", "part BT6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board bat-4_primary_cells"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V0"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V0"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

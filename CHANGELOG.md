@@ -11,6 +11,83 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- CFG-5: part database of datasheet figures, pin limits and required networks; a project adds its own in `parts/`.
+- CFG-2: net currents and kinds, connector facts and `[intent]` in the project file.
+- NET-5: converters with their enables, computed rail voltages with their source, and what each rail feeds.
+- NET-7: what each pin is for, how it drives, its supply, thresholds and limits.
+- NET-10: signals followed through resistors, FETs, switches, translators, isolators and connectors.
+- NET-12: pin functions of STM32 and RP2350 MCUs.
+- BAT-4: primary cell that a supply can charge.
+- CLK-1: MCU that uses CAN or USB without a crystal where its internal clock is too inaccurate.
+- CLK-8: crystal load capacitors that miss the crystal's load capacitance.
+- CLK-10: crystal frequency outside the range of the oscillator it connects to.
+- CLK-13: floating enable or standby pin of an oscillator or clock buffer.
+- DEC-3: STM32 VCAP pin without its capacitor, or with one too small.
+- DEC-5: capacitor the datasheet requires at a regulator, charge pump or filter pin missing or off value.
+- DEC-13: bias or set resistor missing, off value or of too loose a tolerance.
+- DRV-1: gate drive that does not clear the MOSFET's highest threshold.
+- DRV-2: high-side MOSFET that never turns off, or whose gate never rises above the rail.
+- DRV-10: gate-source voltage above the MOSFET's rating.
+- DRV-11: MOSFET whose body diode keeps its load powered when it is off.
+- DRV-18: LED whose forward voltage reaches or exceeds its supply.
+- DRV-20: MOSFET driven below the gate voltage its on-resistance is specified at.
+- GND-1: grounds split on a board without isolation between them.
+- GND-4: net used on both sides of an isolation barrier.
+- GND-5: part, debug header or mounting hole that bridges an isolation barrier.
+- I2C-14: push-pull auto-direction translator on an I2C bus.
+- I2C-17: floating I2C address pin.
+- IO-3: enable that only a GPIO drives, without a pull for the time before firmware runs.
+- IO-12: output enable that nothing holds at its disabled level until firmware runs.
+- IO-14: floating strap or mode pin that the datasheet forbids leaving open.
+- LVL-2: output or pull-up whose high level stays below the input's threshold.
+- LVL-10: output or pull-up above the absolute maximum of the input it drives.
+- LVL-12: translator direction pin that floats or points against the signal.
+- LVL-13: translator output enable that floats, or is on before both rails are up.
+- LVL-14: isolator or transceiver channel wired against its signal.
+- MEM-4: floating WP#, HOLD# or RESET# of an SPI flash whose datasheet forbids it.
+- MEM-11: memory write-protect pin left open where the datasheet forbids it.
+- MUX-2: MCU pin without the CAN, USB, PHY, I2C or alternate function it is wired for.
+- MUX-6: analog signal on an MCU pin without an analog input.
+- NAME-3: rail with one fixed voltage that its name does not state.
+- PIN-1: power input without reverse polarity protection.
+- PIN-5: power input without a TVS, clamp or overvoltage switch.
+- PIN-9: TVS on a power input that clamps above the absolute maximum of the parts behind it.
+- PIN-12: batteries, barrel jacks and terminal blocks joined without ORing.
+- PIN-17: PMOS reverse-polarity switch beyond its gate rating or never fully on.
+- RAIL-2: regulator output computed from its divider against the net name or the project file.
+- RAIL-9: linear regulator whose lowest input leaves less than its dropout.
+- RAIL-10: bootstrap capacitor missing, tied to ground or far from the datasheet value.
+- RAIL-11: regulator that senses in front of the part its whole load sits behind.
+- RAIL-14: power-good line that is read without a pull-up, or pulled up to the rail it enables.
+- RAIL-15: regulator enable above its maximum or below its high threshold.
+- RAIL-16: soft-start, compensation or timing pin without the part the datasheet requires.
+- RAIL-17: open regulator configuration pin where the datasheet forbids it.
+- RAIL-24: open regulator enable where the datasheet forbids it.
+- RAIL-25: regulator whose input can fall below its minimum supply.
+- RATE-4: MOSFET whose drain-source rating is below the voltage it blocks.
+- RATE-11: supply pin on a rail outside the part's operating range or above its absolute maximum.
+- RATE-12: regulator whose input can exceed its maximum input voltage.
+- SEQ-2: converter whose enable only its own output raises.
+- SER-7: CAN TX and RX crossed between controller and transceiver.
+- SER-9: RS-485 bus end without termination.
+- SER-11: RS-485 driver enable without a pull to the receive state.
+- SER-13: CAN termination that does not fit the node's place on the bus.
+- SER-15: floating standby or mode pin of a CAN transceiver.
+- SER-17: transceiver logic supply that does not fit the MCU pins it talks to.
+- SER-18: SPI slaves that share a chip select, and logic outputs that never release MISO.
+- SER-19: SPI chip select that no resistor holds while the host is in reset.
+- SHORT-9: diode or body diode that conducts from a rail to ground or a lower rail.
+
+### Fixed
+
+- NET-19: protection switches, isolators, transformers, two-pin crystals and buzzers get their right part class.
+- NET-5: an analog switch contact drawn as a power output no longer makes its rail an output of the board.
+- NET-5: a load switch's open-drain flag named like a rail (`PWR_FLT`) is a signal.
+- IO-1: soft-start, setting and internal supply pins with their capacitor or resistor no longer count as floating.
+- ANA-3: a protection switch that limits its current with a shunt needs no filter.
+
 ## [0.10.0] - 2026-12-22
 
 ### Added

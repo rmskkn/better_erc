@@ -1,0 +1,34 @@
+[docs]
+SLLSFG2 = "Texas Instruments TCAN1044V, SLLSFG2, December 2019"
+
+[[part]]
+name = "TCAN1044V"
+match = ["TCAN1044V*"]
+
+[[part.pin]]
+names = ["VCC"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+doc = "SLLSFG2 table 6.1 p. 4, table 6.4 p. 4"
+
+[[part.pin]]
+names = ["VIO"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+doc = "SLLSFG2 table 6.1 p. 4, table 6.4 p. 4"
+
+[[part.pin]]
+names = ["TXD", "STB"]
+supply = "VIO"
+abs_max = { volts = 6.0 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+when_open = "allowed"
+pull = { side = "up", doc = "SLLSFG2 p. 3" }
+fail_safe = true
+doc = "SLLSFG2 table 6.1 p. 4, table 6.8 p. 7, pull-up p. 3"
+
+[[part.pin]]
+names = ["CANH", "CANL"]
+abs_max = { volts = 58.0 }
+doc = "SLLSFG2 table 6.1 p. 4"

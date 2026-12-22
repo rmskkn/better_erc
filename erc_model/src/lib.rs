@@ -26,6 +26,7 @@ pub mod import;
 pub mod internals;
 pub mod layout;
 pub mod netcmp;
+pub mod part_data;
 pub mod paste;
 pub mod placecmp;
 pub mod system;

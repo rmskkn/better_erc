@@ -1,0 +1,12 @@
+[docs]
+BSC027N06LS5 = "Infineon BSC027N06LS5, Rev. 2.3, 2023-11-08"
+
+[[part]]
+name = "BSC027N06LS5"
+match = ["BSC027N06LS5*"]
+
+[part.figures]
+vds_max = { max = 60.0, doc = "BSC027N06LS5 p. 4" }
+vgs_max = { max = 20.0, doc = "BSC027N06LS5 p. 3" }
+vgs_th = { min = 1.1, typ = 1.7, max = 2.3, doc = "BSC027N06LS5 p. 4" }
+rds_on_vgs = { min = 4.5, doc = "BSC027N06LS5 p. 4" }

@@ -1,0 +1,194 @@
+# What better_erc finds on io-12_output_enables.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board io-12_output_enables"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U10", "part U11"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /OE_OPEN", "pin U9.1"]
+
+[[finding]]
+check = "IO-12"
+subjects = ["net /OE_BUF", "pin U7.1"]
+
+[[finding]]
+check = "IO-12"
+subjects = ["net /OE_NO_PULL", "pin U2.13", "pin U3.13"]
+
+[[finding]]
+check = "IO-12"
+subjects = ["net /OE_OPEN", "pin U9.1"]
+
+[[finding]]
+check = "IO-12"
+subjects = ["net /OE_PULLED_ON", "pin U4.13"]
+
+[[finding]]
+check = "IO-12"
+subjects = ["net /OE_RESET_LOW", "pin U6.13"]
+
+[[finding]]
+check = "LOGIC-3"
+subjects = ["net /SCK", "part U11"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /OE_BUF", "part U7"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /OE_BUF_DEFAULT_ON", "part U8"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /OE_NO_PULL", "part U2", "part U3"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /OE_OPEN", "part U9"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /OE_PULLED_OFF", "part U5"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /OE_PULLED_ON", "part U4"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /OE_RESET_LOW", "part U6"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /OE_BUF", "pin U7.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /OE_BUF_DEFAULT_ON", "pin U8.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /OE_NO_PULL", "pin U2.13", "pin U3.13"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /OE_OPEN", "pin U9.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /OE_PULLED_OFF", "pin U5.13"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /OE_PULLED_ON", "pin U4.13"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /OE_RESET_LOW", "pin U6.13"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U12", "pin U12.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.15"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.15"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.15"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.15"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.15"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U8", "pin U8.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U9", "pin U9.1", "pin U9.4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OE_OPEN", "pin U9.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /Q2", "pin U2.15"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /Q3", "pin U3.15"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /Q4", "pin U4.15"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /Q5", "pin U5.15"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /Q6", "pin U6.15"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /Y12", "pin U12.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /Y7", "pin U7.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /Y8", "pin U8.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /Y9", "pin U9.4"]

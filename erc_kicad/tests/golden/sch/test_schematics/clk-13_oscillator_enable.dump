@@ -1,0 +1,334 @@
+board clk-13_oscillator_enable
+label / local OE3 at 220.98,43.18 net /OE3
+label / local OE3 at 266.7,54.61 net /OE3
+label / local OE5 at 43.18,106.68 net /OE5
+label / local OE5 at 93.98,111.76 net /OE5
+label / local OE7 at 220.98,106.68 net /OE7
+label / local OE7 at 266.7,118.11 net /OE7
+label / local STBY2 at 132.08,43.18 net /STBY2
+label / local STBY2 at 177.8,46.99 net /STBY2
+label / power +3V3 at 43.18,50.8 net +3V3
+label / power +3V3 at 43.18,114.3 net +3V3
+label / power +3V3 at 93.98,106.68 net +3V3
+label / power +3V3 at 132.08,50.8 net +3V3
+label / power +3V3 at 132.08,114.3 net +3V3
+label / power +3V3 at 220.98,50.8 net +3V3
+label / power +3V3 at 220.98,114.3 net +3V3
+label / power +3V3 at 266.7,46.99 net +3V3
+label / power +3V3 at 266.7,110.49 net +3V3
+label / power +3V3 at 309.88,50.8 net +3V3
+label / power +3V3 at 309.88,106.68 net +3V3
+label / power +3V3 at 309.88,114.3 net +3V3
+label / power GND at 43.18,45.72 net GND
+label / power GND at 43.18,109.22 net GND
+label / power GND at 93.98,109.22 net GND
+label / power GND at 132.08,45.72 net GND
+label / power GND at 132.08,109.22 net GND
+label / power GND at 177.8,54.61 net GND
+label / power GND at 220.98,45.72 net GND
+label / power GND at 220.98,109.22 net GND
+label / power GND at 309.88,45.72 net GND
+label / power GND at 309.88,109.22 net GND
+nc / at 43.18,43.18 pin X1 1
+nc / at 43.18,48.26 pin X1 3
+nc / at 43.18,111.76 pin X5 3
+nc / at 132.08,48.26 pin X2 3
+nc / at 132.08,106.68 pin X6 1
+nc / at 132.08,111.76 pin X6 3
+nc / at 220.98,48.26 pin X3 3
+nc / at 220.98,111.76 pin X7 3
+nc / at 309.88,43.18 pin X4 1
+nc / at 309.88,48.26 pin X4 3
+nc / at 309.88,111.76 pin X8 3
+net +3V3 class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net +3V3 kind power
+net /OE3 class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net /OE3 kind named
+net /OE5 class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net /OE5 kind named
+net /OE7 class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net /OE7 kind named
+net /STBY2 class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net /STBY2 kind named
+net GND class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(X1-OE-Pad1) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X1-OE-Pad1) kind unconnected
+net unconnected-(X1-OUT-Pad3) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X1-OUT-Pad3) kind unconnected
+net unconnected-(X2-OUT-Pad3) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X2-OUT-Pad3) kind unconnected
+net unconnected-(X3-OUT-Pad3) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X3-OUT-Pad3) kind unconnected
+net unconnected-(X4-OE-Pad1) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X4-OE-Pad1) kind unconnected
+net unconnected-(X4-OUT-Pad3) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X4-OUT-Pad3) kind unconnected
+net unconnected-(X5-OUT-Pad3) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X5-OUT-Pad3) kind unconnected
+net unconnected-(X6-EN-Pad1) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X6-EN-Pad1) kind unconnected
+net unconnected-(X6-OUT-Pad3) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X6-OUT-Pad3) kind unconnected
+net unconnected-(X7-OUT-Pad3) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X7-OUT-Pad3) kind unconnected
+net unconnected-(X8-OUT-Pad3) class = Default @ sch clk-13_oscillator_enable.kicad_sch note "effective net class"
+net unconnected-(X8-OUT-Pad3) kind unconnected
+part C1 field Value = 100n @ sch clk-13_oscillator_enable.kicad_sch
+part C1 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part C1 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part C1 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part C1 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000023 line 153 at 177.8,50.8 rot 0
+part C1 value = text 100n @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch clk-13_oscillator_enable.kicad_sch
+part R1 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part R1 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part R1 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part R1 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000040 line 196 at 266.7,50.8 rot 0
+part R1 value = text 10k @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch clk-13_oscillator_enable.kicad_sch
+part R2 flag dnp = yes @ sch clk-13_oscillator_enable.kicad_sch
+part R2 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part R2 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part R2 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000099 line 343 at 266.7,114.3 rot 0
+part R2 value = text 10k @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part U1 field Value = MCU_SPI @ sch clk-13_oscillator_enable.kicad_sch
+part U1 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part U1 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part U1 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part U1 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part U1 lib MCU_Fixture:MCU_SPI sheet / symbol MCU_Fixture:MCU_SPI
+part U1 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000068 line 266 at 101.6,114.3 rot 0
+part U1 value = text MCU_SPI @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part X1 field Mpn1 = SiT8008BI-12-33E-24.000000 @ sch clk-13_oscillator_enable.kicad_sch
+part X1 field Value = 24MHz @ sch clk-13_oscillator_enable.kicad_sch
+part X1 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part X1 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part X1 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X1 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X1 lib Oscillator:Oscillator_OE sheet / symbol Oscillator:Oscillator_OE
+part X1 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000001 line 99 at 50.8,50.8 rot 0
+part X1 value = qty 24000000 Hz @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part X2 field Mpn1 = SiT8008BI-12-33S-24.000000 @ sch clk-13_oscillator_enable.kicad_sch
+part X2 field Value = 24MHz @ sch clk-13_oscillator_enable.kicad_sch
+part X2 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part X2 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part X2 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X2 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X2 lib Oscillator:Oscillator_ST sheet / symbol Oscillator:Oscillator_ST
+part X2 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000012 line 126 at 139.7,50.8 rot 0
+part X2 value = qty 24000000 Hz @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part X3 field Mpn1 = SiT8008BI-12-33E-24.000000 @ sch clk-13_oscillator_enable.kicad_sch
+part X3 field Value = 24MHz @ sch clk-13_oscillator_enable.kicad_sch
+part X3 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part X3 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part X3 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X3 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X3 lib Oscillator:Oscillator_OE sheet / symbol Oscillator:Oscillator_OE
+part X3 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000029 line 169 at 228.6,50.8 rot 0
+part X3 value = qty 24000000 Hz @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part X4 field Mpn1 = SiT8008BI-12-33N-24.000000 @ sch clk-13_oscillator_enable.kicad_sch
+part X4 field Value = 24MHz @ sch clk-13_oscillator_enable.kicad_sch
+part X4 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part X4 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part X4 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X4 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X4 lib Oscillator:Oscillator_OE sheet / symbol Oscillator:Oscillator_OE
+part X4 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000046 line 212 at 317.5,50.8 rot 0
+part X4 value = qty 24000000 Hz @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part X5 field Mpn1 = SiT8008BI-12-33E-24.000000 @ sch clk-13_oscillator_enable.kicad_sch
+part X5 field Value = 24MHz @ sch clk-13_oscillator_enable.kicad_sch
+part X5 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part X5 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part X5 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X5 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X5 lib Oscillator:Oscillator_OE sheet / symbol Oscillator:Oscillator_OE
+part X5 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000057 line 239 at 50.8,114.3 rot 0
+part X5 value = qty 24000000 Hz @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part X6 field Value = 24MHz @ sch clk-13_oscillator_enable.kicad_sch
+part X6 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part X6 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part X6 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X6 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X6 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
+part X6 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000077 line 290 at 139.7,114.3 rot 0
+part X6 value = qty 24000000 Hz @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part X7 field Mpn1 = SiT8008BI-12-33E-24.000000 @ sch clk-13_oscillator_enable.kicad_sch
+part X7 field Value = 24MHz @ sch clk-13_oscillator_enable.kicad_sch
+part X7 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part X7 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part X7 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X7 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X7 lib Oscillator:Oscillator_OE sheet / symbol Oscillator:Oscillator_OE
+part X7 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000088 line 316 at 228.6,114.3 rot 0
+part X7 value = qty 24000000 Hz @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+part X8 field Mpn1 = SiT8008BI-12-33E-24.000000 @ sch clk-13_oscillator_enable.kicad_sch
+part X8 field Value = 24MHz @ sch clk-13_oscillator_enable.kicad_sch
+part X8 flag dnp = no @ sch clk-13_oscillator_enable.kicad_sch
+part X8 flag exclude_from_sim = no @ sch clk-13_oscillator_enable.kicad_sch
+part X8 flag in_bom = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X8 flag on_board = yes @ sch clk-13_oscillator_enable.kicad_sch
+part X8 lib Oscillator:Oscillator_OE sheet / symbol Oscillator:Oscillator_OE
+part X8 unit 1 sheet / uuid c1130001-0000-4000-8000-000000000105 line 359 at 317.5,114.3 rot 0
+part X8 value = qty 24000000 Hz @ sch clk-13_oscillator_enable.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /STBY2
+pin C1 1 type = passive @ sch clk-13_oscillator_enable.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch clk-13_oscillator_enable.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch clk-13_oscillator_enable.kicad_sch
+pin R1 2 name "" unit 1 net /OE3
+pin R1 2 type = passive @ sch clk-13_oscillator_enable.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch clk-13_oscillator_enable.kicad_sch
+pin R2 2 name "" unit 1 net /OE7
+pin R2 2 type = passive @ sch clk-13_oscillator_enable.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin U1 3 name SPI1_SCK unit 1 net /OE5
+pin U1 3 type = output @ sch clk-13_oscillator_enable.kicad_sch
+pin X1 1 name OE unit 1 nc net unconnected-(X1-OE-Pad1)
+pin X1 1 type = input @ sch clk-13_oscillator_enable.kicad_sch
+pin X1 2 name GND unit 1 net GND
+pin X1 2 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X1 3 name OUT unit 1 nc net unconnected-(X1-OUT-Pad3)
+pin X1 3 type = output @ sch clk-13_oscillator_enable.kicad_sch
+pin X1 4 name VDD unit 1 net +3V3
+pin X1 4 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X2 1 name ~{ST} unit 1 net /STBY2
+pin X2 1 type = input @ sch clk-13_oscillator_enable.kicad_sch
+pin X2 2 name GND unit 1 net GND
+pin X2 2 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X2 3 name OUT unit 1 nc net unconnected-(X2-OUT-Pad3)
+pin X2 3 type = output @ sch clk-13_oscillator_enable.kicad_sch
+pin X2 4 name VDD unit 1 net +3V3
+pin X2 4 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X3 1 name OE unit 1 net /OE3
+pin X3 1 type = input @ sch clk-13_oscillator_enable.kicad_sch
+pin X3 2 name GND unit 1 net GND
+pin X3 2 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X3 3 name OUT unit 1 nc net unconnected-(X3-OUT-Pad3)
+pin X3 3 type = output @ sch clk-13_oscillator_enable.kicad_sch
+pin X3 4 name VDD unit 1 net +3V3
+pin X3 4 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X4 1 name OE unit 1 nc net unconnected-(X4-OE-Pad1)
+pin X4 1 type = input @ sch clk-13_oscillator_enable.kicad_sch
+pin X4 2 name GND unit 1 net GND
+pin X4 2 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X4 3 name OUT unit 1 nc net unconnected-(X4-OUT-Pad3)
+pin X4 3 type = output @ sch clk-13_oscillator_enable.kicad_sch
+pin X4 4 name VDD unit 1 net +3V3
+pin X4 4 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X5 1 name OE unit 1 net /OE5
+pin X5 1 type = input @ sch clk-13_oscillator_enable.kicad_sch
+pin X5 2 name GND unit 1 net GND
+pin X5 2 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X5 3 name OUT unit 1 nc net unconnected-(X5-OUT-Pad3)
+pin X5 3 type = output @ sch clk-13_oscillator_enable.kicad_sch
+pin X5 4 name VDD unit 1 net +3V3
+pin X5 4 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X6 1 name EN unit 1 nc net unconnected-(X6-EN-Pad1)
+pin X6 1 type = input @ sch clk-13_oscillator_enable.kicad_sch
+pin X6 2 name GND unit 1 net GND
+pin X6 2 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X6 3 name OUT unit 1 nc net unconnected-(X6-OUT-Pad3)
+pin X6 3 type = output @ sch clk-13_oscillator_enable.kicad_sch
+pin X6 4 name VDD unit 1 net +3V3
+pin X6 4 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X7 1 name OE unit 1 net /OE7
+pin X7 1 type = input @ sch clk-13_oscillator_enable.kicad_sch
+pin X7 2 name GND unit 1 net GND
+pin X7 2 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X7 3 name OUT unit 1 nc net unconnected-(X7-OUT-Pad3)
+pin X7 3 type = output @ sch clk-13_oscillator_enable.kicad_sch
+pin X7 4 name VDD unit 1 net +3V3
+pin X7 4 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X8 1 name OE unit 1 net +3V3
+pin X8 1 type = input @ sch clk-13_oscillator_enable.kicad_sch
+pin X8 2 name GND unit 1 net GND
+pin X8 2 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+pin X8 3 name OUT unit 1 nc net unconnected-(X8-OUT-Pad3)
+pin X8 3 type = output @ sch clk-13_oscillator_enable.kicad_sch
+pin X8 4 name VDD unit 1 net +3V3
+pin X8 4 type = power_in @ sch clk-13_oscillator_enable.kicad_sch
+sheet / name "" file clk-13_oscillator_enable.kicad_sch uuid /
+source file clk-13_oscillator_enable.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_SPI description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_SPI field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_SPI field Reference U
+symbol MCU_Fixture:MCU_SPI field Value MCU_SPI
+symbol MCU_Fixture:MCU_SPI hash ee1a1ec828bb87ac
+symbol MCU_Fixture:MCU_SPI pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_SPI pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_SPI pin 3 unit 1 body 1 name SPI1_SCK type output style line
+symbol MCU_Fixture:MCU_SPI units 1
+symbol Oscillator:ASE_Fixture description "Crystal clock oscillator"
+symbol Oscillator:ASE_Fixture field Description "Crystal clock oscillator"
+symbol Oscillator:ASE_Fixture field Reference X
+symbol Oscillator:ASE_Fixture field Value ASE_Fixture
+symbol Oscillator:ASE_Fixture hash 52fc20ba4abb1285
+symbol Oscillator:ASE_Fixture pin 1 unit 1 body 1 name EN type input style line
+symbol Oscillator:ASE_Fixture pin 2 unit 1 body 1 name GND type power_in style line
+symbol Oscillator:ASE_Fixture pin 3 unit 1 body 1 name OUT type output style line
+symbol Oscillator:ASE_Fixture pin 4 unit 1 body 1 name VDD type power_in style line
+symbol Oscillator:ASE_Fixture units 1
+symbol Oscillator:Oscillator_OE description "MEMS oscillator"
+symbol Oscillator:Oscillator_OE field Description "MEMS oscillator"
+symbol Oscillator:Oscillator_OE field Reference X
+symbol Oscillator:Oscillator_OE field Value Oscillator_OE
+symbol Oscillator:Oscillator_OE hash 9cbb74acbc72dece
+symbol Oscillator:Oscillator_OE pin 1 unit 1 body 1 name OE type input style line
+symbol Oscillator:Oscillator_OE pin 2 unit 1 body 1 name GND type power_in style line
+symbol Oscillator:Oscillator_OE pin 3 unit 1 body 1 name OUT type output style line
+symbol Oscillator:Oscillator_OE pin 4 unit 1 body 1 name VDD type power_in style line
+symbol Oscillator:Oscillator_OE units 1
+symbol Oscillator:Oscillator_ST description "MEMS oscillator"
+symbol Oscillator:Oscillator_ST field Description "MEMS oscillator"
+symbol Oscillator:Oscillator_ST field Reference X
+symbol Oscillator:Oscillator_ST field Value Oscillator_ST
+symbol Oscillator:Oscillator_ST hash dd39ced2acd28d5c
+symbol Oscillator:Oscillator_ST pin 1 unit 1 body 1 name ~{ST} type input style line
+symbol Oscillator:Oscillator_ST pin 2 unit 1 body 1 name GND type power_in style line
+symbol Oscillator:Oscillator_ST pin 3 unit 1 body 1 name OUT type output style line
+symbol Oscillator:Oscillator_ST pin 4 unit 1 body 1 name VDD type power_in style line
+symbol Oscillator:Oscillator_ST units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

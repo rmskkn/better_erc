@@ -44,6 +44,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a capacitor from the midpoint to ground (corner well below the signal band), or a buffered reference
 ```
 
-ANA-22 also fires on the test schematics of other checks: `ana-10_opamp_feedback`, `ana-8_input_beyond_supply`.
+ANA-22 also fires on the test schematics of other checks: `ana-10_opamp_feedback`, `ana-8_input_beyond_supply`, `mux-6_analog_on_digital_pin`.
 
 <!-- berc:generated-end -->

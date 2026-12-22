@@ -1,0 +1,39 @@
+[docs]
+SCPS192E = "Texas Instruments TCA6408A, SCPS192E, January 2023"
+
+[[part]]
+name = "TCA6408A"
+match = ["TCA6408A*"]
+
+[[part.pin]]
+names = ["VCCI", "VCCP"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+doc = "SCPS192E tables 6.1 and 6.3 p. 5"
+
+[[part.pin]]
+names = ["SCL", "SDA"]
+supply = "VCCI"
+abs_max = { volts = 6.5 }
+operating_max = { of_supply = 1.0 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+doc = "SCPS192E tables 6.1 and 6.3 p. 5"
+
+[[part.pin]]
+names = ["RESET"]
+supply = "VCCI"
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+doc = "SCPS192E tables 6.1 and 6.3 p. 5"
+
+[[part.pin]]
+names = ["ADDR", "P0", "P1", "P2", "P3", "P4", "P5", "P6", "P7"]
+supply = "VCCP"
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+doc = "SCPS192E tables 6.1 and 6.3 p. 5"

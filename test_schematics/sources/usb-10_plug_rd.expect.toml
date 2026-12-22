@@ -25,6 +25,10 @@ check = "DEC-1"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "NAME-3"
+subjects = ["net VBUS", "part P1"]
+
+[[finding]]
 check = "RAIL-1"
 subjects = ["net +3V3", "part U1"]
 

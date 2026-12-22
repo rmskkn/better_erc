@@ -10,6 +10,7 @@ include.workspace = true
 
 [dependencies]
 erc_model = { path = "../erc_model" }
+erc_parts = { path = "../erc_parts" }
 serde = { version = "1.0", features = ["derive"] }
 
 [dev-dependencies]

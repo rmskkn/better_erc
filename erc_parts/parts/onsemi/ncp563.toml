@@ -1,0 +1,39 @@
+[docs]
+NCP562-D = "onsemi NCP562, NCP563, NCP562/D, Rev. 16, February 2026"
+
+[[part]]
+name = "NCP563"
+match = ["NCP563*", "NCV563*"]
+
+[part.figures]
+vin_abs_max = { max = 6.0, doc = "NCP562-D p. 2" }
+output_cap = { min = 0.1e-6, doc = "NCP562-D p. 1" }
+iout_max = { max = 0.08, doc = "NCP562-D p. 1" }
+
+[[part.variant]]
+match = ["NCP563SQ15*", "NCV563SQ15*"]
+figures.vout = { min = 1.455, typ = 1.5, max = 1.545, doc = "NCP562-D p. 3" }
+
+[[part.variant]]
+match = ["NCP563SQ18*", "NCV563SQ18*"]
+figures.vout = { min = 1.746, typ = 1.8, max = 1.854, doc = "NCP562-D p. 3" }
+
+[[part.variant]]
+match = ["NCP563SQ25*", "NCV563SQ25*"]
+figures.vout = { min = 2.425, typ = 2.5, max = 2.575, doc = "NCP562-D p. 3" }
+
+[[part.variant]]
+match = ["NCP563SQ28*", "NCV563SQ28*"]
+figures.vout = { min = 2.744, typ = 2.8, max = 2.856, doc = "NCP562-D p. 3" }
+
+[[part.variant]]
+match = ["NCP563SQ30*", "NCV563SQ30*"]
+figures.vout = { min = 2.94, typ = 3.0, max = 3.06, doc = "NCP562-D p. 3" }
+
+[[part.variant]]
+match = ["NCP563SQ33*", "NCV563SQ33*"]
+figures.vout = { min = 3.234, typ = 3.3, max = 3.366, doc = "NCP562-D p. 3" }
+
+[[part.variant]]
+match = ["NCP563SQ50*", "NCV563SQ50*"]
+figures.vout = { min = 4.9, typ = 5.0, max = 5.1, doc = "NCP562-D p. 3" }

@@ -1,0 +1,265 @@
+board rate-11_supply_range
+label / local CLK at 43.18,48.26 net /CLK
+label / local CLK at 91.44,48.26 net /CLK
+label / local CLK at 91.44,83.82 net /CLK
+label / local CLK at 139.7,48.26 net /CLK
+label / local CLK at 139.7,83.82 net /CLK
+label / local CLK at 187.96,48.26 net /CLK
+label / local CLK at 236.22,48.26 net /CLK
+label / local OUT at 236.22,50.8 net /OUT
+label / power +1V8 at 139.7,43.18 net +1V8
+label / power +1V8_LDO at 43.18,88.9 net +1V8_LDO
+label / power +1V8_LDO at 91.44,78.74 net +1V8_LDO
+label / power +3V3 at 91.44,43.18 net +3V3
+label / power +3V3 at 284.48,53.34 net +3V3
+label / power +5V at 43.18,43.18 net +5V
+label / power +5V at 43.18,83.82 net +5V
+label / power +5V at 139.7,78.74 net +5V
+label / power +6V at 236.22,43.18 net +6V
+label / power +12V at 284.48,48.26 net +12V
+label / power +VBAT at 187.96,43.18 net +VBAT
+label / power GND at 43.18,45.72 net GND
+label / power GND at 43.18,86.36 net GND
+label / power GND at 91.44,45.72 net GND
+label / power GND at 91.44,81.28 net GND
+label / power GND at 139.7,45.72 net GND
+label / power GND at 139.7,81.28 net GND
+label / power GND at 187.96,45.72 net GND
+label / power GND at 236.22,45.72 net GND
+label / power GND at 284.48,50.8 net GND
+net +1V8 class = Default @ sch rate-11_supply_range.kicad_sch note "effective net class"
+net +1V8 kind power
+net +1V8_LDO class = Default @ sch rate-11_supply_range.kicad_sch note "effective net class"
+net +1V8_LDO kind power
+net +3V3 class = Default @ sch rate-11_supply_range.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch rate-11_supply_range.kicad_sch note "effective net class"
+net +5V kind power
+net +6V class = Default @ sch rate-11_supply_range.kicad_sch note "effective net class"
+net +6V kind power
+net +12V class = Default @ sch rate-11_supply_range.kicad_sch note "effective net class"
+net +12V kind power
+net +VBAT class = Default @ sch rate-11_supply_range.kicad_sch note "effective net class"
+net +VBAT kind power
+net /CLK class = Default @ sch rate-11_supply_range.kicad_sch note "effective net class"
+net /CLK kind named
+net /OUT class = Default @ sch rate-11_supply_range.kicad_sch note "effective net class"
+net /OUT kind named
+net GND class = Default @ sch rate-11_supply_range.kicad_sch note "effective net class"
+net GND kind power
+part U1 field Value = BY25Q40BS @ sch rate-11_supply_range.kicad_sch
+part U1 flag dnp = no @ sch rate-11_supply_range.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rate-11_supply_range.kicad_sch
+part U1 flag in_bom = yes @ sch rate-11_supply_range.kicad_sch
+part U1 flag on_board = yes @ sch rate-11_supply_range.kicad_sch
+part U1 lib Memory_Flash:Flash_Fixture sheet / symbol Memory_Flash:Flash_Fixture
+part U1 unit 1 sheet / uuid 8b110001-0000-4000-8000-000000000001 line 123 at 50.8,50.8 rot 0
+part U1 value = text BY25Q40BS @ sch rate-11_supply_range.kicad_sch note "from the Value field"
+part U2 field Value = BY25Q40BS @ sch rate-11_supply_range.kicad_sch
+part U2 flag dnp = no @ sch rate-11_supply_range.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rate-11_supply_range.kicad_sch
+part U2 flag in_bom = yes @ sch rate-11_supply_range.kicad_sch
+part U2 flag on_board = yes @ sch rate-11_supply_range.kicad_sch
+part U2 lib Memory_Flash:Flash_Fixture sheet / symbol Memory_Flash:Flash_Fixture
+part U2 unit 1 sheet / uuid 8b110001-0000-4000-8000-000000000010 line 147 at 99.06,50.8 rot 0
+part U2 value = text BY25Q40BS @ sch rate-11_supply_range.kicad_sch note "from the Value field"
+part U3 field Value = BY25Q40BS @ sch rate-11_supply_range.kicad_sch
+part U3 flag dnp = no @ sch rate-11_supply_range.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rate-11_supply_range.kicad_sch
+part U3 flag in_bom = yes @ sch rate-11_supply_range.kicad_sch
+part U3 flag on_board = yes @ sch rate-11_supply_range.kicad_sch
+part U3 lib Memory_Flash:Flash_Fixture sheet / symbol Memory_Flash:Flash_Fixture
+part U3 unit 1 sheet / uuid 8b110001-0000-4000-8000-000000000019 line 171 at 147.32,50.8 rot 0
+part U3 value = text BY25Q40BS @ sch rate-11_supply_range.kicad_sch note "from the Value field"
+part U4 field Value = BY25Q40BS @ sch rate-11_supply_range.kicad_sch
+part U4 flag dnp = no @ sch rate-11_supply_range.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rate-11_supply_range.kicad_sch
+part U4 flag in_bom = yes @ sch rate-11_supply_range.kicad_sch
+part U4 flag on_board = yes @ sch rate-11_supply_range.kicad_sch
+part U4 lib Memory_Flash:Flash_Fixture sheet / symbol Memory_Flash:Flash_Fixture
+part U4 unit 1 sheet / uuid 8b110001-0000-4000-8000-000000000028 line 195 at 195.58,50.8 rot 0
+part U4 value = text BY25Q40BS @ sch rate-11_supply_range.kicad_sch note "from the Value field"
+part U5 field Value = SN74LVC1G17DBVR @ sch rate-11_supply_range.kicad_sch
+part U5 flag dnp = no @ sch rate-11_supply_range.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rate-11_supply_range.kicad_sch
+part U5 flag in_bom = yes @ sch rate-11_supply_range.kicad_sch
+part U5 flag on_board = yes @ sch rate-11_supply_range.kicad_sch
+part U5 lib 74xGxx:SN74LVC1G17 sheet / symbol 74xGxx:SN74LVC1G17
+part U5 unit 1 sheet / uuid 8b110001-0000-4000-8000-000000000037 line 219 at 243.84,50.8 rot 0
+part U5 value = text SN74LVC1G17DBVR @ sch rate-11_supply_range.kicad_sch note "from the Value field"
+part U6 field Value = TLV70233DBVR @ sch rate-11_supply_range.kicad_sch
+part U6 flag dnp = no @ sch rate-11_supply_range.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rate-11_supply_range.kicad_sch
+part U6 flag in_bom = yes @ sch rate-11_supply_range.kicad_sch
+part U6 flag on_board = yes @ sch rate-11_supply_range.kicad_sch
+part U6 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U6 unit 1 sheet / uuid 8b110001-0000-4000-8000-000000000048 line 245 at 292.1,50.8 rot 0
+part U6 value = text TLV70233DBVR @ sch rate-11_supply_range.kicad_sch note "from the Value field"
+part U7 field Value = TLV70233DBVR @ sch rate-11_supply_range.kicad_sch
+part U7 flag dnp = no @ sch rate-11_supply_range.kicad_sch
+part U7 flag exclude_from_sim = no @ sch rate-11_supply_range.kicad_sch
+part U7 flag in_bom = yes @ sch rate-11_supply_range.kicad_sch
+part U7 flag on_board = yes @ sch rate-11_supply_range.kicad_sch
+part U7 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U7 unit 1 sheet / uuid 8b110001-0000-4000-8000-000000000058 line 275 at 50.8,86.36 rot 0
+part U7 value = text TLV70233DBVR @ sch rate-11_supply_range.kicad_sch note "from the Value field"
+part U8 field Value = BY25Q40BS @ sch rate-11_supply_range.kicad_sch
+part U8 flag dnp = no @ sch rate-11_supply_range.kicad_sch
+part U8 flag exclude_from_sim = no @ sch rate-11_supply_range.kicad_sch
+part U8 flag in_bom = yes @ sch rate-11_supply_range.kicad_sch
+part U8 flag on_board = yes @ sch rate-11_supply_range.kicad_sch
+part U8 lib Memory_Flash:Flash_Fixture sheet / symbol Memory_Flash:Flash_Fixture
+part U8 unit 1 sheet / uuid 8b110001-0000-4000-8000-000000000068 line 305 at 99.06,86.36 rot 0
+part U8 value = text BY25Q40BS @ sch rate-11_supply_range.kicad_sch note "from the Value field"
+part U9 field Value = BY25Q40BS @ sch rate-11_supply_range.kicad_sch
+part U9 flag dnp = yes @ sch rate-11_supply_range.kicad_sch
+part U9 flag exclude_from_sim = no @ sch rate-11_supply_range.kicad_sch
+part U9 flag in_bom = yes @ sch rate-11_supply_range.kicad_sch
+part U9 flag on_board = yes @ sch rate-11_supply_range.kicad_sch
+part U9 lib Memory_Flash:Flash_Fixture sheet / symbol Memory_Flash:Flash_Fixture
+part U9 unit 1 sheet / uuid 8b110001-0000-4000-8000-000000000077 line 329 at 147.32,86.36 rot 0
+part U9 value = text BY25Q40BS @ sch rate-11_supply_range.kicad_sch note "from the Value field"
+pin U1 1 name VCC unit 1 net +5V
+pin U1 1 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U1 3 name SCLK unit 1 net /CLK
+pin U1 3 type = input @ sch rate-11_supply_range.kicad_sch
+pin U2 1 name VCC unit 1 net +3V3
+pin U2 1 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U2 3 name SCLK unit 1 net /CLK
+pin U2 3 type = input @ sch rate-11_supply_range.kicad_sch
+pin U3 1 name VCC unit 1 net +1V8
+pin U3 1 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U3 3 name SCLK unit 1 net /CLK
+pin U3 3 type = input @ sch rate-11_supply_range.kicad_sch
+pin U4 1 name VCC unit 1 net +VBAT
+pin U4 1 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U4 3 name SCLK unit 1 net /CLK
+pin U4 3 type = input @ sch rate-11_supply_range.kicad_sch
+pin U5 2 name A unit 1 net /CLK
+pin U5 2 type = input @ sch rate-11_supply_range.kicad_sch
+pin U5 3 name GND unit 1 net GND
+pin U5 3 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U5 4 name Y unit 1 net /OUT
+pin U5 4 type = output @ sch rate-11_supply_range.kicad_sch
+pin U5 5 name VCC unit 1 net +6V
+pin U5 5 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U6 1 name VIN unit 1 net +12V
+pin U6 1 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U6 3 name VOUT unit 1 net +3V3
+pin U6 3 type = power_out @ sch rate-11_supply_range.kicad_sch
+pin U7 1 name VIN unit 1 net +5V
+pin U7 1 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U7 3 name VOUT unit 1 net +1V8_LDO
+pin U7 3 type = power_out @ sch rate-11_supply_range.kicad_sch
+pin U8 1 name VCC unit 1 net +1V8_LDO
+pin U8 1 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U8 3 name SCLK unit 1 net /CLK
+pin U8 3 type = input @ sch rate-11_supply_range.kicad_sch
+pin U9 1 name VCC unit 1 net +5V
+pin U9 1 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch rate-11_supply_range.kicad_sch
+pin U9 3 name SCLK unit 1 net /CLK
+pin U9 3 type = input @ sch rate-11_supply_range.kicad_sch
+sheet / name "" file rate-11_supply_range.kicad_sch uuid /
+source file rate-11_supply_range.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:SN74LVC1G17 description "Single Schmitt-trigger buffer"
+symbol 74xGxx:SN74LVC1G17 field Description "Single Schmitt-trigger buffer"
+symbol 74xGxx:SN74LVC1G17 field Reference U
+symbol 74xGxx:SN74LVC1G17 field Value SN74LVC1G17
+symbol 74xGxx:SN74LVC1G17 hash 41b8691ddd29a9c2
+symbol 74xGxx:SN74LVC1G17 pin 2 unit 1 body 1 name A type input style line
+symbol 74xGxx:SN74LVC1G17 pin 3 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:SN74LVC1G17 pin 4 unit 1 body 1 name Y type output style line
+symbol 74xGxx:SN74LVC1G17 pin 5 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:SN74LVC1G17 units 1
+symbol Memory_Flash:Flash_Fixture description "SPI flash memory"
+symbol Memory_Flash:Flash_Fixture field Description "SPI flash memory"
+symbol Memory_Flash:Flash_Fixture field Reference U
+symbol Memory_Flash:Flash_Fixture field Value Flash_Fixture
+symbol Memory_Flash:Flash_Fixture hash 2da468962d1693b9
+symbol Memory_Flash:Flash_Fixture pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:Flash_Fixture pin 2 unit 1 body 1 name GND type power_in style line
+symbol Memory_Flash:Flash_Fixture pin 3 unit 1 body 1 name SCLK type input style line
+symbol Memory_Flash:Flash_Fixture units 1
+symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash 21c208fd1fffd030
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+1V8_LDO description "Power symbol +1V8_LDO"
+symbol power:+1V8_LDO field Description "Power symbol +1V8_LDO"
+symbol power:+1V8_LDO field Reference "#PWR"
+symbol power:+1V8_LDO field Value +1V8_LDO
+symbol power:+1V8_LDO hash de77fcc7c13805a0
+symbol power:+1V8_LDO pin 1 unit 1 body 1 name +1V8_LDO type power_in style line
+symbol power:+1V8_LDO units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+6V description "Power symbol +6V"
+symbol power:+6V field Description "Power symbol +6V"
+symbol power:+6V field Reference "#PWR"
+symbol power:+6V field Value +6V
+symbol power:+6V hash 020fefc9a123edf7
+symbol power:+6V pin 1 unit 1 body 1 name +6V type power_in style line
+symbol power:+6V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:+VBAT description "Power symbol +VBAT"
+symbol power:+VBAT field Description "Power symbol +VBAT"
+symbol power:+VBAT field Reference "#PWR"
+symbol power:+VBAT field Value +VBAT
+symbol power:+VBAT hash f2ef9bce7857aaac
+symbol power:+VBAT pin 1 unit 1 body 1 name +VBAT type power_in style line
+symbol power:+VBAT units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -1,0 +1,49 @@
+[docs]
+SLVSF01B = "Texas Instruments TPS55288, SLVSF01B, December 2020"
+
+[[part]]
+name = "TPS55288"
+match = ["TPS55288*"]
+
+[part.figures]
+vin = { min = 2.7, max = 36.0, doc = "SLVSF01B table 6.3 p. 5" }
+vin_abs_max = { max = 40.0, doc = "SLVSF01B table 6.1 p. 5" }
+output_cap = { min = 10e-6, typ = 100e-6, max = 1000e-6, doc = "SLVSF01B table 6.3 p. 5, effective capacitance" }
+
+[[part.pin]]
+names = ["EN/UVLO"]
+abs_max = { volts = 20.0 }
+vih = { volts = 1.15 }
+vil = { volts = 0.4 }
+doc = "SLVSF01B table 6.1 p. 5, table 6.5 p. 6"
+
+[[part.pin]]
+names = ["VOUT", "ISP", "ISN"]
+abs_max = { volts = 25.0 }
+doc = "SLVSF01B table 6.1 p. 5"
+
+[[part.pin]]
+names = ["VCC", "SCL", "SDA", "MODE", "FB/INT", "DITH/SYNC"]
+abs_max = { volts = 6.0 }
+doc = "SLVSF01B table 6.1 p. 5"
+
+[[part.required]]
+pins = ["VCC"]
+kind = "capacitor"
+to = "ground"
+value = { min = 4.7e-6, doc = "SLVSF01B p. 4" }
+doc = "SLVSF01B p. 4"
+
+[[part.required]]
+pins = ["BOOT1"]
+kind = "capacitor"
+to = { pin = "SW1" }
+value = { typ = 0.1e-6, doc = "SLVSF01B p. 4" }
+doc = "SLVSF01B p. 4"
+
+[[part.required]]
+pins = ["BOOT2"]
+kind = "capacitor"
+to = { pin = "SW2" }
+value = { typ = 0.1e-6, doc = "SLVSF01B p. 4" }
+doc = "SLVSF01B p. 4"

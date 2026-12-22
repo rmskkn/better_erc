@@ -1,0 +1,12 @@
+[docs]
+NX7002AK = "Nexperia NX7002AK, 6 August 2015"
+
+[[part]]
+name = "NX7002AK"
+match = ["NX7002AK", "NX7002AK,*"]
+
+[part.figures]
+vds_max = { max = 60.0, doc = "NX7002AK p. 3" }
+vgs_max = { max = 20.0, doc = "NX7002AK p. 3" }
+vgs_th = { min = 1.1, typ = 1.6, max = 2.1, doc = "NX7002AK p. 6" }
+rds_on_vgs = { min = 5.0, doc = "NX7002AK p. 6" }

@@ -1,0 +1,16 @@
+[docs]
+DS20001203 = "Microchip 24AA256/24LC256/24FC256, DS20001203W, 2019"
+
+[[part]]
+name = "24LC256"
+match = ["24AA256*", "24LC256*", "24FC256*"]
+
+[part.figures]
+vin_abs_max = { max = 6.5, doc = "DS20001203 section 1.0 p. 3" }
+
+[[part.pin]]
+names = ["WP"]
+supply = "VCC"
+abs_max = { above_supply = 1.0 }
+when_open = "forbidden"
+doc = "DS20001203 section 1.0 p. 3, open pin section 2.4 p. 7"

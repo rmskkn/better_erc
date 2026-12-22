@@ -1,0 +1,12 @@
+[docs]
+PESD2CANFD24V-QB = "Nexperia PESD2CANFD24V-QB, 30 September 2020"
+
+[[part]]
+name = "PESD2CANFD24V-QB"
+match = ["PESD2CANFD24V-QB*"]
+
+[part.figures]
+standoff = { max = 24.0, doc = "PESD2CANFD24V-QB p. 4" }
+clamp_current = { max = 1.0, doc = "PESD2CANFD24V-QB p. 4" }
+clamp_pulse = { max = 20e-6, doc = "PESD2CANFD24V-QB p. 4, 8/20 µs" }
+clamp_voltage = { typ = 33.0, max = 42.0, doc = "PESD2CANFD24V-QB p. 4, 1 A 8/20 µs, the only pulse stated" }

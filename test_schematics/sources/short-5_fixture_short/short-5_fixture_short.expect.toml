@@ -57,8 +57,22 @@ check = "LEAK-1"
 subjects = ["net +3V3", "part R3", "part dut/R2"]
 
 [[finding]]
+check = "LVL-2"
+subjects = ["net /SCL = dut/SCL", "net /SDA = dut/SDA", "part U1"]
+confidence = "estimate"
+
+[[finding]]
+check = "LVL-2"
+subjects = ["net /SCL = dut/SCL", "net /SDA = dut/SDA", "part U2"]
+confidence = "estimate"
+
+[[finding]]
 check = "NAME-5"
 subjects = ["part C1", "part C3"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net dut/+5V", "pin dut/J2.1"]
 
 [[finding]]
 check = "PIN-4"
@@ -66,6 +80,10 @@ subjects = ["net +3V3", "pin J3.1"]
 
 [[finding]]
 check = "PIN-4"
+subjects = ["net dut/+5V", "pin dut/J2.1"]
+
+[[finding]]
+check = "PIN-5"
 subjects = ["net dut/+5V", "pin dut/J2.1"]
 
 [[finding]]

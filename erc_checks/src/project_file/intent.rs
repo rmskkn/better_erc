@@ -1,0 +1,182 @@
+//! `[intent]` and `[connectors.REF]`: what the design is for and what its connectors meet, which no schematic says
+//! (CFG-2)
+
+use super::nets::toml_key;
+use super::{ProjectFileError, Reader, kind, measure};
+use crate::ctx::Config;
+use erc_model::{Design, Unit};
+use serde::{Deserialize, Serialize};
+use toml::Value;
+
+/// Absolute zero, °C: no ambient is below it
+const ABSOLUTE_ZERO: f64 = -273.15;
+
+/// `[intent]`
+#[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
+#[serde(default, deny_unknown_fields)]
+pub struct Intent {
+    /// Ambient temperature range, °C
+    pub ambient: Option<(f64, f64)>,
+    /// The voltage an isolation barrier must hold, volts RMS
+    pub isolation_voltage: Option<f64>,
+    /// Firmware is updated in the field
+    pub field_updatable: Option<bool>,
+}
+
+impl Intent {
+    /// Whether the project states `key`, a key of `[intent]`
+    pub fn sets(&self, key: &str) -> bool {
+        match key {
+            "ambient" => self.ambient.is_some(),
+            "isolation_voltage" => self.isolation_voltage.is_some(),
+            "field_updatable" => self.field_updatable.is_some(),
+            _ => false,
+        }
+    }
+
+    /// `other` over this: what it states wins, the rest stays
+    pub fn overlay(&mut self, other: &Intent) {
+        self.ambient = other.ambient.or(self.ambient);
+        self.isolation_voltage = other.isolation_voltage.or(self.isolation_voltage);
+        self.field_updatable = other.field_updatable.or(self.field_updatable);
+    }
+}
+
+/// `[connectors.REF]`
+#[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
+#[serde(default, deny_unknown_fields)]
+pub struct ConnectorFacts {
+    /// The cable length, metres
+    pub cable_length: Option<f64>,
+    /// Plugged with power on
+    pub hot_plug: Option<bool>,
+    /// The current each contact is rated for, amperes
+    pub contact_current: Option<f64>,
+    /// The voltage the connector is rated for, volts
+    pub rated_voltage: Option<f64>,
+    /// This board ends the bus the connector carries (CAN, RS-485)
+    pub bus_end: Option<bool>,
+}
+
+impl ConnectorFacts {
+    /// The keys of a `[connectors.REF]` table
+    pub const KEYS: &'static [&'static str] = &[
+        "cable_length",
+        "hot_plug",
+        "contact_current",
+        "rated_voltage",
+        "bus_end",
+    ];
+
+    /// Whether the project states the fact `key`, one of [`ConnectorFacts::KEYS`]
+    pub fn sets(&self, key: &str) -> bool {
+        match key {
+            "cable_length" => self.cable_length.is_some(),
+            "hot_plug" => self.hot_plug.is_some(),
+            "contact_current" => self.contact_current.is_some(),
+            "rated_voltage" => self.rated_voltage.is_some(),
+            "bus_end" => self.bus_end.is_some(),
+            _ => false,
+        }
+    }
+
+    /// `other` over this: the facts it states win, the rest stay
+    pub fn overlay(&mut self, other: &ConnectorFacts) {
+        self.cable_length = other.cable_length.or(self.cable_length);
+        self.hot_plug = other.hot_plug.or(self.hot_plug);
+        self.contact_current = other.contact_current.or(self.contact_current);
+        self.rated_voltage = other.rated_voltage.or(self.rated_voltage);
+        self.bus_end = other.bus_end.or(self.bus_end);
+    }
+}
+
+/// The `[intent]` table
+pub(super) fn read(r: &mut Reader, v: &Value, intent: &mut Intent) -> Result<(), ProjectFileError> {
+    for (key, v) in r.table("intent", v)? {
+        let p = format!("intent.{key}");
+        match key.as_str() {
+            "ambient" => intent.ambient = Some(ambient(r, &p, v)?),
+            "isolation_voltage" => {
+                intent.isolation_voltage = Some(measure::positive(r, &p, v, Unit::Volt)?);
+            }
+            "field_updatable" => intent.field_updatable = Some(r.boolean(&p, v)?),
+            _ => r.unknown(&p),
+        }
+    }
+    Ok(())
+}
+
+/// `{ min = -20, max = 60 }`, °C
+fn ambient(r: &mut Reader, path: &str, v: &Value) -> Result<(f64, f64), ProjectFileError> {
+    let Value::Table(t) = v else {
+        return Err(r.err(
+            path,
+            format!("a range in °C, {{ min, max }}, not {}", kind(v)),
+        ));
+    };
+    let (mut min, mut max) = (None, None);
+    for (key, v) in t {
+        let p = format!("{path}.{key}");
+        match key.as_str() {
+            "min" => min = Some(r.number(&p, v)?),
+            "max" => max = Some(r.number(&p, v)?),
+            _ => r.unknown(&p),
+        }
+    }
+    let (Some(min), Some(max)) = (min, max) else {
+        return Err(r.err(path, "a range needs both min and max"));
+    };
+    if min > max {
+        return Err(r.err(path, format!("min {min} °C is above max {max} °C")));
+    }
+    if min < ABSOLUTE_ZERO {
+        return Err(r.err(path, format!("at least {ABSOLUTE_ZERO} °C, not {min}")));
+    }
+    Ok((min, max))
+}
+
+/// Every `[connectors.REF]` table
+pub(super) fn read_connectors(
+    r: &mut Reader,
+    v: &Value,
+    config: &mut Config,
+) -> Result<(), ProjectFileError> {
+    for (reference, v) in r.table("connectors", v)? {
+        let path = format!("connectors.{}", toml_key(reference));
+        let mut facts = ConnectorFacts::default();
+        for (key, v) in r.table(&path, v)? {
+            let p = format!("{path}.{key}");
+            match key.as_str() {
+                "cable_length" => facts.cable_length = Some(measure::metres(r, &p, v)?),
+                "hot_plug" => facts.hot_plug = Some(r.boolean(&p, v)?),
+                "contact_current" => {
+                    facts.contact_current = Some(measure::positive(r, &p, v, Unit::Ampere)?);
+                }
+                "rated_voltage" => {
+                    facts.rated_voltage = Some(measure::positive(r, &p, v, Unit::Volt)?);
+                }
+                "bus_end" => facts.bus_end = Some(r.boolean(&p, v)?),
+                _ => r.unknown(&p),
+            }
+        }
+        config.connectors.insert(reference.clone(), facts);
+    }
+    Ok(())
+}
+
+/// The `[connectors.REF]` entries whose reference the design's own board has no part of, one message each. A linked
+/// board has a project file of its own (NET-13), so its parts do not count.
+pub fn absent_connectors(config: &Config, design: &Design) -> Vec<String> {
+    let own = design.boards.first();
+    config
+        .connectors
+        .keys()
+        .filter(|r| own.is_none_or(|b| b.part_by_designator(r).is_none()))
+        .map(|reference| {
+            format!(
+                "connectors.{}: no board has a part {reference}",
+                toml_key(reference)
+            )
+        })
+        .collect()
+}

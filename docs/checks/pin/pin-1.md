@@ -4,23 +4,58 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| warning | <span class="berc-dot berc-planned">○</span> planned | mid, depends on NET-5, NET-7 |
+| warning | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-5, NET-7 |
+
+**Data it needs:** graph, part classes, values, rails, signal following.
 
 <!-- berc:facts-end -->
 
-**Looks at.** Power inputs (connector pins on rails), the parts in series with them.
+**Looks at.** Power inputs (connector and battery pins on rails), the parts in series with them, the transistor in their return and the diodes to ground behind their fuse.
 
 **What it catches.** A supply that enters the board on a connector a person can wire or plug the wrong way round (terminal block, barrel jack, battery holder, pin header) and reaches the first regulator or load with no series diode, PMOS, ideal-diode controller or eFuse with reverse blocking in between.
 
 **Why it matters.** Reversed, every IC on the rail sees its ground above its supply: the ESD and body diodes of the regulator conduct and the only current limit is the source. Electrolytic and tantalum capacitors on the input are reverse biased and can vent. One swapped field wire destroys the board.
 
-**Example.** A 24 V terminal-block input wired straight to a buck regulator and a 100 µF electrolytic. Swapped on site, the regulator's VIN-to-GND diode carries the supply's full short-circuit current and the capacitor sees −24 V. Our B200A (USB-C only, so no reversal through the receptacle) has "reverse power: add a check and document it" on its rev B change list: the case is common enough to want a rule.
+**Example.** A 24 V terminal-block input wired straight to a buck regulator and a 100 µF electrolytic. Swapped on site, the regulator's VIN-to-GND diode carries the supply's full short-circuit current and the capacitor sees −24 V. A coin cell holder wired straight to an MCU's VBAT pin is the small version of the same mistake.
 
-**How to check.** Find the inputs: connector pins on a rail of the power structure (`NET-5`) that are a source, not an output. Walk from the pin to the first powered part; accept a diode with its anode towards the connector, a PMOS with its body diode in the forward direction, an NMOS in the return, or a part the library marks as ideal-diode, eFuse or reverse-blocking (`NET-7`). Keyed connectors that cannot be reversed (USB, a polarised locking header with a matching cable) are exempt by library class or project setting.
+**How to check.** A power input is a battery, a barrel jack or a USB port (a Type-A receptacle left out) that no supply on the board feeds, or any other connector whose rail leads to a converter and that nothing on the board feeds. A rail that another board regulates, a second connector further along the same input, and the AC inputs of a diode bridge do not count. From the input, follow the current of a reversed supply through fuses, ferrites, inductors and resistors up to 100 Ω, switches and jumpers. A diode blocks it. A MOSFET blocks it when its body diode points away from the connector; one drawn the wrong way round does not. Reaching a supply pin is a finding, unless an N-channel MOSFET in the return is held on by the input itself, or a diode from ground sits behind a fuse and opens it. A load switch or eFuse is taken as protection, because the part data does not say whether it blocks reverse voltage. Connectors whose contacts a standard places (USB, HDMI, RJ45, card, FPC, coaxial) are left out, and so is a connector without a pin on a ground. A keyed connector with a cable made for it is reported: waive it.
 
 **Fix.** A series Schottky for small currents; a PMOS (or a low-side NMOS) for anything over about an ampere (`PIN-13`, `PIN-17`); an ideal-diode controller (LM74700-Q1 class) or an eFuse with reverse protection where the drop or the dissipation matters.
 
 **References.** SLVA139 (Figures 1-3: diode, NMOS, PMOS); SLVAE57 §2 (reverse battery protection), §4 (with MOSFETs); SLVA862A §3.8 (input reverse polarity protection).
 
 <!-- berc:generated (written by `just book`) -->
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only PIN-1` reports on it.
+
+### `pin-1_reversed_inputs`
+
+<div class="berc-sheet" markdown>
+![The test schematic pin-1_reversed_inputs](../../assets/schematics/pin-1_reversed_inputs.svg#only-light){ width="2176" }
+![The test schematic pin-1_reversed_inputs](../../assets/schematics/pin-1_reversed_inputs-dark.svg#only-dark){ width="2176" }
+</div>
+
+```text
+  warning    PIN-1 #nk0     power comes in on J1.1 (Pin_1) (+12V_A) and reaches U1 with nothing that blocks a reversed supply
+                            net +12V_A, pin J1.1
+                            related: part U1
+                            fix: a series Schottky diode for small currents, a P-channel MOSFET or an ideal-diode controller for larger ones, or an eFuse with reverse blocking
+  warning    PIN-1 #09c     power comes in on J2.1 (Pin_1) (+12V_B) and reaches U2 through F1 with nothing that blocks a reversed supply
+                            net +12V_B, pin J2.1
+                            related: part F1, part U2
+                            fix: a series Schottky diode for small currents, a P-channel MOSFET or an ideal-diode controller for larger ones, or an eFuse with reverse blocking
+  warning    PIN-1 #xrg     power comes in on J3.1 (Pin_1) (+12V_C) and reaches U3 through Q1 with nothing that blocks a reversed supply
+                            net +12V_C, pin J3.1
+                            related: part Q1, part U3
+                            fix: a series Schottky diode for small currents, a P-channel MOSFET or an ideal-diode controller for larger ones, or an eFuse with reverse blocking
+  warning    PIN-1 #p0k     power comes in on BT1.1 (+) (+VBAT) and reaches U9 with nothing that blocks a reversed supply
+                            net +VBAT, pin BT1.1
+                            related: part U9
+                            fix: a series Schottky diode for small currents, a P-channel MOSFET or an ideal-diode controller for larger ones, or an eFuse with reverse blocking
+```
+
+PIN-1 also fires on the test schematics of other checks: `bat-4_primary_cells`, `bkf-11_vbus_on_rail`, `dbg-4_power_leds`, `dbg-7_enable_pulls`, `dbg-8_open_drain_pull_ups`, `dec-4_ferrite_beads`, `drv-11_body_diodes`, `drv-7_half_bridge_snubber`, `i2c-1_pull_ups_on_linked_board`, `leak-1_rail_dividers`, `leak-5_battery_leds`, `leak-7_battery_dividers`, `lvl-13_output_enables`, `lvl-7_several_rails`, `name-3_unnamed_voltage`, `pin-12_joined_sources`, `pin-4_unfused_inputs`, `pin-5_unclamped_inputs`, `pin-6_unfiltered_inputs`, `pin-8_tvs_standoff`, `pin-9_tvs_clamp`, `rail-11_feedback_sense_point`, `rail-14_power_good_pull_ups`, `rail-15_enable_levels`, `rail-17_open_mode_pins`, `rail-18_bluepill_regulator`, `rail-18_parallel_regulators`, `rail-19_unfiltered_analog_supply`, `rail-24_open_enables`, `rail-25_low_input`, `rail-2_divider_output`, `rail-3_wrong_voltage_names`, `rail-5_unsourced_rail`, `rail-9_no_headroom`, `seq-2_enable_loops`, `short-10_clamped_rails`, `short-5_fixture_short`, `short-9_forward_diodes`, `test-4_rail_test_points`, `usb-8_cc_role`.
+
 <!-- berc:generated-end -->

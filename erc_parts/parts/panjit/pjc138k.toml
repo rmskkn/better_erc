@@ -1,0 +1,12 @@
+[docs]
+PJC138K = "Panjit PJC138K, Rev. 01, 13 November 2014"
+
+[[part]]
+name = "PJC138K"
+match = ["PJC138K*"]
+
+[part.figures]
+vds_max = { max = 50.0, doc = "PJC138K p. 1" }
+vgs_max = { max = 20.0, doc = "PJC138K p. 1" }
+vgs_th = { min = 0.8, typ = 1.0, max = 1.5, doc = "PJC138K p. 2" }
+rds_on_vgs = { min = 2.5, doc = "PJC138K p. 2" }

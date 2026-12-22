@@ -48,6 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a ferrite or a small RC with the decoupling on the pin side, or a separate LDO; keep a 0 Ω footprint as the option
 ```
 
-RAIL-19 also fires on the test schematics of other checks: `dec-7_regulator_caps`, `gnd-3_split_ground_joints`, `i2c-10_non_equal_pull_ups`, `i2c-1_no_pull_ups`, `i2c-1_pull_ups_on_linked_board`, `i2c-2_multiple_pull_ups`, `i2c-7_segments`, `i2c-9_non_standard_pull_ups`, `lvl-7_several_rails`, `short-5_fixture_short`.
+RAIL-19 also fires on the test schematics of other checks: `dec-13_set_resistors`, `dec-7_regulator_caps`, `gnd-3_split_ground_joints`, `i2c-10_non_equal_pull_ups`, `i2c-1_no_pull_ups`, `i2c-1_pull_ups_on_linked_board`, `i2c-2_multiple_pull_ups`, `i2c-7_segments`, `i2c-9_non_standard_pull_ups`, `lvl-7_several_rails`, `short-5_fixture_short`.
 
 <!-- berc:generated-end -->

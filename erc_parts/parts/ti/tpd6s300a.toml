@@ -1,0 +1,40 @@
+[docs]
+SLVSEL8 = "Texas Instruments TPD6S300A, SLVSEL8, June 2018"
+
+[[part]]
+name = "TPD6S300A"
+match = ["TPD6S300A*"]
+
+[part.figures]
+vin = { min = 2.7, max = 4.5, doc = "SLVSEL8 table 7.4 p. 6" }
+vin_abs_max = { max = 5.0, doc = "SLVSEL8 table 7.1 p. 6" }
+
+[[part.pin]]
+names = ["CC1", "CC2"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+doc = "SLVSEL8 tables 7.1 and 7.4 p. 6"
+
+[[part.pin]]
+names = ["SBU1", "SBU2"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 4.3 }
+doc = "SLVSEL8 tables 7.1 and 7.4 p. 6"
+
+[[part.pin]]
+names = ["C_CC1", "C_CC2", "C_SBU1", "C_SBU2", "VBIAS", "RPD_G1", "RPD_G2"]
+abs_max = { volts = 24.0 }
+doc = "SLVSEL8 table 7.1 p. 6"
+
+[[part.pin]]
+names = ["FLT"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+doc = "SLVSEL8 tables 7.1 and 7.4 p. 6"
+
+[[part.required]]
+pins = ["VBIAS"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 0.1e-6, doc = "SLVSEL8 p. 4" }
+doc = "SLVSEL8 p. 4"

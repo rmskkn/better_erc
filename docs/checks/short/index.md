@@ -28,7 +28,7 @@ References used throughout:
 | [`SHORT-6` Inputs shorted to ground or power without a resistor](short-6.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`SHORT-7` Shorted IOs: warn that they must be driven together](short-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`SHORT-8` Direct connections to battery and other high energy nets](short-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`SHORT-9` Power to ground through a forward-biased diode or a MOSFET body diode](short-9.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`SHORT-9` Power to ground through a forward-biased diode or a MOSFET body diode](short-9.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SHORT-10` Power to ground through a TVS or zener whose standoff voltage is below the net voltage](short-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SHORT-11` Two push-pull outputs on one net (output-output conflict)](short-11.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SHORT-12` Differential pair with P tied to N: a label typo or a wrong bus entry](short-12.md) | error | <span class="berc-dot berc-done">●</span> done |

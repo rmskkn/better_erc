@@ -25,6 +25,10 @@ check = "DEC-1"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "DRV-11"
+subjects = ["net +3V3", "net /MID_B", "part Q3"]
+
+[[finding]]
 check = "DRV-6"
 subjects = ["net /MID_B", "part Q3", "part Q4"]
 

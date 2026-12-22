@@ -1,0 +1,538 @@
+board rail-15_enable_levels
+label / local EN3 at 297.18,53.34 net /EN3
+label / local EN3 at 355.6,54.61 net /EN3
+label / local EN4 at 43.18,88.9 net /EN4
+label / local EN4 at 101.6,90.17 net /EN4
+label / local EN4 at 152.4,82.55 net /EN4
+label / local EN7 at 50.8,118.11 net /EN7
+label / local EN7 at 297.18,88.9 net /EN7
+label / local EN7 at 355.6,90.17 net /EN7
+label / local EN8 at 93.98,124.46 net /EN8
+label / local EN8 at 152.4,125.73 net /EN8
+label / local EN10 at 152.4,54.61 net /EN10
+label / local EN10 at 246.38,124.46 net /EN10
+label / local EN10 at 304.8,125.73 net /EN10
+label / local EN11 at 43.18,160.02 net /EN11
+label / local EN11 at 347.98,124.46 net /EN11
+label / local FB3 at 297.18,58.42 net /FB3
+label / local FB4 at 43.18,93.98 net /FB4
+label / local FB8 at 93.98,129.54 net /FB8
+label / local IO1 at 43.18,162.56 net /IO1
+label / local OUT1 at 195.58,55.88 net /OUT1
+label / local OUT2 at 246.38,55.88 net /OUT2
+label / local OUT5 at 195.58,91.44 net /OUT5
+label / local OUT6 at 246.38,91.44 net /OUT6
+label / local OUT7 at 297.18,91.44 net /OUT7
+label / local OUT9 at 195.58,127 net /OUT9
+label / local OUT10 at 246.38,127 net /OUT10
+label / local OUT11 at 347.98,127 net /OUT11
+label / local SW3 at 297.18,55.88 net /SW3
+label / local SW4 at 43.18,91.44 net /SW4
+label / local SW8 at 93.98,127 net /SW8
+label / power +0V8 at 152.4,46.99 net +0V8
+label / power +0V8 at 195.58,88.9 net +0V8
+label / power +3V3 at 101.6,54.61 net +3V3
+label / power +3V3 at 195.58,48.26 net +3V3
+label / power +3V3 at 195.58,83.82 net +3V3
+label / power +3V3 at 195.58,119.38 net +3V3
+label / power +3V3 at 246.38,83.82 net +3V3
+label / power +3V3 at 246.38,88.9 net +3V3
+label / power +3V3 at 347.98,119.38 net +3V3
+label / power +5V at 43.18,83.82 net +5V
+label / power +5V at 43.18,154.94 net +5V
+label / power +5V at 101.6,46.99 net +5V
+label / power +5V at 101.6,82.55 net +5V
+label / power +5V at 195.58,53.34 net +5V
+label / power +5V at 297.18,48.26 net +5V
+label / power +24V at 50.8,46.99 net +24V
+label / power +24V at 93.98,119.38 net +24V
+label / power +24V at 152.4,118.11 net +24V
+label / power +24V at 246.38,48.26 net +24V
+label / power +24V at 246.38,53.34 net +24V
+label / power +24V at 246.38,119.38 net +24V
+label / power +24V at 297.18,83.82 net +24V
+label / power +24V at 304.8,118.11 net +24V
+label / power +24V at 355.6,46.99 net +24V
+label / power +24V at 355.6,82.55 net +24V
+label / power GND at 43.18,86.36 net GND
+label / power GND at 43.18,157.48 net GND
+label / power GND at 50.8,54.61 net GND
+label / power GND at 50.8,125.73 net GND
+label / power GND at 93.98,121.92 net GND
+label / power GND at 152.4,90.17 net GND
+label / power GND at 195.58,50.8 net GND
+label / power GND at 195.58,86.36 net GND
+label / power GND at 195.58,121.92 net GND
+label / power GND at 195.58,124.46 net GND
+label / power GND at 246.38,50.8 net GND
+label / power GND at 246.38,86.36 net GND
+label / power GND at 246.38,121.92 net GND
+label / power GND at 297.18,50.8 net GND
+label / power GND at 297.18,86.36 net GND
+label / power GND at 347.98,121.92 net GND
+net +0V8 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net +0V8 kind power
+net +3V3 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net +5V kind power
+net +24V class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net +24V kind power
+net /EN3 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /EN3 kind named
+net /EN4 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /EN4 kind named
+net /EN7 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /EN7 kind named
+net /EN8 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /EN8 kind named
+net /EN10 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /EN10 kind named
+net /EN11 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /EN11 kind named
+net /FB3 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /FB3 kind named
+net /FB4 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /FB4 kind named
+net /FB8 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /FB8 kind named
+net /IO1 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /IO1 kind named
+net /OUT1 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /OUT1 kind named
+net /OUT2 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /OUT2 kind named
+net /OUT5 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /OUT5 kind named
+net /OUT6 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /OUT6 kind named
+net /OUT7 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /OUT7 kind named
+net /OUT9 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /OUT9 kind named
+net /OUT10 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /OUT10 kind named
+net /OUT11 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /OUT11 kind named
+net /SW3 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /SW3 kind named
+net /SW4 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /SW4 kind named
+net /SW8 class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net /SW8 kind named
+net GND class = Default @ sch rail-15_enable_levels.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Value = PWR @ sch rail-15_enable_levels.kicad_sch
+part J1 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part J1 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part J1 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000001 line 131 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part J2 field Value = PWR @ sch rail-15_enable_levels.kicad_sch
+part J2 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part J2 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part J2 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part J2 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000008 line 153 at 101.6,50.8 rot 0
+part J2 value = text PWR @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part J3 field Value = PWR @ sch rail-15_enable_levels.kicad_sch
+part J3 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part J3 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part J3 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part J3 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000015 line 175 at 152.4,50.8 rot 0
+part J3 value = text PWR @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part R1 field Value = 100k @ sch rail-15_enable_levels.kicad_sch
+part R1 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part R1 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part R1 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000058 line 283 at 355.6,50.8 rot 0
+part R1 value = text 100k @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part R2 field Value = 100k @ sch rail-15_enable_levels.kicad_sch
+part R2 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part R2 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part R2 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part R2 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000077 line 327 at 101.6,86.36 rot 0
+part R2 value = text 100k @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch rail-15_enable_levels.kicad_sch
+part R3 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part R3 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part R3 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000083 line 343 at 152.4,86.36 rot 0
+part R3 value = text 10k @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part R4 field Value = 40.2k @ sch rail-15_enable_levels.kicad_sch
+part R4 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part R4 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part R4 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part R4 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000124 line 449 at 355.6,86.36 rot 0
+part R4 value = text 40.2k @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch rail-15_enable_levels.kicad_sch
+part R5 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part R5 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part R5 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part R5 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000130 line 465 at 50.8,121.92 rot 0
+part R5 value = text 10k @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch rail-15_enable_levels.kicad_sch
+part R6 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part R6 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part R6 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part R6 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000149 line 509 at 152.4,121.92 rot 0
+part R6 value = text 10k @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part R7 field Value = 100k @ sch rail-15_enable_levels.kicad_sch
+part R7 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part R7 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part R7 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part R7 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000178 line 583 at 304.8,121.92 rot 0
+part R7 value = text 100k @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U1 field Value = TLV70218 @ sch rail-15_enable_levels.kicad_sch
+part U1 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U1 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U1 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U1 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U1 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000021 line 191 at 203.2,50.8 rot 0
+part U1 value = text TLV70218 @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U2 field Value = AOZ1375DI-01 @ sch rail-15_enable_levels.kicad_sch
+part U2 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U2 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U2 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U2 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
+part U2 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000033 line 223 at 254,50.8 rot 0
+part U2 value = text AOZ1375DI-01 @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U3 field Value = RT5760A @ sch rail-15_enable_levels.kicad_sch
+part U3 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U3 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U3 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U3 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U3 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000045 line 255 at 304.8,50.8 rot 0
+part U3 value = text RT5760A @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U4 field Value = RT5760A @ sch rail-15_enable_levels.kicad_sch
+part U4 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U4 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U4 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U4 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U4 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000064 line 299 at 50.8,86.36 rot 0
+part U4 value = text RT5760A @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U5 field Value = TLV70218 @ sch rail-15_enable_levels.kicad_sch
+part U5 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U5 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U5 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U5 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U5 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000089 line 359 at 203.2,86.36 rot 0
+part U5 value = text TLV70218 @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U6 field Value = TLV70218 @ sch rail-15_enable_levels.kicad_sch
+part U6 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U6 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U6 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U6 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U6 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000101 line 391 at 254,86.36 rot 0
+part U6 value = text TLV70218 @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U7 field Value = AOZ1375DI-01 @ sch rail-15_enable_levels.kicad_sch
+part U7 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U7 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U7 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U7 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U7 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
+part U7 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000113 line 423 at 304.8,86.36 rot 0
+part U7 value = text AOZ1375DI-01 @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U8 field Value = LV14360 @ sch rail-15_enable_levels.kicad_sch
+part U8 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U8 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U8 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U8 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U8 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U8 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000136 line 481 at 101.6,121.92 rot 0
+part U8 value = text LV14360 @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U9 field Value = TLV70218 @ sch rail-15_enable_levels.kicad_sch
+part U9 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U9 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U9 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U9 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U9 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U9 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000155 line 525 at 203.2,121.92 rot 0
+part U9 value = text TLV70218 @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U10 field Value = AOZ1375DI-01 @ sch rail-15_enable_levels.kicad_sch
+part U10 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U10 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U10 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U10 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U10 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
+part U10 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000167 line 557 at 254,121.92 rot 0
+part U10 value = text AOZ1375DI-01 @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U11 field Value = TLV70218 @ sch rail-15_enable_levels.kicad_sch
+part U11 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U11 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U11 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U11 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U11 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U11 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000184 line 599 at 355.6,121.92 rot 0
+part U11 value = text TLV70218 @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+part U12 field Value = MCU123 @ sch rail-15_enable_levels.kicad_sch
+part U12 flag dnp = no @ sch rail-15_enable_levels.kicad_sch
+part U12 flag exclude_from_sim = no @ sch rail-15_enable_levels.kicad_sch
+part U12 flag in_bom = yes @ sch rail-15_enable_levels.kicad_sch
+part U12 flag on_board = yes @ sch rail-15_enable_levels.kicad_sch
+part U12 lib MCU_ST_STM32G0:MCU_Test sheet / symbol MCU_ST_STM32G0:MCU_Test
+part U12 unit 1 sheet / uuid 3a115000-0000-4000-8000-000000000195 line 625 at 50.8,157.48 rot 0
+part U12 value = text MCU123 @ sch rail-15_enable_levels.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +24V
+pin J1 1 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +5V
+pin J2 1 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin J2 2 name Pin_2 unit 1 net +3V3
+pin J2 2 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +0V8
+pin J3 1 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /EN10
+pin J3 2 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R1 1 name "" unit 1 net +24V
+pin R1 1 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R1 2 name "" unit 1 net /EN3
+pin R1 2 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R2 1 name "" unit 1 net +5V
+pin R2 1 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R2 2 name "" unit 1 net /EN4
+pin R2 2 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R3 1 name "" unit 1 net /EN4
+pin R3 1 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R4 1 name "" unit 1 net +24V
+pin R4 1 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R4 2 name "" unit 1 net /EN7
+pin R4 2 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R5 1 name "" unit 1 net /EN7
+pin R5 1 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R6 1 name "" unit 1 net +24V
+pin R6 1 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R6 2 name "" unit 1 net /EN8
+pin R6 2 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R7 1 name "" unit 1 net +24V
+pin R7 1 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin R7 2 name "" unit 1 net /EN10
+pin R7 2 type = passive @ sch rail-15_enable_levels.kicad_sch
+pin U1 1 name IN unit 1 net +3V3
+pin U1 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U1 3 name EN unit 1 net +5V
+pin U1 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U1 4 name OUT unit 1 net /OUT1
+pin U1 4 type = power_out @ sch rail-15_enable_levels.kicad_sch
+pin U2 1 name IN unit 1 net +24V
+pin U2 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U2 3 name EN unit 1 net +24V
+pin U2 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U2 4 name OUT unit 1 net /OUT2
+pin U2 4 type = power_out @ sch rail-15_enable_levels.kicad_sch
+pin U3 1 name VIN unit 1 net +5V
+pin U3 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U3 3 name EN unit 1 net /EN3
+pin U3 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U3 4 name SW unit 1 net /SW3
+pin U3 4 type = output @ sch rail-15_enable_levels.kicad_sch
+pin U3 5 name FB unit 1 net /FB3
+pin U3 5 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U4 1 name VIN unit 1 net +5V
+pin U4 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U4 3 name EN unit 1 net /EN4
+pin U4 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U4 4 name SW unit 1 net /SW4
+pin U4 4 type = output @ sch rail-15_enable_levels.kicad_sch
+pin U4 5 name FB unit 1 net /FB4
+pin U4 5 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U5 1 name IN unit 1 net +3V3
+pin U5 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U5 3 name EN unit 1 net +0V8
+pin U5 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U5 4 name OUT unit 1 net /OUT5
+pin U5 4 type = power_out @ sch rail-15_enable_levels.kicad_sch
+pin U6 1 name IN unit 1 net +3V3
+pin U6 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U6 3 name EN unit 1 net +3V3
+pin U6 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U6 4 name OUT unit 1 net /OUT6
+pin U6 4 type = power_out @ sch rail-15_enable_levels.kicad_sch
+pin U7 1 name IN unit 1 net +24V
+pin U7 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U7 3 name EN unit 1 net /EN7
+pin U7 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U7 4 name OUT unit 1 net /OUT7
+pin U7 4 type = power_out @ sch rail-15_enable_levels.kicad_sch
+pin U8 1 name VIN unit 1 net +24V
+pin U8 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U8 3 name EN unit 1 net /EN8
+pin U8 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U8 4 name SW unit 1 net /SW8
+pin U8 4 type = output @ sch rail-15_enable_levels.kicad_sch
+pin U8 5 name FB unit 1 net /FB8
+pin U8 5 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U9 1 name IN unit 1 net +3V3
+pin U9 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U9 3 name EN unit 1 net GND
+pin U9 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U9 4 name OUT unit 1 net /OUT9
+pin U9 4 type = power_out @ sch rail-15_enable_levels.kicad_sch
+pin U10 1 name IN unit 1 net +24V
+pin U10 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U10 2 name GND unit 1 net GND
+pin U10 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U10 3 name EN unit 1 net /EN10
+pin U10 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U10 4 name OUT unit 1 net /OUT10
+pin U10 4 type = power_out @ sch rail-15_enable_levels.kicad_sch
+pin U11 1 name IN unit 1 net +3V3
+pin U11 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U11 3 name EN unit 1 net /EN11
+pin U11 3 type = input @ sch rail-15_enable_levels.kicad_sch
+pin U11 4 name OUT unit 1 net /OUT11
+pin U11 4 type = power_out @ sch rail-15_enable_levels.kicad_sch
+pin U12 1 name VDD unit 1 net +5V
+pin U12 1 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U12 2 name VSS unit 1 net GND
+pin U12 2 type = power_in @ sch rail-15_enable_levels.kicad_sch
+pin U12 3 name PA0 unit 1 net /EN11
+pin U12 3 type = bidirectional @ sch rail-15_enable_levels.kicad_sch
+pin U12 4 name PA1 unit 1 net /IO1
+pin U12 4 type = bidirectional @ sch rail-15_enable_levels.kicad_sch
+sheet / name "" file rail-15_enable_levels.kicad_sch uuid /
+source file rail-15_enable_levels.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 14c525a21a3448bf
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST_STM32G0:MCU_Test description "Microcontroller, test symbol"
+symbol MCU_ST_STM32G0:MCU_Test field Description "Microcontroller, test symbol"
+symbol MCU_ST_STM32G0:MCU_Test field Reference U
+symbol MCU_ST_STM32G0:MCU_Test field Value MCU_Test
+symbol MCU_ST_STM32G0:MCU_Test hash 5745bda9dd191fc3
+symbol MCU_ST_STM32G0:MCU_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G0:MCU_Test pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G0:MCU_Test pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_Test pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_Test units 1
+symbol Power_Management:LoadSwitch_Test description "Load switch, test symbol"
+symbol Power_Management:LoadSwitch_Test field Description "Load switch, test symbol"
+symbol Power_Management:LoadSwitch_Test field Reference U
+symbol Power_Management:LoadSwitch_Test field Value LoadSwitch_Test
+symbol Power_Management:LoadSwitch_Test hash 54578f96268dbbed
+symbol Power_Management:LoadSwitch_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Management:LoadSwitch_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Management:LoadSwitch_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Power_Management:LoadSwitch_Test pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Power_Management:LoadSwitch_Test units 1
+symbol Regulator_Linear:LDO_EN_Test description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Reference U
+symbol Regulator_Linear:LDO_EN_Test field Value LDO_EN_Test
+symbol Regulator_Linear:LDO_EN_Test hash 1397a0b6fd00f81b
+symbol Regulator_Linear:LDO_EN_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_EN_Test pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_EN_Test units 1
+symbol Regulator_Switching:Buck_EN_Test description "Step-down converter with enable, test symbol"
+symbol Regulator_Switching:Buck_EN_Test field Description "Step-down converter with enable, test symbol"
+symbol Regulator_Switching:Buck_EN_Test field Reference U
+symbol Regulator_Switching:Buck_EN_Test field Value Buck_EN_Test
+symbol Regulator_Switching:Buck_EN_Test hash e03b22496c0f582a
+symbol Regulator_Switching:Buck_EN_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Switching:Buck_EN_Test pin 4 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_EN_Test pin 5 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_EN_Test units 1
+symbol power:+0V8 description "Power symbol +0V8"
+symbol power:+0V8 field Description "Power symbol +0V8"
+symbol power:+0V8 field Reference "#PWR"
+symbol power:+0V8 field Value +0V8
+symbol power:+0V8 hash 0d1ead7ee963091f
+symbol power:+0V8 pin 1 unit 1 body 1 name +0V8 type power_in style line
+symbol power:+0V8 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+24V description "Power symbol +24V"
+symbol power:+24V field Description "Power symbol +24V"
+symbol power:+24V field Reference "#PWR"
+symbol power:+24V field Value +24V
+symbol power:+24V hash 62e37999fe76aae9
+symbol power:+24V pin 1 unit 1 body 1 name +24V type power_in style line
+symbol power:+24V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

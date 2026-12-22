@@ -1,0 +1,13 @@
+[docs]
+DS40644 = "Diodes Incorporated DPO2036, DS40644 Rev. 2-2, July 2020"
+
+[[part]]
+name = "DPO2036"
+match = ["DPO2036*"]
+
+[[part.required]]
+pins = ["CB"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 0.1e-6, doc = "DS40644 pin descriptions p. 2" }
+doc = "DS40644 pin descriptions p. 2"

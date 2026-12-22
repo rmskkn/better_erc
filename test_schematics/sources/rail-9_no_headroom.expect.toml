@@ -1,0 +1,195 @@
+# What better_erc finds on rail-9_no_headroom.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rail-9_no_headroom"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V9"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBAT"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VIN_C"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V5"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net VBAT"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net VIN_C"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +3V5", "pin J2.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J4.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net VBAT", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V5", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V9", "pin J3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J4.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net VBAT", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +3V5", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +3V9", "pin J3.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J4.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net VBAT", "pin J1.1"]
+
+[[finding]]
+check = "RAIL-9"
+subjects = ["net +3V3_A", "net VBAT", "part U1"]
+
+[[finding]]
+check = "RAIL-9"
+subjects = ["net +3V3_B", "net +3V5", "part U2"]
+confidence = "estimate"
+
+[[finding]]
+check = "RAIL-9"
+subjects = ["net +3V3_C", "net VIN_C", "part U3"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V9"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBAT"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VIN_C"]

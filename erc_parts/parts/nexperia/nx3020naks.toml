@@ -1,0 +1,12 @@
+[docs]
+NX3020NAKS = "Nexperia NX3020NAKS, v.4, 25 September 2026"
+
+[[part]]
+name = "NX3020NAKS"
+match = ["NX3020NAKS*"]
+
+[part.figures]
+vds_max = { max = 30.0, doc = "NX3020NAKS p. 3" }
+vgs_max = { max = 20.0, doc = "NX3020NAKS p. 3" }
+vgs_th = { min = 0.8, typ = 1.2, max = 1.5, doc = "NX3020NAKS p. 6" }
+rds_on_vgs = { min = 2.5, doc = "NX3020NAKS p. 6" }

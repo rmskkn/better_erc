@@ -1,0 +1,24 @@
+[docs]
+SBAS890D = "Texas Instruments ADS131M04, SBAS890D, May 2021"
+
+[[part]]
+name = "ADS131M04"
+match = ["ADS131M04*"]
+
+[[part.pin]]
+names = ["DVDD"]
+abs_max = { volts = 3.9 }
+operating_max = { volts = 3.6 }
+doc = "SBAS890D table 6.1 p. 5, table 6.3 p. 6"
+
+[[part.pin]]
+names = ["CAP"]
+abs_max = { volts = 2.2 }
+doc = "SBAS890D table 6.1 p. 5"
+
+[[part.required]]
+pins = ["CAP"]
+kind = "capacitor"
+to = "ground"
+value = { min = 100e-9, typ = 220e-9, doc = "SBAS890D section 10.1 p. 90, 100 nF where CAP is tied to a DVDD of 2 V or less" }
+doc = "SBAS890D p. 4, section 10.1 p. 90"

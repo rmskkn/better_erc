@@ -1,0 +1,19 @@
+[docs]
+SCLSA24 = "Texas Instruments SN74AC595, SCLSA24, June 2024"
+
+[[part]]
+name = "SN74AC595"
+match = ["SN74AC595*"]
+
+[part.figures]
+vin = { min = 1.5, max = 6.0, doc = "SCLSA24 table 5.3 p. 4" }
+vin_abs_max = { max = 7.0, doc = "SCLSA24 table 5.1 p. 4" }
+
+[[part.pin]]
+names = ["SER", "SRCLK", "RCLK", "SRCLR", "OE"]
+supply = "VCC"
+abs_max = { above_supply = 0.5 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+when_open = "forbidden"
+doc = "SCLSA24 tables 5.1 and 5.3 p. 4, levels from 1.8 V up, unused inputs p. 16"

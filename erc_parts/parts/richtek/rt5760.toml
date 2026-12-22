@@ -1,0 +1,26 @@
+[docs]
+DS5760-04 = "Richtek RT5760A/B/C/D, DS5760A/B/C/D-04, November 2020"
+
+[[part]]
+name = "RT5760"
+match = ["RT5760[ABCD]*"]
+
+[part.figures]
+vin = { min = 2.5, max = 6.0, doc = "DS5760-04 p. 9" }
+vin_abs_max = { max = 6.5, doc = "DS5760-04 p. 9" }
+vfb = { min = 0.594, typ = 0.6, max = 0.606, doc = "DS5760-04 p. 10" }
+frequency = { min = 1.76e6, typ = 2.2e6, max = 2.64e6, doc = "DS5760-04 p. 10" }
+iout_max = { max = 1.0, doc = "DS5760-04 p. 1" }
+
+[[part.pin]]
+names = ["EN"]
+abs_max = { volts = 6.5 }
+vih = { volts = 0.95 }
+vil = { volts = 0.5 }
+when_open = "forbidden"
+doc = "DS5760-04 p. 9 and 10, open pin p. 3"
+
+[[part.pin]]
+names = ["FB", "PG"]
+abs_max = { volts = 6.5 }
+doc = "DS5760-04 p. 9"

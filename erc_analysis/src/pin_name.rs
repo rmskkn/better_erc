@@ -144,6 +144,10 @@ pub fn functions(name: &str) -> Vec<NamedFunction> {
             let Some(function) = word_function(w) else {
                 continue;
             };
+            // INT_VCC: the internal supply, no interrupt
+            if function == PinFunction::Interrupt && words.iter().any(|w| is_supply_word(w)) {
+                continue;
+            }
             let instance = words[..i].join("_").to_uppercase();
             let f = NamedFunction { function, instance };
             if !out.contains(&f) {
@@ -179,6 +183,10 @@ fn whole(alternate: &str) -> Option<PinFunction> {
         "CHIP_PU" => Some(PinFunction::Reset),
         _ => None,
     }
+}
+
+fn is_supply_word(word: &str) -> bool {
+    matches!(word.to_uppercase().as_str(), "VCC" | "VDD" | "VREG")
 }
 
 fn word_function(word: &str) -> Option<PinFunction> {
@@ -285,6 +293,7 @@ mod tests {
             ("~{SHDN}", &[Enable]),
             ("nINT", &[Interrupt]),
             ("INT1", &[Interrupt]),
+            ("INT_VCC", &[]),
             ("PGOOD", &[PowerGood]),
             ("~{FAULT}", &[Fault]),
             ("PA13", &[]),

@@ -1,0 +1,24 @@
+[docs]
+SCDS390B = "Texas Instruments TMUX1511, SCDS390B, March 2025"
+
+[[part]]
+name = "TMUX1511"
+match = ["TMUX1511*"]
+
+[part.figures]
+vin = { min = 1.5, max = 5.5, doc = "SCDS390B table 5.3 p. 4" }
+vin_abs_max = { max = 6.0, doc = "SCDS390B table 5.1 p. 4" }
+
+[[part.pin]]
+names = ["SEL1", "SEL2", "SEL3", "SEL4"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+when_open = "allowed"
+pull = { side = "down", doc = "SCDS390B p. 3, 6 MΩ" }
+doc = "SCDS390B tables 5.1 and 5.3 p. 4, pull-down p. 3"
+
+[[part.pin]]
+names = ["S1", "S2", "S3", "S4", "D1", "D2", "D3", "D4"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+doc = "SCDS390B tables 5.1 and 5.3 p. 4"

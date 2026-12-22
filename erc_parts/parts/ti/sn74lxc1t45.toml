@@ -1,0 +1,29 @@
+[docs]
+SCES934A = "Texas Instruments SN74LXC1T45, SCES934A, December 2021"
+
+[[part]]
+name = "SN74LXC1T45"
+match = ["SN74LXC1T45*"]
+
+[[part.pin]]
+names = ["VCCA", "VCCB"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+doc = "SCES934A table 6.1 p. 4, table 6.3 p. 5"
+
+[[part.pin]]
+names = ["A", "B"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "allowed"
+fail_safe = true
+doc = "SCES934A table 6.1 p. 4, table 6.3 p. 5, power-down current p. 7"
+
+[[part.pin]]
+names = ["DIR"]
+supply = "VCCA"
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "allowed"
+pull = { side = "down", doc = "SCES934A p. 1" }
+doc = "SCES934A table 6.1 p. 4, table 6.3 p. 5"

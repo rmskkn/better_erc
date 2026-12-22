@@ -1,0 +1,9 @@
+[docs]
+CUS15S40 = "Toshiba CUS15S40, Rev. 4.0.A, 7 April 2026"
+
+[[part]]
+name = "CUS15S40"
+match = ["CUS15S40*"]
+
+[part.figures]
+forward_voltage = { typ = 0.47, max = 0.55, doc = "CUS15S40 section 5 p. 2, 1.5 A, 25 °C" }

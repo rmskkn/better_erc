@@ -1,0 +1,59 @@
+# What better_erc finds on mem-11_eeprom_write_protect.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R2", "part R3", "part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board mem-11_eeprom_write_protect"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /I2C_SCL", "net /I2C_SDA"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "MEM-11"
+subjects = ["part U2", "pin U2.7"]
+
+[[finding]]
+check = "MEM-11"
+subjects = ["part U3", "pin U3.7"]
+confidence = "estimate"
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /I2C_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /I2C_SDA"]

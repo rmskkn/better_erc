@@ -1,0 +1,438 @@
+board dec-5_filter_capacitors
+label / power +1V8 at 353.06,40.64 net +1V8
+label / power +1V8 at 353.06,53.34 net +1V8
+label / power +1V8 at 396.24,40.64 net +1V8
+label / power +3V3 at 48.26,53.34 net +3V3
+label / power +3V3 at 48.26,134.62 net +3V3
+label / power +3V3 at 149.86,53.34 net +3V3
+label / power +3V3 at 251.46,53.34 net +3V3
+label / power +3V3 at 454.66,53.34 net +3V3
+label / power +5V at 353.06,134.62 net +5V
+label / power +5V at 454.66,134.62 net +5V
+label / power GND at 35.56,40.64 net GND
+label / power GND at 35.56,121.92 net GND
+label / power GND at 48.26,66.04 net GND
+label / power GND at 48.26,147.32 net GND
+label / power GND at 137.16,121.92 net GND
+label / power GND at 149.86,66.04 net GND
+label / power GND at 149.86,160.02 net GND
+label / power GND at 238.76,40.64 net GND
+label / power GND at 238.76,121.92 net GND
+label / power GND at 238.76,134.62 net GND
+label / power GND at 251.46,66.04 net GND
+label / power GND at 251.46,160.02 net GND
+label / power GND at 340.36,121.92 net GND
+label / power GND at 353.06,66.04 net GND
+label / power GND at 353.06,147.32 net GND
+label / power GND at 396.24,48.26 net GND
+label / power GND at 439.42,40.64 net GND
+label / power GND at 441.96,121.92 net GND
+label / power GND at 452.12,48.26 net GND
+label / power GND at 454.66,66.04 net GND
+label / power GND at 454.66,147.32 net GND
+label / power VBAT at 149.86,147.32 net VBAT
+label / power VBAT at 251.46,147.32 net VBAT
+net +1V8 class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net +1V8 kind power
+net +3V3 class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net +5V kind power
+net GND class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net GND kind power
+net Net-(U1-CAP) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net Net-(U1-CAP) kind auto
+net Net-(U3-CAP) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net Net-(U3-CAP) kind auto
+net Net-(U5-VDDCR) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net Net-(U5-VDDCR) kind auto
+net Net-(U6-VDDCR) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net Net-(U6-VDDCR) kind auto
+net Net-(U7-CP1) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net Net-(U7-CP1) kind auto
+net Net-(U7-REG18) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net Net-(U7-REG18) kind auto
+net Net-(U8-CP1) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net Net-(U8-CP1) kind auto
+net Net-(U8-REG18) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net Net-(U8-REG18) kind auto
+net Net-(U9-VOUT) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net Net-(U9-VOUT) kind auto
+net Net-(U10-VOUT) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net Net-(U10-VOUT) kind auto
+net VBAT class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net VBAT kind power
+net unconnected-(U2-CAP-Pad18) class = Default @ sch dec-5_filter_capacitors.kicad_sch note "effective net class"
+net unconnected-(U2-CAP-Pad18) kind unconnected
+part C1 field Value = 220nF @ sch dec-5_filter_capacitors.kicad_sch
+part C1 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C1 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C1 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C1 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000006 line 124 at 39.37,40.64 rot 90
+part C1 value = qty 0.00000022 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C2 field Value = 10nF @ sch dec-5_filter_capacitors.kicad_sch
+part C2 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C2 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C2 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C2 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000028 line 170 at 242.57,40.64 rot 90
+part C2 value = qty 0.00000001 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C3 field Value = 100nF @ sch dec-5_filter_capacitors.kicad_sch
+part C3 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C3 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C3 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C3 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000047 line 213 at 396.24,44.45 rot 0
+part C3 value = qty 0.0000001 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C4 field Value = 1uF @ sch dec-5_filter_capacitors.kicad_sch
+part C4 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C4 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C4 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C4 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000066 line 250 at 443.23,40.64 rot 90
+part C4 value = qty 0.000001 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C5 field Value = 470pF @ sch dec-5_filter_capacitors.kicad_sch
+part C5 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C5 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C5 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C5 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000059 line 237 at 452.12,44.45 rot 0
+part C5 value = qty 0.00000000047 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C6 field Value = 100nF @ sch dec-5_filter_capacitors.kicad_sch
+part C6 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C6 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C6 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C6 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000080 line 279 at 39.37,121.92 rot 90
+part C6 value = qty 0.0000001 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C7 field Value = 2.2uF @ sch dec-5_filter_capacitors.kicad_sch
+part C7 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C7 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C7 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C7 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000095 line 309 at 140.97,121.92 rot 90
+part C7 value = qty 0.0000022 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C8 field Value = 470nF @ sch dec-5_filter_capacitors.kicad_sch
+part C8 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C8 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C8 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C8 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000101 line 321 at 140.97,134.62 rot 90
+part C8 value = qty 0.00000047 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C9 field Value = 470nF @ sch dec-5_filter_capacitors.kicad_sch
+part C9 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C9 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C9 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C9 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000122 line 360 at 242.57,134.62 rot 90
+part C9 value = qty 0.00000047 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C10 field Value = 2.2uF @ sch dec-5_filter_capacitors.kicad_sch
+part C10 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C10 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C10 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C10 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000116 line 348 at 242.57,121.92 rot 90
+part C10 value = qty 0.0000022 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C11 field Value = 10uF @ sch dec-5_filter_capacitors.kicad_sch
+part C11 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C11 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C11 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C11 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000136 line 389 at 344.17,121.92 rot 90
+part C11 value = qty 0.00001 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part C12 field Value = 100uF @ sch dec-5_filter_capacitors.kicad_sch
+part C12 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part C12 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part C12 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C12 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000150 line 418 at 445.77,121.92 rot 90
+part C12 value = qty 0.0001 F @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part U1 field Value = ADS131M04IPWR @ sch dec-5_filter_capacitors.kicad_sch
+part U1 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part U1 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part U1 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U1 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U1 lib Analog_ADC:ADC_CAP_Test sheet / symbol Analog_ADC:ADC_CAP_Test
+part U1 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000001 line 116 at 60.96,40.64 rot 0
+part U1 value = text ADS131M04IPWR @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part U2 field Value = ADS131M04IPWR @ sch dec-5_filter_capacitors.kicad_sch
+part U2 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part U2 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part U2 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U2 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U2 lib Analog_ADC:ADC_CAP_Test sheet / symbol Analog_ADC:ADC_CAP_Test
+part U2 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000015 line 145 at 162.56,40.64 rot 0
+part U2 value = text ADS131M04IPWR @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part U3 field Value = ADS131M04IPWR @ sch dec-5_filter_capacitors.kicad_sch
+part U3 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part U3 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part U3 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U3 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U3 lib Analog_ADC:ADC_CAP_Test sheet / symbol Analog_ADC:ADC_CAP_Test
+part U3 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000023 line 162 at 264.16,40.64 rot 0
+part U3 value = text ADS131M04IPWR @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part U4 field Value = ADS131M04IPWR @ sch dec-5_filter_capacitors.kicad_sch
+part U4 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part U4 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part U4 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U4 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U4 lib Analog_ADC:ADC_CAP_Test sheet / symbol Analog_ADC:ADC_CAP_Test
+part U4 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000037 line 191 at 365.76,40.64 rot 0
+part U4 value = text ADS131M04IPWR @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part U5 field Value = LAN8740A-EN @ sch dec-5_filter_capacitors.kicad_sch
+part U5 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part U5 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part U5 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U5 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U5 lib Interface_Ethernet:PHY_VDDCR_Test sheet / symbol Interface_Ethernet:PHY_VDDCR_Test
+part U5 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000054 line 229 at 467.36,40.64 rot 0
+part U5 value = text LAN8740A-EN @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part U6 field Value = LAN8740A-EN @ sch dec-5_filter_capacitors.kicad_sch
+part U6 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part U6 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part U6 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U6 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U6 lib Interface_Ethernet:PHY_VDDCR_Test sheet / symbol Interface_Ethernet:PHY_VDDCR_Test
+part U6 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000075 line 271 at 60.96,121.92 rot 0
+part U6 value = text LAN8740A-EN @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part U7 field Value = BQ76942PFBR @ sch dec-5_filter_capacitors.kicad_sch
+part U7 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part U7 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part U7 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U7 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U7 lib Battery_Management:Monitor_Test sheet / symbol Battery_Management:Monitor_Test
+part U7 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000089 line 300 at 162.56,121.92 rot 0
+part U7 value = text BQ76942PFBR @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part U8 field Value = BQ76942PFBR @ sch dec-5_filter_capacitors.kicad_sch
+part U8 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part U8 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part U8 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U8 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U8 lib Battery_Management:Monitor_Test sheet / symbol Battery_Management:Monitor_Test
+part U8 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000110 line 339 at 264.16,121.92 rot 0
+part U8 value = text BQ76942PFBR @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part U9 field Value = REF5025AIDGKR @ sch dec-5_filter_capacitors.kicad_sch
+part U9 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part U9 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part U9 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U9 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U9 lib Reference_Voltage:Reference_Test sheet / symbol Reference_Voltage:Reference_Test
+part U9 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000131 line 381 at 365.76,121.92 rot 0
+part U9 value = text REF5025AIDGKR @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+part U10 field Value = REF5025AIDGKR @ sch dec-5_filter_capacitors.kicad_sch
+part U10 flag dnp = no @ sch dec-5_filter_capacitors.kicad_sch
+part U10 flag exclude_from_sim = no @ sch dec-5_filter_capacitors.kicad_sch
+part U10 flag in_bom = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U10 flag on_board = yes @ sch dec-5_filter_capacitors.kicad_sch
+part U10 lib Reference_Voltage:Reference_Test sheet / symbol Reference_Voltage:Reference_Test
+part U10 unit 1 sheet / uuid 7d05b001-0000-4000-8000-000000000145 line 410 at 467.36,121.92 rot 0
+part U10 value = text REF5025AIDGKR @ sch dec-5_filter_capacitors.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net GND
+pin C1 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C1 2 name "" unit 1 net Net-(U1-CAP)
+pin C1 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C2 1 name "" unit 1 net GND
+pin C2 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C2 2 name "" unit 1 net Net-(U3-CAP)
+pin C2 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C3 1 name "" unit 1 net +1V8
+pin C3 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C4 1 name "" unit 1 net GND
+pin C4 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C4 2 name "" unit 1 net Net-(U5-VDDCR)
+pin C4 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C5 1 name "" unit 1 net Net-(U5-VDDCR)
+pin C5 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C6 1 name "" unit 1 net GND
+pin C6 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C6 2 name "" unit 1 net Net-(U6-VDDCR)
+pin C6 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C7 1 name "" unit 1 net GND
+pin C7 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C7 2 name "" unit 1 net Net-(U7-REG18)
+pin C7 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C8 1 name "" unit 1 net VBAT
+pin C8 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C8 2 name "" unit 1 net Net-(U7-CP1)
+pin C8 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C9 1 name "" unit 1 net GND
+pin C9 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C9 2 name "" unit 1 net Net-(U8-CP1)
+pin C9 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C10 1 name "" unit 1 net GND
+pin C10 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C10 2 name "" unit 1 net Net-(U8-REG18)
+pin C10 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C11 1 name "" unit 1 net GND
+pin C11 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C11 2 name "" unit 1 net Net-(U9-VOUT)
+pin C11 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C12 1 name "" unit 1 net GND
+pin C12 1 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin C12 2 name "" unit 1 net Net-(U10-VOUT)
+pin C12 2 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U1 18 name CAP unit 1 net Net-(U1-CAP)
+pin U1 18 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U1 19 name DGND unit 1 net GND
+pin U1 19 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U1 20 name DVDD unit 1 net +3V3
+pin U1 20 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U2 18 name CAP unit 1 net unconnected-(U2-CAP-Pad18)
+pin U2 18 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U2 19 name DGND unit 1 net GND
+pin U2 19 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U2 20 name DVDD unit 1 net +3V3
+pin U2 20 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U3 18 name CAP unit 1 net Net-(U3-CAP)
+pin U3 18 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U3 19 name DGND unit 1 net GND
+pin U3 19 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U3 20 name DVDD unit 1 net +3V3
+pin U3 20 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U4 18 name CAP unit 1 net +1V8
+pin U4 18 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U4 19 name DGND unit 1 net GND
+pin U4 19 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U4 20 name DVDD unit 1 net +1V8
+pin U4 20 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U5 6 name VDDCR unit 1 net Net-(U5-VDDCR)
+pin U5 6 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U5 12 name VDDIO unit 1 net +3V3
+pin U5 12 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U5 33 name VSS unit 1 net GND
+pin U5 33 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U6 6 name VDDCR unit 1 net Net-(U6-VDDCR)
+pin U6 6 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U6 12 name VDDIO unit 1 net +3V3
+pin U6 12 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U6 33 name VSS unit 1 net GND
+pin U6 33 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U7 17 name VSS unit 1 net GND
+pin U7 17 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U7 24 name REG18 unit 1 net Net-(U7-REG18)
+pin U7 24 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U7 46 name CP1 unit 1 net Net-(U7-CP1)
+pin U7 46 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U7 47 name BAT unit 1 net VBAT
+pin U7 47 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U8 17 name VSS unit 1 net GND
+pin U8 17 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U8 24 name REG18 unit 1 net Net-(U8-REG18)
+pin U8 24 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U8 46 name CP1 unit 1 net Net-(U8-CP1)
+pin U8 46 type = passive @ sch dec-5_filter_capacitors.kicad_sch
+pin U8 47 name BAT unit 1 net VBAT
+pin U8 47 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U9 2 name VIN unit 1 net +5V
+pin U9 2 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U9 4 name GND unit 1 net GND
+pin U9 4 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U9 6 name VOUT unit 1 net Net-(U9-VOUT)
+pin U9 6 type = power_out @ sch dec-5_filter_capacitors.kicad_sch
+pin U10 2 name VIN unit 1 net +5V
+pin U10 2 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U10 4 name GND unit 1 net GND
+pin U10 4 type = power_in @ sch dec-5_filter_capacitors.kicad_sch
+pin U10 6 name VOUT unit 1 net Net-(U10-VOUT)
+pin U10 6 type = power_out @ sch dec-5_filter_capacitors.kicad_sch
+sheet / name "" file dec-5_filter_capacitors.kicad_sch uuid /
+source file dec-5_filter_capacitors.kicad_sch
+source tool kicad
+source version 8.0
+symbol Analog_ADC:ADC_CAP_Test description "ADC_CAP_Test, test symbol"
+symbol Analog_ADC:ADC_CAP_Test field Description "ADC_CAP_Test, test symbol"
+symbol Analog_ADC:ADC_CAP_Test field Reference U
+symbol Analog_ADC:ADC_CAP_Test field Value ADC_CAP_Test
+symbol Analog_ADC:ADC_CAP_Test hash 15657c125609cdf0
+symbol Analog_ADC:ADC_CAP_Test pin 18 unit 1 body 1 name CAP type passive style line
+symbol Analog_ADC:ADC_CAP_Test pin 19 unit 1 body 1 name DGND type power_in style line
+symbol Analog_ADC:ADC_CAP_Test pin 20 unit 1 body 1 name DVDD type power_in style line
+symbol Analog_ADC:ADC_CAP_Test units 1
+symbol Battery_Management:Monitor_Test description "Monitor_Test, test symbol"
+symbol Battery_Management:Monitor_Test field Description "Monitor_Test, test symbol"
+symbol Battery_Management:Monitor_Test field Reference U
+symbol Battery_Management:Monitor_Test field Value Monitor_Test
+symbol Battery_Management:Monitor_Test hash f923e8d3101d1491
+symbol Battery_Management:Monitor_Test pin 17 unit 1 body 1 name VSS type power_in style line
+symbol Battery_Management:Monitor_Test pin 24 unit 1 body 1 name REG18 type passive style line
+symbol Battery_Management:Monitor_Test pin 46 unit 1 body 1 name CP1 type passive style line
+symbol Battery_Management:Monitor_Test pin 47 unit 1 body 1 name BAT type power_in style line
+symbol Battery_Management:Monitor_Test units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Interface_Ethernet:PHY_VDDCR_Test description "PHY_VDDCR_Test, test symbol"
+symbol Interface_Ethernet:PHY_VDDCR_Test field Description "PHY_VDDCR_Test, test symbol"
+symbol Interface_Ethernet:PHY_VDDCR_Test field Reference U
+symbol Interface_Ethernet:PHY_VDDCR_Test field Value PHY_VDDCR_Test
+symbol Interface_Ethernet:PHY_VDDCR_Test hash ce4a70499d4be7e0
+symbol Interface_Ethernet:PHY_VDDCR_Test pin 6 unit 1 body 1 name VDDCR type passive style line
+symbol Interface_Ethernet:PHY_VDDCR_Test pin 12 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:PHY_VDDCR_Test pin 33 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Ethernet:PHY_VDDCR_Test units 1
+symbol Reference_Voltage:Reference_Test description "Reference_Test, test symbol"
+symbol Reference_Voltage:Reference_Test field Description "Reference_Test, test symbol"
+symbol Reference_Voltage:Reference_Test field Reference U
+symbol Reference_Voltage:Reference_Test field Value Reference_Test
+symbol Reference_Voltage:Reference_Test hash d6fcacea3eb1a048
+symbol Reference_Voltage:Reference_Test pin 2 unit 1 body 1 name VIN type power_in style line
+symbol Reference_Voltage:Reference_Test pin 4 unit 1 body 1 name GND type power_in style line
+symbol Reference_Voltage:Reference_Test pin 6 unit 1 body 1 name VOUT type power_out style line
+symbol Reference_Voltage:Reference_Test units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:VBAT description "Power symbol VBAT"
+symbol power:VBAT field Description "Power symbol VBAT"
+symbol power:VBAT field Reference "#PWR"
+symbol power:VBAT field Value VBAT
+symbol power:VBAT hash 3f3476d0ffa2c737
+symbol power:VBAT pin 1 unit 1 body 1 name VBAT type power_in style line
+symbol power:VBAT units 1 power global

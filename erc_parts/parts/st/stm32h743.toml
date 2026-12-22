@@ -1,0 +1,42 @@
+[docs]
+DS12110 = "STMicroelectronics STM32H742, STM32H743, DS12110 Rev. 11, January 2026"
+
+[[part]]
+name = "STM32H743"
+match = ["STM32H743*"]
+
+[part.figures]
+clock_error_can = { max = 0.02, doc = "DS12110 table 37 p. 128, drift over temperature" }
+frequency_in = { min = 4e6, max = 48e6, doc = "DS12110 table 34 p. 125" }
+vin = { min = 1.62, max = 3.6, doc = "DS12110 table 14 p. 105" }
+vin_abs_max = { max = 4.0, doc = "DS12110 table 11 p. 103" }
+
+[[part.pin]]
+names = ["VDD", "VDDLDO", "VDDA", "VDD33USB"]
+abs_max = { volts = 4.0 }
+operating_max = { volts = 3.6 }
+doc = "DS12110 table 11 p. 103, table 14 p. 105"
+
+[[part.pin]]
+names = ["VBAT"]
+abs_max = { volts = 4.0 }
+doc = "DS12110 table 11 p. 103"
+
+[[part.pin]]
+names = ["BOOT0"]
+abs_max = { volts = 9.0 }
+doc = "DS12110 table 11 p. 103"
+
+[[part.required]]
+pins = ["VCAP"]
+kind = "capacitor"
+to = "ground"
+value = { min = 100e-9, typ = 2.2e-6, doc = "DS12110 table 114 p. 211, 100 nF where the regulator is bypassed" }
+doc = "DS12110 table 114 p. 211, 100 nF where the regulator is bypassed"
+
+[[part.required]]
+pins = ["VREF+"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 1e-6, doc = "DS12110 figure 15 p. 102, 1 µF beside 100 nF" }
+doc = "DS12110 figure 15 p. 102, 1 µF beside 100 nF"

@@ -73,6 +73,10 @@ check = "NAME-13"
 subjects = ["net +24V"]
 
 [[finding]]
+check = "PIN-1"
+subjects = ["net +12V_IN", "pin J1.1"]
+
+[[finding]]
 check = "PIN-4"
 subjects = ["net +12V_IN", "pin J1.1"]
 

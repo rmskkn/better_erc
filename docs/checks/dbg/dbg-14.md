@@ -43,6 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: three pads or a 3-pin header (TX, RX, GND) at the IO level, ideally a USB-UART cable's pinout
 ```
 
-DBG-14 also fires on the test schematics of other checks: `bom-4_placement`, `dbg-11_uart_spi_resistors`, `mux-1_swapped_signals`, `name-4_uart_names`, `wire-1_single_pin_nets`.
+DBG-14 also fires on the test schematics of other checks: `bom-4_placement`, `dbg-11_uart_spi_resistors`, `mux-1_swapped_signals`, `name-4_uart_names`, `ser-7_can_lines_crossed`, `wire-1_single_pin_nets`.
 
 <!-- berc:generated-end -->

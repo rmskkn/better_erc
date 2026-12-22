@@ -144,7 +144,7 @@ fn waivers_apply_go_stale_expire_and_report_unmatched() {
     assert_eq!(
         notes,
         [
-            "unknown key `intent`, ignored",
+            "unknown key `intent.vibration`, ignored",
             "nets.NOT_HERE: no board has a net of this name",
             "waiver of RAIL-1:net /VDD_EN|part U3 (Jane Doe, 2026-11-01) is stale, the finding stands: its inputs changed (in1:0000000000000000 then, no hash now)",
             "waiver of RAIL-1:net unconnected-(U2-VCC-Pad1)|part U2 (Jane Doe, 2026-11-01) expired on 2026-11-24, the finding stands",

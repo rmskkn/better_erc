@@ -1,0 +1,90 @@
+[docs]
+SLVSAG6D = "Texas Instruments TLV702, SLVSAG6D, July 2019"
+
+[[part]]
+name = "TLV702"
+match = ["TLV702*"]
+
+[part.figures]
+vin = { min = 2.0, max = 5.5, doc = "SLVSAG6D table 6.3 p. 4" }
+vin_abs_max = { max = 6.0, doc = "SLVSAG6D table 6.1 p. 4" }
+dropout = { typ = 0.26, max = 0.375, doc = "SLVSAG6D table 6.5 p. 5" }
+output_cap = { min = 0.1e-6, doc = "SLVSAG6D p. 1, effective capacitance" }
+iout_max = { max = 0.3, doc = "SLVSAG6D table 6.3 p. 4" }
+
+[[part.pin]]
+names = ["EN"]
+supply = "IN"
+abs_max = { above_supply = 0.3 }
+operating_max = { of_supply = 1.0 }
+vih = { volts = 0.9 }
+vil = { volts = 0.4 }
+doc = "SLVSAG6D table 6.1 p. 4, table 6.5 p. 5"
+
+[[part.variant]]
+match = ["TLV70212*"]
+figures.vout = { typ = 1.2, doc = "SLVSAG6D naming p. 17, orderable parts p. 19" }
+
+[[part.variant]]
+match = ["TLV70213*"]
+figures.vout = { typ = 1.3, doc = "SLVSAG6D naming p. 17, orderable parts p. 19" }
+
+[[part.variant]]
+match = ["TLV70215*"]
+figures.vout = { typ = 1.5, doc = "SLVSAG6D naming p. 17, orderable parts p. 19" }
+
+[[part.variant]]
+match = ["TLV70218*"]
+figures.vout = { typ = 1.8, doc = "SLVSAG6D naming p. 17, orderable parts p. 19" }
+
+[[part.variant]]
+match = ["TLV70220*"]
+figures.vout = { typ = 2.0, doc = "SLVSAG6D naming p. 17, orderable parts p. 20" }
+
+[[part.variant]]
+match = ["TLV70225*"]
+figures.vout = { typ = 2.5, doc = "SLVSAG6D naming p. 17, orderable parts p. 20" }
+
+[[part.variant]]
+match = ["TLV70228*"]
+figures.vout = { typ = 2.8, doc = "SLVSAG6D naming p. 17, orderable parts p. 20" }
+
+[[part.variant]]
+match = ["TLV70229*"]
+figures.vout = { typ = 2.9, doc = "SLVSAG6D naming p. 17, orderable parts p. 21" }
+
+[[part.variant]]
+match = ["TLV70230*"]
+figures.vout = { typ = 3.0, doc = "SLVSAG6D naming p. 17, orderable parts p. 21" }
+
+[[part.variant]]
+match = ["TLV70231*"]
+figures.vout = { typ = 3.1, doc = "SLVSAG6D naming p. 17, orderable parts p. 21" }
+
+[[part.variant]]
+match = ["TLV70233*"]
+figures.vout = { typ = 3.3, doc = "SLVSAG6D naming p. 17, orderable parts p. 22" }
+
+[[part.variant]]
+match = ["TLV70235*"]
+figures.vout = { typ = 3.5, doc = "SLVSAG6D naming p. 17, orderable parts p. 22" }
+
+[[part.variant]]
+match = ["TLV70236*"]
+figures.vout = { typ = 3.6, doc = "SLVSAG6D naming p. 17, orderable parts p. 22" }
+
+[[part.variant]]
+match = ["TLV70237*"]
+figures.vout = { typ = 3.7, doc = "SLVSAG6D naming p. 17, orderable parts p. 22" }
+
+[[part.variant]]
+match = ["TLV70242*"]
+figures.vout = { typ = 4.2, doc = "SLVSAG6D naming p. 17, orderable parts p. 23" }
+
+[[part.variant]]
+match = ["TLV70243*"]
+figures.vout = { typ = 4.3, doc = "SLVSAG6D naming p. 17, orderable parts p. 23" }
+
+[[part.variant]]
+match = ["TLV70245*"]
+figures.vout = { typ = 4.5, doc = "SLVSAG6D naming p. 17, orderable parts p. 23" }

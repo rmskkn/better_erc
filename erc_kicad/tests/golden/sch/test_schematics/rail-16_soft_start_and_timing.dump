@@ -1,0 +1,279 @@
+board rail-16_soft_start_and_timing
+label / power +5V at 48.26,66.04 net +5V
+label / power +5V at 149.86,66.04 net +5V
+label / power +5V at 251.46,66.04 net +5V
+label / power +5V at 353.06,66.04 net +5V
+label / power +12V at 48.26,134.62 net +12V
+label / power +12V at 149.86,134.62 net +12V
+label / power +12V at 454.66,53.34 net +12V
+label / power GND at 35.56,40.64 net GND
+label / power GND at 48.26,78.74 net GND
+label / power GND at 48.26,147.32 net GND
+label / power GND at 137.16,121.92 net GND
+label / power GND at 149.86,78.74 net GND
+label / power GND at 149.86,147.32 net GND
+label / power GND at 251.46,40.64 net GND
+label / power GND at 251.46,78.74 net GND
+label / power GND at 327.66,40.64 net GND
+label / power GND at 353.06,78.74 net GND
+label / power GND at 441.96,40.64 net GND
+label / power GND at 454.66,66.04 net GND
+label / power VBUS at 48.26,53.34 net VBUS
+label / power VBUS at 149.86,53.34 net VBUS
+label / power VBUS at 251.46,53.34 net VBUS
+label / power VBUS at 353.06,53.34 net VBUS
+net +5V class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net +12V kind power
+net GND class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net GND kind power
+net Net-(C4-Pad2) class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net Net-(C4-Pad2) kind auto
+net Net-(U1-SS) class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net Net-(U1-SS) kind auto
+net Net-(U4-SS) class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net Net-(U4-SS) kind auto
+net Net-(U5-RT) class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net Net-(U5-RT) kind auto
+net Net-(U7-RT) class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net Net-(U7-RT) kind auto
+net VBUS class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net VBUS kind power
+net unconnected-(U2-SS-Pad7) class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net unconnected-(U2-SS-Pad7) kind unconnected
+net unconnected-(U6-RT-Pad6) class = Default @ sch rail-16_soft_start_and_timing.kicad_sch note "effective net class"
+net unconnected-(U6-RT-Pad6) kind unconnected
+part C1 field Value = 1nF @ sch rail-16_soft_start_and_timing.kicad_sch
+part C1 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part C1 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part C1 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part C1 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000007 line 102 at 39.37,40.64 rot 90
+part C1 value = qty 0.000000001 F @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part C4 field Value = 1nF @ sch rail-16_soft_start_and_timing.kicad_sch
+part C4 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part C4 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part C4 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part C4 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000052 line 195 at 331.47,40.64 rot 90
+part C4 value = qty 0.000000001 F @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part R4 field Value = 1k @ sch rail-16_soft_start_and_timing.kicad_sch
+part R4 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part R4 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part R4 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part R4 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000048 line 188 at 344.17,40.64 rot 90
+part R4 value = text 1k @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part R5 field Value = 49.9k @ sch rail-16_soft_start_and_timing.kicad_sch
+part R5 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part R5 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part R5 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part R5 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000068 line 229 at 445.77,40.64 rot 90
+part R5 value = text 49.9k @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part R7 field Value = 100k @ sch rail-16_soft_start_and_timing.kicad_sch
+part R7 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part R7 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part R7 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part R7 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000090 line 275 at 140.97,121.92 rot 90
+part R7 value = text 100k @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part U1 field Value = AOZ1375DI-02 @ sch rail-16_soft_start_and_timing.kicad_sch
+part U1 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U1 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U1 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U1 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
+part U1 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000001 line 93 at 60.96,40.64 rot 0
+part U1 value = text AOZ1375DI-02 @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part U2 field Value = AOZ1375DI-02 @ sch rail-16_soft_start_and_timing.kicad_sch
+part U2 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U2 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U2 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U2 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
+part U2 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000018 line 128 at 162.56,40.64 rot 0
+part U2 value = text AOZ1375DI-02 @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part U3 field Value = AOZ1375DI-02 @ sch rail-16_soft_start_and_timing.kicad_sch
+part U3 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U3 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U3 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U3 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
+part U3 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000029 line 151 at 264.16,40.64 rot 0
+part U3 value = text AOZ1375DI-02 @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part U4 field Value = AOZ1375DI-02 @ sch rail-16_soft_start_and_timing.kicad_sch
+part U4 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U4 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U4 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U4 lib Power_Management:LoadSwitch_Test sheet / symbol Power_Management:LoadSwitch_Test
+part U4 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000042 line 179 at 365.76,40.64 rot 0
+part U4 value = text AOZ1375DI-02 @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part U5 field Value = LM61460AASQRJRRQ1 @ sch rail-16_soft_start_and_timing.kicad_sch
+part U5 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U5 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U5 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U5 lib Regulator_Switching:Buck_RT_Test sheet / symbol Regulator_Switching:Buck_RT_Test
+part U5 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000063 line 221 at 467.36,40.64 rot 0
+part U5 value = text LM61460AASQRJRRQ1 @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part U6 field Value = LM61460AASQRJRRQ1 @ sch rail-16_soft_start_and_timing.kicad_sch
+part U6 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U6 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U6 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U6 lib Regulator_Switching:Buck_RT_Test sheet / symbol Regulator_Switching:Buck_RT_Test
+part U6 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000077 line 250 at 60.96,121.92 rot 0
+part U6 value = text LM61460AASQRJRRQ1 @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+part U7 field Value = LM61460AASQRJRRQ1 @ sch rail-16_soft_start_and_timing.kicad_sch
+part U7 flag dnp = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U7 flag exclude_from_sim = no @ sch rail-16_soft_start_and_timing.kicad_sch
+part U7 flag in_bom = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U7 flag on_board = yes @ sch rail-16_soft_start_and_timing.kicad_sch
+part U7 lib Regulator_Switching:Buck_RT_Test sheet / symbol Regulator_Switching:Buck_RT_Test
+part U7 unit 1 sheet / uuid 7a16b001-0000-4000-8000-000000000085 line 267 at 162.56,121.92 rot 0
+part U7 value = text LM61460AASQRJRRQ1 @ sch rail-16_soft_start_and_timing.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net GND
+pin C1 1 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin C1 2 name "" unit 1 net Net-(U1-SS)
+pin C1 2 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin C4 1 name "" unit 1 net GND
+pin C4 1 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin C4 2 name "" unit 1 net Net-(C4-Pad2)
+pin C4 2 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin R4 1 name "" unit 1 net Net-(C4-Pad2)
+pin R4 1 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin R4 2 name "" unit 1 net Net-(U4-SS)
+pin R4 2 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin R5 1 name "" unit 1 net GND
+pin R5 1 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin R5 2 name "" unit 1 net Net-(U5-RT)
+pin R5 2 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin R7 1 name "" unit 1 net GND
+pin R7 1 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin R7 2 name "" unit 1 net Net-(U7-RT)
+pin R7 2 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U1 1 name VBUS unit 1 net VBUS
+pin U1 1 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U1 6 name GND unit 1 net GND
+pin U1 6 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U1 7 name SS unit 1 net Net-(U1-SS)
+pin U1 7 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U1 11 name VINT unit 1 net +5V
+pin U1 11 type = power_out @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U2 1 name VBUS unit 1 net VBUS
+pin U2 1 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U2 6 name GND unit 1 net GND
+pin U2 6 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U2 7 name SS unit 1 net unconnected-(U2-SS-Pad7)
+pin U2 7 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U2 11 name VINT unit 1 net +5V
+pin U2 11 type = power_out @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U3 1 name VBUS unit 1 net VBUS
+pin U3 1 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U3 6 name GND unit 1 net GND
+pin U3 6 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U3 7 name SS unit 1 net GND
+pin U3 7 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U3 11 name VINT unit 1 net +5V
+pin U3 11 type = power_out @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U4 1 name VBUS unit 1 net VBUS
+pin U4 1 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U4 6 name GND unit 1 net GND
+pin U4 6 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U4 7 name SS unit 1 net Net-(U4-SS)
+pin U4 7 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U4 11 name VINT unit 1 net +5V
+pin U4 11 type = power_out @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U5 3 name AGND unit 1 net GND
+pin U5 3 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U5 6 name RT unit 1 net Net-(U5-RT)
+pin U5 6 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U5 8 name VIN1 unit 1 net +12V
+pin U5 8 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U6 3 name AGND unit 1 net GND
+pin U6 3 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U6 6 name RT unit 1 net unconnected-(U6-RT-Pad6)
+pin U6 6 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U6 8 name VIN1 unit 1 net +12V
+pin U6 8 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U7 3 name AGND unit 1 net GND
+pin U7 3 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U7 6 name RT unit 1 net Net-(U7-RT)
+pin U7 6 type = passive @ sch rail-16_soft_start_and_timing.kicad_sch
+pin U7 8 name VIN1 unit 1 net +12V
+pin U7 8 type = power_in @ sch rail-16_soft_start_and_timing.kicad_sch
+sheet / name "" file rail-16_soft_start_and_timing.kicad_sch uuid /
+source file rail-16_soft_start_and_timing.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Power_Management:LoadSwitch_Test description "LoadSwitch_Test, test symbol"
+symbol Power_Management:LoadSwitch_Test field Description "LoadSwitch_Test, test symbol"
+symbol Power_Management:LoadSwitch_Test field Reference U
+symbol Power_Management:LoadSwitch_Test field Value LoadSwitch_Test
+symbol Power_Management:LoadSwitch_Test hash 2889bf5b6f3834bb
+symbol Power_Management:LoadSwitch_Test pin 1 unit 1 body 1 name VBUS type power_in style line
+symbol Power_Management:LoadSwitch_Test pin 6 unit 1 body 1 name GND type power_in style line
+symbol Power_Management:LoadSwitch_Test pin 7 unit 1 body 1 name SS type passive style line
+symbol Power_Management:LoadSwitch_Test pin 11 unit 1 body 1 name VINT type power_out style line
+symbol Power_Management:LoadSwitch_Test units 1
+symbol Regulator_Switching:Buck_RT_Test description "Buck_RT_Test, test symbol"
+symbol Regulator_Switching:Buck_RT_Test field Description "Buck_RT_Test, test symbol"
+symbol Regulator_Switching:Buck_RT_Test field Reference U
+symbol Regulator_Switching:Buck_RT_Test field Value Buck_RT_Test
+symbol Regulator_Switching:Buck_RT_Test hash 984d32bd7148b5c4
+symbol Regulator_Switching:Buck_RT_Test pin 3 unit 1 body 1 name AGND type power_in style line
+symbol Regulator_Switching:Buck_RT_Test pin 6 unit 1 body 1 name RT type passive style line
+symbol Regulator_Switching:Buck_RT_Test pin 8 unit 1 body 1 name VIN1 type power_in style line
+symbol Regulator_Switching:Buck_RT_Test units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:VBUS description "Power symbol VBUS"
+symbol power:VBUS field Description "Power symbol VBUS"
+symbol power:VBUS field Reference "#PWR"
+symbol power:VBUS field Value VBUS
+symbol power:VBUS hash 296adfea007b1a14
+symbol power:VBUS pin 1 unit 1 body 1 name VBUS type power_in style line
+symbol power:VBUS units 1 power global

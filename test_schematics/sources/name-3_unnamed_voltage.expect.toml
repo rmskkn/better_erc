@@ -1,0 +1,149 @@
+# What better_erc finds on name-3_unnamed_voltage.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board name-3_unnamed_voltage"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V0_USB"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VAUX"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBUS_PD"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VCORE"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VDD18"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VDD_MCU"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW3", "part U3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net VAUX"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net VBUS", "part J2"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net VCORE", "part U3"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net VDD_MCU", "part U1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +5V", "part J1", "part U3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V0_USB"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VAUX"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBUS_PD"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VCORE"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VDD18"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VDD_MCU"]

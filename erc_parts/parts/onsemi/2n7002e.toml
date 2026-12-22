@@ -1,0 +1,12 @@
+[docs]
+2N7002E-D = "onsemi 2N7002E/D, Rev. 8, October 2023"
+
+[[part]]
+name = "2N7002E (onsemi)"
+match = ["2N7002ET*"]
+
+[part.figures]
+vds_max = { max = 60.0, doc = "2N7002E-D p. 1" }
+vgs_max = { max = 20.0, doc = "2N7002E-D p. 1" }
+vgs_th = { min = 1.0, max = 2.5, doc = "2N7002E-D p. 2" }
+rds_on_vgs = { min = 4.5, doc = "2N7002E-D p. 2" }

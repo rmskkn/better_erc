@@ -1,0 +1,55 @@
+[docs]
+AOZ1375DI = "Alpha & Omega Semiconductor AOZ1375DI, Rev. 2.1, February 2025"
+
+[[part]]
+name = "AOZ1375DI"
+match = ["AOZ1375DI*"]
+
+[part.figures]
+vin = { min = 3.4, max = 23.0, doc = "AOZ1375DI p. 3" }
+vin_abs_max = { max = 28.0, doc = "AOZ1375DI p. 3" }
+iout_max = { max = 8.0, doc = "AOZ1375DI p. 3, continuous" }
+
+[[part.pin]]
+names = ["VINT", "VBUS"]
+abs_max = { volts = 28.0 }
+operating_max = { volts = 23.0 }
+doc = "AOZ1375DI p. 3"
+
+[[part.pin]]
+names = ["CSP", "CSN"]
+abs_max = { volts = 28.0 }
+doc = "AOZ1375DI p. 3"
+
+[[part.pin]]
+names = ["EN"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+vih = { volts = 1.4 }
+vil = { volts = 0.6 }
+when_open = "forbidden"
+doc = "AOZ1375DI p. 3, thresholds p. 4, open pin p. 12"
+
+[[part.pin]]
+names = ["FLTB"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+doc = "AOZ1375DI p. 3"
+
+[[part.required]]
+pins = ["SS"]
+kind = "capacitor"
+to = "ground"
+doc = "AOZ1375DI p. 2"
+
+[[part.required]]
+pins = ["ILIM"]
+kind = "resistor"
+to = "ground"
+doc = "AOZ1375DI p. 2"
+
+[[part.required]]
+pins = ["POVP"]
+kind = "resistor"
+to = "ground"
+doc = "AOZ1375DI p. 2"

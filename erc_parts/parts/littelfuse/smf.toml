@@ -1,0 +1,191 @@
+# 200 W TVS diodes that several makers sell under one part number. The clamping voltage is at the rated
+# 10/1000 µs pulse current. Above 51 V the makers differ, so those parts are absent.
+
+[docs]
+LITTELFUSE-SMF = "Littelfuse SMF series, revised 11/02/23"
+
+[[part]]
+name = "SMF"
+
+[part.figures]
+clamp_pulse = { max = 1e-3, doc = "LITTELFUSE-SMF p. 2, 10/1000 µs" }
+
+[[part.variant]]
+match = ["SMF5.0[AC]*", "SMF5V0A*"]
+figures.standoff = { max = 5.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 21.7, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 9.2, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF6.0[AC]*", "SMF6V0A*"]
+figures.standoff = { max = 6.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 19.4, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 10.3, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF6.5[AC]*", "SMF6V5A*"]
+figures.standoff = { max = 6.5, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 17.9, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 11.2, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF7.0[AC]*", "SMF7V0A*"]
+figures.standoff = { max = 7.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 16.7, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 12.0, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF7.5[AC]*", "SMF7V5A*"]
+figures.standoff = { max = 7.5, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 15.5, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 12.9, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF8.0[AC]*", "SMF8V0A*"]
+figures.standoff = { max = 8.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 14.7, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 13.6, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF8.5[AC]*", "SMF8V5A*"]
+figures.standoff = { max = 8.5, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 13.9, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 14.4, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF9.0[AC]*", "SMF9V0A*"]
+figures.standoff = { max = 9.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 13.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 15.4, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF10[AC]*"]
+figures.standoff = { max = 10.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 11.8, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 17.0, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF11[AC]*"]
+figures.standoff = { max = 11.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 11.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 18.2, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF12[AC]*"]
+figures.standoff = { max = 12.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 10.1, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 19.9, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF13[AC]*"]
+figures.standoff = { max = 13.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 9.3, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 21.5, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF14[AC]*"]
+figures.standoff = { max = 14.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 8.6, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 23.2, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF15[AC]*"]
+figures.standoff = { max = 15.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 8.2, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 24.4, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF16[AC]*"]
+figures.standoff = { max = 16.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 7.7, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 26.0, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF17[AC]*"]
+figures.standoff = { max = 17.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 7.2, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 27.6, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF18[AC]*"]
+figures.standoff = { max = 18.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 6.8, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 29.2, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF20[AC]*"]
+figures.standoff = { max = 20.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 6.2, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 32.4, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF22[AC]*"]
+figures.standoff = { max = 22.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 5.6, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 35.5, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF24[AC]*"]
+figures.standoff = { max = 24.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 5.1, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 38.9, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF26[AC]*"]
+figures.standoff = { max = 26.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 4.8, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 42.1, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF28[AC]*"]
+figures.standoff = { max = 28.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 4.4, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 45.4, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF30[AC]*"]
+figures.standoff = { max = 30.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 4.1, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 48.4, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF33[AC]*"]
+figures.standoff = { max = 33.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 3.8, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 53.3, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF36[AC]*"]
+figures.standoff = { max = 36.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 3.4, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 58.1, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF40[AC]*"]
+figures.standoff = { max = 40.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 3.1, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 64.5, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF43[AC]*"]
+figures.standoff = { max = 43.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 2.9, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 69.4, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF45[AC]*"]
+figures.standoff = { max = 45.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 2.8, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 72.7, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF48[AC]*"]
+figures.standoff = { max = 48.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 2.6, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 77.4, doc = "LITTELFUSE-SMF p. 2" }
+
+[[part.variant]]
+match = ["SMF51[AC]*"]
+figures.standoff = { max = 51.0, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_current = { max = 2.4, doc = "LITTELFUSE-SMF p. 2" }
+figures.clamp_voltage = { max = 82.4, doc = "LITTELFUSE-SMF p. 2" }

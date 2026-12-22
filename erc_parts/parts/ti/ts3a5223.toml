@@ -1,0 +1,23 @@
+[docs]
+SCDS339B = "Texas Instruments TS3A5223, SCDS339B, April 2017"
+
+[[part]]
+name = "TS3A5223"
+match = ["TS3A5223*"]
+
+[part.figures]
+vin = { min = 1.65, max = 3.6, doc = "SCDS339B table 6.3 p. 4" }
+vin_abs_max = { max = 4.3, doc = "SCDS339B table 6.1 p. 4" }
+
+[[part.pin]]
+names = ["COM1", "COM2", "NO1", "NO2", "NC1", "NC2"]
+supply = "VCC"
+abs_max = { volts = 4.3 }
+operating_max = { of_supply = 1.0 }
+doc = "SCDS339B tables 6.1 and 6.3 p. 4"
+
+[[part.pin]]
+names = ["SEL1", "SEL2"]
+supply = "VCC"
+operating_max = { of_supply = 1.0 }
+doc = "SCDS339B table 6.3 p. 4"

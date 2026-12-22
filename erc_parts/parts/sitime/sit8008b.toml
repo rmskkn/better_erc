@@ -1,0 +1,24 @@
+[docs]
+SiT8008B = "SiTime SiT8008B low power programmable oscillator, Rev. 1.08"
+
+# Pin 1 is an output enable (E) or a standby input (S)
+[[part]]
+name = "SiT8008B"
+match = ["SIT8008B????-??[ES]*"]
+
+[[part.pin]]
+names = ["OE", "ST", "EN"]
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+when_open = "forbidden"
+doc = "SiT8008B input characteristics p. 2, table 2 note 1 p. 2"
+
+# Pin 1 has no function
+[[part]]
+name = "SiT8008B-NC"
+match = ["SIT8008B????-??N*"]
+
+[[part.pin]]
+names = ["OE", "ST", "EN", "NC"]
+when_open = "allowed"
+doc = "SiT8008B table 2 p. 2"

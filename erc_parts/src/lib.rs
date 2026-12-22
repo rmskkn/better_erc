@@ -7,8 +7,10 @@
 //! [`source::FileSource`] reads hand-filled data.
 
 pub mod board;
+pub mod db;
 pub mod keys;
 pub mod lock;
+mod mcu;
 pub mod mpn;
 #[cfg(feature = "mx3")]
 pub mod mx3;

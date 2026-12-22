@@ -1,0 +1,128 @@
+# What better_erc finds on dec-13_set_resistors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R2", "part R8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board dec-13_set_resistors"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DEC-13"
+subjects = ["part R2", "pin U2.24"]
+
+[[finding]]
+check = "DEC-13"
+subjects = ["part R4", "pin U4.24"]
+
+[[finding]]
+check = "DEC-13"
+subjects = ["part R7", "pin U8.5"]
+
+[[finding]]
+check = "DEC-13"
+subjects = ["pin U5.24"]
+
+[[finding]]
+check = "DEC-13"
+subjects = ["pin U7.8"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +12V", "part U6"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +5V", "part U8"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net VBUS", "part U7"]
+
+[[finding]]
+check = "RAIL-19"
+subjects = ["net +3V3", "pin U3.22", "pin U4.22", "pin U5.22"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U8", "pin U8.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.24"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U7", "pin U7.8"]
+also = ["TEST-1"]
