@@ -1,0 +1,167 @@
+# The index's title and intro, and the areas in the index's order. Each area's features are files in
+# features/<area in lower case>/; `spl features index` writes FEATURES.md from them.
+title = "better_erc features and roadmap"
+intro = """
+What the better_erc code does and what is planned: one line per feature, its file under features/ holds the rest.
+[CHANGELOG.md](CHANGELOG.md) records what changed and when, the [docs](docs/index.md) explain each feature in full.
+
+The checks themselves (what to catch, with severity) are specified in the check catalogue,
+[docs/checks.md](docs/checks.md). A check has a feature file, under its catalogue ID, once it has code; the drawing
+style checks (`DRAW`) all have one. Every other catalogue check is planned.
+"""
+
+[[area]]
+id = "IMP"
+title = "Import"
+
+[[area]]
+id = "NET"
+title = "Netlist model and analysis"
+
+[[area]]
+id = "DIAG"
+title = "Checks and diagnostics"
+
+[[area]]
+id = "PIN"
+title = "Checks: Power input and output protection"
+
+[[area]]
+id = "RAIL"
+title = "Checks: Rails and regulators"
+
+[[area]]
+id = "DEC"
+title = "Checks: Decoupling and datasheet passives"
+
+[[area]]
+id = "SEQ"
+title = "Checks: Sequencing, enables, inrush, discharge"
+
+[[area]]
+id = "GND"
+title = "Checks: Grounds and isolation"
+
+[[area]]
+id = "DRV"
+title = "Checks: MOSFETs, switches and drivers"
+
+[[area]]
+id = "SHORT"
+title = "Checks: Shorts and net collisions"
+
+[[area]]
+id = "WIRE"
+title = "Checks: Connectivity hygiene"
+
+[[area]]
+id = "LEAK"
+title = "Checks: Leakage and low power"
+
+[[area]]
+id = "LVL"
+title = "Checks: Logic levels and IO banks"
+
+[[area]]
+id = "IO"
+title = "Checks: Default states and pulls"
+
+[[area]]
+id = "LOGIC"
+title = "Checks: Pin logic and fan-out"
+
+[[area]]
+id = "MUX"
+title = "Checks: Pin functions"
+
+[[area]]
+id = "CLK"
+title = "Checks: Clocks and reset"
+
+[[area]]
+id = "I2C"
+title = "Checks: I2C"
+
+[[area]]
+id = "SER"
+title = "Checks: UART, SPI, CAN, RS-485, LVDS and whole-bus checks"
+
+[[area]]
+id = "ETH"
+title = "Checks: Ethernet"
+
+[[area]]
+id = "MEM"
+title = "Checks: Memory (DDR, eMMC, SD, flash)"
+
+[[area]]
+id = "HS"
+title = "Checks: High speed"
+
+[[area]]
+id = "USB"
+title = "Checks: USB and Type-C"
+
+[[area]]
+id = "CONN"
+title = "Checks: Connector protection and pinout"
+
+[[area]]
+id = "ANA"
+title = "Checks: Analog and sensing"
+
+[[area]]
+id = "RATE"
+title = "Checks: Ratings and derating"
+
+[[area]]
+id = "DBG"
+title = "Checks: Debug access, indicators, rework options"
+
+[[area]]
+id = "TEST"
+title = "Checks: Test points and testability"
+
+[[area]]
+id = "BOM"
+title = "Checks: BOM hygiene"
+
+[[area]]
+id = "NAME"
+title = "Checks: Naming and conventions"
+
+[[area]]
+id = "DRAW"
+title = "Checks: Drawing style"
+
+[[area]]
+id = "LIB"
+title = "Checks: Library, symbols and footprints"
+
+[[area]]
+id = "CFG"
+title = "Configuration and waivers"
+
+[[area]]
+id = "RPT"
+title = "Reports and calculators"
+
+[[area]]
+id = "VIEW"
+title = "Views"
+
+[[area]]
+id = "APP"
+title = "App"
+
+[[area]]
+id = "TOOL"
+title = "Tools"
+
+[[area]]
+id = "GEN"
+title = "Code generation"
+
+[[area]]
+id = "BIZ"
+title = "Collaboration and commercial"

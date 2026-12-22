@@ -1,6 +1,6 @@
 //! The status of each check in the catalogue: done (its code is registered and a test schematic shows what it
-//! finds), in progress (FEATURES.md marks it partial, or no test schematic covers its code yet) or planned (no code). The
-//! catalogue's index lines carry it as a class on their anchor, which the book's stylesheet shows as a coloured list
+//! finds), in progress (its file in features/ says `wip`, or no test schematic covers its code yet) or planned
+//! (no code). The catalogue's index lines carry it as a class on their anchor, which the book's stylesheet shows as a coloured list
 //! bullet, and a section of `docs/checks.md` counts it per tier and per category against the release goals.
 
 use erc_checks::catalogue::{Catalogue, Entry};
@@ -19,9 +19,9 @@ const GOALS: [(Tier, &str); 4] = [
 /// How far a check is implemented
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Status {
-    /// Registered, covered by a test schematic, and not partial in FEATURES.md
+    /// Registered, covered by a test schematic, and not in progress in features/
     Done,
-    /// Partial in FEATURES.md, or registered and covered by no test schematic
+    /// In progress in features/, or registered and covered by no test schematic
     InProgress,
     /// No code
     Planned,
@@ -60,7 +60,7 @@ impl Status {
 }
 
 /// What decides the statuses: the registered checks, the checks a test schematic covers (one is named for the
-/// check, or the check fires on it, which its expectation file pins), and the partial checks of FEATURES.md with
+/// check, or the check fires on it, which its expectation file pins), and the checks in progress in features/ with
 /// what is missing
 #[derive(Debug, Default)]
 pub struct Sources {
@@ -92,23 +92,42 @@ impl Sources {
     }
 }
 
-/// The partial (🚧) items of FEATURES.md that are catalogue checks, with the text after their `Missing:`
-pub fn partial(features: &str, catalogue: &Catalogue) -> BTreeMap<String, String> {
+/// The features in progress (`status: wip`) that are catalogue checks, with the text after their `Missing:`, or their
+/// summary without one. `files` are the texts of the files in `features/`: front matter between `---` lines, then
+/// Markdown, wrapped.
+pub fn partial<'a>(
+    files: impl IntoIterator<Item = &'a str>,
+    catalogue: &Catalogue,
+) -> BTreeMap<String, String> {
     let mut out = BTreeMap::new();
-    for line in features.lines() {
-        let Some(rest) = line.strip_prefix("- 🚧 `") else {
+    for file in files {
+        let Some((front, body)) = file
+            .strip_prefix("---\n")
+            .and_then(|rest| rest.split_once("\n---\n"))
+        else {
             continue;
         };
-        let Some((id, text)) = rest.split_once('`') else {
+        let key = |name: &str| {
+            front.lines().find_map(|l| {
+                l.strip_prefix(name)
+                    .and_then(|v| v.strip_prefix(": "))
+                    .map(str::trim)
+            })
+        };
+        let Some(id) = key("id").filter(|id| catalogue.entry(id).is_some()) else {
             continue;
         };
-        if catalogue.entry(id).is_none() {
+        if key("status") != Some("wip") {
             continue;
         }
-        // The text ends with ` · code pointer`
-        let text = text.rsplit_once(" · ").map_or(text, |(t, _)| t);
-        let missing = text.split_once("Missing: ").map_or(text, |(_, m)| m);
-        out.insert(id.to_owned(), missing.trim().to_owned());
+        let missing = match body.split_once("Missing: ") {
+            Some((_, m)) => m.split_whitespace().collect::<Vec<_>>().join(" "),
+            None => key("summary")
+                .unwrap_or_default()
+                .trim_matches('"')
+                .to_owned(),
+        };
+        out.insert(id.to_owned(), missing.trim_end_matches('.').to_owned());
     }
     out
 }
@@ -252,10 +271,11 @@ mod tests {
 - <a id=\"i2c-3\"></a>🛑 `I2C-3` Pull-up to nowhere · impl: hard (NET-4) · [📖](checks/i2c/i2c-3.md)
 ";
 
-    const FEATURES: &str = "- 🚧 `NET-5` Power structure. Missing: enables · `power.rs`
-- 🚧 `I2C-2` Two pull-ups on one bus. Missing: pull-ups behind a switch (`NET-10`) · `i2c/i2c_2.rs`
-- ✅ `I2C-1` No pull-ups · `i2c/i2c_1.rs`
-";
+    const FEATURES: [&str; 3] = [
+        "---\nid: NET-5\ntitle: Power structure\nstatus: wip\nsummary: Rails.\n---\n\nMissing: enables.\n",
+        "---\nid: I2C-2\ntitle: Two pull-ups\nstatus: wip\nsummary: Two pull-ups on one bus.\n---\n\nMissing: pull-ups behind\na switch (`NET-10`).\n",
+        "---\nid: I2C-1\ntitle: No pull-ups\nstatus: done\nsummary: No pull-ups.\n---\n",
+    ];
 
     fn sources(cat: &Catalogue) -> Sources {
         Sources {

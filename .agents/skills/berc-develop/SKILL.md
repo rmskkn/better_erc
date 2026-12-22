@@ -4,7 +4,7 @@ description: Use when changing better_erc's own code in this repo, above all add
 ---
 # Developing better_erc
 
-Read `CLAUDE.md` first: commands, FEATURES.md and CHANGELOG.md rules, check catalogue location. Background: `docs/development.md`, `docs/engine.md`, `docs/model.md`.
+Read `CLAUDE.md` first: commands, features/ and CHANGELOG.md rules, check catalogue location. Background: `docs/development.md`, `docs/engine.md`, `docs/model.md`.
 
 ## The workspace
 
@@ -36,7 +36,7 @@ just jobs=4 test     # cap parallelism
 6. Expectations. Run `BLESS=1 cargo test -p erc_cases --test schematics` to write `<id>_<slug>.expect.toml`, then review diff, including new findings on other schematics. Add `[[not_run]]` blocks by hand only where page says check must not run without a need; BLESS never adds them.
 7. Unit test in check file: `crate::testing::fingerprints(&super::X, "<id>_<slug>")` against expected fingerprints.
 8. Pictures and page: `just netlists`, then `just book`.
-9. Records: check in FEATURES.md, one CHANGELOG.md line under `[Unreleased]`. If findings on test schematics changed, `just check-baseline`.
+9. Records: the check's file `features/<cat>/<ID>-<slug>.md` (copy a sibling), then `spl features index`; one CHANGELOG.md line under `[Unreleased]`. If findings on test schematics changed, `just check-baseline`.
 10. Verify: `just test`, `just lint`, `just check`.
 
 ## Writing a finding

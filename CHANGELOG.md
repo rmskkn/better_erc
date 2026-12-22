@@ -11,6 +11,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Changed
+
+- The feature tracker is one file per feature under `features/`; `FEATURES.md` is the index generated from them.
+
 ## [0.9.2] - 2026-12-21
 
 ### Fixed

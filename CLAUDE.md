@@ -1,9 +1,12 @@
 # CLAUDE.md
 
-Feature tracker: [FEATURES.md](FEATURES.md). Changes: [CHANGELOG.md](CHANGELOG.md), one entry per work commit,
+Feature tracker: [features/](features), one file per feature, `features/<area>/<ID>-<slug>.md`: front matter (`id`, `title`,
+`status`, `summary`, `code`, `related`), then what is `Missing:` and other detail. [FEATURES.md](FEATURES.md) is the index
+`spl features index` generates: never edit it. Update the feature's file in the commit that changes the code, then
+regenerate the index. IDs are never renumbered or reused; a dropped feature gets `status: dropped`. Changes: [CHANGELOG.md](CHANGELOG.md), one entry per work commit,
 under `[Unreleased]`; work commits never touch the version, `tpm land` writes it. The check catalogue (IDs like `I2C-3`) lives in
 this repo: [docs/checks.md](docs/checks.md), with a condensed [schematic review checklist](docs/review-checklist.md)
-alongside it. New checks go there first, then into FEATURES.md when code exists.
+alongside it. New checks go there first, then get a file in `features/` when code exists.
 Agent skills for using berc and changing this repo live in [.agents/skills](.agents/skills) (`.claude/skills` links there).
 Python prototypes live in `proto/`, each a uv project tested with `uv run pytest` inside it; `just test` does not run them.
 
