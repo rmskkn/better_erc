@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.14.0] - 2026-12-23
+
 ### Added
 
 - `BAT-7`: Fuel gauge's sense resistor in the wrong battery lead, or its sense inputs swapped.
