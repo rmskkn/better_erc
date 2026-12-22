@@ -1,0 +1,65 @@
+# What better_erc finds on drv-10_gate_rating.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board drv-10_gate_rating"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRV-10"
+subjects = ["net /GATE1", "part Q1"]
+
+[[finding]]
+check = "DRV-10"
+subjects = ["net /GATE7", "part Q7"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE2", "part Q2"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE4", "part Q4"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE6", "part Q6"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE7", "part Q7"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +3V3", "part U1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

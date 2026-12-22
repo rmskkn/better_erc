@@ -19,11 +19,11 @@ References used throughout:
 
 | Check | Severity | Status |
 |---|---|---|
-| [`GND-1` Split grounds without an isolated circuit: warn, point to books and pages](gnd-1.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`GND-1` Split grounds without an isolated circuit: warn, point to books and pages](gnd-1.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`GND-2` Suggest a Y cap between isolated grounds](gnd-2.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`GND-3` Analog and digital grounds joined at more than one point, or not joined at all](gnd-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`GND-4` Net crossing an isolation barrier: a label or power symbol of one side used on the other (`GND` on the isolated side)](gnd-4.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`GND-5` Non-isolated part or structure spanning the barrier: a pull-up, capacitor, resistor or protection diode between the two sides, a debug header ground, a shield or a mounting hole bonded on both](gnd-5.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`GND-4` Net crossing an isolation barrier: a label or power symbol of one side used on the other (`GND` on the isolated side)](gnd-4.md) | error | <span class="berc-dot berc-done">●</span> done |
+| [`GND-5` Non-isolated part or structure spanning the barrier: a pull-up, capacitor, resistor or protection diode between the two sides, a debug header ground, a shield or a mounting hole bonded on both](gnd-5.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`GND-6` Isolation rating of the isolators, transformers and Y capacitors vs the voltage the barrier must hold](gnd-6.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`GND-7` Connector shield or case bond not straight on the ground the enclosure asks for (`grounds.enclosure`), or a floating chassis net ≈ USB-4](gnd-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
 

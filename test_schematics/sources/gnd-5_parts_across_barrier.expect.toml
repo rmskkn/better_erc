@@ -1,0 +1,126 @@
+# What better_erc finds on gnd-5_parts_across_barrier.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part C2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board gnd-5_parts_across_barrier"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO", "pin J2.1", "pin U2.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO_ISO", "pin J1.1", "pin U3.5"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_ISO", "net /SDA_ISO"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U2", "part U3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_ISO"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V_ISO", "part U3"]
+
+[[finding]]
+check = "GND-5"
+subjects = ["net +3V3", "net /SDA_ISO", "part R1"]
+
+[[finding]]
+check = "GND-5"
+subjects = ["net +5V_ISO", "net GND", "part C1"]
+
+[[finding]]
+check = "GND-5"
+subjects = ["net /SCL_ISO", "net GND", "part D1"]
+
+[[finding]]
+check = "GND-5"
+subjects = ["net /SWDIO_ISO", "net GND", "part J1"]
+
+[[finding]]
+check = "GND-5"
+subjects = ["net GND", "net GND_ISO", "part C4"]
+
+[[finding]]
+check = "GND-5"
+subjects = ["net GND", "net GND_ISO", "part H1"]
+
+[[finding]]
+check = "GND-5"
+subjects = ["net GND", "net GND_ISO", "part R4"]
+
+[[finding]]
+check = "I2C-18"
+subjects = ["net /SCL_ISO", "net /SDA_ISO"]
+also = ["I2C-1"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V_ISO", "part U1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V_ISO", "pin J3.3"]
+
+[[finding]]
+check = "SHORT-3"
+subjects = ["net GND", "net GND_ISO", "part C2", "part C3", "part C4", "part H1", "part R2", "part R4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_ISO"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND_ISO"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_ISO"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_ISO"]

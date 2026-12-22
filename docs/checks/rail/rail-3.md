@@ -4,9 +4,7 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| warning | <span class="berc-dot berc-in-progress">◐</span> in progress | mid, depends on NET-5, RPT-6 |
-
-**Missing:** adjustable regulators, whose output needs the reference voltage from part data.
+| warning | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-5, RPT-6 |
 
 **Data it needs:** graph, part classes, values, rails, rail voltages.
 
@@ -78,5 +76,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: the part for the voltage in the name, or a net name with the voltage the part makes
                             input in1:c1f09968ed05a919
 ```
+
+RAIL-3 also fires on the test schematics of other checks: `rail-2_divider_output`, `rate-11_supply_range`.
 
 <!-- berc:generated-end -->

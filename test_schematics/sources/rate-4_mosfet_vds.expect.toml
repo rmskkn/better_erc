@@ -1,0 +1,89 @@
+# What better_erc finds on rate-4_mosfet_vds.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rate-4_mosfet_vds"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +28V"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /CTRL", "pin Q1.1", "pin Q2.1", "pin Q3.1", "pin Q4.1", "pin Q5.1", "pin Q6.1"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /CTRL", "part Q1"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /CTRL", "part Q2"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /CTRL", "part Q3"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /CTRL", "part Q4"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /CTRL", "part Q5"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /CTRL", "part Q6"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /DIV5", "part R3", "part R4"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +24V", "part R3", "part R4"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board rate-4_mosfet_vds"]
+
+[[finding]]
+check = "RATE-4"
+subjects = ["net +28V", "part Q3"]
+
+[[finding]]
+check = "RATE-4"
+subjects = ["net /LOAD1", "part Q1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +28V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT3", "pin Q3.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT4", "pin Q4.3"]

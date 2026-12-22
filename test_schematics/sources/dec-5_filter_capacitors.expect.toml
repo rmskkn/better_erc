@@ -1,0 +1,130 @@
+# What better_erc finds on dec-5_filter_capacitors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C3", "part C6"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C8", "part C9"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C10", "part C4", "part C7"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C4", "part C8", "part C9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board dec-5_filter_capacitors"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net Net-(U10-VOUT)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net Net-(U9-VOUT)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBAT"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net VBAT"]
+
+[[finding]]
+check = "DEC-5"
+subjects = ["part C12", "pin U10.6"]
+
+[[finding]]
+check = "DEC-5"
+subjects = ["part C2", "pin U3.18"]
+
+[[finding]]
+check = "DEC-5"
+subjects = ["part C6", "pin U6.6"]
+
+[[finding]]
+check = "DEC-5"
+subjects = ["part C9", "pin U8.46"]
+
+[[finding]]
+check = "DEC-5"
+subjects = ["pin U2.18"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +1V8"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net VBAT"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Net-(U10-VOUT)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Net-(U9-VOUT)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBAT"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.18"]
+also = ["TEST-1"]

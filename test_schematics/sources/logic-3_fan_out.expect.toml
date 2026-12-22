@@ -49,6 +49,10 @@ check = "IO-1"
 subjects = ["net unconnected-(U9-OE-Pad5)", "pin U9.5"]
 
 [[finding]]
+check = "IO-12"
+subjects = ["net unconnected-(U9-OE-Pad5)", "pin U9.5"]
+
+[[finding]]
 check = "LOGIC-3"
 subjects = ["net /LATCH_CLK", "part U1"]
 

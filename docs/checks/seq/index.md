@@ -20,7 +20,7 @@ References used throughout:
 | Check | Severity | Status |
 |---|---|---|
 | [`SEQ-1` Power sequencing: intermittent problems on power on or off](seq-1.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`SEQ-2` Feedback or bootstrap loops, e.g. EN set by a divider powered by the device's own output, never starts](seq-2.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`SEQ-2` Feedback or bootstrap loops, e.g. EN set by a divider powered by the device's own output, never starts](seq-2.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SEQ-3` SD card insertion inrush: no power switch or resistor; decoupling after that switch or resistor ≈ SEQ-6](seq-3.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`SEQ-4` Soft start circuits with a MOSFET or resistor as load; if load is specified, report performance](seq-4.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`SEQ-5` High voltage net without self-discharge resistors](seq-5.md) | warning | <span class="berc-dot berc-done">●</span> done |

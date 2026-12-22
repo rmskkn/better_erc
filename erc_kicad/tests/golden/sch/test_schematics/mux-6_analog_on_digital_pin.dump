@@ -1,0 +1,476 @@
+board mux-6_analog_on_digital_pin
+label / local +3V3 at 40.64,50.8 net /+3V3
+label / local +3V3 at 40.64,116.84 net /+3V3
+label / local +3V3 at 104.14,45.72 net /+3V3
+label / local +3V3 at 104.14,76.2 net /+3V3
+label / local +3V3 at 104.14,106.68 net /+3V3
+label / local +3V3 at 200.66,46.99 net /+3V3
+label / local +3V3 at 220.98,46.99 net /+3V3
+label / local +3V3 at 241.3,77.47 net /+3V3
+label / local +5V at 200.66,77.47 net /+5V
+label / local +VBAT at 160.02,77.47 net /+VBAT
+label / local +VBAT at 241.3,46.99 net /+VBAT
+label / local AMP1 at 104.14,53.34 net /AMP1
+label / local AMP1 at 104.14,55.88 net /AMP1
+label / local AMP1 at 160.02,46.99 net /AMP1
+label / local AMP2 at 104.14,83.82 net /AMP2
+label / local AMP2 at 104.14,86.36 net /AMP2
+label / local AMP2 at 180.34,46.99 net /AMP2
+label / local BAT2_ADC at 40.64,124.46 net /BAT2_ADC
+label / local BAT2_ADC at 160.02,85.09 net /BAT2_ADC
+label / local BAT2_ADC at 180.34,77.47 net /BAT2_ADC
+label / local BAT_ADC at 40.64,121.92 net /BAT_ADC
+label / local BAT_ADC at 241.3,54.61 net /BAT_ADC
+label / local BAT_ADC at 261.62,46.99 net /BAT_ADC
+label / local CURRENT at 40.64,55.88 net /CURRENT
+label / local CURRENT at 160.02,54.61 net /CURRENT
+label / local CURRENT2 at 40.64,58.42 net /CURRENT2
+label / local CURRENT2 at 180.34,54.61 net /CURRENT2
+label / local GND at 40.64,53.34 net /GND
+label / local GND at 40.64,119.38 net /GND
+label / local GND at 104.14,48.26 net /GND
+label / local GND at 104.14,78.74 net /GND
+label / local GND at 104.14,109.22 net /GND
+label / local GND at 160.02,156.21 net /GND
+label / local GND at 180.34,85.09 net /GND
+label / local GND at 180.34,156.21 net /GND
+label / local GND at 220.98,85.09 net /GND
+label / local GND at 261.62,54.61 net /GND
+label / local GND at 261.62,85.09 net /GND
+label / local IN1 at 104.14,50.8 net /IN1
+label / local IN2 at 104.14,81.28 net /IN2
+label / local IN3 at 104.14,111.76 net /IN3
+label / local LEVEL at 40.64,68.58 net /LEVEL
+label / local LEVEL at 160.02,107.95 net /LEVEL
+label / local LEVEL2 at 40.64,71.12 net /LEVEL2
+label / local LEVEL2 at 180.34,107.95 net /LEVEL2
+label / local LEVEL2_J at 180.34,115.57 net /LEVEL2_J
+label / local LEVEL_J at 160.02,115.57 net /LEVEL_J
+label / local LIMIT at 40.64,60.96 net /LIMIT
+label / local LIMIT at 104.14,116.84 net /LIMIT
+label / local REF at 104.14,114.3 net /REF
+label / local REF at 241.3,85.09 net /REF
+label / local REF at 261.62,77.47 net /REF
+label / local TEMP1 at 40.64,63.5 net /TEMP1
+label / local TEMP1 at 160.02,148.59 net /TEMP1
+label / local TEMP1 at 200.66,54.61 net /TEMP1
+label / local TEMP2 at 40.64,66.04 net /TEMP2
+label / local TEMP2 at 180.34,148.59 net /TEMP2
+label / local TEMP2 at 220.98,54.61 net /TEMP2
+label / local VBUS_DET at 40.64,127 net /VBUS_DET
+label / local VBUS_DET at 200.66,85.09 net /VBUS_DET
+label / local VBUS_DET at 220.98,77.47 net /VBUS_DET
+net /+3V3 class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /+5V class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /+5V kind named
+net /+VBAT class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /+VBAT kind named
+net /AMP1 class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /AMP1 kind named
+net /AMP2 class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /AMP2 kind named
+net /BAT2_ADC class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /BAT2_ADC kind named
+net /BAT_ADC class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /BAT_ADC kind named
+net /CURRENT class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /CURRENT kind named
+net /CURRENT2 class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /CURRENT2 kind named
+net /GND class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /GND kind named
+net /IN1 class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /IN1 kind named
+net /IN2 class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /IN2 kind named
+net /IN3 class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /IN3 kind named
+net /LEVEL class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /LEVEL kind named
+net /LEVEL2 class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /LEVEL2 kind named
+net /LEVEL2_J class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /LEVEL2_J kind named
+net /LEVEL_J class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /LEVEL_J kind named
+net /LIMIT class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /LIMIT kind named
+net /REF class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /REF kind named
+net /TEMP1 class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /TEMP1 kind named
+net /TEMP2 class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /TEMP2 kind named
+net /VBUS_DET class = Default @ sch mux-6_analog_on_digital_pin.kicad_sch note "effective net class"
+net /VBUS_DET kind named
+part R1 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R1 field Value = 1k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R1 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R1 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R1 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R1 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R1 lib Fixture:R sheet / symbol Fixture:R
+part R1 unit 1 sheet / uuid 5a660043-0000-4000-8000-000000000000 line 213 at 160.02,50.8 rot 0
+part R1 value = text 1k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R2 field Value = 1k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R2 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R2 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R2 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R2 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R2 lib Fixture:R sheet / symbol Fixture:R
+part R2 unit 1 sheet / uuid 5a660048-0000-4000-8000-000000000000 line 223 at 180.34,50.8 rot 0
+part R2 value = text 1k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R3 field Value = 10k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R3 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R3 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R3 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R3 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R3 lib Fixture:R sheet / symbol Fixture:R
+part R3 unit 1 sheet / uuid 5a66004d-0000-4000-8000-000000000000 line 233 at 200.66,50.8 rot 0
+part R3 value = text 10k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R4 field Value = 10k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R4 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R4 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R4 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R4 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R4 lib Fixture:R sheet / symbol Fixture:R
+part R4 unit 1 sheet / uuid 5a660052-0000-4000-8000-000000000000 line 243 at 220.98,50.8 rot 0
+part R4 value = text 10k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R5 field Value = 100k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R5 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R5 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R5 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R5 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R5 lib Fixture:R sheet / symbol Fixture:R
+part R5 unit 1 sheet / uuid 5a660057-0000-4000-8000-000000000000 line 253 at 241.3,50.8 rot 0
+part R5 value = text 100k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R6 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R6 field Value = 33k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R6 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R6 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R6 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R6 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R6 lib Fixture:R sheet / symbol Fixture:R
+part R6 unit 1 sheet / uuid 5a66005c-0000-4000-8000-000000000000 line 263 at 261.62,50.8 rot 0
+part R6 value = text 33k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R7 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R7 field Value = 100k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R7 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R7 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R7 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R7 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R7 lib Fixture:R sheet / symbol Fixture:R
+part R7 unit 1 sheet / uuid 5a660061-0000-4000-8000-000000000000 line 273 at 160.02,81.28 rot 0
+part R7 value = text 100k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R8 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R8 field Value = 33k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R8 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R8 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R8 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R8 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R8 lib Fixture:R sheet / symbol Fixture:R
+part R8 unit 1 sheet / uuid 5a660066-0000-4000-8000-000000000000 line 283 at 180.34,81.28 rot 0
+part R8 value = text 33k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R9 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R9 field Value = 100k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R9 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R9 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R9 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R9 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R9 lib Fixture:R sheet / symbol Fixture:R
+part R9 unit 1 sheet / uuid 5a66006b-0000-4000-8000-000000000000 line 293 at 200.66,81.28 rot 0
+part R9 value = text 100k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R10 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R10 field Value = 100k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R10 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R10 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R10 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R10 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R10 lib Fixture:R sheet / symbol Fixture:R
+part R10 unit 1 sheet / uuid 5a660070-0000-4000-8000-000000000000 line 303 at 220.98,81.28 rot 0
+part R10 value = text 100k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R11 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R11 field Value = 10k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R11 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R11 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R11 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R11 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R11 lib Fixture:R sheet / symbol Fixture:R
+part R11 unit 1 sheet / uuid 5a660075-0000-4000-8000-000000000000 line 313 at 241.3,81.28 rot 0
+part R11 value = text 10k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R12 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R12 field Value = 10k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R12 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R12 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R12 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R12 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R12 lib Fixture:R sheet / symbol Fixture:R
+part R12 unit 1 sheet / uuid 5a66007a-0000-4000-8000-000000000000 line 323 at 261.62,81.28 rot 0
+part R12 value = text 10k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R13 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R13 field Value = 1k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R13 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R13 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R13 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R13 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R13 lib Fixture:R sheet / symbol Fixture:R
+part R13 unit 1 sheet / uuid 5a66007f-0000-4000-8000-000000000000 line 333 at 160.02,111.76 rot 0
+part R13 value = text 1k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part R14 field Description = Resistor @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R14 field Value = 1k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R14 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R14 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R14 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R14 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part R14 lib Fixture:R sheet / symbol Fixture:R
+part R14 unit 1 sheet / uuid 5a660084-0000-4000-8000-000000000000 line 343 at 180.34,111.76 rot 0
+part R14 value = text 1k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part TH1 field Description = "NTC thermistor" @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH1 field Value = 10k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH1 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH1 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH1 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH1 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH1 lib Fixture:NTC sheet / symbol Fixture:NTC
+part TH1 unit 1 sheet / uuid 5a660089-0000-4000-8000-000000000000 line 353 at 160.02,152.4 rot 0
+part TH1 value = text 10k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part TH2 field Description = "NTC thermistor" @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH2 field Value = 10k @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH2 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH2 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH2 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH2 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part TH2 lib Fixture:NTC sheet / symbol Fixture:NTC
+part TH2 unit 1 sheet / uuid 5a66008e-0000-4000-8000-000000000000 line 363 at 180.34,152.4 rot 0
+part TH2 value = text 10k @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U1 field Value = STM32G0B1CETx @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U1 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U1 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U1 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U1 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U1 lib Fixture:G0B1 sheet / symbol Fixture:G0B1
+part U1 unit 1 sheet / uuid 5a66000b-0000-4000-8000-000000000000 line 144 at 60.96,60.96 rot 0
+part U1 value = text STM32G0B1CETx @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part U2 field Description = Microcontroller @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U2 field Value = RP2350A @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U2 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U2 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U2 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U2 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U2 lib Fixture:RP2350A sheet / symbol Fixture:RP2350A
+part U2 unit 1 sheet / uuid 5a66001a-0000-4000-8000-000000000000 line 161 at 60.96,121.92 rot 0
+part U2 value = text RP2350A @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part U3 field Description = "Operational amplifier" @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U3 field Value = OPAMP @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U3 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U3 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U3 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U3 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U3 lib Fixture:OPAMP sheet / symbol Fixture:OPAMP
+part U3 unit 1 sheet / uuid 5a660025-0000-4000-8000-000000000000 line 174 at 124.46,50.8 rot 0
+part U3 value = text OPAMP @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part U4 field Description = "Operational amplifier" @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U4 field Value = OPAMP @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U4 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U4 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U4 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U4 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U4 lib Fixture:OPAMP sheet / symbol Fixture:OPAMP
+part U4 unit 1 sheet / uuid 5a660030-0000-4000-8000-000000000000 line 187 at 124.46,81.28 rot 0
+part U4 value = text OPAMP @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+part U5 field Description = "Operational amplifier" @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U5 field Value = OPAMP @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U5 flag dnp = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U5 flag exclude_from_sim = no @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U5 flag in_bom = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U5 flag on_board = yes @ sch mux-6_analog_on_digital_pin.kicad_sch
+part U5 lib Fixture:OPAMP sheet / symbol Fixture:OPAMP
+part U5 unit 1 sheet / uuid 5a66003b-0000-4000-8000-000000000000 line 200 at 124.46,111.76 rot 0
+part U5 value = text OPAMP @ sch mux-6_analog_on_digital_pin.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /AMP1
+pin R1 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R1 2 name "" unit 1 net /CURRENT
+pin R1 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R2 1 name "" unit 1 net /AMP2
+pin R2 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R2 2 name "" unit 1 net /CURRENT2
+pin R2 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R3 1 name "" unit 1 net /+3V3
+pin R3 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R3 2 name "" unit 1 net /TEMP1
+pin R3 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R4 1 name "" unit 1 net /+3V3
+pin R4 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R4 2 name "" unit 1 net /TEMP2
+pin R4 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R5 1 name "" unit 1 net /+VBAT
+pin R5 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R5 2 name "" unit 1 net /BAT_ADC
+pin R5 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R6 1 name "" unit 1 net /BAT_ADC
+pin R6 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R6 2 name "" unit 1 net /GND
+pin R6 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R7 1 name "" unit 1 net /+VBAT
+pin R7 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R7 2 name "" unit 1 net /BAT2_ADC
+pin R7 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R8 1 name "" unit 1 net /BAT2_ADC
+pin R8 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R8 2 name "" unit 1 net /GND
+pin R8 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R9 1 name "" unit 1 net /+5V
+pin R9 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R9 2 name "" unit 1 net /VBUS_DET
+pin R9 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R10 1 name "" unit 1 net /VBUS_DET
+pin R10 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R10 2 name "" unit 1 net /GND
+pin R10 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R11 1 name "" unit 1 net /+3V3
+pin R11 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R11 2 name "" unit 1 net /REF
+pin R11 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R12 1 name "" unit 1 net /REF
+pin R12 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R12 2 name "" unit 1 net /GND
+pin R12 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R13 1 name "" unit 1 net /LEVEL
+pin R13 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R13 2 name "" unit 1 net /LEVEL_J
+pin R13 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R14 1 name "" unit 1 net /LEVEL2
+pin R14 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin R14 2 name "" unit 1 net /LEVEL2_J
+pin R14 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin TH1 1 name "" unit 1 net /TEMP1
+pin TH1 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin TH1 2 name "" unit 1 net /GND
+pin TH1 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin TH2 1 name "" unit 1 net /TEMP2
+pin TH2 1 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin TH2 2 name "" unit 1 net /GND
+pin TH2 2 type = passive @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U1 1 name PC13 unit 1 alt PC13/ADC1_IN3 net /LEVEL
+pin U1 1 type = bidirectional @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U1 6 name VDD unit 1 net /+3V3
+pin U1 6 type = power_in @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U1 7 name VSS unit 1 net /GND
+pin U1 7 type = power_in @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U1 11 name PA0 unit 1 net /CURRENT2
+pin U1 11 type = bidirectional @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U1 12 name PA1 unit 1 net /TEMP2
+pin U1 12 type = bidirectional @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U1 19 name PB0 unit 1 alt PB0/ADC1_IN8 net /LEVEL2
+pin U1 19 type = bidirectional @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U1 30 name PC6 unit 1 net /CURRENT
+pin U1 30 type = bidirectional @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U1 31 name PC7 unit 1 net /LIMIT
+pin U1 31 type = bidirectional @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U1 38 name PD0 unit 1 net /TEMP1
+pin U1 38 type = bidirectional @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U2 1 name VDD unit 1 net /+3V3
+pin U2 1 type = power_in @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U2 33 name GPIO21 unit 1 net /VBUS_DET
+pin U2 33 type = bidirectional @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U2 34 name GPIO22 unit 1 net /BAT_ADC
+pin U2 34 type = bidirectional @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U2 40 name GPIO26 unit 1 net /BAT2_ADC
+pin U2 40 type = bidirectional @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U2 61 name VSS unit 1 net /GND
+pin U2 61 type = power_in @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U3 1 name + unit 1 net /IN1
+pin U3 1 type = input @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U3 2 name V- unit 1 net /GND
+pin U3 2 type = power_in @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U3 3 name - unit 1 net /AMP1
+pin U3 3 type = input @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U3 4 name OUT unit 1 net /AMP1
+pin U3 4 type = output @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U3 5 name V+ unit 1 net /+3V3
+pin U3 5 type = power_in @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U4 1 name + unit 1 net /IN2
+pin U4 1 type = input @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U4 2 name V- unit 1 net /GND
+pin U4 2 type = power_in @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U4 3 name - unit 1 net /AMP2
+pin U4 3 type = input @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U4 4 name OUT unit 1 net /AMP2
+pin U4 4 type = output @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U4 5 name V+ unit 1 net /+3V3
+pin U4 5 type = power_in @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U5 1 name + unit 1 net /IN3
+pin U5 1 type = input @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U5 2 name V- unit 1 net /GND
+pin U5 2 type = power_in @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U5 3 name - unit 1 net /REF
+pin U5 3 type = input @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U5 4 name OUT unit 1 net /LIMIT
+pin U5 4 type = output @ sch mux-6_analog_on_digital_pin.kicad_sch
+pin U5 5 name V+ unit 1 net /+3V3
+pin U5 5 type = power_in @ sch mux-6_analog_on_digital_pin.kicad_sch
+sheet / name "" file mux-6_analog_on_digital_pin.kicad_sch uuid /
+source file mux-6_analog_on_digital_pin.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:G0B1 description Microcontroller
+symbol Fixture:G0B1 field Description Microcontroller
+symbol Fixture:G0B1 field Reference U
+symbol Fixture:G0B1 field Value G0B1
+symbol Fixture:G0B1 hash 07d84cda1fddaddf
+symbol Fixture:G0B1 pin 1 unit 1 body 1 alt PC13/ADC1_IN3 type bidirectional style line
+symbol Fixture:G0B1 pin 1 unit 1 body 1 name PC13 type bidirectional style line
+symbol Fixture:G0B1 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:G0B1 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:G0B1 pin 11 unit 1 body 1 name PA0 type bidirectional style line
+symbol Fixture:G0B1 pin 12 unit 1 body 1 name PA1 type bidirectional style line
+symbol Fixture:G0B1 pin 19 unit 1 body 1 alt PB0/ADC1_IN8 type bidirectional style line
+symbol Fixture:G0B1 pin 19 unit 1 body 1 name PB0 type bidirectional style line
+symbol Fixture:G0B1 pin 30 unit 1 body 1 name PC6 type bidirectional style line
+symbol Fixture:G0B1 pin 31 unit 1 body 1 name PC7 type bidirectional style line
+symbol Fixture:G0B1 pin 38 unit 1 body 1 name PD0 type bidirectional style line
+symbol Fixture:G0B1 units 1
+symbol Fixture:NTC description "NTC thermistor"
+symbol Fixture:NTC field Description "NTC thermistor"
+symbol Fixture:NTC field Reference TH
+symbol Fixture:NTC field Value NTC
+symbol Fixture:NTC hash 9bd58f34696526d8
+symbol Fixture:NTC pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:NTC pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:NTC units 1
+symbol Fixture:OPAMP description "Operational amplifier"
+symbol Fixture:OPAMP field Description "Operational amplifier"
+symbol Fixture:OPAMP field Reference U
+symbol Fixture:OPAMP field Value OPAMP
+symbol Fixture:OPAMP hash e791093be9ba0ce1
+symbol Fixture:OPAMP pin 1 unit 1 body 1 name + type input style line
+symbol Fixture:OPAMP pin 2 unit 1 body 1 name V- type power_in style line
+symbol Fixture:OPAMP pin 3 unit 1 body 1 name - type input style line
+symbol Fixture:OPAMP pin 4 unit 1 body 1 name OUT type output style line
+symbol Fixture:OPAMP pin 5 unit 1 body 1 name V+ type power_in style line
+symbol Fixture:OPAMP units 1
+symbol Fixture:R description Resistor
+symbol Fixture:R field Description Resistor
+symbol Fixture:R field Reference R
+symbol Fixture:R field Value R
+symbol Fixture:R hash 448da3f7f9000746
+symbol Fixture:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:R units 1
+symbol Fixture:RP2350A description Microcontroller
+symbol Fixture:RP2350A field Description Microcontroller
+symbol Fixture:RP2350A field Reference U
+symbol Fixture:RP2350A field Value RP2350A
+symbol Fixture:RP2350A hash 18ed44582f5ca2ac
+symbol Fixture:RP2350A pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:RP2350A pin 33 unit 1 body 1 name GPIO21 type bidirectional style line
+symbol Fixture:RP2350A pin 34 unit 1 body 1 name GPIO22 type bidirectional style line
+symbol Fixture:RP2350A pin 40 unit 1 body 1 name GPIO26 type bidirectional style line
+symbol Fixture:RP2350A pin 61 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:RP2350A units 1

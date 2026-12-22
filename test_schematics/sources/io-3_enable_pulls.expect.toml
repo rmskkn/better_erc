@@ -1,0 +1,194 @@
+# What better_erc finds on io-3_enable_pulls.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board io-3_enable_pulls"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U5", "part U9"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT10"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT8"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U8.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_NO_PULL", "pin U2.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_OFF_IN_RESET", "pin U6.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_ON_IN_RESET", "pin U7.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_PULLED", "pin U4.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_SERIES", "pin U3.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_STATED", "pin U10.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /EN_NO_PULL", "pin U2.3"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /EN_ON_IN_RESET", "pin U7.3"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /EN_SERIES", "pin U3.3"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /EN_ON_IN_RESET", "part U7"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /EN_ON_IN_RESET", "pin U7.3"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U10", "pin U10.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U8", "pin U8.4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT10"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT10", "pin U10.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT2", "pin U2.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT3", "pin U3.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT4", "pin U4.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT6", "pin U6.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT7", "pin U7.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT8", "pin U8.4"]

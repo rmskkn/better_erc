@@ -1,0 +1,410 @@
+board ser-17_logic_supply
+label / local CAN1_H at 81.28,50.8 net /CAN1_H
+label / local CAN1_L at 81.28,53.34 net /CAN1_L
+label / local CAN1_RX at 30.48,48.26 net /CAN1_RX
+label / local CAN1_RX at 81.28,38.1 net /CAN1_RX
+label / local CAN1_TX at 30.48,45.72 net /CAN1_TX
+label / local CAN1_TX at 81.28,35.56 net /CAN1_TX
+label / local CAN2_H at 177.8,50.8 net /CAN2_H
+label / local CAN2_L at 177.8,53.34 net /CAN2_L
+label / local CAN2_RX at 127,48.26 net /CAN2_RX
+label / local CAN2_RX at 177.8,38.1 net /CAN2_RX
+label / local CAN2_TX at 127,45.72 net /CAN2_TX
+label / local CAN2_TX at 177.8,35.56 net /CAN2_TX
+label / local CAN3_H at 274.32,50.8 net /CAN3_H
+label / local CAN3_L at 274.32,53.34 net /CAN3_L
+label / local CAN3_RX at 223.52,48.26 net /CAN3_RX
+label / local CAN3_RX at 274.32,40.64 net /CAN3_RX
+label / local CAN3_TX at 223.52,45.72 net /CAN3_TX
+label / local CAN3_TX at 274.32,38.1 net /CAN3_TX
+label / local CAN4_H at 370.84,50.8 net /CAN4_H
+label / local CAN4_L at 370.84,53.34 net /CAN4_L
+label / local CAN4_RX at 320.04,48.26 net /CAN4_RX
+label / local CAN4_RX at 353.06,41.91 net /CAN4_RX
+label / local CAN4_RX at 353.06,49.53 net /CAN4_RX
+label / local CAN4_RXD at 353.06,34.29 net /CAN4_RXD
+label / local CAN4_RXD at 370.84,40.64 net /CAN4_RXD
+label / local CAN4_TX at 320.04,45.72 net /CAN4_TX
+label / local CAN4_TX at 370.84,38.1 net /CAN4_TX
+label / local CAN5_H at 81.28,104.14 net /CAN5_H
+label / local CAN5_L at 81.28,106.68 net /CAN5_L
+label / local CAN5_RX at 30.48,101.6 net /CAN5_RX
+label / local CAN5_RX at 81.28,91.44 net /CAN5_RX
+label / local CAN5_TX at 30.48,99.06 net /CAN5_TX
+label / local CAN5_TX at 81.28,88.9 net /CAN5_TX
+label / power +1V8 at 81.28,96.52 net +1V8
+label / power +3V3 at 30.48,40.64 net +3V3
+label / power +3V3 at 30.48,93.98 net +3V3
+label / power +3V3 at 127,40.64 net +3V3
+label / power +3V3 at 177.8,43.18 net +3V3
+label / power +3V3 at 223.52,40.64 net +3V3
+label / power +3V3 at 320.04,40.64 net +3V3
+label / power +5V at 81.28,43.18 net +5V
+label / power +5V at 81.28,45.72 net +5V
+label / power +5V at 81.28,99.06 net +5V
+label / power +5V at 177.8,45.72 net +5V
+label / power +5V at 274.32,45.72 net +5V
+label / power +5V at 370.84,45.72 net +5V
+label / power GND at 30.48,43.18 net GND
+label / power GND at 30.48,96.52 net GND
+label / power GND at 81.28,40.64 net GND
+label / power GND at 81.28,48.26 net GND
+label / power GND at 81.28,93.98 net GND
+label / power GND at 81.28,101.6 net GND
+label / power GND at 127,43.18 net GND
+label / power GND at 177.8,40.64 net GND
+label / power GND at 177.8,48.26 net GND
+label / power GND at 223.52,43.18 net GND
+label / power GND at 274.32,43.18 net GND
+label / power GND at 274.32,48.26 net GND
+label / power GND at 320.04,43.18 net GND
+label / power GND at 353.06,57.15 net GND
+label / power GND at 370.84,43.18 net GND
+label / power GND at 370.84,48.26 net GND
+net +1V8 class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net +1V8 kind power
+net +3V3 class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net +5V kind power
+net /CAN1_H class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN1_H kind named
+net /CAN1_L class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN1_L kind named
+net /CAN1_RX class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN1_RX kind named
+net /CAN1_TX class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN1_TX kind named
+net /CAN2_H class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN2_H kind named
+net /CAN2_L class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN2_L kind named
+net /CAN2_RX class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN2_RX kind named
+net /CAN2_TX class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN2_TX kind named
+net /CAN3_H class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN3_H kind named
+net /CAN3_L class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN3_L kind named
+net /CAN3_RX class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN3_RX kind named
+net /CAN3_TX class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN3_TX kind named
+net /CAN4_H class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN4_H kind named
+net /CAN4_L class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN4_L kind named
+net /CAN4_RX class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN4_RX kind named
+net /CAN4_RXD class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN4_RXD kind named
+net /CAN4_TX class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN4_TX kind named
+net /CAN5_H class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN5_H kind named
+net /CAN5_L class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN5_L kind named
+net /CAN5_RX class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN5_RX kind named
+net /CAN5_TX class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net /CAN5_TX kind named
+net GND class = Default @ sch ser-17_logic_supply.kicad_sch note "effective net class"
+net GND kind power
+part R1 field Value = 10k @ sch ser-17_logic_supply.kicad_sch
+part R1 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part R1 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part R1 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-00000000006d line 353 at 353.06,38.1 rot 0
+part R1 value = text 10k @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part R2 field Value = 20k @ sch ser-17_logic_supply.kicad_sch
+part R2 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part R2 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part R2 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-000000000072 line 363 at 353.06,53.34 rot 0
+part R2 value = text 20k @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part U1 field Value = MCU_CAN @ sch ser-17_logic_supply.kicad_sch
+part U1 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part U1 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part U1 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part U1 lib MCU_Fixture:MCU_CAN sheet / symbol MCU_Fixture:MCU_CAN
+part U1 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-000000000002 line 116 at 40.64,45.72 rot 0
+part U1 value = text MCU_CAN @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part U2 field Value = TCAN1044VDR @ sch ser-17_logic_supply.kicad_sch
+part U2 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part U2 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part U2 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part U2 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
+part U2 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-00000000000d line 142 at 91.44,45.72 rot 0
+part U2 value = text TCAN1044VDR @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part U3 field Value = MCU_CAN @ sch ser-17_logic_supply.kicad_sch
+part U3 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part U3 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part U3 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part U3 lib MCU_Fixture:MCU_CAN sheet / symbol MCU_Fixture:MCU_CAN
+part U3 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-000000000023 line 189 at 137.16,45.72 rot 0
+part U3 value = text MCU_CAN @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part U4 field Value = TCAN1044VDR @ sch ser-17_logic_supply.kicad_sch
+part U4 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part U4 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part U4 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part U4 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
+part U4 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-00000000002e line 215 at 187.96,45.72 rot 0
+part U4 value = text TCAN1044VDR @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part U5 field Value = MCU_CAN @ sch ser-17_logic_supply.kicad_sch
+part U5 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part U5 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part U5 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part U5 lib MCU_Fixture:MCU_CAN sheet / symbol MCU_Fixture:MCU_CAN
+part U5 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-000000000044 line 262 at 233.68,45.72 rot 0
+part U5 value = text MCU_CAN @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part U6 field Value = TCAN1042D @ sch ser-17_logic_supply.kicad_sch
+part U6 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part U6 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part U6 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part U6 lib Interface_CAN_LIN:TCAN1042 sheet / symbol Interface_CAN_LIN:TCAN1042
+part U6 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-00000000004f line 288 at 284.48,45.72 rot 0
+part U6 value = text TCAN1042D @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part U7 field Value = MCU_CAN @ sch ser-17_logic_supply.kicad_sch
+part U7 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part U7 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part U7 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part U7 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part U7 lib MCU_Fixture:MCU_CAN sheet / symbol MCU_Fixture:MCU_CAN
+part U7 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-000000000062 line 327 at 330.2,45.72 rot 0
+part U7 value = text MCU_CAN @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part U8 field Value = TCAN1042D @ sch ser-17_logic_supply.kicad_sch
+part U8 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part U8 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part U8 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part U8 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part U8 lib Interface_CAN_LIN:TCAN1042 sheet / symbol Interface_CAN_LIN:TCAN1042
+part U8 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-000000000078 line 379 at 381,45.72 rot 0
+part U8 value = text TCAN1042D @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part U9 field Value = MCU_CAN @ sch ser-17_logic_supply.kicad_sch
+part U9 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part U9 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part U9 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part U9 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part U9 lib MCU_Fixture:MCU_CAN sheet / symbol MCU_Fixture:MCU_CAN
+part U9 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-00000000008b line 418 at 40.64,99.06 rot 0
+part U9 value = text MCU_CAN @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+part U10 field Value = TCAN1044VDR @ sch ser-17_logic_supply.kicad_sch
+part U10 flag dnp = no @ sch ser-17_logic_supply.kicad_sch
+part U10 flag exclude_from_sim = no @ sch ser-17_logic_supply.kicad_sch
+part U10 flag in_bom = yes @ sch ser-17_logic_supply.kicad_sch
+part U10 flag on_board = yes @ sch ser-17_logic_supply.kicad_sch
+part U10 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
+part U10 unit 1 sheet / uuid 5b1e2a17-0000-4000-8000-000000000096 line 444 at 91.44,99.06 rot 0
+part U10 value = text TCAN1044VDR @ sch ser-17_logic_supply.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /CAN4_RXD
+pin R1 1 type = passive @ sch ser-17_logic_supply.kicad_sch
+pin R1 2 name "" unit 1 net /CAN4_RX
+pin R1 2 type = passive @ sch ser-17_logic_supply.kicad_sch
+pin R2 1 name "" unit 1 net /CAN4_RX
+pin R2 1 type = passive @ sch ser-17_logic_supply.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch ser-17_logic_supply.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U1 3 name PB9 unit 1 net /CAN1_TX
+pin U1 3 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U1 4 name PB8 unit 1 net /CAN1_RX
+pin U1 4 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U2 1 name TXD unit 1 net /CAN1_TX
+pin U2 1 type = input @ sch ser-17_logic_supply.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U2 3 name VCC unit 1 net +5V
+pin U2 3 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U2 4 name RXD unit 1 net /CAN1_RX
+pin U2 4 type = output @ sch ser-17_logic_supply.kicad_sch
+pin U2 5 name VIO unit 1 net +5V
+pin U2 5 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U2 6 name CANL unit 1 net /CAN1_L
+pin U2 6 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U2 7 name CANH unit 1 net /CAN1_H
+pin U2 7 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U2 8 name STB unit 1 net GND
+pin U2 8 type = input @ sch ser-17_logic_supply.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U3 2 name VSS unit 1 net GND
+pin U3 2 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U3 3 name PB9 unit 1 net /CAN2_TX
+pin U3 3 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U3 4 name PB8 unit 1 net /CAN2_RX
+pin U3 4 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U4 1 name TXD unit 1 net /CAN2_TX
+pin U4 1 type = input @ sch ser-17_logic_supply.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U4 3 name VCC unit 1 net +5V
+pin U4 3 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U4 4 name RXD unit 1 net /CAN2_RX
+pin U4 4 type = output @ sch ser-17_logic_supply.kicad_sch
+pin U4 5 name VIO unit 1 net +3V3
+pin U4 5 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U4 6 name CANL unit 1 net /CAN2_L
+pin U4 6 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U4 7 name CANH unit 1 net /CAN2_H
+pin U4 7 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U4 8 name STB unit 1 net GND
+pin U4 8 type = input @ sch ser-17_logic_supply.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U5 2 name VSS unit 1 net GND
+pin U5 2 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U5 3 name PB9 unit 1 net /CAN3_TX
+pin U5 3 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U5 4 name PB8 unit 1 net /CAN3_RX
+pin U5 4 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U6 1 name TXD unit 1 net /CAN3_TX
+pin U6 1 type = input @ sch ser-17_logic_supply.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U6 3 name VCC unit 1 net +5V
+pin U6 3 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U6 4 name RXD unit 1 net /CAN3_RX
+pin U6 4 type = output @ sch ser-17_logic_supply.kicad_sch
+pin U6 6 name CANL unit 1 net /CAN3_L
+pin U6 6 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U6 7 name CANH unit 1 net /CAN3_H
+pin U6 7 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U6 8 name STB unit 1 net GND
+pin U6 8 type = input @ sch ser-17_logic_supply.kicad_sch
+pin U7 1 name VDD unit 1 net +3V3
+pin U7 1 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U7 2 name VSS unit 1 net GND
+pin U7 2 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U7 3 name PB9 unit 1 net /CAN4_TX
+pin U7 3 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U7 4 name PB8 unit 1 net /CAN4_RX
+pin U7 4 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U8 1 name TXD unit 1 net /CAN4_TX
+pin U8 1 type = input @ sch ser-17_logic_supply.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U8 3 name VCC unit 1 net +5V
+pin U8 3 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U8 4 name RXD unit 1 net /CAN4_RXD
+pin U8 4 type = output @ sch ser-17_logic_supply.kicad_sch
+pin U8 6 name CANL unit 1 net /CAN4_L
+pin U8 6 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U8 7 name CANH unit 1 net /CAN4_H
+pin U8 7 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U8 8 name STB unit 1 net GND
+pin U8 8 type = input @ sch ser-17_logic_supply.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U9 2 name VSS unit 1 net GND
+pin U9 2 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U9 3 name PB9 unit 1 net /CAN5_TX
+pin U9 3 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U9 4 name PB8 unit 1 net /CAN5_RX
+pin U9 4 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U10 1 name TXD unit 1 net /CAN5_TX
+pin U10 1 type = input @ sch ser-17_logic_supply.kicad_sch
+pin U10 2 name GND unit 1 net GND
+pin U10 2 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U10 3 name VCC unit 1 net +5V
+pin U10 3 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U10 4 name RXD unit 1 net /CAN5_RX
+pin U10 4 type = output @ sch ser-17_logic_supply.kicad_sch
+pin U10 5 name VIO unit 1 net +1V8
+pin U10 5 type = power_in @ sch ser-17_logic_supply.kicad_sch
+pin U10 6 name CANL unit 1 net /CAN5_L
+pin U10 6 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U10 7 name CANH unit 1 net /CAN5_H
+pin U10 7 type = bidirectional @ sch ser-17_logic_supply.kicad_sch
+pin U10 8 name STB unit 1 net GND
+pin U10 8 type = input @ sch ser-17_logic_supply.kicad_sch
+sheet / name "" file ser-17_logic_supply.kicad_sch uuid /
+source file ser-17_logic_supply.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 465e43fc073de719
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_CAN_LIN:TCAN1042 description "CAN transceiver"
+symbol Interface_CAN_LIN:TCAN1042 field Description "CAN transceiver"
+symbol Interface_CAN_LIN:TCAN1042 field Reference U
+symbol Interface_CAN_LIN:TCAN1042 field Value TCAN1042
+symbol Interface_CAN_LIN:TCAN1042 hash 2d1932703431b988
+symbol Interface_CAN_LIN:TCAN1042 pin 1 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:TCAN1042 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:TCAN1042 pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:TCAN1042 pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:TCAN1042 pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1042 pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1042 pin 8 unit 1 body 1 name STB type input style line
+symbol Interface_CAN_LIN:TCAN1042 units 1
+symbol Interface_CAN_LIN:TCAN1044V description "CAN transceiver with VIO pin"
+symbol Interface_CAN_LIN:TCAN1044V field Description "CAN transceiver with VIO pin"
+symbol Interface_CAN_LIN:TCAN1044V field Reference U
+symbol Interface_CAN_LIN:TCAN1044V field Value TCAN1044V
+symbol Interface_CAN_LIN:TCAN1044V hash d2f33b940af086a9
+symbol Interface_CAN_LIN:TCAN1044V pin 1 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:TCAN1044V pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:TCAN1044V pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:TCAN1044V pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:TCAN1044V pin 5 unit 1 body 1 name VIO type power_in style line
+symbol Interface_CAN_LIN:TCAN1044V pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1044V pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1044V pin 8 unit 1 body 1 name STB type input style line
+symbol Interface_CAN_LIN:TCAN1044V units 1
+symbol MCU_Fixture:MCU_CAN description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_CAN field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_CAN field Reference U
+symbol MCU_Fixture:MCU_CAN field Value MCU_CAN
+symbol MCU_Fixture:MCU_CAN hash ce44efcba49d0bdc
+symbol MCU_Fixture:MCU_CAN pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_CAN pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_CAN pin 3 unit 1 body 1 name PB9 type bidirectional style line
+symbol MCU_Fixture:MCU_CAN pin 4 unit 1 body 1 name PB8 type bidirectional style line
+symbol MCU_Fixture:MCU_CAN units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

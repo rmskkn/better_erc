@@ -41,14 +41,14 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [NET-2 Graph queries](features/net/NET-2-graph-queries.md): Graph queries: nets of parts, parts on nets, chains of parts between two nets.
 - ✅ [NET-3 Shared analysis results](features/net/NET-3-shared-analysis-results.md): Analysis results per board in the engine's context, built lazily.
 - ✅ [NET-4 I2C bus finder](features/net/NET-4-i2c-bus-finder.md): I2C bus finder: segments, translators, isolators, pull-ups per segment.
-- 🚧 [NET-5 Power structure](features/net/NET-5-power-structure.md): Power structure: rails and grounds, rail voltages, feeds and power links.
+- 🚧 [NET-5 Power structure](features/net/NET-5-power-structure.md): Power structure: rails and grounds, converters with their enables and outputs, rail voltages with what set them, the parts each rail feeds.
 - 🚧 [NET-6 Switching node finder](features/net/NET-6-switching-node-finder.md): Switching node finder by part class.
-- 📋 [NET-7 Pin model](features/net/NET-7-pin-model.md): Pin model: direction, drive type, pulls, thresholds, currents per pin and bank.
+- 🚧 [NET-7 Pin model](features/net/NET-7-pin-model.md): Pin model: what each pin is for, how it drives, its supply, pulls, thresholds and limits, each with its source.
 - 📋 [NET-8 Power states](features/net/NET-8-power-states.md): Power states: which rails are on in each state, which parts are powered.
 - 📋 [NET-9 Tristate MCU IOs](features/net/NET-9-tristate-mcu-ios.md): MCU IOs treated as tristate by default (needed by `IO-4`).
-- 📋 [NET-10 Signal following](features/net/NET-10-signal-following.md): Follow a signal through resistors, translators, isolators, capacitors, FETs.
+- ✅ [NET-10 Signal following](features/net/NET-10-signal-following.md): Follows a signal through resistors, capacitors, FETs, diodes, switches, translators, isolators and connectors.
 - 📋 [NET-11 I2C addresses from straps](features/net/NET-11-i2c-addresses-from-straps.md): I2C addresses from straps (needs `NET-7`).
-- 📋 [NET-12 MCU alternate functions](features/net/NET-12-mcu-alternate-functions.md): MCU alternate functions from SVD or stm32-data (needed by `MUX-2`).
+- 🚧 [NET-12 MCU alternate functions](features/net/NET-12-mcu-alternate-functions.md): MCU alternate functions of STM32 and RP2350 pins, from stm32-data and the RP2350 datasheet.
 - 🚧 [NET-13 Linked boards](features/net/NET-13-linked-boards.md): Multi-board: boards linked through connectors, checked as one system, findings mapped back to their boards ([docs/part-internals.md](docs/part-internals.md)).
 - 📋 [NET-14 Plug-in cards](features/net/NET-14-plug-in-cards.md): Standard plug-in cards for multi-board (M.2 device, DP cable).
 - 💡 [NET-15 Schematic simulation](features/net/NET-15-schematic-simulation.md): Select a piece of schematic and simulate it.
@@ -78,48 +78,80 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 ## Checks: Power input and output protection (`PIN`)
 
+- ✅ [PIN-1 No reverse polarity protection on a power input](features/pin/PIN-1-no-reverse-polarity-protection-on.md): No reverse polarity protection on a power input.
 - ✅ [PIN-3 Unswitched rail on a connector](features/pin/PIN-3-unswitched-rail-on-a.md): Connector handing out a rail with no load switch or eFuse.
 - ✅ [PIN-4 Power input without a fuse](features/pin/PIN-4-power-input-without-a.md): Power input reaching power pins with no fuse.
+- ✅ [PIN-5 No overvoltage protection on a power input](features/pin/PIN-5-no-overvoltage-protection-on-a.md): No overvoltage protection on a power input.
 - ✅ [PIN-6 Power input without a filter](features/pin/PIN-6-power-input-without-a.md): Power input to a switching regulator with no input filter.
 - ✅ [PIN-8 TVS standoff voltage below the input's operating maximum](features/pin/PIN-8-tvs-standoff-voltage-below-the.md): TVS standoff voltage below the input's operating maximum.
+- ✅ [PIN-9 TVS clamping voltage above the absolute maximum of what it protects](features/pin/PIN-9-tvs-clamping-voltage-above-the.md): TVS clamping voltage above the absolute maximum of what it protects.
+- ✅ [PIN-12 Two power sources on one net without ORing](features/pin/PIN-12-two-power-sources-on-one.md): Two power sources on one net without ORing.
 - ✅ [PIN-15 Fuse voltage rating below the supply voltage](features/pin/PIN-15-fuse-voltage-rating-below-the.md): Fuse voltage rating below the supply voltage.
+- ✅ [PIN-17 PMOS reverse-polarity switch beyond Vgs(max), or not fully on at low input](features/pin/PIN-17-pmos-reverse-polarity-switch-beyond.md): PMOS reverse-polarity switch beyond Vgs(max), or not fully on at low input.
 
 ## Checks: Rails and regulators (`RAIL`)
 
 - ✅ [RAIL-1 Unsourced power pins](features/rail/RAIL-1-unsourced-power-pins.md): Power-input pins on an unconnected, signal or unsourced net.
-- 🚧 [RAIL-3 Net name carries a voltage that is wrong](features/rail/RAIL-3-net-name-carries-a-voltage.md): Net name carries a voltage that is wrong.
+- ✅ [RAIL-2 Regulator output from its divider vs the net it feeds](features/rail/RAIL-2-regulator-output-from-its-divider.md): Regulator output from its divider vs the net it feeds.
+- ✅ [RAIL-3 Net name carries a voltage that is wrong](features/rail/RAIL-3-net-name-carries-a-voltage.md): Net name carries a voltage that is wrong.
 - ✅ [RAIL-5 Rail without a source](features/rail/RAIL-5-rail-without-a-source.md): Rail with power-input pins and no source.
+- ✅ [RAIL-9 LDO headroom below its dropout at load](features/rail/RAIL-9-ldo-headroom-below-its-dropout.md): LDO headroom below its dropout at load.
+- ✅ [RAIL-10 Switching regulator bootstrap capacitor missing or off value](features/rail/RAIL-10-switching-regulator-bootstrap-capacitor-missing.md): Switching regulator bootstrap capacitor missing or far from the datasheet value.
+- ✅ [RAIL-11 Feedback divider sensing the wrong node](features/rail/RAIL-11-feedback-divider-sensing-the-wrong.md): Feedback divider sensing the wrong node.
+- 🚧 [RAIL-14 PGOOD output without a pull-up, or pulled to a rail that is not up](features/rail/RAIL-14-pgood-output-without-a-pull.md): PGOOD output without a pull-up, or pulled to a rail that is not up.
+- ✅ [RAIL-15 Enable pin tied or driven above its maximum, or below its high threshold](features/rail/RAIL-15-enable-pin-tied-or-driven.md): Enable pin tied or driven above its maximum, or below its high threshold.
+- ✅ [RAIL-16 Soft-start, compensation or timing pins without the required parts](features/rail/RAIL-16-soft-start-compensation-or-timing.md): Soft-start, compensation or timing pins without the parts the datasheet requires.
+- ✅ [RAIL-17 Regulator configuration pins floating where the datasheet says tie them](features/rail/RAIL-17-regulator-configuration-pins-floating-where.md): Regulator configuration pins floating where the datasheet says tie them.
 - ✅ [RAIL-18 Rail with several regulators](features/rail/RAIL-18-rail-with-several-regulators.md): Rail driven by two or more regulators.
 - ✅ [RAIL-19 Unfiltered analog supply](features/rail/RAIL-19-unfiltered-analog-supply.md): Analog supply pin on the digital supply net with no filter.
+- ✅ [RAIL-24 Regulator EN pin floating on a part without an internal pull](features/rail/RAIL-24-regulator-en-pin-floating-on.md): Regulator EN pin floating on a part without an internal pull.
+- ✅ [RAIL-25 Input range below the regulator's minimum Vin or UVLO](features/rail/RAIL-25-input-range-below-the-regulator.md): Input range below the regulator's minimum Vin or UVLO.
 
 ## Checks: Decoupling and datasheet passives (`DEC`)
 
 - ✅ [DEC-1 Rail without a capacitor](features/dec/DEC-1-rail-without-a-capacitor.md): Rail feeding power pins with no capacitor to ground.
+- ✅ [DEC-3 STM32 VCAP pins need 2.2 µF ceramic caps](features/dec/DEC-3-stm32-vcap-pins-need-2.md): STM32 VCAP pins need 2.2 µF ceramic caps.
 - ✅ [DEC-4 Ferrite resonance](features/dec/DEC-4-ferrite-resonance.md): Ferrite between two rails, with the LC resonance (an estimate).
+- ✅ [DEC-5 Datasheet-specified filter or bypass capacitors missing or off value](features/dec/DEC-5-datasheet-specified-filter-or-bypass.md): Datasheet-specified filter or bypass capacitors missing or at a different value than the datasheet gives.
 - ✅ [DEC-7 Too few small capacitors](features/dec/DEC-7-too-few-small-capacitors.md): Fewer small capacitors than power pins.
 - ✅ [DEC-8 Capacitors on the source side only](features/dec/DEC-8-capacitors-on-the-source.md): Capacitors only on the source side of a series filter part.
 - ✅ [DEC-10 Unpowered decoupled net](features/dec/DEC-10-unpowered-decoupled-net.md): Net of power pins and capacitors that nothing powers.
 - ✅ [DEC-11 Gap between ceramic values](features/dec/DEC-11-gap-between-ceramic-values.md): Ceramics on one rail 10 times apart with no value in between.
 - ✅ [DEC-12 Reversed polarized capacitor](features/dec/DEC-12-reversed-polarized-capacitor.md): Polarized capacitor reversed.
+- ✅ [DEC-13 Datasheet-specified bias or set resistors missing, off value, or too loose](features/dec/DEC-13-datasheet-specified-bias-or-set.md): Datasheet-specified bias or set resistors missing, off value, or looser than the tolerance asked.
+
+## Checks: Batteries and chargers (`BAT`)
+
+- ✅ [BAT-4 Primary cell with a path that can charge it](features/bat/BAT-4-primary-cell-with-a-path.md): Primary cell with a path that can charge it.
 
 ## Checks: Sequencing, enables, inrush, discharge (`SEQ`)
 
+- ✅ [SEQ-2 Feedback or bootstrap loops: EN from the device's own output](features/seq/SEQ-2-feedback-or-bootstrap-loops-en.md): Feedback or bootstrap loops: EN from the device's own output.
 - ✅ [SEQ-5 High-voltage rail without a bleeder](features/seq/SEQ-5-high-voltage-rail-without.md): High-voltage rail with capacitors and no bleeder.
 
 ## Checks: Grounds and isolation (`GND`)
 
+- ✅ [GND-1 Split grounds without an isolated circuit](features/gnd/GND-1-split-grounds-without-an-isolated.md): Split grounds without an isolated circuit.
 - ✅ [GND-3 Analog ground joints](features/gnd/GND-3-analog-ground-joints.md): Analog ground joined to other grounds by zero or several parts.
+- ✅ [GND-4 Net crossing an isolation barrier](features/gnd/GND-4-net-crossing-an-isolation-barrier.md): Net crossing an isolation barrier.
+- ✅ [GND-5 Non-isolated part or structure spanning the barrier](features/gnd/GND-5-non-isolated-part-or-structure.md): Non-isolated part or structure spanning the isolation barrier.
 - ✅ [GND-7 Chassis ground](features/gnd/GND-7-chassis-ground.md): Chassis ground floating, or shell pins straight on signal ground.
 
 ## Checks: MOSFETs, switches and drivers (`DRV`)
 
+- ✅ [DRV-1 MOSFET gate threshold vs driving level](features/drv/DRV-1-mosfet-gate-threshold-vs-driving.md): MOSFET gate threshold vs driving level.
+- ✅ [DRV-2 High-side MOSFETs driven incorrectly](features/drv/DRV-2-high-side-mosfets-driven-incorrectly.md): High-side MOSFETs driven incorrectly.
 - ✅ [DRV-5 Inverter without a gate resistor](features/drv/DRV-5-inverter-without-a-gate.md): FET inverter gate on an IC output with no gate resistor.
 - ✅ [DRV-6 Back-to-back MOSFETs](features/drv/DRV-6-back-to-back-mosfets.md): Back-to-back MOSFETs with body diodes the same way.
 - ✅ [DRV-7 Switching node without a snubber](features/drv/DRV-7-switching-node-without-a.md): Switching node with no snubber footprint.
 - ✅ [DRV-9 Relay without flyback protection](features/drv/DRV-9-relay-without-flyback-protection.md): Relay coil with no flyback protection.
+- ✅ [DRV-10 Gate drive beyond VGS(max)](features/drv/DRV-10-gate-drive-beyond-vgs-max.md): Gate drive beyond VGS(max).
+- ✅ [DRV-11 MOSFET body diode conducting in the off state](features/drv/DRV-11-mosfet-body-diode-conducting-in.md): MOSFET body diode conducting in the off state.
 - ✅ [DRV-12 BJT without a base resistor](features/drv/DRV-12-bjt-without-a-base.md): BJT switch base on an IC output with no base resistor.
 - ✅ [DRV-14 Inductive load without a freewheel path](features/drv/DRV-14-inductive-load-without-a.md): Inductive load switched with no freewheel path.
 - ✅ [DRV-17 LED without a current limit](features/drv/DRV-17-led-without-a-current.md): LED with no resistor or current limit.
+- ✅ [DRV-18 LED forward voltage above its rail](features/drv/DRV-18-led-forward-voltage-above-its.md): LED forward voltage above its rail.
+- ✅ [DRV-20 RDS(on) only specified at a gate voltage above the drive available](features/drv/DRV-20-rds-on-only-specified-at.md): RDS(on) only specified at a gate voltage above the drive available.
 
 ## Checks: Shorts and net collisions (`SHORT`)
 
@@ -130,6 +162,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [SHORT-5 Supply pin on a ground](features/short/SHORT-5-supply-pin-on-a.md): Supply pin on a ground, or ground pin on a positive rail.
 - 🚧 [SHORT-6 IO pin on a rail](features/short/SHORT-6-io-pin-on-a.md): Bidirectional or tri-state IC pin straight on a rail or ground.
 - ✅ [SHORT-7 IO pins tied together](features/short/SHORT-7-io-pins-tied-together.md): IO pins of MCUs, SoCs, FPGAs tied together.
+- ✅ [SHORT-9 Power to ground through a forward-biased diode or a body diode](features/short/SHORT-9-power-to-ground-through-a.md): Power to ground through a forward-biased diode or a MOSFET body diode.
 - ✅ [SHORT-10 TVS or zener with standoff voltage below the net voltage](features/short/SHORT-10-tvs-or-zener-with-standoff.md): Power to ground through a TVS or zener that conducts at the net's voltage.
 - ✅ [SHORT-11 Two push-pull outputs](features/short/SHORT-11-two-push-pull-outputs.md): Two push-pull outputs on one net.
 - ✅ [SHORT-12 Shorted differential pair](features/short/SHORT-12-shorted-differential-pair.md): Both halves of a differential pair on one net.
@@ -162,18 +195,26 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 ## Checks: Logic levels and IO banks (`LVL`)
 
+- ✅ [LVL-2 1V8 output to 3V3 input and similar: compare thresholds](features/lvl/LVL-2-1v8-output-to-3v3-input.md): An output's high level below what the input it drives reads as high.
 - ✅ [LVL-4 BSS138 shifter pull-ups](features/lvl/LVL-4-bss138-shifter-pull-ups.md): BSS138-pair shifter pulled to wrong rails.
 - ✅ [LVL-7 Several supplies without bank data](features/lvl/LVL-7-several-supplies-without-bank.md): Part with power-input pins on several rails and no bank data.
 - ✅ [LVL-9 BSS138 shifter gates](features/lvl/LVL-9-bss138-shifter-gates.md): BSS138-pair shifter gates on no rail or above the low side.
+- ✅ [LVL-10 Higher-voltage output into a lower-voltage input above its absolute maximum](features/lvl/LVL-10-higher-voltage-output-into-a.md): An output's high level above the absolute maximum of the input it drives.
+- ✅ [LVL-12 Level shifter direction pin (DIR) floating, or fixed against the signal's direction](features/lvl/LVL-12-level-shifter-direction-pin-dir.md): Level shifter direction pin floating, or fixed against the signal's direction.
+- ✅ [LVL-13 Level shifter output enable floating, or enabled before both of its rails are up](features/lvl/LVL-13-level-shifter-output-enable-floating.md): Level shifter output enable floating, or enabled before both of its rails are up.
+- ✅ [LVL-14 Digital isolator or transceiver channel direction against the signal](features/lvl/LVL-14-digital-isolator-or-transceiver-channel.md): Digital isolator or transceiver channel direction against the signal.
 
 ## Checks: Default states and pulls (`IO`)
 
 - ✅ [IO-1 Floating input](features/io/IO-1-floating-input.md): Input pins on a net nothing drives.
+- ✅ [IO-3 Enable driven by an MCU or SoC GPIO without a pull](features/io/IO-3-enable-driven-by-an-mcu.md): Enable driven by an MCU or SoC GPIO without a pull: undefined during reset and boot.
 - ✅ [IO-6 Floating touch input](features/io/IO-6-floating-touch-input.md): Undriven input reached by a test point, connector or switch: a touch sensor.
 - ✅ [IO-7 Switch pulled to its own level](features/io/IO-7-switch-pulled-to-its.md): Switch with a pull to the same level it switches to.
 - ✅ [IO-8 Switch without an external pull](features/io/IO-8-switch-without-an-external.md): Switch or open-drain output that needs an internal pull.
 - ✅ [IO-10 Input driven off the board](features/io/IO-10-input-driven-off-the.md): Input driven only from off the board.
 - ✅ [IO-11 Floating MOSFET gate](features/io/IO-11-floating-mosfet-gate.md): MOSFET gate with no pull to the off level.
+- ✅ [IO-12 Output enable of a shift register, driver or buffer without a pull to its disabled state](features/io/IO-12-output-enable-of-a-shift.md): Output enable of a shift register, driver, mux or buffer without a pull to its disabled state.
+- ✅ [IO-14 Configuration, mode or address straps of a non-MCU part floating](features/io/IO-14-configuration-mode-or-address-straps.md): Configuration, mode or address straps of a non-MCU part floating where the datasheet requires a level.
 - ✅ [IO-15 Flag without a pull-up](features/io/IO-15-flag-without-a-pull.md): Open-drain interrupt, fault or power-good flag with no pull-up.
 - ✅ [IO-16 Pull-up and pull-down on a net](features/io/IO-16-pull-up-and-pull.md): Signal net with both a pull-up and a pull-down.
 
@@ -186,13 +227,19 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 ## Checks: Pin functions (`MUX`)
 
 - ✅ [MUX-1 Signal on the wrong function](features/mux/MUX-1-signal-on-the-wrong.md): Interface signal on a pin named for another (SCL and SDA, TX and TX).
+- ✅ [MUX-2 MCUs with SVD/pin data: check the alternate function actually supports the mode used](features/mux/MUX-2-mcus-with-svd-pin-data.md): The MCU pin does not support the function its symbol, or the part on its net, asks for.
+- ✅ [MUX-6 Analog signal on a pin without that analog function](features/mux/MUX-6-analog-signal-on-a-pin.md): Analog signal on a pin without that analog function.
 
 ## Checks: Clocks and reset (`CLK`)
 
+- ✅ [CLK-1 MCU with CAN or USB and no crystal](features/clk/CLK-1-mcu-with-can-or-usb.md): MCU with CAN or USB and no crystal.
 - ✅ [CLK-3 Floating crystal case](features/clk/CLK-3-floating-crystal-case.md): Crystal case pads left unconnected.
 - ✅ [CLK-5 Undriven reset input](features/clk/CLK-5-undriven-reset-input.md): Active-low reset input with no pull-up or driver.
 - ✅ [CLK-6 Reset button without a capacitor](features/clk/CLK-6-reset-button-without-a.md): Reset button with no capacitor to ground.
 - ✅ [CLK-7 Reset net without a capacitor](features/clk/CLK-7-reset-net-without-a.md): Active-low reset net with no capacitor to ground.
+- ✅ [CLK-8 Crystal load capacitors vs the crystal's CL](features/clk/CLK-8-crystal-load-capacitors-vs-the.md): Crystal load capacitors vs the crystal's CL.
+- ✅ [CLK-10 Crystal frequency outside the range the part's oscillator supports](features/clk/CLK-10-crystal-frequency-outside-the-range.md): Crystal frequency outside the range the part's oscillator supports.
+- ✅ [CLK-13 Oscillator or clock buffer output-enable / standby pin floating](features/clk/CLK-13-oscillator-or-clock-buffer-output.md): Oscillator or clock buffer output-enable / standby pin floating.
 - ✅ [CLK-14 Push-pull reset conflict](features/clk/CLK-14-push-pull-reset-conflict.md): Reset net with a push-pull output and another driver.
 - ✅ [CLK-15 Shared reset net](features/clk/CLK-15-shared-reset-net.md): Reset net shared by an MCU and other parts.
 - ✅ [CLK-18 Clock into several loads](features/clk/CLK-18-clock-into-several-loads.md): Clock driver straight into two or more loads.
@@ -208,12 +255,22 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [I2C-8 Pull-up too weak for the bus speed](features/i2c/I2C-8-pull-up-too-weak-for.md): Pull-up too weak for the bus speed.
 - ✅ [I2C-9 Pull-up value range](features/i2c/I2C-9-pull-up-value-range.md): Pull-up outside the 2.2k-10k window, or not readable.
 - ✅ [I2C-10 Unequal pull-ups](features/i2c/I2C-10-unequal-pull-ups.md): SCL and SDA pull-ups differ.
+- ✅ [I2C-14 Push-pull auto-direction shifter on I2C](features/i2c/I2C-14-push-pull-auto-direction-shifter.md): Push-pull auto-direction shifter on I2C.
+- ✅ [I2C-17 Address straps floating](features/i2c/I2C-17-address-straps-floating.md): Address straps (A0-A2, ADDR, SA0) floating: the address is undefined.
 - ✅ [I2C-18 Segment without pull-ups](features/i2c/I2C-18-segment-without-pull-ups.md): Segment behind a translator, buffer or isolator without its own pull-ups (muxes not recognised yet).
 - ✅ [I2C-21 Bus capacitance over 400 pF](features/i2c/I2C-21-bus-capacitance-over-400-pf.md): Bus capacitance over 400 pF.
 
 ## Checks: UART, SPI, CAN, RS-485, LVDS and whole-bus checks (`SER`)
 
+- ✅ [SER-7 CAN TX and RX crossed between MCU and transceiver](features/ser/SER-7-can-tx-and-rx-crossed.md): CAN TX and RX crossed between MCU and transceiver.
+- ✅ [SER-9 RS-485 bus without termination at both ends](features/ser/SER-9-rs-485-bus-without-termination.md): RS-485 bus without termination at both ends.
+- ✅ [SER-11 RS-485 DE / ~RE without a pull to the receive state](features/ser/SER-11-rs-485-de-re-without.md): RS-485 DE / ~RE without a pull to the receive state.
+- ✅ [SER-13 CAN termination wrong for the node's place](features/ser/SER-13-can-termination-wrong-for-the.md): CAN termination wrong for the node's place.
 - ✅ [SER-14 CAN split termination](features/ser/SER-14-can-split-termination.md): CAN split termination with no centre capacitor.
+- ✅ [SER-15 CAN transceiver STB, S or EN pin floating](features/ser/SER-15-can-transceiver-stb-s-or.md): CAN transceiver STB, S or EN pin floating.
+- ✅ [SER-17 Transceiver logic side on a different rail than the MCU pins](features/ser/SER-17-transceiver-logic-side-on-a.md): Transceiver logic side on a different rail than the MCU pins it talks to.
+- 🚧 [SER-18 SPI chip select shared, or a MISO that does not tri-state](features/ser/SER-18-spi-chip-select-shared-or.md): SPI chip select shared by two slaves, or a slave whose MISO does not tri-state on a shared MISO.
+- ✅ [SER-19 SPI slave CS without a pull-up](features/ser/SER-19-spi-slave-cs-without-a.md): SPI slave CS without a pull-up.
 
 ## Checks: Ethernet (`ETH`)
 
@@ -223,8 +280,10 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - ✅ [MEM-1 SD and eMMC pull-ups](features/mem/MEM-1-sd-and-emmc-pull.md): SD or eMMC CMD or DAT line without a proper pull-up.
 - 🚧 [MEM-3 SD clock and card-detect pulls](features/mem/MEM-3-sd-clock-and-card.md): SD CLK with a pull-up, or card-detect without a pull.
+- ✅ [MEM-4 SPI / QSPI flash WP#, HOLD# or RESET# floating](features/mem/MEM-4-spi-qspi-flash-wp-hold.md): SPI / QSPI flash WP#, HOLD# or RESET# floating.
 - ✅ [MEM-8 DRAM ZQ resistor](features/mem/MEM-8-dram-zq-resistor.md): DRAM ZQ resistor missing, wrong or shared.
 - 🚧 [MEM-10 DDR reset pull-down](features/mem/MEM-10-ddr-reset-pull-down.md): DDR RESET or CKE line with no pull-down.
+- ✅ [MEM-11 EEPROM or flash write-protect pin floating](features/mem/MEM-11-eeprom-or-flash-write-protect.md): EEPROM or flash write-protect pin floating.
 
 ## Checks: High speed (`HS`)
 
@@ -276,7 +335,10 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - ✅ [RATE-1 Capacitor voltage rating](features/rate/RATE-1-capacitor-voltage-rating.md): MPN voltage rating of a capacitor against the derated working value.
 - ✅ [RATE-2 Resistor power rating](features/rate/RATE-2-resistor-power-rating.md): MPN power rating of a resistor against the derated working value.
+- ✅ [RATE-4 MOSFET Vds rating](features/rate/RATE-4-mosfet-vds-rating.md): MOSFET Vds rating.
 - ✅ [RATE-9 Resistor voltage rating](features/rate/RATE-9-resistor-voltage-rating.md): MPN voltage rating of a resistor against the derated working value.
+- ✅ [RATE-11 Supply pin voltage outside the part's range](features/rate/RATE-11-supply-pin-voltage-outside-the.md): Supply pin voltage outside the part's operating range or above its absolute maximum.
+- ✅ [RATE-12 Regulator input above its maximum Vin](features/rate/RATE-12-regulator-input-above-its-maximum.md): Regulator input above its maximum Vin.
 - ✅ [RATE-15 Saturation current rating](features/rate/RATE-15-saturation-current-rating.md): MPN saturation current rating of an inductor against the derated working value.
 
 ## Checks: Debug access, indicators, rework options (`DBG`)
@@ -323,6 +385,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - ✅ [NAME-1 Mixed active-low markers](features/name/NAME-1-mixed-active-low-markers.md): Active-low net names in several marker styles.
 - ✅ [NAME-2 Mixed pair naming](features/name/NAME-2-mixed-pair-naming.md): Differential pairs in several naming styles.
+- ✅ [NAME-3 Power net names without voltage when it's clearly fixed](features/name/NAME-3-power-net-names-without-voltage.md): Power net names without voltage when it's clearly fixed.
 - 🚧 [NAME-4 UART net naming](features/name/NAME-4-uart-net-naming.md): UART nets named by one end, or joining two TX or two RX pins.
 - 🚧 [NAME-5 Designator gaps](features/name/NAME-5-designator-gaps.md): Gaps in designator series on a first revision.
 - ✅ [NAME-6 Designator outside its series](features/name/NAME-6-designator-outside-its-series.md): Parts outside their sheet's designator series.
@@ -424,7 +487,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [CFG-2 Project file](features/cfg/CFG-2-project-file.md): Project file `<name>.berc.toml` or `berc.toml`: net voltages, derating, check settings, drawing settings ([docs/project-file.md](docs/project-file.md)).
 - 🚧 [CFG-3 Waivers](features/cfg/CFG-3-waivers.md): Waivers by fingerprint with reason and expiry, stale ones reported; `berc waive`.
 - 📋 [CFG-4 Open config format](features/cfg/CFG-4-open-config-format.md): File-based config format for open source.
-- 📋 [CFG-5 Custom part rules](features/cfg/CFG-5-custom-part-rules.md): Custom rules for parts in the database.
+- 🚧 [CFG-5 Custom part rules](features/cfg/CFG-5-custom-part-rules.md): Part database: datasheet figures, pin limits and required networks as TOML entries, with entries of a project over the embedded ones ([docs/part-database.md](docs/part-database.md)).
 - 📋 [CFG-6 Selection constraints](features/cfg/CFG-6-selection-constraints.md): Selection constraints in the part database: typed passive parameters, conditions on project intent, pin profiles.
 - 📋 [CFG-7 Series table](features/cfg/CFG-7-series-table.md): Series table: the meaning of a passive series (Murata GRM, KEMET T491, Vishay CRCW) as TOML data.
 - 📋 [CFG-8 Class figure table](features/cfg/CFG-8-class-figure-table.md): Class figure table: per part class, its figures, how they pass through stages and grade bands.

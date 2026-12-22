@@ -1,0 +1,507 @@
+board ser-18_shared_chip_select
+label / local CHAIN at 35.56,96.52 net /CHAIN
+label / local CHAIN at 302.26,48.26 net /CHAIN
+label / local CS_AB at 38.1,204.47 net /CS_AB
+label / local CS_AB at 66.04,35.56 net /CS_AB
+label / local CS_AB at 124.46,40.64 net /CS_AB
+label / local CS_AB at 213.36,40.64 net /CS_AB
+label / local CS_BUFFERED at 35.56,144.78 net /CS_BUFFERED
+label / local CS_BUFFERED at 66.04,43.18 net /CS_BUFFERED
+label / local CS_BUFFERED at 124.46,142.24 net /CS_BUFFERED
+label / local CS_BUFFERED at 160.02,204.47 net /CS_BUFFERED
+label / local CS_CHAIN at 35.56,91.44 net /CS_CHAIN
+label / local CS_CHAIN at 66.04,38.1 net /CS_CHAIN
+label / local CS_CHAIN at 78.74,204.47 net /CS_CHAIN
+label / local CS_CHAIN at 302.26,40.64 net /CS_CHAIN
+label / local CS_PAIR at 66.04,40.64 net /CS_PAIR
+label / local CS_PAIR at 119.38,204.47 net /CS_PAIR
+label / local CS_PAIR at 124.46,91.44 net /CS_PAIR
+label / local CS_PAIR at 213.36,91.44 net /CS_PAIR
+label / local MISO_6 at 66.04,48.26 net /MISO_6
+label / local MISO_6 at 124.46,99.06 net /MISO_6
+label / local MISO_7 at 66.04,50.8 net /MISO_7
+label / local MISO_7 at 213.36,99.06 net /MISO_7
+label / local SDO_10 at 35.56,147.32 net /SDO_10
+label / local SDO_10 at 124.46,149.86 net /SDO_10
+label / local SPI_MISO at 35.56,40.64 net /SPI_MISO
+label / local SPI_MISO at 35.56,99.06 net /SPI_MISO
+label / local SPI_MISO at 66.04,147.32 net /SPI_MISO
+label / local SPI_MISO at 124.46,48.26 net /SPI_MISO
+label / local SPI_MISO at 213.36,48.26 net /SPI_MISO
+label / local SPI_MISO at 332.74,88.9 net /SPI_MISO
+label / local SPI_MOSI at 35.56,43.18 net /SPI_MOSI
+label / local SPI_MOSI at 124.46,45.72 net /SPI_MOSI
+label / local SPI_MOSI at 124.46,96.52 net /SPI_MOSI
+label / local SPI_MOSI at 124.46,147.32 net /SPI_MOSI
+label / local SPI_MOSI at 213.36,45.72 net /SPI_MOSI
+label / local SPI_MOSI at 213.36,96.52 net /SPI_MOSI
+label / local SPI_MOSI at 302.26,45.72 net /SPI_MOSI
+label / local SPI_SCK at 35.56,38.1 net /SPI_SCK
+label / local SPI_SCK at 35.56,93.98 net /SPI_SCK
+label / local SPI_SCK at 124.46,43.18 net /SPI_SCK
+label / local SPI_SCK at 124.46,93.98 net /SPI_SCK
+label / local SPI_SCK at 124.46,144.78 net /SPI_SCK
+label / local SPI_SCK at 213.36,43.18 net /SPI_SCK
+label / local SPI_SCK at 213.36,93.98 net /SPI_SCK
+label / local SPI_SCK at 302.26,43.18 net /SPI_SCK
+label / local SPI_SCK at 302.26,88.9 net /SPI_SCK
+label / local SR_LOAD at 66.04,45.72 net /SR_LOAD
+label / local SR_LOAD at 200.66,204.47 net /SR_LOAD
+label / local SR_LOAD at 302.26,86.36 net /SR_LOAD
+label / power +3V3 at 35.56,35.56 net +3V3
+label / power +3V3 at 38.1,191.77 net +3V3
+label / power +3V3 at 66.04,91.44 net +3V3
+label / power +3V3 at 66.04,144.78 net +3V3
+label / power +3V3 at 78.74,191.77 net +3V3
+label / power +3V3 at 119.38,191.77 net +3V3
+label / power +3V3 at 154.94,40.64 net +3V3
+label / power +3V3 at 154.94,91.44 net +3V3
+label / power +3V3 at 154.94,142.24 net +3V3
+label / power +3V3 at 160.02,191.77 net +3V3
+label / power +3V3 at 200.66,191.77 net +3V3
+label / power +3V3 at 243.84,40.64 net +3V3
+label / power +3V3 at 243.84,91.44 net +3V3
+label / power +3V3 at 332.74,40.64 net +3V3
+label / power +3V3 at 332.74,86.36 net +3V3
+label / power +3V3 at 332.74,93.98 net +3V3
+label / power +3V3 at 332.74,96.52 net +3V3
+label / power +3V3 at 332.74,99.06 net +3V3
+label / power +3V3 at 332.74,101.6 net +3V3
+label / power GND at 35.56,45.72 net GND
+label / power GND at 35.56,149.86 net GND
+label / power GND at 66.04,93.98 net GND
+label / power GND at 154.94,43.18 net GND
+label / power GND at 154.94,93.98 net GND
+label / power GND at 154.94,144.78 net GND
+label / power GND at 243.84,43.18 net GND
+label / power GND at 243.84,93.98 net GND
+label / power GND at 302.26,91.44 net GND
+label / power GND at 302.26,93.98 net GND
+label / power GND at 302.26,96.52 net GND
+label / power GND at 302.26,99.06 net GND
+label / power GND at 302.26,101.6 net GND
+label / power GND at 302.26,104.14 net GND
+label / power GND at 332.74,43.18 net GND
+label / power GND at 332.74,104.14 net GND
+nc / at 63.5,53.34 pin U1 17
+nc / at 63.5,55.88 pin U1 18
+nc / at 330.2,91.44 pin U8 7
+net +3V3 class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net +3V3 kind power
+net /CHAIN class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /CHAIN kind named
+net /CS_AB class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /CS_AB kind named
+net /CS_BUFFERED class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /CS_BUFFERED kind named
+net /CS_CHAIN class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /CS_CHAIN kind named
+net /CS_PAIR class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /CS_PAIR kind named
+net /MISO_6 class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /MISO_6 kind named
+net /MISO_7 class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /MISO_7 kind named
+net /SDO_10 class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /SDO_10 kind named
+net /SPI_MISO class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /SPI_MISO kind named
+net /SPI_MOSI class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /SPI_MOSI kind named
+net /SPI_SCK class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /SPI_SCK kind named
+net /SR_LOAD class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net /SR_LOAD kind named
+net GND class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA8-Pad18) class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net unconnected-(U1-PA8-Pad18) kind unconnected
+net unconnected-(U1-PB2-Pad17) class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net unconnected-(U1-PB2-Pad17) kind unconnected
+net unconnected-(U8-~{Q7}-Pad7) class = Default @ sch ser-18_shared_chip_select.kicad_sch note "effective net class"
+net unconnected-(U8-~{Q7}-Pad7) kind unconnected
+part R1 field Value = 10k @ sch ser-18_shared_chip_select.kicad_sch
+part R1 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part R1 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part R1 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000269 line 597 at 38.1,198.12 rot 0
+part R1 value = text 10k @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch ser-18_shared_chip_select.kicad_sch
+part R2 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part R2 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part R2 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000277 line 615 at 78.74,198.12 rot 0
+part R2 value = text 10k @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch ser-18_shared_chip_select.kicad_sch
+part R3 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part R3 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part R3 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000285 line 633 at 119.38,198.12 rot 0
+part R3 value = text 10k @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch ser-18_shared_chip_select.kicad_sch
+part R4 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part R4 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part R4 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000293 line 651 at 160.02,198.12 rot 0
+part R4 value = text 10k @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch ser-18_shared_chip_select.kicad_sch
+part R5 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part R5 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part R5 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part R5 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000301 line 669 at 200.66,198.12 rot 0
+part R5 value = text 10k @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part U1 field Value = STM32G071KBTx @ sch ser-18_shared_chip_select.kicad_sch
+part U1 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part U1 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U1 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U1 lib MCU_ST_STM32G0:STM32G071KBTx sheet / symbol MCU_ST_STM32G0:STM32G071KBTx
+part U1 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000001 line 129 at 50.8,45.72 rot 0
+part U1 value = text STM32G071KBTx @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part U2 field Value = SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch
+part U2 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part U2 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U2 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U2 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U2 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000044 line 187 at 139.7,45.72 rot 0
+part U2 value = text SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part U3 field Value = SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch
+part U3 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part U3 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U3 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U3 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U3 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000065 line 223 at 228.6,45.72 rot 0
+part U3 value = text SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part U4 field Value = SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch
+part U4 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part U4 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U4 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U4 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U4 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000086 line 259 at 317.5,45.72 rot 0
+part U4 value = text SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part U5 field Value = SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch
+part U5 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part U5 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U5 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U5 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U5 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000107 line 295 at 50.8,96.52 rot 0
+part U5 value = text SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part U6 field Value = SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch
+part U6 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part U6 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U6 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U6 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U6 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000128 line 331 at 139.7,96.52 rot 0
+part U6 value = text SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part U7 field Value = SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch
+part U7 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part U7 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part U7 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U7 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U7 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U7 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000149 line 367 at 228.6,96.52 rot 0
+part U7 value = text SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part U8 field Value = 74HC165 @ sch ser-18_shared_chip_select.kicad_sch
+part U8 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part U8 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part U8 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U8 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U8 lib 74xx:74HC165 sheet / symbol 74xx:74HC165
+part U8 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000170 line 403 at 317.5,96.52 rot 0
+part U8 value = text 74HC165 @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part U9 field Value = 74LVC1G125 @ sch ser-18_shared_chip_select.kicad_sch
+part U9 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part U9 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part U9 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U9 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U9 lib 74xGxx:74LVC1G125 sheet / symbol 74xGxx:74LVC1G125
+part U9 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000230 line 528 at 50.8,147.32 rot 0
+part U9 value = text 74LVC1G125 @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+part U10 field Value = SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch
+part U10 flag dnp = no @ sch ser-18_shared_chip_select.kicad_sch
+part U10 flag exclude_from_sim = no @ sch ser-18_shared_chip_select.kicad_sch
+part U10 flag in_bom = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U10 flag on_board = yes @ sch ser-18_shared_chip_select.kicad_sch
+part U10 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U10 unit 1 sheet / uuid 5e180001-0000-4000-8000-000000000248 line 561 at 139.7,147.32 rot 0
+part U10 value = text SPI_SENSOR @ sch ser-18_shared_chip_select.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch ser-18_shared_chip_select.kicad_sch
+pin R1 2 name "" unit 1 net /CS_AB
+pin R1 2 type = passive @ sch ser-18_shared_chip_select.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch ser-18_shared_chip_select.kicad_sch
+pin R2 2 name "" unit 1 net /CS_CHAIN
+pin R2 2 type = passive @ sch ser-18_shared_chip_select.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch ser-18_shared_chip_select.kicad_sch
+pin R3 2 name "" unit 1 net /CS_PAIR
+pin R3 2 type = passive @ sch ser-18_shared_chip_select.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch ser-18_shared_chip_select.kicad_sch
+pin R4 2 name "" unit 1 net /CS_BUFFERED
+pin R4 2 type = passive @ sch ser-18_shared_chip_select.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch ser-18_shared_chip_select.kicad_sch
+pin R5 2 name "" unit 1 net /SR_LOAD
+pin R5 2 type = passive @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 4 name VDD unit 1 net +3V3
+pin U1 4 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 5 name VSS unit 1 net GND
+pin U1 5 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 7 name PA0 unit 1 net /CS_AB
+pin U1 7 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 8 name PA1 unit 1 net /CS_CHAIN
+pin U1 8 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 9 name PA2 unit 1 net /CS_PAIR
+pin U1 9 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 10 name PA3 unit 1 net /CS_BUFFERED
+pin U1 10 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 11 name PA4 unit 1 net /SR_LOAD
+pin U1 11 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 12 name PA5 unit 1 net /SPI_SCK
+pin U1 12 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 13 name PA6 unit 1 net /SPI_MISO
+pin U1 13 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 14 name PA7 unit 1 net /SPI_MOSI
+pin U1 14 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 15 name PB0 unit 1 net /MISO_6
+pin U1 15 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 16 name PB1 unit 1 net /MISO_7
+pin U1 16 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 17 name PB2 unit 1 nc net unconnected-(U1-PB2-Pad17)
+pin U1 17 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U1 18 name PA8 unit 1 nc net unconnected-(U1-PA8-Pad18)
+pin U1 18 type = bidirectional @ sch ser-18_shared_chip_select.kicad_sch
+pin U2 1 name CS unit 1 net /CS_AB
+pin U2 1 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U2 2 name SCLK unit 1 net /SPI_SCK
+pin U2 2 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U2 3 name SDI unit 1 net /SPI_MOSI
+pin U2 3 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U2 4 name SDO unit 1 net /SPI_MISO
+pin U2 4 type = tri_state @ sch ser-18_shared_chip_select.kicad_sch
+pin U2 5 name VDD unit 1 net +3V3
+pin U2 5 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U2 6 name GND unit 1 net GND
+pin U2 6 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U3 1 name CS unit 1 net /CS_AB
+pin U3 1 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U3 2 name SCLK unit 1 net /SPI_SCK
+pin U3 2 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U3 3 name SDI unit 1 net /SPI_MOSI
+pin U3 3 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U3 4 name SDO unit 1 net /SPI_MISO
+pin U3 4 type = tri_state @ sch ser-18_shared_chip_select.kicad_sch
+pin U3 5 name VDD unit 1 net +3V3
+pin U3 5 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U3 6 name GND unit 1 net GND
+pin U3 6 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U4 1 name CS unit 1 net /CS_CHAIN
+pin U4 1 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U4 2 name SCLK unit 1 net /SPI_SCK
+pin U4 2 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U4 3 name SDI unit 1 net /SPI_MOSI
+pin U4 3 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U4 4 name SDO unit 1 net /CHAIN
+pin U4 4 type = tri_state @ sch ser-18_shared_chip_select.kicad_sch
+pin U4 5 name VDD unit 1 net +3V3
+pin U4 5 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U4 6 name GND unit 1 net GND
+pin U4 6 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U5 1 name CS unit 1 net /CS_CHAIN
+pin U5 1 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U5 2 name SCLK unit 1 net /SPI_SCK
+pin U5 2 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U5 3 name SDI unit 1 net /CHAIN
+pin U5 3 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U5 4 name SDO unit 1 net /SPI_MISO
+pin U5 4 type = tri_state @ sch ser-18_shared_chip_select.kicad_sch
+pin U5 5 name VDD unit 1 net +3V3
+pin U5 5 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U5 6 name GND unit 1 net GND
+pin U5 6 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U6 1 name CS unit 1 net /CS_PAIR
+pin U6 1 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U6 2 name SCLK unit 1 net /SPI_SCK
+pin U6 2 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U6 3 name SDI unit 1 net /SPI_MOSI
+pin U6 3 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U6 4 name SDO unit 1 net /MISO_6
+pin U6 4 type = tri_state @ sch ser-18_shared_chip_select.kicad_sch
+pin U6 5 name VDD unit 1 net +3V3
+pin U6 5 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U6 6 name GND unit 1 net GND
+pin U6 6 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U7 1 name CS unit 1 net /CS_PAIR
+pin U7 1 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U7 2 name SCLK unit 1 net /SPI_SCK
+pin U7 2 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U7 3 name SDI unit 1 net /SPI_MOSI
+pin U7 3 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U7 4 name SDO unit 1 net /MISO_7
+pin U7 4 type = tri_state @ sch ser-18_shared_chip_select.kicad_sch
+pin U7 5 name VDD unit 1 net +3V3
+pin U7 5 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U7 6 name GND unit 1 net GND
+pin U7 6 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 1 name ~{PL} unit 1 net /SR_LOAD
+pin U8 1 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 2 name CP unit 1 net /SPI_SCK
+pin U8 2 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 3 name D4 unit 1 net +3V3
+pin U8 3 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 4 name D5 unit 1 net +3V3
+pin U8 4 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 5 name D6 unit 1 net +3V3
+pin U8 5 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 6 name D7 unit 1 net +3V3
+pin U8 6 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 7 name ~{Q7} unit 1 nc net unconnected-(U8-~{Q7}-Pad7)
+pin U8 7 type = output @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 8 name GND unit 1 net GND
+pin U8 8 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 9 name Q7 unit 1 net /SPI_MISO
+pin U8 9 type = output @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 10 name DS unit 1 net GND
+pin U8 10 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 11 name D0 unit 1 net GND
+pin U8 11 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 12 name D1 unit 1 net GND
+pin U8 12 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 13 name D2 unit 1 net GND
+pin U8 13 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 14 name D3 unit 1 net GND
+pin U8 14 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 15 name ~{CE} unit 1 net GND
+pin U8 15 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U8 16 name VCC unit 1 net +3V3
+pin U8 16 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U9 1 name ~{OE} unit 1 net /CS_BUFFERED
+pin U9 1 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U9 2 name A unit 1 net /SDO_10
+pin U9 2 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U9 3 name GND unit 1 net GND
+pin U9 3 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U9 4 name Y unit 1 net /SPI_MISO
+pin U9 4 type = tri_state @ sch ser-18_shared_chip_select.kicad_sch
+pin U9 5 name VCC unit 1 net +3V3
+pin U9 5 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U10 1 name CS unit 1 net /CS_BUFFERED
+pin U10 1 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U10 2 name SCLK unit 1 net /SPI_SCK
+pin U10 2 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U10 3 name SDI unit 1 net /SPI_MOSI
+pin U10 3 type = input @ sch ser-18_shared_chip_select.kicad_sch
+pin U10 4 name SDO unit 1 net /SDO_10
+pin U10 4 type = tri_state @ sch ser-18_shared_chip_select.kicad_sch
+pin U10 5 name VDD unit 1 net +3V3
+pin U10 5 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+pin U10 6 name GND unit 1 net GND
+pin U10 6 type = power_in @ sch ser-18_shared_chip_select.kicad_sch
+sheet / name "" file ser-18_shared_chip_select.kicad_sch uuid /
+source file ser-18_shared_chip_select.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:74LVC1G125 description "Single buffer gate, tri-state, low-voltage CMOS"
+symbol 74xGxx:74LVC1G125 field Description "Single buffer gate, tri-state, low-voltage CMOS"
+symbol 74xGxx:74LVC1G125 field Reference U
+symbol 74xGxx:74LVC1G125 field Value 74LVC1G125
+symbol 74xGxx:74LVC1G125 hash a64cd23f4d7ffc85
+symbol 74xGxx:74LVC1G125 pin 1 unit 1 body 1 name ~{OE} type input style line
+symbol 74xGxx:74LVC1G125 pin 2 unit 1 body 1 name A type input style line
+symbol 74xGxx:74LVC1G125 pin 3 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:74LVC1G125 pin 4 unit 1 body 1 name Y type tri_state style line
+symbol 74xGxx:74LVC1G125 pin 5 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:74LVC1G125 units 1
+symbol 74xx:74HC165 description "8-bit parallel-load shift register"
+symbol 74xx:74HC165 field Description "8-bit parallel-load shift register"
+symbol 74xx:74HC165 field Reference U
+symbol 74xx:74HC165 field Value 74HC165
+symbol 74xx:74HC165 hash 5e0a346d5f829d9b
+symbol 74xx:74HC165 pin 1 unit 1 body 1 name ~{PL} type input style line
+symbol 74xx:74HC165 pin 2 unit 1 body 1 name CP type input style line
+symbol 74xx:74HC165 pin 3 unit 1 body 1 name D4 type input style line
+symbol 74xx:74HC165 pin 4 unit 1 body 1 name D5 type input style line
+symbol 74xx:74HC165 pin 5 unit 1 body 1 name D6 type input style line
+symbol 74xx:74HC165 pin 6 unit 1 body 1 name D7 type input style line
+symbol 74xx:74HC165 pin 7 unit 1 body 1 name ~{Q7} type output style line
+symbol 74xx:74HC165 pin 8 unit 1 body 1 name GND type power_in style line
+symbol 74xx:74HC165 pin 9 unit 1 body 1 name Q7 type output style line
+symbol 74xx:74HC165 pin 10 unit 1 body 1 name DS type input style line
+symbol 74xx:74HC165 pin 11 unit 1 body 1 name D0 type input style line
+symbol 74xx:74HC165 pin 12 unit 1 body 1 name D1 type input style line
+symbol 74xx:74HC165 pin 13 unit 1 body 1 name D2 type input style line
+symbol 74xx:74HC165 pin 14 unit 1 body 1 name D3 type input style line
+symbol 74xx:74HC165 pin 15 unit 1 body 1 name ~{CE} type input style line
+symbol 74xx:74HC165 pin 16 unit 1 body 1 name VCC type power_in style line
+symbol 74xx:74HC165 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 9aa6f26bf3560823
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST_STM32G0:STM32G071KBTx description "Fixture microcontroller"
+symbol MCU_ST_STM32G0:STM32G071KBTx field Description "Fixture microcontroller"
+symbol MCU_ST_STM32G0:STM32G071KBTx field Reference U
+symbol MCU_ST_STM32G0:STM32G071KBTx field Value STM32G071KBTx
+symbol MCU_ST_STM32G0:STM32G071KBTx hash 88bbe424545745cb
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 4 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 5 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 7 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 8 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 9 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 10 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 11 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 12 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 13 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 14 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 15 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 16 unit 1 body 1 name PB1 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 17 unit 1 body 1 name PB2 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 18 unit 1 body 1 name PA8 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx units 1
+symbol Sensor_Fixture:SPI_SENSOR description "Sensor with an SPI interface"
+symbol Sensor_Fixture:SPI_SENSOR field Description "Sensor with an SPI interface"
+symbol Sensor_Fixture:SPI_SENSOR field Reference U
+symbol Sensor_Fixture:SPI_SENSOR field Value SPI_SENSOR
+symbol Sensor_Fixture:SPI_SENSOR hash ccd5ad4bd4c8769a
+symbol Sensor_Fixture:SPI_SENSOR pin 1 unit 1 body 1 name CS type input style line
+symbol Sensor_Fixture:SPI_SENSOR pin 2 unit 1 body 1 name SCLK type input style line
+symbol Sensor_Fixture:SPI_SENSOR pin 3 unit 1 body 1 name SDI type input style line
+symbol Sensor_Fixture:SPI_SENSOR pin 4 unit 1 body 1 name SDO type tri_state style line
+symbol Sensor_Fixture:SPI_SENSOR pin 5 unit 1 body 1 name VDD type power_in style line
+symbol Sensor_Fixture:SPI_SENSOR pin 6 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Fixture:SPI_SENSOR units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -1,0 +1,361 @@
+board io-3_enable_pulls
+label / local EN_NO_PULL at 22.86,27.94 net /EN_NO_PULL
+label / local EN_NO_PULL at 71.12,27.94 net /EN_NO_PULL
+label / local EN_OFF_IN_RESET at 22.86,68.58 net /EN_OFF_IN_RESET
+label / local EN_OFF_IN_RESET at 71.12,68.58 net /EN_OFF_IN_RESET
+label / local EN_ON_IN_RESET at 22.86,71.12 net /EN_ON_IN_RESET
+label / local EN_ON_IN_RESET at 119.38,68.58 net /EN_ON_IN_RESET
+label / local EN_PULLED at 22.86,30.48 net /EN_PULLED
+label / local EN_PULLED at 223.52,26.67 net /EN_PULLED
+label / local EN_PULLED at 264.16,27.94 net /EN_PULLED
+label / local EN_SERIES at 127,34.29 net /EN_SERIES
+label / local EN_SERIES at 167.64,27.94 net /EN_SERIES
+label / local EN_SERIES_DRV at 22.86,33.02 net /EN_SERIES_DRV
+label / local EN_SERIES_DRV at 127,26.67 net /EN_SERIES_DRV
+label / local EN_STATED at 167.64,68.58 net /EN_STATED
+label / local EN_STATED at 215.9,68.58 net /EN_STATED
+label / local OUT2 at 71.12,30.48 net /OUT2
+label / local OUT3 at 167.64,30.48 net /OUT3
+label / local OUT4 at 264.16,30.48 net /OUT4
+label / local OUT6 at 71.12,71.12 net /OUT6
+label / local OUT7 at 119.38,71.12 net /OUT7
+label / local OUT8 at 312.42,30.48 net /OUT8
+label / local OUT10 at 215.9,71.12 net /OUT10
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,63.5 net +3V3
+label / power +3V3 at 71.12,22.86 net +3V3
+label / power +3V3 at 71.12,63.5 net +3V3
+label / power +3V3 at 119.38,63.5 net +3V3
+label / power +3V3 at 167.64,22.86 net +3V3
+label / power +3V3 at 167.64,63.5 net +3V3
+label / power +3V3 at 215.9,63.5 net +3V3
+label / power +3V3 at 264.16,22.86 net +3V3
+label / power +3V3 at 312.42,22.86 net +3V3
+label / power +3V3 at 312.42,27.94 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 22.86,66.04 net GND
+label / power GND at 71.12,25.4 net GND
+label / power GND at 71.12,66.04 net GND
+label / power GND at 119.38,66.04 net GND
+label / power GND at 167.64,25.4 net GND
+label / power GND at 167.64,66.04 net GND
+label / power GND at 215.9,66.04 net GND
+label / power GND at 223.52,34.29 net GND
+label / power GND at 264.16,25.4 net GND
+label / power GND at 312.42,25.4 net GND
+nc / at 22.86,35.56 pin U1 6
+nc / at 22.86,38.1 pin U1 7
+nc / at 167.64,71.12 pin U9 4
+nc / at 167.64,73.66 pin U9 5
+nc / at 167.64,76.2 pin U9 6
+nc / at 167.64,78.74 pin U9 7
+net +3V3 class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net +3V3 kind power
+net /EN_NO_PULL class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /EN_NO_PULL kind named
+net /EN_OFF_IN_RESET class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /EN_OFF_IN_RESET kind named
+net /EN_ON_IN_RESET class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /EN_ON_IN_RESET kind named
+net /EN_PULLED class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /EN_PULLED kind named
+net /EN_SERIES class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /EN_SERIES kind named
+net /EN_SERIES_DRV class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /EN_SERIES_DRV kind named
+net /EN_STATED class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /EN_STATED kind named
+net /OUT2 class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /OUT2 kind named
+net /OUT3 class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /OUT3 kind named
+net /OUT4 class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /OUT4 kind named
+net /OUT6 class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /OUT6 kind named
+net /OUT7 class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /OUT7 kind named
+net /OUT8 class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /OUT8 kind named
+net /OUT10 class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net /OUT10 kind named
+net GND class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA3-Pad6) class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net unconnected-(U1-PA3-Pad6) kind unconnected
+net unconnected-(U1-PA4-Pad7) class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net unconnected-(U1-PA4-Pad7) kind unconnected
+net unconnected-(U9-PA1-Pad4) class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net unconnected-(U9-PA1-Pad4) kind unconnected
+net unconnected-(U9-PA2-Pad5) class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net unconnected-(U9-PA2-Pad5) kind unconnected
+net unconnected-(U9-PA3-Pad6) class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net unconnected-(U9-PA3-Pad6) kind unconnected
+net unconnected-(U9-PA4-Pad7) class = Default @ sch io-3_enable_pulls.kicad_sch note "effective net class"
+net unconnected-(U9-PA4-Pad7) kind unconnected
+part R1 field Value = 1k @ sch io-3_enable_pulls.kicad_sch
+part R1 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part R1 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part R1 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part R1 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000029 line 150 at 127,30.48 rot 0
+part R1 value = text 1k @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch io-3_enable_pulls.kicad_sch
+part R2 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part R2 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part R2 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part R2 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000045 line 186 at 223.52,30.48 rot 0
+part R2 value = text 10k @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part U1 field Value = MCU_IO4 @ sch io-3_enable_pulls.kicad_sch
+part U1 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part U1 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part U1 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part U1 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part U1 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U1 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000001 line 92 at 30.48,30.48 rot 0
+part U1 value = text MCU_IO4 @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part U2 field Value = SW_HIGH @ sch io-3_enable_pulls.kicad_sch
+part U2 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part U2 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part U2 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part U2 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part U2 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U2 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000018 line 124 at 78.74,30.48 rot 0
+part U2 value = text SW_HIGH @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part U3 field Value = SW_HIGH @ sch io-3_enable_pulls.kicad_sch
+part U3 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part U3 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part U3 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part U3 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part U3 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U3 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000034 line 160 at 175.26,30.48 rot 0
+part U3 value = text SW_HIGH @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part U4 field Value = SW_HIGH @ sch io-3_enable_pulls.kicad_sch
+part U4 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part U4 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part U4 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part U4 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part U4 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U4 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000051 line 202 at 271.78,30.48 rot 0
+part U4 value = text SW_HIGH @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part U5 field Value = RP2350A @ sch io-3_enable_pulls.kicad_sch
+part U5 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part U5 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part U5 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part U5 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part U5 lib MCU_RaspberryPi:RP2350A sheet / symbol MCU_RaspberryPi:RP2350A
+part U5 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000074 line 260 at 30.48,71.12 rot 0
+part U5 value = text RP2350A @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part U6 field Value = SW_HIGH @ sch io-3_enable_pulls.kicad_sch
+part U6 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part U6 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part U6 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part U6 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part U6 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U6 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000085 line 286 at 78.74,71.12 rot 0
+part U6 value = text SW_HIGH @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part U7 field Value = SW_LOW @ sch io-3_enable_pulls.kicad_sch
+part U7 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part U7 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part U7 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part U7 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part U7 lib Power_Fixture:SW_LOW sheet / symbol Power_Fixture:SW_LOW
+part U7 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000096 line 312 at 127,71.12 rot 0
+part U7 value = text SW_LOW @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part U8 field Value = SW_HIGH @ sch io-3_enable_pulls.kicad_sch
+part U8 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part U8 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part U8 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part U8 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part U8 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U8 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000062 line 228 at 320.04,30.48 rot 0
+part U8 value = text SW_HIGH @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part U9 field Value = MCU_IO4 @ sch io-3_enable_pulls.kicad_sch
+part U9 field default_gpio_state = pull_down @ sch io-3_enable_pulls.kicad_sch
+part U9 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part U9 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part U9 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part U9 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part U9 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U9 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000107 line 338 at 175.26,71.12 rot 0
+part U9 value = text MCU_IO4 @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+part U10 field Value = SW_HIGH @ sch io-3_enable_pulls.kicad_sch
+part U10 flag dnp = no @ sch io-3_enable_pulls.kicad_sch
+part U10 flag exclude_from_sim = no @ sch io-3_enable_pulls.kicad_sch
+part U10 flag in_bom = yes @ sch io-3_enable_pulls.kicad_sch
+part U10 flag on_board = yes @ sch io-3_enable_pulls.kicad_sch
+part U10 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U10 unit 1 sheet / uuid 72fd7b17-0000-4000-8000-000000000124 line 371 at 223.52,71.12 rot 0
+part U10 value = text SW_HIGH @ sch io-3_enable_pulls.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /EN_SERIES_DRV
+pin R1 1 type = passive @ sch io-3_enable_pulls.kicad_sch
+pin R1 2 name "" unit 1 net /EN_SERIES
+pin R1 2 type = passive @ sch io-3_enable_pulls.kicad_sch
+pin R2 1 name "" unit 1 net /EN_PULLED
+pin R2 1 type = passive @ sch io-3_enable_pulls.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch io-3_enable_pulls.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U1 3 name PA0 unit 1 net /EN_NO_PULL
+pin U1 3 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U1 4 name PA1 unit 1 net /EN_PULLED
+pin U1 4 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U1 5 name PA2 unit 1 net /EN_SERIES_DRV
+pin U1 5 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U1 6 name PA3 unit 1 nc net unconnected-(U1-PA3-Pad6)
+pin U1 6 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U1 7 name PA4 unit 1 nc net unconnected-(U1-PA4-Pad7)
+pin U1 7 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U2 1 name IN unit 1 net +3V3
+pin U2 1 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U2 3 name EN unit 1 net /EN_NO_PULL
+pin U2 3 type = input @ sch io-3_enable_pulls.kicad_sch
+pin U2 4 name OUT unit 1 net /OUT2
+pin U2 4 type = power_out @ sch io-3_enable_pulls.kicad_sch
+pin U3 1 name IN unit 1 net +3V3
+pin U3 1 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U3 3 name EN unit 1 net /EN_SERIES
+pin U3 3 type = input @ sch io-3_enable_pulls.kicad_sch
+pin U3 4 name OUT unit 1 net /OUT3
+pin U3 4 type = power_out @ sch io-3_enable_pulls.kicad_sch
+pin U4 1 name IN unit 1 net +3V3
+pin U4 1 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U4 3 name EN unit 1 net /EN_PULLED
+pin U4 3 type = input @ sch io-3_enable_pulls.kicad_sch
+pin U4 4 name OUT unit 1 net /OUT4
+pin U4 4 type = power_out @ sch io-3_enable_pulls.kicad_sch
+pin U5 1 name IOVDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U5 2 name GPIO0 unit 1 net /EN_OFF_IN_RESET
+pin U5 2 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U5 3 name GPIO1 unit 1 net /EN_ON_IN_RESET
+pin U5 3 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U5 61 name GND unit 1 net GND
+pin U5 61 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U6 1 name IN unit 1 net +3V3
+pin U6 1 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U6 3 name EN unit 1 net /EN_OFF_IN_RESET
+pin U6 3 type = input @ sch io-3_enable_pulls.kicad_sch
+pin U6 4 name OUT unit 1 net /OUT6
+pin U6 4 type = power_out @ sch io-3_enable_pulls.kicad_sch
+pin U7 1 name IN unit 1 net +3V3
+pin U7 1 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U7 3 name ~{EN} unit 1 net /EN_ON_IN_RESET
+pin U7 3 type = input @ sch io-3_enable_pulls.kicad_sch
+pin U7 4 name OUT unit 1 net /OUT7
+pin U7 4 type = power_out @ sch io-3_enable_pulls.kicad_sch
+pin U8 1 name IN unit 1 net +3V3
+pin U8 1 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U8 3 name EN unit 1 net +3V3
+pin U8 3 type = input @ sch io-3_enable_pulls.kicad_sch
+pin U8 4 name OUT unit 1 net /OUT8
+pin U8 4 type = power_out @ sch io-3_enable_pulls.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U9 2 name VSS unit 1 net GND
+pin U9 2 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U9 3 name PA0 unit 1 net /EN_STATED
+pin U9 3 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U9 4 name PA1 unit 1 nc net unconnected-(U9-PA1-Pad4)
+pin U9 4 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U9 5 name PA2 unit 1 nc net unconnected-(U9-PA2-Pad5)
+pin U9 5 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U9 6 name PA3 unit 1 nc net unconnected-(U9-PA3-Pad6)
+pin U9 6 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U9 7 name PA4 unit 1 nc net unconnected-(U9-PA4-Pad7)
+pin U9 7 type = bidirectional @ sch io-3_enable_pulls.kicad_sch
+pin U10 1 name IN unit 1 net +3V3
+pin U10 1 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U10 2 name GND unit 1 net GND
+pin U10 2 type = power_in @ sch io-3_enable_pulls.kicad_sch
+pin U10 3 name EN unit 1 net /EN_STATED
+pin U10 3 type = input @ sch io-3_enable_pulls.kicad_sch
+pin U10 4 name OUT unit 1 net /OUT10
+pin U10 4 type = power_out @ sch io-3_enable_pulls.kicad_sch
+sheet / name "" file io-3_enable_pulls.kicad_sch uuid /
+source file io-3_enable_pulls.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol MCU_RaspberryPi:RP2350A description "Microcontroller, two of its ports"
+symbol MCU_RaspberryPi:RP2350A field Description "Microcontroller, two of its ports"
+symbol MCU_RaspberryPi:RP2350A field Reference U
+symbol MCU_RaspberryPi:RP2350A field Value RP2350A
+symbol MCU_RaspberryPi:RP2350A hash 5635ea96d388d198
+symbol MCU_RaspberryPi:RP2350A pin 1 unit 1 body 1 name IOVDD type power_in style line
+symbol MCU_RaspberryPi:RP2350A pin 2 unit 1 body 1 name GPIO0 type bidirectional style line
+symbol MCU_RaspberryPi:RP2350A pin 3 unit 1 body 1 name GPIO1 type bidirectional style line
+symbol MCU_RaspberryPi:RP2350A pin 61 unit 1 body 1 name GND type power_in style line
+symbol MCU_RaspberryPi:RP2350A units 1
+symbol Power_Fixture:SW_HIGH description "Load switch, enable active high"
+symbol Power_Fixture:SW_HIGH field Description "Load switch, enable active high"
+symbol Power_Fixture:SW_HIGH field Reference U
+symbol Power_Fixture:SW_HIGH field Value SW_HIGH
+symbol Power_Fixture:SW_HIGH hash 58d8362c7039d6e2
+symbol Power_Fixture:SW_HIGH pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Fixture:SW_HIGH pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Fixture:SW_HIGH pin 3 unit 1 body 1 name EN type input style line
+symbol Power_Fixture:SW_HIGH pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Power_Fixture:SW_HIGH units 1
+symbol Power_Fixture:SW_LOW description "Load switch, enable active low"
+symbol Power_Fixture:SW_LOW field Description "Load switch, enable active low"
+symbol Power_Fixture:SW_LOW field Reference U
+symbol Power_Fixture:SW_LOW field Value SW_LOW
+symbol Power_Fixture:SW_LOW hash a9400a7fb7ab2178
+symbol Power_Fixture:SW_LOW pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Fixture:SW_LOW pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Fixture:SW_LOW pin 3 unit 1 body 1 name ~{EN} type input style line
+symbol Power_Fixture:SW_LOW pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Power_Fixture:SW_LOW units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

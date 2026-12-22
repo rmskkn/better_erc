@@ -1,0 +1,186 @@
+# What better_erc finds on ser-17_logic_supply.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ser-17_logic_supply"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN1_RX", "pin U1.4", "pin U2.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN1_TX", "pin U1.3", "pin U2.1"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN2_RX", "pin U3.4", "pin U4.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN2_TX", "pin U3.3", "pin U4.1"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN3_RX", "pin U5.4", "pin U6.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN3_TX", "pin U5.3", "pin U6.1"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN4_TX", "pin U7.3", "pin U8.1"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN5_RX", "pin U10.4", "pin U9.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN5_TX", "pin U10.1", "pin U9.3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U3", "part U5", "part U7", "part U9"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +5V", "part U10"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V", "part U4"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +1V8", "part U10"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-17"
+subjects = ["net /CAN1_RX", "net /CAN1_TX", "part U1", "part U2"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-17"
+subjects = ["net /CAN3_RX", "part U5", "part U6"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-17"
+subjects = ["net /CAN5_RX", "part U10", "part U9"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U10", "pin U10.5", "pin U10.6", "pin U10.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.6", "pin U2.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.6", "pin U4.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.6", "pin U6.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U8", "pin U8.6", "pin U8.7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN1_H", "pin U2.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN1_L", "pin U2.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN2_H", "pin U4.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN2_L", "pin U4.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN3_H", "pin U6.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN3_L", "pin U6.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN4_H", "pin U8.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN4_L", "pin U8.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN5_H", "pin U10.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN5_L", "pin U10.6"]

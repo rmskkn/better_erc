@@ -1,0 +1,551 @@
+board clk-1_usb_can_without_crystal
+label / local +3V3 at 40.64,43.18 net /+3V3
+label / local +3V3 at 40.64,83.82 net /+3V3
+label / local +3V3 at 40.64,124.46 net /+3V3
+label / local +3V3 at 96.52,127 net /+3V3
+label / local +3V3 at 175.26,43.18 net /+3V3
+label / local +3V3 at 175.26,93.98 net /+3V3
+label / local +3V3 at 175.26,137.16 net /+3V3
+label / local +3V3 at 231.14,45.72 net /+3V3
+label / local +3V3 at 231.14,78.74 net /+3V3
+label / local CAN3_H at 96.52,137.16 net /CAN3_H
+label / local CAN3_L at 96.52,139.7 net /CAN3_L
+label / local CAN3_RX at 40.64,139.7 net /CAN3_RX
+label / local CAN3_RX at 96.52,134.62 net /CAN3_RX
+label / local CAN3_TX at 40.64,142.24 net /CAN3_TX
+label / local CAN3_TX at 96.52,132.08 net /CAN3_TX
+label / local CAN4_H at 231.14,55.88 net /CAN4_H
+label / local CAN4_L at 231.14,58.42 net /CAN4_L
+label / local CAN4_RX at 175.26,58.42 net /CAN4_RX
+label / local CAN4_RX at 231.14,53.34 net /CAN4_RX
+label / local CAN4_TX at 175.26,60.96 net /CAN4_TX
+label / local CAN4_TX at 231.14,50.8 net /CAN4_TX
+label / local CLK4 at 231.14,83.82 net /CLK4
+label / local CLK4 at 279.4,46.99 net /CLK4
+label / local GND at 40.64,45.72 net /GND
+label / local GND at 40.64,86.36 net /GND
+label / local GND at 40.64,127 net /GND
+label / local GND at 96.52,55.88 net /GND
+label / local GND at 96.52,96.52 net /GND
+label / local GND at 96.52,129.54 net /GND
+label / local GND at 175.26,45.72 net /GND
+label / local GND at 175.26,96.52 net /GND
+label / local GND at 175.26,139.7 net /GND
+label / local GND at 231.14,48.26 net /GND
+label / local GND at 231.14,81.28 net /GND
+label / local GND at 231.14,147.32 net /GND
+label / local LED at 175.26,109.22 net /LED
+label / local LED at 279.4,97.79 net /LED
+label / local LED_A at 279.4,105.41 net /LED_A
+label / local USB1_D+ at 40.64,55.88 net /USB1_D+
+label / local USB1_D+ at 96.52,53.34 net /USB1_D+
+label / local USB1_D- at 40.64,53.34 net /USB1_D-
+label / local USB1_D- at 96.52,50.8 net /USB1_D-
+label / local USB2_D+ at 40.64,96.52 net /USB2_D+
+label / local USB2_D+ at 96.52,93.98 net /USB2_D+
+label / local USB2_D- at 40.64,93.98 net /USB2_D-
+label / local USB2_D- at 96.52,91.44 net /USB2_D-
+label / local USB6_D+ at 175.26,149.86 net /USB6_D+
+label / local USB6_D+ at 231.14,144.78 net /USB6_D+
+label / local USB6_D- at 175.26,147.32 net /USB6_D-
+label / local USB6_D- at 231.14,142.24 net /USB6_D-
+label / local VBUS at 96.52,48.26 net /VBUS
+label / local VBUS at 96.52,88.9 net /VBUS
+label / local VBUS at 231.14,139.7 net /VBUS
+label / local XIN2 at 40.64,88.9 net /XIN2
+label / local XIN2 at 137.16,87.63 net /XIN2
+label / local XIN3 at 40.64,129.54 net /XIN3
+label / local XIN3 at 137.16,128.27 net /XIN3
+label / local XIN4 at 175.26,48.26 net /XIN4
+label / local XIN4 at 279.4,54.61 net /XIN4
+label / local XOUT2 at 40.64,91.44 net /XOUT2
+label / local XOUT2 at 137.16,95.25 net /XOUT2
+label / local XOUT3 at 40.64,132.08 net /XOUT3
+label / local XOUT3 at 137.16,135.89 net /XOUT3
+nc / at 40.64,48.26 pin U1 5
+nc / at 40.64,50.8 pin U1 6
+nc / at 40.64,58.42 pin U1 45
+nc / at 40.64,60.96 pin U1 46
+nc / at 40.64,99.06 pin U2 45
+nc / at 40.64,101.6 pin U2 46
+nc / at 40.64,134.62 pin U3 32
+nc / at 40.64,137.16 pin U3 33
+nc / at 175.26,50.8 pin U4 6
+nc / at 175.26,53.34 pin U4 32
+nc / at 175.26,55.88 pin U4 33
+nc / at 175.26,99.06 pin U5 5
+nc / at 175.26,101.6 pin U5 6
+nc / at 175.26,104.14 pin U5 32
+nc / at 175.26,106.68 pin U5 33
+nc / at 175.26,111.76 pin U5 46
+nc / at 175.26,142.24 pin U6 8
+nc / at 175.26,144.78 pin U6 9
+net /+3V3 class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /CAN3_H class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /CAN3_H kind named
+net /CAN3_L class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /CAN3_L kind named
+net /CAN3_RX class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /CAN3_RX kind named
+net /CAN3_TX class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /CAN3_TX kind named
+net /CAN4_H class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /CAN4_H kind named
+net /CAN4_L class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /CAN4_L kind named
+net /CAN4_RX class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /CAN4_RX kind named
+net /CAN4_TX class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /CAN4_TX kind named
+net /CLK4 class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /CLK4 kind named
+net /GND class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /GND kind named
+net /LED class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /LED kind named
+net /LED_A class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /LED_A kind named
+net /USB1_D+ class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /USB1_D+ kind named
+net /USB1_D- class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /USB1_D- kind named
+net /USB2_D+ class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /USB2_D+ kind named
+net /USB2_D- class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /USB2_D- kind named
+net /USB6_D+ class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /USB6_D+ kind named
+net /USB6_D- class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /USB6_D- kind named
+net /VBUS class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /VBUS kind named
+net /XIN2 class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /XIN2 kind named
+net /XIN3 class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /XIN3 kind named
+net /XIN4 class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /XIN4 kind named
+net /XOUT2 class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /XOUT2 kind named
+net /XOUT3 class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net /XOUT3 kind named
+net unconnected-(U1-PB8-Pad45) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U1-PB8-Pad45) kind unconnected
+net unconnected-(U1-PB9-Pad46) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U1-PB9-Pad46) kind unconnected
+net unconnected-(U1-PD0-OSC_IN-Pad5) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U1-PD0-OSC_IN-Pad5) kind unconnected
+net unconnected-(U1-PD1-OSC_OUT-Pad6) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U1-PD1-OSC_OUT-Pad6) kind unconnected
+net unconnected-(U2-PB8-Pad45) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U2-PB8-Pad45) kind unconnected
+net unconnected-(U2-PB9-Pad46) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U2-PB9-Pad46) kind unconnected
+net unconnected-(U3-PA11-Pad32) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U3-PA11-Pad32) kind unconnected
+net unconnected-(U3-PA12-Pad33) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U3-PA12-Pad33) kind unconnected
+net unconnected-(U4-PA11-Pad32) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U4-PA11-Pad32) kind unconnected
+net unconnected-(U4-PA12-Pad33) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U4-PA12-Pad33) kind unconnected
+net unconnected-(U4-PD1-OSC_OUT-Pad6) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U4-PD1-OSC_OUT-Pad6) kind unconnected
+net unconnected-(U5-PA11-Pad32) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U5-PA11-Pad32) kind unconnected
+net unconnected-(U5-PA12-Pad33) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U5-PA12-Pad33) kind unconnected
+net unconnected-(U5-PB9-Pad46) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U5-PB9-Pad46) kind unconnected
+net unconnected-(U5-PD0-OSC_IN-Pad5) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U5-PD0-OSC_IN-Pad5) kind unconnected
+net unconnected-(U5-PD1-OSC_OUT-Pad6) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U5-PD1-OSC_OUT-Pad6) kind unconnected
+net unconnected-(U6-PF0-OSC_IN-Pad8) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U6-PF0-OSC_IN-Pad8) kind unconnected
+net unconnected-(U6-PF1-OSC_OUT-Pad9) class = Default @ sch clk-1_usb_can_without_crystal.kicad_sch note "effective net class"
+net unconnected-(U6-PF1-OSC_OUT-Pad9) kind unconnected
+part J1 field Description = "USB connector" @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J1 field Value = USB @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J1 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J1 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J1 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J1 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J1 lib Fixture:USB sheet / symbol Fixture:USB
+part J1 unit 1 sheet / uuid 5a110017-0000-4000-8000-000000000000 line 212 at 116.84,50.8 rot 0
+part J1 value = text USB @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part J2 field Description = "USB connector" @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J2 field Value = USB @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J2 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J2 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J2 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J2 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J2 lib Fixture:USB sheet / symbol Fixture:USB
+part J2 unit 1 sheet / uuid 5a110031-0000-4000-8000-000000000000 line 240 at 116.84,91.44 rot 0
+part J2 value = text USB @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part J6 field Description = "USB connector" @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J6 field Value = USB @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J6 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J6 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J6 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J6 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part J6 lib Fixture:USB sheet / symbol Fixture:USB
+part J6 unit 1 sheet / uuid 5a1100af-0000-4000-8000-000000000000 line 393 at 251.46,142.24 rot 0
+part J6 value = text USB @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R1 field Value = 33R @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R1 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R1 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R1 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R1 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R1 lib Fixture:R sheet / symbol Fixture:R
+part R1 unit 1 sheet / uuid 5a110085-0000-4000-8000-000000000000 line 343 at 279.4,50.8 rot 0
+part R1 value = qty 33 ohm @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R2 field Value = 1k @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R2 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R2 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R2 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R2 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part R2 lib Fixture:R sheet / symbol Fixture:R
+part R2 unit 1 sheet / uuid 5a11009b-0000-4000-8000-000000000000 line 369 at 279.4,101.6 rot 0
+part R2 value = text 1k @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U1 field Value = STM32F103C8T6 @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U1 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U1 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U1 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U1 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U1 lib Fixture:F103 sheet / symbol Fixture:F103
+part U1 unit 1 sheet / uuid 5a11000a-0000-4000-8000-000000000000 line 196 at 60.96,50.8 rot 0
+part U1 value = text STM32F103C8T6 @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part U2 field Description = Microcontroller @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U2 field Value = STM32F103C8T6 @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U2 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U2 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U2 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U2 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U2 lib Fixture:F103 sheet / symbol Fixture:F103
+part U2 unit 1 sheet / uuid 5a110024-0000-4000-8000-000000000000 line 224 at 60.96,91.44 rot 0
+part U2 value = text STM32F103C8T6 @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part U3 field Description = Microcontroller @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U3 field Value = STM32F103C8T6 @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U3 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U3 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U3 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U3 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U3 lib Fixture:F103 sheet / symbol Fixture:F103
+part U3 unit 1 sheet / uuid 5a110043-0000-4000-8000-000000000000 line 262 at 60.96,132.08 rot 0
+part U3 value = text STM32F103C8T6 @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part U4 field Description = Microcontroller @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U4 field Value = STM32F103C8T6 @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U4 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U4 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U4 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U4 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U4 lib Fixture:F103 sheet / symbol Fixture:F103
+part U4 unit 1 sheet / uuid 5a110066-0000-4000-8000-000000000000 line 302 at 195.58,50.8 rot 0
+part U4 value = text STM32F103C8T6 @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part U5 field Description = Microcontroller @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U5 field Value = STM32F103C8T6 @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U5 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U5 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U5 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U5 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U5 lib Fixture:F103 sheet / symbol Fixture:F103
+part U5 unit 1 sheet / uuid 5a110090-0000-4000-8000-000000000000 line 353 at 195.58,101.6 rot 0
+part U5 value = text STM32F103C8T6 @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part U6 field Description = Microcontroller @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U6 field Value = STM32G0B1CETx @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U6 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U6 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U6 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U6 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U6 lib Fixture:G0B1 sheet / symbol Fixture:G0B1
+part U6 unit 1 sheet / uuid 5a1100a4-0000-4000-8000-000000000000 line 379 at 195.58,142.24 rot 0
+part U6 value = text STM32G0B1CETx @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part U13 field Description = "CAN transceiver" @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U13 field Value = CAN @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U13 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U13 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U13 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U13 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U13 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U13 unit 1 sheet / uuid 5a110052-0000-4000-8000-000000000000 line 278 at 116.84,132.08 rot 0
+part U13 value = text CAN @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part U14 field Description = "CAN transceiver" @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U14 field Value = CAN @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U14 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U14 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U14 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U14 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part U14 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U14 unit 1 sheet / uuid 5a110075-0000-4000-8000-000000000000 line 318 at 251.46,50.8 rot 0
+part U14 value = text CAN @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part X1 field Description = Oscillator @ sch clk-1_usb_can_without_crystal.kicad_sch
+part X1 field Value = 8MHz @ sch clk-1_usb_can_without_crystal.kicad_sch
+part X1 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part X1 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part X1 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part X1 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part X1 lib Fixture:OSC sheet / symbol Fixture:OSC
+part X1 unit 1 sheet / uuid 5a11007f-0000-4000-8000-000000000000 line 332 at 251.46,81.28 rot 0
+part X1 value = qty 8000000 Hz @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part Y1 field Description = Crystal @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y1 field Value = 8MHz @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y1 flag dnp = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y1 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y1 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y1 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y1 lib Fixture:XTAL sheet / symbol Fixture:XTAL
+part Y1 unit 1 sheet / uuid 5a110038-0000-4000-8000-000000000000 line 252 at 137.16,91.44 rot 0
+part Y1 value = qty 8000000 Hz @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+part Y2 field Description = Crystal @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y2 field Value = 8MHz @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y2 flag dnp = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y2 flag exclude_from_sim = no @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y2 flag in_bom = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y2 flag on_board = yes @ sch clk-1_usb_can_without_crystal.kicad_sch
+part Y2 lib Fixture:XTAL sheet / symbol Fixture:XTAL
+part Y2 unit 1 sheet / uuid 5a11005b-0000-4000-8000-000000000000 line 292 at 137.16,132.08 rot 0
+part Y2 value = qty 8000000 Hz @ sch clk-1_usb_can_without_crystal.kicad_sch note "from the Value field"
+pin J1 1 name VBUS unit 1 net /VBUS
+pin J1 1 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J1 2 name D- unit 1 net /USB1_D-
+pin J1 2 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J1 3 name D+ unit 1 net /USB1_D+
+pin J1 3 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J1 5 name GND unit 1 net /GND
+pin J1 5 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J2 1 name VBUS unit 1 net /VBUS
+pin J2 1 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J2 2 name D- unit 1 net /USB2_D-
+pin J2 2 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J2 3 name D+ unit 1 net /USB2_D+
+pin J2 3 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J2 5 name GND unit 1 net /GND
+pin J2 5 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J6 1 name VBUS unit 1 net /VBUS
+pin J6 1 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J6 2 name D- unit 1 net /USB6_D-
+pin J6 2 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J6 3 name D+ unit 1 net /USB6_D+
+pin J6 3 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin J6 5 name GND unit 1 net /GND
+pin J6 5 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin R1 1 name "" unit 1 net /CLK4
+pin R1 1 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin R1 2 name "" unit 1 net /XIN4
+pin R1 2 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin R2 1 name "" unit 1 net /LED
+pin R2 1 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin R2 2 name "" unit 1 net /LED_A
+pin R2 2 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U1 5 name PD0-OSC_IN unit 1 nc net unconnected-(U1-PD0-OSC_IN-Pad5)
+pin U1 5 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U1 6 name PD1-OSC_OUT unit 1 nc net unconnected-(U1-PD1-OSC_OUT-Pad6)
+pin U1 6 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U1 23 name VSS unit 1 net /GND
+pin U1 23 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U1 24 name VDD unit 1 net /+3V3
+pin U1 24 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U1 32 name PA11 unit 1 net /USB1_D-
+pin U1 32 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U1 33 name PA12 unit 1 net /USB1_D+
+pin U1 33 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U1 45 name PB8 unit 1 nc net unconnected-(U1-PB8-Pad45)
+pin U1 45 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U1 46 name PB9 unit 1 nc net unconnected-(U1-PB9-Pad46)
+pin U1 46 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U2 5 name PD0-OSC_IN unit 1 net /XIN2
+pin U2 5 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U2 6 name PD1-OSC_OUT unit 1 net /XOUT2
+pin U2 6 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U2 23 name VSS unit 1 net /GND
+pin U2 23 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U2 24 name VDD unit 1 net /+3V3
+pin U2 24 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U2 32 name PA11 unit 1 net /USB2_D-
+pin U2 32 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U2 33 name PA12 unit 1 net /USB2_D+
+pin U2 33 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U2 45 name PB8 unit 1 nc net unconnected-(U2-PB8-Pad45)
+pin U2 45 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U2 46 name PB9 unit 1 nc net unconnected-(U2-PB9-Pad46)
+pin U2 46 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U3 5 name PD0-OSC_IN unit 1 net /XIN3
+pin U3 5 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U3 6 name PD1-OSC_OUT unit 1 net /XOUT3
+pin U3 6 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U3 23 name VSS unit 1 net /GND
+pin U3 23 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U3 24 name VDD unit 1 net /+3V3
+pin U3 24 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U3 32 name PA11 unit 1 nc net unconnected-(U3-PA11-Pad32)
+pin U3 32 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U3 33 name PA12 unit 1 nc net unconnected-(U3-PA12-Pad33)
+pin U3 33 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U3 45 name PB8 unit 1 net /CAN3_RX
+pin U3 45 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U3 46 name PB9 unit 1 net /CAN3_TX
+pin U3 46 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U4 5 name PD0-OSC_IN unit 1 net /XIN4
+pin U4 5 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U4 6 name PD1-OSC_OUT unit 1 nc net unconnected-(U4-PD1-OSC_OUT-Pad6)
+pin U4 6 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U4 23 name VSS unit 1 net /GND
+pin U4 23 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U4 24 name VDD unit 1 net /+3V3
+pin U4 24 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U4 32 name PA11 unit 1 nc net unconnected-(U4-PA11-Pad32)
+pin U4 32 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U4 33 name PA12 unit 1 nc net unconnected-(U4-PA12-Pad33)
+pin U4 33 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U4 45 name PB8 unit 1 net /CAN4_RX
+pin U4 45 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U4 46 name PB9 unit 1 net /CAN4_TX
+pin U4 46 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U5 5 name PD0-OSC_IN unit 1 nc net unconnected-(U5-PD0-OSC_IN-Pad5)
+pin U5 5 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U5 6 name PD1-OSC_OUT unit 1 nc net unconnected-(U5-PD1-OSC_OUT-Pad6)
+pin U5 6 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U5 23 name VSS unit 1 net /GND
+pin U5 23 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U5 24 name VDD unit 1 net /+3V3
+pin U5 24 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U5 32 name PA11 unit 1 nc net unconnected-(U5-PA11-Pad32)
+pin U5 32 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U5 33 name PA12 unit 1 nc net unconnected-(U5-PA12-Pad33)
+pin U5 33 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U5 45 name PB8 unit 1 net /LED
+pin U5 45 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U5 46 name PB9 unit 1 nc net unconnected-(U5-PB9-Pad46)
+pin U5 46 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U6 6 name VDD unit 1 net /+3V3
+pin U6 6 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U6 7 name VSS unit 1 net /GND
+pin U6 7 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U6 8 name PF0-OSC_IN unit 1 nc net unconnected-(U6-PF0-OSC_IN-Pad8)
+pin U6 8 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U6 9 name PF1-OSC_OUT unit 1 nc net unconnected-(U6-PF1-OSC_OUT-Pad9)
+pin U6 9 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U6 33 name PA11[PA9] unit 1 net /USB6_D-
+pin U6 33 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U6 34 name PA12[PA10] unit 1 net /USB6_D+
+pin U6 34 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U13 1 name TXD unit 1 net /CAN3_TX
+pin U13 1 type = input @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U13 2 name GND unit 1 net /GND
+pin U13 2 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U13 3 name VCC unit 1 net /+3V3
+pin U13 3 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U13 4 name RXD unit 1 net /CAN3_RX
+pin U13 4 type = output @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U13 6 name CANL unit 1 net /CAN3_L
+pin U13 6 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U13 7 name CANH unit 1 net /CAN3_H
+pin U13 7 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U14 1 name TXD unit 1 net /CAN4_TX
+pin U14 1 type = input @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U14 2 name GND unit 1 net /GND
+pin U14 2 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U14 3 name VCC unit 1 net /+3V3
+pin U14 3 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U14 4 name RXD unit 1 net /CAN4_RX
+pin U14 4 type = output @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U14 6 name CANL unit 1 net /CAN4_L
+pin U14 6 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin U14 7 name CANH unit 1 net /CAN4_H
+pin U14 7 type = bidirectional @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin X1 2 name GND unit 1 net /GND
+pin X1 2 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin X1 3 name OUT unit 1 net /CLK4
+pin X1 3 type = output @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin X1 4 name VDD unit 1 net /+3V3
+pin X1 4 type = power_in @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin Y1 1 name "" unit 1 net /XIN2
+pin Y1 1 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin Y1 2 name "" unit 1 net /XOUT2
+pin Y1 2 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin Y2 1 name "" unit 1 net /XIN3
+pin Y2 1 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+pin Y2 2 name "" unit 1 net /XOUT3
+pin Y2 2 type = passive @ sch clk-1_usb_can_without_crystal.kicad_sch
+sheet / name "" file clk-1_usb_can_without_crystal.kicad_sch uuid /
+source file clk-1_usb_can_without_crystal.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:CAN description "CAN transceiver"
+symbol Fixture:CAN field Description "CAN transceiver"
+symbol Fixture:CAN field Reference U
+symbol Fixture:CAN field Value CAN
+symbol Fixture:CAN hash 3e6ca748f4197ba7
+symbol Fixture:CAN pin 1 unit 1 body 1 name TXD type input style line
+symbol Fixture:CAN pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:CAN pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Fixture:CAN pin 4 unit 1 body 1 name RXD type output style line
+symbol Fixture:CAN pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Fixture:CAN pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Fixture:CAN units 1
+symbol Fixture:F103 description Microcontroller
+symbol Fixture:F103 field Description Microcontroller
+symbol Fixture:F103 field Reference U
+symbol Fixture:F103 field Value F103
+symbol Fixture:F103 hash cef2c19940c26595
+symbol Fixture:F103 pin 5 unit 1 body 1 name PD0-OSC_IN type bidirectional style line
+symbol Fixture:F103 pin 6 unit 1 body 1 name PD1-OSC_OUT type bidirectional style line
+symbol Fixture:F103 pin 23 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:F103 pin 24 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:F103 pin 32 unit 1 body 1 name PA11 type bidirectional style line
+symbol Fixture:F103 pin 33 unit 1 body 1 name PA12 type bidirectional style line
+symbol Fixture:F103 pin 45 unit 1 body 1 name PB8 type bidirectional style line
+symbol Fixture:F103 pin 46 unit 1 body 1 name PB9 type bidirectional style line
+symbol Fixture:F103 units 1
+symbol Fixture:G0B1 description Microcontroller
+symbol Fixture:G0B1 field Description Microcontroller
+symbol Fixture:G0B1 field Reference U
+symbol Fixture:G0B1 field Value G0B1
+symbol Fixture:G0B1 hash 80ada9e163b1a638
+symbol Fixture:G0B1 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:G0B1 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:G0B1 pin 8 unit 1 body 1 name PF0-OSC_IN type bidirectional style line
+symbol Fixture:G0B1 pin 9 unit 1 body 1 name PF1-OSC_OUT type bidirectional style line
+symbol Fixture:G0B1 pin 33 unit 1 body 1 name PA11[PA9] type bidirectional style line
+symbol Fixture:G0B1 pin 34 unit 1 body 1 name PA12[PA10] type bidirectional style line
+symbol Fixture:G0B1 units 1
+symbol Fixture:OSC description Oscillator
+symbol Fixture:OSC field Description Oscillator
+symbol Fixture:OSC field Reference X
+symbol Fixture:OSC field Value OSC
+symbol Fixture:OSC hash 6e49ef82088300af
+symbol Fixture:OSC pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:OSC pin 3 unit 1 body 1 name OUT type output style line
+symbol Fixture:OSC pin 4 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:OSC units 1
+symbol Fixture:R description Resistor
+symbol Fixture:R field Description Resistor
+symbol Fixture:R field Reference R
+symbol Fixture:R field Value R
+symbol Fixture:R hash 448da3f7f9000746
+symbol Fixture:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:R units 1
+symbol Fixture:USB description "USB connector"
+symbol Fixture:USB field Description "USB connector"
+symbol Fixture:USB field Reference J
+symbol Fixture:USB field Value USB
+symbol Fixture:USB hash d16f7ff5fd293c4e
+symbol Fixture:USB pin 1 unit 1 body 1 name VBUS type passive style line
+symbol Fixture:USB pin 2 unit 1 body 1 name D- type passive style line
+symbol Fixture:USB pin 3 unit 1 body 1 name D+ type passive style line
+symbol Fixture:USB pin 5 unit 1 body 1 name GND type passive style line
+symbol Fixture:USB units 1
+symbol Fixture:XTAL description Crystal
+symbol Fixture:XTAL field Description Crystal
+symbol Fixture:XTAL field Reference Y
+symbol Fixture:XTAL field Value XTAL
+symbol Fixture:XTAL hash b2a993390ae56481
+symbol Fixture:XTAL pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:XTAL pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:XTAL units 1

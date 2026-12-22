@@ -20,7 +20,7 @@ References used throughout:
 |---|---|---|
 | [`NAME-1` Inconsistent naming of inverted signals: suggest one notation](name-1.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`NAME-2` Inconsistent naming of differential pairs: suggest one notation](name-2.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`NAME-3` Power net names without voltage when it's clearly fixed (DC-DC or LDO output, USB 2, Type-C with 5k1)](name-3.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`NAME-3` Power net names without voltage when it's clearly fixed (DC-DC or LDO output, USB 2, Type-C with 5k1)](name-3.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`NAME-4` UART: suggest `X_TX_Y_RX` style names](name-4.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`NAME-5` Gaps in designator series on rev A or standalone ≈ NAME-6](name-5.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`NAME-6` Suggest per page designators; highlight missing ones](name-6.md) | suggestion | <span class="berc-dot berc-done">●</span> done |

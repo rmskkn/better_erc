@@ -1,0 +1,165 @@
+# What better_erc finds on pin-9_tvs_clamp.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board pin-9_tvs_clamp"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V_IN"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +36V_IN"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_AUX"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_FILT"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_IN"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_OUT"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +36V_IN"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V_FILT"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V_IN"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW1", "part U1"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW3", "part U3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +24V_IN", "pin J1.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +36V_IN", "pin J3.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V_AUX", "pin J4.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V_IN", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +36V_IN", "pin J3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V_IN", "pin J2.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +24V_IN", "part J1", "part U1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +36V_IN", "part J3", "part U3"]
+
+[[finding]]
+check = "PIN-9"
+subjects = ["net +24V_IN", "part D1"]
+
+[[finding]]
+check = "PIN-9"
+subjects = ["net +5V_IN", "part D2"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V_IN"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +36V_IN"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_AUX"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_FILT"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_IN"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_OUT"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

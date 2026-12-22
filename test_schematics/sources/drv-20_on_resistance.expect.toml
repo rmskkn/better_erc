@@ -1,0 +1,97 @@
+# What better_erc finds on drv-20_on_resistance.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board drv-20_on_resistance"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3_SENS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRV-1"
+subjects = ["net /GATE5", "part Q5"]
+
+[[finding]]
+check = "DRV-20"
+subjects = ["net /GATE1", "part Q1"]
+
+[[finding]]
+check = "DRV-20"
+subjects = ["net /GATE4", "part Q4"]
+
+[[finding]]
+check = "DRV-5"
+subjects = ["net /GATE3", "part Q3"]
+
+[[finding]]
+check = "DRV-9"
+subjects = ["net /COIL1", "part K1"]
+
+[[finding]]
+check = "DRV-9"
+subjects = ["net /COIL2", "part K2"]
+
+[[finding]]
+check = "DRV-9"
+subjects = ["net /COIL5", "part K3"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE1", "part Q1"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE2", "part Q2"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE3", "part Q3"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE4", "part Q4"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE5", "part Q5"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3_SENS", "pin J2.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3_SENS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

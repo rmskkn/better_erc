@@ -1,0 +1,353 @@
+board drv-20_on_resistance
+label / local +3V3_SENS at 91.44,73.66 net /+3V3_SENS
+label / local +3V3_SENS at 147.32,72.39 net /+3V3_SENS
+label / local COIL1 at 91.44,38.1 net /COIL1
+label / local COIL1 at 139.7,38.1 net /COIL1
+label / local COIL2 at 187.96,38.1 net /COIL2
+label / local COIL2 at 236.22,38.1 net /COIL2
+label / local COIL5 at 187.96,73.66 net /COIL5
+label / local COIL5 at 236.22,73.66 net /COIL5
+label / local GATE1 at 43.18,38.1 net /GATE1
+label / local GATE1 at 91.44,33.02 net /GATE1
+label / local GATE2 at 43.18,40.64 net /GATE2
+label / local GATE2 at 187.96,33.02 net /GATE2
+label / local GATE3 at 43.18,43.18 net /GATE3
+label / local GATE3 at 284.48,33.02 net /GATE3
+label / local GATE4 at 43.18,45.72 net /GATE4
+label / local GATE4 at 91.44,68.58 net /GATE4
+label / local GATE5 at 43.18,48.26 net /GATE5
+label / local GATE5 at 187.96,68.58 net /GATE5
+label / local OUT3 at 50.8,72.39 net /OUT3
+label / local OUT3 at 284.48,38.1 net /OUT3
+label / local OUT3 at 340.36,44.45 net /OUT3
+label / power +3V3 at 43.18,33.02 net +3V3
+label / power +3V3 at 91.44,71.12 net +3V3
+label / power +3V3 at 340.36,36.83 net +3V3
+label / power +12V at 139.7,35.56 net +12V
+label / power +12V at 236.22,35.56 net +12V
+label / power +12V at 236.22,71.12 net +12V
+label / power GND at 43.18,35.56 net GND
+label / power GND at 50.8,80.01 net GND
+label / power GND at 91.44,35.56 net GND
+label / power GND at 147.32,80.01 net GND
+label / power GND at 187.96,35.56 net GND
+label / power GND at 187.96,71.12 net GND
+label / power GND at 284.48,35.56 net GND
+nc / at 139.7,40.64 pin K1 3
+nc / at 139.7,43.18 pin K1 4
+nc / at 139.7,45.72 pin K1 5
+nc / at 236.22,40.64 pin K2 3
+nc / at 236.22,43.18 pin K2 4
+nc / at 236.22,45.72 pin K2 5
+nc / at 236.22,76.2 pin K3 3
+nc / at 236.22,78.74 pin K3 4
+nc / at 236.22,81.28 pin K3 5
+net +3V3 class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net +3V3 kind power
+net +12V class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net +12V kind power
+net /+3V3_SENS class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net /+3V3_SENS kind named
+net /COIL1 class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net /COIL1 kind named
+net /COIL2 class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net /COIL2 kind named
+net /COIL5 class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net /COIL5 kind named
+net /GATE1 class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net /GATE1 kind named
+net /GATE2 class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net /GATE2 kind named
+net /GATE3 class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net /GATE3 kind named
+net /GATE4 class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net /GATE4 kind named
+net /GATE5 class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net /GATE5 kind named
+net /OUT3 class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net /OUT3 kind named
+net GND class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(K1-Pad3) class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net unconnected-(K1-Pad3) kind unconnected
+net unconnected-(K1-Pad4) class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net unconnected-(K1-Pad4) kind unconnected
+net unconnected-(K1-Pad5) class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net unconnected-(K1-Pad5) kind unconnected
+net unconnected-(K2-Pad3) class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net unconnected-(K2-Pad3) kind unconnected
+net unconnected-(K2-Pad4) class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net unconnected-(K2-Pad4) kind unconnected
+net unconnected-(K2-Pad5) class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net unconnected-(K2-Pad5) kind unconnected
+net unconnected-(K3-Pad3) class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net unconnected-(K3-Pad3) kind unconnected
+net unconnected-(K3-Pad4) class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net unconnected-(K3-Pad4) kind unconnected
+net unconnected-(K3-Pad5) class = Default @ sch drv-20_on_resistance.kicad_sch note "effective net class"
+net unconnected-(K3-Pad5) kind unconnected
+part J1 field Value = LOAD @ sch drv-20_on_resistance.kicad_sch
+part J1 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part J1 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part J1 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part J1 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000072 line 258 at 50.8,76.2 rot 0
+part J1 value = text LOAD @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part J2 field Value = LOAD @ sch drv-20_on_resistance.kicad_sch
+part J2 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part J2 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part J2 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part J2 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000086 line 292 at 147.32,76.2 rot 0
+part J2 value = text LOAD @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part K1 field Value = G5V-1 @ sch drv-20_on_resistance.kicad_sch
+part K1 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part K1 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part K1 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part K1 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part K1 lib Relay:G5V-1 sheet / symbol Relay:G5V-1
+part K1 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000026 line 162 at 147.32,40.64 rot 0
+part K1 value = text G5V-1 @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part K2 field Value = G5V-1 @ sch drv-20_on_resistance.kicad_sch
+part K2 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part K2 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part K2 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part K2 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part K2 lib Relay:G5V-1 sheet / symbol Relay:G5V-1
+part K2 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000046 line 202 at 243.84,40.64 rot 0
+part K2 value = text G5V-1 @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part K3 field Value = G5V-1 @ sch drv-20_on_resistance.kicad_sch
+part K3 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part K3 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part K3 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part K3 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part K3 lib Relay:G5V-1 sheet / symbol Relay:G5V-1
+part K3 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000100 line 326 at 243.84,76.2 rot 0
+part K3 value = text G5V-1 @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part Q1 field Value = BSS138W-7-F @ sch drv-20_on_resistance.kicad_sch
+part Q1 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part Q1 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part Q1 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part Q1 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q1 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000018 line 144 at 99.06,40.64 rot 0
+part Q1 value = text BSS138W-7-F @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part Q2 field Value = SSM3K16FV @ sch drv-20_on_resistance.kicad_sch
+part Q2 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part Q2 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part Q2 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part Q2 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q2 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000038 line 184 at 195.58,40.64 rot 0
+part Q2 value = text SSM3K16FV @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part Q3 field Value = BSS138W-7-F @ sch drv-20_on_resistance.kicad_sch
+part Q3 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part Q3 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part Q3 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part Q3 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part Q3 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q3 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000058 line 224 at 292.1,40.64 rot 0
+part Q3 value = text BSS138W-7-F @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part Q4 field Value = SLMT330V3CP @ sch drv-20_on_resistance.kicad_sch
+part Q4 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part Q4 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part Q4 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part Q4 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part Q4 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
+part Q4 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000078 line 274 at 99.06,76.2 rot 0
+part Q4 value = text SLMT330V3CP @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part Q5 field Value = PSMN4R8-100BSE @ sch drv-20_on_resistance.kicad_sch
+part Q5 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part Q5 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part Q5 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part Q5 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part Q5 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q5 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000092 line 308 at 195.58,76.2 rot 0
+part Q5 value = text PSMN4R8-100BSE @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch drv-20_on_resistance.kicad_sch
+part R1 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part R1 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part R1 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part R1 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000066 line 242 at 340.36,40.64 rot 0
+part R1 value = text 10k @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+part U1 field Value = STM32 @ sch drv-20_on_resistance.kicad_sch
+part U1 flag dnp = no @ sch drv-20_on_resistance.kicad_sch
+part U1 flag exclude_from_sim = no @ sch drv-20_on_resistance.kicad_sch
+part U1 flag in_bom = yes @ sch drv-20_on_resistance.kicad_sch
+part U1 flag on_board = yes @ sch drv-20_on_resistance.kicad_sch
+part U1 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U1 unit 1 sheet / uuid d0200001-0000-4000-8000-000000000001 line 112 at 50.8,40.64 rot 0
+part U1 value = text STM32 @ sch drv-20_on_resistance.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /OUT3
+pin J1 1 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /+3V3_SENS
+pin J2 1 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K1 1 name "" unit 1 net +12V
+pin K1 1 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K1 2 name "" unit 1 net /COIL1
+pin K1 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K1 3 name "" unit 1 nc net unconnected-(K1-Pad3)
+pin K1 3 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K1 4 name "" unit 1 nc net unconnected-(K1-Pad4)
+pin K1 4 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K1 5 name "" unit 1 nc net unconnected-(K1-Pad5)
+pin K1 5 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K2 1 name "" unit 1 net +12V
+pin K2 1 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K2 2 name "" unit 1 net /COIL2
+pin K2 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K2 3 name "" unit 1 nc net unconnected-(K2-Pad3)
+pin K2 3 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K2 4 name "" unit 1 nc net unconnected-(K2-Pad4)
+pin K2 4 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K2 5 name "" unit 1 nc net unconnected-(K2-Pad5)
+pin K2 5 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K3 1 name "" unit 1 net +12V
+pin K3 1 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K3 2 name "" unit 1 net /COIL5
+pin K3 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K3 3 name "" unit 1 nc net unconnected-(K3-Pad3)
+pin K3 3 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K3 4 name "" unit 1 nc net unconnected-(K3-Pad4)
+pin K3 4 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin K3 5 name "" unit 1 nc net unconnected-(K3-Pad5)
+pin K3 5 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin Q1 1 name G unit 1 net /GATE1
+pin Q1 1 type = input @ sch drv-20_on_resistance.kicad_sch
+pin Q1 2 name S unit 1 net GND
+pin Q1 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin Q1 3 name D unit 1 net /COIL1
+pin Q1 3 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin Q2 1 name G unit 1 net /GATE2
+pin Q2 1 type = input @ sch drv-20_on_resistance.kicad_sch
+pin Q2 2 name S unit 1 net GND
+pin Q2 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin Q2 3 name D unit 1 net /COIL2
+pin Q2 3 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin Q3 1 name G unit 1 net /GATE3
+pin Q3 1 type = input @ sch drv-20_on_resistance.kicad_sch
+pin Q3 2 name S unit 1 net GND
+pin Q3 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin Q3 3 name D unit 1 net /OUT3
+pin Q3 3 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin Q4 1 name G unit 1 net /GATE4
+pin Q4 1 type = input @ sch drv-20_on_resistance.kicad_sch
+pin Q4 2 name S unit 1 net +3V3
+pin Q4 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin Q4 3 name D unit 1 net /+3V3_SENS
+pin Q4 3 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin Q5 1 name G unit 1 net /GATE5
+pin Q5 1 type = input @ sch drv-20_on_resistance.kicad_sch
+pin Q5 2 name S unit 1 net GND
+pin Q5 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin Q5 3 name D unit 1 net /COIL5
+pin Q5 3 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin R1 2 name "" unit 1 net /OUT3
+pin R1 2 type = passive @ sch drv-20_on_resistance.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch drv-20_on_resistance.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch drv-20_on_resistance.kicad_sch
+pin U1 3 name PA0 unit 1 net /GATE1
+pin U1 3 type = bidirectional @ sch drv-20_on_resistance.kicad_sch
+pin U1 4 name PA1 unit 1 net /GATE2
+pin U1 4 type = bidirectional @ sch drv-20_on_resistance.kicad_sch
+pin U1 5 name PA2 unit 1 net /GATE3
+pin U1 5 type = bidirectional @ sch drv-20_on_resistance.kicad_sch
+pin U1 6 name PA3 unit 1 net /GATE4
+pin U1 6 type = bidirectional @ sch drv-20_on_resistance.kicad_sch
+pin U1 7 name PA4 unit 1 net /GATE5
+pin U1 7 type = bidirectional @ sch drv-20_on_resistance.kicad_sch
+sheet / name "" file drv-20_on_resistance.kicad_sch uuid /
+source file drv-20_on_resistance.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 0711e142aa29a066
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol Relay:G5V-1 description "Miniature relay, SPDT, 1A"
+symbol Relay:G5V-1 field Description "Miniature relay, SPDT, 1A"
+symbol Relay:G5V-1 field Reference K
+symbol Relay:G5V-1 field Value G5V-1
+symbol Relay:G5V-1 hash 1d3c25baf73acb31
+symbol Relay:G5V-1 pin 1 unit 1 body 1 name "" type passive style line
+symbol Relay:G5V-1 pin 2 unit 1 body 1 name "" type passive style line
+symbol Relay:G5V-1 pin 3 unit 1 body 1 name "" type passive style line
+symbol Relay:G5V-1 pin 4 unit 1 body 1 name "" type passive style line
+symbol Relay:G5V-1 pin 5 unit 1 body 1 name "" type passive style line
+symbol Relay:G5V-1 units 1
+symbol Transistor_FET:2N7002 description "N-Channel MOSFET"
+symbol Transistor_FET:2N7002 field Description "N-Channel MOSFET"
+symbol Transistor_FET:2N7002 field Reference Q
+symbol Transistor_FET:2N7002 field Value 2N7002
+symbol Transistor_FET:2N7002 hash 3666a4680b5e54ae
+symbol Transistor_FET:2N7002 pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:2N7002 pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:2N7002 pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:2N7002 units 1
+symbol Transistor_FET:AO3401A description "P-Channel MOSFET"
+symbol Transistor_FET:AO3401A field Description "P-Channel MOSFET"
+symbol Transistor_FET:AO3401A field Reference Q
+symbol Transistor_FET:AO3401A field Value AO3401A
+symbol Transistor_FET:AO3401A hash 133a2d1fb1569028
+symbol Transistor_FET:AO3401A pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:AO3401A pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:AO3401A pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:AO3401A units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -364,6 +364,27 @@ fn a_load_switch_passes_its_input_on() {
 }
 
 #[test]
+fn a_load_switch_flag_is_no_rail() {
+    let b = board(&[(
+        "U1",
+        "Power_Management:LS",
+        "LS",
+        "Load switch",
+        &[
+            ("VIN", "power_in", "+5V"),
+            ("VOUT", "power_out", "/LOAD"),
+            ("FLT", "open_collector", "/PWR_FLT"),
+            ("GND", "power_in", "GND"),
+        ],
+    )]);
+    let classes = PartClasses::of(&b);
+    let values = Values::of(b.view(None), &classes);
+    let power = Power::of(b.view(None), &classes, &values);
+    assert!(!power.is_power_net(net(&b, "/PWR_FLT")));
+    assert!(power.is_power_net(net(&b, "+5V")));
+}
+
+#[test]
 fn resistors_and_circles_pass_nothing() {
     let switch: &[(&str, &str, &str)] = &[
         ("VIN", "power_in", "/A"),

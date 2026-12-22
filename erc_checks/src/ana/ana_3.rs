@@ -6,7 +6,7 @@ use crate::{Ctx, Finding};
 use erc_analysis::analog::{AmpPin, amp_pin};
 use erc_analysis::supply::caps_to_ground;
 use erc_analysis::value::format_si;
-use erc_model::Unit;
+use erc_model::{PartClass, Unit};
 
 pub struct Ana3;
 
@@ -42,6 +42,10 @@ impl Check for Ana3 {
         let mut out = Vec::new();
         for (shunt, x, y) in shunts(cx, max) {
             for pair in sense_pairs(cx) {
+                // A protection switch limits its own current with the shunt: no ADC reads it
+                if cx.classes().get(pair.part) == PartClass::LoadSwitch {
+                    continue;
+                }
                 let (Some(p), Some(n)) = (b.pin(pair.pos).net, b.pin(pair.neg).net) else {
                     continue;
                 };

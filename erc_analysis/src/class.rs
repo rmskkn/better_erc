@@ -369,7 +369,8 @@ fn by_description(t: &Text) -> Option<PartClass> {
         "power switch",
         "power distribution switch",
         "protection switch",
-    ]) {
+    ]) || (t.has("bidirectional switch") && t.any(&["latch-off", "auto-restart"]))
+    {
         P::LoadSwitch
     } else if t.any(&[
         "ldo",
@@ -1091,6 +1092,10 @@ mod tests {
         );
         assert_eq!(
             desc("20 V 20 mΩ protection switch, auto-restart"),
+            Some(P::LoadSwitch)
+        );
+        assert_eq!(
+            desc("23V 18mΩ Bidirectional Switch with RB, latch-off"),
             Some(P::LoadSwitch)
         );
         assert_eq!(desc("PWM buffer on +3V3_LDO: drives the pump"), None);

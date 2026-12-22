@@ -514,8 +514,8 @@ impl Power {
 }
 
 /// Whether logic outputs alone drive a net: an output, bidirectional, tri-state, open-collector or open-emitter pin
-/// of an IC is on it, and no such pin of a regulator or load switch, nor one of a generic IC named like a supply
-/// output ([`supply_output_name`]): any of those may feed a rail through it
+/// of an IC is on it, and no such pin of a regulator or load switch (its open-drain flags aside), nor one of a
+/// generic IC named like a supply output ([`supply_output_name`]): any of those may feed a rail through it
 pub fn logic_driven(pins: &[&erc_model::PinInst], classes: &PartClasses) -> bool {
     use EcadPinType as T;
     let mut logic = false;
@@ -527,6 +527,11 @@ pub fn logic_driven(pins: &[&erc_model::PinInst], classes: &PartClasses) -> bool
             continue;
         }
         let class = classes.get(p.part);
+        // An open-drain pin of a regulator or load switch is a flag (`FLT`, `PG`), no output
+        if p.etype.get() == Some(&T::OpenCollector) && !supply_output_name(&p.name) {
+            logic |= class.is_ic();
+            continue;
+        }
         if class.is_regulator()
             || class == PartClass::LoadSwitch
             || class == PartClass::Ic && supply_output_name(&p.name)

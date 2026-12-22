@@ -419,7 +419,7 @@ mod tests {
             !text.contains('`') && !text.contains("**") && !text.contains("<a "),
             "{text}"
         );
-        let planned = explain("PIN-1").unwrap();
+        let planned = explain("PIN-2").unwrap();
         assert!(!planned.implemented);
         assert!(
             planned

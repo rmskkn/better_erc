@@ -478,7 +478,7 @@ fn sarif_is_structurally_valid() {
     assert_eq!(driver["name"], "better_erc");
     let rules = driver["rules"].as_array().unwrap();
     // A rule per check that ran: the eleven I2C checks
-    assert_eq!(rules.len(), 11);
+    assert_eq!(rules.len(), 13);
     for r in rules {
         let id = r["id"].as_str().unwrap();
         assert!(
@@ -805,7 +805,7 @@ fn explain_text_and_markdown() {
     assert!(md.starts_with("# `I2C-3` "), "{md}");
     assert!(md.contains("**Fix.**"));
     // A planned check has its page too
-    let planned = stdout(&berc(&["explain", "PIN-1"]));
+    let planned = stdout(&berc(&["explain", "PIN-2"]));
     assert!(
         planned.contains("planned: better_erc does not run this check yet"),
         "{planned}"

@@ -1,0 +1,122 @@
+# What better_erc finds on dec-3_stm32_vcap.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board dec-3_stm32_vcap"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net Net-(C1-Pad2)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net Net-(C2-Pad2)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net Net-(C3-Pad2)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net Net-(C4-Pad2)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net Net-(C5-Pad2)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net Net-(U7-VCAP_1)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net Net-(U7-VCAP_2)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U3-VCAP-Pad73)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-3"
+subjects = ["net +3V3", "pin U4.48", "pin U4.73"]
+
+[[finding]]
+check = "DEC-3"
+subjects = ["part C4", "pin U2.73"]
+
+[[finding]]
+check = "DEC-3"
+subjects = ["part C9", "pin U7.73"]
+
+[[finding]]
+check = "DEC-3"
+subjects = ["pin U3.73"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Net-(C1-Pad2)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Net-(C2-Pad2)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Net-(C3-Pad2)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Net-(C4-Pad2)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Net-(C5-Pad2)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Net-(U7-VCAP_1)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net Net-(U7-VCAP_2)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U3-VCAP-Pad73)"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.73"]
+also = ["TEST-1"]

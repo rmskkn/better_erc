@@ -1,0 +1,304 @@
+board ser-7_can_lines_crossed
+label / local +3V3 at 40.64,45.72 net /+3V3
+label / local +3V3 at 40.64,93.98 net /+3V3
+label / local +3V3 at 40.64,134.62 net /+3V3
+label / local +3V3 at 139.7,45.72 net /+3V3
+label / local +3V3 at 139.7,76.2 net /+3V3
+label / local +3V3 at 139.7,106.68 net /+3V3
+label / local +3V3 at 139.7,137.16 net /+3V3
+label / local CAN1_H at 139.7,55.88 net /CAN1_H
+label / local CAN1_L at 139.7,58.42 net /CAN1_L
+label / local CAN1_RX at 40.64,50.8 net /CAN1_RX
+label / local CAN1_RX at 139.7,53.34 net /CAN1_RX
+label / local CAN1_TX at 40.64,53.34 net /CAN1_TX
+label / local CAN1_TX at 139.7,50.8 net /CAN1_TX
+label / local CAN2_H at 139.7,86.36 net /CAN2_H
+label / local CAN2_L at 139.7,88.9 net /CAN2_L
+label / local CAN2_RX at 40.64,55.88 net /CAN2_RX
+label / local CAN2_RX at 91.44,57.15 net /CAN2_RX
+label / local CAN2_RXD at 109.22,64.77 net /CAN2_RXD
+label / local CAN2_RXD at 139.7,83.82 net /CAN2_RXD
+label / local CAN2_TX at 40.64,58.42 net /CAN2_TX
+label / local CAN2_TX at 109.22,57.15 net /CAN2_TX
+label / local CAN2_TXD at 91.44,64.77 net /CAN2_TXD
+label / local CAN2_TXD at 139.7,81.28 net /CAN2_TXD
+label / local CAN3_A at 40.64,99.06 net /CAN3_A
+label / local CAN3_A at 139.7,114.3 net /CAN3_A
+label / local CAN3_B at 40.64,101.6 net /CAN3_B
+label / local CAN3_B at 139.7,111.76 net /CAN3_B
+label / local CAN3_H at 139.7,116.84 net /CAN3_H
+label / local CAN3_L at 139.7,119.38 net /CAN3_L
+label / local CAN4_H at 139.7,147.32 net /CAN4_H
+label / local CAN4_L at 139.7,149.86 net /CAN4_L
+label / local CAN4_RX at 40.64,142.24 net /CAN4_RX
+label / local CAN4_RX at 139.7,144.78 net /CAN4_RX
+label / local CAN4_TX at 40.64,139.7 net /CAN4_TX
+label / local CAN4_TX at 139.7,142.24 net /CAN4_TX
+label / local GND at 40.64,48.26 net /GND
+label / local GND at 40.64,96.52 net /GND
+label / local GND at 40.64,137.16 net /GND
+label / local GND at 139.7,48.26 net /GND
+label / local GND at 139.7,78.74 net /GND
+label / local GND at 139.7,109.22 net /GND
+label / local GND at 139.7,139.7 net /GND
+net /+3V3 class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /CAN1_H class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN1_H kind named
+net /CAN1_L class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN1_L kind named
+net /CAN1_RX class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN1_RX kind named
+net /CAN1_TX class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN1_TX kind named
+net /CAN2_H class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN2_H kind named
+net /CAN2_L class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN2_L kind named
+net /CAN2_RX class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN2_RX kind named
+net /CAN2_RXD class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN2_RXD kind named
+net /CAN2_TX class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN2_TX kind named
+net /CAN2_TXD class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN2_TXD kind named
+net /CAN3_A class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN3_A kind named
+net /CAN3_B class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN3_B kind named
+net /CAN3_H class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN3_H kind named
+net /CAN3_L class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN3_L kind named
+net /CAN4_H class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN4_H kind named
+net /CAN4_L class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN4_L kind named
+net /CAN4_RX class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN4_RX kind named
+net /CAN4_TX class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /CAN4_TX kind named
+net /GND class = Default @ sch ser-7_can_lines_crossed.kicad_sch note "effective net class"
+net /GND kind named
+part R1 field Description = Resistor @ sch ser-7_can_lines_crossed.kicad_sch
+part R1 field Value = 33R @ sch ser-7_can_lines_crossed.kicad_sch
+part R1 flag dnp = no @ sch ser-7_can_lines_crossed.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ser-7_can_lines_crossed.kicad_sch
+part R1 flag in_bom = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part R1 flag on_board = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part R1 lib Fixture:R sheet / symbol Fixture:R
+part R1 unit 1 sheet / uuid 5a770057-0000-4000-8000-000000000000 line 221 at 91.44,60.96 rot 0
+part R1 value = qty 33 ohm @ sch ser-7_can_lines_crossed.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch ser-7_can_lines_crossed.kicad_sch
+part R2 field Value = 33R @ sch ser-7_can_lines_crossed.kicad_sch
+part R2 flag dnp = no @ sch ser-7_can_lines_crossed.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ser-7_can_lines_crossed.kicad_sch
+part R2 flag in_bom = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part R2 flag on_board = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part R2 lib Fixture:R sheet / symbol Fixture:R
+part R2 unit 1 sheet / uuid 5a77005c-0000-4000-8000-000000000000 line 231 at 109.22,60.96 rot 0
+part R2 value = qty 33 ohm @ sch ser-7_can_lines_crossed.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch ser-7_can_lines_crossed.kicad_sch
+part U1 field Value = STM32G0B1CETx @ sch ser-7_can_lines_crossed.kicad_sch
+part U1 flag dnp = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U1 flag in_bom = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U1 flag on_board = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U1 lib Fixture:G0B1 sheet / symbol Fixture:G0B1
+part U1 unit 1 sheet / uuid 5a770008-0000-4000-8000-000000000000 line 127 at 60.96,50.8 rot 0
+part U1 value = text STM32G0B1CETx @ sch ser-7_can_lines_crossed.kicad_sch note "from the Value field"
+part U2 field Description = "CAN transceiver" @ sch ser-7_can_lines_crossed.kicad_sch
+part U2 field Value = CAN @ sch ser-7_can_lines_crossed.kicad_sch
+part U2 flag dnp = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U2 flag in_bom = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U2 flag on_board = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U2 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U2 unit 1 sheet / uuid 5a770027-0000-4000-8000-000000000000 line 165 at 160.02,50.8 rot 0
+part U2 value = text CAN @ sch ser-7_can_lines_crossed.kicad_sch note "from the Value field"
+part U3 field Description = "CAN transceiver" @ sch ser-7_can_lines_crossed.kicad_sch
+part U3 field Value = CAN @ sch ser-7_can_lines_crossed.kicad_sch
+part U3 flag dnp = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U3 flag in_bom = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U3 flag on_board = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U3 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U3 unit 1 sheet / uuid 5a770034-0000-4000-8000-000000000000 line 179 at 160.02,81.28 rot 0
+part U3 value = text CAN @ sch ser-7_can_lines_crossed.kicad_sch note "from the Value field"
+part U5 field Description = Microcontroller @ sch ser-7_can_lines_crossed.kicad_sch
+part U5 field Value = MCU @ sch ser-7_can_lines_crossed.kicad_sch
+part U5 flag dnp = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U5 flag in_bom = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U5 flag on_board = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U5 lib Fixture:MCU sheet / symbol Fixture:MCU
+part U5 unit 1 sheet / uuid 5a770013-0000-4000-8000-000000000000 line 141 at 60.96,96.52 rot 0
+part U5 value = text MCU @ sch ser-7_can_lines_crossed.kicad_sch note "from the Value field"
+part U6 field Description = "CAN transceiver" @ sch ser-7_can_lines_crossed.kicad_sch
+part U6 field Value = CAN @ sch ser-7_can_lines_crossed.kicad_sch
+part U6 flag dnp = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U6 flag in_bom = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U6 flag on_board = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U6 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U6 unit 1 sheet / uuid 5a770041-0000-4000-8000-000000000000 line 193 at 160.02,111.76 rot 0
+part U6 value = text CAN @ sch ser-7_can_lines_crossed.kicad_sch note "from the Value field"
+part U7 field Description = "CAN controller IC" @ sch ser-7_can_lines_crossed.kicad_sch
+part U7 field Value = CANCTL @ sch ser-7_can_lines_crossed.kicad_sch
+part U7 flag dnp = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U7 flag exclude_from_sim = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U7 flag in_bom = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U7 flag on_board = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U7 lib Fixture:CANCTL sheet / symbol Fixture:CANCTL
+part U7 unit 1 sheet / uuid 5a77001c-0000-4000-8000-000000000000 line 153 at 60.96,137.16 rot 0
+part U7 value = text CANCTL @ sch ser-7_can_lines_crossed.kicad_sch note "from the Value field"
+part U8 field Description = "CAN transceiver" @ sch ser-7_can_lines_crossed.kicad_sch
+part U8 field Value = CAN @ sch ser-7_can_lines_crossed.kicad_sch
+part U8 flag dnp = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U8 flag exclude_from_sim = no @ sch ser-7_can_lines_crossed.kicad_sch
+part U8 flag in_bom = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U8 flag on_board = yes @ sch ser-7_can_lines_crossed.kicad_sch
+part U8 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U8 unit 1 sheet / uuid 5a77004e-0000-4000-8000-000000000000 line 207 at 160.02,142.24 rot 0
+part U8 value = text CAN @ sch ser-7_can_lines_crossed.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /CAN2_RX
+pin R1 1 type = passive @ sch ser-7_can_lines_crossed.kicad_sch
+pin R1 2 name "" unit 1 net /CAN2_TXD
+pin R1 2 type = passive @ sch ser-7_can_lines_crossed.kicad_sch
+pin R2 1 name "" unit 1 net /CAN2_TX
+pin R2 1 type = passive @ sch ser-7_can_lines_crossed.kicad_sch
+pin R2 2 name "" unit 1 net /CAN2_RXD
+pin R2 2 type = passive @ sch ser-7_can_lines_crossed.kicad_sch
+pin U1 6 name VDD unit 1 net /+3V3
+pin U1 6 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U1 7 name VSS unit 1 net /GND
+pin U1 7 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U1 19 name PB0 unit 1 net /CAN2_RX
+pin U1 19 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U1 20 name PB1 unit 1 net /CAN2_TX
+pin U1 20 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U1 47 name PB8 unit 1 net /CAN1_RX
+pin U1 47 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U1 48 name PB9 unit 1 net /CAN1_TX
+pin U1 48 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U2 1 name TXD unit 1 net /CAN1_TX
+pin U2 1 type = input @ sch ser-7_can_lines_crossed.kicad_sch
+pin U2 2 name GND unit 1 net /GND
+pin U2 2 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U2 3 name VCC unit 1 net /+3V3
+pin U2 3 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U2 4 name RXD unit 1 net /CAN1_RX
+pin U2 4 type = output @ sch ser-7_can_lines_crossed.kicad_sch
+pin U2 6 name CANL unit 1 net /CAN1_L
+pin U2 6 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U2 7 name CANH unit 1 net /CAN1_H
+pin U2 7 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U3 1 name TXD unit 1 net /CAN2_TXD
+pin U3 1 type = input @ sch ser-7_can_lines_crossed.kicad_sch
+pin U3 2 name GND unit 1 net /GND
+pin U3 2 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U3 3 name VCC unit 1 net /+3V3
+pin U3 3 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U3 4 name RXD unit 1 net /CAN2_RXD
+pin U3 4 type = output @ sch ser-7_can_lines_crossed.kicad_sch
+pin U3 6 name CANL unit 1 net /CAN2_L
+pin U3 6 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U3 7 name CANH unit 1 net /CAN2_H
+pin U3 7 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U5 1 name VDD unit 1 net /+3V3
+pin U5 1 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U5 2 name GND unit 1 net /GND
+pin U5 2 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U5 3 name CAN_TX unit 1 net /CAN3_A
+pin U5 3 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U5 4 name CAN_RX unit 1 net /CAN3_B
+pin U5 4 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U6 1 name TXD unit 1 net /CAN3_B
+pin U6 1 type = input @ sch ser-7_can_lines_crossed.kicad_sch
+pin U6 2 name GND unit 1 net /GND
+pin U6 2 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U6 3 name VCC unit 1 net /+3V3
+pin U6 3 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U6 4 name RXD unit 1 net /CAN3_A
+pin U6 4 type = output @ sch ser-7_can_lines_crossed.kicad_sch
+pin U6 6 name CANL unit 1 net /CAN3_L
+pin U6 6 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U6 7 name CANH unit 1 net /CAN3_H
+pin U6 7 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U7 1 name VDD unit 1 net /+3V3
+pin U7 1 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U7 2 name GND unit 1 net /GND
+pin U7 2 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U7 3 name TXCAN unit 1 net /CAN4_TX
+pin U7 3 type = output @ sch ser-7_can_lines_crossed.kicad_sch
+pin U7 4 name RXCAN unit 1 net /CAN4_RX
+pin U7 4 type = input @ sch ser-7_can_lines_crossed.kicad_sch
+pin U8 1 name TXD unit 1 net /CAN4_TX
+pin U8 1 type = input @ sch ser-7_can_lines_crossed.kicad_sch
+pin U8 2 name GND unit 1 net /GND
+pin U8 2 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U8 3 name VCC unit 1 net /+3V3
+pin U8 3 type = power_in @ sch ser-7_can_lines_crossed.kicad_sch
+pin U8 4 name RXD unit 1 net /CAN4_RX
+pin U8 4 type = output @ sch ser-7_can_lines_crossed.kicad_sch
+pin U8 6 name CANL unit 1 net /CAN4_L
+pin U8 6 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+pin U8 7 name CANH unit 1 net /CAN4_H
+pin U8 7 type = bidirectional @ sch ser-7_can_lines_crossed.kicad_sch
+sheet / name "" file ser-7_can_lines_crossed.kicad_sch uuid /
+source file ser-7_can_lines_crossed.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:CAN description "CAN transceiver"
+symbol Fixture:CAN field Description "CAN transceiver"
+symbol Fixture:CAN field Reference U
+symbol Fixture:CAN field Value CAN
+symbol Fixture:CAN hash 3e6ca748f4197ba7
+symbol Fixture:CAN pin 1 unit 1 body 1 name TXD type input style line
+symbol Fixture:CAN pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:CAN pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Fixture:CAN pin 4 unit 1 body 1 name RXD type output style line
+symbol Fixture:CAN pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Fixture:CAN pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Fixture:CAN units 1
+symbol Fixture:CANCTL description "CAN controller IC"
+symbol Fixture:CANCTL field Description "CAN controller IC"
+symbol Fixture:CANCTL field Reference U
+symbol Fixture:CANCTL field Value CANCTL
+symbol Fixture:CANCTL hash 1dc7027a6a2b6d8c
+symbol Fixture:CANCTL pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:CANCTL pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:CANCTL pin 3 unit 1 body 1 name TXCAN type output style line
+symbol Fixture:CANCTL pin 4 unit 1 body 1 name RXCAN type input style line
+symbol Fixture:CANCTL units 1
+symbol Fixture:G0B1 description Microcontroller
+symbol Fixture:G0B1 field Description Microcontroller
+symbol Fixture:G0B1 field Reference U
+symbol Fixture:G0B1 field Value G0B1
+symbol Fixture:G0B1 hash ffa18f00093ccd84
+symbol Fixture:G0B1 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:G0B1 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:G0B1 pin 19 unit 1 body 1 name PB0 type bidirectional style line
+symbol Fixture:G0B1 pin 20 unit 1 body 1 name PB1 type bidirectional style line
+symbol Fixture:G0B1 pin 47 unit 1 body 1 name PB8 type bidirectional style line
+symbol Fixture:G0B1 pin 48 unit 1 body 1 name PB9 type bidirectional style line
+symbol Fixture:G0B1 units 1
+symbol Fixture:MCU description Microcontroller
+symbol Fixture:MCU field Description Microcontroller
+symbol Fixture:MCU field Reference U
+symbol Fixture:MCU field Value MCU
+symbol Fixture:MCU hash 5fd558b97116cb73
+symbol Fixture:MCU pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:MCU pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:MCU pin 3 unit 1 body 1 name CAN_TX type bidirectional style line
+symbol Fixture:MCU pin 4 unit 1 body 1 name CAN_RX type bidirectional style line
+symbol Fixture:MCU units 1
+symbol Fixture:R description Resistor
+symbol Fixture:R field Description Resistor
+symbol Fixture:R field Reference R
+symbol Fixture:R field Value R
+symbol Fixture:R hash 448da3f7f9000746
+symbol Fixture:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:R units 1

@@ -1,0 +1,495 @@
+board io-12_output_enables
+label / local DATA at 22.86,111.76 net /DATA
+label / local DATA at 71.12,35.56 net /DATA
+label / local DATA at 167.64,71.12 net /DATA
+label / local DATA at 215.9,71.12 net /DATA
+label / local DATA at 312.42,71.12 net /DATA
+label / local LATCH at 71.12,30.48 net /LATCH
+label / local LATCH at 119.38,35.56 net /LATCH
+label / local LATCH at 119.38,76.2 net /LATCH
+label / local LATCH at 167.64,35.56 net /LATCH
+label / local LATCH at 215.9,35.56 net /LATCH
+label / local LATCH at 312.42,35.56 net /LATCH
+label / local OE_BUF at 22.86,35.56 net /OE_BUF
+label / local OE_BUF at 167.64,68.58 net /OE_BUF
+label / local OE_BUF_DEFAULT_ON at 22.86,38.1 net /OE_BUF_DEFAULT_ON
+label / local OE_BUF_DEFAULT_ON at 215.9,68.58 net /OE_BUF_DEFAULT_ON
+label / local OE_BUF_DEFAULT_ON at 271.78,67.31 net /OE_BUF_DEFAULT_ON
+label / local OE_NO_PULL at 22.86,27.94 net /OE_NO_PULL
+label / local OE_NO_PULL at 119.38,27.94 net /OE_NO_PULL
+label / local OE_NO_PULL at 167.64,27.94 net /OE_NO_PULL
+label / local OE_OPEN at 312.42,68.58 net /OE_OPEN
+label / local OE_PULLED_OFF at 22.86,33.02 net /OE_PULLED_OFF
+label / local OE_PULLED_OFF at 30.48,67.31 net /OE_PULLED_OFF
+label / local OE_PULLED_OFF at 312.42,27.94 net /OE_PULLED_OFF
+label / local OE_PULLED_ON at 22.86,30.48 net /OE_PULLED_ON
+label / local OE_PULLED_ON at 215.9,27.94 net /OE_PULLED_ON
+label / local OE_PULLED_ON at 271.78,26.67 net /OE_PULLED_ON
+label / local OE_RESET_LOW at 71.12,68.58 net /OE_RESET_LOW
+label / local OE_RESET_LOW at 119.38,68.58 net /OE_RESET_LOW
+label / local Q2 at 119.38,40.64 net /Q2
+label / local Q3 at 167.64,40.64 net /Q3
+label / local Q4 at 215.9,40.64 net /Q4
+label / local Q5 at 312.42,40.64 net /Q5
+label / local Q6 at 119.38,81.28 net /Q6
+label / local SCK at 71.12,27.94 net /SCK
+label / local SCK at 119.38,33.02 net /SCK
+label / local SCK at 119.38,73.66 net /SCK
+label / local SCK at 167.64,33.02 net /SCK
+label / local SCK at 215.9,33.02 net /SCK
+label / local SCK at 312.42,33.02 net /SCK
+label / local SER at 71.12,33.02 net /SER
+label / local SER at 119.38,38.1 net /SER
+label / local SER at 119.38,78.74 net /SER
+label / local SER at 167.64,38.1 net /SER
+label / local SER at 215.9,38.1 net /SER
+label / local SER at 312.42,38.1 net /SER
+label / local Y7 at 167.64,73.66 net /Y7
+label / local Y8 at 215.9,73.66 net /Y8
+label / local Y9 at 312.42,73.66 net /Y9
+label / local Y12 at 22.86,114.3 net /Y12
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,104.14 net +3V3
+label / power +3V3 at 30.48,74.93 net +3V3
+label / power +3V3 at 71.12,22.86 net +3V3
+label / power +3V3 at 71.12,63.5 net +3V3
+label / power +3V3 at 119.38,22.86 net +3V3
+label / power +3V3 at 119.38,30.48 net +3V3
+label / power +3V3 at 119.38,63.5 net +3V3
+label / power +3V3 at 119.38,71.12 net +3V3
+label / power +3V3 at 167.64,22.86 net +3V3
+label / power +3V3 at 167.64,30.48 net +3V3
+label / power +3V3 at 167.64,63.5 net +3V3
+label / power +3V3 at 215.9,22.86 net +3V3
+label / power +3V3 at 215.9,30.48 net +3V3
+label / power +3V3 at 215.9,63.5 net +3V3
+label / power +3V3 at 312.42,22.86 net +3V3
+label / power +3V3 at 312.42,30.48 net +3V3
+label / power +3V3 at 312.42,63.5 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 22.86,106.68 net GND
+label / power GND at 22.86,109.22 net GND
+label / power GND at 71.12,25.4 net GND
+label / power GND at 71.12,66.04 net GND
+label / power GND at 119.38,25.4 net GND
+label / power GND at 119.38,66.04 net GND
+label / power GND at 167.64,25.4 net GND
+label / power GND at 167.64,66.04 net GND
+label / power GND at 215.9,25.4 net GND
+label / power GND at 215.9,66.04 net GND
+label / power GND at 271.78,34.29 net GND
+label / power GND at 271.78,74.93 net GND
+label / power GND at 312.42,25.4 net GND
+label / power GND at 312.42,66.04 net GND
+nc / at 71.12,38.1 pin U11 7
+nc / at 71.12,71.12 pin U10 3
+net +3V3 class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net +3V3 kind power
+net /DATA class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /DATA kind named
+net /LATCH class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /LATCH kind named
+net /OE_BUF class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /OE_BUF kind named
+net /OE_BUF_DEFAULT_ON class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /OE_BUF_DEFAULT_ON kind named
+net /OE_NO_PULL class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /OE_NO_PULL kind named
+net /OE_OPEN class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /OE_OPEN kind named
+net /OE_PULLED_OFF class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /OE_PULLED_OFF kind named
+net /OE_PULLED_ON class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /OE_PULLED_ON kind named
+net /OE_RESET_LOW class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /OE_RESET_LOW kind named
+net /Q2 class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /Q2 kind named
+net /Q3 class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /Q3 kind named
+net /Q4 class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /Q4 kind named
+net /Q5 class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /Q5 kind named
+net /Q6 class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /Q6 kind named
+net /SCK class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /SCK kind named
+net /SER class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /SER kind named
+net /Y7 class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /Y7 kind named
+net /Y8 class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /Y8 kind named
+net /Y9 class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /Y9 kind named
+net /Y12 class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net /Y12 kind named
+net GND class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U10-GPIO1-Pad3) class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net unconnected-(U10-GPIO1-Pad3) kind unconnected
+net unconnected-(U11-PA4-Pad7) class = Default @ sch io-12_output_enables.kicad_sch note "effective net class"
+net unconnected-(U11-PA4-Pad7) kind unconnected
+part R1 field Value = 10k @ sch io-12_output_enables.kicad_sch
+part R1 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part R1 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part R1 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part R1 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000095 line 281 at 271.78,30.48 rot 0
+part R1 value = text 10k @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch io-12_output_enables.kicad_sch
+part R2 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part R2 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part R2 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part R2 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000121 line 337 at 30.48,71.12 rot 0
+part R2 value = text 10k @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch io-12_output_enables.kicad_sch
+part R3 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part R3 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part R3 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part R3 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000184 line 475 at 271.78,71.12 rot 0
+part R3 value = text 10k @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U1 field Value = MCU_IO4 @ sch io-12_output_enables.kicad_sch
+part U1 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U1 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U1 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U1 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U1 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U1 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000001 line 97 at 30.48,30.48 rot 0
+part U1 value = text MCU_IO4 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U2 field Value = 74HC595 @ sch io-12_output_enables.kicad_sch
+part U2 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U2 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U2 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U2 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U2 lib 74xx:74HC595 sheet / symbol 74xx:74HC595
+part U2 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000035 line 161 at 127,30.48 rot 0
+part U2 value = text 74HC595 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U3 field Value = 74HC595 @ sch io-12_output_enables.kicad_sch
+part U3 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U3 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U3 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U3 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U3 lib 74xx:74HC595 sheet / symbol 74xx:74HC595
+part U3 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000055 line 201 at 175.26,30.48 rot 0
+part U3 value = text 74HC595 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U4 field Value = 74HC595 @ sch io-12_output_enables.kicad_sch
+part U4 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U4 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U4 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U4 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U4 lib 74xx:74HC595 sheet / symbol 74xx:74HC595
+part U4 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000075 line 241 at 223.52,30.48 rot 0
+part U4 value = text 74HC595 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U5 field Value = 74HC595 @ sch io-12_output_enables.kicad_sch
+part U5 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U5 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U5 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U5 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U5 lib 74xx:74HC595 sheet / symbol 74xx:74HC595
+part U5 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000101 line 297 at 320.04,30.48 rot 0
+part U5 value = text 74HC595 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U6 field Value = 74HC595 @ sch io-12_output_enables.kicad_sch
+part U6 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U6 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U6 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U6 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U6 lib 74xx:74HC595 sheet / symbol 74xx:74HC595
+part U6 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000138 line 379 at 127,71.12 rot 0
+part U6 value = text 74HC595 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U7 field Value = 74LVC1G125 @ sch io-12_output_enables.kicad_sch
+part U7 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U7 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U7 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U7 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U7 lib 74xGxx:74LVC1G125 sheet / symbol 74xGxx:74LVC1G125
+part U7 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000158 line 419 at 175.26,71.12 rot 0
+part U7 value = text 74LVC1G125 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U8 field Value = 74LVC1G125 @ sch io-12_output_enables.kicad_sch
+part U8 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U8 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U8 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U8 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U8 lib 74xGxx:74LVC1G125 sheet / symbol 74xGxx:74LVC1G125
+part U8 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000171 line 447 at 223.52,71.12 rot 0
+part U8 value = text 74LVC1G125 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U9 field Value = 74LVC1G125 @ sch io-12_output_enables.kicad_sch
+part U9 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U9 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U9 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U9 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U9 lib 74xGxx:74LVC1G125 sheet / symbol 74xGxx:74LVC1G125
+part U9 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000190 line 491 at 320.04,71.12 rot 0
+part U9 value = text 74LVC1G125 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U10 field Value = RP2350A @ sch io-12_output_enables.kicad_sch
+part U10 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U10 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U10 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U10 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U10 lib MCU_RaspberryPi:RP2350A sheet / symbol MCU_RaspberryPi:RP2350A
+part U10 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000127 line 353 at 78.74,71.12 rot 0
+part U10 value = text RP2350A @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U11 field Value = MCU_IO4 @ sch io-12_output_enables.kicad_sch
+part U11 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U11 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U11 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U11 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U11 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U11 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000018 line 129 at 78.74,30.48 rot 0
+part U11 value = text MCU_IO4 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+part U12 field Value = 74LVC1G125 @ sch io-12_output_enables.kicad_sch
+part U12 flag dnp = no @ sch io-12_output_enables.kicad_sch
+part U12 flag exclude_from_sim = no @ sch io-12_output_enables.kicad_sch
+part U12 flag in_bom = yes @ sch io-12_output_enables.kicad_sch
+part U12 flag on_board = yes @ sch io-12_output_enables.kicad_sch
+part U12 lib 74xGxx:74LVC1G125 sheet / symbol 74xGxx:74LVC1G125
+part U12 unit 1 sheet / uuid d74896f3-0000-4000-8000-000000000203 line 519 at 30.48,111.76 rot 0
+part U12 value = text 74LVC1G125 @ sch io-12_output_enables.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /OE_PULLED_ON
+pin R1 1 type = passive @ sch io-12_output_enables.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch io-12_output_enables.kicad_sch
+pin R2 1 name "" unit 1 net /OE_PULLED_OFF
+pin R2 1 type = passive @ sch io-12_output_enables.kicad_sch
+pin R2 2 name "" unit 1 net +3V3
+pin R2 2 type = passive @ sch io-12_output_enables.kicad_sch
+pin R3 1 name "" unit 1 net /OE_BUF_DEFAULT_ON
+pin R3 1 type = passive @ sch io-12_output_enables.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch io-12_output_enables.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U1 3 name PA0 unit 1 net /OE_NO_PULL
+pin U1 3 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U1 4 name PA1 unit 1 net /OE_PULLED_ON
+pin U1 4 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U1 5 name PA2 unit 1 net /OE_PULLED_OFF
+pin U1 5 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U1 6 name PA3 unit 1 net /OE_BUF
+pin U1 6 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U1 7 name PA4 unit 1 net /OE_BUF_DEFAULT_ON
+pin U1 7 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U2 8 name GND unit 1 net GND
+pin U2 8 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U2 10 name ~{SRCLR} unit 1 net +3V3
+pin U2 10 type = input @ sch io-12_output_enables.kicad_sch
+pin U2 11 name SRCLK unit 1 net /SCK
+pin U2 11 type = input @ sch io-12_output_enables.kicad_sch
+pin U2 12 name RCLK unit 1 net /LATCH
+pin U2 12 type = input @ sch io-12_output_enables.kicad_sch
+pin U2 13 name ~{OE} unit 1 net /OE_NO_PULL
+pin U2 13 type = input @ sch io-12_output_enables.kicad_sch
+pin U2 14 name SER unit 1 net /SER
+pin U2 14 type = input @ sch io-12_output_enables.kicad_sch
+pin U2 15 name QA unit 1 net /Q2
+pin U2 15 type = tri_state @ sch io-12_output_enables.kicad_sch
+pin U2 16 name VCC unit 1 net +3V3
+pin U2 16 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U3 8 name GND unit 1 net GND
+pin U3 8 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U3 10 name ~{SRCLR} unit 1 net +3V3
+pin U3 10 type = input @ sch io-12_output_enables.kicad_sch
+pin U3 11 name SRCLK unit 1 net /SCK
+pin U3 11 type = input @ sch io-12_output_enables.kicad_sch
+pin U3 12 name RCLK unit 1 net /LATCH
+pin U3 12 type = input @ sch io-12_output_enables.kicad_sch
+pin U3 13 name ~{OE} unit 1 net /OE_NO_PULL
+pin U3 13 type = input @ sch io-12_output_enables.kicad_sch
+pin U3 14 name SER unit 1 net /SER
+pin U3 14 type = input @ sch io-12_output_enables.kicad_sch
+pin U3 15 name QA unit 1 net /Q3
+pin U3 15 type = tri_state @ sch io-12_output_enables.kicad_sch
+pin U3 16 name VCC unit 1 net +3V3
+pin U3 16 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U4 8 name GND unit 1 net GND
+pin U4 8 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U4 10 name ~{SRCLR} unit 1 net +3V3
+pin U4 10 type = input @ sch io-12_output_enables.kicad_sch
+pin U4 11 name SRCLK unit 1 net /SCK
+pin U4 11 type = input @ sch io-12_output_enables.kicad_sch
+pin U4 12 name RCLK unit 1 net /LATCH
+pin U4 12 type = input @ sch io-12_output_enables.kicad_sch
+pin U4 13 name ~{OE} unit 1 net /OE_PULLED_ON
+pin U4 13 type = input @ sch io-12_output_enables.kicad_sch
+pin U4 14 name SER unit 1 net /SER
+pin U4 14 type = input @ sch io-12_output_enables.kicad_sch
+pin U4 15 name QA unit 1 net /Q4
+pin U4 15 type = tri_state @ sch io-12_output_enables.kicad_sch
+pin U4 16 name VCC unit 1 net +3V3
+pin U4 16 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U5 8 name GND unit 1 net GND
+pin U5 8 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U5 10 name ~{SRCLR} unit 1 net +3V3
+pin U5 10 type = input @ sch io-12_output_enables.kicad_sch
+pin U5 11 name SRCLK unit 1 net /SCK
+pin U5 11 type = input @ sch io-12_output_enables.kicad_sch
+pin U5 12 name RCLK unit 1 net /LATCH
+pin U5 12 type = input @ sch io-12_output_enables.kicad_sch
+pin U5 13 name ~{OE} unit 1 net /OE_PULLED_OFF
+pin U5 13 type = input @ sch io-12_output_enables.kicad_sch
+pin U5 14 name SER unit 1 net /SER
+pin U5 14 type = input @ sch io-12_output_enables.kicad_sch
+pin U5 15 name QA unit 1 net /Q5
+pin U5 15 type = tri_state @ sch io-12_output_enables.kicad_sch
+pin U5 16 name VCC unit 1 net +3V3
+pin U5 16 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U6 8 name GND unit 1 net GND
+pin U6 8 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U6 10 name ~{SRCLR} unit 1 net +3V3
+pin U6 10 type = input @ sch io-12_output_enables.kicad_sch
+pin U6 11 name SRCLK unit 1 net /SCK
+pin U6 11 type = input @ sch io-12_output_enables.kicad_sch
+pin U6 12 name RCLK unit 1 net /LATCH
+pin U6 12 type = input @ sch io-12_output_enables.kicad_sch
+pin U6 13 name ~{OE} unit 1 net /OE_RESET_LOW
+pin U6 13 type = input @ sch io-12_output_enables.kicad_sch
+pin U6 14 name SER unit 1 net /SER
+pin U6 14 type = input @ sch io-12_output_enables.kicad_sch
+pin U6 15 name QA unit 1 net /Q6
+pin U6 15 type = tri_state @ sch io-12_output_enables.kicad_sch
+pin U6 16 name VCC unit 1 net +3V3
+pin U6 16 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U7 1 name ~{OE} unit 1 net /OE_BUF
+pin U7 1 type = input @ sch io-12_output_enables.kicad_sch
+pin U7 2 name A unit 1 net /DATA
+pin U7 2 type = input @ sch io-12_output_enables.kicad_sch
+pin U7 3 name GND unit 1 net GND
+pin U7 3 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U7 4 name Y unit 1 net /Y7
+pin U7 4 type = tri_state @ sch io-12_output_enables.kicad_sch
+pin U7 5 name VCC unit 1 net +3V3
+pin U7 5 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U8 1 name ~{OE} unit 1 net /OE_BUF_DEFAULT_ON
+pin U8 1 type = input @ sch io-12_output_enables.kicad_sch
+pin U8 2 name A unit 1 net /DATA
+pin U8 2 type = input @ sch io-12_output_enables.kicad_sch
+pin U8 3 name GND unit 1 net GND
+pin U8 3 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U8 4 name Y unit 1 net /Y8
+pin U8 4 type = tri_state @ sch io-12_output_enables.kicad_sch
+pin U8 5 name VCC unit 1 net +3V3
+pin U8 5 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U9 1 name ~{OE} unit 1 net /OE_OPEN
+pin U9 1 type = input @ sch io-12_output_enables.kicad_sch
+pin U9 2 name A unit 1 net /DATA
+pin U9 2 type = input @ sch io-12_output_enables.kicad_sch
+pin U9 3 name GND unit 1 net GND
+pin U9 3 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U9 4 name Y unit 1 net /Y9
+pin U9 4 type = tri_state @ sch io-12_output_enables.kicad_sch
+pin U9 5 name VCC unit 1 net +3V3
+pin U9 5 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U10 1 name IOVDD unit 1 net +3V3
+pin U10 1 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U10 2 name GPIO0 unit 1 net /OE_RESET_LOW
+pin U10 2 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U10 3 name GPIO1 unit 1 nc net unconnected-(U10-GPIO1-Pad3)
+pin U10 3 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U10 61 name GND unit 1 net GND
+pin U10 61 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U11 1 name VDD unit 1 net +3V3
+pin U11 1 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U11 2 name VSS unit 1 net GND
+pin U11 2 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U11 3 name PA0 unit 1 net /SCK
+pin U11 3 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U11 4 name PA1 unit 1 net /LATCH
+pin U11 4 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U11 5 name PA2 unit 1 net /SER
+pin U11 5 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U11 6 name PA3 unit 1 net /DATA
+pin U11 6 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U11 7 name PA4 unit 1 nc net unconnected-(U11-PA4-Pad7)
+pin U11 7 type = bidirectional @ sch io-12_output_enables.kicad_sch
+pin U12 1 name ~{OE} unit 1 net GND
+pin U12 1 type = input @ sch io-12_output_enables.kicad_sch
+pin U12 2 name A unit 1 net /DATA
+pin U12 2 type = input @ sch io-12_output_enables.kicad_sch
+pin U12 3 name GND unit 1 net GND
+pin U12 3 type = power_in @ sch io-12_output_enables.kicad_sch
+pin U12 4 name Y unit 1 net /Y12
+pin U12 4 type = tri_state @ sch io-12_output_enables.kicad_sch
+pin U12 5 name VCC unit 1 net +3V3
+pin U12 5 type = power_in @ sch io-12_output_enables.kicad_sch
+sheet / name "" file io-12_output_enables.kicad_sch uuid /
+source file io-12_output_enables.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:74LVC1G125 description "Single buffer, tri-state output"
+symbol 74xGxx:74LVC1G125 field Description "Single buffer, tri-state output"
+symbol 74xGxx:74LVC1G125 field Reference U
+symbol 74xGxx:74LVC1G125 field Value 74LVC1G125
+symbol 74xGxx:74LVC1G125 hash 2b7c93dac0397fcd
+symbol 74xGxx:74LVC1G125 pin 1 unit 1 body 1 name ~{OE} type input style line
+symbol 74xGxx:74LVC1G125 pin 2 unit 1 body 1 name A type input style line
+symbol 74xGxx:74LVC1G125 pin 3 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:74LVC1G125 pin 4 unit 1 body 1 name Y type tri_state style line
+symbol 74xGxx:74LVC1G125 pin 5 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:74LVC1G125 units 1
+symbol 74xx:74HC595 description "8-bit serial in, parallel out shift register, tri-state outputs"
+symbol 74xx:74HC595 field Description "8-bit serial in, parallel out shift register, tri-state outputs"
+symbol 74xx:74HC595 field Reference U
+symbol 74xx:74HC595 field Value 74HC595
+symbol 74xx:74HC595 hash d6a1fbfaea6b1350
+symbol 74xx:74HC595 pin 8 unit 1 body 1 name GND type power_in style line
+symbol 74xx:74HC595 pin 10 unit 1 body 1 name ~{SRCLR} type input style line
+symbol 74xx:74HC595 pin 11 unit 1 body 1 name SRCLK type input style line
+symbol 74xx:74HC595 pin 12 unit 1 body 1 name RCLK type input style line
+symbol 74xx:74HC595 pin 13 unit 1 body 1 name ~{OE} type input style line
+symbol 74xx:74HC595 pin 14 unit 1 body 1 name SER type input style line
+symbol 74xx:74HC595 pin 15 unit 1 body 1 name QA type tri_state style line
+symbol 74xx:74HC595 pin 16 unit 1 body 1 name VCC type power_in style line
+symbol 74xx:74HC595 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol MCU_RaspberryPi:RP2350A description "Microcontroller, two of its ports"
+symbol MCU_RaspberryPi:RP2350A field Description "Microcontroller, two of its ports"
+symbol MCU_RaspberryPi:RP2350A field Reference U
+symbol MCU_RaspberryPi:RP2350A field Value RP2350A
+symbol MCU_RaspberryPi:RP2350A hash 5635ea96d388d198
+symbol MCU_RaspberryPi:RP2350A pin 1 unit 1 body 1 name IOVDD type power_in style line
+symbol MCU_RaspberryPi:RP2350A pin 2 unit 1 body 1 name GPIO0 type bidirectional style line
+symbol MCU_RaspberryPi:RP2350A pin 3 unit 1 body 1 name GPIO1 type bidirectional style line
+symbol MCU_RaspberryPi:RP2350A pin 61 unit 1 body 1 name GND type power_in style line
+symbol MCU_RaspberryPi:RP2350A units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

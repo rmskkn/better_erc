@@ -1,0 +1,6 @@
+[nets.VBAT]
+voltage = { min = 3.0, max = 4.2, nominal = 3.7 }
+kind = "battery"
+
+[nets."+3V3_D"]
+current = "50 mA"

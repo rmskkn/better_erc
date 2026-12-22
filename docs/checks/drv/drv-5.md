@@ -62,4 +62,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a gate series resistor (100 Ω to 1 kΩ), a stronger pull-up, or a logic inverter
 ```
 
+DRV-5 also fires on the test schematics of other checks: `drv-20_on_resistance`.
+
 <!-- berc:generated-end -->

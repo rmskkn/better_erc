@@ -1,0 +1,145 @@
+# What better_erc finds on rail-2_divider_output.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rail-2_divider_output"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +2V5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VCORE"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VIO"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +1V8", "net +1V8_A", "part FB1"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW1", "part U1"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW2", "part U2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW3", "part U3"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW4", "part U4"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW5", "part U5"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +5V", "part J1", "part U1", "part U2", "part U3", "part U4", "part U5"]
+
+[[finding]]
+check = "RAIL-2"
+subjects = ["net +1V8", "net +1V8_A", "part R5", "part R6", "part U3"]
+
+[[finding]]
+check = "RAIL-2"
+subjects = ["net +3V3_A", "part R1", "part R2", "part U1"]
+
+[[finding]]
+check = "RAIL-2"
+subjects = ["net VCORE", "part R7", "part R8", "part U4"]
+
+[[finding]]
+check = "RAIL-3"
+subjects = ["net +2V5", "part U6"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +2V5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VCORE"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VIO"]

@@ -1,0 +1,257 @@
+board rate-12_regulator_input
+label / local CLK at 91.44,83.82 net /CLK
+label / local SW4 at 185.42,55.88 net /SW4
+label / local SW4 at 243.84,46.99 net /SW4
+label / local SW5 at 50.8,82.55 net /SW5
+label / local SW5 at 281.94,55.88 net /SW5
+label / power +3V3_A at 43.18,53.34 net +3V3_A
+label / power +3V3_B at 91.44,53.34 net +3V3_B
+label / power +3V3_C at 139.7,53.34 net +3V3_C
+label / power +5V at 50.8,90.17 net +5V
+label / power +5V at 91.44,48.26 net +5V
+label / power +12V at 43.18,48.26 net +12V
+label / power +12V at 91.44,78.74 net +12V
+label / power +48V at 185.42,50.8 net +48V
+label / power +48V at 281.94,50.8 net +48V
+label / power -15V at 185.42,53.34 net -15V
+label / power GND at 43.18,50.8 net GND
+label / power GND at 91.44,50.8 net GND
+label / power GND at 91.44,81.28 net GND
+label / power GND at 139.7,50.8 net GND
+label / power GND at 243.84,54.61 net GND
+label / power GND at 281.94,53.34 net GND
+label / power VBUS at 139.7,48.26 net VBUS
+net +3V3_A class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +3V3_B class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net +3V3_B kind power
+net +3V3_C class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net +3V3_C kind power
+net +5V class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net +12V kind power
+net +48V class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net +48V kind power
+net -15V class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net -15V kind power
+net /CLK class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net /CLK kind named
+net /SW4 class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net /SW4 kind named
+net /SW5 class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net /SW5 kind named
+net GND class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net GND kind power
+net VBUS class = Default @ sch rate-12_regulator_input.kicad_sch note "effective net class"
+net VBUS kind power
+part L1 field Value = 22uH @ sch rate-12_regulator_input.kicad_sch
+part L1 flag dnp = no @ sch rate-12_regulator_input.kicad_sch
+part L1 flag exclude_from_sim = no @ sch rate-12_regulator_input.kicad_sch
+part L1 flag in_bom = yes @ sch rate-12_regulator_input.kicad_sch
+part L1 flag on_board = yes @ sch rate-12_regulator_input.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 8b120001-0000-4000-8000-000000000040 line 257 at 243.84,50.8 rot 0
+part L1 value = qty 0.000022 H @ sch rate-12_regulator_input.kicad_sch note "from the Value field"
+part L2 field Value = 22uH @ sch rate-12_regulator_input.kicad_sch
+part L2 flag dnp = no @ sch rate-12_regulator_input.kicad_sch
+part L2 flag exclude_from_sim = no @ sch rate-12_regulator_input.kicad_sch
+part L2 flag in_bom = yes @ sch rate-12_regulator_input.kicad_sch
+part L2 flag on_board = yes @ sch rate-12_regulator_input.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 8b120001-0000-4000-8000-000000000055 line 297 at 50.8,86.36 rot 0
+part L2 value = qty 0.000022 H @ sch rate-12_regulator_input.kicad_sch note "from the Value field"
+part U1 field Value = TLV70233DBVR @ sch rate-12_regulator_input.kicad_sch
+part U1 flag dnp = no @ sch rate-12_regulator_input.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rate-12_regulator_input.kicad_sch
+part U1 flag in_bom = yes @ sch rate-12_regulator_input.kicad_sch
+part U1 flag on_board = yes @ sch rate-12_regulator_input.kicad_sch
+part U1 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U1 unit 1 sheet / uuid 8b120001-0000-4000-8000-000000000001 line 143 at 50.8,50.8 rot 0
+part U1 value = text TLV70233DBVR @ sch rate-12_regulator_input.kicad_sch note "from the Value field"
+part U2 field Value = TLV70233DBVR @ sch rate-12_regulator_input.kicad_sch
+part U2 flag dnp = no @ sch rate-12_regulator_input.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rate-12_regulator_input.kicad_sch
+part U2 flag in_bom = yes @ sch rate-12_regulator_input.kicad_sch
+part U2 flag on_board = yes @ sch rate-12_regulator_input.kicad_sch
+part U2 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U2 unit 1 sheet / uuid 8b120001-0000-4000-8000-000000000011 line 173 at 99.06,50.8 rot 0
+part U2 value = text TLV70233DBVR @ sch rate-12_regulator_input.kicad_sch note "from the Value field"
+part U3 field Value = TLV70233DBVR @ sch rate-12_regulator_input.kicad_sch
+part U3 flag dnp = no @ sch rate-12_regulator_input.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rate-12_regulator_input.kicad_sch
+part U3 flag in_bom = yes @ sch rate-12_regulator_input.kicad_sch
+part U3 flag on_board = yes @ sch rate-12_regulator_input.kicad_sch
+part U3 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U3 unit 1 sheet / uuid 8b120001-0000-4000-8000-000000000021 line 203 at 147.32,50.8 rot 0
+part U3 value = text TLV70233DBVR @ sch rate-12_regulator_input.kicad_sch note "from the Value field"
+part U4 field Value = LV2862XLVDDCR @ sch rate-12_regulator_input.kicad_sch
+part U4 flag dnp = no @ sch rate-12_regulator_input.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rate-12_regulator_input.kicad_sch
+part U4 flag in_bom = yes @ sch rate-12_regulator_input.kicad_sch
+part U4 flag on_board = yes @ sch rate-12_regulator_input.kicad_sch
+part U4 lib Regulator_Switching:INV_BUCK sheet / symbol Regulator_Switching:INV_BUCK
+part U4 unit 1 sheet / uuid 8b120001-0000-4000-8000-000000000031 line 233 at 195.58,50.8 rot 0
+part U4 value = text LV2862XLVDDCR @ sch rate-12_regulator_input.kicad_sch note "from the Value field"
+part U5 field Value = LV2862XLVDDCR @ sch rate-12_regulator_input.kicad_sch
+part U5 flag dnp = no @ sch rate-12_regulator_input.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rate-12_regulator_input.kicad_sch
+part U5 flag in_bom = yes @ sch rate-12_regulator_input.kicad_sch
+part U5 flag on_board = yes @ sch rate-12_regulator_input.kicad_sch
+part U5 lib Regulator_Switching:INV_BUCK sheet / symbol Regulator_Switching:INV_BUCK
+part U5 unit 1 sheet / uuid 8b120001-0000-4000-8000-000000000046 line 273 at 292.1,50.8 rot 0
+part U5 value = text LV2862XLVDDCR @ sch rate-12_regulator_input.kicad_sch note "from the Value field"
+part U6 field Value = BY25Q40BS @ sch rate-12_regulator_input.kicad_sch
+part U6 flag dnp = no @ sch rate-12_regulator_input.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rate-12_regulator_input.kicad_sch
+part U6 flag in_bom = yes @ sch rate-12_regulator_input.kicad_sch
+part U6 flag on_board = yes @ sch rate-12_regulator_input.kicad_sch
+part U6 lib Memory_Flash:Flash_Fixture sheet / symbol Memory_Flash:Flash_Fixture
+part U6 unit 1 sheet / uuid 8b120001-0000-4000-8000-000000000061 line 313 at 99.06,86.36 rot 0
+part U6 value = text BY25Q40BS @ sch rate-12_regulator_input.kicad_sch note "from the Value field"
+pin L1 1 name "" unit 1 net /SW4
+pin L1 1 type = passive @ sch rate-12_regulator_input.kicad_sch
+pin L1 2 name "" unit 1 net GND
+pin L1 2 type = passive @ sch rate-12_regulator_input.kicad_sch
+pin L2 1 name "" unit 1 net /SW5
+pin L2 1 type = passive @ sch rate-12_regulator_input.kicad_sch
+pin L2 2 name "" unit 1 net +5V
+pin L2 2 type = passive @ sch rate-12_regulator_input.kicad_sch
+pin U1 1 name VIN unit 1 net +12V
+pin U1 1 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U1 3 name VOUT unit 1 net +3V3_A
+pin U1 3 type = power_out @ sch rate-12_regulator_input.kicad_sch
+pin U2 1 name VIN unit 1 net +5V
+pin U2 1 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U2 3 name VOUT unit 1 net +3V3_B
+pin U2 3 type = power_out @ sch rate-12_regulator_input.kicad_sch
+pin U3 1 name VIN unit 1 net VBUS
+pin U3 1 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U3 3 name VOUT unit 1 net +3V3_C
+pin U3 3 type = power_out @ sch rate-12_regulator_input.kicad_sch
+pin U4 1 name VIN unit 1 net +48V
+pin U4 1 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U4 2 name GND unit 1 net -15V
+pin U4 2 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U4 3 name SW unit 1 net /SW4
+pin U4 3 type = power_out @ sch rate-12_regulator_input.kicad_sch
+pin U5 1 name VIN unit 1 net +48V
+pin U5 1 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U5 3 name SW unit 1 net /SW5
+pin U5 3 type = power_out @ sch rate-12_regulator_input.kicad_sch
+pin U6 1 name VCC unit 1 net +12V
+pin U6 1 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch rate-12_regulator_input.kicad_sch
+pin U6 3 name SCLK unit 1 net /CLK
+pin U6 3 type = input @ sch rate-12_regulator_input.kicad_sch
+sheet / name "" file rate-12_regulator_input.kicad_sch uuid /
+source file rate-12_regulator_input.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Memory_Flash:Flash_Fixture description "SPI flash memory"
+symbol Memory_Flash:Flash_Fixture field Description "SPI flash memory"
+symbol Memory_Flash:Flash_Fixture field Reference U
+symbol Memory_Flash:Flash_Fixture field Value Flash_Fixture
+symbol Memory_Flash:Flash_Fixture hash 2da468962d1693b9
+symbol Memory_Flash:Flash_Fixture pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:Flash_Fixture pin 2 unit 1 body 1 name GND type power_in style line
+symbol Memory_Flash:Flash_Fixture pin 3 unit 1 body 1 name SCLK type input style line
+symbol Memory_Flash:Flash_Fixture units 1
+symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash 21c208fd1fffd030
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol Regulator_Switching:INV_BUCK description "Step-down DC/DC converter, test symbol"
+symbol Regulator_Switching:INV_BUCK field Description "Step-down DC/DC converter, test symbol"
+symbol Regulator_Switching:INV_BUCK field Reference U
+symbol Regulator_Switching:INV_BUCK field Value INV_BUCK
+symbol Regulator_Switching:INV_BUCK hash b624c5aaea868074
+symbol Regulator_Switching:INV_BUCK pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:INV_BUCK pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:INV_BUCK pin 3 unit 1 body 1 name SW type power_out style line
+symbol Regulator_Switching:INV_BUCK units 1
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+3V3_B description "Power symbol +3V3_B"
+symbol power:+3V3_B field Description "Power symbol +3V3_B"
+symbol power:+3V3_B field Reference "#PWR"
+symbol power:+3V3_B field Value +3V3_B
+symbol power:+3V3_B hash 9c6019b51f184efc
+symbol power:+3V3_B pin 1 unit 1 body 1 name +3V3_B type power_in style line
+symbol power:+3V3_B units 1 power global
+symbol power:+3V3_C description "Power symbol +3V3_C"
+symbol power:+3V3_C field Description "Power symbol +3V3_C"
+symbol power:+3V3_C field Reference "#PWR"
+symbol power:+3V3_C field Value +3V3_C
+symbol power:+3V3_C hash 4b154a8e4eba071d
+symbol power:+3V3_C pin 1 unit 1 body 1 name +3V3_C type power_in style line
+symbol power:+3V3_C units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:+48V description "Power symbol +48V"
+symbol power:+48V field Description "Power symbol +48V"
+symbol power:+48V field Reference "#PWR"
+symbol power:+48V field Value +48V
+symbol power:+48V hash bd8dfa3dca457663
+symbol power:+48V pin 1 unit 1 body 1 name +48V type power_in style line
+symbol power:+48V units 1 power global
+symbol power:-15V description "Power symbol -15V"
+symbol power:-15V field Description "Power symbol -15V"
+symbol power:-15V field Reference "#PWR"
+symbol power:-15V field Value -15V
+symbol power:-15V hash 2aee239e3a31605f
+symbol power:-15V pin 1 unit 1 body 1 name -15V type power_in style line
+symbol power:-15V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:VBUS description "Power symbol VBUS"
+symbol power:VBUS field Description "Power symbol VBUS"
+symbol power:VBUS field Reference "#PWR"
+symbol power:VBUS field Value VBUS
+symbol power:VBUS hash 296adfea007b1a14
+symbol power:VBUS pin 1 unit 1 body 1 name VBUS type power_in style line
+symbol power:VBUS units 1 power global

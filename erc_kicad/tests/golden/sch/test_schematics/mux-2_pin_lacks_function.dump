@@ -1,0 +1,633 @@
+board mux-2_pin_lacks_function
+label / local +3V3 at 40.64,53.34 net /+3V3
+label / local +3V3 at 40.64,144.78 net /+3V3
+label / local +3V3 at 104.14,35.56 net /+3V3
+label / local +3V3 at 104.14,66.04 net /+3V3
+label / local +3V3 at 104.14,96.52 net /+3V3
+label / local +3V3 at 104.14,147.32 net /+3V3
+label / local +3V3 at 104.14,172.72 net /+3V3
+label / local +3V3 at 104.14,198.12 net /+3V3
+label / local +3V3 at 167.64,40.64 net /+3V3
+label / local +3V3 at 226.06,46.99 net /+3V3
+label / local +3V3 at 226.06,77.47 net /+3V3
+label / local +3V3 at 246.38,46.99 net /+3V3
+label / local +3V3 at 246.38,77.47 net /+3V3
+label / local +3V3 at 266.7,46.99 net /+3V3
+label / local +3V3 at 266.7,77.47 net /+3V3
+label / local CAN1_H at 104.14,45.72 net /CAN1_H
+label / local CAN1_L at 104.14,48.26 net /CAN1_L
+label / local CAN1_RXD at 40.64,58.42 net /CAN1_RXD
+label / local CAN1_RXD at 104.14,43.18 net /CAN1_RXD
+label / local CAN1_TXD at 40.64,60.96 net /CAN1_TXD
+label / local CAN1_TXD at 104.14,40.64 net /CAN1_TXD
+label / local CAN2_H at 104.14,76.2 net /CAN2_H
+label / local CAN2_L at 104.14,78.74 net /CAN2_L
+label / local CAN2_RXD at 40.64,66.04 net /CAN2_RXD
+label / local CAN2_RXD at 104.14,73.66 net /CAN2_RXD
+label / local CAN2_TXD at 40.64,63.5 net /CAN2_TXD
+label / local CAN2_TXD at 104.14,71.12 net /CAN2_TXD
+label / local CAN3_H at 104.14,106.68 net /CAN3_H
+label / local CAN3_L at 104.14,109.22 net /CAN3_L
+label / local CAN3_RXD at 40.64,71.12 net /CAN3_RXD
+label / local CAN3_RXD at 104.14,104.14 net /CAN3_RXD
+label / local CAN3_TXD at 40.64,68.58 net /CAN3_TXD
+label / local CAN3_TXD at 104.14,101.6 net /CAN3_TXD
+label / local CONSOLE_TX at 40.64,175.26 net /CONSOLE_TX
+label / local CONSOLE_TX at 226.06,156.21 net /CONSOLE_TX
+label / local CONSOLE_TX_J at 226.06,163.83 net /CONSOLE_TX_J
+label / local ETH_CRS_DV at 40.64,86.36 net /ETH_CRS_DV
+label / local ETH_CRS_DV at 167.64,58.42 net /ETH_CRS_DV
+label / local ETH_MDC at 40.64,91.44 net /ETH_MDC
+label / local ETH_MDC at 167.64,63.5 net /ETH_MDC
+label / local ETH_MDIO at 40.64,88.9 net /ETH_MDIO
+label / local ETH_MDIO at 167.64,60.96 net /ETH_MDIO
+label / local ETH_RXD0 at 40.64,81.28 net /ETH_RXD0
+label / local ETH_RXD0 at 167.64,53.34 net /ETH_RXD0
+label / local ETH_RXD1 at 40.64,83.82 net /ETH_RXD1
+label / local ETH_RXD1 at 167.64,55.88 net /ETH_RXD1
+label / local ETH_TXD0 at 40.64,76.2 net /ETH_TXD0
+label / local ETH_TXD0 at 167.64,48.26 net /ETH_TXD0
+label / local ETH_TXD1 at 40.64,78.74 net /ETH_TXD1
+label / local ETH_TXD1 at 167.64,50.8 net /ETH_TXD1
+label / local ETH_TXEN at 40.64,73.66 net /ETH_TXEN
+label / local ETH_TXEN at 167.64,45.72 net /ETH_TXEN
+label / local GND at 40.64,55.88 net /GND
+label / local GND at 40.64,147.32 net /GND
+label / local GND at 104.14,38.1 net /GND
+label / local GND at 104.14,68.58 net /GND
+label / local GND at 104.14,99.06 net /GND
+label / local GND at 104.14,149.86 net /GND
+label / local GND at 104.14,175.26 net /GND
+label / local GND at 104.14,200.66 net /GND
+label / local GND at 167.64,43.18 net /GND
+label / local GND at 167.64,154.94 net /GND
+label / local GND at 167.64,180.34 net /GND
+label / local I2C1_SCL at 40.64,152.4 net /I2C1_SCL
+label / local I2C1_SCL at 104.14,152.4 net /I2C1_SCL
+label / local I2C1_SCL at 226.06,54.61 net /I2C1_SCL
+label / local I2C1_SDA at 40.64,149.86 net /I2C1_SDA
+label / local I2C1_SDA at 104.14,154.94 net /I2C1_SDA
+label / local I2C1_SDA at 246.38,54.61 net /I2C1_SDA
+label / local I2C2_SCL at 40.64,154.94 net /I2C2_SCL
+label / local I2C2_SCL at 104.14,177.8 net /I2C2_SCL
+label / local I2C2_SCL at 266.7,54.61 net /I2C2_SCL
+label / local I2C2_SDA at 40.64,157.48 net /I2C2_SDA
+label / local I2C2_SDA at 104.14,180.34 net /I2C2_SDA
+label / local I2C2_SDA at 226.06,85.09 net /I2C2_SDA
+label / local I2C3_SCL at 40.64,160.02 net /I2C3_SCL
+label / local I2C3_SCL at 104.14,203.2 net /I2C3_SCL
+label / local I2C3_SCL at 246.38,85.09 net /I2C3_SCL
+label / local I2C3_SDA at 40.64,162.56 net /I2C3_SDA
+label / local I2C3_SDA at 104.14,205.74 net /I2C3_SDA
+label / local I2C3_SDA at 266.7,85.09 net /I2C3_SDA
+label / local LOG_TX at 40.64,177.8 net /LOG_TX
+label / local LOG_TX at 246.38,156.21 net /LOG_TX
+label / local LOG_TX_J at 246.38,163.83 net /LOG_TX_J
+label / local USB1_D+ at 40.64,165.1 net /USB1_D+
+label / local USB1_D+ at 167.64,152.4 net /USB1_D+
+label / local USB1_D- at 40.64,167.64 net /USB1_D-
+label / local USB1_D- at 167.64,149.86 net /USB1_D-
+label / local USB2_D+ at 40.64,172.72 net /USB2_D+
+label / local USB2_D+ at 167.64,177.8 net /USB2_D+
+label / local USB2_D- at 40.64,170.18 net /USB2_D-
+label / local USB2_D- at 167.64,175.26 net /USB2_D-
+label / local VBUS at 167.64,147.32 net /VBUS
+label / local VBUS at 167.64,172.72 net /VBUS
+net /+3V3 class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /CAN1_H class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN1_H kind named
+net /CAN1_L class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN1_L kind named
+net /CAN1_RXD class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN1_RXD kind named
+net /CAN1_TXD class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN1_TXD kind named
+net /CAN2_H class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN2_H kind named
+net /CAN2_L class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN2_L kind named
+net /CAN2_RXD class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN2_RXD kind named
+net /CAN2_TXD class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN2_TXD kind named
+net /CAN3_H class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN3_H kind named
+net /CAN3_L class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN3_L kind named
+net /CAN3_RXD class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN3_RXD kind named
+net /CAN3_TXD class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CAN3_TXD kind named
+net /CONSOLE_TX class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CONSOLE_TX kind named
+net /CONSOLE_TX_J class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /CONSOLE_TX_J kind named
+net /ETH_CRS_DV class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /ETH_CRS_DV kind named
+net /ETH_MDC class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /ETH_MDC kind named
+net /ETH_MDIO class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /ETH_MDIO kind named
+net /ETH_RXD0 class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /ETH_RXD0 kind named
+net /ETH_RXD1 class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /ETH_RXD1 kind named
+net /ETH_TXD0 class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /ETH_TXD0 kind named
+net /ETH_TXD1 class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /ETH_TXD1 kind named
+net /ETH_TXEN class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /ETH_TXEN kind named
+net /GND class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /GND kind named
+net /I2C1_SCL class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /I2C1_SCL kind named
+net /I2C1_SDA class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /I2C1_SDA kind named
+net /I2C2_SCL class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /I2C2_SCL kind named
+net /I2C2_SDA class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /I2C2_SDA kind named
+net /I2C3_SCL class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /I2C3_SCL kind named
+net /I2C3_SDA class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /I2C3_SDA kind named
+net /LOG_TX class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /LOG_TX kind named
+net /LOG_TX_J class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /LOG_TX_J kind named
+net /USB1_D+ class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /USB1_D+ kind named
+net /USB1_D- class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /USB1_D- kind named
+net /USB2_D+ class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /USB2_D+ kind named
+net /USB2_D- class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /USB2_D- kind named
+net /VBUS class = Default @ sch mux-2_pin_lacks_function.kicad_sch note "effective net class"
+net /VBUS kind named
+part J1 field Description = "USB connector" @ sch mux-2_pin_lacks_function.kicad_sch
+part J1 field Value = USB @ sch mux-2_pin_lacks_function.kicad_sch
+part J1 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part J1 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part J1 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part J1 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part J1 lib Fixture:USB sheet / symbol Fixture:USB
+part J1 unit 1 sheet / uuid 5a22009b-0000-4000-8000-000000000000 line 379 at 187.96,149.86 rot 0
+part J1 value = text USB @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part J2 field Description = "USB connector" @ sch mux-2_pin_lacks_function.kicad_sch
+part J2 field Value = USB @ sch mux-2_pin_lacks_function.kicad_sch
+part J2 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part J2 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part J2 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part J2 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part J2 lib Fixture:USB sheet / symbol Fixture:USB
+part J2 unit 1 sheet / uuid 5a2200a4-0000-4000-8000-000000000000 line 391 at 187.96,175.26 rot 0
+part J2 value = text USB @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch mux-2_pin_lacks_function.kicad_sch
+part R1 field Value = 1k @ sch mux-2_pin_lacks_function.kicad_sch
+part R1 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R1 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R1 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R1 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R1 lib Fixture:R sheet / symbol Fixture:R
+part R1 unit 1 sheet / uuid 5a2200ab-0000-4000-8000-000000000000 line 403 at 226.06,160.02 rot 0
+part R1 value = text 1k @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch mux-2_pin_lacks_function.kicad_sch
+part R2 field Value = 1k @ sch mux-2_pin_lacks_function.kicad_sch
+part R2 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R2 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R2 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R2 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R2 lib Fixture:R sheet / symbol Fixture:R
+part R2 unit 1 sheet / uuid 5a2200b0-0000-4000-8000-000000000000 line 413 at 246.38,160.02 rot 0
+part R2 value = text 1k @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch mux-2_pin_lacks_function.kicad_sch
+part R3 field Value = 4k7 @ sch mux-2_pin_lacks_function.kicad_sch
+part R3 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R3 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R3 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R3 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R3 lib Fixture:R sheet / symbol Fixture:R
+part R3 unit 1 sheet / uuid 5a2200b5-0000-4000-8000-000000000000 line 423 at 226.06,50.8 rot 0
+part R3 value = text 4k7 @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch mux-2_pin_lacks_function.kicad_sch
+part R4 field Value = 4k7 @ sch mux-2_pin_lacks_function.kicad_sch
+part R4 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R4 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R4 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R4 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R4 lib Fixture:R sheet / symbol Fixture:R
+part R4 unit 1 sheet / uuid 5a2200ba-0000-4000-8000-000000000000 line 433 at 246.38,50.8 rot 0
+part R4 value = text 4k7 @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch mux-2_pin_lacks_function.kicad_sch
+part R5 field Value = 4k7 @ sch mux-2_pin_lacks_function.kicad_sch
+part R5 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R5 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R5 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R5 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R5 lib Fixture:R sheet / symbol Fixture:R
+part R5 unit 1 sheet / uuid 5a2200bf-0000-4000-8000-000000000000 line 443 at 266.7,50.8 rot 0
+part R5 value = text 4k7 @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part R6 field Description = Resistor @ sch mux-2_pin_lacks_function.kicad_sch
+part R6 field Value = 4k7 @ sch mux-2_pin_lacks_function.kicad_sch
+part R6 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R6 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R6 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R6 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R6 lib Fixture:R sheet / symbol Fixture:R
+part R6 unit 1 sheet / uuid 5a2200c4-0000-4000-8000-000000000000 line 453 at 226.06,81.28 rot 0
+part R6 value = text 4k7 @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part R7 field Description = Resistor @ sch mux-2_pin_lacks_function.kicad_sch
+part R7 field Value = 4k7 @ sch mux-2_pin_lacks_function.kicad_sch
+part R7 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R7 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R7 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R7 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R7 lib Fixture:R sheet / symbol Fixture:R
+part R7 unit 1 sheet / uuid 5a2200c9-0000-4000-8000-000000000000 line 463 at 246.38,81.28 rot 0
+part R7 value = text 4k7 @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part R8 field Description = Resistor @ sch mux-2_pin_lacks_function.kicad_sch
+part R8 field Value = 4k7 @ sch mux-2_pin_lacks_function.kicad_sch
+part R8 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R8 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part R8 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R8 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part R8 lib Fixture:R sheet / symbol Fixture:R
+part R8 unit 1 sheet / uuid 5a2200ce-0000-4000-8000-000000000000 line 473 at 266.7,81.28 rot 0
+part R8 value = text 4k7 @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch mux-2_pin_lacks_function.kicad_sch
+part U1 field Value = STM32H743VITx @ sch mux-2_pin_lacks_function.kicad_sch
+part U1 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U1 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U1 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U1 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U1 lib Fixture:H7_A sheet / symbol Fixture:H7_A
+part U1 unit 1 sheet / uuid 5a220012-0000-4000-8000-000000000000 line 237 at 60.96,71.12 rot 0
+part U1 value = text STM32H743VITx @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part U2 field Description = "CAN transceiver" @ sch mux-2_pin_lacks_function.kicad_sch
+part U2 field Value = CAN @ sch mux-2_pin_lacks_function.kicad_sch
+part U2 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U2 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U2 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U2 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U2 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U2 unit 1 sheet / uuid 5a220029-0000-4000-8000-000000000000 line 261 at 124.46,40.64 rot 0
+part U2 value = text CAN @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part U3 field Description = "CAN transceiver" @ sch mux-2_pin_lacks_function.kicad_sch
+part U3 field Value = CAN @ sch mux-2_pin_lacks_function.kicad_sch
+part U3 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U3 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U3 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U3 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U3 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U3 unit 1 sheet / uuid 5a220036-0000-4000-8000-000000000000 line 275 at 124.46,71.12 rot 0
+part U3 value = text CAN @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part U4 field Description = "CAN transceiver" @ sch mux-2_pin_lacks_function.kicad_sch
+part U4 field Value = CAN @ sch mux-2_pin_lacks_function.kicad_sch
+part U4 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U4 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U4 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U4 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U4 lib Fixture:CAN sheet / symbol Fixture:CAN
+part U4 unit 1 sheet / uuid 5a220043-0000-4000-8000-000000000000 line 289 at 124.46,101.6 rot 0
+part U4 value = text CAN @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part U5 field Description = "Ethernet PHY" @ sch mux-2_pin_lacks_function.kicad_sch
+part U5 field Value = PHY @ sch mux-2_pin_lacks_function.kicad_sch
+part U5 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U5 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U5 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U5 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U5 lib Fixture:PHY sheet / symbol Fixture:PHY
+part U5 unit 1 sheet / uuid 5a220054-0000-4000-8000-000000000000 line 303 at 187.96,50.8 rot 0
+part U5 value = text PHY @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part U10 field Description = Microcontroller @ sch mux-2_pin_lacks_function.kicad_sch
+part U10 field Value = STM32H743VITx @ sch mux-2_pin_lacks_function.kicad_sch
+part U10 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U10 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U10 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U10 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U10 lib Fixture:H7_B sheet / symbol Fixture:H7_B
+part U10 unit 1 sheet / uuid 5a22006d-0000-4000-8000-000000000000 line 321 at 60.96,160.02 rot 0
+part U10 value = text STM32H743VITx @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part U11 field Description = "Sensor IC" @ sch mux-2_pin_lacks_function.kicad_sch
+part U11 field Value = SENSOR @ sch mux-2_pin_lacks_function.kicad_sch
+part U11 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U11 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U11 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U11 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U11 lib Fixture:SENSOR sheet / symbol Fixture:SENSOR
+part U11 unit 1 sheet / uuid 5a220080-0000-4000-8000-000000000000 line 343 at 124.46,149.86 rot 0
+part U11 value = text SENSOR @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part U12 field Description = "Sensor IC" @ sch mux-2_pin_lacks_function.kicad_sch
+part U12 field Value = SENSOR @ sch mux-2_pin_lacks_function.kicad_sch
+part U12 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U12 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U12 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U12 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U12 lib Fixture:SENSOR sheet / symbol Fixture:SENSOR
+part U12 unit 1 sheet / uuid 5a220089-0000-4000-8000-000000000000 line 355 at 124.46,175.26 rot 0
+part U12 value = text SENSOR @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+part U13 field Description = "Sensor IC" @ sch mux-2_pin_lacks_function.kicad_sch
+part U13 field Value = SENSOR @ sch mux-2_pin_lacks_function.kicad_sch
+part U13 flag dnp = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U13 flag exclude_from_sim = no @ sch mux-2_pin_lacks_function.kicad_sch
+part U13 flag in_bom = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U13 flag on_board = yes @ sch mux-2_pin_lacks_function.kicad_sch
+part U13 lib Fixture:SENSOR sheet / symbol Fixture:SENSOR
+part U13 unit 1 sheet / uuid 5a220092-0000-4000-8000-000000000000 line 367 at 124.46,200.66 rot 0
+part U13 value = text SENSOR @ sch mux-2_pin_lacks_function.kicad_sch note "from the Value field"
+pin J1 1 name VBUS unit 1 net /VBUS
+pin J1 1 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin J1 2 name D- unit 1 net /USB1_D-
+pin J1 2 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin J1 3 name D+ unit 1 net /USB1_D+
+pin J1 3 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin J1 5 name GND unit 1 net /GND
+pin J1 5 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin J2 1 name VBUS unit 1 net /VBUS
+pin J2 1 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin J2 2 name D- unit 1 net /USB2_D-
+pin J2 2 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin J2 3 name D+ unit 1 net /USB2_D+
+pin J2 3 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin J2 5 name GND unit 1 net /GND
+pin J2 5 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R1 1 name "" unit 1 net /CONSOLE_TX
+pin R1 1 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R1 2 name "" unit 1 net /CONSOLE_TX_J
+pin R1 2 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R2 1 name "" unit 1 net /LOG_TX
+pin R2 1 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R2 2 name "" unit 1 net /LOG_TX_J
+pin R2 2 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R3 1 name "" unit 1 net /+3V3
+pin R3 1 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R3 2 name "" unit 1 net /I2C1_SCL
+pin R3 2 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R4 1 name "" unit 1 net /+3V3
+pin R4 1 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R4 2 name "" unit 1 net /I2C1_SDA
+pin R4 2 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R5 1 name "" unit 1 net /+3V3
+pin R5 1 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R5 2 name "" unit 1 net /I2C2_SCL
+pin R5 2 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R6 1 name "" unit 1 net /+3V3
+pin R6 1 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R6 2 name "" unit 1 net /I2C2_SDA
+pin R6 2 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R7 1 name "" unit 1 net /+3V3
+pin R7 1 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R7 2 name "" unit 1 net /I2C3_SCL
+pin R7 2 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R8 1 name "" unit 1 net /+3V3
+pin R8 1 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin R8 2 name "" unit 1 net /I2C3_SDA
+pin R8 2 type = passive @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 10 name VSS unit 1 net /GND
+pin U1 10 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 11 name VDD unit 1 net /+3V3
+pin U1 11 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 16 name PC1 unit 1 net /ETH_MDC
+pin U1 16 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 24 name PA2 unit 1 net /ETH_MDIO
+pin U1 24 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 31 name PA7 unit 1 net /ETH_CRS_DV
+pin U1 31 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 32 name PC4 unit 1 net /ETH_RXD0
+pin U1 32 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 33 name PC5 unit 1 net /ETH_RXD1
+pin U1 33 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 47 name PB11 unit 1 net /ETH_TXEN
+pin U1 47 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 51 name PB12 unit 1 net /ETH_TXD0
+pin U1 51 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 53 name PB14 unit 1 net /ETH_TXD1
+pin U1 53 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 63 name PC6 unit 1 net /CAN2_RXD
+pin U1 63 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 81 name PD0 unit 1 net /CAN1_RXD
+pin U1 81 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 82 name PD1 unit 1 net /CAN1_TXD
+pin U1 82 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 92 name PB6 unit 1 net /CAN3_TXD
+pin U1 92 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 95 name PB8 unit 1 net /CAN3_RXD
+pin U1 95 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U1 96 name PB9 unit 1 net /CAN2_TXD
+pin U1 96 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U2 1 name TXD unit 1 net /CAN1_TXD
+pin U2 1 type = input @ sch mux-2_pin_lacks_function.kicad_sch
+pin U2 2 name GND unit 1 net /GND
+pin U2 2 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U2 3 name VCC unit 1 net /+3V3
+pin U2 3 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U2 4 name RXD unit 1 net /CAN1_RXD
+pin U2 4 type = output @ sch mux-2_pin_lacks_function.kicad_sch
+pin U2 6 name CANL unit 1 net /CAN1_L
+pin U2 6 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U2 7 name CANH unit 1 net /CAN1_H
+pin U2 7 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U3 1 name TXD unit 1 net /CAN2_TXD
+pin U3 1 type = input @ sch mux-2_pin_lacks_function.kicad_sch
+pin U3 2 name GND unit 1 net /GND
+pin U3 2 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U3 3 name VCC unit 1 net /+3V3
+pin U3 3 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U3 4 name RXD unit 1 net /CAN2_RXD
+pin U3 4 type = output @ sch mux-2_pin_lacks_function.kicad_sch
+pin U3 6 name CANL unit 1 net /CAN2_L
+pin U3 6 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U3 7 name CANH unit 1 net /CAN2_H
+pin U3 7 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U4 1 name TXD unit 1 net /CAN3_TXD
+pin U4 1 type = input @ sch mux-2_pin_lacks_function.kicad_sch
+pin U4 2 name GND unit 1 net /GND
+pin U4 2 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U4 3 name VCC unit 1 net /+3V3
+pin U4 3 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U4 4 name RXD unit 1 net /CAN3_RXD
+pin U4 4 type = output @ sch mux-2_pin_lacks_function.kicad_sch
+pin U4 6 name CANL unit 1 net /CAN3_L
+pin U4 6 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U4 7 name CANH unit 1 net /CAN3_H
+pin U4 7 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U5 1 name VDD unit 1 net /+3V3
+pin U5 1 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U5 2 name GND unit 1 net /GND
+pin U5 2 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U5 3 name TXEN unit 1 net /ETH_TXEN
+pin U5 3 type = input @ sch mux-2_pin_lacks_function.kicad_sch
+pin U5 4 name TXD0 unit 1 net /ETH_TXD0
+pin U5 4 type = input @ sch mux-2_pin_lacks_function.kicad_sch
+pin U5 5 name TXD1 unit 1 net /ETH_TXD1
+pin U5 5 type = input @ sch mux-2_pin_lacks_function.kicad_sch
+pin U5 6 name RXD0/MODE0 unit 1 net /ETH_RXD0
+pin U5 6 type = output @ sch mux-2_pin_lacks_function.kicad_sch
+pin U5 7 name RXD1/MODE1 unit 1 net /ETH_RXD1
+pin U5 7 type = output @ sch mux-2_pin_lacks_function.kicad_sch
+pin U5 8 name CRS_DV/MODE2 unit 1 net /ETH_CRS_DV
+pin U5 8 type = output @ sch mux-2_pin_lacks_function.kicad_sch
+pin U5 9 name MDIO unit 1 net /ETH_MDIO
+pin U5 9 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U5 10 name MDC unit 1 net /ETH_MDC
+pin U5 10 type = input @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 1 name PE2 unit 1 net /I2C3_SCL
+pin U10 1 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 2 name PE3 unit 1 net /I2C3_SDA
+pin U10 2 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 10 name VSS unit 1 net /GND
+pin U10 10 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 11 name VDD unit 1 net /+3V3
+pin U10 11 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 46 name PB10 unit 1 net /I2C2_SCL
+pin U10 46 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 47 name PB11 unit 1 net /I2C2_SDA
+pin U10 47 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 55 name PD8 unit 1 alt PD8/USART3_TX net /LOG_TX
+pin U10 55 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 67 name PA8 unit 1 net /USB1_D+
+pin U10 67 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 68 name PA9 unit 1 net /USB1_D-
+pin U10 68 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 70 name PA11 unit 1 net /USB2_D-
+pin U10 70 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 71 name PA12 unit 1 net /USB2_D+
+pin U10 71 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 86 name PD5 unit 1 alt PD5/USART1_TX net /CONSOLE_TX
+pin U10 86 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 92 name PB6 unit 1 net /I2C1_SDA
+pin U10 92 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U10 93 name PB7 unit 1 net /I2C1_SCL
+pin U10 93 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U11 1 name VDD unit 1 net /+3V3
+pin U11 1 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U11 2 name GND unit 1 net /GND
+pin U11 2 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U11 3 name SCL unit 1 net /I2C1_SCL
+pin U11 3 type = input @ sch mux-2_pin_lacks_function.kicad_sch
+pin U11 4 name SDA unit 1 net /I2C1_SDA
+pin U11 4 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U12 1 name VDD unit 1 net /+3V3
+pin U12 1 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U12 2 name GND unit 1 net /GND
+pin U12 2 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U12 3 name SCL unit 1 net /I2C2_SCL
+pin U12 3 type = input @ sch mux-2_pin_lacks_function.kicad_sch
+pin U12 4 name SDA unit 1 net /I2C2_SDA
+pin U12 4 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+pin U13 1 name VDD unit 1 net /+3V3
+pin U13 1 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U13 2 name GND unit 1 net /GND
+pin U13 2 type = power_in @ sch mux-2_pin_lacks_function.kicad_sch
+pin U13 3 name SCL unit 1 net /I2C3_SCL
+pin U13 3 type = input @ sch mux-2_pin_lacks_function.kicad_sch
+pin U13 4 name SDA unit 1 net /I2C3_SDA
+pin U13 4 type = bidirectional @ sch mux-2_pin_lacks_function.kicad_sch
+sheet / name "" file mux-2_pin_lacks_function.kicad_sch uuid /
+source file mux-2_pin_lacks_function.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:CAN description "CAN transceiver"
+symbol Fixture:CAN field Description "CAN transceiver"
+symbol Fixture:CAN field Reference U
+symbol Fixture:CAN field Value CAN
+symbol Fixture:CAN hash 3e6ca748f4197ba7
+symbol Fixture:CAN pin 1 unit 1 body 1 name TXD type input style line
+symbol Fixture:CAN pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:CAN pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Fixture:CAN pin 4 unit 1 body 1 name RXD type output style line
+symbol Fixture:CAN pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Fixture:CAN pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Fixture:CAN units 1
+symbol Fixture:H7_A description Microcontroller
+symbol Fixture:H7_A field Description Microcontroller
+symbol Fixture:H7_A field Reference U
+symbol Fixture:H7_A field Value H7_A
+symbol Fixture:H7_A hash e578086456135eca
+symbol Fixture:H7_A pin 10 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:H7_A pin 11 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:H7_A pin 16 unit 1 body 1 name PC1 type bidirectional style line
+symbol Fixture:H7_A pin 24 unit 1 body 1 name PA2 type bidirectional style line
+symbol Fixture:H7_A pin 31 unit 1 body 1 name PA7 type bidirectional style line
+symbol Fixture:H7_A pin 32 unit 1 body 1 name PC4 type bidirectional style line
+symbol Fixture:H7_A pin 33 unit 1 body 1 name PC5 type bidirectional style line
+symbol Fixture:H7_A pin 47 unit 1 body 1 name PB11 type bidirectional style line
+symbol Fixture:H7_A pin 51 unit 1 body 1 name PB12 type bidirectional style line
+symbol Fixture:H7_A pin 53 unit 1 body 1 name PB14 type bidirectional style line
+symbol Fixture:H7_A pin 63 unit 1 body 1 name PC6 type bidirectional style line
+symbol Fixture:H7_A pin 81 unit 1 body 1 name PD0 type bidirectional style line
+symbol Fixture:H7_A pin 82 unit 1 body 1 name PD1 type bidirectional style line
+symbol Fixture:H7_A pin 92 unit 1 body 1 name PB6 type bidirectional style line
+symbol Fixture:H7_A pin 95 unit 1 body 1 name PB8 type bidirectional style line
+symbol Fixture:H7_A pin 96 unit 1 body 1 name PB9 type bidirectional style line
+symbol Fixture:H7_A units 1
+symbol Fixture:H7_B description Microcontroller
+symbol Fixture:H7_B field Description Microcontroller
+symbol Fixture:H7_B field Reference U
+symbol Fixture:H7_B field Value H7_B
+symbol Fixture:H7_B hash 687d986653f8523d
+symbol Fixture:H7_B pin 1 unit 1 body 1 name PE2 type bidirectional style line
+symbol Fixture:H7_B pin 2 unit 1 body 1 name PE3 type bidirectional style line
+symbol Fixture:H7_B pin 10 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:H7_B pin 11 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:H7_B pin 46 unit 1 body 1 name PB10 type bidirectional style line
+symbol Fixture:H7_B pin 47 unit 1 body 1 name PB11 type bidirectional style line
+symbol Fixture:H7_B pin 55 unit 1 body 1 alt PD8/USART3_TX type bidirectional style line
+symbol Fixture:H7_B pin 55 unit 1 body 1 name PD8 type bidirectional style line
+symbol Fixture:H7_B pin 67 unit 1 body 1 name PA8 type bidirectional style line
+symbol Fixture:H7_B pin 68 unit 1 body 1 name PA9 type bidirectional style line
+symbol Fixture:H7_B pin 70 unit 1 body 1 name PA11 type bidirectional style line
+symbol Fixture:H7_B pin 71 unit 1 body 1 name PA12 type bidirectional style line
+symbol Fixture:H7_B pin 86 unit 1 body 1 alt PD5/USART1_TX type bidirectional style line
+symbol Fixture:H7_B pin 86 unit 1 body 1 alt PD5/USART2_TX type bidirectional style line
+symbol Fixture:H7_B pin 86 unit 1 body 1 name PD5 type bidirectional style line
+symbol Fixture:H7_B pin 92 unit 1 body 1 name PB6 type bidirectional style line
+symbol Fixture:H7_B pin 93 unit 1 body 1 name PB7 type bidirectional style line
+symbol Fixture:H7_B units 1
+symbol Fixture:PHY description "Ethernet PHY"
+symbol Fixture:PHY field Description "Ethernet PHY"
+symbol Fixture:PHY field Reference U
+symbol Fixture:PHY field Value PHY
+symbol Fixture:PHY hash d88506d9055dbf43
+symbol Fixture:PHY pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:PHY pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:PHY pin 3 unit 1 body 1 name TXEN type input style line
+symbol Fixture:PHY pin 4 unit 1 body 1 name TXD0 type input style line
+symbol Fixture:PHY pin 5 unit 1 body 1 name TXD1 type input style line
+symbol Fixture:PHY pin 6 unit 1 body 1 name RXD0/MODE0 type output style line
+symbol Fixture:PHY pin 7 unit 1 body 1 name RXD1/MODE1 type output style line
+symbol Fixture:PHY pin 8 unit 1 body 1 name CRS_DV/MODE2 type output style line
+symbol Fixture:PHY pin 9 unit 1 body 1 name MDIO type bidirectional style line
+symbol Fixture:PHY pin 10 unit 1 body 1 name MDC type input style line
+symbol Fixture:PHY units 1
+symbol Fixture:R description Resistor
+symbol Fixture:R field Description Resistor
+symbol Fixture:R field Reference R
+symbol Fixture:R field Value R
+symbol Fixture:R hash 448da3f7f9000746
+symbol Fixture:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:R units 1
+symbol Fixture:SENSOR description "Sensor IC"
+symbol Fixture:SENSOR field Description "Sensor IC"
+symbol Fixture:SENSOR field Reference U
+symbol Fixture:SENSOR field Value SENSOR
+symbol Fixture:SENSOR hash ae329c6885abd138
+symbol Fixture:SENSOR pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:SENSOR pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:SENSOR pin 3 unit 1 body 1 name SCL type input style line
+symbol Fixture:SENSOR pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Fixture:SENSOR units 1
+symbol Fixture:USB description "USB connector"
+symbol Fixture:USB field Description "USB connector"
+symbol Fixture:USB field Reference J
+symbol Fixture:USB field Value USB
+symbol Fixture:USB hash d16f7ff5fd293c4e
+symbol Fixture:USB pin 1 unit 1 body 1 name VBUS type passive style line
+symbol Fixture:USB pin 2 unit 1 body 1 name D- type passive style line
+symbol Fixture:USB pin 3 unit 1 body 1 name D+ type passive style line
+symbol Fixture:USB pin 5 unit 1 body 1 name GND type passive style line
+symbol Fixture:USB units 1

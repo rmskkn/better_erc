@@ -1,0 +1,64 @@
+# What better_erc finds on rail-10_bootstrap_capacitors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rail-10_bootstrap_capacitors"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C1", "part C3"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board rail-10_bootstrap_capacitors"]
+
+[[finding]]
+check = "RAIL-10"
+subjects = ["part C3", "pin U3.1"]
+
+[[finding]]
+check = "RAIL-10"
+subjects = ["part C4", "pin U4.1"]
+
+[[finding]]
+check = "RAIL-10"
+subjects = ["part C7", "pin U7.1"]
+
+[[finding]]
+check = "RAIL-10"
+subjects = ["pin U2.1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +12V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.1", "pin U2.6"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.6"]
+also = ["TEST-1"]

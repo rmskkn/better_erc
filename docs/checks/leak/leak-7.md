@@ -63,4 +63,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: switch the top of the divider with a PMOS driven from an IO pin, or go to 1-10 MΩ with a capacitor at the tap for the ADC's sampling charge
 ```
 
+LEAK-7 also fires on the test schematics of other checks: `mux-6_analog_on_digital_pin`.
+
 <!-- berc:generated-end -->

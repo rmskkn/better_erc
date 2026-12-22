@@ -173,6 +173,18 @@ check = "PIN-4"
 subjects = ["net /VBUS_5", "pin J5.A4", "pin J5.A9", "pin J5.B4", "pin J5.B9"]
 
 [[finding]]
+check = "PIN-5"
+subjects = ["net /VBUS_1", "pin J1.A4", "pin J1.A9", "pin J1.B4", "pin J1.B9"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /VBUS_2", "pin J2.A4", "pin J2.A9", "pin J2.B4", "pin J2.B9"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /VBUS_5", "pin J5.A4", "pin J5.A9", "pin J5.B4", "pin J5.B9"]
+
+[[finding]]
 check = "RAIL-5"
 subjects = ["net +3V3"]
 also = ["RAIL-1"]

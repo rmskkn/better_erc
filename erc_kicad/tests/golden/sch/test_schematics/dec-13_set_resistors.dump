@@ -1,0 +1,379 @@
+board dec-13_set_resistors
+label / power +3V3 at 48.26,53.34 net +3V3
+label / power +3V3 at 149.86,53.34 net +3V3
+label / power +3V3 at 251.46,53.34 net +3V3
+label / power +3V3 at 353.06,53.34 net +3V3
+label / power +3V3 at 353.06,134.62 net +3V3
+label / power +3V3 at 454.66,53.34 net +3V3
+label / power +5V at 251.46,134.62 net +5V
+label / power +12V at 48.26,134.62 net +12V
+label / power GND at 22.86,121.92 net GND
+label / power GND at 35.56,40.64 net GND
+label / power GND at 48.26,66.04 net GND
+label / power GND at 48.26,147.32 net GND
+label / power GND at 137.16,40.64 net GND
+label / power GND at 149.86,66.04 net GND
+label / power GND at 149.86,147.32 net GND
+label / power GND at 238.76,40.64 net GND
+label / power GND at 238.76,121.92 net GND
+label / power GND at 251.46,66.04 net GND
+label / power GND at 251.46,147.32 net GND
+label / power GND at 340.36,40.64 net GND
+label / power GND at 340.36,121.92 net GND
+label / power GND at 353.06,66.04 net GND
+label / power GND at 353.06,147.32 net GND
+label / power GND at 454.66,66.04 net GND
+label / power VBUS at 149.86,134.62 net VBUS
+net +3V3 class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net +12V kind power
+net GND class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net GND kind power
+net Net-(R5-Pad1) class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net Net-(R5-Pad1) kind auto
+net Net-(U1-RBIAS) class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net Net-(U1-RBIAS) kind auto
+net Net-(U2-RBIAS) class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net Net-(U2-RBIAS) kind auto
+net Net-(U3-RBIAS) class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net Net-(U3-RBIAS) kind auto
+net Net-(U4-RBIAS) class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net Net-(U4-RBIAS) kind auto
+net Net-(U6-RREF) class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net Net-(U6-RREF) kind auto
+net Net-(U8-ILIM) class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net Net-(U8-ILIM) kind auto
+net Net-(U9-RBIAS) class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net Net-(U9-RBIAS) kind auto
+net VBUS class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net VBUS kind power
+net unconnected-(U5-RBIAS-Pad24) class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net unconnected-(U5-RBIAS-Pad24) kind unconnected
+net unconnected-(U7-ILIM-Pad8) class = Default @ sch dec-13_set_resistors.kicad_sch note "effective net class"
+net unconnected-(U7-ILIM-Pad8) kind unconnected
+part R1 field Value = 8.06k @ sch dec-13_set_resistors.kicad_sch
+part R1 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part R1 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part R1 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part R1 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000006 line 147 at 39.37,40.64 rot 90
+part R1 value = text 8.06k @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch dec-13_set_resistors.kicad_sch
+part R2 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part R2 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part R2 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part R2 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000020 line 176 at 140.97,40.64 rot 90
+part R2 value = text 10k @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part R3 field Value = "4.87k 1%" @ sch dec-13_set_resistors.kicad_sch
+part R3 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part R3 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part R3 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part R3 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000034 line 205 at 242.57,40.64 rot 90
+part R3 value = text "4.87k 1%" @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part R4 field Value = "4.87k 5%" @ sch dec-13_set_resistors.kicad_sch
+part R4 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part R4 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part R4 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part R4 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000048 line 234 at 344.17,40.64 rot 90
+part R4 value = text "4.87k 5%" @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part R5 field Value = 4.99k @ sch dec-13_set_resistors.kicad_sch
+part R5 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part R5 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part R5 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part R5 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000070 line 280 at 39.37,121.92 rot 90
+part R5 value = text 4.99k @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part R6 field Value = 4.99k @ sch dec-13_set_resistors.kicad_sch
+part R6 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part R6 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part R6 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part R6 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000074 line 287 at 26.67,121.92 rot 90
+part R6 value = text 4.99k @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part R7 field Value = 1M @ sch dec-13_set_resistors.kicad_sch
+part R7 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part R7 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part R7 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part R7 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000096 line 333 at 242.57,121.92 rot 90
+part R7 value = text 1M @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part R8 field Value = 12k @ sch dec-13_set_resistors.kicad_sch
+part R8 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part R8 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part R8 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part R8 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000110 line 362 at 344.17,121.92 rot 90
+part R8 value = text 12k @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part U1 field Value = USB3315C-CP @ sch dec-13_set_resistors.kicad_sch
+part U1 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part U1 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part U1 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part U1 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part U1 lib Interface_USB:ULPI_PHY_Test sheet / symbol Interface_USB:ULPI_PHY_Test
+part U1 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000001 line 139 at 60.96,40.64 rot 0
+part U1 value = text USB3315C-CP @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part U2 field Value = USB3315C-CP @ sch dec-13_set_resistors.kicad_sch
+part U2 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part U2 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part U2 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part U2 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part U2 lib Interface_USB:ULPI_PHY_Test sheet / symbol Interface_USB:ULPI_PHY_Test
+part U2 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000015 line 168 at 162.56,40.64 rot 0
+part U2 value = text USB3315C-CP @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part U3 field Value = DP83848MPHPREP @ sch dec-13_set_resistors.kicad_sch
+part U3 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part U3 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part U3 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part U3 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part U3 lib Interface_Ethernet:PHY_RBIAS_Test sheet / symbol Interface_Ethernet:PHY_RBIAS_Test
+part U3 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000029 line 197 at 264.16,40.64 rot 0
+part U3 value = text DP83848MPHPREP @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part U4 field Value = DP83848MPHPREP @ sch dec-13_set_resistors.kicad_sch
+part U4 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part U4 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part U4 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part U4 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part U4 lib Interface_Ethernet:PHY_RBIAS_Test sheet / symbol Interface_Ethernet:PHY_RBIAS_Test
+part U4 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000043 line 226 at 365.76,40.64 rot 0
+part U4 value = text DP83848MPHPREP @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part U5 field Value = DP83848MPHPREP @ sch dec-13_set_resistors.kicad_sch
+part U5 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part U5 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part U5 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part U5 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part U5 lib Interface_Ethernet:PHY_RBIAS_Test sheet / symbol Interface_Ethernet:PHY_RBIAS_Test
+part U5 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000057 line 255 at 467.36,40.64 rot 0
+part U5 value = text DP83848MPHPREP @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part U6 field Value = LT8304IS8E @ sch dec-13_set_resistors.kicad_sch
+part U6 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part U6 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part U6 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part U6 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part U6 lib Regulator_Switching:Flyback_Test sheet / symbol Regulator_Switching:Flyback_Test
+part U6 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000065 line 272 at 60.96,121.92 rot 0
+part U6 value = text LT8304IS8E @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part U7 field Value = AOZ1375DI-02 @ sch dec-13_set_resistors.kicad_sch
+part U7 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part U7 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part U7 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part U7 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part U7 lib Power_Management:LoadSwitch_ILIM_Test sheet / symbol Power_Management:LoadSwitch_ILIM_Test
+part U7 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000083 line 308 at 162.56,121.92 rot 0
+part U7 value = text AOZ1375DI-02 @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part U8 field Value = AP22652W6-7 @ sch dec-13_set_resistors.kicad_sch
+part U8 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part U8 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part U8 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part U8 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part U8 lib Power_Management:PowerSwitch_ILIM_Test sheet / symbol Power_Management:PowerSwitch_ILIM_Test
+part U8 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000091 line 325 at 264.16,121.92 rot 0
+part U8 value = text AP22652W6-7 @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+part U9 field Value = LAN8740A-EN @ sch dec-13_set_resistors.kicad_sch
+part U9 flag dnp = no @ sch dec-13_set_resistors.kicad_sch
+part U9 flag exclude_from_sim = no @ sch dec-13_set_resistors.kicad_sch
+part U9 flag in_bom = yes @ sch dec-13_set_resistors.kicad_sch
+part U9 flag on_board = yes @ sch dec-13_set_resistors.kicad_sch
+part U9 lib Interface_Ethernet:PHY_LAN_Test sheet / symbol Interface_Ethernet:PHY_LAN_Test
+part U9 unit 1 sheet / uuid 7d13b001-0000-4000-8000-000000000105 line 354 at 365.76,121.92 rot 0
+part U9 value = text LAN8740A-EN @ sch dec-13_set_resistors.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net GND
+pin R1 1 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R1 2 name "" unit 1 net Net-(U1-RBIAS)
+pin R1 2 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R2 1 name "" unit 1 net GND
+pin R2 1 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R2 2 name "" unit 1 net Net-(U2-RBIAS)
+pin R2 2 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R3 1 name "" unit 1 net GND
+pin R3 1 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R3 2 name "" unit 1 net Net-(U3-RBIAS)
+pin R3 2 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R4 1 name "" unit 1 net GND
+pin R4 1 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R4 2 name "" unit 1 net Net-(U4-RBIAS)
+pin R4 2 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R5 1 name "" unit 1 net Net-(R5-Pad1)
+pin R5 1 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R5 2 name "" unit 1 net Net-(U6-RREF)
+pin R5 2 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R6 1 name "" unit 1 net GND
+pin R6 1 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R6 2 name "" unit 1 net Net-(R5-Pad1)
+pin R6 2 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R7 1 name "" unit 1 net GND
+pin R7 1 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R7 2 name "" unit 1 net Net-(U8-ILIM)
+pin R7 2 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R8 1 name "" unit 1 net GND
+pin R8 1 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin R8 2 name "" unit 1 net Net-(U9-RBIAS)
+pin R8 2 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin U1 3 name VBAT unit 1 net +3V3
+pin U1 3 type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U1 24 name RBIAS unit 1 net Net-(U1-RBIAS)
+pin U1 24 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin U1 GND name GND unit 1 net GND
+pin U1 GND type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U2 3 name VBAT unit 1 net +3V3
+pin U2 3 type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U2 24 name RBIAS unit 1 net Net-(U2-RBIAS)
+pin U2 24 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin U2 GND name GND unit 1 net GND
+pin U2 GND type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U3 22 name AVDD33 unit 1 net +3V3
+pin U3 22 type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U3 24 name RBIAS unit 1 net Net-(U3-RBIAS)
+pin U3 24 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin U3 GND name GND unit 1 net GND
+pin U3 GND type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U4 22 name AVDD33 unit 1 net +3V3
+pin U4 22 type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U4 24 name RBIAS unit 1 net Net-(U4-RBIAS)
+pin U4 24 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin U4 GND name GND unit 1 net GND
+pin U4 GND type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U5 22 name AVDD33 unit 1 net +3V3
+pin U5 22 type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U5 24 name RBIAS unit 1 net unconnected-(U5-RBIAS-Pad24)
+pin U5 24 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin U5 GND name GND unit 1 net GND
+pin U5 GND type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U6 3 name VIN unit 1 net +12V
+pin U6 3 type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U6 7 name RREF unit 1 net Net-(U6-RREF)
+pin U6 7 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin U6 GND name GND unit 1 net GND
+pin U6 GND type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U7 1 name VBUS unit 1 net VBUS
+pin U7 1 type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U7 8 name ILIM unit 1 net unconnected-(U7-ILIM-Pad8)
+pin U7 8 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin U7 GND name GND unit 1 net GND
+pin U7 GND type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U8 1 name IN unit 1 net +5V
+pin U8 1 type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U8 5 name ILIM unit 1 net Net-(U8-ILIM)
+pin U8 5 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin U8 GND name GND unit 1 net GND
+pin U8 GND type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U9 12 name VDDIO unit 1 net +3V3
+pin U9 12 type = power_in @ sch dec-13_set_resistors.kicad_sch
+pin U9 32 name RBIAS unit 1 net Net-(U9-RBIAS)
+pin U9 32 type = passive @ sch dec-13_set_resistors.kicad_sch
+pin U9 GND name GND unit 1 net GND
+pin U9 GND type = power_in @ sch dec-13_set_resistors.kicad_sch
+sheet / name "" file dec-13_set_resistors.kicad_sch uuid /
+source file dec-13_set_resistors.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Ethernet:PHY_LAN_Test description "PHY_LAN_Test, test symbol"
+symbol Interface_Ethernet:PHY_LAN_Test field Description "PHY_LAN_Test, test symbol"
+symbol Interface_Ethernet:PHY_LAN_Test field Reference U
+symbol Interface_Ethernet:PHY_LAN_Test field Value PHY_LAN_Test
+symbol Interface_Ethernet:PHY_LAN_Test hash 1688d4294c8dfb2b
+symbol Interface_Ethernet:PHY_LAN_Test pin 12 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:PHY_LAN_Test pin 32 unit 1 body 1 name RBIAS type passive style line
+symbol Interface_Ethernet:PHY_LAN_Test pin GND unit 1 body 1 name GND type power_in style line
+symbol Interface_Ethernet:PHY_LAN_Test units 1
+symbol Interface_Ethernet:PHY_RBIAS_Test description "PHY_RBIAS_Test, test symbol"
+symbol Interface_Ethernet:PHY_RBIAS_Test field Description "PHY_RBIAS_Test, test symbol"
+symbol Interface_Ethernet:PHY_RBIAS_Test field Reference U
+symbol Interface_Ethernet:PHY_RBIAS_Test field Value PHY_RBIAS_Test
+symbol Interface_Ethernet:PHY_RBIAS_Test hash 5f89fe7bc6652592
+symbol Interface_Ethernet:PHY_RBIAS_Test pin 22 unit 1 body 1 name AVDD33 type power_in style line
+symbol Interface_Ethernet:PHY_RBIAS_Test pin 24 unit 1 body 1 name RBIAS type passive style line
+symbol Interface_Ethernet:PHY_RBIAS_Test pin GND unit 1 body 1 name GND type power_in style line
+symbol Interface_Ethernet:PHY_RBIAS_Test units 1
+symbol Interface_USB:ULPI_PHY_Test description "ULPI_PHY_Test, test symbol"
+symbol Interface_USB:ULPI_PHY_Test field Description "ULPI_PHY_Test, test symbol"
+symbol Interface_USB:ULPI_PHY_Test field Reference U
+symbol Interface_USB:ULPI_PHY_Test field Value ULPI_PHY_Test
+symbol Interface_USB:ULPI_PHY_Test hash 90bb3e9f89db0ac0
+symbol Interface_USB:ULPI_PHY_Test pin 3 unit 1 body 1 name VBAT type power_in style line
+symbol Interface_USB:ULPI_PHY_Test pin 24 unit 1 body 1 name RBIAS type passive style line
+symbol Interface_USB:ULPI_PHY_Test pin GND unit 1 body 1 name GND type power_in style line
+symbol Interface_USB:ULPI_PHY_Test units 1
+symbol Power_Management:LoadSwitch_ILIM_Test description "LoadSwitch_ILIM_Test, test symbol"
+symbol Power_Management:LoadSwitch_ILIM_Test field Description "LoadSwitch_ILIM_Test, test symbol"
+symbol Power_Management:LoadSwitch_ILIM_Test field Reference U
+symbol Power_Management:LoadSwitch_ILIM_Test field Value LoadSwitch_ILIM_Test
+symbol Power_Management:LoadSwitch_ILIM_Test hash ab6aa0dd1315e264
+symbol Power_Management:LoadSwitch_ILIM_Test pin 1 unit 1 body 1 name VBUS type power_in style line
+symbol Power_Management:LoadSwitch_ILIM_Test pin 8 unit 1 body 1 name ILIM type passive style line
+symbol Power_Management:LoadSwitch_ILIM_Test pin GND unit 1 body 1 name GND type power_in style line
+symbol Power_Management:LoadSwitch_ILIM_Test units 1
+symbol Power_Management:PowerSwitch_ILIM_Test description "PowerSwitch_ILIM_Test, test symbol"
+symbol Power_Management:PowerSwitch_ILIM_Test field Description "PowerSwitch_ILIM_Test, test symbol"
+symbol Power_Management:PowerSwitch_ILIM_Test field Reference U
+symbol Power_Management:PowerSwitch_ILIM_Test field Value PowerSwitch_ILIM_Test
+symbol Power_Management:PowerSwitch_ILIM_Test hash aa342ec99181978c
+symbol Power_Management:PowerSwitch_ILIM_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Management:PowerSwitch_ILIM_Test pin 5 unit 1 body 1 name ILIM type passive style line
+symbol Power_Management:PowerSwitch_ILIM_Test pin GND unit 1 body 1 name GND type power_in style line
+symbol Power_Management:PowerSwitch_ILIM_Test units 1
+symbol Regulator_Switching:Flyback_Test description "Flyback_Test, test symbol"
+symbol Regulator_Switching:Flyback_Test field Description "Flyback_Test, test symbol"
+symbol Regulator_Switching:Flyback_Test field Reference U
+symbol Regulator_Switching:Flyback_Test field Value Flyback_Test
+symbol Regulator_Switching:Flyback_Test hash 592e9882e2819cc7
+symbol Regulator_Switching:Flyback_Test pin 3 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Flyback_Test pin 7 unit 1 body 1 name RREF type passive style line
+symbol Regulator_Switching:Flyback_Test pin GND unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Flyback_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:VBUS description "Power symbol VBUS"
+symbol power:VBUS field Description "Power symbol VBUS"
+symbol power:VBUS field Reference "#PWR"
+symbol power:VBUS field Value VBUS
+symbol power:VBUS hash 296adfea007b1a14
+symbol power:VBUS pin 1 unit 1 body 1 name VBUS type power_in style line
+symbol power:VBUS units 1 power global

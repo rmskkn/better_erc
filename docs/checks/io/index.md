@@ -23,7 +23,7 @@ References used throughout:
 |---|---|---|
 | [`IO-1` Input pin without a drive source, smart about resistors, FETs etc. ≈ IO-2](io-1.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`IO-2` IO to an input without pull-up/down: High-Z gives an undefined state](io-2.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`IO-3` Enable driven by an MCU or SoC GPIO without a pull: think of uninit and reboot state; `default_gpio_state` part property overrides](io-3.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`IO-3` Enable driven by an MCU or SoC GPIO without a pull: think of uninit and reboot state; `default_gpio_state` part property overrides](io-3.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`IO-4` Assume IO pins are high/low/Z by default and look for bugs ≈ IO-5](io-4.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`IO-5` If IO pin default states are known, derive checks](io-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`IO-6` High impedance nets acting as touch buttons ≈ IO-1](io-6.md) | warning | <span class="berc-dot berc-done">●</span> done |
@@ -32,9 +32,9 @@ References used throughout:
 | [`IO-9` Pins a part drives in its non-firmware modes: ROM bootloader, factory test, reset and fault states. A ROM bootloader configures its interfaces (UART, I2C, SPI, CAN, USB) and may drive or toggle those pins while it scans for a host, with no firmware to keep anything else safe; check what each such pin controls (switches, enables, buses, resets) and what that level does there. Example: an STM32 ROM bootloader drives its USART TX pin high while it scans for a host; if that pin also selects a USB data switch, a firmware update over the ROM cuts the downstream device's data ≈ IO-3, IO-4](io-9.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`IO-10` Input driven only from a connector: floats when nothing is plugged in ≈ IO-6](io-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`IO-11` MOSFET gate without a pull: floats while its driver is in reset or unpowered](io-11.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`IO-12` Output enable (`~OE`, `~G`, `EN`) of a shift register, driver, mux or buffer without a pull to its disabled state: outputs do whatever until firmware loads them](io-12.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`IO-12` Output enable (`~OE`, `~G`, `EN`) of a shift register, driver, mux or buffer without a pull to its disabled state: outputs do whatever until firmware loads them](io-12.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`IO-13` Peripheral reset pin pulled into reset by default, driven by a controller that resets: every controller reset (also into its ROM bootloader) takes the peripheral down with it. Decide on purpose: a pull-up with the controller able to drive low keeps the peripheral configured ≈ LOGIC-5](io-13.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`IO-14` Configuration, mode or address straps of a non-MCU part (PHY, hub, codec, sensor) floating where the datasheet requires a level](io-14.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`IO-14` Configuration, mode or address straps of a non-MCU part (PHY, hub, codec, sensor) floating where the datasheet requires a level](io-14.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`IO-15` Open-drain interrupt or fault output without a pull-up](io-15.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`IO-16` Pull-up and pull-down both on one net: an accidental divider, neither level clean](io-16.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`IO-17` Pull value too weak for the leakage on the net (1 MΩ against ESD diode and input leakage) or too strong for the driver (1 kΩ on an open-drain output)](io-17.md) | warning | <span class="berc-dot berc-planned">○</span> planned |

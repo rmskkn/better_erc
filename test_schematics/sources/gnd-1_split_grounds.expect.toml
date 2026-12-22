@@ -1,0 +1,105 @@
+# What better_erc finds on gnd-1_split_grounds.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board gnd-1_split_grounds"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_ISO", "net /SDA_ISO"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_ISO"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V_ISO"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U2"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U3"]
+
+[[finding]]
+check = "GND-1"
+subjects = ["net AGND", "net GND"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +5V_ISO", "part U1"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R1", "part R3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V_ISO", "pin J2.1"]
+
+[[finding]]
+check = "SHORT-3"
+subjects = ["net CHASSIS", "net GND", "part C2", "part R3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_ISO"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net AGND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net CHASSIS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND_ISO"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND_K"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_ISO"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_ISO"]

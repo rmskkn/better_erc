@@ -29,6 +29,10 @@ check = "NAME-7"
 subjects = ["board short-10_clamped_rails"]
 
 [[finding]]
+check = "PIN-1"
+subjects = ["net +24V_IN", "pin J1.1"]
+
+[[finding]]
 check = "PIN-4"
 subjects = ["net +24V_IN", "pin J1.1"]
 

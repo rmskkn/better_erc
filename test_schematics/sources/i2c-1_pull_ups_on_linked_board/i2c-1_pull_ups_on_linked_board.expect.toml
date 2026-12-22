@@ -33,7 +33,15 @@ check = "DEC-11"
 subjects = ["net +3V3 = sensor/+3V3", "part C2", "part C3", "part C4", "part sensor/C1"]
 
 [[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
 check = "PIN-4"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
 subjects = ["net +5V", "pin J2.1"]
 
 [[finding]]

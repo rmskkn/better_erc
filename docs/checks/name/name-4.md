@@ -54,6 +54,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: name UART nets by driver and receiver (`MCU_TX_GPS_RX`, `GPS_TX_MCU_RX`): a crossed wire reads wrong
 ```
 
-NAME-4 also fires on the test schematics of other checks: `bom-4_resistor_arrays`, `dbg-11_uart_spi_resistors`, `dbg-14_uart_console`, `mux-1_swapped_signals`, `test-5_bring_up_test_points`, `wire-1_single_pin_nets`.
+NAME-4 also fires on the test schematics of other checks: `bom-4_resistor_arrays`, `dbg-11_uart_spi_resistors`, `dbg-14_uart_console`, `lvl-12_direction_pins`, `mux-1_swapped_signals`, `test-5_bring_up_test_points`, `wire-1_single_pin_nets`.
 
 <!-- berc:generated-end -->

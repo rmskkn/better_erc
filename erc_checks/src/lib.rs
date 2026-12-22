@@ -32,6 +32,7 @@ pub mod short_id;
 pub mod units;
 
 mod ana;
+mod bat;
 mod bkf;
 mod bom;
 mod clk;
@@ -59,6 +60,7 @@ mod pin;
 mod placeholder;
 mod rail;
 mod rate;
+mod required;
 mod seq;
 mod ser;
 mod short;

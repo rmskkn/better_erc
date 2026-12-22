@@ -33,6 +33,10 @@ check = "DBG-4"
 subjects = ["net VDD"]
 
 [[finding]]
+check = "DBG-7"
+subjects = ["net /EN5", "pin U5.3"]
+
+[[finding]]
 check = "DEC-1"
 subjects = ["net /VIN5"]
 
@@ -67,6 +71,10 @@ subjects = ["item power VDD", "sheet /"]
 [[finding]]
 check = "DRAW-2"
 subjects = ["item power VDD", "sheet /"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /EN5", "pin U5.3"]
 
 [[finding]]
 check = "IO-1"
@@ -128,6 +136,10 @@ subjects = ["part U3", "pin U3.1", "pin U3.2", "pin U3.3"]
 [[finding]]
 check = "TEST-1"
 subjects = ["part U4", "pin U4.1", "pin U4.2", "pin U4.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.1", "pin U5.2", "pin U5.3", "pin U5.4"]
 
 [[finding]]
 check = "TEST-4"

@@ -1,0 +1,113 @@
+# What better_erc finds on ser-19_chip_select_pull_up.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ser-19_chip_select_pull_up"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /CS_FLASH", "net /CS_NEAR", "net /CS_NOT_FITTED", "net /CS_PULLED", "net /CS_SENSOR", "net /SPI_SCK"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "LOGIC-3"
+subjects = ["net /SPI_SCK", "part U1"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /CS_FLASH", "part U2"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /CS_PULLED", "part U4"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_FLASH", "pin U2.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_PULLED", "pin U4.1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-19"
+subjects = ["net /CS_FLASH", "pin U2.1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-19"
+subjects = ["net /CS_NOT_FITTED", "pin U6.1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-19"
+subjects = ["net /CS_SENSOR", "pin U3.1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +3V3", "part U2", "pin U2.3"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +3V3", "part U2", "pin U2.7"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +3V3", "part U4", "pin U4.3"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +3V3", "part U4", "pin U4.7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_FLASH"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_NEAR"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_NOT_FITTED"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_PULLED"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_SENSOR"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SPI_SCK"]

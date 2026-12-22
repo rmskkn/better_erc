@@ -1,0 +1,550 @@
+board i2c-14_push_pull_translator
+label / local MOSI_1V8 at 30.48,210.82 net /MOSI_1V8
+label / local MOSI_1V8 at 99.06,212.09 net /MOSI_1V8
+label / local SCK_1V8 at 30.48,208.28 net /SCK_1V8
+label / local SCK_1V8 at 99.06,204.47 net /SCK_1V8
+label / local SCL_1V8 at 30.48,86.36 net /SCL_1V8
+label / local SCL_1V8 at 99.06,90.17 net /SCL_1V8
+label / local SCL_1V8 at 147.32,86.36 net /SCL_1V8
+label / local SCL_2V5 at 30.48,167.64 net /SCL_2V5
+label / local SCL_2V5 at 99.06,171.45 net /SCL_2V5
+label / local SCL_2V5 at 147.32,167.64 net /SCL_2V5
+label / local SCL_3V3 at 30.48,45.72 net /SCL_3V3
+label / local SCL_3V3 at 30.48,127 net /SCL_3V3
+label / local SCL_3V3 at 50.8,86.36 net /SCL_3V3
+label / local SCL_3V3 at 50.8,167.64 net /SCL_3V3
+label / local SCL_3V3 at 231.14,49.53 net /SCL_3V3
+label / local SCL_5V at 50.8,127 net /SCL_5V
+label / local SCL_5V at 99.06,130.81 net /SCL_5V
+label / local SCL_5V at 147.32,127 net /SCL_5V
+label / local SDA_1V8 at 30.48,88.9 net /SDA_1V8
+label / local SDA_1V8 at 116.84,90.17 net /SDA_1V8
+label / local SDA_1V8 at 147.32,88.9 net /SDA_1V8
+label / local SDA_2V5 at 30.48,170.18 net /SDA_2V5
+label / local SDA_2V5 at 116.84,171.45 net /SDA_2V5
+label / local SDA_2V5 at 147.32,170.18 net /SDA_2V5
+label / local SDA_3V3 at 30.48,48.26 net /SDA_3V3
+label / local SDA_3V3 at 30.48,129.54 net /SDA_3V3
+label / local SDA_3V3 at 50.8,88.9 net /SDA_3V3
+label / local SDA_3V3 at 50.8,170.18 net /SDA_3V3
+label / local SDA_3V3 at 248.92,49.53 net /SDA_3V3
+label / local SDA_5V at 50.8,129.54 net /SDA_5V
+label / local SDA_5V at 116.84,130.81 net /SDA_5V
+label / local SDA_5V at 147.32,129.54 net /SDA_5V
+label / local SPI_MOSI at 50.8,43.18 net /SPI_MOSI
+label / local SPI_MOSI at 50.8,210.82 net /SPI_MOSI
+label / local SPI_SCK at 50.8,40.64 net /SPI_SCK
+label / local SPI_SCK at 50.8,208.28 net /SPI_SCK
+label / power +1V8 at 30.48,81.28 net +1V8
+label / power +1V8 at 30.48,91.44 net +1V8
+label / power +1V8 at 30.48,203.2 net +1V8
+label / power +1V8 at 30.48,213.36 net +1V8
+label / power +1V8 at 99.06,82.55 net +1V8
+label / power +1V8 at 116.84,82.55 net +1V8
+label / power +1V8 at 119.38,41.91 net +1V8
+label / power +1V8 at 147.32,81.28 net +1V8
+label / power +2V5 at 30.48,162.56 net +2V5
+label / power +2V5 at 99.06,163.83 net +2V5
+label / power +2V5 at 116.84,163.83 net +2V5
+label / power +2V5 at 147.32,162.56 net +2V5
+label / power +2V5 at 160.02,41.91 net +2V5
+label / power +3V3 at 30.48,40.64 net +3V3
+label / power +3V3 at 30.48,121.92 net +3V3
+label / power +3V3 at 30.48,132.08 net +3V3
+label / power +3V3 at 50.8,81.28 net +3V3
+label / power +3V3 at 50.8,162.56 net +3V3
+label / power +3V3 at 50.8,165.1 net +3V3
+label / power +3V3 at 50.8,203.2 net +3V3
+label / power +3V3 at 99.06,41.91 net +3V3
+label / power +3V3 at 231.14,41.91 net +3V3
+label / power +3V3 at 248.92,41.91 net +3V3
+label / power +5V at 50.8,121.92 net +5V
+label / power +5V at 99.06,123.19 net +5V
+label / power +5V at 116.84,123.19 net +5V
+label / power +5V at 139.7,41.91 net +5V
+label / power +5V at 147.32,121.92 net +5V
+label / power GND at 30.48,43.18 net GND
+label / power GND at 30.48,83.82 net GND
+label / power GND at 30.48,124.46 net GND
+label / power GND at 30.48,165.1 net GND
+label / power GND at 30.48,205.74 net GND
+label / power GND at 99.06,49.53 net GND
+label / power GND at 119.38,49.53 net GND
+label / power GND at 139.7,49.53 net GND
+label / power GND at 147.32,83.82 net GND
+label / power GND at 147.32,124.46 net GND
+label / power GND at 147.32,165.1 net GND
+label / power GND at 160.02,49.53 net GND
+net +1V8 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net +1V8 kind power
+net +2V5 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net +2V5 kind power
+net +3V3 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net +5V kind power
+net /MOSI_1V8 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /MOSI_1V8 kind named
+net /SCK_1V8 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SCK_1V8 kind named
+net /SCL_1V8 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SCL_1V8 kind named
+net /SCL_2V5 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SCL_2V5 kind named
+net /SCL_3V3 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SCL_3V3 kind named
+net /SCL_5V class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SCL_5V kind named
+net /SDA_1V8 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SDA_1V8 kind named
+net /SDA_2V5 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SDA_2V5 kind named
+net /SDA_3V3 class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SDA_3V3 kind named
+net /SDA_5V class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SDA_5V kind named
+net /SPI_MOSI class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SPI_MOSI kind named
+net /SPI_SCK class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net /SPI_SCK kind named
+net GND class = Default @ sch i2c-14_push_pull_translator.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Value = "+3V3 in" @ sch i2c-14_push_pull_translator.kicad_sch
+part J1 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part J1 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part J1 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part J1 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000016 line 193 at 99.06,45.72 rot 0
+part J1 value = qty 3.3 V @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part J2 field Value = "+1V8 in" @ sch i2c-14_push_pull_translator.kicad_sch
+part J2 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part J2 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part J2 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part J2 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000023 line 215 at 119.38,45.72 rot 0
+part J2 value = qty 1.8 V @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part J3 field Value = "+5V in" @ sch i2c-14_push_pull_translator.kicad_sch
+part J3 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part J3 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part J3 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part J3 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000030 line 237 at 139.7,45.72 rot 0
+part J3 value = qty 5 V @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part J4 field Value = "+2V5 in" @ sch i2c-14_push_pull_translator.kicad_sch
+part J4 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part J4 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part J4 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part J4 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000037 line 259 at 160.02,45.72 rot 0
+part J4 value = qty 2.5 V @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part J5 field Value = SPI @ sch i2c-14_push_pull_translator.kicad_sch
+part J5 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part J5 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part J5 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part J5 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000213 line 675 at 99.06,208.28 rot 0
+part J5 value = text SPI @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part R1 field Value = 4.7k @ sch i2c-14_push_pull_translator.kicad_sch
+part R1 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R1 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R1 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R1 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000044 line 281 at 231.14,45.72 rot 0
+part R1 value = text 4.7k @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part R2 field Value = 4.7k @ sch i2c-14_push_pull_translator.kicad_sch
+part R2 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R2 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R2 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R2 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000050 line 297 at 248.92,45.72 rot 0
+part R2 value = text 4.7k @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part R3 field Value = 4.7k @ sch i2c-14_push_pull_translator.kicad_sch
+part R3 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R3 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R3 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R3 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000078 line 360 at 99.06,86.36 rot 0
+part R3 value = text 4.7k @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part R4 field Value = 4.7k @ sch i2c-14_push_pull_translator.kicad_sch
+part R4 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R4 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R4 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R4 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000084 line 376 at 116.84,86.36 rot 0
+part R4 value = text 4.7k @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part R5 field Value = 4.7k @ sch i2c-14_push_pull_translator.kicad_sch
+part R5 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R5 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R5 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R5 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000123 line 465 at 99.06,127 rot 0
+part R5 value = text 4.7k @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part R6 field Value = 4.7k @ sch i2c-14_push_pull_translator.kicad_sch
+part R6 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R6 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R6 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R6 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000129 line 481 at 116.84,127 rot 0
+part R6 value = text 4.7k @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part R7 field Value = 4.7k @ sch i2c-14_push_pull_translator.kicad_sch
+part R7 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R7 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R7 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R7 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000168 line 570 at 99.06,167.64 rot 0
+part R7 value = text 4.7k @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part R8 field Value = 4.7k @ sch i2c-14_push_pull_translator.kicad_sch
+part R8 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R8 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part R8 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R8 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000174 line 586 at 116.84,167.64 rot 0
+part R8 value = text 4.7k @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part U1 field Value = STM32G0B1 @ sch i2c-14_push_pull_translator.kicad_sch
+part U1 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U1 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U1 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U1 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U1 lib MCU_Fixture:MCU_Pins sheet / symbol MCU_Fixture:MCU_Pins
+part U1 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000001 line 163 at 40.64,45.72 rot 0
+part U1 value = text STM32G0B1 @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part U2 field Value = Auto_PushPull_Test @ sch i2c-14_push_pull_translator.kicad_sch
+part U2 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U2 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U2 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U2 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U2 lib Logic_LevelTranslator:Auto_PushPull_Test sheet / symbol Logic_LevelTranslator:Auto_PushPull_Test
+part U2 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000057 line 314 at 40.64,86.36 rot 0
+part U2 value = text Auto_PushPull_Test @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part U3 field Value = SHT40 @ sch i2c-14_push_pull_translator.kicad_sch
+part U3 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U3 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U3 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U3 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U3 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U3 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000090 line 392 at 157.48,86.36 rot 0
+part U3 value = text SHT40 @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part U4 field Value = Auto_OpenDrain_Test @ sch i2c-14_push_pull_translator.kicad_sch
+part U4 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U4 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U4 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U4 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U4 lib Logic_LevelTranslator:Auto_OpenDrain_Test sheet / symbol Logic_LevelTranslator:Auto_OpenDrain_Test
+part U4 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000102 line 419 at 40.64,127 rot 0
+part U4 value = text Auto_OpenDrain_Test @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part U5 field Value = SHT40 @ sch i2c-14_push_pull_translator.kicad_sch
+part U5 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U5 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U5 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U5 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U5 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U5 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000135 line 497 at 157.48,127 rot 0
+part U5 value = text SHT40 @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part U6 field Value = PCA9306_Test @ sch i2c-14_push_pull_translator.kicad_sch
+part U6 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U6 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U6 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U6 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U6 lib Logic_LevelTranslator:PCA9306_Test sheet / symbol Logic_LevelTranslator:PCA9306_Test
+part U6 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000147 line 524 at 40.64,167.64 rot 0
+part U6 value = text PCA9306_Test @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part U7 field Value = SHT40 @ sch i2c-14_push_pull_translator.kicad_sch
+part U7 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U7 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U7 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U7 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U7 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U7 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000180 line 602 at 157.48,167.64 rot 0
+part U7 value = text SHT40 @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+part U8 field Value = Auto_PushPull_Test @ sch i2c-14_push_pull_translator.kicad_sch
+part U8 flag dnp = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U8 flag exclude_from_sim = no @ sch i2c-14_push_pull_translator.kicad_sch
+part U8 flag in_bom = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U8 flag on_board = yes @ sch i2c-14_push_pull_translator.kicad_sch
+part U8 lib Logic_LevelTranslator:Auto_PushPull_Test sheet / symbol Logic_LevelTranslator:Auto_PushPull_Test
+part U8 unit 1 sheet / uuid 12c14002-0000-4000-8000-000000000192 line 629 at 40.64,208.28 rot 0
+part U8 value = text Auto_PushPull_Test @ sch i2c-14_push_pull_translator.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +1V8
+pin J2 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +5V
+pin J3 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND
+pin J3 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin J4 1 name Pin_1 unit 1 net +2V5
+pin J4 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /SCK_1V8
+pin J5 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /MOSI_1V8
+pin J5 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R1 2 name "" unit 1 net /SCL_3V3
+pin R1 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R2 2 name "" unit 1 net /SDA_3V3
+pin R2 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R3 1 name "" unit 1 net +1V8
+pin R3 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R3 2 name "" unit 1 net /SCL_1V8
+pin R3 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R4 1 name "" unit 1 net +1V8
+pin R4 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R4 2 name "" unit 1 net /SDA_1V8
+pin R4 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R5 1 name "" unit 1 net +5V
+pin R5 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R5 2 name "" unit 1 net /SCL_5V
+pin R5 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R6 1 name "" unit 1 net +5V
+pin R6 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R6 2 name "" unit 1 net /SDA_5V
+pin R6 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R7 1 name "" unit 1 net +2V5
+pin R7 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R7 2 name "" unit 1 net /SCL_2V5
+pin R7 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R8 1 name "" unit 1 net +2V5
+pin R8 1 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin R8 2 name "" unit 1 net /SDA_2V5
+pin R8 2 type = passive @ sch i2c-14_push_pull_translator.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U1 3 name PB6 unit 1 net /SCL_3V3
+pin U1 3 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U1 4 name PB7 unit 1 net /SDA_3V3
+pin U1 4 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U1 5 name PA5 unit 1 net /SPI_SCK
+pin U1 5 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U1 6 name PA7 unit 1 net /SPI_MOSI
+pin U1 6 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U2 1 name VCCA unit 1 net +1V8
+pin U2 1 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U2 3 name A1 unit 1 net /SCL_1V8
+pin U2 3 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U2 4 name A2 unit 1 net /SDA_1V8
+pin U2 4 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U2 5 name VCCB unit 1 net +3V3
+pin U2 5 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U2 6 name OE unit 1 net +1V8
+pin U2 6 type = input @ sch i2c-14_push_pull_translator.kicad_sch
+pin U2 7 name B1 unit 1 net /SCL_3V3
+pin U2 7 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U2 8 name B2 unit 1 net /SDA_3V3
+pin U2 8 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U3 1 name VDD unit 1 net +1V8
+pin U3 1 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U3 3 name SCL unit 1 net /SCL_1V8
+pin U3 3 type = input @ sch i2c-14_push_pull_translator.kicad_sch
+pin U3 4 name SDA unit 1 net /SDA_1V8
+pin U3 4 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U4 1 name VCCA unit 1 net +3V3
+pin U4 1 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U4 3 name A1 unit 1 net /SCL_3V3
+pin U4 3 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U4 4 name A2 unit 1 net /SDA_3V3
+pin U4 4 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U4 5 name VCCB unit 1 net +5V
+pin U4 5 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U4 6 name OE unit 1 net +3V3
+pin U4 6 type = input @ sch i2c-14_push_pull_translator.kicad_sch
+pin U4 7 name B1 unit 1 net /SCL_5V
+pin U4 7 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U4 8 name B2 unit 1 net /SDA_5V
+pin U4 8 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U5 1 name VDD unit 1 net +5V
+pin U5 1 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U5 3 name SCL unit 1 net /SCL_5V
+pin U5 3 type = input @ sch i2c-14_push_pull_translator.kicad_sch
+pin U5 4 name SDA unit 1 net /SDA_5V
+pin U5 4 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U6 1 name GND unit 1 net GND
+pin U6 1 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U6 2 name VREF1 unit 1 net +2V5
+pin U6 2 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U6 3 name SCL1 unit 1 net /SCL_2V5
+pin U6 3 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U6 4 name SDA1 unit 1 net /SDA_2V5
+pin U6 4 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U6 5 name SDA2 unit 1 net /SDA_3V3
+pin U6 5 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U6 6 name SCL2 unit 1 net /SCL_3V3
+pin U6 6 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U6 7 name VREF2 unit 1 net +3V3
+pin U6 7 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U6 8 name EN unit 1 net +3V3
+pin U6 8 type = input @ sch i2c-14_push_pull_translator.kicad_sch
+pin U7 1 name VDD unit 1 net +2V5
+pin U7 1 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U7 3 name SCL unit 1 net /SCL_2V5
+pin U7 3 type = input @ sch i2c-14_push_pull_translator.kicad_sch
+pin U7 4 name SDA unit 1 net /SDA_2V5
+pin U7 4 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U8 1 name VCCA unit 1 net +1V8
+pin U8 1 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U8 3 name A1 unit 1 net /SCK_1V8
+pin U8 3 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U8 4 name A2 unit 1 net /MOSI_1V8
+pin U8 4 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U8 5 name VCCB unit 1 net +3V3
+pin U8 5 type = power_in @ sch i2c-14_push_pull_translator.kicad_sch
+pin U8 6 name OE unit 1 net +1V8
+pin U8 6 type = input @ sch i2c-14_push_pull_translator.kicad_sch
+pin U8 7 name B1 unit 1 net /SPI_SCK
+pin U8 7 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+pin U8 8 name B2 unit 1 net /SPI_MOSI
+pin U8 8 type = bidirectional @ sch i2c-14_push_pull_translator.kicad_sch
+sheet / name "" file i2c-14_push_pull_translator.kicad_sch uuid /
+source file i2c-14_push_pull_translator.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test description "2-bit bidirectional voltage-level shifter for open-drain and push-pull application, test symbol"
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test field Description "2-bit bidirectional voltage-level shifter for open-drain and push-pull application, test symbol"
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test field Reference U
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test field Value Auto_OpenDrain_Test
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test hash 035935546c588386
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test pin 3 unit 1 body 1 name A1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test pin 4 unit 1 body 1 name A2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test pin 5 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test pin 6 unit 1 body 1 name OE type input style line
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test pin 7 unit 1 body 1 name B1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test pin 8 unit 1 body 1 name B2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_OpenDrain_Test units 1
+symbol Logic_LevelTranslator:Auto_PushPull_Test description "2-bit bidirectional voltage-level translator with auto direction sensing, test symbol"
+symbol Logic_LevelTranslator:Auto_PushPull_Test field Description "2-bit bidirectional voltage-level translator with auto direction sensing, test symbol"
+symbol Logic_LevelTranslator:Auto_PushPull_Test field Reference U
+symbol Logic_LevelTranslator:Auto_PushPull_Test field Value Auto_PushPull_Test
+symbol Logic_LevelTranslator:Auto_PushPull_Test hash df69eccf97f5d1e7
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 3 unit 1 body 1 name A1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 4 unit 1 body 1 name A2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 5 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 6 unit 1 body 1 name OE type input style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 7 unit 1 body 1 name B1 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test pin 8 unit 1 body 1 name B2 type bidirectional style line
+symbol Logic_LevelTranslator:Auto_PushPull_Test units 1
+symbol Logic_LevelTranslator:PCA9306_Test description "Dual bidirectional I2C-bus and SMBus voltage-level translator, test symbol"
+symbol Logic_LevelTranslator:PCA9306_Test field Description "Dual bidirectional I2C-bus and SMBus voltage-level translator, test symbol"
+symbol Logic_LevelTranslator:PCA9306_Test field Reference U
+symbol Logic_LevelTranslator:PCA9306_Test field Value PCA9306_Test
+symbol Logic_LevelTranslator:PCA9306_Test hash b05ff7fef23b4596
+symbol Logic_LevelTranslator:PCA9306_Test pin 1 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 2 unit 1 body 1 name VREF1 type power_in style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 3 unit 1 body 1 name SCL1 type bidirectional style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 4 unit 1 body 1 name SDA1 type bidirectional style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 5 unit 1 body 1 name SDA2 type bidirectional style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 6 unit 1 body 1 name SCL2 type bidirectional style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 7 unit 1 body 1 name VREF2 type power_in style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 8 unit 1 body 1 name EN type input style line
+symbol Logic_LevelTranslator:PCA9306_Test units 1
+symbol MCU_Fixture:MCU_Pins description "Microcontroller, test symbol"
+symbol MCU_Fixture:MCU_Pins field Description "Microcontroller, test symbol"
+symbol MCU_Fixture:MCU_Pins field Reference U
+symbol MCU_Fixture:MCU_Pins field Value MCU_Pins
+symbol MCU_Fixture:MCU_Pins hash d660fe75130a6fa8
+symbol MCU_Fixture:MCU_Pins pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_Pins pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_Pins pin 3 unit 1 body 1 name PB6 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 4 unit 1 body 1 name PB7 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 5 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 6 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins units 1
+symbol Sensor:I2C_Sensor_Test description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Reference U
+symbol Sensor:I2C_Sensor_Test field Value I2C_Sensor_Test
+symbol Sensor:I2C_Sensor_Test hash e19f6152ebd53e1e
+symbol Sensor:I2C_Sensor_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor:I2C_Sensor_Test pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor:I2C_Sensor_Test units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+2V5 description "Power symbol +2V5"
+symbol power:+2V5 field Description "Power symbol +2V5"
+symbol power:+2V5 field Reference "#PWR"
+symbol power:+2V5 field Value +2V5
+symbol power:+2V5 hash 403ea52283798fd8
+symbol power:+2V5 pin 1 unit 1 body 1 name +2V5 type power_in style line
+symbol power:+2V5 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

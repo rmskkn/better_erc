@@ -41,6 +41,10 @@ check = "GND-7"
 subjects = ["net /SHIELD_J2", "part C1", "part R5", "pin J2.S1"]
 
 [[finding]]
+check = "NAME-3"
+subjects = ["net VBUS", "part J1"]
+
+[[finding]]
 check = "RAIL-1"
 subjects = ["net +3V3", "part U1"]
 

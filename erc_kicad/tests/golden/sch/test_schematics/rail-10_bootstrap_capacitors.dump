@@ -1,0 +1,300 @@
+board rail-10_bootstrap_capacitors
+label / power +12V at 48.26,66.04 net +12V
+label / power +12V at 48.26,147.32 net +12V
+label / power +12V at 149.86,66.04 net +12V
+label / power +12V at 149.86,147.32 net +12V
+label / power +12V at 251.46,66.04 net +12V
+label / power +12V at 353.06,66.04 net +12V
+label / power +12V at 454.66,66.04 net +12V
+label / power GND at 48.26,78.74 net GND
+label / power GND at 48.26,160.02 net GND
+label / power GND at 149.86,78.74 net GND
+label / power GND at 149.86,160.02 net GND
+label / power GND at 238.76,40.64 net GND
+label / power GND at 251.46,78.74 net GND
+label / power GND at 353.06,78.74 net GND
+label / power GND at 454.66,78.74 net GND
+net +12V class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net +12V kind power
+net GND class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net GND kind power
+net Net-(C5-Pad2) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(C5-Pad2) kind auto
+net Net-(U1-BST) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U1-BST) kind auto
+net Net-(U1-SW) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U1-SW) kind auto
+net Net-(U3-BST) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U3-BST) kind auto
+net Net-(U4-BST) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U4-BST) kind auto
+net Net-(U4-SW) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U4-SW) kind auto
+net Net-(U5-BST) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U5-BST) kind auto
+net Net-(U5-SW) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U5-SW) kind auto
+net Net-(U6-CB) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U6-CB) kind auto
+net Net-(U6-SW) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U6-SW) kind auto
+net Net-(U7-CB) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U7-CB) kind auto
+net Net-(U7-SW) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net Net-(U7-SW) kind auto
+net unconnected-(U2-BST-Pad1) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net unconnected-(U2-BST-Pad1) kind unconnected
+net unconnected-(U2-SW-Pad6) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net unconnected-(U2-SW-Pad6) kind unconnected
+net unconnected-(U3-SW-Pad6) class = Default @ sch rail-10_bootstrap_capacitors.kicad_sch note "effective net class"
+net unconnected-(U3-SW-Pad6) kind unconnected
+part C1 field Value = 100nF @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C1 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C1 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C1 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C1 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000007 line 83 at 39.37,40.64 rot 90
+part C1 value = qty 0.0000001 F @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part C3 field Value = 100nF @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C3 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C3 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C3 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C3 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000031 line 128 at 242.57,40.64 rot 90
+part C3 value = qty 0.0000001 F @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part C4 field Value = 1nF @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C4 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C4 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C4 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C4 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000046 line 158 at 344.17,40.64 rot 90
+part C4 value = qty 0.000000001 F @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part C5 field Value = 100nF @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C5 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C5 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C5 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C5 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000065 line 192 at 433.07,40.64 rot 90
+part C5 value = qty 0.0000001 F @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part C6 field Value = 470nF @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C6 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C6 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C6 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C6 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000080 line 219 at 39.37,121.92 rot 90
+part C6 value = qty 0.00000047 F @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part C7 field Value = 10nF @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C7 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C7 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C7 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C7 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000095 line 246 at 140.97,121.92 rot 90
+part C7 value = qty 0.00000001 F @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part R5 field Value = 10 @ sch rail-10_bootstrap_capacitors.kicad_sch
+part R5 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part R5 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part R5 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part R5 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000061 line 185 at 445.77,40.64 rot 90
+part R5 value = text 10 @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part U1 field Value = AP64060WU-7 @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U1 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U1 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U1 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U1 lib Regulator_Switching:Buck_BST_Test sheet / symbol Regulator_Switching:Buck_BST_Test
+part U1 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000001 line 74 at 60.96,40.64 rot 0
+part U1 value = text AP64060WU-7 @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part U2 field Value = AP64060WU-7 @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U2 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U2 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U2 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U2 lib Regulator_Switching:Buck_BST_Test sheet / symbol Regulator_Switching:Buck_BST_Test
+part U2 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000016 line 101 at 162.56,40.64 rot 0
+part U2 value = text AP64060WU-7 @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part U3 field Value = AP64060WU-7 @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U3 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U3 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U3 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U3 lib Regulator_Switching:Buck_BST_Test sheet / symbol Regulator_Switching:Buck_BST_Test
+part U3 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000025 line 119 at 264.16,40.64 rot 0
+part U3 value = text AP64060WU-7 @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part U4 field Value = AP64060WU-7 @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U4 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U4 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U4 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U4 lib Regulator_Switching:Buck_BST_Test sheet / symbol Regulator_Switching:Buck_BST_Test
+part U4 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000040 line 149 at 365.76,40.64 rot 0
+part U4 value = text AP64060WU-7 @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part U5 field Value = AP64060WU-7 @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U5 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U5 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U5 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U5 lib Regulator_Switching:Buck_BST_Test sheet / symbol Regulator_Switching:Buck_BST_Test
+part U5 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000055 line 176 at 467.36,40.64 rot 0
+part U5 value = text AP64060WU-7 @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part U6 field Value = LV2862XLVDDCR @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U6 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U6 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U6 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U6 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U6 lib Regulator_Switching:Buck_CB_Test sheet / symbol Regulator_Switching:Buck_CB_Test
+part U6 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000074 line 210 at 60.96,121.92 rot 0
+part U6 value = text LV2862XLVDDCR @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+part U7 field Value = LV2862XLVDDCR @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U7 flag dnp = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U7 flag exclude_from_sim = no @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U7 flag in_bom = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U7 flag on_board = yes @ sch rail-10_bootstrap_capacitors.kicad_sch
+part U7 lib Regulator_Switching:Buck_CB_Test sheet / symbol Regulator_Switching:Buck_CB_Test
+part U7 unit 1 sheet / uuid 7a10b001-0000-4000-8000-000000000089 line 237 at 162.56,121.92 rot 0
+part U7 value = text LV2862XLVDDCR @ sch rail-10_bootstrap_capacitors.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net Net-(U1-SW)
+pin C1 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C1 2 name "" unit 1 net Net-(U1-BST)
+pin C1 2 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C3 1 name "" unit 1 net GND
+pin C3 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C3 2 name "" unit 1 net Net-(U3-BST)
+pin C3 2 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C4 1 name "" unit 1 net Net-(U4-SW)
+pin C4 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C4 2 name "" unit 1 net Net-(U4-BST)
+pin C4 2 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C5 1 name "" unit 1 net Net-(U5-SW)
+pin C5 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C5 2 name "" unit 1 net Net-(C5-Pad2)
+pin C5 2 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C6 1 name "" unit 1 net Net-(U6-SW)
+pin C6 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C6 2 name "" unit 1 net Net-(U6-CB)
+pin C6 2 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C7 1 name "" unit 1 net Net-(U7-SW)
+pin C7 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin C7 2 name "" unit 1 net Net-(U7-CB)
+pin C7 2 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin R5 1 name "" unit 1 net Net-(C5-Pad2)
+pin R5 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin R5 2 name "" unit 1 net Net-(U5-BST)
+pin R5 2 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U1 1 name BST unit 1 net Net-(U1-BST)
+pin U1 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U1 5 name VIN unit 1 net +12V
+pin U1 5 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U1 6 name SW unit 1 net Net-(U1-SW)
+pin U1 6 type = output @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U2 1 name BST unit 1 net unconnected-(U2-BST-Pad1)
+pin U2 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U2 5 name VIN unit 1 net +12V
+pin U2 5 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U2 6 name SW unit 1 net unconnected-(U2-SW-Pad6)
+pin U2 6 type = output @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U3 1 name BST unit 1 net Net-(U3-BST)
+pin U3 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U3 5 name VIN unit 1 net +12V
+pin U3 5 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U3 6 name SW unit 1 net unconnected-(U3-SW-Pad6)
+pin U3 6 type = output @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U4 1 name BST unit 1 net Net-(U4-BST)
+pin U4 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U4 5 name VIN unit 1 net +12V
+pin U4 5 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U4 6 name SW unit 1 net Net-(U4-SW)
+pin U4 6 type = output @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U5 1 name BST unit 1 net Net-(U5-BST)
+pin U5 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U5 5 name VIN unit 1 net +12V
+pin U5 5 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U5 6 name SW unit 1 net Net-(U5-SW)
+pin U5 6 type = output @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U6 1 name CB unit 1 net Net-(U6-CB)
+pin U6 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U6 5 name VIN unit 1 net +12V
+pin U6 5 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U6 6 name SW unit 1 net Net-(U6-SW)
+pin U6 6 type = output @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U7 1 name CB unit 1 net Net-(U7-CB)
+pin U7 1 type = passive @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U7 5 name VIN unit 1 net +12V
+pin U7 5 type = power_in @ sch rail-10_bootstrap_capacitors.kicad_sch
+pin U7 6 name SW unit 1 net Net-(U7-SW)
+pin U7 6 type = output @ sch rail-10_bootstrap_capacitors.kicad_sch
+sheet / name "" file rail-10_bootstrap_capacitors.kicad_sch uuid /
+source file rail-10_bootstrap_capacitors.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Switching:Buck_BST_Test description "Buck_BST_Test, test symbol"
+symbol Regulator_Switching:Buck_BST_Test field Description "Buck_BST_Test, test symbol"
+symbol Regulator_Switching:Buck_BST_Test field Reference U
+symbol Regulator_Switching:Buck_BST_Test field Value Buck_BST_Test
+symbol Regulator_Switching:Buck_BST_Test hash c6f448d122e7c84c
+symbol Regulator_Switching:Buck_BST_Test pin 1 unit 1 body 1 name BST type passive style line
+symbol Regulator_Switching:Buck_BST_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_BST_Test pin 5 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_BST_Test pin 6 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_BST_Test units 1
+symbol Regulator_Switching:Buck_CB_Test description "Buck_CB_Test, test symbol"
+symbol Regulator_Switching:Buck_CB_Test field Description "Buck_CB_Test, test symbol"
+symbol Regulator_Switching:Buck_CB_Test field Reference U
+symbol Regulator_Switching:Buck_CB_Test field Value Buck_CB_Test
+symbol Regulator_Switching:Buck_CB_Test hash 496735ceacee34c6
+symbol Regulator_Switching:Buck_CB_Test pin 1 unit 1 body 1 name CB type passive style line
+symbol Regulator_Switching:Buck_CB_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_CB_Test pin 5 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_CB_Test pin 6 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_CB_Test units 1
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -22,22 +22,22 @@ References used throughout:
 
 | Check | Severity | Status |
 |---|---|---|
-| [`PIN-1` No reverse polarity protection on a power input](pin-1.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`PIN-1` No reverse polarity protection on a power input](pin-1.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-2` Fast blow fuse where inrush is expected (bulk capacitance, motors, hot-plug): nuisance trips](pin-2.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`PIN-3` Power outputs on connectors from nets used on board: suggest an eFuse or switch with short and overload protection](pin-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-4` No overcurrent protection (fuse, polyfuse, eFuse) on a power input](pin-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`PIN-5` No overvoltage protection (TVS, clamp, OVP switch) on a power input](pin-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`PIN-5` No overvoltage protection (TVS, clamp, OVP switch) on a power input](pin-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-6` No input filter (bulk capacitor, ferrite or LC) on a power input](pin-6.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-7` Fuse rating vs the expected current: holds the worst-case normal load, blows on the fault it is there for](pin-7.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`PIN-8` TVS standoff voltage below the input's operating maximum: it conducts in normal operation and burns](pin-8.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`PIN-9` TVS clamping voltage above the absolute maximum of what it protects (the regulator or part behind it)](pin-9.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`PIN-9` TVS clamping voltage above the absolute maximum of what it protects (the regulator or part behind it)](pin-9.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-10` Polyfuse hold current below the load, or its resistance in series with a supply that needs to be accurate](pin-10.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`PIN-11` Fuse or polyfuse rated above the connector, cable or trace it protects](pin-11.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`PIN-12` Two power sources on one net (battery and USB, two inputs, two connectors) without ORing diodes, an ideal-diode controller or a switch](pin-12.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`PIN-12` Two power sources on one net (battery and USB, two inputs, two connectors) without ORing diodes, an ideal-diode controller or a switch](pin-12.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-13` Reverse protection by a series diode on an input over about 1 A: suggest a PMOS ideal diode (dissipation, dropout)](pin-13.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`PIN-14` No bulk capacitance where a supply arrives through a long cable or is hot-plugged: inductive overshoot on connection can exceed ratings](pin-14.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`PIN-15` Fuse voltage rating below the supply voltage (32 V DC fuses on a 48 V input)](pin-15.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-16` No undervoltage lockout on a power input whose source can sag (battery, long cable): regulators restart in a loop and loads see a brown-out](pin-16.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`PIN-17` PMOS reverse-polarity switch with \|Vin\| above its Vgs(max) and no gate zener or divider, or a standard-threshold FET on an input of 5 V or less that never turns fully on ≈ DRV-10](pin-17.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`PIN-17` PMOS reverse-polarity switch with \|Vin\| above its Vgs(max) and no gate zener or divider, or a standard-threshold FET on an input of 5 V or less that never turns fully on ≈ DRV-10](pin-17.md) | error | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->

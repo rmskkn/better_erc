@@ -93,12 +93,20 @@ check = "NAME-13"
 subjects = ["net /3V3_6"]
 
 [[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_3", "part J3"]
+
+[[finding]]
 check = "NAME-5"
 subjects = ["part J6", "part J61"]
 
 [[finding]]
 check = "NAME-5"
 subjects = ["part R12", "part R21", "part R22", "part R31", "part R32", "part R41", "part R42", "part R51", "part R52", "part R61"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net /VBUS_6", "pin J61.1"]
 
 [[finding]]
 check = "PIN-4"
@@ -114,6 +122,22 @@ subjects = ["net /VBUS_6", "pin J6.A4", "pin J6.A9", "pin J6.B4", "pin J6.B9"]
 
 [[finding]]
 check = "PIN-4"
+subjects = ["net /VBUS_6", "pin J61.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /VBUS_1", "pin J1.A4", "pin J1.A9", "pin J1.B4", "pin J1.B9"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /VBUS_3", "pin J3.A4", "pin J3.A9", "pin J3.B4", "pin J3.B9"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /VBUS_6", "pin J6.A4", "pin J6.A9", "pin J6.B4", "pin J6.B9"]
+
+[[finding]]
+check = "PIN-5"
 subjects = ["net /VBUS_6", "pin J61.1"]
 
 [[finding]]

@@ -46,6 +46,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a 0 Ω in each line near the MCU, or a 2×2 footprint that allows straight and crossed fitting
 ```
 
-DBG-11 also fires on the test schematics of other checks: `dbg-14_uart_console`, `dbg-18_bus_access`, `mux-1_swapped_signals`, `name-10_active_low_unmarked`, `name-4_uart_names`, `test-5_bring_up_test_points`, `wire-1_single_pin_nets`.
+DBG-11 also fires on the test schematics of other checks: `clk-1_usb_can_without_crystal`, `dbg-14_uart_console`, `dbg-18_bus_access`, `lvl-12_direction_pins`, `lvl-14_channel_directions`, `mux-1_swapped_signals`, `mux-2_pin_lacks_function`, `name-10_active_low_unmarked`, `name-4_uart_names`, `ser-17_logic_supply`, `ser-7_can_lines_crossed`, `test-5_bring_up_test_points`, `wire-1_single_pin_nets`.
 
 <!-- berc:generated-end -->

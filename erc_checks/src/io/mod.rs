@@ -5,15 +5,20 @@
 mod io_1;
 mod io_10;
 mod io_11;
+mod io_12;
+mod io_14;
 mod io_15;
 mod io_16;
+mod io_3;
 mod io_6;
 mod io_7;
 mod io_8;
+pub(crate) mod io_levels;
 
 use crate::Ctx;
 use erc_analysis::access::series_neighbours;
 use erc_analysis::graph::net_pins;
+use erc_analysis::pins::PinUse;
 use erc_analysis::pull::{Pulls, pulls};
 use erc_model::{EcadPinType, NetId, PartClass, PartId, PinId};
 use std::collections::{BTreeMap, BTreeSet};
@@ -118,8 +123,9 @@ pub(crate) fn driven_nets(cx: &Ctx) -> BTreeSet<NetId> {
 }
 
 /// The input pins (pin type `input`) of fitted parts on nets nothing drives, by net; a pin with a no-connect flag
-/// is left out (the designer says so on purpose), and so is a regulator's bootstrap pin with a fitted capacitor on
-/// its net: the regulator drives that node through the capacitor from its switching node
+/// is left out (the designer says so on purpose), and so are pins the part itself drives through what is fitted
+/// there: a regulator's bootstrap pin with a capacitor, and a soft-start, compensation, setting or internal
+/// supply pin with a capacitor or resistor
 pub(crate) fn undriven_inputs(cx: &Ctx) -> BTreeMap<NetId, Vec<PinId>> {
     let b = cx.board();
     let driven = driven_nets(cx);
@@ -130,14 +136,27 @@ pub(crate) fn undriven_inputs(cx: &Ctx) -> BTreeMap<NetId, Vec<PinId>> {
             if p.etype.get() != Some(&EcadPinType::Input) || p.no_connect {
                 continue;
             }
-            if crate::rail::bootstrap(cx, *pin)
-                && p.net.is_some_and(|net| {
+            let has = |wanted: fn(PartClass) -> bool| {
+                p.net.is_some_and(|net| {
                     net_pins(b, net).any(|q| {
                         let part = b.pin(q).part;
-                        cx.fitted(part) && cx.classes().get(part).is_capacitor()
+                        cx.fitted(part) && wanted(cx.classes().get(part))
                     })
                 })
-            {
+            };
+            if crate::rail::bootstrap(cx, *pin) && has(|c| c.is_capacitor()) {
+                continue;
+            }
+            let own_level = matches!(
+                cx.pins().what(*pin),
+                Some(
+                    PinUse::SoftStart
+                        | PinUse::Compensation
+                        | PinUse::Setting
+                        | PinUse::InternalSupply
+                )
+            );
+            if own_level && has(|c| c.is_capacitor() || c.is_resistor()) {
                 continue;
             }
             if let Some(net) = p.net

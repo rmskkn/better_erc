@@ -1,0 +1,166 @@
+# What better_erc finds on rate-11_supply_range.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rate-11_supply_range"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8_LDO"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +6V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +VBAT"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V8_LDO"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +6V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +VBAT"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /CLK", "pin U1.3", "pin U2.3", "pin U3.3", "pin U4.3", "pin U5.2", "pin U8.3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +12V", "part U6"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +1V8", "part U3"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +6V", "part U5"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +VBAT", "part U4"]
+
+[[finding]]
+check = "RAIL-3"
+subjects = ["net +1V8_LDO", "part U7"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +1V8", "part U3"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +5V", "part U1"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +6V", "part U5"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +VBAT", "part U4"]
+
+[[finding]]
+check = "RATE-12"
+subjects = ["net +12V", "part U6"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.4", "pin U5.5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8_LDO"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +6V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +VBAT"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT", "pin U5.4"]

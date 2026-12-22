@@ -55,6 +55,10 @@ check = "MUX-1"
 subjects = ["net /USB_D_P", "part U1"]
 
 [[finding]]
+check = "NAME-3"
+subjects = ["net VBUS", "part J1"]
+
+[[finding]]
 check = "RAIL-5"
 subjects = ["net +3V3"]
 also = ["RAIL-1"]

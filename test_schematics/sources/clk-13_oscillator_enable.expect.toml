@@ -1,0 +1,86 @@
+# What better_erc finds on clk-13_oscillator_enable.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part X6"]
+
+[[finding]]
+check = "CLK-13"
+subjects = ["part X1", "pin X1.1"]
+
+[[finding]]
+check = "CLK-13"
+subjects = ["part X2", "pin X2.1"]
+
+[[finding]]
+check = "CLK-13"
+subjects = ["part X7", "pin X7.1"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net unconnected-(X6-EN-Pad1)", "pin X6.1"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /OE7", "pin X7.1"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /STBY2", "pin X2.1"]
+
+[[finding]]
+check = "IO-12"
+subjects = ["net /OE7", "pin X7.1"]
+
+[[finding]]
+check = "IO-12"
+subjects = ["net unconnected-(X1-OE-Pad1)", "pin X1.1"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /STBY2", "part X2"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /STBY2", "pin X2.1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

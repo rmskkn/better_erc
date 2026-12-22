@@ -1,0 +1,444 @@
+board gnd-1_split_grounds
+label / local SCL at 76.2,48.26 net /SCL
+label / local SCL at 76.2,104.14 net /SCL
+label / local SCL at 83.82,143.51 net /SCL
+label / local SCL at 132.08,48.26 net /SCL
+label / local SCL_ISO at 132.08,58.42 net /SCL_ISO
+label / local SCL_ISO at 134.62,143.51 net /SCL_ISO
+label / local SCL_ISO at 182.88,53.34 net /SCL_ISO
+label / local SDA at 76.2,50.8 net /SDA
+label / local SDA at 76.2,106.68 net /SDA
+label / local SDA at 109.22,143.51 net /SDA
+label / local SDA at 132.08,50.8 net /SDA
+label / local SDA_ISO at 132.08,60.96 net /SDA_ISO
+label / local SDA_ISO at 160.02,143.51 net /SDA_ISO
+label / local SDA_ISO at 182.88,55.88 net /SDA_ISO
+label / local SENSE at 76.2,53.34 net /SENSE
+label / local SENSE at 190.5,97.79 net /SENSE
+label / power +3V3 at 45.72,46.99 net +3V3
+label / power +3V3 at 76.2,43.18 net +3V3
+label / power +3V3 at 76.2,99.06 net +3V3
+label / power +3V3 at 83.82,135.89 net +3V3
+label / power +3V3 at 109.22,135.89 net +3V3
+label / power +3V3 at 114.3,97.79 net +3V3
+label / power +3V3 at 132.08,43.18 net +3V3
+label / power +5V_ISO at 132.08,53.34 net +5V_ISO
+label / power +5V_ISO at 134.62,135.89 net +5V_ISO
+label / power +5V_ISO at 160.02,135.89 net +5V_ISO
+label / power +5V_ISO at 182.88,48.26 net +5V_ISO
+label / power +5V_ISO at 236.22,46.99 net +5V_ISO
+label / power AGND at 76.2,101.6 net AGND
+label / power AGND at 114.3,105.41 net AGND
+label / power AGND at 139.7,97.79 net AGND
+label / power CHASSIS at 215.9,97.79 net CHASSIS
+label / power CHASSIS at 241.3,97.79 net CHASSIS
+label / power CHASSIS at 264.16,93.98 net CHASSIS
+label / power GND at 45.72,54.61 net GND
+label / power GND at 76.2,45.72 net GND
+label / power GND at 132.08,45.72 net GND
+label / power GND at 139.7,105.41 net GND
+label / power GND at 165.1,105.41 net GND
+label / power GND at 215.9,105.41 net GND
+label / power GND at 241.3,105.41 net GND
+label / power GND_ISO at 132.08,55.88 net GND_ISO
+label / power GND_ISO at 182.88,50.8 net GND_ISO
+label / power GND_ISO at 236.22,54.61 net GND_ISO
+label / power GND_K at 165.1,97.79 net GND_K
+label / power GND_K at 190.5,105.41 net GND_K
+nc / at 76.2,55.88 pin U2 6
+nc / at 76.2,58.42 pin U2 7
+nc / at 76.2,60.96 pin U2 8
+net +3V3 class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V_ISO class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net +5V_ISO kind power
+net /SCL class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net /SCL kind named
+net /SCL_ISO class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net /SCL_ISO kind named
+net /SDA class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net /SDA kind named
+net /SDA_ISO class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net /SDA_ISO kind named
+net /SENSE class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net /SENSE kind named
+net AGND class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net AGND kind power
+net CHASSIS class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net CHASSIS kind power
+net GND class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net GND kind power
+net GND_ISO class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net GND_ISO kind power
+net GND_K class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net GND_K kind power
+net unconnected-(U2-PA3-Pad6) class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net unconnected-(U2-PA3-Pad6) kind unconnected
+net unconnected-(U2-PA4-Pad7) class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net unconnected-(U2-PA4-Pad7) kind unconnected
+net unconnected-(U2-PA5-Pad8) class = Default @ sch gnd-1_split_grounds.kicad_sch note "effective net class"
+net unconnected-(U2-PA5-Pad8) kind unconnected
+part C1 field Value = 100n @ sch gnd-1_split_grounds.kicad_sch
+part C1 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part C1 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part C1 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part C1 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 9d010001-0000-4000-8000-00000000004d line 355 at 114.3,101.6 rot 0
+part C1 value = text 100n @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part C2 field Value = 1n @ sch gnd-1_split_grounds.kicad_sch
+part C2 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part C2 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part C2 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part C2 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 9d010001-0000-4000-8000-00000000006f line 459 at 241.3,101.6 rot 0
+part C2 value = text 1n @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part H1 field Value = M3 @ sch gnd-1_split_grounds.kicad_sch
+part H1 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part H1 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part H1 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part H1 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part H1 lib Mechanical:MountingHole_Pad sheet / symbol Mechanical:MountingHole_Pad
+part H1 unit 1 sheet / uuid 9d010001-0000-4000-8000-000000000076 line 481 at 271.78,101.6 rot 0
+part H1 value = text M3 @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch gnd-1_split_grounds.kicad_sch
+part J1 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part J1 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part J1 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part J1 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 9d010001-0000-4000-8000-000000000001 line 179 at 45.72,50.8 rot 0
+part J1 value = text PWR @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part J2 field Value = "ISO PWR" @ sch gnd-1_split_grounds.kicad_sch
+part J2 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part J2 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part J2 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part J2 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 9d010001-0000-4000-8000-00000000003b line 307 at 236.22,50.8 rot 0
+part J2 value = text "ISO PWR" @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part NT1 field Value = NetTie_2 @ sch gnd-1_split_grounds.kicad_sch
+part NT1 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part NT1 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part NT1 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part NT1 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part NT1 lib NetTie:NetTie_2 sheet / symbol NetTie:NetTie_2
+part NT1 unit 1 sheet / uuid 9d010001-0000-4000-8000-000000000054 line 377 at 139.7,101.6 rot 0
+part NT1 value = text NetTie_2 @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part NT2 field Value = NetTie_2 @ sch gnd-1_split_grounds.kicad_sch
+part NT2 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part NT2 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part NT2 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part NT2 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part NT2 lib NetTie:NetTie_2 sheet / symbol NetTie:NetTie_2
+part NT2 unit 1 sheet / uuid 9d010001-0000-4000-8000-00000000005b line 399 at 165.1,101.6 rot 0
+part NT2 value = text NetTie_2 @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch gnd-1_split_grounds.kicad_sch
+part R1 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part R1 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part R1 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part R1 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 9d010001-0000-4000-8000-000000000062 line 421 at 190.5,101.6 rot 0
+part R1 value = text 1k @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part R3 field Value = 0R @ sch gnd-1_split_grounds.kicad_sch
+part R3 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part R3 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part R3 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part R3 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 9d010001-0000-4000-8000-000000000068 line 437 at 215.9,101.6 rot 0
+part R3 value = qty 0 ohm @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part R4 field Value = 4k7 @ sch gnd-1_split_grounds.kicad_sch
+part R4 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part R4 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part R4 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part R4 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 9d010001-0000-4000-8000-00000000007a line 495 at 83.82,139.7 rot 0
+part R4 value = text 4k7 @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part R5 field Value = 4k7 @ sch gnd-1_split_grounds.kicad_sch
+part R5 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part R5 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part R5 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part R5 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 9d010001-0000-4000-8000-000000000080 line 511 at 109.22,139.7 rot 0
+part R5 value = text 4k7 @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part R6 field Value = 4k7 @ sch gnd-1_split_grounds.kicad_sch
+part R6 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part R6 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part R6 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part R6 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 9d010001-0000-4000-8000-000000000086 line 527 at 134.62,139.7 rot 0
+part R6 value = text 4k7 @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part R7 field Value = 4k7 @ sch gnd-1_split_grounds.kicad_sch
+part R7 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part R7 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part R7 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part R7 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 9d010001-0000-4000-8000-00000000008c line 543 at 160.02,139.7 rot 0
+part R7 value = text 4k7 @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part U1 field Value = ISO1540_Test @ sch gnd-1_split_grounds.kicad_sch
+part U1 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part U1 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part U1 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part U1 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part U1 lib Isolator:ISO1540_Test sheet / symbol Isolator:ISO1540_Test
+part U1 unit 1 sheet / uuid 9d010001-0000-4000-8000-00000000001b line 235 at 139.7,50.8 rot 0
+part U1 value = text ISO1540_Test @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part U2 field Value = MCU_Generic8 @ sch gnd-1_split_grounds.kicad_sch
+part U2 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part U2 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part U2 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part U2 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part U2 lib MCU_Test:MCU_Generic8 sheet / symbol MCU_Test:MCU_Generic8
+part U2 unit 1 sheet / uuid 9d010001-0000-4000-8000-000000000008 line 201 at 83.82,50.8 rot 0
+part U2 value = text MCU_Generic8 @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part U3 field Value = I2C_Sensor_Test @ sch gnd-1_split_grounds.kicad_sch
+part U3 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part U3 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part U3 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part U3 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part U3 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U3 unit 1 sheet / uuid 9d010001-0000-4000-8000-000000000042 line 329 at 83.82,101.6 rot 0
+part U3 value = text I2C_Sensor_Test @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+part U4 field Value = I2C_Sensor_Test @ sch gnd-1_split_grounds.kicad_sch
+part U4 flag dnp = no @ sch gnd-1_split_grounds.kicad_sch
+part U4 flag exclude_from_sim = no @ sch gnd-1_split_grounds.kicad_sch
+part U4 flag in_bom = yes @ sch gnd-1_split_grounds.kicad_sch
+part U4 flag on_board = yes @ sch gnd-1_split_grounds.kicad_sch
+part U4 lib Sensor:I2C_Sensor_Test sheet / symbol Sensor:I2C_Sensor_Test
+part U4 unit 1 sheet / uuid 9d010001-0000-4000-8000-000000000030 line 281 at 190.5,50.8 rot 0
+part U4 value = text I2C_Sensor_Test @ sch gnd-1_split_grounds.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +3V3
+pin C1 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin C1 2 name "" unit 1 net AGND
+pin C1 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin C2 1 name "" unit 1 net CHASSIS
+pin C2 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin H1 1 name 1 unit 1 net CHASSIS
+pin H1 1 type = input @ sch gnd-1_split_grounds.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +5V_ISO
+pin J2 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND_ISO
+pin J2 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin NT1 1 name 1 unit 1 net AGND
+pin NT1 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin NT1 2 name 2 unit 1 net GND
+pin NT1 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin NT2 1 name 1 unit 1 net GND_K
+pin NT2 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin NT2 2 name 2 unit 1 net GND
+pin NT2 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R1 1 name "" unit 1 net /SENSE
+pin R1 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R1 2 name "" unit 1 net GND_K
+pin R1 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R3 1 name "" unit 1 net CHASSIS
+pin R3 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R4 2 name "" unit 1 net /SCL
+pin R4 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R5 2 name "" unit 1 net /SDA
+pin R5 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R6 1 name "" unit 1 net +5V_ISO
+pin R6 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R6 2 name "" unit 1 net /SCL_ISO
+pin R6 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R7 1 name "" unit 1 net +5V_ISO
+pin R7 1 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin R7 2 name "" unit 1 net /SDA_ISO
+pin R7 2 type = passive @ sch gnd-1_split_grounds.kicad_sch
+pin U1 1 name VCC1 unit 1 net +3V3
+pin U1 1 type = power_in @ sch gnd-1_split_grounds.kicad_sch
+pin U1 2 name GND1 unit 1 net GND
+pin U1 2 type = power_in @ sch gnd-1_split_grounds.kicad_sch
+pin U1 3 name SCL1 unit 1 net /SCL
+pin U1 3 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U1 4 name SDA1 unit 1 net /SDA
+pin U1 4 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U1 5 name VCC2 unit 1 net +5V_ISO
+pin U1 5 type = power_in @ sch gnd-1_split_grounds.kicad_sch
+pin U1 6 name GND2 unit 1 net GND_ISO
+pin U1 6 type = power_in @ sch gnd-1_split_grounds.kicad_sch
+pin U1 7 name SCL2 unit 1 net /SCL_ISO
+pin U1 7 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U1 8 name SDA2 unit 1 net /SDA_ISO
+pin U1 8 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch gnd-1_split_grounds.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch gnd-1_split_grounds.kicad_sch
+pin U2 3 name PA0 unit 1 net /SCL
+pin U2 3 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U2 4 name PA1 unit 1 net /SDA
+pin U2 4 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U2 5 name PA2 unit 1 net /SENSE
+pin U2 5 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U2 6 name PA3 unit 1 nc net unconnected-(U2-PA3-Pad6)
+pin U2 6 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U2 7 name PA4 unit 1 nc net unconnected-(U2-PA4-Pad7)
+pin U2 7 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U2 8 name PA5 unit 1 nc net unconnected-(U2-PA5-Pad8)
+pin U2 8 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch gnd-1_split_grounds.kicad_sch
+pin U3 2 name GND unit 1 net AGND
+pin U3 2 type = power_in @ sch gnd-1_split_grounds.kicad_sch
+pin U3 3 name SCL unit 1 net /SCL
+pin U3 3 type = input @ sch gnd-1_split_grounds.kicad_sch
+pin U3 4 name SDA unit 1 net /SDA
+pin U3 4 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+pin U4 1 name VDD unit 1 net +5V_ISO
+pin U4 1 type = power_in @ sch gnd-1_split_grounds.kicad_sch
+pin U4 2 name GND unit 1 net GND_ISO
+pin U4 2 type = power_in @ sch gnd-1_split_grounds.kicad_sch
+pin U4 3 name SCL unit 1 net /SCL_ISO
+pin U4 3 type = input @ sch gnd-1_split_grounds.kicad_sch
+pin U4 4 name SDA unit 1 net /SDA_ISO
+pin U4 4 type = bidirectional @ sch gnd-1_split_grounds.kicad_sch
+sheet / name "" file gnd-1_split_grounds.kicad_sch uuid /
+source file gnd-1_split_grounds.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Isolator:ISO1540_Test description "Bidirectional I2C isolator, test symbol"
+symbol Isolator:ISO1540_Test field Description "Bidirectional I2C isolator, test symbol"
+symbol Isolator:ISO1540_Test field Reference U
+symbol Isolator:ISO1540_Test field Value ISO1540_Test
+symbol Isolator:ISO1540_Test hash 5b205a23b52d72fc
+symbol Isolator:ISO1540_Test pin 1 unit 1 body 1 name VCC1 type power_in style line
+symbol Isolator:ISO1540_Test pin 2 unit 1 body 1 name GND1 type power_in style line
+symbol Isolator:ISO1540_Test pin 3 unit 1 body 1 name SCL1 type bidirectional style line
+symbol Isolator:ISO1540_Test pin 4 unit 1 body 1 name SDA1 type bidirectional style line
+symbol Isolator:ISO1540_Test pin 5 unit 1 body 1 name VCC2 type power_in style line
+symbol Isolator:ISO1540_Test pin 6 unit 1 body 1 name GND2 type power_in style line
+symbol Isolator:ISO1540_Test pin 7 unit 1 body 1 name SCL2 type bidirectional style line
+symbol Isolator:ISO1540_Test pin 8 unit 1 body 1 name SDA2 type bidirectional style line
+symbol Isolator:ISO1540_Test units 1
+symbol MCU_Test:MCU_Generic8 description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Generic8 field Description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Generic8 field Reference U
+symbol MCU_Test:MCU_Generic8 field Value MCU_Generic8
+symbol MCU_Test:MCU_Generic8 hash 7baff662acb1c3d9
+symbol MCU_Test:MCU_Generic8 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Test:MCU_Generic8 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Test:MCU_Generic8 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 pin 8 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Test:MCU_Generic8 units 1
+symbol Mechanical:MountingHole_Pad description "Mounting hole with connection"
+symbol Mechanical:MountingHole_Pad field Description "Mounting hole with connection"
+symbol Mechanical:MountingHole_Pad field Reference H
+symbol Mechanical:MountingHole_Pad field Value MountingHole_Pad
+symbol Mechanical:MountingHole_Pad hash 7ea54a92405b7e42
+symbol Mechanical:MountingHole_Pad pin 1 unit 1 body 1 name 1 type input style line
+symbol Mechanical:MountingHole_Pad units 1
+symbol NetTie:NetTie_2 description "Net tie, 2 pins"
+symbol NetTie:NetTie_2 field Description "Net tie, 2 pins"
+symbol NetTie:NetTie_2 field Reference NT
+symbol NetTie:NetTie_2 field Value NetTie_2
+symbol NetTie:NetTie_2 hash 5d2acb98a8732d37
+symbol NetTie:NetTie_2 pin 1 unit 1 body 1 name 1 type passive style line
+symbol NetTie:NetTie_2 pin 2 unit 1 body 1 name 2 type passive style line
+symbol NetTie:NetTie_2 units 1
+symbol Sensor:I2C_Sensor_Test description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Description "Humidity sensor, I2C, test symbol"
+symbol Sensor:I2C_Sensor_Test field Reference U
+symbol Sensor:I2C_Sensor_Test field Value I2C_Sensor_Test
+symbol Sensor:I2C_Sensor_Test hash 72ea6e3ddb608455
+symbol Sensor:I2C_Sensor_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor:I2C_Sensor_Test pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor:I2C_Sensor_Test pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor:I2C_Sensor_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V_ISO description "Power symbol +5V_ISO"
+symbol power:+5V_ISO field Description "Power symbol +5V_ISO"
+symbol power:+5V_ISO field Reference "#PWR"
+symbol power:+5V_ISO field Value +5V_ISO
+symbol power:+5V_ISO hash 328e2350ae7084f4
+symbol power:+5V_ISO pin 1 unit 1 body 1 name +5V_ISO type power_in style line
+symbol power:+5V_ISO units 1 power global
+symbol power:AGND description "Power symbol AGND"
+symbol power:AGND field Description "Power symbol AGND"
+symbol power:AGND field Reference "#PWR"
+symbol power:AGND field Value AGND
+symbol power:AGND hash 5cdfe0b1aac34eea
+symbol power:AGND pin 1 unit 1 body 1 name AGND type power_in style line
+symbol power:AGND units 1 power global
+symbol power:CHASSIS description "Power symbol CHASSIS"
+symbol power:CHASSIS field Description "Power symbol CHASSIS"
+symbol power:CHASSIS field Reference "#PWR"
+symbol power:CHASSIS field Value CHASSIS
+symbol power:CHASSIS hash deaad7890b6418d8
+symbol power:CHASSIS pin 1 unit 1 body 1 name CHASSIS type power_in style line
+symbol power:CHASSIS units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:GND_ISO description "Power symbol GND_ISO"
+symbol power:GND_ISO field Description "Power symbol GND_ISO"
+symbol power:GND_ISO field Reference "#PWR"
+symbol power:GND_ISO field Value GND_ISO
+symbol power:GND_ISO hash 395abf7f5faa4733
+symbol power:GND_ISO pin 1 unit 1 body 1 name GND_ISO type power_in style line
+symbol power:GND_ISO units 1 power global
+symbol power:GND_K description "Power symbol GND_K"
+symbol power:GND_K field Description "Power symbol GND_K"
+symbol power:GND_K field Reference "#PWR"
+symbol power:GND_K field Value GND_K
+symbol power:GND_K hash 4b798f04aeb932cf
+symbol power:GND_K pin 1 unit 1 body 1 name GND_K type power_in style line
+symbol power:GND_K units 1 power global
