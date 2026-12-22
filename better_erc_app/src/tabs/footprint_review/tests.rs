@@ -1968,14 +1968,13 @@ fn an_mx3_datasheet_link_searches_its_part_numbers() {
         ),
     )
     .unwrap();
-    let asked: Arc<Mutex<Vec<String>>> = Arc::default();
-    let searcher: Searcher = {
-        let asked = asked.clone();
-        Arc::new(move |words: &[String]| {
-            asked.lock().unwrap().push(words.join(" "));
-            Ok(vec![])
-        })
-    };
+    // The search answers only after the asserts: an empty answer moves the query on to the next part number
+    let (answer, held) = std::sync::mpsc::channel::<()>();
+    let held = Mutex::new(held);
+    let searcher: Searcher = Arc::new(move |_: &[String]| {
+        let _ = held.lock().unwrap().recv();
+        Ok(vec![])
+    });
     let mut h = harness("fp mx3 link");
     h.state_mut().rt.searcher = Some(searcher);
     h.run();
@@ -1987,6 +1986,7 @@ fn an_mx3_datasheet_link_searches_its_part_numbers() {
     assert_eq!(h.state().rt.queries, ["LINKED-PART", "TEST-PART"]);
     assert_eq!(h.state().rt.query, "LINKED-PART");
     assert_eq!(h.state().datasheet, None);
+    drop(answer);
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
