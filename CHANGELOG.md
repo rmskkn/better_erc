@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-23
+
 ### Added
 
 - CFG-5: part database of datasheet figures, pin limits and required networks; a project adds its own in `parts/`.
