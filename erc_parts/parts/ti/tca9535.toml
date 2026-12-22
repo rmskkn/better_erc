@@ -18,3 +18,22 @@ vih = { of_supply = 0.7 }
 vil = { of_supply = 0.3 }
 when_open = "forbidden"
 doc = "SCPS201F table 5.1 p. 5, table 5.3 p. 6, open pin section 6.3.2 p. 17"
+
+[part.i2c]
+address = 0x20
+doc = "SCPS201F table 6-2 p. 23"
+
+[[part.i2c.strap]]
+pin = "A0"
+low = 0
+high = 1
+
+[[part.i2c.strap]]
+pin = "A1"
+low = 0
+high = 2
+
+[[part.i2c.strap]]
+pin = "A2"
+low = 0
+high = 4

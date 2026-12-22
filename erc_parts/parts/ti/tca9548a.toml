@@ -1,0 +1,62 @@
+[docs]
+SCPS207H = "Texas Instruments TCA9548A, SCPS207H, September 2024"
+
+[[part]]
+name = "TCA9548A"
+match = ["TCA9548A*"]
+
+[part.figures]
+vin = { min = 1.65, max = 5.5, doc = "SCPS207H table 5.3 p. 4" }
+vin_abs_max = { max = 7.0, doc = "SCPS207H table 5.1 p. 4" }
+
+[[part.pin]]
+names = ["A0", "A1", "A2"]
+supply = "VCC"
+abs_max = { volts = 7.0 }
+operating_max = { above_supply = 0.5 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+when_open = "forbidden"
+doc = "SCPS207H tables 5.1 and 5.3 p. 4, table 4-1 p. 3"
+
+[[part.pin]]
+names = ["SCL", "SDA"]
+supply = "VCC"
+abs_max = { volts = 7.0 }
+operating_max = { volts = 6.0 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+doc = "SCPS207H tables 5.1 and 5.3 p. 4"
+
+[part.i2c]
+address = 0x70
+doc = "SCPS207H table 7-1 p. 15"
+
+[part.i2c.channels]
+pins = [
+  ["SC0", "SD0"],
+  ["SC1", "SD1"],
+  ["SC2", "SD2"],
+  ["SC3", "SD3"],
+  ["SC4", "SD4"],
+  ["SC5", "SD5"],
+  ["SC6", "SD6"],
+  ["SC7", "SD7"],
+]
+together = true
+doc = "SCPS207H p. 12"
+
+[[part.i2c.strap]]
+pin = "A0"
+low = 0
+high = 1
+
+[[part.i2c.strap]]
+pin = "A1"
+low = 0
+high = 2
+
+[[part.i2c.strap]]
+pin = "A2"
+low = 0
+high = 4

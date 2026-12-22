@@ -1,0 +1,11 @@
+[docs]
+DS13564 = "STMicroelectronics STM32G0C1, DS13564 Rev 5, November 2024"
+
+[[part]]
+name = "STM32G0C1"
+match = ["STM32G0C1*"]
+
+[part.figures]
+adc_in_max = { max = 4.0, doc = "DS13564 table 21 p. 67, note 3" }
+adc_sample_cap = { typ = 5e-12, doc = "DS13564 table 63 p. 101" }
+adc_source_ohms = { max = 50e3, doc = "DS13564 table 64 p. 103, 12 bits, 160.5 cycles at 35 MHz" }

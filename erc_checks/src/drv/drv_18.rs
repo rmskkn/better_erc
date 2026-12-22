@@ -363,6 +363,16 @@ fn forward(cx: &Ctx, led: &Edge) -> Option<Forward> {
     })
 }
 
+/// The colour an LED's part text states, or its pin names in a part of several, with the threshold of this check
+/// that stands for it (`red_forward`, `green_forward`, `blue_forward`)
+pub(crate) fn led_colour(cx: &Ctx, led: &Edge) -> Option<(String, &'static str)> {
+    if diodes(cx, led.part) == 1 {
+        part_colour(cx, led.part)
+    } else {
+        pin_colour(cx, led)
+    }
+}
+
 /// The colour a part's value, description or symbol name states; `None` for several that differ in voltage
 fn part_colour(cx: &Ctx, part: PartId) -> Option<(String, &'static str)> {
     let b = cx.board();

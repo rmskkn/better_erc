@@ -1,0 +1,234 @@
+# What better_erc finds on mux-4_reset_pin_as_gpio.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board mux-4_reset_pin_as_gpio"]
+
+[[finding]]
+check = "BOOT-1"
+subjects = ["pin U4.61"]
+
+[[finding]]
+check = "CLK-15"
+subjects = ["net /NRST", "pin U11.26", "pin U6.10"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /CLK_OUT", "pin U4.7"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /HUB2_RESET", "pin U12.26"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /HUB_RESET", "pin U8.26"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net unconnected-(U5-PG10-NRST-Pad7)", "pin U5.7"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /CLK_OUT", "pin U4.7"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /HUB2_RESET", "pin U12.26"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /HUB_RESET", "pin U8.26"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net unconnected-(U5-PG10-NRST-Pad7)", "pin U5.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /CLK_OUT", "pin J1.1", "pin U4.7"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_RX", "pin U10.4", "pin U5.61"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /CAN_TX", "pin U10.1"]
+
+[[finding]]
+check = "IO-8"
+subjects = ["net /NRST", "part SW1"]
+
+[[finding]]
+check = "LIB-7"
+subjects = ["part U1", "pin U1.10"]
+
+[[finding]]
+check = "LIB-7"
+subjects = ["part U2", "pin U2.10"]
+
+[[finding]]
+check = "LIB-7"
+subjects = ["part U3", "pin U3.10"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /FLASH_CS", "part U9"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /HUB2_RESET", "part U12"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /HUB_RESET", "part U8"]
+
+[[finding]]
+check = "MUX-4"
+subjects = ["net /CAN_RX", "pin U5.61"]
+
+[[finding]]
+check = "MUX-4"
+subjects = ["net /CLK_OUT", "pin U4.7"]
+
+[[finding]]
+check = "MUX-4"
+subjects = ["net /FLASH_CS", "pin U2.10"]
+
+[[finding]]
+check = "MUX-4"
+subjects = ["net /HUB_RESET", "pin U1.10"]
+
+[[finding]]
+check = "MUX-4"
+subjects = ["net /STATUS", "pin U3.10"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /FLASH_CS", "pin U9.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /HUB2_RESET", "pin U12.26"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /HUB_RESET", "pin U8.26"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-5"
+subjects = ["pin U10.1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SHORT-3"
+subjects = ["net /GND", "net /NRST", "part C1", "part SW1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U10", "pin U10.1", "pin U10.6", "pin U10.7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U4-PA13-SWDIO-Pad49)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U5-PA13-SWDIO-Pad49)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U6-PA13-SWDIO-Pad35)"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /FLASH_CS"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /HUB2_RESET"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /HUB_RESET"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /STATUS"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN_H", "pin U10.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN_L", "pin U10.6"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CAN_TX", "pin U10.1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.30", "pin U1.35", "pin U1.36"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.30", "pin U2.35", "pin U2.36"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.30", "pin U3.35", "pin U3.36"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.49", "pin U4.61"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.49", "pin U5.7"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.30", "pin U6.35", "pin U6.36"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U7", "pin U7.10", "pin U7.35", "pin U7.36"]
+also = ["TEST-1"]

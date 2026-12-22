@@ -7,6 +7,8 @@ match = ["RP2350*", "RP2354*"]
 
 [part.figures]
 frequency_in = { min = 1e6, max = 50e6, doc = "RP-008373-DS-4 section 8.2 p. 507" }
+usb_pull_up = { typ = 0.0, doc = "RP-008373-DS-4 table 2 p. 17, built in" }
+usb_series_resistor = { typ = 27.0, doc = "RP-008373-DS-4 table 2 p. 17" }
 
 [[part.pin]]
 names = [
@@ -18,4 +20,5 @@ names = [
     "GPIO40", "GPIO41", "GPIO42", "GPIO43", "GPIO44", "GPIO45", "GPIO46", "GPIO47",
 ]
 reset = "pull_down"
-doc = "RP-008373-DS-4 table 1674 p. 1333"
+leakage = 1e-6
+doc = "RP-008373-DS-4 table 1674 p. 1333, table 1683 p. 1336"

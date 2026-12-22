@@ -15,6 +15,7 @@
 //! through the importer registry, runs the checks, compares with a baseline and decides the exit code as data. The
 //! report renders as JSON, text, SARIF 2.1 and Markdown ([`report`]).
 
+mod boot;
 pub mod catalogue;
 pub mod ctx;
 pub mod engine;
@@ -24,6 +25,7 @@ pub mod internals;
 pub mod link;
 pub mod meta;
 pub mod needles;
+mod package_pins;
 #[cfg(feature = "import")]
 pub mod project;
 pub mod project_file;

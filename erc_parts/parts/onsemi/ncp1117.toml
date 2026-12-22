@@ -1,0 +1,13 @@
+[docs]
+NCP1117-D = "onsemi NCP1117, NCP1117I, NCV1117, NCP1117/D, Rev. 31, August 2021"
+
+[[part]]
+name = "NCP1117"
+match = ["NCP1117*", "NCV1117*"]
+
+[part.figures]
+vin_abs_max = { max = 20.0, doc = "NCP1117-D p. 2" }
+dropout = { max = 1.2, doc = "NCP1117-D p. 1, at 800 mA" }
+iout_max = { max = 1.0, doc = "NCP1117-D p. 1" }
+output_cap = { min = 4.7e-6, doc = "NCP1117-D p. 9" }
+output_esr = { min = 33e-3, max = 2.2, doc = "NCP1117-D p. 9" }

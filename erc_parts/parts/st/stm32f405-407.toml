@@ -1,9 +1,14 @@
 [docs]
 AN4488 = "STMicroelectronics STM32F4xxxx hardware development, AN4488 Rev. 7"
+AN4879 = "STMicroelectronics Introduction to USB hardware and PCB guidelines using STM32 MCUs, AN4879 Rev. 6, April 2023"
 
 [[part]]
 name = "STM32F405, STM32F407"
 match = ["STM32F405*", "STM32F407*"]
+
+[part.figures]
+usb_pull_up = { typ = 0.0, doc = "AN4879 table 3 p. 4, embedded" }
+usb_series_resistor = { typ = 0.0, doc = "AN4879 section 4 p. 19, matching impedance embedded" }
 
 [[part.required]]
 pins = ["VCAP1"]

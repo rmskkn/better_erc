@@ -1,0 +1,115 @@
+# What better_erc finds on rail-8_output_capacitors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rail-8_output_capacitors"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +2V5_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_G"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_H"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "RAIL-8"
+subjects = ["net +2V5_A", "part U1"]
+
+[[finding]]
+check = "RAIL-8"
+subjects = ["net +3V3_B", "part U2"]
+confidence = "estimate"
+
+[[finding]]
+check = "RAIL-8"
+subjects = ["net +3V3_C", "part U3"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +2V5_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_G"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_H"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

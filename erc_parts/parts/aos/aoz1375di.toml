@@ -53,3 +53,9 @@ pins = ["POVP"]
 kind = "resistor"
 to = "ground"
 doc = "AOZ1375DI p. 2"
+
+[[part.required]]
+pins = ["EXP"]
+kind = "tie"
+to = "ground"
+doc = "AOZ1375DI p. 2"

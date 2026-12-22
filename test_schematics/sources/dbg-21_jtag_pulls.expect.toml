@@ -1,0 +1,172 @@
+# What better_erc finds on dbg-21_jtag_pulls.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board dbg-21_jtag_pulls"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TCK_1", "pin J1.3", "pin U1.26"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TCK_2", "pin J2.3", "pin U2.26"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TCK_3", "pin J3.3", "pin U3.26"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TCK_4", "pin J4.3", "pin U4.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TDI_1", "pin J1.5", "pin U1.28"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TDI_2", "pin J2.5", "pin U2.28"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TDI_3", "pin J3.5", "pin U3.28"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TDI_4", "pin J4.5", "pin U4.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TDO_1", "pin J1.6", "pin U1.29"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TDO_2", "pin J2.6", "pin U2.29"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TDO_3", "pin J3.6", "pin U3.29"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TDO_4", "pin J4.6", "pin U4.6"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TMS_1", "pin J1.4", "pin U1.27"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TMS_2", "pin J2.4", "pin U2.27"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TMS_3", "pin J3.4", "pin U3.27"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /TMS_4", "pin J4.4", "pin U4.4"]
+
+[[finding]]
+check = "DBG-2"
+subjects = ["part J1", "part U1", "pin U1.26", "pin U1.27", "pin U1.28", "pin U1.29"]
+
+[[finding]]
+check = "DBG-2"
+subjects = ["part J2", "part U2", "pin U2.26", "pin U2.27", "pin U2.28", "pin U2.29"]
+
+[[finding]]
+check = "DBG-2"
+subjects = ["part J3", "part U3", "pin U3.26", "pin U3.27", "pin U3.28", "pin U3.29"]
+
+[[finding]]
+check = "DBG-2"
+subjects = ["part J4", "part U4", "pin U4.3", "pin U4.4", "pin U4.5", "pin U4.6"]
+
+[[finding]]
+check = "DBG-21"
+subjects = ["part U1", "pin U1.26"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TRST_4", "pin U4.7"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /TCK_1", "pin U1.26"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /TDI_1", "pin U1.28"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /TDI_2", "pin U2.28"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /TDI_3", "pin U3.28"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /TMS_1", "pin U1.27"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /TMS_2", "pin U2.27"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /TMS_3", "pin U3.27"]
+also = ["IO-6"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J4.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TRST_4", "pin U4.7"]

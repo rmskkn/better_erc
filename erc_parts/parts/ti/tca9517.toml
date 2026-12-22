@@ -1,0 +1,38 @@
+[docs]
+SCPS242D = "Texas Instruments TCA9517, SCPS242D, July 2017"
+
+[[part]]
+name = "TCA9517"
+match = ["TCA9517", "TCA9517D*"]
+
+[[part.pin]]
+names = ["VCCA", "VCCB"]
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.5 }
+doc = "SCPS242D table 7.1 p. 4, table 7.3 p. 5"
+
+[[part.pin]]
+names = ["EN"]
+supply = "VCCB"
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.5 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+doc = "SCPS242D table 7.1 p. 4, table 7.3 p. 5"
+
+[[part.pin]]
+names = ["SCLA", "SDAA"]
+supply = "VCCA"
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.5 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+doc = "SCPS242D table 7.1 p. 4, table 7.3 p. 5"
+
+[[part.pin]]
+names = ["SCLB", "SDAB"]
+supply = "VCCB"
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.5 }
+offset_low = { volts = 0.52 }
+doc = "SCPS242D table 7.1 p. 4, table 7.3 p. 5, offset table 7.5 p. 6 and p. 3"

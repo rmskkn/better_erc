@@ -1,0 +1,154 @@
+# What better_erc finds on hs-12_lane_directions.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board hs-12_lane_directions"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /PCIE_B_N", "pin U1.4", "pin U2.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /PCIE_B_P", "pin U1.3", "pin U2.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /PCIE_D_N", "pin U1.8", "pin U6.2"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /PCIE_D_P", "pin U1.7", "pin U6.1"]
+
+[[finding]]
+check = "DBG-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "HS-12"
+subjects = ["net /PCIE_A_N", "net /PCIE_A_P", "net /PCIE_B_N", "net /PCIE_B_P", "part U1", "part U2"]
+
+[[finding]]
+check = "HS-12"
+subjects = ["net /U3_SSRX_N", "net /U3_SSRX_P", "net /U3_SSTX_N", "net /U3_SSTX_P", "part J1", "part U3"]
+
+[[finding]]
+check = "HS-12"
+subjects = ["net /U5_SSRX_N", "net /U5_SSRX_P", "net /U5_SSTX_N", "net /U5_SSTX_P", "part J3", "part U5"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /PCIE_B_N", "pin U1.4", "pin U2.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /PCIE_B_P", "pin U1.3", "pin U2.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /PCIE_C_C_N", "pin U6.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /PCIE_C_C_P", "pin U6.3"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /PCIE_A_N"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /PCIE_A_P"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /PCIE_B_N"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /PCIE_B_P"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /PCIE_C_N"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /PCIE_C_P"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /PCIE_D_N"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /PCIE_D_P"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J1", "pin J1.A5"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J1", "pin J1.B5"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J2", "pin J2.A5"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J2", "pin J2.B5"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /PCIE_A_C_N", "pin U2.2"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /PCIE_A_C_P", "pin U2.1"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /PCIE_A_N", "pin U1.2"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /PCIE_A_P", "pin U1.1"]

@@ -1,0 +1,103 @@
+# What better_erc finds on eth-6_ref_clk_direction.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board eth-6_ref_clk_direction"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U4", "part U6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin Y4.1"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin Y5.1"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin Y6.1"]
+
+[[finding]]
+check = "DBG-8"
+subjects = ["net /REFCLK1", "pin U2.14"]
+
+[[finding]]
+check = "DBG-8"
+subjects = ["net /REFCLK2", "pin U3.14"]
+
+[[finding]]
+check = "DBG-8"
+subjects = ["net /REFCLK4", "pin U7.14"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "ETH-6"
+subjects = ["pin U1.24", "pin U2.5"]
+
+[[finding]]
+check = "ETH-6"
+subjects = ["pin U7.14", "pin Y5.3"]
+
+[[finding]]
+check = "ETH-6"
+subjects = ["pin U8.5"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /CLK6", "pin U9.5"]
+also = ["IO-6"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /SEL2", "pin U3.2"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /SEL4", "pin U7.2"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-11"
+subjects = ["net /REFCLK4", "part U7", "part Y5", "pin U7.14", "pin Y5.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /CLK3"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /CLK5"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /REFCLK4"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /REFCLK4", "pin U7.14", "pin Y5.3"]

@@ -3,7 +3,9 @@
 
 use super::pattern::Pattern;
 use super::{Bound, FIGURES, PartFileError};
-use erc_model::part_data::{Figure, PartData, PinData, Required, RequiredKind, RequiredTo};
+use erc_model::part_data::{
+    Figure, I2cData, PartData, PinData, Required, RequiredKind, RequiredTo,
+};
 use serde::Deserialize;
 use std::collections::BTreeMap;
 #[cfg(test)]
@@ -23,6 +25,8 @@ struct PartTable {
     pins: Vec<PinData>,
     #[serde(default)]
     required: Vec<Required>,
+    #[serde(default)]
+    i2c: Option<I2cData>,
     #[serde(default, rename = "variant")]
     variants: Vec<VariantTable>,
 }
@@ -197,6 +201,9 @@ impl Problems<'_> {
         for (i, required) in part.required.iter().enumerate() {
             self.required(&format!("required[{i}]"), required);
         }
+        if let Some(i2c) = &part.i2c {
+            self.i2c("i2c", i2c);
+        }
         let variants = part
             .variants
             .into_iter()
@@ -221,6 +228,7 @@ impl Problems<'_> {
                 figures: part.figures,
                 pins: part.pins,
                 required: part.required,
+                i2c: part.i2c,
             },
             variants,
         }
@@ -292,6 +300,15 @@ impl Problems<'_> {
         {
             self.add(format!("{key}.vil"), "above `vih`");
         }
+        for (name, amps) in [
+            ("leakage", pin.leakage),
+            ("sink_current", pin.sink_current),
+            ("current_max", pin.current_max),
+        ] {
+            if amps.is_some_and(|a| !a.is_finite() || a <= 0.0) {
+                self.add(format!("{key}.{name}"), "not a current above zero");
+            }
+        }
         if let Some(pull) = &pin.pull {
             self.doc(&format!("{key}.pull"), &pull.doc);
             if let Some(ohms) = &pull.ohms {
@@ -315,6 +332,48 @@ impl Problems<'_> {
             self.figure(&format!("{key}.value"), value);
         }
         self.doc(key, &required.doc);
+    }
+
+    /// Addresses within 7 bits, strap pins with something to add, named channels
+    fn i2c(&mut self, key: &str, i2c: &I2cData) {
+        for (i, strap) in i2c.straps.iter().enumerate() {
+            let key = format!("{key}.strap[{i}]");
+            if strap.pin.trim().is_empty() {
+                self.add(format!("{key}.pin"), "a pin name is missing or empty");
+            }
+            if strap.shares().next().is_none() {
+                self.add(&*key, "no connection of the pin adds anything");
+            }
+            if strap
+                .resistors
+                .iter()
+                .any(|r| !r.ohms.is_finite() || r.ohms <= 0.0)
+            {
+                self.add(format!("{key}.resistors"), "not a resistance above zero");
+            }
+        }
+        let added: u32 = i2c
+            .straps
+            .iter()
+            .filter_map(|s| s.shares().max())
+            .map(u32::from)
+            .sum();
+        if i2c.count == 0 {
+            self.add(format!("{key}.count"), "the part answers to no address");
+        }
+        let last = u32::from(i2c.address) + added + u32::from(i2c.count.saturating_sub(1));
+        if last > 0x7F || i2c.shared.iter().any(|a| *a > 0x7F) {
+            self.add(
+                format!("{key}.address"),
+                "above 0x7F: give the 7-bit address",
+            );
+        }
+        if let Some(channels) = &i2c.channels {
+            let names: Vec<String> = channels.pins.iter().flatten().cloned().collect();
+            self.names(&format!("{key}.channels.pins"), &names);
+            self.doc(&format!("{key}.channels"), &channels.doc);
+        }
+        self.doc(key, &i2c.doc);
     }
 
     /// `SLVSAG6D table 6.5 p. 6`: a document of the file's `[docs]`, then the place in it
@@ -436,6 +495,51 @@ figures.vout = { typ = 3.3, doc = "DS1 ordering p. 12" }
                 errors
                     .iter()
                     .any(|e| e.starts_with(&format!("ex.toml: {key}: "))),
+                "{key}: {errors:?}"
+            );
+        }
+    }
+
+    #[test]
+    fn an_i2c_address() {
+        let i2c = r#"
+[part.i2c]
+address = 0x70
+count = 2
+channels = { pins = [["SC0", "SD0"], ["SC1", "SD1"]], together = true, doc = "DS1 p. 5" }
+doc = "DS1 table 4 p. 6"
+
+[[part.i2c.strap]]
+pin = "A1"
+low = 0
+high = 2
+resistors = [{ ohms = 4700.0, adds = 4 }]
+
+[[part.required]]
+"#;
+        let text = FILE.replacen("\n[[part.required]]\n", i2c, 1);
+        let mut errors = Vec::new();
+        let entries = read("ex.toml", &text, &mut errors);
+        assert_eq!(errors, []);
+        let data = entries[0].data.i2c.as_ref().unwrap();
+        assert_eq!((data.address, data.count), (0x70, 2));
+        assert_eq!(data.straps[0].shares().collect::<Vec<_>>(), [0, 2, 4]);
+        for (from, to, key) in [
+            ("0x70", "0xE0", "i2c.address"),
+            ("adds = 4", "adds = 15", "i2c.address"),
+            ("count = 2", "count = 0", "i2c.count"),
+            ("ohms = 4700.0", "ohms = 0.0", "i2c.strap[0].resistors"),
+            ("\"SD1\"", "\"\"", "i2c.channels.pins"),
+            ("\"A1\"", "\" \"", "i2c.strap[0].pin"),
+            ("DS1 table 4 p. 6", "DS1", "i2c.doc"),
+        ] {
+            let text = text.replacen(from, to, 1);
+            let (entries, errors) = errors_of(&text);
+            assert_eq!(entries, 0, "{key}");
+            assert!(
+                errors
+                    .iter()
+                    .any(|e| e.starts_with(&format!("ex.toml: part.EX100.{key}: "))),
                 "{key}: {errors:?}"
             );
         }

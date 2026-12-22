@@ -1,0 +1,127 @@
+# What better_erc finds on ana-20_analog_input_rating.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-13"
+subjects = ["net /OVER_RANGE", "part U1"]
+confidence = "estimate"
+
+[[finding]]
+check = "ANA-16"
+subjects = ["part R3", "part U3"]
+
+[[finding]]
+check = "ANA-20"
+subjects = ["net +5V", "part U1"]
+
+[[finding]]
+check = "ANA-20"
+subjects = ["net /AMP_OUT", "part U1", "part U2"]
+confidence = "estimate"
+
+[[finding]]
+check = "ANA-20"
+subjects = ["net /STIFF", "part U1"]
+
+[[finding]]
+check = "ANA-20"
+subjects = ["net /UNSCALED", "part U1"]
+confidence = "estimate"
+
+[[finding]]
+check = "ANA-22"
+subjects = ["net /MIDDLE", "part R6", "part R7"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R2", "part R3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ana-20_analog_input_rating"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SENSOR", "pin U2.1", "pin U3.1", "pin U4.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /OVER_RANGE", "part R10", "part R11"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +12V", "part R1", "part R2"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +12V", "part R4", "part R5"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +12V", "part R8", "part R9"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R10", "part R11"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R6", "part R7"]
+
+[[finding]]
+check = "RAIL-19"
+subjects = ["net +3V3", "pin U1.5"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +5V", "part U1", "pin U1.17"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

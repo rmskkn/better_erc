@@ -1,0 +1,35 @@
+[docs]
+SBOS793H = "Texas Instruments INA181, INA2181, INA4181, SBOS793H, November 2023"
+
+[[part]]
+name = "INA181"
+match = ["INA181", "INA2181", "INA4181"]
+
+[part.figures]
+cap_load_max = { max = 1e-9, doc = "SBOS793H table 6.5 p. 8, no sustained oscillation" }
+out_headroom = { typ = 0.02, max = 0.03, doc = "SBOS793H table 6.5 p. 8, 10 kΩ to ground" }
+ref_ohms = { typ = 500e3, doc = "SBOS793H section 7.4.5 p. 22, more than 500 kΩ from each input" }
+vin = { min = 2.7, max = 5.5, doc = "SBOS793H table 6.3 p. 7" }
+vin_abs_max = { max = 6.0, doc = "SBOS793H table 6.1 p. 7" }
+
+[[part.pin]]
+names = ["IN+", "IN-", "+", "-", "IN+1", "IN-1", "IN+2", "IN-2", "IN+3", "IN-3", "IN+4", "IN-4"]
+abs_max = { volts = 26.0 }
+operating_max = { volts = 26.0 }
+doc = "SBOS793H tables 6.1 and 6.3 p. 7"
+
+[[part.variant]]
+match = ["INA181A1", "INA181A1I*", "INA2181A1", "INA2181A1I*", "INA4181A1", "INA4181A1I*"]
+figures.gain = { typ = 20.0, doc = "SBOS793H table 6.5 p. 8" }
+
+[[part.variant]]
+match = ["INA181A2", "INA181A2I*", "INA2181A2", "INA2181A2I*", "INA4181A2", "INA4181A2I*"]
+figures.gain = { typ = 50.0, doc = "SBOS793H table 6.5 p. 8" }
+
+[[part.variant]]
+match = ["INA181A3", "INA181A3I*", "INA2181A3", "INA2181A3I*", "INA4181A3", "INA4181A3I*"]
+figures.gain = { typ = 100.0, doc = "SBOS793H table 6.5 p. 8" }
+
+[[part.variant]]
+match = ["INA181A4", "INA181A4I*", "INA2181A4", "INA2181A4I*", "INA4181A4", "INA4181A4I*"]
+figures.gain = { typ = 200.0, doc = "SBOS793H table 6.5 p. 8" }

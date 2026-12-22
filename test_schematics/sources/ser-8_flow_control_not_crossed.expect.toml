@@ -1,0 +1,246 @@
+# What better_erc finds on ser-8_flow_control_not_crossed.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ser-8_flow_control_not_crossed"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK1_A", "pin U1.13", "pin U2.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK1_B", "pin U1.14", "pin U2.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK1_C", "pin U1.11", "pin U2.6"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK1_R", "pin U1.12", "pin U2.5"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK2_A", "pin U1.47", "pin U3.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK2_B", "pin U1.48", "pin U3.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK2_C", "pin U1.26", "pin U3.6"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK2_R", "pin U1.25", "pin U3.5"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK3_A", "pin U4.3", "pin U5.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK3_B", "pin U4.4", "pin U5.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK3_C", "pin U4.6", "pin U5.6"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK3_R", "pin U4.5", "pin U5.5"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK4_A", "pin U5.7", "pin U6.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK4_B", "pin U5.8", "pin U6.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK4_C", "pin U5.10", "pin U6.6"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK4_R", "pin U5.9", "pin U6.5"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK5_A", "pin U7.3", "pin U8.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK5_B", "pin U7.4", "pin U8.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK6_A", "pin U1.29", "pin U9.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK6_B", "pin U1.32", "pin U9.3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /LINK6_HOLD", "pin U1.27", "pin U9.6"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net GND", "pin U1.7", "pin U2.2", "pin U3.2", "pin U4.2", "pin U5.2", "pin U6.2", "pin U7.2", "pin U8.2", "pin U8.6", "pin U9.2"]
+
+[[finding]]
+check = "DBG-14"
+subjects = ["part U5", "part U7"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U5", "part U7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U2"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U4"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U5"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U6"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U7"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U8"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U9"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /LINK6_HOLD", "part U9"]
+
+[[finding]]
+check = "MUX-1"
+subjects = ["net /LINK3_A", "part U4", "part U5"]
+
+[[finding]]
+check = "MUX-1"
+subjects = ["net /LINK3_B", "part U4", "part U5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /LINK1_C", "pin U2.6"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /LINK1_R", "pin U2.5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /LINK2_C", "pin U3.6"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /LINK2_R", "pin U3.5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /LINK4_C", "pin U6.6"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /LINK4_R", "pin U6.5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /LINK5_R", "pin U8.5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /LINK6_HOLD", "pin U9.6"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-8"
+subjects = ["net /LINK1_C", "part U1", "part U2"]
+
+[[finding]]
+check = "SER-8"
+subjects = ["net /LINK1_R", "part U1", "part U2"]
+
+[[finding]]
+check = "SER-8"
+subjects = ["net /LINK5_R", "net /LINK5_R_MCU", "part U7", "part U8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /LINK3_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /LINK3_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /LINK4_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /LINK4_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /LINK5_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /LINK5_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U7-UART2_RX-Pad8)"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net unconnected-(U7-UART2_TX-Pad7)"]

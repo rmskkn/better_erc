@@ -81,14 +81,6 @@ check = "MUX-1"
 subjects = ["net /SPI_MOSI", "part U3"]
 
 [[finding]]
-check = "MUX-1"
-subjects = ["net /UART_RX", "part U1", "part U4"]
-
-[[finding]]
-check = "MUX-1"
-subjects = ["net /UART_TX", "part U1", "part U4"]
-
-[[finding]]
 check = "NAME-4"
 subjects = ["net /DEBUG_TX", "pin J1.1", "pin U1.12"]
 
@@ -104,6 +96,16 @@ subjects = ["net /UART_TX", "pin U1.8", "pin U4.3"]
 check = "RAIL-5"
 subjects = ["net /+3V3"]
 also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-1"
+subjects = ["net /UART_RX", "part U1", "part U4"]
+also = ["MUX-1"]
+
+[[finding]]
+check = "SER-1"
+subjects = ["net /UART_TX", "part U1", "part U4"]
+also = ["MUX-1"]
 
 [[finding]]
 check = "TEST-4"

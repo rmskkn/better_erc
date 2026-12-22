@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "tool": "better_erc 0.10.0",
+  "tool": "better_erc 0.11.0",
   "summary": {
     "boards": [
       {
@@ -14,15 +14,15 @@
       }
     ],
     "variant": null,
-    "errors": 9,
-    "warnings": 60,
+    "errors": 14,
+    "warnings": 61,
     "suggestions": 105,
     "infos": 0,
     "waived": 0,
     "candidates": 0,
-    "ran": 260,
-    "not_run": 45,
-    "planned": 341
+    "ran": 349,
+    "not_run": 20,
+    "planned": 277
   },
   "checks": [
     {
@@ -32,7 +32,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 741
+      "micros": 720
     },
     {
       "id": "PIN-2",
@@ -57,7 +57,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 0
+      "micros": 1
     },
     {
       "id": "PIN-5",
@@ -66,7 +66,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 3
+      "micros": 4
     },
     {
       "id": "PIN-6",
@@ -75,7 +75,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 19
+      "micros": 1
     },
     {
       "id": "PIN-7",
@@ -91,17 +91,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 99
+      "micros": 24
     },
     {
       "id": "PIN-9",
       "title": "TVS clamping voltage above the absolute maximum of what it protects (the regulator or part behind it)",
       "severity": "warning",
       "tier": "mid",
-      "status": "not_run",
-      "check": "PIN-9",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: each TVS between a power input and ground, or on a rail behind the input's fuse, ferrite, diode or FET. Its standoff voltage, its clamping voltage and the pulse current that voltage is given at, from the part database; the absolute maximum of the pins it protects, from the same database. A TVS on a signal is not looked at)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 28
     },
     {
       "id": "PIN-10",
@@ -124,7 +123,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 191
+      "micros": 3
     },
     {
       "id": "PIN-13",
@@ -147,7 +146,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 21
+      "micros": 19
     },
     {
       "id": "PIN-16",
@@ -161,10 +160,9 @@
       "title": "PMOS reverse-polarity switch with |Vin| above its Vgs(max) and no gate zener or divider, or a standard-threshold FET on an input of 5 V or less that never turns fully on ≈ DRV-10",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "PIN-17",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: p-channel MOSFETs in series with a power input with their drain towards the connector, the resistors and zener on their gate, the voltage of the input, and VGS(max) and the lowest VGS of the on-resistance in the part data)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 5
     },
     {
       "id": "RAIL-1",
@@ -173,17 +171,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 371
+      "micros": 260
     },
     {
       "id": "RAIL-2",
       "title": "DC-DC or LDO ref voltage known: find the divider, calculate output, compare with net name or specified voltage ≈ RAIL-3",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RAIL-2",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the output of each regulator with a feedback divider, computed from the reference voltage in the [part data](../../part-database.md) and the resistors, against the voltage the project file states for the rail or, without one, the voltage in its name. Rails behind a ferrite, a fuse, a net tie, a filter inductor or a 0 Ω resistor are compared too)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 5
     },
     {
       "id": "RAIL-3",
@@ -196,14 +193,14 @@
     },
     {
       "id": "RAIL-4",
-      "title": "Fixed-output regulator whose MPN voltage differs from the net it feeds (a 3.3 V TLV70233 on `+1V8_LDO`) ≈ RAIL-2",
+      "title": "Fixed-output regulator whose MPN voltage differs from the net it feeds (a 3.3 V TLV70233 on `+1V8`) ≈ RAIL-2",
       "severity": "error",
       "tier": "mid",
       "status": "planned"
     },
     {
       "id": "RAIL-5",
-      "title": "Power net with loads but no source: no regulator output, connector, switch, ferrite or 0R from a sourced net (`+5V0_FLT` with nothing feeding it) ≈ RAIL-1",
+      "title": "Power net with loads but no source: no regulator output, connector, switch, ferrite or 0R from a sourced net (`+5V_F` with nothing feeding it) ≈ RAIL-1",
       "severity": "error",
       "tier": "easy",
       "status": "ran",
@@ -222,34 +219,36 @@
       "title": "Feedback divider impedance outside the datasheet range: too high for the FB bias current and noise, too low for the quiescent budget",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "RAIL-8",
       "title": "LDO output capacitor not what the part needs for stability: value below the minimum, ceramic on a part that needs ESR, or the other way round",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "RAIL-9",
       "title": "LDO headroom below its dropout at load (3.3 V from a 3.6 V battery through a 0.5 V dropout part)",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RAIL-9",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the lowest input voltage of each linear regulator, its output voltage, and the dropout in the [part data](../../part-database.md) at the load current. The lowest input is the low end of the range in the project file, of the computed output of the regulator in front, or the voltage in the name; behind a diode, its forward voltage is taken off. A VBUS net without a voltage counts as `usb_vbus_min`)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "RAIL-10",
       "title": "Switching regulator bootstrap (BST, BOOT) capacitor missing or far from the datasheet value",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RAIL-10",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the part data's required capacitor between a bootstrap pin (BST, BOOT, CB) and the switching node, and the capacitors on the board between the nets of these two pins, also through a series resistor or ferrite. A part without an entry in the part data is not checked)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2
     },
     {
       "id": "RAIL-11",
@@ -258,14 +257,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 69
+      "micros": 0
     },
     {
       "id": "RAIL-12",
       "title": "Conversion ratio vs switching frequency: minimum on-time or maximum duty cycle violated (24 V to 1 V at 2 MHz, 3.3 V from 3.6 V on a buck without 100 % mode)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 4
     },
     {
       "id": "RAIL-13",
@@ -281,37 +282,34 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 131
+      "micros": 74
     },
     {
       "id": "RAIL-15",
       "title": "Enable pin tied or driven above its maximum (EN rated 6 V tied to a 12 V Vin), or driven from a rail below its high threshold",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RAIL-15",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the enable and shutdown pins of regulators and load switches: the highest voltage that reaches the pin itself, against the pin's absolute maximum and high threshold (VIH) in the part data. The voltage is that of the rail the pin is tied to, of the resistor network in front of it (a pull-up, a divider, a series resistor) with every rail at its maximum, or of the supply of the pin that drives it)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 4
     },
     {
       "id": "RAIL-16",
       "title": "Soft-start, compensation or timing pins (SS, COMP, RT, CT) without the parts the datasheet requires",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RAIL-16",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the part data's required capacitors and resistors at soft-start, compensation and timing pins (SS, COMP, RT, CT), and what is on the nets of these pins, also behind a series resistor. A part without an entry in the part data is not checked)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "RAIL-17",
       "title": "Regulator configuration pins (MODE, SYNC, FREQ, FPWM, VSEL) floating where the datasheet says tie them",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RAIL-17",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the configuration pins of regulators and load switches (MODE, SYNC, FREQ, RT, VSEL and similar) with nothing on their net that sets a level: no rail, ground, resistor, driving pin or connector. Reported where the part data says that the pin must not be left open)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "RAIL-18",
@@ -320,7 +318,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 3
+      "micros": 2
     },
     {
       "id": "RAIL-19",
@@ -329,7 +327,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 281
+      "micros": 189
     },
     {
       "id": "RAIL-20",
@@ -350,7 +348,9 @@
       "title": "Inductor value outside the datasheet range for the switching frequency and current",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "RAIL-23",
@@ -364,20 +364,18 @@
       "title": "Regulator EN pin floating on a part without an internal pull: never starts, or starts at random",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RAIL-24",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the enable and shutdown pins of regulators and load switches whose part data says that the pin must not be left open and gives no internal pull: whether a rail, a ground, a resistor, a driving pin or a connector sets the level, and whether the only drivers are high-impedance from power-up until firmware sets them)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "RAIL-25",
       "title": "Input range below the regulator's minimum Vin or UVLO at the low end (a 4.5 V-minimum buck on a 3-cell battery) ≈ RATE-12",
       "severity": "warning",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RAIL-25",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the lowest voltage at the input of each regulator, against the minimum of its recommended supply range (`vin`) in the [part data](../../part-database.md). The lowest input is the low end of the range in the project file, of the computed output of the regulator in front, or the voltage in the name. A VBUS net without a voltage counts as `usb_vbus_min`)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "RAIL-26",
@@ -393,7 +391,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 103
+      "micros": 92
     },
     {
       "id": "DEC-2",
@@ -407,10 +405,9 @@
       "title": "STM32 VCAP pins need 2.2 µF ceramic caps",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "DEC-3",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the VCAP pins (VCAP, VCAP1, VCAP2) for which the MCU's entry in the part data requires a capacitor, the capacitors to ground on each of their nets, and what else supplies the net. An MCU without an entry is not checked)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "DEC-4",
@@ -419,17 +416,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 63
+      "micros": 7
     },
     {
       "id": "DEC-5",
       "title": "Datasheet-specified filter or bypass capacitors (PLL, CRFILT, VCORE, VCAP, VDDA filter) missing or at a different value than the datasheet gives",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "DEC-5",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the capacitors the part data requires at pins such as internal regulator outputs, charge pumps and filters, and the capacitors on the board between the pin's net and ground or the pin the entry names. A part without an entry in the part data is not checked)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "DEC-6",
@@ -445,7 +441,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 36
+      "micros": 6
     },
     {
       "id": "DEC-8",
@@ -454,7 +450,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 53
+      "micros": 13
     },
     {
       "id": "DEC-9",
@@ -470,7 +466,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 238
+      "micros": 63
     },
     {
       "id": "DEC-11",
@@ -479,7 +475,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 31
+      "micros": 7
     },
     {
       "id": "DEC-12",
@@ -488,17 +484,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 6
     },
     {
       "id": "DEC-13",
       "title": "Datasheet-specified bias or set resistors (RBIAS, ISET, RZQ, RREF, EXTRES) missing, off value, or looser than the tolerance asked (240 Ω 1 %, 4.87k 1 %) ≈ DEC-5",
       "severity": "warning",
       "tier": "mid",
-      "status": "not_run",
-      "check": "DEC-13",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the resistors the part data requires at pins such as RBIAS, ILIM and RREF, with their value and tolerance, and the resistors on the board from the pin to ground or the pin the entry names, also several in parallel or in series. A part without an entry in the part data is not checked)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "SEQ-1",
@@ -514,7 +509,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 665
+      "micros": 0
     },
     {
       "id": "SEQ-3",
@@ -537,7 +532,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2
+      "micros": 1
     },
     {
       "id": "SEQ-6",
@@ -574,7 +569,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1915
+      "micros": 1477
     },
     {
       "id": "GND-2",
@@ -590,7 +585,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 3
+      "micros": 2
     },
     {
       "id": "GND-4",
@@ -599,7 +594,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1442
+      "micros": 1413
     },
     {
       "id": "GND-5",
@@ -608,7 +603,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1464
+      "micros": 1473
     },
     {
       "id": "GND-6",
@@ -624,17 +619,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 36
+      "micros": 10
     },
     {
       "id": "DRV-1",
       "title": "MOSFET gate threshold vs driving level",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "DRV-1",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the highest VGS(th) of each MOSFET (part data) and the largest gate-source voltage its circuit gives it. The gate voltage comes from the logic pins, transistors and buttons that drive the gate and from its pull resistors and dividers)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 37
     },
     {
       "id": "DRV-2",
@@ -643,7 +637,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 155
+      "micros": 15
     },
     {
       "id": "DRV-3",
@@ -675,7 +669,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 17
+      "micros": 15
     },
     {
       "id": "DRV-7",
@@ -684,7 +678,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 21
+      "micros": 10
     },
     {
       "id": "DRV-8",
@@ -700,17 +694,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 6
     },
     {
       "id": "DRV-10",
       "title": "Gate drive beyond Vgs(max): a high-side PMOS on a 24 V rail with its gate pulled to ground sees −24 V on a ±20 V gate",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "DRV-10",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: vGS(max) of each MOSFET (part data) and the largest gate-source voltage of any state of its drivers, with the rails at their highest and a gate zener counted. The gate voltage comes from the logic pins, transistors and buttons that drive the gate and from its pull resistors and dividers)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 16
     },
     {
       "id": "DRV-11",
@@ -719,7 +712,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 699
+      "micros": 2
     },
     {
       "id": "DRV-12",
@@ -728,7 +721,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 6
     },
     {
       "id": "DRV-13",
@@ -744,7 +737,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 10
+      "micros": 13
     },
     {
       "id": "DRV-15",
@@ -776,7 +769,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2
+      "micros": 1
     },
     {
       "id": "DRV-19",
@@ -790,31 +783,36 @@
       "title": "Rds(on) only specified at a gate voltage above the drive available (a 10 V-rated FET driven at 3.3 V) ≈ DRV-1",
       "severity": "warning",
       "tier": "mid",
-      "status": "not_run",
-      "check": "DRV-20",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the lowest VGS at which RDS(on) of each MOSFET is specified (part data) and the largest gate-source voltage its circuit gives it. The gate voltage comes from the logic pins, transistors and buttons that drive the gate and from its pull resistors and dividers)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 31
     },
     {
       "id": "BAT-1",
       "title": "Rechargeable lithium cell without protection (overvoltage, undervoltage, overcurrent), on the pack or the board",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 11
     },
     {
       "id": "BAT-2",
       "title": "Charger thermistor pin (TS, NTC) floating or tied in a way that disables charging, instead of a thermistor or the documented fixed divider",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 6
     },
     {
       "id": "BAT-3",
       "title": "Charger without power path while the system load sits on the battery: the load defeats termination and the cell never finishes charging",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "BAT-4",
@@ -837,7 +835,9 @@
       "title": "Regulator or boost running from a battery without undervoltage lockout: drains the cell to zero",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "BAT-7",
@@ -853,7 +853,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 69
+      "micros": 57
     },
     {
       "id": "SHORT-2",
@@ -862,7 +862,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 195
+      "micros": 691
     },
     {
       "id": "SHORT-3",
@@ -871,7 +871,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 122
+      "micros": 339
     },
     {
       "id": "SHORT-4",
@@ -880,7 +880,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 89
+      "micros": 290
     },
     {
       "id": "SHORT-5",
@@ -889,7 +889,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 472
+      "micros": 1684
     },
     {
       "id": "SHORT-6",
@@ -898,7 +898,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 25
+      "micros": 119
     },
     {
       "id": "SHORT-7",
@@ -907,7 +907,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 92
+      "micros": 302
     },
     {
       "id": "SHORT-8",
@@ -923,7 +923,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2
+      "micros": 7
     },
     {
       "id": "SHORT-10",
@@ -932,7 +932,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 95
+      "micros": 338
     },
     {
       "id": "SHORT-11",
@@ -941,7 +941,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 44
+      "micros": 158
     },
     {
       "id": "SHORT-12",
@@ -950,7 +950,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1249
+      "micros": 4790
     },
     {
       "id": "WIRE-1",
@@ -959,7 +959,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 308
+      "micros": 297
     },
     {
       "id": "WIRE-2",
@@ -968,7 +968,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 94
+      "micros": 103
     },
     {
       "id": "WIRE-3",
@@ -977,7 +977,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 17
+      "micros": 12
     },
     {
       "id": "WIRE-4",
@@ -986,7 +986,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 41
+      "micros": 45
     },
     {
       "id": "WIRE-5",
@@ -995,7 +995,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 110
+      "micros": 116
     },
     {
       "id": "WIRE-6",
@@ -1022,21 +1022,25 @@
       "tier": "mid",
       "status": "ran",
       "findings": 19,
-      "micros": 631
+      "micros": 661
     },
     {
       "id": "WIRE-9",
       "title": "No-connect flag on a pin the datasheet says must be tied (an unused input, a mode pin, an exposed pad)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 13
     },
     {
       "id": "WIRE-10",
       "title": "Hidden power pins on a symbol connected implicitly by name: the connection is not visible on the sheet",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 28
     },
     {
       "id": "WIRE-11",
@@ -1063,7 +1067,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 67
+      "micros": 72
     },
     {
       "id": "WIRE-14",
@@ -1079,21 +1083,27 @@
       "title": "Four-way wire junction, or a label placed over several wires: the connection is ambiguous to a reader",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2927
     },
     {
       "id": "WIRE-16",
       "title": "Bus mismatch: a member net not in the bus it joins, bus widths that differ, indices out of range",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 0
     },
     {
       "id": "WIRE-17",
       "title": "ERC or DRC rules silenced in the project file: list them in the report, they hide findings",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 9
     },
     {
       "id": "WIRE-18",
@@ -1102,7 +1112,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 46
+      "micros": 41
     },
     {
       "id": "BKF-1",
@@ -1181,7 +1191,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 8
     },
     {
       "id": "BKF-12",
@@ -1197,7 +1207,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 120
+      "micros": 89
     },
     {
       "id": "LEAK-2",
@@ -1218,7 +1228,9 @@
       "title": "Resistor divider or pull through a normally closed button or switch: current flows in the rest state",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "LEAK-5",
@@ -1227,7 +1239,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 18
+      "micros": 5
     },
     {
       "id": "LEAK-6",
@@ -1243,7 +1255,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2
+      "micros": 1
     },
     {
       "id": "LVL-1",
@@ -1259,7 +1271,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2551
+      "micros": 5193
     },
     {
       "id": "LVL-3",
@@ -1275,7 +1287,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 120
+      "micros": 418
     },
     {
       "id": "LVL-5",
@@ -1298,7 +1310,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 1222
+      "micros": 4534
     },
     {
       "id": "LVL-8",
@@ -1314,17 +1326,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 27
+      "micros": 38
     },
     {
       "id": "LVL-10",
       "title": "Higher-voltage output into a lower-voltage input above its absolute maximum (5 V into a 3.3 V pin that is not 5 V tolerant)",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "LVL-10",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the rail of each output and open-drain pull-up, the resistors and clamp diodes on the line, and the absolute maximum of each input in the part data)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2152
     },
     {
       "id": "LVL-11",
@@ -1358,7 +1369,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 16
+      "micros": 17
     },
     {
       "id": "LVL-15",
@@ -1374,14 +1385,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 11,
-      "micros": 199
+      "micros": 206
     },
     {
       "id": "IO-2",
       "title": "IO to an input without pull-up/down: High-Z gives an undefined state",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 69
     },
     {
       "id": "IO-3",
@@ -1390,7 +1403,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 82
+      "micros": 89
     },
     {
       "id": "IO-4",
@@ -1413,7 +1426,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 174
+      "micros": 180
     },
     {
       "id": "IO-7",
@@ -1431,7 +1444,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 337
+      "micros": 338
     },
     {
       "id": "IO-9",
@@ -1447,7 +1460,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 160
+      "micros": 164
     },
     {
       "id": "IO-11",
@@ -1456,7 +1469,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 10
+      "micros": 11
     },
     {
       "id": "IO-12",
@@ -1479,10 +1492,9 @@
       "title": "Configuration, mode or address straps of a non-MCU part (PHY, hub, codec, sensor) floating where the datasheet requires a level",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "IO-14",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: strap, mode, direction and address pins by name, whether the part data allows them open, and what is on their nets)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 72
     },
     {
       "id": "IO-15",
@@ -1491,7 +1503,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 325
+      "micros": 332
     },
     {
       "id": "IO-16",
@@ -1507,7 +1519,9 @@
       "title": "Pull value too weak for the leakage on the net (1 MΩ against ESD diode and input leakage) or too strong for the driver (1 kΩ on an open-drain output)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 132
     },
     {
       "id": "IO-18",
@@ -1537,7 +1551,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 387
+      "micros": 400
     },
     {
       "id": "LOGIC-4",
@@ -1558,7 +1572,9 @@
       "title": "Current through one pin above its maximum (an LED without resistor, a relay coil, a long pull chain) ≈ LOGIC-4",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 219
     },
     {
       "id": "LOGIC-7",
@@ -1567,7 +1583,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 85
+      "micros": 88
     },
     {
       "id": "LOGIC-8",
@@ -1576,7 +1592,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 130
+      "micros": 128
     },
     {
       "id": "MUX-1",
@@ -1585,7 +1601,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 2408
+      "micros": 2405
     },
     {
       "id": "MUX-2",
@@ -1594,7 +1610,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1918
+      "micros": 1896
     },
     {
       "id": "MUX-3",
@@ -1608,14 +1624,18 @@
       "title": "GPIO on a pin that is NRST, BOOT or another reset-time function by default (STM32G0 PF2-NRST, option-byte controlled): the firmware never gets the pin, or a low resets the chip",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 9
     },
     {
       "id": "MUX-5",
       "title": "Debug pins (SWDIO, SWCLK, JTAG) reused as GPIO: debugging and flashing lost once the firmware runs ≈ DBG-1",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1427
     },
     {
       "id": "MUX-6",
@@ -1624,7 +1644,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 159
+      "micros": 162
     },
     {
       "id": "MUX-7",
@@ -1645,7 +1665,9 @@
       "title": "Boot or strapping pin with no defined level at reset (no pull, no driver that is up at that moment)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 5,
+      "micros": 47
     },
     {
       "id": "BOOT-2",
@@ -1659,7 +1681,9 @@
       "title": "Strapping pin pulled to a mode the design does not want (STM32 BOOT0 high boots the ROM, ESP32 GPIO12 high selects 1.8 V flash)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 12
     },
     {
       "id": "BOOT-4",
@@ -1715,10 +1739,9 @@
       "title": "MCU with CAN or USB and no crystal",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "CLK-1",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the USB and CAN pins of an MCU that are in use, what is on its clock inputs, and the error of its internal clock from the part database)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 3
     },
     {
       "id": "CLK-2",
@@ -1750,7 +1773,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 330
+      "micros": 332
     },
     {
       "id": "CLK-6",
@@ -1759,7 +1782,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 288
+      "micros": 289
     },
     {
       "id": "CLK-7",
@@ -1768,7 +1791,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 309
+      "micros": 305
     },
     {
       "id": "CLK-8",
@@ -1791,10 +1814,9 @@
       "title": "Crystal frequency outside the range the part's oscillator supports",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "CLK-10",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the frequency of a crystal (its value, or the one frequency its description names) and the crystal frequencies that the part on its nets takes, `frequency_in` in the part database)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "CLK-11",
@@ -1815,10 +1837,9 @@
       "title": "Oscillator or clock buffer output-enable / standby pin floating",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "CLK-13",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the enable, output-enable and standby pins of oscillators and clock buffers, whether the part database says that they must not be left open (`when_open`), and what is on their nets)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 29
     },
     {
       "id": "CLK-14",
@@ -1827,7 +1848,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 286
+      "micros": 293
     },
     {
       "id": "CLK-15",
@@ -1836,7 +1857,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 296
+      "micros": 282
     },
     {
       "id": "CLK-16",
@@ -1859,7 +1880,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 301
+      "micros": 295
     },
     {
       "id": "CLK-19",
@@ -1902,14 +1923,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 67
+      "micros": 76
     },
     {
       "id": "I2C-5",
       "title": "I2C address collision (needs addresses in the library, maybe AI can pull them out)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 65
     },
     {
       "id": "I2C-6",
@@ -1927,7 +1950,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 61
+      "micros": 65
     },
     {
       "id": "I2C-8",
@@ -1945,7 +1968,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 147
+      "micros": 152
     },
     {
       "id": "I2C-10",
@@ -1975,7 +1998,9 @@
       "title": "Static-offset bus buffers (P82B96, PCA9600, PCA9515 class) in series, or one facing a device with a low VIL: the buffer's ~0.5 V low is never seen as low, the bus locks",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 60
     },
     {
       "id": "I2C-14",
@@ -1991,14 +2016,18 @@
       "title": "I2C mux or switch whose channels, joined by firmware, carry devices with the same address, or whose summed capacitance exceeds the limit",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 32
     },
     {
       "id": "I2C-16",
       "title": "Device at a reserved address: 0x00-0x07 (general call, CBUS, Hs master codes) or 0x78-0x7F (10-bit prefix, device ID)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 22
     },
     {
       "id": "I2C-17",
@@ -2016,7 +2045,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 18
+      "micros": 20
     },
     {
       "id": "I2C-19",
@@ -2039,7 +2068,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 53
+      "micros": 63
     },
     {
       "id": "I2C-22",
@@ -2050,17 +2079,21 @@
     },
     {
       "id": "SER-1",
-      "title": "USART TX connected to TX (not crossed)",
+      "title": "USART TX connected to TX (not crossed) ≈ MUX-1",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 606
     },
     {
       "id": "SER-2",
       "title": "SPI CS line grounded: some ICs need it to work",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 233
     },
     {
       "id": "SER-3",
@@ -2081,14 +2114,18 @@
       "title": "Not the whole bus is present, maybe nets shorted out ≈ SER-6",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 954
     },
     {
       "id": "SER-6",
       "title": "Not the whole bus is connected to a device",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 453
     },
     {
       "id": "SER-7",
@@ -2097,14 +2134,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 292
+      "micros": 288
     },
     {
       "id": "SER-8",
       "title": "UART flow control mis-paired: CTS to CTS, or RTS of one side not to CTS of the other",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2676
     },
     {
       "id": "SER-9",
@@ -2121,7 +2160,9 @@
       "title": "RS-485 without fail-safe biasing (A pulled up, B pulled down) on a transceiver without built-in fail-safe: idle bus reads noise",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 653
     },
     {
       "id": "SER-11",
@@ -2130,7 +2171,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 194
+      "micros": 636
     },
     {
       "id": "SER-12",
@@ -2156,7 +2197,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 9
+      "micros": 33
     },
     {
       "id": "SER-15",
@@ -2165,7 +2206,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 524
+      "micros": 1905
     },
     {
       "id": "SER-16",
@@ -2181,7 +2222,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 5120
+      "micros": 2136
     },
     {
       "id": "SER-18",
@@ -2190,7 +2231,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 231
+      "micros": 235
     },
     {
       "id": "SER-19",
@@ -2199,14 +2240,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 221
+      "micros": 291
     },
     {
       "id": "SER-20",
       "title": "RS-232 levels (±12 V) straight into MCU pins, no transceiver",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 33
     },
     {
       "id": "SER-21",
@@ -2257,35 +2300,43 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 244
+      "micros": 272
     },
     {
       "id": "ETH-4",
       "title": "PHY address straps unset, two PHYs on one MDIO bus with the same address, or address 0 on a PHY that treats it as broadcast",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 4
     },
     {
       "id": "ETH-5",
       "title": "Unused pairs and centre taps without Bob Smith termination (75 Ω to a 1 nF 2 kV capacitor to chassis), or with it returned to signal ground, on the PHY side, or through a cap below 2 kV",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 33
     },
     {
       "id": "ETH-6",
       "title": "RMII REF_CLK direction wrong: both or neither side sources the 50 MHz",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 30
     },
     {
       "id": "ETH-7",
       "title": "PHY LED pins that double as configuration straps: the LED and its pull set a mode at reset",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2
     },
     {
       "id": "ETH-8",
@@ -2343,7 +2394,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 16
+      "micros": 29
     },
     {
       "id": "MEM-2",
@@ -2366,10 +2417,9 @@
       "title": "SPI / QSPI flash WP#, HOLD# or RESET# floating: writes blocked or the part held at random",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "MEM-4",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the write-protect, hold and reset pins of SPI flash parts, what is on their nets, and part data: whether the pin may be left open and whether the part pulls it)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "MEM-5",
@@ -2399,7 +2449,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 249
+      "micros": 273
     },
     {
       "id": "MEM-9",
@@ -2422,10 +2472,9 @@
       "title": "EEPROM or flash write-protect pin floating",
       "severity": "warning",
       "tier": "mid",
-      "status": "not_run",
-      "check": "MEM-11",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the write-protect pin of a memory by name, what is on its net, and part data: whether the pin may be left open and whether the part pulls it)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 6
     },
     {
       "id": "MEM-12",
@@ -2462,21 +2511,25 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 3267
+      "micros": 171
     },
     {
       "id": "HS-5",
       "title": "Series resistors on USB D+/D−; skip only for known parts that need them, e.g. F103",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 867
     },
     {
       "id": "HS-6",
       "title": "External D+ pull-up on a USB device that has it built in (or none on one that has not)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 728
     },
     {
       "id": "HS-7",
@@ -2485,7 +2538,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 7
     },
     {
       "id": "HS-8",
@@ -2508,7 +2561,9 @@
       "title": "Differential pair P and N swapped across a connector or between two parts (where the receiver cannot invert polarity)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 810
     },
     {
       "id": "HS-11",
@@ -2522,7 +2577,9 @@
       "title": "PCIe, USB 3, SATA TX/RX not crossed between host and device (host TX goes to device RX)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 233
     },
     {
       "id": "HS-13",
@@ -2545,7 +2602,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 791
+      "micros": 802
     },
     {
       "id": "HS-16",
@@ -2624,14 +2681,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 40
+      "micros": 8
     },
     {
       "id": "USB-2",
       "title": "No overvoltage protection on Type-C CC and SBU",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 13
     },
     {
       "id": "USB-3",
@@ -2647,14 +2706,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 39
+      "micros": 11
     },
     {
       "id": "USB-5",
       "title": "USB device: more than 10 µF on VBUS (the host sees a short at attach)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 7
     },
     {
       "id": "USB-6",
@@ -2663,14 +2724,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 22
+      "micros": 8
     },
     {
       "id": "USB-7",
       "title": "More than one Rd or Rp source on a CC line: a fixed Rd next to a PD controller's own Rd, or two Rp; two in parallel are out of spec and break PD",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 14
     },
     {
       "id": "USB-8",
@@ -2679,7 +2742,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 20
+      "micros": 12
     },
     {
       "id": "USB-9",
@@ -2688,7 +2751,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 41
+      "micros": 26
     },
     {
       "id": "USB-10",
@@ -2720,7 +2783,9 @@
       "title": "VBUS straight into a sense pin above its rating: a PD-capable VBUS reaches 20 V, a divider is needed",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 6
     },
     {
       "id": "USB-14",
@@ -2773,7 +2838,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 165
+      "micros": 146
     },
     {
       "id": "CONN-1",
@@ -2789,7 +2854,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 133
+      "micros": 88
     },
     {
       "id": "CONN-3",
@@ -2805,7 +2870,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 10
+      "micros": 9
     },
     {
       "id": "CONN-5",
@@ -2851,7 +2916,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 14
+      "micros": 13
     },
     {
       "id": "CONN-11",
@@ -2894,7 +2959,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 8
     },
     {
       "id": "CONN-16",
@@ -2903,7 +2968,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 9
     },
     {
       "id": "CONN-17",
@@ -2930,7 +2995,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 31
+      "micros": 24
     },
     {
       "id": "CONN-20",
@@ -2944,7 +3009,9 @@
       "title": "ADC input from a high impedance source without buffer",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 128
     },
     {
       "id": "ANA-2",
@@ -2960,7 +3027,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 10
+      "micros": 8
     },
     {
       "id": "ANA-4",
@@ -2976,7 +3043,9 @@
       "title": "Reference or bias input (REF, VBIAS) fed from a divider: divider impedance vs the pin's input current shifts the reference",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "ANA-6",
@@ -2999,14 +3068,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 10
+      "micros": 30
     },
     {
       "id": "ANA-9",
       "title": "Op-amp driving a capacitive load (an ADC input, a long line) without an isolation resistor",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "ANA-10",
@@ -3015,7 +3086,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 8
     },
     {
       "id": "ANA-11",
@@ -3033,28 +3104,35 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 6
     },
     {
       "id": "ANA-13",
       "title": "ADC input range exceeded without scaling (a 5 V signal into a 3.3 V ADC) ≈ LVL-10",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 637
     },
     {
       "id": "ANA-14",
       "title": "Current sense amplifier common-mode rating below the bus it sits on (a 26 V part on 48 V)",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 231
     },
     {
       "id": "ANA-15",
       "title": "Sense gain times shunt drop saturates below the current that must be measured, or wastes most of the ADC range",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "not_run",
+      "check": "ANA-15",
+      "need": "project file: nets.current",
+      "hint": "no better_erc project file (CFG-2): it would set `nets.current` (the check looks at: the shunt between the inputs of a current-sense amplifier, the amplifier's gain and output headroom from the part data, its supply and reference pins, the current that the project file states for a net of the shunt (`current` under `[nets]`), and the reference of the ADC that reads the output)"
     },
     {
       "id": "ANA-16",
@@ -3063,14 +3141,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 7
+      "micros": 8
     },
     {
       "id": "ANA-17",
       "title": "Thermistor or sensor divider referenced to VDD while the ADC uses a separate reference (or the reverse): the ratio drifts with the rail",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 64
     },
     {
       "id": "ANA-18",
@@ -3088,10 +3168,12 @@
     },
     {
       "id": "ANA-20",
-      "title": "Analog input (ADC, comparator, op-amp) above VDDA + 0.3 V, also on a 5 V-tolerant pin: tolerance is for the digital input, the analog path has its own diodes ≈ LVL-10, ANA-13",
+      "title": "Analog input (ADC, comparator, op-amp) above VDDA + 0.3 V, also on a 5 V-tolerant pin: tolerance is for the digital input, the analog path has its own diodes ≈ LVL-10, ≈ ANA-13",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 302
     },
     {
       "id": "ANA-21",
@@ -3100,7 +3182,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 7
     },
     {
       "id": "ANA-22",
@@ -3109,7 +3191,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 176
+      "micros": 232
     },
     {
       "id": "ANA-23",
@@ -3139,7 +3221,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 8
     },
     {
       "id": "RATE-1",
@@ -3173,10 +3255,9 @@
       "title": "MOSFET Vds rating",
       "severity": "warning",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RATE-4",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the voltages of the drain and source nets of each MOSFET, and its drain-source rating from the part database. A net without a voltage of its own takes that of the highest rail that a resistor, an inductor or a diode ties it to)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 27
     },
     {
       "id": "RATE-5",
@@ -3221,34 +3302,36 @@
       "title": "LED current above its maximum forward current",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 2852
     },
     {
       "id": "RATE-11",
       "title": "Supply pin voltage outside the part's operating range or above its absolute maximum (a 3.3 V rail into a 1.8 V-only part)",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RATE-11",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the voltage of the rail at each supply pin, from the project file, the regulator that makes it or its name, and the part's operating range and absolute maximum from the part database. Regulators are left to `RATE-12`)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 205
     },
     {
       "id": "RATE-12",
       "title": "Regulator input above its maximum Vin (24 V into a 6 V LDO)",
       "severity": "error",
       "tier": "mid",
-      "status": "not_run",
-      "check": "RATE-12",
-      "need": "part data",
-      "hint": "no part data for a part of this board: describe the part in a TOML file in `parts/` beside the project file (CFG-5) (the check looks at: the highest voltage of each regulator's input rail, from the project file, the regulator that makes it or its name, and the regulator's maximum input voltage from the part database)"
+      "status": "ran",
+      "findings": 0,
+      "micros": 201
     },
     {
       "id": "RATE-13",
       "title": "Diode forward current or reverse voltage vs the circuit (a 20 V Schottky on a 24 V rail, a 200 mA diode in a 1 A path)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 14
     },
     {
       "id": "RATE-14",
@@ -3314,7 +3397,9 @@
       "title": "Zener power at the maximum current its series resistor allows",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "RATE-23",
@@ -3328,7 +3413,9 @@
       "title": "LED reverse voltage exceeded (LEDs across AC or a reversed supply)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1
     },
     {
       "id": "RATE-25",
@@ -3680,7 +3767,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 3870
+      "micros": 2710
     },
     {
       "id": "DBG-2",
@@ -3689,7 +3776,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 144
+      "micros": 161
     },
     {
       "id": "DBG-3",
@@ -3698,7 +3785,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 28
+      "micros": 700
     },
     {
       "id": "DBG-4",
@@ -3707,7 +3794,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 5,
-      "micros": 44
+      "micros": 48
     },
     {
       "id": "DBG-5",
@@ -3730,7 +3817,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 319
+      "micros": 332
     },
     {
       "id": "DBG-8",
@@ -3739,7 +3826,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 339
+      "micros": 2445
     },
     {
       "id": "DBG-9",
@@ -3755,7 +3842,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 2,
-      "micros": 277
+      "micros": 79
     },
     {
       "id": "DBG-11",
@@ -3764,7 +3851,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 1075
+      "micros": 337
     },
     {
       "id": "DBG-12",
@@ -3787,7 +3874,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 472
+      "micros": 150
     },
     {
       "id": "DBG-15",
@@ -3803,7 +3890,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 48
+      "micros": 15
     },
     {
       "id": "DBG-17",
@@ -3812,7 +3899,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 885
+      "micros": 289
     },
     {
       "id": "DBG-18",
@@ -3821,14 +3908,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 14,
-      "micros": 1576
+      "micros": 518
     },
     {
       "id": "DBG-19",
       "title": "Debug header VTref not wired straight to the target rail (a series resistor, or not connected): the probe senses level and power through it; and a header VCC pin able to source current into the rail back-powers the board to a half-alive state",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 1,
+      "micros": 1300
     },
     {
       "id": "DBG-20",
@@ -3842,14 +3931,18 @@
       "title": "JTAG pulls: TCK without a pull-down, TMS and TDI without pull-ups, nTRST floating where the header has no nTRST pin (the debug logic resets)",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1693
     },
     {
       "id": "DBG-22",
       "title": "SWDIO without a pull-up or SWCLK without a pull-down (10k-100k): noise on an unplugged header enters the debug port ≈ DBG-2",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 1228
     },
     {
       "id": "DBG-23",
@@ -3872,7 +3965,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 6,
-      "micros": 2700
+      "micros": 827
     },
     {
       "id": "TEST-2",
@@ -3881,7 +3974,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 113
+      "micros": 31
     },
     {
       "id": "TEST-3",
@@ -3897,7 +3990,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 6,
-      "micros": 140
+      "micros": 41
     },
     {
       "id": "TEST-5",
@@ -3906,14 +3999,16 @@
       "tier": "easy",
       "status": "ran",
       "findings": 28,
-      "micros": 2072
+      "micros": 1060
     },
     {
       "id": "TEST-6",
       "title": "Clock, reset or enable net without a test point",
       "severity": "suggestion",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 104
     },
     {
       "id": "TEST-7",
@@ -3969,7 +4064,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 6,
-      "micros": 1513
+      "micros": 337
     },
     {
       "id": "BOM-2",
@@ -3985,7 +4080,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 205
+      "micros": 219
     },
     {
       "id": "BOM-4",
@@ -3994,7 +4089,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 137
+      "micros": 151
     },
     {
       "id": "BOM-5",
@@ -4003,7 +4098,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 406
+      "micros": 358
     },
     {
       "id": "BOM-6",
@@ -4012,7 +4107,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 340
+      "micros": 416
     },
     {
       "id": "BOM-7",
@@ -4028,7 +4123,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 6
+      "micros": 7
     },
     {
       "id": "BOM-9",
@@ -4037,7 +4132,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 355
+      "micros": 321
     },
     {
       "id": "BOM-10",
@@ -4046,7 +4141,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 26
+      "micros": 22
     },
     {
       "id": "BOM-11",
@@ -4059,7 +4154,7 @@
     },
     {
       "id": "BOM-12",
-      "title": "Value field vs the MPN's parameters: resistance, capacitance, voltage, tolerance or package decoded from the part number disagree with the value or footprint (B200A R201/R203 13k3 for 13k7, B153A R219/R222 13k3 for 3k3; B135B C405, C509 MPN errors)",
+      "title": "Value field vs the MPN's parameters: resistance, capacitance, voltage, tolerance or package decoded from the part number disagree with the value or footprint (13k3 for 3k3)",
       "severity": "error",
       "tier": "mid",
       "status": "not_run",
@@ -4081,7 +4176,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 400
+      "micros": 405
     },
     {
       "id": "BOM-15",
@@ -4104,7 +4199,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 81
+      "micros": 82
     },
     {
       "id": "BOM-18",
@@ -4132,7 +4227,7 @@
     },
     {
       "id": "BOM-21",
-      "title": "MPN whose maker is not settled: several parts in the part source and no `MfgN` beside it (the makers named), or an `MfgN` the source knows no part of that MPN by, or does not know at all (b153b: SN74LVC1G17DCKR by TI and UMW, maker-less stubs)",
+      "title": "MPN whose maker is not settled: several parts in the part source and no `MfgN` beside it (the makers named), or an `MfgN` the source knows no part of that MPN by, or does not know at all (SN74LVC1G17DCKR by TI and UMW, maker-less stubs)",
       "severity": "warning",
       "tier": "easy",
       "status": "not_run",
@@ -4147,7 +4242,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 164
+      "micros": 148
     },
     {
       "id": "NAME-1",
@@ -4156,7 +4251,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 68
+      "micros": 71
     },
     {
       "id": "NAME-2",
@@ -4165,7 +4260,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 45
+      "micros": 44
     },
     {
       "id": "NAME-3",
@@ -4174,7 +4269,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 154
+      "micros": 149
     },
     {
       "id": "NAME-4",
@@ -4183,7 +4278,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 61
+      "micros": 64
     },
     {
       "id": "NAME-5",
@@ -4192,7 +4287,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 151
+      "micros": 147
     },
     {
       "id": "NAME-6",
@@ -4201,7 +4296,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 62
+      "micros": 64
     },
     {
       "id": "NAME-7",
@@ -4210,7 +4305,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 1,
-      "micros": 1521
+      "micros": 1499
     },
     {
       "id": "NAME-8",
@@ -4221,12 +4316,12 @@
     },
     {
       "id": "NAME-9",
-      "title": "IO numbering out of order against the part's pins (IO4 on GPIO17 while IO5 is on GPIO16)",
+      "title": "IO numbering out of order against the part's pins (IO1 on GPIO5 while IO2 is on GPIO4)",
       "severity": "suggestion",
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 63
+      "micros": 61
     },
     {
       "id": "NAME-10",
@@ -4235,7 +4330,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 62
+      "micros": 61
     },
     {
       "id": "NAME-11",
@@ -4244,7 +4339,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 140
+      "micros": 142
     },
     {
       "id": "NAME-12",
@@ -4262,7 +4357,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 2,
-      "micros": 22
+      "micros": 14
     },
     {
       "id": "DRAW-1",
@@ -4271,7 +4366,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2127
+      "micros": 1876
     },
     {
       "id": "DRAW-2",
@@ -4280,7 +4375,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 46
+      "micros": 132
     },
     {
       "id": "DRAW-3",
@@ -4289,7 +4384,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 133
+      "micros": 4842
     },
     {
       "id": "DRAW-4",
@@ -4298,7 +4393,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1741
+      "micros": 1761
     },
     {
       "id": "DRAW-5",
@@ -4316,7 +4411,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2508
+      "micros": 2473
     },
     {
       "id": "DRAW-7",
@@ -4325,7 +4420,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 12581
+      "micros": 12647
     },
     {
       "id": "DRAW-8",
@@ -4334,7 +4429,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 21
+      "micros": 15
     },
     {
       "id": "DRAW-9",
@@ -4343,7 +4438,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 15330
+      "micros": 15887
     },
     {
       "id": "DRAW-10",
@@ -4352,7 +4447,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 286
+      "micros": 294
     },
     {
       "id": "DRAW-11",
@@ -4361,7 +4456,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 14
+      "micros": 19
     },
     {
       "id": "DRAW-12",
@@ -4370,7 +4465,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 117
+      "micros": 121
     },
     {
       "id": "DRAW-13",
@@ -4402,7 +4497,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 2,
-      "micros": 126
+      "micros": 1575
     },
     {
       "id": "DRAW-17",
@@ -4411,7 +4506,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 1,
-      "micros": 60
+      "micros": 61
     },
     {
       "id": "DRAW-18",
@@ -4427,7 +4522,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 6,
-      "micros": 1907
+      "micros": 38
     },
     {
       "id": "DRAW-20",
@@ -4436,7 +4531,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 5
+      "micros": 4
     },
     {
       "id": "DRAW-21",
@@ -4445,7 +4540,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 4,
-      "micros": 47
+      "micros": 44
     },
     {
       "id": "DRAW-22",
@@ -4454,7 +4549,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 10
+      "micros": 1187
     },
     {
       "id": "DRAW-23",
@@ -4463,7 +4558,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 130
+      "micros": 136
     },
     {
       "id": "DRAW-24",
@@ -4472,7 +4567,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 225
+      "micros": 226
     },
     {
       "id": "DRAW-25",
@@ -4481,7 +4576,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 30
+      "micros": 28
     },
     {
       "id": "DRAW-26",
@@ -4507,7 +4602,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 1,
-      "micros": 286
+      "micros": 290
     },
     {
       "id": "DRAW-29",
@@ -4516,7 +4611,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2667
+      "micros": 1682
     },
     {
       "id": "DRAW-30",
@@ -4525,7 +4620,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 267
+      "micros": 2101
     },
     {
       "id": "DRAW-31",
@@ -4541,7 +4636,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 49
+      "micros": 47
     },
     {
       "id": "DRAW-33",
@@ -4557,7 +4652,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 10,
-      "micros": 40081
+      "micros": 40576
     },
     {
       "id": "DRAW-35",
@@ -4566,7 +4661,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 27
+      "micros": 29
     },
     {
       "id": "DRAW-36",
@@ -4575,7 +4670,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 2,
-      "micros": 9818
+      "micros": 10906
     },
     {
       "id": "DRAW-37",
@@ -4598,7 +4693,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 2,
-      "micros": 842040
+      "micros": 821701
     },
     {
       "id": "DRAW-39",
@@ -4607,7 +4702,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 7786
+      "micros": 6574
     },
     {
       "id": "DRAW-41",
@@ -4616,7 +4711,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 4514
+      "micros": 5748
     },
     {
       "id": "DRAW-42",
@@ -4635,7 +4730,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 128
+      "micros": 367
     },
     {
       "id": "DRAW-44",
@@ -4644,7 +4739,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 0,
-      "micros": 137
+      "micros": 450
     },
     {
       "id": "DRAW-45",
@@ -4653,7 +4748,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 128
+      "micros": 428
     },
     {
       "id": "DRAW-46",
@@ -4671,7 +4766,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 9
     },
     {
       "id": "DRAW-48",
@@ -4680,7 +4775,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 68
+      "micros": 99
     },
     {
       "id": "DRAW-49",
@@ -4689,7 +4784,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 619
+      "micros": 616
     },
     {
       "id": "DRAW-50",
@@ -4708,7 +4803,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 8
+      "micros": 7
     },
     {
       "id": "DRAW-52",
@@ -4717,7 +4812,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 419
+      "micros": 412
     },
     {
       "id": "DRAW-53",
@@ -4726,7 +4821,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 232
+      "micros": 237
     },
     {
       "id": "DRAW-54",
@@ -4735,7 +4830,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 928
+      "micros": 913
     },
     {
       "id": "DRAW-56",
@@ -4744,7 +4839,7 @@
       "tier": "hard",
       "status": "ran",
       "findings": 2,
-      "micros": 22508
+      "micros": 22074
     },
     {
       "id": "DRAW-57",
@@ -4753,7 +4848,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 1162
+      "micros": 1189
     },
     {
       "id": "DRAW-58",
@@ -4762,7 +4857,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2480
+      "micros": 4903
     },
     {
       "id": "DRAW-59",
@@ -4771,7 +4866,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 2
+      "micros": 3
     },
     {
       "id": "LIB-1",
@@ -4801,14 +4896,18 @@
       "title": "Pin electrical type wrong (a power pin as passive, an output as input): the type-based checks go blind",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 566
     },
     {
       "id": "LIB-5",
       "title": "Pins missing or duplicated against the package's pin count",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 3463
     },
     {
       "id": "LIB-6",
@@ -4817,14 +4916,16 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 229
+      "micros": 880
     },
     {
       "id": "LIB-7",
       "title": "Symbol pin name lacks a shared special function the pin has (`PF2` for a pin that is `PF2-NRST`): the reviewer and MUX-4 never see it",
       "severity": "warning",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 27
     },
     {
       "id": "LIB-8",
@@ -4842,10 +4943,12 @@
     },
     {
       "id": "LIB-10",
-      "title": "Exposed or thermal pad not connected (where it is the ground or substrate), or connected when the datasheet says float",
+      "title": "Exposed or thermal pad not connected (where it is the ground or substrate), or connected when the datasheet says float ≈ WIRE-8",
       "severity": "error",
       "tier": "mid",
-      "status": "planned"
+      "status": "ran",
+      "findings": 0,
+      "micros": 24
     },
     {
       "id": "LIB-11",
@@ -4870,7 +4973,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 247
+      "micros": 241
     },
     {
       "id": "LIB-14",
@@ -4888,7 +4991,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 511
+      "micros": 512
     },
     {
       "id": "LIB-16",
@@ -4897,7 +5000,7 @@
       "tier": "mid",
       "status": "ran",
       "findings": 0,
-      "micros": 243
+      "micros": 249
     },
     {
       "id": "LIB-17",
@@ -4920,7 +5023,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 11
+      "micros": 9
     },
     {
       "id": "LIB-20",
@@ -4929,7 +5032,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 17
+      "micros": 11
     },
     {
       "id": "LIB-21",
@@ -4966,7 +5069,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 14
+      "micros": 12
     },
     {
       "id": "LIB-26",
@@ -4982,7 +5085,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 10
+      "micros": 9
     },
     {
       "id": "LIB-28",
@@ -5000,7 +5103,7 @@
       "tier": "easy",
       "status": "ran",
       "findings": 0,
-      "micros": 11
+      "micros": 14
     },
     {
       "id": "LIB-30",
@@ -5788,6 +5891,246 @@
         "RAIL-1"
       ],
       "short_id": "57s"
+    },
+    {
+      "check": "BOOT-1",
+      "severity": "error",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Pin": [
+              0,
+              93
+            ]
+          },
+          "kind": "pin",
+          "name": "U201.1"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U201.1 BOOT0 is open: it floats while the chip reads it at reset, and a high level does not start the flash",
+      "facts": [
+        {
+          "name": "U201.1 BOOT0 at reset",
+          "value": "BOOT0, read with the option bytes as delivered",
+          "source": {
+            "Vendor": {
+              "name": "MCU pin data"
+            }
+          }
+        }
+      ],
+      "fingerprint": "BOOT-1:pin U201.1",
+      "explain": "docs/checks/boot/boot-1.md",
+      "fix": "a pull-down of about 10 kΩ to start from the flash",
+      "locations": [
+        {
+          "file": "i2c-1_no_pull_ups.kicad_sch",
+          "what": "symbol U201",
+          "line": 1912,
+          "at": [
+            49.53,
+            97.79
+          ]
+        }
+      ],
+      "also": [],
+      "short_id": "hwg"
+    },
+    {
+      "check": "BOOT-1",
+      "severity": "error",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Pin": [
+              0,
+              137
+            ]
+          },
+          "kind": "pin",
+          "name": "U301.1"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U301.1 BOOT0 is open: it floats while the chip reads it at reset, and a high level does not start the flash",
+      "facts": [
+        {
+          "name": "U301.1 BOOT0 at reset",
+          "value": "BOOT0, read with the option bytes as delivered",
+          "source": {
+            "Vendor": {
+              "name": "MCU pin data"
+            }
+          }
+        }
+      ],
+      "fingerprint": "BOOT-1:pin U301.1",
+      "explain": "docs/checks/boot/boot-1.md",
+      "fix": "a pull-down of about 10 kΩ to start from the flash",
+      "locations": [
+        {
+          "file": "i2c-9_non_standard_pull_ups.kicad_sch",
+          "what": "symbol U301",
+          "line": 1366,
+          "at": [
+            73.66,
+            68.58
+          ]
+        }
+      ],
+      "also": [],
+      "short_id": "y8s"
+    },
+    {
+      "check": "BOOT-1",
+      "severity": "error",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Pin": [
+              0,
+              165
+            ]
+          },
+          "kind": "pin",
+          "name": "U401.1"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U401.1 BOOT0 is open: it floats while the chip reads it at reset, and a high level does not start the flash",
+      "facts": [
+        {
+          "name": "U401.1 BOOT0 at reset",
+          "value": "BOOT0, read with the option bytes as delivered",
+          "source": {
+            "Vendor": {
+              "name": "MCU pin data"
+            }
+          }
+        }
+      ],
+      "fingerprint": "BOOT-1:pin U401.1",
+      "explain": "docs/checks/boot/boot-1.md",
+      "fix": "a pull-down of about 10 kΩ to start from the flash",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "symbol U401",
+          "line": 5878,
+          "at": [
+            87.63,
+            73.66
+          ]
+        }
+      ],
+      "also": [],
+      "short_id": "341"
+    },
+    {
+      "check": "BOOT-1",
+      "severity": "error",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Pin": [
+              0,
+              241
+            ]
+          },
+          "kind": "pin",
+          "name": "U501.1"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U501.1 BOOT0 is open: it floats while the chip reads it at reset, and a high level does not start the flash",
+      "facts": [
+        {
+          "name": "U501.1 BOOT0 at reset",
+          "value": "BOOT0, read with the option bytes as delivered",
+          "source": {
+            "Vendor": {
+              "name": "MCU pin data"
+            }
+          }
+        }
+      ],
+      "fingerprint": "BOOT-1:pin U501.1",
+      "explain": "docs/checks/boot/boot-1.md",
+      "fix": "a pull-down of about 10 kΩ to start from the flash",
+      "locations": [
+        {
+          "file": "i2c-2_multiple_pull_ups.kicad_sch",
+          "what": "symbol U501",
+          "line": 4018,
+          "at": [
+            48.26,
+            60.96
+          ]
+        }
+      ],
+      "also": [],
+      "short_id": "y06"
+    },
+    {
+      "check": "BOOT-1",
+      "severity": "error",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Pin": [
+              0,
+              285
+            ]
+          },
+          "kind": "pin",
+          "name": "U601.1"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "U601.1 BOOT0 is open: it floats while the chip reads it at reset, and a high level does not start the flash",
+      "facts": [
+        {
+          "name": "U601.1 BOOT0 at reset",
+          "value": "BOOT0, read with the option bytes as delivered",
+          "source": {
+            "Vendor": {
+              "name": "MCU pin data"
+            }
+          }
+        }
+      ],
+      "fingerprint": "BOOT-1:pin U601.1",
+      "explain": "docs/checks/boot/boot-1.md",
+      "fix": "a pull-down of about 10 kΩ to start from the flash",
+      "locations": [
+        {
+          "file": "i2c-10_non_equal_pull_ups.kicad_sch",
+          "what": "symbol U601",
+          "line": 1723,
+          "at": [
+            68.58,
+            63.5
+          ]
+        }
+      ],
+      "also": [],
+      "short_id": "vfa"
     },
     {
       "check": "I2C-1",
@@ -10947,6 +11290,63 @@
       ],
       "also": [],
       "short_id": "h20"
+    },
+    {
+      "check": "DBG-19",
+      "severity": "warning",
+      "confidence": "certain",
+      "board": "test_schematics",
+      "subjects": [
+        {
+          "subject": {
+            "Part": [
+              0,
+              0
+            ]
+          },
+          "kind": "part",
+          "name": "J401"
+        },
+        {
+          "subject": {
+            "Part": [
+              0,
+              49
+            ]
+          },
+          "kind": "part",
+          "name": "U401"
+        }
+      ],
+      "variant": null,
+      "state": null,
+      "message": "debug header J401 has no pin on a supply of U401: the probe gets no VTref to see the target's power and level",
+      "facts": [],
+      "fingerprint": "DBG-19:part J401|part U401",
+      "explain": "docs/checks/dbg/dbg-19.md",
+      "fix": "VTref (pin 1 of the ARM connectors) straight on the target's supply",
+      "locations": [
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "symbol J401",
+          "line": 5157,
+          "at": [
+            121.92,
+            120.65
+          ]
+        },
+        {
+          "file": "i2c-7_segments.kicad_sch",
+          "what": "symbol U401",
+          "line": 5878,
+          "at": [
+            87.63,
+            73.66
+          ]
+        }
+      ],
+      "also": [],
+      "short_id": "b85"
     },
     {
       "check": "BOM-14",
@@ -19479,7 +19879,7 @@
     }
   ],
   "timing": {
-    "checks_micros": 930234,
-    "total_micros": 934119
+    "checks_micros": 970872,
+    "total_micros": 975106
   }
 }

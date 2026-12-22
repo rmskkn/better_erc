@@ -1,0 +1,72 @@
+# What better_erc finds on ser-20_rs232_into_mcu.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ser-20_rs232_into_mcu"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /PORT3_A", "pin J3.1", "pin U1.29"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /PORT3_B", "pin J3.2", "pin U1.32"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /PORT5_A", "pin J5.1", "pin U1.47"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /PORT5_B", "pin J5.2", "pin U1.48"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SENSE4_A", "pin J4.3", "pin U1.15"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SENSE4_B", "pin J4.2", "pin U1.17"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U2"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /PORT2_B", "pin U2.5"]
+also = ["IO-6"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-20"
+subjects = ["part J1", "part U1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-20"
+subjects = ["part J3", "part U1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

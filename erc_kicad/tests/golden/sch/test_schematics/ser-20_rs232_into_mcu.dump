@@ -1,0 +1,469 @@
+board ser-20_rs232_into_mcu
+label / local LOGIC2_A at 81.28,35.56 net /LOGIC2_A
+label / local LOGIC2_A at 284.48,35.56 net /LOGIC2_A
+label / local LOGIC2_B at 81.28,38.1 net /LOGIC2_B
+label / local LOGIC2_B at 284.48,43.18 net /LOGIC2_B
+label / local MCU1_A at 81.28,40.64 net /MCU1_A
+label / local MCU1_A at 190.5,34.29 net /MCU1_A
+label / local MCU1_B at 81.28,43.18 net /MCU1_B
+label / local MCU1_B at 241.3,34.29 net /MCU1_B
+label / local MCU6_A at 81.28,55.88 net /MCU6_A
+label / local MCU6_A at 88.9,85.09 net /MCU6_A
+label / local MCU6_B at 81.28,58.42 net /MCU6_B
+label / local MCU6_B at 139.7,85.09 net /MCU6_B
+label / local PORT1_A at 132.08,35.56 net /PORT1_A
+label / local PORT1_A at 190.5,41.91 net /PORT1_A
+label / local PORT1_B at 132.08,33.02 net /PORT1_B
+label / local PORT1_B at 241.3,41.91 net /PORT1_B
+label / local PORT2_A at 284.48,38.1 net /PORT2_A
+label / local PORT2_A at 335.28,35.56 net /PORT2_A
+label / local PORT2_B at 284.48,40.64 net /PORT2_B
+label / local PORT2_B at 335.28,33.02 net /PORT2_B
+label / local PORT3_A at 81.28,60.96 net /PORT3_A
+label / local PORT3_A at 386.08,30.48 net /PORT3_A
+label / local PORT3_B at 81.28,63.5 net /PORT3_B
+label / local PORT3_B at 386.08,33.02 net /PORT3_B
+label / local PORT5_A at 81.28,50.8 net /PORT5_A
+label / local PORT5_A at 487.68,30.48 net /PORT5_A
+label / local PORT5_B at 81.28,53.34 net /PORT5_B
+label / local PORT5_B at 487.68,33.02 net /PORT5_B
+label / local PORT6_A at 30.48,81.28 net /PORT6_A
+label / local PORT6_A at 88.9,92.71 net /PORT6_A
+label / local PORT6_B at 30.48,83.82 net /PORT6_B
+label / local PORT6_B at 139.7,92.71 net /PORT6_B
+label / local SENSE4_A at 81.28,45.72 net /SENSE4_A
+label / local SENSE4_A at 436.88,35.56 net /SENSE4_A
+label / local SENSE4_B at 81.28,48.26 net /SENSE4_B
+label / local SENSE4_B at 436.88,33.02 net /SENSE4_B
+label / power +3V3 at 38.1,34.29 net +3V3
+label / power +3V3 at 81.28,30.48 net +3V3
+label / power +3V3 at 284.48,30.48 net +3V3
+label / power GND at 30.48,86.36 net GND
+label / power GND at 38.1,41.91 net GND
+label / power GND at 81.28,33.02 net GND
+label / power GND at 132.08,40.64 net GND
+label / power GND at 284.48,33.02 net GND
+label / power GND at 335.28,40.64 net GND
+label / power GND at 386.08,35.56 net GND
+label / power GND at 436.88,40.64 net GND
+label / power GND at 487.68,35.56 net GND
+nc / at 132.08,30.48 pin J1 1
+nc / at 132.08,38.1 pin J1 4
+nc / at 132.08,43.18 pin J1 6
+nc / at 132.08,45.72 pin J1 7
+nc / at 132.08,48.26 pin J1 8
+nc / at 132.08,50.8 pin J1 9
+nc / at 335.28,30.48 pin J2 1
+nc / at 335.28,38.1 pin J2 4
+nc / at 335.28,43.18 pin J2 6
+nc / at 335.28,45.72 pin J2 7
+nc / at 335.28,48.26 pin J2 8
+nc / at 335.28,50.8 pin J2 9
+nc / at 436.88,30.48 pin J4 1
+nc / at 436.88,38.1 pin J4 4
+nc / at 436.88,43.18 pin J4 6
+nc / at 436.88,45.72 pin J4 7
+nc / at 436.88,48.26 pin J4 8
+nc / at 436.88,50.8 pin J4 9
+net +3V3 class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net +3V3 kind power
+net /LOGIC2_A class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /LOGIC2_A kind named
+net /LOGIC2_B class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /LOGIC2_B kind named
+net /MCU1_A class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /MCU1_A kind named
+net /MCU1_B class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /MCU1_B kind named
+net /MCU6_A class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /MCU6_A kind named
+net /MCU6_B class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /MCU6_B kind named
+net /PORT1_A class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /PORT1_A kind named
+net /PORT1_B class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /PORT1_B kind named
+net /PORT2_A class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /PORT2_A kind named
+net /PORT2_B class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /PORT2_B kind named
+net /PORT3_A class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /PORT3_A kind named
+net /PORT3_B class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /PORT3_B kind named
+net /PORT5_A class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /PORT5_A kind named
+net /PORT5_B class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /PORT5_B kind named
+net /PORT6_A class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /PORT6_A kind named
+net /PORT6_B class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /PORT6_B kind named
+net /SENSE4_A class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /SENSE4_A kind named
+net /SENSE4_B class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net /SENSE4_B kind named
+net GND class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-Pad1) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J1-Pad1) kind unconnected
+net unconnected-(J1-Pad4) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J1-Pad4) kind unconnected
+net unconnected-(J1-Pad6) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J1-Pad6) kind unconnected
+net unconnected-(J1-Pad7) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J1-Pad7) kind unconnected
+net unconnected-(J1-Pad8) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J1-Pad8) kind unconnected
+net unconnected-(J1-Pad9) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J1-Pad9) kind unconnected
+net unconnected-(J2-Pad1) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J2-Pad1) kind unconnected
+net unconnected-(J2-Pad4) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J2-Pad4) kind unconnected
+net unconnected-(J2-Pad6) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J2-Pad6) kind unconnected
+net unconnected-(J2-Pad7) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J2-Pad7) kind unconnected
+net unconnected-(J2-Pad8) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J2-Pad8) kind unconnected
+net unconnected-(J2-Pad9) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J2-Pad9) kind unconnected
+net unconnected-(J4-Pad1) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J4-Pad1) kind unconnected
+net unconnected-(J4-Pad4) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J4-Pad4) kind unconnected
+net unconnected-(J4-Pad6) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J4-Pad6) kind unconnected
+net unconnected-(J4-Pad7) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J4-Pad7) kind unconnected
+net unconnected-(J4-Pad8) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J4-Pad8) kind unconnected
+net unconnected-(J4-Pad9) class = Default @ sch ser-20_rs232_into_mcu.kicad_sch note "effective net class"
+net unconnected-(J4-Pad9) kind unconnected
+part C90 field Value = 100n @ sch ser-20_rs232_into_mcu.kicad_sch
+part C90 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part C90 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part C90 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part C90 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part C90 lib Device:C sheet / symbol Device:C
+part C90 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000001 line 116 at 38.1,38.1 rot 0
+part C90 value = text 100n @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part J1 field Value = DE9_Plug @ sch ser-20_rs232_into_mcu.kicad_sch
+part J1 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J1 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J1 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J1 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J1 lib Connector:DE9_Plug sheet / symbol Connector:DE9_Plug
+part J1 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000039 line 184 at 139.7,38.1 rot 0
+part J1 value = text DE9_Plug @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part J2 field Value = DE9_Plug @ sch ser-20_rs232_into_mcu.kicad_sch
+part J2 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J2 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J2 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J2 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J2 lib Connector:DE9_Plug sheet / symbol Connector:DE9_Plug
+part J2 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000084 line 264 at 342.9,38.1 rot 0
+part J2 value = text DE9_Plug @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part J3 field Value = RS-232 @ sch ser-20_rs232_into_mcu.kicad_sch
+part J3 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J3 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J3 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J3 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J3 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J3 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000104 line 294 at 393.7,38.1 rot 0
+part J3 value = text RS-232 @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part J4 field Value = DE9_Plug @ sch ser-20_rs232_into_mcu.kicad_sch
+part J4 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J4 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J4 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J4 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J4 lib Connector:DE9_Plug sheet / symbol Connector:DE9_Plug
+part J4 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000112 line 312 at 444.5,38.1 rot 0
+part J4 value = text DE9_Plug @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part J5 field Value = "RS232 TTL" @ sch ser-20_rs232_into_mcu.kicad_sch
+part J5 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J5 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J5 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J5 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J5 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J5 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000132 line 342 at 495.3,38.1 rot 0
+part J5 value = text "RS232 TTL" @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part J6 field Value = RS-232 @ sch ser-20_rs232_into_mcu.kicad_sch
+part J6 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J6 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part J6 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J6 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part J6 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J6 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000140 line 360 at 38.1,88.9 rot 0
+part J6 value = text RS-232 @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part R1 field Value = 1k @ sch ser-20_rs232_into_mcu.kicad_sch
+part R1 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part R1 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part R1 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000059 line 214 at 190.5,38.1 rot 0
+part R1 value = text 1k @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part R2 field Value = 1k @ sch ser-20_rs232_into_mcu.kicad_sch
+part R2 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part R2 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part R2 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000064 line 224 at 241.3,38.1 rot 0
+part R2 value = text 1k @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part R3 field Value = 22k @ sch ser-20_rs232_into_mcu.kicad_sch
+part R3 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part R3 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part R3 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000148 line 378 at 88.9,88.9 rot 0
+part R3 value = text 22k @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part R4 field Value = 22k @ sch ser-20_rs232_into_mcu.kicad_sch
+part R4 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part R4 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part R4 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000153 line 388 at 139.7,88.9 rot 0
+part R4 value = text 22k @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part U1 field Value = STM32G0B1CETx @ sch ser-20_rs232_into_mcu.kicad_sch
+part U1 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part U1 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part U1 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part U1 lib MCU_ST_STM32G0:STM32G0B1CETx sheet / symbol MCU_ST_STM32G0:STM32G0B1CETx
+part U1 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000008 line 138 at 88.9,38.1 rot 0
+part U1 value = text STM32G0B1CETx @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+part U2 field Value = MAX3232 @ sch ser-20_rs232_into_mcu.kicad_sch
+part U2 flag dnp = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ser-20_rs232_into_mcu.kicad_sch
+part U2 flag in_bom = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part U2 flag on_board = yes @ sch ser-20_rs232_into_mcu.kicad_sch
+part U2 lib Interface_UART:MAX3232 sheet / symbol Interface_UART:MAX3232
+part U2 unit 1 sheet / uuid 5e200000-0000-4000-8000-000000000069 line 234 at 292.1,38.1 rot 0
+part U2 value = text MAX3232 @ sch ser-20_rs232_into_mcu.kicad_sch note "from the Value field"
+pin C90 1 name "" unit 1 net +3V3
+pin C90 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin C90 2 name "" unit 1 net GND
+pin C90 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J1 1 name "" unit 1 nc net unconnected-(J1-Pad1)
+pin J1 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J1 2 name "" unit 1 net /PORT1_B
+pin J1 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J1 3 name "" unit 1 net /PORT1_A
+pin J1 3 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J1 4 name "" unit 1 nc net unconnected-(J1-Pad4)
+pin J1 4 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J1 5 name "" unit 1 net GND
+pin J1 5 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J1 6 name "" unit 1 nc net unconnected-(J1-Pad6)
+pin J1 6 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J1 7 name "" unit 1 nc net unconnected-(J1-Pad7)
+pin J1 7 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J1 8 name "" unit 1 nc net unconnected-(J1-Pad8)
+pin J1 8 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J1 9 name "" unit 1 nc net unconnected-(J1-Pad9)
+pin J1 9 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J2 1 name "" unit 1 nc net unconnected-(J2-Pad1)
+pin J2 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J2 2 name "" unit 1 net /PORT2_B
+pin J2 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J2 3 name "" unit 1 net /PORT2_A
+pin J2 3 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J2 4 name "" unit 1 nc net unconnected-(J2-Pad4)
+pin J2 4 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J2 5 name "" unit 1 net GND
+pin J2 5 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J2 6 name "" unit 1 nc net unconnected-(J2-Pad6)
+pin J2 6 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J2 7 name "" unit 1 nc net unconnected-(J2-Pad7)
+pin J2 7 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J2 8 name "" unit 1 nc net unconnected-(J2-Pad8)
+pin J2 8 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J2 9 name "" unit 1 nc net unconnected-(J2-Pad9)
+pin J2 9 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /PORT3_A
+pin J3 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /PORT3_B
+pin J3 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J3 3 name Pin_3 unit 1 net GND
+pin J3 3 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J4 1 name "" unit 1 nc net unconnected-(J4-Pad1)
+pin J4 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J4 2 name "" unit 1 net /SENSE4_B
+pin J4 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J4 3 name "" unit 1 net /SENSE4_A
+pin J4 3 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J4 4 name "" unit 1 nc net unconnected-(J4-Pad4)
+pin J4 4 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J4 5 name "" unit 1 net GND
+pin J4 5 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J4 6 name "" unit 1 nc net unconnected-(J4-Pad6)
+pin J4 6 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J4 7 name "" unit 1 nc net unconnected-(J4-Pad7)
+pin J4 7 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J4 8 name "" unit 1 nc net unconnected-(J4-Pad8)
+pin J4 8 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J4 9 name "" unit 1 nc net unconnected-(J4-Pad9)
+pin J4 9 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /PORT5_A
+pin J5 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /PORT5_B
+pin J5 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J5 3 name Pin_3 unit 1 net GND
+pin J5 3 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /PORT6_A
+pin J6 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /PORT6_B
+pin J6 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin J6 3 name Pin_3 unit 1 net GND
+pin J6 3 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin R1 1 name "" unit 1 net /MCU1_A
+pin R1 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin R1 2 name "" unit 1 net /PORT1_A
+pin R1 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin R2 1 name "" unit 1 net /MCU1_B
+pin R2 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin R2 2 name "" unit 1 net /PORT1_B
+pin R2 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin R3 1 name "" unit 1 net /MCU6_A
+pin R3 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin R3 2 name "" unit 1 net /PORT6_A
+pin R3 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin R4 1 name "" unit 1 net /MCU6_B
+pin R4 1 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin R4 2 name "" unit 1 net /PORT6_B
+pin R4 2 type = passive @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 6 name VDD unit 1 net +3V3
+pin U1 6 type = power_in @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 7 name VSS unit 1 net GND
+pin U1 7 type = power_in @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 11 name PA0 unit 1 net /LOGIC2_A
+pin U1 11 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 12 name PA1 unit 1 net /LOGIC2_B
+pin U1 12 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 13 name PA2 unit 1 net /MCU1_A
+pin U1 13 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 14 name PA3 unit 1 net /MCU1_B
+pin U1 14 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 15 name PA4 unit 1 net /SENSE4_A
+pin U1 15 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 17 name PA6 unit 1 net /SENSE4_B
+pin U1 17 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 29 name PA9 unit 1 net /PORT3_A
+pin U1 29 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 32 name PA10 unit 1 net /PORT3_B
+pin U1 32 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 45 name PB6 unit 1 net /MCU6_A
+pin U1 45 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 46 name PB7 unit 1 net /MCU6_B
+pin U1 46 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 47 name PB8 unit 1 net /PORT5_A
+pin U1 47 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U1 48 name PB9 unit 1 net /PORT5_B
+pin U1 48 type = bidirectional @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U2 1 name VCC unit 1 net +3V3
+pin U2 1 type = power_in @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U2 3 name T1IN unit 1 net /LOGIC2_A
+pin U2 3 type = input @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U2 4 name T1OUT unit 1 net /PORT2_A
+pin U2 4 type = output @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U2 5 name R1IN unit 1 net /PORT2_B
+pin U2 5 type = input @ sch ser-20_rs232_into_mcu.kicad_sch
+pin U2 6 name R1OUT unit 1 net /LOGIC2_B
+pin U2 6 type = output @ sch ser-20_rs232_into_mcu.kicad_sch
+sheet / name "" file ser-20_rs232_into_mcu.kicad_sch uuid /
+source file ser-20_rs232_into_mcu.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:DE9_Plug description "9-pin D-SUB connector, plug (male)"
+symbol Connector:DE9_Plug field Description "9-pin D-SUB connector, plug (male)"
+symbol Connector:DE9_Plug field Reference J
+symbol Connector:DE9_Plug field Value DE9_Plug
+symbol Connector:DE9_Plug hash 4cea58932386f452
+symbol Connector:DE9_Plug pin 1 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 2 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 3 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 4 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 5 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 6 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 7 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 8 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 9 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug units 1
+symbol Connector:Screw_Terminal_01x03 description "Generic screw terminal, single row"
+symbol Connector:Screw_Terminal_01x03 field Description "Generic screw terminal, single row"
+symbol Connector:Screw_Terminal_01x03 field Reference J
+symbol Connector:Screw_Terminal_01x03 field Value Screw_Terminal_01x03
+symbol Connector:Screw_Terminal_01x03 hash e60a7b9e1e72e58e
+symbol Connector:Screw_Terminal_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector:Screw_Terminal_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector:Screw_Terminal_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector:Screw_Terminal_01x03 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_UART:MAX3232 description "RS-232 transceiver, two drivers and two receivers"
+symbol Interface_UART:MAX3232 field Description "RS-232 transceiver, two drivers and two receivers"
+symbol Interface_UART:MAX3232 field Reference U
+symbol Interface_UART:MAX3232 field Value MAX3232
+symbol Interface_UART:MAX3232 hash c757541eeea28ee9
+symbol Interface_UART:MAX3232 pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Interface_UART:MAX3232 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_UART:MAX3232 pin 3 unit 1 body 1 name T1IN type input style line
+symbol Interface_UART:MAX3232 pin 4 unit 1 body 1 name T1OUT type output style line
+symbol Interface_UART:MAX3232 pin 5 unit 1 body 1 name R1IN type input style line
+symbol Interface_UART:MAX3232 pin 6 unit 1 body 1 name R1OUT type output style line
+symbol Interface_UART:MAX3232 units 1
+symbol MCU_ST_STM32G0:STM32G0B1CETx description Microcontroller
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Description Microcontroller
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Reference U
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Value STM32G0B1CETx
+symbol MCU_ST_STM32G0:STM32G0B1CETx hash 557fc3ee21593170
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 11 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 12 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 13 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 14 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 15 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 17 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 29 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 32 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 45 unit 1 body 1 name PB6 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 46 unit 1 body 1 name PB7 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 47 unit 1 body 1 name PB8 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 48 unit 1 body 1 name PB9 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

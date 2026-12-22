@@ -1,0 +1,565 @@
+board ser-5_incomplete_buses
+label / local CS_2 at 38.1,204.47 net /CS_2
+label / local CS_2 at 66.04,30.48 net /CS_2
+label / local CS_2 at 124.46,40.64 net /CS_2
+label / local CS_3 at 66.04,33.02 net /CS_3
+label / local CS_3 at 78.74,204.47 net /CS_3
+label / local CS_3 at 213.36,40.64 net /CS_3
+label / local CS_4 at 66.04,40.64 net /CS_4
+label / local CS_4 at 119.38,204.47 net /CS_4
+label / local CS_4 at 302.26,40.64 net /CS_4
+label / local CS_5 at 35.56,43.18 net /CS_5
+label / local CS_5 at 35.56,91.44 net /CS_5
+label / local CS_5 at 160.02,204.47 net /CS_5
+label / local CS_8 at 66.04,35.56 net /CS_8
+label / local CS_8 at 200.66,204.47 net /CS_8
+label / local CS_8 at 302.26,91.44 net /CS_8
+label / local CS_9 at 35.56,58.42 net /CS_9
+label / local CS_9 at 35.56,142.24 net /CS_9
+label / local CS_9 at 241.3,204.47 net /CS_9
+label / local FLASH_HOLD at 66.04,96.52 net /FLASH_HOLD
+label / local FLASH_HOLD at 322.58,204.47 net /FLASH_HOLD
+label / local FLASH_WP at 66.04,93.98 net /FLASH_WP
+label / local FLASH_WP at 281.94,204.47 net /FLASH_WP
+label / local QSPI_CLK at 35.56,93.98 net /QSPI_CLK
+label / local QSPI_CLK at 66.04,50.8 net /QSPI_CLK
+label / local QSPI_IO0 at 35.56,96.52 net /QSPI_IO0
+label / local QSPI_IO0 at 66.04,53.34 net /QSPI_IO0
+label / local QSPI_IO1 at 35.56,38.1 net /QSPI_IO1
+label / local QSPI_IO1 at 35.56,99.06 net /QSPI_IO1
+label / local QSPI_IO2 at 66.04,55.88 net /QSPI_IO2
+label / local QSPI_IO3 at 35.56,33.02 net /QSPI_IO3
+label / local SPI1_MISO at 124.46,48.26 net /SPI1_MISO
+label / local SPI1_MISO at 213.36,48.26 net /SPI1_MISO
+label / local SPI2_DATA at 35.56,48.26 net /SPI2_DATA
+label / local SPI2_DATA at 35.56,50.8 net /SPI2_DATA
+label / local SPI2_DATA at 302.26,45.72 net /SPI2_DATA
+label / local SPI2_DATA at 302.26,48.26 net /SPI2_DATA
+label / local SPI2_SCK at 35.56,45.72 net /SPI2_SCK
+label / local SPI2_SCK at 302.26,43.18 net /SPI2_SCK
+label / local SPI3_SCK at 35.56,53.34 net /SPI3_SCK
+label / local SPI3_SCK at 35.56,144.78 net /SPI3_SCK
+label / local SPI3_SIO at 35.56,55.88 net /SPI3_SIO
+label / local SPI3_SIO at 35.56,147.32 net /SPI3_SIO
+label / local SPI3_SIO at 35.56,149.86 net /SPI3_SIO
+label / local SPI_MISO at 66.04,45.72 net /SPI_MISO
+label / local SPI_MOSI at 66.04,48.26 net /SPI_MOSI
+label / local SPI_MOSI at 124.46,45.72 net /SPI_MOSI
+label / local SPI_MOSI at 213.36,45.72 net /SPI_MOSI
+label / local SPI_MOSI at 302.26,96.52 net /SPI_MOSI
+label / local SPI_SCK at 66.04,43.18 net /SPI_SCK
+label / local SPI_SCK at 124.46,43.18 net /SPI_SCK
+label / local SPI_SCK at 213.36,43.18 net /SPI_SCK
+label / local SPI_SCK at 302.26,93.98 net /SPI_SCK
+label / local UART1_IN at 35.56,40.64 net /UART1_IN
+label / local UART1_IN at 243.84,93.98 net /UART1_IN
+label / local UART1_OUT at 35.56,35.56 net /UART1_OUT
+label / local UART1_OUT at 243.84,96.52 net /UART1_OUT
+label / local UART2_IN at 66.04,38.1 net /UART2_IN
+label / local UART2_IN at 154.94,93.98 net /UART2_IN
+label / local UART2_OUT at 154.94,96.52 net /UART2_OUT
+label / power +3V3 at 35.56,30.48 net +3V3
+label / power +3V3 at 38.1,191.77 net +3V3
+label / power +3V3 at 66.04,91.44 net +3V3
+label / power +3V3 at 66.04,142.24 net +3V3
+label / power +3V3 at 78.74,191.77 net +3V3
+label / power +3V3 at 119.38,191.77 net +3V3
+label / power +3V3 at 154.94,40.64 net +3V3
+label / power +3V3 at 154.94,91.44 net +3V3
+label / power +3V3 at 160.02,191.77 net +3V3
+label / power +3V3 at 200.66,191.77 net +3V3
+label / power +3V3 at 241.3,191.77 net +3V3
+label / power +3V3 at 243.84,40.64 net +3V3
+label / power +3V3 at 243.84,91.44 net +3V3
+label / power +3V3 at 281.94,191.77 net +3V3
+label / power +3V3 at 322.58,191.77 net +3V3
+label / power +3V3 at 332.74,40.64 net +3V3
+label / power +3V3 at 332.74,91.44 net +3V3
+label / power GND at 35.56,60.96 net GND
+label / power GND at 66.04,99.06 net GND
+label / power GND at 66.04,144.78 net GND
+label / power GND at 154.94,43.18 net GND
+label / power GND at 154.94,99.06 net GND
+label / power GND at 243.84,43.18 net GND
+label / power GND at 243.84,99.06 net GND
+label / power GND at 332.74,43.18 net GND
+label / power GND at 332.74,93.98 net GND
+nc / at 127,91.44 pin U6 5
+nc / at 127,93.98 pin U6 6
+nc / at 215.9,91.44 pin U7 5
+nc / at 215.9,93.98 pin U7 6
+nc / at 304.8,99.06 pin U8 4
+net +3V3 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net +3V3 kind power
+net /CS_2 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /CS_2 kind named
+net /CS_3 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /CS_3 kind named
+net /CS_4 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /CS_4 kind named
+net /CS_5 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /CS_5 kind named
+net /CS_8 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /CS_8 kind named
+net /CS_9 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /CS_9 kind named
+net /FLASH_HOLD class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /FLASH_HOLD kind named
+net /FLASH_WP class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /FLASH_WP kind named
+net /QSPI_CLK class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /QSPI_CLK kind named
+net /QSPI_IO0 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /QSPI_IO0 kind named
+net /QSPI_IO1 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /QSPI_IO1 kind named
+net /QSPI_IO2 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /QSPI_IO2 kind named
+net /QSPI_IO3 class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /QSPI_IO3 kind named
+net /SPI1_MISO class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /SPI1_MISO kind named
+net /SPI2_DATA class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /SPI2_DATA kind named
+net /SPI2_SCK class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /SPI2_SCK kind named
+net /SPI3_SCK class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /SPI3_SCK kind named
+net /SPI3_SIO class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /SPI3_SIO kind named
+net /SPI_MISO class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /SPI_MISO kind named
+net /SPI_MOSI class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /SPI_MOSI kind named
+net /SPI_SCK class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /SPI_SCK kind named
+net /UART1_IN class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /UART1_IN kind named
+net /UART1_OUT class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /UART1_OUT kind named
+net /UART2_IN class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /UART2_IN kind named
+net /UART2_OUT class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net /UART2_OUT kind named
+net GND class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U6-D+-Pad5) class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net unconnected-(U6-D+-Pad5) kind unconnected
+net unconnected-(U6-D--Pad6) class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net unconnected-(U6-D--Pad6) kind unconnected
+net unconnected-(U7-D+-Pad5) class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net unconnected-(U7-D+-Pad5) kind unconnected
+net unconnected-(U7-D--Pad6) class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net unconnected-(U7-D--Pad6) kind unconnected
+net unconnected-(U8-SDO-Pad4) class = Default @ sch ser-5_incomplete_buses.kicad_sch note "effective net class"
+net unconnected-(U8-SDO-Pad4) kind unconnected
+part R1 field Value = 10k @ sch ser-5_incomplete_buses.kicad_sch
+part R1 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part R1 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R1 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000245 line 511 at 38.1,198.12 rot 0
+part R1 value = text 10k @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch ser-5_incomplete_buses.kicad_sch
+part R2 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part R2 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R2 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000253 line 529 at 78.74,198.12 rot 0
+part R2 value = text 10k @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch ser-5_incomplete_buses.kicad_sch
+part R3 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part R3 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R3 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000261 line 547 at 119.38,198.12 rot 0
+part R3 value = text 10k @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch ser-5_incomplete_buses.kicad_sch
+part R4 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part R4 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R4 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000269 line 565 at 160.02,198.12 rot 0
+part R4 value = text 10k @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch ser-5_incomplete_buses.kicad_sch
+part R5 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part R5 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part R5 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R5 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000277 line 583 at 200.66,198.12 rot 0
+part R5 value = text 10k @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch ser-5_incomplete_buses.kicad_sch
+part R6 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part R6 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part R6 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R6 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000285 line 601 at 241.3,198.12 rot 0
+part R6 value = text 10k @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch ser-5_incomplete_buses.kicad_sch
+part R7 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part R7 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part R7 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R7 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000293 line 619 at 281.94,198.12 rot 0
+part R7 value = text 10k @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part R8 field Value = 10k @ sch ser-5_incomplete_buses.kicad_sch
+part R8 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part R8 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part R8 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R8 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000301 line 637 at 322.58,198.12 rot 0
+part R8 value = text 10k @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part U1 field Value = STM32G071KBTx @ sch ser-5_incomplete_buses.kicad_sch
+part U1 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part U1 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U1 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U1 lib MCU_ST_STM32G0:STM32G071KBTx sheet / symbol MCU_ST_STM32G0:STM32G071KBTx
+part U1 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000001 line 132 at 50.8,45.72 rot 0
+part U1 value = text STM32G071KBTx @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part U2 field Value = SPI_SENSOR @ sch ser-5_incomplete_buses.kicad_sch
+part U2 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part U2 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U2 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U2 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U2 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000076 line 222 at 139.7,45.72 rot 0
+part U2 value = text SPI_SENSOR @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part U3 field Value = SPI_SENSOR @ sch ser-5_incomplete_buses.kicad_sch
+part U3 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part U3 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U3 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U3 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U3 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000097 line 258 at 228.6,45.72 rot 0
+part U3 value = text SPI_SENSOR @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part U4 field Value = SPI_SENSOR @ sch ser-5_incomplete_buses.kicad_sch
+part U4 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part U4 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U4 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U4 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U4 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000118 line 294 at 317.5,45.72 rot 0
+part U4 value = text SPI_SENSOR @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part U5 field Value = GD25Q128ESIG @ sch ser-5_incomplete_buses.kicad_sch
+part U5 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part U5 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U5 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U5 lib Memory_Flash:SPI_FLASH sheet / symbol Memory_Flash:SPI_FLASH
+part U5 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000139 line 330 at 50.8,96.52 rot 0
+part U5 value = text GD25Q128ESIG @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part U6 field Value = UART_BRIDGE @ sch ser-5_incomplete_buses.kicad_sch
+part U6 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part U6 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U6 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U6 lib Interface_USB:UART_BRIDGE sheet / symbol Interface_USB:UART_BRIDGE
+part U6 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000166 line 372 at 139.7,96.52 rot 0
+part U6 value = text UART_BRIDGE @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part U7 field Value = UART_BRIDGE @ sch ser-5_incomplete_buses.kicad_sch
+part U7 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part U7 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part U7 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U7 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U7 lib Interface_USB:UART_BRIDGE sheet / symbol Interface_USB:UART_BRIDGE
+part U7 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000185 line 406 at 228.6,96.52 rot 0
+part U7 value = text UART_BRIDGE @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part U8 field Value = SPI_SENSOR @ sch ser-5_incomplete_buses.kicad_sch
+part U8 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part U8 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part U8 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U8 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U8 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U8 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000204 line 440 at 317.5,96.52 rot 0
+part U8 value = text SPI_SENSOR @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+part U9 field Value = SPI_SENSOR @ sch ser-5_incomplete_buses.kicad_sch
+part U9 flag dnp = no @ sch ser-5_incomplete_buses.kicad_sch
+part U9 flag exclude_from_sim = no @ sch ser-5_incomplete_buses.kicad_sch
+part U9 flag in_bom = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U9 flag on_board = yes @ sch ser-5_incomplete_buses.kicad_sch
+part U9 lib Sensor_Fixture:SPI_SENSOR sheet / symbol Sensor_Fixture:SPI_SENSOR
+part U9 unit 1 sheet / uuid 5e050001-0000-4000-8000-000000000224 line 475 at 50.8,147.32 rot 0
+part U9 value = text SPI_SENSOR @ sch ser-5_incomplete_buses.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R1 2 name "" unit 1 net /CS_2
+pin R1 2 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R2 2 name "" unit 1 net /CS_3
+pin R2 2 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R3 2 name "" unit 1 net /CS_4
+pin R3 2 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R4 2 name "" unit 1 net /CS_5
+pin R4 2 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R5 2 name "" unit 1 net /CS_8
+pin R5 2 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R6 2 name "" unit 1 net /CS_9
+pin R6 2 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R7 2 name "" unit 1 net /FLASH_WP
+pin R7 2 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin R8 2 name "" unit 1 net /FLASH_HOLD
+pin R8 2 type = passive @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 4 name VDD unit 1 net +3V3
+pin U1 4 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 5 name VSS unit 1 net GND
+pin U1 5 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 7 name PA0 unit 1 net /CS_2
+pin U1 7 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 8 name PA1 unit 1 net /CS_3
+pin U1 8 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 9 name PA2 unit 1 net /CS_8
+pin U1 9 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 10 name PA3 unit 1 net /UART2_IN
+pin U1 10 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 11 name PA4 unit 1 net /CS_4
+pin U1 11 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 12 name PA5 unit 1 net /SPI_SCK
+pin U1 12 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 13 name PA6 unit 1 net /SPI_MISO
+pin U1 13 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 14 name PA7 unit 1 net /SPI_MOSI
+pin U1 14 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 15 name PB0 unit 1 net /QSPI_CLK
+pin U1 15 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 16 name PB1 unit 1 net /QSPI_IO0
+pin U1 16 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 17 name PB2 unit 1 net /QSPI_IO2
+pin U1 17 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 18 name PA8 unit 1 net /QSPI_IO3
+pin U1 18 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 19 name PA9 unit 1 net /UART1_OUT
+pin U1 19 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 20 name PC6 unit 1 net /QSPI_IO1
+pin U1 20 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 21 name PA10 unit 1 net /UART1_IN
+pin U1 21 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 26 name PA15 unit 1 net /CS_5
+pin U1 26 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 27 name PB3 unit 1 net /SPI2_SCK
+pin U1 27 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 28 name PB4 unit 1 net /SPI2_DATA
+pin U1 28 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 29 name PB5 unit 1 net /SPI2_DATA
+pin U1 29 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 30 name PB6 unit 1 net /SPI3_SCK
+pin U1 30 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 31 name PB7 unit 1 net /SPI3_SIO
+pin U1 31 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U1 32 name PB8 unit 1 net /CS_9
+pin U1 32 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U2 1 name CS unit 1 net /CS_2
+pin U2 1 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U2 2 name SCLK unit 1 net /SPI_SCK
+pin U2 2 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U2 3 name SDI unit 1 net /SPI_MOSI
+pin U2 3 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U2 4 name SDO unit 1 net /SPI1_MISO
+pin U2 4 type = tri_state @ sch ser-5_incomplete_buses.kicad_sch
+pin U2 5 name VDD unit 1 net +3V3
+pin U2 5 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U2 6 name GND unit 1 net GND
+pin U2 6 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U3 1 name CS unit 1 net /CS_3
+pin U3 1 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U3 2 name SCLK unit 1 net /SPI_SCK
+pin U3 2 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U3 3 name SDI unit 1 net /SPI_MOSI
+pin U3 3 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U3 4 name SDO unit 1 net /SPI1_MISO
+pin U3 4 type = tri_state @ sch ser-5_incomplete_buses.kicad_sch
+pin U3 5 name VDD unit 1 net +3V3
+pin U3 5 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U3 6 name GND unit 1 net GND
+pin U3 6 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U4 1 name CS unit 1 net /CS_4
+pin U4 1 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U4 2 name SCLK unit 1 net /SPI2_SCK
+pin U4 2 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U4 3 name SDI unit 1 net /SPI2_DATA
+pin U4 3 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U4 4 name SDO unit 1 net /SPI2_DATA
+pin U4 4 type = tri_state @ sch ser-5_incomplete_buses.kicad_sch
+pin U4 5 name VDD unit 1 net +3V3
+pin U4 5 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U4 6 name GND unit 1 net GND
+pin U4 6 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U5 1 name ~{CS} unit 1 net /CS_5
+pin U5 1 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U5 2 name SO/IO_{1} unit 1 net /QSPI_IO1
+pin U5 2 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U5 3 name ~{WP}/IO_{2} unit 1 net /FLASH_WP
+pin U5 3 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U5 4 name VSS unit 1 net GND
+pin U5 4 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U5 5 name SI/IO_{0} unit 1 net /QSPI_IO0
+pin U5 5 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U5 6 name SCLK unit 1 net /QSPI_CLK
+pin U5 6 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U5 7 name ~{HOLD}/~{RESET}/IO_{3} unit 1 net /FLASH_HOLD
+pin U5 7 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U5 8 name VCC unit 1 net +3V3
+pin U5 8 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U6 2 name TXD unit 1 net /UART2_IN
+pin U6 2 type = output @ sch ser-5_incomplete_buses.kicad_sch
+pin U6 3 name RXD unit 1 net /UART2_OUT
+pin U6 3 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U6 4 name GND unit 1 net GND
+pin U6 4 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U6 5 name D+ unit 1 nc net unconnected-(U6-D+-Pad5)
+pin U6 5 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U6 6 name D- unit 1 nc net unconnected-(U6-D--Pad6)
+pin U6 6 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U7 1 name VDD unit 1 net +3V3
+pin U7 1 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U7 2 name TXD unit 1 net /UART1_IN
+pin U7 2 type = output @ sch ser-5_incomplete_buses.kicad_sch
+pin U7 3 name RXD unit 1 net /UART1_OUT
+pin U7 3 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U7 4 name GND unit 1 net GND
+pin U7 4 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U7 5 name D+ unit 1 nc net unconnected-(U7-D+-Pad5)
+pin U7 5 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U7 6 name D- unit 1 nc net unconnected-(U7-D--Pad6)
+pin U7 6 type = bidirectional @ sch ser-5_incomplete_buses.kicad_sch
+pin U8 1 name CS unit 1 net /CS_8
+pin U8 1 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U8 2 name SCLK unit 1 net /SPI_SCK
+pin U8 2 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U8 3 name SDI unit 1 net /SPI_MOSI
+pin U8 3 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U8 4 name SDO unit 1 nc net unconnected-(U8-SDO-Pad4)
+pin U8 4 type = tri_state @ sch ser-5_incomplete_buses.kicad_sch
+pin U8 5 name VDD unit 1 net +3V3
+pin U8 5 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U8 6 name GND unit 1 net GND
+pin U8 6 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U9 1 name CS unit 1 net /CS_9
+pin U9 1 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U9 2 name SCLK unit 1 net /SPI3_SCK
+pin U9 2 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U9 3 name SDI unit 1 net /SPI3_SIO
+pin U9 3 type = input @ sch ser-5_incomplete_buses.kicad_sch
+pin U9 4 name SDO unit 1 net /SPI3_SIO
+pin U9 4 type = tri_state @ sch ser-5_incomplete_buses.kicad_sch
+pin U9 5 name VDD unit 1 net +3V3
+pin U9 5 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+pin U9 6 name GND unit 1 net GND
+pin U9 6 type = power_in @ sch ser-5_incomplete_buses.kicad_sch
+sheet / name "" file ser-5_incomplete_buses.kicad_sch uuid /
+source file ser-5_incomplete_buses.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 9aa6f26bf3560823
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_USB:UART_BRIDGE description "USB to UART bridge IC"
+symbol Interface_USB:UART_BRIDGE field Description "USB to UART bridge IC"
+symbol Interface_USB:UART_BRIDGE field Reference U
+symbol Interface_USB:UART_BRIDGE field Value UART_BRIDGE
+symbol Interface_USB:UART_BRIDGE hash bae589f3bbe792eb
+symbol Interface_USB:UART_BRIDGE pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Interface_USB:UART_BRIDGE pin 2 unit 1 body 1 name TXD type output style line
+symbol Interface_USB:UART_BRIDGE pin 3 unit 1 body 1 name RXD type input style line
+symbol Interface_USB:UART_BRIDGE pin 4 unit 1 body 1 name GND type power_in style line
+symbol Interface_USB:UART_BRIDGE pin 5 unit 1 body 1 name D+ type bidirectional style line
+symbol Interface_USB:UART_BRIDGE pin 6 unit 1 body 1 name D- type bidirectional style line
+symbol Interface_USB:UART_BRIDGE units 1
+symbol MCU_ST_STM32G0:STM32G071KBTx description "Fixture microcontroller"
+symbol MCU_ST_STM32G0:STM32G071KBTx field Description "Fixture microcontroller"
+symbol MCU_ST_STM32G0:STM32G071KBTx field Reference U
+symbol MCU_ST_STM32G0:STM32G071KBTx field Value STM32G071KBTx
+symbol MCU_ST_STM32G0:STM32G071KBTx hash 5b24f2c6149af377
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 4 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 5 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 7 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 8 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 9 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 10 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 11 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 12 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 13 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 14 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 15 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 16 unit 1 body 1 name PB1 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 17 unit 1 body 1 name PB2 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 18 unit 1 body 1 name PA8 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 19 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 20 unit 1 body 1 name PC6 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 21 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 26 unit 1 body 1 name PA15 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 27 unit 1 body 1 name PB3 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 28 unit 1 body 1 name PB4 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 29 unit 1 body 1 name PB5 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 30 unit 1 body 1 name PB6 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 31 unit 1 body 1 name PB7 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx pin 32 unit 1 body 1 name PB8 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G071KBTx units 1
+symbol Memory_Flash:SPI_FLASH description "Quad SPI serial NOR flash memory"
+symbol Memory_Flash:SPI_FLASH field Description "Quad SPI serial NOR flash memory"
+symbol Memory_Flash:SPI_FLASH field Reference U
+symbol Memory_Flash:SPI_FLASH field Value SPI_FLASH
+symbol Memory_Flash:SPI_FLASH hash d5cb1b0566292938
+symbol Memory_Flash:SPI_FLASH pin 1 unit 1 body 1 name ~{CS} type input style line
+symbol Memory_Flash:SPI_FLASH pin 2 unit 1 body 1 name SO/IO_{1} type bidirectional style line
+symbol Memory_Flash:SPI_FLASH pin 3 unit 1 body 1 name ~{WP}/IO_{2} type bidirectional style line
+symbol Memory_Flash:SPI_FLASH pin 4 unit 1 body 1 name VSS type power_in style line
+symbol Memory_Flash:SPI_FLASH pin 5 unit 1 body 1 name SI/IO_{0} type bidirectional style line
+symbol Memory_Flash:SPI_FLASH pin 6 unit 1 body 1 name SCLK type input style line
+symbol Memory_Flash:SPI_FLASH pin 7 unit 1 body 1 name ~{HOLD}/~{RESET}/IO_{3} type bidirectional style line
+symbol Memory_Flash:SPI_FLASH pin 8 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:SPI_FLASH units 1
+symbol Sensor_Fixture:SPI_SENSOR description "Sensor with an SPI interface"
+symbol Sensor_Fixture:SPI_SENSOR field Description "Sensor with an SPI interface"
+symbol Sensor_Fixture:SPI_SENSOR field Reference U
+symbol Sensor_Fixture:SPI_SENSOR field Value SPI_SENSOR
+symbol Sensor_Fixture:SPI_SENSOR hash ccd5ad4bd4c8769a
+symbol Sensor_Fixture:SPI_SENSOR pin 1 unit 1 body 1 name CS type input style line
+symbol Sensor_Fixture:SPI_SENSOR pin 2 unit 1 body 1 name SCLK type input style line
+symbol Sensor_Fixture:SPI_SENSOR pin 3 unit 1 body 1 name SDI type input style line
+symbol Sensor_Fixture:SPI_SENSOR pin 4 unit 1 body 1 name SDO type tri_state style line
+symbol Sensor_Fixture:SPI_SENSOR pin 5 unit 1 body 1 name VDD type power_in style line
+symbol Sensor_Fixture:SPI_SENSOR pin 6 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Fixture:SPI_SENSOR units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

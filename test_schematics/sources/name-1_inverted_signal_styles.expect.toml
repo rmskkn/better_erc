@@ -28,3 +28,7 @@ subjects = ["net /nPWR_FAULT", "net /~{HUB_RESET}"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /~{HUB_RESET}"]

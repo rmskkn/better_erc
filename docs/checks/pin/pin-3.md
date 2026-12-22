@@ -52,6 +52,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a current-limited load switch or eFuse per output (TPS2553, TPS25947 class) with its fault output read by the MCU, or a separate regulator for the outputs
 ```
 
-PIN-3 also fires on the test schematics of other checks: `pin-12_joined_sources`, `wire-14_ground_pin_not_ground`.
+PIN-3 also fires on the test schematics of other checks: `bat-3_load_on_battery`, `pin-12_joined_sources`, `wire-14_ground_pin_not_ground`.
 
 <!-- berc:generated-end -->

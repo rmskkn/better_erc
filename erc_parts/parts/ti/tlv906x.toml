@@ -1,0 +1,9 @@
+[docs]
+SBOS839N = "Texas Instruments TLV9061, TLV9062, TLV9064, SBOS839N, July 2026"
+
+[[part]]
+name = "TLV906x"
+match = ["TLV906[124]", "TLV906[124][ISX]*"]
+
+[part.figures]
+cap_load_max = { max = 100e-12, doc = "SBOS839N section 3 p. 1, capacitive load drive" }

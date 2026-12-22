@@ -1,0 +1,11 @@
+[docs]
+BAT54CWT1D = "onsemi BAT54CW, BAT54CWT1/D Rev. 12, January 2024"
+
+[[part]]
+name = "BAT54CWT1G"
+match = ["BAT54CWT1*"]
+
+[part.figures]
+forward_voltage = { typ = 0.52, max = 0.8, doc = "BAT54CWT1D electrical characteristics p. 2, 100 mA, 25 °C" }
+forward_current_max = { max = 0.2, doc = "BAT54CWT1D maximum ratings p. 1, DC" }
+reverse_voltage_max = { max = 30.0, doc = "BAT54CWT1D maximum ratings p. 1" }

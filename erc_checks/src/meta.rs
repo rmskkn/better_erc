@@ -123,6 +123,8 @@ pub enum Need {
     Geometry,
     /// KiCad colour themes given to the run (`DRAW-42`)
     ColourTheme,
+    /// The schematic tool's own project file (`.kicad_pro`): ERC and DRC rule severities and exclusions
+    EcadProject,
     /// What is fitted: DNP flags and variant overrides the design states
     Variant,
     /// Part data from the part database or the lab's part store (CFG-5)
@@ -154,6 +156,7 @@ impl Need {
             Need::Drawing => "schematic drawing".into(),
             Need::Geometry => "drawing geometry".into(),
             Need::ColourTheme => "colour theme".into(),
+            Need::EcadProject => "KiCad project".into(),
             Need::Variant => "fitted parts".into(),
             Need::PartDb => "part data".into(),
             Need::PartsLock => "parts snapshot".into(),
@@ -180,6 +183,7 @@ impl Need {
         Need::Drawing,
         Need::Geometry,
         Need::ColourTheme,
+        Need::EcadProject,
         Need::Variant,
         Need::PartDb,
         Need::PartsLock,
@@ -203,6 +207,7 @@ impl Need {
             Need::Drawing => "drawing".into(),
             Need::Geometry => "geometry".into(),
             Need::ColourTheme => "colour-theme".into(),
+            Need::EcadProject => "ecad-project".into(),
             Need::Variant => "variant".into(),
             Need::PartDb => "part-db".into(),
             Need::PartsLock => "parts-lock".into(),
@@ -240,6 +245,9 @@ impl Need {
             Need::Drawing => "labels, no-connect flags, sheet pins",
             Need::Geometry => "the sheets as drawn: symbol boxes, wires, text extents (NET-26)",
             Need::ColourTheme => "KiCad colour themes, given with --theme",
+            Need::EcadProject => {
+                "the KiCad project file: ERC and DRC rule severities and exclusions"
+            }
             Need::Variant => "DNP flags and variant overrides: what is fitted",
             Need::PartDb => "part data (CFG-5)",
             Need::PartsLock => "the parts snapshot, parts.lock.toml (CFG-9)",

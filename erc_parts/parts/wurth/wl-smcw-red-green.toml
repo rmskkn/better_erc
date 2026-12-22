@@ -1,0 +1,21 @@
+[docs]
+150060RS75000 = "Würth Elektronik 150060RS75000 WL-SMCW, Rev. 002.009, February 2019"
+150060VS75000 = "Würth Elektronik 150060VS75000 WL-SMCW, Rev. 002.009, February 2019"
+
+[[part]]
+name = "150060RS75000"
+match = ["150060RS75000*"]
+
+[part.figures]
+forward_voltage = { typ = 2.0, max = 2.4, doc = "150060RS75000 electrical and optical properties p. 2, at 20 mA" }
+forward_current_max = { max = 0.03, doc = "150060RS75000 absolute maximum ratings p. 1, continuous" }
+reverse_voltage_max = { max = 5.0, doc = "150060RS75000 absolute maximum ratings p. 1" }
+
+[[part]]
+name = "150060VS75000"
+match = ["150060VS75000*"]
+
+[part.figures]
+forward_voltage = { typ = 2.0, max = 2.4, doc = "150060VS75000 electrical and optical properties p. 2, at 20 mA" }
+forward_current_max = { max = 0.03, doc = "150060VS75000 absolute maximum ratings p. 1, continuous" }
+reverse_voltage_max = { max = 5.0, doc = "150060VS75000 absolute maximum ratings p. 1" }

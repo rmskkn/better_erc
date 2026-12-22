@@ -1,0 +1,397 @@
+board ana-14_common_mode
+label / local LOAD1 at 30,33.81 net /LOAD1
+label / local LOAD1 at 70.38,30 net /LOAD1
+label / local LOAD2 at 126,33.81 net /LOAD2
+label / local LOAD2 at 222,26.19 net /LOAD2
+label / local LOAD3 at 22.38,78 net /LOAD3
+label / local LOAD3 at 318,33.81 net /LOAD3
+label / local LOAD4 at 78,81.81 net /LOAD4
+label / local LOAD4 at 118.38,78 net /LOAD4
+label / local LOAD5 at 174,81.81 net /LOAD5
+label / local LOAD5 at 214.38,78 net /LOAD5
+label / local LOW6 at 22.38,123.46 net /LOW6
+label / local LOW6 at 270,81.81 net /LOW6
+label / local LOW6 at 318,74.19 net /LOW6
+label / local OUT1 at 70.38,22.38 net /OUT1
+label / local OUT2 at 262.38,22.38 net /OUT2
+label / local OUT3 at 22.38,70.38 net /OUT3
+label / local OUT4 at 118.38,70.38 net /OUT4
+label / local OUT5 at 214.38,70.38 net /OUT5
+label / local OUT6 at 22.38,118.38 net /OUT6
+label / local S2N at 222,33.81 net /S2N
+label / local S2N at 262.38,30 net /S2N
+label / local S2P at 174,33.81 net /S2P
+label / local S2P at 262.38,27.46 net /S2P
+label / local VMOTOR at 22.38,75.46 net /VMOTOR
+label / local VMOTOR at 318,26.19 net /VMOTOR
+label / power +3V3 at 22.38,80.54 net +3V3
+label / power +3V3 at 22.38,128.54 net +3V3
+label / power +3V3 at 70.38,32.54 net +3V3
+label / power +3V3 at 118.38,80.54 net +3V3
+label / power +3V3 at 214.38,80.54 net +3V3
+label / power +3V3 at 262.38,32.54 net +3V3
+label / power +12V at 174,74.19 net +12V
+label / power +12V at 214.38,75.46 net +12V
+label / power +48V at 30,26.19 net +48V
+label / power +48V at 70.38,27.46 net +48V
+label / power +48V at 78,74.19 net +48V
+label / power +48V at 118.38,75.46 net +48V
+label / power +48V at 126,26.19 net +48V
+label / power +48V at 174,26.19 net +48V
+label / power +48V at 270,74.19 net +48V
+label / power GND at 22.38,72.92 net GND
+label / power GND at 22.38,83.08 net GND
+label / power GND at 22.38,85.62 net GND
+label / power GND at 22.38,120.92 net GND
+label / power GND at 22.38,126 net GND
+label / power GND at 22.38,131.08 net GND
+label / power GND at 70.38,24.92 net GND
+label / power GND at 70.38,35.08 net GND
+label / power GND at 118.38,72.92 net GND
+label / power GND at 118.38,83.08 net GND
+label / power GND at 118.38,85.62 net GND
+label / power GND at 214.38,72.92 net GND
+label / power GND at 214.38,83.08 net GND
+label / power GND at 262.38,24.92 net GND
+label / power GND at 262.38,35.08 net GND
+label / power GND at 318,81.81 net GND
+net +3V3 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net +3V3 kind power
+net +12V class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net +12V kind power
+net +48V class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net +48V kind power
+net /LOAD1 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /LOAD1 kind named
+net /LOAD2 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /LOAD2 kind named
+net /LOAD3 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /LOAD3 kind named
+net /LOAD4 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /LOAD4 kind named
+net /LOAD5 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /LOAD5 kind named
+net /LOW6 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /LOW6 kind named
+net /OUT1 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /OUT1 kind named
+net /OUT2 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /OUT2 kind named
+net /OUT3 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /OUT3 kind named
+net /OUT4 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /OUT4 kind named
+net /OUT5 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /OUT5 kind named
+net /OUT6 class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /OUT6 kind named
+net /S2N class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /S2N kind named
+net /S2P class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /S2P kind named
+net /VMOTOR class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net /VMOTOR kind named
+net GND class = Default @ sch ana-14_common_mode.kicad_sch note "effective net class"
+net GND kind power
+part R1 field Value = 10m @ sch ana-14_common_mode.kicad_sch
+part R1 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part R1 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part R1 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000001 line 96 at 30,30 rot 0
+part R1 value = text 10m @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part R2 field Value = 10m @ sch ana-14_common_mode.kicad_sch
+part R2 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part R2 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part R2 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000024 line 154 at 126,30 rot 0
+part R2 value = text 10m @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part R3 field Value = 10 @ sch ana-14_common_mode.kicad_sch
+part R3 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part R3 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part R3 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000030 line 170 at 174,30 rot 0
+part R3 value = text 10 @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part R4 field Value = 10 @ sch ana-14_common_mode.kicad_sch
+part R4 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part R4 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part R4 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000036 line 186 at 222,30 rot 0
+part R4 value = text 10 @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part R5 field Value = 10m @ sch ana-14_common_mode.kicad_sch
+part R5 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part R5 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part R5 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part R5 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000057 line 232 at 318,30 rot 0
+part R5 value = text 10m @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part R6 field Value = 10m @ sch ana-14_common_mode.kicad_sch
+part R6 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part R6 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part R6 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part R6 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000081 line 286 at 78,78 rot 0
+part R6 value = text 10m @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part R7 field Value = 10m @ sch ana-14_common_mode.kicad_sch
+part R7 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part R7 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part R7 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part R7 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000107 line 352 at 174,78 rot 0
+part R7 value = text 10m @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part R8 field Value = 100 @ sch ana-14_common_mode.kicad_sch
+part R8 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part R8 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part R8 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part R8 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000130 line 410 at 270,78 rot 0
+part R8 value = text 100 @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part R9 field Value = 10m @ sch ana-14_common_mode.kicad_sch
+part R9 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part R9 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part R9 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part R9 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000136 line 426 at 318,78 rot 0
+part R9 value = text 10m @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part U1 field Value = INA181A1 @ sch ana-14_common_mode.kicad_sch
+part U1 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part U1 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part U1 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part U1 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U1 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000007 line 112 at 78,30 rot 0
+part U1 value = text INA181A1 @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part U2 field Value = INA181A2 @ sch ana-14_common_mode.kicad_sch
+part U2 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part U2 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part U2 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part U2 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U2 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000041 line 196 at 270,30 rot 0
+part U2 value = text INA181A2 @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part U3 field Value = INA240A1 @ sch ana-14_common_mode.kicad_sch
+part U3 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part U3 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part U3 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part U3 lib Amplifier_Current:INA240 sheet / symbol Amplifier_Current:INA240
+part U3 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000062 line 242 at 30,78 rot 0
+part U3 value = text INA240A1 @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part U4 field Value = INA240A2 @ sch ana-14_common_mode.kicad_sch
+part U4 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part U4 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part U4 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part U4 lib Amplifier_Current:INA240 sheet / symbol Amplifier_Current:INA240
+part U4 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000087 line 302 at 126,78 rot 0
+part U4 value = text INA240A2 @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part U5 field Value = INA181A1 @ sch ana-14_common_mode.kicad_sch
+part U5 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part U5 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part U5 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part U5 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U5 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000113 line 368 at 222,78 rot 0
+part U5 value = text INA181A1 @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+part U6 field Value = INA181A1 @ sch ana-14_common_mode.kicad_sch
+part U6 flag dnp = no @ sch ana-14_common_mode.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ana-14_common_mode.kicad_sch
+part U6 flag in_bom = yes @ sch ana-14_common_mode.kicad_sch
+part U6 flag on_board = yes @ sch ana-14_common_mode.kicad_sch
+part U6 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U6 unit 1 sheet / uuid 1e5da3d7-0000-4000-8000-000000000142 line 442 at 30,126 rot 0
+part U6 value = text INA181A1 @ sch ana-14_common_mode.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net +48V
+pin R1 1 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R1 2 name "" unit 1 net /LOAD1
+pin R1 2 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R2 1 name "" unit 1 net +48V
+pin R2 1 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R2 2 name "" unit 1 net /LOAD2
+pin R2 2 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R3 1 name "" unit 1 net +48V
+pin R3 1 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R3 2 name "" unit 1 net /S2P
+pin R3 2 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R4 1 name "" unit 1 net /LOAD2
+pin R4 1 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R4 2 name "" unit 1 net /S2N
+pin R4 2 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R5 1 name "" unit 1 net /VMOTOR
+pin R5 1 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R5 2 name "" unit 1 net /LOAD3
+pin R5 2 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R6 1 name "" unit 1 net +48V
+pin R6 1 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R6 2 name "" unit 1 net /LOAD4
+pin R6 2 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R7 1 name "" unit 1 net +12V
+pin R7 1 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R7 2 name "" unit 1 net /LOAD5
+pin R7 2 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R8 1 name "" unit 1 net +48V
+pin R8 1 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R8 2 name "" unit 1 net /LOW6
+pin R8 2 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R9 1 name "" unit 1 net /LOW6
+pin R9 1 type = passive @ sch ana-14_common_mode.kicad_sch
+pin R9 2 name "" unit 1 net GND
+pin R9 2 type = passive @ sch ana-14_common_mode.kicad_sch
+pin U1 1 name OUT unit 1 net /OUT1
+pin U1 1 type = output @ sch ana-14_common_mode.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U1 3 name IN+ unit 1 net +48V
+pin U1 3 type = input @ sch ana-14_common_mode.kicad_sch
+pin U1 4 name IN- unit 1 net /LOAD1
+pin U1 4 type = input @ sch ana-14_common_mode.kicad_sch
+pin U1 5 name VS unit 1 net +3V3
+pin U1 5 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U1 6 name REF unit 1 net GND
+pin U1 6 type = input @ sch ana-14_common_mode.kicad_sch
+pin U2 1 name OUT unit 1 net /OUT2
+pin U2 1 type = output @ sch ana-14_common_mode.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U2 3 name IN+ unit 1 net /S2P
+pin U2 3 type = input @ sch ana-14_common_mode.kicad_sch
+pin U2 4 name IN- unit 1 net /S2N
+pin U2 4 type = input @ sch ana-14_common_mode.kicad_sch
+pin U2 5 name VS unit 1 net +3V3
+pin U2 5 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U2 6 name REF unit 1 net GND
+pin U2 6 type = input @ sch ana-14_common_mode.kicad_sch
+pin U3 1 name IN- unit 1 net /LOAD3
+pin U3 1 type = input @ sch ana-14_common_mode.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U3 3 name REF2 unit 1 net GND
+pin U3 3 type = input @ sch ana-14_common_mode.kicad_sch
+pin U3 5 name OUT unit 1 net /OUT3
+pin U3 5 type = output @ sch ana-14_common_mode.kicad_sch
+pin U3 6 name VS unit 1 net +3V3
+pin U3 6 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U3 7 name REF1 unit 1 net GND
+pin U3 7 type = input @ sch ana-14_common_mode.kicad_sch
+pin U3 8 name IN+ unit 1 net /VMOTOR
+pin U3 8 type = input @ sch ana-14_common_mode.kicad_sch
+pin U4 1 name IN- unit 1 net /LOAD4
+pin U4 1 type = input @ sch ana-14_common_mode.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U4 3 name REF2 unit 1 net GND
+pin U4 3 type = input @ sch ana-14_common_mode.kicad_sch
+pin U4 5 name OUT unit 1 net /OUT4
+pin U4 5 type = output @ sch ana-14_common_mode.kicad_sch
+pin U4 6 name VS unit 1 net +3V3
+pin U4 6 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U4 7 name REF1 unit 1 net GND
+pin U4 7 type = input @ sch ana-14_common_mode.kicad_sch
+pin U4 8 name IN+ unit 1 net +48V
+pin U4 8 type = input @ sch ana-14_common_mode.kicad_sch
+pin U5 1 name OUT unit 1 net /OUT5
+pin U5 1 type = output @ sch ana-14_common_mode.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U5 3 name IN+ unit 1 net +12V
+pin U5 3 type = input @ sch ana-14_common_mode.kicad_sch
+pin U5 4 name IN- unit 1 net /LOAD5
+pin U5 4 type = input @ sch ana-14_common_mode.kicad_sch
+pin U5 5 name VS unit 1 net +3V3
+pin U5 5 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U5 6 name REF unit 1 net GND
+pin U5 6 type = input @ sch ana-14_common_mode.kicad_sch
+pin U6 1 name OUT unit 1 net /OUT6
+pin U6 1 type = output @ sch ana-14_common_mode.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U6 3 name IN+ unit 1 net /LOW6
+pin U6 3 type = input @ sch ana-14_common_mode.kicad_sch
+pin U6 4 name IN- unit 1 net GND
+pin U6 4 type = input @ sch ana-14_common_mode.kicad_sch
+pin U6 5 name VS unit 1 net +3V3
+pin U6 5 type = power_in @ sch ana-14_common_mode.kicad_sch
+pin U6 6 name REF unit 1 net GND
+pin U6 6 type = input @ sch ana-14_common_mode.kicad_sch
+sheet / name "" file ana-14_common_mode.kicad_sch uuid /
+source file ana-14_common_mode.kicad_sch
+source tool kicad
+source version 8.0
+symbol Amplifier_Current:INA181 description "Bidirectional, low- and high-side voltage output, current-sense amplifier"
+symbol Amplifier_Current:INA181 field Description "Bidirectional, low- and high-side voltage output, current-sense amplifier"
+symbol Amplifier_Current:INA181 field Reference U
+symbol Amplifier_Current:INA181 field Value INA181
+symbol Amplifier_Current:INA181 hash 21e4e316c6850755
+symbol Amplifier_Current:INA181 pin 1 unit 1 body 1 name OUT type output style line
+symbol Amplifier_Current:INA181 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Amplifier_Current:INA181 pin 3 unit 1 body 1 name IN+ type input style line
+symbol Amplifier_Current:INA181 pin 4 unit 1 body 1 name IN- type input style line
+symbol Amplifier_Current:INA181 pin 5 unit 1 body 1 name VS type power_in style line
+symbol Amplifier_Current:INA181 pin 6 unit 1 body 1 name REF type input style line
+symbol Amplifier_Current:INA181 units 1
+symbol Amplifier_Current:INA240 description "Current-sense amplifier with a wide common-mode range"
+symbol Amplifier_Current:INA240 field Description "Current-sense amplifier with a wide common-mode range"
+symbol Amplifier_Current:INA240 field Reference U
+symbol Amplifier_Current:INA240 field Value INA240
+symbol Amplifier_Current:INA240 hash 6aeeb39676fa6ae4
+symbol Amplifier_Current:INA240 pin 1 unit 1 body 1 name IN- type input style line
+symbol Amplifier_Current:INA240 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Amplifier_Current:INA240 pin 3 unit 1 body 1 name REF2 type input style line
+symbol Amplifier_Current:INA240 pin 5 unit 1 body 1 name OUT type output style line
+symbol Amplifier_Current:INA240 pin 6 unit 1 body 1 name VS type power_in style line
+symbol Amplifier_Current:INA240 pin 7 unit 1 body 1 name REF1 type input style line
+symbol Amplifier_Current:INA240 pin 8 unit 1 body 1 name IN+ type input style line
+symbol Amplifier_Current:INA240 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash fdd2169bf65faa94
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:+48V description "Power symbol +48V"
+symbol power:+48V field Description "Power symbol +48V"
+symbol power:+48V field Reference "#PWR"
+symbol power:+48V field Value +48V
+symbol power:+48V hash bd8dfa3dca457663
+symbol power:+48V pin 1 unit 1 body 1 name +48V type power_in style line
+symbol power:+48V units 1 power global
+symbol power:-12V description "Power symbol -12V"
+symbol power:-12V field Description "Power symbol -12V"
+symbol power:-12V field Reference "#PWR"
+symbol power:-12V field Value -12V
+symbol power:-12V hash 60c5268167b3f816
+symbol power:-12V pin 1 unit 1 body 1 name -12V type power_in style line
+symbol power:-12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

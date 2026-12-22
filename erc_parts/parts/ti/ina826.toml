@@ -1,0 +1,9 @@
+[docs]
+SBOS562G = "Texas Instruments INA826, SBOS562G, June 2020"
+
+[[part]]
+name = "INA826"
+match = ["INA826*"]
+
+[part.figures]
+ref_source_ohms = { max = 5.0, doc = "SBOS562G section 8.3.7 p. 23" }

@@ -1,0 +1,74 @@
+# What better_erc finds on hs-6_usb_pull_up.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BKF-11"
+subjects = ["net VBUS", "part J1", "part J2", "part J3", "part J4", "part J5", "part J6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board hs-6_usb_pull_up"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /U6_DM", "net /U6_DP", "part R4"]
+
+[[finding]]
+check = "HS-6"
+subjects = ["net /U1_DP", "part R1", "part U1"]
+
+[[finding]]
+check = "HS-6"
+subjects = ["net /U3_DP", "part U3"]
+
+[[finding]]
+check = "HS-6"
+subjects = ["net /U4_DP", "part R2", "part U4"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net VBUS", "part J1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBUS"]

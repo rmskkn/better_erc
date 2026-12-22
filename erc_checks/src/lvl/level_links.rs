@@ -266,14 +266,14 @@ struct Branch {
 }
 
 /// The nets a signal is on, with everything resistive between them and to rails and grounds
-struct Network {
-    nets: Vec<NetId>,
+pub(crate) struct Network {
+    pub nets: Vec<NetId>,
     branches: Vec<Branch>,
 }
 
 impl Network {
     /// The network around a net; `None` when it is too large or a resistor's value does not read
-    fn around(cx: &Ctx, start: NetId) -> Option<Network> {
+    pub fn around(cx: &Ctx, start: NetId) -> Option<Network> {
         let mut nets = vec![start];
         let mut branches = Vec::new();
         let mut seen: BTreeSet<(PinId, PinId)> = BTreeSet::new();
@@ -309,7 +309,7 @@ impl Network {
     }
 
     /// The rails that pull the network up
-    fn pull_up_rails(&self, cx: &Ctx) -> BTreeSet<NetId> {
+    pub fn pull_up_rails(&self, cx: &Ctx) -> BTreeSet<NetId> {
         self.branches
             .iter()
             .flat_map(|branch| [branch.a, branch.b])
@@ -320,6 +320,24 @@ impl Network {
     /// The voltage of `at` and the resistance it is seen through, with `driven` held at its voltage and the rails at
     /// theirs. `None` when nothing holds the network, or a rail's voltage is not known.
     fn level(&self, cx: &Ctx, driven: Option<(NetId, f64)>, at: NetId) -> Option<(f64, f64)> {
+        self.level_with(cx, driven, at, &|net| cx.power_tree().volts(net))
+    }
+
+    /// Whether a resistor of the network goes to a ground
+    pub fn grounded(&self, cx: &Ctx) -> bool {
+        self.branches
+            .iter()
+            .any(|branch| cx.power().is_ground(branch.a) || cx.power().is_ground(branch.b))
+    }
+
+    /// [`Network::level`] with each rail at the voltage `volts` gives it
+    pub fn level_with(
+        &self,
+        cx: &Ctx,
+        driven: Option<(NetId, f64)>,
+        at: NetId,
+        volts: &dyn Fn(NetId) -> Option<f64>,
+    ) -> Option<(f64, f64)> {
         if let Some((net, volts)) = driven
             && net == at
         {
@@ -336,7 +354,7 @@ impl Network {
         let held = |net: NetId| match driven {
             Some((driver, volts)) if driver == net => Some(volts),
             _ if cx.power().is_ground(net) => Some(0.0),
-            _ => cx.power_tree().volts(net),
+            _ => volts(net),
         };
         let n = free.len();
         // Conductances, then the current each net takes from held nets, then a unit current into `at`
@@ -615,7 +633,7 @@ fn relieved(cx: &Ctx, link: &Link, abs_max: &Fact<Level>, limit: f64, relief: Re
 }
 
 /// Whether a diode on the board holds the pin's net at a rail no higher than `limit`, or a Zener holds it to ground
-fn clamped(cx: &Ctx, pin: PinId, limit: f64) -> bool {
+pub(crate) fn clamped(cx: &Ctx, pin: PinId, limit: f64) -> bool {
     let Some(net) = cx.board().pin(pin).net else {
         return false;
     };

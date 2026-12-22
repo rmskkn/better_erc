@@ -51,14 +51,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  warning    LIB-19 #csz    U3 pin 5 (VCC) is hidden and joins VCC by its name alone: no visible pin of U3 is on that net
-                            net VCC, part U3, pin U3.5
-                            fix: draw the pin visibly in the symbol and wire it on the sheet
   warning    LIB-19 #yvd    U2 pin 1 (NC) is hidden on the net of pin 3 (GND), which means something else: the sheet never shows that this pin is tied there
                             part U2, pin U2.1, pin U2.3
                             fix: draw the pin visibly in the symbol and wire it on the sheet; only pins of the same meaning (the grounds, the pad) may be grouped under one
 ```
 
-LIB-19 also fires on the test schematics of other checks: `lib-15_no_power_pins`.
+LIB-19 also fires on the test schematics of other checks: `wire-10_hidden_power_pins`.
 
 <!-- berc:generated-end -->

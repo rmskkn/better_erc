@@ -33,6 +33,14 @@ check = "IO-1"
 subjects = ["net unconnected-(U1-RX-Pad8)", "pin U1.8"]
 
 [[finding]]
+check = "LIB-5"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-5"
+subjects = ["part U2"]
+
+[[finding]]
 check = "RAIL-5"
 subjects = ["net /+3V3"]
 also = ["RAIL-1"]

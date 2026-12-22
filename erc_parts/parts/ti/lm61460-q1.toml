@@ -9,6 +9,13 @@ match = ["LM61460A*"]
 vin = { min = 3.0, max = 36.0, doc = "SNVSB70F table 8.3 p. 5, after start-up" }
 vin_abs_max = { max = 42.0, doc = "SNVSB70F table 8.1 p. 5" }
 iout_max = { max = 6.0, doc = "SNVSB70F table 8.3 p. 5" }
+vfb = { min = 0.99, typ = 1.0, max = 1.01, doc = "SNVSB70F table 8.5 p. 7, nominal value p. 32" }
+feedback_bias = { typ = 10e-9, doc = "SNVSB70F table 8.5 p. 7" }
+feedback_top = { min = 10e3, typ = 100e3, max = 1e6, doc = "SNVSB70F p. 21" }
+frequency_resistor = { min = 1.267e10, typ = 1.328e10, max = 1.33e10, doc = "SNVSB70F table 8.5 p. 7, RT of 5.76 kΩ, 33.2 kΩ and 66.5 kΩ" }
+on_time_min = { typ = 55e-9, max = 70e-9, doc = "SNVSB70F table 8.6 p. 9" }
+duty_max = { max = 0.95, doc = "SNVSB70F table 8.3 p. 5, output range" }
+ripple_ratio = { min = 0.1, max = 0.4, doc = "SNVSB70F p. 32 and 33" }
 
 [[part.pin]]
 names = ["EN/SYNC"]

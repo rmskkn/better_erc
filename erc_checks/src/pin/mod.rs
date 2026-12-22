@@ -15,6 +15,7 @@ mod pin_9;
 mod power_input;
 
 use crate::Ctx;
+use crate::eth::eth_5::tap_of;
 use crate::rail::ground_named;
 use erc_analysis::feed::{LinkKind, SourceKind, power_in_on};
 use erc_model::class::ConnectorKind;
@@ -82,6 +83,16 @@ pub(crate) fn ports(cx: &Ctx) -> Vec<(Port, Way)> {
             continue;
         }
         for s in sources {
+            // The winding taps of a jack with magnetics are no outputs
+            let jack = matches!(
+                cx.classes().get(s.part),
+                PartClass::Connector {
+                    kind: Some(ConnectorKind::Rj45)
+                }
+            );
+            if jack && tap_of(&cx.board().pin(s.pin).name).is_some() {
+                continue;
+            }
             if matches!(s.kind, SourceKind::Connector | SourceKind::Battery) {
                 by.entry((s.part, *net)).or_default().push(s.pin);
             }

@@ -1,0 +1,490 @@
+board ana-5_reference_divider
+label / local MID_BUFFERED at 121.92,91.44 net /MID_BUFFERED
+label / local MID_BUFFERED at 170.18,88.9 net /MID_BUFFERED
+label / local MID_BUFFERED at 170.18,91.44 net /MID_BUFFERED
+label / local MID_LIMIT at 210.82,45.72 net /MID_LIMIT
+label / local MID_LIMIT at 246.38,41.91 net /MID_LIMIT
+label / local MID_LIMIT at 246.38,49.53 net /MID_LIMIT
+label / local MID_LOW at 299.72,45.72 net /MID_LOW
+label / local MID_LOW at 335.28,41.91 net /MID_LOW
+label / local MID_LOW at 335.28,49.53 net /MID_LOW
+label / local MID_SHIFT at 121.92,45.72 net /MID_SHIFT
+label / local MID_SHIFT at 157.48,41.91 net /MID_SHIFT
+label / local MID_SHIFT at 157.48,49.53 net /MID_SHIFT
+label / local MID_SHIFT at 177.8,49.53 net /MID_SHIFT
+label / local MID_TAP at 157.48,87.63 net /MID_TAP
+label / local MID_TAP at 157.48,95.25 net /MID_TAP
+label / local MID_TAP at 170.18,86.36 net /MID_TAP
+label / local OUT_1 at 121.92,48.26 net /OUT_1
+label / local OUT_1 at 198.12,41.91 net /OUT_1
+label / local OUT_2 at 210.82,48.26 net /OUT_2
+label / local OUT_2 at 287.02,41.91 net /OUT_2
+label / local OUT_3 at 299.72,48.26 net /OUT_3
+label / local OUT_3 at 375.92,41.91 net /OUT_3
+label / local OUT_4 at 121.92,93.98 net /OUT_4
+label / local OUT_4 at 198.12,87.63 net /OUT_4
+label / local OUT_5 at 210.82,93.98 net /OUT_5
+label / local OUT_5 at 287.02,87.63 net /OUT_5
+label / local SENSE_N at 121.92,43.18 net /SENSE_N
+label / local SENSE_N at 121.92,88.9 net /SENSE_N
+label / local SENSE_N at 121.92,139.7 net /SENSE_N
+label / local SENSE_N at 210.82,43.18 net /SENSE_N
+label / local SENSE_N at 210.82,88.9 net /SENSE_N
+label / local SENSE_N at 299.72,43.18 net /SENSE_N
+label / local SENSE_P at 121.92,40.64 net /SENSE_P
+label / local SENSE_P at 121.92,86.36 net /SENSE_P
+label / local SENSE_P at 121.92,137.16 net /SENSE_P
+label / local SENSE_P at 210.82,35.56 net /SENSE_P
+label / local SENSE_P at 210.82,86.36 net /SENSE_P
+label / local SENSE_P at 299.72,40.64 net /SENSE_P
+label / power +3V3 at 157.48,34.29 net +3V3
+label / power +3V3 at 157.48,80.01 net +3V3
+label / power +3V3 at 170.18,93.98 net +3V3
+label / power +3V3 at 246.38,34.29 net +3V3
+label / power +3V3 at 335.28,34.29 net +3V3
+label / power +5V at 121.92,50.8 net +5V
+label / power +5V at 121.92,96.52 net +5V
+label / power +5V at 210.82,50.8 net +5V
+label / power +5V at 210.82,96.52 net +5V
+label / power +5V at 299.72,50.8 net +5V
+label / power GND at 121.92,53.34 net GND
+label / power GND at 121.92,99.06 net GND
+label / power GND at 157.48,57.15 net GND
+label / power GND at 157.48,102.87 net GND
+label / power GND at 170.18,96.52 net GND
+label / power GND at 177.8,57.15 net GND
+label / power GND at 198.12,49.53 net GND
+label / power GND at 198.12,95.25 net GND
+label / power GND at 210.82,53.34 net GND
+label / power GND at 210.82,91.44 net GND
+label / power GND at 210.82,99.06 net GND
+label / power GND at 246.38,57.15 net GND
+label / power GND at 287.02,49.53 net GND
+label / power GND at 287.02,95.25 net GND
+label / power GND at 299.72,53.34 net GND
+label / power GND at 335.28,57.15 net GND
+label / power GND at 375.92,49.53 net GND
+nc / at 210.82,38.1 pin U2 2
+nc / at 210.82,40.64 pin U2 3
+net +3V3 class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net +5V kind power
+net /MID_BUFFERED class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /MID_BUFFERED kind named
+net /MID_LIMIT class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /MID_LIMIT kind named
+net /MID_LOW class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /MID_LOW kind named
+net /MID_SHIFT class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /MID_SHIFT kind named
+net /MID_TAP class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /MID_TAP kind named
+net /OUT_1 class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /OUT_1 kind named
+net /OUT_2 class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /OUT_2 kind named
+net /OUT_3 class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /OUT_3 kind named
+net /OUT_4 class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /OUT_4 kind named
+net /OUT_5 class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /OUT_5 kind named
+net /SENSE_N class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /SENSE_N kind named
+net /SENSE_P class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net /SENSE_P kind named
+net GND class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U2-Rg-Pad2) class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net unconnected-(U2-Rg-Pad2) kind unconnected
+net unconnected-(U2-Rg-Pad3) class = Default @ sch ana-5_reference_divider.kicad_sch note "effective net class"
+net unconnected-(U2-Rg-Pad3) kind unconnected
+part C1 field Value = 4.7u @ sch ana-5_reference_divider.kicad_sch
+part C1 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part C1 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part C1 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part C1 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-00000000001d line 196 at 177.8,53.34 rot 0
+part C1 value = text 4.7u @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part J1 field Value = Shunt @ sch ana-5_reference_divider.kicad_sch
+part J1 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part J1 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part J1 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part J1 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-0000000000b8 line 551 at 132.08,137.16 rot 0
+part J1 value = text Shunt @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch ana-5_reference_divider.kicad_sch
+part R1 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R1 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R1 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000011 line 164 at 157.48,38.1 rot 0
+part R1 value = text 10k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch ana-5_reference_divider.kicad_sch
+part R2 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R2 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R2 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000017 line 180 at 157.48,53.34 rot 0
+part R2 value = text 10k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R3 field Value = 100k @ sch ana-5_reference_divider.kicad_sch
+part R3 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R3 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R3 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000023 line 212 at 198.12,45.72 rot 0
+part R3 value = text 100k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R4 field Value = 1k @ sch ana-5_reference_divider.kicad_sch
+part R4 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R4 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R4 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-00000000003d line 263 at 246.38,38.1 rot 0
+part R4 value = text 1k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R5 field Value = 1k @ sch ana-5_reference_divider.kicad_sch
+part R5 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R5 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R5 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R5 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000043 line 279 at 246.38,53.34 rot 0
+part R5 value = text 1k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R6 field Value = 100k @ sch ana-5_reference_divider.kicad_sch
+part R6 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R6 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R6 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R6 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000049 line 295 at 287.02,45.72 rot 0
+part R6 value = text 100k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R7 field Value = 100 @ sch ana-5_reference_divider.kicad_sch
+part R7 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R7 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R7 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R7 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-00000000005f line 342 at 335.28,38.1 rot 0
+part R7 value = text 100 @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R8 field Value = 100 @ sch ana-5_reference_divider.kicad_sch
+part R8 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R8 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R8 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R8 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000065 line 358 at 335.28,53.34 rot 0
+part R8 value = text 100 @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R9 field Value = 100k @ sch ana-5_reference_divider.kicad_sch
+part R9 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R9 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R9 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R9 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-00000000006b line 374 at 375.92,45.72 rot 0
+part R9 value = text 100k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R10 field Value = 10k @ sch ana-5_reference_divider.kicad_sch
+part R10 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R10 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R10 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R10 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000081 line 421 at 157.48,83.82 rot 0
+part R10 value = text 10k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R11 field Value = 10k @ sch ana-5_reference_divider.kicad_sch
+part R11 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R11 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R11 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R11 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000087 line 437 at 157.48,99.06 rot 0
+part R11 value = text 10k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R12 field Value = 100k @ sch ana-5_reference_divider.kicad_sch
+part R12 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R12 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R12 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R12 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-00000000009a line 481 at 198.12,91.44 rot 0
+part R12 value = text 100k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part R13 field Value = 100k @ sch ana-5_reference_divider.kicad_sch
+part R13 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part R13 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part R13 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part R13 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-0000000000b1 line 534 at 287.02,91.44 rot 0
+part R13 value = text 100k @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part U1 field Value = INA199A1DCKR @ sch ana-5_reference_divider.kicad_sch
+part U1 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part U1 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part U1 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part U1 lib Amplifier_Current:INA199 sheet / symbol Amplifier_Current:INA199
+part U1 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000002 line 134 at 132.08,45.72 rot 0
+part U1 value = text INA199A1DCKR @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part U2 field Value = INA826AIDR @ sch ana-5_reference_divider.kicad_sch
+part U2 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part U2 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part U2 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part U2 lib Amplifier_Instrumentation:INA826 sheet / symbol Amplifier_Instrumentation:INA826
+part U2 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-00000000002a line 229 at 220.98,45.72 rot 0
+part U2 value = text INA826AIDR @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part U3 field Value = INA199A1DCKR @ sch ana-5_reference_divider.kicad_sch
+part U3 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part U3 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part U3 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part U3 lib Amplifier_Current:INA199 sheet / symbol Amplifier_Current:INA199
+part U3 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000050 line 312 at 309.88,45.72 rot 0
+part U3 value = text INA199A1DCKR @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part U4 field Value = INA199A1DCKR @ sch ana-5_reference_divider.kicad_sch
+part U4 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part U4 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part U4 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part U4 lib Amplifier_Current:INA199 sheet / symbol Amplifier_Current:INA199
+part U4 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-000000000072 line 391 at 132.08,91.44 rot 0
+part U4 value = text INA199A1DCKR @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part U5 field Value = LMV321 @ sch ana-5_reference_divider.kicad_sch
+part U5 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part U5 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part U5 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part U5 lib Amplifier_Operational:LMV321 sheet / symbol Amplifier_Operational:LMV321
+part U5 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-00000000008d line 453 at 180.34,91.44 rot 0
+part U5 value = text LMV321 @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+part U6 field Value = INA199A1DCKR @ sch ana-5_reference_divider.kicad_sch
+part U6 flag dnp = no @ sch ana-5_reference_divider.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ana-5_reference_divider.kicad_sch
+part U6 flag in_bom = yes @ sch ana-5_reference_divider.kicad_sch
+part U6 flag on_board = yes @ sch ana-5_reference_divider.kicad_sch
+part U6 lib Amplifier_Current:INA199 sheet / symbol Amplifier_Current:INA199
+part U6 unit 1 sheet / uuid 5b1e3a05-0000-4000-8000-0000000000a1 line 498 at 220.98,91.44 rot 0
+part U6 value = text INA199A1DCKR @ sch ana-5_reference_divider.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /MID_SHIFT
+pin C1 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /SENSE_P
+pin J1 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /SENSE_N
+pin J1 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R1 2 name "" unit 1 net /MID_SHIFT
+pin R1 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R2 1 name "" unit 1 net /MID_SHIFT
+pin R2 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R3 1 name "" unit 1 net /OUT_1
+pin R3 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R4 2 name "" unit 1 net /MID_LIMIT
+pin R4 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R5 1 name "" unit 1 net /MID_LIMIT
+pin R5 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R6 1 name "" unit 1 net /OUT_2
+pin R6 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R7 2 name "" unit 1 net /MID_LOW
+pin R7 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R8 1 name "" unit 1 net /MID_LOW
+pin R8 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R8 2 name "" unit 1 net GND
+pin R8 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R9 1 name "" unit 1 net /OUT_3
+pin R9 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R9 2 name "" unit 1 net GND
+pin R9 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R10 1 name "" unit 1 net +3V3
+pin R10 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R10 2 name "" unit 1 net /MID_TAP
+pin R10 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R11 1 name "" unit 1 net /MID_TAP
+pin R11 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R11 2 name "" unit 1 net GND
+pin R11 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R12 1 name "" unit 1 net /OUT_4
+pin R12 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R12 2 name "" unit 1 net GND
+pin R12 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R13 1 name "" unit 1 net /OUT_5
+pin R13 1 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin R13 2 name "" unit 1 net GND
+pin R13 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin U1 1 name REF unit 1 net /MID_SHIFT
+pin U1 1 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U1 3 name V+ unit 1 net +5V
+pin U1 3 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U1 4 name IN+ unit 1 net /SENSE_P
+pin U1 4 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U1 5 name IN- unit 1 net /SENSE_N
+pin U1 5 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U1 6 name OUT unit 1 net /OUT_1
+pin U1 6 type = output @ sch ana-5_reference_divider.kicad_sch
+pin U2 1 name - unit 1 net /SENSE_N
+pin U2 1 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U2 2 name Rg unit 1 nc net unconnected-(U2-Rg-Pad2)
+pin U2 2 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin U2 3 name Rg unit 1 nc net unconnected-(U2-Rg-Pad3)
+pin U2 3 type = passive @ sch ana-5_reference_divider.kicad_sch
+pin U2 4 name + unit 1 net /SENSE_P
+pin U2 4 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U2 5 name V- unit 1 net GND
+pin U2 5 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U2 6 name REF unit 1 net /MID_LIMIT
+pin U2 6 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U2 7 name "" unit 1 net /OUT_2
+pin U2 7 type = output @ sch ana-5_reference_divider.kicad_sch
+pin U2 8 name V+ unit 1 net +5V
+pin U2 8 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U3 1 name REF unit 1 net /MID_LOW
+pin U3 1 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U3 3 name V+ unit 1 net +5V
+pin U3 3 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U3 4 name IN+ unit 1 net /SENSE_P
+pin U3 4 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U3 5 name IN- unit 1 net /SENSE_N
+pin U3 5 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U3 6 name OUT unit 1 net /OUT_3
+pin U3 6 type = output @ sch ana-5_reference_divider.kicad_sch
+pin U4 1 name REF unit 1 net /MID_BUFFERED
+pin U4 1 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U4 3 name V+ unit 1 net +5V
+pin U4 3 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U4 4 name IN+ unit 1 net /SENSE_P
+pin U4 4 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U4 5 name IN- unit 1 net /SENSE_N
+pin U4 5 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U4 6 name OUT unit 1 net /OUT_4
+pin U4 6 type = output @ sch ana-5_reference_divider.kicad_sch
+pin U5 1 name + unit 1 net /MID_TAP
+pin U5 1 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U5 2 name V- unit 1 net GND
+pin U5 2 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U5 3 name - unit 1 net /MID_BUFFERED
+pin U5 3 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U5 4 name "" unit 1 net /MID_BUFFERED
+pin U5 4 type = output @ sch ana-5_reference_divider.kicad_sch
+pin U5 5 name V+ unit 1 net +3V3
+pin U5 5 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U6 1 name REF unit 1 net GND
+pin U6 1 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U6 3 name V+ unit 1 net +5V
+pin U6 3 type = power_in @ sch ana-5_reference_divider.kicad_sch
+pin U6 4 name IN+ unit 1 net /SENSE_P
+pin U6 4 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U6 5 name IN- unit 1 net /SENSE_N
+pin U6 5 type = input @ sch ana-5_reference_divider.kicad_sch
+pin U6 6 name OUT unit 1 net /OUT_5
+pin U6 6 type = output @ sch ana-5_reference_divider.kicad_sch
+sheet / name "" file ana-5_reference_divider.kicad_sch uuid /
+source file ana-5_reference_divider.kicad_sch
+source tool kicad
+source version 8.0
+symbol Amplifier_Current:INA199 description "Current-sense amplifier"
+symbol Amplifier_Current:INA199 field Description "Current-sense amplifier"
+symbol Amplifier_Current:INA199 field Reference U
+symbol Amplifier_Current:INA199 field Value INA199
+symbol Amplifier_Current:INA199 hash e03e9bcd3de1101b
+symbol Amplifier_Current:INA199 pin 1 unit 1 body 1 name REF type input style line
+symbol Amplifier_Current:INA199 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Amplifier_Current:INA199 pin 3 unit 1 body 1 name V+ type power_in style line
+symbol Amplifier_Current:INA199 pin 4 unit 1 body 1 name IN+ type input style line
+symbol Amplifier_Current:INA199 pin 5 unit 1 body 1 name IN- type input style line
+symbol Amplifier_Current:INA199 pin 6 unit 1 body 1 name OUT type output style line
+symbol Amplifier_Current:INA199 units 1
+symbol Amplifier_Instrumentation:INA826 description "Instrumentation amplifier"
+symbol Amplifier_Instrumentation:INA826 field Description "Instrumentation amplifier"
+symbol Amplifier_Instrumentation:INA826 field Reference U
+symbol Amplifier_Instrumentation:INA826 field Value INA826
+symbol Amplifier_Instrumentation:INA826 hash b6083533756ce415
+symbol Amplifier_Instrumentation:INA826 pin 1 unit 1 body 1 name - type input style line
+symbol Amplifier_Instrumentation:INA826 pin 2 unit 1 body 1 name Rg type passive style line
+symbol Amplifier_Instrumentation:INA826 pin 3 unit 1 body 1 name Rg type passive style line
+symbol Amplifier_Instrumentation:INA826 pin 4 unit 1 body 1 name + type input style line
+symbol Amplifier_Instrumentation:INA826 pin 5 unit 1 body 1 name V- type power_in style line
+symbol Amplifier_Instrumentation:INA826 pin 6 unit 1 body 1 name REF type input style line
+symbol Amplifier_Instrumentation:INA826 pin 7 unit 1 body 1 name "" type output style line
+symbol Amplifier_Instrumentation:INA826 pin 8 unit 1 body 1 name V+ type power_in style line
+symbol Amplifier_Instrumentation:INA826 units 1
+symbol Amplifier_Operational:LMV321 description "Single operational amplifier, rail-to-rail output"
+symbol Amplifier_Operational:LMV321 field Description "Single operational amplifier, rail-to-rail output"
+symbol Amplifier_Operational:LMV321 field Reference U
+symbol Amplifier_Operational:LMV321 field Value LMV321
+symbol Amplifier_Operational:LMV321 hash 3e2e16100c9e7580
+symbol Amplifier_Operational:LMV321 pin 1 unit 1 body 1 name + type input style line
+symbol Amplifier_Operational:LMV321 pin 2 unit 1 body 1 name V- type power_in style line
+symbol Amplifier_Operational:LMV321 pin 3 unit 1 body 1 name - type input style line
+symbol Amplifier_Operational:LMV321 pin 4 unit 1 body 1 name "" type output style line
+symbol Amplifier_Operational:LMV321 pin 5 unit 1 body 1 name V+ type power_in style line
+symbol Amplifier_Operational:LMV321 units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash d7cf7561910e7e08
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash eadd9ac16534473c
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 465e43fc073de719
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -1,0 +1,126 @@
+# What better_erc finds on ana-15_shunt_range.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-15"
+subjects = ["part R1", "part U1"]
+
+[[finding]]
+check = "ANA-15"
+subjects = ["part R2", "part U2"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R1", "part U1"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R2", "part U2"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R3", "part U3"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R4", "part U4"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R4", "part U5"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R6", "part U6"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R7", "part U7"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net +12V", "part R1"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net +12V", "part R2"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net +12V", "part R3"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net +12V", "part R4"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net +12V", "part R6"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net +12V", "part R7"]
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part R3"]
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part R6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ana-15_shunt_range"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J1"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R4", "part R6"]
+
+[[finding]]
+check = "RAIL-19"
+subjects = ["net +3V3", "pin U8.5"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

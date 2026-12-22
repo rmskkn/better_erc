@@ -176,6 +176,12 @@ pub struct Pin {
     /// From power-up until firmware sets it (NET-9)
     pub reset: Option<Fact<ResetState>>,
     pub fail_safe: Option<Fact<bool>>,
+    /// The highest leakage current while the pin reads or is off, A
+    pub leakage: Option<Fact<f64>>,
+    /// The highest current it sinks with its low level still at 0.4 V or less, A
+    pub sink_current: Option<Fact<f64>>,
+    /// The absolute maximum of its output current, A
+    pub current_max: Option<Fact<f64>>,
 }
 
 impl Pin {

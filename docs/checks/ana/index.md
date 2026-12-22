@@ -27,26 +27,26 @@ References used throughout:
 
 | Check | Severity | Status |
 |---|---|---|
-| [`ANA-1` ADC input from a high impedance source without buffer](ana-1.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`ANA-1` ADC input from a high impedance source without buffer](ana-1.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-2` Sensitive signals (ADC, high impedance) next to high speed ones on a part (by pin or ball number)](ana-2.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`ANA-3` Shunt lines to the amplifier without a filter](ana-3.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-4` Current sense resistor straight to ground or power: suggest net ties](ana-4.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`ANA-5` Reference or bias input (REF, VBIAS) fed from a divider: divider impedance vs the pin's input current shifts the reference](ana-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`ANA-5` Reference or bias input (REF, VBIAS) fed from a divider: divider impedance vs the pin's input current shifts the reference](ana-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-6` Op-amp input common-mode range vs the signal: a signal at a rail on a non-rail-to-rail input](ana-6.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`ANA-7` Op-amp output swing vs what the next stage needs: an output expected at 0 V on a single-supply part that stops 50 mV short](ana-7.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`ANA-8` Op-amp input driven beyond its supply with no series resistance: phase reversal on older parts, damage on all](ana-8.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`ANA-9` Op-amp driving a capacitive load (an ADC input, a long line) without an isolation resistor](ana-9.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`ANA-9` Op-amp driving a capacitive load (an ADC input, a long line) without an isolation resistor](ana-9.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-10` Op-amp with no feedback path, or feedback into the non-inverting input (a comparator by accident)](ana-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-11` Unused op-amp channel left floating: wire it as a buffer to mid-rail or ground](ana-11.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-12` Comparator on a slow or noisy signal without hysteresis](ana-12.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`ANA-13` ADC input range exceeded without scaling (a 5 V signal into a 3.3 V ADC) ≈ LVL-10](ana-13.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`ANA-14` Current sense amplifier common-mode rating below the bus it sits on (a 26 V part on 48 V)](ana-14.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`ANA-15` Sense gain times shunt drop saturates below the current that must be measured, or wastes most of the ADC range](ana-15.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`ANA-13` ADC input range exceeded without scaling (a 5 V signal into a 3.3 V ADC) ≈ LVL-10](ana-13.md) | error | <span class="berc-dot berc-done">●</span> done |
+| [`ANA-14` Current sense amplifier common-mode rating below the bus it sits on (a 26 V part on 48 V)](ana-14.md) | error | <span class="berc-dot berc-done">●</span> done |
+| [`ANA-15` Sense gain times shunt drop saturates below the current that must be measured, or wastes most of the ADC range](ana-15.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-16` Gain or filter resistors far outside the sane range for the op-amp (10 Ω loading the output, 10 MΩ against bias current)](ana-16.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`ANA-17` Thermistor or sensor divider referenced to VDD while the ADC uses a separate reference (or the reverse): the ratio drifts with the rail](ana-17.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`ANA-17` Thermistor or sensor divider referenced to VDD while the ADC uses a separate reference (or the reverse): the ratio drifts with the rail](ana-17.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-18` No anti-aliasing filter before an ADC on a noisy or fast source](ana-18.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`ANA-19` DAC output into a load it cannot drive (low impedance, capacitance) without a buffer](ana-19.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`ANA-20` Analog input (ADC, comparator, op-amp) above VDDA + 0.3 V, also on a 5 V-tolerant pin: tolerance is for the digital input, the analog path has its own diodes ≈ LVL-10, ANA-13](ana-20.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`ANA-20` Analog input (ADC, comparator, op-amp) above VDDA + 0.3 V, also on a 5 V-tolerant pin: tolerance is for the digital input, the analog path has its own diodes ≈ LVL-10, ≈ ANA-13](ana-20.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-21` AC-coupled (or transformer-coupled) amplifier input with no DC return path for the bias current: the coupling capacitor charges until the amplifier saturates, hours later](ana-21.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-22` Mid-rail bias divider without a capacitor to ground: the supply noise rides on the bias](ana-22.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`ANA-23` Sense path from a shunt through a copper trace or a part with high TCR (copper is 3900 ppm/°C), or sense lines taken from the power pads instead of Kelvin points ≈ ANA-4](ana-23.md) | warning | <span class="berc-dot berc-planned">○</span> planned |

@@ -1,0 +1,121 @@
+# What better_erc finds on io-2_switch_selects.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board io-2_switch_selects"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J6"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J7"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J8"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J9"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U10", "part U2", "part U9"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VIO_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VIO_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VIO_C"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-2"
+subjects = ["net /SEL_LOOSE", "pin U3.3"]
+
+[[finding]]
+check = "IO-2"
+subjects = ["net /USB_SEL", "pin U7.3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /OFF", "pin U6.4"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VIO_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VIO_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VIO_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

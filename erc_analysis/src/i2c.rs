@@ -526,10 +526,10 @@ fn collapse_underscores(s: &str) -> String {
     out
 }
 
-struct UnionFind(Vec<usize>);
+pub(crate) struct UnionFind(Vec<usize>);
 
 impl UnionFind {
-    fn new(n: usize) -> UnionFind {
+    pub(crate) fn new(n: usize) -> UnionFind {
         UnionFind((0..n).collect())
     }
 
@@ -542,13 +542,13 @@ impl UnionFind {
         r
     }
 
-    fn join(&mut self, a: usize, b: usize) {
+    pub(crate) fn join(&mut self, a: usize, b: usize) {
         let (ra, rb) = (self.root(a), self.root(b));
         self.0[ra.max(rb)] = ra.min(rb);
     }
 
     /// The sets, each ordered, in order of their smallest member
-    fn sets(&mut self) -> Vec<BTreeSet<usize>> {
+    pub(crate) fn sets(&mut self) -> Vec<BTreeSet<usize>> {
         let mut by_root: BTreeMap<usize, BTreeSet<usize>> = BTreeMap::new();
         for i in 0..self.0.len() {
             let r = self.root(i);

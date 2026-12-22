@@ -1,0 +1,11 @@
+[docs]
+PMEG60T30ELR = "Nexperia PMEG60T30ELR, 1 April 2023"
+
+[[part]]
+name = "PMEG60T30ELR"
+match = ["PMEG60T30ELR*"]
+
+[part.figures]
+forward_voltage = { typ = 0.55, max = 0.62, doc = "PMEG60T30ELR table 1 p. 1, 3 A, 25 °C" }
+forward_current_max = { max = 3.0, doc = "PMEG60T30ELR table 5 p. 2, average" }
+reverse_voltage_max = { max = 60.0, doc = "PMEG60T30ELR table 5 p. 2" }

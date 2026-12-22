@@ -1,0 +1,153 @@
+# What better_erc finds on ser-6_device_left_out.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ser-6_device_left_out"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /CS_2", "net /CS_3", "net /CS_4", "net /CS_7", "net /CS_SENSOR", "net /SPI_SCK"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /CS_5", "net /SPI_CLK"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /SPI_CLK", "pin U5.6"]
+
+[[finding]]
+check = "LOGIC-3"
+subjects = ["net /SPI_SCK", "part U1"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /CS_2", "part U2"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /CS_5", "part U5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_2", "pin U2.1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS_5", "pin U5.1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-6"
+subjects = ["pin U4.4"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-6"
+subjects = ["pin U5.6"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-6"
+subjects = ["pin U6.1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +3V3", "part U2", "pin U2.3"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +3V3", "part U2", "pin U2.7"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +3V3", "part U5", "pin U5.3"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net +3V3", "part U5", "pin U5.7"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.11"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_2"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_4"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_5"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_7"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /CS_SENSOR"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SPI_CLK"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SPI_SCK"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CS_6", "pin U1.11"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SDO_4", "pin U4.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SPI_CLK", "pin U5.6"]

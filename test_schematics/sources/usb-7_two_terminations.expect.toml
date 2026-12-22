@@ -1,0 +1,198 @@
+# What better_erc finds on usb-7_two_terminations.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board usb-7_two_terminations"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /CC1_1", "pin J1.A5", "pin U1.28"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /CC1_5", "pin J5.A5", "pin U5.28"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /CC2_1", "pin J1.B5", "pin U1.27"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /CC2_5", "pin J5.B5", "pin U5.27"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /CC1_7", "part R71", "part R81"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /CC2_7", "part R72", "part R82"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_2", "part J2"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_4", "part J4"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R12", "part R21", "part R23", "part R31", "part R33", "part R41", "part R42", "part R61", "part R62", "part R71", "part R72", "part R81"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U1", "part U5"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["net /CC1_5", "part J5", "pin J5.A5"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["net /CC2_5", "part J5", "pin J5.B5"]
+
+[[finding]]
+check = "USB-7"
+subjects = ["net /CC1_1", "part R11", "part U1"]
+
+[[finding]]
+check = "USB-7"
+subjects = ["net /CC1_2", "part R21", "part R23"]
+
+[[finding]]
+check = "USB-7"
+subjects = ["net /CC1_3", "part R31", "part R33"]
+
+[[finding]]
+check = "USB-7"
+subjects = ["net /CC2_1", "part R12", "part U1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.A6", "pin J1.A7", "pin J1.A8", "pin J1.B6", "pin J1.B7", "pin J1.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J2", "pin J2.A6", "pin J2.A7", "pin J2.A8", "pin J2.B6", "pin J2.B7", "pin J2.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J3", "pin J3.A6", "pin J3.A7", "pin J3.A8", "pin J3.B6", "pin J3.B7", "pin J3.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J4", "pin J4.A6", "pin J4.A7", "pin J4.A8", "pin J4.B6", "pin J4.B7", "pin J4.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J5", "pin J5.A6", "pin J5.A7", "pin J5.A8", "pin J5.B6", "pin J5.B7", "pin J5.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J6", "pin J6.A6", "pin J6.A7", "pin J6.A8", "pin J6.B6", "pin J6.B7", "pin J6.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J7", "pin J7.A6", "pin J7.A7", "pin J7.A8", "pin J7.B6", "pin J7.B7", "pin J7.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J8", "pin J8.A6", "pin J8.A7", "pin J8.A8", "pin J8.B6", "pin J8.B7", "pin J8.B8"]

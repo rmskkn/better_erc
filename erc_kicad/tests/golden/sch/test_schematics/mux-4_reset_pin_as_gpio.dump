@@ -1,0 +1,559 @@
+board mux-4_reset_pin_as_gpio
+label / local +3V3 at 43.18,38.1 net /+3V3
+label / local +3V3 at 43.18,82.55 net /+3V3
+label / local +3V3 at 43.18,127 net /+3V3
+label / local +3V3 at 43.18,172.72 net /+3V3
+label / local +3V3 at 88.9,85.09 net /+3V3
+label / local +3V3 at 119.38,41.91 net /+3V3
+label / local +3V3 at 119.38,86.36 net /+3V3
+label / local +3V3 at 195.58,39.37 net /+3V3
+label / local +3V3 at 195.58,101.6 net /+3V3
+label / local +3V3 at 195.58,146.05 net /+3V3
+label / local +3V3 at 252.73,38.1 net /+3V3
+label / local +3V3 at 278.13,149.86 net /+3V3
+label / local +3V3 at 297.18,105.41 net /+3V3
+label / local CAN_H at 252.73,48.26 net /CAN_H
+label / local CAN_L at 252.73,50.8 net /CAN_L
+label / local CAN_RX at 195.58,49.53 net /CAN_RX
+label / local CAN_RX at 252.73,45.72 net /CAN_RX
+label / local CAN_TX at 252.73,43.18 net /CAN_TX
+label / local CLK_OUT at 43.18,177.8 net /CLK_OUT
+label / local CLK_OUT at 93.98,176.53 net /CLK_OUT
+label / local FLASH_CS at 43.18,87.63 net /FLASH_CS
+label / local FLASH_CS at 88.9,92.71 net /FLASH_CS
+label / local FLASH_CS at 119.38,91.44 net /FLASH_CS
+label / local GND at 43.18,40.64 net /GND
+label / local GND at 43.18,85.09 net /GND
+label / local GND at 43.18,129.54 net /GND
+label / local GND at 43.18,175.26 net /GND
+label / local GND at 88.9,48.26 net /GND
+label / local GND at 93.98,179.07 net /GND
+label / local GND at 114.3,129.54 net /GND
+label / local GND at 119.38,44.45 net /GND
+label / local GND at 119.38,88.9 net /GND
+label / local GND at 195.58,41.91 net /GND
+label / local GND at 195.58,104.14 net /GND
+label / local GND at 195.58,148.59 net /GND
+label / local GND at 247.65,111.76 net /GND
+label / local GND at 247.65,156.21 net /GND
+label / local GND at 252.73,40.64 net /GND
+label / local GND at 266.7,111.76 net /GND
+label / local GND at 278.13,152.4 net /GND
+label / local GND at 297.18,107.95 net /GND
+label / local HUB2_RESET at 195.58,158.75 net /HUB2_RESET
+label / local HUB2_RESET at 247.65,148.59 net /HUB2_RESET
+label / local HUB2_RESET at 278.13,154.94 net /HUB2_RESET
+label / local HUB_RESET at 43.18,43.18 net /HUB_RESET
+label / local HUB_RESET at 88.9,40.64 net /HUB_RESET
+label / local HUB_RESET at 119.38,46.99 net /HUB_RESET
+label / local LED_A at 88.9,137.16 net /LED_A
+label / local LED_A at 114.3,137.16 net /LED_A
+label / local NRST at 195.58,106.68 net /NRST
+label / local NRST at 247.65,104.14 net /NRST
+label / local NRST at 266.7,104.14 net /NRST
+label / local NRST at 297.18,110.49 net /NRST
+label / local STATUS at 43.18,132.08 net /STATUS
+label / local STATUS at 88.9,129.54 net /STATUS
+net /+3V3 class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /CAN_H class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /CAN_H kind named
+net /CAN_L class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /CAN_L kind named
+net /CAN_RX class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /CAN_RX kind named
+net /CAN_TX class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /CAN_TX kind named
+net /CLK_OUT class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /CLK_OUT kind named
+net /FLASH_CS class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /FLASH_CS kind named
+net /GND class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /GND kind named
+net /HUB2_RESET class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /HUB2_RESET kind named
+net /HUB_RESET class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /HUB_RESET kind named
+net /LED_A class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /LED_A kind named
+net /NRST class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /NRST kind named
+net /STATUS class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net /STATUS kind named
+net unconnected-(U1-PA13-Pad35) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U1-PA13-Pad35) kind unconnected
+net unconnected-(U1-PA14-Pad36) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U1-PA14-Pad36) kind unconnected
+net unconnected-(U1-PC6-Pad30) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U1-PC6-Pad30) kind unconnected
+net unconnected-(U2-PA13-Pad35) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U2-PA13-Pad35) kind unconnected
+net unconnected-(U2-PA14-Pad36) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U2-PA14-Pad36) kind unconnected
+net unconnected-(U2-PC6-Pad30) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U2-PC6-Pad30) kind unconnected
+net unconnected-(U3-PA13-Pad35) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U3-PA13-Pad35) kind unconnected
+net unconnected-(U3-PA14-Pad36) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U3-PA14-Pad36) kind unconnected
+net unconnected-(U3-PC6-Pad30) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U3-PC6-Pad30) kind unconnected
+net unconnected-(U4-PA13-SWDIO-Pad49) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U4-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U4-PB8-BOOT0-Pad61) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U4-PB8-BOOT0-Pad61) kind unconnected
+net unconnected-(U5-PA13-SWDIO-Pad49) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U5-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U5-PG10-NRST-Pad7) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U5-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U6-PA13-SWDIO-Pad35) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U6-PA13-SWDIO-Pad35) kind unconnected
+net unconnected-(U6-PA14-BOOT0-Pad36) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U6-PA14-BOOT0-Pad36) kind unconnected
+net unconnected-(U6-PC6-Pad30) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U6-PC6-Pad30) kind unconnected
+net unconnected-(U7-PA13-Pad35) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U7-PA13-Pad35) kind unconnected
+net unconnected-(U7-PA14-Pad36) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U7-PA14-Pad36) kind unconnected
+net unconnected-(U7-PF2-Pad10) class = Default @ sch mux-4_reset_pin_as_gpio.kicad_sch note "effective net class"
+net unconnected-(U7-PF2-Pad10) kind unconnected
+part C1 field Description = Capacitor @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part C1 field Value = 100n @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part C1 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part C1 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part C1 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part C1 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 4d580070-0000-4000-8000-000000000000 line 388 at 247.65,107.95 rot 0
+part C1 value = text 100n @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part D1 field Description = "Light emitting diode" @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part D1 field Value = LED @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part D1 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part D1 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part D1 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part D1 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part D1 lib Device:LED sheet / symbol Device:LED
+part D1 unit 1 sheet / uuid 4d58003d-0000-4000-8000-000000000000 line 314 at 114.3,133.35 rot 0
+part D1 value = text LED @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part J1 field Description = "Generic connector, single row" @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part J1 field Value = Conn_01x02 @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part J1 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part J1 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part J1 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part J1 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 4d58004b-0000-4000-8000-000000000000 line 337 at 114.3,177.8 rot 0
+part J1 value = text Conn_01x02 @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R1 field Value = 10k @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R1 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R1 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R1 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R1 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 4d58000c-0000-4000-8000-000000000000 line 234 at 88.9,44.45 rot 0
+part R1 value = text 10k @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R2 field Value = 10k @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R2 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R2 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R2 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R2 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 4d580022-0000-4000-8000-000000000000 line 269 at 88.9,88.9 rot 0
+part R2 value = text 10k @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R3 field Value = 330 @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R3 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R3 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R3 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R3 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 4d580038-0000-4000-8000-000000000000 line 304 at 88.9,133.35 rot 0
+part R3 value = text 330 @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R4 field Value = 10k @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R4 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R4 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R4 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R4 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 4d58008b-0000-4000-8000-000000000000 line 433 at 247.65,152.4 rot 0
+part R4 value = text 10k @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part SW1 field Description = "Push button switch" @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part SW1 field Value = SW_Push @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part SW1 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part SW1 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part SW1 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid 4d580075-0000-4000-8000-000000000000 line 398 at 266.7,107.95 rot 0
+part SW1 value = text SW_Push @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U1 field Value = STM32G0B1CETx @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U1 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U1 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U1 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U1 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U1 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U1 unit 1 sheet / uuid 4d580002-0000-4000-8000-000000000000 line 220 at 63.5,44.45 rot 0
+part U1 value = text STM32G0B1CETx @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U2 field Description = Microcontroller @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U2 field Value = STM32G0B1CETx @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U2 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U2 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U2 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U2 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U2 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U2 unit 1 sheet / uuid 4d580018-0000-4000-8000-000000000000 line 255 at 63.5,88.9 rot 0
+part U2 value = text STM32G0B1CETx @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U3 field Description = Microcontroller @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U3 field Value = STM32G0B1CETx @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U3 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U3 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U3 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U3 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U3 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U3 unit 1 sheet / uuid 4d58002e-0000-4000-8000-000000000000 line 290 at 63.5,133.35 rot 0
+part U3 value = text STM32G0B1CETx @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U4 field Description = Microcontroller @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U4 field Value = STM32G474RETx @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U4 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U4 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U4 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U4 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U4 lib MCU_Fixture:G4_NAMED sheet / symbol MCU_Fixture:G4_NAMED
+part U4 unit 1 sheet / uuid 4d580042-0000-4000-8000-000000000000 line 324 at 63.5,177.8 rot 0
+part U4 value = text STM32G474RETx @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U5 field Description = Microcontroller @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U5 field Value = STM32G474RETx @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U5 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U5 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U5 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U5 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U5 lib MCU_Fixture:G4_NAMED sheet / symbol MCU_Fixture:G4_NAMED
+part U5 unit 1 sheet / uuid 4d580050-0000-4000-8000-000000000000 line 347 at 215.9,44.45 rot 0
+part U5 value = text STM32G474RETx @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U6 field Description = Microcontroller @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U6 field Value = STM32G0B1CETx @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U6 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U6 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U6 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U6 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U6 lib MCU_Fixture:G0_NAMED sheet / symbol MCU_Fixture:G0_NAMED
+part U6 unit 1 sheet / uuid 4d580066-0000-4000-8000-000000000000 line 374 at 215.9,107.95 rot 0
+part U6 value = text STM32G0B1CETx @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U7 field Description = Microcontroller @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U7 field Value = STM32G0B1CETx @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U7 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U7 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U7 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U7 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U7 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U7 unit 1 sheet / uuid 4d580081-0000-4000-8000-000000000000 line 419 at 215.9,152.4 rot 0
+part U7 value = text STM32G0B1CETx @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U8 field Description = "USB 2.0 hub controller" @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U8 field Value = HUB @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U8 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U8 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U8 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U8 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U8 lib Interface_USB:HUB sheet / symbol Interface_USB:HUB
+part U8 unit 1 sheet / uuid 4d580011-0000-4000-8000-000000000000 line 244 at 139.7,44.45 rot 0
+part U8 value = text HUB @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U9 field Description = "SPI NOR flash memory" @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U9 field Value = SPI_NOR @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U9 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U9 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U9 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U9 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U9 lib Memory_Flash:SPI_NOR sheet / symbol Memory_Flash:SPI_NOR
+part U9 unit 1 sheet / uuid 4d580027-0000-4000-8000-000000000000 line 279 at 139.7,88.9 rot 0
+part U9 value = text SPI_NOR @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U10 field Description = "High-speed CAN transceiver" @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U10 field Value = CAN_PHY @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U10 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U10 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U10 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U10 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U10 lib Interface_CAN_LIN:CAN_PHY sheet / symbol Interface_CAN_LIN:CAN_PHY
+part U10 unit 1 sheet / uuid 4d580059-0000-4000-8000-000000000000 line 360 at 273.05,44.45 rot 0
+part U10 value = text CAN_PHY @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U11 field Description = "USB 2.0 hub controller" @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U11 field Value = HUB @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U11 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U11 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U11 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U11 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U11 lib Interface_USB:HUB sheet / symbol Interface_USB:HUB
+part U11 unit 1 sheet / uuid 4d58007a-0000-4000-8000-000000000000 line 408 at 317.5,107.95 rot 0
+part U11 value = text HUB @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+part U12 field Description = "USB 2.0 hub controller" @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U12 field Value = HUB @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U12 flag dnp = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U12 flag exclude_from_sim = no @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U12 flag in_bom = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U12 flag on_board = yes @ sch mux-4_reset_pin_as_gpio.kicad_sch
+part U12 lib Interface_USB:HUB sheet / symbol Interface_USB:HUB
+part U12 unit 1 sheet / uuid 4d580090-0000-4000-8000-000000000000 line 443 at 298.45,152.4 rot 0
+part U12 value = text HUB @ sch mux-4_reset_pin_as_gpio.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /NRST
+pin C1 1 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin C1 2 name "" unit 1 net /GND
+pin C1 2 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin D1 1 name K unit 1 net /GND
+pin D1 1 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin D1 2 name A unit 1 net /LED_A
+pin D1 2 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /CLK_OUT
+pin J1 1 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /GND
+pin J1 2 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin R1 1 name "" unit 1 net /HUB_RESET
+pin R1 1 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin R1 2 name "" unit 1 net /GND
+pin R1 2 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin R2 1 name "" unit 1 net /+3V3
+pin R2 1 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin R2 2 name "" unit 1 net /FLASH_CS
+pin R2 2 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin R3 1 name "" unit 1 net /STATUS
+pin R3 1 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin R3 2 name "" unit 1 net /LED_A
+pin R3 2 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin R4 1 name "" unit 1 net /HUB2_RESET
+pin R4 1 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin R4 2 name "" unit 1 net /GND
+pin R4 2 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin SW1 1 name "" unit 1 net /NRST
+pin SW1 1 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin SW1 2 name "" unit 1 net /GND
+pin SW1 2 type = passive @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U1 6 name VDD unit 1 net /+3V3
+pin U1 6 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U1 7 name VSS unit 1 net /GND
+pin U1 7 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U1 10 name PF2 unit 1 net /HUB_RESET
+pin U1 10 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U1 30 name PC6 unit 1 net unconnected-(U1-PC6-Pad30)
+pin U1 30 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U1 35 name PA13 unit 1 net unconnected-(U1-PA13-Pad35)
+pin U1 35 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U1 36 name PA14 unit 1 net unconnected-(U1-PA14-Pad36)
+pin U1 36 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U2 6 name VDD unit 1 net /+3V3
+pin U2 6 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U2 7 name VSS unit 1 net /GND
+pin U2 7 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U2 10 name PF2 unit 1 net /FLASH_CS
+pin U2 10 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U2 30 name PC6 unit 1 net unconnected-(U2-PC6-Pad30)
+pin U2 30 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U2 35 name PA13 unit 1 net unconnected-(U2-PA13-Pad35)
+pin U2 35 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U2 36 name PA14 unit 1 net unconnected-(U2-PA14-Pad36)
+pin U2 36 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U3 6 name VDD unit 1 net /+3V3
+pin U3 6 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U3 7 name VSS unit 1 net /GND
+pin U3 7 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U3 10 name PF2 unit 1 net /STATUS
+pin U3 10 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U3 30 name PC6 unit 1 net unconnected-(U3-PC6-Pad30)
+pin U3 30 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U3 35 name PA13 unit 1 net unconnected-(U3-PA13-Pad35)
+pin U3 35 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U3 36 name PA14 unit 1 net unconnected-(U3-PA14-Pad36)
+pin U3 36 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U4 7 name PG10-NRST unit 1 alt PG10-NRST/RCC_MCO net /CLK_OUT
+pin U4 7 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U4 15 name VSS unit 1 net /GND
+pin U4 15 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U4 16 name VDD unit 1 net /+3V3
+pin U4 16 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U4 49 name PA13-SWDIO unit 1 net unconnected-(U4-PA13-SWDIO-Pad49)
+pin U4 49 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U4 61 name PB8-BOOT0 unit 1 net unconnected-(U4-PB8-BOOT0-Pad61)
+pin U4 61 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U5 7 name PG10-NRST unit 1 net unconnected-(U5-PG10-NRST-Pad7)
+pin U5 7 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U5 15 name VSS unit 1 net /GND
+pin U5 15 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U5 16 name VDD unit 1 net /+3V3
+pin U5 16 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U5 49 name PA13-SWDIO unit 1 net unconnected-(U5-PA13-SWDIO-Pad49)
+pin U5 49 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U5 61 name PB8-BOOT0 unit 1 net /CAN_RX
+pin U5 61 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U6 6 name VDD unit 1 net /+3V3
+pin U6 6 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U6 7 name VSS unit 1 net /GND
+pin U6 7 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U6 10 name PF2-NRST unit 1 net /NRST
+pin U6 10 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U6 30 name PC6 unit 1 net unconnected-(U6-PC6-Pad30)
+pin U6 30 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U6 35 name PA13-SWDIO unit 1 net unconnected-(U6-PA13-SWDIO-Pad35)
+pin U6 35 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U6 36 name PA14-BOOT0 unit 1 net unconnected-(U6-PA14-BOOT0-Pad36)
+pin U6 36 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U7 6 name VDD unit 1 net /+3V3
+pin U7 6 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U7 7 name VSS unit 1 net /GND
+pin U7 7 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U7 10 name PF2 unit 1 net unconnected-(U7-PF2-Pad10)
+pin U7 10 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U7 30 name PC6 unit 1 net /HUB2_RESET
+pin U7 30 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U7 35 name PA13 unit 1 net unconnected-(U7-PA13-Pad35)
+pin U7 35 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U7 36 name PA14 unit 1 net unconnected-(U7-PA14-Pad36)
+pin U7 36 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U8 5 name VDD33 unit 1 net /+3V3
+pin U8 5 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U8 26 name RESET_N unit 1 net /HUB_RESET
+pin U8 26 type = input @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U8 37 name VSS unit 1 net /GND
+pin U8 37 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U9 1 name ~{CS} unit 1 net /FLASH_CS
+pin U9 1 type = input @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U9 4 name GND unit 1 net /GND
+pin U9 4 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U9 8 name VCC unit 1 net /+3V3
+pin U9 8 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U10 1 name TXD unit 1 net /CAN_TX
+pin U10 1 type = input @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U10 2 name GND unit 1 net /GND
+pin U10 2 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U10 3 name VCC unit 1 net /+3V3
+pin U10 3 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U10 4 name RXD unit 1 net /CAN_RX
+pin U10 4 type = output @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U10 6 name CANL unit 1 net /CAN_L
+pin U10 6 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U10 7 name CANH unit 1 net /CAN_H
+pin U10 7 type = bidirectional @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U11 5 name VDD33 unit 1 net /+3V3
+pin U11 5 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U11 26 name RESET_N unit 1 net /NRST
+pin U11 26 type = input @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U11 37 name VSS unit 1 net /GND
+pin U11 37 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U12 5 name VDD33 unit 1 net /+3V3
+pin U12 5 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U12 26 name RESET_N unit 1 net /HUB2_RESET
+pin U12 26 type = input @ sch mux-4_reset_pin_as_gpio.kicad_sch
+pin U12 37 name VSS unit 1 net /GND
+pin U12 37 type = power_in @ sch mux-4_reset_pin_as_gpio.kicad_sch
+sheet / name "" file mux-4_reset_pin_as_gpio.kicad_sch uuid /
+source file mux-4_reset_pin_as_gpio.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 92c91f30b31bcb77
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description Capacitor
+symbol Device:C field Description Capacitor
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 8bb71927b3a9326e
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:LED description "Light emitting diode"
+symbol Device:LED field Description "Light emitting diode"
+symbol Device:LED field Reference D
+symbol Device:LED field Value LED
+symbol Device:LED hash c4732379a7696cb3
+symbol Device:LED pin 1 unit 1 body 1 name K type passive style line
+symbol Device:LED pin 2 unit 1 body 1 name A type passive style line
+symbol Device:LED units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_CAN_LIN:CAN_PHY description "High-speed CAN transceiver"
+symbol Interface_CAN_LIN:CAN_PHY field Description "High-speed CAN transceiver"
+symbol Interface_CAN_LIN:CAN_PHY field Reference U
+symbol Interface_CAN_LIN:CAN_PHY field Value CAN_PHY
+symbol Interface_CAN_LIN:CAN_PHY hash ef38fb2e258a41a8
+symbol Interface_CAN_LIN:CAN_PHY pin 1 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:CAN_PHY pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:CAN_PHY pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:CAN_PHY pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:CAN_PHY pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:CAN_PHY pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:CAN_PHY units 1
+symbol Interface_USB:HUB description "USB 2.0 hub controller"
+symbol Interface_USB:HUB field Description "USB 2.0 hub controller"
+symbol Interface_USB:HUB field Reference U
+symbol Interface_USB:HUB field Value HUB
+symbol Interface_USB:HUB hash ca34ea7621a87294
+symbol Interface_USB:HUB pin 5 unit 1 body 1 name VDD33 type power_in style line
+symbol Interface_USB:HUB pin 26 unit 1 body 1 name RESET_N type input style line
+symbol Interface_USB:HUB pin 37 unit 1 body 1 name VSS type power_in style line
+symbol Interface_USB:HUB units 1
+symbol MCU_Fixture:G0 description Microcontroller
+symbol MCU_Fixture:G0 field Description Microcontroller
+symbol MCU_Fixture:G0 field Reference U
+symbol MCU_Fixture:G0 field Value G0
+symbol MCU_Fixture:G0 hash 150eb1aebde45c36
+symbol MCU_Fixture:G0 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G0 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G0 pin 10 unit 1 body 1 name PF2 type bidirectional style line
+symbol MCU_Fixture:G0 pin 30 unit 1 body 1 name PC6 type bidirectional style line
+symbol MCU_Fixture:G0 pin 35 unit 1 body 1 name PA13 type bidirectional style line
+symbol MCU_Fixture:G0 pin 36 unit 1 body 1 name PA14 type bidirectional style line
+symbol MCU_Fixture:G0 units 1
+symbol MCU_Fixture:G0_NAMED description Microcontroller
+symbol MCU_Fixture:G0_NAMED field Description Microcontroller
+symbol MCU_Fixture:G0_NAMED field Reference U
+symbol MCU_Fixture:G0_NAMED field Value G0_NAMED
+symbol MCU_Fixture:G0_NAMED hash 2eea747be3bcd25a
+symbol MCU_Fixture:G0_NAMED pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G0_NAMED pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G0_NAMED pin 10 unit 1 body 1 name PF2-NRST type bidirectional style line
+symbol MCU_Fixture:G0_NAMED pin 30 unit 1 body 1 name PC6 type bidirectional style line
+symbol MCU_Fixture:G0_NAMED pin 35 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G0_NAMED pin 36 unit 1 body 1 name PA14-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G0_NAMED units 1
+symbol MCU_Fixture:G4_NAMED description Microcontroller
+symbol MCU_Fixture:G4_NAMED field Description Microcontroller
+symbol MCU_Fixture:G4_NAMED field Reference U
+symbol MCU_Fixture:G4_NAMED field Value G4_NAMED
+symbol MCU_Fixture:G4_NAMED hash df4e94e4e1f28b98
+symbol MCU_Fixture:G4_NAMED pin 7 unit 1 body 1 alt PG10-NRST/PP type bidirectional style line
+symbol MCU_Fixture:G4_NAMED pin 7 unit 1 body 1 alt PG10-NRST/RCC_MCO type bidirectional style line
+symbol MCU_Fixture:G4_NAMED pin 7 unit 1 body 1 name PG10-NRST type bidirectional style line
+symbol MCU_Fixture:G4_NAMED pin 15 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G4_NAMED pin 16 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G4_NAMED pin 49 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G4_NAMED pin 61 unit 1 body 1 name PB8-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G4_NAMED units 1
+symbol Memory_Flash:SPI_NOR description "SPI NOR flash memory"
+symbol Memory_Flash:SPI_NOR field Description "SPI NOR flash memory"
+symbol Memory_Flash:SPI_NOR field Reference U
+symbol Memory_Flash:SPI_NOR field Value SPI_NOR
+symbol Memory_Flash:SPI_NOR hash 6a08fb628029ab98
+symbol Memory_Flash:SPI_NOR pin 1 unit 1 body 1 name ~{CS} type input style line
+symbol Memory_Flash:SPI_NOR pin 4 unit 1 body 1 name GND type power_in style line
+symbol Memory_Flash:SPI_NOR pin 8 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:SPI_NOR units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 3694b3651a7123e3
+symbol Switch:SW_Push pin 1 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push units 1

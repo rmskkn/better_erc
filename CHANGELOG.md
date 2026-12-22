@@ -11,9 +11,85 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- `CFG-5`: Figures for more regulators.
+- `CFG-5`: I2C addresses by strap in the part database.
+- `NET-12`: Reset, boot and debug roles of STM32 and RP2350 pins.
+- `ANA-1`: ADC pins behind a divider with more source resistance than the ADC converts from.
+- `ANA-5`: Amplifier reference pins fed from an unbuffered divider.
+- `ANA-9`: Amplifier output with more load capacitance than its datasheet allows.
+- `ANA-13`: ADC inputs whose highest voltage is above the ADC's full scale.
+- `ANA-14`: Current-sense amplifier on a net above its common-mode limit.
+- `ANA-15`: Shunt and gain that saturate below the stated current or use little of the ADC range.
+- `ANA-17`: Thermistor or potentiometer fed from another supply than the ADC's reference.
+- `ANA-20`: Analog inputs above their rating with no clamp.
+- `BAT-1`: Rechargeable lithium cells without a protector; `BAT-1.pack` states whether packs protect themselves.
+- `BAT-2`: Charger thermistor pin left open, tied to a rail or ground, or with the wrong resistor.
+- `BAT-3`: Charger without power path whose battery net also supplies a regulator or MCU.
+- `BAT-6`: Regulators that run a lithium battery below its cut-off.
+- `BOOT-1`: BOOT0 pin that nothing holds at reset.
+- `BOOT-3`: Boot pin whose resistors start the bootloader instead of the flash.
+- `DBG-19`: Debug header whose VTref is missing, behind a resistor or on another rail.
+- `DBG-21`: JTAG inputs that float by the datasheet and have no pull.
+- `DBG-22`: SWDIO and SWCLK without a pull on parts that have none inside.
+- `ETH-4`: PHY address straps that nothing sets, equal addresses on one MDIO bus, addresses with a special meaning.
+- `ETH-5`: Cable-side centre taps and unused pairs left open or terminated wrongly.
+- `ETH-6`: RMII reference clock with two sources, or with none that gives 50 MHz.
+- `ETH-7`: LEDs on PHY strap pins that work against the pull.
+- `HS-5`: USB series resistors a part does not want, or lacks.
+- `HS-6`: USB D+ pull-up doubled or missing.
+- `HS-10`: Differential pair crossed between two parts.
+- `HS-12`: PCIe and USB 3 TX wired to TX.
+- `I2C-5`: Parts that answer at the same address on one I2C bus.
+- `I2C-13`: Static-offset I2C buffers that face each other or a part with a lower VIL.
+- `I2C-15`: Equal addresses and excess capacitance that an I2C switch can join.
+- `I2C-16`: I2C parts strapped to a reserved address.
+- `IO-2`: Analog switch select that only a port drives, without a pull.
+- `IO-17`: Pull too weak for the pins' leakage or too strong for the output.
+- `LEAK-4`: Pull or divider that draws current through a normally closed contact.
+- `LIB-4`: Pin whose electrical type does not fit the role the part data or MCU pin table states.
+- `LIB-5`: IC symbol whose pin numbers do not match the package, or give one number two functions.
+- `LIB-7`: MCU symbol that hides a reset, boot or SWD pin.
+- `LIB-10`: Exposed pad left open, on the wrong net, or connected although the datasheet wants it open.
+- `LOGIC-6`: Pin loaded above its absolute maximum current by an LED or resistor.
+- `MUX-4`: GPIO on a pin that is the reset input or BOOT0 as delivered.
+- `MUX-5`: Debug pins that drive LEDs, transistors, control pins or I2C and UART parts.
+- `RAIL-7`: Feedback divider outside the datasheet's impedance range.
+- `RAIL-8`: LDO output capacitor below the minimum or outside the ESR range.
+- `RAIL-12`: Buck below its minimum on-time or above its maximum duty cycle.
+- `RAIL-22`: Inductor value outside the datasheet range.
+- `RATE-10`: LED whose series resistor lets through more than its maximum forward current.
+- `RATE-13`: Diode whose reverse voltage or forward current exceeds its rating.
+- `RATE-22`: Zener whose series resistor allows more power than its rating.
+- `RATE-24`: LED that can see more reverse voltage than its rating.
+- `SER-1`: UART lines that join only TX pins or only RX pins of two ICs, also over series parts.
+- `SER-2`: SPI chip selects tied to ground, directly or through a resistor.
+- `SER-5`: Buses that lack a line for every device, or have two lines on one net.
+- `SER-6`: SPI slaves missing a clock, data or select line that their bus has.
+- `SER-8`: UART flow control lines that join RTS to RTS or CTS to CTS.
+- `SER-10`: RS-485 buses without, with reversed or with too weak bias on a transceiver that is not fail-safe.
+- `SER-20`: RS-232 connectors wired to MCU pins without a transceiver.
+- `TEST-6`: Clock, reset, enable and power-good nets without a test point.
+- `USB-2`: Type-C CC and SBU contacts that reach an IC pin rated below the port's highest VBUS.
+- `USB-5`: USB device ports with more than 10 µF on VBUS and no inrush limiter.
+- `USB-7`: Two Rd or two Rp on one Type-C CC line, a controller's own Rd included.
+- `USB-13`: VBUS on an IC pin above its absolute maximum, also behind a divider or with the part off.
+- `WIRE-9`: No-connect flag on a pin the datasheet requires connected.
+- `WIRE-10`: Hidden power pins that join a net by name with nothing drawn on the sheet.
+- `WIRE-15`: Four-way wire junctions, and labels on wires that cross without a junction.
+- `WIRE-16`: Nets that are no member of their bus, and joined buses whose members differ.
+- `WIRE-17`: ERC and DRC rules set to ignore, and exclusions without a comment, in the KiCad project.
+
 ### Changed
 
 - Check pages: examples describe the fault in general terms, references name public documents only.
+
+### Fixed
+
+- A jack with LEDs inside is a connector, and its LEDs count as LEDs (NET-7).
+- `PIN-3` no longer takes the winding taps of an RJ45 jack for power outputs.
+- A four-wire SPI part may call its clock `SCL` (`SER-18`, `SER-19`).
 
 ## [0.11.0] - 2026-12-23
 

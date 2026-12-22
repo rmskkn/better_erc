@@ -25,3 +25,8 @@ names = ["OE"]
 abs_max = { volts = 6.5 }
 when_open = "allowed"
 doc = "SCES936A table 7.1 p. 5, open pin p. 20"
+
+[[part.pin]]
+names = ["PAD"]
+when_open = "allowed"
+doc = "SCES936A table 6-1 p. 4"

@@ -1,0 +1,151 @@
+# What better_erc finds on test-6_bring_up_nets.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board test-6_bring_up_nets"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /RESET_A", "pin U2.3"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /RESET_B", "pin U5.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /RESET_A", "pin U2.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /RESET_B", "pin U5.3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT_C"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_A", "pin U4.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_B", "pin U7.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RESET_A", "part U2"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RESET_B", "part U5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RESET_A", "pin U2.3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RESET_B", "pin U5.3"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U8", "pin U8.5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT_C"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /CLK_A"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_A"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /PGOOD_A"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RESET_A"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT_A", "pin U4.5"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT_B", "pin U7.5"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT_C", "pin U8.5"]

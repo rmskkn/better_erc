@@ -1,0 +1,79 @@
+# What better_erc finds on io-17_pull_window.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R3", "part R5", "part R7"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R4", "part R6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board io-17_pull_window"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /OUT", "pin J2.1", "pin U10.4", "pin U4.4", "pin U5.4", "pin U6.4", "pin U8.4"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-17"
+subjects = ["net /BTN_WEAK", "part R3", "pin U4.2"]
+confidence = "estimate"
+
+[[finding]]
+check = "IO-17"
+subjects = ["net /DOWN_WEAK", "part R5", "pin U6.2"]
+confidence = "estimate"
+
+[[finding]]
+check = "IO-17"
+subjects = ["net /IRQ_STRONG", "part R1", "pin U2.4"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

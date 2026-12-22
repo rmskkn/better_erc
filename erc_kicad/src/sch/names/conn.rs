@@ -1,7 +1,7 @@
 //! Connections: KiCad's `SCH_CONNECTION`, how a label configures one, and how buses copy and match members
 
-use super::super::bus::{Bus, GroupMember};
 use super::{Conn, ConnId, Graph, Kind, Source};
+use erc_model::bus::{Bus, GroupMember};
 
 impl Graph<'_> {
     pub(super) fn new_conn(&mut self, sheet: usize, has_parent: bool) -> ConnId {

@@ -1,0 +1,11 @@
+[docs]
+SNAS521H = "Texas Instruments LMP90077, LMP90078, LMP90079, LMP90080, SNAS521H, January 2016"
+
+[[part]]
+name = "LMP9007x/LMP90080"
+match = ["LMP9007[789]*", "LMP90080*"]
+
+[[part.pin]]
+names = ["Thermal Pad", "EP"]
+when_open = "required"
+doc = "SNAS521H p. 5"

@@ -60,7 +60,7 @@ pub(crate) fn spi_slave(cx: &Ctx, part: PartId) -> Option<SpiSlave> {
             u == PinUse::ChipSelect { active_low: true }
         })
         .collect();
-    let clocks = named(cx, part, &["SCK", "SCLK", "CLK", "SPC"]);
+    let mut clocks = named(cx, part, &["SCK", "SCLK", "CLK", "SPC"]);
     let outputs = named(
         cx,
         part,
@@ -73,6 +73,14 @@ pub(crate) fn spi_slave(cx: &Ctx, part: PartId) -> Option<SpiSlave> {
             "MOSI", "COPI", "SIMO", "SDI", "DIN", "DI", "SI", "SDIO", "SIO0",
         ],
     );
+    // `SCL` is an SPI clock on a part with a data input and output of their own and no `SDA`
+    if clocks.is_empty()
+        && !inputs.is_empty()
+        && !outputs.is_empty()
+        && named(cx, part, &["SDA"]).is_empty()
+    {
+        clocks = named(cx, part, &["SCL"]);
+    }
     let data = !outputs.is_empty() || !inputs.is_empty();
     let spi = !selects.is_empty() && !clocks.is_empty() && data;
     spi.then_some(SpiSlave {

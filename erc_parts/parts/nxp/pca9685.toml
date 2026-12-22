@@ -1,0 +1,63 @@
+[docs]
+PCA9685 = "NXP Semiconductors PCA9685, Rev. 4, April 2015"
+
+[[part]]
+name = "PCA9685"
+match = ["PCA9685*"]
+
+[part.figures]
+vin = { min = 2.3, max = 5.5, doc = "PCA9685 table 14 p. 38" }
+vin_abs_max = { max = 6.0, doc = "PCA9685 table 13 p. 38" }
+
+[[part.pin]]
+names = ["A0", "A1", "A2", "A3", "A4", "A5"]
+supply = "VDD"
+abs_max = { volts = 5.5 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+when_open = "forbidden"
+doc = "PCA9685 table 13 p. 38, table 14 p. 39, open pin section 7.1.1 p. 7"
+
+[[part.pin]]
+names = ["SCL", "SDA"]
+supply = "VDD"
+abs_max = { volts = 5.5 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+doc = "PCA9685 tables 13 and 14 p. 38"
+
+# The shared address is LED All Call, on from power-up until firmware turns it off
+[part.i2c]
+address = 0x40
+shared = [0x70]
+doc = "PCA9685 figure 4 and section 7.1.2 p. 8"
+
+[[part.i2c.strap]]
+pin = "A0"
+low = 0
+high = 1
+
+[[part.i2c.strap]]
+pin = "A1"
+low = 0
+high = 2
+
+[[part.i2c.strap]]
+pin = "A2"
+low = 0
+high = 4
+
+[[part.i2c.strap]]
+pin = "A3"
+low = 0
+high = 8
+
+[[part.i2c.strap]]
+pin = "A4"
+low = 0
+high = 16
+
+[[part.i2c.strap]]
+pin = "A5"
+low = 0
+high = 32

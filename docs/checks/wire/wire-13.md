@@ -69,6 +69,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: connect the consumer, or note why the output is spare (a test point if it should be measurable)
 ```
 
-WIRE-13 also fires on the test schematics of other checks: `bom-4_placement`, `draw-40_carried_cluster`, `draw-40_signal_branch`, `draw-56_wire_would_do`, `drv-14_fan_connector`, `hs-9_choke_on_lanes`, `name-4_uart_names`, `wire-7_flag_on_wired_pin`.
+WIRE-13 also fires on the test schematics of other checks: `ana-5_reference_divider`, `bom-4_placement`, `boot-3_wrong_boot_level`, `draw-40_carried_cluster`, `draw-40_signal_branch`, `draw-56_wire_would_do`, `drv-14_fan_connector`, `eth-6_ref_clk_direction`, `hs-12_lane_directions`, `hs-9_choke_on_lanes`, `name-4_uart_names`, `ser-5_incomplete_buses`, `wire-7_flag_on_wired_pin`.
 
 <!-- berc:generated-end -->

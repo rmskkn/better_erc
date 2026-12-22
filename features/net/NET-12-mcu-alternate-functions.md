@@ -9,4 +9,4 @@ code:
   - proto/stm32_pins
 ---
 
-Missing: SWD and JTAG functions, alternate function numbers of STM32F1, other vendors.
+Missing: alternate function numbers of STM32F1, other vendors.

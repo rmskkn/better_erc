@@ -197,7 +197,11 @@ pub(crate) fn least(figure: &Figure, share: f64, supplied: bool) -> Option<f64> 
 
 /// The nets joined to `from` without resistance (0 Ω, net ties, closed jumpers); with `through`, also those behind
 /// resistors and ferrites, where a rail or a ground is reached but not passed
-fn joined(cx: &Ctx, from: impl IntoIterator<Item = NetId>, through: bool) -> BTreeSet<NetId> {
+pub(crate) fn joined(
+    cx: &Ctx,
+    from: impl IntoIterator<Item = NetId>,
+    through: bool,
+) -> BTreeSet<NetId> {
     let mut seen: BTreeSet<NetId> = from.into_iter().collect();
     let mut todo: Vec<NetId> = seen.iter().copied().collect();
     while let Some(net) = todo.pop() {

@@ -1,0 +1,497 @@
+board test-6_bring_up_nets
+label / local +3V3 at 40.64,48.26 net /+3V3
+label / local +3V3 at 101.6,48.26 net /+3V3
+label / local +3V3 at 101.6,78.74 net /+3V3
+label / local +3V3 at 162.56,48.26 net /+3V3
+label / local +3V3 at 162.56,78.74 net /+3V3
+label / local +3V3 at 223.52,46.99 net /+3V3
+label / local +3V3 at 243.84,46.99 net /+3V3
+label / local +5V at 101.6,106.68 net /+5V
+label / local +5V at 101.6,142.24 net /+5V
+label / local +5V at 162.56,106.68 net /+5V
+label / local +5V at 264.16,46.99 net /+5V
+label / local CLK_A at 40.64,60.96 net /CLK_A
+label / local CLK_A at 101.6,83.82 net /CLK_A
+label / local CLK_B at 40.64,71.12 net /CLK_B
+label / local CLK_B at 162.56,83.82 net /CLK_B
+label / local CLK_B at 223.52,134.62 net /CLK_B
+label / local EN_A at 40.64,63.5 net /EN_A
+label / local EN_A at 101.6,111.76 net /EN_A
+label / local EN_A at 304.8,46.99 net /EN_A
+label / local EN_B at 40.64,73.66 net /EN_B
+label / local EN_B at 162.56,111.76 net /EN_B
+label / local EN_B at 223.52,147.32 net /EN_B
+label / local EN_B at 325.12,46.99 net /EN_B
+label / local EN_C at 101.6,147.32 net /EN_C
+label / local EN_C at 264.16,54.61 net /EN_C
+label / local EN_C at 284.48,46.99 net /EN_C
+label / local GND at 40.64,50.8 net /GND
+label / local GND at 101.6,50.8 net /GND
+label / local GND at 101.6,81.28 net /GND
+label / local GND at 101.6,109.22 net /GND
+label / local GND at 101.6,144.78 net /GND
+label / local GND at 162.56,50.8 net /GND
+label / local GND at 162.56,81.28 net /GND
+label / local GND at 162.56,109.22 net /GND
+label / local GND at 284.48,54.61 net /GND
+label / local GND at 304.8,54.61 net /GND
+label / local GND at 325.12,54.61 net /GND
+label / local OUT_A at 101.6,116.84 net /OUT_A
+label / local OUT_B at 162.56,116.84 net /OUT_B
+label / local OUT_C at 101.6,152.4 net /OUT_C
+label / local PGOOD_A at 40.64,66.04 net /PGOOD_A
+label / local PGOOD_A at 101.6,114.3 net /PGOOD_A
+label / local PGOOD_A at 223.52,54.61 net /PGOOD_A
+label / local PGOOD_B at 40.64,76.2 net /PGOOD_B
+label / local PGOOD_B at 162.56,114.3 net /PGOOD_B
+label / local PGOOD_B at 223.52,160.02 net /PGOOD_B
+label / local PGOOD_B at 243.84,54.61 net /PGOOD_B
+label / local RESET_A at 40.64,58.42 net /RESET_A
+label / local RESET_A at 101.6,53.34 net /RESET_A
+label / local RESET_B at 40.64,68.58 net /RESET_B
+label / local RESET_B at 162.56,53.34 net /RESET_B
+label / local RESET_B at 223.52,77.47 net /RESET_B
+label / local RESET_B_T at 223.52,85.09 net /RESET_B_T
+label / local RESET_B_T at 223.52,121.92 net /RESET_B_T
+label / local XIN at 40.64,53.34 net /XIN
+label / local XIN at 60.96,107.95 net /XIN
+label / local XOUT at 40.64,55.88 net /XOUT
+label / local XOUT at 60.96,115.57 net /XOUT
+nc / at 101.6,149.86 pin U8 4
+net /+3V3 class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /+5V class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /+5V kind named
+net /CLK_A class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /CLK_A kind named
+net /CLK_B class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /CLK_B kind named
+net /EN_A class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /EN_A kind named
+net /EN_B class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /EN_B kind named
+net /EN_C class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /EN_C kind named
+net /GND class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /GND kind named
+net /OUT_A class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /OUT_A kind named
+net /OUT_B class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /OUT_B kind named
+net /OUT_C class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /OUT_C kind named
+net /PGOOD_A class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /PGOOD_A kind named
+net /PGOOD_B class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /PGOOD_B kind named
+net /RESET_A class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /RESET_A kind named
+net /RESET_B class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /RESET_B kind named
+net /RESET_B_T class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /RESET_B_T kind named
+net /XIN class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /XIN kind named
+net /XOUT class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net /XOUT kind named
+net unconnected-(U8-PG-Pad4) class = Default @ sch test-6_bring_up_nets.kicad_sch note "effective net class"
+net unconnected-(U8-PG-Pad4) kind unconnected
+part R1 field Description = Resistor @ sch test-6_bring_up_nets.kicad_sch
+part R1 field Value = 10k @ sch test-6_bring_up_nets.kicad_sch
+part R1 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part R1 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part R1 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part R1 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part R1 lib Fixture:R sheet / symbol Fixture:R
+part R1 unit 1 sheet / uuid 5b66005a-0000-4000-8000-000000000000 line 313 at 223.52,50.8 rot 0
+part R1 value = text 10k @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch test-6_bring_up_nets.kicad_sch
+part R2 field Value = 10k @ sch test-6_bring_up_nets.kicad_sch
+part R2 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part R2 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part R2 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part R2 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part R2 lib Fixture:R sheet / symbol Fixture:R
+part R2 unit 1 sheet / uuid 5b66005f-0000-4000-8000-000000000000 line 323 at 243.84,50.8 rot 0
+part R2 value = text 10k @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part R3 field Description = Resistor @ sch test-6_bring_up_nets.kicad_sch
+part R3 field Value = 100k @ sch test-6_bring_up_nets.kicad_sch
+part R3 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part R3 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part R3 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part R3 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part R3 lib Fixture:R sheet / symbol Fixture:R
+part R3 unit 1 sheet / uuid 5b660064-0000-4000-8000-000000000000 line 333 at 264.16,50.8 rot 0
+part R3 value = text 100k @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part R4 field Description = Resistor @ sch test-6_bring_up_nets.kicad_sch
+part R4 field Value = 100k @ sch test-6_bring_up_nets.kicad_sch
+part R4 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part R4 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part R4 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part R4 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part R4 lib Fixture:R sheet / symbol Fixture:R
+part R4 unit 1 sheet / uuid 5b660069-0000-4000-8000-000000000000 line 343 at 284.48,50.8 rot 0
+part R4 value = text 100k @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part R5 field Description = Resistor @ sch test-6_bring_up_nets.kicad_sch
+part R5 field Value = 100k @ sch test-6_bring_up_nets.kicad_sch
+part R5 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part R5 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part R5 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part R5 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part R5 lib Fixture:R sheet / symbol Fixture:R
+part R5 unit 1 sheet / uuid 5b66006e-0000-4000-8000-000000000000 line 353 at 304.8,50.8 rot 0
+part R5 value = text 100k @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part R6 field Description = Resistor @ sch test-6_bring_up_nets.kicad_sch
+part R6 field Value = 100k @ sch test-6_bring_up_nets.kicad_sch
+part R6 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part R6 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part R6 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part R6 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part R6 lib Fixture:R sheet / symbol Fixture:R
+part R6 unit 1 sheet / uuid 5b660073-0000-4000-8000-000000000000 line 363 at 325.12,50.8 rot 0
+part R6 value = text 100k @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part R7 field Description = Resistor @ sch test-6_bring_up_nets.kicad_sch
+part R7 field Value = 1k @ sch test-6_bring_up_nets.kicad_sch
+part R7 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part R7 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part R7 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part R7 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part R7 lib Fixture:R sheet / symbol Fixture:R
+part R7 unit 1 sheet / uuid 5b660078-0000-4000-8000-000000000000 line 373 at 223.52,81.28 rot 0
+part R7 value = text 1k @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part TP1 field Description = "Test point" @ sch test-6_bring_up_nets.kicad_sch
+part TP1 field Value = TP @ sch test-6_bring_up_nets.kicad_sch
+part TP1 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part TP1 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part TP1 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part TP1 lib Fixture:TP sheet / symbol Fixture:TP
+part TP1 unit 1 sheet / uuid 5b66007c-0000-4000-8000-000000000000 line 383 at 243.84,121.92 rot 0
+part TP1 value = text TP @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part TP2 field Description = "Test point" @ sch test-6_bring_up_nets.kicad_sch
+part TP2 field Value = TP @ sch test-6_bring_up_nets.kicad_sch
+part TP2 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part TP2 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part TP2 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part TP2 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part TP2 lib Fixture:TP sheet / symbol Fixture:TP
+part TP2 unit 1 sheet / uuid 5b66007f-0000-4000-8000-000000000000 line 392 at 243.84,134.62 rot 0
+part TP2 value = text TP @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part TP3 field Description = "Test point" @ sch test-6_bring_up_nets.kicad_sch
+part TP3 field Value = TP @ sch test-6_bring_up_nets.kicad_sch
+part TP3 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part TP3 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part TP3 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part TP3 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part TP3 lib Fixture:TP sheet / symbol Fixture:TP
+part TP3 unit 1 sheet / uuid 5b660082-0000-4000-8000-000000000000 line 401 at 243.84,147.32 rot 0
+part TP3 value = text TP @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part TP4 field Description = "Test point" @ sch test-6_bring_up_nets.kicad_sch
+part TP4 field Value = TP @ sch test-6_bring_up_nets.kicad_sch
+part TP4 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part TP4 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part TP4 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part TP4 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part TP4 lib Fixture:TP sheet / symbol Fixture:TP
+part TP4 unit 1 sheet / uuid 5b660085-0000-4000-8000-000000000000 line 410 at 243.84,160.02 rot 0
+part TP4 value = text TP @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch test-6_bring_up_nets.kicad_sch
+part U1 field Value = STM32G0B1CETx @ sch test-6_bring_up_nets.kicad_sch
+part U1 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part U1 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part U1 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part U1 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part U1 lib Fixture:MCU8 sheet / symbol Fixture:MCU8
+part U1 unit 1 sheet / uuid 5b66000e-0000-4000-8000-000000000000 line 210 at 60.96,60.96 rot 0
+part U1 value = text STM32G0B1CETx @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part U2 field Description = "Ethernet PHY" @ sch test-6_bring_up_nets.kicad_sch
+part U2 field Value = PHY @ sch test-6_bring_up_nets.kicad_sch
+part U2 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part U2 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part U2 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part U2 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part U2 lib Fixture:PHY sheet / symbol Fixture:PHY
+part U2 unit 1 sheet / uuid 5b66001e-0000-4000-8000-000000000000 line 230 at 121.92,50.8 rot 0
+part U2 value = text PHY @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part U3 field Description = "Clock generator IC" @ sch test-6_bring_up_nets.kicad_sch
+part U3 field Value = CLK @ sch test-6_bring_up_nets.kicad_sch
+part U3 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part U3 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part U3 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part U3 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part U3 lib Fixture:CLK sheet / symbol Fixture:CLK
+part U3 unit 1 sheet / uuid 5b660025-0000-4000-8000-000000000000 line 241 at 121.92,81.28 rot 0
+part U3 value = text CLK @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part U4 field Description = "Load switch with power-good output" @ sch test-6_bring_up_nets.kicad_sch
+part U4 field Value = LSW @ sch test-6_bring_up_nets.kicad_sch
+part U4 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part U4 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part U4 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part U4 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part U4 lib Fixture:LSW sheet / symbol Fixture:LSW
+part U4 unit 1 sheet / uuid 5b66002e-0000-4000-8000-000000000000 line 252 at 121.92,111.76 rot 0
+part U4 value = text LSW @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part U5 field Description = "Ethernet PHY" @ sch test-6_bring_up_nets.kicad_sch
+part U5 field Value = PHY @ sch test-6_bring_up_nets.kicad_sch
+part U5 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part U5 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part U5 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part U5 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part U5 lib Fixture:PHY sheet / symbol Fixture:PHY
+part U5 unit 1 sheet / uuid 5b660037-0000-4000-8000-000000000000 line 265 at 182.88,50.8 rot 0
+part U5 value = text PHY @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part U6 field Description = "Clock generator IC" @ sch test-6_bring_up_nets.kicad_sch
+part U6 field Value = CLK @ sch test-6_bring_up_nets.kicad_sch
+part U6 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part U6 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part U6 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part U6 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part U6 lib Fixture:CLK sheet / symbol Fixture:CLK
+part U6 unit 1 sheet / uuid 5b66003e-0000-4000-8000-000000000000 line 276 at 182.88,81.28 rot 0
+part U6 value = text CLK @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part U7 field Description = "Load switch with power-good output" @ sch test-6_bring_up_nets.kicad_sch
+part U7 field Value = LSW @ sch test-6_bring_up_nets.kicad_sch
+part U7 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part U7 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part U7 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part U7 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part U7 lib Fixture:LSW sheet / symbol Fixture:LSW
+part U7 unit 1 sheet / uuid 5b660047-0000-4000-8000-000000000000 line 287 at 182.88,111.76 rot 0
+part U7 value = text LSW @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part U8 field Description = "Load switch with power-good output" @ sch test-6_bring_up_nets.kicad_sch
+part U8 field Value = LSW @ sch test-6_bring_up_nets.kicad_sch
+part U8 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part U8 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part U8 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part U8 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part U8 lib Fixture:LSW sheet / symbol Fixture:LSW
+part U8 unit 1 sheet / uuid 5b660052-0000-4000-8000-000000000000 line 300 at 121.92,147.32 rot 0
+part U8 value = text LSW @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+part Y1 field Description = Crystal @ sch test-6_bring_up_nets.kicad_sch
+part Y1 field Value = 8MHz @ sch test-6_bring_up_nets.kicad_sch
+part Y1 flag dnp = no @ sch test-6_bring_up_nets.kicad_sch
+part Y1 flag exclude_from_sim = no @ sch test-6_bring_up_nets.kicad_sch
+part Y1 flag in_bom = yes @ sch test-6_bring_up_nets.kicad_sch
+part Y1 flag on_board = yes @ sch test-6_bring_up_nets.kicad_sch
+part Y1 lib Fixture:XTAL sheet / symbol Fixture:XTAL
+part Y1 unit 1 sheet / uuid 5b660089-0000-4000-8000-000000000000 line 419 at 60.96,111.76 rot 0
+part Y1 value = qty 8000000 Hz @ sch test-6_bring_up_nets.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /+3V3
+pin R1 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R1 2 name "" unit 1 net /PGOOD_A
+pin R1 2 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R2 1 name "" unit 1 net /+3V3
+pin R2 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R2 2 name "" unit 1 net /PGOOD_B
+pin R2 2 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R3 1 name "" unit 1 net /+5V
+pin R3 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R3 2 name "" unit 1 net /EN_C
+pin R3 2 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R4 1 name "" unit 1 net /EN_C
+pin R4 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R4 2 name "" unit 1 net /GND
+pin R4 2 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R5 1 name "" unit 1 net /EN_A
+pin R5 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R5 2 name "" unit 1 net /GND
+pin R5 2 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R6 1 name "" unit 1 net /EN_B
+pin R6 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R6 2 name "" unit 1 net /GND
+pin R6 2 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R7 1 name "" unit 1 net /RESET_B
+pin R7 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin R7 2 name "" unit 1 net /RESET_B_T
+pin R7 2 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin TP1 1 name 1 unit 1 net /RESET_B_T
+pin TP1 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin TP2 1 name 1 unit 1 net /CLK_B
+pin TP2 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin TP3 1 name 1 unit 1 net /EN_B
+pin TP3 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin TP4 1 name 1 unit 1 net /PGOOD_B
+pin TP4 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin U1 6 name VDD unit 1 net /+3V3
+pin U1 6 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U1 7 name VSS unit 1 net /GND
+pin U1 7 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U1 8 name PF0-OSC_IN unit 1 net /XIN
+pin U1 8 type = bidirectional @ sch test-6_bring_up_nets.kicad_sch
+pin U1 9 name PF1-OSC_OUT unit 1 net /XOUT
+pin U1 9 type = bidirectional @ sch test-6_bring_up_nets.kicad_sch
+pin U1 11 name PA0 unit 1 net /RESET_A
+pin U1 11 type = bidirectional @ sch test-6_bring_up_nets.kicad_sch
+pin U1 12 name PA1 unit 1 net /CLK_A
+pin U1 12 type = bidirectional @ sch test-6_bring_up_nets.kicad_sch
+pin U1 13 name PA2 unit 1 net /EN_A
+pin U1 13 type = bidirectional @ sch test-6_bring_up_nets.kicad_sch
+pin U1 14 name PA3 unit 1 net /PGOOD_A
+pin U1 14 type = bidirectional @ sch test-6_bring_up_nets.kicad_sch
+pin U1 15 name PA4 unit 1 net /RESET_B
+pin U1 15 type = bidirectional @ sch test-6_bring_up_nets.kicad_sch
+pin U1 16 name PA5 unit 1 net /CLK_B
+pin U1 16 type = bidirectional @ sch test-6_bring_up_nets.kicad_sch
+pin U1 17 name PA6 unit 1 net /EN_B
+pin U1 17 type = bidirectional @ sch test-6_bring_up_nets.kicad_sch
+pin U1 18 name PA7 unit 1 net /PGOOD_B
+pin U1 18 type = bidirectional @ sch test-6_bring_up_nets.kicad_sch
+pin U2 1 name VDD unit 1 net /+3V3
+pin U2 1 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U2 2 name GND unit 1 net /GND
+pin U2 2 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U2 3 name ~{RESET} unit 1 net /RESET_A
+pin U2 3 type = input @ sch test-6_bring_up_nets.kicad_sch
+pin U3 1 name VDD unit 1 net /+3V3
+pin U3 1 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U3 2 name GND unit 1 net /GND
+pin U3 2 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U3 3 name CLKOUT unit 1 net /CLK_A
+pin U3 3 type = output @ sch test-6_bring_up_nets.kicad_sch
+pin U4 1 name VIN unit 1 net /+5V
+pin U4 1 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U4 2 name GND unit 1 net /GND
+pin U4 2 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U4 3 name EN unit 1 net /EN_A
+pin U4 3 type = input @ sch test-6_bring_up_nets.kicad_sch
+pin U4 4 name PG unit 1 net /PGOOD_A
+pin U4 4 type = open_collector @ sch test-6_bring_up_nets.kicad_sch
+pin U4 5 name VOUT unit 1 net /OUT_A
+pin U4 5 type = power_out @ sch test-6_bring_up_nets.kicad_sch
+pin U5 1 name VDD unit 1 net /+3V3
+pin U5 1 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U5 2 name GND unit 1 net /GND
+pin U5 2 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U5 3 name ~{RESET} unit 1 net /RESET_B
+pin U5 3 type = input @ sch test-6_bring_up_nets.kicad_sch
+pin U6 1 name VDD unit 1 net /+3V3
+pin U6 1 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U6 2 name GND unit 1 net /GND
+pin U6 2 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U6 3 name CLKOUT unit 1 net /CLK_B
+pin U6 3 type = output @ sch test-6_bring_up_nets.kicad_sch
+pin U7 1 name VIN unit 1 net /+5V
+pin U7 1 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U7 2 name GND unit 1 net /GND
+pin U7 2 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U7 3 name EN unit 1 net /EN_B
+pin U7 3 type = input @ sch test-6_bring_up_nets.kicad_sch
+pin U7 4 name PG unit 1 net /PGOOD_B
+pin U7 4 type = open_collector @ sch test-6_bring_up_nets.kicad_sch
+pin U7 5 name VOUT unit 1 net /OUT_B
+pin U7 5 type = power_out @ sch test-6_bring_up_nets.kicad_sch
+pin U8 1 name VIN unit 1 net /+5V
+pin U8 1 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U8 2 name GND unit 1 net /GND
+pin U8 2 type = power_in @ sch test-6_bring_up_nets.kicad_sch
+pin U8 3 name EN unit 1 net /EN_C
+pin U8 3 type = input @ sch test-6_bring_up_nets.kicad_sch
+pin U8 4 name PG unit 1 nc net unconnected-(U8-PG-Pad4)
+pin U8 4 type = open_collector @ sch test-6_bring_up_nets.kicad_sch
+pin U8 5 name VOUT unit 1 net /OUT_C
+pin U8 5 type = power_out @ sch test-6_bring_up_nets.kicad_sch
+pin Y1 1 name "" unit 1 net /XIN
+pin Y1 1 type = passive @ sch test-6_bring_up_nets.kicad_sch
+pin Y1 2 name "" unit 1 net /XOUT
+pin Y1 2 type = passive @ sch test-6_bring_up_nets.kicad_sch
+sheet / name "" file test-6_bring_up_nets.kicad_sch uuid /
+source file test-6_bring_up_nets.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:CLK description "Clock generator IC"
+symbol Fixture:CLK field Description "Clock generator IC"
+symbol Fixture:CLK field Reference U
+symbol Fixture:CLK field Value CLK
+symbol Fixture:CLK hash 4bf3fab17b7f1e02
+symbol Fixture:CLK pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:CLK pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:CLK pin 3 unit 1 body 1 name CLKOUT type output style line
+symbol Fixture:CLK units 1
+symbol Fixture:G0B1 description Microcontroller
+symbol Fixture:G0B1 field Description Microcontroller
+symbol Fixture:G0B1 field Reference U
+symbol Fixture:G0B1 field Value G0B1
+symbol Fixture:G0B1 hash dfb135c6b08dbc01
+symbol Fixture:G0B1 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:G0B1 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:G0B1 pin 10 unit 1 body 1 name PF2-NRST type bidirectional style line
+symbol Fixture:G0B1 pin 35 unit 1 body 1 name PA13 type bidirectional style line
+symbol Fixture:G0B1 pin 36 unit 1 body 1 name PA14 type bidirectional style line
+symbol Fixture:G0B1 pin 37 unit 1 body 1 name PA15 type bidirectional style line
+symbol Fixture:G0B1 pin 42 unit 1 body 1 name PB3 type bidirectional style line
+symbol Fixture:G0B1 pin 43 unit 1 body 1 name PB4 type bidirectional style line
+symbol Fixture:G0B1 pin 44 unit 1 body 1 name PB5 type bidirectional style line
+symbol Fixture:G0B1 units 1
+symbol Fixture:LSW description "Load switch with power-good output"
+symbol Fixture:LSW field Description "Load switch with power-good output"
+symbol Fixture:LSW field Reference U
+symbol Fixture:LSW field Value LSW
+symbol Fixture:LSW hash baa3f88949083e45
+symbol Fixture:LSW pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Fixture:LSW pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:LSW pin 3 unit 1 body 1 name EN type input style line
+symbol Fixture:LSW pin 4 unit 1 body 1 name PG type open_collector style line
+symbol Fixture:LSW pin 5 unit 1 body 1 name VOUT type power_out style line
+symbol Fixture:LSW units 1
+symbol Fixture:MCU8 description Microcontroller
+symbol Fixture:MCU8 field Description Microcontroller
+symbol Fixture:MCU8 field Reference U
+symbol Fixture:MCU8 field Value MCU8
+symbol Fixture:MCU8 hash 82d90cfe2707174c
+symbol Fixture:MCU8 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:MCU8 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol Fixture:MCU8 pin 8 unit 1 body 1 name PF0-OSC_IN type bidirectional style line
+symbol Fixture:MCU8 pin 9 unit 1 body 1 name PF1-OSC_OUT type bidirectional style line
+symbol Fixture:MCU8 pin 11 unit 1 body 1 name PA0 type bidirectional style line
+symbol Fixture:MCU8 pin 12 unit 1 body 1 name PA1 type bidirectional style line
+symbol Fixture:MCU8 pin 13 unit 1 body 1 name PA2 type bidirectional style line
+symbol Fixture:MCU8 pin 14 unit 1 body 1 name PA3 type bidirectional style line
+symbol Fixture:MCU8 pin 15 unit 1 body 1 name PA4 type bidirectional style line
+symbol Fixture:MCU8 pin 16 unit 1 body 1 name PA5 type bidirectional style line
+symbol Fixture:MCU8 pin 17 unit 1 body 1 name PA6 type bidirectional style line
+symbol Fixture:MCU8 pin 18 unit 1 body 1 name PA7 type bidirectional style line
+symbol Fixture:MCU8 units 1
+symbol Fixture:PHY description "Ethernet PHY"
+symbol Fixture:PHY field Description "Ethernet PHY"
+symbol Fixture:PHY field Reference U
+symbol Fixture:PHY field Value PHY
+symbol Fixture:PHY hash 6d515f5d44662b73
+symbol Fixture:PHY pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Fixture:PHY pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fixture:PHY pin 3 unit 1 body 1 name ~{RESET} type input style line
+symbol Fixture:PHY units 1
+symbol Fixture:R description Resistor
+symbol Fixture:R field Description Resistor
+symbol Fixture:R field Reference R
+symbol Fixture:R field Value R
+symbol Fixture:R hash 448da3f7f9000746
+symbol Fixture:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:R units 1
+symbol Fixture:SWD description "Debug connector"
+symbol Fixture:SWD field Description "Debug connector"
+symbol Fixture:SWD field Reference J
+symbol Fixture:SWD field Value SWD
+symbol Fixture:SWD hash 6c46efb8bd0a4c95
+symbol Fixture:SWD pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Fixture:SWD pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Fixture:SWD pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Fixture:SWD pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Fixture:SWD pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Fixture:SWD pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Fixture:SWD units 1
+symbol Fixture:TP description "Test point"
+symbol Fixture:TP field Description "Test point"
+symbol Fixture:TP field Reference TP
+symbol Fixture:TP field Value TP
+symbol Fixture:TP hash 7a3aa7b59af4b892
+symbol Fixture:TP pin 1 unit 1 body 1 name 1 type passive style line
+symbol Fixture:TP units 1
+symbol Fixture:XTAL description Crystal
+symbol Fixture:XTAL field Description Crystal
+symbol Fixture:XTAL field Reference Y
+symbol Fixture:XTAL field Value XTAL
+symbol Fixture:XTAL hash b2a993390ae56481
+symbol Fixture:XTAL pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:XTAL pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:XTAL units 1

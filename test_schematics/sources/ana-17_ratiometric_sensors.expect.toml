@@ -1,0 +1,70 @@
+# What better_erc finds on ana-17_ratiometric_sensors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-17"
+subjects = ["part RV1", "pin U1.12"]
+
+[[finding]]
+check = "ANA-17"
+subjects = ["part TH1", "pin U1.11"]
+
+[[finding]]
+check = "ANA-17"
+subjects = ["part TH3", "pin U1.14"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ana-17_ratiometric_sensors"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +2V5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +2V5A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +2V5", "net +2V5A", "part FB1"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +2V5"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +2V5A"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +2V5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +2V5A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

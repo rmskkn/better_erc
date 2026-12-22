@@ -30,10 +30,6 @@ subjects = ["net unconnected-(U4-A-Pad1)", "pin U4.1"]
 
 [[finding]]
 check = "LIB-19"
-subjects = ["net VCC", "part U3", "pin U3.5"]
-
-[[finding]]
-check = "LIB-19"
 subjects = ["part U2", "pin U2.1", "pin U2.3"]
 
 [[finding]]
@@ -71,6 +67,11 @@ subjects = ["net Net-(U2-GND)"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net VCC"]
+
+[[finding]]
+check = "WIRE-10"
+subjects = ["net VCC", "part U3", "pin U3.5"]
+also = ["LIB-19"]
 
 [[finding]]
 check = "WIRE-14"

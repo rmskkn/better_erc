@@ -1,11 +1,16 @@
 //! `RATE` - part ratings against the stress the circuit puts on them, with the project's derating factors
 
+mod diode_source;
 mod rate_1;
+mod rate_10;
 mod rate_11;
 pub(crate) mod rate_11_supply;
 mod rate_12;
+mod rate_13;
 mod rate_15;
 mod rate_2;
+mod rate_22;
+mod rate_24;
 mod rate_4;
 mod rate_9;
 

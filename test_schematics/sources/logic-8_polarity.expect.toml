@@ -76,3 +76,19 @@ subjects = ["net /+3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /HUB_RESET_N"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /PG_A"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /PG_B"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST_B"]

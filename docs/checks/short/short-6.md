@@ -74,6 +74,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: tie through 1-10 kΩ, or leave it open and set it to analog or output-low in firmware (LEAK-3)
 ```
 
-SHORT-6 also fires on the test schematics of other checks: `ana-26_switch_supply`, `mem-4_flash_control_pins`, `ser-19_chip_select_pull_up`, `usb-20_dead_battery`, `wire-5_signal_named_like_rail`.
+SHORT-6 also fires on the test schematics of other checks: `ana-20_analog_input_rating`, `ana-26_switch_supply`, `mem-4_flash_control_pins`, `ser-19_chip_select_pull_up`, `ser-2_chip_select_grounded`, `ser-6_device_left_out`, `usb-20_dead_battery`, `wire-5_signal_named_like_rail`.
 
 <!-- berc:generated-end -->

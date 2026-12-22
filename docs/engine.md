@@ -146,11 +146,12 @@ A `Need` is the contract between a check and the design. A check declares its ne
 | `Drawing` (`drawing`) | the design came from KiCad schematics (labels, no-connect flags), not a netlist or a PDF |
 | `Geometry` (`geometry`) | the sheets' drawing was read: symbol boxes, wires, text extents |
 | `ColourTheme` (`colour-theme`) | a KiCad colour theme was given (`--theme`) |
+| `EcadProject` (`ecad-project`) | a KiCad project file was read with the schematics |
 | `PartsLock` (`parts-lock`) | a [parts snapshot](parts.md) is beside the project |
 | `MultiBoard` (`multi-board`) | the design joins boards through connectors |
 | `Project(key)` (`project:KEY`) | the run sets the setting `key`; for a path setting such as `drawing.notes`, its files were read |
 
-Six needs are never available yet, because the analyses behind them are still to come: `PinRoles`, `PinThresholds`, `PinFunctions`, `PowerStates`, `Conduction` and `PartDb`. A check that declares one always reports itself as not run, and the hint names the FEATURES.md item that will provide it.
+`PowerStates` is never available yet, because the analysis behind it is still to come. A check that declares it always reports itself as not run, and the hint names the FEATURES.md item that will provide it.
 
 ## Values: where a part's value comes from
 

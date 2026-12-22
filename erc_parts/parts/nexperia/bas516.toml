@@ -1,0 +1,11 @@
+[docs]
+BAS516 = "Nexperia BAS516, 6 August 2026"
+
+[[part]]
+name = "BAS516 (Nexperia)"
+match = ["BAS516,*"]
+
+[part.figures]
+forward_voltage = { max = 1.25, doc = "BAS516 table 7 p. 3, 150 mA, 25 °C" }
+forward_current_max = { max = 0.25, doc = "BAS516 table 5 p. 2" }
+reverse_voltage_max = { max = 100.0, doc = "BAS516 table 5 p. 2" }

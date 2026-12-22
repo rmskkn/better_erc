@@ -1,0 +1,502 @@
+board hs-10_pair_polarity
+label / local HUB_UP_A at 66.04,43.18 net /HUB_UP_A
+label / local HUB_UP_A at 124.46,45.72 net /HUB_UP_A
+label / local HUB_UP_B at 66.04,45.72 net /HUB_UP_B
+label / local HUB_UP_B at 124.46,43.18 net /HUB_UP_B
+label / local J1_DM at 243.84,43.18 net /J1_DM
+label / local J1_DM at 332.74,45.72 net /J1_DM
+label / local J1_DP at 243.84,40.64 net /J1_DP
+label / local J1_DP at 332.74,43.18 net /J1_DP
+label / local PCIE_A_N at 35.56,147.32 net /PCIE_A_N
+label / local PCIE_A_N at 302.26,93.98 net /PCIE_A_N
+label / local PCIE_A_P at 35.56,149.86 net /PCIE_A_P
+label / local PCIE_A_P at 302.26,91.44 net /PCIE_A_P
+label / local PCIE_B_N at 35.56,142.24 net /PCIE_B_N
+label / local PCIE_B_N at 302.26,99.06 net /PCIE_B_N
+label / local PCIE_B_P at 35.56,144.78 net /PCIE_B_P
+label / local PCIE_B_P at 302.26,96.52 net /PCIE_B_P
+label / local PORT1_DM at 154.94,40.64 net /PORT1_DM
+label / local PORT1_DM at 213.36,45.72 net /PORT1_DM
+label / local PORT1_DP at 154.94,43.18 net /PORT1_DP
+label / local PORT1_DP at 213.36,43.18 net /PORT1_DP
+label / local PORT2_DM at 154.94,45.72 net /PORT2_DM
+label / local PORT2_DM at 243.84,96.52 net /PORT2_DM
+label / local PORT2_DP at 154.94,48.26 net /PORT2_DP
+label / local PORT2_DP at 243.84,93.98 net /PORT2_DP
+label / local TMDS_CLK_N at 66.04,88.9 net /TMDS_CLK_N
+label / local TMDS_CLK_N at 124.46,86.36 net /TMDS_CLK_N
+label / local TMDS_CLK_P at 66.04,86.36 net /TMDS_CLK_P
+label / local TMDS_CLK_P at 124.46,88.9 net /TMDS_CLK_P
+label / local TMDS_D0_N at 66.04,93.98 net /TMDS_D0_N
+label / local TMDS_D0_N at 124.46,93.98 net /TMDS_D0_N
+label / local TMDS_D0_P at 66.04,91.44 net /TMDS_D0_P
+label / local TMDS_D0_P at 124.46,91.44 net /TMDS_D0_P
+label / local TMDS_D1_N at 66.04,99.06 net /TMDS_D1_N
+label / local TMDS_D1_N at 124.46,99.06 net /TMDS_D1_N
+label / local TMDS_D1_P at 66.04,96.52 net /TMDS_D1_P
+label / local TMDS_D1_P at 124.46,96.52 net /TMDS_D1_P
+label / local TMDS_D2_N at 66.04,104.14 net /TMDS_D2_N
+label / local TMDS_D2_N at 124.46,104.14 net /TMDS_D2_N
+label / local TMDS_D2_P at 66.04,101.6 net /TMDS_D2_P
+label / local TMDS_D2_P at 124.46,101.6 net /TMDS_D2_P
+label / power +3V3 at 35.56,43.18 net +3V3
+label / power +3V3 at 35.56,45.72 net +3V3
+label / power +3V3 at 35.56,86.36 net +3V3
+label / power +3V3 at 66.04,142.24 net +3V3
+label / power +3V3 at 124.46,40.64 net +3V3
+label / power +3V3 at 213.36,40.64 net +3V3
+label / power +3V3 at 332.74,91.44 net +3V3
+label / power GND at 35.56,48.26 net GND
+label / power GND at 35.56,88.9 net GND
+label / power GND at 66.04,144.78 net GND
+label / power GND at 124.46,48.26 net GND
+label / power GND at 154.94,88.9 net GND
+label / power GND at 154.94,91.44 net GND
+label / power GND at 154.94,93.98 net GND
+label / power GND at 154.94,96.52 net GND
+label / power GND at 154.94,99.06 net GND
+label / power GND at 154.94,109.22 net GND
+label / power GND at 213.36,48.26 net GND
+label / power GND at 213.36,50.8 net GND
+label / power GND at 213.36,53.34 net GND
+label / power GND at 213.36,91.44 net GND
+label / power GND at 213.36,93.98 net GND
+label / power GND at 302.26,40.64 net GND
+label / power GND at 302.26,43.18 net GND
+label / power GND at 332.74,93.98 net GND
+label / power VBUS at 243.84,91.44 net VBUS
+label / power VBUS at 332.74,40.64 net VBUS
+nc / at 127,106.68 pin J2 13
+nc / at 127,109.22 pin J2 14
+nc / at 152.4,86.36 pin J2 18
+nc / at 152.4,101.6 pin J2 15
+nc / at 152.4,104.14 pin J2 16
+nc / at 152.4,106.68 pin J2 19
+nc / at 241.3,45.72 pin U3 3
+nc / at 241.3,48.26 pin U3 4
+nc / at 241.3,99.06 pin J3 4
+nc / at 330.2,48.26 pin J1 4
+net +3V3 class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net +3V3 kind power
+net /HUB_UP_A class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /HUB_UP_A kind named
+net /HUB_UP_B class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /HUB_UP_B kind named
+net /J1_DM class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /J1_DM kind named
+net /J1_DP class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /J1_DP kind named
+net /PCIE_A_N class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /PCIE_A_N kind named
+net /PCIE_A_P class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /PCIE_A_P kind named
+net /PCIE_B_N class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /PCIE_B_N kind named
+net /PCIE_B_P class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /PCIE_B_P kind named
+net /PORT1_DM class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /PORT1_DM kind named
+net /PORT1_DP class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /PORT1_DP kind named
+net /PORT2_DM class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /PORT2_DM kind named
+net /PORT2_DP class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /PORT2_DP kind named
+net /TMDS_CLK_N class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /TMDS_CLK_N kind named
+net /TMDS_CLK_P class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /TMDS_CLK_P kind named
+net /TMDS_D0_N class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /TMDS_D0_N kind named
+net /TMDS_D0_P class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /TMDS_D0_P kind named
+net /TMDS_D1_N class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /TMDS_D1_N kind named
+net /TMDS_D1_P class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /TMDS_D1_P kind named
+net /TMDS_D2_N class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /TMDS_D2_N kind named
+net /TMDS_D2_P class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net /TMDS_D2_P kind named
+net GND class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net GND kind power
+net VBUS class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net VBUS kind power
+net unconnected-(J1-ID-Pad4) class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net unconnected-(J1-ID-Pad4) kind unconnected
+net unconnected-(J2-+5V-Pad18) class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net unconnected-(J2-+5V-Pad18) kind unconnected
+net unconnected-(J2-CEC-Pad13) class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net unconnected-(J2-CEC-Pad13) kind unconnected
+net unconnected-(J2-HPD-Pad19) class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net unconnected-(J2-HPD-Pad19) kind unconnected
+net unconnected-(J2-SCL-Pad15) class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net unconnected-(J2-SCL-Pad15) kind unconnected
+net unconnected-(J2-SDA-Pad16) class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net unconnected-(J2-SDA-Pad16) kind unconnected
+net unconnected-(J2-UTILITY-Pad14) class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net unconnected-(J2-UTILITY-Pad14) kind unconnected
+net unconnected-(J3-ID-Pad4) class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net unconnected-(J3-ID-Pad4) kind unconnected
+net unconnected-(U3-D2+-Pad3) class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net unconnected-(U3-D2+-Pad3) kind unconnected
+net unconnected-(U3-D2--Pad4) class = Default @ sch hs-10_pair_polarity.kicad_sch note "effective net class"
+net unconnected-(U3-D2--Pad4) kind unconnected
+part J1 field Value = USB_B_Micro @ sch hs-10_pair_polarity.kicad_sch
+part J1 flag dnp = no @ sch hs-10_pair_polarity.kicad_sch
+part J1 flag exclude_from_sim = no @ sch hs-10_pair_polarity.kicad_sch
+part J1 flag in_bom = yes @ sch hs-10_pair_polarity.kicad_sch
+part J1 flag on_board = yes @ sch hs-10_pair_polarity.kicad_sch
+part J1 lib Connector:USB_B_Micro sheet / symbol Connector:USB_B_Micro
+part J1 unit 1 sheet / uuid 05100001-0000-4000-8000-000000000080 line 324 at 317.5,45.72 rot 0
+part J1 value = text USB_B_Micro @ sch hs-10_pair_polarity.kicad_sch note "from the Value field"
+part J2 field Value = HDMI_A @ sch hs-10_pair_polarity.kicad_sch
+part J2 flag dnp = no @ sch hs-10_pair_polarity.kicad_sch
+part J2 flag exclude_from_sim = no @ sch hs-10_pair_polarity.kicad_sch
+part J2 flag in_bom = yes @ sch hs-10_pair_polarity.kicad_sch
+part J2 flag on_board = yes @ sch hs-10_pair_polarity.kicad_sch
+part J2 lib Connector:HDMI_A sheet / symbol Connector:HDMI_A
+part J2 unit 1 sheet / uuid 05100001-0000-4000-8000-000000000134 line 413 at 139.7,96.52 rot 0
+part J2 value = text HDMI_A @ sch hs-10_pair_polarity.kicad_sch note "from the Value field"
+part J3 field Value = USB_B_Micro @ sch hs-10_pair_polarity.kicad_sch
+part J3 flag dnp = no @ sch hs-10_pair_polarity.kicad_sch
+part J3 flag exclude_from_sim = no @ sch hs-10_pair_polarity.kicad_sch
+part J3 flag in_bom = yes @ sch hs-10_pair_polarity.kicad_sch
+part J3 flag on_board = yes @ sch hs-10_pair_polarity.kicad_sch
+part J3 lib Connector:USB_B_Micro sheet / symbol Connector:USB_B_Micro
+part J3 unit 1 sheet / uuid 05100001-0000-4000-8000-000000000195 line 509 at 228.6,96.52 rot 0
+part J3 value = text USB_B_Micro @ sch hs-10_pair_polarity.kicad_sch note "from the Value field"
+part U1 field Value = STM32F072CBT6 @ sch hs-10_pair_polarity.kicad_sch
+part U1 flag dnp = no @ sch hs-10_pair_polarity.kicad_sch
+part U1 flag exclude_from_sim = no @ sch hs-10_pair_polarity.kicad_sch
+part U1 flag in_bom = yes @ sch hs-10_pair_polarity.kicad_sch
+part U1 flag on_board = yes @ sch hs-10_pair_polarity.kicad_sch
+part U1 lib MCU_ST_STM32F0:STM32F072CBTx sheet / symbol MCU_ST_STM32F0:STM32F072CBTx
+part U1 unit 1 sheet / uuid 05100001-0000-4000-8000-000000000001 line 185 at 50.8,45.72 rot 0
+part U1 value = text STM32F072CBT6 @ sch hs-10_pair_polarity.kicad_sch note "from the Value field"
+part U2 field Value = USB_HUB @ sch hs-10_pair_polarity.kicad_sch
+part U2 flag dnp = no @ sch hs-10_pair_polarity.kicad_sch
+part U2 flag exclude_from_sim = no @ sch hs-10_pair_polarity.kicad_sch
+part U2 flag in_bom = yes @ sch hs-10_pair_polarity.kicad_sch
+part U2 flag on_board = yes @ sch hs-10_pair_polarity.kicad_sch
+part U2 lib Interface_USB:USB_HUB sheet / symbol Interface_USB:USB_HUB
+part U2 unit 1 sheet / uuid 05100001-0000-4000-8000-000000000020 line 224 at 139.7,45.72 rot 0
+part U2 value = text USB_HUB @ sch hs-10_pair_polarity.kicad_sch note "from the Value field"
+part U3 field Value = USB_SWITCH @ sch hs-10_pair_polarity.kicad_sch
+part U3 flag dnp = no @ sch hs-10_pair_polarity.kicad_sch
+part U3 flag exclude_from_sim = no @ sch hs-10_pair_polarity.kicad_sch
+part U3 flag in_bom = yes @ sch hs-10_pair_polarity.kicad_sch
+part U3 flag on_board = yes @ sch hs-10_pair_polarity.kicad_sch
+part U3 lib Analog_Switch:USB_SWITCH sheet / symbol Analog_Switch:USB_SWITCH
+part U3 unit 1 sheet / uuid 05100001-0000-4000-8000-000000000047 line 266 at 228.6,45.72 rot 0
+part U3 value = text USB_SWITCH @ sch hs-10_pair_polarity.kicad_sch note "from the Value field"
+part U4 field Value = HDMI_TX @ sch hs-10_pair_polarity.kicad_sch
+part U4 flag dnp = no @ sch hs-10_pair_polarity.kicad_sch
+part U4 flag exclude_from_sim = no @ sch hs-10_pair_polarity.kicad_sch
+part U4 flag in_bom = yes @ sch hs-10_pair_polarity.kicad_sch
+part U4 flag on_board = yes @ sch hs-10_pair_polarity.kicad_sch
+part U4 lib Video_Fixture:HDMI_TX sheet / symbol Video_Fixture:HDMI_TX
+part U4 unit 1 sheet / uuid 05100001-0000-4000-8000-000000000101 line 365 at 50.8,96.52 rot 0
+part U4 value = text HDMI_TX @ sch hs-10_pair_polarity.kicad_sch note "from the Value field"
+part U5 field Value = PCIE_DEVICE @ sch hs-10_pair_polarity.kicad_sch
+part U5 flag dnp = no @ sch hs-10_pair_polarity.kicad_sch
+part U5 flag exclude_from_sim = no @ sch hs-10_pair_polarity.kicad_sch
+part U5 flag in_bom = yes @ sch hs-10_pair_polarity.kicad_sch
+part U5 flag on_board = yes @ sch hs-10_pair_polarity.kicad_sch
+part U5 lib Interface_Fixture:PCIE_DEVICE sheet / symbol Interface_Fixture:PCIE_DEVICE
+part U5 unit 1 sheet / uuid 05100001-0000-4000-8000-000000000216 line 550 at 317.5,96.52 rot 0
+part U5 value = text PCIE_DEVICE @ sch hs-10_pair_polarity.kicad_sch note "from the Value field"
+part U6 field Value = PCIE_DEVICE @ sch hs-10_pair_polarity.kicad_sch
+part U6 flag dnp = no @ sch hs-10_pair_polarity.kicad_sch
+part U6 flag exclude_from_sim = no @ sch hs-10_pair_polarity.kicad_sch
+part U6 flag in_bom = yes @ sch hs-10_pair_polarity.kicad_sch
+part U6 flag on_board = yes @ sch hs-10_pair_polarity.kicad_sch
+part U6 lib Interface_Fixture:PCIE_DEVICE sheet / symbol Interface_Fixture:PCIE_DEVICE
+part U6 unit 1 sheet / uuid 05100001-0000-4000-8000-000000000237 line 586 at 50.8,147.32 rot 0
+part U6 value = text PCIE_DEVICE @ sch hs-10_pair_polarity.kicad_sch note "from the Value field"
+pin J1 1 name VBUS unit 1 net VBUS
+pin J1 1 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin J1 2 name D- unit 1 net /J1_DM
+pin J1 2 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin J1 3 name D+ unit 1 net /J1_DP
+pin J1 3 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin J1 4 name ID unit 1 nc net unconnected-(J1-ID-Pad4)
+pin J1 4 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J1 5 name GND unit 1 net GND
+pin J1 5 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin J1 6 name Shield unit 1 net GND
+pin J1 6 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 1 name D2+ unit 1 net /TMDS_D2_P
+pin J2 1 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 2 name D2S unit 1 net GND
+pin J2 2 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin J2 3 name D2- unit 1 net /TMDS_D2_N
+pin J2 3 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 4 name D1+ unit 1 net /TMDS_D1_P
+pin J2 4 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 5 name D1S unit 1 net GND
+pin J2 5 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin J2 6 name D1- unit 1 net /TMDS_D1_N
+pin J2 6 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 7 name D0+ unit 1 net /TMDS_D0_P
+pin J2 7 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 8 name D0S unit 1 net GND
+pin J2 8 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin J2 9 name D0- unit 1 net /TMDS_D0_N
+pin J2 9 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 10 name CK+ unit 1 net /TMDS_CLK_N
+pin J2 10 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 11 name CKS unit 1 net GND
+pin J2 11 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin J2 12 name CK- unit 1 net /TMDS_CLK_P
+pin J2 12 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 13 name CEC unit 1 nc net unconnected-(J2-CEC-Pad13)
+pin J2 13 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 14 name UTILITY unit 1 nc net unconnected-(J2-UTILITY-Pad14)
+pin J2 14 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 15 name SCL unit 1 nc net unconnected-(J2-SCL-Pad15)
+pin J2 15 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 16 name SDA unit 1 nc net unconnected-(J2-SDA-Pad16)
+pin J2 16 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 17 name GND unit 1 net GND
+pin J2 17 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin J2 18 name +5V unit 1 nc net unconnected-(J2-+5V-Pad18)
+pin J2 18 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin J2 19 name HPD unit 1 nc net unconnected-(J2-HPD-Pad19)
+pin J2 19 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J2 SH name SH unit 1 net GND
+pin J2 SH type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J3 1 name VBUS unit 1 net VBUS
+pin J3 1 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin J3 2 name D- unit 1 net /PORT2_DM
+pin J3 2 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin J3 3 name D+ unit 1 net /PORT2_DP
+pin J3 3 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin J3 4 name ID unit 1 nc net unconnected-(J3-ID-Pad4)
+pin J3 4 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin J3 5 name GND unit 1 net GND
+pin J3 5 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin J3 6 name Shield unit 1 net GND
+pin J3 6 type = passive @ sch hs-10_pair_polarity.kicad_sch
+pin U1 23 name VSS unit 1 net GND
+pin U1 23 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U1 24 name VDD unit 1 net +3V3
+pin U1 24 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U1 32 name PA11 unit 1 net /HUB_UP_A
+pin U1 32 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U1 33 name PA12 unit 1 net /HUB_UP_B
+pin U1 33 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U1 36 name VDDIO2 unit 1 net +3V3
+pin U1 36 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U2 1 name USBDM_UP unit 1 net /HUB_UP_B
+pin U2 1 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U2 2 name USBDP_UP unit 1 net /HUB_UP_A
+pin U2 2 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U2 3 name USBDM_DN1 unit 1 net /PORT1_DM
+pin U2 3 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U2 4 name USBDP_DN1 unit 1 net /PORT1_DP
+pin U2 4 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U2 5 name USBDM_DN2 unit 1 net /PORT2_DM
+pin U2 5 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U2 6 name USBDP_DN2 unit 1 net /PORT2_DP
+pin U2 6 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U2 7 name VDD33 unit 1 net +3V3
+pin U2 7 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U2 8 name GND unit 1 net GND
+pin U2 8 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U3 1 name D1+ unit 1 net /J1_DP
+pin U3 1 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U3 2 name D1- unit 1 net /J1_DM
+pin U3 2 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U3 3 name D2+ unit 1 nc net unconnected-(U3-D2+-Pad3)
+pin U3 3 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U3 4 name D2- unit 1 nc net unconnected-(U3-D2--Pad4)
+pin U3 4 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U3 5 name GND unit 1 net GND
+pin U3 5 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U3 6 name ~{OE} unit 1 net GND
+pin U3 6 type = input @ sch hs-10_pair_polarity.kicad_sch
+pin U3 7 name D- unit 1 net /PORT1_DP
+pin U3 7 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U3 8 name D+ unit 1 net /PORT1_DM
+pin U3 8 type = bidirectional @ sch hs-10_pair_polarity.kicad_sch
+pin U3 9 name S unit 1 net GND
+pin U3 9 type = input @ sch hs-10_pair_polarity.kicad_sch
+pin U3 10 name VCC unit 1 net +3V3
+pin U3 10 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U4 1 name TMDS_CLK_P unit 1 net /TMDS_CLK_P
+pin U4 1 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U4 2 name TMDS_CLK_N unit 1 net /TMDS_CLK_N
+pin U4 2 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U4 3 name TMDS_D0_P unit 1 net /TMDS_D0_P
+pin U4 3 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U4 4 name TMDS_D0_N unit 1 net /TMDS_D0_N
+pin U4 4 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U4 5 name TMDS_D1_P unit 1 net /TMDS_D1_P
+pin U4 5 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U4 6 name TMDS_D1_N unit 1 net /TMDS_D1_N
+pin U4 6 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U4 7 name TMDS_D2_P unit 1 net /TMDS_D2_P
+pin U4 7 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U4 8 name TMDS_D2_N unit 1 net /TMDS_D2_N
+pin U4 8 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U4 9 name VDD unit 1 net +3V3
+pin U4 9 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U4 10 name GND unit 1 net GND
+pin U4 10 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U5 1 name PETP0 unit 1 net /PCIE_A_P
+pin U5 1 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U5 2 name PETN0 unit 1 net /PCIE_A_N
+pin U5 2 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U5 3 name PERP0 unit 1 net /PCIE_B_P
+pin U5 3 type = input @ sch hs-10_pair_polarity.kicad_sch
+pin U5 4 name PERN0 unit 1 net /PCIE_B_N
+pin U5 4 type = input @ sch hs-10_pair_polarity.kicad_sch
+pin U5 5 name VDD unit 1 net +3V3
+pin U5 5 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U5 6 name GND unit 1 net GND
+pin U5 6 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U6 1 name PETP0 unit 1 net /PCIE_B_N
+pin U6 1 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U6 2 name PETN0 unit 1 net /PCIE_B_P
+pin U6 2 type = output @ sch hs-10_pair_polarity.kicad_sch
+pin U6 3 name PERP0 unit 1 net /PCIE_A_N
+pin U6 3 type = input @ sch hs-10_pair_polarity.kicad_sch
+pin U6 4 name PERN0 unit 1 net /PCIE_A_P
+pin U6 4 type = input @ sch hs-10_pair_polarity.kicad_sch
+pin U6 5 name VDD unit 1 net +3V3
+pin U6 5 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+pin U6 6 name GND unit 1 net GND
+pin U6 6 type = power_in @ sch hs-10_pair_polarity.kicad_sch
+sheet / name "" file hs-10_pair_polarity.kicad_sch uuid /
+source file hs-10_pair_polarity.kicad_sch
+source tool kicad
+source version 8.0
+symbol Analog_Switch:USB_SWITCH description "USB 2.0 1:2 multiplexer/demultiplexer switch"
+symbol Analog_Switch:USB_SWITCH field Description "USB 2.0 1:2 multiplexer/demultiplexer switch"
+symbol Analog_Switch:USB_SWITCH field Reference U
+symbol Analog_Switch:USB_SWITCH field Value USB_SWITCH
+symbol Analog_Switch:USB_SWITCH hash a83d1d21ebf7d5cb
+symbol Analog_Switch:USB_SWITCH pin 1 unit 1 body 1 name D1+ type bidirectional style line
+symbol Analog_Switch:USB_SWITCH pin 2 unit 1 body 1 name D1- type bidirectional style line
+symbol Analog_Switch:USB_SWITCH pin 3 unit 1 body 1 name D2+ type bidirectional style line
+symbol Analog_Switch:USB_SWITCH pin 4 unit 1 body 1 name D2- type bidirectional style line
+symbol Analog_Switch:USB_SWITCH pin 5 unit 1 body 1 name GND type power_in style line
+symbol Analog_Switch:USB_SWITCH pin 6 unit 1 body 1 name ~{OE} type input style line
+symbol Analog_Switch:USB_SWITCH pin 7 unit 1 body 1 name D- type bidirectional style line
+symbol Analog_Switch:USB_SWITCH pin 8 unit 1 body 1 name D+ type bidirectional style line
+symbol Analog_Switch:USB_SWITCH pin 9 unit 1 body 1 name S type input style line
+symbol Analog_Switch:USB_SWITCH pin 10 unit 1 body 1 name VCC type power_in style line
+symbol Analog_Switch:USB_SWITCH units 1
+symbol Connector:HDMI_A description "HDMI type A connector"
+symbol Connector:HDMI_A field Description "HDMI type A connector"
+symbol Connector:HDMI_A field Reference J
+symbol Connector:HDMI_A field Value HDMI_A
+symbol Connector:HDMI_A hash 56696e222cd38b28
+symbol Connector:HDMI_A pin 1 unit 1 body 1 name D2+ type passive style line
+symbol Connector:HDMI_A pin 2 unit 1 body 1 name D2S type power_in style line
+symbol Connector:HDMI_A pin 3 unit 1 body 1 name D2- type passive style line
+symbol Connector:HDMI_A pin 4 unit 1 body 1 name D1+ type passive style line
+symbol Connector:HDMI_A pin 5 unit 1 body 1 name D1S type power_in style line
+symbol Connector:HDMI_A pin 6 unit 1 body 1 name D1- type passive style line
+symbol Connector:HDMI_A pin 7 unit 1 body 1 name D0+ type passive style line
+symbol Connector:HDMI_A pin 8 unit 1 body 1 name D0S type power_in style line
+symbol Connector:HDMI_A pin 9 unit 1 body 1 name D0- type passive style line
+symbol Connector:HDMI_A pin 10 unit 1 body 1 name CK+ type passive style line
+symbol Connector:HDMI_A pin 11 unit 1 body 1 name CKS type power_in style line
+symbol Connector:HDMI_A pin 12 unit 1 body 1 name CK- type passive style line
+symbol Connector:HDMI_A pin 13 unit 1 body 1 name CEC type passive style line
+symbol Connector:HDMI_A pin 14 unit 1 body 1 name UTILITY type passive style line
+symbol Connector:HDMI_A pin 15 unit 1 body 1 name SCL type passive style line
+symbol Connector:HDMI_A pin 16 unit 1 body 1 name SDA type passive style line
+symbol Connector:HDMI_A pin 17 unit 1 body 1 name GND type power_in style line
+symbol Connector:HDMI_A pin 18 unit 1 body 1 name +5V type power_in style line
+symbol Connector:HDMI_A pin 19 unit 1 body 1 name HPD type passive style line
+symbol Connector:HDMI_A pin SH unit 1 body 1 name SH type passive style line
+symbol Connector:HDMI_A units 1
+symbol Connector:USB_B_Micro description "USB Micro Type B connector"
+symbol Connector:USB_B_Micro field Description "USB Micro Type B connector"
+symbol Connector:USB_B_Micro field Reference J
+symbol Connector:USB_B_Micro field Value USB_B_Micro
+symbol Connector:USB_B_Micro hash b130f4b9364df9c7
+symbol Connector:USB_B_Micro pin 1 unit 1 body 1 name VBUS type power_in style line
+symbol Connector:USB_B_Micro pin 2 unit 1 body 1 name D- type bidirectional style line
+symbol Connector:USB_B_Micro pin 3 unit 1 body 1 name D+ type bidirectional style line
+symbol Connector:USB_B_Micro pin 4 unit 1 body 1 name ID type passive style line
+symbol Connector:USB_B_Micro pin 5 unit 1 body 1 name GND type power_in style line
+symbol Connector:USB_B_Micro pin 6 unit 1 body 1 name Shield type passive style line
+symbol Connector:USB_B_Micro units 1
+symbol Interface_Fixture:PCIE_DEVICE description "PCIe endpoint controller"
+symbol Interface_Fixture:PCIE_DEVICE field Description "PCIe endpoint controller"
+symbol Interface_Fixture:PCIE_DEVICE field Reference U
+symbol Interface_Fixture:PCIE_DEVICE field Value PCIE_DEVICE
+symbol Interface_Fixture:PCIE_DEVICE hash 1262ae25a4dfbb9d
+symbol Interface_Fixture:PCIE_DEVICE pin 1 unit 1 body 1 name PETP0 type output style line
+symbol Interface_Fixture:PCIE_DEVICE pin 2 unit 1 body 1 name PETN0 type output style line
+symbol Interface_Fixture:PCIE_DEVICE pin 3 unit 1 body 1 name PERP0 type input style line
+symbol Interface_Fixture:PCIE_DEVICE pin 4 unit 1 body 1 name PERN0 type input style line
+symbol Interface_Fixture:PCIE_DEVICE pin 5 unit 1 body 1 name VDD type power_in style line
+symbol Interface_Fixture:PCIE_DEVICE pin 6 unit 1 body 1 name GND type power_in style line
+symbol Interface_Fixture:PCIE_DEVICE units 1
+symbol Interface_USB:USB_HUB description "USB 2.0 hub controller"
+symbol Interface_USB:USB_HUB field Description "USB 2.0 hub controller"
+symbol Interface_USB:USB_HUB field Reference U
+symbol Interface_USB:USB_HUB field Value USB_HUB
+symbol Interface_USB:USB_HUB hash b4c91f9f291c5c21
+symbol Interface_USB:USB_HUB pin 1 unit 1 body 1 name USBDM_UP type bidirectional style line
+symbol Interface_USB:USB_HUB pin 2 unit 1 body 1 name USBDP_UP type bidirectional style line
+symbol Interface_USB:USB_HUB pin 3 unit 1 body 1 name USBDM_DN1 type bidirectional style line
+symbol Interface_USB:USB_HUB pin 4 unit 1 body 1 name USBDP_DN1 type bidirectional style line
+symbol Interface_USB:USB_HUB pin 5 unit 1 body 1 name USBDM_DN2 type bidirectional style line
+symbol Interface_USB:USB_HUB pin 6 unit 1 body 1 name USBDP_DN2 type bidirectional style line
+symbol Interface_USB:USB_HUB pin 7 unit 1 body 1 name VDD33 type power_in style line
+symbol Interface_USB:USB_HUB pin 8 unit 1 body 1 name GND type power_in style line
+symbol Interface_USB:USB_HUB units 1
+symbol MCU_ST_STM32F0:STM32F072CBTx description "Arm Cortex-M0 MCU, 128KB flash, 16KB RAM, 48 MHz, LQFP48"
+symbol MCU_ST_STM32F0:STM32F072CBTx field Description "Arm Cortex-M0 MCU, 128KB flash, 16KB RAM, 48 MHz, LQFP48"
+symbol MCU_ST_STM32F0:STM32F072CBTx field Reference U
+symbol MCU_ST_STM32F0:STM32F072CBTx field Value STM32F072CBTx
+symbol MCU_ST_STM32F0:STM32F072CBTx hash 81f5702d35b5349f
+symbol MCU_ST_STM32F0:STM32F072CBTx pin 23 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32F0:STM32F072CBTx pin 24 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32F0:STM32F072CBTx pin 32 unit 1 body 1 name PA11 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F072CBTx pin 33 unit 1 body 1 name PA12 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F072CBTx pin 36 unit 1 body 1 name VDDIO2 type power_in style line
+symbol MCU_ST_STM32F0:STM32F072CBTx units 1
+symbol Video_Fixture:HDMI_TX description "HDMI transmitter"
+symbol Video_Fixture:HDMI_TX field Description "HDMI transmitter"
+symbol Video_Fixture:HDMI_TX field Reference U
+symbol Video_Fixture:HDMI_TX field Value HDMI_TX
+symbol Video_Fixture:HDMI_TX hash b4c2926cd7477a66
+symbol Video_Fixture:HDMI_TX pin 1 unit 1 body 1 name TMDS_CLK_P type output style line
+symbol Video_Fixture:HDMI_TX pin 2 unit 1 body 1 name TMDS_CLK_N type output style line
+symbol Video_Fixture:HDMI_TX pin 3 unit 1 body 1 name TMDS_D0_P type output style line
+symbol Video_Fixture:HDMI_TX pin 4 unit 1 body 1 name TMDS_D0_N type output style line
+symbol Video_Fixture:HDMI_TX pin 5 unit 1 body 1 name TMDS_D1_P type output style line
+symbol Video_Fixture:HDMI_TX pin 6 unit 1 body 1 name TMDS_D1_N type output style line
+symbol Video_Fixture:HDMI_TX pin 7 unit 1 body 1 name TMDS_D2_P type output style line
+symbol Video_Fixture:HDMI_TX pin 8 unit 1 body 1 name TMDS_D2_N type output style line
+symbol Video_Fixture:HDMI_TX pin 9 unit 1 body 1 name VDD type power_in style line
+symbol Video_Fixture:HDMI_TX pin 10 unit 1 body 1 name GND type power_in style line
+symbol Video_Fixture:HDMI_TX units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:VBUS description "Power symbol VBUS"
+symbol power:VBUS field Description "Power symbol VBUS"
+symbol power:VBUS field Reference "#PWR"
+symbol power:VBUS field Value VBUS
+symbol power:VBUS hash adc5be6958a5f6ab
+symbol power:VBUS pin 1 unit 1 body 1 name VBUS type power_in style line
+symbol power:VBUS units 1 power global

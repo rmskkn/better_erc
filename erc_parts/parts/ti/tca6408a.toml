@@ -37,3 +37,12 @@ operating_max = { volts = 5.5 }
 vih = { of_supply = 0.7 }
 vil = { of_supply = 0.3 }
 doc = "SCPS192E tables 6.1 and 6.3 p. 5"
+
+[part.i2c]
+address = 0x20
+doc = "SCPS192E table 8-3 p. 25"
+
+[[part.i2c.strap]]
+pin = "ADDR"
+low = 0
+high = 1

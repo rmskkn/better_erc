@@ -1,0 +1,982 @@
+board hs-12_lane_directions
+label / local J1_TXC_N at 35.56,88.9 net /J1_TXC_N
+label / local J1_TXC_N at 241.3,204.47 net /J1_TXC_N
+label / local J1_TXC_P at 35.56,86.36 net /J1_TXC_P
+label / local J1_TXC_P at 200.66,204.47 net /J1_TXC_P
+label / local J2_TXC_N at 213.36,83.82 net /J2_TXC_N
+label / local J2_TXC_N at 322.58,204.47 net /J2_TXC_N
+label / local J2_TXC_P at 213.36,81.28 net /J2_TXC_P
+label / local J2_TXC_P at 281.94,204.47 net /J2_TXC_P
+label / local J3_TXC_N at 35.56,134.62 net /J3_TXC_N
+label / local J3_TXC_N at 38.1,232.41 net /J3_TXC_N
+label / local J3_TXC_P at 35.56,132.08 net /J3_TXC_P
+label / local J3_TXC_P at 363.22,204.47 net /J3_TXC_P
+label / local J4_TXC_N at 119.38,232.41 net /J4_TXC_N
+label / local J4_TXC_N at 213.36,139.7 net /J4_TXC_N
+label / local J4_TXC_P at 78.74,232.41 net /J4_TXC_P
+label / local J4_TXC_P at 213.36,137.16 net /J4_TXC_P
+label / local PCIE_A_C_N at 78.74,204.47 net /PCIE_A_C_N
+label / local PCIE_A_C_N at 124.46,43.18 net /PCIE_A_C_N
+label / local PCIE_A_C_P at 38.1,204.47 net /PCIE_A_C_P
+label / local PCIE_A_C_P at 124.46,40.64 net /PCIE_A_C_P
+label / local PCIE_A_N at 66.04,38.1 net /PCIE_A_N
+label / local PCIE_A_N at 78.74,191.77 net /PCIE_A_N
+label / local PCIE_A_P at 38.1,191.77 net /PCIE_A_P
+label / local PCIE_A_P at 66.04,35.56 net /PCIE_A_P
+label / local PCIE_B_N at 66.04,43.18 net /PCIE_B_N
+label / local PCIE_B_N at 124.46,48.26 net /PCIE_B_N
+label / local PCIE_B_P at 66.04,40.64 net /PCIE_B_P
+label / local PCIE_B_P at 124.46,45.72 net /PCIE_B_P
+label / local PCIE_C_C_N at 160.02,204.47 net /PCIE_C_C_N
+label / local PCIE_C_C_N at 213.36,48.26 net /PCIE_C_C_N
+label / local PCIE_C_C_P at 119.38,204.47 net /PCIE_C_C_P
+label / local PCIE_C_C_P at 213.36,45.72 net /PCIE_C_C_P
+label / local PCIE_C_N at 66.04,48.26 net /PCIE_C_N
+label / local PCIE_C_N at 160.02,191.77 net /PCIE_C_N
+label / local PCIE_C_P at 66.04,45.72 net /PCIE_C_P
+label / local PCIE_C_P at 119.38,191.77 net /PCIE_C_P
+label / local PCIE_D_N at 66.04,53.34 net /PCIE_D_N
+label / local PCIE_D_N at 213.36,43.18 net /PCIE_D_N
+label / local PCIE_D_P at 66.04,50.8 net /PCIE_D_P
+label / local PCIE_D_P at 213.36,40.64 net /PCIE_D_P
+label / local U3_SSRX_N at 35.56,83.82 net /U3_SSRX_N
+label / local U3_SSRX_N at 332.74,48.26 net /U3_SSRX_N
+label / local U3_SSRX_P at 35.56,81.28 net /U3_SSRX_P
+label / local U3_SSRX_P at 332.74,45.72 net /U3_SSRX_P
+label / local U3_SSTX_N at 241.3,191.77 net /U3_SSTX_N
+label / local U3_SSTX_N at 332.74,43.18 net /U3_SSTX_N
+label / local U3_SSTX_P at 200.66,191.77 net /U3_SSTX_P
+label / local U3_SSTX_P at 332.74,40.64 net /U3_SSTX_P
+label / local U4_SSRX_N at 154.94,99.06 net /U4_SSRX_N
+label / local U4_SSRX_N at 213.36,88.9 net /U4_SSRX_N
+label / local U4_SSRX_P at 154.94,96.52 net /U4_SSRX_P
+label / local U4_SSRX_P at 213.36,86.36 net /U4_SSRX_P
+label / local U4_SSTX_N at 154.94,93.98 net /U4_SSTX_N
+label / local U4_SSTX_N at 322.58,191.77 net /U4_SSTX_N
+label / local U4_SSTX_P at 154.94,91.44 net /U4_SSTX_P
+label / local U4_SSTX_P at 281.94,191.77 net /U4_SSTX_P
+label / local U5_SSRX_N at 35.56,139.7 net /U5_SSRX_N
+label / local U5_SSRX_N at 332.74,99.06 net /U5_SSRX_N
+label / local U5_SSRX_P at 35.56,137.16 net /U5_SSRX_P
+label / local U5_SSRX_P at 332.74,96.52 net /U5_SSRX_P
+label / local U5_SSTX_N at 38.1,219.71 net /U5_SSTX_N
+label / local U5_SSTX_N at 332.74,93.98 net /U5_SSTX_N
+label / local U5_SSTX_P at 332.74,91.44 net /U5_SSTX_P
+label / local U5_SSTX_P at 363.22,191.77 net /U5_SSTX_P
+label / local U7_SSRX_N at 154.94,149.86 net /U7_SSRX_N
+label / local U7_SSRX_N at 213.36,134.62 net /U7_SSRX_N
+label / local U7_SSRX_P at 154.94,147.32 net /U7_SSRX_P
+label / local U7_SSRX_P at 213.36,132.08 net /U7_SSRX_P
+label / local U7_SSTX_N at 119.38,219.71 net /U7_SSTX_N
+label / local U7_SSTX_N at 154.94,144.78 net /U7_SSTX_N
+label / local U7_SSTX_P at 78.74,219.71 net /U7_SSTX_P
+label / local U7_SSTX_P at 154.94,142.24 net /U7_SSTX_P
+label / power +3V3 at 35.56,35.56 net +3V3
+label / power +3V3 at 124.46,91.44 net +3V3
+label / power +3V3 at 124.46,142.24 net +3V3
+label / power +3V3 at 154.94,40.64 net +3V3
+label / power +3V3 at 243.84,40.64 net +3V3
+label / power +3V3 at 302.26,40.64 net +3V3
+label / power +3V3 at 302.26,91.44 net +3V3
+label / power GND at 35.56,38.1 net GND
+label / power GND at 66.04,91.44 net GND
+label / power GND at 66.04,93.98 net GND
+label / power GND at 66.04,96.52 net GND
+label / power GND at 66.04,99.06 net GND
+label / power GND at 66.04,111.76 net GND
+label / power GND at 66.04,142.24 net GND
+label / power GND at 66.04,144.78 net GND
+label / power GND at 66.04,147.32 net GND
+label / power GND at 66.04,149.86 net GND
+label / power GND at 66.04,162.56 net GND
+label / power GND at 124.46,93.98 net GND
+label / power GND at 124.46,144.78 net GND
+label / power GND at 154.94,43.18 net GND
+label / power GND at 243.84,43.18 net GND
+label / power GND at 243.84,91.44 net GND
+label / power GND at 243.84,93.98 net GND
+label / power GND at 243.84,96.52 net GND
+label / power GND at 243.84,99.06 net GND
+label / power GND at 243.84,111.76 net GND
+label / power GND at 243.84,142.24 net GND
+label / power GND at 243.84,144.78 net GND
+label / power GND at 243.84,147.32 net GND
+label / power GND at 243.84,149.86 net GND
+label / power GND at 243.84,162.56 net GND
+label / power GND at 302.26,43.18 net GND
+label / power GND at 302.26,93.98 net GND
+label / power VBUS at 66.04,81.28 net VBUS
+label / power VBUS at 66.04,83.82 net VBUS
+label / power VBUS at 66.04,86.36 net VBUS
+label / power VBUS at 66.04,88.9 net VBUS
+label / power VBUS at 66.04,132.08 net VBUS
+label / power VBUS at 66.04,134.62 net VBUS
+label / power VBUS at 66.04,137.16 net VBUS
+label / power VBUS at 66.04,139.7 net VBUS
+label / power VBUS at 243.84,81.28 net VBUS
+label / power VBUS at 243.84,83.82 net VBUS
+label / power VBUS at 243.84,86.36 net VBUS
+label / power VBUS at 243.84,88.9 net VBUS
+label / power VBUS at 243.84,132.08 net VBUS
+label / power VBUS at 243.84,134.62 net VBUS
+label / power VBUS at 243.84,137.16 net VBUS
+label / power VBUS at 243.84,139.7 net VBUS
+nc / at 38.1,91.44 pin J1 B2
+nc / at 38.1,93.98 pin J1 B3
+nc / at 38.1,96.52 pin J1 A11
+nc / at 38.1,99.06 pin J1 A10
+nc / at 38.1,101.6 pin J1 A6
+nc / at 38.1,104.14 pin J1 A7
+nc / at 38.1,106.68 pin J1 B6
+nc / at 38.1,109.22 pin J1 B7
+nc / at 38.1,142.24 pin J3 B2
+nc / at 38.1,144.78 pin J3 B3
+nc / at 38.1,147.32 pin J3 A11
+nc / at 38.1,149.86 pin J3 A10
+nc / at 38.1,152.4 pin J3 A6
+nc / at 38.1,154.94 pin J3 A7
+nc / at 63.5,101.6 pin J1 A5
+nc / at 63.5,104.14 pin J1 B5
+nc / at 63.5,106.68 pin J1 A8
+nc / at 63.5,109.22 pin J1 B8
+nc / at 63.5,152.4 pin J3 A5
+nc / at 63.5,154.94 pin J3 B5
+nc / at 63.5,157.48 pin J3 A8
+nc / at 63.5,160.02 pin J3 B8
+nc / at 215.9,91.44 pin J2 B2
+nc / at 215.9,93.98 pin J2 B3
+nc / at 215.9,96.52 pin J2 A11
+nc / at 215.9,99.06 pin J2 A10
+nc / at 215.9,101.6 pin J2 A6
+nc / at 215.9,104.14 pin J2 A7
+nc / at 215.9,106.68 pin J2 B6
+nc / at 215.9,109.22 pin J2 B7
+nc / at 215.9,142.24 pin J4 B2
+nc / at 215.9,144.78 pin J4 B3
+nc / at 215.9,147.32 pin J4 A11
+nc / at 215.9,149.86 pin J4 A10
+nc / at 215.9,152.4 pin J4 A6
+nc / at 215.9,154.94 pin J4 A7
+nc / at 241.3,101.6 pin J2 A5
+nc / at 241.3,104.14 pin J2 B5
+nc / at 241.3,106.68 pin J2 A8
+nc / at 241.3,109.22 pin J2 B8
+nc / at 241.3,152.4 pin J4 A5
+nc / at 241.3,154.94 pin J4 B5
+nc / at 241.3,157.48 pin J4 A8
+nc / at 241.3,160.02 pin J4 B8
+net +3V3 class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net +3V3 kind power
+net /J1_TXC_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /J1_TXC_N kind named
+net /J1_TXC_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /J1_TXC_P kind named
+net /J2_TXC_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /J2_TXC_N kind named
+net /J2_TXC_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /J2_TXC_P kind named
+net /J3_TXC_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /J3_TXC_N kind named
+net /J3_TXC_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /J3_TXC_P kind named
+net /J4_TXC_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /J4_TXC_N kind named
+net /J4_TXC_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /J4_TXC_P kind named
+net /PCIE_A_C_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_A_C_N kind named
+net /PCIE_A_C_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_A_C_P kind named
+net /PCIE_A_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_A_N kind named
+net /PCIE_A_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_A_P kind named
+net /PCIE_B_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_B_N kind named
+net /PCIE_B_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_B_P kind named
+net /PCIE_C_C_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_C_C_N kind named
+net /PCIE_C_C_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_C_C_P kind named
+net /PCIE_C_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_C_N kind named
+net /PCIE_C_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_C_P kind named
+net /PCIE_D_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_D_N kind named
+net /PCIE_D_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /PCIE_D_P kind named
+net /U3_SSRX_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U3_SSRX_N kind named
+net /U3_SSRX_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U3_SSRX_P kind named
+net /U3_SSTX_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U3_SSTX_N kind named
+net /U3_SSTX_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U3_SSTX_P kind named
+net /U4_SSRX_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U4_SSRX_N kind named
+net /U4_SSRX_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U4_SSRX_P kind named
+net /U4_SSTX_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U4_SSTX_N kind named
+net /U4_SSTX_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U4_SSTX_P kind named
+net /U5_SSRX_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U5_SSRX_N kind named
+net /U5_SSRX_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U5_SSRX_P kind named
+net /U5_SSTX_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U5_SSTX_N kind named
+net /U5_SSTX_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U5_SSTX_P kind named
+net /U7_SSRX_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U7_SSRX_N kind named
+net /U7_SSRX_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U7_SSRX_P kind named
+net /U7_SSTX_N class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U7_SSTX_N kind named
+net /U7_SSTX_P class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net /U7_SSTX_P kind named
+net GND class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net GND kind power
+net VBUS class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net VBUS kind power
+net unconnected-(J1-CC1-PadA5) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-CC1-PadA5) kind unconnected
+net unconnected-(J1-CC2-PadB5) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-CC2-PadB5) kind unconnected
+net unconnected-(J1-D1+-PadA6) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-D1+-PadA6) kind unconnected
+net unconnected-(J1-D1--PadA7) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-D1--PadA7) kind unconnected
+net unconnected-(J1-D2+-PadB6) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-D2+-PadB6) kind unconnected
+net unconnected-(J1-D2--PadB7) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-D2--PadB7) kind unconnected
+net unconnected-(J1-RX2+-PadA11) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-RX2+-PadA11) kind unconnected
+net unconnected-(J1-RX2--PadA10) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-RX2--PadA10) kind unconnected
+net unconnected-(J1-SBU1-PadA8) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-SBU1-PadA8) kind unconnected
+net unconnected-(J1-SBU2-PadB8) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-SBU2-PadB8) kind unconnected
+net unconnected-(J1-TX2+-PadB2) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-TX2+-PadB2) kind unconnected
+net unconnected-(J1-TX2--PadB3) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J1-TX2--PadB3) kind unconnected
+net unconnected-(J2-CC1-PadA5) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-CC1-PadA5) kind unconnected
+net unconnected-(J2-CC2-PadB5) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-CC2-PadB5) kind unconnected
+net unconnected-(J2-D1+-PadA6) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-D1+-PadA6) kind unconnected
+net unconnected-(J2-D1--PadA7) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-D1--PadA7) kind unconnected
+net unconnected-(J2-D2+-PadB6) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-D2+-PadB6) kind unconnected
+net unconnected-(J2-D2--PadB7) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-D2--PadB7) kind unconnected
+net unconnected-(J2-RX2+-PadA11) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-RX2+-PadA11) kind unconnected
+net unconnected-(J2-RX2--PadA10) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-RX2--PadA10) kind unconnected
+net unconnected-(J2-SBU1-PadA8) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-SBU1-PadA8) kind unconnected
+net unconnected-(J2-SBU2-PadB8) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-SBU2-PadB8) kind unconnected
+net unconnected-(J2-TX2+-PadB2) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-TX2+-PadB2) kind unconnected
+net unconnected-(J2-TX2--PadB3) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J2-TX2--PadB3) kind unconnected
+net unconnected-(J3-CC-PadA5) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J3-CC-PadA5) kind unconnected
+net unconnected-(J3-D+-PadA6) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J3-D+-PadA6) kind unconnected
+net unconnected-(J3-D--PadA7) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J3-D--PadA7) kind unconnected
+net unconnected-(J3-RX2+-PadA11) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J3-RX2+-PadA11) kind unconnected
+net unconnected-(J3-RX2--PadA10) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J3-RX2--PadA10) kind unconnected
+net unconnected-(J3-SBU1-PadA8) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J3-SBU1-PadA8) kind unconnected
+net unconnected-(J3-SBU2-PadB8) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J3-SBU2-PadB8) kind unconnected
+net unconnected-(J3-TX2+-PadB2) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J3-TX2+-PadB2) kind unconnected
+net unconnected-(J3-TX2--PadB3) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J3-TX2--PadB3) kind unconnected
+net unconnected-(J3-VCONN-PadB5) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J3-VCONN-PadB5) kind unconnected
+net unconnected-(J4-CC-PadA5) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J4-CC-PadA5) kind unconnected
+net unconnected-(J4-D+-PadA6) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J4-D+-PadA6) kind unconnected
+net unconnected-(J4-D--PadA7) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J4-D--PadA7) kind unconnected
+net unconnected-(J4-RX2+-PadA11) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J4-RX2+-PadA11) kind unconnected
+net unconnected-(J4-RX2--PadA10) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J4-RX2--PadA10) kind unconnected
+net unconnected-(J4-SBU1-PadA8) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J4-SBU1-PadA8) kind unconnected
+net unconnected-(J4-SBU2-PadB8) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J4-SBU2-PadB8) kind unconnected
+net unconnected-(J4-TX2+-PadB2) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J4-TX2+-PadB2) kind unconnected
+net unconnected-(J4-TX2--PadB3) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J4-TX2--PadB3) kind unconnected
+net unconnected-(J4-VCONN-PadB5) class = Default @ sch hs-12_lane_directions.kicad_sch note "effective net class"
+net unconnected-(J4-VCONN-PadB5) kind unconnected
+part C1 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C1 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C1 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C1 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C1 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000444 line 928 at 38.1,198.12 rot 0
+part C1 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C2 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C2 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C2 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C2 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000451 line 940 at 78.74,198.12 rot 0
+part C2 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C3 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C3 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C3 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C3 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C3 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000458 line 952 at 119.38,198.12 rot 0
+part C3 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C4 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C4 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C4 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C4 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C4 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000465 line 964 at 160.02,198.12 rot 0
+part C4 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C5 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C5 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C5 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C5 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C5 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000472 line 976 at 200.66,198.12 rot 0
+part C5 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C6 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C6 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C6 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C6 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C6 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000479 line 988 at 241.3,198.12 rot 0
+part C6 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C7 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C7 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C7 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C7 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C7 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000486 line 1000 at 281.94,198.12 rot 0
+part C7 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C8 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C8 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C8 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C8 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C8 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000493 line 1012 at 322.58,198.12 rot 0
+part C8 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C9 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C9 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C9 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C9 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C9 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000500 line 1024 at 363.22,198.12 rot 0
+part C9 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C10 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C10 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C10 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C10 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C10 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000507 line 1036 at 38.1,226.06 rot 0
+part C10 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C11 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C11 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C11 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C11 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C11 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000514 line 1048 at 78.74,226.06 rot 0
+part C11 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part C12 field Value = 100n @ sch hs-12_lane_directions.kicad_sch
+part C12 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part C12 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part C12 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part C12 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000521 line 1060 at 119.38,226.06 rot 0
+part C12 value = text 100n @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part J1 field Value = USB_C @ sch hs-12_lane_directions.kicad_sch
+part J1 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part J1 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part J1 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part J1 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part J1 lib Connector:USB_C_Receptacle sheet / symbol Connector:USB_C_Receptacle
+part J1 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000097 line 336 at 50.8,96.52 rot 0
+part J1 value = text USB_C @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part J2 field Value = USB_C @ sch hs-12_lane_directions.kicad_sch
+part J2 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part J2 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part J2 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part J2 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part J2 lib Connector:USB_C_Receptacle sheet / symbol Connector:USB_C_Receptacle
+part J2 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000191 line 495 at 228.6,96.52 rot 0
+part J2 value = text USB_C @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part J3 field Value = USB_C @ sch hs-12_lane_directions.kicad_sch
+part J3 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part J3 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part J3 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part J3 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part J3 lib Connector:USB_C_Plug sheet / symbol Connector:USB_C_Plug
+part J3 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000285 line 654 at 50.8,147.32 rot 0
+part J3 value = text USB_C @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part J4 field Value = USB_C @ sch hs-12_lane_directions.kicad_sch
+part J4 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part J4 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part J4 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part J4 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part J4 lib Connector:USB_C_Plug sheet / symbol Connector:USB_C_Plug
+part J4 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000375 line 809 at 228.6,147.32 rot 0
+part J4 value = text USB_C @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part U1 field Value = PCIE_HOST @ sch hs-12_lane_directions.kicad_sch
+part U1 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part U1 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part U1 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part U1 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part U1 lib MCU_Fixture:PCIE_HOST sheet / symbol MCU_Fixture:PCIE_HOST
+part U1 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000001 line 180 at 50.8,45.72 rot 0
+part U1 value = text PCIE_HOST @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part U2 field Value = PCIE_DEVICE @ sch hs-12_lane_directions.kicad_sch
+part U2 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part U2 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part U2 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part U2 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part U2 lib Interface_Fixture:PCIE_DEVICE sheet / symbol Interface_Fixture:PCIE_DEVICE
+part U2 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000034 line 228 at 139.7,45.72 rot 0
+part U2 value = text PCIE_DEVICE @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part U3 field Value = USB3_CONTROLLER @ sch hs-12_lane_directions.kicad_sch
+part U3 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part U3 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part U3 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part U3 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part U3 lib Interface_USB:USB3_CONTROLLER sheet / symbol Interface_USB:USB3_CONTROLLER
+part U3 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000076 line 300 at 317.5,45.72 rot 0
+part U3 value = text USB3_CONTROLLER @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part U4 field Value = USB3_CONTROLLER @ sch hs-12_lane_directions.kicad_sch
+part U4 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part U4 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part U4 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part U4 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part U4 lib Interface_USB:USB3_CONTROLLER sheet / symbol Interface_USB:USB3_CONTROLLER
+part U4 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000170 line 459 at 139.7,96.52 rot 0
+part U4 value = text USB3_CONTROLLER @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part U5 field Value = USB3_CONTROLLER @ sch hs-12_lane_directions.kicad_sch
+part U5 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part U5 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part U5 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part U5 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part U5 lib Interface_USB:USB3_CONTROLLER sheet / symbol Interface_USB:USB3_CONTROLLER
+part U5 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000264 line 618 at 317.5,96.52 rot 0
+part U5 value = text USB3_CONTROLLER @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part U6 field Value = PCIE_DEVICE @ sch hs-12_lane_directions.kicad_sch
+part U6 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part U6 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part U6 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part U6 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part U6 lib Interface_Fixture:PCIE_DEVICE sheet / symbol Interface_Fixture:PCIE_DEVICE
+part U6 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000055 line 264 at 228.6,45.72 rot 0
+part U6 value = text PCIE_DEVICE @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+part U7 field Value = USB3_CONTROLLER @ sch hs-12_lane_directions.kicad_sch
+part U7 flag dnp = no @ sch hs-12_lane_directions.kicad_sch
+part U7 flag exclude_from_sim = no @ sch hs-12_lane_directions.kicad_sch
+part U7 flag in_bom = yes @ sch hs-12_lane_directions.kicad_sch
+part U7 flag on_board = yes @ sch hs-12_lane_directions.kicad_sch
+part U7 lib Interface_USB:USB3_CONTROLLER sheet / symbol Interface_USB:USB3_CONTROLLER
+part U7 unit 1 sheet / uuid 05120001-0000-4000-8000-000000000354 line 773 at 139.7,147.32 rot 0
+part U7 value = text USB3_CONTROLLER @ sch hs-12_lane_directions.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /PCIE_A_P
+pin C1 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C1 2 name "" unit 1 net /PCIE_A_C_P
+pin C1 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C2 1 name "" unit 1 net /PCIE_A_N
+pin C2 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C2 2 name "" unit 1 net /PCIE_A_C_N
+pin C2 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C3 1 name "" unit 1 net /PCIE_C_P
+pin C3 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C3 2 name "" unit 1 net /PCIE_C_C_P
+pin C3 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C4 1 name "" unit 1 net /PCIE_C_N
+pin C4 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C4 2 name "" unit 1 net /PCIE_C_C_N
+pin C4 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C5 1 name "" unit 1 net /U3_SSTX_P
+pin C5 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C5 2 name "" unit 1 net /J1_TXC_P
+pin C5 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C6 1 name "" unit 1 net /U3_SSTX_N
+pin C6 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C6 2 name "" unit 1 net /J1_TXC_N
+pin C6 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C7 1 name "" unit 1 net /U4_SSTX_P
+pin C7 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C7 2 name "" unit 1 net /J2_TXC_P
+pin C7 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C8 1 name "" unit 1 net /U4_SSTX_N
+pin C8 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C8 2 name "" unit 1 net /J2_TXC_N
+pin C8 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C9 1 name "" unit 1 net /U5_SSTX_P
+pin C9 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C9 2 name "" unit 1 net /J3_TXC_P
+pin C9 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C10 1 name "" unit 1 net /U5_SSTX_N
+pin C10 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C10 2 name "" unit 1 net /J3_TXC_N
+pin C10 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C11 1 name "" unit 1 net /U7_SSTX_P
+pin C11 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C11 2 name "" unit 1 net /J4_TXC_P
+pin C11 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C12 1 name "" unit 1 net /U7_SSTX_N
+pin C12 1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin C12 2 name "" unit 1 net /J4_TXC_N
+pin C12 2 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J1 A1 name GND unit 1 net GND
+pin J1 A1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J1 A2 name TX1+ unit 1 net /U3_SSRX_P
+pin J1 A2 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 A3 name TX1- unit 1 net /U3_SSRX_N
+pin J1 A3 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 A4 name VBUS unit 1 net VBUS
+pin J1 A4 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J1 A5 name CC1 unit 1 nc net unconnected-(J1-CC1-PadA5)
+pin J1 A5 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 A6 name D1+ unit 1 nc net unconnected-(J1-D1+-PadA6)
+pin J1 A6 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 A7 name D1- unit 1 nc net unconnected-(J1-D1--PadA7)
+pin J1 A7 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 A8 name SBU1 unit 1 nc net unconnected-(J1-SBU1-PadA8)
+pin J1 A8 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 A9 name VBUS unit 1 net VBUS
+pin J1 A9 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J1 A10 name RX2- unit 1 nc net unconnected-(J1-RX2--PadA10)
+pin J1 A10 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 A11 name RX2+ unit 1 nc net unconnected-(J1-RX2+-PadA11)
+pin J1 A11 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 A12 name GND unit 1 net GND
+pin J1 A12 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J1 B1 name GND unit 1 net GND
+pin J1 B1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J1 B2 name TX2+ unit 1 nc net unconnected-(J1-TX2+-PadB2)
+pin J1 B2 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 B3 name TX2- unit 1 nc net unconnected-(J1-TX2--PadB3)
+pin J1 B3 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 B4 name VBUS unit 1 net VBUS
+pin J1 B4 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J1 B5 name CC2 unit 1 nc net unconnected-(J1-CC2-PadB5)
+pin J1 B5 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 B6 name D2+ unit 1 nc net unconnected-(J1-D2+-PadB6)
+pin J1 B6 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 B7 name D2- unit 1 nc net unconnected-(J1-D2--PadB7)
+pin J1 B7 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 B8 name SBU2 unit 1 nc net unconnected-(J1-SBU2-PadB8)
+pin J1 B8 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 B9 name VBUS unit 1 net VBUS
+pin J1 B9 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J1 B10 name RX1- unit 1 net /J1_TXC_N
+pin J1 B10 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 B11 name RX1+ unit 1 net /J1_TXC_P
+pin J1 B11 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J1 B12 name GND unit 1 net GND
+pin J1 B12 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J1 S1 name SHIELD unit 1 net GND
+pin J1 S1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J2 A1 name GND unit 1 net GND
+pin J2 A1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J2 A2 name TX1+ unit 1 net /J2_TXC_P
+pin J2 A2 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 A3 name TX1- unit 1 net /J2_TXC_N
+pin J2 A3 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 A4 name VBUS unit 1 net VBUS
+pin J2 A4 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J2 A5 name CC1 unit 1 nc net unconnected-(J2-CC1-PadA5)
+pin J2 A5 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 A6 name D1+ unit 1 nc net unconnected-(J2-D1+-PadA6)
+pin J2 A6 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 A7 name D1- unit 1 nc net unconnected-(J2-D1--PadA7)
+pin J2 A7 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 A8 name SBU1 unit 1 nc net unconnected-(J2-SBU1-PadA8)
+pin J2 A8 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 A9 name VBUS unit 1 net VBUS
+pin J2 A9 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J2 A10 name RX2- unit 1 nc net unconnected-(J2-RX2--PadA10)
+pin J2 A10 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 A11 name RX2+ unit 1 nc net unconnected-(J2-RX2+-PadA11)
+pin J2 A11 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 A12 name GND unit 1 net GND
+pin J2 A12 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J2 B1 name GND unit 1 net GND
+pin J2 B1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J2 B2 name TX2+ unit 1 nc net unconnected-(J2-TX2+-PadB2)
+pin J2 B2 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 B3 name TX2- unit 1 nc net unconnected-(J2-TX2--PadB3)
+pin J2 B3 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 B4 name VBUS unit 1 net VBUS
+pin J2 B4 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J2 B5 name CC2 unit 1 nc net unconnected-(J2-CC2-PadB5)
+pin J2 B5 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 B6 name D2+ unit 1 nc net unconnected-(J2-D2+-PadB6)
+pin J2 B6 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 B7 name D2- unit 1 nc net unconnected-(J2-D2--PadB7)
+pin J2 B7 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 B8 name SBU2 unit 1 nc net unconnected-(J2-SBU2-PadB8)
+pin J2 B8 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 B9 name VBUS unit 1 net VBUS
+pin J2 B9 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J2 B10 name RX1- unit 1 net /U4_SSRX_N
+pin J2 B10 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 B11 name RX1+ unit 1 net /U4_SSRX_P
+pin J2 B11 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J2 B12 name GND unit 1 net GND
+pin J2 B12 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J2 S1 name SHIELD unit 1 net GND
+pin J2 S1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J3 A1 name GND unit 1 net GND
+pin J3 A1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J3 A2 name TX1+ unit 1 net /J3_TXC_P
+pin J3 A2 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 A3 name TX1- unit 1 net /J3_TXC_N
+pin J3 A3 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 A4 name VBUS unit 1 net VBUS
+pin J3 A4 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J3 A5 name CC unit 1 nc net unconnected-(J3-CC-PadA5)
+pin J3 A5 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 A6 name D+ unit 1 nc net unconnected-(J3-D+-PadA6)
+pin J3 A6 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 A7 name D- unit 1 nc net unconnected-(J3-D--PadA7)
+pin J3 A7 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 A8 name SBU1 unit 1 nc net unconnected-(J3-SBU1-PadA8)
+pin J3 A8 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 A9 name VBUS unit 1 net VBUS
+pin J3 A9 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J3 A10 name RX2- unit 1 nc net unconnected-(J3-RX2--PadA10)
+pin J3 A10 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 A11 name RX2+ unit 1 nc net unconnected-(J3-RX2+-PadA11)
+pin J3 A11 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 A12 name GND unit 1 net GND
+pin J3 A12 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J3 B1 name GND unit 1 net GND
+pin J3 B1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J3 B2 name TX2+ unit 1 nc net unconnected-(J3-TX2+-PadB2)
+pin J3 B2 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 B3 name TX2- unit 1 nc net unconnected-(J3-TX2--PadB3)
+pin J3 B3 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 B4 name VBUS unit 1 net VBUS
+pin J3 B4 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J3 B5 name VCONN unit 1 nc net unconnected-(J3-VCONN-PadB5)
+pin J3 B5 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 B8 name SBU2 unit 1 nc net unconnected-(J3-SBU2-PadB8)
+pin J3 B8 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 B9 name VBUS unit 1 net VBUS
+pin J3 B9 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J3 B10 name RX1- unit 1 net /U5_SSRX_N
+pin J3 B10 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 B11 name RX1+ unit 1 net /U5_SSRX_P
+pin J3 B11 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J3 B12 name GND unit 1 net GND
+pin J3 B12 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J3 S1 name SHIELD unit 1 net GND
+pin J3 S1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J4 A1 name GND unit 1 net GND
+pin J4 A1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J4 A2 name TX1+ unit 1 net /U7_SSRX_P
+pin J4 A2 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 A3 name TX1- unit 1 net /U7_SSRX_N
+pin J4 A3 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 A4 name VBUS unit 1 net VBUS
+pin J4 A4 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J4 A5 name CC unit 1 nc net unconnected-(J4-CC-PadA5)
+pin J4 A5 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 A6 name D+ unit 1 nc net unconnected-(J4-D+-PadA6)
+pin J4 A6 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 A7 name D- unit 1 nc net unconnected-(J4-D--PadA7)
+pin J4 A7 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 A8 name SBU1 unit 1 nc net unconnected-(J4-SBU1-PadA8)
+pin J4 A8 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 A9 name VBUS unit 1 net VBUS
+pin J4 A9 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J4 A10 name RX2- unit 1 nc net unconnected-(J4-RX2--PadA10)
+pin J4 A10 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 A11 name RX2+ unit 1 nc net unconnected-(J4-RX2+-PadA11)
+pin J4 A11 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 A12 name GND unit 1 net GND
+pin J4 A12 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J4 B1 name GND unit 1 net GND
+pin J4 B1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J4 B2 name TX2+ unit 1 nc net unconnected-(J4-TX2+-PadB2)
+pin J4 B2 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 B3 name TX2- unit 1 nc net unconnected-(J4-TX2--PadB3)
+pin J4 B3 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 B4 name VBUS unit 1 net VBUS
+pin J4 B4 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J4 B5 name VCONN unit 1 nc net unconnected-(J4-VCONN-PadB5)
+pin J4 B5 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 B8 name SBU2 unit 1 nc net unconnected-(J4-SBU2-PadB8)
+pin J4 B8 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 B9 name VBUS unit 1 net VBUS
+pin J4 B9 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J4 B10 name RX1- unit 1 net /J4_TXC_N
+pin J4 B10 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 B11 name RX1+ unit 1 net /J4_TXC_P
+pin J4 B11 type = bidirectional @ sch hs-12_lane_directions.kicad_sch
+pin J4 B12 name GND unit 1 net GND
+pin J4 B12 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin J4 S1 name SHIELD unit 1 net GND
+pin J4 S1 type = passive @ sch hs-12_lane_directions.kicad_sch
+pin U1 1 name PCIE1_TX_P unit 1 net /PCIE_A_P
+pin U1 1 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U1 2 name PCIE1_TX_N unit 1 net /PCIE_A_N
+pin U1 2 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U1 3 name PCIE1_RX_P unit 1 net /PCIE_B_P
+pin U1 3 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U1 4 name PCIE1_RX_N unit 1 net /PCIE_B_N
+pin U1 4 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U1 5 name PCIE2_TX_P unit 1 net /PCIE_C_P
+pin U1 5 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U1 6 name PCIE2_TX_N unit 1 net /PCIE_C_N
+pin U1 6 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U1 7 name PCIE2_RX_P unit 1 net /PCIE_D_P
+pin U1 7 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U1 8 name PCIE2_RX_N unit 1 net /PCIE_D_N
+pin U1 8 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U1 9 name VDD unit 1 net +3V3
+pin U1 9 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U1 10 name GND unit 1 net GND
+pin U1 10 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U2 1 name PETP0 unit 1 net /PCIE_A_C_P
+pin U2 1 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U2 2 name PETN0 unit 1 net /PCIE_A_C_N
+pin U2 2 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U2 3 name PERP0 unit 1 net /PCIE_B_P
+pin U2 3 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U2 4 name PERN0 unit 1 net /PCIE_B_N
+pin U2 4 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U2 5 name VDD unit 1 net +3V3
+pin U2 5 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U2 6 name GND unit 1 net GND
+pin U2 6 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U3 1 name SSTXP unit 1 net /U3_SSTX_P
+pin U3 1 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U3 2 name SSTXN unit 1 net /U3_SSTX_N
+pin U3 2 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U3 3 name SSRXP unit 1 net /U3_SSRX_P
+pin U3 3 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U3 4 name SSRXN unit 1 net /U3_SSRX_N
+pin U3 4 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U3 5 name VDD unit 1 net +3V3
+pin U3 5 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U3 6 name GND unit 1 net GND
+pin U3 6 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U4 1 name SSTXP unit 1 net /U4_SSTX_P
+pin U4 1 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U4 2 name SSTXN unit 1 net /U4_SSTX_N
+pin U4 2 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U4 3 name SSRXP unit 1 net /U4_SSRX_P
+pin U4 3 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U4 4 name SSRXN unit 1 net /U4_SSRX_N
+pin U4 4 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U4 5 name VDD unit 1 net +3V3
+pin U4 5 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U4 6 name GND unit 1 net GND
+pin U4 6 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U5 1 name SSTXP unit 1 net /U5_SSTX_P
+pin U5 1 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U5 2 name SSTXN unit 1 net /U5_SSTX_N
+pin U5 2 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U5 3 name SSRXP unit 1 net /U5_SSRX_P
+pin U5 3 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U5 4 name SSRXN unit 1 net /U5_SSRX_N
+pin U5 4 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U5 5 name VDD unit 1 net +3V3
+pin U5 5 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U5 6 name GND unit 1 net GND
+pin U5 6 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U6 1 name PETP0 unit 1 net /PCIE_D_P
+pin U6 1 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U6 2 name PETN0 unit 1 net /PCIE_D_N
+pin U6 2 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U6 3 name PERP0 unit 1 net /PCIE_C_C_P
+pin U6 3 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U6 4 name PERN0 unit 1 net /PCIE_C_C_N
+pin U6 4 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U6 5 name VDD unit 1 net +3V3
+pin U6 5 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U6 6 name GND unit 1 net GND
+pin U6 6 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U7 1 name SSTXP unit 1 net /U7_SSTX_P
+pin U7 1 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U7 2 name SSTXN unit 1 net /U7_SSTX_N
+pin U7 2 type = output @ sch hs-12_lane_directions.kicad_sch
+pin U7 3 name SSRXP unit 1 net /U7_SSRX_P
+pin U7 3 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U7 4 name SSRXN unit 1 net /U7_SSRX_N
+pin U7 4 type = input @ sch hs-12_lane_directions.kicad_sch
+pin U7 5 name VDD unit 1 net +3V3
+pin U7 5 type = power_in @ sch hs-12_lane_directions.kicad_sch
+pin U7 6 name GND unit 1 net GND
+pin U7 6 type = power_in @ sch hs-12_lane_directions.kicad_sch
+sheet / name "" file hs-12_lane_directions.kicad_sch uuid /
+source file hs-12_lane_directions.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:USB_C_Plug description "USB Type-C Plug connector"
+symbol Connector:USB_C_Plug field Description "USB Type-C Plug connector"
+symbol Connector:USB_C_Plug field Reference J
+symbol Connector:USB_C_Plug field Value USB_C_Plug
+symbol Connector:USB_C_Plug hash 9b16a02505dc8906
+symbol Connector:USB_C_Plug pin A1 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Plug pin A2 unit 1 body 1 name TX1+ type bidirectional style line
+symbol Connector:USB_C_Plug pin A3 unit 1 body 1 name TX1- type bidirectional style line
+symbol Connector:USB_C_Plug pin A4 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Plug pin A5 unit 1 body 1 name CC type bidirectional style line
+symbol Connector:USB_C_Plug pin A6 unit 1 body 1 name D+ type bidirectional style line
+symbol Connector:USB_C_Plug pin A7 unit 1 body 1 name D- type bidirectional style line
+symbol Connector:USB_C_Plug pin A8 unit 1 body 1 name SBU1 type bidirectional style line
+symbol Connector:USB_C_Plug pin A9 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Plug pin A10 unit 1 body 1 name RX2- type bidirectional style line
+symbol Connector:USB_C_Plug pin A11 unit 1 body 1 name RX2+ type bidirectional style line
+symbol Connector:USB_C_Plug pin A12 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Plug pin B1 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Plug pin B2 unit 1 body 1 name TX2+ type bidirectional style line
+symbol Connector:USB_C_Plug pin B3 unit 1 body 1 name TX2- type bidirectional style line
+symbol Connector:USB_C_Plug pin B4 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Plug pin B5 unit 1 body 1 name VCONN type bidirectional style line
+symbol Connector:USB_C_Plug pin B8 unit 1 body 1 name SBU2 type bidirectional style line
+symbol Connector:USB_C_Plug pin B9 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Plug pin B10 unit 1 body 1 name RX1- type bidirectional style line
+symbol Connector:USB_C_Plug pin B11 unit 1 body 1 name RX1+ type bidirectional style line
+symbol Connector:USB_C_Plug pin B12 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Plug pin S1 unit 1 body 1 name SHIELD type passive style line
+symbol Connector:USB_C_Plug units 1
+symbol Connector:USB_C_Receptacle description "USB Full-Featured Type-C Receptacle connector"
+symbol Connector:USB_C_Receptacle field Description "USB Full-Featured Type-C Receptacle connector"
+symbol Connector:USB_C_Receptacle field Reference J
+symbol Connector:USB_C_Receptacle field Value USB_C_Receptacle
+symbol Connector:USB_C_Receptacle hash 60029a6f0c5ee19a
+symbol Connector:USB_C_Receptacle pin A1 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle pin A2 unit 1 body 1 name TX1+ type bidirectional style line
+symbol Connector:USB_C_Receptacle pin A3 unit 1 body 1 name TX1- type bidirectional style line
+symbol Connector:USB_C_Receptacle pin A4 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle pin A5 unit 1 body 1 name CC1 type bidirectional style line
+symbol Connector:USB_C_Receptacle pin A6 unit 1 body 1 name D1+ type bidirectional style line
+symbol Connector:USB_C_Receptacle pin A7 unit 1 body 1 name D1- type bidirectional style line
+symbol Connector:USB_C_Receptacle pin A8 unit 1 body 1 name SBU1 type bidirectional style line
+symbol Connector:USB_C_Receptacle pin A9 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle pin A10 unit 1 body 1 name RX2- type bidirectional style line
+symbol Connector:USB_C_Receptacle pin A11 unit 1 body 1 name RX2+ type bidirectional style line
+symbol Connector:USB_C_Receptacle pin A12 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle pin B1 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle pin B2 unit 1 body 1 name TX2+ type bidirectional style line
+symbol Connector:USB_C_Receptacle pin B3 unit 1 body 1 name TX2- type bidirectional style line
+symbol Connector:USB_C_Receptacle pin B4 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle pin B5 unit 1 body 1 name CC2 type bidirectional style line
+symbol Connector:USB_C_Receptacle pin B6 unit 1 body 1 name D2+ type bidirectional style line
+symbol Connector:USB_C_Receptacle pin B7 unit 1 body 1 name D2- type bidirectional style line
+symbol Connector:USB_C_Receptacle pin B8 unit 1 body 1 name SBU2 type bidirectional style line
+symbol Connector:USB_C_Receptacle pin B9 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle pin B10 unit 1 body 1 name RX1- type bidirectional style line
+symbol Connector:USB_C_Receptacle pin B11 unit 1 body 1 name RX1+ type bidirectional style line
+symbol Connector:USB_C_Receptacle pin B12 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle pin S1 unit 1 body 1 name SHIELD type passive style line
+symbol Connector:USB_C_Receptacle units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash a7514f062d400ec6
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Interface_Fixture:PCIE_DEVICE description "PCIe endpoint controller"
+symbol Interface_Fixture:PCIE_DEVICE field Description "PCIe endpoint controller"
+symbol Interface_Fixture:PCIE_DEVICE field Reference U
+symbol Interface_Fixture:PCIE_DEVICE field Value PCIE_DEVICE
+symbol Interface_Fixture:PCIE_DEVICE hash 1262ae25a4dfbb9d
+symbol Interface_Fixture:PCIE_DEVICE pin 1 unit 1 body 1 name PETP0 type output style line
+symbol Interface_Fixture:PCIE_DEVICE pin 2 unit 1 body 1 name PETN0 type output style line
+symbol Interface_Fixture:PCIE_DEVICE pin 3 unit 1 body 1 name PERP0 type input style line
+symbol Interface_Fixture:PCIE_DEVICE pin 4 unit 1 body 1 name PERN0 type input style line
+symbol Interface_Fixture:PCIE_DEVICE pin 5 unit 1 body 1 name VDD type power_in style line
+symbol Interface_Fixture:PCIE_DEVICE pin 6 unit 1 body 1 name GND type power_in style line
+symbol Interface_Fixture:PCIE_DEVICE units 1
+symbol Interface_USB:USB3_CONTROLLER description "USB 3 controller"
+symbol Interface_USB:USB3_CONTROLLER field Description "USB 3 controller"
+symbol Interface_USB:USB3_CONTROLLER field Reference U
+symbol Interface_USB:USB3_CONTROLLER field Value USB3_CONTROLLER
+symbol Interface_USB:USB3_CONTROLLER hash 9a2d97276641eaa3
+symbol Interface_USB:USB3_CONTROLLER pin 1 unit 1 body 1 name SSTXP type output style line
+symbol Interface_USB:USB3_CONTROLLER pin 2 unit 1 body 1 name SSTXN type output style line
+symbol Interface_USB:USB3_CONTROLLER pin 3 unit 1 body 1 name SSRXP type input style line
+symbol Interface_USB:USB3_CONTROLLER pin 4 unit 1 body 1 name SSRXN type input style line
+symbol Interface_USB:USB3_CONTROLLER pin 5 unit 1 body 1 name VDD type power_in style line
+symbol Interface_USB:USB3_CONTROLLER pin 6 unit 1 body 1 name GND type power_in style line
+symbol Interface_USB:USB3_CONTROLLER units 1
+symbol MCU_Fixture:PCIE_HOST description "Processor with two PCIe root ports"
+symbol MCU_Fixture:PCIE_HOST field Description "Processor with two PCIe root ports"
+symbol MCU_Fixture:PCIE_HOST field Reference U
+symbol MCU_Fixture:PCIE_HOST field Value PCIE_HOST
+symbol MCU_Fixture:PCIE_HOST hash a904d6e9509ccc3e
+symbol MCU_Fixture:PCIE_HOST pin 1 unit 1 body 1 name PCIE1_TX_P type output style line
+symbol MCU_Fixture:PCIE_HOST pin 2 unit 1 body 1 name PCIE1_TX_N type output style line
+symbol MCU_Fixture:PCIE_HOST pin 3 unit 1 body 1 name PCIE1_RX_P type input style line
+symbol MCU_Fixture:PCIE_HOST pin 4 unit 1 body 1 name PCIE1_RX_N type input style line
+symbol MCU_Fixture:PCIE_HOST pin 5 unit 1 body 1 name PCIE2_TX_P type output style line
+symbol MCU_Fixture:PCIE_HOST pin 6 unit 1 body 1 name PCIE2_TX_N type output style line
+symbol MCU_Fixture:PCIE_HOST pin 7 unit 1 body 1 name PCIE2_RX_P type input style line
+symbol MCU_Fixture:PCIE_HOST pin 8 unit 1 body 1 name PCIE2_RX_N type input style line
+symbol MCU_Fixture:PCIE_HOST pin 9 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:PCIE_HOST pin 10 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:PCIE_HOST units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:VBUS description "Power symbol VBUS"
+symbol power:VBUS field Description "Power symbol VBUS"
+symbol power:VBUS field Reference "#PWR"
+symbol power:VBUS field Value VBUS
+symbol power:VBUS hash adc5be6958a5f6ab
+symbol power:VBUS pin 1 unit 1 body 1 name VBUS type power_in style line
+symbol power:VBUS units 1 power global

@@ -254,6 +254,21 @@ fn drawn_windings() {
 }
 
 #[test]
+fn leds_in_a_jack() {
+    let class = PartClass::Connector { kind: None };
+    assert_eq!(
+        of(
+            class,
+            "Connector:RJ45_LED",
+            &["TD+", "TD-", "GA", "GK", "LED2+", "LED2-", "Y_K", "Y_A"]
+        ),
+        ["Diode 3>4", "Diode 5>6", "Diode 8>7"]
+    );
+    let none: [&str; 0] = [];
+    assert_eq!(of(class, "Connector:Rows", &["1A", "1K", "A", "K"]), none);
+}
+
+#[test]
 fn diodes() {
     let class = PartClass::Diode { kind: None };
     assert_eq!(of(class, "Device:D", &["K", "A"]), ["Diode 2>1"]);

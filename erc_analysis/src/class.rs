@@ -173,12 +173,17 @@ fn own_library(lib: &str) -> Option<&'static str> {
 }
 
 /// A described class the part itself speaks against: an oscillator has a supply, so two pins make a crystal; an IC
-/// (`U`) whose text mentions a battery or a switch is neither
+/// (`U`) whose text mentions a battery or a switch is neither, nor is a jack (`J`) with LEDs an LED
 fn plausible(class: PartClass, designator: &str, pins: usize) -> PartClass {
     match class {
         PartClass::Oscillator if pins == 2 => PartClass::Crystal,
         PartClass::Battery | PartClass::Switch { .. } if by_prefix(designator) == PartClass::Ic => {
             PartClass::Ic
+        }
+        PartClass::Diode { .. }
+            if pins > 2 && matches!(by_prefix(designator), PartClass::Connector { .. }) =>
+        {
+            by_prefix(designator)
         }
         c => c,
     }
@@ -841,6 +846,11 @@ mod tests {
         assert_eq!(plausible(P::Battery, "U3", 5), P::Ic);
         assert_eq!(plausible(P::Battery, "BT1", 2), P::Battery);
         assert_eq!(plausible(P::Switch { kind: None }, "U3", 8), P::Ic);
+        let led = P::Diode {
+            kind: Some(DiodeKind::Led),
+        };
+        assert_eq!(plausible(led, "J4", 14), P::Connector { kind: None });
+        assert_eq!(plausible(led, "D4", 4), led);
         assert_eq!(desc("Buzzer, polarized quartz resonator"), Some(P::Unknown));
     }
 

@@ -4,13 +4,18 @@
 mod usb_1;
 mod usb_10;
 mod usb_11;
+mod usb_13;
 mod usb_16;
+mod usb_2;
 mod usb_20;
 mod usb_4;
+mod usb_5;
 mod usb_6;
+mod usb_7;
 mod usb_8;
 mod usb_9;
 pub(crate) mod usb_vbus;
+mod usb_vbus_ports;
 
 use crate::Ctx;
 use crate::text::designators;

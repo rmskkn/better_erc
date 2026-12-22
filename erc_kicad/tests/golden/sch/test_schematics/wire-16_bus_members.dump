@@ -1,0 +1,228 @@
+board wire-16_bus_members
+label / local D1 at 63.5,132.08 net /D1
+label / local D8 at 76.2,132.08 net /D8
+label / local D[0..7] at 50.8,124.46
+label / local INT at 124.46,86.36 net /MCU/INT
+label / power GND at 63.5,144.78 net GND
+label / power GND at 76.2,144.78 net GND
+label / power GND at 88.9,144.78 net GND
+label / power GND at 101.6,134.62 net GND
+label / power GND at 124.46,99.06 net GND
+label / sheet_pin "{SCL SDA INT}" at 88.9,78.74 shape bidirectional child /MCU/
+label / sheet_pin "{SCL SDA}" at 152.4,78.74 shape bidirectional child /Sensor/
+label / sheet_pin A[0..3] at 88.9,38.1 shape bidirectional child /MCU/
+label / sheet_pin A[0..4] at 152.4,38.1 shape bidirectional child /Memory/
+label / sheet_pin MEM[0..3] at 152.4,48.26 shape bidirectional child /Memory/
+label / sheet_pin M[0..3] at 88.9,48.26 shape bidirectional child /MCU/
+label / sheet_pin Q[0..7] at 88.9,63.5 shape bidirectional child /MCU/
+label / sheet_pin Q[4..7] at 152.4,63.5 shape bidirectional child /Latch/
+label /Latch/ hierarchical Q[4..7] at 50.8,38.1 shape bidirectional
+label /Latch/ local Q4 at 63.5,45.72 net /Latch/Q4
+label /Latch/ power GND at 63.5,58.42 net GND
+label /MCU/ hierarchical "{SCL SDA INT}" at 50.8,144.78 shape bidirectional
+label /MCU/ hierarchical A[0..3] at 50.8,38.1 shape bidirectional
+label /MCU/ hierarchical M[0..3] at 50.8,73.66 shape bidirectional
+label /MCU/ hierarchical Q[0..7] at 50.8,109.22 shape bidirectional
+label /MCU/ local A0 at 63.5,45.72 net /MCU/A0
+label /MCU/ local INT at 63.5,152.4 net /MCU/INT
+label /MCU/ local M0 at 63.5,81.28 net /MCU/M0
+label /MCU/ local Q0 at 63.5,116.84 net /Latch/Q4
+label /MCU/ power GND at 63.5,58.42 net GND
+label /MCU/ power GND at 63.5,93.98 net GND
+label /MCU/ power GND at 63.5,129.54 net GND
+label /MCU/ power GND at 63.5,165.1 net GND
+label /Memory/ hierarchical A[0..4] at 50.8,38.1 shape bidirectional
+label /Memory/ hierarchical MEM[0..3] at 50.8,73.66 shape bidirectional
+label /Memory/ local A0 at 63.5,45.72 net /MCU/A0
+label /Memory/ local MEM0 at 63.5,81.28 net /MCU/M0
+label /Memory/ power GND at 63.5,58.42 net GND
+label /Memory/ power GND at 63.5,93.98 net GND
+label /Sensor/ hierarchical "{SCL SDA}" at 50.8,38.1 shape bidirectional
+label /Sensor/ local SCL at 63.5,45.72 net /MCU/SCL
+label /Sensor/ power GND at 63.5,58.42 net GND
+net /D1 class = Default @ pro wire-16_bus_members.kicad_pro note "effective net class"
+net /D1 kind named
+net /D8 class = Default @ pro wire-16_bus_members.kicad_pro note "effective net class"
+net /D8 kind named
+net /Latch/Q4 class = Default @ pro wire-16_bus_members.kicad_pro note "effective net class"
+net /Latch/Q4 kind named
+net /MCU/A0 class = Default @ pro wire-16_bus_members.kicad_pro note "effective net class"
+net /MCU/A0 kind named
+net /MCU/INT class = Default @ pro wire-16_bus_members.kicad_pro note "effective net class"
+net /MCU/INT kind named
+net /MCU/M0 class = Default @ pro wire-16_bus_members.kicad_pro note "effective net class"
+net /MCU/M0 kind named
+net /MCU/SCL class = Default @ pro wire-16_bus_members.kicad_pro note "effective net class"
+net /MCU/SCL kind named
+net GND class = Default @ pro wire-16_bus_members.kicad_pro note "effective net class"
+net GND kind power
+net unconnected-(R3-Pad1) class = Default @ pro wire-16_bus_members.kicad_pro note "effective net class"
+net unconnected-(R3-Pad1) kind unconnected
+part R1 field Value = 10k @ sch wire-16_bus_members.kicad_sch
+part R1 flag dnp = no @ sch wire-16_bus_members.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-16_bus_members.kicad_sch
+part R1 flag in_bom = yes @ sch wire-16_bus_members.kicad_sch
+part R1 flag on_board = yes @ sch wire-16_bus_members.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 7db97922-3cc7-5daf-b753-452f81810e1e line 60 at 63.5,139.7 rot 0
+part R1 value = text 10k @ sch wire-16_bus_members.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch wire-16_bus_members.kicad_sch
+part R2 flag dnp = no @ sch wire-16_bus_members.kicad_sch
+part R2 flag exclude_from_sim = no @ sch wire-16_bus_members.kicad_sch
+part R2 flag in_bom = yes @ sch wire-16_bus_members.kicad_sch
+part R2 flag on_board = yes @ sch wire-16_bus_members.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 4841f902-9413-57ee-bc60-635ff87de833 line 79 at 76.2,139.7 rot 0
+part R2 value = text 10k @ sch wire-16_bus_members.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch wire-16_bus_members.kicad_sch
+part R3 flag dnp = no @ sch wire-16_bus_members.kicad_sch
+part R3 flag exclude_from_sim = no @ sch wire-16_bus_members.kicad_sch
+part R3 flag in_bom = yes @ sch wire-16_bus_members.kicad_sch
+part R3 flag on_board = yes @ sch wire-16_bus_members.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 0e1d4262-3432-56e9-b7dd-423a96825e7e line 97 at 88.9,139.7 rot 0
+part R3 value = text 10k @ sch wire-16_bus_members.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch wire-16_bus_members.kicad_sch
+part R4 flag dnp = no @ sch wire-16_bus_members.kicad_sch
+part R4 flag exclude_from_sim = no @ sch wire-16_bus_members.kicad_sch
+part R4 flag in_bom = yes @ sch wire-16_bus_members.kicad_sch
+part R4 flag on_board = yes @ sch wire-16_bus_members.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid b039d8ee-c522-522d-a20a-f77057d8bdfb line 39 at 124.46,93.98 rot 0
+part R4 value = text 10k @ sch wire-16_bus_members.kicad_sch note "from the Value field"
+part R11 field Value = 10k @ sch wire-16_bus_members_mcu.kicad_sch
+part R11 flag dnp = no @ sch wire-16_bus_members_mcu.kicad_sch
+part R11 flag exclude_from_sim = no @ sch wire-16_bus_members_mcu.kicad_sch
+part R11 flag in_bom = yes @ sch wire-16_bus_members_mcu.kicad_sch
+part R11 flag on_board = yes @ sch wire-16_bus_members_mcu.kicad_sch
+part R11 lib Device:R sheet /MCU/ symbol Device:R
+part R11 unit 1 sheet /MCU/ uuid 52206b5e-3295-5b44-8bc4-0cfa28db3966 line 13 at 63.5,53.34 rot 0
+part R11 value = text 10k @ sch wire-16_bus_members_mcu.kicad_sch note "from the Value field"
+part R12 field Value = 10k @ sch wire-16_bus_members_mcu.kicad_sch
+part R12 flag dnp = no @ sch wire-16_bus_members_mcu.kicad_sch
+part R12 flag exclude_from_sim = no @ sch wire-16_bus_members_mcu.kicad_sch
+part R12 flag in_bom = yes @ sch wire-16_bus_members_mcu.kicad_sch
+part R12 flag on_board = yes @ sch wire-16_bus_members_mcu.kicad_sch
+part R12 lib Device:R sheet /MCU/ symbol Device:R
+part R12 unit 1 sheet /MCU/ uuid 3d67313d-0eec-5bfd-b63d-300c7dfb4036 line 34 at 63.5,88.9 rot 0
+part R12 value = text 10k @ sch wire-16_bus_members_mcu.kicad_sch note "from the Value field"
+part R13 field Value = 10k @ sch wire-16_bus_members_mcu.kicad_sch
+part R13 flag dnp = no @ sch wire-16_bus_members_mcu.kicad_sch
+part R13 flag exclude_from_sim = no @ sch wire-16_bus_members_mcu.kicad_sch
+part R13 flag in_bom = yes @ sch wire-16_bus_members_mcu.kicad_sch
+part R13 flag on_board = yes @ sch wire-16_bus_members_mcu.kicad_sch
+part R13 lib Device:R sheet /MCU/ symbol Device:R
+part R13 unit 1 sheet /MCU/ uuid 61c50e9e-45f4-5a73-be8b-6644958cc5a3 line 55 at 63.5,124.46 rot 0
+part R13 value = text 10k @ sch wire-16_bus_members_mcu.kicad_sch note "from the Value field"
+part R14 field Value = 10k @ sch wire-16_bus_members_mcu.kicad_sch
+part R14 flag dnp = no @ sch wire-16_bus_members_mcu.kicad_sch
+part R14 flag exclude_from_sim = no @ sch wire-16_bus_members_mcu.kicad_sch
+part R14 flag in_bom = yes @ sch wire-16_bus_members_mcu.kicad_sch
+part R14 flag on_board = yes @ sch wire-16_bus_members_mcu.kicad_sch
+part R14 lib Device:R sheet /MCU/ symbol Device:R
+part R14 unit 1 sheet /MCU/ uuid 079b2443-2f38-509d-ac81-7f96fe00a612 line 76 at 63.5,160.02 rot 0
+part R14 value = text 10k @ sch wire-16_bus_members_mcu.kicad_sch note "from the Value field"
+part R21 field Value = 10k @ sch wire-16_bus_members_memory.kicad_sch
+part R21 flag dnp = no @ sch wire-16_bus_members_memory.kicad_sch
+part R21 flag exclude_from_sim = no @ sch wire-16_bus_members_memory.kicad_sch
+part R21 flag in_bom = yes @ sch wire-16_bus_members_memory.kicad_sch
+part R21 flag on_board = yes @ sch wire-16_bus_members_memory.kicad_sch
+part R21 lib Device:R sheet /Memory/ symbol Device:R
+part R21 unit 1 sheet /Memory/ uuid 34c333d4-ef84-591a-92cc-3aa6601734e3 line 13 at 63.5,53.34 rot 0
+part R21 value = text 10k @ sch wire-16_bus_members_memory.kicad_sch note "from the Value field"
+part R22 field Value = 10k @ sch wire-16_bus_members_memory.kicad_sch
+part R22 flag dnp = no @ sch wire-16_bus_members_memory.kicad_sch
+part R22 flag exclude_from_sim = no @ sch wire-16_bus_members_memory.kicad_sch
+part R22 flag in_bom = yes @ sch wire-16_bus_members_memory.kicad_sch
+part R22 flag on_board = yes @ sch wire-16_bus_members_memory.kicad_sch
+part R22 lib Device:R sheet /Memory/ symbol Device:R
+part R22 unit 1 sheet /Memory/ uuid a13b7c18-d612-5c00-b352-f29a51e5f67e line 34 at 63.5,88.9 rot 0
+part R22 value = text 10k @ sch wire-16_bus_members_memory.kicad_sch note "from the Value field"
+part R31 field Value = 10k @ sch wire-16_bus_members_latch.kicad_sch
+part R31 flag dnp = no @ sch wire-16_bus_members_latch.kicad_sch
+part R31 flag exclude_from_sim = no @ sch wire-16_bus_members_latch.kicad_sch
+part R31 flag in_bom = yes @ sch wire-16_bus_members_latch.kicad_sch
+part R31 flag on_board = yes @ sch wire-16_bus_members_latch.kicad_sch
+part R31 lib Device:R sheet /Latch/ symbol Device:R
+part R31 unit 1 sheet /Latch/ uuid 317f4f23-62d7-56de-abaf-32e70c343018 line 13 at 63.5,53.34 rot 0
+part R31 value = text 10k @ sch wire-16_bus_members_latch.kicad_sch note "from the Value field"
+part R41 field Value = 10k @ sch wire-16_bus_members_sensor.kicad_sch
+part R41 flag dnp = no @ sch wire-16_bus_members_sensor.kicad_sch
+part R41 flag exclude_from_sim = no @ sch wire-16_bus_members_sensor.kicad_sch
+part R41 flag in_bom = yes @ sch wire-16_bus_members_sensor.kicad_sch
+part R41 flag on_board = yes @ sch wire-16_bus_members_sensor.kicad_sch
+part R41 lib Device:R sheet /Sensor/ symbol Device:R
+part R41 unit 1 sheet /Sensor/ uuid 96bc2b7a-0281-57da-a52a-a5610373c122 line 13 at 63.5,53.34 rot 0
+part R41 value = text 10k @ sch wire-16_bus_members_sensor.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /D1
+pin R1 1 type = passive @ sch wire-16_bus_members.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch wire-16_bus_members.kicad_sch
+pin R2 1 name "" unit 1 net /D8
+pin R2 1 type = passive @ sch wire-16_bus_members.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch wire-16_bus_members.kicad_sch
+pin R3 1 name "" unit 1 net unconnected-(R3-Pad1)
+pin R3 1 type = passive @ sch wire-16_bus_members.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch wire-16_bus_members.kicad_sch
+pin R4 1 name "" unit 1 net /MCU/INT
+pin R4 1 type = passive @ sch wire-16_bus_members.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch wire-16_bus_members.kicad_sch
+pin R11 1 name "" unit 1 net /MCU/A0
+pin R11 1 type = passive @ sch wire-16_bus_members_mcu.kicad_sch
+pin R11 2 name "" unit 1 net GND
+pin R11 2 type = passive @ sch wire-16_bus_members_mcu.kicad_sch
+pin R12 1 name "" unit 1 net /MCU/M0
+pin R12 1 type = passive @ sch wire-16_bus_members_mcu.kicad_sch
+pin R12 2 name "" unit 1 net GND
+pin R12 2 type = passive @ sch wire-16_bus_members_mcu.kicad_sch
+pin R13 1 name "" unit 1 net /Latch/Q4
+pin R13 1 type = passive @ sch wire-16_bus_members_mcu.kicad_sch
+pin R13 2 name "" unit 1 net GND
+pin R13 2 type = passive @ sch wire-16_bus_members_mcu.kicad_sch
+pin R14 1 name "" unit 1 net /MCU/INT
+pin R14 1 type = passive @ sch wire-16_bus_members_mcu.kicad_sch
+pin R14 2 name "" unit 1 net GND
+pin R14 2 type = passive @ sch wire-16_bus_members_mcu.kicad_sch
+pin R21 1 name "" unit 1 net /MCU/A0
+pin R21 1 type = passive @ sch wire-16_bus_members_memory.kicad_sch
+pin R21 2 name "" unit 1 net GND
+pin R21 2 type = passive @ sch wire-16_bus_members_memory.kicad_sch
+pin R22 1 name "" unit 1 net /MCU/M0
+pin R22 1 type = passive @ sch wire-16_bus_members_memory.kicad_sch
+pin R22 2 name "" unit 1 net GND
+pin R22 2 type = passive @ sch wire-16_bus_members_memory.kicad_sch
+pin R31 1 name "" unit 1 net /Latch/Q4
+pin R31 1 type = passive @ sch wire-16_bus_members_latch.kicad_sch
+pin R31 2 name "" unit 1 net GND
+pin R31 2 type = passive @ sch wire-16_bus_members_latch.kicad_sch
+pin R41 1 name "" unit 1 net /MCU/SCL
+pin R41 1 type = passive @ sch wire-16_bus_members_sensor.kicad_sch
+pin R41 2 name "" unit 1 net GND
+pin R41 2 type = passive @ sch wire-16_bus_members_sensor.kicad_sch
+sheet / name "" file wire-16_bus_members.kicad_sch uuid /
+sheet /Latch/ name Latch file wire-16_bus_members_latch.kicad_sch uuid /ce23f1ba-21f6-5b09-83bd-c147f100b4d6 page 4
+sheet /MCU/ name MCU file wire-16_bus_members_mcu.kicad_sch uuid /3d1ebb09-f54c-578d-9982-998efc45abd0 page 2
+sheet /Memory/ name Memory file wire-16_bus_members_memory.kicad_sch uuid /423a4ec8-6641-588d-8dc0-946ef85153b8 page 3
+sheet /Sensor/ name Sensor file wire-16_bus_members_sensor.kicad_sch uuid /961dc316-1343-5fd2-8b07-1c887105b0c6 page 5
+source file wire-16_bus_members.kicad_pro
+source file wire-16_bus_members.kicad_sch
+source file wire-16_bus_members_latch.kicad_sch
+source file wire-16_bus_members_mcu.kicad_sch
+source file wire-16_bus_members_memory.kicad_sch
+source file wire-16_bus_members_sensor.kicad_sch
+source tool kicad
+source version 9.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

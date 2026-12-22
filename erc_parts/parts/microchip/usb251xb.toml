@@ -5,11 +5,25 @@ DS00001692E = "Microchip USB251xB, USB251xBi, DS00001692E, 2023"
 name = "USB251xB"
 match = ["USB2512B*", "USB2513B*", "USB2514B*"]
 
+[part.figures]
+usb_pull_up = { typ = 0.0, doc = "DS00001692E section 1.0 p. 4, built in" }
+usb_series_resistor = { typ = 0.0, doc = "DS00001692E section 1.0 p. 4, series terminations built in" }
+
 [[part.pin]]
 names = ["VDD33", "VDDA33"]
 abs_max = { volts = 4.6 }
 operating_max = { volts = 3.6 }
 doc = "DS00001692E section 6.1 p. 39, section 6.2 p. 39"
+
+[[part.pin]]
+names = ["USBDP_UP", "USBDM_UP"]
+polarity_swap = true
+doc = "DS00001692E section 5.1.29 p. 29"
+
+[[part.pin]]
+names = ["USBDP_DN1", "USBDM_DN1", "USBDP_DN2", "USBDM_DN2", "USBDP_DN3", "USBDM_DN3", "USBDP_DN4", "USBDM_DN4"]
+polarity_swap = true
+doc = "DS00001692E section 5.1.29 p. 29"
 
 [[part.required]]
 pins = ["RBIAS"]

@@ -1,0 +1,134 @@
+board wire-10_hidden_power_pins
+label / power GND at 38.1,88.9 net GND
+label / power GND at 50.8,88.9 net GND
+label / power GND at 50.8,132.08 net GND
+label / power GND at 76.2,88.9 net GND
+label / power GND at 88.9,88.9 net GND
+label / power GND at 127,88.9 net GND
+label / power GND at 139.7,88.9 net GND
+label / power GND at 165.1,88.9 net GND
+label / power GND at 177.8,88.9 net GND
+label / power VCC at 50.8,111.76 net VCC
+label / power VCC at 139.7,60.96 net VCC
+label / power VCC at 177.8,60.96 net VCC
+net GND class = Default @ sch wire-10_hidden_power_pins.kicad_sch note "effective net class"
+net GND kind power
+net VCC class = Default @ sch wire-10_hidden_power_pins.kicad_sch note "effective net class"
+net VCC kind power
+net VDD class = Default @ sch wire-10_hidden_power_pins.kicad_sch note "effective net class"
+net VDD kind power
+part R1 field Value = 10k @ sch wire-10_hidden_power_pins.kicad_sch
+part R1 flag dnp = no @ sch wire-10_hidden_power_pins.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-10_hidden_power_pins.kicad_sch
+part R1 flag in_bom = yes @ sch wire-10_hidden_power_pins.kicad_sch
+part R1 flag on_board = yes @ sch wire-10_hidden_power_pins.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 0b9ece25-edf3-5242-858a-9a2d05b8db68 line 140 at 50.8,121.92 rot 0
+part R1 value = text 10k @ sch wire-10_hidden_power_pins.kicad_sch note "from the Value field"
+part U1 field Value = IC_HIDDEN_VCC @ sch wire-10_hidden_power_pins.kicad_sch
+part U1 flag dnp = no @ sch wire-10_hidden_power_pins.kicad_sch
+part U1 flag exclude_from_sim = no @ sch wire-10_hidden_power_pins.kicad_sch
+part U1 flag in_bom = yes @ sch wire-10_hidden_power_pins.kicad_sch
+part U1 flag on_board = yes @ sch wire-10_hidden_power_pins.kicad_sch
+part U1 lib Fixture:IC_HIDDEN_VCC sheet / symbol Fixture:IC_HIDDEN_VCC
+part U1 unit 1 sheet / uuid e5ac8904-52e9-5485-9166-193cbe45e9b3 line 14 at 50.8,76.2 rot 0
+part U1 value = text IC_HIDDEN_VCC @ sch wire-10_hidden_power_pins.kicad_sch note "from the Value field"
+part U2 field Value = IC_HIDDEN_VDD @ sch wire-10_hidden_power_pins.kicad_sch
+part U2 flag dnp = no @ sch wire-10_hidden_power_pins.kicad_sch
+part U2 flag exclude_from_sim = no @ sch wire-10_hidden_power_pins.kicad_sch
+part U2 flag in_bom = yes @ sch wire-10_hidden_power_pins.kicad_sch
+part U2 flag on_board = yes @ sch wire-10_hidden_power_pins.kicad_sch
+part U2 lib Fixture:IC_HIDDEN_VDD sheet / symbol Fixture:IC_HIDDEN_VDD
+part U2 unit 1 sheet / uuid 3cd0c049-6942-5f06-a07f-c6d55f3bfbea line 41 at 88.9,76.2 rot 0
+part U2 value = text IC_HIDDEN_VDD @ sch wire-10_hidden_power_pins.kicad_sch note "from the Value field"
+part U3 field Value = IC_STACKED_VCC @ sch wire-10_hidden_power_pins.kicad_sch
+part U3 flag dnp = no @ sch wire-10_hidden_power_pins.kicad_sch
+part U3 flag exclude_from_sim = no @ sch wire-10_hidden_power_pins.kicad_sch
+part U3 flag in_bom = yes @ sch wire-10_hidden_power_pins.kicad_sch
+part U3 flag on_board = yes @ sch wire-10_hidden_power_pins.kicad_sch
+part U3 lib Fixture:IC_STACKED_VCC sheet / symbol Fixture:IC_STACKED_VCC
+part U3 unit 1 sheet / uuid a5d3e258-ee04-5846-a189-9a65bb7bee5f line 68 at 139.7,76.2 rot 0
+part U3 value = text IC_STACKED_VCC @ sch wire-10_hidden_power_pins.kicad_sch note "from the Value field"
+part U4 field Value = IC_HIDDEN_VCC @ sch wire-10_hidden_power_pins.kicad_sch
+part U4 flag dnp = no @ sch wire-10_hidden_power_pins.kicad_sch
+part U4 flag exclude_from_sim = no @ sch wire-10_hidden_power_pins.kicad_sch
+part U4 flag in_bom = yes @ sch wire-10_hidden_power_pins.kicad_sch
+part U4 flag on_board = yes @ sch wire-10_hidden_power_pins.kicad_sch
+part U4 lib Fixture:IC_HIDDEN_VCC sheet / symbol Fixture:IC_HIDDEN_VCC
+part U4 unit 1 sheet / uuid f6bc2ee8-add1-5f3e-a7b7-f7d1c4536a67 line 104 at 177.8,76.2 rot 0
+part U4 value = text IC_HIDDEN_VCC @ sch wire-10_hidden_power_pins.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net VCC
+pin R1 1 type = passive @ sch wire-10_hidden_power_pins.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch wire-10_hidden_power_pins.kicad_sch
+pin U1 1 name A unit 1 net GND
+pin U1 1 type = input @ sch wire-10_hidden_power_pins.kicad_sch
+pin U1 3 name GND unit 1 net GND
+pin U1 3 type = power_in @ sch wire-10_hidden_power_pins.kicad_sch
+pin U1 5 name VCC unit 1 hidden net VCC
+pin U1 5 type = power_in @ sch wire-10_hidden_power_pins.kicad_sch
+pin U2 1 name A unit 1 net GND
+pin U2 1 type = input @ sch wire-10_hidden_power_pins.kicad_sch
+pin U2 3 name GND unit 1 net GND
+pin U2 3 type = power_in @ sch wire-10_hidden_power_pins.kicad_sch
+pin U2 5 name VDD unit 1 hidden net VDD
+pin U2 5 type = power_in @ sch wire-10_hidden_power_pins.kicad_sch
+pin U3 1 name A unit 1 net GND
+pin U3 1 type = input @ sch wire-10_hidden_power_pins.kicad_sch
+pin U3 3 name GND unit 1 net GND
+pin U3 3 type = power_in @ sch wire-10_hidden_power_pins.kicad_sch
+pin U3 4 name VCC unit 1 net VCC
+pin U3 4 type = power_in @ sch wire-10_hidden_power_pins.kicad_sch
+pin U3 5 name VCC unit 1 hidden net VCC
+pin U3 5 type = power_in @ sch wire-10_hidden_power_pins.kicad_sch
+pin U4 1 name A unit 1 net GND
+pin U4 1 type = input @ sch wire-10_hidden_power_pins.kicad_sch
+pin U4 3 name GND unit 1 net GND
+pin U4 3 type = power_in @ sch wire-10_hidden_power_pins.kicad_sch
+pin U4 5 name VCC unit 1 hidden net VCC
+pin U4 5 type = power_in @ sch wire-10_hidden_power_pins.kicad_sch
+sheet / name "" file wire-10_hidden_power_pins.kicad_sch uuid /
+source file wire-10_hidden_power_pins.kicad_sch
+source tool kicad
+source version 9.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Fixture:IC_HIDDEN_VCC field Reference U
+symbol Fixture:IC_HIDDEN_VCC field Value IC_HIDDEN_VCC
+symbol Fixture:IC_HIDDEN_VCC hash 8bed8a0852023567
+symbol Fixture:IC_HIDDEN_VCC pin 1 unit 1 body 1 name A type input style line
+symbol Fixture:IC_HIDDEN_VCC pin 3 unit 1 body 1 name GND type power_in style line
+symbol Fixture:IC_HIDDEN_VCC pin 5 unit 1 body 1 name VCC type power_in style line hidden
+symbol Fixture:IC_HIDDEN_VCC units 1
+symbol Fixture:IC_HIDDEN_VDD field Reference U
+symbol Fixture:IC_HIDDEN_VDD field Value IC_HIDDEN_VDD
+symbol Fixture:IC_HIDDEN_VDD hash 87468ac2f8ecd3cd
+symbol Fixture:IC_HIDDEN_VDD pin 1 unit 1 body 1 name A type input style line
+symbol Fixture:IC_HIDDEN_VDD pin 3 unit 1 body 1 name GND type power_in style line
+symbol Fixture:IC_HIDDEN_VDD pin 5 unit 1 body 1 name VDD type power_in style line hidden
+symbol Fixture:IC_HIDDEN_VDD units 1
+symbol Fixture:IC_STACKED_VCC field Reference U
+symbol Fixture:IC_STACKED_VCC field Value IC_STACKED_VCC
+symbol Fixture:IC_STACKED_VCC hash 58004b6cd21f0822
+symbol Fixture:IC_STACKED_VCC pin 1 unit 1 body 1 name A type input style line
+symbol Fixture:IC_STACKED_VCC pin 3 unit 1 body 1 name GND type power_in style line
+symbol Fixture:IC_STACKED_VCC pin 4 unit 1 body 1 name VCC type power_in style line
+symbol Fixture:IC_STACKED_VCC pin 5 unit 1 body 1 name VCC type power_in style line hidden
+symbol Fixture:IC_STACKED_VCC units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:VCC description "Power symbol creates a global label with name \"VCC\""
+symbol power:VCC field Description "Power symbol creates a global label with name \"VCC\""
+symbol power:VCC field Reference "#PWR"
+symbol power:VCC field Value VCC
+symbol power:VCC hash 042cb09b0b5eeabc
+symbol power:VCC keywords "global power"
+symbol power:VCC pin 1 unit 1 body 1 name "" type power_in style line
+symbol power:VCC units 1 power global

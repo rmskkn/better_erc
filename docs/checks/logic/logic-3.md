@@ -59,6 +59,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a buffer (74LVC1G125, a clock buffer for clocks), series termination at the driver, or a daisy-chain route
 ```
 
-LOGIC-3 also fires on the test schematics of other checks: `i2c-17_address_straps`, `io-12_output_enables`, `mem-4_flash_control_pins`, `ser-18_shared_chip_select`, `ser-19_chip_select_pull_up`.
+LOGIC-3 also fires on the test schematics of other checks: `i2c-17_address_straps`, `io-12_output_enables`, `mem-4_flash_control_pins`, `ser-18_shared_chip_select`, `ser-19_chip_select_pull_up`, `ser-5_incomplete_buses`, `ser-6_device_left_out`.
 
 <!-- berc:generated-end -->

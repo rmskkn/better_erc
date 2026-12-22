@@ -14,9 +14,9 @@
 //!    in KiCad's order ([`super::names`]).
 //! 5. Nets are the subgraphs grouped by their final full name (`/MCU/SWDIO`, `GND`, `Net-(R1-Pad2)`).
 
-use super::bus::Bus;
 use super::parse::{LibSymbol, SchFile, SchLabelKind};
 use super::{Inst, SymRes, label_netname, unescape};
+use erc_model::bus::Bus;
 use erc_model::{EcadPinType, PowerScope, Pt};
 use std::collections::{BTreeMap, HashMap, HashSet};
 

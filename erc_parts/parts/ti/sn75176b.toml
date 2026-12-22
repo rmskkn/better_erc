@@ -1,0 +1,9 @@
+[docs]
+SLLS101I = "Texas Instruments SN65176B, SN75176B, SLLS101I, August 2025"
+
+[[part]]
+name = "SN75176B"
+match = ["SN65176B*", "SN75176B*"]
+
+[part.figures]
+receiver_threshold = { max = 0.2, doc = "SLLS101I receiver electrical characteristics p. 6" }

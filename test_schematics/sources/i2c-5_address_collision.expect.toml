@@ -1,0 +1,167 @@
+# What better_erc finds on i2c-5_address_collision.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board i2c-5_address_collision"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_A", "net /SDA_A"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_B", "net /SDA_B"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_B1", "net /SDA_B1"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_C", "net /SDA_C"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_C1", "net /SDA_C1"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_D", "net /SDA_D"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U9"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U10.8"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /BUS_EN", "pin U11.8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "I2C-5"
+subjects = ["part U1", "part U2"]
+
+[[finding]]
+check = "I2C-5"
+subjects = ["part U5", "part U6"]
+
+[[finding]]
+check = "I2C-5"
+subjects = ["part U7", "part U8"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /BUS_EN", "pin U11.8"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U10"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U11"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U13"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U6"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +1V8"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_B1"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_C"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_C1"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_D"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_B1"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_C"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_C1"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_D"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /BUS_EN"]

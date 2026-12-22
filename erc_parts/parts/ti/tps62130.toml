@@ -1,0 +1,29 @@
+[docs]
+SLVSAG7F = "Texas Instruments TPS62130, TPS62130A, TPS62131, TPS62132, TPS62133, SLVSAG7F, November 2021"
+
+[[part]]
+name = "TPS6213x"
+match = ["TPS6213[0123]*"]
+
+[part.figures]
+vin = { min = 3.0, max = 17.0, doc = "SLVSAG7F table 7.3 p. 4" }
+vin_abs_max = { max = 20.0, doc = "SLVSAG7F table 7.1 p. 4" }
+uvlo = { min = 2.6, typ = 2.7, max = 2.8, doc = "SLVSAG7F table 7.5 p. 5, falling input voltage" }
+
+[[part.pin]]
+names = ["EN"]
+supply = "AVIN"
+abs_max = { above_supply = 0.3 }
+vih = { volts = 0.9 }
+vil = { volts = 0.3 }
+doc = "SLVSAG7F table 7.1 p. 4, table 7.5 p. 5"
+
+[[part.variant]]
+match = ["TPS62130*"]
+figures.vfb = { min = 0.7856, typ = 0.8, max = 0.8144, doc = "SLVSAG7F table 7.5 p. 5, PWM mode" }
+
+[[part.required]]
+pins = ["EP", "PAD", "Exposed Thermal Pad"]
+kind = "tie"
+to = "ground"
+doc = "SLVSAG7F table 6-1 p. 3"

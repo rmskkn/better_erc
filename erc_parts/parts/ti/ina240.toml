@@ -1,0 +1,34 @@
+[docs]
+SBOS662C = "Texas Instruments INA240, SBOS662C, December 2021"
+
+[[part]]
+name = "INA240"
+match = ["INA240"]
+
+[part.figures]
+cap_load_max = { max = 1e-9, doc = "SBOS662C table 7.5 p. 5, no sustained oscillation" }
+out_headroom = { typ = 0.05, max = 0.2, doc = "SBOS662C table 7.5 p. 5, 10 kΩ to ground" }
+vin = { min = 2.7, max = 5.5, doc = "SBOS662C table 7.3 p. 4" }
+vin_abs_max = { max = 6.0, doc = "SBOS662C table 7.1 p. 4" }
+
+[[part.pin]]
+names = ["IN+", "IN-", "+", "-"]
+abs_max = { volts = 90.0 }
+operating_max = { volts = 80.0 }
+doc = "SBOS662C tables 7.1 and 7.3 p. 4"
+
+[[part.variant]]
+match = ["INA240A1", "INA240A1D*", "INA240A1P*"]
+figures.gain = { typ = 20.0, doc = "SBOS662C table 7.5 p. 5" }
+
+[[part.variant]]
+match = ["INA240A2", "INA240A2D*", "INA240A2P*"]
+figures.gain = { typ = 50.0, doc = "SBOS662C table 7.5 p. 5" }
+
+[[part.variant]]
+match = ["INA240A3", "INA240A3D*", "INA240A3P*"]
+figures.gain = { typ = 100.0, doc = "SBOS662C table 7.5 p. 5" }
+
+[[part.variant]]
+match = ["INA240A4", "INA240A4D*", "INA240A4P*"]
+figures.gain = { typ = 200.0, doc = "SBOS662C table 7.5 p. 5" }

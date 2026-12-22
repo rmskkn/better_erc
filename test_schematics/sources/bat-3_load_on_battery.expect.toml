@@ -1,0 +1,261 @@
+# What better_erc finds on bat-3_load_on_battery.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BAT-3"
+subjects = ["net /BAT_A", "part U1"]
+
+[[finding]]
+check = "BAT-3"
+subjects = ["net /BAT_B", "part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board bat-3_load_on_battery"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U12", "part U5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BAT_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BAT_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BAT_BF"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BAT_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BAT_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BAT_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BAT_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SYS_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SYS_D"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_E", "pin U11.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /BAT_A"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /BAT_BF"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /BAT_E"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /SYS_C"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /SYS_D"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /MEAS_F", "part R8", "part R9"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /EN_E", "pin U11.3"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net /BAT_A", "pin J2.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net /BAT_B", "pin J3.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net /BAT_E", "pin J6.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net /BAT_A", "pin J2.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net /BAT_B", "pin J3.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net /BAT_C", "pin J4.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net /BAT_E", "pin J6.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /BAT_A", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /BAT_B", "pin J3.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /BAT_C", "pin J4.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net /BAT_E", "pin J6.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U11", "pin U11.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U9", "pin U9.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BAT_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BAT_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BAT_BF"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BAT_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BAT_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BAT_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BAT_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SYS_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SYS_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_E"]

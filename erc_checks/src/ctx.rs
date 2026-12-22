@@ -394,6 +394,14 @@ impl Availability {
                     Availability::Available
                 }
             }
+            Need::EcadProject => {
+                let files = &board.source.files;
+                if files.iter().any(|f| f.ends_with(".kicad_pro")) {
+                    Availability::Available
+                } else {
+                    missing("no KiCad project file: import the schematic with its .kicad_pro")
+                }
+            }
             Need::Variant => {
                 let stated = matches!(board.source.tool.as_str(), "kicad" | "kicad-netlist")
                     || !board.variants.is_empty()

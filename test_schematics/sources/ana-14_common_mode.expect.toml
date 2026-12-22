@@ -1,0 +1,170 @@
+# What better_erc finds on ana-14_common_mode.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-14"
+subjects = ["net +48V", "part U1"]
+
+[[finding]]
+check = "ANA-14"
+subjects = ["net +48V", "part U2"]
+
+[[finding]]
+check = "ANA-14"
+subjects = ["net /VMOTOR", "part U3"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R1", "part U1"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R2", "part U2"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R5", "part U3"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R6", "part U4"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R7", "part U5"]
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R9", "part U6"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net +12V", "part R7"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net +48V", "part R1"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net +48V", "part R2"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net +48V", "part R6"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net /VMOTOR", "part R5"]
+
+[[finding]]
+check = "ANA-4"
+subjects = ["net GND", "part R9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ana-14_common_mode"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +48V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VMOTOR"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +48V", "part R8", "part R9"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-4"
+subjects = ["net +48V", "net GND", "part R8", "part R9"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +48V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VMOTOR"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT1", "pin U1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT2", "pin U2.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT3", "pin U3.5"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT4", "pin U4.5"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT5", "pin U5.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT6", "pin U6.1"]

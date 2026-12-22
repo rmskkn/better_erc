@@ -1,0 +1,10 @@
+[docs]
+AN4879 = "STMicroelectronics Introduction to USB hardware and PCB guidelines using STM32 MCUs, AN4879 Rev. 6, April 2023"
+
+[[part]]
+name = "STM32F302, STM32F303, STM32F373"
+match = ["STM32F302*", "STM32F303*", "STM32F373*"]
+
+[part.figures]
+usb_pull_up = { typ = 1500.0, doc = "AN4879 table 3 p. 4, to 3.0 V to 3.6 V" }
+usb_series_resistor = { typ = 0.0, doc = "AN4879 section 4 p. 19, matching impedance embedded" }

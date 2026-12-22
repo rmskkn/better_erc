@@ -9,6 +9,9 @@ match = ["TPS55288*"]
 vin = { min = 2.7, max = 36.0, doc = "SLVSF01B table 6.3 p. 5" }
 vin_abs_max = { max = 40.0, doc = "SLVSF01B table 6.1 p. 5" }
 output_cap = { min = 10e-6, typ = 100e-6, max = 1000e-6, doc = "SLVSF01B table 6.3 p. 5, effective capacitance" }
+frequency_resistor = { typ = 2.0e10, doc = "SLVSF01B table 6.5 p. 7, 100 kΩ and 9.09 kΩ" }
+inductance = { min = 0.7e-6, typ = 4.7e-6, max = 13e-6, doc = "SLVSF01B table 6.3 p. 5" }
+on_time_min = { typ = 90e-9, max = 130e-9, doc = "SLVSF01B table 6.5 p. 7, buck mode" }
 
 [[part.pin]]
 names = ["EN/UVLO"]
@@ -23,7 +26,14 @@ abs_max = { volts = 25.0 }
 doc = "SLVSF01B table 6.1 p. 5"
 
 [[part.pin]]
-names = ["VCC", "SCL", "SDA", "MODE", "FB/INT", "DITH/SYNC"]
+names = ["SCL", "SDA"]
+abs_max = { volts = 6.0 }
+vih = { volts = 1.2 }
+vil = { volts = 0.4 }
+doc = "SLVSF01B table 6.1 p. 5, table 6.5 p. 9"
+
+[[part.pin]]
+names = ["VCC", "MODE", "FB/INT", "DITH/SYNC"]
 abs_max = { volts = 6.0 }
 doc = "SLVSF01B table 6.1 p. 5"
 
@@ -33,6 +43,19 @@ kind = "capacitor"
 to = "ground"
 value = { min = 4.7e-6, doc = "SLVSF01B p. 4" }
 doc = "SLVSF01B p. 4"
+
+[[part.required]]
+pins = ["FSW"]
+kind = "resistor"
+to = "ground"
+value = { min = 9.09e3, max = 100e3, doc = "SLVSF01B table 6.5 p. 7, 2.2 MHz to 200 kHz" }
+doc = "SLVSF01B p. 3"
+
+[[part.required]]
+pins = ["COMP"]
+kind = "capacitor"
+to = "ground"
+doc = "SLVSF01B p. 4, compensation network p. 39"
 
 [[part.required]]
 pins = ["BOOT1"]
@@ -47,3 +70,20 @@ kind = "capacitor"
 to = { pin = "SW2" }
 value = { typ = 0.1e-6, doc = "SLVSF01B p. 4" }
 doc = "SLVSF01B p. 4"
+
+[part.i2c]
+address = 0x74
+doc = "SLVSF01B table 7-2 p. 16"
+
+[[part.i2c.strap]]
+pin = "MODE"
+low = 0
+open = 1
+resistors = [
+  { ohms = 6190.0, adds = 0 },
+  { ohms = 14300.0, adds = 1 },
+  { ohms = 24900.0, adds = 1 },
+  { ohms = 51100.0, adds = 0 },
+  { ohms = 75000.0, adds = 0 },
+  { ohms = 105000.0, adds = 1 },
+]

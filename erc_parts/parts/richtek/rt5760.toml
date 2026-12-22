@@ -11,6 +11,10 @@ vin_abs_max = { max = 6.5, doc = "DS5760-04 p. 9" }
 vfb = { min = 0.594, typ = 0.6, max = 0.606, doc = "DS5760-04 p. 10" }
 frequency = { min = 1.76e6, typ = 2.2e6, max = 2.64e6, doc = "DS5760-04 p. 10" }
 iout_max = { max = 1.0, doc = "DS5760-04 p. 1" }
+feedback_bias = { max = 0.1e-6, doc = "DS5760-04 p. 10, 25 °C" }
+duty_max = { max = 1.0, doc = "DS5760-04 p. 1" }
+inductance = { typ = 1e-6, doc = "DS5760-04 table 2 p. 12" }
+ripple_ratio = { min = 0.2, max = 0.5, doc = "DS5760-04 p. 18" }
 
 [[part.pin]]
 names = ["EN"]

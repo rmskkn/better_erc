@@ -1,0 +1,11 @@
+[docs]
+RB751S40 = "Nexperia RB751S40, 6 August 2026"
+
+[[part]]
+name = "RB751S40 (Nexperia)"
+match = ["RB751S40,*"]
+
+[part.figures]
+forward_voltage = { max = 0.37, doc = "RB751S40 table 1 p. 1, 1 mA, 25 °C" }
+forward_current_max = { max = 0.12, doc = "RB751S40 table 5 p. 2" }
+reverse_voltage_max = { max = 40.0, doc = "RB751S40 table 5 p. 2" }

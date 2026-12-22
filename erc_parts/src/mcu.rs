@@ -6,14 +6,18 @@
 //! (`STM32G0B1`); a pin then has data only when every chip that fits gives the same. With the package known, the pin
 //! number must carry the GPIO the symbol names there, else the pin has no data.
 //!
-//! The signals are named as the vendor's data names them. Not in it, so never listed: an STM32's debug pins (SWDIO,
-//! SWCLK, JTAG, trace), and the alternate function number of an STM32F1's signals. On an RP2350 the signal `IO` of
+//! What a pin does at reset, before firmware runs, is a role of its own ([`ResetRole`]): the reset input, a boot
+//! pin, the debug port. Dedicated pins (`NRST`, `BOOT0`) have one too, where the package is known.
+//!
+//! The signals are named as the vendor's data names them. Not in it, so never listed: an STM32's trace pins, and the
+//! alternate function number of an STM32F1's signals. On an RP2350 the signal `IO` of
 //! `PIO0` to `PIO2` stands for any function a PIO program gives the pin.
 
 use crate::mpn::mpns;
-use erc_model::part_data::{McuPin, McuPins, PeripheralSignal};
+use erc_model::part_data::{McuPin, McuPins, PeripheralSignal, ResetRole};
 use erc_model::{PartId, View};
 use std::collections::{BTreeMap, BTreeSet};
+use std::str::Split;
 
 /// The embedded data files
 const DATA: [&str; 2] = [
@@ -31,7 +35,7 @@ const STM32_LINE_LEN: usize = 9;
 #[derive(Default)]
 struct Family<'a> {
     packages: Vec<Package<'a>>,
-    /// By GPIO: the pin tables it has these signals in (`1-4,7`), and the signals
+    /// By GPIO: the pin tables it has these roles and signals in (`1-4,7`), and the roles and signals
     pins: BTreeMap<&'a str, Vec<(&'a str, &'a str)>>,
 }
 
@@ -89,13 +93,21 @@ impl<'a> Package<'a> {
 }
 
 impl Family<'_> {
+    /// The roles and signals of a GPIO in a pin table; `None` when the table does not have it
+    fn functions(&self, gpio: &str, table: u16) -> Option<Split<'_, char>> {
+        let variants = self.pins.get(gpio)?;
+        let (_, functions) = variants.iter().find(|(tables, _)| lists(tables, table))?;
+        Some(functions.split(' '))
+    }
+
+    /// What a GPIO in a pin table does at reset; `None` when the table does not have it
+    fn roles(&self, gpio: &str, table: u16) -> Option<BTreeSet<ResetRole>> {
+        Some(self.functions(gpio, table)?.filter_map(role).collect())
+    }
+
     /// The signals of a GPIO in a pin table; `None` when the table does not have it
     fn signals(&self, gpio: &str, table: u16) -> Option<BTreeSet<PeripheralSignal>> {
-        let of = |gpio: &str| {
-            let variants = self.pins.get(gpio)?;
-            let (_, signals) = variants.iter().find(|(tables, _)| lists(tables, table))?;
-            Some(signals.split(' ').filter_map(signal))
-        };
+        let of = |gpio: &str| Some(self.functions(gpio, table)?.filter_map(signal));
         let mut out: BTreeSet<PeripheralSignal> = of(gpio)?.collect();
         // The analog pad PC2_C of an STM32H7 reaches PC2 and its signals through a switch inside the chip
         if let Some(digital) = gpio.strip_suffix("_C").and_then(of) {
@@ -112,6 +124,39 @@ fn lists(ranges: &str, number: u16) -> bool {
         first.parse::<u16>().is_ok_and(|a| a <= number)
             && last.parse::<u16>().is_ok_and(|b| number <= b)
     })
+}
+
+/// A role at reset as the data writes it
+fn role(text: &str) -> Option<ResetRole> {
+    Some(match text {
+        "NRST" => ResetRole::Reset,
+        "BOOT0" => ResetRole::Boot0,
+        "BOOT0-IGNORED" => ResetRole::Boot0Ignored,
+        "BOOT-LOW" => ResetRole::BootLow,
+        "SWDIO" => ResetRole::Swdio,
+        "SWCLK" => ResetRole::Swclk,
+        "JTDI" => ResetRole::Jtdi,
+        "JTDO" => ResetRole::Jtdo,
+        "JTRST" => ResetRole::Jtrst,
+        _ => return None,
+    })
+}
+
+/// Whether a symbol's pin name can be a dedicated pin with this role: `~{RESET}` and `RUN` a reset, `QSPI_SS` the
+/// boot pin of an RP2350
+fn names_role(name: &str, role: ResetRole) -> bool {
+    let words: &[&str] = match role {
+        ResetRole::Reset => &["RST", "RESET", "RUN"],
+        ResetRole::Boot0 | ResetRole::Boot0Ignored => &["BOOT"],
+        ResetRole::BootLow => &["SS", "CS"],
+        ResetRole::Swdio => &["SWD", "TMS"],
+        ResetRole::Swclk => &["SWCLK", "SWCK", "TCK"],
+        ResetRole::Jtdi => &["TDI"],
+        ResetRole::Jtdo => &["TDO"],
+        ResetRole::Jtrst => &["TRST"],
+    };
+    let name = name.to_ascii_uppercase();
+    words.iter().any(|w| name.contains(w))
 }
 
 /// `USART1.TX:7`
@@ -340,12 +385,18 @@ fn at<'a>(positions: &'a str, number: &str) -> Option<&'a str> {
         .map(|(_, gpios)| gpios)
 }
 
-/// What a pin can do on every chip the part may be: `None` when they differ, or when a known package has another
-/// GPIO at the pin number. A chip of an unknown package that lacks the GPIO is not the part, so it is passed over.
-fn signals(chips: &[Candidate], gpio: &str, number: &str) -> Option<BTreeSet<PeripheralSignal>> {
-    let mut agreed: Option<BTreeSet<PeripheralSignal>> = None;
+/// What `of` says of a pin on every chip the part may be, by the chip's family, the GPIO and the pin table: `None`
+/// when they differ, or when a known package has another GPIO at the pin number. A chip of an unknown package that
+/// lacks the GPIO is not the part, so it is passed over.
+fn agreed<T: Ord>(
+    chips: &[Candidate],
+    gpio: &str,
+    number: &str,
+    of: impl Fn(&Family, &str, u16) -> Option<BTreeSet<T>>,
+) -> Option<BTreeSet<T>> {
+    let mut agreed: Option<BTreeSet<T>> = None;
     for chip in chips {
-        let signals: BTreeSet<PeripheralSignal> = match chip.positions {
+        let found: BTreeSet<T> = match chip.positions {
             Some(positions) => {
                 let gpios = at(positions, number)?;
                 if !gpios.split('+').any(|g| g == gpio) {
@@ -353,22 +404,46 @@ fn signals(chips: &[Candidate], gpio: &str, number: &str) -> Option<BTreeSet<Per
                 }
                 gpios
                     .split('+')
-                    .filter_map(|g| chip.family.signals(g, chip.table))
+                    .filter_map(|g| of(chip.family, g, chip.table))
                     .flatten()
                     .collect()
             }
-            None => match chip.family.signals(gpio, chip.table) {
-                Some(signals) => signals,
+            None => match of(chip.family, gpio, chip.table) {
+                Some(found) => found,
                 None => continue,
             },
         };
         match &agreed {
-            Some(a) if *a != signals => return None,
+            Some(a) if *a != found => return None,
             Some(_) => {}
-            None => agreed = Some(signals),
+            None => agreed = Some(found),
         }
     }
     agreed
+}
+
+/// The signals a pin can carry on every chip the part may be
+fn signals(chips: &[Candidate], gpio: &str, number: &str) -> Option<BTreeSet<PeripheralSignal>> {
+    agreed(chips, gpio, number, |family, gpio, table| {
+        family.signals(gpio, table)
+    })
+}
+
+/// What a GPIO does at reset on every chip the part may be
+fn gpio_roles(chips: &[Candidate], gpio: &str, number: &str) -> Option<BTreeSet<ResetRole>> {
+    agreed(chips, gpio, number, |family, gpio, table| {
+        family.roles(gpio, table)
+    })
+}
+
+/// What a dedicated pin does at reset, when every chip the part may be has the role at the pin number and the
+/// symbol's name for the pin fits it
+fn dedicated_role(chips: &[Candidate], name: &str, number: &str) -> Option<ResetRole> {
+    let mut roles = chips
+        .iter()
+        .map(|chip| at(chip.positions?, number)?.split('+').find_map(role));
+    let first = roles.next()??;
+    (names_role(name, first) && roles.all(|r| r == Some(first))).then_some(first)
 }
 
 /// The pins of the board's fitted MCUs the vendor data covers (NET-12)
@@ -388,8 +463,16 @@ pub fn mcu_pins(view: View) -> McuPins {
         for id in &view.board.part(part).pins {
             let pin = view.board.pin(*id);
             let Some(gpio) = gpio_name(&pin.name) else {
+                if let Some(role) = dedicated_role(&chips, &pin.name, &pin.number) {
+                    out.reset_roles.insert(*id, vec![role]);
+                }
                 continue;
             };
+            if let Some(roles) = gpio_roles(&chips, gpio, &pin.number)
+                && !roles.is_empty()
+            {
+                out.reset_roles.insert(*id, roles.into_iter().collect());
+            }
             if let Some(signals) = signals(&chips, gpio, &pin.number) {
                 out.pins.insert(
                     *id,
@@ -478,7 +561,7 @@ mod tests {
             for family in &families {
                 for (_, signals) in family.pins.values().flatten() {
                     for word in signals.split(' ').filter(|w| !w.is_empty()) {
-                        assert!(signal(word).is_some(), "{word}");
+                        assert!(signal(word).is_some() || role(word).is_some(), "{word}");
                     }
                 }
                 for package in &family.packages {
@@ -486,6 +569,7 @@ mod tests {
                         let (_, gpios) = gpios.split_once(':').unwrap();
                         for (gpio, (number, table)) in gpios
                             .split('+')
+                            .filter(|g| role(g).is_none())
                             .flat_map(|g| package.numbers.iter().map(move |n| (g, n)))
                         {
                             assert_eq!(gpio_name(gpio), Some(gpio));
@@ -591,8 +675,39 @@ mod tests {
         let (gpio, signals) = &pins["17"];
         assert_eq!(gpio, "PA9");
         assert_eq!(signals, &["I2C1.SCL:4", "TIM1.CH2:2", "USART1.TX:1"]);
-        // SWDIO, which the source leaves out
+        // SWDIO is a role at reset, not a signal
         assert_eq!(pins["19"], ("PA13".to_owned(), Vec::new()));
+    }
+
+    #[test]
+    fn roles_at_reset() {
+        use ResetRole::*;
+        let families = families();
+        let gpio = |name: &str, gpio: &str, number: &str| {
+            let chips = candidates(&families, &part_number(name).unwrap());
+            gpio_roles(&chips, gpio, number).map(|r| r.into_iter().collect::<Vec<_>>())
+        };
+        assert_eq!(gpio("STM32G0B1CET6", "PF2", "10"), Some(vec![Reset]));
+        assert_eq!(
+            gpio("STM32G0B1CET6", "PA14", "36"),
+            Some(vec![Boot0Ignored, Swclk])
+        );
+        assert_eq!(gpio("STM32G0B1CET6", "PA0", "11"), Some(Vec::new()));
+        assert_eq!(gpio("STM32G474RET6", "PB8", "61"), Some(vec![Boot0]));
+        assert_eq!(gpio("STM32G474RET6", "PB4", "57"), Some(vec![Jtrst]));
+        // Without a package the GPIO decides
+        assert_eq!(gpio("STM32G474", "PG10", "?"), Some(vec![Reset]));
+        let pin = |chip: &str, name: &str, number: &str| {
+            let chips = candidates(&families, &part_number(chip).unwrap());
+            dedicated_role(&chips, name, number)
+        };
+        assert_eq!(pin("STM32H743VIT6", "NRST", "14"), Some(Reset));
+        assert_eq!(pin("STM32H743VIT6", "BOOT0", "94"), Some(Boot0));
+        assert_eq!(pin("STM32H743VIT6", "VDD", "94"), None);
+        assert_eq!(pin("STM32H743VIT6", "NRST", "15"), None);
+        assert_eq!(pin("STM32H743", "BOOT0", "94"), None);
+        assert_eq!(pin("RP2350A", "RUN", "26"), Some(Reset));
+        assert_eq!(pin("RP2350B", "~{QSPI_SS}", "75"), Some(BootLow));
     }
 
     #[test]

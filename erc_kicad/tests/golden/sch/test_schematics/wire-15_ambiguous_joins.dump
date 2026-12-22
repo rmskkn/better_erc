@@ -1,0 +1,312 @@
+board wire-15_ambiguous_joins
+label / local BEND at 152.4,114.3 net /BEND
+label / local CROSS at 40.64,50.8 net /CROSS
+label / local HORIZONTAL at 88.9,114.3 net /HORIZONTAL
+label / local OVER at 50.8,114.3 net /OVER
+label / local PINNED at 91.44,43.18 net /PINNED
+label / local TEE at 152.4,50.8 net /TEE
+label / local VERTICAL at 101.6,121.92 net /VERTICAL
+label / power GND at 38.1,68.58 net GND
+label / power GND at 38.1,124.46 net GND
+label / power GND at 50.8,68.58 net GND
+label / power GND at 50.8,132.08 net GND
+label / power GND at 55.88,33.02 net GND
+label / power GND at 55.88,96.52 net GND
+label / power GND at 63.5,68.58 net GND
+label / power GND at 63.5,124.46 net GND
+label / power GND at 88.9,53.34 net GND
+label / power GND at 88.9,124.46 net GND
+label / power GND at 101.6,68.58 net GND
+label / power GND at 101.6,132.08 net GND
+label / power GND at 106.68,33.02 net GND
+label / power GND at 106.68,96.52 net GND
+label / power GND at 114.3,53.34 net GND
+label / power GND at 114.3,124.46 net GND
+label / power GND at 139.7,60.96 net GND
+label / power GND at 139.7,124.46 net GND
+label / power GND at 152.4,68.58 net GND
+label / power GND at 152.4,132.08 net GND
+label / power GND at 165.1,60.96 net GND
+net /BEND class = Default @ sch wire-15_ambiguous_joins.kicad_sch note "effective net class"
+net /BEND kind named
+net /CROSS class = Default @ sch wire-15_ambiguous_joins.kicad_sch note "effective net class"
+net /CROSS kind named
+net /HORIZONTAL class = Default @ sch wire-15_ambiguous_joins.kicad_sch note "effective net class"
+net /HORIZONTAL kind named
+net /OVER class = Default @ sch wire-15_ambiguous_joins.kicad_sch note "effective net class"
+net /OVER kind named
+net /PINNED class = Default @ sch wire-15_ambiguous_joins.kicad_sch note "effective net class"
+net /PINNED kind named
+net /TEE class = Default @ sch wire-15_ambiguous_joins.kicad_sch note "effective net class"
+net /TEE kind named
+net /VERTICAL class = Default @ sch wire-15_ambiguous_joins.kicad_sch note "effective net class"
+net /VERTICAL kind named
+net GND class = Default @ sch wire-15_ambiguous_joins.kicad_sch note "effective net class"
+net GND kind power
+part R1 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R1 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R1 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R1 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid e8d37b47-11cb-5f06-8355-63e9aa0fa799 line 16 at 50.8,38.1 rot 0
+part R1 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R2 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R2 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R2 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R2 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 3bdd9b0b-68cf-5950-8665-577eb06a87a9 line 33 at 38.1,63.5 rot 0
+part R2 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R3 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R3 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R3 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R3 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid c3526038-4d34-585c-ba1f-f939a4055ad5 line 49 at 50.8,63.5 rot 0
+part R3 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R4 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R4 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R4 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R4 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 2fc459d1-6557-58a4-9811-974917a6def4 line 65 at 63.5,63.5 rot 0
+part R4 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R5 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R5 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R5 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R5 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 03e93fe5-8cb9-544d-b1f8-0e4b22562f78 line 86 at 101.6,38.1 rot 0
+part R5 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R6 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R6 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R6 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R6 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid ba6d7b96-4331-51cf-a465-85f24254f4eb line 103 at 88.9,48.26 rot 0
+part R6 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R7 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R7 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R7 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R7 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid a9630b45-6c0a-5d0b-95da-2094a09d0322 line 119 at 114.3,48.26 rot 0
+part R7 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R8 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R8 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R8 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R8 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R8 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 2a5d5cd4-e628-5607-90ce-ad9da2eaac27 line 135 at 101.6,63.5 rot 0
+part R8 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R9 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R9 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R9 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R9 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R9 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid a3177576-314b-54a4-bded-0402122466f9 line 156 at 139.7,55.88 rot 0
+part R9 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R10 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R10 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R10 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R10 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R10 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid b644b540-4fa1-5cf3-b234-b71ddc7618ef line 172 at 165.1,55.88 rot 0
+part R10 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R11 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R11 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R11 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R11 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R11 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 8e7a4bc2-f359-530e-987b-f7c6205fb021 line 188 at 152.4,63.5 rot 0
+part R11 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R12 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R12 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R12 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R12 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R12 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 1830210f-6b2b-5b74-8bfa-f8ba24fa4281 line 207 at 50.8,101.6 rot 0
+part R12 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R13 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R13 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R13 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R13 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R13 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid ff5cac3b-71b5-564a-940b-03a1c1d0a5fa line 224 at 50.8,127 rot 0
+part R13 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R14 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R14 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R14 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R14 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R14 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 8736c830-71ee-5cfe-b383-69b983da27b2 line 240 at 38.1,119.38 rot 0
+part R14 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R15 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R15 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R15 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R15 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R15 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R15 lib Device:R sheet / symbol Device:R
+part R15 unit 1 sheet / uuid f84a8e86-03dd-5687-bd06-974449532d1e line 256 at 63.5,119.38 rot 0
+part R15 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R16 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R16 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R16 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R16 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R16 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R16 lib Device:R sheet / symbol Device:R
+part R16 unit 1 sheet / uuid 5b38c678-56fa-5e04-85a3-f943170d5323 line 276 at 101.6,101.6 rot 0
+part R16 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R17 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R17 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R17 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R17 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R17 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R17 lib Device:R sheet / symbol Device:R
+part R17 unit 1 sheet / uuid 51469664-2d55-529d-bb6a-192c9359bdb5 line 293 at 101.6,127 rot 0
+part R17 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R18 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R18 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R18 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R18 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R18 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R18 lib Device:R sheet / symbol Device:R
+part R18 unit 1 sheet / uuid 90e8a2fe-f7e4-5b30-8406-fc3f2e16ac74 line 309 at 88.9,119.38 rot 0
+part R18 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R19 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R19 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R19 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R19 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R19 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R19 lib Device:R sheet / symbol Device:R
+part R19 unit 1 sheet / uuid 67ab2444-b4ca-55a7-ba0b-3683c807007b line 325 at 114.3,119.38 rot 0
+part R19 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R20 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R20 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R20 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R20 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R20 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R20 lib Device:R sheet / symbol Device:R
+part R20 unit 1 sheet / uuid 3ac225d8-9fba-5d8c-87fc-5d1a31b417b0 line 344 at 139.7,119.38 rot 0
+part R20 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+part R21 field Value = 10k @ sch wire-15_ambiguous_joins.kicad_sch
+part R21 flag dnp = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R21 flag exclude_from_sim = no @ sch wire-15_ambiguous_joins.kicad_sch
+part R21 flag in_bom = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R21 flag on_board = yes @ sch wire-15_ambiguous_joins.kicad_sch
+part R21 lib Device:R sheet / symbol Device:R
+part R21 unit 1 sheet / uuid fe95ddc7-f40f-578b-b45e-70f6c6b0d1ca line 360 at 152.4,127 rot 0
+part R21 value = text 10k @ sch wire-15_ambiguous_joins.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net GND
+pin R1 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R1 2 name "" unit 1 net /CROSS
+pin R1 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R2 1 name "" unit 1 net /CROSS
+pin R2 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R3 1 name "" unit 1 net /CROSS
+pin R3 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R4 1 name "" unit 1 net /CROSS
+pin R4 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R5 1 name "" unit 1 net GND
+pin R5 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R5 2 name "" unit 1 net /PINNED
+pin R5 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R6 1 name "" unit 1 net /PINNED
+pin R6 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R7 1 name "" unit 1 net /PINNED
+pin R7 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R8 1 name "" unit 1 net /PINNED
+pin R8 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R8 2 name "" unit 1 net GND
+pin R8 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R9 1 name "" unit 1 net /TEE
+pin R9 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R9 2 name "" unit 1 net GND
+pin R9 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R10 1 name "" unit 1 net /TEE
+pin R10 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R10 2 name "" unit 1 net GND
+pin R10 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R11 1 name "" unit 1 net /TEE
+pin R11 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R11 2 name "" unit 1 net GND
+pin R11 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R12 1 name "" unit 1 net GND
+pin R12 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R12 2 name "" unit 1 net /OVER
+pin R12 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R13 1 name "" unit 1 net /OVER
+pin R13 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R13 2 name "" unit 1 net GND
+pin R13 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R14 1 name "" unit 1 net /OVER
+pin R14 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R14 2 name "" unit 1 net GND
+pin R14 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R15 1 name "" unit 1 net /OVER
+pin R15 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R15 2 name "" unit 1 net GND
+pin R15 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R16 1 name "" unit 1 net GND
+pin R16 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R16 2 name "" unit 1 net /VERTICAL
+pin R16 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R17 1 name "" unit 1 net /VERTICAL
+pin R17 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R17 2 name "" unit 1 net GND
+pin R17 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R18 1 name "" unit 1 net /HORIZONTAL
+pin R18 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R18 2 name "" unit 1 net GND
+pin R18 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R19 1 name "" unit 1 net /HORIZONTAL
+pin R19 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R19 2 name "" unit 1 net GND
+pin R19 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R20 1 name "" unit 1 net /BEND
+pin R20 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R20 2 name "" unit 1 net GND
+pin R20 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R21 1 name "" unit 1 net /BEND
+pin R21 1 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+pin R21 2 name "" unit 1 net GND
+pin R21 2 type = passive @ sch wire-15_ambiguous_joins.kicad_sch
+sheet / name "" file wire-15_ambiguous_joins.kicad_sch uuid /
+source file wire-15_ambiguous_joins.kicad_sch
+source tool kicad
+source version 9.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

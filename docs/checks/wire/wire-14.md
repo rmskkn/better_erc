@@ -43,6 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: correct the symbol or the wiring; declare an isolated ground as a ground; waive a real negative supply
 ```
 
-WIRE-14 also fires on the test schematics of other checks: `ana-26_switch_supply`, `conn-8_micro_hdmi_pinout`, `dec-7_regulator_caps`, `gnd-3_split_ground_joints`, `lib-19_hidden_pins`, `rate-12_regulator_input`, `short-5_supply_pins_swapped`, `wire-8_open_pins`.
+WIRE-14 also fires on the test schematics of other checks: `ana-26_switch_supply`, `bat-1_bare_cells`, `bat-6_low_lockout`, `conn-8_micro_hdmi_pinout`, `dec-7_regulator_caps`, `gnd-3_split_ground_joints`, `lib-19_hidden_pins`, `rail-7_feedback_dividers`, `rate-12_regulator_input`, `short-5_supply_pins_swapped`, `wire-8_open_pins`.
 
 <!-- berc:generated-end -->

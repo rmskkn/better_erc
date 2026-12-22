@@ -1,0 +1,90 @@
+# What better_erc finds on bat-1_bare_cells.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BAT-1"
+subjects = ["part BT1"]
+
+[[finding]]
+check = "BAT-1"
+subjects = ["part BT2", "part BT3"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R3", "part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board bat-1_bare_cells"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /CELL1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /CELL8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VP_U3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VP_U3"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board bat-1_bare_cells"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /VP_U3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /CELL1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /CELL4_N"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /CELL8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VP_U3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-14"
+subjects = ["net /CELL4_N", "part U3", "pin U3.2"]

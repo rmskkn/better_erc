@@ -1,0 +1,86 @@
+# What better_erc finds on hs-10_pair_polarity.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BKF-11"
+subjects = ["net VBUS", "part J1", "part J3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board hs-10_pair_polarity"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(J2-+5V-Pad18)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(J2-+5V-Pad18)"]
+
+[[finding]]
+check = "HS-10"
+subjects = ["part J1", "part U2", "pin J1.2", "pin J1.3", "pin U2.3", "pin U2.4"]
+
+[[finding]]
+check = "HS-10"
+subjects = ["part J2", "part U4", "pin J2.10", "pin J2.12", "pin U4.1", "pin U4.2"]
+
+[[finding]]
+check = "HS-10"
+subjects = ["part U1", "part U2", "pin U1.32", "pin U1.33", "pin U2.1", "pin U2.2"]
+
+[[finding]]
+check = "NAME-2"
+subjects = ["net /J1_DM", "net /J1_DP", "net /PORT1_DM", "net /PORT1_DP", "net /PORT2_DM", "net /PORT2_DP"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net VBUS", "part J1"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(J2-+5V-Pad18)", "part J2"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VBUS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(J2-+5V-Pad18)"]

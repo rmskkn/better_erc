@@ -49,3 +49,15 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST2"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /PHY_RST"]

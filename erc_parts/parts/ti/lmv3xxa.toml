@@ -1,0 +1,9 @@
+[docs]
+SBOS923I = "Texas Instruments LMV321A, LMV358A, LMV324A, SBOS923I, July 2024"
+
+[[part]]
+name = "LMV3xxA"
+match = ["LMV321A", "LMV321AI*", "LMV321AU*", "LMV358A", "LMV358AI*", "LMV324A", "LMV324AI*"]
+
+[part.figures]
+cap_load_max = { max = 500e-12, doc = "SBOS923I section 3 p. 1, capacitive-load drive" }

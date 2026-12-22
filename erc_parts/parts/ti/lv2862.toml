@@ -10,6 +10,10 @@ vin = { min = 4.0, max = 60.0, doc = "SNVSA49B table 6.3 p. 4" }
 vin_abs_max = { max = 65.0, doc = "SNVSA49B table 6.1 p. 4" }
 vfb = { min = 0.74, typ = 0.765, max = 0.79, doc = "SNVSA49B table 6.5 p. 5" }
 iout_max = { max = 0.6, doc = "SNVSA49B p. 1" }
+feedback_bottom = { min = 1e3, max = 100e3, doc = "SNVSA49B p. 9" }
+on_time_min = { typ = 80e-9, doc = "SNVSA49B table 6.5 p. 5" }
+duty_max = { max = 0.96, doc = "SNVSA49B table 6.5 p. 5" }
+ripple_ratio = { max = 0.4, doc = "SNVSA49B p. 11" }
 
 [[part.pin]]
 names = ["SHDN"]

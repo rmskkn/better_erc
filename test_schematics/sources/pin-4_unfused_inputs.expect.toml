@@ -1,6 +1,10 @@
 # What better_erc finds on pin-4_unfused_inputs.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BAT-1"
+subjects = ["part BT1"]
+
+[[finding]]
 check = "BOM-1"
 subjects = ["part C1", "part C2", "part C5"]
 

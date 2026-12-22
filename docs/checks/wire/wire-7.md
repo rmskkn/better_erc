@@ -58,4 +58,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: delete the flag or the connection, whichever is stale
 ```
 
+WIRE-7 also fires on the test schematics of other checks: `wire-9_flagged_required_pins`.
+
 <!-- berc:generated-end -->

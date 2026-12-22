@@ -1,0 +1,25 @@
+# What better_erc finds on wire-17_silenced_rules.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board wire-17_silenced_rules"]
+
+[[finding]]
+check = "SHORT-2"
+subjects = ["net GND", "part R1", "part R2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-17"
+subjects = ["board wire-17_silenced_rules", "item DRC exclusions"]
+
+[[finding]]
+check = "WIRE-17"
+subjects = ["board wire-17_silenced_rules", "item DRC severities"]
+
+[[finding]]
+check = "WIRE-17"
+subjects = ["board wire-17_silenced_rules", "item ERC severities"]

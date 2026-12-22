@@ -46,6 +46,10 @@ subjects = ["net /RX", "pin U1.8"]
 also = ["IO-6"]
 
 [[finding]]
+check = "LIB-5"
+subjects = ["part U1"]
+
+[[finding]]
 check = "NAME-4"
 subjects = ["net /RX", "pin U1.8"]
 

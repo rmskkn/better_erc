@@ -48,6 +48,11 @@ pub fn from_data(pin: &mut Pin, entry: &PartEntry, data: &PinData) {
     pin.fail_safe = data
         .fail_safe
         .map(|safe| Fact::new(safe, source()).with_note(data.doc.clone()));
+    let current =
+        |amps: Option<f64>| amps.map(|amps| Fact::new(amps, source()).with_note(data.doc.clone()));
+    pin.leakage = current(data.leakage);
+    pin.sink_current = current(data.sink_current);
+    pin.current_max = current(data.current_max);
     if pin.pull.is_none() {
         pin.pull = data.pull.clone().map(|pull| {
             let doc = pull.doc.clone();

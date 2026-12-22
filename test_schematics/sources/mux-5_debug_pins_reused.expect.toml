@@ -1,0 +1,137 @@
+# What better_erc finds on mux-5_debug_pins_reused.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R2", "part R3", "part R4", "part R5", "part R8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board mux-5_debug_pins_reused"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST1", "pin U1.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST2", "pin U2.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST3", "pin U3.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST4", "pin U4.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST2", "pin J2.2", "pin U2.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST3", "pin J3.5", "pin U3.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST4", "pin J4.5", "pin U4.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWCLK3", "pin J3.3", "pin U3.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWCLK4", "pin J4.3", "pin U4.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO4", "pin J4.2", "pin U4.35"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /I2C_SCL", "net /I2C_SDA"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /CTRL", "part Q1"]
+
+[[finding]]
+check = "LIB-7"
+subjects = ["part U1", "pin U1.35", "pin U1.36"]
+
+[[finding]]
+check = "LIB-7"
+subjects = ["part U2", "pin U2.35", "pin U2.36"]
+
+[[finding]]
+check = "MUX-5"
+subjects = ["net /CTRL", "pin U1.36"]
+
+[[finding]]
+check = "MUX-5"
+subjects = ["net /I2C_SCL", "pin U2.35"]
+
+[[finding]]
+check = "MUX-5"
+subjects = ["net /I2C_SDA", "pin U2.36"]
+
+[[finding]]
+check = "MUX-5"
+subjects = ["net /STATUS", "pin U1.35"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J4.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /I2C_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /I2C_SDA"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /+5V", "pin R3.1"]

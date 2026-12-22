@@ -1,6 +1,10 @@
 # What better_erc finds on leak-5_battery_leds.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BAT-1"
+subjects = ["part BT1"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board leak-5_battery_leds"]
 

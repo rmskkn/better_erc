@@ -21,13 +21,13 @@ References used throughout:
 | [`LIB-1` Symbol pin names differ from the same part elsewhere in the database](lib-1.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`LIB-2` Global pinout database for common connectors, check against it](lib-2.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`LIB-3` MOSFET symbol pins not named G/D/S (other checks need them)](lib-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`LIB-4` Pin electrical type wrong (a power pin as passive, an output as input): the type-based checks go blind](lib-4.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`LIB-5` Pins missing or duplicated against the package's pin count](lib-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`LIB-4` Pin electrical type wrong (a power pin as passive, an output as input): the type-based checks go blind](lib-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`LIB-5` Pins missing or duplicated against the package's pin count](lib-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`LIB-6` Footprint does not match the MPN's package (an inductor on the wrong footprint, a diode in another case size)](lib-6.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`LIB-7` Symbol pin name lacks a shared special function the pin has (`PF2` for a pin that is `PF2-NRST`): the reviewer and MUX-4 never see it](lib-7.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`LIB-7` Symbol pin name lacks a shared special function the pin has (`PF2` for a pin that is `PF2-NRST`): the reviewer and MUX-4 never see it](lib-7.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LIB-8` Footprint pads too small or too large for the part's terminals (poor wetting, tombstoning, bridging)](lib-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`LIB-9` Footprint without a pin-1 or polarity mark on silk and fab layers](lib-9.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`LIB-10` Exposed or thermal pad not connected (where it is the ground or substrate), or connected when the datasheet says float](lib-10.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`LIB-10` Exposed or thermal pad not connected (where it is the ground or substrate), or connected when the datasheet says float ≈ WIRE-8](lib-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`LIB-11` Footprint pad to symbol pin mapping wrong for a polarized part (anode and cathode, pin 1 of a diode package) ≈ BOM-8](lib-11.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`LIB-12` Footprint without a courtyard ≈ LAY-3](lib-12.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`LIB-13` Units of one multi-unit symbol with different footprints, values or power nets](lib-13.md) | warning | <span class="berc-dot berc-done">●</span> done |

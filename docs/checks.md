@@ -48,53 +48,53 @@ The catalogue lists the checks better_erc plans, not only the ones it has, so th
 
 <!-- berc:status (written by `just book` from the check registry, the test schematics and features/) -->
 
-Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14 in progress and 341 planned.
+Of the 646 checks in the catalogue, better_erc runs 369. By status: 346 done, 23 in progress and 277 planned.
 
 | Tier | Goal | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|---|
 | `easy` | v0.5 | 143 | 9 | 4 | 156 | 91 % |
-| `mid` | v0.6 | 140 | 5 | 245 | 390 | 35 % |
+| `mid` | v0.6 | 195 | 14 | 181 | 390 | 50 % |
 | `hard` | v0.7 | 8 | 0 | 69 | 77 | 10 % |
 | `judgement` | v0.7 | 0 | 0 | 23 | 23 | 0 % |
-| all | | 291 | 14 | 341 | 646 | 45 % |
+| all | | 346 | 23 | 277 | 646 | 53 % |
 
 | Category | <span class="berc-dot berc-done">●</span> done | <span class="berc-dot berc-in-progress">◐</span> in progress | <span class="berc-dot berc-planned">○</span> planned | Total | Done |
 |---|---|---|---|---|---|
 | [PIN - Power input and output protection](checks/pin/index.md) | 10 | 0 | 7 | 17 | 58 % |
-| [RAIL - Rails and regulators](checks/rail/index.md) | 14 | 1 | 11 | 26 | 53 % |
+| [RAIL - Rails and regulators](checks/rail/index.md) | 18 | 1 | 7 | 26 | 69 % |
 | [DEC - Decoupling and datasheet passives](checks/dec/index.md) | 10 | 0 | 3 | 13 | 76 % |
 | [SEQ - Sequencing, enables, inrush, discharge](checks/seq/index.md) | 2 | 0 | 7 | 9 | 22 % |
 | [GND - Grounds and isolation](checks/gnd/index.md) | 5 | 0 | 2 | 7 | 71 % |
 | [DRV - MOSFETs, switches and drivers](checks/drv/index.md) | 13 | 0 | 7 | 20 | 65 % |
-| [BAT - Batteries and chargers](checks/bat/index.md) | 1 | 0 | 6 | 7 | 14 % |
+| [BAT - Batteries and chargers](checks/bat/index.md) | 5 | 0 | 2 | 7 | 71 % |
 | [SHORT - Shorts and net collisions](checks/short/index.md) | 9 | 2 | 1 | 12 | 75 % |
-| [WIRE - Connectivity hygiene](checks/wire/index.md) | 13 | 0 | 5 | 18 | 72 % |
+| [WIRE - Connectivity hygiene](checks/wire/index.md) | 18 | 0 | 0 | 18 | 100 % |
 | [BKF - Backfeed between power domains](checks/bkf/index.md) | 1 | 0 | 11 | 12 | 8 % |
-| [LEAK - Leakage and low power](checks/leak/index.md) | 3 | 0 | 4 | 7 | 42 % |
+| [LEAK - Leakage and low power](checks/leak/index.md) | 4 | 0 | 3 | 7 | 57 % |
 | [LVL - Logic levels and IO banks](checks/lvl/index.md) | 8 | 0 | 7 | 15 | 53 % |
-| [IO - Default states and pulls](checks/io/index.md) | 11 | 0 | 7 | 18 | 61 % |
-| [LOGIC - Pin logic and fan-out](checks/logic/index.md) | 3 | 0 | 5 | 8 | 37 % |
-| [MUX - Pin functions](checks/mux/index.md) | 3 | 0 | 5 | 8 | 37 % |
-| [BOOT - Boot modes and strapping pins](checks/boot/index.md) | 0 | 0 | 10 | 10 | 0 % |
+| [IO - Default states and pulls](checks/io/index.md) | 13 | 0 | 5 | 18 | 72 % |
+| [LOGIC - Pin logic and fan-out](checks/logic/index.md) | 4 | 0 | 4 | 8 | 50 % |
+| [MUX - Pin functions](checks/mux/index.md) | 4 | 1 | 3 | 8 | 50 % |
+| [BOOT - Boot modes and strapping pins](checks/boot/index.md) | 0 | 2 | 8 | 10 | 0 % |
 | [CLK - Clocks and reset](checks/clk/index.md) | 11 | 0 | 8 | 19 | 57 % |
-| [I2C - I2C](checks/i2c/index.md) | 13 | 0 | 9 | 22 | 59 % |
-| [SER - UART, SPI, CAN, RS-485, LVDS and whole-bus checks](checks/ser/index.md) | 8 | 1 | 15 | 24 | 33 % |
-| [ETH - Ethernet](checks/eth/index.md) | 1 | 0 | 13 | 14 | 7 % |
+| [I2C - I2C](checks/i2c/index.md) | 16 | 1 | 5 | 22 | 72 % |
+| [SER - UART, SPI, CAN, RS-485, LVDS and whole-bus checks](checks/ser/index.md) | 15 | 1 | 8 | 24 | 62 % |
+| [ETH - Ethernet](checks/eth/index.md) | 4 | 1 | 9 | 14 | 28 % |
 | [MEM - Memory (DDR, eMMC, SD, flash)](checks/mem/index.md) | 4 | 2 | 6 | 12 | 33 % |
-| [HS - High speed](checks/hs/index.md) | 2 | 2 | 12 | 16 | 12 % |
+| [HS - High speed](checks/hs/index.md) | 4 | 4 | 8 | 16 | 25 % |
 | [RF - RF](checks/rf/index.md) | 0 | 0 | 9 | 9 | 0 % |
-| [USB - USB and Type-C](checks/usb/index.md) | 8 | 1 | 11 | 20 | 40 % |
+| [USB - USB and Type-C](checks/usb/index.md) | 12 | 1 | 7 | 20 | 60 % |
 | [CONN - Connector protection and pinout](checks/conn/index.md) | 11 | 0 | 9 | 20 | 55 % |
-| [ANA - Analog and sensing](checks/ana/index.md) | 8 | 2 | 16 | 26 | 30 % |
-| [RATE - Ratings and derating](checks/rate/index.md) | 7 | 0 | 24 | 31 | 22 % |
+| [ANA - Analog and sensing](checks/ana/index.md) | 16 | 2 | 8 | 26 | 61 % |
+| [RATE - Ratings and derating](checks/rate/index.md) | 11 | 0 | 20 | 31 | 35 % |
 | [PAS - Passive selection: technology vs where it sits](checks/pas/index.md) | 0 | 0 | 41 | 41 | 0 % |
 | [ERR - Known errata](checks/err/index.md) | 0 | 0 | 1 | 1 | 0 % |
-| [DBG - Debug access, indicators, rework options](checks/dbg/index.md) | 12 | 0 | 12 | 24 | 50 % |
-| [TEST - Test points and testability](checks/test/index.md) | 8 | 0 | 3 | 11 | 72 % |
+| [DBG - Debug access, indicators, rework options](checks/dbg/index.md) | 14 | 1 | 9 | 24 | 58 % |
+| [TEST - Test points and testability](checks/test/index.md) | 9 | 0 | 2 | 11 | 81 % |
 | [BOM - BOM hygiene](checks/bom/index.md) | 15 | 0 | 7 | 22 | 68 % |
 | [NAME - Naming and conventions](checks/name/index.md) | 9 | 3 | 1 | 13 | 69 % |
 | [DRAW - Drawing style](checks/draw/index.md) | 50 | 0 | 8 | 58 | 86 % |
-| [LIB - Library, symbols and footprints](checks/lib/index.md) | 14 | 0 | 17 | 31 | 45 % |
+| [LIB - Library, symbols and footprints](checks/lib/index.md) | 17 | 1 | 13 | 31 | 54 % |
 | [LAY - Layout, placement and fabrication](checks/lay/index.md) | 4 | 0 | 21 | 25 | 16 % |
 
 <!-- berc:status-end -->
@@ -134,12 +134,12 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="rail-4" class="berc-planned"></a>🛑 `RAIL-4` Fixed-output regulator whose MPN voltage differs from the net it feeds (a 3.3 V TLV70233 on `+1V8`) ≈ RAIL-2 · impl: mid (NET-5, NET-7) · [📖](checks/rail/rail-4.md) <!-- 21 Oct 2026 -->
 - <a id="rail-5" class="berc-done"></a>🛑 `RAIL-5` Power net with loads but no source: no regulator output, connector, switch, ferrite or 0R from a sourced net (`+5V_F` with nothing feeding it) ≈ RAIL-1 · impl: easy (NET-5) · [📖](checks/rail/rail-5.md) <!-- 21 Oct 2026 -->
 - <a id="rail-6" class="berc-planned"></a>⚠️ `RAIL-6` Current-limit resistor (ILIM, ISET, RLIM) vs the limit the design states: recompute from the datasheet formula · impl: hard (NET-7, CFG-2) · [📖](checks/rail/rail-6.md) <!-- 21 Oct 2026 -->
-- <a id="rail-7" class="berc-planned"></a>⚠️ `RAIL-7` Feedback divider impedance outside the datasheet range: too high for the FB bias current and noise, too low for the quiescent budget · impl: mid (NET-7, RPT-6) · [📖](checks/rail/rail-7.md) <!-- 21 Oct 2026 -->
-- <a id="rail-8" class="berc-planned"></a>⚠️ `RAIL-8` LDO output capacitor not what the part needs for stability: value below the minimum, ceramic on a part that needs ESR, or the other way round · impl: mid (NET-7, RPT-1) · [📖](checks/rail/rail-8.md) <!-- 21 Oct 2026 -->
+- <a id="rail-7" class="berc-done"></a>⚠️ `RAIL-7` Feedback divider impedance outside the datasheet range: too high for the FB bias current and noise, too low for the quiescent budget · impl: mid (NET-7, RPT-6) · [📖](checks/rail/rail-7.md) <!-- 21 Oct 2026 -->
+- <a id="rail-8" class="berc-done"></a>⚠️ `RAIL-8` LDO output capacitor not what the part needs for stability: value below the minimum, ceramic on a part that needs ESR, or the other way round · impl: mid (NET-7, RPT-1) · [📖](checks/rail/rail-8.md) <!-- 21 Oct 2026 -->
 - <a id="rail-9" class="berc-done"></a>🛑 `RAIL-9` LDO headroom below its dropout at load (3.3 V from a 3.6 V battery through a 0.5 V dropout part) · impl: mid (NET-5, NET-7, CFG-2, RPT-5) · [📖](checks/rail/rail-9.md) <!-- 21 Oct 2026 -->
 - <a id="rail-10" class="berc-done"></a>🛑 `RAIL-10` Switching regulator bootstrap (BST, BOOT) capacitor missing or far from the datasheet value · impl: mid (NET-7) · [📖](checks/rail/rail-10.md) <!-- 21 Oct 2026 -->
 - <a id="rail-11" class="berc-done"></a>⚠️ `RAIL-11` Feedback divider sensing the wrong node: before a ferrite, filter or switch, so the regulated voltage is not the one the load sees · impl: mid (NET-5, NET-7) · [📖](checks/rail/rail-11.md) <!-- 21 Oct 2026 -->
-- <a id="rail-12" class="berc-planned"></a>⚠️ `RAIL-12` Conversion ratio vs switching frequency: minimum on-time or maximum duty cycle violated (24 V to 1 V at 2 MHz, 3.3 V from 3.6 V on a buck without 100 % mode) · impl: mid (NET-7, CFG-2) · [📖](checks/rail/rail-12.md) <!-- 21 Oct 2026 -->
+- <a id="rail-12" class="berc-done"></a>⚠️ `RAIL-12` Conversion ratio vs switching frequency: minimum on-time or maximum duty cycle violated (24 V to 1 V at 2 MHz, 3.3 V from 3.6 V on a buck without 100 % mode) · impl: mid (NET-7, CFG-2) · [📖](checks/rail/rail-12.md) <!-- 21 Oct 2026 -->
 - <a id="rail-13" class="berc-planned"></a>⚠️ `RAIL-13` Boost converter output not isolated when disabled: the input reaches the output through the inductor and diode, so "off" is Vin · impl: hard (NET-6, NET-7, NET-8) · [📖](checks/rail/rail-13.md) <!-- 21 Oct 2026 -->
 - <a id="rail-14" class="berc-in-progress"></a>⚠️ `RAIL-14` PGOOD / PG open-drain output without a pull-up, or pulled to a rail that is not up when it is read · impl: mid (NET-7, NET-8) · [📖](checks/rail/rail-14.md) <!-- 21 Oct 2026 -->
 - <a id="rail-15" class="berc-done"></a>🛑 `RAIL-15` Enable pin tied or driven above its maximum (EN rated 6 V tied to a 12 V Vin), or driven from a rail below its high threshold · impl: mid (NET-5, NET-7) · [📖](checks/rail/rail-15.md) <!-- 21 Oct 2026 -->
@@ -149,7 +149,7 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="rail-19" class="berc-done"></a>💡 `RAIL-19` Analog supply (VDDA, AVDD, VREF+) fed straight from the digital rail without a filter · impl: easy (NET-5) · [📖](checks/rail/rail-19.md) <!-- 21 Oct 2026 -->
 - <a id="rail-20" class="berc-planned"></a>⚠️ `RAIL-20` Reference input (VREF+, REF, VREFIN) without its own decoupling, or sourced from a noisy rail · impl: mid (NET-5, NET-7, RPT-1) · [📖](checks/rail/rail-20.md) <!-- 21 Oct 2026 -->
 - <a id="rail-21" class="berc-planned"></a>⚠️ `RAIL-21` Total output capacitance of a regulator outside its stable range after ceramic DC-bias derating (a 10 µF 0603 at 5 V is about 4 µF), or more than its soft-start and current limit can charge · impl: mid (NET-7, RPT-1) · [📖](checks/rail/rail-21.md) <!-- 21 Oct 2026 -->
-- <a id="rail-22" class="berc-planned"></a>⚠️ `RAIL-22` Inductor value outside the datasheet range for the switching frequency and current · impl: mid (NET-7, RPT-3) · [📖](checks/rail/rail-22.md) <!-- 21 Oct 2026 -->
+- <a id="rail-22" class="berc-done"></a>⚠️ `RAIL-22` Inductor value outside the datasheet range for the switching frequency and current · impl: mid (NET-7, RPT-3) · [📖](checks/rail/rail-22.md) <!-- 21 Oct 2026 -->
 - <a id="rail-23" class="berc-planned"></a>⚠️ `RAIL-23` Regulator symbol shared by orderable siblings with different VFB or Vout (0.6 / 0.8 V, 1.8 / 3.3 V): the divider or the net was computed for the other sibling, the MPN decides ≈ RAIL-2, RAIL-4 · impl: mid (NET-5, NET-7, RPT-6) · [📖](checks/rail/rail-23.md) <!-- 21 Oct 2026 -->
 - <a id="rail-24" class="berc-done"></a>🛑 `RAIL-24` Regulator EN pin floating on a part without an internal pull: never starts, or starts at random · impl: mid (NET-7, NET-9) · [📖](checks/rail/rail-24.md) <!-- 21 Oct 2026 -->
 - <a id="rail-25" class="berc-done"></a>⚠️ `RAIL-25` Input range below the regulator's minimum Vin or UVLO at the low end (a 4.5 V-minimum buck on a 3-cell battery) ≈ RATE-12 · impl: mid (NET-5, NET-7, CFG-2) · [📖](checks/rail/rail-25.md) <!-- 21 Oct 2026 -->
@@ -216,12 +216,12 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="drv-20" class="berc-done"></a>⚠️ `DRV-20` Rds(on) only specified at a gate voltage above the drive available (a 10 V-rated FET driven at 3.3 V) ≈ DRV-1 · impl: mid (NET-7, NET-5) · [📖](checks/drv/drv-20.md) <!-- 21 Oct 2026 -->
 
 ### 🔋 BAT - Batteries and chargers
-- <a id="bat-1" class="berc-planned"></a>🛑 `BAT-1` Rechargeable lithium cell without protection (overvoltage, undervoltage, overcurrent), on the pack or the board · impl: mid (NET-7, CFG-2) · [📖](checks/bat/bat-1.md) <!-- 21 Oct 2026 -->
-- <a id="bat-2" class="berc-planned"></a>⚠️ `BAT-2` Charger thermistor pin (TS, NTC) floating or tied in a way that disables charging, instead of a thermistor or the documented fixed divider · impl: mid (NET-7) · [📖](checks/bat/bat-2.md) <!-- 21 Oct 2026 -->
-- <a id="bat-3" class="berc-planned"></a>⚠️ `BAT-3` Charger without power path while the system load sits on the battery: the load defeats termination and the cell never finishes charging · impl: mid (NET-5, NET-7) · [📖](checks/bat/bat-3.md) <!-- 21 Oct 2026 -->
+- <a id="bat-1" class="berc-done"></a>🛑 `BAT-1` Rechargeable lithium cell without protection (overvoltage, undervoltage, overcurrent), on the pack or the board · impl: mid (NET-7, CFG-2) · [📖](checks/bat/bat-1.md) <!-- 21 Oct 2026 -->
+- <a id="bat-2" class="berc-done"></a>⚠️ `BAT-2` Charger thermistor pin (TS, NTC) floating or tied in a way that disables charging, instead of a thermistor or the documented fixed divider · impl: mid (NET-7) · [📖](checks/bat/bat-2.md) <!-- 21 Oct 2026 -->
+- <a id="bat-3" class="berc-done"></a>⚠️ `BAT-3` Charger without power path while the system load sits on the battery: the load defeats termination and the cell never finishes charging · impl: mid (NET-5, NET-7) · [📖](checks/bat/bat-3.md) <!-- 21 Oct 2026 -->
 - <a id="bat-4" class="berc-done"></a>🛑 `BAT-4` Primary cell (coin cell, alkaline) with a path that can charge it (a diode-less connection to a rail, a charger) · impl: mid (NET-5, NET-10, CFG-2) · [📖](checks/bat/bat-4.md) <!-- 21 Oct 2026 -->
 - <a id="bat-5" class="berc-planned"></a>💡 `BAT-5` Battery connector polarity vs the common convention for that connector (JST PH packs, barrel jacks) · impl: judgement (netlist) · [📖](checks/bat/bat-5.md) <!-- 21 Oct 2026 -->
-- <a id="bat-6" class="berc-planned"></a>⚠️ `BAT-6` Regulator or boost running from a battery without undervoltage lockout: drains the cell to zero · impl: mid (NET-5, NET-7, CFG-2) · [📖](checks/bat/bat-6.md) <!-- 21 Oct 2026 -->
+- <a id="bat-6" class="berc-done"></a>⚠️ `BAT-6` Regulator or boost running from a battery without undervoltage lockout: drains the cell to zero · impl: mid (NET-5, NET-7, CFG-2) · [📖](checks/bat/bat-6.md) <!-- 21 Oct 2026 -->
 - <a id="bat-7" class="berc-planned"></a>💡 `BAT-7` Fuel gauge sense resistor not in the leg the gauge expects (low side vs high side) · impl: mid (NET-5, NET-7) · [📖](checks/bat/bat-7.md) <!-- 21 Oct 2026 -->
 
 ## Shorts, leakage and wiring
@@ -249,15 +249,15 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="wire-6" class="berc-done"></a>⚠️ `WIRE-6` Global label used on one sheet only, where a local label was meant (or the other end is misspelled) · impl: mid (TOOL-3) · [📖](checks/wire/wire-6.md) <!-- 21 Oct 2026 -->
 - <a id="wire-7" class="berc-done"></a>🛑 `WIRE-7` No-connect flag on a pin that also has a wire · impl: mid (TOOL-3) · [📖](checks/wire/wire-7.md) <!-- 21 Oct 2026 -->
 - <a id="wire-8" class="berc-done"></a>⚠️ `WIRE-8` Unconnected pin without a no-connect flag: not decided, or forgotten ≈ TEST-1 · impl: mid (TOOL-3) · [📖](checks/wire/wire-8.md) <!-- 21 Oct 2026 -->
-- <a id="wire-9" class="berc-planned"></a>🛑 `WIRE-9` No-connect flag on a pin the datasheet says must be tied (an unused input, a mode pin, an exposed pad) · impl: mid (NET-7, TOOL-3) · [📖](checks/wire/wire-9.md) <!-- 21 Oct 2026 -->
-- <a id="wire-10" class="berc-planned"></a>⚠️ `WIRE-10` Hidden power pins on a symbol connected implicitly by name: the connection is not visible on the sheet · impl: mid (TOOL-3) · [📖](checks/wire/wire-10.md) <!-- 21 Oct 2026 -->
+- <a id="wire-9" class="berc-done"></a>🛑 `WIRE-9` No-connect flag on a pin the datasheet says must be tied (an unused input, a mode pin, an exposed pad) · impl: mid (NET-7, TOOL-3) · [📖](checks/wire/wire-9.md) <!-- 21 Oct 2026 -->
+- <a id="wire-10" class="berc-done"></a>⚠️ `WIRE-10` Hidden power pins on a symbol connected implicitly by name: the connection is not visible on the sheet · impl: mid (TOOL-3) · [📖](checks/wire/wire-10.md) <!-- 21 Oct 2026 -->
 - <a id="wire-11" class="berc-done"></a>💡 `WIRE-11` Unnamed (auto-named) net with many pins or crossing sheets: give it a name · impl: easy (netlist) · [📖](checks/wire/wire-11.md) <!-- 21 Oct 2026 -->
 - <a id="wire-12" class="berc-done"></a>🛑 `WIRE-12` Same label text in different scopes (a local and a global label, a sheet pin and a global label): joined in one tool, separate in another, and the designer assumes one of the two · impl: mid (TOOL-3) · [📖](checks/wire/wire-12.md) <!-- 21 Oct 2026; KiCad sameLocalGlobalLabel -->
 - <a id="wire-13" class="berc-done"></a>⚠️ `WIRE-13` Output pin whose net reaches no input (an output into nothing but passives or a test point) · impl: easy (netlist (NET-10 to look through series resistors)) · [📖](checks/wire/wire-13.md) <!-- 21 Oct 2026 -->
 - <a id="wire-14" class="berc-done"></a>🛑 `WIRE-14` Ground-named pin (GND, VSS, AGND, PGND) on a net that is not a ground · impl: easy (NET-5) · [📖](checks/wire/wire-14.md) <!-- 21 Oct 2026; KiCad groundPinNotGround -->
-- <a id="wire-15" class="berc-planned"></a>💡 `WIRE-15` Four-way wire junction, or a label placed over several wires: the connection is ambiguous to a reader · impl: mid (TOOL-3) · [📖](checks/wire/wire-15.md) <!-- 21 Oct 2026 -->
-- <a id="wire-16" class="berc-planned"></a>🛑 `WIRE-16` Bus mismatch: a member net not in the bus it joins, bus widths that differ, indices out of range · impl: mid (TOOL-3) · [📖](checks/wire/wire-16.md) <!-- 21 Oct 2026 -->
-- <a id="wire-17" class="berc-planned"></a>💡 `WIRE-17` ERC or DRC rules silenced in the project file: list them in the report, they hide findings · impl: mid (TOOL-3) · [📖](checks/wire/wire-17.md) <!-- 21 Oct 2026 -->
+- <a id="wire-15" class="berc-done"></a>💡 `WIRE-15` Four-way wire junction, or a label placed over several wires: the connection is ambiguous to a reader · impl: mid (TOOL-3) · [📖](checks/wire/wire-15.md) <!-- 21 Oct 2026 -->
+- <a id="wire-16" class="berc-done"></a>🛑 `WIRE-16` Bus mismatch: a member net not in the bus it joins, bus widths that differ, indices out of range · impl: mid (TOOL-3) · [📖](checks/wire/wire-16.md) <!-- 21 Oct 2026 -->
+- <a id="wire-17" class="berc-done"></a>💡 `WIRE-17` ERC or DRC rules silenced in the project file: list them in the report, they hide findings · impl: mid (TOOL-3) · [📖](checks/wire/wire-17.md) <!-- 21 Oct 2026 -->
 - <a id="wire-18" class="berc-done"></a>⚠️ `WIRE-18` Wire joining two different net names (`+12V` wired to `+12V_F1`): one name silently vanishes · impl: mid (NET-26) · [📖](checks/wire/wire-18.md) <!-- 30 Nov 2026 -->
 
 ### ↩️ BKF - Backfeed between power domains
@@ -278,7 +278,7 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="leak-1" class="berc-done"></a>⚠️ `LEAK-1` Resistor divider straight on a power rail, draining power all the time · impl: easy (NET-5, IMP-6) · [📖](checks/leak/leak-1.md) <!-- CHK-44; split 21 Oct 2026: LEAK-4 -->
 - <a id="leak-2" class="berc-planned"></a>💡 `LEAK-2` Pins that can't be high in some power states (go to another domain): list them even if the warning is suppressed · impl: hard (NET-8, NET-7) · [📖](checks/leak/leak-2.md) <!-- CHK-147 -->
 - <a id="leak-3" class="berc-planned"></a>💡 `LEAK-3` NC pins: suggest setting them to analog or pulling them to cut power draw · impl: mid (NET-7) · [📖](checks/leak/leak-3.md) <!-- CHK-143 -->
-- <a id="leak-4" class="berc-planned"></a>⚠️ `LEAK-4` Resistor divider or pull through a normally closed button or switch: current flows in the rest state · impl: mid (NET-5, NET-7) · [📖](checks/leak/leak-4.md) <!-- from LEAK-1 -->
+- <a id="leak-4" class="berc-done"></a>⚠️ `LEAK-4` Resistor divider or pull through a normally closed button or switch: current flows in the rest state · impl: mid (NET-5, NET-7) · [📖](checks/leak/leak-4.md) <!-- from LEAK-1 -->
 - <a id="leak-5" class="berc-done"></a>💡 `LEAK-5` Indicator LED permanently on a battery rail · impl: mid (NET-5, CFG-2) · [📖](checks/leak/leak-5.md) <!-- 21 Oct 2026 -->
 - <a id="leak-6" class="berc-planned"></a>💡 `LEAK-6` Pull-up on a line that is held low in sleep (or pull-down on one held high): steady current in the low power state · impl: hard (NET-8, NET-7) · [📖](checks/leak/leak-6.md) <!-- 21 Oct 2026 -->
 - <a id="leak-7" class="berc-done"></a>💡 `LEAK-7` Battery measurement divider always connected: suggest a switched divider or a high-side switch ≈ LEAK-1 · impl: mid (NET-5, CFG-2) · [📖](checks/leak/leak-7.md) <!-- 21 Oct 2026 -->
@@ -307,7 +307,7 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 
 ### 🎛️ IO - Default states and pulls
 - <a id="io-1" class="berc-done"></a>⚠️ `IO-1` Input pin without a drive source, smart about resistors, FETs etc. ≈ IO-2 · impl: easy (IMP-1, NET-10) · [📖](checks/io/io-1.md) <!-- CHK-14; split 21 Oct 2026: IO-10 -->
-- <a id="io-2" class="berc-planned"></a>⚠️ `IO-2` IO to an input without pull-up/down: High-Z gives an undefined state · impl: mid (NET-7, NET-9) · [📖](checks/io/io-2.md) <!-- CHK-201 -->
+- <a id="io-2" class="berc-done"></a>⚠️ `IO-2` IO to an input without pull-up/down: High-Z gives an undefined state · impl: mid (NET-7, NET-9) · [📖](checks/io/io-2.md) <!-- CHK-201 -->
 - <a id="io-3" class="berc-done"></a>🛑 `IO-3` Enable driven by an MCU or SoC GPIO without a pull: think of uninit and reboot state; `default_gpio_state` part property overrides · impl: mid (NET-7, NET-9) · [📖](checks/io/io-3.md) <!-- CHK-62; split 21 Oct 2026: IO-11 -->
 - <a id="io-4" class="berc-planned"></a>⚠️ `IO-4` Assume IO pins are high/low/Z by default and look for bugs ≈ IO-5 · impl: hard (NET-8, NET-9, NET-10) · [📖](checks/io/io-4.md) <!-- CHK-168 -->
 - <a id="io-5" class="berc-planned"></a>⚠️ `IO-5` If IO pin default states are known, derive checks · impl: hard (NET-9, NET-10, CFG-2) · [📖](checks/io/io-5.md) <!-- CHK-167 -->
@@ -322,7 +322,7 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="io-14" class="berc-done"></a>🛑 `IO-14` Configuration, mode or address straps of a non-MCU part (PHY, hub, codec, sensor) floating where the datasheet requires a level · impl: mid (NET-7, CFG-5) · [📖](checks/io/io-14.md) <!-- 21 Oct 2026 -->
 - <a id="io-15" class="berc-done"></a>🛑 `IO-15` Open-drain interrupt or fault output without a pull-up · impl: easy (IMP-1, NET-7) · [📖](checks/io/io-15.md) <!-- 21 Oct 2026 -->
 - <a id="io-16" class="berc-done"></a>🛑 `IO-16` Pull-up and pull-down both on one net: an accidental divider, neither level clean · impl: easy (NET-5) · [📖](checks/io/io-16.md) <!-- 21 Oct 2026 -->
-- <a id="io-17" class="berc-planned"></a>⚠️ `IO-17` Pull value too weak for the leakage on the net (1 MΩ against ESD diode and input leakage) or too strong for the driver (1 kΩ on an open-drain output) · impl: mid (NET-7) · [📖](checks/io/io-17.md) <!-- 21 Oct 2026 -->
+- <a id="io-17" class="berc-done"></a>⚠️ `IO-17` Pull value too weak for the leakage on the net (1 MΩ against ESD diode and input leakage) or too strong for the driver (1 kΩ on an open-drain output) · impl: mid (NET-7) · [📖](checks/io/io-17.md) <!-- 21 Oct 2026 -->
 - <a id="io-18" class="berc-planned"></a>💡 `IO-18` Button without a debounce capacitor where the firmware assumes an RC filter · impl: mid (CFG-2, RPT-13) · [📖](checks/io/io-18.md) <!-- 21 Oct 2026 -->
 
 ### 🧩 LOGIC - Pin logic and fan-out
@@ -331,7 +331,7 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="logic-3" class="berc-done"></a>💡 `LOGIC-3` Suggest buffering high fan-out signals · impl: easy (IMP-1) · [📖](checks/logic/logic-3.md) <!-- CHK-83 -->
 - <a id="logic-4" class="berc-planned"></a>⚠️ `LOGIC-4` Total IO current per IC or bank · impl: hard (NET-7, NET-8, IMP-10) · [📖](checks/logic/logic-4.md) <!-- CHK-112 -->
 - <a id="logic-5" class="berc-planned"></a>🛑 `LOGIC-5` Dependency loops in bring-up, update or recovery: part A only works once part B has set it up, while B needs A to start, update or recover. Then the board works while the firmware runs and fails exactly when it is needed (dead or half-written firmware, reset, ROM bootloader). Walk every boot, update and recovery path with each programmable part in its reset or unconfigured state. Example: an MCU whose only update path (its USB ROM bootloader) goes through a USB hub that the MCU itself must release from reset and configure over I2C: after a reset the bootloader never reaches the host. Same shape elsewhere: a sequencer or supervisor powered or configured by what it controls, a clock or PHY configured by the chip it serves, a config memory written through the bus it configures, a mux or level shifter on the programming path driven by the target ≈ SEQ-2 · impl: judgement (NET-8, NET-10, NET-12) · [📖](checks/logic/logic-5.md)
-- <a id="logic-6" class="berc-planned"></a>🛑 `LOGIC-6` Current through one pin above its maximum (an LED without resistor, a relay coil, a long pull chain) ≈ LOGIC-4 · impl: mid (NET-7) · [📖](checks/logic/logic-6.md) <!-- 21 Oct 2026 -->
+- <a id="logic-6" class="berc-done"></a>🛑 `LOGIC-6` Current through one pin above its maximum (an LED without resistor, a relay coil, a long pull chain) ≈ LOGIC-4 · impl: mid (NET-7) · [📖](checks/logic/logic-6.md) <!-- 21 Oct 2026 -->
 - <a id="logic-7" class="berc-done"></a>🛑 `LOGIC-7` Open-drain or open-collector output as the only driver of a net with no pull-up: never goes high · impl: easy (IMP-1, NET-7) · [📖](checks/logic/logic-7.md) <!-- 21 Oct 2026 -->
 - <a id="logic-8" class="berc-done"></a>⚠️ `LOGIC-8` Polarity mismatch by name: an active-low output (`_N`, `#`, `~`) into an active-high input or the reverse (`PGOOD` into `~EN`, `INT_N` into a rising-edge IRQ) with no inverter · impl: easy (IMP-1) · [📖](checks/logic/logic-8.md) <!-- 21 Oct 2026 -->
 
@@ -344,16 +344,16 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
     [https://github.com/embassy-rs/stm32-data/blob/d828c292da3dfb6679e7b126db5b1c4408dc6ec6/stm32-data-gen/src/gpio_af.rs#L48](https://github.com/embassy-rs/stm32-data/blob/d828c292da3dfb6679e7b126db5b1c4408dc6ec6/stm32-data-gen/src/gpio_af.rs#L48)
 
 - <a id="mux-3" class="berc-planned"></a>💡 `MUX-3` SLG* (GreenPAK): suggest using all pins, e.g. to monitor things, connect to ENs, route EN through if inverting or delay is needed · impl: judgement (netlist) · [📖](checks/mux/mux-3.md) <!-- CHK-198 -->
-- <a id="mux-4" class="berc-planned"></a>🛑 `MUX-4` GPIO on a pin that is NRST, BOOT or another reset-time function by default (STM32G0 PF2-NRST, option-byte controlled): the firmware never gets the pin, or a low resets the chip · impl: mid (NET-12, IMP-9) · [📖](checks/mux/mux-4.md) <!-- 21 Oct 2026 -->
-- <a id="mux-5" class="berc-planned"></a>🛑 `MUX-5` Debug pins (SWDIO, SWCLK, JTAG) reused as GPIO: debugging and flashing lost once the firmware runs ≈ DBG-1 · impl: mid (NET-12) · [📖](checks/mux/mux-5.md) <!-- 21 Oct 2026 -->
+- <a id="mux-4" class="berc-in-progress"></a>🛑 `MUX-4` GPIO on a pin that is NRST, BOOT or another reset-time function by default (STM32G0 PF2-NRST, option-byte controlled): the firmware never gets the pin, or a low resets the chip · impl: mid (NET-12, IMP-9) · [📖](checks/mux/mux-4.md) <!-- 21 Oct 2026 -->
+- <a id="mux-5" class="berc-done"></a>🛑 `MUX-5` Debug pins (SWDIO, SWCLK, JTAG) reused as GPIO: debugging and flashing lost once the firmware runs ≈ DBG-1 · impl: mid (NET-12) · [📖](checks/mux/mux-5.md) <!-- 21 Oct 2026 -->
 - <a id="mux-6" class="berc-done"></a>🛑 `MUX-6` Analog signal (ADC, DAC, comparator) on a pin without that analog function · impl: mid (NET-7, NET-12) · [📖](checks/mux/mux-6.md) <!-- 21 Oct 2026 -->
 - <a id="mux-7" class="berc-planned"></a>🛑 `MUX-7` One peripheral signal on two pins, or two uses of a shared peripheral (USB and CAN on an STM32F103 share one SRAM block) · impl: mid (NET-12, CFG-2) · [📖](checks/mux/mux-7.md) <!-- 21 Oct 2026 -->
 - <a id="mux-8" class="berc-planned"></a>🛑 `MUX-8` 5 V net on a pin that is not 5 V tolerant where the part has tolerant (FT) pins to choose from ≈ LVL-10 · impl: mid (NET-5, NET-12) · [📖](checks/mux/mux-8.md) <!-- 21 Oct 2026 -->
 
 ### 🥾 BOOT - Boot modes and strapping pins
-- <a id="boot-1" class="berc-planned"></a>🛑 `BOOT-1` Boot or strapping pin with no defined level at reset (no pull, no driver that is up at that moment) · impl: mid (NET-7, NET-9, NET-12) · [📖](checks/boot/boot-1.md) <!-- 21 Oct 2026 -->
+- <a id="boot-1" class="berc-in-progress"></a>🛑 `BOOT-1` Boot or strapping pin with no defined level at reset (no pull, no driver that is up at that moment) · impl: mid (NET-7, NET-9, NET-12) · [📖](checks/boot/boot-1.md) <!-- 21 Oct 2026 -->
 - <a id="boot-2" class="berc-planned"></a>🛑 `BOOT-2` Strapping pin shared with a signal that another device may drive at reset: a UART bridge on ESP32 GPIO0, a card or display on an i.MX boot config pin, a PHY LED with a pull that changes its mode strap · impl: hard (NET-8, NET-9, NET-10) · [📖](checks/boot/boot-2.md) <!-- 21 Oct 2026 -->
-- <a id="boot-3" class="berc-planned"></a>🛑 `BOOT-3` Strapping pin pulled to a mode the design does not want (STM32 BOOT0 high boots the ROM, ESP32 GPIO12 high selects 1.8 V flash) · impl: mid (NET-12, CFG-2) · [📖](checks/boot/boot-3.md) <!-- 21 Oct 2026 -->
+- <a id="boot-3" class="berc-in-progress"></a>🛑 `BOOT-3` Strapping pin pulled to a mode the design does not want (STM32 BOOT0 high boots the ROM, ESP32 GPIO12 high selects 1.8 V flash) · impl: mid (NET-12, CFG-2) · [📖](checks/boot/boot-3.md) <!-- 21 Oct 2026 -->
 - <a id="boot-4" class="berc-planned"></a>⚠️ `BOOT-4` Boot pin wired but ignored by the factory option bytes or fuses (STM32G0 nBOOT_SEL): a programming step must enable it, say so in the bring-up notes · impl: mid (NET-12, CFG-2) · [📖](checks/boot/boot-4.md) <!-- 21 Oct 2026 -->
 - <a id="boot-5" class="berc-planned"></a>💡 `BOOT-5` No way to force the ROM bootloader (button, jumper, header pin) on a board updated in the field · impl: mid (NET-12) · [📖](checks/boot/boot-5.md) <!-- 21 Oct 2026 -->
 - <a id="boot-6" class="berc-planned"></a>🛑 `BOOT-6` ROM bootloader interface not reachable from outside with the firmware dead: behind a hub, mux or shifter that only firmware configures ≈ LOGIC-5 · impl: hard (NET-8, NET-10, NET-12, NET-13) · [📖](checks/boot/boot-6.md) <!-- 21 Oct 2026 -->
@@ -390,7 +390,7 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="i2c-2" class="berc-done"></a>⚠️ `I2C-2` I2C multiple pull-ups · impl: easy (NET-4) · [📖](checks/i2c/i2c-2.md) <!-- CHK-107 -->
 - <a id="i2c-3" class="berc-done"></a>🛑 `I2C-3` Pull-up from two series resistors to nowhere (part of I2C-1) · impl: easy (NET-4, NET-10) · [📖](checks/i2c/i2c-3.md) <!-- CHK-162 -->
 - <a id="i2c-4" class="berc-done"></a>🛑 `I2C-4` Pull-up to a non-rail net (resistor with only two pins connected)? · impl: easy (NET-4, NET-5) · [📖](checks/i2c/i2c-4.md) <!-- CHK-163 -->
-- <a id="i2c-5" class="berc-planned"></a>🛑 `I2C-5` I2C address collision (needs addresses in the library, maybe AI can pull them out) · impl: mid (NET-11) · [📖](checks/i2c/i2c-5.md) <!-- CHK-15 -->
+- <a id="i2c-5" class="berc-in-progress"></a>🛑 `I2C-5` I2C address collision (needs addresses in the library, maybe AI can pull them out) · impl: mid (NET-11) · [📖](checks/i2c/i2c-5.md) <!-- CHK-15 -->
 - <a id="i2c-6" class="berc-done"></a>💡 `I2C-6` I2C going to a connector that isn't FPC or fine pitch B2B: suggest another interface, keep I2C on board? · impl: mid (NET-4, LIB-2) · [📖](checks/i2c/i2c-6.md) <!-- CHK-99 -->
 - <a id="i2c-7" class="berc-done"></a>⚠️ `I2C-7` Series tie resistor on an I2C line too high (over 100 Ω) · impl: easy (NET-4, NET-10) · [📖](checks/i2c/i2c-7.md) <!-- new 5 Oct 2026, found in code -->
 - <a id="i2c-8" class="berc-done"></a>⚠️ `I2C-8` Pull-up too weak for the bus speed: Rp > tr_max / (0.847 · Cb), tr (30-70 %) max 1000 ns at 100k, 300 ns at 400k, 120 ns at 1M; Cb estimated from the pins on the net (or a project setting). Measured on a bench: ~135 pF per line, 10k gives 1170 ns (fails 100k), 2.2k 277 ns (meets 400k), 1M needs ≤ 1.05k · impl: mid (NET-4, CFG-2) · [📖](checks/i2c/i2c-8.md) <!-- new 10 Oct 2026 -->
@@ -398,10 +398,10 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="i2c-10" class="berc-done"></a>⚠️ `I2C-10` SCL and SDA pull-ups of different value · impl: easy (NET-4) · [📖](checks/i2c/i2c-10.md) <!-- from I2C-1 -->
 - <a id="i2c-11" class="berc-planned"></a>🛑 `I2C-11` I2C device whose supply can be off while the bus is on, without fail-safe (Ioff) inputs: it feeds itself through its ESD diodes and clamps both lines to ~0.6 V, the whole bus is dead ≈ BKF-8 · impl: hard (NET-7, NET-8) · [📖](checks/i2c/i2c-11.md) <!-- 21 Oct 2026 -->
 - <a id="i2c-12" class="berc-planned"></a>⚠️ `I2C-12` SMBus device on an I2C bus: it times out when the clock drops under 10 kHz or a transfer stalls over 25-35 ms, and its fixed thresholds (0.8 / 2.1 V in SMBus 2.0, 0.8 / 1.35 V in 3.0) do not match I2C's 0.3 / 0.7 VDD on 5 V and 1.8 V buses · impl: mid (CFG-5, CFG-2) · [📖](checks/i2c/i2c-12.md) <!-- 21 Oct 2026 -->
-- <a id="i2c-13" class="berc-planned"></a>🛑 `I2C-13` Static-offset bus buffers (P82B96, PCA9600, PCA9515 class) in series, or one facing a device with a low VIL: the buffer's ~0.5 V low is never seen as low, the bus locks · impl: mid (CFG-5) · [📖](checks/i2c/i2c-13.md) <!-- 21 Oct 2026 -->
+- <a id="i2c-13" class="berc-done"></a>🛑 `I2C-13` Static-offset bus buffers (P82B96, PCA9600, PCA9515 class) in series, or one facing a device with a low VIL: the buffer's ~0.5 V low is never seen as low, the bus locks · impl: mid (CFG-5) · [📖](checks/i2c/i2c-13.md) <!-- 21 Oct 2026 -->
 - <a id="i2c-14" class="berc-done"></a>⚠️ `I2C-14` Push-pull auto-direction shifter (TXB010x class) on I2C: its direction sensing fails on open-drain lines and with pull-ups under ~50k. Edge-accelerated open-drain parts (TXS01xx) work but their one-shots can glitch slow edges; a plain open-drain shifter (PCA9306, BSS138 pair) is the safe choice ≈ LVL-11 · impl: mid (CFG-5) · [📖](checks/i2c/i2c-14.md) <!-- 21 Oct 2026 -->
-- <a id="i2c-15" class="berc-planned"></a>⚠️ `I2C-15` I2C mux or switch whose channels, joined by firmware, carry devices with the same address, or whose summed capacitance exceeds the limit · impl: mid (NET-11, CFG-5) · [📖](checks/i2c/i2c-15.md) <!-- 21 Oct 2026 -->
-- <a id="i2c-16" class="berc-planned"></a>⚠️ `I2C-16` Device at a reserved address: 0x00-0x07 (general call, CBUS, Hs master codes) or 0x78-0x7F (10-bit prefix, device ID) · impl: mid (NET-11) · [📖](checks/i2c/i2c-16.md) <!-- 21 Oct 2026 -->
+- <a id="i2c-15" class="berc-done"></a>⚠️ `I2C-15` I2C mux or switch whose channels, joined by firmware, carry devices with the same address, or whose summed capacitance exceeds the limit · impl: mid (NET-11, CFG-5) · [📖](checks/i2c/i2c-15.md) <!-- 21 Oct 2026 -->
+- <a id="i2c-16" class="berc-done"></a>⚠️ `I2C-16` Device at a reserved address: 0x00-0x07 (general call, CBUS, Hs master codes) or 0x78-0x7F (10-bit prefix, device ID) · impl: mid (NET-11) · [📖](checks/i2c/i2c-16.md) <!-- 21 Oct 2026 -->
 - <a id="i2c-17" class="berc-done"></a>🛑 `I2C-17` Address straps (A0-A2, ADDR, SA0) floating: the address is undefined, or read at power-up only · impl: mid (NET-7) · [📖](checks/i2c/i2c-17.md) <!-- 21 Oct 2026 -->
 - <a id="i2c-18" class="berc-done"></a>🛑 `I2C-18` Bus segment behind a translator, isolator, buffer or mux with no pull-ups of its own ≈ I2C-1 · impl: easy (NET-4) · [📖](checks/i2c/i2c-18.md) <!-- 21 Oct 2026 -->
 - <a id="i2c-19" class="berc-planned"></a>⚠️ `I2C-19` Pull-ups of a segment to a rail that can be off while the rest of the bus is on ≈ BKF-12 · impl: hard (NET-4, NET-8) · [📖](checks/i2c/i2c-19.md) <!-- 21 Oct 2026 -->
@@ -410,16 +410,16 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="i2c-22" class="berc-planned"></a>💡 `I2C-22` Several masters on one bus: all controllers must support multi-master arbitration, and the firmware must handle bus-busy · impl: mid (NET-7, CFG-5) · [📖](checks/i2c/i2c-22.md) <!-- 21 Oct 2026 -->
 
 ### 🔁 SER - UART, SPI, CAN, RS-485, LVDS and whole-bus checks
-- <a id="ser-1" class="berc-planned"></a>🛑 `SER-1` USART TX connected to TX (not crossed) · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-1.md) <!-- CHK-115; split 21 Oct 2026: SER-7, SER-8 -->
-- <a id="ser-2" class="berc-planned"></a>🛑 `SER-2` SPI CS line grounded: some ICs need it to work · impl: mid (NET-7) · [📖](checks/ser/ser-2.md) <!-- CHK-27 -->
+- <a id="ser-1" class="berc-done"></a>🛑 `SER-1` USART TX connected to TX (not crossed) ≈ MUX-1 · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-1.md) <!-- CHK-115; split 21 Oct 2026: SER-7, SER-8 -->
+- <a id="ser-2" class="berc-done"></a>🛑 `SER-2` SPI CS line grounded: some ICs need it to work · impl: mid (NET-7) · [📖](checks/ser/ser-2.md) <!-- CHK-27 -->
 - <a id="ser-3" class="berc-planned"></a>⚠️ `SER-3` CAN terminator based on MOSFETs or SSRs · impl: mid (NET-7, NET-10) · [📖](checks/ser/ser-3.md) <!-- CHK-122 -->
 - <a id="ser-4" class="berc-planned"></a>🛑 `SER-4` LVDS without terminators · impl: mid (NET-7, IMP-10) · [📖](checks/ser/ser-4.md) <!-- CHK-138 -->
-- <a id="ser-5" class="berc-planned"></a>🛑 `SER-5` Not the whole bus is present, maybe nets shorted out ≈ SER-6 · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-5.md) <!-- CHK-166 -->
-- <a id="ser-6" class="berc-planned"></a>🛑 `SER-6` Not the whole bus is connected to a device · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-6.md) <!-- CHK-164 -->
+- <a id="ser-5" class="berc-done"></a>🛑 `SER-5` Not the whole bus is present, maybe nets shorted out ≈ SER-6 · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-5.md) <!-- CHK-166 -->
+- <a id="ser-6" class="berc-done"></a>🛑 `SER-6` Not the whole bus is connected to a device · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-6.md) <!-- CHK-164 -->
 - <a id="ser-7" class="berc-done"></a>🛑 `SER-7` CAN TX and RX crossed between MCU and transceiver (they are not crossed, unlike UART) · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-7.md) <!-- from SER-1 -->
-- <a id="ser-8" class="berc-planned"></a>🛑 `SER-8` UART flow control mis-paired: CTS to CTS, or RTS of one side not to CTS of the other · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-8.md) <!-- from SER-1 -->
+- <a id="ser-8" class="berc-done"></a>🛑 `SER-8` UART flow control mis-paired: CTS to CTS, or RTS of one side not to CTS of the other · impl: mid (NET-7, NET-12) · [📖](checks/ser/ser-8.md) <!-- from SER-1 -->
 - <a id="ser-9" class="berc-done"></a>🛑 `SER-9` RS-485 bus without termination at both ends (120 Ω) where this board is an end node · impl: mid (NET-7, CFG-2) · [📖](checks/ser/ser-9.md) <!-- 21 Oct 2026 -->
-- <a id="ser-10" class="berc-planned"></a>⚠️ `SER-10` RS-485 without fail-safe biasing (A pulled up, B pulled down) on a transceiver without built-in fail-safe: idle bus reads noise · impl: mid (NET-7) · [📖](checks/ser/ser-10.md) <!-- 21 Oct 2026 -->
+- <a id="ser-10" class="berc-done"></a>⚠️ `SER-10` RS-485 without fail-safe biasing (A pulled up, B pulled down) on a transceiver without built-in fail-safe: idle bus reads noise · impl: mid (NET-7) · [📖](checks/ser/ser-10.md) <!-- 21 Oct 2026 -->
 - <a id="ser-11" class="berc-done"></a>🛑 `SER-11` RS-485 DE / ~RE without a pull to the receive state: the transceiver may drive the bus while the MCU is in reset · impl: mid (NET-7, NET-9) · [📖](checks/ser/ser-11.md) <!-- 21 Oct 2026 -->
 - <a id="ser-12" class="berc-planned"></a>🛑 `SER-12` RS-485 A/B or CAN H/L swapped against the connector's documented pinout · impl: mid (NET-7, CFG-2) · [📖](checks/ser/ser-12.md) <!-- 21 Oct 2026 -->
 - <a id="ser-13" class="berc-done"></a>⚠️ `SER-13` CAN termination wrong for the node's place: none at a bus end, or a 120 Ω on a node in the middle · impl: mid (NET-7, CFG-2) · [📖](checks/ser/ser-13.md) <!-- 21 Oct 2026 -->
@@ -429,7 +429,7 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="ser-17" class="berc-done"></a>🛑 `SER-17` Transceiver logic side (VIO) on a different rail than the MCU pins it talks to · impl: mid (NET-5, NET-7) · [📖](checks/ser/ser-17.md) <!-- 21 Oct 2026 -->
 - <a id="ser-18" class="berc-in-progress"></a>🛑 `SER-18` SPI chip select shared by two slaves, or a slave whose MISO does not tri-state when deselected on a shared MISO · impl: mid (NET-7) · [📖](checks/ser/ser-18.md) <!-- 21 Oct 2026 -->
 - <a id="ser-19" class="berc-done"></a>⚠️ `SER-19` SPI slave CS without a pull-up (flash, sensor, any slave): floats during the host's reset, the slave sees commands in the noise and a second slave answers on a shared MISO · impl: mid (NET-7, NET-9) · [📖](checks/ser/ser-19.md) <!-- 21 Oct 2026 -->
-- <a id="ser-20" class="berc-planned"></a>🛑 `SER-20` RS-232 levels (±12 V) straight into MCU pins, no transceiver · impl: mid (NET-7, NET-10) · [📖](checks/ser/ser-20.md) <!-- 21 Oct 2026 -->
+- <a id="ser-20" class="berc-done"></a>🛑 `SER-20` RS-232 levels (±12 V) straight into MCU pins, no transceiver · impl: mid (NET-7, NET-10) · [📖](checks/ser/ser-20.md) <!-- 21 Oct 2026 -->
 - <a id="ser-21" class="berc-planned"></a>💡 `SER-21` USB-UART bridge RTS / DTR wired to boot and reset for auto-programming, or deliberately not: say which · impl: judgement (NET-7) · [📖](checks/ser/ser-21.md) <!-- 21 Oct 2026 -->
 - <a id="ser-22" class="berc-planned"></a>💡 `SER-22` 1-Wire with parasitically powered devices and only a weak pull-up: suggest a strong pull-up switch · impl: mid (NET-7, NET-10) · [📖](checks/ser/ser-22.md) <!-- 21 Oct 2026 -->
 - <a id="ser-23" class="berc-planned"></a>⚠️ `SER-23` RS-485 or CAN node with no ground reference to the bus (no ground wire, no isolation), or its ground tied straight to the remote ground (loop): the standards want a resistor-separated ground or an isolated node · impl: hard (NET-5) · [📖](checks/ser/ser-23.md) <!-- 21 Oct 2026 -->
@@ -439,10 +439,10 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="eth-1" class="berc-planned"></a>🛑 `ETH-1` Magnetics centre taps terminated for the wrong PHY type (current-mode PHYs want the taps tied to the supply, voltage-mode PHYs want separate taps to ground through capacitors; DP83848C §7.2, KSZ9031 §12), or only two of the four taps terminated on a gigabit design copied from 10/100 · impl: mid (NET-7, NET-5) · [📖](checks/eth/eth-1.md) <!-- 21 Oct 2026 -->
 - <a id="eth-2" class="berc-planned"></a>⚠️ `ETH-2` RGMII delay: neither the PHY's internal delay strap nor the MAC provides the 2 ns skew, or both do · impl: hard (NET-7, CFG-2) · [📖](checks/eth/eth-2.md) <!-- 21 Oct 2026 -->
 - <a id="eth-3" class="berc-done"></a>🛑 `ETH-3` MDIO without a pull-up (1.5k-10k) · impl: easy (NET-5) · [📖](checks/eth/eth-3.md) <!-- 21 Oct 2026 -->
-- <a id="eth-4" class="berc-planned"></a>⚠️ `ETH-4` PHY address straps unset, two PHYs on one MDIO bus with the same address, or address 0 on a PHY that treats it as broadcast · impl: mid (NET-7) · [📖](checks/eth/eth-4.md) <!-- 21 Oct 2026 -->
-- <a id="eth-5" class="berc-planned"></a>💡 `ETH-5` Unused pairs and centre taps without Bob Smith termination (75 Ω to a 1 nF 2 kV capacitor to chassis), or with it returned to signal ground, on the PHY side, or through a cap below 2 kV · impl: mid (NET-7, NET-5) · [📖](checks/eth/eth-5.md) <!-- 21 Oct 2026 -->
-- <a id="eth-6" class="berc-planned"></a>🛑 `ETH-6` RMII REF_CLK direction wrong: both or neither side sources the 50 MHz · impl: mid (NET-7, NET-12) · [📖](checks/eth/eth-6.md) <!-- 21 Oct 2026 -->
-- <a id="eth-7" class="berc-planned"></a>🛑 `ETH-7` PHY LED pins that double as configuration straps: the LED and its pull set a mode at reset · impl: mid (NET-7) · [📖](checks/eth/eth-7.md) <!-- 21 Oct 2026 -->
+- <a id="eth-4" class="berc-done"></a>⚠️ `ETH-4` PHY address straps unset, two PHYs on one MDIO bus with the same address, or address 0 on a PHY that treats it as broadcast · impl: mid (NET-7) · [📖](checks/eth/eth-4.md) <!-- 21 Oct 2026 -->
+- <a id="eth-5" class="berc-in-progress"></a>💡 `ETH-5` Unused pairs and centre taps without Bob Smith termination (75 Ω to a 1 nF 2 kV capacitor to chassis), or with it returned to signal ground, on the PHY side, or through a cap below 2 kV · impl: mid (NET-7, NET-5) · [📖](checks/eth/eth-5.md) <!-- 21 Oct 2026 -->
+- <a id="eth-6" class="berc-done"></a>🛑 `ETH-6` RMII REF_CLK direction wrong: both or neither side sources the 50 MHz · impl: mid (NET-7, NET-12) · [📖](checks/eth/eth-6.md) <!-- 21 Oct 2026 -->
+- <a id="eth-7" class="berc-done"></a>🛑 `ETH-7` PHY LED pins that double as configuration straps: the LED and its pull set a mode at reset · impl: mid (NET-7) · [📖](checks/eth/eth-7.md) <!-- 21 Oct 2026 -->
 - <a id="eth-8" class="berc-planned"></a>⚠️ `ETH-8` MDI pair polarity or pair order against the jack's pinout (Auto-MDIX saves pair swaps, not always polarity) · impl: hard (NET-10, NET-7) · [📖](checks/eth/eth-8.md) <!-- 21 Oct 2026 -->
 - <a id="eth-9" class="berc-planned"></a>⚠️ `ETH-9` PHY crystal tolerance above ±50 ppm · impl: mid (CFG-5, NET-7) · [📖](checks/eth/eth-9.md) <!-- 21 Oct 2026 -->
 - <a id="eth-10" class="berc-planned"></a>🛑 `ETH-10` PoE powered device without isolation of the PD side, or without the classification resistor · impl: hard (NET-5, NET-7) · [📖](checks/eth/eth-10.md) <!-- 21 Oct 2026 -->
@@ -470,14 +470,14 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="hs-2" class="berc-planned"></a>⚠️ `HS-2` Lane swaps, bit swaps: warn to check actual support · impl: mid (NET-7, NET-10) · [📖](checks/hs/hs-2.md) <!-- CHK-105 -->
 - <a id="hs-3" class="berc-planned"></a>⚠️ `HS-3` Clocked buses where some signals go through dividers or buffers and others don't: delay, setup/hold problems · impl: hard (NET-10) · [📖](checks/hs/hs-3.md) <!-- CHK-43 -->
 - <a id="hs-4" class="berc-done"></a>⚠️ `HS-4` Differential asymmetry · impl: easy (netlist) · [📖](checks/hs/hs-4.md) <!-- CHK-190 -->
-- <a id="hs-5" class="berc-planned"></a>⚠️ `HS-5` Series resistors on USB D+/D−; skip only for known parts that need them, e.g. F103 · impl: mid (NET-7, NET-10) · [📖](checks/hs/hs-5.md) <!-- CHK-110; split 21 Oct 2026: HS-6 -->
-- <a id="hs-6" class="berc-planned"></a>⚠️ `HS-6` External D+ pull-up on a USB device that has it built in (or none on one that has not) · impl: mid (NET-7, IMP-9) · [📖](checks/hs/hs-6.md) <!-- from HS-5 -->
+- <a id="hs-5" class="berc-done"></a>⚠️ `HS-5` Series resistors on USB D+/D−; skip only for known parts that need them, e.g. F103 · impl: mid (NET-7, NET-10) · [📖](checks/hs/hs-5.md) <!-- CHK-110; split 21 Oct 2026: HS-6 -->
+- <a id="hs-6" class="berc-done"></a>⚠️ `HS-6` External D+ pull-up on a USB device that has it built in (or none on one that has not) · impl: mid (NET-7, IMP-9) · [📖](checks/hs/hs-6.md) <!-- from HS-5 -->
 - <a id="hs-7" class="berc-in-progress"></a>🛑 `HS-7` USB D+ and D− swapped (by pin name on the part vs the connector) · impl: easy (netlist) · [📖](checks/hs/hs-7.md) <!-- 21 Oct 2026 -->
 - <a id="hs-8" class="berc-planned"></a>⚠️ `HS-8` Protection device capacitance too high for the data rate (over ~1 pF on USB 2.0 HS, over ~0.3 pF on USB 3, PCIe, HDMI) · impl: mid (NET-7, CFG-2) · [📖](checks/hs/hs-8.md) <!-- 21 Oct 2026 -->
 - <a id="hs-9" class="berc-done"></a>💡 `HS-9` Common-mode choke on USB 3 or PCIe lanes: hurts more than it helps at these rates · impl: easy (netlist) · [📖](checks/hs/hs-9.md) <!-- 21 Oct 2026 -->
-- <a id="hs-10" class="berc-planned"></a>🛑 `HS-10` Differential pair P and N swapped across a connector or between two parts (where the receiver cannot invert polarity) · impl: mid (NET-7, NET-10) · [📖](checks/hs/hs-10.md) <!-- 21 Oct 2026 -->
+- <a id="hs-10" class="berc-in-progress"></a>🛑 `HS-10` Differential pair P and N swapped across a connector or between two parts (where the receiver cannot invert polarity) · impl: mid (NET-7, NET-10) · [📖](checks/hs/hs-10.md) <!-- 21 Oct 2026 -->
 - <a id="hs-11" class="berc-planned"></a>🛑 `HS-11` PCIe sideband missing or unpulled: PERST#, WAKE#, CLKREQ#, REFCLK; PRSNT pins on a card · impl: mid (NET-7, NET-5) · [📖](checks/hs/hs-11.md) <!-- 21 Oct 2026 -->
-- <a id="hs-12" class="berc-planned"></a>🛑 `HS-12` PCIe, USB 3, SATA TX/RX not crossed between host and device (host TX goes to device RX) · impl: mid (NET-7, NET-10) · [📖](checks/hs/hs-12.md) <!-- 21 Oct 2026 -->
+- <a id="hs-12" class="berc-in-progress"></a>🛑 `HS-12` PCIe, USB 3, SATA TX/RX not crossed between host and device (host TX goes to device RX) · impl: mid (NET-7, NET-10) · [📖](checks/hs/hs-12.md) <!-- 21 Oct 2026 -->
 - <a id="hs-13" class="berc-planned"></a>🛑 `HS-13` HDMI: +5V not supplied by the source, DDC without level translation and pull-ups, HPD without its pull · impl: mid (NET-7, NET-5, NET-10) · [📖](checks/hs/hs-13.md) <!-- 21 Oct 2026 -->
 - <a id="hs-14" class="berc-planned"></a>🛑 `HS-14` DisplayPort: AUX pull-up / pull-down pair missing or on the wrong side, HPD, DP_PWR; DP++ dual-mode pins vs native DP · impl: mid (NET-7, NET-10) · [📖](checks/hs/hs-14.md) <!-- 21 Oct 2026 -->
 - <a id="hs-15" class="berc-in-progress"></a>🛑 `HS-15` MIPI DSI / CSI lanes with series parts or protection in line: the lanes go straight to the connector · impl: easy (netlist) · [📖](checks/hs/hs-15.md) <!-- 21 Oct 2026 -->
@@ -498,18 +498,18 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 
 ### 🔌 USB - USB and Type-C
 - <a id="usb-1" class="berc-done"></a>🛑 `USB-1` Type-C without 5k1 · impl: easy (NET-5, IMP-6) · [📖](checks/usb/usb-1.md) <!-- CHK-86 -->
-- <a id="usb-2" class="berc-planned"></a>⚠️ `USB-2` No overvoltage protection on Type-C CC and SBU · impl: mid (NET-7, NET-10) · [📖](checks/usb/usb-2.md) <!-- CHK-55 -->
+- <a id="usb-2" class="berc-done"></a>⚠️ `USB-2` No overvoltage protection on Type-C CC and SBU · impl: mid (NET-7, NET-10) · [📖](checks/usb/usb-2.md) <!-- CHK-55 -->
 - <a id="usb-3" class="berc-planned"></a>⚠️ `USB-3` Directly exposed Type-C SBU: resistance must be over the "safe state" zSBUTermination > 950k · impl: mid (NET-7, IMP-6) · [📖](checks/usb/usb-3.md) <!-- CHK-13 -->
 - <a id="usb-4" class="berc-done"></a>⚠️ `USB-4` USB shield not connected, or reaching no ground · impl: easy (netlist) · [📖](checks/usb/usb-4.md) <!-- CHK-38 -->
-- <a id="usb-5" class="berc-planned"></a>⚠️ `USB-5` USB device: more than 10 µF on VBUS (the host sees a short at attach) · impl: mid (NET-5, NET-10, IMP-6) · [📖](checks/usb/usb-5.md) <!-- CHK-46; split 21 Oct 2026: USB-6 -->
+- <a id="usb-5" class="berc-done"></a>⚠️ `USB-5` USB device: more than 10 µF on VBUS (the host sees a short at attach) · impl: mid (NET-5, NET-10, IMP-6) · [📖](checks/usb/usb-5.md) <!-- CHK-46; split 21 Oct 2026: USB-6 -->
 - <a id="usb-6" class="berc-done"></a>⚠️ `USB-6` USB host port with less than 120 µF bulk on VBUS · impl: mid (NET-5, CFG-2, IMP-6) · [📖](checks/usb/usb-6.md) <!-- from USB-5 -->
-- <a id="usb-7" class="berc-planned"></a>🛑 `USB-7` More than one Rd or Rp source on a CC line: a fixed Rd next to a PD controller's own Rd, or two Rp; two in parallel are out of spec and break PD · impl: mid (NET-7, NET-12, IMP-6) · [📖](checks/usb/usb-7.md) <!-- 21 Oct 2026 -->
+- <a id="usb-7" class="berc-done"></a>🛑 `USB-7` More than one Rd or Rp source on a CC line: a fixed Rd next to a PD controller's own Rd, or two Rp; two in parallel are out of spec and break PD · impl: mid (NET-7, NET-12, IMP-6) · [📖](checks/usb/usb-7.md) <!-- 21 Oct 2026 -->
 - <a id="usb-8" class="berc-in-progress"></a>🛑 `USB-8` CC resistors against the port role: Rp on a sink, Rd on a source, Rp on the receptacle side of a pass-through where the plug side needs it · impl: mid (NET-5, CFG-2, IMP-6) · [📖](checks/usb/usb-8.md) <!-- 21 Oct 2026 -->
 - <a id="usb-9" class="berc-done"></a>🛑 `USB-9` CC1 and CC2 tied together on a receptacle: orientation detection and PD are gone, and a cable's VCONN lands on the device · impl: easy (netlist) · [📖](checks/usb/usb-9.md) <!-- 21 Oct 2026 -->
 - <a id="usb-10" class="berc-done"></a>🛑 `USB-10` Plug or captive cable with Rd on both CC pins: one is CC, the other is VCONN · impl: easy (IMP-6) · [📖](checks/usb/usb-10.md) <!-- 21 Oct 2026 -->
 - <a id="usb-11" class="berc-done"></a>🛑 `USB-11` Type-C receptacle with USB 2.0 wired to one orientation only: A6/B6 and A7/B7 must be joined · impl: easy (netlist) · [📖](checks/usb/usb-11.md) <!-- 21 Oct 2026 -->
 - <a id="usb-12" class="berc-planned"></a>⚠️ `USB-12` Self-powered USB device without VBUS detection: it must not pull D+ up before VBUS is there · impl: hard (NET-8, NET-12) · [📖](checks/usb/usb-12.md) <!-- 21 Oct 2026 -->
-- <a id="usb-13" class="berc-planned"></a>🛑 `USB-13` VBUS straight into a sense pin above its rating: a PD-capable VBUS reaches 20 V, a divider is needed · impl: mid (NET-7, CFG-2, RPT-6) · [📖](checks/usb/usb-13.md) <!-- 21 Oct 2026 -->
+- <a id="usb-13" class="berc-done"></a>🛑 `USB-13` VBUS straight into a sense pin above its rating: a PD-capable VBUS reaches 20 V, a divider is needed · impl: mid (NET-7, CFG-2, RPT-6) · [📖](checks/usb/usb-13.md) <!-- 21 Oct 2026 -->
 - <a id="usb-14" class="berc-planned"></a>🛑 `USB-14` USB hub configuration straps and upstream VBUS detect not wired per its datasheet (non-removable ports, self/bus powered) · impl: hard (NET-7, CFG-2, CFG-5) · [📖](checks/usb/usb-14.md) <!-- 21 Oct 2026 -->
 - <a id="usb-15" class="berc-planned"></a>🛑 `USB-15` USB 3 SuperSpeed pairs on a Type-C receptacle without an orientation mux (or a PHY that handles both orientations) · impl: mid (NET-7, NET-10) · [📖](checks/usb/usb-15.md) <!-- 21 Oct 2026 -->
 - <a id="usb-16" class="berc-done"></a>🛑 `USB-16` Type-C receptacle with some VBUS or GND pins left unconnected · impl: easy (netlist) · [📖](checks/usb/usb-16.md) <!-- 21 Oct 2026 -->
@@ -543,26 +543,26 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 ## Analog, ratings and errata
 
 ### 📈 ANA - Analog and sensing
-- <a id="ana-1" class="berc-planned"></a>⚠️ `ANA-1` ADC input from a high impedance source without buffer · impl: mid (NET-7, NET-12, RPT-6) · [📖](checks/ana/ana-1.md) <!-- CHK-114 -->
+- <a id="ana-1" class="berc-done"></a>⚠️ `ANA-1` ADC input from a high impedance source without buffer · impl: mid (NET-7, NET-12, RPT-6) · [📖](checks/ana/ana-1.md) <!-- CHK-114 -->
 - <a id="ana-2" class="berc-planned"></a>⚠️ `ANA-2` Sensitive signals (ADC, high impedance) next to high speed ones on a part (by pin or ball number) · impl: mid (NET-7, NET-12) · [📖](checks/ana/ana-2.md) <!-- CHK-113 -->
 - <a id="ana-3" class="berc-done"></a>💡 `ANA-3` Shunt lines to the amplifier without a filter · impl: easy (netlist) · [📖](checks/ana/ana-3.md) <!-- CHK-98 -->
 - <a id="ana-4" class="berc-done"></a>💡 `ANA-4` Current sense resistor straight to ground or power: suggest net ties · impl: easy (NET-5) · [📖](checks/ana/ana-4.md) <!-- CHK-128 -->
-- <a id="ana-5" class="berc-planned"></a>⚠️ `ANA-5` Reference or bias input (REF, VBIAS) fed from a divider: divider impedance vs the pin's input current shifts the reference · impl: mid (NET-7, RPT-6) · [📖](checks/ana/ana-5.md) <!-- 21 Oct 2026 -->
+- <a id="ana-5" class="berc-done"></a>⚠️ `ANA-5` Reference or bias input (REF, VBIAS) fed from a divider: divider impedance vs the pin's input current shifts the reference · impl: mid (NET-7, RPT-6) · [📖](checks/ana/ana-5.md) <!-- 21 Oct 2026 -->
 - <a id="ana-6" class="berc-planned"></a>🛑 `ANA-6` Op-amp input common-mode range vs the signal: a signal at a rail on a non-rail-to-rail input · impl: hard (NET-7, NET-10, CFG-2, RPT-10) · [📖](checks/ana/ana-6.md) <!-- 21 Oct 2026 -->
 - <a id="ana-7" class="berc-planned"></a>⚠️ `ANA-7` Op-amp output swing vs what the next stage needs: an output expected at 0 V on a single-supply part that stops 50 mV short · impl: hard (NET-7, NET-10, RPT-10) · [📖](checks/ana/ana-7.md) <!-- 21 Oct 2026 -->
 - <a id="ana-8" class="berc-in-progress"></a>⚠️ `ANA-8` Op-amp input driven beyond its supply with no series resistance: phase reversal on older parts, damage on all · impl: mid (NET-5, CFG-2) · [📖](checks/ana/ana-8.md) <!-- 21 Oct 2026 -->
-- <a id="ana-9" class="berc-planned"></a>⚠️ `ANA-9` Op-amp driving a capacitive load (an ADC input, a long line) without an isolation resistor · impl: mid (NET-7) · [📖](checks/ana/ana-9.md) <!-- 21 Oct 2026 -->
+- <a id="ana-9" class="berc-done"></a>⚠️ `ANA-9` Op-amp driving a capacitive load (an ADC input, a long line) without an isolation resistor · impl: mid (NET-7) · [📖](checks/ana/ana-9.md) <!-- 21 Oct 2026 -->
 - <a id="ana-10" class="berc-done"></a>🛑 `ANA-10` Op-amp with no feedback path, or feedback into the non-inverting input (a comparator by accident) · impl: easy (netlist) · [📖](checks/ana/ana-10.md) <!-- 21 Oct 2026 -->
 - <a id="ana-11" class="berc-done"></a>⚠️ `ANA-11` Unused op-amp channel left floating: wire it as a buffer to mid-rail or ground · impl: easy (netlist) · [📖](checks/ana/ana-11.md) <!-- 21 Oct 2026 -->
 - <a id="ana-12" class="berc-done"></a>💡 `ANA-12` Comparator on a slow or noisy signal without hysteresis · impl: easy (netlist) · [📖](checks/ana/ana-12.md) <!-- 21 Oct 2026 -->
-- <a id="ana-13" class="berc-planned"></a>🛑 `ANA-13` ADC input range exceeded without scaling (a 5 V signal into a 3.3 V ADC) ≈ LVL-10 · impl: mid (NET-5, NET-12, RPT-6, CFG-2) · [📖](checks/ana/ana-13.md) <!-- 21 Oct 2026 -->
-- <a id="ana-14" class="berc-planned"></a>🛑 `ANA-14` Current sense amplifier common-mode rating below the bus it sits on (a 26 V part on 48 V) · impl: mid (NET-5, NET-7) · [📖](checks/ana/ana-14.md) <!-- 21 Oct 2026 -->
-- <a id="ana-15" class="berc-planned"></a>⚠️ `ANA-15` Sense gain times shunt drop saturates below the current that must be measured, or wastes most of the ADC range · impl: mid (RPT-11, CFG-2) · [📖](checks/ana/ana-15.md) <!-- 21 Oct 2026 -->
+- <a id="ana-13" class="berc-done"></a>🛑 `ANA-13` ADC input range exceeded without scaling (a 5 V signal into a 3.3 V ADC) ≈ LVL-10 · impl: mid (NET-5, NET-12, RPT-6, CFG-2) · [📖](checks/ana/ana-13.md) <!-- 21 Oct 2026 -->
+- <a id="ana-14" class="berc-done"></a>🛑 `ANA-14` Current sense amplifier common-mode rating below the bus it sits on (a 26 V part on 48 V) · impl: mid (NET-5, NET-7) · [📖](checks/ana/ana-14.md) <!-- 21 Oct 2026 -->
+- <a id="ana-15" class="berc-done"></a>⚠️ `ANA-15` Sense gain times shunt drop saturates below the current that must be measured, or wastes most of the ADC range · impl: mid (RPT-11, CFG-2) · [📖](checks/ana/ana-15.md) <!-- 21 Oct 2026 -->
 - <a id="ana-16" class="berc-done"></a>⚠️ `ANA-16` Gain or filter resistors far outside the sane range for the op-amp (10 Ω loading the output, 10 MΩ against bias current) · impl: easy (netlist) · [📖](checks/ana/ana-16.md) <!-- 21 Oct 2026 -->
-- <a id="ana-17" class="berc-planned"></a>💡 `ANA-17` Thermistor or sensor divider referenced to VDD while the ADC uses a separate reference (or the reverse): the ratio drifts with the rail · impl: mid (NET-5, NET-12, IMP-9) · [📖](checks/ana/ana-17.md) <!-- 21 Oct 2026 -->
+- <a id="ana-17" class="berc-done"></a>💡 `ANA-17` Thermistor or sensor divider referenced to VDD while the ADC uses a separate reference (or the reverse): the ratio drifts with the rail · impl: mid (NET-5, NET-12, IMP-9) · [📖](checks/ana/ana-17.md) <!-- 21 Oct 2026 -->
 - <a id="ana-18" class="berc-planned"></a>💡 `ANA-18` No anti-aliasing filter before an ADC on a noisy or fast source · impl: judgement (NET-12) · [📖](checks/ana/ana-18.md) <!-- 21 Oct 2026 -->
 - <a id="ana-19" class="berc-planned"></a>⚠️ `ANA-19` DAC output into a load it cannot drive (low impedance, capacitance) without a buffer · impl: mid (NET-12, IMP-9) · [📖](checks/ana/ana-19.md) <!-- 21 Oct 2026 -->
-- <a id="ana-20" class="berc-planned"></a>🛑 `ANA-20` Analog input (ADC, comparator, op-amp) above VDDA + 0.3 V, also on a 5 V-tolerant pin: tolerance is for the digital input, the analog path has its own diodes ≈ LVL-10, ANA-13 · impl: mid (NET-5, NET-7, NET-12, CFG-2) · [📖](checks/ana/ana-20.md) <!-- 21 Oct 2026 -->
+- <a id="ana-20" class="berc-done"></a>🛑 `ANA-20` Analog input (ADC, comparator, op-amp) above VDDA + 0.3 V, also on a 5 V-tolerant pin: tolerance is for the digital input, the analog path has its own diodes ≈ LVL-10, ≈ ANA-13 · impl: mid (NET-5, NET-7, NET-12, CFG-2) · [📖](checks/ana/ana-20.md) <!-- 21 Oct 2026 -->
 - <a id="ana-21" class="berc-done"></a>🛑 `ANA-21` AC-coupled (or transformer-coupled) amplifier input with no DC return path for the bias current: the coupling capacitor charges until the amplifier saturates, hours later · impl: easy (netlist) · [📖](checks/ana/ana-21.md) <!-- 21 Oct 2026; ADI AN-937 -->
 - <a id="ana-22" class="berc-done"></a>💡 `ANA-22` Mid-rail bias divider without a capacitor to ground: the supply noise rides on the bias · impl: easy (NET-5) · [📖](checks/ana/ana-22.md) <!-- 21 Oct 2026 -->
 - <a id="ana-23" class="berc-planned"></a>⚠️ `ANA-23` Sense path from a shunt through a copper trace or a part with high TCR (copper is 3900 ppm/°C), or sense lines taken from the power pads instead of Kelvin points ≈ ANA-4 · impl: hard (NET-10, TOOL-2) · [📖](checks/ana/ana-23.md) <!-- 21 Oct 2026 -->
@@ -580,10 +580,10 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="rate-7" class="berc-planned"></a>⚠️ `RATE-7` LED brightness estimate: warn if too bright · impl: mid (NET-5, CFG-5) · [📖](checks/rate/rate-7.md) <!-- CHK-185; split 21 Oct 2026: RATE-10 -->
 - <a id="rate-8" class="berc-planned"></a>⚠️ `RATE-8` Temperature ranges that make no sense, e.g. X7R caps but 85 °C ICs · impl: mid (CFG-5, CFG-2) · [📖](checks/rate/rate-8.md) <!-- CHK-47 -->
 - <a id="rate-9" class="berc-done"></a>⚠️ `RATE-9` Resistor voltage rating (high voltage dividers, a single 0402 across 100 V) · impl: mid (NET-5, CFG-2, CFG-9) · [📖](checks/rate/rate-9.md) <!-- from RATE-2 -->
-- <a id="rate-10" class="berc-planned"></a>⚠️ `RATE-10` LED current above its maximum forward current · impl: mid (NET-5, CFG-5) · [📖](checks/rate/rate-10.md) <!-- from RATE-7 -->
+- <a id="rate-10" class="berc-done"></a>⚠️ `RATE-10` LED current above its maximum forward current · impl: mid (NET-5, CFG-5) · [📖](checks/rate/rate-10.md) <!-- from RATE-7 -->
 - <a id="rate-11" class="berc-done"></a>🛑 `RATE-11` Supply pin voltage outside the part's operating range or above its absolute maximum (a 3.3 V rail into a 1.8 V-only part) · impl: mid (NET-5, NET-7, CFG-5) · [📖](checks/rate/rate-11.md) <!-- 21 Oct 2026 -->
 - <a id="rate-12" class="berc-done"></a>🛑 `RATE-12` Regulator input above its maximum Vin (24 V into a 6 V LDO) · impl: mid (NET-5, CFG-2, CFG-5) · [📖](checks/rate/rate-12.md) <!-- 21 Oct 2026 -->
-- <a id="rate-13" class="berc-planned"></a>⚠️ `RATE-13` Diode forward current or reverse voltage vs the circuit (a 20 V Schottky on a 24 V rail, a 200 mA diode in a 1 A path) · impl: mid (NET-5, CFG-2, CFG-5) · [📖](checks/rate/rate-13.md) <!-- 21 Oct 2026 -->
+- <a id="rate-13" class="berc-done"></a>⚠️ `RATE-13` Diode forward current or reverse voltage vs the circuit (a 20 V Schottky on a 24 V rail, a 200 mA diode in a 1 A path) · impl: mid (NET-5, CFG-2, CFG-5) · [📖](checks/rate/rate-13.md) <!-- 21 Oct 2026 -->
 - <a id="rate-14" class="berc-planned"></a>⚠️ `RATE-14` TVS clamping voltage above the absolute maximum of the pin it protects ≈ PIN-9 · impl: mid (NET-7, CFG-5) · [📖](checks/rate/rate-14.md) <!-- 21 Oct 2026 -->
 - <a id="rate-15" class="berc-done"></a>🛑 `RATE-15` Inductor saturation current below the peak current of its converter (Iout plus half the ripple) · impl: mid (CFG-2, CFG-9, RPT-3) · [📖](checks/rate/rate-15.md) <!-- 21 Oct 2026 -->
 - <a id="rate-16" class="berc-planned"></a>⚠️ `RATE-16` Ceramic capacitor DC-bias derating ignored: effective capacitance at the working voltage below what the circuit needs · impl: mid (CFG-5, RPT-1) · [📖](checks/rate/rate-16.md) <!-- 21 Oct 2026 -->
@@ -592,9 +592,9 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="rate-19" class="berc-planned"></a>⚠️ `RATE-19` Parts on a PD-capable VBUS rated below 22 V: the port can negotiate 20 V · impl: mid (NET-5, CFG-2, CFG-5) · [📖](checks/rate/rate-19.md) <!-- 21 Oct 2026 -->
 - <a id="rate-20" class="berc-planned"></a>⚠️ `RATE-20` Bus termination resistors not rated for a bus fault (RS-485 or CAN shorted to the supply) · impl: mid (CFG-2, CFG-5) · [📖](checks/rate/rate-20.md) <!-- 21 Oct 2026 -->
 - <a id="rate-21" class="berc-planned"></a>⚠️ `RATE-21` Linear regulator dissipation (Vin − Vout) × Iout vs its package (a SOT-23 at 200 °C/W does not do 0.3 W) ≈ RATE-6 · impl: mid (RPT-2, CFG-2, CFG-5) · [📖](checks/rate/rate-21.md) <!-- 21 Oct 2026 -->
-- <a id="rate-22" class="berc-planned"></a>⚠️ `RATE-22` Zener power at the maximum current its series resistor allows · impl: mid (NET-5, CFG-2, CFG-5) · [📖](checks/rate/rate-22.md) <!-- 21 Oct 2026 -->
+- <a id="rate-22" class="berc-done"></a>⚠️ `RATE-22` Zener power at the maximum current its series resistor allows · impl: mid (NET-5, CFG-2, CFG-5) · [📖](checks/rate/rate-22.md) <!-- 21 Oct 2026 -->
 - <a id="rate-23" class="berc-planned"></a>⚠️ `RATE-23` Optocoupler LED current vs its CTR at the load: not enough drive, or over its maximum · impl: mid (NET-5, NET-7, CFG-5) · [📖](checks/rate/rate-23.md) <!-- 21 Oct 2026 -->
-- <a id="rate-24" class="berc-planned"></a>⚠️ `RATE-24` LED reverse voltage exceeded (LEDs across AC or a reversed supply) · impl: mid (NET-5, CFG-5) · [📖](checks/rate/rate-24.md) <!-- 21 Oct 2026 -->
+- <a id="rate-24" class="berc-done"></a>⚠️ `RATE-24` LED reverse voltage exceeded (LEDs across AC or a reversed supply) · impl: mid (NET-5, CFG-5) · [📖](checks/rate/rate-24.md) <!-- 21 Oct 2026 -->
 - <a id="rate-25" class="berc-planned"></a>⚠️ `RATE-25` Capacitor ripple current rating (at the frequency and temperature) below the RMS current it carries: converter input and output, PFC bulk, snubber · impl: mid (CFG-5, CFG-7, RPT-3) · [📖](checks/rate/rate-25.md) <!-- 23 Oct 2026 -->
 - <a id="rate-26" class="berc-planned"></a>⚠️ `RATE-26` Electrolytic (wet, polymer, hybrid) lifetime at the board's ambient plus ripple self-heating below the product's life · impl: hard (CFG-2, CFG-5, CFG-7, RPT-3, RPT-26) · [📖](checks/rate/rate-26.md) <!-- 23 Oct 2026 -->
 - <a id="rate-27" class="berc-planned"></a>⚠️ `RATE-27` Resistor pulse energy above its pulse rating (pre-charge, inrush limiter, capacitor discharge, gate, snubber, surge) ≈ PAS-19 · impl: mid (NET-23, CFG-5, CFG-7, RPT-26) · [📖](checks/rate/rate-27.md) <!-- 23 Oct 2026 -->
@@ -670,10 +670,10 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="dbg-16" class="berc-done"></a>💡 `DBG-16` No firmware-driven LED (heartbeat), only power LEDs ≈ DBG-3 · impl: easy (netlist (`NET-10` for LEDs driven through a transistor)) · [📖](checks/dbg/dbg-16.md) <!-- 21 Oct 2026 -->
 - <a id="dbg-17" class="berc-done"></a>💡 `DBG-17` SWD header without NRST (and SWO): the probe cannot reset a stuck target or trace · impl: easy (netlist) · [📖](checks/dbg/dbg-17.md) <!-- 21 Oct 2026 -->
 - <a id="dbg-18" class="berc-done"></a>💡 `DBG-18` I2C or SPI buses not reachable at a header or test points for a bus analyser · impl: easy (`NET-4`) · [📖](checks/dbg/dbg-18.md) <!-- 21 Oct 2026 -->
-- <a id="dbg-19" class="berc-planned"></a>⚠️ `DBG-19` Debug header VTref not wired straight to the target rail (a series resistor, or not connected): the probe senses level and power through it; and a header VCC pin able to source current into the rail back-powers the board to a half-alive state · impl: mid (`NET-5`, `NET-7`) · [📖](checks/dbg/dbg-19.md) <!-- 21 Oct 2026 -->
+- <a id="dbg-19" class="berc-done"></a>⚠️ `DBG-19` Debug header VTref not wired straight to the target rail (a series resistor, or not connected): the probe senses level and power through it; and a header VCC pin able to source current into the rail back-powers the board to a half-alive state · impl: mid (`NET-5`, `NET-7`) · [📖](checks/dbg/dbg-19.md) <!-- 21 Oct 2026 -->
 - <a id="dbg-20" class="berc-planned"></a>💡 `DBG-20` No hardware way to reset or power-cycle bus peripherals after an MCU-only reset: a stuck I2C slave stays stuck · impl: hard (`NET-8`, `NET-10`) · [📖](checks/dbg/dbg-20.md) <!-- 21 Oct 2026 -->
-- <a id="dbg-21" class="berc-planned"></a>⚠️ `DBG-21` JTAG pulls: TCK without a pull-down, TMS and TDI without pull-ups, nTRST floating where the header has no nTRST pin (the debug logic resets) · impl: mid (`NET-7`) · [📖](checks/dbg/dbg-21.md) <!-- 21 Oct 2026 -->
-- <a id="dbg-22" class="berc-planned"></a>💡 `DBG-22` SWDIO without a pull-up or SWCLK without a pull-down (10k-100k): noise on an unplugged header enters the debug port ≈ DBG-2 · impl: mid (`NET-7`) · [📖](checks/dbg/dbg-22.md) <!-- 21 Oct 2026 -->
+- <a id="dbg-21" class="berc-in-progress"></a>⚠️ `DBG-21` JTAG pulls: TCK without a pull-down, TMS and TDI without pull-ups, nTRST floating where the header has no nTRST pin (the debug logic resets) · impl: mid (`NET-7`) · [📖](checks/dbg/dbg-21.md) <!-- 21 Oct 2026 -->
+- <a id="dbg-22" class="berc-done"></a>💡 `DBG-22` SWDIO without a pull-up or SWCLK without a pull-down (10k-100k): noise on an unplugged header enters the debug port ≈ DBG-2 · impl: mid (`NET-7`) · [📖](checks/dbg/dbg-22.md) <!-- 21 Oct 2026 -->
 - <a id="dbg-23" class="berc-planned"></a>💡 `DBG-23` Spare GPIOs not brought to pads or a header for bodges and debug · impl: mid (`NET-7`, `NET-12`) · [📖](checks/dbg/dbg-23.md) <!-- 21 Oct 2026 -->
 - <a id="dbg-24" class="berc-planned"></a>💡 `DBG-24` No non-volatile or backup storage for reset cause and crash logs (backup registers, FRAM, a few flash pages reserved) · impl: judgement (netlist (candidates: no FRAM/EEPROM, no backup supply)) · [📖](checks/dbg/dbg-24.md) <!-- 21 Oct 2026 -->
 
@@ -683,7 +683,7 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="test-3" class="berc-planned"></a>💡 `TEST-3` All harness connector pins self-testable · impl: hard (`NET-10`, `NET-12`, `CFG-2`) · [📖](checks/test/test-3.md) <!-- CHK-225 -->
 - <a id="test-4" class="berc-done"></a>💡 `TEST-4` Power rail or ground without a test point · impl: easy (`NET-5`) · [📖](checks/test/test-4.md) <!-- 21 Oct 2026 -->
 - <a id="test-5" class="berc-done"></a>💡 `TEST-5` Bring-up bus (UART, I2C, SPI, SWD) without test points · impl: easy (`NET-4` (`NET-12` for pins named by port only)) · [📖](checks/test/test-5.md) <!-- 21 Oct 2026 -->
-- <a id="test-6" class="berc-planned"></a>💡 `TEST-6` Clock, reset or enable net without a test point · impl: mid (`NET-7`) · [📖](checks/test/test-6.md) <!-- 21 Oct 2026 -->
+- <a id="test-6" class="berc-done"></a>💡 `TEST-6` Clock, reset or enable net without a test point · impl: mid (`NET-7`) · [📖](checks/test/test-6.md) <!-- 21 Oct 2026 -->
 - <a id="test-7" class="berc-planned"></a>💡 `TEST-7` Test points too small or too close for the probe or fixture they are meant for (layout) · impl: hard (a layout import (none yet), `CFG-2`) · [📖](checks/test/test-7.md) <!-- 21 Oct 2026 -->
 - <a id="test-8" class="berc-done"></a>🛑 `TEST-8` Fixture needle lands on no pad of the board it presses on (position link) · impl: mid (`NET-13`, layout) · [📖](checks/test/test-8.md) <!-- 7 Dec 2026 -->
 - <a id="test-9" class="berc-done"></a>⚠️ `TEST-9` Fixture needle within its tolerance of the pad's edge or of another pad · impl: mid (`NET-13`, layout) · [📖](checks/test/test-9.md) <!-- 7 Dec 2026 -->
@@ -795,13 +795,13 @@ Of the 646 checks in the catalogue, better_erc runs 305. By status: 291 done, 14
 - <a id="lib-1" class="berc-planned"></a>⚠️ `LIB-1` Symbol pin names differ from the same part elsewhere in the database · impl: mid (CFG-5, NET-7) · [📖](checks/lib/lib-1.md) <!-- CHK-78; split 21 Oct 2026: LIB-4, LIB-5 -->
 - <a id="lib-2" class="berc-planned"></a>⚠️ `LIB-2` Global pinout database for common connectors, check against it · impl: mid (CFG-5, CFG-2) · [📖](checks/lib/lib-2.md) <!-- CHK-116 -->
 - <a id="lib-3" class="berc-done"></a>⚠️ `LIB-3` MOSFET symbol pins not named G/D/S (other checks need them) · impl: easy (netlist) · [📖](checks/lib/lib-3.md) <!-- new 5 Oct 2026, found in code -->
-- <a id="lib-4" class="berc-planned"></a>⚠️ `LIB-4` Pin electrical type wrong (a power pin as passive, an output as input): the type-based checks go blind · impl: mid (NET-7, IMP-9, IMP-10) · [📖](checks/lib/lib-4.md) <!-- from LIB-1 -->
-- <a id="lib-5" class="berc-planned"></a>⚠️ `LIB-5` Pins missing or duplicated against the package's pin count · impl: mid (netlist, CFG-5) · [📖](checks/lib/lib-5.md) <!-- from LIB-1 -->
+- <a id="lib-4" class="berc-done"></a>⚠️ `LIB-4` Pin electrical type wrong (a power pin as passive, an output as input): the type-based checks go blind · impl: mid (NET-7, IMP-9, IMP-10) · [📖](checks/lib/lib-4.md) <!-- from LIB-1 -->
+- <a id="lib-5" class="berc-done"></a>⚠️ `LIB-5` Pins missing or duplicated against the package's pin count · impl: mid (netlist, CFG-5) · [📖](checks/lib/lib-5.md) <!-- from LIB-1 -->
 - <a id="lib-6" class="berc-done"></a>🛑 `LIB-6` Footprint does not match the MPN's package (an inductor on the wrong footprint, a diode in another case size) · impl: mid (CFG-9) · [📖](checks/lib/lib-6.md) <!-- 21 Oct 2026 -->
-- <a id="lib-7" class="berc-planned"></a>⚠️ `LIB-7` Symbol pin name lacks a shared special function the pin has (`PF2` for a pin that is `PF2-NRST`): the reviewer and MUX-4 never see it · impl: mid (NET-12, IMP-9) · [📖](checks/lib/lib-7.md) <!-- 21 Oct 2026 -->
+- <a id="lib-7" class="berc-in-progress"></a>⚠️ `LIB-7` Symbol pin name lacks a shared special function the pin has (`PF2` for a pin that is `PF2-NRST`): the reviewer and MUX-4 never see it · impl: mid (NET-12, IMP-9) · [📖](checks/lib/lib-7.md) <!-- 21 Oct 2026 -->
 - <a id="lib-8" class="berc-planned"></a>⚠️ `LIB-8` Footprint pads too small or too large for the part's terminals (poor wetting, tombstoning, bridging) · impl: hard (TOOL-3, CFG-5) · [📖](checks/lib/lib-8.md) <!-- 21 Oct 2026 -->
 - <a id="lib-9" class="berc-planned"></a>💡 `LIB-9` Footprint without a pin-1 or polarity mark on silk and fab layers · impl: hard (TOOL-3) · [📖](checks/lib/lib-9.md) <!-- 21 Oct 2026 -->
-- <a id="lib-10" class="berc-planned"></a>🛑 `LIB-10` Exposed or thermal pad not connected (where it is the ground or substrate), or connected when the datasheet says float · impl: mid (NET-7, CFG-5) · [📖](checks/lib/lib-10.md) <!-- 21 Oct 2026 -->
+- <a id="lib-10" class="berc-done"></a>🛑 `LIB-10` Exposed or thermal pad not connected (where it is the ground or substrate), or connected when the datasheet says float ≈ WIRE-8 · impl: mid (NET-7, CFG-5) · [📖](checks/lib/lib-10.md) <!-- 21 Oct 2026 -->
 - <a id="lib-11" class="berc-planned"></a>🛑 `LIB-11` Footprint pad to symbol pin mapping wrong for a polarized part (anode and cathode, pin 1 of a diode package) ≈ BOM-8 · impl: mid (CFG-5, NET-7) · [📖](checks/lib/lib-11.md) <!-- 21 Oct 2026 -->
 - <a id="lib-12" class="berc-done"></a>💡 `LIB-12` Footprint without a courtyard ≈ LAY-3 · impl: mid (TOOL-3) · [📖](checks/lib/lib-12.md) <!-- 21 Oct 2026 -->
 - <a id="lib-13" class="berc-done"></a>⚠️ `LIB-13` Units of one multi-unit symbol with different footprints, values or power nets · impl: mid (TOOL-3, IMP-1) · [📖](checks/lib/lib-13.md) <!-- 21 Oct 2026 -->

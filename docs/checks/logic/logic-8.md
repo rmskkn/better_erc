@@ -52,6 +52,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: fix the wiring, add an inverter, or rename so the polarity is visible
 ```
 
-LOGIC-8 also fires on the test schematics of other checks: `clk-13_oscillator_enable`, `clk-14_push_pull_reset`, `clk-15_shared_reset`, `clk-7_reset_capacitors`, `io-12_output_enables`, `io-3_enable_pulls`, `mem-4_flash_control_pins`, `name-10_active_low_unmarked`, `ser-18_shared_chip_select`, `ser-19_chip_select_pull_up`.
+LOGIC-8 also fires on the test schematics of other checks: `clk-13_oscillator_enable`, `clk-14_push_pull_reset`, `clk-15_shared_reset`, `clk-7_reset_capacitors`, `io-12_output_enables`, `io-3_enable_pulls`, `mem-4_flash_control_pins`, `mux-4_reset_pin_as_gpio`, `name-10_active_low_unmarked`, `ser-18_shared_chip_select`, `ser-19_chip_select_pull_up`, `ser-2_chip_select_grounded`, `ser-5_incomplete_buses`, `ser-6_device_left_out`, `ser-8_flow_control_not_crossed`, `test-6_bring_up_nets`.
 
 <!-- berc:generated-end -->
