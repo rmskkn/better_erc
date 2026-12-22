@@ -1,0 +1,11 @@
+[docs]
+RB751S40T1D = "onsemi RB751S40, RB751S40T1/D Rev. 9, July 2024"
+
+[[part]]
+name = "RB751S40T1G"
+match = ["RB751S40T[15]*"]
+
+[part.figures]
+forward_voltage = { typ = 0.28, max = 0.37, doc = "RB751S40T1D electrical characteristics p. 2, 1 mA, 25 °C" }
+forward_current_max = { max = 0.03, doc = "RB751S40T1D maximum ratings p. 1, DC" }
+reverse_voltage_max = { max = 30.0, doc = "RB751S40T1D maximum ratings p. 1, VR; the peak rating VRM is 40 V" }

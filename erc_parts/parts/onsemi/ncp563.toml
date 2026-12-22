@@ -8,6 +8,7 @@ match = ["NCP563*", "NCV563*"]
 [part.figures]
 vin_abs_max = { max = 6.0, doc = "NCP562-D p. 2" }
 output_cap = { min = 0.1e-6, doc = "NCP562-D p. 1" }
+output_esr = { max = 10.0, doc = "NCP562-D p. 6" }
 iout_max = { max = 0.08, doc = "NCP562-D p. 1" }
 
 [[part.variant]]

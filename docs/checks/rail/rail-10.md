@@ -73,4 +73,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:98c92eecd81513ab
 ```
 
+RAIL-10 also fires on the test schematics of other checks: `lib-4_pin_types`.
+
 <!-- berc:generated-end -->

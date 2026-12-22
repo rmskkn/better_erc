@@ -22,7 +22,7 @@ References used throughout:
 | Check | Severity | Status |
 |---|---|---|
 | [`IO-1` Input pin without a drive source, smart about resistors, FETs etc. ≈ IO-2](io-1.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`IO-2` IO to an input without pull-up/down: High-Z gives an undefined state](io-2.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`IO-2` IO to an input without pull-up/down: High-Z gives an undefined state](io-2.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`IO-3` Enable driven by an MCU or SoC GPIO without a pull: think of uninit and reboot state; `default_gpio_state` part property overrides](io-3.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`IO-4` Assume IO pins are high/low/Z by default and look for bugs ≈ IO-5](io-4.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`IO-5` If IO pin default states are known, derive checks](io-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
@@ -37,7 +37,7 @@ References used throughout:
 | [`IO-14` Configuration, mode or address straps of a non-MCU part (PHY, hub, codec, sensor) floating where the datasheet requires a level](io-14.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`IO-15` Open-drain interrupt or fault output without a pull-up](io-15.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`IO-16` Pull-up and pull-down both on one net: an accidental divider, neither level clean](io-16.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`IO-17` Pull value too weak for the leakage on the net (1 MΩ against ESD diode and input leakage) or too strong for the driver (1 kΩ on an open-drain output)](io-17.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`IO-17` Pull value too weak for the leakage on the net (1 MΩ against ESD diode and input leakage) or too strong for the driver (1 kΩ on an open-drain output)](io-17.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`IO-18` Button without a debounce capacitor where the firmware assumes an RC filter](io-18.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 
 <!-- berc:checks-end -->

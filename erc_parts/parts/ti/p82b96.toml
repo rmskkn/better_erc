@@ -1,0 +1,12 @@
+[docs]
+SCPS144C = "Texas Instruments P82B96, SCPS144C, May 2015"
+
+[[part]]
+name = "P82B96"
+match = ["P82B96DGK*", "P82B96DR*", "P82B96PW*"]
+
+[[part.pin]]
+names = ["Sx", "Sy"]
+abs_max = { volts = 18.0 }
+offset_low = { volts = 0.88 }
+doc = "SCPS144C table 7.1 p. 5, offset at 3 mA table 7.6 p. 7 and p. 3"

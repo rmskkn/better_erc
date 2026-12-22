@@ -5,6 +5,10 @@ check = "BOM-14"
 subjects = ["board i2c-2_multiple_pull_ups"]
 
 [[finding]]
+check = "BOOT-1"
+subjects = ["pin U501.1"]
+
+[[finding]]
 check = "CLK-5"
 subjects = ["net unconnected-(U501-NRST-Pad4)", "pin U501.4"]
 

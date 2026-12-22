@@ -318,6 +318,7 @@ fn channels(r: &Reader) -> Vec<Channel> {
         PartClass::Fuse { .. } => out.extend(passives::fuse(r)),
         PartClass::NetTie if out.is_empty() => out = passives::net_tie(r),
         PartClass::Jumper => out.extend(passives::jumper(r)),
+        PartClass::Connector { .. } => out.extend(semiconductors::jack_leds(r)),
         PartClass::Diode { kind } => out.extend(semiconductors::diodes(r, kind)),
         c if c.is_transistor() => out.extend(semiconductors::transistors(r)),
         PartClass::Switch { kind } => out.extend(contacts::mechanical(r, kind)),

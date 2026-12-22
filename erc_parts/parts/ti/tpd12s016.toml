@@ -1,0 +1,21 @@
+[docs]
+SLLSE96F = "Texas Instruments TPD12S016, SLLSE96F, October 2015"
+
+[[part]]
+name = "TPD12S016"
+match = ["TPD12S016*"]
+
+[[part.pin]]
+names = ["VCCA"]
+operating_max = { volts = 3.6 }
+doc = "SLLSE96F table 6.3 p. 6"
+
+[[part.pin]]
+names = ["SCL_A", "SDA_A", "CEC_A"]
+supply = "VCCA"
+abs_max = { volts = 4.0 }
+operating_max = { of_supply = 1.0 }
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.082 }
+offset_low = { of_supply = 0.17 }
+doc = "SLLSE96F table 6.1 p. 5, table 6.3 p. 6, offset table 6.3 p. 6 and table 6.5 p. 7"

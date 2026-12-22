@@ -54,16 +54,8 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             net /SPI_MOSI, part U3
                             related: pin U3.5
                             fix: swap the connection, or rename the net if the name is the error
-  error      MUX-1 #em6     net /UART_RX: RX pins meet with no TX: nothing drives the line (U1.9 PA10/USART1_RX, U4.4 RX)
-                            net /UART_RX, part U1, part U4
-                            related: pin U1.9, pin U4.4
-                            fix: cross the UART: TX of one part to RX of the other
-  error      MUX-1 #t0a     net /UART_TX: TX pins of two parts meet: both drive the line (U1.8 PA9/USART1_TX, U4.3 TX)
-                            net /UART_TX, part U1, part U4
-                            related: pin U1.8, pin U4.3
-                            fix: cross the UART: TX of one part to RX of the other
 ```
 
-MUX-1 also fires on the test schematics of other checks: `dbg-11_uart_spi_resistors`, `name-4_uart_names`, `short-12_pair_halves_tied`.
+MUX-1 also fires on the test schematics of other checks: `name-4_uart_names`, `ser-1_uart_not_crossed`, `ser-8_flow_control_not_crossed`, `short-12_pair_halves_tied`.
 
 <!-- berc:generated-end -->

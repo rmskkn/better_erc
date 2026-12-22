@@ -1,0 +1,417 @@
+board ana-15_shunt_range
+label / local ADC1 at 22.38,30 net /ADC1
+label / local ADC1 at 118.38,22.38 net /ADC1
+label / local ADC2 at 22.38,32.54 net /ADC2
+label / local ADC2 at 214.38,22.38 net /ADC2
+label / local ADC3 at 22.38,35.08 net /ADC3
+label / local ADC3 at 310.38,22.38 net /ADC3
+label / local ADC4 at 22.38,37.62 net /ADC4
+label / local ADC4 at 70.38,70.38 net /ADC4
+label / local ADC5 at 22.38,40.16 net /ADC5
+label / local ADC5 at 118.38,70.38 net /ADC5
+label / local LOAD1 at 78,33.81 net /LOAD1
+label / local LOAD1 at 118.38,30 net /LOAD1
+label / local LOAD2 at 174,33.81 net /LOAD2
+label / local LOAD2 at 214.38,30 net /LOAD2
+label / local LOAD3 at 270,33.81 net /LOAD3
+label / local LOAD3 at 310.38,30 net /LOAD3
+label / local LOAD4 at 30,81.81 net /LOAD4
+label / local LOAD4 at 70.38,78 net /LOAD4
+label / local LOAD4 at 118.38,78 net /LOAD4
+label / local LOAD6 at 174,81.81 net /LOAD6
+label / local LOAD6 at 214.38,78 net /LOAD6
+label / local LOAD7 at 270,81.81 net /LOAD7
+label / local LOAD7 at 310.38,78 net /LOAD7
+label / local OUT6 at 30,122.19 net /OUT6
+label / local OUT6 at 214.38,70.38 net /OUT6
+label / local OUT7 at 30,129.81 net /OUT7
+label / local OUT7 at 310.38,70.38 net /OUT7
+label / power +3V3 at 22.38,22.38 net +3V3
+label / power +3V3 at 22.38,24.92 net +3V3
+label / power +3V3 at 70.38,80.54 net +3V3
+label / power +3V3 at 118.38,32.54 net +3V3
+label / power +3V3 at 118.38,80.54 net +3V3
+label / power +3V3 at 214.38,32.54 net +3V3
+label / power +3V3 at 214.38,80.54 net +3V3
+label / power +3V3 at 310.38,32.54 net +3V3
+label / power +3V3 at 310.38,80.54 net +3V3
+label / power +12V at 30,74.19 net +12V
+label / power +12V at 70.38,75.46 net +12V
+label / power +12V at 78,26.19 net +12V
+label / power +12V at 118.38,27.46 net +12V
+label / power +12V at 118.38,75.46 net +12V
+label / power +12V at 174,26.19 net +12V
+label / power +12V at 174,74.19 net +12V
+label / power +12V at 214.38,27.46 net +12V
+label / power +12V at 214.38,75.46 net +12V
+label / power +12V at 270,26.19 net +12V
+label / power +12V at 270,74.19 net +12V
+label / power +12V at 310.38,27.46 net +12V
+label / power +12V at 310.38,75.46 net +12V
+label / power GND at 22.38,27.46 net GND
+label / power GND at 70.38,72.92 net GND
+label / power GND at 70.38,83.08 net GND
+label / power GND at 118.38,24.92 net GND
+label / power GND at 118.38,35.08 net GND
+label / power GND at 118.38,72.92 net GND
+label / power GND at 118.38,83.08 net GND
+label / power GND at 214.38,24.92 net GND
+label / power GND at 214.38,35.08 net GND
+label / power GND at 214.38,72.92 net GND
+label / power GND at 214.38,83.08 net GND
+label / power GND at 310.38,24.92 net GND
+label / power GND at 310.38,35.08 net GND
+label / power GND at 310.38,72.92 net GND
+label / power GND at 310.38,83.08 net GND
+net +3V3 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net +3V3 kind power
+net +12V class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net +12V kind power
+net /ADC1 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /ADC1 kind named
+net /ADC2 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /ADC2 kind named
+net /ADC3 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /ADC3 kind named
+net /ADC4 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /ADC4 kind named
+net /ADC5 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /ADC5 kind named
+net /LOAD1 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /LOAD1 kind named
+net /LOAD2 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /LOAD2 kind named
+net /LOAD3 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /LOAD3 kind named
+net /LOAD4 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /LOAD4 kind named
+net /LOAD6 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /LOAD6 kind named
+net /LOAD7 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /LOAD7 kind named
+net /OUT6 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /OUT6 kind named
+net /OUT7 class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net /OUT7 kind named
+net GND class = Default @ sch ana-15_shunt_range.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Value = Conn_01x02 @ sch ana-15_shunt_range.kicad_sch
+part J1 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part J1 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part J1 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part J1 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000176 line 528 at 30,126 rot 0
+part J1 value = text Conn_01x02 @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part R1 field Value = 50m @ sch ana-15_shunt_range.kicad_sch
+part R1 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part R1 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part R1 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000021 line 138 at 78,30 rot 0
+part R1 value = text 50m @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part R2 field Value = 10m @ sch ana-15_shunt_range.kicad_sch
+part R2 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part R2 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part R2 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000044 line 196 at 174,30 rot 0
+part R2 value = text 10m @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part R3 field Value = 50m @ sch ana-15_shunt_range.kicad_sch
+part R3 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part R3 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part R3 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000067 line 254 at 270,30 rot 0
+part R3 value = text 50m @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part R4 field Value = 10m @ sch ana-15_shunt_range.kicad_sch
+part R4 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part R4 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part R4 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000090 line 312 at 30,78 rot 0
+part R4 value = text 10m @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part R6 field Value = 50m @ sch ana-15_shunt_range.kicad_sch
+part R6 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part R6 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part R6 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part R6 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000130 line 412 at 174,78 rot 0
+part R6 value = text 50m @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part R7 field Value = 10m @ sch ana-15_shunt_range.kicad_sch
+part R7 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part R7 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part R7 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part R7 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000153 line 470 at 270,78 rot 0
+part R7 value = text 10m @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part U1 field Value = INA181A3 @ sch ana-15_shunt_range.kicad_sch
+part U1 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part U1 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part U1 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part U1 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U1 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000027 line 154 at 126,30 rot 0
+part U1 value = text INA181A3 @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part U2 field Value = INA181A1 @ sch ana-15_shunt_range.kicad_sch
+part U2 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part U2 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part U2 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part U2 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U2 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000050 line 212 at 222,30 rot 0
+part U2 value = text INA181A1 @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part U3 field Value = INA181A2 @ sch ana-15_shunt_range.kicad_sch
+part U3 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part U3 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part U3 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part U3 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U3 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000073 line 270 at 318,30 rot 0
+part U3 value = text INA181A2 @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part U4 field Value = INA181A1 @ sch ana-15_shunt_range.kicad_sch
+part U4 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part U4 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part U4 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part U4 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U4 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000096 line 328 at 78,78 rot 0
+part U4 value = text INA181A1 @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part U5 field Value = INA181A4 @ sch ana-15_shunt_range.kicad_sch
+part U5 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part U5 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part U5 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part U5 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U5 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000113 line 370 at 126,78 rot 0
+part U5 value = text INA181A4 @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part U6 field Value = INA181A3 @ sch ana-15_shunt_range.kicad_sch
+part U6 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part U6 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part U6 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part U6 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U6 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000136 line 428 at 222,78 rot 0
+part U6 value = text INA181A3 @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part U7 field Value = INA181A1 @ sch ana-15_shunt_range.kicad_sch
+part U7 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part U7 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part U7 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part U7 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part U7 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
+part U7 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000159 line 486 at 318,78 rot 0
+part U7 value = text INA181A1 @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+part U8 field Value = STM32G0B1CETx @ sch ana-15_shunt_range.kicad_sch
+part U8 flag dnp = no @ sch ana-15_shunt_range.kicad_sch
+part U8 flag exclude_from_sim = no @ sch ana-15_shunt_range.kicad_sch
+part U8 flag in_bom = yes @ sch ana-15_shunt_range.kicad_sch
+part U8 flag on_board = yes @ sch ana-15_shunt_range.kicad_sch
+part U8 lib MCU_ST_STM32G0:STM32G0B1CETx sheet / symbol MCU_ST_STM32G0:STM32G0B1CETx
+part U8 unit 1 sheet / uuid 6af5eb96-0000-4000-8000-000000000001 line 98 at 30,30 rot 0
+part U8 value = text STM32G0B1CETx @ sch ana-15_shunt_range.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /OUT6
+pin J1 1 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /OUT7
+pin J1 2 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R1 1 name "" unit 1 net +12V
+pin R1 1 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R1 2 name "" unit 1 net /LOAD1
+pin R1 2 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R2 1 name "" unit 1 net +12V
+pin R2 1 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R2 2 name "" unit 1 net /LOAD2
+pin R2 2 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R3 1 name "" unit 1 net +12V
+pin R3 1 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R3 2 name "" unit 1 net /LOAD3
+pin R3 2 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R4 1 name "" unit 1 net +12V
+pin R4 1 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R4 2 name "" unit 1 net /LOAD4
+pin R4 2 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R6 1 name "" unit 1 net +12V
+pin R6 1 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R6 2 name "" unit 1 net /LOAD6
+pin R6 2 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R7 1 name "" unit 1 net +12V
+pin R7 1 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin R7 2 name "" unit 1 net /LOAD7
+pin R7 2 type = passive @ sch ana-15_shunt_range.kicad_sch
+pin U1 1 name OUT unit 1 net /ADC1
+pin U1 1 type = output @ sch ana-15_shunt_range.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U1 3 name IN+ unit 1 net +12V
+pin U1 3 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U1 4 name IN- unit 1 net /LOAD1
+pin U1 4 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U1 5 name VS unit 1 net +3V3
+pin U1 5 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U1 6 name REF unit 1 net GND
+pin U1 6 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U2 1 name OUT unit 1 net /ADC2
+pin U2 1 type = output @ sch ana-15_shunt_range.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U2 3 name IN+ unit 1 net +12V
+pin U2 3 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U2 4 name IN- unit 1 net /LOAD2
+pin U2 4 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U2 5 name VS unit 1 net +3V3
+pin U2 5 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U2 6 name REF unit 1 net GND
+pin U2 6 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U3 1 name OUT unit 1 net /ADC3
+pin U3 1 type = output @ sch ana-15_shunt_range.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U3 3 name IN+ unit 1 net +12V
+pin U3 3 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U3 4 name IN- unit 1 net /LOAD3
+pin U3 4 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U3 5 name VS unit 1 net +3V3
+pin U3 5 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U3 6 name REF unit 1 net GND
+pin U3 6 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U4 1 name OUT unit 1 net /ADC4
+pin U4 1 type = output @ sch ana-15_shunt_range.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U4 3 name IN+ unit 1 net +12V
+pin U4 3 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U4 4 name IN- unit 1 net /LOAD4
+pin U4 4 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U4 5 name VS unit 1 net +3V3
+pin U4 5 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U4 6 name REF unit 1 net GND
+pin U4 6 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U5 1 name OUT unit 1 net /ADC5
+pin U5 1 type = output @ sch ana-15_shunt_range.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U5 3 name IN+ unit 1 net +12V
+pin U5 3 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U5 4 name IN- unit 1 net /LOAD4
+pin U5 4 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U5 5 name VS unit 1 net +3V3
+pin U5 5 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U5 6 name REF unit 1 net GND
+pin U5 6 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U6 1 name OUT unit 1 net /OUT6
+pin U6 1 type = output @ sch ana-15_shunt_range.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U6 3 name IN+ unit 1 net +12V
+pin U6 3 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U6 4 name IN- unit 1 net /LOAD6
+pin U6 4 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U6 5 name VS unit 1 net +3V3
+pin U6 5 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U6 6 name REF unit 1 net GND
+pin U6 6 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U7 1 name OUT unit 1 net /OUT7
+pin U7 1 type = output @ sch ana-15_shunt_range.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U7 3 name IN+ unit 1 net +12V
+pin U7 3 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U7 4 name IN- unit 1 net /LOAD7
+pin U7 4 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U7 5 name VS unit 1 net +3V3
+pin U7 5 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U7 6 name REF unit 1 net GND
+pin U7 6 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U8 5 name VREF+ unit 1 net +3V3
+pin U8 5 type = input @ sch ana-15_shunt_range.kicad_sch
+pin U8 6 name VDD unit 1 net +3V3
+pin U8 6 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U8 7 name VSS unit 1 net GND
+pin U8 7 type = power_in @ sch ana-15_shunt_range.kicad_sch
+pin U8 11 name PA0 unit 1 net /ADC1
+pin U8 11 type = bidirectional @ sch ana-15_shunt_range.kicad_sch
+pin U8 12 name PA1 unit 1 net /ADC2
+pin U8 12 type = bidirectional @ sch ana-15_shunt_range.kicad_sch
+pin U8 13 name PA2 unit 1 net /ADC3
+pin U8 13 type = bidirectional @ sch ana-15_shunt_range.kicad_sch
+pin U8 14 name PA3 unit 1 net /ADC4
+pin U8 14 type = bidirectional @ sch ana-15_shunt_range.kicad_sch
+pin U8 15 name PA4 unit 1 net /ADC5
+pin U8 15 type = bidirectional @ sch ana-15_shunt_range.kicad_sch
+sheet / name "" file ana-15_shunt_range.kicad_sch uuid /
+source file ana-15_shunt_range.kicad_sch
+source tool kicad
+source version 8.0
+symbol Amplifier_Current:INA181 description "Bidirectional, low- and high-side voltage output, current-sense amplifier"
+symbol Amplifier_Current:INA181 field Description "Bidirectional, low- and high-side voltage output, current-sense amplifier"
+symbol Amplifier_Current:INA181 field Reference U
+symbol Amplifier_Current:INA181 field Value INA181
+symbol Amplifier_Current:INA181 hash 21e4e316c6850755
+symbol Amplifier_Current:INA181 pin 1 unit 1 body 1 name OUT type output style line
+symbol Amplifier_Current:INA181 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Amplifier_Current:INA181 pin 3 unit 1 body 1 name IN+ type input style line
+symbol Amplifier_Current:INA181 pin 4 unit 1 body 1 name IN- type input style line
+symbol Amplifier_Current:INA181 pin 5 unit 1 body 1 name VS type power_in style line
+symbol Amplifier_Current:INA181 pin 6 unit 1 body 1 name REF type input style line
+symbol Amplifier_Current:INA181 units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 0711e142aa29a066
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST_STM32G0:STM32G0B1CETx description "Fixture microcontroller with ADC inputs and a reference pin"
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Description "Fixture microcontroller with ADC inputs and a reference pin"
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Reference U
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Value STM32G0B1CETx
+symbol MCU_ST_STM32G0:STM32G0B1CETx hash 11a97898df9d2036
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 5 unit 1 body 1 name VREF+ type input style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 11 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 12 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 13 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 14 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 15 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash fdd2169bf65faa94
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:-12V description "Power symbol -12V"
+symbol power:-12V field Description "Power symbol -12V"
+symbol power:-12V field Reference "#PWR"
+symbol power:-12V field Value -12V
+symbol power:-12V hash 60c5268167b3f816
+symbol power:-12V pin 1 unit 1 body 1 name -12V type power_in style line
+symbol power:-12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

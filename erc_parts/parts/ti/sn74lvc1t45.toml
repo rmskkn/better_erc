@@ -17,7 +17,8 @@ abs_max = { volts = 6.5 }
 operating_max = { volts = 5.5 }
 when_open = "forbidden"
 fail_safe = true
-doc = "SCES515N table 5.1 p. 4, table 5.3 p. 5, power-down current p. 6"
+leakage = 2e-6
+doc = "SCES515N table 5.1 p. 4, table 5.3 p. 5, power-down current and IOZ p. 6"
 
 [[part.pin]]
 names = ["DIR"]
@@ -25,4 +26,5 @@ supply = "VCCA"
 abs_max = { volts = 6.5 }
 operating_max = { volts = 5.5 }
 when_open = "forbidden"
-doc = "SCES515N table 5.1 p. 4, table 5.3 p. 5"
+leakage = 2e-6
+doc = "SCES515N table 5.1 p. 4, table 5.3 p. 5, II p. 6"

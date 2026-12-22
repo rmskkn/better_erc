@@ -1,0 +1,64 @@
+# What better_erc finds on wire-10_hidden_power_pins.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board wire-10_hidden_power_pins"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VCC"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VDD"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net VCC"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net VDD"]
+
+[[finding]]
+check = "LIB-19"
+subjects = ["net VCC", "part U4", "pin U4.5"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board wire-10_hidden_power_pins"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net VDD", "part U2"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net VCC"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VCC"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VDD"]
+
+[[finding]]
+check = "WIRE-10"
+subjects = ["net VCC", "part U1", "pin U1.5"]
+also = ["LIB-19"]
+
+[[finding]]
+check = "WIRE-10"
+subjects = ["net VDD", "part U2", "pin U2.5"]
+also = ["LIB-19"]

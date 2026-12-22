@@ -1,0 +1,18 @@
+[docs]
+SLUS810N = "Texas Instruments BQ24072, BQ24073, BQ24074, BQ24075, BQ24079, SLUS810N, October 2021"
+
+[[part]]
+name = "BQ2407x"
+match = ["BQ24074*", "BQ24075*", "BQ24079*"]
+
+[part.figures]
+vin_abs_max = { max = 28.0, doc = "SLUS810N table 8.1 p. 10" }
+ts_resistor = { typ = 10e3, doc = "SLUS810N table 7-1 p. 9, section 9.3.6 p. 29" }
+
+[[part.variant]]
+match = ["BQ24074*"]
+figures.vin = { min = 4.35, max = 10.2, doc = "SLUS810N table 8.3 p. 10" }
+
+[[part.variant]]
+match = ["BQ24075*", "BQ24079*"]
+figures.vin = { min = 4.35, max = 6.4, doc = "SLUS810N table 8.3 p. 10" }

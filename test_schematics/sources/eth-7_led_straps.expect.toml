@@ -1,0 +1,54 @@
+# What better_erc finds on eth-7_led_straps.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board eth-7_led_straps"]
+
+[[finding]]
+check = "BOM-8"
+subjects = ["net GND", "part D3"]
+
+[[finding]]
+check = "BOM-8"
+subjects = ["net GND", "part D4"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J1"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "ETH-7"
+subjects = ["part D1", "pin U1.3"]
+
+[[finding]]
+check = "ETH-7"
+subjects = ["part D5", "pin U3.3"]
+
+[[finding]]
+check = "ETH-7"
+subjects = ["part J1", "pin U4.3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /LED1B", "pin U1.2"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /LED2B", "pin U2.2"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

@@ -86,6 +86,10 @@ check = "TEST-4"
 subjects = ["net /VBUS"]
 
 [[finding]]
+check = "TEST-6"
+subjects = ["net /CLK4"]
+
+[[finding]]
 check = "WIRE-1"
 subjects = ["net /CAN3_H", "pin U13.7"]
 

@@ -67,6 +67,14 @@ check = "TEST-4"
 subjects = ["net GND"]
 
 [[finding]]
+check = "TEST-6"
+subjects = ["net /RESET_N"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RESET_n"]
+
+[[finding]]
 check = "WIRE-2"
 subjects = ["net +3V3", "net 3V3"]
 

@@ -1,0 +1,426 @@
+board ser-1_uart_not_crossed
+label / local CAN_H at 81.28,96.52 net /CAN_H
+label / local CAN_L at 81.28,93.98 net /CAN_L
+label / local LINK1_A at 139.7,41.91 net /LINK1_A
+label / local LINK1_A at 233.68,35.56 net /LINK1_A
+label / local LINK1_B at 190.5,41.91 net /LINK1_B
+label / local LINK1_B at 233.68,38.1 net /LINK1_B
+label / local LINK1_MCU_A at 81.28,35.56 net /LINK1_MCU_A
+label / local LINK1_MCU_A at 139.7,34.29 net /LINK1_MCU_A
+label / local LINK1_MCU_B at 81.28,38.1 net /LINK1_MCU_B
+label / local LINK1_MCU_B at 190.5,34.29 net /LINK1_MCU_B
+label / local LINK2_A at 81.28,40.64 net /LINK2_A
+label / local LINK2_A at 284.48,38.1 net /LINK2_A
+label / local LINK2_B at 81.28,43.18 net /LINK2_B
+label / local LINK2_B at 284.48,35.56 net /LINK2_B
+label / local LINK3_A at 335.28,35.56 net /LINK3_A
+label / local LINK3_A at 386.08,35.56 net /LINK3_A
+label / local LINK3_B at 335.28,38.1 net /LINK3_B
+label / local LINK3_B at 386.08,38.1 net /LINK3_B
+label / local LINK4_A at 81.28,45.72 net /LINK4_A
+label / local LINK4_A at 436.88,35.56 net /LINK4_A
+label / local LINK4_B at 81.28,48.26 net /LINK4_B
+label / local LINK4_B at 436.88,38.1 net /LINK4_B
+label / local LINK5_A at 30.48,81.28 net /LINK5_A
+label / local LINK5_A at 81.28,50.8 net /LINK5_A
+label / local LINK5_A at 487.68,38.1 net /LINK5_A
+label / local LINK6_A at 81.28,81.28 net /LINK6_A
+label / local LINK6_A at 386.08,40.64 net /LINK6_A
+label / local LINK6_B at 81.28,88.9 net /LINK6_B
+label / local LINK6_B at 386.08,43.18 net /LINK6_B
+label / power +3V3 at 38.1,34.29 net +3V3
+label / power +3V3 at 81.28,30.48 net +3V3
+label / power +3V3 at 81.28,91.44 net +3V3
+label / power +3V3 at 233.68,30.48 net +3V3
+label / power +3V3 at 284.48,30.48 net +3V3
+label / power +3V3 at 335.28,30.48 net +3V3
+label / power +3V3 at 386.08,30.48 net +3V3
+label / power +3V3 at 436.88,30.48 net +3V3
+label / power +3V3 at 487.68,30.48 net +3V3
+label / power +5V at 81.28,86.36 net +5V
+label / power GND at 30.48,83.82 net GND
+label / power GND at 38.1,41.91 net GND
+label / power GND at 81.28,33.02 net GND
+label / power GND at 81.28,83.82 net GND
+label / power GND at 81.28,99.06 net GND
+label / power GND at 233.68,33.02 net GND
+label / power GND at 284.48,33.02 net GND
+label / power GND at 335.28,33.02 net GND
+label / power GND at 386.08,33.02 net GND
+label / power GND at 436.88,33.02 net GND
+label / power GND at 487.68,33.02 net GND
+nc / at 30.48,86.36 pin J1 3
+nc / at 436.88,40.64 pin U6 5
+nc / at 436.88,43.18 pin U6 6
+nc / at 487.68,35.56 pin U7 3
+net +3V3 class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net +5V kind power
+net /CAN_H class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /CAN_H kind named
+net /CAN_L class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /CAN_L kind named
+net /LINK1_A class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK1_A kind named
+net /LINK1_B class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK1_B kind named
+net /LINK1_MCU_A class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK1_MCU_A kind named
+net /LINK1_MCU_B class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK1_MCU_B kind named
+net /LINK2_A class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK2_A kind named
+net /LINK2_B class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK2_B kind named
+net /LINK3_A class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK3_A kind named
+net /LINK3_B class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK3_B kind named
+net /LINK4_A class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK4_A kind named
+net /LINK4_B class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK4_B kind named
+net /LINK5_A class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK5_A kind named
+net /LINK6_A class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK6_A kind named
+net /LINK6_B class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net /LINK6_B kind named
+net GND class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-Pin_3-Pad3) class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_3-Pad3) kind unconnected
+net unconnected-(U6-CTS-Pad6) class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net unconnected-(U6-CTS-Pad6) kind unconnected
+net unconnected-(U6-RTS-Pad5) class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net unconnected-(U6-RTS-Pad5) kind unconnected
+net unconnected-(U7-TXD-Pad3) class = Default @ sch ser-1_uart_not_crossed.kicad_sch note "effective net class"
+net unconnected-(U7-TXD-Pad3) kind unconnected
+part C90 field Value = 100n @ sch ser-1_uart_not_crossed.kicad_sch
+part C90 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part C90 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part C90 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part C90 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part C90 lib Device:C sheet / symbol Device:C
+part C90 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000001 line 161 at 38.1,38.1 rot 0
+part C90 value = text 100n @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part J1 field Value = Screw_Terminal_01x03 @ sch ser-1_uart_not_crossed.kicad_sch
+part J1 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part J1 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part J1 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part J1 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part J1 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J1 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000113 line 403 at 38.1,88.9 rot 0
+part J1 value = text Screw_Terminal_01x03 @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part R1 field Value = 33 @ sch ser-1_uart_not_crossed.kicad_sch
+part R1 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part R1 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part R1 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000029 line 219 at 139.7,38.1 rot 0
+part R1 value = text 33 @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part R2 field Value = 33 @ sch ser-1_uart_not_crossed.kicad_sch
+part R2 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part R2 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part R2 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000034 line 229 at 190.5,38.1 rot 0
+part R2 value = text 33 @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part U1 field Value = STM32G0B1CETx @ sch ser-1_uart_not_crossed.kicad_sch
+part U1 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U1 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U1 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U1 lib MCU_ST_STM32G0:STM32G0B1CETx sheet / symbol MCU_ST_STM32G0:STM32G0B1CETx
+part U1 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000008 line 183 at 88.9,38.1 rot 0
+part U1 value = text STM32G0B1CETx @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part U2 field Value = GNSS @ sch ser-1_uart_not_crossed.kicad_sch
+part U2 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U2 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U2 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U2 lib RF_Fixture:GNSS sheet / symbol RF_Fixture:GNSS
+part U2 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000039 line 239 at 241.3,38.1 rot 0
+part U2 value = text GNSS @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part U3 field Value = GNSS @ sch ser-1_uart_not_crossed.kicad_sch
+part U3 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U3 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U3 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U3 lib RF_Fixture:GNSS sheet / symbol RF_Fixture:GNSS
+part U3 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000050 line 265 at 292.1,38.1 rot 0
+part U3 value = text GNSS @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part U4 field Value = GNSS_Untyped @ sch ser-1_uart_not_crossed.kicad_sch
+part U4 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U4 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U4 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U4 lib RF_Fixture:GNSS_Untyped sheet / symbol RF_Fixture:GNSS_Untyped
+part U4 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000061 line 291 at 342.9,38.1 rot 0
+part U4 value = text GNSS_Untyped @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part U5 field Value = MCU_UART @ sch ser-1_uart_not_crossed.kicad_sch
+part U5 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U5 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U5 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U5 lib MCU_Fixture:MCU_UART sheet / symbol MCU_Fixture:MCU_UART
+part U5 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000072 line 317 at 393.7,38.1 rot 0
+part U5 value = text MCU_UART @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part U6 field Value = Modem @ sch ser-1_uart_not_crossed.kicad_sch
+part U6 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U6 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U6 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U6 lib RF_Fixture:Modem sheet / symbol RF_Fixture:Modem
+part U6 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000087 line 347 at 444.5,38.1 rot 0
+part U6 value = text Modem @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part U7 field Value = GNSS @ sch ser-1_uart_not_crossed.kicad_sch
+part U7 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U7 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U7 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U7 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U7 lib RF_Fixture:GNSS sheet / symbol RF_Fixture:GNSS
+part U7 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000102 line 377 at 495.3,38.1 rot 0
+part U7 value = text GNSS @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+part U8 field Value = TCAN1044VDR @ sch ser-1_uart_not_crossed.kicad_sch
+part U8 flag dnp = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U8 flag exclude_from_sim = no @ sch ser-1_uart_not_crossed.kicad_sch
+part U8 flag in_bom = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U8 flag on_board = yes @ sch ser-1_uart_not_crossed.kicad_sch
+part U8 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
+part U8 unit 1 sheet / uuid 5e010000-0000-4000-8000-000000000121 line 421 at 88.9,88.9 rot 0
+part U8 value = text TCAN1044VDR @ sch ser-1_uart_not_crossed.kicad_sch note "from the Value field"
+pin C90 1 name "" unit 1 net +3V3
+pin C90 1 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin C90 2 name "" unit 1 net GND
+pin C90 2 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /LINK5_A
+pin J1 1 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin J1 3 name Pin_3 unit 1 nc net unconnected-(J1-Pin_3-Pad3)
+pin J1 3 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin R1 1 name "" unit 1 net /LINK1_MCU_A
+pin R1 1 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin R1 2 name "" unit 1 net /LINK1_A
+pin R1 2 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin R2 1 name "" unit 1 net /LINK1_MCU_B
+pin R2 1 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin R2 2 name "" unit 1 net /LINK1_B
+pin R2 2 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin U1 6 name VDD unit 1 net +3V3
+pin U1 6 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U1 7 name VSS unit 1 net GND
+pin U1 7 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U1 13 name PA2 unit 1 net /LINK1_MCU_A
+pin U1 13 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U1 14 name PA3 unit 1 net /LINK1_MCU_B
+pin U1 14 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U1 29 name PA9 unit 1 net /LINK2_A
+pin U1 29 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U1 32 name PA10 unit 1 net /LINK2_B
+pin U1 32 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U1 46 name PB7 unit 1 net /LINK5_A
+pin U1 46 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U1 47 name PB8 unit 1 net /LINK4_A
+pin U1 47 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U1 48 name PB9 unit 1 net /LINK4_B
+pin U1 48 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U2 1 name VCC unit 1 net +3V3
+pin U2 1 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U2 3 name TXD unit 1 net /LINK1_A
+pin U2 3 type = output @ sch ser-1_uart_not_crossed.kicad_sch
+pin U2 4 name RXD unit 1 net /LINK1_B
+pin U2 4 type = input @ sch ser-1_uart_not_crossed.kicad_sch
+pin U3 1 name VCC unit 1 net +3V3
+pin U3 1 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U3 3 name TXD unit 1 net /LINK2_B
+pin U3 3 type = output @ sch ser-1_uart_not_crossed.kicad_sch
+pin U3 4 name RXD unit 1 net /LINK2_A
+pin U3 4 type = input @ sch ser-1_uart_not_crossed.kicad_sch
+pin U4 1 name VCC unit 1 net +3V3
+pin U4 1 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U4 3 name TXD unit 1 net /LINK3_A
+pin U4 3 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin U4 4 name RXD unit 1 net /LINK3_B
+pin U4 4 type = passive @ sch ser-1_uart_not_crossed.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U5 3 name TXD0 unit 1 net /LINK3_A
+pin U5 3 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U5 4 name RXD0 unit 1 net /LINK3_B
+pin U5 4 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U5 5 name TXD1 unit 1 net /LINK6_A
+pin U5 5 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U5 6 name RXD1 unit 1 net /LINK6_B
+pin U5 6 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U6 1 name VCC unit 1 net +3V3
+pin U6 1 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U6 3 name TXD unit 1 net /LINK4_A
+pin U6 3 type = input @ sch ser-1_uart_not_crossed.kicad_sch
+pin U6 4 name RXD unit 1 net /LINK4_B
+pin U6 4 type = output @ sch ser-1_uart_not_crossed.kicad_sch
+pin U6 5 name RTS unit 1 nc net unconnected-(U6-RTS-Pad5)
+pin U6 5 type = input @ sch ser-1_uart_not_crossed.kicad_sch
+pin U6 6 name CTS unit 1 nc net unconnected-(U6-CTS-Pad6)
+pin U6 6 type = output @ sch ser-1_uart_not_crossed.kicad_sch
+pin U7 1 name VCC unit 1 net +3V3
+pin U7 1 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U7 3 name TXD unit 1 nc net unconnected-(U7-TXD-Pad3)
+pin U7 3 type = output @ sch ser-1_uart_not_crossed.kicad_sch
+pin U7 4 name RXD unit 1 net /LINK5_A
+pin U7 4 type = input @ sch ser-1_uart_not_crossed.kicad_sch
+pin U8 1 name TXD unit 1 net /LINK6_A
+pin U8 1 type = input @ sch ser-1_uart_not_crossed.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U8 3 name VCC unit 1 net +5V
+pin U8 3 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U8 4 name RXD unit 1 net /LINK6_B
+pin U8 4 type = output @ sch ser-1_uart_not_crossed.kicad_sch
+pin U8 5 name VIO unit 1 net +3V3
+pin U8 5 type = power_in @ sch ser-1_uart_not_crossed.kicad_sch
+pin U8 6 name CANL unit 1 net /CAN_L
+pin U8 6 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U8 7 name CANH unit 1 net /CAN_H
+pin U8 7 type = bidirectional @ sch ser-1_uart_not_crossed.kicad_sch
+pin U8 8 name STB unit 1 net GND
+pin U8 8 type = input @ sch ser-1_uart_not_crossed.kicad_sch
+sheet / name "" file ser-1_uart_not_crossed.kicad_sch uuid /
+source file ser-1_uart_not_crossed.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Screw_Terminal_01x03 description "Generic screw terminal, single row"
+symbol Connector:Screw_Terminal_01x03 field Description "Generic screw terminal, single row"
+symbol Connector:Screw_Terminal_01x03 field Reference J
+symbol Connector:Screw_Terminal_01x03 field Value Screw_Terminal_01x03
+symbol Connector:Screw_Terminal_01x03 hash e60a7b9e1e72e58e
+symbol Connector:Screw_Terminal_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector:Screw_Terminal_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector:Screw_Terminal_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector:Screw_Terminal_01x03 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_CAN_LIN:TCAN1044V description "CAN FD transceiver with standby mode and VIO, SOIC-8"
+symbol Interface_CAN_LIN:TCAN1044V field Description "CAN FD transceiver with standby mode and VIO, SOIC-8"
+symbol Interface_CAN_LIN:TCAN1044V field Reference U
+symbol Interface_CAN_LIN:TCAN1044V field Value TCAN1044V
+symbol Interface_CAN_LIN:TCAN1044V hash c994c33a8e6bd12c
+symbol Interface_CAN_LIN:TCAN1044V pin 1 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:TCAN1044V pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:TCAN1044V pin 3 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:TCAN1044V pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:TCAN1044V pin 5 unit 1 body 1 name VIO type power_in style line
+symbol Interface_CAN_LIN:TCAN1044V pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1044V pin 7 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:TCAN1044V pin 8 unit 1 body 1 name STB type input style line
+symbol Interface_CAN_LIN:TCAN1044V units 1
+symbol MCU_Fixture:MCU_UART description Microcontroller
+symbol MCU_Fixture:MCU_UART field Description Microcontroller
+symbol MCU_Fixture:MCU_UART field Reference U
+symbol MCU_Fixture:MCU_UART field Value MCU_UART
+symbol MCU_Fixture:MCU_UART hash bf2b6267164037eb
+symbol MCU_Fixture:MCU_UART pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_UART pin 2 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:MCU_UART pin 3 unit 1 body 1 name TXD0 type bidirectional style line
+symbol MCU_Fixture:MCU_UART pin 4 unit 1 body 1 name RXD0 type bidirectional style line
+symbol MCU_Fixture:MCU_UART pin 5 unit 1 body 1 name TXD1 type bidirectional style line
+symbol MCU_Fixture:MCU_UART pin 6 unit 1 body 1 name RXD1 type bidirectional style line
+symbol MCU_Fixture:MCU_UART units 1
+symbol MCU_ST_STM32G0:STM32G0B1CETx description Microcontroller
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Description Microcontroller
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Reference U
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Value STM32G0B1CETx
+symbol MCU_ST_STM32G0:STM32G0B1CETx hash b0f09e2394de770c
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 13 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 14 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 29 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 32 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 46 unit 1 body 1 name PB7 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 47 unit 1 body 1 name PB8 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 48 unit 1 body 1 name PB9 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx units 1
+symbol RF_Fixture:GNSS description "GNSS receiver with UART"
+symbol RF_Fixture:GNSS field Description "GNSS receiver with UART"
+symbol RF_Fixture:GNSS field Reference U
+symbol RF_Fixture:GNSS field Value GNSS
+symbol RF_Fixture:GNSS hash 3ebd94debc52941d
+symbol RF_Fixture:GNSS pin 1 unit 1 body 1 name VCC type power_in style line
+symbol RF_Fixture:GNSS pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_Fixture:GNSS pin 3 unit 1 body 1 name TXD type output style line
+symbol RF_Fixture:GNSS pin 4 unit 1 body 1 name RXD type input style line
+symbol RF_Fixture:GNSS units 1
+symbol RF_Fixture:GNSS_Untyped description "GNSS receiver with UART"
+symbol RF_Fixture:GNSS_Untyped field Description "GNSS receiver with UART"
+symbol RF_Fixture:GNSS_Untyped field Reference U
+symbol RF_Fixture:GNSS_Untyped field Value GNSS_Untyped
+symbol RF_Fixture:GNSS_Untyped hash 66432f573e253b56
+symbol RF_Fixture:GNSS_Untyped pin 1 unit 1 body 1 name VCC type power_in style line
+symbol RF_Fixture:GNSS_Untyped pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_Fixture:GNSS_Untyped pin 3 unit 1 body 1 name TXD type passive style line
+symbol RF_Fixture:GNSS_Untyped pin 4 unit 1 body 1 name RXD type passive style line
+symbol RF_Fixture:GNSS_Untyped units 1
+symbol RF_Fixture:Modem description "Cellular modem with UART, pins named from the host side"
+symbol RF_Fixture:Modem field Description "Cellular modem with UART, pins named from the host side"
+symbol RF_Fixture:Modem field Reference U
+symbol RF_Fixture:Modem field Value Modem
+symbol RF_Fixture:Modem hash 70a7c2ccb4f47e4e
+symbol RF_Fixture:Modem pin 1 unit 1 body 1 name VCC type power_in style line
+symbol RF_Fixture:Modem pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_Fixture:Modem pin 3 unit 1 body 1 name TXD type input style line
+symbol RF_Fixture:Modem pin 4 unit 1 body 1 name RXD type output style line
+symbol RF_Fixture:Modem pin 5 unit 1 body 1 name RTS type input style line
+symbol RF_Fixture:Modem pin 6 unit 1 body 1 name CTS type output style line
+symbol RF_Fixture:Modem units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -49,6 +49,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: mirror the part on the other line, or a two-channel part (array, dual resistor) that treats both lines alike; test points as a pair or off the pair
 ```
 
-HS-4 also fires on the test schematics of other checks: `hs-15_mipi_lane_parts`, `io-8_fet_switched_pull`, `name-1_inverted_signal_styles`, `short-12_pair_halves_tied`.
+HS-4 also fires on the test schematics of other checks: `hs-15_mipi_lane_parts`, `hs-6_usb_pull_up`, `io-8_fet_switched_pull`, `name-1_inverted_signal_styles`, `short-12_pair_halves_tied`.
 
 <!-- berc:generated-end -->

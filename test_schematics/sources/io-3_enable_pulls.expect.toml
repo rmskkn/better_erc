@@ -166,6 +166,30 @@ check = "TEST-4"
 subjects = ["net GND"]
 
 [[finding]]
+check = "TEST-6"
+subjects = ["net /EN_NO_PULL"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_OFF_IN_RESET"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_ON_IN_RESET"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_PULLED"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_SERIES"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_STATED"]
+
+[[finding]]
 check = "WIRE-1"
 subjects = ["net /OUT10", "pin U10.4"]
 

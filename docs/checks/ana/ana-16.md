@@ -66,4 +66,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: keep feedback networks between 1 kΩ and a few hundred kΩ; FET-input parts where high values are needed
 ```
 
+ANA-16 also fires on the test schematics of other checks: `ana-20_analog_input_rating`, `ana-9_capacitive_loads`.
+
 <!-- berc:generated-end -->

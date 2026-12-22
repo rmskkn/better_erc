@@ -1,0 +1,370 @@
+board rate-10_led_current
+label / local AN1 at 38.1,54.61 net /AN1
+label / local AN1 at 88.9,54.61 net /AN1
+label / local AN2 at 139.7,54.61 net /AN2
+label / local AN2 at 190.5,54.61 net /AN2
+label / local AN3 at 241.3,54.61 net /AN3
+label / local AN3 at 292.1,54.61 net /AN3
+label / local AN4 at 38.1,105.41 net /AN4
+label / local AN4 at 88.9,105.41 net /AN4
+label / local AN5 at 139.7,105.41 net /AN5
+label / local AN5 at 190.5,105.41 net /AN5
+label / local AN7 at 292.1,105.41 net /AN7
+label / local AN7 at 342.9,105.41 net /AN7
+label / local AN8 at 38.1,156.21 net /AN8
+label / local AN8 at 88.9,156.21 net /AN8
+label / local AN8 at 139.7,156.21 net /AN8
+label / local LED_ON at 182.88,152.4 net /LED_ON
+label / local LED_ON at 335.28,43.18 net /LED_ON
+label / local MID5 at 190.5,97.79 net /MID5
+label / local MID5 at 241.3,105.41 net /MID5
+label / local PIN4 at 88.9,97.79 net /PIN4
+label / local PIN4 at 182.88,154.94 net /PIN4
+label / local SW3 at 292.1,46.99 net /SW3
+label / local SW3 at 335.28,48.26 net /SW3
+label / power +5V at 38.1,46.99 net +5V
+label / power +5V at 38.1,97.79 net +5V
+label / power +5V at 38.1,148.59 net +5V
+label / power +5V at 139.7,46.99 net +5V
+label / power +5V at 182.88,147.32 net +5V
+label / power +5V at 292.1,97.79 net +5V
+label / power +12V at 139.7,97.79 net +12V
+label / power +12V at 241.3,46.99 net +12V
+label / power GND at 88.9,46.99 net GND
+label / power GND at 88.9,148.59 net GND
+label / power GND at 139.7,148.59 net GND
+label / power GND at 182.88,149.86 net GND
+label / power GND at 190.5,46.99 net GND
+label / power GND at 241.3,97.79 net GND
+label / power GND at 335.28,45.72 net GND
+label / power GND at 342.9,97.79 net GND
+nc / at 182.88,157.48 pin U1 5
+nc / at 182.88,160.02 pin U1 6
+net +5V class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net +5V kind power
+net +12V class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net +12V kind power
+net /AN1 class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /AN1 kind named
+net /AN2 class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /AN2 kind named
+net /AN3 class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /AN3 kind named
+net /AN4 class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /AN4 kind named
+net /AN5 class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /AN5 kind named
+net /AN7 class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /AN7 kind named
+net /AN8 class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /AN8 kind named
+net /LED_ON class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /LED_ON kind named
+net /MID5 class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /MID5 kind named
+net /PIN4 class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /PIN4 kind named
+net /SW3 class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net /SW3 kind named
+net GND class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA2-Pad5) class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net unconnected-(U1-PA2-Pad5) kind unconnected
+net unconnected-(U1-PA3-Pad6) class = Default @ sch rate-10_led_current.kicad_sch note "effective net class"
+net unconnected-(U1-PA3-Pad6) kind unconnected
+part D1 field Mpn1 = 150060RS75000 @ sch rate-10_led_current.kicad_sch
+part D1 field Value = 150060RS75000 @ sch rate-10_led_current.kicad_sch
+part D1 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part D1 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part D1 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part D1 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part D1 lib Device:LED sheet / symbol Device:LED
+part D1 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000007 line 101 at 88.9,50.8 rot 0
+part D1 value = text 150060RS75000 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part D2 field Mpn1 = 150060RS75000 @ sch rate-10_led_current.kicad_sch
+part D2 field Value = 150060RS75000 @ sch rate-10_led_current.kicad_sch
+part D2 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part D2 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part D2 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part D2 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part D2 lib Device:LED sheet / symbol Device:LED
+part D2 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000019 line 134 at 190.5,50.8 rot 0
+part D2 value = text 150060RS75000 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part D3 field Mpn1 = 150060VS75000 @ sch rate-10_led_current.kicad_sch
+part D3 field Value = 150060VS75000 @ sch rate-10_led_current.kicad_sch
+part D3 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part D3 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part D3 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part D3 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part D3 lib Device:LED sheet / symbol Device:LED
+part D3 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000031 line 167 at 292.1,50.8 rot 0
+part D3 value = text 150060VS75000 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part D4 field Mpn1 = 150060RS75000 @ sch rate-10_led_current.kicad_sch
+part D4 field Value = 150060RS75000 @ sch rate-10_led_current.kicad_sch
+part D4 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part D4 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part D4 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part D4 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part D4 lib Device:LED sheet / symbol Device:LED
+part D4 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000050 line 212 at 88.9,101.6 rot 0
+part D4 value = text 150060RS75000 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part D5 field Mpn1 = 150060RS75000 @ sch rate-10_led_current.kicad_sch
+part D5 field Value = 150060RS75000 @ sch rate-10_led_current.kicad_sch
+part D5 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part D5 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part D5 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part D5 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part D5 lib Device:LED sheet / symbol Device:LED
+part D5 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000061 line 239 at 190.5,101.6 rot 0
+part D5 value = text 150060RS75000 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part D6 field Mpn1 = 150060RS75000 @ sch rate-10_led_current.kicad_sch
+part D6 field Value = 150060RS75000 @ sch rate-10_led_current.kicad_sch
+part D6 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part D6 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part D6 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part D6 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part D6 lib Device:LED sheet / symbol Device:LED
+part D6 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000066 line 250 at 241.3,101.6 rot 0
+part D6 value = text 150060RS75000 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part D7 field Value = red @ sch rate-10_led_current.kicad_sch
+part D7 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part D7 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part D7 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part D7 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part D7 lib Device:LED sheet / symbol Device:LED
+part D7 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000078 line 283 at 342.9,101.6 rot 0
+part D7 value = text red @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part D8 field Mpn1 = 150060VS75000 @ sch rate-10_led_current.kicad_sch
+part D8 field Value = 150060VS75000 @ sch rate-10_led_current.kicad_sch
+part D8 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part D8 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part D8 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part D8 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part D8 lib Device:LED sheet / symbol Device:LED
+part D8 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000090 line 315 at 88.9,152.4 rot 0
+part D8 value = text 150060VS75000 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part D9 field Mpn1 = 150060VS75000 @ sch rate-10_led_current.kicad_sch
+part D9 field Value = 150060VS75000 @ sch rate-10_led_current.kicad_sch
+part D9 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part D9 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part D9 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part D9 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part D9 lib Device:LED sheet / symbol Device:LED
+part D9 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000096 line 332 at 139.7,152.4 rot 0
+part D9 value = text 150060VS75000 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part Q1 field Value = 2N7002 @ sch rate-10_led_current.kicad_sch
+part Q1 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part Q1 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part Q1 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part Q1 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q1 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000036 line 178 at 342.9,50.8 rot 0
+part Q1 value = text 2N7002 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part R1 field Value = 68 @ sch rate-10_led_current.kicad_sch
+part R1 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part R1 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part R1 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000001 line 85 at 38.1,50.8 rot 0
+part R1 value = text 68 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part R2 field Value = 330 @ sch rate-10_led_current.kicad_sch
+part R2 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part R2 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part R2 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part R2 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000013 line 118 at 139.7,50.8 rot 0
+part R2 value = text 330 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part R3 field Value = 150 @ sch rate-10_led_current.kicad_sch
+part R3 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part R3 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part R3 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000025 line 151 at 241.3,50.8 rot 0
+part R3 value = text 150 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part R4 field Value = 68 @ sch rate-10_led_current.kicad_sch
+part R4 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part R4 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part R4 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part R4 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000044 line 196 at 38.1,101.6 rot 0
+part R4 value = text 68 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part R5 field Value = 150 @ sch rate-10_led_current.kicad_sch
+part R5 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part R5 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part R5 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part R5 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000055 line 223 at 139.7,101.6 rot 0
+part R5 value = text 150 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part R6 field Value = 68 @ sch rate-10_led_current.kicad_sch
+part R6 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part R6 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part R6 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part R6 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000072 line 267 at 292.1,101.6 rot 0
+part R6 value = text 68 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part R7 field Value = 68 @ sch rate-10_led_current.kicad_sch
+part R7 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part R7 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part R7 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part R7 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000084 line 299 at 38.1,152.4 rot 0
+part R7 value = text 68 @ sch rate-10_led_current.kicad_sch note "from the Value field"
+part U1 field Value = MCU_Generic @ sch rate-10_led_current.kicad_sch
+part U1 flag dnp = no @ sch rate-10_led_current.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rate-10_led_current.kicad_sch
+part U1 flag in_bom = yes @ sch rate-10_led_current.kicad_sch
+part U1 flag on_board = yes @ sch rate-10_led_current.kicad_sch
+part U1 lib MCU_Test:MCU_Generic sheet / symbol MCU_Test:MCU_Generic
+part U1 unit 1 sheet / uuid a4100001-0000-4000-8000-000000000102 line 349 at 190.5,152.4 rot 0
+part U1 value = text MCU_Generic @ sch rate-10_led_current.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net GND
+pin D1 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin D1 2 name A unit 1 net /AN1
+pin D1 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin D2 1 name K unit 1 net GND
+pin D2 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin D2 2 name A unit 1 net /AN2
+pin D2 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin D3 1 name K unit 1 net /SW3
+pin D3 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin D3 2 name A unit 1 net /AN3
+pin D3 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin D4 1 name K unit 1 net /PIN4
+pin D4 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin D4 2 name A unit 1 net /AN4
+pin D4 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin D5 1 name K unit 1 net /MID5
+pin D5 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin D5 2 name A unit 1 net /AN5
+pin D5 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin D6 1 name K unit 1 net GND
+pin D6 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin D6 2 name A unit 1 net /MID5
+pin D6 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin D7 1 name K unit 1 net GND
+pin D7 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin D7 2 name A unit 1 net /AN7
+pin D7 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin D8 1 name K unit 1 net GND
+pin D8 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin D8 2 name A unit 1 net /AN8
+pin D8 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin D9 1 name K unit 1 net GND
+pin D9 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin D9 2 name A unit 1 net /AN8
+pin D9 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin Q1 1 name G unit 1 net /LED_ON
+pin Q1 1 type = input @ sch rate-10_led_current.kicad_sch
+pin Q1 2 name S unit 1 net GND
+pin Q1 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin Q1 3 name D unit 1 net /SW3
+pin Q1 3 type = passive @ sch rate-10_led_current.kicad_sch
+pin R1 1 name "" unit 1 net +5V
+pin R1 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin R1 2 name "" unit 1 net /AN1
+pin R1 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin R2 1 name "" unit 1 net +5V
+pin R2 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin R2 2 name "" unit 1 net /AN2
+pin R2 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin R3 1 name "" unit 1 net +12V
+pin R3 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin R3 2 name "" unit 1 net /AN3
+pin R3 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin R4 1 name "" unit 1 net +5V
+pin R4 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin R4 2 name "" unit 1 net /AN4
+pin R4 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin R5 1 name "" unit 1 net +12V
+pin R5 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin R5 2 name "" unit 1 net /AN5
+pin R5 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin R6 1 name "" unit 1 net +5V
+pin R6 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin R6 2 name "" unit 1 net /AN7
+pin R6 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin R7 1 name "" unit 1 net +5V
+pin R7 1 type = passive @ sch rate-10_led_current.kicad_sch
+pin R7 2 name "" unit 1 net /AN8
+pin R7 2 type = passive @ sch rate-10_led_current.kicad_sch
+pin U1 1 name VDD unit 1 net +5V
+pin U1 1 type = power_in @ sch rate-10_led_current.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch rate-10_led_current.kicad_sch
+pin U1 3 name PA0 unit 1 net /LED_ON
+pin U1 3 type = bidirectional @ sch rate-10_led_current.kicad_sch
+pin U1 4 name PA1 unit 1 net /PIN4
+pin U1 4 type = bidirectional @ sch rate-10_led_current.kicad_sch
+pin U1 5 name PA2 unit 1 nc net unconnected-(U1-PA2-Pad5)
+pin U1 5 type = bidirectional @ sch rate-10_led_current.kicad_sch
+pin U1 6 name PA3 unit 1 nc net unconnected-(U1-PA3-Pad6)
+pin U1 6 type = bidirectional @ sch rate-10_led_current.kicad_sch
+sheet / name "" file rate-10_led_current.kicad_sch uuid /
+source file rate-10_led_current.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:LED description "Light emitting diode"
+symbol Device:LED field Description "Light emitting diode"
+symbol Device:LED field Reference D
+symbol Device:LED field Value LED
+symbol Device:LED hash c4732379a7696cb3
+symbol Device:LED pin 1 unit 1 body 1 name K type passive style line
+symbol Device:LED pin 2 unit 1 body 1 name A type passive style line
+symbol Device:LED units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Test:MCU_Generic description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Generic field Description "Microcontroller, test symbol"
+symbol MCU_Test:MCU_Generic field Reference U
+symbol MCU_Test:MCU_Generic field Value MCU_Generic
+symbol MCU_Test:MCU_Generic hash 0bf76a84752c3321
+symbol MCU_Test:MCU_Generic pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Test:MCU_Generic pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Test:MCU_Generic pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Test:MCU_Generic pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Test:MCU_Generic pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Test:MCU_Generic pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Test:MCU_Generic units 1
+symbol Transistor_FET:2N7002 description "N-Channel MOSFET"
+symbol Transistor_FET:2N7002 field Description "N-Channel MOSFET"
+symbol Transistor_FET:2N7002 field Reference Q
+symbol Transistor_FET:2N7002 field Value 2N7002
+symbol Transistor_FET:2N7002 hash 3666a4680b5e54ae
+symbol Transistor_FET:2N7002 pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:2N7002 pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:2N7002 pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:2N7002 units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

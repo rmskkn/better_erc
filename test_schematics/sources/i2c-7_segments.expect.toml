@@ -25,6 +25,10 @@ check = "BOM-14"
 subjects = ["board i2c-7_segments"]
 
 [[finding]]
+check = "BOOT-1"
+subjects = ["pin U401.1"]
+
+[[finding]]
 check = "CLK-5"
 subjects = ["net unconnected-(U401-NRST-Pad4)", "pin U401.4"]
 
@@ -63,6 +67,10 @@ subjects = ["net /SCL_U7", "net /SDA_U7"]
 [[finding]]
 check = "DBG-18"
 subjects = ["net /UNM1", "net /UNM2"]
+
+[[finding]]
+check = "DBG-19"
+subjects = ["part J401", "part U401"]
 
 [[finding]]
 check = "DBG-3"

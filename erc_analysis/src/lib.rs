@@ -25,6 +25,7 @@
 //!   numbers and UART lines of pin names, names normalised for comparison.
 //! - [`divider`]: resistive voltage dividers with their ratios.
 //! - [`fixed_output`]: the output voltage a regulator's part number states.
+//! - [`i2c_address`]: the addresses a part answers at, from its straps and the part data.
 //! - [`i2c_capacitance`]: the estimated capacitance of an I2C bus segment.
 //! - [`drawing`]: labels with their scopes, sheet pins, no-connect flags.
 //!
@@ -42,6 +43,7 @@ pub mod feed;
 pub mod fixed_output;
 pub mod graph;
 pub mod i2c;
+pub mod i2c_address;
 pub mod i2c_capacitance;
 pub mod interface;
 pub mod internal_pull;

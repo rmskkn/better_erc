@@ -23,9 +23,9 @@ References used throughout:
 
 | Check | Severity | Status |
 |---|---|---|
-| [`BOOT-1` Boot or strapping pin with no defined level at reset (no pull, no driver that is up at that moment)](boot-1.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`BOOT-1` Boot or strapping pin with no defined level at reset (no pull, no driver that is up at that moment)](boot-1.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOOT-2` Strapping pin shared with a signal that another device may drive at reset: a UART bridge on ESP32 GPIO0, a card or display on an i.MX boot config pin, a PHY LED with a pull that changes its mode strap](boot-2.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`BOOT-3` Strapping pin pulled to a mode the design does not want (STM32 BOOT0 high boots the ROM, ESP32 GPIO12 high selects 1.8 V flash)](boot-3.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`BOOT-3` Strapping pin pulled to a mode the design does not want (STM32 BOOT0 high boots the ROM, ESP32 GPIO12 high selects 1.8 V flash)](boot-3.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOOT-4` Boot pin wired but ignored by the factory option bytes or fuses (STM32G0 nBOOT_SEL): a programming step must enable it, say so in the bring-up notes](boot-4.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`BOOT-5` No way to force the ROM bootloader (button, jumper, header pin) on a board updated in the field](boot-5.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`BOOT-6` ROM bootloader interface not reachable from outside with the firmware dead: behind a hub, mux or shifter that only firmware configures ≈ LOGIC-5](boot-6.md) | error | <span class="berc-dot berc-planned">○</span> planned |

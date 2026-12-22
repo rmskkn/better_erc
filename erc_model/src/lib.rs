@@ -14,6 +14,7 @@
 //! [`dump::write`] renders a design as canonical text, one fact per line, sorted; [`dump::read`] reads it back.
 //! It is the golden-file format of the importer tests. No I/O here beyond [`DirFiles`] (feature `fs`).
 
+pub mod bus;
 pub mod canon;
 pub mod class;
 pub mod design;

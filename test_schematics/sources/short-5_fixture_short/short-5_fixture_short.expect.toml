@@ -115,6 +115,10 @@ check = "TEST-4"
 subjects = ["net dut/+5V"]
 
 [[finding]]
+check = "TEST-6"
+subjects = ["net /NRST"]
+
+[[finding]]
 check = "WIRE-8"
 subjects = ["part J2", "pin J2.3", "pin J2.4"]
 

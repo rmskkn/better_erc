@@ -1,0 +1,436 @@
+board logic-6_pin_currents
+label / local LED_A at 139.7,41.91 net /LED_A
+label / local LED_A at 195.58,46.99 net /LED_A
+label / local LED_A_R at 195.58,54.61 net /LED_A_R
+label / local LED_A_R at 243.84,54.61 net /LED_A_R
+label / local LED_B at 139.7,44.45 net /LED_B
+label / local LED_B at 292.1,46.99 net /LED_B
+label / local LED_B_R at 50.8,87.63 net /LED_B_R
+label / local LED_B_R at 292.1,54.61 net /LED_B_R
+label / local LED_DE at 139.7,49.53 net /LED_DE
+label / local LED_DE at 195.58,80.01 net /LED_DE
+label / local LED_DE at 292.1,80.01 net /LED_DE
+label / local LED_D_R at 195.58,87.63 net /LED_D_R
+label / local LED_D_R at 243.84,87.63 net /LED_D_R
+label / local LED_E_R at 50.8,120.65 net /LED_E_R
+label / local LED_E_R at 292.1,87.63 net /LED_E_R
+label / local LED_G_R at 243.84,120.65 net /LED_G_R
+label / local LED_G_R at 292.1,120.65 net /LED_G_R
+label / local LINE_C at 99.06,87.63 net /LINE_C
+label / local LINE_C at 139.7,46.99 net /LINE_C
+label / local LINE_C at 139.7,80.01 net /LINE_C
+label / local LINE_C at 187.96,113.03 net /LINE_C
+label / local OUT at 45.72,142.24 net /OUT
+label / local OUT at 99.06,153.67 net /OUT
+label / local OUT at 139.7,85.09 net /OUT
+label / local SENSE_F at 99.06,120.65 net /SENSE_F
+label / local SENSE_F at 139.7,52.07 net /SENSE_F
+label / local SENSE_F at 147.32,113.03 net /SENSE_F
+label / local SINK_G at 187.96,118.11 net /SINK_G
+label / local SINK_G at 292.1,113.03 net /SINK_G
+label / power +3V3 at 91.44,48.26 net +3V3
+label / power +3V3 at 99.06,80.01 net +3V3
+label / power +3V3 at 99.06,113.03 net +3V3
+label / power +3V3 at 99.06,146.05 net +3V3
+label / power +3V3 at 139.7,57.15 net +3V3
+label / power +3V3 at 139.7,87.63 net +3V3
+label / power +3V3 at 187.96,120.65 net +3V3
+label / power +3V3 at 243.84,113.03 net +3V3
+label / power +5V at 45.72,43.18 net +5V
+label / power +5V at 91.44,43.18 net +5V
+label / power GND at 45.72,45.72 net GND
+label / power GND at 45.72,144.78 net GND
+label / power GND at 50.8,80.01 net GND
+label / power GND at 50.8,113.03 net GND
+label / power GND at 91.44,45.72 net GND
+label / power GND at 139.7,59.69 net GND
+label / power GND at 139.7,82.55 net GND
+label / power GND at 147.32,120.65 net GND
+label / power GND at 187.96,115.57 net GND
+label / power GND at 243.84,46.99 net GND
+label / power GND at 243.84,80.01 net GND
+nc / at 139.7,54.61 pin U1 7
+net +3V3 class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net +5V kind power
+net /LED_A class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /LED_A kind named
+net /LED_A_R class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /LED_A_R kind named
+net /LED_B class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /LED_B kind named
+net /LED_B_R class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /LED_B_R kind named
+net /LED_DE class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /LED_DE kind named
+net /LED_D_R class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /LED_D_R kind named
+net /LED_E_R class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /LED_E_R kind named
+net /LED_G_R class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /LED_G_R kind named
+net /LINE_C class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /LINE_C kind named
+net /OUT class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /OUT kind named
+net /SENSE_F class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /SENSE_F kind named
+net /SINK_G class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net /SINK_G kind named
+net GND class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA5-Pad7) class = Default @ sch logic-6_pin_currents.kicad_sch note "effective net class"
+net unconnected-(U1-PA5-Pad7) kind unconnected
+part C1 field Value = 100n @ sch logic-6_pin_currents.kicad_sch
+part C1 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part C1 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part C1 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part C1 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000106 line 372 at 147.32,116.84 rot 0
+part C1 value = text 100n @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part D1 field Value = RED @ sch logic-6_pin_currents.kicad_sch
+part D1 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part D1 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part D1 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part D1 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part D1 lib Device:LED sheet / symbol Device:LED
+part D1 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000044 line 220 at 243.84,50.8 rot 0
+part D1 value = text RED @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part D2 field Value = RED @ sch logic-6_pin_currents.kicad_sch
+part D2 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part D2 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part D2 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part D2 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part D2 lib Device:LED sheet / symbol Device:LED
+part D2 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000055 line 246 at 50.8,83.82 rot 0
+part D2 value = text RED @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part D3 field Value = RED @ sch logic-6_pin_currents.kicad_sch
+part D3 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part D3 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part D3 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part D3 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part D3 lib Device:LED sheet / symbol Device:LED
+part D3 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000083 line 314 at 243.84,83.82 rot 0
+part D3 value = text RED @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part D4 field Value = RED @ sch logic-6_pin_currents.kicad_sch
+part D4 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part D4 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part D4 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part D4 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part D4 lib Device:LED sheet / symbol Device:LED
+part D4 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000094 line 340 at 50.8,116.84 rot 0
+part D4 value = text RED @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part D5 field Value = RED @ sch logic-6_pin_currents.kicad_sch
+part D5 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part D5 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part D5 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part D5 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part D5 lib Device:LED sheet / symbol Device:LED
+part D5 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000129 line 430 at 292.1,116.84 rot 0
+part D5 value = text RED @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch logic-6_pin_currents.kicad_sch
+part J1 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part J1 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part J1 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part J1 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000003 line 124 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part J2 field Value = OUT @ sch logic-6_pin_currents.kicad_sch
+part J2 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part J2 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part J2 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part J2 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000134 line 440 at 50.8,149.86 rot 0
+part J2 value = text OUT @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part R1 field Value = 22 @ sch logic-6_pin_currents.kicad_sch
+part R1 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part R1 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part R1 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part R1 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000039 line 210 at 195.58,50.8 rot 0
+part R1 value = text 22 @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part R2 field Value = 330 @ sch logic-6_pin_currents.kicad_sch
+part R2 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part R2 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part R2 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part R2 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000050 line 236 at 292.1,50.8 rot 0
+part R2 value = text 330 @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part R3 field Value = 100 @ sch logic-6_pin_currents.kicad_sch
+part R3 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part R3 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part R3 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part R3 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000061 line 262 at 99.06,83.82 rot 0
+part R3 value = text 100 @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part R4 field Value = 47 @ sch logic-6_pin_currents.kicad_sch
+part R4 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part R4 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part R4 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part R4 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000078 line 304 at 195.58,83.82 rot 0
+part R4 value = text 47 @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part R5 field Value = 47 @ sch logic-6_pin_currents.kicad_sch
+part R5 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part R5 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part R5 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part R5 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000089 line 330 at 292.1,83.82 rot 0
+part R5 value = text 47 @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part R6 field Value = 100 @ sch logic-6_pin_currents.kicad_sch
+part R6 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part R6 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part R6 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part R6 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000100 line 356 at 99.06,116.84 rot 0
+part R6 value = text 100 @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part R7 field Value = 33 @ sch logic-6_pin_currents.kicad_sch
+part R7 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part R7 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part R7 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part R7 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000123 line 414 at 243.84,116.84 rot 0
+part R7 value = text 33 @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part R8 field Value = 10k @ sch logic-6_pin_currents.kicad_sch
+part R8 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part R8 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part R8 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part R8 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000140 line 456 at 99.06,149.86 rot 0
+part R8 value = text 10k @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part U1 field Value = STM32F030F4P6 @ sch logic-6_pin_currents.kicad_sch
+part U1 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part U1 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part U1 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part U1 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part U1 lib MCU_ST_STM32F0:STM32F030F4Px sheet / symbol MCU_ST_STM32F0:STM32F030F4Px
+part U1 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000020 line 176 at 147.32,50.8 rot 0
+part U1 value = text STM32F030F4P6 @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part U2 field Value = SN74LVC1G07DCKR @ sch logic-6_pin_currents.kicad_sch
+part U2 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part U2 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part U2 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part U2 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part U2 lib 74xGxx:74LVC1G07 sheet / symbol 74xGxx:74LVC1G07
+part U2 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000067 line 278 at 147.32,83.82 rot 0
+part U2 value = text SN74LVC1G07DCKR @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part U3 field Value = SN74LVC1G07DCKR @ sch logic-6_pin_currents.kicad_sch
+part U3 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part U3 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part U3 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part U3 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part U3 lib 74xGxx:74LVC1G07 sheet / symbol 74xGxx:74LVC1G07
+part U3 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000112 line 388 at 195.58,116.84 rot 0
+part U3 value = text SN74LVC1G07DCKR @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+part U4 field Value = LDO_3V3 @ sch logic-6_pin_currents.kicad_sch
+part U4 flag dnp = no @ sch logic-6_pin_currents.kicad_sch
+part U4 flag exclude_from_sim = no @ sch logic-6_pin_currents.kicad_sch
+part U4 flag in_bom = yes @ sch logic-6_pin_currents.kicad_sch
+part U4 flag on_board = yes @ sch logic-6_pin_currents.kicad_sch
+part U4 lib Regulator_Linear:LDO sheet / symbol Regulator_Linear:LDO
+part U4 unit 1 sheet / uuid 60060000-0000-4000-8000-000000000010 line 146 at 99.06,50.8 rot 0
+part U4 value = text LDO_3V3 @ sch logic-6_pin_currents.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /SENSE_F
+pin C1 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin D1 1 name K unit 1 net GND
+pin D1 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin D1 2 name A unit 1 net /LED_A_R
+pin D1 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin D2 1 name K unit 1 net GND
+pin D2 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin D2 2 name A unit 1 net /LED_B_R
+pin D2 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin D3 1 name K unit 1 net GND
+pin D3 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin D3 2 name A unit 1 net /LED_D_R
+pin D3 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin D4 1 name K unit 1 net GND
+pin D4 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin D4 2 name A unit 1 net /LED_E_R
+pin D4 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin D5 1 name K unit 1 net /SINK_G
+pin D5 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin D5 2 name A unit 1 net /LED_G_R
+pin D5 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /OUT
+pin J2 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R1 1 name "" unit 1 net /LED_A
+pin R1 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R1 2 name "" unit 1 net /LED_A_R
+pin R1 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R2 1 name "" unit 1 net /LED_B
+pin R2 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R2 2 name "" unit 1 net /LED_B_R
+pin R2 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R3 2 name "" unit 1 net /LINE_C
+pin R3 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R4 1 name "" unit 1 net /LED_DE
+pin R4 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R4 2 name "" unit 1 net /LED_D_R
+pin R4 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R5 1 name "" unit 1 net /LED_DE
+pin R5 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R5 2 name "" unit 1 net /LED_E_R
+pin R5 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R6 2 name "" unit 1 net /SENSE_F
+pin R6 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R7 2 name "" unit 1 net /LED_G_R
+pin R7 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin R8 2 name "" unit 1 net /OUT
+pin R8 2 type = passive @ sch logic-6_pin_currents.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch logic-6_pin_currents.kicad_sch
+pin U1 2 name PA0 unit 1 net /LED_A
+pin U1 2 type = bidirectional @ sch logic-6_pin_currents.kicad_sch
+pin U1 3 name PA1 unit 1 net /LED_B
+pin U1 3 type = bidirectional @ sch logic-6_pin_currents.kicad_sch
+pin U1 4 name PA2 unit 1 net /LINE_C
+pin U1 4 type = bidirectional @ sch logic-6_pin_currents.kicad_sch
+pin U1 5 name PA3 unit 1 net /LED_DE
+pin U1 5 type = bidirectional @ sch logic-6_pin_currents.kicad_sch
+pin U1 6 name PA4 unit 1 net /SENSE_F
+pin U1 6 type = bidirectional @ sch logic-6_pin_currents.kicad_sch
+pin U1 7 name PA5 unit 1 nc net unconnected-(U1-PA5-Pad7)
+pin U1 7 type = bidirectional @ sch logic-6_pin_currents.kicad_sch
+pin U1 8 name VSS unit 1 net GND
+pin U1 8 type = power_in @ sch logic-6_pin_currents.kicad_sch
+pin U2 2 name A unit 1 net /LINE_C
+pin U2 2 type = input @ sch logic-6_pin_currents.kicad_sch
+pin U2 3 name GND unit 1 net GND
+pin U2 3 type = power_in @ sch logic-6_pin_currents.kicad_sch
+pin U2 4 name Y unit 1 net /OUT
+pin U2 4 type = open_collector @ sch logic-6_pin_currents.kicad_sch
+pin U2 5 name VCC unit 1 net +3V3
+pin U2 5 type = power_in @ sch logic-6_pin_currents.kicad_sch
+pin U3 2 name A unit 1 net /LINE_C
+pin U3 2 type = input @ sch logic-6_pin_currents.kicad_sch
+pin U3 3 name GND unit 1 net GND
+pin U3 3 type = power_in @ sch logic-6_pin_currents.kicad_sch
+pin U3 4 name Y unit 1 net /SINK_G
+pin U3 4 type = open_collector @ sch logic-6_pin_currents.kicad_sch
+pin U3 5 name VCC unit 1 net +3V3
+pin U3 5 type = power_in @ sch logic-6_pin_currents.kicad_sch
+pin U4 1 name VI unit 1 net +5V
+pin U4 1 type = power_in @ sch logic-6_pin_currents.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch logic-6_pin_currents.kicad_sch
+pin U4 3 name VO unit 1 net +3V3
+pin U4 3 type = power_out @ sch logic-6_pin_currents.kicad_sch
+sheet / name "" file logic-6_pin_currents.kicad_sch uuid /
+source file logic-6_pin_currents.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:74LVC1G07 description "Single Buffer Gate, Open Drain"
+symbol 74xGxx:74LVC1G07 field Description "Single Buffer Gate, Open Drain"
+symbol 74xGxx:74LVC1G07 field Reference U
+symbol 74xGxx:74LVC1G07 field Value 74LVC1G07
+symbol 74xGxx:74LVC1G07 hash cebc073915dc91be
+symbol 74xGxx:74LVC1G07 pin 2 unit 1 body 1 name A type input style line
+symbol 74xGxx:74LVC1G07 pin 3 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:74LVC1G07 pin 4 unit 1 body 1 name Y type open_collector style line
+symbol 74xGxx:74LVC1G07 pin 5 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:74LVC1G07 units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 9d5a102eadbd54ad
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:LED description "Light emitting diode"
+symbol Device:LED field Description "Light emitting diode"
+symbol Device:LED field Reference D
+symbol Device:LED field Value LED
+symbol Device:LED hash c4732379a7696cb3
+symbol Device:LED pin 1 unit 1 body 1 name K type passive style line
+symbol Device:LED pin 2 unit 1 body 1 name A type passive style line
+symbol Device:LED units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST_STM32F0:STM32F030F4Px description "ARM Cortex-M0 MCU, 16KB flash, 4KB RAM"
+symbol MCU_ST_STM32F0:STM32F030F4Px field Description "ARM Cortex-M0 MCU, 16KB flash, 4KB RAM"
+symbol MCU_ST_STM32F0:STM32F030F4Px field Reference U
+symbol MCU_ST_STM32F0:STM32F030F4Px field Value STM32F030F4Px
+symbol MCU_ST_STM32F0:STM32F030F4Px hash 80f068bea7560eae
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 2 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 3 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 4 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 5 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 6 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 7 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 8 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32F0:STM32F030F4Px units 1
+symbol Regulator_Linear:LDO description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Reference U
+symbol Regulator_Linear:LDO field Value LDO
+symbol Regulator_Linear:LDO hash 689b53487341f293
+symbol Regulator_Linear:LDO pin 1 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:LDO pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO pin 3 unit 1 body 1 name VO type power_out style line
+symbol Regulator_Linear:LDO units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

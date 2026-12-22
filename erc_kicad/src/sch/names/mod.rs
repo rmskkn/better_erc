@@ -19,10 +19,10 @@
 //! Item order inside a sheet follows the file within KiCad's order of item types; KiCad walks a spatial index
 //! there, which only matters where its own result depends on order.
 
-use super::bus::Bus;
 use super::connect::{Driver, Item, NameKind, Priority, Subgraph, resolve_drivers};
 use super::parse::{SchFile, SchLabelKind};
 use super::{Inst, label_netname};
+use erc_model::bus::Bus;
 use std::collections::{BTreeSet, HashMap, HashSet};
 
 mod conn;

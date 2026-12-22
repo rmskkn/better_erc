@@ -117,6 +117,30 @@ pub(super) fn diodes(r: &Reader, kind: Option<DiodeKind>) -> Vec<Channel> {
         .collect()
 }
 
+/// The LEDs inside a connector, by pin names in pairs: a colour or an LED's name with `A` and `K` (`GA`, `GK`), or an
+/// LED's name with `+` and `-` (`LED1+`, `LED1-`). `1A` and `1K` alone are contacts of two rows.
+pub(super) fn jack_leds(r: &Reader) -> Vec<Channel> {
+    const COLOURS: &[&str] = &[
+        "G", "Y", "R", "O", "B", "W", "GRN", "YEL", "GREEN", "YELLOW", "RED", "ORANGE", "BLUE",
+    ];
+    r.terms
+        .iter()
+        .filter_map(|anode| {
+            let name = anode.name.to_uppercase();
+            let (base, end) = [("A", "K"), ("+", "-")]
+                .into_iter()
+                .find_map(|(own, other)| Some((name.strip_suffix(own)?, other)))?;
+            let colour = end == "K" && COLOURS.contains(&base.trim_end_matches('_'));
+            if !colour && !base.contains("LED") {
+                return None;
+            }
+            let partner = format!("{base}{end}");
+            let cathode = r.terms.iter().find(|t| t.name.to_uppercase() == partner)?;
+            Some((Element::Diode, anode.id, cathode.id))
+        })
+        .collect()
+}
+
 /// Several diodes paired by the number or colour in their pin names
 fn by_tags<'t>(anodes: &Tagged<'t>, cathodes: &Tagged<'t>) -> Option<Vec<(&'t Term, &'t Term)>> {
     if anodes.iter().any(|(tag, _)| tag.is_empty()) {

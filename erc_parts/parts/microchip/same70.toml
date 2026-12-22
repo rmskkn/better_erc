@@ -1,0 +1,16 @@
+[docs]
+DS60001527 = "Microchip SAM E70/S70/V70/V71 Family Data Sheet, DS60001527J, 2026"
+
+[[part]]
+name = "SAM E70/S70/V70/V71"
+match = ["ATSAME70*", "ATSAMS70*", "ATSAMV70*", "ATSAMV71*"]
+
+[[part.pin]]
+names = ["PB6", "SWDIO", "TMS"]
+reset = "high_z"
+doc = "DS60001527 table 6-1 p. 30, section 59.2.2 p. 1951"
+
+[[part.pin]]
+names = ["PB7", "SWCLK", "TCK"]
+reset = "high_z"
+doc = "DS60001527 table 6-1 p. 30, section 59.2.2 p. 1951"

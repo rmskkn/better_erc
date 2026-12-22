@@ -1,0 +1,66 @@
+[docs]
+DS00002165B = "Microchip LAN8720A, LAN8720Ai, DS00002165B, 2016"
+
+[[part]]
+name = "LAN8720A"
+match = ["LAN8720A*"]
+
+[[part.pin]]
+names = ["RXER", "PHYAD0"]
+pull = { side = "down", doc = "DS00002165B table 2-1 p. 7" }
+strap = { sets = { phy_address = 0 }, resistor_with_load = true }
+doc = "DS00002165B table 2-1 p. 7, note 2-3 p. 8"
+
+[[part.pin]]
+names = ["RXD0", "MODE0"]
+pull = { side = "up", doc = "DS00002165B table 2-1 p. 7" }
+strap = { resistor_with_load = true }
+doc = "DS00002165B table 2-1 p. 7, note 2-3 p. 8"
+
+[[part.pin]]
+names = ["RXD1", "MODE1"]
+pull = { side = "up", doc = "DS00002165B table 2-1 p. 7" }
+strap = { resistor_with_load = true }
+doc = "DS00002165B table 2-1 p. 7, note 2-3 p. 8"
+
+[[part.pin]]
+names = ["CRS_DV", "MODE2"]
+pull = { side = "up", doc = "DS00002165B table 2-1 p. 8" }
+strap = { resistor_with_load = true }
+doc = "DS00002165B table 2-1 p. 8, note 2-3 p. 8"
+
+[[part.pin]]
+names = ["LED1", "REGOFF"]
+pull = { side = "down", doc = "DS00002165B table 2-2 p. 8" }
+strap = { led_follows = true, resistor_with_load = true }
+doc = "DS00002165B table 2-2 p. 8, section 3.8.1.1 p. 32"
+
+[[part.pin]]
+names = ["LED2", "nINTSEL"]
+pull = { side = "up", doc = "DS00002165B table 2-2 p. 9" }
+strap = { sets = { ref_clk_out = "low" }, led_follows = true, resistor_with_load = true }
+doc = "DS00002165B table 2-2 p. 9, table 3-6 p. 28, section 3.8.1.2 p. 32"
+
+[[part.pin]]
+names = ["XTAL1", "CLKIN"]
+rmii_ref_clk = "in"
+doc = "DS00002165B table 3-6 p. 28, section 3.7.4.1 p. 29"
+
+[[part.pin]]
+names = ["REFCLKO"]
+rmii_ref_clk = "out"
+doc = "DS00002165B table 2-5 p. 10, table 3-6 p. 28"
+
+[[part.required]]
+pins = ["RBIAS"]
+kind = "resistor"
+to = "ground"
+value = { min = 11979.0, typ = 12100.0, max = 12221.0, doc = "DS00002165B table 2-6 p. 11, 1 %" }
+doc = "DS00002165B table 2-6 p. 11"
+
+[[part.required]]
+pins = ["VDDCR"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 1e-6, doc = "DS00002165B table 2-7 p. 11, 1 µF beside 470 pF" }
+doc = "DS00002165B table 2-7 p. 11, 1 µF beside 470 pF"

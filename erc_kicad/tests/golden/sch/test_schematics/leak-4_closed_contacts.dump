@@ -1,0 +1,365 @@
+board leak-4_closed_contacts
+label / local DIV_A at 50.8,113.03 net /DIV_A
+label / local DIV_A at 292.1,87.63 net /DIV_A
+label / local DIV_B at 50.8,120.65 net /DIV_B
+label / local DIV_B at 99.06,113.03 net /DIV_B
+label / local DIV_B at 139.7,52.07 net /DIV_B
+label / local SENSE_1 at 139.7,41.91 net /SENSE_1
+label / local SENSE_1 at 195.58,54.61 net /SENSE_1
+label / local SENSE_1 at 243.84,46.99 net /SENSE_1
+label / local SENSE_2 at 50.8,80.01 net /SENSE_2
+label / local SENSE_2 at 139.7,44.45 net /SENSE_2
+label / local SENSE_2 at 292.1,54.61 net /SENSE_2
+label / local SENSE_3 at 99.06,87.63 net /SENSE_3
+label / local SENSE_3 at 139.7,46.99 net /SENSE_3
+label / local SENSE_3 at 139.7,86.36 net /SENSE_3
+label / local SENSE_4 at 139.7,49.53 net /SENSE_4
+label / local SENSE_4 at 195.58,87.63 net /SENSE_4
+label / local SENSE_4 at 236.22,83.82 net /SENSE_4
+label / local SENSE_6 at 139.7,54.61 net /SENSE_6
+label / local SENSE_6 at 147.32,120.65 net /SENSE_6
+label / local SENSE_6 at 195.58,113.03 net /SENSE_6
+label / power +3V3 at 91.44,48.26 net +3V3
+label / power +3V3 at 99.06,80.01 net +3V3
+label / power +3V3 at 139.7,57.15 net +3V3
+label / power +3V3 at 147.32,113.03 net +3V3
+label / power +3V3 at 195.58,46.99 net +3V3
+label / power +3V3 at 195.58,80.01 net +3V3
+label / power +3V3 at 292.1,46.99 net +3V3
+label / power +5V at 45.72,43.18 net +5V
+label / power +5V at 91.44,43.18 net +5V
+label / power +5V at 292.1,80.01 net +5V
+label / power GND at 45.72,45.72 net GND
+label / power GND at 50.8,87.63 net GND
+label / power GND at 91.44,45.72 net GND
+label / power GND at 99.06,120.65 net GND
+label / power GND at 139.7,59.69 net GND
+label / power GND at 139.7,81.28 net GND
+label / power GND at 195.58,120.65 net GND
+label / power GND at 236.22,81.28 net GND
+label / power GND at 243.84,54.61 net GND
+nc / at 139.7,83.82 pin SW3 2
+nc / at 236.22,86.36 pin SW4 3
+net +3V3 class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net +5V kind power
+net /DIV_A class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net /DIV_A kind named
+net /DIV_B class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net /DIV_B kind named
+net /SENSE_1 class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net /SENSE_1 kind named
+net /SENSE_2 class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net /SENSE_2 kind named
+net /SENSE_3 class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net /SENSE_3 kind named
+net /SENSE_4 class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net /SENSE_4 kind named
+net /SENSE_6 class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net /SENSE_6 kind named
+net GND class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(SW3-NO-Pad2) class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net unconnected-(SW3-NO-Pad2) kind unconnected
+net unconnected-(SW4-NC-Pad3) class = Default @ sch leak-4_closed_contacts.kicad_sch note "effective net class"
+net unconnected-(SW4-NC-Pad3) kind unconnected
+part J1 field Value = PWR @ sch leak-4_closed_contacts.kicad_sch
+part J1 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part J1 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part J1 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part J1 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000003 line 123 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch leak-4_closed_contacts.kicad_sch
+part R1 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part R1 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part R1 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part R1 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000039 line 209 at 195.58,50.8 rot 0
+part R1 value = text 10k @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch leak-4_closed_contacts.kicad_sch
+part R2 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part R2 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part R2 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part R2 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000051 line 241 at 292.1,50.8 rot 0
+part R2 value = text 10k @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch leak-4_closed_contacts.kicad_sch
+part R3 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part R3 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part R3 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part R3 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000063 line 273 at 99.06,83.82 rot 0
+part R3 value = text 10k @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch leak-4_closed_contacts.kicad_sch
+part R4 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part R4 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part R4 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part R4 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000077 line 307 at 195.58,83.82 rot 0
+part R4 value = text 10k @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part R5 field Value = 4k7 @ sch leak-4_closed_contacts.kicad_sch
+part R5 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part R5 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part R5 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part R5 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000091 line 341 at 292.1,83.82 rot 0
+part R5 value = text 4k7 @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part R6 field Value = 4k7 @ sch leak-4_closed_contacts.kicad_sch
+part R6 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part R6 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part R6 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part R6 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000102 line 367 at 99.06,116.84 rot 0
+part R6 value = text 4k7 @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part R7 field Value = 1M @ sch leak-4_closed_contacts.kicad_sch
+part R7 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part R7 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part R7 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part R7 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000108 line 383 at 147.32,116.84 rot 0
+part R7 value = text 1M @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part SW1 field Value = SW_Push_Open @ sch leak-4_closed_contacts.kicad_sch
+part SW1 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part SW1 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW1 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW1 lib Switch:SW_Push_Open sheet / symbol Switch:SW_Push_Open
+part SW1 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000045 line 225 at 243.84,50.8 rot 0
+part SW1 value = text SW_Push_Open @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part SW2 field Value = SW_Push @ sch leak-4_closed_contacts.kicad_sch
+part SW2 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part SW2 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part SW2 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW2 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW2 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW2 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000057 line 257 at 50.8,83.82 rot 0
+part SW2 value = text SW_Push @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part SW3 field Value = SW_Changeover @ sch leak-4_closed_contacts.kicad_sch
+part SW3 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part SW3 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part SW3 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW3 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW3 lib Switch:SW_Changeover sheet / symbol Switch:SW_Changeover
+part SW3 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000069 line 289 at 147.32,83.82 rot 0
+part SW3 value = text SW_Changeover @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part SW4 field Value = SW_Changeover @ sch leak-4_closed_contacts.kicad_sch
+part SW4 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part SW4 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part SW4 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW4 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW4 lib Switch:SW_Changeover sheet / symbol Switch:SW_Changeover
+part SW4 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000083 line 323 at 243.84,83.82 rot 0
+part SW4 value = text SW_Changeover @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part SW5 field Value = SW_Push_Open @ sch leak-4_closed_contacts.kicad_sch
+part SW5 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part SW5 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part SW5 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW5 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW5 lib Switch:SW_Push_Open sheet / symbol Switch:SW_Push_Open
+part SW5 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000097 line 357 at 50.8,116.84 rot 0
+part SW5 value = text SW_Push_Open @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part SW6 field Value = SW_Push_Open @ sch leak-4_closed_contacts.kicad_sch
+part SW6 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part SW6 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part SW6 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW6 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part SW6 lib Switch:SW_Push_Open sheet / symbol Switch:SW_Push_Open
+part SW6 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000114 line 399 at 195.58,116.84 rot 0
+part SW6 value = text SW_Push_Open @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part U1 field Value = STM32F030F4P6 @ sch leak-4_closed_contacts.kicad_sch
+part U1 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part U1 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part U1 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part U1 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part U1 lib MCU_ST_STM32F0:STM32F030F4Px sheet / symbol MCU_ST_STM32F0:STM32F030F4Px
+part U1 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000020 line 175 at 147.32,50.8 rot 0
+part U1 value = text STM32F030F4P6 @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+part U2 field Value = LDO_3V3 @ sch leak-4_closed_contacts.kicad_sch
+part U2 flag dnp = no @ sch leak-4_closed_contacts.kicad_sch
+part U2 flag exclude_from_sim = no @ sch leak-4_closed_contacts.kicad_sch
+part U2 flag in_bom = yes @ sch leak-4_closed_contacts.kicad_sch
+part U2 flag on_board = yes @ sch leak-4_closed_contacts.kicad_sch
+part U2 lib Regulator_Linear:LDO sheet / symbol Regulator_Linear:LDO
+part U2 unit 1 sheet / uuid 4ea40000-0000-4000-8000-000000000010 line 145 at 99.06,50.8 rot 0
+part U2 value = text LDO_3V3 @ sch leak-4_closed_contacts.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R1 2 name "" unit 1 net /SENSE_1
+pin R1 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R2 2 name "" unit 1 net /SENSE_2
+pin R2 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R3 2 name "" unit 1 net /SENSE_3
+pin R3 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R4 2 name "" unit 1 net /SENSE_4
+pin R4 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R5 1 name "" unit 1 net +5V
+pin R5 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R5 2 name "" unit 1 net /DIV_A
+pin R5 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R6 1 name "" unit 1 net /DIV_B
+pin R6 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin R7 2 name "" unit 1 net /SENSE_6
+pin R7 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW1 1 name 1 unit 1 net /SENSE_1
+pin SW1 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW1 2 name 2 unit 1 net GND
+pin SW1 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW2 1 name 1 unit 1 net /SENSE_2
+pin SW2 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW2 2 name 2 unit 1 net GND
+pin SW2 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW3 1 name COM unit 1 net GND
+pin SW3 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW3 2 name NO unit 1 nc net unconnected-(SW3-NO-Pad2)
+pin SW3 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW3 3 name NC unit 1 net /SENSE_3
+pin SW3 3 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW4 1 name COM unit 1 net GND
+pin SW4 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW4 2 name NO unit 1 net /SENSE_4
+pin SW4 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW4 3 name NC unit 1 nc net unconnected-(SW4-NC-Pad3)
+pin SW4 3 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW5 1 name 1 unit 1 net /DIV_A
+pin SW5 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW5 2 name 2 unit 1 net /DIV_B
+pin SW5 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW6 1 name 1 unit 1 net /SENSE_6
+pin SW6 1 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin SW6 2 name 2 unit 1 net GND
+pin SW6 2 type = passive @ sch leak-4_closed_contacts.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch leak-4_closed_contacts.kicad_sch
+pin U1 2 name PA0 unit 1 net /SENSE_1
+pin U1 2 type = bidirectional @ sch leak-4_closed_contacts.kicad_sch
+pin U1 3 name PA1 unit 1 net /SENSE_2
+pin U1 3 type = bidirectional @ sch leak-4_closed_contacts.kicad_sch
+pin U1 4 name PA2 unit 1 net /SENSE_3
+pin U1 4 type = bidirectional @ sch leak-4_closed_contacts.kicad_sch
+pin U1 5 name PA3 unit 1 net /SENSE_4
+pin U1 5 type = bidirectional @ sch leak-4_closed_contacts.kicad_sch
+pin U1 6 name PA4 unit 1 net /DIV_B
+pin U1 6 type = bidirectional @ sch leak-4_closed_contacts.kicad_sch
+pin U1 7 name PA5 unit 1 net /SENSE_6
+pin U1 7 type = bidirectional @ sch leak-4_closed_contacts.kicad_sch
+pin U1 8 name VSS unit 1 net GND
+pin U1 8 type = power_in @ sch leak-4_closed_contacts.kicad_sch
+pin U2 1 name VI unit 1 net +5V
+pin U2 1 type = power_in @ sch leak-4_closed_contacts.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch leak-4_closed_contacts.kicad_sch
+pin U2 3 name VO unit 1 net +3V3
+pin U2 3 type = power_out @ sch leak-4_closed_contacts.kicad_sch
+sheet / name "" file leak-4_closed_contacts.kicad_sch uuid /
+source file leak-4_closed_contacts.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 9d5a102eadbd54ad
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST_STM32F0:STM32F030F4Px description "ARM Cortex-M0 MCU, 16KB flash, 4KB RAM"
+symbol MCU_ST_STM32F0:STM32F030F4Px field Description "ARM Cortex-M0 MCU, 16KB flash, 4KB RAM"
+symbol MCU_ST_STM32F0:STM32F030F4Px field Reference U
+symbol MCU_ST_STM32F0:STM32F030F4Px field Value STM32F030F4Px
+symbol MCU_ST_STM32F0:STM32F030F4Px hash 80f068bea7560eae
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 2 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 3 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 4 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 5 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 6 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 7 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 8 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32F0:STM32F030F4Px units 1
+symbol Regulator_Linear:LDO description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Reference U
+symbol Regulator_Linear:LDO field Value LDO
+symbol Regulator_Linear:LDO hash 689b53487341f293
+symbol Regulator_Linear:LDO pin 1 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:LDO pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO pin 3 unit 1 body 1 name VO type power_out style line
+symbol Regulator_Linear:LDO units 1
+symbol Switch:SW_Changeover description "Snap-action changeover switch"
+symbol Switch:SW_Changeover field Description "Snap-action changeover switch"
+symbol Switch:SW_Changeover field Reference SW
+symbol Switch:SW_Changeover field Value SW_Changeover
+symbol Switch:SW_Changeover hash 24b22ef77ae923ea
+symbol Switch:SW_Changeover pin 1 unit 1 body 1 name COM type passive style line
+symbol Switch:SW_Changeover pin 2 unit 1 body 1 name NO type passive style line
+symbol Switch:SW_Changeover pin 3 unit 1 body 1 name NC type passive style line
+symbol Switch:SW_Changeover units 1
+symbol Switch:SW_Push description "Push button switch, generic, two pins"
+symbol Switch:SW_Push field Description "Push button switch, generic, two pins"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash b034fc69a532597f
+symbol Switch:SW_Push pin 1 unit 1 body 1 name 1 type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name 2 type passive style line
+symbol Switch:SW_Push units 1
+symbol Switch:SW_Push_Open description "Push button switch, push-to-open, generic, two pins"
+symbol Switch:SW_Push_Open field Description "Push button switch, push-to-open, generic, two pins"
+symbol Switch:SW_Push_Open field Reference SW
+symbol Switch:SW_Push_Open field Value SW_Push_Open
+symbol Switch:SW_Push_Open hash 4194cdd62e6422d9
+symbol Switch:SW_Push_Open pin 1 unit 1 body 1 name 1 type passive style line
+symbol Switch:SW_Push_Open pin 2 unit 1 body 1 name 2 type passive style line
+symbol Switch:SW_Push_Open units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

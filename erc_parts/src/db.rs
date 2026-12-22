@@ -49,10 +49,34 @@ const fn key(key: &'static str, unit: &'static str, bound: Bound, doc: &'static 
 /// Every figure key, sorted
 pub const FIGURES: &[FigureKey] = &[
     key(
+        "adc_in_max",
+        "V",
+        Bound::Max,
+        "the absolute maximum of an MCU pin that its ADC reads, which can be lower than that of the digital input",
+    ),
+    key(
+        "adc_sample_cap",
+        "F",
+        Bound::Any,
+        "the sampling capacitance of an MCU's ADC",
+    ),
+    key(
+        "adc_source_ohms",
+        "Ω",
+        Bound::Max,
+        "the highest source resistance an MCU's ADC converts at 12 bits, with its longest sampling time",
+    ),
+    key(
         "cap_load",
         "F",
         Bound::Any,
         "a crystal's specified load capacitance CL",
+    ),
+    key(
+        "cap_load_max",
+        "F",
+        Bound::Max,
+        "the load capacitance an amplifier's output is stable with",
     ),
     key(
         "clamp_current",
@@ -91,6 +115,36 @@ pub const FIGURES: &[FigureKey] = &[
         "a linear regulator's dropout at its full load",
     ),
     key(
+        "duty_max",
+        "",
+        Bound::Max,
+        "the highest duty cycle a converter reaches, as a fraction",
+    ),
+    key(
+        "feedback_bias",
+        "A",
+        Bound::Any,
+        "the current into a regulator's feedback pin",
+    ),
+    key(
+        "feedback_bottom",
+        "Ω",
+        Bound::Any,
+        "the recommended resistor from the feedback pin to ground",
+    ),
+    key(
+        "feedback_top",
+        "Ω",
+        Bound::Any,
+        "the recommended resistor from the output to the feedback pin",
+    ),
+    key(
+        "forward_current_max",
+        "A",
+        Bound::Max,
+        "the continuous or average forward current a diode or LED is rated for",
+    ),
+    key(
         "forward_voltage",
         "V",
         Bound::Any,
@@ -109,10 +163,40 @@ pub const FIGURES: &[FigureKey] = &[
         "the crystal frequencies an oscillator takes",
     ),
     key(
+        "frequency_resistor",
+        "Hz·Ω",
+        Bound::Any,
+        "the switching frequency times the resistor that sets it",
+    ),
+    key(
+        "gain",
+        "",
+        Bound::Any,
+        "a fixed-gain amplifier's gain, volts per volt",
+    ),
+    key(
+        "inductance",
+        "H",
+        Bound::Any,
+        "the recommended inductor of a converter",
+    ),
+    key(
         "iout_max",
         "A",
         Bound::Max,
         "the output current a regulator or switch is rated for",
+    ),
+    key(
+        "on_time_min",
+        "s",
+        Bound::Any,
+        "the shortest on-time of a converter's switch",
+    ),
+    key(
+        "out_headroom",
+        "V",
+        Bound::Max,
+        "how far below its positive supply an amplifier's output stops",
     ),
     key(
         "output_cap",
@@ -121,16 +205,88 @@ pub const FIGURES: &[FigureKey] = &[
         "the output capacitance a regulator is stable with",
     ),
     key(
+        "output_esr",
+        "Ω",
+        Bound::Any,
+        "the series resistance the output capacitor of a regulator needs or allows",
+    ),
+    key(
+        "phy_address_reserved",
+        "",
+        Bound::Any,
+        "an MDIO address that an Ethernet PHY gives a special meaning when strapped to it",
+    ),
+    key(
+        "power_max",
+        "W",
+        Bound::Max,
+        "the power a zener is rated to dissipate at 25 °C",
+    ),
+    key(
         "rds_on_vgs",
         "V",
         Bound::Min,
         "the lowest gate voltage the on-resistance is specified at",
     ),
     key(
+        "receiver_threshold",
+        "V",
+        Bound::Max,
+        "the differential voltage above which a bus receiver certainly reads high",
+    ),
+    key(
+        "ref_ohms",
+        "Ω",
+        Bound::Any,
+        "the resistance between an amplifier's reference pin and each of its inputs",
+    ),
+    key(
+        "ref_source_ohms",
+        "Ω",
+        Bound::Max,
+        "the highest source resistance the datasheet allows at an amplifier's reference pin",
+    ),
+    key(
+        "reverse_voltage_max",
+        "V",
+        Bound::Max,
+        "the reverse voltage a diode or LED is rated for",
+    ),
+    key(
+        "ripple_ratio",
+        "",
+        Bound::Any,
+        "the recommended inductor ripple current as a fraction of the rated output current",
+    ),
+    key(
         "standoff",
         "V",
         Bound::Max,
         "a TVS's reverse stand-off (working) voltage",
+    ),
+    key(
+        "ts_resistor",
+        "Ω",
+        Bound::Any,
+        "the fixed resistor to ground that replaces the thermistor on a charger's temperature input",
+    ),
+    key(
+        "usb_pull_up",
+        "Ω",
+        Bound::Any,
+        "the external D+ pull-up a USB 2.0 device asks for, 0 when it has one built in",
+    ),
+    key(
+        "usb_series_resistor",
+        "Ω",
+        Bound::Any,
+        "the resistor a USB 2.0 transceiver asks for in series with D+ and D-, 0 when it needs none",
+    ),
+    key(
+        "uvlo",
+        "V",
+        Bound::Max,
+        "the falling input voltage at which a converter's undervoltage lockout turns it off",
     ),
     key(
         "vds_max",
@@ -159,6 +315,12 @@ pub const FIGURES: &[FigureKey] = &[
         "the absolute maximum of the supply input",
     ),
     key("vout", "V", Bound::Any, "a fixed regulator's output"),
+    key(
+        "zener_voltage",
+        "V",
+        Bound::Any,
+        "a zener's voltage at its test current",
+    ),
 ];
 
 /// A mistake in a part file: the entry it is in is not used

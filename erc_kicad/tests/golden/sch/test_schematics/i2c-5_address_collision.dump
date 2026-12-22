@@ -1,0 +1,771 @@
+board i2c-5_address_collision
+label / local ADDR_SEL at 182.88,38.1 net /ADDR_SEL
+label / local ADDR_SEL at 284.48,33.02 net /ADDR_SEL
+label / local BUS_EN at 233.68,88.9 net /BUS_EN
+label / local BUS_EN at 284.48,50.8 net /BUS_EN
+label / local SCL_A at 25.4,201.93 net /SCL_A
+label / local SCL_A at 30.48,33.02 net /SCL_A
+label / local SCL_A at 81.28,33.02 net /SCL_A
+label / local SCL_A at 132.08,33.02 net /SCL_A
+label / local SCL_A at 182.88,33.02 net /SCL_A
+label / local SCL_A at 284.48,35.56 net /SCL_A
+label / local SCL_B at 30.48,86.36 net /SCL_B
+label / local SCL_B at 58.42,201.93 net /SCL_B
+label / local SCL_B at 81.28,96.52 net /SCL_B
+label / local SCL_B at 284.48,40.64 net /SCL_B
+label / local SCL_B1 at 81.28,91.44 net /SCL_B1
+label / local SCL_B1 at 91.44,201.93 net /SCL_B1
+label / local SCL_B1 at 132.08,88.9 net /SCL_B1
+label / local SCL_C at 124.46,201.93 net /SCL_C
+label / local SCL_C at 182.88,86.36 net /SCL_C
+label / local SCL_C at 233.68,96.52 net /SCL_C
+label / local SCL_C at 284.48,45.72 net /SCL_C
+label / local SCL_C1 at 157.48,201.93 net /SCL_C1
+label / local SCL_C1 at 233.68,91.44 net /SCL_C1
+label / local SCL_C1 at 284.48,88.9 net /SCL_C1
+label / local SCL_D at 30.48,139.7 net /SCL_D
+label / local SCL_D at 81.28,139.7 net /SCL_D
+label / local SCL_D at 190.5,201.93 net /SCL_D
+label / local SCL_D at 284.48,53.34 net /SCL_D
+label / local SDA_A at 30.48,35.56 net /SDA_A
+label / local SDA_A at 41.91,201.93 net /SDA_A
+label / local SDA_A at 81.28,35.56 net /SDA_A
+label / local SDA_A at 132.08,35.56 net /SDA_A
+label / local SDA_A at 182.88,35.56 net /SDA_A
+label / local SDA_A at 284.48,38.1 net /SDA_A
+label / local SDA_B at 30.48,88.9 net /SDA_B
+label / local SDA_B at 74.93,201.93 net /SDA_B
+label / local SDA_B at 81.28,99.06 net /SDA_B
+label / local SDA_B at 284.48,43.18 net /SDA_B
+label / local SDA_B1 at 81.28,93.98 net /SDA_B1
+label / local SDA_B1 at 107.95,201.93 net /SDA_B1
+label / local SDA_B1 at 132.08,91.44 net /SDA_B1
+label / local SDA_C at 140.97,201.93 net /SDA_C
+label / local SDA_C at 182.88,88.9 net /SDA_C
+label / local SDA_C at 233.68,99.06 net /SDA_C
+label / local SDA_C at 284.48,48.26 net /SDA_C
+label / local SDA_C1 at 173.99,201.93 net /SDA_C1
+label / local SDA_C1 at 233.68,93.98 net /SDA_C1
+label / local SDA_C1 at 284.48,91.44 net /SDA_C1
+label / local SDA_D at 30.48,142.24 net /SDA_D
+label / local SDA_D at 81.28,142.24 net /SDA_D
+label / local SDA_D at 207.01,201.93 net /SDA_D
+label / local SDA_D at 284.48,55.88 net /SDA_D
+label / power +1V8 at 78.74,81.28 net +1V8
+label / power +1V8 at 91.44,189.23 net +1V8
+label / power +1V8 at 107.95,189.23 net +1V8
+label / power +1V8 at 129.54,81.28 net +1V8
+label / power +1V8 at 157.48,189.23 net +1V8
+label / power +1V8 at 173.99,189.23 net +1V8
+label / power +1V8 at 231.14,81.28 net +1V8
+label / power +1V8 at 281.94,81.28 net +1V8
+label / power +3V3 at 25.4,189.23 net +3V3
+label / power +3V3 at 27.94,27.94 net +3V3
+label / power +3V3 at 27.94,81.28 net +3V3
+label / power +3V3 at 27.94,134.62 net +3V3
+label / power +3V3 at 41.91,189.23 net +3V3
+label / power +3V3 at 58.42,189.23 net +3V3
+label / power +3V3 at 73.66,83.82 net +3V3
+label / power +3V3 at 74.93,189.23 net +3V3
+label / power +3V3 at 78.74,27.94 net +3V3
+label / power +3V3 at 78.74,88.9 net +3V3
+label / power +3V3 at 78.74,134.62 net +3V3
+label / power +3V3 at 124.46,38.1 net +3V3
+label / power +3V3 at 124.46,83.82 net +3V3
+label / power +3V3 at 124.46,189.23 net +3V3
+label / power +3V3 at 129.54,27.94 net +3V3
+label / power +3V3 at 140.97,189.23 net +3V3
+label / power +3V3 at 180.34,27.94 net +3V3
+label / power +3V3 at 180.34,81.28 net +3V3
+label / power +3V3 at 190.5,189.23 net +3V3
+label / power +3V3 at 207.01,189.23 net +3V3
+label / power +3V3 at 226.06,83.82 net +3V3
+label / power +3V3 at 276.86,83.82 net +3V3
+label / power +3V3 at 281.94,27.94 net +3V3
+label / power GND at 17.78,40.64 net GND
+label / power GND at 17.78,93.98 net GND
+label / power GND at 17.78,147.32 net GND
+label / power GND at 17.78,154.94 net GND
+label / power GND at 22.86,30.48 net GND
+label / power GND at 22.86,38.1 net GND
+label / power GND at 22.86,83.82 net GND
+label / power GND at 22.86,91.44 net GND
+label / power GND at 22.86,137.16 net GND
+label / power GND at 22.86,144.78 net GND
+label / power GND at 22.86,152.4 net GND
+label / power GND at 27.94,96.52 net GND
+label / power GND at 27.94,149.86 net GND
+label / power GND at 27.94,157.48 net GND
+label / power GND at 68.58,40.64 net GND
+label / power GND at 68.58,86.36 net GND
+label / power GND at 68.58,147.32 net GND
+label / power GND at 73.66,30.48 net GND
+label / power GND at 73.66,38.1 net GND
+label / power GND at 73.66,137.16 net GND
+label / power GND at 73.66,144.78 net GND
+label / power GND at 78.74,149.86 net GND
+label / power GND at 119.38,40.64 net GND
+label / power GND at 119.38,86.36 net GND
+label / power GND at 119.38,93.98 net GND
+label / power GND at 124.46,30.48 net GND
+label / power GND at 170.18,40.64 net GND
+label / power GND at 170.18,93.98 net GND
+label / power GND at 175.26,30.48 net GND
+label / power GND at 175.26,83.82 net GND
+label / power GND at 175.26,91.44 net GND
+label / power GND at 180.34,96.52 net GND
+label / power GND at 220.98,86.36 net GND
+label / power GND at 271.78,86.36 net GND
+label / power GND at 271.78,93.98 net GND
+label / power GND at 276.86,30.48 net GND
+nc / at 83.82,152.4 pin U8 5
+nc / at 83.82,154.94 pin U8 4
+nc / at 83.82,157.48 pin U8 7
+nc / at 83.82,160.02 pin U8 6
+nc / at 83.82,162.56 pin U8 9
+nc / at 83.82,165.1 pin U8 8
+nc / at 287.02,58.42 pin U9 13
+nc / at 287.02,60.96 pin U9 14
+net +1V8 class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net +1V8 kind power
+net +3V3 class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net +3V3 kind power
+net /ADDR_SEL class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /ADDR_SEL kind named
+net /BUS_EN class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /BUS_EN kind named
+net /SCL_A class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SCL_A kind named
+net /SCL_B class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SCL_B kind named
+net /SCL_B1 class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SCL_B1 kind named
+net /SCL_C class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SCL_C kind named
+net /SCL_C1 class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SCL_C1 kind named
+net /SCL_D class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SCL_D kind named
+net /SDA_A class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SDA_A kind named
+net /SDA_B class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SDA_B kind named
+net /SDA_B1 class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SDA_B1 kind named
+net /SDA_C class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SDA_C kind named
+net /SDA_C1 class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SDA_C1 kind named
+net /SDA_D class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net /SDA_D kind named
+net GND class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U8-SC0-Pad5) class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net unconnected-(U8-SC0-Pad5) kind unconnected
+net unconnected-(U8-SC1-Pad7) class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net unconnected-(U8-SC1-Pad7) kind unconnected
+net unconnected-(U8-SC2-Pad9) class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net unconnected-(U8-SC2-Pad9) kind unconnected
+net unconnected-(U8-SD0-Pad4) class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net unconnected-(U8-SD0-Pad4) kind unconnected
+net unconnected-(U8-SD1-Pad6) class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net unconnected-(U8-SD1-Pad6) kind unconnected
+net unconnected-(U8-SD2-Pad8) class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net unconnected-(U8-SD2-Pad8) kind unconnected
+net unconnected-(U9-PA10-Pad13) class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net unconnected-(U9-PA10-Pad13) kind unconnected
+net unconnected-(U9-PA11-Pad14) class = Default @ sch i2c-5_address_collision.kicad_sch note "effective net class"
+net unconnected-(U9-PA11-Pad14) kind unconnected
+part R1 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R1 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R1 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R1 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R1 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000374 line 894 at 25.4,195.58 rot 0
+part R1 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R2 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R2 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R2 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R2 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R2 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000382 line 912 at 41.91,195.58 rot 0
+part R2 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R3 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R3 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R3 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R3 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R3 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000390 line 930 at 58.42,195.58 rot 0
+part R3 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R4 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R4 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R4 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R4 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R4 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000398 line 948 at 74.93,195.58 rot 0
+part R4 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R5 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R5 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R5 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R5 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R5 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000406 line 966 at 91.44,195.58 rot 0
+part R5 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R6 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R6 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R6 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R6 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R6 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000414 line 984 at 107.95,195.58 rot 0
+part R6 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R7 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R7 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R7 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R7 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R7 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000422 line 1002 at 124.46,195.58 rot 0
+part R7 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R8 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R8 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R8 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R8 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R8 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000430 line 1020 at 140.97,195.58 rot 0
+part R8 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R9 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R9 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R9 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R9 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R9 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000438 line 1038 at 157.48,195.58 rot 0
+part R9 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R10 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R10 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R10 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R10 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R10 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000446 line 1056 at 173.99,195.58 rot 0
+part R10 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R11 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R11 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R11 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R11 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R11 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000454 line 1074 at 190.5,195.58 rot 0
+part R11 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part R12 field Value = 4.7k @ sch i2c-5_address_collision.kicad_sch
+part R12 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part R12 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part R12 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part R12 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000462 line 1092 at 207.01,195.58 rot 0
+part R12 value = text 4.7k @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U1 field Value = INA226 @ sch i2c-5_address_collision.kicad_sch
+part U1 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U1 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U1 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U1 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U1 lib Sensor_Fixture:INA226 sheet / symbol Sensor_Fixture:INA226
+part U1 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000002 line 182 at 40.64,35.56 rot 0
+part U1 value = text INA226 @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U2 field Value = INA226 @ sch i2c-5_address_collision.kicad_sch
+part U2 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U2 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U2 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U2 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U2 lib Sensor_Fixture:INA226 sheet / symbol Sensor_Fixture:INA226
+part U2 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000025 line 230 at 91.44,35.56 rot 0
+part U2 value = text INA226 @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U3 field Value = INA226 @ sch i2c-5_address_collision.kicad_sch
+part U3 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U3 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U3 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U3 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U3 lib Sensor_Fixture:INA226 sheet / symbol Sensor_Fixture:INA226
+part U3 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000048 line 278 at 142.24,35.56 rot 0
+part U3 value = text INA226 @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U4 field Value = INA226 @ sch i2c-5_address_collision.kicad_sch
+part U4 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U4 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U4 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U4 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U4 lib Sensor_Fixture:INA226 sheet / symbol Sensor_Fixture:INA226
+part U4 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000071 line 326 at 193.04,35.56 rot 0
+part U4 value = text INA226 @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U5 field Value = TCA9535 @ sch i2c-5_address_collision.kicad_sch
+part U5 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U5 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U5 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U5 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U5 lib Interface_Expansion:TCA9535 sheet / symbol Interface_Expansion:TCA9535
+part U5 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000137 line 427 at 40.64,88.9 rot 0
+part U5 value = text TCA9535 @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U6 field Value = TCA6408A @ sch i2c-5_address_collision.kicad_sch
+part U6 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U6 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U6 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U6 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U6 lib Interface_Expansion:TCA6408A sheet / symbol Interface_Expansion:TCA6408A
+part U6 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000193 line 538 at 142.24,88.9 rot 0
+part U6 value = text TCA6408A @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U7 field Value = PCA9685 @ sch i2c-5_address_collision.kicad_sch
+part U7 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U7 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U7 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U7 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U7 lib Driver_Fixture:PCA9685 sheet / symbol Driver_Fixture:PCA9685
+part U7 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000296 line 741 at 40.64,142.24 rot 0
+part U7 value = text PCA9685 @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U8 field Value = TCA9548A @ sch i2c-5_address_collision.kicad_sch
+part U8 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U8 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U8 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U8 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U8 lib Interface_Expansion:TCA9548A sheet / symbol Interface_Expansion:TCA9548A
+part U8 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000335 line 825 at 91.44,142.24 rot 0
+part U8 value = text TCA9548A @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U9 field Value = MCU_IO12 @ sch i2c-5_address_collision.kicad_sch
+part U9 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U9 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U9 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U9 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U9 lib MCU_Fixture:MCU_IO12 sheet / symbol MCU_Fixture:MCU_IO12
+part U9 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000093 line 368 at 294.64,35.56 rot 0
+part U9 value = text MCU_IO12 @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U10 field Value = PCA9306_Test @ sch i2c-5_address_collision.kicad_sch
+part U10 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U10 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U10 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U10 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U10 lib Logic_LevelTranslator:PCA9306_Test sheet / symbol Logic_LevelTranslator:PCA9306_Test
+part U10 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000164 line 484 at 91.44,88.9 rot 0
+part U10 value = text PCA9306_Test @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U11 field Value = PCA9306_Test @ sch i2c-5_address_collision.kicad_sch
+part U11 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U11 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U11 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U11 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U11 lib Logic_LevelTranslator:PCA9306_Test sheet / symbol Logic_LevelTranslator:PCA9306_Test
+part U11 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000244 line 644 at 243.84,88.9 rot 0
+part U11 value = text PCA9306_Test @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U12 field Value = TCA9535 @ sch i2c-5_address_collision.kicad_sch
+part U12 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U12 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U12 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U12 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U12 lib Interface_Expansion:TCA9535 sheet / symbol Interface_Expansion:TCA9535
+part U12 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000217 line 587 at 193.04,88.9 rot 0
+part U12 value = text TCA9535 @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+part U13 field Value = TCA6408A @ sch i2c-5_address_collision.kicad_sch
+part U13 flag dnp = no @ sch i2c-5_address_collision.kicad_sch
+part U13 flag exclude_from_sim = no @ sch i2c-5_address_collision.kicad_sch
+part U13 flag in_bom = yes @ sch i2c-5_address_collision.kicad_sch
+part U13 flag on_board = yes @ sch i2c-5_address_collision.kicad_sch
+part U13 lib Interface_Expansion:TCA6408A sheet / symbol Interface_Expansion:TCA6408A
+part U13 unit 1 sheet / uuid 225016d6-0000-4000-8000-000000000272 line 692 at 294.64,88.9 rot 0
+part U13 value = text TCA6408A @ sch i2c-5_address_collision.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R1 2 name "" unit 1 net /SCL_A
+pin R1 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R2 2 name "" unit 1 net /SDA_A
+pin R2 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R3 2 name "" unit 1 net /SCL_B
+pin R3 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R4 2 name "" unit 1 net /SDA_B
+pin R4 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R5 1 name "" unit 1 net +1V8
+pin R5 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R5 2 name "" unit 1 net /SCL_B1
+pin R5 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R6 1 name "" unit 1 net +1V8
+pin R6 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R6 2 name "" unit 1 net /SDA_B1
+pin R6 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R7 2 name "" unit 1 net /SCL_C
+pin R7 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R8 2 name "" unit 1 net /SDA_C
+pin R8 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R9 1 name "" unit 1 net +1V8
+pin R9 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R9 2 name "" unit 1 net /SCL_C1
+pin R9 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R10 1 name "" unit 1 net +1V8
+pin R10 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R10 2 name "" unit 1 net /SDA_C1
+pin R10 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R11 1 name "" unit 1 net +3V3
+pin R11 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R11 2 name "" unit 1 net /SCL_D
+pin R11 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R12 1 name "" unit 1 net +3V3
+pin R12 1 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin R12 2 name "" unit 1 net /SDA_D
+pin R12 2 type = passive @ sch i2c-5_address_collision.kicad_sch
+pin U1 1 name A1 unit 1 net GND
+pin U1 1 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U1 2 name A0 unit 1 net GND
+pin U1 2 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U1 4 name SDA unit 1 net /SDA_A
+pin U1 4 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U1 5 name SCL unit 1 net /SCL_A
+pin U1 5 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U1 6 name VS unit 1 net +3V3
+pin U1 6 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U1 7 name GND unit 1 net GND
+pin U1 7 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U2 1 name A1 unit 1 net GND
+pin U2 1 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U2 2 name A0 unit 1 net GND
+pin U2 2 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U2 4 name SDA unit 1 net /SDA_A
+pin U2 4 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U2 5 name SCL unit 1 net /SCL_A
+pin U2 5 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U2 6 name VS unit 1 net +3V3
+pin U2 6 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U2 7 name GND unit 1 net GND
+pin U2 7 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U3 1 name A1 unit 1 net GND
+pin U3 1 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U3 2 name A0 unit 1 net +3V3
+pin U3 2 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U3 4 name SDA unit 1 net /SDA_A
+pin U3 4 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U3 5 name SCL unit 1 net /SCL_A
+pin U3 5 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U3 6 name VS unit 1 net +3V3
+pin U3 6 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U3 7 name GND unit 1 net GND
+pin U3 7 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U4 1 name A1 unit 1 net GND
+pin U4 1 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U4 2 name A0 unit 1 net /ADDR_SEL
+pin U4 2 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U4 4 name SDA unit 1 net /SDA_A
+pin U4 4 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U4 5 name SCL unit 1 net /SCL_A
+pin U4 5 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U4 6 name VS unit 1 net +3V3
+pin U4 6 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U4 7 name GND unit 1 net GND
+pin U4 7 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U5 2 name A1 unit 1 net GND
+pin U5 2 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U5 3 name A2 unit 1 net GND
+pin U5 3 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U5 12 name GND unit 1 net GND
+pin U5 12 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U5 21 name A0 unit 1 net GND
+pin U5 21 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U5 22 name SCL unit 1 net /SCL_B
+pin U5 22 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U5 23 name SDA unit 1 net /SDA_B
+pin U5 23 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U5 24 name VCC unit 1 net +3V3
+pin U5 24 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U6 1 name VCCI unit 1 net +1V8
+pin U6 1 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U6 2 name ADDR unit 1 net GND
+pin U6 2 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U6 8 name GND unit 1 net GND
+pin U6 8 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U6 14 name SCL unit 1 net /SCL_B1
+pin U6 14 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U6 15 name SDA unit 1 net /SDA_B1
+pin U6 15 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U6 16 name VCCP unit 1 net +3V3
+pin U6 16 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U7 1 name A0 unit 1 net GND
+pin U7 1 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U7 2 name A1 unit 1 net GND
+pin U7 2 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U7 3 name A2 unit 1 net GND
+pin U7 3 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U7 4 name A3 unit 1 net GND
+pin U7 4 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U7 5 name A4 unit 1 net GND
+pin U7 5 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U7 14 name VSS unit 1 net GND
+pin U7 14 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U7 24 name A5 unit 1 net GND
+pin U7 24 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U7 26 name SCL unit 1 net /SCL_D
+pin U7 26 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U7 27 name SDA unit 1 net /SDA_D
+pin U7 27 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U7 28 name VDD unit 1 net +3V3
+pin U7 28 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U8 1 name A0 unit 1 net GND
+pin U8 1 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U8 2 name A1 unit 1 net GND
+pin U8 2 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U8 4 name SD0 unit 1 nc net unconnected-(U8-SD0-Pad4)
+pin U8 4 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U8 5 name SC0 unit 1 nc net unconnected-(U8-SC0-Pad5)
+pin U8 5 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U8 6 name SD1 unit 1 nc net unconnected-(U8-SD1-Pad6)
+pin U8 6 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U8 7 name SC1 unit 1 nc net unconnected-(U8-SC1-Pad7)
+pin U8 7 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U8 8 name SD2 unit 1 nc net unconnected-(U8-SD2-Pad8)
+pin U8 8 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U8 9 name SC2 unit 1 nc net unconnected-(U8-SC2-Pad9)
+pin U8 9 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U8 12 name GND unit 1 net GND
+pin U8 12 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U8 21 name A2 unit 1 net GND
+pin U8 21 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U8 22 name SCL unit 1 net /SCL_D
+pin U8 22 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U8 23 name SDA unit 1 net /SDA_D
+pin U8 23 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U8 24 name VCC unit 1 net +3V3
+pin U8 24 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U9 2 name VSS unit 1 net GND
+pin U9 2 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U9 3 name PA0 unit 1 net /ADDR_SEL
+pin U9 3 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 4 name PA1 unit 1 net /SCL_A
+pin U9 4 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 5 name PA2 unit 1 net /SDA_A
+pin U9 5 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 6 name PA3 unit 1 net /SCL_B
+pin U9 6 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 7 name PA4 unit 1 net /SDA_B
+pin U9 7 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 8 name PA5 unit 1 net /SCL_C
+pin U9 8 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 9 name PA6 unit 1 net /SDA_C
+pin U9 9 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 10 name PA7 unit 1 net /BUS_EN
+pin U9 10 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 11 name PA8 unit 1 net /SCL_D
+pin U9 11 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 12 name PA9 unit 1 net /SDA_D
+pin U9 12 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 13 name PA10 unit 1 nc net unconnected-(U9-PA10-Pad13)
+pin U9 13 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U9 14 name PA11 unit 1 nc net unconnected-(U9-PA11-Pad14)
+pin U9 14 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U10 1 name GND unit 1 net GND
+pin U10 1 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U10 2 name VREF1 unit 1 net +1V8
+pin U10 2 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U10 3 name SCL1 unit 1 net /SCL_B1
+pin U10 3 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U10 4 name SDA1 unit 1 net /SDA_B1
+pin U10 4 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U10 5 name SDA2 unit 1 net /SDA_B
+pin U10 5 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U10 6 name SCL2 unit 1 net /SCL_B
+pin U10 6 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U10 7 name VREF2 unit 1 net +3V3
+pin U10 7 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U10 8 name EN unit 1 net +3V3
+pin U10 8 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U11 1 name GND unit 1 net GND
+pin U11 1 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U11 2 name VREF1 unit 1 net +1V8
+pin U11 2 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U11 3 name SCL1 unit 1 net /SCL_C1
+pin U11 3 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U11 4 name SDA1 unit 1 net /SDA_C1
+pin U11 4 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U11 5 name SDA2 unit 1 net /SDA_C
+pin U11 5 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U11 6 name SCL2 unit 1 net /SCL_C
+pin U11 6 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U11 7 name VREF2 unit 1 net +3V3
+pin U11 7 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U11 8 name EN unit 1 net /BUS_EN
+pin U11 8 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U12 2 name A1 unit 1 net GND
+pin U12 2 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U12 3 name A2 unit 1 net GND
+pin U12 3 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U12 12 name GND unit 1 net GND
+pin U12 12 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U12 21 name A0 unit 1 net GND
+pin U12 21 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U12 22 name SCL unit 1 net /SCL_C
+pin U12 22 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U12 23 name SDA unit 1 net /SDA_C
+pin U12 23 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U12 24 name VCC unit 1 net +3V3
+pin U12 24 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U13 1 name VCCI unit 1 net +1V8
+pin U13 1 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U13 2 name ADDR unit 1 net GND
+pin U13 2 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U13 8 name GND unit 1 net GND
+pin U13 8 type = power_in @ sch i2c-5_address_collision.kicad_sch
+pin U13 14 name SCL unit 1 net /SCL_C1
+pin U13 14 type = input @ sch i2c-5_address_collision.kicad_sch
+pin U13 15 name SDA unit 1 net /SDA_C1
+pin U13 15 type = bidirectional @ sch i2c-5_address_collision.kicad_sch
+pin U13 16 name VCCP unit 1 net +3V3
+pin U13 16 type = power_in @ sch i2c-5_address_collision.kicad_sch
+sheet / name "" file i2c-5_address_collision.kicad_sch uuid /
+source file i2c-5_address_collision.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Driver_Fixture:PCA9685 description "16-channel PWM controller, address and bus pins"
+symbol Driver_Fixture:PCA9685 field Description "16-channel PWM controller, address and bus pins"
+symbol Driver_Fixture:PCA9685 field Reference U
+symbol Driver_Fixture:PCA9685 field Value PCA9685
+symbol Driver_Fixture:PCA9685 hash 07873c1033715b8c
+symbol Driver_Fixture:PCA9685 pin 1 unit 1 body 1 name A0 type input style line
+symbol Driver_Fixture:PCA9685 pin 2 unit 1 body 1 name A1 type input style line
+symbol Driver_Fixture:PCA9685 pin 3 unit 1 body 1 name A2 type input style line
+symbol Driver_Fixture:PCA9685 pin 4 unit 1 body 1 name A3 type input style line
+symbol Driver_Fixture:PCA9685 pin 5 unit 1 body 1 name A4 type input style line
+symbol Driver_Fixture:PCA9685 pin 14 unit 1 body 1 name VSS type power_in style line
+symbol Driver_Fixture:PCA9685 pin 24 unit 1 body 1 name A5 type input style line
+symbol Driver_Fixture:PCA9685 pin 26 unit 1 body 1 name SCL type input style line
+symbol Driver_Fixture:PCA9685 pin 27 unit 1 body 1 name SDA type bidirectional style line
+symbol Driver_Fixture:PCA9685 pin 28 unit 1 body 1 name VDD type power_in style line
+symbol Driver_Fixture:PCA9685 units 1
+symbol Interface_Expansion:TCA6408A description "8-bit I2C IO expander, address and bus pins"
+symbol Interface_Expansion:TCA6408A field Description "8-bit I2C IO expander, address and bus pins"
+symbol Interface_Expansion:TCA6408A field Reference U
+symbol Interface_Expansion:TCA6408A field Value TCA6408A
+symbol Interface_Expansion:TCA6408A hash 462a29b41d8b89cc
+symbol Interface_Expansion:TCA6408A pin 1 unit 1 body 1 name VCCI type power_in style line
+symbol Interface_Expansion:TCA6408A pin 2 unit 1 body 1 name ADDR type input style line
+symbol Interface_Expansion:TCA6408A pin 8 unit 1 body 1 name GND type power_in style line
+symbol Interface_Expansion:TCA6408A pin 14 unit 1 body 1 name SCL type input style line
+symbol Interface_Expansion:TCA6408A pin 15 unit 1 body 1 name SDA type bidirectional style line
+symbol Interface_Expansion:TCA6408A pin 16 unit 1 body 1 name VCCP type power_in style line
+symbol Interface_Expansion:TCA6408A units 1
+symbol Interface_Expansion:TCA9535 description "16-bit I2C-bus and SMBus IO port, address and bus pins"
+symbol Interface_Expansion:TCA9535 field Description "16-bit I2C-bus and SMBus IO port, address and bus pins"
+symbol Interface_Expansion:TCA9535 field Reference U
+symbol Interface_Expansion:TCA9535 field Value TCA9535
+symbol Interface_Expansion:TCA9535 hash e133cb2d6513cff7
+symbol Interface_Expansion:TCA9535 pin 2 unit 1 body 1 name A1 type input style line
+symbol Interface_Expansion:TCA9535 pin 3 unit 1 body 1 name A2 type input style line
+symbol Interface_Expansion:TCA9535 pin 12 unit 1 body 1 name GND type power_in style line
+symbol Interface_Expansion:TCA9535 pin 21 unit 1 body 1 name A0 type input style line
+symbol Interface_Expansion:TCA9535 pin 22 unit 1 body 1 name SCL type input style line
+symbol Interface_Expansion:TCA9535 pin 23 unit 1 body 1 name SDA type bidirectional style line
+symbol Interface_Expansion:TCA9535 pin 24 unit 1 body 1 name VCC type power_in style line
+symbol Interface_Expansion:TCA9535 units 1
+symbol Interface_Expansion:TCA9548A description "8-channel I2C switch, three of its channels"
+symbol Interface_Expansion:TCA9548A field Description "8-channel I2C switch, three of its channels"
+symbol Interface_Expansion:TCA9548A field Reference U
+symbol Interface_Expansion:TCA9548A field Value TCA9548A
+symbol Interface_Expansion:TCA9548A hash a533e8d22b7a7729
+symbol Interface_Expansion:TCA9548A pin 1 unit 1 body 1 name A0 type input style line
+symbol Interface_Expansion:TCA9548A pin 2 unit 1 body 1 name A1 type input style line
+symbol Interface_Expansion:TCA9548A pin 4 unit 1 body 1 name SD0 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 5 unit 1 body 1 name SC0 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 6 unit 1 body 1 name SD1 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 7 unit 1 body 1 name SC1 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 8 unit 1 body 1 name SD2 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 9 unit 1 body 1 name SC2 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 12 unit 1 body 1 name GND type power_in style line
+symbol Interface_Expansion:TCA9548A pin 21 unit 1 body 1 name A2 type input style line
+symbol Interface_Expansion:TCA9548A pin 22 unit 1 body 1 name SCL type input style line
+symbol Interface_Expansion:TCA9548A pin 23 unit 1 body 1 name SDA type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 24 unit 1 body 1 name VCC type power_in style line
+symbol Interface_Expansion:TCA9548A units 1
+symbol Logic_LevelTranslator:PCA9306_Test description "Dual open-drain I2C level translator"
+symbol Logic_LevelTranslator:PCA9306_Test field Description "Dual open-drain I2C level translator"
+symbol Logic_LevelTranslator:PCA9306_Test field Reference U
+symbol Logic_LevelTranslator:PCA9306_Test field Value PCA9306_Test
+symbol Logic_LevelTranslator:PCA9306_Test hash 50efa3b3386f2535
+symbol Logic_LevelTranslator:PCA9306_Test pin 1 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 2 unit 1 body 1 name VREF1 type power_in style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 3 unit 1 body 1 name SCL1 type bidirectional style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 4 unit 1 body 1 name SDA1 type bidirectional style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 5 unit 1 body 1 name SDA2 type bidirectional style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 6 unit 1 body 1 name SCL2 type bidirectional style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 7 unit 1 body 1 name VREF2 type power_in style line
+symbol Logic_LevelTranslator:PCA9306_Test pin 8 unit 1 body 1 name EN type input style line
+symbol Logic_LevelTranslator:PCA9306_Test units 1
+symbol MCU_Fixture:MCU_IO12 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO12 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO12 field Reference U
+symbol MCU_Fixture:MCU_IO12 field Value MCU_IO12
+symbol MCU_Fixture:MCU_IO12 hash 6a6acfc3edab7e0e
+symbol MCU_Fixture:MCU_IO12 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO12 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO12 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 8 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 9 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 10 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 11 unit 1 body 1 name PA8 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 12 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 13 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 14 unit 1 body 1 name PA11 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 units 1
+symbol Sensor_Fixture:INA226 description "Current and power monitor with I2C, address and bus pins"
+symbol Sensor_Fixture:INA226 field Description "Current and power monitor with I2C, address and bus pins"
+symbol Sensor_Fixture:INA226 field Reference U
+symbol Sensor_Fixture:INA226 field Value INA226
+symbol Sensor_Fixture:INA226 hash c3b2cfc6509c48c3
+symbol Sensor_Fixture:INA226 pin 1 unit 1 body 1 name A1 type input style line
+symbol Sensor_Fixture:INA226 pin 2 unit 1 body 1 name A0 type input style line
+symbol Sensor_Fixture:INA226 pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor_Fixture:INA226 pin 5 unit 1 body 1 name SCL type input style line
+symbol Sensor_Fixture:INA226 pin 6 unit 1 body 1 name VS type power_in style line
+symbol Sensor_Fixture:INA226 pin 7 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Fixture:INA226 units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

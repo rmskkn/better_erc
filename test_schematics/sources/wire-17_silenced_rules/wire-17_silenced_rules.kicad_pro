@@ -1,0 +1,46 @@
+{
+  "board": {
+    "design_settings": {
+      "drc_exclusions": [
+        [
+          "silk_overlap|50800000|63500000|61bf7d25-31b3-5964-aa20-3d67c2b29171|3d72d209-f052-51c0-8e97-e8a7270959e3",
+          ""
+        ],
+        [
+          "silk_overlap|50800000|76200000|d49c205a-41ea-5ea7-8e6b-3581013620e2|2600078a-b90b-5acc-a6fb-85ffe8c18b8c",
+          ""
+        ],
+        [
+          "courtyards_overlap|60960000|63500000|95c3f6ee-8dd1-57c6-855f-16b4e4151d0f|c1512b56-536d-5126-bf8e-5e0559192b35",
+          "The two halves of the shield overlap by design"
+        ]
+      ],
+      "rule_severities": {
+        "clearance": "error",
+        "courtyards_overlap": "warning",
+        "missing_courtyard": "ignore",
+        "silk_overlap": "warning",
+        "solder_mask_bridge": "ignore"
+      }
+    }
+  },
+  "erc": {
+    "erc_exclusions": [
+      [
+        "pin_to_pin|50800000|63500000|1ec18bc1-8ea0-5fe5-a289-12d9d6556031|2b23e429-b8f0-585d-86d8-f2477ebad959",
+        "Both outputs are never enabled together"
+      ]
+    ],
+    "rule_severities": {
+      "four_way_junction": "ignore",
+      "pin_not_connected": "ignore",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "similar_labels": "ignore"
+    }
+  },
+  "meta": {
+    "filename": "wire-17_silenced_rules.kicad_pro",
+    "version": 3
+  }
+}

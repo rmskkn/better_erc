@@ -2,17 +2,22 @@
 
 mod i2c_1;
 mod i2c_10;
+mod i2c_13;
 mod i2c_14;
+mod i2c_15;
+mod i2c_16;
 mod i2c_17;
 mod i2c_18;
 mod i2c_2;
 mod i2c_21;
 mod i2c_3;
 mod i2c_4;
+mod i2c_5;
 mod i2c_6;
 mod i2c_7;
 mod i2c_8;
 mod i2c_9;
+mod i2c_address;
 mod i2c_capacitance;
 
 use crate::Ctx;

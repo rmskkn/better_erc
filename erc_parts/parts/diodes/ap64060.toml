@@ -11,6 +11,8 @@ vin_abs_max = { max = 42.0, doc = "DS44123 p. 4, continuous" }
 vfb = { min = 0.784, typ = 0.8, max = 0.816, doc = "DS44123 p. 5" }
 frequency = { typ = 2e6, doc = "DS44123 p. 5" }
 iout_max = { max = 0.6, doc = "DS44123 p. 1" }
+on_time_min = { typ = 60e-9, doc = "DS44123 p. 5" }
+inductance = { min = 4.7e-6, max = 33e-6, doc = "DS44123 p. 13" }
 
 [[part.pin]]
 names = ["EN"]

@@ -1,0 +1,83 @@
+# What better_erc finds on logic-6_pin_currents.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R4", "part R5"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R7"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R3", "part R4", "part R5", "part R6"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R4", "part R5", "part R7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board logic-6_pin_currents"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /OUT", "pin J2.1", "pin U2.4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-8"
+subjects = ["net /SINK_G", "pin U3.4"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "LOGIC-6"
+subjects = ["part D1", "part R1", "pin U1.2"]
+confidence = "estimate"
+
+[[finding]]
+check = "LOGIC-6"
+subjects = ["part D3", "part D4", "part R4", "part R5", "pin U1.5"]
+confidence = "estimate"
+
+[[finding]]
+check = "LOGIC-6"
+subjects = ["part R3", "pin U1.4"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

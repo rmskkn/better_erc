@@ -1,0 +1,16 @@
+[docs]
+DST8 = "Efinix Trion T8 Data Sheet, DST8-v5.1, February 2024"
+
+[[part]]
+name = "T8Q144"
+match = ["T8Q144*"]
+
+[[part.pin]]
+names = ["TCK"]
+reset = "high_z"
+doc = "DST8 table 71 p. 48: no internal pull-up, an external one required"
+
+[[part.pin]]
+names = ["TMS", "TDI"]
+pull = { side = "up", doc = "DST8 table 71 p. 48" }
+doc = "DST8 table 71 p. 48"

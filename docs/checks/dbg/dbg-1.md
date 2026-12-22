@@ -43,6 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a debug header (ARM 10-pin 1.27 mm, Tag-Connect) or test points for SWDIO, SWCLK, NRST, VTref and GND
 ```
 
-DBG-1 also fires on the test schematics of other checks: `conn-19_high_voltage_next_to_logic`, `test-5_bring_up_test_points`.
+DBG-1 also fires on the test schematics of other checks: `conn-19_high_voltage_next_to_logic`, `lib-7_hidden_reset_function`, `test-5_bring_up_test_points`.
 
 <!-- berc:generated-end -->

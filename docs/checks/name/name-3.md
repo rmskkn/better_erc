@@ -64,6 +64,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: the voltage in the name, as in `+3V3_MCU` or `VBUS_5V0`
 ```
 
-NAME-3 also fires on the test schematics of other checks: `bkf-11_vbus_on_rail`, `conn-2_gpio_protection`, `hs-4_pair_asymmetry`, `hs-7_usb_dp_dm_swapped`, `rail-15_enable_levels`, `short-12_pair_halves_tied`, `usb-10_plug_rd`, `usb-11_one_orientation`, `usb-16_vbus_gnd_pins`, `usb-1_no_rd`, `usb-4_shield`, `usb-6_host_bulk`, `usb-8_cc_role`, `usb-9_cc_tied`.
+NAME-3 also fires on the test schematics of other checks: `bkf-11_vbus_on_rail`, `conn-2_gpio_protection`, `hs-10_pair_polarity`, `hs-4_pair_asymmetry`, `hs-5_usb_series_resistors`, `hs-6_usb_pull_up`, `hs-7_usb_dp_dm_swapped`, `rail-15_enable_levels`, `short-12_pair_halves_tied`, `usb-10_plug_rd`, `usb-11_one_orientation`, `usb-13_vbus_sense`, `usb-16_vbus_gnd_pins`, `usb-1_no_rd`, `usb-2_side_contacts`, `usb-4_shield`, `usb-5_device_bulk`, `usb-6_host_bulk`, `usb-7_two_terminations`, `usb-8_cc_role`, `usb-9_cc_tied`.
 
 <!-- berc:generated-end -->

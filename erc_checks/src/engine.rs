@@ -463,7 +463,11 @@ fn on_each_board(meta: &crate::meta::CheckMeta) -> bool {
         || meta.needs.iter().any(|n| {
             matches!(
                 n,
-                Need::Drawing | Need::Geometry | Need::Layout | Need::ColourTheme
+                Need::Drawing
+                    | Need::Geometry
+                    | Need::Layout
+                    | Need::ColourTheme
+                    | Need::EcadProject
             )
         })
 }

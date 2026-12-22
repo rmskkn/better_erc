@@ -27,18 +27,18 @@ References used throughout:
 | Check | Severity | Status |
 |---|---|---|
 | [`USB-1` Type-C without 5k1](usb-1.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`USB-2` No overvoltage protection on Type-C CC and SBU](usb-2.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`USB-2` No overvoltage protection on Type-C CC and SBU](usb-2.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`USB-3` Directly exposed Type-C SBU: resistance must be over the "safe state" zSBUTermination > 950k](usb-3.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`USB-4` USB shield not connected, or reaching no ground](usb-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`USB-5` USB device: more than 10 µF on VBUS (the host sees a short at attach)](usb-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`USB-5` USB device: more than 10 µF on VBUS (the host sees a short at attach)](usb-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`USB-6` USB host port with less than 120 µF bulk on VBUS](usb-6.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`USB-7` More than one Rd or Rp source on a CC line: a fixed Rd next to a PD controller's own Rd, or two Rp; two in parallel are out of spec and break PD](usb-7.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`USB-7` More than one Rd or Rp source on a CC line: a fixed Rd next to a PD controller's own Rd, or two Rp; two in parallel are out of spec and break PD](usb-7.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-8` CC resistors against the port role: Rp on a sink, Rd on a source, Rp on the receptacle side of a pass-through where the plug side needs it](usb-8.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`USB-9` CC1 and CC2 tied together on a receptacle: orientation detection and PD are gone, and a cable's VCONN lands on the device](usb-9.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-10` Plug or captive cable with Rd on both CC pins: one is CC, the other is VCONN](usb-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-11` Type-C receptacle with USB 2.0 wired to one orientation only: A6/B6 and A7/B7 must be joined](usb-11.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-12` Self-powered USB device without VBUS detection: it must not pull D+ up before VBUS is there](usb-12.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`USB-13` VBUS straight into a sense pin above its rating: a PD-capable VBUS reaches 20 V, a divider is needed](usb-13.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`USB-13` VBUS straight into a sense pin above its rating: a PD-capable VBUS reaches 20 V, a divider is needed](usb-13.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-14` USB hub configuration straps and upstream VBUS detect not wired per its datasheet (non-removable ports, self/bus powered)](usb-14.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`USB-15` USB 3 SuperSpeed pairs on a Type-C receptacle without an orientation mux (or a PHY that handles both orientations)](usb-15.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`USB-16` Type-C receptacle with some VBUS or GND pins left unconnected](usb-16.md) | error | <span class="berc-dot berc-done">●</span> done |

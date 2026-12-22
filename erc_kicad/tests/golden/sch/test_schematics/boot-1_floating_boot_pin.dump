@@ -1,0 +1,437 @@
+board boot-1_floating_boot_pin
+label / local +3V3 at 43.18,34.29 net /+3V3
+label / local +3V3 at 43.18,71.12 net /+3V3
+label / local +3V3 at 43.18,109.22 net /+3V3
+label / local +3V3 at 43.18,147.32 net /+3V3
+label / local +3V3 at 88.9,72.39 net /+3V3
+label / local +3V3 at 113.03,115.57 net /+3V3
+label / local +3V3 at 195.58,34.29 net /+3V3
+label / local +3V3 at 195.58,69.85 net /+3V3
+label / local +3V3 at 195.58,109.22 net /+3V3
+label / local +3V3 at 195.58,147.32 net /+3V3
+label / local +3V3 at 252.73,109.22 net /+3V3
+label / local +3V3 at 252.73,149.86 net /+3V3
+label / local BOOT_A at 43.18,119.38 net /BOOT_A
+label / local BOOT_A at 88.9,110.49 net /BOOT_A
+label / local BOOT_B at 88.9,118.11 net /BOOT_B
+label / local BOOT_B at 113.03,113.03 net /BOOT_B
+label / local BOOT_GATE at 195.58,119.38 net /BOOT_GATE
+label / local BOOT_GATE at 252.73,119.38 net /BOOT_GATE
+label / local BOOT_KEY at 43.18,81.28 net /BOOT_KEY
+label / local BOOT_KEY at 88.9,80.01 net /BOOT_KEY
+label / local BOOT_KEY at 106.68,76.2 net /BOOT_KEY
+label / local BOOT_LOW at 43.18,157.48 net /BOOT_LOW
+label / local BOOT_LOW at 88.9,148.59 net /BOOT_LOW
+label / local BOOT_SEL at 195.58,157.48 net /BOOT_SEL
+label / local BOOT_SEL at 252.73,152.4 net /BOOT_SEL
+label / local ENABLE at 252.73,116.84 net /ENABLE
+label / local GND at 43.18,36.83 net /GND
+label / local GND at 43.18,73.66 net /GND
+label / local GND at 43.18,111.76 net /GND
+label / local GND at 43.18,149.86 net /GND
+label / local GND at 88.9,156.21 net /GND
+label / local GND at 195.58,36.83 net /GND
+label / local GND at 195.58,41.91 net /GND
+label / local GND at 195.58,72.39 net /GND
+label / local GND at 195.58,111.76 net /GND
+label / local GND at 195.58,149.86 net /GND
+label / local GND at 252.73,111.76 net /GND
+label / local GND at 252.73,154.94 net /GND
+label / local REQUEST at 252.73,114.3 net /REQUEST
+net /+3V3 class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /BOOT_A class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net /BOOT_A kind named
+net /BOOT_B class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net /BOOT_B kind named
+net /BOOT_GATE class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net /BOOT_GATE kind named
+net /BOOT_KEY class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net /BOOT_KEY kind named
+net /BOOT_LOW class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net /BOOT_LOW kind named
+net /BOOT_SEL class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net /BOOT_SEL kind named
+net /ENABLE class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net /ENABLE kind named
+net /GND class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net /GND kind named
+net /REQUEST class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net /REQUEST kind named
+net unconnected-(U1-BOOT0-Pad94) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U1-BOOT0-Pad94) kind unconnected
+net unconnected-(U1-NRST-Pad14) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U1-NRST-Pad14) kind unconnected
+net unconnected-(U2-PA13-SWDIO-Pad49) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U2-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U2-PG10-NRST-Pad7) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U2-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U3-PA13-SWDIO-Pad49) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U3-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U3-PG10-NRST-Pad7) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U3-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U4-PA13-SWDIO-Pad49) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U4-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U4-PG10-NRST-Pad7) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U4-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U5-NRST-Pad14) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U5-NRST-Pad14) kind unconnected
+net unconnected-(U6-PA13-SWDIO-Pad35) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U6-PA13-SWDIO-Pad35) kind unconnected
+net unconnected-(U6-PA14-BOOT0-Pad36) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U6-PA14-BOOT0-Pad36) kind unconnected
+net unconnected-(U6-PC6-Pad30) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U6-PC6-Pad30) kind unconnected
+net unconnected-(U6-PF2-NRST-Pad10) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U6-PF2-NRST-Pad10) kind unconnected
+net unconnected-(U7-PA13-SWDIO-Pad49) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U7-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U7-PG10-NRST-Pad7) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U7-PG10-NRST-Pad7) kind unconnected
+net unconnected-(U8-PA13-SWDIO-Pad49) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U8-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U8-PG10-NRST-Pad7) class = Default @ sch boot-1_floating_boot_pin.kicad_sch note "effective net class"
+net unconnected-(U8-PG10-NRST-Pad7) kind unconnected
+part J1 field Description = "Generic connector, single row" @ sch boot-1_floating_boot_pin.kicad_sch
+part J1 field Value = Conn_01x02 @ sch boot-1_floating_boot_pin.kicad_sch
+part J1 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part J1 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part J1 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part J1 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid b0010028-0000-4000-8000-000000000000 line 255 at 133.35,114.3 rot 0
+part J1 value = text Conn_01x02 @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part J2 field Description = "Generic connector, single row" @ sch boot-1_floating_boot_pin.kicad_sch
+part J2 field Value = Conn_01x03 @ sch boot-1_floating_boot_pin.kicad_sch
+part J2 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part J2 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part J2 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part J2 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part J2 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J2 unit 1 sheet / uuid b0010069-0000-4000-8000-000000000000 line 353 at 273.05,152.4 rot 0
+part J2 value = text Conn_01x03 @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part R1 field Description = Resistor @ sch boot-1_floating_boot_pin.kicad_sch
+part R1 field Value = 330 @ sch boot-1_floating_boot_pin.kicad_sch
+part R1 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part R1 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part R1 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part R1 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid b0010023-0000-4000-8000-000000000000 line 245 at 88.9,114.3 rot 0
+part R1 value = text 330 @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part R2 field Description = Resistor @ sch boot-1_floating_boot_pin.kicad_sch
+part R2 field Value = 10k @ sch boot-1_floating_boot_pin.kicad_sch
+part R2 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part R2 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part R2 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part R2 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid b0010036-0000-4000-8000-000000000000 line 278 at 88.9,152.4 rot 0
+part R2 value = text 10k @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part SW1 field Description = "Push button switch" @ sch boot-1_floating_boot_pin.kicad_sch
+part SW1 field Value = SW_Push @ sch boot-1_floating_boot_pin.kicad_sch
+part SW1 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part SW1 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part SW1 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid b0010012-0000-4000-8000-000000000000 line 213 at 88.9,76.2 rot 0
+part SW1 value = text SW_Push @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part TP1 field Description = "Test point" @ sch boot-1_floating_boot_pin.kicad_sch
+part TP1 field Value = TestPoint @ sch boot-1_floating_boot_pin.kicad_sch
+part TP1 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part TP1 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part TP1 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP1 unit 1 sheet / uuid b0010017-0000-4000-8000-000000000000 line 223 at 127,76.2 rot 0
+part TP1 value = text TestPoint @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part U1 field Description = Microcontroller @ sch boot-1_floating_boot_pin.kicad_sch
+part U1 field Value = STM32H743VITx @ sch boot-1_floating_boot_pin.kicad_sch
+part U1 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U1 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U1 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U1 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U1 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U1 unit 1 sheet / uuid b0010002-0000-4000-8000-000000000000 line 188 at 63.5,38.1 rot 0
+part U1 value = text STM32H743VITx @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part U2 field Description = Microcontroller @ sch boot-1_floating_boot_pin.kicad_sch
+part U2 field Value = STM32G474RETx @ sch boot-1_floating_boot_pin.kicad_sch
+part U2 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U2 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U2 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U2 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U2 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U2 unit 1 sheet / uuid b0010009-0000-4000-8000-000000000000 line 200 at 63.5,76.2 rot 0
+part U2 value = text STM32G474RETx @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part U3 field Description = Microcontroller @ sch boot-1_floating_boot_pin.kicad_sch
+part U3 field Value = STM32G474RETx @ sch boot-1_floating_boot_pin.kicad_sch
+part U3 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U3 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U3 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U3 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U3 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U3 unit 1 sheet / uuid b001001a-0000-4000-8000-000000000000 line 232 at 63.5,114.3 rot 0
+part U3 value = text STM32G474RETx @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part U4 field Description = Microcontroller @ sch boot-1_floating_boot_pin.kicad_sch
+part U4 field Value = STM32G474RETx @ sch boot-1_floating_boot_pin.kicad_sch
+part U4 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U4 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U4 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U4 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U4 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U4 unit 1 sheet / uuid b001002d-0000-4000-8000-000000000000 line 265 at 63.5,152.4 rot 0
+part U4 value = text STM32G474RETx @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part U5 field Description = Microcontroller @ sch boot-1_floating_boot_pin.kicad_sch
+part U5 field Value = STM32H743VITx @ sch boot-1_floating_boot_pin.kicad_sch
+part U5 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U5 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U5 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U5 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U5 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U5 unit 1 sheet / uuid b001003b-0000-4000-8000-000000000000 line 288 at 215.9,38.1 rot 0
+part U5 value = text STM32H743VITx @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part U6 field Description = Microcontroller @ sch boot-1_floating_boot_pin.kicad_sch
+part U6 field Value = STM32G0B1CETx @ sch boot-1_floating_boot_pin.kicad_sch
+part U6 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U6 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U6 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U6 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U6 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U6 unit 1 sheet / uuid b0010043-0000-4000-8000-000000000000 line 300 at 215.9,76.2 rot 0
+part U6 value = text STM32G0B1CETx @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part U7 field Description = Microcontroller @ sch boot-1_floating_boot_pin.kicad_sch
+part U7 field Value = STM32G474RETx @ sch boot-1_floating_boot_pin.kicad_sch
+part U7 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U7 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U7 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U7 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U7 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U7 unit 1 sheet / uuid b001004c-0000-4000-8000-000000000000 line 314 at 215.9,114.3 rot 0
+part U7 value = text STM32G474RETx @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part U8 field Description = Microcontroller @ sch boot-1_floating_boot_pin.kicad_sch
+part U8 field Value = STM32G474RETx @ sch boot-1_floating_boot_pin.kicad_sch
+part U8 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U8 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U8 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U8 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U8 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U8 unit 1 sheet / uuid b0010060-0000-4000-8000-000000000000 line 340 at 215.9,152.4 rot 0
+part U8 value = text STM32G474RETx @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+part U9 field Description = "Single 2-input AND gate" @ sch boot-1_floating_boot_pin.kicad_sch
+part U9 field Value = GATE @ sch boot-1_floating_boot_pin.kicad_sch
+part U9 flag dnp = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U9 flag exclude_from_sim = no @ sch boot-1_floating_boot_pin.kicad_sch
+part U9 flag in_bom = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U9 flag on_board = yes @ sch boot-1_floating_boot_pin.kicad_sch
+part U9 lib 74xGxx:GATE sheet / symbol 74xGxx:GATE
+part U9 unit 1 sheet / uuid b0010055-0000-4000-8000-000000000000 line 327 at 273.05,114.3 rot 0
+part U9 value = text GATE @ sch boot-1_floating_boot_pin.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /BOOT_B
+pin J1 1 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /+3V3
+pin J1 2 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /+3V3
+pin J2 1 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /BOOT_SEL
+pin J2 2 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /GND
+pin J2 3 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin R1 1 name "" unit 1 net /BOOT_A
+pin R1 1 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin R1 2 name "" unit 1 net /BOOT_B
+pin R1 2 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin R2 1 name "" unit 1 net /BOOT_LOW
+pin R2 1 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin R2 2 name "" unit 1 net /GND
+pin R2 2 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin SW1 1 name "" unit 1 net /+3V3
+pin SW1 1 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin SW1 2 name "" unit 1 net /BOOT_KEY
+pin SW1 2 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin TP1 1 name 1 unit 1 net /BOOT_KEY
+pin TP1 1 type = passive @ sch boot-1_floating_boot_pin.kicad_sch
+pin U1 10 name VSS unit 1 net /GND
+pin U1 10 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U1 11 name VDD unit 1 net /+3V3
+pin U1 11 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U1 14 name NRST unit 1 net unconnected-(U1-NRST-Pad14)
+pin U1 14 type = input @ sch boot-1_floating_boot_pin.kicad_sch
+pin U1 94 name BOOT0 unit 1 net unconnected-(U1-BOOT0-Pad94)
+pin U1 94 type = input @ sch boot-1_floating_boot_pin.kicad_sch
+pin U2 7 name PG10-NRST unit 1 net unconnected-(U2-PG10-NRST-Pad7)
+pin U2 7 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U2 15 name VSS unit 1 net /GND
+pin U2 15 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U2 16 name VDD unit 1 net /+3V3
+pin U2 16 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U2 49 name PA13-SWDIO unit 1 net unconnected-(U2-PA13-SWDIO-Pad49)
+pin U2 49 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U2 61 name PB8-BOOT0 unit 1 net /BOOT_KEY
+pin U2 61 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U3 7 name PG10-NRST unit 1 net unconnected-(U3-PG10-NRST-Pad7)
+pin U3 7 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U3 15 name VSS unit 1 net /GND
+pin U3 15 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U3 16 name VDD unit 1 net /+3V3
+pin U3 16 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U3 49 name PA13-SWDIO unit 1 net unconnected-(U3-PA13-SWDIO-Pad49)
+pin U3 49 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U3 61 name PB8-BOOT0 unit 1 net /BOOT_A
+pin U3 61 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U4 7 name PG10-NRST unit 1 net unconnected-(U4-PG10-NRST-Pad7)
+pin U4 7 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U4 15 name VSS unit 1 net /GND
+pin U4 15 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U4 16 name VDD unit 1 net /+3V3
+pin U4 16 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U4 49 name PA13-SWDIO unit 1 net unconnected-(U4-PA13-SWDIO-Pad49)
+pin U4 49 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U4 61 name PB8-BOOT0 unit 1 net /BOOT_LOW
+pin U4 61 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U5 10 name VSS unit 1 net /GND
+pin U5 10 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U5 11 name VDD unit 1 net /+3V3
+pin U5 11 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U5 14 name NRST unit 1 net unconnected-(U5-NRST-Pad14)
+pin U5 14 type = input @ sch boot-1_floating_boot_pin.kicad_sch
+pin U5 94 name BOOT0 unit 1 net /GND
+pin U5 94 type = input @ sch boot-1_floating_boot_pin.kicad_sch
+pin U6 6 name VDD unit 1 net /+3V3
+pin U6 6 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U6 7 name VSS unit 1 net /GND
+pin U6 7 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U6 10 name PF2-NRST unit 1 net unconnected-(U6-PF2-NRST-Pad10)
+pin U6 10 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U6 30 name PC6 unit 1 net unconnected-(U6-PC6-Pad30)
+pin U6 30 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U6 35 name PA13-SWDIO unit 1 net unconnected-(U6-PA13-SWDIO-Pad35)
+pin U6 35 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U6 36 name PA14-BOOT0 unit 1 net unconnected-(U6-PA14-BOOT0-Pad36)
+pin U6 36 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U7 7 name PG10-NRST unit 1 net unconnected-(U7-PG10-NRST-Pad7)
+pin U7 7 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U7 15 name VSS unit 1 net /GND
+pin U7 15 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U7 16 name VDD unit 1 net /+3V3
+pin U7 16 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U7 49 name PA13-SWDIO unit 1 net unconnected-(U7-PA13-SWDIO-Pad49)
+pin U7 49 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U7 61 name PB8-BOOT0 unit 1 net /BOOT_GATE
+pin U7 61 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U8 7 name PG10-NRST unit 1 net unconnected-(U8-PG10-NRST-Pad7)
+pin U8 7 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U8 15 name VSS unit 1 net /GND
+pin U8 15 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U8 16 name VDD unit 1 net /+3V3
+pin U8 16 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U8 49 name PA13-SWDIO unit 1 net unconnected-(U8-PA13-SWDIO-Pad49)
+pin U8 49 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U8 61 name PB8-BOOT0 unit 1 net /BOOT_SEL
+pin U8 61 type = bidirectional @ sch boot-1_floating_boot_pin.kicad_sch
+pin U9 1 name A unit 1 net /REQUEST
+pin U9 1 type = input @ sch boot-1_floating_boot_pin.kicad_sch
+pin U9 2 name B unit 1 net /ENABLE
+pin U9 2 type = input @ sch boot-1_floating_boot_pin.kicad_sch
+pin U9 3 name GND unit 1 net /GND
+pin U9 3 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+pin U9 4 name Y unit 1 net /BOOT_GATE
+pin U9 4 type = output @ sch boot-1_floating_boot_pin.kicad_sch
+pin U9 5 name VCC unit 1 net /+3V3
+pin U9 5 type = power_in @ sch boot-1_floating_boot_pin.kicad_sch
+sheet / name "" file boot-1_floating_boot_pin.kicad_sch uuid /
+source file boot-1_floating_boot_pin.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:GATE description "Single 2-input AND gate"
+symbol 74xGxx:GATE field Description "Single 2-input AND gate"
+symbol 74xGxx:GATE field Reference U
+symbol 74xGxx:GATE field Value GATE
+symbol 74xGxx:GATE hash de25516f7dbea097
+symbol 74xGxx:GATE pin 1 unit 1 body 1 name A type input style line
+symbol 74xGxx:GATE pin 2 unit 1 body 1 name B type input style line
+symbol 74xGxx:GATE pin 3 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:GATE pin 4 unit 1 body 1 name Y type output style line
+symbol 74xGxx:GATE pin 5 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:GATE units 1
+symbol Connector:TestPoint description "Test point"
+symbol Connector:TestPoint field Description "Test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash bb1b5d78f6eab1e0
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 92c91f30b31bcb77
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x03 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Reference J
+symbol Connector_Generic:Conn_01x03 field Value Conn_01x03
+symbol Connector_Generic:Conn_01x03 hash 9500ac88c6e39f53
+symbol Connector_Generic:Conn_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x03 units 1
+symbol Device:C description Capacitor
+symbol Device:C field Description Capacitor
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 8bb71927b3a9326e
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:G0 description Microcontroller
+symbol MCU_Fixture:G0 field Description Microcontroller
+symbol MCU_Fixture:G0 field Reference U
+symbol MCU_Fixture:G0 field Value G0
+symbol MCU_Fixture:G0 hash 1358fc10f871a922
+symbol MCU_Fixture:G0 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G0 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G0 pin 10 unit 1 body 1 name PF2-NRST type bidirectional style line
+symbol MCU_Fixture:G0 pin 30 unit 1 body 1 name PC6 type bidirectional style line
+symbol MCU_Fixture:G0 pin 35 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G0 pin 36 unit 1 body 1 name PA14-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G0 units 1
+symbol MCU_Fixture:G4 description Microcontroller
+symbol MCU_Fixture:G4 field Description Microcontroller
+symbol MCU_Fixture:G4 field Reference U
+symbol MCU_Fixture:G4 field Value G4
+symbol MCU_Fixture:G4 hash 31285c0eae99fe96
+symbol MCU_Fixture:G4 pin 7 unit 1 body 1 name PG10-NRST type bidirectional style line
+symbol MCU_Fixture:G4 pin 15 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G4 pin 16 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G4 pin 49 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G4 pin 61 unit 1 body 1 name PB8-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G4 units 1
+symbol MCU_Fixture:H7 description Microcontroller
+symbol MCU_Fixture:H7 field Description Microcontroller
+symbol MCU_Fixture:H7 field Reference U
+symbol MCU_Fixture:H7 field Value H7
+symbol MCU_Fixture:H7 hash 3bd97b4afd938a33
+symbol MCU_Fixture:H7 pin 10 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:H7 pin 11 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:H7 pin 14 unit 1 body 1 name NRST type input style line
+symbol MCU_Fixture:H7 pin 94 unit 1 body 1 name BOOT0 type input style line
+symbol MCU_Fixture:H7 units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 3694b3651a7123e3
+symbol Switch:SW_Push pin 1 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push units 1

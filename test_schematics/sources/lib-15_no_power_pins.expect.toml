@@ -57,14 +57,6 @@ check = "LIB-15"
 subjects = ["part U1"]
 
 [[finding]]
-check = "LIB-19"
-subjects = ["net GND", "part U4", "pin U4.3"]
-
-[[finding]]
-check = "LIB-19"
-subjects = ["net VCC", "part U4", "pin U4.5"]
-
-[[finding]]
 check = "NAME-7"
 subjects = ["board lib-15_no_power_pins"]
 
@@ -103,6 +95,16 @@ subjects = ["net VCC"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net unconnected-(U2-VCC-Pad5)"]
+
+[[finding]]
+check = "WIRE-10"
+subjects = ["net GND", "part U4", "pin U4.3"]
+also = ["LIB-19"]
+
+[[finding]]
+check = "WIRE-10"
+subjects = ["net VCC", "part U4", "pin U4.5"]
+also = ["LIB-19"]
 
 [[finding]]
 check = "WIRE-8"

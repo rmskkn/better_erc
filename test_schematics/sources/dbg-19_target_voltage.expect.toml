@@ -1,0 +1,209 @@
+# What better_erc finds on dbg-19_target_voltage.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board dbg-19_target_voltage"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST1", "pin U1.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST2", "pin U2.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST3", "pin U3.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST4", "pin U4.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST5", "pin U5.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST6", "pin U6.10"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST7", "pin U7.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST1", "pin J1.5", "pin U1.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST2", "pin J2.5", "pin U2.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST3", "pin J3.5", "pin U3.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST4", "pin J4.5", "pin U4.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST5", "pin J5.5", "pin U5.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST6", "pin J6.5", "pin U6.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NRST7", "pin J7.5", "pin U7.10"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SPI_MOSI", "pin J7.6", "pin U7.44"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SPI_SCK", "pin J7.1", "pin U7.42"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWCLK1", "pin J1.3", "pin U1.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWCLK2", "pin J2.3", "pin U2.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWCLK3", "pin J3.3", "pin U3.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWCLK4", "pin J4.3", "pin U4.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWCLK5", "pin J5.3", "pin U5.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWCLK6", "pin J6.3", "pin U6.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWCLK7", "pin J7.3", "pin U7.36"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO1", "pin J1.2", "pin U1.35"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO2", "pin J2.2", "pin U2.35"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO3", "pin J3.2", "pin U3.35"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO4", "pin J4.2", "pin U4.35"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO5", "pin J5.2", "pin U5.35"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO6", "pin J6.2", "pin U6.35"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SWDIO7", "pin J7.2", "pin U7.35"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-19"
+subjects = ["part J1", "part U1", "pin J1.1"]
+
+[[finding]]
+check = "DBG-19"
+subjects = ["part J2", "part U2", "pin J2.1"]
+
+[[finding]]
+check = "DBG-19"
+subjects = ["part J3", "part U3"]
+
+[[finding]]
+check = "DBG-19"
+subjects = ["part J4", "pin J4.6"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6", "part U7"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+1V8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J10", "part J7"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+1V8", "pin J10.2"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J11.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J4.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /+3V3", "pin J6.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]

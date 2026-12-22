@@ -3,7 +3,6 @@
 //! KiCad 10 variants, pin instances, nets built by `connect` with KiCad's rules, labels, power symbols, sheet
 //! pins and no-connect flags.
 
-pub(crate) mod bus;
 pub(crate) mod connect;
 pub(crate) mod font;
 pub(crate) mod geom;

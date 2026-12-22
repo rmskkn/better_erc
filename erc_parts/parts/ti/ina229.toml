@@ -10,7 +10,7 @@ vin = { min = 2.7, max = 5.5, doc = "SLYS023A table 6.3 p. 4" }
 vin_abs_max = { max = 6.0, doc = "SLYS023A table 6.1 p. 3" }
 
 [[part.pin]]
-names = ["IN+", "IN-", "VBUS"]
+names = ["IN+", "IN-", "VIN+", "VIN-", "VBUS"]
 abs_max = { volts = 85.0 }
 doc = "SLYS023A table 6.1 p. 3"
 

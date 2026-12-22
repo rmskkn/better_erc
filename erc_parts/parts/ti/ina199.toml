@@ -1,0 +1,9 @@
+[docs]
+SBOS469H = "Texas Instruments INA199, SBOS469H, October 2023"
+
+[[part]]
+name = "INA199"
+match = ["INA199*"]
+
+[part.figures]
+ref_ohms = { typ = 1e6, doc = "SBOS469H section 7.4 p. 15, slightly more than 1 MΩ from each input" }

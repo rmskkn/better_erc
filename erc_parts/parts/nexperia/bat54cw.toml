@@ -1,0 +1,11 @@
+[docs]
+BAT54CW = "Nexperia BAT54CW, 1 April 2023"
+
+[[part]]
+name = "BAT54CW (Nexperia)"
+match = ["BAT54CW,*"]
+
+[part.figures]
+forward_voltage = { max = 0.8, doc = "BAT54CW table 1 p. 1, 100 mA, 25 °C" }
+forward_current_max = { max = 0.2, doc = "BAT54CW table 5 p. 2, per diode" }
+reverse_voltage_max = { max = 30.0, doc = "BAT54CW table 5 p. 2" }

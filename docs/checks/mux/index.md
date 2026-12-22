@@ -23,8 +23,8 @@ References used throughout:
 | [`MUX-1` SCL goes to a pin named SCL, MISO to MISO etc](mux-1.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`MUX-2` MCUs with SVD/pin data: check the alternate function actually supports the mode used](mux-2.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`MUX-3` SLG* (GreenPAK): suggest using all pins, e.g. to monitor things, connect to ENs, route EN through if inverting or delay is needed](mux-3.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`MUX-4` GPIO on a pin that is NRST, BOOT or another reset-time function by default (STM32G0 PF2-NRST, option-byte controlled): the firmware never gets the pin, or a low resets the chip](mux-4.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`MUX-5` Debug pins (SWDIO, SWCLK, JTAG) reused as GPIO: debugging and flashing lost once the firmware runs ≈ DBG-1](mux-5.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`MUX-4` GPIO on a pin that is NRST, BOOT or another reset-time function by default (STM32G0 PF2-NRST, option-byte controlled): the firmware never gets the pin, or a low resets the chip](mux-4.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`MUX-5` Debug pins (SWDIO, SWCLK, JTAG) reused as GPIO: debugging and flashing lost once the firmware runs ≈ DBG-1](mux-5.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`MUX-6` Analog signal (ADC, DAC, comparator) on a pin without that analog function](mux-6.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`MUX-7` One peripheral signal on two pins, or two uses of a shared peripheral (USB and CAN on an STM32F103 share one SRAM block)](mux-7.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`MUX-8` 5 V net on a pin that is not 5 V tolerant where the part has tolerant (FT) pins to choose from ≈ LVL-10](mux-8.md) | error | <span class="berc-dot berc-planned">○</span> planned |

@@ -1,6 +1,10 @@
 # What better_erc finds on leak-1_rail_dividers.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "ANA-5"
+subjects = ["net /REF_MID", "part U1"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board leak-1_rail_dividers"]
 

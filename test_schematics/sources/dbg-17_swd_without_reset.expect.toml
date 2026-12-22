@@ -89,5 +89,9 @@ check = "TEST-4"
 subjects = ["net GND"]
 
 [[finding]]
+check = "TEST-6"
+subjects = ["net /NRST"]
+
+[[finding]]
 check = "WIRE-1"
 subjects = ["net /SWO", "pin U1.6"]

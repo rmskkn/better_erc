@@ -10,9 +10,10 @@ vin = { min = 2.7, max = 5.5, doc = "SBOS547C table 5.5 p. 6" }
 vin_abs_max = { max = 6.0, doc = "SBOS547C table 5.1 p. 4" }
 
 [[part.pin]]
-names = ["IN+", "IN-", "VBUS"]
+names = ["IN+", "IN-", "VIN+", "VIN-", "VBUS"]
 abs_max = { volts = 40.0 }
-doc = "SBOS547C table 5.1 p. 4"
+operating_max = { volts = 36.0 }
+doc = "SBOS547C table 5.1 p. 4, table 5.5 p. 5"
 
 [[part.pin]]
 names = ["SDA"]
@@ -24,3 +25,21 @@ names = ["SCL"]
 supply = "VS"
 abs_max = { above_supply = 0.3 }
 doc = "SBOS547C table 5.1 p. 4"
+
+[part.i2c]
+address = 0x40
+doc = "SBOS547C table 6-2 p. 18"
+
+[[part.i2c.strap]]
+pin = "A0"
+low = 0
+high = 1
+sda = 2
+scl = 3
+
+[[part.i2c.strap]]
+pin = "A1"
+low = 0
+high = 4
+sda = 8
+scl = 12

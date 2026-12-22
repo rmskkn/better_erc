@@ -1,0 +1,40 @@
+[docs]
+SLVSAR1E = "Texas Instruments DRV8833, SLVSAR1E, July 2015"
+
+[[part]]
+name = "DRV8833"
+match = ["DRV8833*"]
+
+[part.figures]
+vin = { min = 2.7, max = 10.8, doc = "SLVSAR1E table 6.3 p. 5" }
+vin_abs_max = { max = 11.8, doc = "SLVSAR1E table 6.1 p. 5" }
+
+[[part.pin]]
+names = ["nSLEEP"]
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.75 }
+vih = { volts = 2.5 }
+vil = { volts = 0.5 }
+pull = { side = "down", ohms = { typ = 500e3, doc = "SLVSAR1E table 6.5 p. 6" }, doc = "SLVSAR1E p. 3" }
+doc = "SLVSAR1E table 6.1 p. 5, table 6.3 p. 5, table 6.5 p. 6"
+
+[[part.pin]]
+names = ["AIN1", "AIN2", "BIN1", "BIN2"]
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.75 }
+vih = { volts = 2.0 }
+vil = { volts = 0.7 }
+pull = { side = "down", ohms = { typ = 150e3, doc = "SLVSAR1E table 6.5 p. 6" }, doc = "SLVSAR1E p. 3" }
+doc = "SLVSAR1E table 6.1 p. 5, table 6.3 p. 5, table 6.5 p. 6"
+
+[[part.required]]
+pins = ["GND"]
+kind = "tie"
+to = "ground"
+doc = "SLVSAR1E p. 3"
+
+[[part.required]]
+pins = ["PPAD", "PowerPAD"]
+kind = "tie"
+to = "ground"
+doc = "SLVSAR1E p. 3"

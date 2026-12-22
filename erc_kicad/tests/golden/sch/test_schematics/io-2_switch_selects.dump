@@ -1,0 +1,625 @@
+board io-2_switch_selects
+label / local DMA_6 at 139.7,115.57 net /DMA_6
+label / local DMA_6 at 302.26,86.36 net /DMA_6
+label / local DMA_7 at 205.74,119.38 net /DMA_7
+label / local DMA_7 at 284.48,115.57 net /DMA_7
+label / local DMB_6 at 139.7,120.65 net /DMB_6
+label / local DMB_6 at 302.26,91.44 net /DMB_6
+label / local DMB_7 at 205.74,124.46 net /DMB_7
+label / local DMB_7 at 284.48,120.65 net /DMB_7
+label / local DM_6 at 93.98,111.76 net /DM_6
+label / local DM_6 at 302.26,81.28 net /DM_6
+label / local DM_7 at 205.74,114.3 net /DM_7
+label / local DM_7 at 238.76,111.76 net /DM_7
+label / local DPA_6 at 139.7,113.03 net /DPA_6
+label / local DPA_6 at 302.26,83.82 net /DPA_6
+label / local DPA_7 at 205.74,116.84 net /DPA_7
+label / local DPA_7 at 284.48,113.03 net /DPA_7
+label / local DPB_6 at 139.7,118.11 net /DPB_6
+label / local DPB_6 at 302.26,88.9 net /DPB_6
+label / local DPB_7 at 205.74,121.92 net /DPB_7
+label / local DPB_7 at 284.48,118.11 net /DPB_7
+label / local DP_6 at 93.98,109.22 net /DP_6
+label / local DP_6 at 302.26,78.74 net /DP_6
+label / local DP_7 at 205.74,111.76 net /DP_7
+label / local DP_7 at 238.76,109.22 net /DP_7
+label / local EXT_A at 205.74,50.8 net /EXT_A
+label / local EXT_A at 238.76,45.72 net /EXT_A
+label / local EXT_B at 45.72,78.74 net /EXT_B
+label / local EXT_B at 302.26,50.8 net /EXT_B
+label / local EXT_C at 60.96,149.86 net /EXT_C
+label / local EXT_C at 93.98,144.78 net /EXT_C
+label / local MEASURE at 157.48,78.74 net /MEASURE
+label / local MEASURE at 233.68,88.9 net /MEASURE
+label / local OFF at 50.8,120.65 net /OFF
+label / local OFF at 281.94,86.36 net /OFF
+label / local SEL_KNOWN at 40.64,149.86 net /SEL_KNOWN
+label / local SEL_KNOWN at 139.7,147.32 net /SEL_KNOWN
+label / local SEL_LOOSE at 139.7,48.26 net /SEL_LOOSE
+label / local SEL_LOOSE at 185.42,50.8 net /SEL_LOOSE
+label / local SEL_MEASURE at 137.16,83.82 net /SEL_MEASURE
+label / local SEL_MEASURE at 139.7,53.34 net /SEL_MEASURE
+label / local SEL_OFF at 139.7,55.88 net /SEL_OFF
+label / local SEL_OFF at 281.94,83.82 net /SEL_OFF
+label / local SEL_PULLED at 99.06,80.01 net /SEL_PULLED
+label / local SEL_PULLED at 139.7,50.8 net /SEL_PULLED
+label / local SEL_PULLED at 281.94,50.8 net /SEL_PULLED
+label / local SENSE_A at 157.48,81.28 net /SENSE_A
+label / local SENSE_A at 190.5,76.2 net /SENSE_A
+label / local SENSE_B at 157.48,83.82 net /SENSE_B
+label / local SENSE_B at 190.5,78.74 net /SENSE_B
+label / local USB_SEL at 139.7,58.42 net /USB_SEL
+label / local USB_SEL at 185.42,116.84 net /USB_SEL
+label / local VIO_A at 205.74,45.72 net /VIO_A
+label / local VIO_A at 238.76,43.18 net /VIO_A
+label / local VIO_B at 45.72,76.2 net /VIO_B
+label / local VIO_B at 302.26,45.72 net /VIO_B
+label / local VIO_C at 60.96,144.78 net /VIO_C
+label / local VIO_C at 93.98,142.24 net /VIO_C
+label / power +3V3 at 40.64,144.78 net +3V3
+label / power +3V3 at 50.8,113.03 net +3V3
+label / power +3V3 at 60.96,147.32 net +3V3
+label / power +3V3 at 91.44,48.26 net +3V3
+label / power +3V3 at 137.16,78.74 net +3V3
+label / power +3V3 at 139.7,43.18 net +3V3
+label / power +3V3 at 139.7,142.24 net +3V3
+label / power +3V3 at 185.42,45.72 net +3V3
+label / power +3V3 at 185.42,111.76 net +3V3
+label / power +3V3 at 205.74,48.26 net +3V3
+label / power +3V3 at 233.68,83.82 net +3V3
+label / power +3V3 at 281.94,45.72 net +3V3
+label / power +3V3 at 281.94,78.74 net +3V3
+label / power +3V3 at 302.26,48.26 net +3V3
+label / power +5V at 45.72,43.18 net +5V
+label / power +5V at 91.44,43.18 net +5V
+label / power GND at 40.64,147.32 net GND
+label / power GND at 45.72,45.72 net GND
+label / power GND at 91.44,45.72 net GND
+label / power GND at 99.06,87.63 net GND
+label / power GND at 137.16,81.28 net GND
+label / power GND at 139.7,45.72 net GND
+label / power GND at 139.7,144.78 net GND
+label / power GND at 185.42,48.26 net GND
+label / power GND at 185.42,114.3 net GND
+label / power GND at 185.42,119.38 net GND
+label / power GND at 233.68,86.36 net GND
+label / power GND at 281.94,48.26 net GND
+label / power GND at 281.94,81.28 net GND
+nc / at 139.7,149.86 pin U10 4
+nc / at 233.68,91.44 pin U9 4
+net +3V3 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net +5V kind power
+net /DMA_6 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DMA_6 kind named
+net /DMA_7 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DMA_7 kind named
+net /DMB_6 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DMB_6 kind named
+net /DMB_7 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DMB_7 kind named
+net /DM_6 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DM_6 kind named
+net /DM_7 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DM_7 kind named
+net /DPA_6 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DPA_6 kind named
+net /DPA_7 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DPA_7 kind named
+net /DPB_6 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DPB_6 kind named
+net /DPB_7 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DPB_7 kind named
+net /DP_6 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DP_6 kind named
+net /DP_7 class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /DP_7 kind named
+net /EXT_A class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /EXT_A kind named
+net /EXT_B class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /EXT_B kind named
+net /EXT_C class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /EXT_C kind named
+net /MEASURE class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /MEASURE kind named
+net /OFF class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /OFF kind named
+net /SEL_KNOWN class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /SEL_KNOWN kind named
+net /SEL_LOOSE class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /SEL_LOOSE kind named
+net /SEL_MEASURE class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /SEL_MEASURE kind named
+net /SEL_OFF class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /SEL_OFF kind named
+net /SEL_PULLED class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /SEL_PULLED kind named
+net /SENSE_A class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /SENSE_A kind named
+net /SENSE_B class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /SENSE_B kind named
+net /USB_SEL class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /USB_SEL kind named
+net /VIO_A class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /VIO_A kind named
+net /VIO_B class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /VIO_B kind named
+net /VIO_C class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net /VIO_C kind named
+net GND class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U9-PA1-Pad4) class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net unconnected-(U9-PA1-Pad4) kind unconnected
+net unconnected-(U10-PA1-Pad4) class = Default @ sch io-2_switch_selects.kicad_sch note "effective net class"
+net unconnected-(U10-PA1-Pad4) kind unconnected
+part J1 field Value = PWR @ sch io-2_switch_selects.kicad_sch
+part J1 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part J1 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part J1 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part J1 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000003 line 167 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part J2 field Value = VIO_A @ sch io-2_switch_selects.kicad_sch
+part J2 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part J2 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part J2 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part J2 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000053 line 287 at 243.84,50.8 rot 0
+part J2 value = text VIO_A @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part J3 field Value = VIO_B @ sch io-2_switch_selects.kicad_sch
+part J3 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part J3 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part J3 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part J3 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000074 line 333 at 50.8,83.82 rot 0
+part J3 value = text VIO_B @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part J4 field Value = SENSE @ sch io-2_switch_selects.kicad_sch
+part J4 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part J4 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part J4 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part J4 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000100 line 389 at 195.58,83.82 rot 0
+part J4 value = text SENSE @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part J5 field Value = HOST_6 @ sch io-2_switch_selects.kicad_sch
+part J5 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part J5 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part J5 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part J5 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000145 line 479 at 99.06,116.84 rot 0
+part J5 value = text HOST_6 @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part J6 field Value = PORTS_6 @ sch io-2_switch_selects.kicad_sch
+part J6 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part J6 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part J6 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part J6 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part J6 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J6 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000150 line 489 at 147.32,116.84 rot 0
+part J6 value = text PORTS_6 @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part J7 field Value = HOST_7 @ sch io-2_switch_selects.kicad_sch
+part J7 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part J7 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part J7 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part J7 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000183 line 547 at 243.84,116.84 rot 0
+part J7 value = text HOST_7 @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part J8 field Value = PORTS_7 @ sch io-2_switch_selects.kicad_sch
+part J8 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part J8 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part J8 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part J8 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part J8 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J8 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000188 line 557 at 292.1,116.84 rot 0
+part J8 value = text PORTS_7 @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part J9 field Value = VIO_C @ sch io-2_switch_selects.kicad_sch
+part J9 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part J9 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part J9 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part J9 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part J9 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J9 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000213 line 607 at 99.06,149.86 rot 0
+part J9 value = text VIO_C @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch io-2_switch_selects.kicad_sch
+part R1 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part R1 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part R1 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part R1 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000079 line 343 at 99.06,83.82 rot 0
+part R1 value = text 10k @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch io-2_switch_selects.kicad_sch
+part R2 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part R2 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part R2 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part R2 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000139 line 463 at 50.8,116.84 rot 0
+part R2 value = text 10k @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part U1 field Value = LDO_3V3 @ sch io-2_switch_selects.kicad_sch
+part U1 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part U1 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part U1 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part U1 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part U1 lib Regulator_Linear:LDO sheet / symbol Regulator_Linear:LDO
+part U1 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000010 line 189 at 99.06,50.8 rot 0
+part U1 value = text LDO_3V3 @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part U2 field Value = MCU_IO4 @ sch io-2_switch_selects.kicad_sch
+part U2 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part U2 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part U2 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part U2 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part U2 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U2 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000020 line 219 at 147.32,50.8 rot 0
+part U2 value = text MCU_IO4 @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part U3 field Value = SPDT_Switch @ sch io-2_switch_selects.kicad_sch
+part U3 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part U3 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part U3 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part U3 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part U3 lib Analog_Fixture:SPDT_Switch sheet / symbol Analog_Fixture:SPDT_Switch
+part U3 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000037 line 251 at 195.58,50.8 rot 0
+part U3 value = text SPDT_Switch @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part U4 field Value = SPDT_Switch @ sch io-2_switch_selects.kicad_sch
+part U4 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part U4 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part U4 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part U4 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part U4 lib Analog_Fixture:SPDT_Switch sheet / symbol Analog_Fixture:SPDT_Switch
+part U4 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000058 line 297 at 292.1,50.8 rot 0
+part U4 value = text SPDT_Switch @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part U5 field Value = SPDT_Switch @ sch io-2_switch_selects.kicad_sch
+part U5 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part U5 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part U5 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part U5 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part U5 lib Analog_Fixture:SPDT_Switch sheet / symbol Analog_Fixture:SPDT_Switch
+part U5 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000085 line 359 at 147.32,83.82 rot 0
+part U5 value = text SPDT_Switch @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part U6 field Value = USB_Mux @ sch io-2_switch_selects.kicad_sch
+part U6 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part U6 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part U6 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part U6 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part U6 lib Analog_Fixture:USB_Mux sheet / symbol Analog_Fixture:USB_Mux
+part U6 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000116 line 425 at 292.1,83.82 rot 0
+part U6 value = text USB_Mux @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part U7 field Value = USB_Mux @ sch io-2_switch_selects.kicad_sch
+part U7 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part U7 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part U7 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part U7 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part U7 lib Analog_Fixture:USB_Mux sheet / symbol Analog_Fixture:USB_Mux
+part U7 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000159 line 503 at 195.58,116.84 rot 0
+part U7 value = text USB_Mux @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part U8 field Value = SPDT_Switch @ sch io-2_switch_selects.kicad_sch
+part U8 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part U8 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part U8 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part U8 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part U8 lib Analog_Fixture:SPDT_Switch sheet / symbol Analog_Fixture:SPDT_Switch
+part U8 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000197 line 571 at 50.8,149.86 rot 0
+part U8 value = text SPDT_Switch @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part U9 field Value = MCU @ sch io-2_switch_selects.kicad_sch
+part U9 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part U9 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part U9 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part U9 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part U9 lib MCU_Fixture:MCU sheet / symbol MCU_Fixture:MCU
+part U9 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000105 line 399 at 243.84,83.82 rot 0
+part U9 value = text MCU @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+part U10 field Value = MCU_IO @ sch io-2_switch_selects.kicad_sch
+part U10 field default_gpio_state = low @ sch io-2_switch_selects.kicad_sch
+part U10 flag dnp = no @ sch io-2_switch_selects.kicad_sch
+part U10 flag exclude_from_sim = no @ sch io-2_switch_selects.kicad_sch
+part U10 flag in_bom = yes @ sch io-2_switch_selects.kicad_sch
+part U10 flag on_board = yes @ sch io-2_switch_selects.kicad_sch
+part U10 lib MCU_Fixture:MCU_IO sheet / symbol MCU_Fixture:MCU_IO
+part U10 unit 1 sheet / uuid 10020000-0000-4000-8000-000000000218 line 617 at 147.32,149.86 rot 0
+part U10 value = text MCU_IO @ sch io-2_switch_selects.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /VIO_A
+pin J2 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /EXT_A
+pin J2 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /VIO_B
+pin J3 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /EXT_B
+pin J3 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /SENSE_A
+pin J4 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /SENSE_B
+pin J4 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /DP_6
+pin J5 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /DM_6
+pin J5 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /DPA_6
+pin J6 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /DMA_6
+pin J6 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J6 3 name Pin_3 unit 1 net /DPB_6
+pin J6 3 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J6 4 name Pin_4 unit 1 net /DMB_6
+pin J6 4 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /DP_7
+pin J7 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J7 2 name Pin_2 unit 1 net /DM_7
+pin J7 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J8 1 name Pin_1 unit 1 net /DPA_7
+pin J8 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J8 2 name Pin_2 unit 1 net /DMA_7
+pin J8 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J8 3 name Pin_3 unit 1 net /DPB_7
+pin J8 3 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J8 4 name Pin_4 unit 1 net /DMB_7
+pin J8 4 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J9 1 name Pin_1 unit 1 net /VIO_C
+pin J9 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin J9 2 name Pin_2 unit 1 net /EXT_C
+pin J9 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin R1 1 name "" unit 1 net /SEL_PULLED
+pin R1 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch io-2_switch_selects.kicad_sch
+pin R2 2 name "" unit 1 net /OFF
+pin R2 2 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U1 1 name VI unit 1 net +5V
+pin U1 1 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U1 3 name VO unit 1 net +3V3
+pin U1 3 type = power_out @ sch io-2_switch_selects.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U2 3 name PA0 unit 1 net /SEL_LOOSE
+pin U2 3 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U2 4 name PA1 unit 1 net /SEL_PULLED
+pin U2 4 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U2 5 name PA2 unit 1 net /SEL_MEASURE
+pin U2 5 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U2 6 name PA3 unit 1 net /SEL_OFF
+pin U2 6 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U2 7 name PA4 unit 1 net /USB_SEL
+pin U2 7 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U3 1 name V+ unit 1 net +3V3
+pin U3 1 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U3 3 name IN unit 1 net /SEL_LOOSE
+pin U3 3 type = input @ sch io-2_switch_selects.kicad_sch
+pin U3 4 name COM unit 1 net /VIO_A
+pin U3 4 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U3 5 name NO unit 1 net +3V3
+pin U3 5 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U3 6 name NC unit 1 net /EXT_A
+pin U3 6 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U4 1 name V+ unit 1 net +3V3
+pin U4 1 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U4 3 name IN unit 1 net /SEL_PULLED
+pin U4 3 type = input @ sch io-2_switch_selects.kicad_sch
+pin U4 4 name COM unit 1 net /VIO_B
+pin U4 4 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U4 5 name NO unit 1 net +3V3
+pin U4 5 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U4 6 name NC unit 1 net /EXT_B
+pin U4 6 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U5 1 name V+ unit 1 net +3V3
+pin U5 1 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U5 3 name IN unit 1 net /SEL_MEASURE
+pin U5 3 type = input @ sch io-2_switch_selects.kicad_sch
+pin U5 4 name COM unit 1 net /MEASURE
+pin U5 4 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U5 5 name NO unit 1 net /SENSE_A
+pin U5 5 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U5 6 name NC unit 1 net /SENSE_B
+pin U5 6 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U6 1 name VCC unit 1 net +3V3
+pin U6 1 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U6 3 name S unit 1 net /SEL_OFF
+pin U6 3 type = input @ sch io-2_switch_selects.kicad_sch
+pin U6 4 name ~{OE} unit 1 net /OFF
+pin U6 4 type = input @ sch io-2_switch_selects.kicad_sch
+pin U6 5 name D+ unit 1 net /DP_6
+pin U6 5 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U6 6 name D- unit 1 net /DM_6
+pin U6 6 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U6 7 name 1D+ unit 1 net /DPA_6
+pin U6 7 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U6 8 name 1D- unit 1 net /DMA_6
+pin U6 8 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U6 9 name 2D+ unit 1 net /DPB_6
+pin U6 9 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U6 10 name 2D- unit 1 net /DMB_6
+pin U6 10 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U7 1 name VCC unit 1 net +3V3
+pin U7 1 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U7 3 name S unit 1 net /USB_SEL
+pin U7 3 type = input @ sch io-2_switch_selects.kicad_sch
+pin U7 4 name ~{OE} unit 1 net GND
+pin U7 4 type = input @ sch io-2_switch_selects.kicad_sch
+pin U7 5 name D+ unit 1 net /DP_7
+pin U7 5 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U7 6 name D- unit 1 net /DM_7
+pin U7 6 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U7 7 name 1D+ unit 1 net /DPA_7
+pin U7 7 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U7 8 name 1D- unit 1 net /DMA_7
+pin U7 8 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U7 9 name 2D+ unit 1 net /DPB_7
+pin U7 9 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U7 10 name 2D- unit 1 net /DMB_7
+pin U7 10 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U8 1 name V+ unit 1 net +3V3
+pin U8 1 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U8 3 name IN unit 1 net /SEL_KNOWN
+pin U8 3 type = input @ sch io-2_switch_selects.kicad_sch
+pin U8 4 name COM unit 1 net /VIO_C
+pin U8 4 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U8 5 name NO unit 1 net +3V3
+pin U8 5 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U8 6 name NC unit 1 net /EXT_C
+pin U8 6 type = passive @ sch io-2_switch_selects.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U9 2 name VSS unit 1 net GND
+pin U9 2 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U9 3 name PA0 unit 1 alt PA0/ADC1_IN0 net /MEASURE
+pin U9 3 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U9 4 name PA1 unit 1 nc net unconnected-(U9-PA1-Pad4)
+pin U9 4 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U10 1 name VDD unit 1 net +3V3
+pin U10 1 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U10 2 name VSS unit 1 net GND
+pin U10 2 type = power_in @ sch io-2_switch_selects.kicad_sch
+pin U10 3 name PA0 unit 1 net /SEL_KNOWN
+pin U10 3 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+pin U10 4 name PA1 unit 1 nc net unconnected-(U10-PA1-Pad4)
+pin U10 4 type = bidirectional @ sch io-2_switch_selects.kicad_sch
+sheet / name "" file io-2_switch_selects.kicad_sch uuid /
+source file io-2_switch_selects.kicad_sch
+source tool kicad
+source version 8.0
+symbol Analog_Fixture:SPDT_Switch description "Analog switch, SPDT, single supply, test symbol"
+symbol Analog_Fixture:SPDT_Switch field Description "Analog switch, SPDT, single supply, test symbol"
+symbol Analog_Fixture:SPDT_Switch field Reference U
+symbol Analog_Fixture:SPDT_Switch field Value SPDT_Switch
+symbol Analog_Fixture:SPDT_Switch hash aa323ed6c5174337
+symbol Analog_Fixture:SPDT_Switch pin 1 unit 1 body 1 name V+ type power_in style line
+symbol Analog_Fixture:SPDT_Switch pin 2 unit 1 body 1 name GND type power_in style line
+symbol Analog_Fixture:SPDT_Switch pin 3 unit 1 body 1 name IN type input style line
+symbol Analog_Fixture:SPDT_Switch pin 4 unit 1 body 1 name COM type passive style line
+symbol Analog_Fixture:SPDT_Switch pin 5 unit 1 body 1 name NO type passive style line
+symbol Analog_Fixture:SPDT_Switch pin 6 unit 1 body 1 name NC type passive style line
+symbol Analog_Fixture:SPDT_Switch units 1
+symbol Analog_Fixture:USB_Mux description "High-speed USB 2.0 1:2 multiplexer/demultiplexer switch, test symbol"
+symbol Analog_Fixture:USB_Mux field Description "High-speed USB 2.0 1:2 multiplexer/demultiplexer switch, test symbol"
+symbol Analog_Fixture:USB_Mux field Reference U
+symbol Analog_Fixture:USB_Mux field Value USB_Mux
+symbol Analog_Fixture:USB_Mux hash 7cae1e41b7a4e24b
+symbol Analog_Fixture:USB_Mux pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Analog_Fixture:USB_Mux pin 2 unit 1 body 1 name GND type power_in style line
+symbol Analog_Fixture:USB_Mux pin 3 unit 1 body 1 name S type input style line
+symbol Analog_Fixture:USB_Mux pin 4 unit 1 body 1 name ~{OE} type input style line
+symbol Analog_Fixture:USB_Mux pin 5 unit 1 body 1 name D+ type bidirectional style line
+symbol Analog_Fixture:USB_Mux pin 6 unit 1 body 1 name D- type bidirectional style line
+symbol Analog_Fixture:USB_Mux pin 7 unit 1 body 1 name 1D+ type bidirectional style line
+symbol Analog_Fixture:USB_Mux pin 8 unit 1 body 1 name 1D- type bidirectional style line
+symbol Analog_Fixture:USB_Mux pin 9 unit 1 body 1 name 2D+ type bidirectional style line
+symbol Analog_Fixture:USB_Mux pin 10 unit 1 body 1 name 2D- type bidirectional style line
+symbol Analog_Fixture:USB_Mux units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 9d5a102eadbd54ad
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row, 01x04"
+symbol Connector_Generic:Conn_01x04 field Reference U
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 80d7ab8ac90ad60f
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU description Microcontroller
+symbol MCU_Fixture:MCU field Description Microcontroller
+symbol MCU_Fixture:MCU field Reference M
+symbol MCU_Fixture:MCU field Value MCU
+symbol MCU_Fixture:MCU hash dd83edcd871717dc
+symbol MCU_Fixture:MCU pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU pin 3 unit 1 body 1 alt PA0/ADC1_IN0 type bidirectional style line
+symbol MCU_Fixture:MCU pin 3 unit 1 body 1 alt PA0/TIM2_CH0 type bidirectional style line
+symbol MCU_Fixture:MCU pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU pin 4 unit 1 body 1 alt PA1/ADC1_IN1 type bidirectional style line
+symbol MCU_Fixture:MCU pin 4 unit 1 body 1 alt PA1/TIM2_CH1 type bidirectional style line
+symbol MCU_Fixture:MCU pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU units 1
+symbol MCU_Fixture:MCU_IO description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO field Reference U
+symbol MCU_Fixture:MCU_IO field Value MCU_IO
+symbol MCU_Fixture:MCU_IO hash 9ee09c8327612571
+symbol MCU_Fixture:MCU_IO pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol Regulator_Linear:LDO description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Reference U
+symbol Regulator_Linear:LDO field Value LDO
+symbol Regulator_Linear:LDO hash 689b53487341f293
+symbol Regulator_Linear:LDO pin 1 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:LDO pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO pin 3 unit 1 body 1 name VO type power_out style line
+symbol Regulator_Linear:LDO units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

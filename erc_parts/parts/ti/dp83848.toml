@@ -1,0 +1,93 @@
+[docs]
+SNLS266E = "Texas Instruments DP83848C, DP83848I, DP83848VYB, DP83848YB, SNLS266E, March 2015"
+
+[[part]]
+name = "DP83848"
+match = ["DP83848C*", "DP83848I*", "DP83848VYB*", "DP83848YB*"]
+
+[part.figures]
+phy_address_reserved = { typ = 0.0, doc = "SNLS266E section 4.9 p. 9, isolated from the MAC (MII isolate mode)" }
+
+[[part.pin]]
+names = ["PHYAD0"]
+pull = { side = "up", doc = "SNLS266E section 4.9 p. 9" }
+strap = { sets = { phy_address = 0 } }
+doc = "SNLS266E section 4.9 p. 9"
+
+[[part.pin]]
+names = ["RXD_0", "PHYAD1"]
+pull = { side = "down", doc = "SNLS266E section 4.9 p. 9" }
+strap = { sets = { phy_address = 1 } }
+doc = "SNLS266E section 4.9 p. 9"
+
+[[part.pin]]
+names = ["RXD_1", "PHYAD2"]
+pull = { side = "down", doc = "SNLS266E section 4.9 p. 9" }
+strap = { sets = { phy_address = 2 } }
+doc = "SNLS266E section 4.9 p. 9"
+
+[[part.pin]]
+names = ["RXD_2", "PHYAD3"]
+pull = { side = "down", doc = "SNLS266E section 4.9 p. 9" }
+strap = { sets = { phy_address = 3 } }
+doc = "SNLS266E section 4.9 p. 9"
+
+[[part.pin]]
+names = ["RXD_3", "PHYAD4"]
+pull = { side = "down", doc = "SNLS266E section 4.9 p. 9" }
+strap = { sets = { phy_address = 4 } }
+doc = "SNLS266E section 4.9 p. 9"
+
+[[part.pin]]
+names = ["RX_DV", "MII_MODE"]
+pull = { side = "down", doc = "SNLS266E section 4.9 p. 9" }
+strap = { sets = { rmii = "high" } }
+doc = "SNLS266E section 4.9 p. 9"
+
+[[part.pin]]
+names = ["TXD_3", "SNI_MODE"]
+pull = { side = "down", doc = "SNLS266E section 4.9 p. 9" }
+strap = { sets = { rmii = "low" } }
+doc = "SNLS266E section 4.9 p. 9"
+
+[[part.pin]]
+names = ["LED_ACT", "AN_EN"]
+pull = { side = "up", doc = "SNLS266E section 4.9 p. 9" }
+strap = { led_follows = true }
+doc = "SNLS266E section 4.9 p. 9, section 6.3.3.1 p. 31"
+
+[[part.pin]]
+names = ["LED_SPEED", "AN1"]
+pull = { side = "up", doc = "SNLS266E section 4.9 p. 9" }
+strap = { led_follows = true }
+doc = "SNLS266E section 4.9 p. 9, section 6.3.3.1 p. 31"
+
+[[part.pin]]
+names = ["LED_LINK", "AN0"]
+pull = { side = "up", doc = "SNLS266E section 4.9 p. 9" }
+strap = { led_follows = true }
+doc = "SNLS266E section 4.9 p. 9, section 6.3.3.1 p. 31"
+
+[[part.pin]]
+names = ["X1"]
+rmii_ref_clk = "in"
+doc = "SNLS266E section 4.5 p. 7"
+
+[[part.pin]]
+names = ["CLK_OUT"]
+rmii_ref_clk = "out"
+doc = "SNLS266E section 4.5 p. 7"
+
+[[part.required]]
+pins = ["RBIAS"]
+kind = "resistor"
+to = "ground"
+value = { min = 4821.3, typ = 4870.0, max = 4918.7, doc = "SNLS266E section 4.11 p. 10, 1 %" }
+doc = "SNLS266E section 4.11 p. 10"
+
+[[part.required]]
+pins = ["PFBOUT"]
+kind = "capacitor"
+to = "ground"
+value = { typ = 10e-6, doc = "SNLS266E section 4.11 p. 10, with 0.1 µF in parallel" }
+doc = "SNLS266E section 4.11 p. 10"

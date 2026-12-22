@@ -1,0 +1,575 @@
+board eth-7_led_straps
+label / local AN1 at 25.4,194.31 net /AN1
+label / local AN1 at 50.8,194.31 net /AN1
+label / local AN2 at 76.2,194.31 net /AN2
+label / local AN2 at 101.6,194.31 net /AN2
+label / local AN4 at 228.6,194.31 net /AN4
+label / local AN4 at 254,194.31 net /AN4
+label / local AN5 at 304.8,194.31 net /AN5
+label / local AN5 at 330.2,194.31 net /AN5
+label / local AN6 at 220.98,45.72 net /AN6
+label / local AN6 at 355.6,194.31 net /AN6
+label / local CA3 at 152.4,186.69 net /CA3
+label / local CA3 at 177.8,186.69 net /CA3
+label / local LED1A at 17.78,43.18 net /LED1A
+label / local LED1A at 25.4,186.69 net /LED1A
+label / local LED1B at 17.78,40.64 net /LED1B
+label / local LED1B at 76.2,186.69 net /LED1B
+label / local LED2A at 68.58,43.18 net /LED2A
+label / local LED2A at 127,186.69 net /LED2A
+label / local LED2A at 152.4,194.31 net /LED2A
+label / local LED2B at 68.58,40.64 net /LED2B
+label / local LED2B at 203.2,186.69 net /LED2B
+label / local LED2B at 254,186.69 net /LED2B
+label / local LED3A at 119.38,43.18 net /LED3A
+label / local LED3A at 279.4,186.69 net /LED3A
+label / local LED3A at 304.8,186.69 net /LED3A
+label / local LED4A at 170.18,43.18 net /LED4A
+label / local LED4A at 220.98,48.26 net /LED4A
+label / power +3V3 at 17.78,22.86 net +3V3
+label / power +3V3 at 17.78,25.4 net +3V3
+label / power +3V3 at 17.78,27.94 net +3V3
+label / power +3V3 at 50.8,186.69 net +3V3
+label / power +3V3 at 68.58,22.86 net +3V3
+label / power +3V3 at 68.58,25.4 net +3V3
+label / power +3V3 at 68.58,27.94 net +3V3
+label / power +3V3 at 101.6,186.69 net +3V3
+label / power +3V3 at 119.38,22.86 net +3V3
+label / power +3V3 at 119.38,25.4 net +3V3
+label / power +3V3 at 119.38,27.94 net +3V3
+label / power +3V3 at 170.18,22.86 net +3V3
+label / power +3V3 at 170.18,25.4 net +3V3
+label / power +3V3 at 170.18,27.94 net +3V3
+label / power +3V3 at 330.2,186.69 net +3V3
+label / power +3V3 at 355.6,186.69 net +3V3
+label / power GND at 17.78,30.48 net GND
+label / power GND at 68.58,30.48 net GND
+label / power GND at 119.38,30.48 net GND
+label / power GND at 127,194.31 net GND
+label / power GND at 170.18,30.48 net GND
+label / power GND at 177.8,194.31 net GND
+label / power GND at 203.2,194.31 net GND
+label / power GND at 228.6,186.69 net GND
+label / power GND at 279.4,194.31 net GND
+nc / at 17.78,33.02 pin U1 5
+nc / at 17.78,35.56 pin U1 4
+nc / at 17.78,38.1 pin U1 14
+nc / at 17.78,45.72 pin U1 10
+nc / at 17.78,48.26 pin U1 12
+nc / at 17.78,50.8 pin U1 13
+nc / at 68.58,33.02 pin U2 5
+nc / at 68.58,35.56 pin U2 4
+nc / at 68.58,38.1 pin U2 14
+nc / at 68.58,45.72 pin U2 10
+nc / at 68.58,48.26 pin U2 12
+nc / at 68.58,50.8 pin U2 13
+nc / at 119.38,33.02 pin U3 5
+nc / at 119.38,35.56 pin U3 4
+nc / at 119.38,38.1 pin U3 14
+nc / at 119.38,40.64 pin U3 2
+nc / at 119.38,45.72 pin U3 10
+nc / at 119.38,48.26 pin U3 12
+nc / at 119.38,50.8 pin U3 13
+nc / at 170.18,33.02 pin U4 5
+nc / at 170.18,35.56 pin U4 4
+nc / at 170.18,38.1 pin U4 14
+nc / at 170.18,40.64 pin U4 2
+nc / at 170.18,45.72 pin U4 10
+nc / at 170.18,48.26 pin U4 12
+nc / at 170.18,50.8 pin U4 13
+nc / at 220.98,25.4 pin J1 1
+nc / at 220.98,27.94 pin J1 2
+nc / at 220.98,30.48 pin J1 3
+nc / at 220.98,33.02 pin J1 4
+nc / at 220.98,35.56 pin J1 5
+nc / at 220.98,38.1 pin J1 6
+nc / at 220.98,40.64 pin J1 7
+nc / at 220.98,43.18 pin J1 8
+net +3V3 class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net +3V3 kind power
+net /AN1 class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /AN1 kind named
+net /AN2 class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /AN2 kind named
+net /AN4 class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /AN4 kind named
+net /AN5 class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /AN5 kind named
+net /AN6 class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /AN6 kind named
+net /CA3 class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /CA3 kind named
+net /LED1A class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /LED1A kind named
+net /LED1B class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /LED1B kind named
+net /LED2A class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /LED2A kind named
+net /LED2B class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /LED2B kind named
+net /LED3A class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /LED3A kind named
+net /LED4A class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net /LED4A kind named
+net GND class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-Pad1) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(J1-Pad1) kind unconnected
+net unconnected-(J1-Pad2) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(J1-Pad2) kind unconnected
+net unconnected-(J1-Pad3) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(J1-Pad3) kind unconnected
+net unconnected-(J1-Pad4) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(J1-Pad4) kind unconnected
+net unconnected-(J1-Pad5) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(J1-Pad5) kind unconnected
+net unconnected-(J1-Pad6) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(J1-Pad6) kind unconnected
+net unconnected-(J1-Pad7) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(J1-Pad7) kind unconnected
+net unconnected-(J1-Pad8) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(J1-Pad8) kind unconnected
+net unconnected-(U1-MDC-Pad13) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U1-MDC-Pad13) kind unconnected
+net unconnected-(U1-MDIO-Pad12) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U1-MDIO-Pad12) kind unconnected
+net unconnected-(U1-RXER{slash}PHYAD0-Pad10) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U1-RXER{slash}PHYAD0-Pad10) kind unconnected
+net unconnected-(U1-XTAL1{slash}CLKIN-Pad5) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U1-XTAL1{slash}CLKIN-Pad5) kind unconnected
+net unconnected-(U1-XTAL2-Pad4) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U1-XTAL2-Pad4) kind unconnected
+net unconnected-(U1-~{INT}{slash}REFCLKO-Pad14) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U1-~{INT}{slash}REFCLKO-Pad14) kind unconnected
+net unconnected-(U2-MDC-Pad13) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U2-MDC-Pad13) kind unconnected
+net unconnected-(U2-MDIO-Pad12) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U2-MDIO-Pad12) kind unconnected
+net unconnected-(U2-RXER{slash}PHYAD0-Pad10) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U2-RXER{slash}PHYAD0-Pad10) kind unconnected
+net unconnected-(U2-XTAL1{slash}CLKIN-Pad5) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U2-XTAL1{slash}CLKIN-Pad5) kind unconnected
+net unconnected-(U2-XTAL2-Pad4) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U2-XTAL2-Pad4) kind unconnected
+net unconnected-(U2-~{INT}{slash}REFCLKO-Pad14) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U2-~{INT}{slash}REFCLKO-Pad14) kind unconnected
+net unconnected-(U3-LED2{slash}~{INTSEL}-Pad2) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U3-LED2{slash}~{INTSEL}-Pad2) kind unconnected
+net unconnected-(U3-MDC-Pad13) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U3-MDC-Pad13) kind unconnected
+net unconnected-(U3-MDIO-Pad12) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U3-MDIO-Pad12) kind unconnected
+net unconnected-(U3-RXER{slash}PHYAD0-Pad10) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U3-RXER{slash}PHYAD0-Pad10) kind unconnected
+net unconnected-(U3-XTAL1{slash}CLKIN-Pad5) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U3-XTAL1{slash}CLKIN-Pad5) kind unconnected
+net unconnected-(U3-XTAL2-Pad4) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U3-XTAL2-Pad4) kind unconnected
+net unconnected-(U3-~{INT}{slash}REFCLKO-Pad14) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U3-~{INT}{slash}REFCLKO-Pad14) kind unconnected
+net unconnected-(U4-LED2{slash}~{INTSEL}-Pad2) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U4-LED2{slash}~{INTSEL}-Pad2) kind unconnected
+net unconnected-(U4-MDC-Pad13) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U4-MDC-Pad13) kind unconnected
+net unconnected-(U4-MDIO-Pad12) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U4-MDIO-Pad12) kind unconnected
+net unconnected-(U4-RXER{slash}PHYAD0-Pad10) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U4-RXER{slash}PHYAD0-Pad10) kind unconnected
+net unconnected-(U4-XTAL1{slash}CLKIN-Pad5) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U4-XTAL1{slash}CLKIN-Pad5) kind unconnected
+net unconnected-(U4-XTAL2-Pad4) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U4-XTAL2-Pad4) kind unconnected
+net unconnected-(U4-~{INT}{slash}REFCLKO-Pad14) class = Default @ sch eth-7_led_straps.kicad_sch note "effective net class"
+net unconnected-(U4-~{INT}{slash}REFCLKO-Pad14) kind unconnected
+part D1 field Value = green @ sch eth-7_led_straps.kicad_sch
+part D1 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part D1 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part D1 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part D1 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part D1 lib Device:LED sheet / symbol Device:LED
+part D1 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000117 line 304 at 25.4,190.5 rot 0
+part D1 value = text green @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part D2 field Value = green @ sch eth-7_led_straps.kicad_sch
+part D2 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part D2 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part D2 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part D2 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part D2 lib Device:LED sheet / symbol Device:LED
+part D2 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000128 line 330 at 76.2,190.5 rot 0
+part D2 value = text green @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part D3 field Value = green @ sch eth-7_led_straps.kicad_sch
+part D3 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part D3 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part D3 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part D3 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part D3 lib Device:LED sheet / symbol Device:LED
+part D3 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000145 line 372 at 152.4,190.5 rot 0
+part D3 value = text green @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part D4 field Value = green @ sch eth-7_led_straps.kicad_sch
+part D4 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part D4 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part D4 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part D4 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part D4 lib Device:LED sheet / symbol Device:LED
+part D4 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000162 line 414 at 228.6,190.5 rot 0
+part D4 value = text green @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part D5 field Value = green @ sch eth-7_led_straps.kicad_sch
+part D5 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part D5 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part D5 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part D5 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part D5 lib Device:LED sheet / symbol Device:LED
+part D5 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000179 line 456 at 304.8,190.5 rot 0
+part D5 value = text green @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part J1 field Value = RJ45 @ sch eth-7_led_straps.kicad_sch
+part J1 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part J1 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part J1 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part J1 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part J1 lib Connector:RJ45_LED_Test sheet / symbol Connector:RJ45_LED_Test
+part J1 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000190 line 482 at 228.6,38.1 rot 0
+part J1 value = text RJ45 @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part R1 field Value = 330 @ sch eth-7_led_straps.kicad_sch
+part R1 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part R1 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part R1 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part R1 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000122 line 314 at 50.8,190.5 rot 0
+part R1 value = text 330 @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part R2 field Value = 330 @ sch eth-7_led_straps.kicad_sch
+part R2 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part R2 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part R2 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part R2 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000133 line 340 at 101.6,190.5 rot 0
+part R2 value = text 330 @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch eth-7_led_straps.kicad_sch
+part R3 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part R3 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part R3 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part R3 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000139 line 356 at 127,190.5 rot 0
+part R3 value = text 10k @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part R4 field Value = 330 @ sch eth-7_led_straps.kicad_sch
+part R4 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part R4 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part R4 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part R4 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000150 line 382 at 177.8,190.5 rot 0
+part R4 value = text 330 @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch eth-7_led_straps.kicad_sch
+part R5 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part R5 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part R5 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part R5 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000156 line 398 at 203.2,190.5 rot 0
+part R5 value = text 10k @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part R6 field Value = 330 @ sch eth-7_led_straps.kicad_sch
+part R6 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part R6 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part R6 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part R6 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000168 line 430 at 254,190.5 rot 0
+part R6 value = text 330 @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch eth-7_led_straps.kicad_sch
+part R7 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part R7 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part R7 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part R7 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000173 line 440 at 279.4,190.5 rot 0
+part R7 value = text 10k @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part R8 field Value = 330 @ sch eth-7_led_straps.kicad_sch
+part R8 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part R8 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part R8 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part R8 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000184 line 466 at 330.2,190.5 rot 0
+part R8 value = text 330 @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part R9 field Value = 330 @ sch eth-7_led_straps.kicad_sch
+part R9 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part R9 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part R9 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part R9 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000211 line 508 at 355.6,190.5 rot 0
+part R9 value = text 330 @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part U1 field Value = LAN8720A @ sch eth-7_led_straps.kicad_sch
+part U1 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part U1 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part U1 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part U1 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part U1 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U1 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000001 line 88 at 25.4,38.1 rot 0
+part U1 value = text LAN8720A @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part U2 field Value = LAN8720A @ sch eth-7_led_straps.kicad_sch
+part U2 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part U2 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part U2 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part U2 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part U2 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U2 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000030 line 142 at 76.2,38.1 rot 0
+part U2 value = text LAN8720A @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part U3 field Value = LAN8720A @ sch eth-7_led_straps.kicad_sch
+part U3 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part U3 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part U3 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part U3 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part U3 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U3 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000059 line 196 at 127,38.1 rot 0
+part U3 value = text LAN8720A @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+part U4 field Value = LAN8720A @ sch eth-7_led_straps.kicad_sch
+part U4 flag dnp = no @ sch eth-7_led_straps.kicad_sch
+part U4 flag exclude_from_sim = no @ sch eth-7_led_straps.kicad_sch
+part U4 flag in_bom = yes @ sch eth-7_led_straps.kicad_sch
+part U4 flag on_board = yes @ sch eth-7_led_straps.kicad_sch
+part U4 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U4 unit 1 sheet / uuid e7070001-0000-4000-8000-000000000088 line 250 at 177.8,38.1 rot 0
+part U4 value = text LAN8720A @ sch eth-7_led_straps.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net /LED1A
+pin D1 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin D1 2 name A unit 1 net /AN1
+pin D1 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin D2 1 name K unit 1 net /LED1B
+pin D2 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin D2 2 name A unit 1 net /AN2
+pin D2 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin D3 1 name K unit 1 net /CA3
+pin D3 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin D3 2 name A unit 1 net /LED2A
+pin D3 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin D4 1 name K unit 1 net GND
+pin D4 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin D4 2 name A unit 1 net /AN4
+pin D4 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin D5 1 name K unit 1 net /LED3A
+pin D5 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin D5 2 name A unit 1 net /AN5
+pin D5 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin J1 1 name 1 unit 1 nc net unconnected-(J1-Pad1)
+pin J1 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin J1 2 name 2 unit 1 nc net unconnected-(J1-Pad2)
+pin J1 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin J1 3 name 3 unit 1 nc net unconnected-(J1-Pad3)
+pin J1 3 type = passive @ sch eth-7_led_straps.kicad_sch
+pin J1 4 name 4 unit 1 nc net unconnected-(J1-Pad4)
+pin J1 4 type = passive @ sch eth-7_led_straps.kicad_sch
+pin J1 5 name 5 unit 1 nc net unconnected-(J1-Pad5)
+pin J1 5 type = passive @ sch eth-7_led_straps.kicad_sch
+pin J1 6 name 6 unit 1 nc net unconnected-(J1-Pad6)
+pin J1 6 type = passive @ sch eth-7_led_straps.kicad_sch
+pin J1 7 name 7 unit 1 nc net unconnected-(J1-Pad7)
+pin J1 7 type = passive @ sch eth-7_led_straps.kicad_sch
+pin J1 8 name 8 unit 1 nc net unconnected-(J1-Pad8)
+pin J1 8 type = passive @ sch eth-7_led_straps.kicad_sch
+pin J1 9 name GA unit 1 net /AN6
+pin J1 9 type = passive @ sch eth-7_led_straps.kicad_sch
+pin J1 10 name GK unit 1 net /LED4A
+pin J1 10 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R1 2 name "" unit 1 net /AN1
+pin R1 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R2 2 name "" unit 1 net /AN2
+pin R2 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R3 1 name "" unit 1 net /LED2A
+pin R3 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R4 1 name "" unit 1 net /CA3
+pin R4 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R5 1 name "" unit 1 net /LED2B
+pin R5 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R6 1 name "" unit 1 net /LED2B
+pin R6 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R6 2 name "" unit 1 net /AN4
+pin R6 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R7 1 name "" unit 1 net /LED3A
+pin R7 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R8 2 name "" unit 1 net /AN5
+pin R8 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R9 1 name "" unit 1 net +3V3
+pin R9 1 type = passive @ sch eth-7_led_straps.kicad_sch
+pin R9 2 name "" unit 1 net /AN6
+pin R9 2 type = passive @ sch eth-7_led_straps.kicad_sch
+pin U1 1 name VDD2A unit 1 net +3V3
+pin U1 1 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U1 2 name LED2/~{INTSEL} unit 1 net /LED1B
+pin U1 2 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U1 3 name LED1/REGOFF unit 1 net /LED1A
+pin U1 3 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U1 4 name XTAL2 unit 1 nc net unconnected-(U1-XTAL2-Pad4)
+pin U1 4 type = output @ sch eth-7_led_straps.kicad_sch
+pin U1 5 name XTAL1/CLKIN unit 1 nc net unconnected-(U1-XTAL1{slash}CLKIN-Pad5)
+pin U1 5 type = input @ sch eth-7_led_straps.kicad_sch
+pin U1 9 name VDDIO unit 1 net +3V3
+pin U1 9 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U1 10 name RXER/PHYAD0 unit 1 nc net unconnected-(U1-RXER{slash}PHYAD0-Pad10)
+pin U1 10 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U1 12 name MDIO unit 1 nc net unconnected-(U1-MDIO-Pad12)
+pin U1 12 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U1 13 name MDC unit 1 nc net unconnected-(U1-MDC-Pad13)
+pin U1 13 type = input @ sch eth-7_led_straps.kicad_sch
+pin U1 14 name ~{INT}/REFCLKO unit 1 nc net unconnected-(U1-~{INT}{slash}REFCLKO-Pad14)
+pin U1 14 type = output @ sch eth-7_led_straps.kicad_sch
+pin U1 19 name VDD1A unit 1 net +3V3
+pin U1 19 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U1 25 name VSS unit 1 net GND
+pin U1 25 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U2 1 name VDD2A unit 1 net +3V3
+pin U2 1 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U2 2 name LED2/~{INTSEL} unit 1 net /LED2B
+pin U2 2 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U2 3 name LED1/REGOFF unit 1 net /LED2A
+pin U2 3 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U2 4 name XTAL2 unit 1 nc net unconnected-(U2-XTAL2-Pad4)
+pin U2 4 type = output @ sch eth-7_led_straps.kicad_sch
+pin U2 5 name XTAL1/CLKIN unit 1 nc net unconnected-(U2-XTAL1{slash}CLKIN-Pad5)
+pin U2 5 type = input @ sch eth-7_led_straps.kicad_sch
+pin U2 9 name VDDIO unit 1 net +3V3
+pin U2 9 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U2 10 name RXER/PHYAD0 unit 1 nc net unconnected-(U2-RXER{slash}PHYAD0-Pad10)
+pin U2 10 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U2 12 name MDIO unit 1 nc net unconnected-(U2-MDIO-Pad12)
+pin U2 12 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U2 13 name MDC unit 1 nc net unconnected-(U2-MDC-Pad13)
+pin U2 13 type = input @ sch eth-7_led_straps.kicad_sch
+pin U2 14 name ~{INT}/REFCLKO unit 1 nc net unconnected-(U2-~{INT}{slash}REFCLKO-Pad14)
+pin U2 14 type = output @ sch eth-7_led_straps.kicad_sch
+pin U2 19 name VDD1A unit 1 net +3V3
+pin U2 19 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U2 25 name VSS unit 1 net GND
+pin U2 25 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U3 1 name VDD2A unit 1 net +3V3
+pin U3 1 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U3 2 name LED2/~{INTSEL} unit 1 nc net unconnected-(U3-LED2{slash}~{INTSEL}-Pad2)
+pin U3 2 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U3 3 name LED1/REGOFF unit 1 net /LED3A
+pin U3 3 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U3 4 name XTAL2 unit 1 nc net unconnected-(U3-XTAL2-Pad4)
+pin U3 4 type = output @ sch eth-7_led_straps.kicad_sch
+pin U3 5 name XTAL1/CLKIN unit 1 nc net unconnected-(U3-XTAL1{slash}CLKIN-Pad5)
+pin U3 5 type = input @ sch eth-7_led_straps.kicad_sch
+pin U3 9 name VDDIO unit 1 net +3V3
+pin U3 9 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U3 10 name RXER/PHYAD0 unit 1 nc net unconnected-(U3-RXER{slash}PHYAD0-Pad10)
+pin U3 10 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U3 12 name MDIO unit 1 nc net unconnected-(U3-MDIO-Pad12)
+pin U3 12 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U3 13 name MDC unit 1 nc net unconnected-(U3-MDC-Pad13)
+pin U3 13 type = input @ sch eth-7_led_straps.kicad_sch
+pin U3 14 name ~{INT}/REFCLKO unit 1 nc net unconnected-(U3-~{INT}{slash}REFCLKO-Pad14)
+pin U3 14 type = output @ sch eth-7_led_straps.kicad_sch
+pin U3 19 name VDD1A unit 1 net +3V3
+pin U3 19 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U3 25 name VSS unit 1 net GND
+pin U3 25 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U4 1 name VDD2A unit 1 net +3V3
+pin U4 1 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U4 2 name LED2/~{INTSEL} unit 1 nc net unconnected-(U4-LED2{slash}~{INTSEL}-Pad2)
+pin U4 2 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U4 3 name LED1/REGOFF unit 1 net /LED4A
+pin U4 3 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U4 4 name XTAL2 unit 1 nc net unconnected-(U4-XTAL2-Pad4)
+pin U4 4 type = output @ sch eth-7_led_straps.kicad_sch
+pin U4 5 name XTAL1/CLKIN unit 1 nc net unconnected-(U4-XTAL1{slash}CLKIN-Pad5)
+pin U4 5 type = input @ sch eth-7_led_straps.kicad_sch
+pin U4 9 name VDDIO unit 1 net +3V3
+pin U4 9 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U4 10 name RXER/PHYAD0 unit 1 nc net unconnected-(U4-RXER{slash}PHYAD0-Pad10)
+pin U4 10 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U4 12 name MDIO unit 1 nc net unconnected-(U4-MDIO-Pad12)
+pin U4 12 type = bidirectional @ sch eth-7_led_straps.kicad_sch
+pin U4 13 name MDC unit 1 nc net unconnected-(U4-MDC-Pad13)
+pin U4 13 type = input @ sch eth-7_led_straps.kicad_sch
+pin U4 14 name ~{INT}/REFCLKO unit 1 nc net unconnected-(U4-~{INT}{slash}REFCLKO-Pad14)
+pin U4 14 type = output @ sch eth-7_led_straps.kicad_sch
+pin U4 19 name VDD1A unit 1 net +3V3
+pin U4 19 type = power_in @ sch eth-7_led_straps.kicad_sch
+pin U4 25 name VSS unit 1 net GND
+pin U4 25 type = power_in @ sch eth-7_led_straps.kicad_sch
+sheet / name "" file eth-7_led_straps.kicad_sch uuid /
+source file eth-7_led_straps.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:RJ45_LED_Test description "RJ45 jack with one LED"
+symbol Connector:RJ45_LED_Test field Description "RJ45 jack with one LED"
+symbol Connector:RJ45_LED_Test field Reference J
+symbol Connector:RJ45_LED_Test field Value RJ45_LED_Test
+symbol Connector:RJ45_LED_Test hash 4b79a52eed4f0bde
+symbol Connector:RJ45_LED_Test pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:RJ45_LED_Test pin 2 unit 1 body 1 name 2 type passive style line
+symbol Connector:RJ45_LED_Test pin 3 unit 1 body 1 name 3 type passive style line
+symbol Connector:RJ45_LED_Test pin 4 unit 1 body 1 name 4 type passive style line
+symbol Connector:RJ45_LED_Test pin 5 unit 1 body 1 name 5 type passive style line
+symbol Connector:RJ45_LED_Test pin 6 unit 1 body 1 name 6 type passive style line
+symbol Connector:RJ45_LED_Test pin 7 unit 1 body 1 name 7 type passive style line
+symbol Connector:RJ45_LED_Test pin 8 unit 1 body 1 name 8 type passive style line
+symbol Connector:RJ45_LED_Test pin 9 unit 1 body 1 name GA type passive style line
+symbol Connector:RJ45_LED_Test pin 10 unit 1 body 1 name GK type passive style line
+symbol Connector:RJ45_LED_Test units 1
+symbol Device:LED description "Light emitting diode"
+symbol Device:LED field Description "Light emitting diode"
+symbol Device:LED field Reference D
+symbol Device:LED field Value LED
+symbol Device:LED hash c4732379a7696cb3
+symbol Device:LED pin 1 unit 1 body 1 name K type passive style line
+symbol Device:LED pin 2 unit 1 body 1 name A type passive style line
+symbol Device:LED units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Ethernet:LAN8720A description "Ethernet PHY, RMII"
+symbol Interface_Ethernet:LAN8720A field Description "Ethernet PHY, RMII"
+symbol Interface_Ethernet:LAN8720A field Reference U
+symbol Interface_Ethernet:LAN8720A field Value LAN8720A
+symbol Interface_Ethernet:LAN8720A hash 1f53f17ea7cfac21
+symbol Interface_Ethernet:LAN8720A pin 1 unit 1 body 1 name VDD2A type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 2 unit 1 body 1 name LED2/~{INTSEL} type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 3 unit 1 body 1 name LED1/REGOFF type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 4 unit 1 body 1 name XTAL2 type output style line
+symbol Interface_Ethernet:LAN8720A pin 5 unit 1 body 1 name XTAL1/CLKIN type input style line
+symbol Interface_Ethernet:LAN8720A pin 9 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 10 unit 1 body 1 name RXER/PHYAD0 type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 12 unit 1 body 1 name MDIO type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 13 unit 1 body 1 name MDC type input style line
+symbol Interface_Ethernet:LAN8720A pin 14 unit 1 body 1 name ~{INT}/REFCLKO type output style line
+symbol Interface_Ethernet:LAN8720A pin 19 unit 1 body 1 name VDD1A type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 25 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Ethernet:LAN8720A units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -1,0 +1,136 @@
+[docs]
+MM5Z2V4T1D = "onsemi MM5ZxxxT1G series, MM5Z2V4T1/D Rev. 19, April 2025"
+
+[[part]]
+name = "MM5ZxxxT1G"
+
+[part.figures]
+power_max = { max = 0.5, doc = "MM5Z2V4T1D maximum ratings p. 1, at 25 °C with a 1 cm² pad" }
+
+[[part.variant]]
+match = ["MM5Z2V4T[15]*", "SZMM5Z2V4T[15]*"]
+figures.zener_voltage = { min = 2.2, typ = 2.4, max = 2.6, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z2V7T[15]*", "SZMM5Z2V7T[15]*"]
+figures.zener_voltage = { min = 2.5, typ = 2.7, max = 2.9, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z3V0T[15]*", "SZMM5Z3V0T[15]*"]
+figures.zener_voltage = { min = 2.8, typ = 3.0, max = 3.2, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z3V3T[15]*", "SZMM5Z3V3T[15]*"]
+figures.zener_voltage = { min = 3.1, typ = 3.3, max = 3.5, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z3V6T[15]*", "SZMM5Z3V6T[15]*"]
+figures.zener_voltage = { min = 3.4, typ = 3.6, max = 3.8, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z3V9T[15]*", "SZMM5Z3V9T[15]*"]
+figures.zener_voltage = { min = 3.7, typ = 3.9, max = 4.2, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z4V3T[15]*", "SZMM5Z4V3T[15]*"]
+figures.zener_voltage = { min = 4.0, typ = 4.3, max = 4.6, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z4V7T[15]*", "SZMM5Z4V7T[15]*"]
+figures.zener_voltage = { min = 4.4, typ = 4.7, max = 5.0, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z5V1T[15]*", "SZMM5Z5V1T[15]*"]
+figures.zener_voltage = { min = 4.8, typ = 5.1, max = 5.4, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z5V6T[15]*", "SZMM5Z5V6T[15]*"]
+figures.zener_voltage = { min = 5.2, typ = 5.6, max = 6.0, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z6V2T[15]*", "SZMM5Z6V2T[15]*"]
+figures.zener_voltage = { min = 5.8, typ = 6.2, max = 6.6, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z6V8T[15]*", "SZMM5Z6V8T[15]*"]
+figures.zener_voltage = { min = 6.4, typ = 6.8, max = 7.2, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z7V5T[15]*", "SZMM5Z7V5T[15]*"]
+figures.zener_voltage = { min = 7.0, typ = 7.5, max = 7.9, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z8V2T[15]*", "SZMM5Z8V2T[15]*"]
+figures.zener_voltage = { min = 7.7, typ = 8.2, max = 8.7, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z9V1T[15]*", "SZMM5Z9V1T[15]*"]
+figures.zener_voltage = { min = 8.5, typ = 9.1, max = 9.6, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z10VT[15]*", "SZMM5Z10VT[15]*"]
+figures.zener_voltage = { min = 9.4, typ = 10.0, max = 10.6, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z11VT[15]*", "SZMM5Z11VT[15]*"]
+figures.zener_voltage = { min = 10.4, typ = 11.0, max = 11.6, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z12VT[15]*", "SZMM5Z12VT[15]*"]
+figures.zener_voltage = { min = 11.4, typ = 12.0, max = 12.7, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z13VT[15]*", "SZMM5Z13VT[15]*"]
+figures.zener_voltage = { min = 12.4, typ = 13.25, max = 14.1, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z15VT[15]*", "SZMM5Z15VT[15]*"]
+figures.zener_voltage = { min = 14.3, typ = 15.0, max = 15.8, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z16VT[15]*", "SZMM5Z16VT[15]*"]
+figures.zener_voltage = { min = 15.3, typ = 16.2, max = 17.1, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z18VT[15]*", "SZMM5Z18VT[15]*"]
+figures.zener_voltage = { min = 16.8, typ = 18.0, max = 19.1, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z20VT[15]*", "SZMM5Z20VT[15]*"]
+figures.zener_voltage = { min = 18.8, typ = 20.0, max = 21.2, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z22VT[15]*", "SZMM5Z22VT[15]*"]
+figures.zener_voltage = { min = 20.8, typ = 22.0, max = 23.3, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z24VT[15]*", "SZMM5Z24VT[15]*"]
+figures.zener_voltage = { min = 22.8, typ = 24.2, max = 25.6, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z27VT[15]*", "SZMM5Z27VT[15]*"]
+figures.zener_voltage = { min = 25.1, typ = 27.0, max = 28.9, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z30VT[15]*", "SZMM5Z30VT[15]*"]
+figures.zener_voltage = { min = 28.0, typ = 30.0, max = 32.0, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z33VT[15]*", "SZMM5Z33VT[15]*"]
+figures.zener_voltage = { min = 31.0, typ = 33.0, max = 35.0, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z36VT[15]*", "SZMM5Z36VT[15]*"]
+figures.zener_voltage = { min = 34.0, typ = 36.0, max = 38.0, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z39VT[15]*", "SZMM5Z39VT[15]*"]
+figures.zener_voltage = { min = 37.0, typ = 39.0, max = 41.0, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z43VT[15]*", "SZMM5Z43VT[15]*"]
+figures.zener_voltage = { min = 40.0, typ = 43.0, max = 46.0, doc = "MM5Z2V4T1D electrical characteristics p. 3" }
+
+[[part.variant]]
+match = ["MM5Z47VT[15]*", "SZMM5Z47VT[15]*"]
+figures.zener_voltage = { min = 44.0, typ = 47.0, max = 50.0, doc = "MM5Z2V4T1D electrical characteristics p. 3" }

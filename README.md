@@ -41,4 +41,4 @@ The book at [berc.vhrd.tech](https://berc.vhrd.tech), built from [`docs/`](docs/
 
 MIT OR Apache-2.0, at your option: [LICENSE-MIT](LICENSE-MIT), [LICENSE-APACHE](LICENSE-APACHE).
 
-The STM32 pin data comes from the [Embassy project's stm32-data](https://github.com/embassy-rs/stm32-data), made from ST's STM32CubeMX database: [sources and licence](erc_parts/data/README.md).
+The STM32 pin data comes from the [Embassy project's stm32-data](https://github.com/embassy-rs/stm32-data), made from ST's STM32CubeMX database, and from ST's [STM32_open_pin_data](https://github.com/STMicroelectronics/STM32_open_pin_data): [sources and licences](erc_parts/data/README.md).

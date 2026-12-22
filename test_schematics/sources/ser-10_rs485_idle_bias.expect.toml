@@ -1,0 +1,215 @@
+# What better_erc finds on ser-10_rs485_idle_bias.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ser-10_rs485_idle_bias"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U2"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U4"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U6"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U7"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX1", "pin U1.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX2", "pin U2.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX3", "pin U3.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX4", "pin U4.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX5", "pin U5.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX6", "pin U6.4"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /TX7", "pin U7.4"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /RS4_A", "part R40", "part R41", "part R42"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /RS4_B", "part R40", "part R41", "part R42"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R20", "part R21", "part R22"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R30", "part R31", "part R32"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R40", "part R41", "part R42"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R10", "part R20", "part R22", "part R30", "part R32", "part R40", "part R42", "part R50", "part R60", "part R61", "part R70"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SER-10"
+subjects = ["part U1"]
+
+[[finding]]
+check = "SER-10"
+subjects = ["part U3"]
+
+[[finding]]
+check = "SER-10"
+subjects = ["part U4"]
+
+[[finding]]
+check = "SER-10"
+subjects = ["part U6"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.1", "pin U1.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.1", "pin U2.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.1", "pin U3.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.1", "pin U4.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U5", "pin U5.1", "pin U5.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.1", "pin U6.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.1", "pin U7.4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX1", "pin U1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX2", "pin U2.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX3", "pin U3.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX4", "pin U4.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX5", "pin U5.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX6", "pin U6.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX7", "pin U7.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX1", "pin U1.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX2", "pin U2.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX3", "pin U3.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX4", "pin U4.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX5", "pin U5.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX6", "pin U6.4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TX7", "pin U7.4"]

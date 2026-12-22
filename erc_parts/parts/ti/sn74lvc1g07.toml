@@ -1,0 +1,27 @@
+[docs]
+SCES296AG = "Texas Instruments SN74LVC1G07, SCES296AG, October 2025"
+
+[[part]]
+name = "SN74LVC1G07"
+match = ["SN74LVC1G07*"]
+
+[part.figures]
+vin = { min = 1.65, max = 5.5, doc = "SCES296AG table 5.3 p. 5" }
+vin_abs_max = { max = 6.5, doc = "SCES296AG table 5.1 p. 4" }
+
+[[part.pin]]
+names = ["A"]
+supply = "VCC"
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "forbidden"
+leakage = 5e-6
+doc = "SCES296AG tables 5.1 and 5.3 p. 4 and 5, table 5.5 p. 6"
+
+[[part.pin]]
+names = ["Y"]
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+sink_current = 16e-3
+current_max = 50e-3
+doc = "SCES296AG tables 5.1 and 5.3 p. 4 and 5, table 5.5 p. 6, VOL at VCC = 3 V"

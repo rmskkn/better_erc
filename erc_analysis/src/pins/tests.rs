@@ -646,6 +646,7 @@ fn a_port_with_a_crystal_is_an_oscillator_pin() {
             (ids[0], port("PF0", "OSC_IN")),
             (ids[1], port("PF1", "OSC_OUT")),
         ]),
+        ..McuPins::default()
     };
     let pins = model(&b, &BTreeMap::new(), &mcu);
     assert_eq!(pins.what(ids[0]), Some(U::CrystalIn));

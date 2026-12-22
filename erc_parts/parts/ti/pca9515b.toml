@@ -1,0 +1,26 @@
+[docs]
+SCPS232B = "Texas Instruments PCA9515B, SCPS232B, March 2016"
+
+[[part]]
+name = "PCA9515B"
+match = ["PCA9515B*"]
+
+[part.figures]
+vin = { min = 2.3, max = 3.6, doc = "SCPS232B table 6.3 p. 4" }
+vin_abs_max = { max = 7.0, doc = "SCPS232B table 6.1 p. 4" }
+
+[[part.pin]]
+names = ["EN"]
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.5 }
+vih = { volts = 2.0 }
+vil = { volts = 0.8 }
+doc = "SCPS232B tables 6.1 and 6.3 p. 4"
+
+[[part.pin]]
+names = ["SCL0", "SDA0", "SCL1", "SDA1"]
+supply = "VCC"
+abs_max = { volts = 7.0 }
+operating_max = { volts = 5.5 }
+offset_low = { volts = 0.52 }
+doc = "SCPS232B tables 6.1 and 6.3 p. 4, offset table 6.5 p. 5 and p. 8"

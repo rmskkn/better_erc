@@ -6,6 +6,8 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from stm32_pins.roles import Roles, dedicated_role
+
 GPIO = re.compile(r"P[A-Z]\d+(_C)?")
 # What separates the words of the format
 RESERVED = re.compile(r"[\s:.=@]")
@@ -15,9 +17,9 @@ COMMON_MIN = 8
 
 # Peripheral, signal and alternate function number
 type Signal = tuple[str, str, int | None]
-# The signals of each GPIO
-type Pins = dict[str, frozenset[Signal]]
-# Positions of a package with the GPIOs they carry
+# The signals of each GPIO, and what it does at reset (`BOOT0`)
+type Pins = dict[str, frozenset[Signal | str]]
+# Positions of a package with the GPIOs they carry, or what a dedicated pin does at reset
 type Layout = tuple[tuple[str, tuple[str, ...]], ...]
 
 
@@ -53,26 +55,30 @@ def word(text: str) -> str:
     return text
 
 
-def read_layout(pins: list[dict]) -> Layout:
+def read_layout(family: str, pins: list[dict]) -> Layout:
     positions: dict[str, set[str]] = defaultdict(set)
     for pin in pins:
-        gpios = [s for s in pin["signals"] if GPIO.fullmatch(s)]
-        if gpios:
-            positions[word(pin["position"])].update(gpios)
+        words = {s if GPIO.fullmatch(s) else dedicated_role(family, s) for s in pin["signals"]} - {None}
+        if words:
+            positions[word(pin["position"])].update(words)
     return tuple((p, tuple(sorted(positions[p], key=natural))) for p in sorted(positions, key=natural))
 
 
-def read_chip(chip: dict) -> Chip:
+def read_chip(chip: dict, roles: dict[str, Roles]) -> Chip:
+    """A chip of the source; `roles` has what the GPIOs do at reset, by part number"""
     packages: dict[str, Package] = {}
     for p in chip["packages"]:
-        package = Package(word(p["name"]), word(p["package"].replace(" ", "_")), read_layout(p["pins"]))
+        package = Package(word(p["name"]), word(p["package"].replace(" ", "_")), read_layout(chip["family"], p["pins"]))
         if packages.setdefault(package.name, package) != package:
             raise ValueError(f"{package.name} is listed with two pinouts")
-    signals: dict[str, set[Signal]] = defaultdict(set)
+    signals: dict[str, set[Signal | str]] = defaultdict(set)
     for package in packages.values():
-        for _, gpios in package.layout:
-            for gpio in gpios:
-                signals[gpio]  # a GPIO without signals is known to have none
+        for gpio in {w for _, words in package.layout for w in words if GPIO.fullmatch(w)}:
+            signals[gpio] |= roles.get(package.name, {}).get(gpio, set())
+    # The debug port of a Cortex-M0 or M0+ is SWD only (RM0503 rev 4 section 38.3), whatever the pin database lists
+    if all(core["name"] in ("cm0", "cm0p") for core in chip["cores"]):
+        for functions in signals.values():
+            functions -= {"JTDI", "JTDO", "JTRST"}
     for core in chip["cores"]:
         for peripheral in core["peripherals"]:
             for pin in peripheral.get("pins", []):
@@ -82,11 +88,11 @@ def read_chip(chip: dict) -> Chip:
     return Chip(chip["name"], word(chip["family"]), list(packages.values()), pins)
 
 
-def read_chips(source: Path) -> list[Chip]:
+def read_chips(source: Path, roles: dict[str, Roles]) -> list[Chip]:
     files = sorted((source / "data" / "chips").glob("*.json"))
     if not files:
         raise FileNotFoundError(f"no data/chips/*.json in {source}")
-    return [read_chip(json.loads(f.read_text(encoding="utf-8"))) for f in files]
+    return [read_chip(json.loads(f.read_text(encoding="utf-8")), roles) for f in files]
 
 
 def share_tables(chips: list[Chip]) -> list[Table]:
@@ -118,7 +124,9 @@ def ranges(numbers: list[int]) -> str:
     return ",".join(str(a) if a == b else f"{a}-{b}" for a, b in runs)
 
 
-def signal_text(signal: Signal) -> str:
+def signal_text(signal: Signal | str) -> str:
+    if isinstance(signal, str):
+        return signal
     peripheral, name, af = signal
     return f"{peripheral}.{name}" + ("" if af is None else f":{af}")
 
@@ -127,7 +135,7 @@ def family_lines(family: str, chips: list[Chip]) -> list[str]:
     lines = [f"family {family}"]
     tables = share_tables(chips)
     pinouts: dict[tuple[str, Layout], set[str]] = defaultdict(set)
-    variants: dict[tuple[str, frozenset[Signal]], list[int]] = defaultdict(list)
+    variants: dict[tuple[str, frozenset[Signal | str]], list[int]] = defaultdict(list)
     for number, table in enumerate(tables, start=1):
         for chip in table.chips:
             for p in chip.packages:
@@ -144,7 +152,7 @@ def family_lines(family: str, chips: list[Chip]) -> list[str]:
     return lines
 
 
-def convert(chips: list[Chip], commit: str) -> str:
+def convert(chips: list[Chip], commit: str, database_commit: str) -> str:
     families: dict[str, list[Chip]] = defaultdict(list)
     for chip in chips:
         families[chip.family].append(chip)
@@ -154,6 +162,9 @@ def convert(chips: list[Chip], commit: str) -> str:
         f"# Commit: {word(commit)}",
         "# Generated there from https://github.com/embassy-rs/stm32-data, licensed MIT OR Apache-2.0,",
         "# Copyright (c) Embassy project contributors; the pins come from ST's STM32CubeMX database.",
+        "# What a GPIO does at reset: https://github.com/STMicroelectronics/STM32_open_pin_data, licensed BSD-3-Clause,",
+        "# Copyright (c) 2020 STMicroelectronics",
+        f"# Commit: {word(database_commit)}",
     ]
     for family in sorted(families):
         lines += family_lines(family, families[family])

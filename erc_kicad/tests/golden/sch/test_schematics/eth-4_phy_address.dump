@@ -1,0 +1,772 @@
+board eth-4_phy_address
+label / local ADA at 25.4,186.69 net /ADA
+label / local ADA at 220.98,45.72 net /ADA
+label / local ADB at 50.8,194.31 net /ADB
+label / local ADB at 271.78,45.72 net /ADB
+label / local ADC at 17.78,88.9 net /ADC
+label / local ADC at 76.2,186.69 net /ADC
+label / local MDC1 at 17.78,40.64 net /MDC1
+label / local MDC1 at 68.58,53.34 net /MDC1
+label / local MDC1 at 119.38,53.34 net /MDC1
+label / local MDC2 at 170.18,40.64 net /MDC2
+label / local MDC2 at 220.98,50.8 net /MDC2
+label / local MDC2 at 271.78,50.8 net /MDC2
+label / local MDC3 at 170.18,91.44 net /MDC3
+label / local MDC3 at 322.58,53.34 net /MDC3
+label / local MDC4 at 17.78,104.14 net /MDC4
+label / local MDC4 at 220.98,91.44 net /MDC4
+label / local MDC5 at 68.58,101.6 net /MDC5
+label / local MDC5 at 119.38,91.44 net /MDC5
+label / local MDIO1 at 17.78,38.1 net /MDIO1
+label / local MDIO1 at 68.58,50.8 net /MDIO1
+label / local MDIO1 at 101.6,194.31 net /MDIO1
+label / local MDIO1 at 119.38,50.8 net /MDIO1
+label / local MDIO2 at 127,194.31 net /MDIO2
+label / local MDIO2 at 170.18,38.1 net /MDIO2
+label / local MDIO2 at 220.98,48.26 net /MDIO2
+label / local MDIO2 at 271.78,48.26 net /MDIO2
+label / local MDIO3 at 152.4,194.31 net /MDIO3
+label / local MDIO3 at 170.18,88.9 net /MDIO3
+label / local MDIO3 at 322.58,50.8 net /MDIO3
+label / local MDIO4 at 17.78,101.6 net /MDIO4
+label / local MDIO4 at 177.8,194.31 net /MDIO4
+label / local MDIO4 at 220.98,88.9 net /MDIO4
+label / local MDIO5 at 68.58,99.06 net /MDIO5
+label / local MDIO5 at 119.38,88.9 net /MDIO5
+label / local MDIO5 at 203.2,194.31 net /MDIO5
+label / local RXER5 at 68.58,96.52 net /RXER5
+label / local RXER5 at 119.38,93.98 net /RXER5
+label / power +3V3 at 17.78,30.48 net +3V3
+label / power +3V3 at 17.78,73.66 net +3V3
+label / power +3V3 at 17.78,76.2 net +3V3
+label / power +3V3 at 50.8,186.69 net +3V3
+label / power +3V3 at 68.58,22.86 net +3V3
+label / power +3V3 at 68.58,25.4 net +3V3
+label / power +3V3 at 68.58,73.66 net +3V3
+label / power +3V3 at 68.58,76.2 net +3V3
+label / power +3V3 at 68.58,78.74 net +3V3
+label / power +3V3 at 101.6,186.69 net +3V3
+label / power +3V3 at 119.38,22.86 net +3V3
+label / power +3V3 at 119.38,25.4 net +3V3
+label / power +3V3 at 119.38,81.28 net +3V3
+label / power +3V3 at 127,186.69 net +3V3
+label / power +3V3 at 152.4,186.69 net +3V3
+label / power +3V3 at 170.18,30.48 net +3V3
+label / power +3V3 at 170.18,81.28 net +3V3
+label / power +3V3 at 177.8,186.69 net +3V3
+label / power +3V3 at 203.2,186.69 net +3V3
+label / power +3V3 at 220.98,22.86 net +3V3
+label / power +3V3 at 220.98,25.4 net +3V3
+label / power +3V3 at 220.98,27.94 net +3V3
+label / power +3V3 at 220.98,81.28 net +3V3
+label / power +3V3 at 271.78,22.86 net +3V3
+label / power +3V3 at 271.78,25.4 net +3V3
+label / power +3V3 at 271.78,27.94 net +3V3
+label / power +3V3 at 322.58,22.86 net +3V3
+label / power +3V3 at 322.58,25.4 net +3V3
+label / power GND at 17.78,33.02 net GND
+label / power GND at 17.78,78.74 net GND
+label / power GND at 17.78,81.28 net GND
+label / power GND at 25.4,194.31 net GND
+label / power GND at 68.58,27.94 net GND
+label / power GND at 68.58,30.48 net GND
+label / power GND at 68.58,81.28 net GND
+label / power GND at 76.2,194.31 net GND
+label / power GND at 119.38,27.94 net GND
+label / power GND at 119.38,30.48 net GND
+label / power GND at 119.38,83.82 net GND
+label / power GND at 170.18,33.02 net GND
+label / power GND at 170.18,83.82 net GND
+label / power GND at 220.98,30.48 net GND
+label / power GND at 220.98,83.82 net GND
+label / power GND at 271.78,30.48 net GND
+label / power GND at 322.58,27.94 net GND
+label / power GND at 322.58,30.48 net GND
+nc / at 17.78,35.56 pin U1 24
+nc / at 17.78,43.18 pin U1 47
+nc / at 17.78,83.82 pin U8 34
+nc / at 17.78,86.36 pin U8 33
+nc / at 17.78,91.44 pin U8 43
+nc / at 17.78,93.98 pin U8 44
+nc / at 17.78,96.52 pin U8 45
+nc / at 17.78,99.06 pin U8 46
+nc / at 68.58,33.02 pin U2 34
+nc / at 68.58,35.56 pin U2 33
+nc / at 68.58,38.1 pin U2 42
+nc / at 68.58,40.64 pin U2 43
+nc / at 68.58,43.18 pin U2 44
+nc / at 68.58,45.72 pin U2 45
+nc / at 68.58,48.26 pin U2 46
+nc / at 68.58,83.82 pin U9 5
+nc / at 68.58,86.36 pin U9 4
+nc / at 68.58,88.9 pin U9 14
+nc / at 68.58,91.44 pin U9 2
+nc / at 68.58,93.98 pin U9 3
+nc / at 119.38,33.02 pin U3 34
+nc / at 119.38,35.56 pin U3 33
+nc / at 119.38,38.1 pin U3 42
+nc / at 119.38,40.64 pin U3 43
+nc / at 119.38,43.18 pin U3 44
+nc / at 119.38,45.72 pin U3 45
+nc / at 119.38,48.26 pin U3 46
+nc / at 119.38,86.36 pin U10 24
+nc / at 170.18,35.56 pin U4 24
+nc / at 170.18,43.18 pin U4 47
+nc / at 170.18,86.36 pin U11 24
+nc / at 170.18,93.98 pin U11 47
+nc / at 220.98,33.02 pin U5 5
+nc / at 220.98,35.56 pin U5 4
+nc / at 220.98,38.1 pin U5 14
+nc / at 220.98,40.64 pin U5 2
+nc / at 220.98,43.18 pin U5 3
+nc / at 220.98,86.36 pin U12 24
+nc / at 220.98,93.98 pin U12 47
+nc / at 271.78,33.02 pin U6 5
+nc / at 271.78,35.56 pin U6 4
+nc / at 271.78,38.1 pin U6 14
+nc / at 271.78,40.64 pin U6 2
+nc / at 271.78,43.18 pin U6 3
+nc / at 322.58,33.02 pin U7 34
+nc / at 322.58,35.56 pin U7 33
+nc / at 322.58,38.1 pin U7 42
+nc / at 322.58,40.64 pin U7 43
+nc / at 322.58,43.18 pin U7 44
+nc / at 322.58,45.72 pin U7 45
+nc / at 322.58,48.26 pin U7 46
+net +3V3 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net +3V3 kind power
+net /ADA class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /ADA kind named
+net /ADB class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /ADB kind named
+net /ADC class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /ADC kind named
+net /MDC1 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /MDC1 kind named
+net /MDC2 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /MDC2 kind named
+net /MDC3 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /MDC3 kind named
+net /MDC4 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /MDC4 kind named
+net /MDC5 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /MDC5 kind named
+net /MDIO1 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /MDIO1 kind named
+net /MDIO2 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /MDIO2 kind named
+net /MDIO3 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /MDIO3 kind named
+net /MDIO4 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /MDIO4 kind named
+net /MDIO5 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /MDIO5 kind named
+net /RXER5 class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net /RXER5 kind named
+net GND class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA1-Pad24) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U1-PA1-Pad24) kind unconnected
+net unconnected-(U1-PB10-Pad47) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U1-PB10-Pad47) kind unconnected
+net unconnected-(U2-COL{slash}PHYAD0-Pad42) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U2-COL{slash}PHYAD0-Pad42) kind unconnected
+net unconnected-(U2-RXD_0{slash}PHYAD1-Pad43) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U2-RXD_0{slash}PHYAD1-Pad43) kind unconnected
+net unconnected-(U2-RXD_1{slash}PHYAD2-Pad44) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U2-RXD_1{slash}PHYAD2-Pad44) kind unconnected
+net unconnected-(U2-RXD_2{slash}PHYAD3-Pad45) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U2-RXD_2{slash}PHYAD3-Pad45) kind unconnected
+net unconnected-(U2-RXD_3{slash}PHYAD4-Pad46) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U2-RXD_3{slash}PHYAD4-Pad46) kind unconnected
+net unconnected-(U2-X1-Pad34) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U2-X1-Pad34) kind unconnected
+net unconnected-(U2-X2-Pad33) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U2-X2-Pad33) kind unconnected
+net unconnected-(U3-COL{slash}PHYAD0-Pad42) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U3-COL{slash}PHYAD0-Pad42) kind unconnected
+net unconnected-(U3-RXD_0{slash}PHYAD1-Pad43) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U3-RXD_0{slash}PHYAD1-Pad43) kind unconnected
+net unconnected-(U3-RXD_1{slash}PHYAD2-Pad44) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U3-RXD_1{slash}PHYAD2-Pad44) kind unconnected
+net unconnected-(U3-RXD_2{slash}PHYAD3-Pad45) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U3-RXD_2{slash}PHYAD3-Pad45) kind unconnected
+net unconnected-(U3-RXD_3{slash}PHYAD4-Pad46) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U3-RXD_3{slash}PHYAD4-Pad46) kind unconnected
+net unconnected-(U3-X1-Pad34) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U3-X1-Pad34) kind unconnected
+net unconnected-(U3-X2-Pad33) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U3-X2-Pad33) kind unconnected
+net unconnected-(U4-PA1-Pad24) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U4-PA1-Pad24) kind unconnected
+net unconnected-(U4-PB10-Pad47) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U4-PB10-Pad47) kind unconnected
+net unconnected-(U5-LED1{slash}REGOFF-Pad3) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U5-LED1{slash}REGOFF-Pad3) kind unconnected
+net unconnected-(U5-LED2{slash}~{INTSEL}-Pad2) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U5-LED2{slash}~{INTSEL}-Pad2) kind unconnected
+net unconnected-(U5-XTAL1{slash}CLKIN-Pad5) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U5-XTAL1{slash}CLKIN-Pad5) kind unconnected
+net unconnected-(U5-XTAL2-Pad4) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U5-XTAL2-Pad4) kind unconnected
+net unconnected-(U5-~{INT}{slash}REFCLKO-Pad14) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U5-~{INT}{slash}REFCLKO-Pad14) kind unconnected
+net unconnected-(U6-LED1{slash}REGOFF-Pad3) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U6-LED1{slash}REGOFF-Pad3) kind unconnected
+net unconnected-(U6-LED2{slash}~{INTSEL}-Pad2) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U6-LED2{slash}~{INTSEL}-Pad2) kind unconnected
+net unconnected-(U6-XTAL1{slash}CLKIN-Pad5) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U6-XTAL1{slash}CLKIN-Pad5) kind unconnected
+net unconnected-(U6-XTAL2-Pad4) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U6-XTAL2-Pad4) kind unconnected
+net unconnected-(U6-~{INT}{slash}REFCLKO-Pad14) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U6-~{INT}{slash}REFCLKO-Pad14) kind unconnected
+net unconnected-(U7-COL{slash}PHYAD0-Pad42) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U7-COL{slash}PHYAD0-Pad42) kind unconnected
+net unconnected-(U7-RXD_0{slash}PHYAD1-Pad43) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U7-RXD_0{slash}PHYAD1-Pad43) kind unconnected
+net unconnected-(U7-RXD_1{slash}PHYAD2-Pad44) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U7-RXD_1{slash}PHYAD2-Pad44) kind unconnected
+net unconnected-(U7-RXD_2{slash}PHYAD3-Pad45) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U7-RXD_2{slash}PHYAD3-Pad45) kind unconnected
+net unconnected-(U7-RXD_3{slash}PHYAD4-Pad46) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U7-RXD_3{slash}PHYAD4-Pad46) kind unconnected
+net unconnected-(U7-X1-Pad34) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U7-X1-Pad34) kind unconnected
+net unconnected-(U7-X2-Pad33) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U7-X2-Pad33) kind unconnected
+net unconnected-(U8-RXD_0{slash}PHYAD1-Pad43) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U8-RXD_0{slash}PHYAD1-Pad43) kind unconnected
+net unconnected-(U8-RXD_1{slash}PHYAD2-Pad44) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U8-RXD_1{slash}PHYAD2-Pad44) kind unconnected
+net unconnected-(U8-RXD_2{slash}PHYAD3-Pad45) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U8-RXD_2{slash}PHYAD3-Pad45) kind unconnected
+net unconnected-(U8-RXD_3{slash}PHYAD4-Pad46) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U8-RXD_3{slash}PHYAD4-Pad46) kind unconnected
+net unconnected-(U8-X1-Pad34) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U8-X1-Pad34) kind unconnected
+net unconnected-(U8-X2-Pad33) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U8-X2-Pad33) kind unconnected
+net unconnected-(U9-LED1{slash}REGOFF-Pad3) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U9-LED1{slash}REGOFF-Pad3) kind unconnected
+net unconnected-(U9-LED2{slash}~{INTSEL}-Pad2) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U9-LED2{slash}~{INTSEL}-Pad2) kind unconnected
+net unconnected-(U9-XTAL1{slash}CLKIN-Pad5) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U9-XTAL1{slash}CLKIN-Pad5) kind unconnected
+net unconnected-(U9-XTAL2-Pad4) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U9-XTAL2-Pad4) kind unconnected
+net unconnected-(U9-~{INT}{slash}REFCLKO-Pad14) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U9-~{INT}{slash}REFCLKO-Pad14) kind unconnected
+net unconnected-(U10-PA1-Pad24) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U10-PA1-Pad24) kind unconnected
+net unconnected-(U11-PA1-Pad24) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U11-PA1-Pad24) kind unconnected
+net unconnected-(U11-PB10-Pad47) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U11-PB10-Pad47) kind unconnected
+net unconnected-(U12-PA1-Pad24) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U12-PA1-Pad24) kind unconnected
+net unconnected-(U12-PB10-Pad47) class = Default @ sch eth-4_phy_address.kicad_sch note "effective net class"
+net unconnected-(U12-PB10-Pad47) kind unconnected
+part R1 field Value = 10k @ sch eth-4_phy_address.kicad_sch
+part R1 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part R1 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part R1 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part R1 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000287 line 631 at 25.4,190.5 rot 0
+part R1 value = text 10k @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch eth-4_phy_address.kicad_sch
+part R2 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part R2 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part R2 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part R2 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000293 line 647 at 50.8,190.5 rot 0
+part R2 value = text 10k @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part R3 field Value = 2.2k @ sch eth-4_phy_address.kicad_sch
+part R3 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part R3 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part R3 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part R3 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000299 line 663 at 76.2,190.5 rot 0
+part R3 value = text 2.2k @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part R4 field Value = 1.5k @ sch eth-4_phy_address.kicad_sch
+part R4 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part R4 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part R4 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part R4 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000305 line 679 at 101.6,190.5 rot 0
+part R4 value = text 1.5k @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part R5 field Value = 1.5k @ sch eth-4_phy_address.kicad_sch
+part R5 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part R5 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part R5 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part R5 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000311 line 695 at 127,190.5 rot 0
+part R5 value = text 1.5k @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part R6 field Value = 1.5k @ sch eth-4_phy_address.kicad_sch
+part R6 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part R6 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part R6 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part R6 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000317 line 711 at 152.4,190.5 rot 0
+part R6 value = text 1.5k @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part R7 field Value = 1.5k @ sch eth-4_phy_address.kicad_sch
+part R7 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part R7 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part R7 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part R7 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000323 line 727 at 177.8,190.5 rot 0
+part R7 value = text 1.5k @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part R8 field Value = 1.5k @ sch eth-4_phy_address.kicad_sch
+part R8 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part R8 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part R8 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part R8 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000329 line 743 at 203.2,190.5 rot 0
+part R8 value = text 1.5k @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U1 field Value = STM32F407VGT6 @ sch eth-4_phy_address.kicad_sch
+part U1 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U1 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U1 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U1 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U1 lib MCU_ST_STM32F4:STM32F407VGTx sheet / symbol MCU_ST_STM32F4:STM32F407VGTx
+part U1 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000001 line 95 at 25.4,38.1 rot 0
+part U1 value = text STM32F407VGT6 @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U2 field Value = DP83848CVV @ sch eth-4_phy_address.kicad_sch
+part U2 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U2 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U2 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U2 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U2 lib Interface_Ethernet:DP83848C sheet / symbol Interface_Ethernet:DP83848C
+part U2 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000016 line 125 at 76.2,38.1 rot 0
+part U2 value = text DP83848CVV @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U3 field Value = DP83848CVV @ sch eth-4_phy_address.kicad_sch
+part U3 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U3 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U3 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U3 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U3 lib Interface_Ethernet:DP83848C sheet / symbol Interface_Ethernet:DP83848C
+part U3 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000047 line 181 at 127,38.1 rot 0
+part U3 value = text DP83848CVV @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U4 field Value = STM32F407VGT6 @ sch eth-4_phy_address.kicad_sch
+part U4 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U4 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U4 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U4 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U4 lib MCU_ST_STM32F4:STM32F407VGTx sheet / symbol MCU_ST_STM32F4:STM32F407VGTx
+part U4 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000078 line 237 at 177.8,38.1 rot 0
+part U4 value = text STM32F407VGT6 @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U5 field Value = LAN8720A @ sch eth-4_phy_address.kicad_sch
+part U5 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U5 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U5 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U5 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U5 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U5 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000093 line 267 at 228.6,38.1 rot 0
+part U5 value = text LAN8720A @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U6 field Value = LAN8720A @ sch eth-4_phy_address.kicad_sch
+part U6 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U6 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U6 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U6 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U6 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U6 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000122 line 321 at 279.4,38.1 rot 0
+part U6 value = text LAN8720A @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U7 field Value = DP83848CVV @ sch eth-4_phy_address.kicad_sch
+part U7 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U7 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U7 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U7 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U7 lib Interface_Ethernet:DP83848C sheet / symbol Interface_Ethernet:DP83848C
+part U7 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000151 line 375 at 330.2,38.1 rot 0
+part U7 value = text DP83848CVV @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U8 field Value = DP83848CVV @ sch eth-4_phy_address.kicad_sch
+part U8 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U8 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U8 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U8 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U8 lib Interface_Ethernet:DP83848C sheet / symbol Interface_Ethernet:DP83848C
+part U8 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000182 line 431 at 25.4,88.9 rot 0
+part U8 value = text DP83848CVV @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U9 field Value = LAN8720A @ sch eth-4_phy_address.kicad_sch
+part U9 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U9 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U9 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U9 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U9 lib Interface_Ethernet:LAN8720A sheet / symbol Interface_Ethernet:LAN8720A
+part U9 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000213 line 487 at 76.2,88.9 rot 0
+part U9 value = text LAN8720A @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U10 field Value = STM32F407VGT6 @ sch eth-4_phy_address.kicad_sch
+part U10 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U10 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U10 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U10 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U10 lib MCU_ST_STM32F4:STM32F407VGTx sheet / symbol MCU_ST_STM32F4:STM32F407VGTx
+part U10 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000242 line 541 at 127,88.9 rot 0
+part U10 value = text STM32F407VGT6 @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U11 field Value = STM32F407VGT6 @ sch eth-4_phy_address.kicad_sch
+part U11 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U11 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U11 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U11 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U11 lib MCU_ST_STM32F4:STM32F407VGTx sheet / symbol MCU_ST_STM32F4:STM32F407VGTx
+part U11 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000257 line 571 at 177.8,88.9 rot 0
+part U11 value = text STM32F407VGT6 @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+part U12 field Value = STM32F407VGT6 @ sch eth-4_phy_address.kicad_sch
+part U12 flag dnp = no @ sch eth-4_phy_address.kicad_sch
+part U12 flag exclude_from_sim = no @ sch eth-4_phy_address.kicad_sch
+part U12 flag in_bom = yes @ sch eth-4_phy_address.kicad_sch
+part U12 flag on_board = yes @ sch eth-4_phy_address.kicad_sch
+part U12 lib MCU_ST_STM32F4:STM32F407VGTx sheet / symbol MCU_ST_STM32F4:STM32F407VGTx
+part U12 unit 1 sheet / uuid e7040001-0000-4000-8000-000000000272 line 601 at 228.6,88.9 rot 0
+part U12 value = text STM32F407VGT6 @ sch eth-4_phy_address.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /ADA
+pin R1 1 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R2 2 name "" unit 1 net /ADB
+pin R2 2 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R3 1 name "" unit 1 net /ADC
+pin R3 1 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R4 2 name "" unit 1 net /MDIO1
+pin R4 2 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R5 2 name "" unit 1 net /MDIO2
+pin R5 2 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R6 2 name "" unit 1 net /MDIO3
+pin R6 2 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R7 2 name "" unit 1 net /MDIO4
+pin R7 2 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch eth-4_phy_address.kicad_sch
+pin R8 2 name "" unit 1 net /MDIO5
+pin R8 2 type = passive @ sch eth-4_phy_address.kicad_sch
+pin U1 10 name VSS unit 1 net GND
+pin U1 10 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U1 11 name VDD unit 1 net +3V3
+pin U1 11 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U1 16 name PC1 unit 1 net /MDC1
+pin U1 16 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U1 24 name PA1 unit 1 nc net unconnected-(U1-PA1-Pad24)
+pin U1 24 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U1 25 name PA2 unit 1 net /MDIO1
+pin U1 25 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U1 47 name PB10 unit 1 nc net unconnected-(U1-PB10-Pad47)
+pin U1 47 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U2 15 name AGND unit 1 net GND
+pin U2 15 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U2 22 name AVDD33 unit 1 net +3V3
+pin U2 22 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U2 30 name MDIO unit 1 net /MDIO1
+pin U2 30 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U2 31 name MDC unit 1 net /MDC1
+pin U2 31 type = input @ sch eth-4_phy_address.kicad_sch
+pin U2 33 name X2 unit 1 nc net unconnected-(U2-X2-Pad33)
+pin U2 33 type = output @ sch eth-4_phy_address.kicad_sch
+pin U2 34 name X1 unit 1 nc net unconnected-(U2-X1-Pad34)
+pin U2 34 type = input @ sch eth-4_phy_address.kicad_sch
+pin U2 42 name COL/PHYAD0 unit 1 nc net unconnected-(U2-COL{slash}PHYAD0-Pad42)
+pin U2 42 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U2 43 name RXD_0/PHYAD1 unit 1 nc net unconnected-(U2-RXD_0{slash}PHYAD1-Pad43)
+pin U2 43 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U2 44 name RXD_1/PHYAD2 unit 1 nc net unconnected-(U2-RXD_1{slash}PHYAD2-Pad44)
+pin U2 44 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U2 45 name RXD_2/PHYAD3 unit 1 nc net unconnected-(U2-RXD_2{slash}PHYAD3-Pad45)
+pin U2 45 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U2 46 name RXD_3/PHYAD4 unit 1 nc net unconnected-(U2-RXD_3{slash}PHYAD4-Pad46)
+pin U2 46 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U2 47 name IOGND unit 1 net GND
+pin U2 47 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U2 48 name IOVDD33 unit 1 net +3V3
+pin U2 48 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U3 15 name AGND unit 1 net GND
+pin U3 15 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U3 22 name AVDD33 unit 1 net +3V3
+pin U3 22 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U3 30 name MDIO unit 1 net /MDIO1
+pin U3 30 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U3 31 name MDC unit 1 net /MDC1
+pin U3 31 type = input @ sch eth-4_phy_address.kicad_sch
+pin U3 33 name X2 unit 1 nc net unconnected-(U3-X2-Pad33)
+pin U3 33 type = output @ sch eth-4_phy_address.kicad_sch
+pin U3 34 name X1 unit 1 nc net unconnected-(U3-X1-Pad34)
+pin U3 34 type = input @ sch eth-4_phy_address.kicad_sch
+pin U3 42 name COL/PHYAD0 unit 1 nc net unconnected-(U3-COL{slash}PHYAD0-Pad42)
+pin U3 42 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U3 43 name RXD_0/PHYAD1 unit 1 nc net unconnected-(U3-RXD_0{slash}PHYAD1-Pad43)
+pin U3 43 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U3 44 name RXD_1/PHYAD2 unit 1 nc net unconnected-(U3-RXD_1{slash}PHYAD2-Pad44)
+pin U3 44 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U3 45 name RXD_2/PHYAD3 unit 1 nc net unconnected-(U3-RXD_2{slash}PHYAD3-Pad45)
+pin U3 45 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U3 46 name RXD_3/PHYAD4 unit 1 nc net unconnected-(U3-RXD_3{slash}PHYAD4-Pad46)
+pin U3 46 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U3 47 name IOGND unit 1 net GND
+pin U3 47 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U3 48 name IOVDD33 unit 1 net +3V3
+pin U3 48 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U4 10 name VSS unit 1 net GND
+pin U4 10 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U4 11 name VDD unit 1 net +3V3
+pin U4 11 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U4 16 name PC1 unit 1 net /MDC2
+pin U4 16 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U4 24 name PA1 unit 1 nc net unconnected-(U4-PA1-Pad24)
+pin U4 24 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U4 25 name PA2 unit 1 net /MDIO2
+pin U4 25 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U4 47 name PB10 unit 1 nc net unconnected-(U4-PB10-Pad47)
+pin U4 47 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U5 1 name VDD2A unit 1 net +3V3
+pin U5 1 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U5 2 name LED2/~{INTSEL} unit 1 nc net unconnected-(U5-LED2{slash}~{INTSEL}-Pad2)
+pin U5 2 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U5 3 name LED1/REGOFF unit 1 nc net unconnected-(U5-LED1{slash}REGOFF-Pad3)
+pin U5 3 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U5 4 name XTAL2 unit 1 nc net unconnected-(U5-XTAL2-Pad4)
+pin U5 4 type = output @ sch eth-4_phy_address.kicad_sch
+pin U5 5 name XTAL1/CLKIN unit 1 nc net unconnected-(U5-XTAL1{slash}CLKIN-Pad5)
+pin U5 5 type = input @ sch eth-4_phy_address.kicad_sch
+pin U5 9 name VDDIO unit 1 net +3V3
+pin U5 9 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U5 10 name RXER/PHYAD0 unit 1 net /ADA
+pin U5 10 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U5 12 name MDIO unit 1 net /MDIO2
+pin U5 12 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U5 13 name MDC unit 1 net /MDC2
+pin U5 13 type = input @ sch eth-4_phy_address.kicad_sch
+pin U5 14 name ~{INT}/REFCLKO unit 1 nc net unconnected-(U5-~{INT}{slash}REFCLKO-Pad14)
+pin U5 14 type = output @ sch eth-4_phy_address.kicad_sch
+pin U5 19 name VDD1A unit 1 net +3V3
+pin U5 19 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U5 25 name VSS unit 1 net GND
+pin U5 25 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U6 1 name VDD2A unit 1 net +3V3
+pin U6 1 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U6 2 name LED2/~{INTSEL} unit 1 nc net unconnected-(U6-LED2{slash}~{INTSEL}-Pad2)
+pin U6 2 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U6 3 name LED1/REGOFF unit 1 nc net unconnected-(U6-LED1{slash}REGOFF-Pad3)
+pin U6 3 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U6 4 name XTAL2 unit 1 nc net unconnected-(U6-XTAL2-Pad4)
+pin U6 4 type = output @ sch eth-4_phy_address.kicad_sch
+pin U6 5 name XTAL1/CLKIN unit 1 nc net unconnected-(U6-XTAL1{slash}CLKIN-Pad5)
+pin U6 5 type = input @ sch eth-4_phy_address.kicad_sch
+pin U6 9 name VDDIO unit 1 net +3V3
+pin U6 9 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U6 10 name RXER/PHYAD0 unit 1 net /ADB
+pin U6 10 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U6 12 name MDIO unit 1 net /MDIO2
+pin U6 12 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U6 13 name MDC unit 1 net /MDC2
+pin U6 13 type = input @ sch eth-4_phy_address.kicad_sch
+pin U6 14 name ~{INT}/REFCLKO unit 1 nc net unconnected-(U6-~{INT}{slash}REFCLKO-Pad14)
+pin U6 14 type = output @ sch eth-4_phy_address.kicad_sch
+pin U6 19 name VDD1A unit 1 net +3V3
+pin U6 19 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U6 25 name VSS unit 1 net GND
+pin U6 25 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U7 15 name AGND unit 1 net GND
+pin U7 15 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U7 22 name AVDD33 unit 1 net +3V3
+pin U7 22 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U7 30 name MDIO unit 1 net /MDIO3
+pin U7 30 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U7 31 name MDC unit 1 net /MDC3
+pin U7 31 type = input @ sch eth-4_phy_address.kicad_sch
+pin U7 33 name X2 unit 1 nc net unconnected-(U7-X2-Pad33)
+pin U7 33 type = output @ sch eth-4_phy_address.kicad_sch
+pin U7 34 name X1 unit 1 nc net unconnected-(U7-X1-Pad34)
+pin U7 34 type = input @ sch eth-4_phy_address.kicad_sch
+pin U7 42 name COL/PHYAD0 unit 1 nc net unconnected-(U7-COL{slash}PHYAD0-Pad42)
+pin U7 42 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U7 43 name RXD_0/PHYAD1 unit 1 nc net unconnected-(U7-RXD_0{slash}PHYAD1-Pad43)
+pin U7 43 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U7 44 name RXD_1/PHYAD2 unit 1 nc net unconnected-(U7-RXD_1{slash}PHYAD2-Pad44)
+pin U7 44 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U7 45 name RXD_2/PHYAD3 unit 1 nc net unconnected-(U7-RXD_2{slash}PHYAD3-Pad45)
+pin U7 45 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U7 46 name RXD_3/PHYAD4 unit 1 nc net unconnected-(U7-RXD_3{slash}PHYAD4-Pad46)
+pin U7 46 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U7 47 name IOGND unit 1 net GND
+pin U7 47 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U7 48 name IOVDD33 unit 1 net +3V3
+pin U7 48 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U8 15 name AGND unit 1 net GND
+pin U8 15 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U8 22 name AVDD33 unit 1 net +3V3
+pin U8 22 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U8 30 name MDIO unit 1 net /MDIO4
+pin U8 30 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U8 31 name MDC unit 1 net /MDC4
+pin U8 31 type = input @ sch eth-4_phy_address.kicad_sch
+pin U8 33 name X2 unit 1 nc net unconnected-(U8-X2-Pad33)
+pin U8 33 type = output @ sch eth-4_phy_address.kicad_sch
+pin U8 34 name X1 unit 1 nc net unconnected-(U8-X1-Pad34)
+pin U8 34 type = input @ sch eth-4_phy_address.kicad_sch
+pin U8 42 name COL/PHYAD0 unit 1 net /ADC
+pin U8 42 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U8 43 name RXD_0/PHYAD1 unit 1 nc net unconnected-(U8-RXD_0{slash}PHYAD1-Pad43)
+pin U8 43 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U8 44 name RXD_1/PHYAD2 unit 1 nc net unconnected-(U8-RXD_1{slash}PHYAD2-Pad44)
+pin U8 44 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U8 45 name RXD_2/PHYAD3 unit 1 nc net unconnected-(U8-RXD_2{slash}PHYAD3-Pad45)
+pin U8 45 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U8 46 name RXD_3/PHYAD4 unit 1 nc net unconnected-(U8-RXD_3{slash}PHYAD4-Pad46)
+pin U8 46 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U8 47 name IOGND unit 1 net GND
+pin U8 47 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U8 48 name IOVDD33 unit 1 net +3V3
+pin U8 48 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U9 1 name VDD2A unit 1 net +3V3
+pin U9 1 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U9 2 name LED2/~{INTSEL} unit 1 nc net unconnected-(U9-LED2{slash}~{INTSEL}-Pad2)
+pin U9 2 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U9 3 name LED1/REGOFF unit 1 nc net unconnected-(U9-LED1{slash}REGOFF-Pad3)
+pin U9 3 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U9 4 name XTAL2 unit 1 nc net unconnected-(U9-XTAL2-Pad4)
+pin U9 4 type = output @ sch eth-4_phy_address.kicad_sch
+pin U9 5 name XTAL1/CLKIN unit 1 nc net unconnected-(U9-XTAL1{slash}CLKIN-Pad5)
+pin U9 5 type = input @ sch eth-4_phy_address.kicad_sch
+pin U9 9 name VDDIO unit 1 net +3V3
+pin U9 9 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U9 10 name RXER/PHYAD0 unit 1 net /RXER5
+pin U9 10 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U9 12 name MDIO unit 1 net /MDIO5
+pin U9 12 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U9 13 name MDC unit 1 net /MDC5
+pin U9 13 type = input @ sch eth-4_phy_address.kicad_sch
+pin U9 14 name ~{INT}/REFCLKO unit 1 nc net unconnected-(U9-~{INT}{slash}REFCLKO-Pad14)
+pin U9 14 type = output @ sch eth-4_phy_address.kicad_sch
+pin U9 19 name VDD1A unit 1 net +3V3
+pin U9 19 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U9 25 name VSS unit 1 net GND
+pin U9 25 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U10 10 name VSS unit 1 net GND
+pin U10 10 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U10 11 name VDD unit 1 net +3V3
+pin U10 11 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U10 16 name PC1 unit 1 net /MDC5
+pin U10 16 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U10 24 name PA1 unit 1 nc net unconnected-(U10-PA1-Pad24)
+pin U10 24 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U10 25 name PA2 unit 1 net /MDIO5
+pin U10 25 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U10 47 name PB10 unit 1 net /RXER5
+pin U10 47 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U11 10 name VSS unit 1 net GND
+pin U11 10 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U11 11 name VDD unit 1 net +3V3
+pin U11 11 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U11 16 name PC1 unit 1 net /MDC3
+pin U11 16 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U11 24 name PA1 unit 1 nc net unconnected-(U11-PA1-Pad24)
+pin U11 24 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U11 25 name PA2 unit 1 net /MDIO3
+pin U11 25 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U11 47 name PB10 unit 1 nc net unconnected-(U11-PB10-Pad47)
+pin U11 47 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U12 10 name VSS unit 1 net GND
+pin U12 10 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U12 11 name VDD unit 1 net +3V3
+pin U12 11 type = power_in @ sch eth-4_phy_address.kicad_sch
+pin U12 16 name PC1 unit 1 net /MDC4
+pin U12 16 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U12 24 name PA1 unit 1 nc net unconnected-(U12-PA1-Pad24)
+pin U12 24 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U12 25 name PA2 unit 1 net /MDIO4
+pin U12 25 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+pin U12 47 name PB10 unit 1 nc net unconnected-(U12-PB10-Pad47)
+pin U12 47 type = bidirectional @ sch eth-4_phy_address.kicad_sch
+sheet / name "" file eth-4_phy_address.kicad_sch uuid /
+source file eth-4_phy_address.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Ethernet:DP83848C description "Ethernet PHY, MII and RMII"
+symbol Interface_Ethernet:DP83848C field Description "Ethernet PHY, MII and RMII"
+symbol Interface_Ethernet:DP83848C field Reference U
+symbol Interface_Ethernet:DP83848C field Value DP83848C
+symbol Interface_Ethernet:DP83848C hash d394f89c099375ae
+symbol Interface_Ethernet:DP83848C pin 15 unit 1 body 1 name AGND type power_in style line
+symbol Interface_Ethernet:DP83848C pin 22 unit 1 body 1 name AVDD33 type power_in style line
+symbol Interface_Ethernet:DP83848C pin 30 unit 1 body 1 name MDIO type bidirectional style line
+symbol Interface_Ethernet:DP83848C pin 31 unit 1 body 1 name MDC type input style line
+symbol Interface_Ethernet:DP83848C pin 33 unit 1 body 1 name X2 type output style line
+symbol Interface_Ethernet:DP83848C pin 34 unit 1 body 1 name X1 type input style line
+symbol Interface_Ethernet:DP83848C pin 42 unit 1 body 1 name COL/PHYAD0 type bidirectional style line
+symbol Interface_Ethernet:DP83848C pin 43 unit 1 body 1 name RXD_0/PHYAD1 type bidirectional style line
+symbol Interface_Ethernet:DP83848C pin 44 unit 1 body 1 name RXD_1/PHYAD2 type bidirectional style line
+symbol Interface_Ethernet:DP83848C pin 45 unit 1 body 1 name RXD_2/PHYAD3 type bidirectional style line
+symbol Interface_Ethernet:DP83848C pin 46 unit 1 body 1 name RXD_3/PHYAD4 type bidirectional style line
+symbol Interface_Ethernet:DP83848C pin 47 unit 1 body 1 name IOGND type power_in style line
+symbol Interface_Ethernet:DP83848C pin 48 unit 1 body 1 name IOVDD33 type power_in style line
+symbol Interface_Ethernet:DP83848C units 1
+symbol Interface_Ethernet:LAN8720A description "Ethernet PHY, RMII"
+symbol Interface_Ethernet:LAN8720A field Description "Ethernet PHY, RMII"
+symbol Interface_Ethernet:LAN8720A field Reference U
+symbol Interface_Ethernet:LAN8720A field Value LAN8720A
+symbol Interface_Ethernet:LAN8720A hash 1f53f17ea7cfac21
+symbol Interface_Ethernet:LAN8720A pin 1 unit 1 body 1 name VDD2A type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 2 unit 1 body 1 name LED2/~{INTSEL} type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 3 unit 1 body 1 name LED1/REGOFF type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 4 unit 1 body 1 name XTAL2 type output style line
+symbol Interface_Ethernet:LAN8720A pin 5 unit 1 body 1 name XTAL1/CLKIN type input style line
+symbol Interface_Ethernet:LAN8720A pin 9 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 10 unit 1 body 1 name RXER/PHYAD0 type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 12 unit 1 body 1 name MDIO type bidirectional style line
+symbol Interface_Ethernet:LAN8720A pin 13 unit 1 body 1 name MDC type input style line
+symbol Interface_Ethernet:LAN8720A pin 14 unit 1 body 1 name ~{INT}/REFCLKO type output style line
+symbol Interface_Ethernet:LAN8720A pin 19 unit 1 body 1 name VDD1A type power_in style line
+symbol Interface_Ethernet:LAN8720A pin 25 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Ethernet:LAN8720A units 1
+symbol MCU_ST_STM32F4:STM32F407VGTx description "Arm Cortex-M4 microcontroller"
+symbol MCU_ST_STM32F4:STM32F407VGTx field Description "Arm Cortex-M4 microcontroller"
+symbol MCU_ST_STM32F4:STM32F407VGTx field Reference U
+symbol MCU_ST_STM32F4:STM32F407VGTx field Value STM32F407VGTx
+symbol MCU_ST_STM32F4:STM32F407VGTx hash 26caa59d6a9c4bfd
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 10 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 11 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 16 unit 1 body 1 name PC1 type bidirectional style line
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 24 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 25 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32F4:STM32F407VGTx pin 47 unit 1 body 1 name PB10 type bidirectional style line
+symbol MCU_ST_STM32F4:STM32F407VGTx units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

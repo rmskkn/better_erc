@@ -1,0 +1,527 @@
+board wire-9_flagged_required_pins
+label / local A1_2 at 134.62,50.8 net /A1_2
+label / local A1_4 at 226.06,50.8 net /A1_4
+label / local A1_7 at 363.22,50.8 net /A1_7
+label / local A2_2 at 134.62,55.88 net /A2_2
+label / local A2_4 at 226.06,55.88 net /A2_4
+label / local A2_7 at 363.22,55.88 net /A2_7
+label / local B1_2 at 134.62,63.5 net /B1_2
+label / local B1_4 at 226.06,63.5 net /B1_4
+label / local B1_7 at 363.22,63.5 net /B1_7
+label / local B2_2 at 134.62,58.42 net /B2_2
+label / local B2_4 at 226.06,58.42 net /B2_4
+label / local B2_7 at 363.22,58.42 net /B2_7
+label / local FLT_2 at 134.62,66.04 net /FLT_2
+label / local FLT_4 at 226.06,66.04 net /FLT_4
+label / local FLT_7 at 363.22,66.04 net /FLT_7
+label / local IA1_2 at 134.62,86.36 net /IA1_2
+label / local IA1_4 at 226.06,86.36 net /IA1_4
+label / local IA1_7 at 363.22,86.36 net /IA1_7
+label / local IA2_2 at 134.62,83.82 net /IA2_2
+label / local IA2_4 at 226.06,83.82 net /IA2_4
+label / local IA2_7 at 363.22,83.82 net /IA2_7
+label / local IB1_2 at 134.62,68.58 net /IB1_2
+label / local IB1_4 at 226.06,68.58 net /IB1_4
+label / local IB1_7 at 363.22,68.58 net /IB1_7
+label / local IB2_2 at 134.62,71.12 net /IB2_2
+label / local IB2_4 at 226.06,71.12 net /IB2_4
+label / local IB2_7 at 363.22,71.12 net /IB2_7
+label / local IN1 at 88.9,48.26 net /IN1
+label / local IN1 at 180.34,48.26 net /IN1
+label / local IN1 at 271.78,48.26 net /IN1
+label / local IN2 at 88.9,50.8 net /IN2
+label / local IN2 at 180.34,50.8 net /IN2
+label / local IN2 at 271.78,50.8 net /IN2
+label / local OUT1 at 88.9,63.5 net /OUT1
+label / local OUT3 at 180.34,63.5 net /OUT3
+label / local OUT5 at 271.78,63.5 net /OUT5
+label / local PAD7 at 363.22,88.9 net /PAD7
+label / local PAD7 at 416.56,46.99 net /PAD7
+label / local VCP_2 at 134.62,73.66 net /VCP_2
+label / local VCP_4 at 226.06,73.66 net /VCP_4
+label / local VCP_7 at 363.22,73.66 net /VCP_7
+label / local VINT_2 at 134.62,81.28 net /VINT_2
+label / local VINT_4 at 226.06,81.28 net /VINT_4
+label / local VINT_7 at 363.22,81.28 net /VINT_7
+label / power +3V3 at 50.8,72.39 net +3V3
+label / power +3V3 at 88.9,66.04 net +3V3
+label / power +3V3 at 134.62,48.26 net +3V3
+label / power +3V3 at 226.06,48.26 net +3V3
+label / power +3V3 at 271.78,66.04 net +3V3
+label / power +3V3 at 317.5,53.34 net +3V3
+label / power +3V3 at 363.22,48.26 net +3V3
+label / power +5V at 50.8,46.99 net +5V
+label / power +5V at 134.62,76.2 net +5V
+label / power +5V at 226.06,76.2 net +5V
+label / power +5V at 317.5,48.26 net +5V
+label / power +5V at 363.22,76.2 net +5V
+label / power GND at 50.8,54.61 net GND
+label / power GND at 50.8,80.01 net GND
+label / power GND at 88.9,55.88 net GND
+label / power GND at 134.62,53.34 net GND
+label / power GND at 134.62,60.96 net GND
+label / power GND at 134.62,78.74 net GND
+label / power GND at 180.34,55.88 net GND
+label / power GND at 180.34,58.42 net GND
+label / power GND at 180.34,60.96 net GND
+label / power GND at 226.06,53.34 net GND
+label / power GND at 226.06,60.96 net GND
+label / power GND at 226.06,88.9 net GND
+label / power GND at 271.78,55.88 net GND
+label / power GND at 271.78,58.42 net GND
+label / power GND at 271.78,60.96 net GND
+label / power GND at 317.5,50.8 net GND
+label / power GND at 363.22,53.34 net GND
+label / power GND at 363.22,60.96 net GND
+label / power GND at 363.22,78.74 net GND
+label / power GND at 416.56,54.61 net GND
+nc / at 88.9,53.34 pin U1 3
+nc / at 88.9,58.42 pin U1 5
+nc / at 88.9,60.96 pin U1 6
+nc / at 134.62,88.9 pin U2 17
+nc / at 180.34,53.34 pin U3 3
+nc / at 180.34,66.04 pin U3 8
+nc / at 226.06,78.74 pin U4 13
+nc / at 271.78,53.34 pin U5 3
+nc / at 317.5,55.88 pin U6 29
+nc / at 363.22,88.9 pin U7 17
+net +3V3 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net +5V kind power
+net /A1_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /A1_2 kind named
+net /A1_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /A1_4 kind named
+net /A1_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /A1_7 kind named
+net /A2_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /A2_2 kind named
+net /A2_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /A2_4 kind named
+net /A2_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /A2_7 kind named
+net /B1_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /B1_2 kind named
+net /B1_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /B1_4 kind named
+net /B1_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /B1_7 kind named
+net /B2_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /B2_2 kind named
+net /B2_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /B2_4 kind named
+net /B2_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /B2_7 kind named
+net /FLT_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /FLT_2 kind named
+net /FLT_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /FLT_4 kind named
+net /FLT_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /FLT_7 kind named
+net /IA1_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IA1_2 kind named
+net /IA1_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IA1_4 kind named
+net /IA1_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IA1_7 kind named
+net /IA2_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IA2_2 kind named
+net /IA2_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IA2_4 kind named
+net /IA2_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IA2_7 kind named
+net /IB1_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IB1_2 kind named
+net /IB1_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IB1_4 kind named
+net /IB1_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IB1_7 kind named
+net /IB2_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IB2_2 kind named
+net /IB2_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IB2_4 kind named
+net /IB2_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IB2_7 kind named
+net /IN1 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IN1 kind named
+net /IN2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /IN2 kind named
+net /OUT1 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /OUT1 kind named
+net /OUT3 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /OUT3 kind named
+net /OUT5 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /OUT5 kind named
+net /PAD7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /PAD7 kind named
+net /VCP_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /VCP_2 kind named
+net /VCP_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /VCP_4 kind named
+net /VCP_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /VCP_7 kind named
+net /VINT_2 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /VINT_2 kind named
+net /VINT_4 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /VINT_4 kind named
+net /VINT_7 class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net /VINT_7 kind named
+net GND class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-2A-Pad5) class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net unconnected-(U1-2A-Pad5) kind unconnected
+net unconnected-(U1-2B-Pad6) class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net unconnected-(U1-2B-Pad6) kind unconnected
+net unconnected-(U1-2Y-Pad3) class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net unconnected-(U1-2Y-Pad3) kind unconnected
+net unconnected-(U2-PPAD-Pad17) class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net unconnected-(U2-PPAD-Pad17) kind unconnected
+net unconnected-(U3-2Y-Pad3) class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net unconnected-(U3-2Y-Pad3) kind unconnected
+net unconnected-(U3-VCC-Pad8) class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net unconnected-(U3-VCC-Pad8) kind unconnected
+net unconnected-(U4-GND-Pad13) class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net unconnected-(U4-GND-Pad13) kind unconnected
+net unconnected-(U5-2Y-Pad3) class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net unconnected-(U5-2Y-Pad3) kind unconnected
+net unconnected-(U6-EP-Pad29) class = Default @ sch wire-9_flagged_required_pins.kicad_sch note "effective net class"
+net unconnected-(U6-EP-Pad29) kind unconnected
+part J1 field Value = PWR @ sch wire-9_flagged_required_pins.kicad_sch
+part J1 flag dnp = no @ sch wire-9_flagged_required_pins.kicad_sch
+part J1 flag exclude_from_sim = no @ sch wire-9_flagged_required_pins.kicad_sch
+part J1 flag in_bom = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part J1 flag on_board = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 5a090000-0000-4000-8000-000000000001 line 114 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch wire-9_flagged_required_pins.kicad_sch note "from the Value field"
+part J2 field Value = PWR @ sch wire-9_flagged_required_pins.kicad_sch
+part J2 flag dnp = no @ sch wire-9_flagged_required_pins.kicad_sch
+part J2 flag exclude_from_sim = no @ sch wire-9_flagged_required_pins.kicad_sch
+part J2 flag in_bom = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part J2 flag on_board = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 5a090000-0000-4000-8000-000000000008 line 136 at 50.8,76.2 rot 0
+part J2 value = text PWR @ sch wire-9_flagged_required_pins.kicad_sch note "from the Value field"
+part R1 field Value = 0R @ sch wire-9_flagged_required_pins.kicad_sch
+part R1 flag dnp = no @ sch wire-9_flagged_required_pins.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-9_flagged_required_pins.kicad_sch
+part R1 flag in_bom = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part R1 flag on_board = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5a090000-0000-4000-8000-000000000208 line 521 at 416.56,50.8 rot 0
+part R1 value = qty 0 ohm @ sch wire-9_flagged_required_pins.kicad_sch note "from the Value field"
+part U1 field Value = SN74LVC2G08DCUR @ sch wire-9_flagged_required_pins.kicad_sch
+part U1 flag dnp = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U1 flag exclude_from_sim = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U1 flag in_bom = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U1 flag on_board = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U1 lib 74xGxx:2G08_Test sheet / symbol 74xGxx:2G08_Test
+part U1 unit 1 sheet / uuid 5a090000-0000-4000-8000-000000000015 line 158 at 96.52,50.8 rot 0
+part U1 value = text SN74LVC2G08DCUR @ sch wire-9_flagged_required_pins.kicad_sch note "from the Value field"
+part U2 field Value = DRV8833PWP @ sch wire-9_flagged_required_pins.kicad_sch
+part U2 flag dnp = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U2 flag exclude_from_sim = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U2 flag in_bom = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U2 flag on_board = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U2 lib Driver_Motor:DRV8833_Test sheet / symbol Driver_Motor:DRV8833_Test
+part U2 unit 1 sheet / uuid 5a090000-0000-4000-8000-000000000034 line 192 at 142.24,50.8 rot 0
+part U2 value = text DRV8833PWP @ sch wire-9_flagged_required_pins.kicad_sch note "from the Value field"
+part U3 field Value = SN74LVC2G08DCUR @ sch wire-9_flagged_required_pins.kicad_sch
+part U3 flag dnp = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U3 flag exclude_from_sim = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U3 flag in_bom = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U3 flag on_board = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U3 lib 74xGxx:2G08_Test sheet / symbol 74xGxx:2G08_Test
+part U3 unit 1 sheet / uuid 5a090000-0000-4000-8000-000000000074 line 262 at 187.96,50.8 rot 0
+part U3 value = text SN74LVC2G08DCUR @ sch wire-9_flagged_required_pins.kicad_sch note "from the Value field"
+part U4 field Value = DRV8833PWP @ sch wire-9_flagged_required_pins.kicad_sch
+part U4 flag dnp = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U4 flag exclude_from_sim = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U4 flag in_bom = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U4 flag on_board = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U4 lib Driver_Motor:DRV8833_Test sheet / symbol Driver_Motor:DRV8833_Test
+part U4 unit 1 sheet / uuid 5a090000-0000-4000-8000-000000000094 line 302 at 233.68,50.8 rot 0
+part U4 value = text DRV8833PWP @ sch wire-9_flagged_required_pins.kicad_sch note "from the Value field"
+part U5 field Value = SN74LVC2G08DCUR @ sch wire-9_flagged_required_pins.kicad_sch
+part U5 flag dnp = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U5 flag exclude_from_sim = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U5 flag in_bom = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U5 flag on_board = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U5 lib 74xGxx:2G08_Test sheet / symbol 74xGxx:2G08_Test
+part U5 unit 1 sheet / uuid 5a090000-0000-4000-8000-000000000134 line 372 at 279.4,50.8 rot 0
+part U5 value = text SN74LVC2G08DCUR @ sch wire-9_flagged_required_pins.kicad_sch note "from the Value field"
+part U6 field Value = LMP90080MH @ sch wire-9_flagged_required_pins.kicad_sch
+part U6 flag dnp = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U6 flag exclude_from_sim = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U6 flag in_bom = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U6 flag on_board = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U6 lib Analog_ADC:ADC_28_Test sheet / symbol Analog_ADC:ADC_28_Test
+part U6 unit 1 sheet / uuid 5a090000-0000-4000-8000-000000000155 line 418 at 325.12,50.8 rot 0
+part U6 value = text LMP90080MH @ sch wire-9_flagged_required_pins.kicad_sch note "from the Value field"
+part U7 field Value = DRV8833PWP @ sch wire-9_flagged_required_pins.kicad_sch
+part U7 flag dnp = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U7 flag exclude_from_sim = no @ sch wire-9_flagged_required_pins.kicad_sch
+part U7 flag in_bom = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U7 flag on_board = yes @ sch wire-9_flagged_required_pins.kicad_sch
+part U7 lib Driver_Motor:DRV8833_Test sheet / symbol Driver_Motor:DRV8833_Test
+part U7 unit 1 sheet / uuid 5a090000-0000-4000-8000-000000000167 line 450 at 370.84,50.8 rot 0
+part U7 value = text DRV8833PWP @ sch wire-9_flagged_required_pins.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +3V3
+pin J2 1 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin R1 1 name "" unit 1 nc net /PAD7
+pin R1 1 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U1 1 name 1A unit 1 net /IN1
+pin U1 1 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U1 2 name 1B unit 1 net /IN2
+pin U1 2 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U1 3 name 2Y unit 1 nc net unconnected-(U1-2Y-Pad3)
+pin U1 3 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U1 4 name GND unit 1 net GND
+pin U1 4 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U1 5 name 2A unit 1 nc net unconnected-(U1-2A-Pad5)
+pin U1 5 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U1 6 name 2B unit 1 nc net unconnected-(U1-2B-Pad6)
+pin U1 6 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U1 7 name 1Y unit 1 net /OUT1
+pin U1 7 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U1 8 name VCC unit 1 net +3V3
+pin U1 8 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 1 name nSLEEP unit 1 net +3V3
+pin U2 1 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 2 name AOUT1 unit 1 net /A1_2
+pin U2 2 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 3 name AISEN unit 1 net GND
+pin U2 3 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 4 name AOUT2 unit 1 net /A2_2
+pin U2 4 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 5 name BOUT2 unit 1 net /B2_2
+pin U2 5 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 6 name BISEN unit 1 net GND
+pin U2 6 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 7 name BOUT1 unit 1 net /B1_2
+pin U2 7 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 8 name nFAULT unit 1 net /FLT_2
+pin U2 8 type = open_collector @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 9 name BIN1 unit 1 net /IB1_2
+pin U2 9 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 10 name BIN2 unit 1 net /IB2_2
+pin U2 10 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 11 name VCP unit 1 net /VCP_2
+pin U2 11 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 12 name VM unit 1 net +5V
+pin U2 12 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 13 name GND unit 1 net GND
+pin U2 13 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 14 name VINT unit 1 net /VINT_2
+pin U2 14 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 15 name AIN2 unit 1 net /IA2_2
+pin U2 15 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 16 name AIN1 unit 1 net /IA1_2
+pin U2 16 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U2 17 name PPAD unit 1 nc net unconnected-(U2-PPAD-Pad17)
+pin U2 17 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U3 1 name 1A unit 1 net /IN1
+pin U3 1 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U3 2 name 1B unit 1 net /IN2
+pin U3 2 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U3 3 name 2Y unit 1 nc net unconnected-(U3-2Y-Pad3)
+pin U3 3 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U3 4 name GND unit 1 net GND
+pin U3 4 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U3 5 name 2A unit 1 net GND
+pin U3 5 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U3 6 name 2B unit 1 net GND
+pin U3 6 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U3 7 name 1Y unit 1 net /OUT3
+pin U3 7 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U3 8 name VCC unit 1 nc net unconnected-(U3-VCC-Pad8)
+pin U3 8 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 1 name nSLEEP unit 1 net +3V3
+pin U4 1 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 2 name AOUT1 unit 1 net /A1_4
+pin U4 2 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 3 name AISEN unit 1 net GND
+pin U4 3 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 4 name AOUT2 unit 1 net /A2_4
+pin U4 4 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 5 name BOUT2 unit 1 net /B2_4
+pin U4 5 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 6 name BISEN unit 1 net GND
+pin U4 6 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 7 name BOUT1 unit 1 net /B1_4
+pin U4 7 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 8 name nFAULT unit 1 net /FLT_4
+pin U4 8 type = open_collector @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 9 name BIN1 unit 1 net /IB1_4
+pin U4 9 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 10 name BIN2 unit 1 net /IB2_4
+pin U4 10 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 11 name VCP unit 1 net /VCP_4
+pin U4 11 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 12 name VM unit 1 net +5V
+pin U4 12 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 13 name GND unit 1 nc net unconnected-(U4-GND-Pad13)
+pin U4 13 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 14 name VINT unit 1 net /VINT_4
+pin U4 14 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 15 name AIN2 unit 1 net /IA2_4
+pin U4 15 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 16 name AIN1 unit 1 net /IA1_4
+pin U4 16 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U4 17 name PPAD unit 1 net GND
+pin U4 17 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U5 1 name 1A unit 1 net /IN1
+pin U5 1 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U5 2 name 1B unit 1 net /IN2
+pin U5 2 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U5 3 name 2Y unit 1 nc net unconnected-(U5-2Y-Pad3)
+pin U5 3 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U5 4 name GND unit 1 net GND
+pin U5 4 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U5 5 name 2A unit 1 net GND
+pin U5 5 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U5 6 name 2B unit 1 net GND
+pin U5 6 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U5 7 name 1Y unit 1 net /OUT5
+pin U5 7 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U5 8 name VCC unit 1 net +3V3
+pin U5 8 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U6 1 name VA unit 1 net +5V
+pin U6 1 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U6 16 name GND unit 1 net GND
+pin U6 16 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U6 28 name VIO unit 1 net +3V3
+pin U6 28 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U6 29 name EP unit 1 nc net unconnected-(U6-EP-Pad29)
+pin U6 29 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 1 name nSLEEP unit 1 net +3V3
+pin U7 1 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 2 name AOUT1 unit 1 net /A1_7
+pin U7 2 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 3 name AISEN unit 1 net GND
+pin U7 3 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 4 name AOUT2 unit 1 net /A2_7
+pin U7 4 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 5 name BOUT2 unit 1 net /B2_7
+pin U7 5 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 6 name BISEN unit 1 net GND
+pin U7 6 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 7 name BOUT1 unit 1 net /B1_7
+pin U7 7 type = output @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 8 name nFAULT unit 1 net /FLT_7
+pin U7 8 type = open_collector @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 9 name BIN1 unit 1 net /IB1_7
+pin U7 9 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 10 name BIN2 unit 1 net /IB2_7
+pin U7 10 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 11 name VCP unit 1 net /VCP_7
+pin U7 11 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 12 name VM unit 1 net +5V
+pin U7 12 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 13 name GND unit 1 net GND
+pin U7 13 type = power_in @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 14 name VINT unit 1 net /VINT_7
+pin U7 14 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 15 name AIN2 unit 1 net /IA2_7
+pin U7 15 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 16 name AIN1 unit 1 net /IA1_7
+pin U7 16 type = input @ sch wire-9_flagged_required_pins.kicad_sch
+pin U7 17 name PPAD unit 1 nc net /PAD7
+pin U7 17 type = passive @ sch wire-9_flagged_required_pins.kicad_sch
+sheet / name "" file wire-9_flagged_required_pins.kicad_sch uuid /
+source file wire-9_flagged_required_pins.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:2G08_Test description "Dual 2-input AND gate, test symbol"
+symbol 74xGxx:2G08_Test field Description "Dual 2-input AND gate, test symbol"
+symbol 74xGxx:2G08_Test field Reference U
+symbol 74xGxx:2G08_Test field Value 2G08_Test
+symbol 74xGxx:2G08_Test hash 27bb1ade9e886458
+symbol 74xGxx:2G08_Test pin 1 unit 1 body 1 name 1A type input style line
+symbol 74xGxx:2G08_Test pin 2 unit 1 body 1 name 1B type input style line
+symbol 74xGxx:2G08_Test pin 3 unit 1 body 1 name 2Y type output style line
+symbol 74xGxx:2G08_Test pin 4 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:2G08_Test pin 5 unit 1 body 1 name 2A type input style line
+symbol 74xGxx:2G08_Test pin 6 unit 1 body 1 name 2B type input style line
+symbol 74xGxx:2G08_Test pin 7 unit 1 body 1 name 1Y type output style line
+symbol 74xGxx:2G08_Test pin 8 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:2G08_Test units 1
+symbol Analog_ADC:ADC_28_Test description "16-bit analog front end, test symbol with the supplies only"
+symbol Analog_ADC:ADC_28_Test field Description "16-bit analog front end, test symbol with the supplies only"
+symbol Analog_ADC:ADC_28_Test field Reference U
+symbol Analog_ADC:ADC_28_Test field Value ADC_28_Test
+symbol Analog_ADC:ADC_28_Test hash 861872d363239a60
+symbol Analog_ADC:ADC_28_Test pin 1 unit 1 body 1 name VA type power_in style line
+symbol Analog_ADC:ADC_28_Test pin 16 unit 1 body 1 name GND type power_in style line
+symbol Analog_ADC:ADC_28_Test pin 28 unit 1 body 1 name VIO type power_in style line
+symbol Analog_ADC:ADC_28_Test pin 29 unit 1 body 1 name EP type passive style line
+symbol Analog_ADC:ADC_28_Test units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 14c525a21a3448bf
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Driver_Motor:DRV8833_Test description "Dual H-bridge motor driver, test symbol"
+symbol Driver_Motor:DRV8833_Test field Description "Dual H-bridge motor driver, test symbol"
+symbol Driver_Motor:DRV8833_Test field Reference U
+symbol Driver_Motor:DRV8833_Test field Value DRV8833_Test
+symbol Driver_Motor:DRV8833_Test hash 7d315985606d887f
+symbol Driver_Motor:DRV8833_Test pin 1 unit 1 body 1 name nSLEEP type input style line
+symbol Driver_Motor:DRV8833_Test pin 2 unit 1 body 1 name AOUT1 type output style line
+symbol Driver_Motor:DRV8833_Test pin 3 unit 1 body 1 name AISEN type passive style line
+symbol Driver_Motor:DRV8833_Test pin 4 unit 1 body 1 name AOUT2 type output style line
+symbol Driver_Motor:DRV8833_Test pin 5 unit 1 body 1 name BOUT2 type output style line
+symbol Driver_Motor:DRV8833_Test pin 6 unit 1 body 1 name BISEN type passive style line
+symbol Driver_Motor:DRV8833_Test pin 7 unit 1 body 1 name BOUT1 type output style line
+symbol Driver_Motor:DRV8833_Test pin 8 unit 1 body 1 name nFAULT type open_collector style line
+symbol Driver_Motor:DRV8833_Test pin 9 unit 1 body 1 name BIN1 type input style line
+symbol Driver_Motor:DRV8833_Test pin 10 unit 1 body 1 name BIN2 type input style line
+symbol Driver_Motor:DRV8833_Test pin 11 unit 1 body 1 name VCP type passive style line
+symbol Driver_Motor:DRV8833_Test pin 12 unit 1 body 1 name VM type power_in style line
+symbol Driver_Motor:DRV8833_Test pin 13 unit 1 body 1 name GND type power_in style line
+symbol Driver_Motor:DRV8833_Test pin 14 unit 1 body 1 name VINT type passive style line
+symbol Driver_Motor:DRV8833_Test pin 15 unit 1 body 1 name AIN2 type input style line
+symbol Driver_Motor:DRV8833_Test pin 16 unit 1 body 1 name AIN1 type input style line
+symbol Driver_Motor:DRV8833_Test pin 17 unit 1 body 1 name PPAD type passive style line
+symbol Driver_Motor:DRV8833_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

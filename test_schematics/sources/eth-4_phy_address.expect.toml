@@ -1,0 +1,54 @@
+# What better_erc finds on eth-4_phy_address.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R3", "part R4", "part R5", "part R6", "part R7", "part R8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board eth-4_phy_address"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U10", "part U11", "part U12", "part U4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "ETH-4"
+subjects = ["part U2", "part U3"]
+
+[[finding]]
+check = "ETH-4"
+subjects = ["part U8"]
+
+[[finding]]
+check = "ETH-4"
+subjects = ["part U9", "pin U9.10"]
+
+[[finding]]
+check = "RAIL-19"
+subjects = ["net +3V3", "pin U2.22", "pin U3.22", "pin U7.22", "pin U8.22"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

@@ -117,6 +117,10 @@ check = "TEST-4"
 subjects = ["net GND"]
 
 [[finding]]
+check = "TEST-6"
+subjects = ["net /EN_U3"]
+
+[[finding]]
 check = "WIRE-8"
 subjects = ["part U5", "pin U5.4"]
 also = ["TEST-1"]

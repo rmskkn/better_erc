@@ -8,14 +8,19 @@ mod dbg_14;
 mod dbg_16;
 mod dbg_17;
 mod dbg_18;
+mod dbg_19;
 mod dbg_2;
+mod dbg_21;
+mod dbg_22;
 mod dbg_3;
 mod dbg_4;
 mod dbg_7;
 mod dbg_8;
+pub(crate) mod debug_pins;
 
 use crate::Ctx;
 use erc_analysis::access::{Reach, reach};
+use erc_analysis::conduction::Element;
 use erc_analysis::graph::net_pins;
 use erc_analysis::pin_name::{NamedFunction, PinFunction, functions};
 use erc_model::{NetId, PartId, PinId};
@@ -85,20 +90,36 @@ pub(crate) fn with_resistor_ends(cx: &Ctx, net: NetId) -> BTreeSet<NetId> {
     out
 }
 
-/// The fitted LEDs
+/// The fitted LEDs, and the jacks with LEDs inside
 pub(crate) fn leds(cx: &Ctx) -> Vec<PartId> {
+    let lit: BTreeSet<PartId> = cx
+        .conduction()
+        .edges
+        .iter()
+        .filter(|e| e.element == Element::Diode && cx.classes().get(e.part).is_connector())
+        .map(|e| e.part)
+        .collect();
     cx.view()
         .fitted_components()
-        .filter(|p| cx.classes().get(*p).is_led())
+        .filter(|p| cx.classes().get(*p).is_led() || lit.contains(p))
         .collect()
 }
 
-/// The two ends of an LED, each its pin's net with the nets one resistor away
+/// The ends of an LED or of a jack's LEDs, each its pin's net with the nets one resistor away
 pub(crate) fn led_ends(cx: &Ctx, led: PartId) -> Vec<BTreeSet<NetId>> {
     let b = cx.board();
+    let inside: BTreeSet<PinId> = cx
+        .conduction()
+        .edges
+        .iter()
+        .filter(|e| e.part == led && e.element == Element::Diode)
+        .flat_map(|e| [e.pins.0, e.pins.1])
+        .collect();
+    let jack = cx.classes().get(led).is_connector();
     b.part(led)
         .pins
         .iter()
+        .filter(|p| !jack || inside.contains(p))
         .filter_map(|p| b.pin(*p).net)
         .map(|n| with_resistor_ends(cx, n))
         .collect()

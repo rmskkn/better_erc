@@ -1,0 +1,20 @@
+[docs]
+SBASA67 = "Texas Instruments OPT4060, SBASA67, June 2023"
+
+[[part]]
+name = "OPT4060"
+match = ["OPT4060*"]
+
+[part.figures]
+vin = { min = 1.6, max = 3.6, doc = "SBASA67 table 6-1 p. 3" }
+
+[part.i2c]
+address = 0x44
+doc = "SBASA67 table 8-6 p. 19"
+
+[[part.i2c.strap]]
+pin = "ADDR"
+low = 0
+high = 1
+sda = 2
+scl = 3

@@ -93,11 +93,12 @@ The exit code is then 3. `--require` takes need names, repeated or comma-separat
 | `graph`, `part-classes`, `values`, `variant` | the netlist, what kind each part is, part values, what is fitted |
 | `rails`, `rail-voltages` | which nets are rails and grounds, and their voltages |
 | `layout`, `drawing`, `geometry`, `colour-theme` | the board file, the schematic's labels and flags, its drawn geometry, a colour theme |
+| `ecad-project` | the KiCad project file: rule severities and exclusions |
 | `parts-lock`, `part-db` | the [parts snapshot](parts.md), a part database |
 | `multi-board` | boards joined through connectors |
 | `project:KEY` | a project setting a check needs, such as `project:drawing.notes` |
 
-`pin-roles`, `pin-thresholds`, `pin-functions`, `power-states` and `conduction` name data better_erc cannot provide yet.
+`pin-roles`, `pin-thresholds`, `pin-functions` and `conduction` name what better_erc works out from pin names, part data and the parts between two nets. `power-states` names data it cannot provide yet.
 
 ## Output formats
 

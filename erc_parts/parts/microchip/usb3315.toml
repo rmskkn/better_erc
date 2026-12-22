@@ -7,6 +7,10 @@
 name = "USB3315"
 match = ["USB3315C*"]
 
+[part.figures]
+usb_pull_up = { typ = 0.0, doc = "USB3315-2.1 section 5.2.2 p. 21, built in" }
+usb_series_resistor = { typ = 0.0, doc = "USB3315-2.1 section 5.2.2 p. 21, terminations built in" }
+
 [[part.pin]]
 names = ["VBAT", "VBUS"]
 abs_max = { volts = 6.0 }

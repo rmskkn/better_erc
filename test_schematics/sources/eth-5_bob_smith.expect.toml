@@ -1,0 +1,109 @@
+# What better_erc finds on eth-5_bob_smith.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board eth-5_bob_smith"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J6"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RXN1", "pin J1.6", "pin T1.10"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RXN2", "pin J2.6", "pin T2.10"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RXN3", "pin J3.6", "pin T3.10"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RXN4", "pin J4.6", "pin T4.10"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RXN5", "pin J5.6", "pin T5.10"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TXN1", "pin J1.2", "pin T1.13"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TXN2", "pin J2.2", "pin T2.13"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TXN3", "pin J3.2", "pin T3.13"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TXN4", "pin J4.2", "pin T4.13"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TXN5", "pin J5.2", "pin T5.13"]
+
+[[finding]]
+check = "ETH-5"
+subjects = ["net GND", "part C3"]
+
+[[finding]]
+check = "ETH-5"
+subjects = ["part C4"]
+
+[[finding]]
+check = "ETH-5"
+subjects = ["part C5", "pin T4.7"]
+
+[[finding]]
+check = "ETH-5"
+subjects = ["part J2", "pin J2.4", "pin J2.5", "pin J2.7", "pin J2.8", "pin T2.12", "pin T2.9"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C1", "part C3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R13", "part R18"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net CHASSIS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RCT5", "pin T5.9"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TCT5", "pin T5.12"]

@@ -1,0 +1,9 @@
+[docs]
+SLLSE11H = "Texas Instruments SN65HVD72, SN65HVD75, SN65HVD78, SLLSE11H, March 2019"
+
+[[part]]
+name = "SN65HVD72"
+match = ["SN65HVD72*", "SN65HVD75*", "SN65HVD78*"]
+
+[part.figures]
+receiver_threshold = { typ = -0.07, max = -0.02, doc = "SLLSE11H electrical characteristics p. 6" }

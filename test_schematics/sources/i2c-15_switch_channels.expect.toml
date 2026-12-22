@@ -1,0 +1,143 @@
+# What better_erc finds on i2c-15_switch_channels.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board i2c-15_switch_channels"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_A", "net /SDA_A"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_A0", "net /SDA_A0"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_A1", "net /SDA_A1"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_A2", "net /SDA_A2"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_C", "net /SDA_C"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_C0", "net /SDA_C0"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_E", "net /SDA_E"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_E0", "net /SDA_E0"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U9"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "I2C-15"
+subjects = ["net /SCL_E", "net /SCL_E0", "net /SDA_E", "net /SDA_E0", "part U8"]
+confidence = "estimate"
+
+[[finding]]
+check = "I2C-15"
+subjects = ["part U1", "part U2", "part U3"]
+
+[[finding]]
+check = "I2C-15"
+subjects = ["part U5", "part U6", "part U7"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_A0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_A1"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_A2"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_C"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_C0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_E"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_E0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_A0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_A1"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_A2"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_C"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_C0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_E"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_E0"]

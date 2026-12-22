@@ -46,6 +46,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: mark the option DNP in every variant that does not use it, and make BOMs from the variants
 ```
 
-SHORT-3 also fires on the test schematics of other checks: `clk-6_reset_buttons`, `draw-56_whole_part`, `gnd-1_split_grounds`, `gnd-3_split_ground_joints`, `gnd-5_parts_across_barrier`, `io-7_button_pulls`, `short-4_low_resistance`.
+SHORT-3 also fires on the test schematics of other checks: `clk-6_reset_buttons`, `draw-56_whole_part`, `gnd-1_split_grounds`, `gnd-3_split_ground_joints`, `gnd-5_parts_across_barrier`, `io-7_button_pulls`, `mux-4_reset_pin_as_gpio`, `short-4_low_resistance`.
 
 <!-- berc:generated-end -->

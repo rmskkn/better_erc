@@ -9,6 +9,12 @@ match = ["LV14360*"]
 vin = { min = 4.3, max = 60.0, doc = "SNVSAZ1A table 7.3 p. 4" }
 vin_abs_max = { max = 65.0, doc = "SNVSAZ1A table 7.1 p. 4" }
 vfb = { min = 0.746, typ = 0.75, max = 0.754, doc = "SNVSAZ1A table 7.5 p. 6, 25 °C" }
+iout_max = { max = 3.0, doc = "SNVSAZ1A p. 1" }
+feedback_bottom = { min = 10e3, max = 100e3, doc = "SNVSAZ1A p. 12" }
+frequency_resistor = { min = 2.2e10, typ = 2.5e10, max = 2.66e10, doc = "SNVSAZ1A table 8-1 p. 13 and 14, 11 kΩ to 133 kΩ" }
+on_time_min = { typ = 100e-9, doc = "SNVSAZ1A table 7.6 p. 6" }
+duty_max = { max = 0.9, doc = "SNVSAZ1A table 7.6 p. 6, at 200 kHz" }
+ripple_ratio = { min = 0.2, max = 0.4, doc = "SNVSAZ1A p. 18" }
 
 [[part.pin]]
 names = ["EN"]
@@ -41,7 +47,8 @@ doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4"
 names = ["RT/SYNC"]
 abs_max = { volts = 3.6 }
 operating_max = { volts = 3.3 }
-doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4"
+when_open = "forbidden"
+doc = "SNVSAZ1A tables 7.1 and 7.3 p. 4, open pin p. 13"
 
 [[part.required]]
 pins = ["BOOT"]
@@ -49,3 +56,16 @@ kind = "capacitor"
 to = { pin = "SW" }
 value = { typ = 0.1e-6, doc = "SNVSAZ1A p. 3" }
 doc = "SNVSAZ1A p. 3"
+
+[[part.required]]
+pins = ["SS"]
+kind = "capacitor"
+to = "ground"
+doc = "SNVSAZ1A p. 3, soft-start version"
+
+[[part.required]]
+pins = ["RT/SYNC"]
+kind = "resistor"
+to = "ground"
+value = { min = 11e3, max = 133e3, doc = "SNVSAZ1A table 8-1 p. 13 and 14" }
+doc = "SNVSAZ1A p. 13"

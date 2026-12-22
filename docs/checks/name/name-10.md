@@ -49,6 +49,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: add the project's active-low marker to the net name (NAME-1)
 ```
 
-NAME-10 also fires on the test schematics of other checks: `clk-13_oscillator_enable`, `clk-14_push_pull_reset`, `clk-15_shared_reset`, `clk-5_reset_pull_ups`, `clk-7_reset_capacitors`, `conn-15_debug_pinouts`, `dbg-8_open_drain_pull_ups`, `io-12_output_enables`, `io-15_no_connect_flag`, `io-15_open_drain_flags`, `io-3_enable_pulls`, `logic-8_polarity`, `mem-10_ddr_reset_cke`, `mem-4_flash_control_pins`, `ser-11_rs485_enable_pulls`, `ser-18_shared_chip_select`, `ser-19_chip_select_pull_up`.
+NAME-10 also fires on the test schematics of other checks: `boot-3_wrong_boot_level`, `clk-13_oscillator_enable`, `clk-14_push_pull_reset`, `clk-15_shared_reset`, `clk-5_reset_pull_ups`, `clk-7_reset_capacitors`, `conn-15_debug_pinouts`, `dbg-8_open_drain_pull_ups`, `eth-6_ref_clk_direction`, `eth-7_led_straps`, `io-12_output_enables`, `io-15_no_connect_flag`, `io-15_open_drain_flags`, `io-2_switch_selects`, `io-3_enable_pulls`, `lib-10_exposed_pads`, `lib-4_pin_types`, `logic-8_polarity`, `mem-10_ddr_reset_cke`, `mem-4_flash_control_pins`, `mux-4_reset_pin_as_gpio`, `ser-11_rs485_enable_pulls`, `ser-18_shared_chip_select`, `ser-19_chip_select_pull_up`, `ser-2_chip_select_grounded`, `ser-5_incomplete_buses`, `ser-6_device_left_out`, `ser-8_flow_control_not_crossed`, `test-6_bring_up_nets`, `wire-9_flagged_required_pins`.
 
 <!-- berc:generated-end -->

@@ -10,6 +10,7 @@ vin = { min = 2.0, max = 5.5, doc = "SLVSAG6D table 6.3 p. 4" }
 vin_abs_max = { max = 6.0, doc = "SLVSAG6D table 6.1 p. 4" }
 dropout = { typ = 0.26, max = 0.375, doc = "SLVSAG6D table 6.5 p. 5" }
 output_cap = { min = 0.1e-6, doc = "SLVSAG6D p. 1, effective capacitance" }
+output_esr = { max = 0.2, doc = "SLVSAG6D p. 13" }
 iout_max = { max = 0.3, doc = "SLVSAG6D table 6.3 p. 4" }
 
 [[part.pin]]

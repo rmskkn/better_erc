@@ -1,0 +1,18 @@
+[docs]
+SCES198N = "Texas Instruments SN74LVC2G08, SCES198N, December 2015"
+
+[[part]]
+name = "SN74LVC2G08"
+match = ["SN74LVC2G08*"]
+
+[part.figures]
+vin = { min = 1.65, max = 5.5, doc = "SCES198N table 6.3 p. 5" }
+vin_abs_max = { max = 6.5, doc = "SCES198N table 6.1 p. 4" }
+
+[[part.pin]]
+names = ["1A", "1B", "2A", "2B"]
+supply = "VCC"
+abs_max = { volts = 6.5 }
+operating_max = { volts = 5.5 }
+when_open = "forbidden"
+doc = "SCES198N table 6.1 p. 4, table 6.3 p. 5"

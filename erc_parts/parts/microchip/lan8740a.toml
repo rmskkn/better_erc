@@ -17,6 +17,65 @@ abs_max = { volts = 1.5 }
 operating_max = { volts = 1.26 }
 doc = "LAN8740A-1.1 section 5.1 p. 124, section 5.2 p. 125"
 
+[[part.pin]]
+names = ["RXER", "PHYAD0"]
+pull = { side = "down", doc = "LAN8740A-1.1 table 2.1 p. 13" }
+strap = { sets = { phy_address = 0 }, resistor_with_load = true }
+doc = "LAN8740A-1.1 table 2.1 p. 13, note 2.1 p. 14, table 3.5 p. 39"
+
+[[part.pin]]
+names = ["RXCLK", "PHYAD1"]
+pull = { side = "down", doc = "LAN8740A-1.1 table 2.1 p. 13" }
+strap = { sets = { phy_address = 1 }, resistor_with_load = true }
+doc = "LAN8740A-1.1 table 2.1 p. 13, note 2.1 p. 14, table 3.5 p. 39"
+
+[[part.pin]]
+names = ["RXD3", "PHYAD2"]
+pull = { side = "down", doc = "LAN8740A-1.1 table 2.1 p. 13" }
+strap = { sets = { phy_address = 2 }, resistor_with_load = true }
+doc = "LAN8740A-1.1 table 2.1 p. 13, note 2.1 p. 14, table 3.5 p. 39"
+
+[[part.pin]]
+names = ["RXD0", "MODE0"]
+pull = { side = "up", doc = "LAN8740A-1.1 table 2.1 p. 12" }
+strap = { resistor_with_load = true }
+doc = "LAN8740A-1.1 table 2.1 p. 12, note 2.1 p. 14"
+
+[[part.pin]]
+names = ["RXD1", "MODE1"]
+pull = { side = "up", doc = "LAN8740A-1.1 table 2.1 p. 12" }
+strap = { resistor_with_load = true }
+doc = "LAN8740A-1.1 table 2.1 p. 12, note 2.1 p. 14"
+
+[[part.pin]]
+names = ["CRS_DV", "MODE2"]
+pull = { side = "up", doc = "LAN8740A-1.1 table 2.1 p. 14" }
+strap = { resistor_with_load = true }
+doc = "LAN8740A-1.1 table 2.1 p. 14, note 2.1 p. 14"
+
+[[part.pin]]
+names = ["RXD2", "RMIISEL"]
+pull = { side = "down", doc = "LAN8740A-1.1 table 2.1 p. 12" }
+strap = { sets = { rmii = "high" }, resistor_with_load = true }
+doc = "LAN8740A-1.1 table 2.1 p. 12, note 2.1 p. 14, section 3.7.3 p. 41"
+
+[[part.pin]]
+names = ["LED1", "REGOFF"]
+pull = { side = "down", doc = "LAN8740A-1.1 table 2.2 p. 15" }
+strap = { led_follows = true, resistor_with_load = true }
+doc = "LAN8740A-1.1 table 2.2 p. 15, note 2.2 p. 16, section 3.8.1.5 p. 46"
+
+[[part.pin]]
+names = ["LED2", "nINTSEL"]
+pull = { side = "up", doc = "LAN8740A-1.1 table 2.2 p. 16" }
+strap = { led_follows = true, resistor_with_load = true }
+doc = "LAN8740A-1.1 table 2.2 p. 16, note 2.2 p. 16, section 3.8.1.6 p. 47"
+
+[[part.pin]]
+names = ["XTAL1", "CLKIN"]
+rmii_ref_clk = "in"
+doc = "LAN8740A-1.1 table 3.2 p. 34"
+
 [[part.required]]
 pins = ["RBIAS"]
 kind = "resistor"
