@@ -1,0 +1,90 @@
+# What better_erc finds on rail-16_soft_start_maximum.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C2", "part C3", "part C4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rail-16_soft_start_maximum"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /OUT3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board rail-16_soft_start_maximum"]
+
+[[finding]]
+check = "RAIL-16"
+subjects = ["part C2", "pin U2.7"]
+
+[[finding]]
+check = "RAIL-16"
+subjects = ["part C3", "part C4", "pin U3.7"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.11"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U2", "pin U2.11"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.11"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /OUT3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT1", "pin U1.11"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT2", "pin U2.11"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /OUT3", "pin U3.11"]

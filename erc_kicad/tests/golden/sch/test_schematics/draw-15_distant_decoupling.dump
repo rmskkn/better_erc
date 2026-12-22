@@ -1,0 +1,223 @@
+board draw-15_distant_decoupling
+label / power +1V8 at 35.56,144.78 net +1V8
+label / power +3V3 at 35.56,48.26 net +3V3
+label / power +3V3 at 91.44,144.78 net +3V3
+label / power +3V3 at 121.92,48.26 net +3V3
+label / power +3V3 at 139.7,48.26 net +3V3
+label / power +5V at 35.56,99.06 net +5V
+label / power GND at 35.56,66.04 net GND
+label / power GND at 35.56,116.84 net GND
+label / power GND at 35.56,162.56 net GND
+label / power GND at 48.26,66.04 net GND
+label / power GND at 48.26,116.84 net GND
+label / power GND at 48.26,162.56 net GND
+label / power GND at 91.44,162.56 net GND
+label / power GND at 121.92,66.04 net GND
+label / power GND at 139.7,60.96 net GND
+label / power GND at 139.7,109.22 net GND
+label /Load/ power +1V8 at 76.2,68.58 net +1V8
+label /Load/ power +1V8 at 88.9,68.58 net +1V8
+label /Load/ power GND at 76.2,86.36 net GND
+label /Load/ power GND at 88.9,81.28 net GND
+net +1V8 class = Default @ sch draw-15_distant_decoupling.kicad_sch note "effective net class"
+net +1V8 kind power
+net +3V3 class = Default @ sch draw-15_distant_decoupling.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch draw-15_distant_decoupling.kicad_sch note "effective net class"
+net +5V kind power
+net GND class = Default @ sch draw-15_distant_decoupling.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 100nF @ sch draw-15_distant_decoupling.kicad_sch
+part C1 flag dnp = no @ sch draw-15_distant_decoupling.kicad_sch
+part C1 flag exclude_from_sim = no @ sch draw-15_distant_decoupling.kicad_sch
+part C1 flag in_bom = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C1 flag on_board = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid d1500000-0000-4000-8000-000000000004 line 57 at 35.56,58.42 rot 0
+part C1 value = qty 0.0000001 F @ sch draw-15_distant_decoupling.kicad_sch note "from the Value field"
+part C2 field Value = 100nF @ sch draw-15_distant_decoupling.kicad_sch
+part C2 flag dnp = no @ sch draw-15_distant_decoupling.kicad_sch
+part C2 flag exclude_from_sim = no @ sch draw-15_distant_decoupling.kicad_sch
+part C2 flag in_bom = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C2 flag on_board = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid d1500000-0000-4000-8000-00000000000b line 73 at 48.26,58.42 rot 0
+part C2 value = qty 0.0000001 F @ sch draw-15_distant_decoupling.kicad_sch note "from the Value field"
+part C3 field Value = 100nF @ sch draw-15_distant_decoupling.kicad_sch
+part C3 flag dnp = no @ sch draw-15_distant_decoupling.kicad_sch
+part C3 flag exclude_from_sim = no @ sch draw-15_distant_decoupling.kicad_sch
+part C3 flag in_bom = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C3 flag on_board = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid d1500000-0000-4000-8000-000000000017 line 99 at 121.92,58.42 rot 0
+part C3 value = qty 0.0000001 F @ sch draw-15_distant_decoupling.kicad_sch note "from the Value field"
+part C4 field Value = 100nF @ sch draw-15_distant_decoupling.kicad_sch
+part C4 flag dnp = no @ sch draw-15_distant_decoupling.kicad_sch
+part C4 flag exclude_from_sim = no @ sch draw-15_distant_decoupling.kicad_sch
+part C4 flag in_bom = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C4 flag on_board = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid d1500000-0000-4000-8000-00000000002e line 150 at 35.56,109.22 rot 0
+part C4 value = qty 0.0000001 F @ sch draw-15_distant_decoupling.kicad_sch note "from the Value field"
+part C5 field Value = 100nF @ sch draw-15_distant_decoupling.kicad_sch
+part C5 flag dnp = no @ sch draw-15_distant_decoupling.kicad_sch
+part C5 flag exclude_from_sim = no @ sch draw-15_distant_decoupling.kicad_sch
+part C5 flag in_bom = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C5 flag on_board = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid d1500000-0000-4000-8000-000000000035 line 166 at 48.26,109.22 rot 0
+part C5 value = qty 0.0000001 F @ sch draw-15_distant_decoupling.kicad_sch note "from the Value field"
+part C6 field Value = 100nF @ sch draw-15_distant_decoupling.kicad_sch
+part C6 flag dnp = no @ sch draw-15_distant_decoupling.kicad_sch
+part C6 flag exclude_from_sim = no @ sch draw-15_distant_decoupling.kicad_sch
+part C6 flag in_bom = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C6 flag on_board = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid d1500000-0000-4000-8000-00000000004b line 211 at 35.56,154.94 rot 0
+part C6 value = qty 0.0000001 F @ sch draw-15_distant_decoupling.kicad_sch note "from the Value field"
+part C7 field Value = 100nF @ sch draw-15_distant_decoupling.kicad_sch
+part C7 flag dnp = no @ sch draw-15_distant_decoupling.kicad_sch
+part C7 flag exclude_from_sim = no @ sch draw-15_distant_decoupling.kicad_sch
+part C7 flag in_bom = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C7 flag on_board = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid d1500000-0000-4000-8000-000000000052 line 227 at 48.26,154.94 rot 0
+part C7 value = qty 0.0000001 F @ sch draw-15_distant_decoupling.kicad_sch note "from the Value field"
+part C8 field Value = 10uF @ sch draw-15_distant_decoupling.kicad_sch
+part C8 flag dnp = no @ sch draw-15_distant_decoupling.kicad_sch
+part C8 flag exclude_from_sim = no @ sch draw-15_distant_decoupling.kicad_sch
+part C8 flag in_bom = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C8 flag on_board = yes @ sch draw-15_distant_decoupling.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid d1500000-0000-4000-8000-00000000005e line 253 at 91.44,154.94 rot 0
+part C8 value = qty 0.00001 F @ sch draw-15_distant_decoupling.kicad_sch note "from the Value field"
+part C9 field Value = 100nF @ sch draw-15_distant_decoupling_load.kicad_sch
+part C9 flag dnp = no @ sch draw-15_distant_decoupling_load.kicad_sch
+part C9 flag exclude_from_sim = no @ sch draw-15_distant_decoupling_load.kicad_sch
+part C9 flag in_bom = yes @ sch draw-15_distant_decoupling_load.kicad_sch
+part C9 flag on_board = yes @ sch draw-15_distant_decoupling_load.kicad_sch
+part C9 lib Device:C sheet /Load/ symbol Device:C
+part C9 unit 1 sheet /Load/ uuid d1500000-0000-4000-8000-01000000000d line 64 at 76.2,78.74 rot 0
+part C9 value = qty 0.0000001 F @ sch draw-15_distant_decoupling_load.kicad_sch note "from the Value field"
+part U1 field Value = Flash @ sch draw-15_distant_decoupling.kicad_sch
+part U1 flag dnp = no @ sch draw-15_distant_decoupling.kicad_sch
+part U1 flag exclude_from_sim = no @ sch draw-15_distant_decoupling.kicad_sch
+part U1 flag in_bom = yes @ sch draw-15_distant_decoupling.kicad_sch
+part U1 flag on_board = yes @ sch draw-15_distant_decoupling.kicad_sch
+part U1 lib Memory_Flash:Flash sheet / symbol Memory_Flash:Flash
+part U1 unit 1 sheet / uuid d1500000-0000-4000-8000-000000000020 line 122 at 152.4,55.88 rot 0
+part U1 value = text Flash @ sch draw-15_distant_decoupling.kicad_sch note "from the Value field"
+part U2 field Value = Flash @ sch draw-15_distant_decoupling.kicad_sch
+part U2 flag dnp = no @ sch draw-15_distant_decoupling.kicad_sch
+part U2 flag exclude_from_sim = no @ sch draw-15_distant_decoupling.kicad_sch
+part U2 flag in_bom = yes @ sch draw-15_distant_decoupling.kicad_sch
+part U2 flag on_board = yes @ sch draw-15_distant_decoupling.kicad_sch
+part U2 lib Memory_Flash:Flash sheet / symbol Memory_Flash:Flash
+part U2 unit 1 sheet / uuid d1500000-0000-4000-8000-00000000003f line 190 at 152.4,104.14 rot 0
+part U2 value = text Flash @ sch draw-15_distant_decoupling.kicad_sch note "from the Value field"
+part U3 field Value = Flash @ sch draw-15_distant_decoupling_load.kicad_sch
+part U3 flag dnp = no @ sch draw-15_distant_decoupling_load.kicad_sch
+part U3 flag exclude_from_sim = no @ sch draw-15_distant_decoupling_load.kicad_sch
+part U3 flag in_bom = yes @ sch draw-15_distant_decoupling_load.kicad_sch
+part U3 flag on_board = yes @ sch draw-15_distant_decoupling_load.kicad_sch
+part U3 lib Memory_Flash:Flash sheet /Load/ symbol Memory_Flash:Flash
+part U3 unit 1 sheet /Load/ uuid d1500000-0000-4000-8000-010000000001 line 38 at 101.6,76.2 rot 0
+part U3 value = text Flash @ sch draw-15_distant_decoupling_load.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +3V3
+pin C1 1 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C2 1 name "" unit 1 net +3V3
+pin C2 1 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C3 1 name "" unit 1 net +3V3
+pin C3 1 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C4 1 name "" unit 1 net +5V
+pin C4 1 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C5 1 name "" unit 1 net +5V
+pin C5 1 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C6 1 name "" unit 1 net +1V8
+pin C6 1 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C7 1 name "" unit 1 net +1V8
+pin C7 1 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C7 2 name "" unit 1 net GND
+pin C7 2 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C8 1 name "" unit 1 net +3V3
+pin C8 1 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C8 2 name "" unit 1 net GND
+pin C8 2 type = passive @ sch draw-15_distant_decoupling.kicad_sch
+pin C9 1 name "" unit 1 net +1V8
+pin C9 1 type = passive @ sch draw-15_distant_decoupling_load.kicad_sch
+pin C9 2 name "" unit 1 net GND
+pin C9 2 type = passive @ sch draw-15_distant_decoupling_load.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch draw-15_distant_decoupling.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch draw-15_distant_decoupling.kicad_sch
+pin U2 1 name VDD unit 1 net +5V
+pin U2 1 type = power_in @ sch draw-15_distant_decoupling.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch draw-15_distant_decoupling.kicad_sch
+pin U3 1 name VDD unit 1 net +1V8
+pin U3 1 type = power_in @ sch draw-15_distant_decoupling_load.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch draw-15_distant_decoupling_load.kicad_sch
+sheet / name "" file draw-15_distant_decoupling.kicad_sch uuid /
+sheet /Load/ name Load file draw-15_distant_decoupling_load.kicad_sch uuid /d1500000-0000-4000-8000-100000000001 page 2
+source file draw-15_distant_decoupling.kicad_sch
+source file draw-15_distant_decoupling_load.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 1c366f53b4238e45
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Memory_Flash:Flash description "SPI flash"
+symbol Memory_Flash:Flash field Description "SPI flash"
+symbol Memory_Flash:Flash field Reference U
+symbol Memory_Flash:Flash field Value Flash
+symbol Memory_Flash:Flash hash d2c0a4ccbfab4cd2
+symbol Memory_Flash:Flash pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Memory_Flash:Flash pin 2 unit 1 body 1 name GND type power_in style line
+symbol Memory_Flash:Flash units 1
+symbol power:+1V8 description "Power symbol"
+symbol power:+1V8 field Description "Power symbol"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash 1f5da108e552ed46
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+3V3 description "Power symbol"
+symbol power:+3V3 field Description "Power symbol"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash f94b241f6d9ff54f
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol"
+symbol power:+5V field Description "Power symbol"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 60da888ae6e40bda
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash a8f8545b03134e81
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

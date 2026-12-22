@@ -7,6 +7,7 @@ match = ["ADM3050E*"]
 
 [part.figures]
 data_rate_max = { max = 12e6, doc = "ADM3050E-D timing specifications p. 5" }
+isolation_rms = { max = 5700.0, doc = "ADM3050E-D table 3 p. 7, table 4 p. 8, 1 minute p. 1" }
 
 [[part.pin]]
 names = ["VDD1", "VDD2"]

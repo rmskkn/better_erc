@@ -95,6 +95,7 @@ The exit code is then 3. `--require` takes need names, repeated or comma-separat
 | `layout`, `drawing`, `geometry`, `colour-theme` | the board file, the schematic's labels and flags, its drawn geometry, a colour theme |
 | `ecad-project` | the KiCad project file: rule severities and exclusions |
 | `parts-lock`, `part-db` | the [parts snapshot](parts.md), a part database |
+| `libraries` | the KiCad libraries and 3D model files of the PC, read with `libraries.read = "yes"` ([shared settings](project-file.md#shared-settings)) |
 | `multi-board` | boards joined through connectors |
 | `project:KEY` | a project setting a check needs, such as `project:drawing.notes` |
 

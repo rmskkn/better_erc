@@ -68,4 +68,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: clear nBOOT_SEL in the option bytes in production and say so in the bring-up notes, or drop the control and enter the ROM bootloader from firmware
 ```
 
+BOOT-4 also fires on the test schematics of other checks: `boot-11_late_straps`.
+
 <!-- berc:generated-end -->

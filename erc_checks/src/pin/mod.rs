@@ -16,7 +16,7 @@ mod pin_6;
 mod pin_8;
 pub(crate) mod pin_8_standoff;
 mod pin_9;
-mod power_input;
+pub(crate) mod power_input;
 
 use crate::Ctx;
 use crate::eth::eth_5::tap_of;

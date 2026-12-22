@@ -4,23 +4,69 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| suggestion | <span class="berc-dot berc-planned">○</span> planned | mid, depends on NET-7 |
+| suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress | mid, depends on NET-7 |
+
+**Missing:** paths through filters and baluns.
+
+**Data it needs:** graph, part classes, values, rails, signal following.
 
 <!-- berc:facts-end -->
 
-**Looks at.** RF nets, connector classes.
+**Looks at.** The path from each antenna back to the radios that feed it, through matching networks and RF switches, and the connectors and test points on it.
 
-**What it catches.** An RF path from radio to on-board antenna with no switched coaxial test connector (Murata MM8130 "SWF" class, Hirose MS-156 class) or other conducted test access.
+**What it catches.** An antenna fed by a transmitting radio, with no coaxial switch connector, other connector or test point anywhere on the path.
 
-**Why it matters.** Conducted measurements (output power, frequency offset, harmonics, sensitivity) are what certification labs and bring-up need, and Espressif's own tuning procedure measures the frequency offset of a TX tone with a spectrum analyser. Without a test port the only access is soldering a pigtail onto the matching network, which changes what you measure. A switch connector disconnects the antenna when the probe is inserted and is nearly transparent otherwise.
+**Why it matters.** Output power, frequency error, harmonics and sensitivity are measured over a cable, both at bring-up and in a certification lab. Without a test port the only access is a cable soldered onto the matching network, which changes what is measured. A switch connector disconnects the antenna while the probe is in, and passes the signal on otherwise.
 
-**Example.** An ESP32-C3 board with a PCB antenna: tuning the 40 MHz crystal load capacitors to ±10 ppm, as Espressif asks, needs the RF signal on an analyser. With a switch connector between the matching network and the antenna that is one probe; without it, it is rework on every board measured.
+**Example.** An ESP32-C3 board with a PCB antenna. Espressif asks for the load capacitors of the 40 MHz crystal to be tuned until the frequency offset, read on a spectrum analyzer, is within ±10 ppm. With a switch connector between the matching network and the antenna that takes one probe. Without it, every board measured needs rework.
 
-**How to check.** For each RF path ending at an antenna part, look for an RF connector or test connector on the path; if none, suggest one. Paths that already end at an RF connector need nothing.
+**How to check.** From each antenna follow the signal through capacitors, inductors and resistors up to `series_max`, and through RF switches and amplifiers to their other ports. If a radio that transmits is reached, there must be a connector or a test point on one of the nets passed.
 
-**Fix.** A switched test connector in series between the chip matching network and the antenna matching network, on the 50 Ω section. On space-limited boards, at least a footprint for a pigtail (a 0 Ω that can be turned).
+- The footprint of a connector that is not fitted counts, also behind a two-pin part that is not fitted.
+- A connector at another port of an RF switch on the path counts.
+- Not reported: a receiver, such as a GNSS module, and a module that radiates by itself.
+- A path that ends at a coaxial connector has no antenna on the board and needs nothing.
+- A path through a filter or a balun is not followed.
 
-**References.** ESP32-C3 HDG §1.3.5 (frequency-offset tuning with an analyser), §1.3.6 (RF tuning with a network analyser); ESP32-S3-WROOM-1 DS §7 "RF Characteristics" (RF data measured at the antenna port, where the RF cable is connected).
+**Fix.** A switch connector in series between the radio's matching network and the antenna's, on the 50 Ω section. On a small board, the footprint of a coaxial connector behind a 0 Ω resistor that is fitted for the measurement instead of the one towards the antenna.
+
+**References.** ESP32-C3 hardware design guidelines v1.8, crystal section p. 11 (frequency offset read with a spectrum analyzer) and RF tuning p. 12 to 14 (network analyzer at the matching circuit); Murata, [RF / Microwave Coaxial Connectors with Switch](https://www.murata.com/en-global/products/connector/switchconnector) (product overview).
 
 <!-- berc:generated (written by `just book`) -->
+
+## Settings
+
+Set them in the project file under `[checks."RF-4"]`, or for one run with `--set RF-4.NAME=VALUE`.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `RF-4.series_max` | 100 ohm | the largest series resistor an RF signal is followed through |
+| `RF-4.parts_max` | 8 parts | the most parts in series an RF signal is followed through |
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only RF-4` reports on it.
+
+### `rf-4_test_access`
+
+<div class="berc-sheet" markdown>
+![The test schematic rf-4_test_access](../../assets/schematics/rf-4_test_access.svg#only-light){ width="4410" }
+![The test schematic rf-4_test_access](../../assets/schematics/rf-4_test_access-dark.svg#only-dark){ width="4410" }
+</div>
+
+```text
+  suggestion RF-4 #adb      the RF path from U1.3 (ANT) to AE1 has no test connector: output power, frequency error and sensitivity cannot be measured over a cable
+                            part AE1
+                            related: pin U1.3
+                            RF source = U1.3 (ANT) (derived RF pin of a radio by the part data or the pin's name)
+                            fix: a coaxial switch connector in series between the radio's matching network and the antenna's, or the footprint of a coaxial connector on the path
+  suggestion RF-4 #rbc      the RF path from U2.3 (ANT) to AE2 has no test connector: output power, frequency error and sensitivity cannot be measured over a cable
+                            part AE2
+                            related: pin U2.3
+                            RF source = U2.3 (ANT) (derived RF pin of a radio by the part data or the pin's name)
+                            fix: a coaxial switch connector in series between the radio's matching network and the antenna's, or the footprint of a coaxial connector on the path
+```
+
+RF-4 also fires on the test schematics of other checks: `rf-1_tuning_network`, `rf-2_pi_network`, `rf-3_dc_blocks`, `rf-7_module_antenna`, `rf-8_dc_feeds`, `rf-9_open_ports`.
+
 <!-- berc:generated-end -->

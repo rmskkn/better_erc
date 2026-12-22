@@ -11,6 +11,62 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- `BAT-7`: Fuel gauge's sense resistor in the wrong battery lead, or its sense inputs swapped.
+- `BOM-16`: Resistors in feedback, reference, ADC, shunt and gain circuits with no tolerance or one wider than 1 %.
+- `BOM-19`: The one resistor or capacitor whose size, mount, dielectric or tolerance differs from its siblings of the same job.
+- `BOOT-11`: Boot strap that a capacitor still holds at the wrong level when the reset ends.
+- `CFG-5`: Soft-start maximum of the AOZ1375 (`RAIL-16`), reset delays of STM32 parts.
+- `CFG-5`: GPIO limits of STM32F0, F1, F3, F4 and L4, stated part classes, merged pin tables, lookup by Value.
+- `DBG-6`: Supply inputs and firmware-switched or selected rails that no ADC can measure.
+- `DRAW-14`: A connector with its own circuit behind it, or its TVS drawn far away.
+- `DRAW-15`: Decoupling capacitors parked far from their rail's supply pins, or on a sheet without one.
+- `DRAW-18`: Sheet with too many symbols for its paper and little of it left free.
+- `DRV-21`: MOSFET gate that a divider or switch leaves near its threshold.
+- `GND-2`: Y capacitor suggested between isolated grounds that a converter bridges.
+- `GND-6`: Isolation ratings across a barrier below the project's `isolation_voltage`.
+- `LAY-1`: Parts, pad nets, net names and values that differ between schematic and board.
+- `LAY-9`: Machine-assembled boards with no free edge strips and no panel rails planned.
+- `LAY-12`: Big through-hole pads that join copper planes without thermal relief.
+- `LAY-21`: Boards without a readable revision or date code, and optionally without a serial number blank.
+- `LIB-17`: Parts out of step with their KiCad library symbol or footprint, with `libraries.read = "yes"`.
+- `LIB-22`: Footprint whose 3D model is missing, with `libraries.read = "yes"`.
+- `LIB-23`: 3D model off its courtyard, with `libraries.read = "yes"`.
+- `LIB-24`: Pads that no lead of the 3D model reaches, with `libraries.read = "yes"`.
+- `LIB-26`: 3D model file not written in millimetres, with `libraries.read = "yes"`.
+- `LVL-3`: I2C translators whose higher-side parts all read the lower rail as high.
+- `NAME-8`: Rail named for a voltage that a PD port, battery, project range or moved feedback does not hold.
+- `RAIL-23`: Regulator part numbers or value that set different output voltages or feedback references.
+- `RF-3`: RF pins whose datasheet asks for a series capacitor and that conduct DC to another part.
+- `RF-4`: Antenna on a transmitting radio with no test connector on the path.
+- `RF-8`: DC feeds at RF pins that take none, and rails shorted to ground over an RF line.
+- `SHORT-8`: Capacitors and TVS diodes across a battery or stated input ahead of any fuse.
+- `TOOL-26`: `berc part --json` states each pin's use and active level.
+- `TOOL-27`: `berc parts list`: every part of one or more designs as JSON, with each pin's net, type and use.
+- `TOOL-28`: `berc checks compare`: findings of another berc version against this one's over many designs, per check.
+
+### Fixed
+
+- `BKF-11`: A terminal block that supplies VBUS counts as a source.
+- `BOM-10`: Shunts below 1 Ω need no E-series value.
+- `CFG-2`: `berc check --only` no longer calls waivers of checks that did not run unmatched.
+- `DBG-4`: A reference rail (`VREF`, `AREF`) needs no LED.
+- `DBG-14`: Fine-pitch, USB, HDMI, RJ45, card, FPC and coaxial connectors are no probe access (also `DBG-18`, `TEST-5`).
+- `DEC-7`: Capacitors on the part's own sheet count first; reference and analog-switch pins are no supplies.
+- `DRAW-44`: Parts left of their heading join the section they are wired to (also `DRAW-36`, `DRAW-45`).
+- `DRV-7`: Filter inductors and CAN chokes make no switching node.
+- `DRV-17`: An LED driver on a shared ground or rail no longer excuses other LEDs there.
+- `I2C-1`: The message names the resistors when only one line is pulled up or their rails differ.
+- `IO-16`: No finding for Rp and Rd on a CC line between two linked boards.
+- `LIB-3`: Solid-state relays are a class of their own, no MOSFETs.
+- `LVL-7`: No finding on translators whose pin names give their bank.
+- `NET-7`: LED driver ICs are no LEDs, and `WC` of a memory is write protect.
+- `PIN-3`: The message names only the parts between the supply and the connector.
+- `RAIL-22`: Inductances in order codes (`-1R0M`) and the value `0?` read.
+- `TOOL-12`: `${KIPRJMOD}` in 3D model paths resolves for a project given by a relative path.
+- `TOOL-13`: `berc place-fields` moves the right symbol's fields when symbols share a UUID; `berc fields sync` refuses such a file.
+
 ## [0.13.0] - 2026-12-23
 
 ### Added

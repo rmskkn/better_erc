@@ -2,7 +2,7 @@
 //! resistor ranges, DC return paths, bias dividers and analog switch supplies; amplifier pins by name
 //! ([`erc_analysis::analog`])
 
-mod adc_levels;
+pub(crate) mod adc_levels;
 mod ana_1;
 mod ana_10;
 mod ana_11;
@@ -21,7 +21,7 @@ mod ana_4;
 mod ana_5;
 mod ana_8;
 mod ana_9;
-mod analog_path;
+pub(crate) mod analog_path;
 mod supply_span;
 
 use crate::Ctx;

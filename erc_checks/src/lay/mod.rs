@@ -1,9 +1,13 @@
 //! `LAY` - layout, placement and fabrication, on the board file as [`erc_model::layout::Layout`] keeps it
 
+mod lay_1;
 mod lay_10;
+mod lay_12;
 mod lay_20;
+mod lay_21;
 mod lay_7;
 mod lay_8;
+mod lay_9;
 
 use erc_model::layout::{Pad, Pt, Side};
 

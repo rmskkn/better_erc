@@ -87,4 +87,16 @@ mod tests {
             ]
         );
     }
+
+    /// An unlabelled bus between two sheets stays apart from a labelled bus of the same name on the parent sheet
+    #[test]
+    fn unlabelled_bus_apart() {
+        assert_eq!(
+            crate::testing::fingerprints(&super::Wire1, "wire-1_unlabelled_bus_apart"),
+            [
+                "WIRE-1:net /Controller/SIG_CS|pin R2.1",
+                "WIRE-1:net /SIG_CS|pin R5.1",
+            ]
+        );
+    }
 }

@@ -1,0 +1,73 @@
+# What better_erc finds on drv-21_gate_near_threshold.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board drv-21_gate_near_threshold"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J6"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRV-1"
+subjects = ["net /GATE6", "part Q6"]
+
+[[finding]]
+check = "DRV-21"
+subjects = ["net /GATE1", "part Q1"]
+
+[[finding]]
+check = "DRV-21"
+subjects = ["net /GATE2", "part Q2"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE4", "part Q4"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /GATE2", "part R3", "part R4"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /GATE6", "part R10", "part R9"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J4.2"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J5.2"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J6.2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

@@ -123,4 +123,11 @@ mod tests {
             "{found:?}"
         );
     }
+
+    #[test]
+    fn filter_inductors_make_no_switching_node() {
+        // U1's VPHY, U2's CANH and CANL and U3's VIN each sit behind an inductor; only U3's SW switches
+        let found = crate::testing::fingerprints(&super::Drv7, "drv-7_filter_inductors");
+        assert_eq!(found, ["DRV-7:net /SW|part U3"], "{found:?}");
+    }
 }

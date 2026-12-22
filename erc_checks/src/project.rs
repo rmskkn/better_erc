@@ -5,6 +5,7 @@
 use crate::ctx::{Availability, Config, Ctx};
 use crate::engine::{RunError, RunOptions, run_imported};
 use crate::finding::{BaselineState, Finding};
+use crate::kicad_libraries::KicadLibraries;
 use crate::meta::{Need, Severity};
 use crate::project_file::waiver;
 use crate::project_file::{self, ProjectFile, ProjectFileError};
@@ -454,13 +455,10 @@ impl Project {
         })
     }
 
-    /// Notes on the project file: its warnings, nets no board has, waivers that met no finding or did not apply
-    fn file_notes(
-        &self,
-        file: &ProjectFile,
-        config: &Config,
-        waivers: &[waiver::WaiverOutcome],
-    ) -> Vec<Note> {
+    /// Notes on the project file after a run with `opts`: its warnings, nets no board has, waivers that met no
+    /// finding though their check ran, or did not apply
+    fn file_notes(&self, file: &ProjectFile, opts: &RunOptions, report: &Report) -> Vec<Note> {
+        let config = &opts.config;
         let note = |message: String| Note {
             kind: "project".into(),
             at: file.file.clone(),
@@ -501,7 +499,7 @@ impl Project {
         part_errors.sort();
         part_errors.dedup();
         notes.extend(part_errors.into_iter().map(note));
-        for o in waivers {
+        for o in &report.waivers {
             let w = &o.waiver;
             let what = format!(
                 "waiver of {} ({}, {})",
@@ -510,6 +508,7 @@ impl Project {
                 waiver::day(w.date)
             );
             let message = match &o.status {
+                None if !waiver::judged(w, report, &opts.only) => continue,
                 None => format!(
                     "{what} matched no finding: the finding is gone or its subjects changed"
                 ),
@@ -594,6 +593,9 @@ impl Project {
             parts: opts.run.parts.clone().or_else(|| self.parts.clone()),
             ..opts.run.clone()
         };
+        if run.libraries.is_none() && crate::libraries::asked(&run.config) {
+            run.libraries = Some(Arc::new(KicadLibraries::of_project(&self.dir)));
+        }
         run.config
             .read_paths(&self.dir)
             .map_err(CheckError::Setting)?;
@@ -603,7 +605,7 @@ impl Project {
         }
         if let Some(file) = &self.file {
             waiver::apply(&mut report, &file.waivers, opts.today);
-            let notes = self.file_notes(file, &run.config, &report.waivers);
+            let notes = self.file_notes(file, &run, &report);
             report.notes.extend(notes);
         }
         let mut unavailable = Vec::new();
@@ -619,7 +621,9 @@ impl Project {
                     erc_model::BoardId::from_index(bi),
                     variant,
                     &run.config,
-                );
+                )
+                .with_parts(run.parts.as_deref())
+                .with_libraries(run.libraries.as_deref());
                 if let Availability::Missing { why } = cx.availability(*need) {
                     unavailable.push(Unavailable {
                         need: need.slug(),

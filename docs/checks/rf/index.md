@@ -25,12 +25,12 @@ References used throughout:
 |---|---|---|
 | [`RF-1` RF port without tuning network](rf-1.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RF-2` RF net to connector without PI network](rf-2.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RF-3` Suggest DC block caps between RF parts](rf-3.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`RF-4` Suggest an inline RF test connector](rf-4.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`RF-3` Suggest DC block caps between RF parts](rf-3.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`RF-4` Suggest an inline RF test connector](rf-4.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RF-5` RF switch, LNA or PA control pins floating](rf-5.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RF-6` Radio crystal or TCXO tolerance looser than the radio requires (BLE, LoRa, Wi-Fi each have their own) ≈ CLK-19](rf-6.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RF-7` Module ANT pin wired to an external antenna while the module's onboard antenna is selected (or both)](rf-7.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`RF-8` DC present on an RF port that cannot take it (bias tee without a block, a biased antenna into a DC-coupled input) ≈ RF-3](rf-8.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`RF-8` DC present on an RF port that cannot take it (bias tee without a block, a biased antenna into a DC-coupled input) ≈ RF-3](rf-8.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RF-9` Radio with nothing on its RF port (no antenna, connector or load): transmitting into an open can damage the PA](rf-9.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

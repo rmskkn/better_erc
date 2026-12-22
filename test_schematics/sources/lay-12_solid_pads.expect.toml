@@ -1,0 +1,45 @@
+# What better_erc finds on lay-12_solid_pads.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-12_solid_pads"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J4"]
+
+[[finding]]
+check = "LAY-12"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LAY-12"
+subjects = ["part J3"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part C1"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J1", "part J2", "part J3", "part J4", "part J5"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part C1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J1", "part J2", "part J3", "part J4", "part J5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /AUX", "pin J4.1"]

@@ -3,6 +3,7 @@
 //! data a board has, worked out before a run.
 
 use crate::finding::FindingBuilder;
+use crate::libraries::{FootprintModels, Libraries};
 use crate::meta::{COLOUR, CheckMeta, Need, PATHS, Severity, TEXT};
 use crate::project_file::derating::Derating;
 use crate::project_file::intent::{ConnectorFacts, Intent};
@@ -244,6 +245,15 @@ impl Config {
                 self.files.insert(path.clone(), text);
             }
         }
+        self.read_part_files(dir)
+    }
+
+    /// Reads the part files of the `parts/` directory in `dir` into [`Config::part_files`]
+    ///
+    /// # Errors
+    ///
+    /// A file that cannot be read, is not UTF-8 or is larger than 4 MiB; too many part files.
+    pub fn read_part_files(&mut self, dir: &Path) -> Result<(), String> {
         self.part_files.extend(part_files::read(dir)?);
         Ok(())
     }
@@ -464,6 +474,21 @@ impl Availability {
                     )
                 }
             }
+            Need::Libraries => {
+                if board.source.tool != "kicad" {
+                    missing("no KiCad design: its parts name no KiCad libraries")
+                } else if cx.libraries.is_some() {
+                    Availability::Available
+                } else if crate::libraries::asked(cx.config) {
+                    missing(
+                        "the libraries of a linked board are not read: check that board by itself",
+                    )
+                } else {
+                    missing(
+                        "the KiCad libraries and 3D model files are read only when asked: --set libraries.read=yes, or `read = \"yes\"` under `[libraries]` in the project file",
+                    )
+                }
+            }
             // Derating factors have defaults in code: never missing
             Need::Project(key) if key == "derating" || key.starts_with("derating.") => {
                 Availability::Available
@@ -523,8 +548,9 @@ fn pin_and_part_data(need: Need, cx: &Ctx, components: &[PartId]) -> Availabilit
     }
 }
 
-/// The prefixes of the settings several checks share, each a table of the project file (`[drawing]`, `[grounds]`, `[i2c]`)
-const SHARED: &[&str] = &["drawing.", "grounds.", "i2c."];
+/// The prefixes of the settings several checks share, each a table of the project file (`[drawing]`, `[grounds]`, `[i2c]`,
+/// `[libraries]`)
+const SHARED: &[&str] = &["drawing.", "grounds.", "i2c.", "libraries."];
 
 /// The prefix of a setting shared by several checks (`drawing.`), `None` for one check's own setting
 pub fn shared_prefix(name: &str) -> Option<&'static str> {
@@ -553,6 +579,8 @@ pub struct Ctx<'a> {
     pub variant: Option<VariantId>,
     config: &'a Config,
     parts: Option<&'a PartsLock>,
+    libraries: Option<&'a dyn Libraries>,
+    footprint_models: OnceLock<Vec<FootprintModels>>,
     classes: OnceLock<PartClasses>,
     values: OnceLock<Values>,
     power: OnceLock<Power>,
@@ -583,6 +611,8 @@ impl<'a> Ctx<'a> {
             variant,
             config,
             parts: None,
+            libraries: None,
+            footprint_models: OnceLock::new(),
             classes: OnceLock::new(),
             values: OnceLock::new(),
             power: OnceLock::new(),
@@ -616,6 +646,27 @@ impl<'a> Ctx<'a> {
         self
     }
 
+    /// The context with the libraries behind the board (Need::Libraries)
+    pub fn with_libraries(mut self, libraries: Option<&'a dyn Libraries>) -> Ctx<'a> {
+        self.libraries = libraries;
+        self
+    }
+
+    /// The libraries behind the board (Need::Libraries)
+    pub fn libraries(&self) -> Option<&'a dyn Libraries> {
+        self.libraries
+    }
+
+    /// The 3D models of each footprint of the board: in the layout's order, empty without the libraries or a layout.
+    /// The engine reads them before it runs a check that declares both needs (Need::Libraries, Need::Layout)
+    pub fn footprint_models(&self) -> &[FootprintModels] {
+        self.footprint_models
+            .get_or_init(|| match (self.libraries, &self.board().layout) {
+                (Some(libraries), Some(layout)) => libraries.models(layout),
+                _ => Vec::new(),
+            })
+    }
+
     /// A context of another board of the design, with the same project settings and parts snapshot: what a check of
     /// the links between boards reads the far board through (CONN-13). The base design, no variant.
     pub(crate) fn on_board(&self, board_id: BoardId) -> Ctx<'a> {
@@ -644,7 +695,7 @@ impl<'a> Ctx<'a> {
     /// Part classes (Need::PartClasses)
     pub fn classes(&self) -> &PartClasses {
         self.classes.get_or_init(|| {
-            let mut classes = PartClasses::of(self.board());
+            let mut classes = PartClasses::with(self.board(), &[self.part_data()]);
             // Both ends of a link on this board: the boards of a system flattened into one (NET-13)
             for l in &self.design.links {
                 if l.a.0 == self.board_id && l.b.0 == self.board_id {

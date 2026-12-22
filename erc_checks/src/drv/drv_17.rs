@@ -110,7 +110,8 @@ impl Check for Drv17 {
                                     .is_some_and(|(x, y)| x == net || y == net))
                     })
             };
-            let limited = ends.iter().any(|n| {
+            // A driver on a rail or the ground sets the current of its own LEDs, not of every LED there
+            let limited = ends.iter().filter(|n| !power.is_power_net(**n)).any(|n| {
                 net_pins(b, *n).any(|p| {
                     let part = b.pin(p).part;
                     cx.fitted(part) && cx.classes().get(part).is_ic() && current_limit(cx, part)

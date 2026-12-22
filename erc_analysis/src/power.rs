@@ -28,6 +28,7 @@
 use crate::class::PartClasses;
 use crate::graph::{net_pins, part_chains, part_nets};
 use crate::value::Values;
+use erc_model::class::RegulatorKind;
 use erc_model::{
     Board, EcadPinType, Fact, Facts, NetId, NetKind, PartClass, PartId, Provenance, View,
 };
@@ -426,7 +427,8 @@ impl Power {
         for chain in part_chains(board, &[&ic, &inductor], &|_| false) {
             let [ic, l] = chain[..] else { continue };
             let l_nets = part_nets(board, l);
-            let switching = part_nets(board, ic).into_iter().find(|n| {
+            let ic_nets = switched_nets(board, ic, classes.get(ic));
+            let switching = ic_nets.into_iter().find(|n| {
                 let name = &board.net(*n).name;
                 l_nets.contains(n)
                     && !self.grounds.contains_key(n)
@@ -511,6 +513,49 @@ impl Power {
         }
         self.ground_groups = by_root.into_values().collect();
     }
+}
+
+/// Whether a pin's name says that a converter switches it: `SW`, `SW2`, `LXA`, `VLXSMPS`, `PH`, `PHASE`
+fn is_switch_pin(name: &str) -> bool {
+    let is = |w: &str| {
+        matches!(
+            w,
+            "SW" | "VSW" | "SWITCH" | "LX" | "VLX" | "VLXSMPS" | "PH" | "PHASE"
+        )
+    };
+    name.to_uppercase()
+        .split(|c: char| !c.is_ascii_alphanumeric())
+        .map(|w| w.trim_end_matches(|c: char| c.is_ascii_digit()))
+        .any(|w| is(w) || w.strip_suffix(['A', 'B', 'C', 'D']).is_some_and(is))
+}
+
+/// The nets an IC may switch: those on its switch pins ([`is_switch_pin`]), and on a switching regulator's pins named
+/// as its output (`OUT` of a buck with an external inductor) or not named at all. An inductor on any other pin is a
+/// filter: at a supply input, an internal regulator's output, a CAN or CC line.
+fn switched_nets(board: &Board, part: PartId, class: PartClass) -> BTreeSet<NetId> {
+    let switcher = class.is_regulator()
+        && class
+            != PartClass::Regulator {
+                kind: Some(RegulatorKind::Ldo),
+            };
+    board
+        .part(part)
+        .pins
+        .iter()
+        .map(|p| board.pin(*p))
+        .filter(|p| {
+            let input = matches!(
+                p.etype.get(),
+                Some(EcadPinType::PowerIn | EcadPinType::Input)
+            );
+            let nameless = p.name.is_empty() || p.name == "~" || p.name == p.number;
+            // `PH3` of an MCU is a port
+            let port = class.is_programmable() && p.name.starts_with("PH");
+            is_switch_pin(&p.name) && !port
+                || switcher && !input && (nameless || crate::feed::is_output_name(&p.name))
+        })
+        .filter_map(|p| p.net)
+        .collect()
 }
 
 /// Whether logic outputs alone drive a net: an output, bidirectional, tri-state, open-collector or open-emitter pin
@@ -894,6 +939,20 @@ mod tests {
 
     fn role(n: &str) -> NameRole {
         read_name(n, false).role
+    }
+
+    #[test]
+    fn switch_pins() {
+        for n in [
+            "SW", "sw2", "LXA", "LX2", "VLXSMPS", "PH", "PHASE", "SW/BOOT",
+        ] {
+            assert!(is_switch_pin(n), "{n}");
+        }
+        for n in [
+            "VPHY", "VPLL", "CANH", "C_CC", "VIN", "SWDIO", "SWCLK", "SWO", "EN", "",
+        ] {
+            assert!(!is_switch_pin(n), "{n}");
+        }
     }
 
     #[test]

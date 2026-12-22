@@ -1,5 +1,6 @@
 [docs]
 AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
+DS5319 = "STMicroelectronics STM32F103x8 and STM32F103xB, DS5319 Rev 20, July 2025"
 DocID13587 = "STMicroelectronics STM32F103x8 and STM32F103xB, DocID13587 Rev 17, August 2015"
 RM0008 = "STMicroelectronics STM32F101xx, F102xx, F103xx, F105xx and F107xx reference manual, RM0008 Rev 17, August 2017"
 
@@ -25,15 +26,38 @@ names = [
 ]
 supply = "VDD"
 abs_max = { above_supply = 4.0 }
-doc = "DocID13587 table 6 p. 37, pinout table 5 p. 28 to 33"
+sink_current = 8e-3
+current_max = 25e-3
+doc = "DocID13587 table 6 p. 37, pinout table 5 p. 28 to 33, DS5319 table 7 p. 37, table 37 p. 64"
 
 [[part.pin]]
 names = [
     "PA0", "PA1", "PA2", "PA3", "PA4", "PA5", "PA6", "PA7", "PB0", "PB1", "PB5", "PC0", "PC1", "PC2", "PC3",
-    "PC4", "PC5", "PC13", "PC14", "PC15",
+    "PC4", "PC5",
 ]
 abs_max = { volts = 4.0 }
-doc = "DocID13587 table 6 p. 37, pinout table 5 p. 28 to 33"
+sink_current = 8e-3
+current_max = 25e-3
+doc = "DocID13587 table 6 p. 37, pinout table 5 p. 28 to 33, DS5319 table 7 p. 37, table 37 p. 64"
+
+# Supplied through the switch of the backup domain
+[[part.pin]]
+names = ["PC13", "PC14", "PC15"]
+abs_max = { volts = 4.0 }
+sink_current = 3e-3
+current_max = 25e-3
+current_source = false
+doc = "DS5319 table 6 and table 7 p. 37, supply switch p. 33"
+
+[[part.pin]]
+names = ["PA13", "PA15", "PB4"]
+pull = { side = "up", doc = "RM0008 p. 160, on after reset" }
+doc = "RM0008 p. 160, on after reset"
+
+[[part.pin]]
+names = ["PA14"]
+pull = { side = "down", doc = "RM0008 p. 160, on after reset" }
+doc = "RM0008 p. 160, on after reset"
 
 [[part.exclusive]]
 peripherals = ["USB", "CAN"]

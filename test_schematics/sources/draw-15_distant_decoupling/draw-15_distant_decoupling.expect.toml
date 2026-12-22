@@ -1,0 +1,120 @@
+# What better_erc finds on draw-15_distant_decoupling.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-15_distant_decoupling"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-11"
+subjects = ["net +3V3", "part C1", "part C2", "part C3", "part C8"]
+
+[[finding]]
+check = "DRAW-15"
+subjects = ["net +1V8", "part C6", "part C7", "sheet /"]
+
+[[finding]]
+check = "DRAW-15"
+subjects = ["net +3V3", "part C1", "part C2", "sheet /"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /Load/"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /Load/"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /Load/"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Bulk capacitor alone: qu...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"No supply pin of the rai...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Row beside the part: qui...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Row far from the supply ...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Row wired to its pin: qu...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item C3 body", "part C3", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item C8 body", "part C8", "sheet /"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item C9 body", "part C9", "sheet /Load/"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +1V8"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

@@ -23,14 +23,6 @@ check = "DEC-10"
 subjects = ["net +3V3"]
 
 [[finding]]
-check = "DRV-7"
-subjects = ["net /SSTX_HUB_N", "part U1"]
-
-[[finding]]
-check = "DRV-7"
-subjects = ["net /USB_DM_HUB", "part U1"]
-
-[[finding]]
 check = "HS-9"
 subjects = ["net /SSTX_HUB_N", "net /SSTX_HUB_P", "net /SSTX_N", "net /SSTX_P", "part L1"]
 

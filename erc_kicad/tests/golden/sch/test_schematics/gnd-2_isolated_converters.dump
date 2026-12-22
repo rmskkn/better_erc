@@ -1,0 +1,549 @@
+board gnd-2_isolated_converters
+label / local CHASSIS at 256.54,90.17 net /CHASSIS
+label / local CHASSIS at 276.86,82.55 net /CHASSIS
+label / local FB at 53.34,142.24 net /FB
+label / local FB at 233.68,137.16 net /FB
+label / local FB at 259.08,143.51 net /FB
+label / local GND_A at 109.22,50.8 net /GND_A
+label / local GND_A at 124.46,54.61 net /GND_A
+label / local GND_B at 180.34,90.17 net /GND_B
+label / local GND_B at 185.42,50.8 net /GND_B
+label / local GND_B at 200.66,54.61 net /GND_B
+label / local GND_C at 261.62,50.8 net /GND_C
+label / local GND_C at 276.86,54.61 net /GND_C
+label / local GND_C at 276.86,90.17 net /GND_C
+label / local GND_D at 332.74,90.17 net /GND_D
+label / local GND_D at 337.82,50.8 net /GND_D
+label / local GND_D at 353.06,54.61 net /GND_D
+label / local GND_E at 68.58,200.66 net /GND_E
+label / local GND_E at 101.6,201.93 net /GND_E
+label / local GND_E at 127,201.93 net /GND_E
+label / local GND_F at 121.92,139.7 net /GND_F
+label / local GND_F at 172.72,143.51 net /GND_F
+label / local GND_F at 218.44,139.7 net /GND_F
+label / local LED at 193.04,143.51 net /LED
+label / local LED at 218.44,137.16 net /LED
+label / local SEC at 121.92,137.16 net /SEC
+label / local SEC at 152.4,143.51 net /SEC
+label / local SW at 68.58,137.16 net /SW
+label / local SW at 106.68,139.7 net /SW
+label / local TX at 53.34,198.12 net /TX
+label / local TX at 152.4,194.31 net /TX
+label / local TX_E at 68.58,198.12 net /TX_E
+label / local TX_E at 127,194.31 net /TX_E
+label / local VDD_E at 68.58,195.58 net /VDD_E
+label / local VDD_E at 101.6,194.31 net /VDD_E
+label / local VO_A at 109.22,48.26 net /VO_A
+label / local VO_A at 124.46,46.99 net /VO_A
+label / local VO_B at 185.42,48.26 net /VO_B
+label / local VO_B at 200.66,46.99 net /VO_B
+label / local VO_C at 261.62,48.26 net /VO_C
+label / local VO_C at 276.86,46.99 net /VO_C
+label / local VO_D at 337.82,48.26 net /VO_D
+label / local VO_D at 353.06,46.99 net /VO_D
+label / local VO_F at 152.4,135.89 net /VO_F
+label / local VO_F at 172.72,135.89 net /VO_F
+label / local VO_F at 193.04,135.89 net /VO_F
+label / power +5V at 40.64,46.99 net +5V
+label / power +5V at 53.34,137.16 net +5V
+label / power +5V at 53.34,195.58 net +5V
+label / power +5V at 60.96,46.99 net +5V
+label / power +5V at 93.98,48.26 net +5V
+label / power +5V at 106.68,137.16 net +5V
+label / power +5V at 170.18,48.26 net +5V
+label / power +5V at 246.38,48.26 net +5V
+label / power +5V at 259.08,135.89 net +5V
+label / power +5V at 322.58,48.26 net +5V
+label / power GND at 40.64,54.61 net GND
+label / power GND at 53.34,139.7 net GND
+label / power GND at 53.34,200.66 net GND
+label / power GND at 60.96,54.61 net GND
+label / power GND at 93.98,50.8 net GND
+label / power GND at 152.4,201.93 net GND
+label / power GND at 170.18,50.8 net GND
+label / power GND at 180.34,82.55 net GND
+label / power GND at 233.68,139.7 net GND
+label / power GND at 246.38,50.8 net GND
+label / power GND at 256.54,82.55 net GND
+label / power GND at 322.58,50.8 net GND
+label / power GND at 332.74,82.55 net GND
+net +5V class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net +5V kind power
+net /CHASSIS class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /CHASSIS kind named
+net /FB class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /FB kind named
+net /GND_A class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /GND_A kind named
+net /GND_B class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /GND_B kind named
+net /GND_C class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /GND_C kind named
+net /GND_D class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /GND_D kind named
+net /GND_E class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /GND_E kind named
+net /GND_F class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /GND_F kind named
+net /LED class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /LED kind named
+net /SEC class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /SEC kind named
+net /SW class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /SW kind named
+net /TX class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /TX kind named
+net /TX_E class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /TX_E kind named
+net /VDD_E class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /VDD_E kind named
+net /VO_A class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /VO_A kind named
+net /VO_B class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /VO_B kind named
+net /VO_C class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /VO_C kind named
+net /VO_D class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /VO_D kind named
+net /VO_F class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net /VO_F kind named
+net GND class = Default @ sch gnd-2_isolated_converters.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = "1n Y1" @ sch gnd-2_isolated_converters.kicad_sch
+part C1 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part C1 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part C1 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C1 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000050 line 327 at 180.34,86.36 rot 0
+part C1 value = text "1n Y1" @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part C2 field Value = 1n @ sch gnd-2_isolated_converters.kicad_sch
+part C2 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part C2 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part C2 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C2 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000056 line 343 at 256.54,86.36 rot 0
+part C2 value = text 1n @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part C3 field Value = 1n @ sch gnd-2_isolated_converters.kicad_sch
+part C3 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part C3 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part C3 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C3 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 9d020001-0000-4000-8000-00000000005c line 359 at 276.86,86.36 rot 0
+part C3 value = text 1n @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part C4 field Value = 10u @ sch gnd-2_isolated_converters.kicad_sch
+part C4 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part C4 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part C4 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C4 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000081 line 441 at 172.72,139.7 rot 0
+part C4 value = text 10u @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part C9 field Value = 10u @ sch gnd-2_isolated_converters.kicad_sch
+part C9 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part C9 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part C9 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C9 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000009 line 161 at 60.96,50.8 rot 0
+part C9 value = text 10u @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part C10 field Value = 10u @ sch gnd-2_isolated_converters.kicad_sch
+part C10 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part C10 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part C10 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C10 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid 9d020001-0000-4000-8000-00000000001b line 209 at 124.46,50.8 rot 0
+part C10 value = text 10u @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part C11 field Value = 10u @ sch gnd-2_isolated_converters.kicad_sch
+part C11 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part C11 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part C11 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C11 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid 9d020001-0000-4000-8000-00000000002b line 245 at 200.66,50.8 rot 0
+part C11 value = text 10u @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part C12 field Value = 10u @ sch gnd-2_isolated_converters.kicad_sch
+part C12 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part C12 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part C12 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C12 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid 9d020001-0000-4000-8000-00000000003b line 281 at 276.86,50.8 rot 0
+part C12 value = text 10u @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part C13 field Value = 10u @ sch gnd-2_isolated_converters.kicad_sch
+part C13 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part C13 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part C13 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C13 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part C13 lib Device:C sheet / symbol Device:C
+part C13 unit 1 sheet / uuid 9d020001-0000-4000-8000-00000000004b line 317 at 353.06,50.8 rot 0
+part C13 value = text 10u @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part D1 field Value = SS14 @ sch gnd-2_isolated_converters.kicad_sch
+part D1 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part D1 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part D1 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part D1 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part D1 lib Device:D sheet / symbol Device:D
+part D1 unit 1 sheet / uuid 9d020001-0000-4000-8000-00000000007c line 431 at 152.4,139.7 rot 0
+part D1 value = text SS14 @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part J1 field Value = 5V_IN @ sch gnd-2_isolated_converters.kicad_sch
+part J1 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part J1 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part J1 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part J1 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000002 line 139 at 40.64,50.8 rot 0
+part J1 value = text 5V_IN @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part J2 field Value = ISO_E @ sch gnd-2_isolated_converters.kicad_sch
+part J2 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part J2 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part J2 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part J2 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 9d020001-0000-4000-8000-0000000000aa line 527 at 101.6,198.12 rot 0
+part J2 value = text ISO_E @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part J3 field Value = TX_E @ sch gnd-2_isolated_converters.kicad_sch
+part J3 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part J3 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part J3 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part J3 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 9d020001-0000-4000-8000-0000000000af line 537 at 127,198.12 rot 0
+part J3 value = text TX_E @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part J4 field Value = TX @ sch gnd-2_isolated_converters.kicad_sch
+part J4 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part J4 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part J4 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part J4 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 9d020001-0000-4000-8000-0000000000b4 line 547 at 152.4,198.12 rot 0
+part J4 value = text TX @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part R1 field Value = 1M @ sch gnd-2_isolated_converters.kicad_sch
+part R1 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part R1 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part R1 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part R1 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000061 line 369 at 332.74,86.36 rot 0
+part R1 value = text 1M @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part R2 field Value = 1k @ sch gnd-2_isolated_converters.kicad_sch
+part R2 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part R2 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part R2 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part R2 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000086 line 451 at 193.04,139.7 rot 0
+part R2 value = text 1k @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch gnd-2_isolated_converters.kicad_sch
+part R3 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part R3 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part R3 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part R3 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000095 line 481 at 259.08,139.7 rot 0
+part R3 value = text 10k @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part T1 field Value = Transformer_1P_1S @ sch gnd-2_isolated_converters.kicad_sch
+part T1 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part T1 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part T1 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part T1 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part T1 lib Device:Transformer_1P_1S sheet / symbol Device:Transformer_1P_1S
+part T1 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000072 line 411 at 114.3,139.7 rot 0
+part T1 value = text Transformer_1P_1S @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part U1 field Value = Iso_DCDC_Test @ sch gnd-2_isolated_converters.kicad_sch
+part U1 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part U1 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part U1 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U1 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U1 lib Converter_DCDC:Iso_DCDC_Test sheet / symbol Converter_DCDC:Iso_DCDC_Test
+part U1 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000010 line 183 at 101.6,50.8 rot 0
+part U1 value = text Iso_DCDC_Test @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part U2 field Value = Iso_DCDC_Test @ sch gnd-2_isolated_converters.kicad_sch
+part U2 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part U2 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part U2 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U2 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U2 lib Converter_DCDC:Iso_DCDC_Test sheet / symbol Converter_DCDC:Iso_DCDC_Test
+part U2 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000020 line 219 at 177.8,50.8 rot 0
+part U2 value = text Iso_DCDC_Test @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part U3 field Value = Iso_DCDC_Test @ sch gnd-2_isolated_converters.kicad_sch
+part U3 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part U3 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part U3 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U3 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U3 lib Converter_DCDC:Iso_DCDC_Test sheet / symbol Converter_DCDC:Iso_DCDC_Test
+part U3 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000030 line 255 at 254,50.8 rot 0
+part U3 value = text Iso_DCDC_Test @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part U4 field Value = Iso_DCDC_Test @ sch gnd-2_isolated_converters.kicad_sch
+part U4 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part U4 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part U4 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U4 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U4 lib Converter_DCDC:Iso_DCDC_Test sheet / symbol Converter_DCDC:Iso_DCDC_Test
+part U4 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000040 line 291 at 330.2,50.8 rot 0
+part U4 value = text Iso_DCDC_Test @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part U5 field Value = ISO_1CH_Test @ sch gnd-2_isolated_converters.kicad_sch
+part U5 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part U5 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part U5 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U5 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U5 lib Isolator:ISO_1CH_Test sheet / symbol Isolator:ISO_1CH_Test
+part U5 unit 1 sheet / uuid 9d020001-0000-4000-8000-00000000009b line 497 at 60.96,198.12 rot 0
+part U5 value = text ISO_1CH_Test @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part U6 field Value = Flyback_Test @ sch gnd-2_isolated_converters.kicad_sch
+part U6 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part U6 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part U6 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U6 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U6 lib Regulator_Switching:Flyback_Test sheet / symbol Regulator_Switching:Flyback_Test
+part U6 unit 1 sheet / uuid 9d020001-0000-4000-8000-000000000067 line 385 at 60.96,139.7 rot 0
+part U6 value = text Flyback_Test @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+part U7 field Value = Opto_Test @ sch gnd-2_isolated_converters.kicad_sch
+part U7 flag dnp = no @ sch gnd-2_isolated_converters.kicad_sch
+part U7 flag exclude_from_sim = no @ sch gnd-2_isolated_converters.kicad_sch
+part U7 flag in_bom = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U7 flag on_board = yes @ sch gnd-2_isolated_converters.kicad_sch
+part U7 lib Isolator:Opto_Test sheet / symbol Isolator:Opto_Test
+part U7 unit 1 sheet / uuid 9d020001-0000-4000-8000-00000000008b line 461 at 226.06,139.7 rot 0
+part U7 value = text Opto_Test @ sch gnd-2_isolated_converters.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net GND
+pin C1 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C1 2 name "" unit 1 net /GND_B
+pin C1 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C2 1 name "" unit 1 net GND
+pin C2 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C2 2 name "" unit 1 net /CHASSIS
+pin C2 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C3 1 name "" unit 1 net /CHASSIS
+pin C3 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C3 2 name "" unit 1 net /GND_C
+pin C3 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C4 1 name "" unit 1 net /VO_F
+pin C4 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C4 2 name "" unit 1 net /GND_F
+pin C4 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C9 1 name "" unit 1 net +5V
+pin C9 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C9 2 name "" unit 1 net GND
+pin C9 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C10 1 name "" unit 1 net /VO_A
+pin C10 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C10 2 name "" unit 1 net /GND_A
+pin C10 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C11 1 name "" unit 1 net /VO_B
+pin C11 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C11 2 name "" unit 1 net /GND_B
+pin C11 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C12 1 name "" unit 1 net /VO_C
+pin C12 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C12 2 name "" unit 1 net /GND_C
+pin C12 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C13 1 name "" unit 1 net /VO_D
+pin C13 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin C13 2 name "" unit 1 net /GND_D
+pin C13 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin D1 1 name K unit 1 net /VO_F
+pin D1 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin D1 2 name A unit 1 net /SEC
+pin D1 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /VDD_E
+pin J2 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /GND_E
+pin J2 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /TX_E
+pin J3 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /GND_E
+pin J3 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /TX
+pin J4 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin R1 1 name "" unit 1 net GND
+pin R1 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin R1 2 name "" unit 1 net /GND_D
+pin R1 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin R2 1 name "" unit 1 net /VO_F
+pin R2 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin R2 2 name "" unit 1 net /LED
+pin R2 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin R3 1 name "" unit 1 net +5V
+pin R3 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin R3 2 name "" unit 1 net /FB
+pin R3 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin T1 1 name AA unit 1 net +5V
+pin T1 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin T1 2 name AB unit 1 net /SW
+pin T1 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin T1 3 name SB unit 1 net /GND_F
+pin T1 3 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin T1 4 name SA unit 1 net /SEC
+pin T1 4 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin U1 1 name +VIN unit 1 net +5V
+pin U1 1 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U1 2 name -VIN unit 1 net GND
+pin U1 2 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U1 3 name -VOUT unit 1 net /GND_A
+pin U1 3 type = power_out @ sch gnd-2_isolated_converters.kicad_sch
+pin U1 4 name +VOUT unit 1 net /VO_A
+pin U1 4 type = power_out @ sch gnd-2_isolated_converters.kicad_sch
+pin U2 1 name +VIN unit 1 net +5V
+pin U2 1 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U2 2 name -VIN unit 1 net GND
+pin U2 2 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U2 3 name -VOUT unit 1 net /GND_B
+pin U2 3 type = power_out @ sch gnd-2_isolated_converters.kicad_sch
+pin U2 4 name +VOUT unit 1 net /VO_B
+pin U2 4 type = power_out @ sch gnd-2_isolated_converters.kicad_sch
+pin U3 1 name +VIN unit 1 net +5V
+pin U3 1 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U3 2 name -VIN unit 1 net GND
+pin U3 2 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U3 3 name -VOUT unit 1 net /GND_C
+pin U3 3 type = power_out @ sch gnd-2_isolated_converters.kicad_sch
+pin U3 4 name +VOUT unit 1 net /VO_C
+pin U3 4 type = power_out @ sch gnd-2_isolated_converters.kicad_sch
+pin U4 1 name +VIN unit 1 net +5V
+pin U4 1 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U4 2 name -VIN unit 1 net GND
+pin U4 2 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U4 3 name -VOUT unit 1 net /GND_D
+pin U4 3 type = power_out @ sch gnd-2_isolated_converters.kicad_sch
+pin U4 4 name +VOUT unit 1 net /VO_D
+pin U4 4 type = power_out @ sch gnd-2_isolated_converters.kicad_sch
+pin U5 1 name VDD1 unit 1 net +5V
+pin U5 1 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U5 2 name IN unit 1 net /TX
+pin U5 2 type = input @ sch gnd-2_isolated_converters.kicad_sch
+pin U5 3 name GND1 unit 1 net GND
+pin U5 3 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U5 4 name GND2 unit 1 net /GND_E
+pin U5 4 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U5 5 name OUT unit 1 net /TX_E
+pin U5 5 type = output @ sch gnd-2_isolated_converters.kicad_sch
+pin U5 6 name VDD2 unit 1 net /VDD_E
+pin U5 6 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U6 1 name VIN unit 1 net +5V
+pin U6 1 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch gnd-2_isolated_converters.kicad_sch
+pin U6 3 name FB unit 1 net /FB
+pin U6 3 type = input @ sch gnd-2_isolated_converters.kicad_sch
+pin U6 4 name SW unit 1 net /SW
+pin U6 4 type = output @ sch gnd-2_isolated_converters.kicad_sch
+pin U7 1 name A unit 1 net /LED
+pin U7 1 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin U7 2 name K unit 1 net /GND_F
+pin U7 2 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin U7 3 name E unit 1 net GND
+pin U7 3 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+pin U7 4 name C unit 1 net /FB
+pin U7 4 type = passive @ sch gnd-2_isolated_converters.kicad_sch
+sheet / name "" file gnd-2_isolated_converters.kicad_sch uuid /
+source file gnd-2_isolated_converters.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Converter_DCDC:Iso_DCDC_Test description "Isolated DC/DC converter, test symbol"
+symbol Converter_DCDC:Iso_DCDC_Test field Description "Isolated DC/DC converter, test symbol"
+symbol Converter_DCDC:Iso_DCDC_Test field Reference U
+symbol Converter_DCDC:Iso_DCDC_Test field Value Iso_DCDC_Test
+symbol Converter_DCDC:Iso_DCDC_Test hash 3945674f11a0f25d
+symbol Converter_DCDC:Iso_DCDC_Test pin 1 unit 1 body 1 name +VIN type power_in style line
+symbol Converter_DCDC:Iso_DCDC_Test pin 2 unit 1 body 1 name -VIN type power_in style line
+symbol Converter_DCDC:Iso_DCDC_Test pin 3 unit 1 body 1 name -VOUT type power_out style line
+symbol Converter_DCDC:Iso_DCDC_Test pin 4 unit 1 body 1 name +VOUT type power_out style line
+symbol Converter_DCDC:Iso_DCDC_Test units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D description Diode
+symbol Device:D field Description Diode
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash a2cd49c810dae14f
+symbol Device:D pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Device:Transformer_1P_1S description "Transformer, single primary, single secondary"
+symbol Device:Transformer_1P_1S field Description "Transformer, single primary, single secondary"
+symbol Device:Transformer_1P_1S field Reference T
+symbol Device:Transformer_1P_1S field Value Transformer_1P_1S
+symbol Device:Transformer_1P_1S hash 057c8a8021a3dd8b
+symbol Device:Transformer_1P_1S pin 1 unit 1 body 1 name AA type passive style line
+symbol Device:Transformer_1P_1S pin 2 unit 1 body 1 name AB type passive style line
+symbol Device:Transformer_1P_1S pin 3 unit 1 body 1 name SB type passive style line
+symbol Device:Transformer_1P_1S pin 4 unit 1 body 1 name SA type passive style line
+symbol Device:Transformer_1P_1S units 1
+symbol Isolator:ISO_1CH_Test description "Digital isolator, one channel, test symbol"
+symbol Isolator:ISO_1CH_Test field Description "Digital isolator, one channel, test symbol"
+symbol Isolator:ISO_1CH_Test field Reference U
+symbol Isolator:ISO_1CH_Test field Value ISO_1CH_Test
+symbol Isolator:ISO_1CH_Test hash 47f7141d97ddc0b2
+symbol Isolator:ISO_1CH_Test pin 1 unit 1 body 1 name VDD1 type power_in style line
+symbol Isolator:ISO_1CH_Test pin 2 unit 1 body 1 name IN type input style line
+symbol Isolator:ISO_1CH_Test pin 3 unit 1 body 1 name GND1 type power_in style line
+symbol Isolator:ISO_1CH_Test pin 4 unit 1 body 1 name GND2 type power_in style line
+symbol Isolator:ISO_1CH_Test pin 5 unit 1 body 1 name OUT type output style line
+symbol Isolator:ISO_1CH_Test pin 6 unit 1 body 1 name VDD2 type power_in style line
+symbol Isolator:ISO_1CH_Test units 1
+symbol Isolator:Opto_Test description "Optocoupler, test symbol"
+symbol Isolator:Opto_Test field Description "Optocoupler, test symbol"
+symbol Isolator:Opto_Test field Reference U
+symbol Isolator:Opto_Test field Value Opto_Test
+symbol Isolator:Opto_Test hash 3e3b7b22c16753fd
+symbol Isolator:Opto_Test pin 1 unit 1 body 1 name A type passive style line
+symbol Isolator:Opto_Test pin 2 unit 1 body 1 name K type passive style line
+symbol Isolator:Opto_Test pin 3 unit 1 body 1 name E type passive style line
+symbol Isolator:Opto_Test pin 4 unit 1 body 1 name C type passive style line
+symbol Isolator:Opto_Test units 1
+symbol Regulator_Switching:Flyback_Test description "Flyback converter with internal switch, test symbol"
+symbol Regulator_Switching:Flyback_Test field Description "Flyback converter with internal switch, test symbol"
+symbol Regulator_Switching:Flyback_Test field Reference U
+symbol Regulator_Switching:Flyback_Test field Value Flyback_Test
+symbol Regulator_Switching:Flyback_Test hash c329aefbc8285d30
+symbol Regulator_Switching:Flyback_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Flyback_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Flyback_Test pin 3 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Flyback_Test pin 4 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Flyback_Test units 1
+symbol power:+5V description "Power symbol"
+symbol power:+5V field Description "Power symbol"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 79a334499cfeb6cb
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol"
+symbol power:GND field Description "Power symbol"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 65116084a432e28f
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

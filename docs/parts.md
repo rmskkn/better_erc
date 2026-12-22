@@ -128,6 +128,7 @@ So `63mW` states 62.5 mW (1/16 W, 0.8 % apart), while `62mW` and `0.1W` do not. 
 | Command | What it takes | Options |
 |---|---|---|
 | `berc parts refresh [PROJECT]` | a directory with one design, or a design file; default `.` | `--from FILE`, `--symbols DIR`, `--footprints DIR`, `--check`, `--format text` or `json` |
+| `berc parts list [PROJECT]...` | directories with one design each, or design files; default `.` | `--variant V`, `--jobs N`, `--format text` or `json`; see [Listing every part](net-lookup.md#listing-every-part) |
 | `berc fields sync [PROJECT]` | a directory with one `.kicad_pro`, or the `.kicad_pro`; default `.` | `--write`, `--set NAME=VALUE` |
 
 ### Exit codes
@@ -135,6 +136,7 @@ So `63mW` states 62.5 mW (1/16 W, 0.8 % apart), while `62mW` and `0.1W` do not. 
 | Command | 0 | 1 | 2 |
 |---|---|---|---|
 | `berc parts refresh` | written or unchanged | out of date (`--check`) | the design, the source or the file failed |
+| `berc parts list` | listed | | usage error, or a design could not be read |
 | `berc fields sync` | planned or written | | usage, read or write error, or no snapshot |
 
 Both editing commands write nothing when any file fails to edit.

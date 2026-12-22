@@ -1,0 +1,677 @@
+board bom-19_odd_one_out
+label / local DOWN_1 at 40.64,104.14 net /DOWN_1
+label / local DOWN_1 at 111.76,158.75 net /DOWN_1
+label / local DOWN_2 at 40.64,106.68 net /DOWN_2
+label / local DOWN_2 at 137.16,158.75 net /DOWN_2
+label / local DOWN_3 at 40.64,109.22 net /DOWN_3
+label / local DOWN_3 at 162.56,158.75 net /DOWN_3
+label / local DOWN_4 at 40.64,111.76 net /DOWN_4
+label / local DOWN_4 at 187.96,158.75 net /DOWN_4
+label / local MEAS_1 at 40.64,114.3 net /MEAS_1
+label / local MEAS_1 at 111.76,227.33 net /MEAS_1
+label / local MEAS_1 at 137.16,219.71 net /MEAS_1
+label / local MEAS_2 at 40.64,116.84 net /MEAS_2
+label / local MEAS_2 at 162.56,227.33 net /MEAS_2
+label / local MEAS_2 at 187.96,219.71 net /MEAS_2
+label / local PULL_1 at 40.64,93.98 net /PULL_1
+label / local PULL_1 at 111.76,135.89 net /PULL_1
+label / local PULL_2 at 40.64,96.52 net /PULL_2
+label / local PULL_2 at 137.16,135.89 net /PULL_2
+label / local PULL_3 at 40.64,99.06 net /PULL_3
+label / local PULL_3 at 162.56,135.89 net /PULL_3
+label / local PULL_4 at 40.64,101.6 net /PULL_4
+label / local PULL_4 at 187.96,135.89 net /PULL_4
+label / local UP_1 at 40.64,185.42 net /UP_1
+label / local UP_1 at 111.76,196.85 net /UP_1
+label / local UP_2 at 40.64,187.96 net /UP_2
+label / local UP_2 at 137.16,196.85 net /UP_2
+label / local UP_3 at 40.64,190.5 net /UP_3
+label / local UP_3 at 162.56,196.85 net /UP_3
+label / power +3V3 at 40.64,86.36 net +3V3
+label / power +3V3 at 40.64,88.9 net +3V3
+label / power +3V3 at 40.64,177.8 net +3V3
+label / power +3V3 at 40.64,180.34 net +3V3
+label / power +3V3 at 101.6,254 net +3V3
+label / power +3V3 at 111.76,36.83 net +3V3
+label / power +3V3 at 111.76,67.31 net +3V3
+label / power +3V3 at 111.76,97.79 net +3V3
+label / power +3V3 at 111.76,128.27 net +3V3
+label / power +3V3 at 111.76,189.23 net +3V3
+label / power +3V3 at 137.16,36.83 net +3V3
+label / power +3V3 at 137.16,67.31 net +3V3
+label / power +3V3 at 137.16,97.79 net +3V3
+label / power +3V3 at 137.16,128.27 net +3V3
+label / power +3V3 at 137.16,189.23 net +3V3
+label / power +3V3 at 162.56,36.83 net +3V3
+label / power +3V3 at 162.56,67.31 net +3V3
+label / power +3V3 at 162.56,97.79 net +3V3
+label / power +3V3 at 162.56,128.27 net +3V3
+label / power +3V3 at 162.56,189.23 net +3V3
+label / power +3V3 at 187.96,36.83 net +3V3
+label / power +3V3 at 187.96,67.31 net +3V3
+label / power +3V3 at 187.96,128.27 net +3V3
+label / power +3V3 at 213.36,67.31 net +3V3
+label / power +12V at 111.76,219.71 net +12V
+label / power +12V at 132.08,254 net +12V
+label / power +12V at 162.56,219.71 net +12V
+label / power +12V at 213.36,36.83 net +12V
+label / power GND at 40.64,91.44 net GND
+label / power GND at 40.64,182.88 net GND
+label / power GND at 101.6,256.54 net GND
+label / power GND at 111.76,44.45 net GND
+label / power GND at 111.76,74.93 net GND
+label / power GND at 111.76,105.41 net GND
+label / power GND at 111.76,166.37 net GND
+label / power GND at 132.08,256.54 net GND
+label / power GND at 137.16,44.45 net GND
+label / power GND at 137.16,74.93 net GND
+label / power GND at 137.16,105.41 net GND
+label / power GND at 137.16,166.37 net GND
+label / power GND at 137.16,227.33 net GND
+label / power GND at 162.56,44.45 net GND
+label / power GND at 162.56,74.93 net GND
+label / power GND at 162.56,105.41 net GND
+label / power GND at 162.56,166.37 net GND
+label / power GND at 187.96,44.45 net GND
+label / power GND at 187.96,74.93 net GND
+label / power GND at 187.96,166.37 net GND
+label / power GND at 187.96,227.33 net GND
+label / power GND at 213.36,44.45 net GND
+label / power GND at 213.36,74.93 net GND
+nc / at 40.64,193.04 pin U2 14
+nc / at 40.64,195.58 pin U2 15
+nc / at 40.64,198.12 pin U2 16
+nc / at 40.64,200.66 pin U2 17
+nc / at 40.64,203.2 pin U2 18
+nc / at 40.64,205.74 pin U2 19
+nc / at 40.64,208.28 pin U2 20
+net +3V3 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net +3V3 kind power
+net +12V class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net +12V kind power
+net /DOWN_1 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /DOWN_1 kind named
+net /DOWN_2 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /DOWN_2 kind named
+net /DOWN_3 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /DOWN_3 kind named
+net /DOWN_4 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /DOWN_4 kind named
+net /MEAS_1 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /MEAS_1 kind named
+net /MEAS_2 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /MEAS_2 kind named
+net /PULL_1 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /PULL_1 kind named
+net /PULL_2 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /PULL_2 kind named
+net /PULL_3 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /PULL_3 kind named
+net /PULL_4 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /PULL_4 kind named
+net /UP_1 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /UP_1 kind named
+net /UP_2 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /UP_2 kind named
+net /UP_3 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /UP_3 kind named
+net GND class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U2-PA3-Pad14) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net unconnected-(U2-PA3-Pad14) kind unconnected
+net unconnected-(U2-PA4-Pad15) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net unconnected-(U2-PA4-Pad15) kind unconnected
+net unconnected-(U2-PA5-Pad16) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net unconnected-(U2-PA5-Pad16) kind unconnected
+net unconnected-(U2-PA6-Pad17) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net unconnected-(U2-PA6-Pad17) kind unconnected
+net unconnected-(U2-PA7-Pad18) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net unconnected-(U2-PA7-Pad18) kind unconnected
+net unconnected-(U2-PB0-Pad19) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net unconnected-(U2-PB0-Pad19) kind unconnected
+net unconnected-(U2-PB1-Pad20) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net unconnected-(U2-PB1-Pad20) kind unconnected
+part C1 field Dielectric = X7R @ sch bom-19_odd_one_out.kicad_sch
+part C1 field Footprint = Capacitor_SMD:C_0805_2012Metric @ sch bom-19_odd_one_out.kicad_sch
+part C1 field Value = 10u @ sch bom-19_odd_one_out.kicad_sch
+part C1 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C1 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C1 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C1 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-00000000003e line 204 at 111.76,40.64 rot 0
+part C1 value = text 10u @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C2 field Dielectric = X7R @ sch bom-19_odd_one_out.kicad_sch
+part C2 field Footprint = Capacitor_SMD:C_0805_2012Metric @ sch bom-19_odd_one_out.kicad_sch
+part C2 field Value = 10u @ sch bom-19_odd_one_out.kicad_sch
+part C2 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C2 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C2 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C2 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000045 line 227 at 137.16,40.64 rot 0
+part C2 value = text 10u @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C3 field Dielectric = X7R @ sch bom-19_odd_one_out.kicad_sch
+part C3 field Footprint = Capacitor_SMD:C_0805_2012Metric @ sch bom-19_odd_one_out.kicad_sch
+part C3 field Value = 10u @ sch bom-19_odd_one_out.kicad_sch
+part C3 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C3 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C3 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C3 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-00000000004c line 250 at 162.56,40.64 rot 0
+part C3 value = text 10u @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C4 field Dielectric = X5R @ sch bom-19_odd_one_out.kicad_sch
+part C4 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch bom-19_odd_one_out.kicad_sch
+part C4 field Value = 10u @ sch bom-19_odd_one_out.kicad_sch
+part C4 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C4 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C4 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C4 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000053 line 273 at 187.96,40.64 rot 0
+part C4 value = text 10u @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C5 field Dielectric = X7R @ sch bom-19_odd_one_out.kicad_sch
+part C5 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part C5 field Value = 100n @ sch bom-19_odd_one_out.kicad_sch
+part C5 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C5 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C5 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C5 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000062 line 320 at 111.76,71.12 rot 0
+part C5 value = text 100n @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C6 field Dielectric = X7R @ sch bom-19_odd_one_out.kicad_sch
+part C6 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part C6 field Value = 100n @ sch bom-19_odd_one_out.kicad_sch
+part C6 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C6 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C6 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C6 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000069 line 343 at 137.16,71.12 rot 0
+part C6 value = text 100n @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C7 field Dielectric = X7R @ sch bom-19_odd_one_out.kicad_sch
+part C7 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part C7 field Value = 100n @ sch bom-19_odd_one_out.kicad_sch
+part C7 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C7 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C7 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C7 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000070 line 366 at 162.56,71.12 rot 0
+part C7 value = text 100n @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C8 field Dielectric = X5R @ sch bom-19_odd_one_out.kicad_sch
+part C8 field Footprint = Capacitor_SMD:C_1206_3216Metric @ sch bom-19_odd_one_out.kicad_sch
+part C8 field Value = 10u @ sch bom-19_odd_one_out.kicad_sch
+part C8 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C8 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C8 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C8 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-00000000005a line 296 at 213.36,40.64 rot 0
+part C8 value = text 10u @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C9 field Dielectric = X7R @ sch bom-19_odd_one_out.kicad_sch
+part C9 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part C9 field Value = 1u @ sch bom-19_odd_one_out.kicad_sch
+part C9 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C9 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C9 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C9 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000077 line 389 at 187.96,71.12 rot 0
+part C9 value = text 1u @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C10 field Dielectric = X7R @ sch bom-19_odd_one_out.kicad_sch
+part C10 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch bom-19_odd_one_out.kicad_sch
+part C10 field Value = 1u @ sch bom-19_odd_one_out.kicad_sch
+part C10 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C10 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C10 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C10 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-00000000007e line 412 at 213.36,71.12 rot 0
+part C10 value = text 1u @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C11 field Footprint = Capacitor_SMD:C_1206_3216Metric @ sch bom-19_odd_one_out.kicad_sch
+part C11 field Value = 22u @ sch bom-19_odd_one_out.kicad_sch
+part C11 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C11 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C11 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C11 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000086 line 436 at 111.76,101.6 rot 0
+part C11 value = text 22u @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C12 field Footprint = Capacitor_SMD:C_1206_3216Metric @ sch bom-19_odd_one_out.kicad_sch
+part C12 field Value = 22u @ sch bom-19_odd_one_out.kicad_sch
+part C12 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C12 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C12 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C12 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-00000000008d line 458 at 137.16,101.6 rot 0
+part C12 value = text 22u @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part C13 field Footprint = Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm @ sch bom-19_odd_one_out.kicad_sch
+part C13 field Value = 22u @ sch bom-19_odd_one_out.kicad_sch
+part C13 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part C13 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part C13 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part C13 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part C13 lib Device:C sheet / symbol Device:C
+part C13 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000094 line 480 at 162.56,101.6 rot 0
+part C13 value = text 22u @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part J1 field Value = Supply @ sch bom-19_odd_one_out.kicad_sch
+part J1 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part J1 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part J1 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part J1 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000f9 line 746 at 111.76,254 rot 0
+part J1 value = text Supply @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part J2 field Value = Supply @ sch bom-19_odd_one_out.kicad_sch
+part J2 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part J2 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part J2 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part J2 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000100 line 768 at 142.24,254 rot 0
+part J2 value = text Supply @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch bom-19_odd_one_out.kicad_sch
+part R1 field Value = 4.7k @ sch bom-19_odd_one_out.kicad_sch
+part R1 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R1 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R1 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R1 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-00000000009c line 503 at 111.76,132.08 rot 0
+part R1 value = text 4.7k @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch bom-19_odd_one_out.kicad_sch
+part R2 field Value = 4.7k @ sch bom-19_odd_one_out.kicad_sch
+part R2 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R2 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R2 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R2 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000a2 line 519 at 137.16,132.08 rot 0
+part R2 value = text 4.7k @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R3 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch bom-19_odd_one_out.kicad_sch
+part R3 field Value = 4.7k @ sch bom-19_odd_one_out.kicad_sch
+part R3 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R3 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R3 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R3 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000a8 line 535 at 162.56,132.08 rot 0
+part R3 value = text 4.7k @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R4 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R4 field Value = 4.7k @ sch bom-19_odd_one_out.kicad_sch
+part R4 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R4 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R4 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R4 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000ae line 551 at 187.96,132.08 rot 0
+part R4 value = text 4.7k @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R5 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R5 field Value = 10k @ sch bom-19_odd_one_out.kicad_sch
+part R5 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R5 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R5 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R5 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000b5 line 568 at 111.76,162.56 rot 0
+part R5 value = text 10k @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R6 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R6 field Value = 10k @ sch bom-19_odd_one_out.kicad_sch
+part R6 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R6 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R6 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R6 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000bb line 584 at 137.16,162.56 rot 0
+part R6 value = text 10k @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R7 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R7 field Value = 10k @ sch bom-19_odd_one_out.kicad_sch
+part R7 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R7 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R7 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R7 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000c1 line 600 at 162.56,162.56 rot 0
+part R7 value = text 10k @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R8 field Footprint = Resistor_SMD:R_2512_6332Metric @ sch bom-19_odd_one_out.kicad_sch
+part R8 field Value = 10k @ sch bom-19_odd_one_out.kicad_sch
+part R8 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R8 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R8 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R8 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000c7 line 616 at 187.96,162.56 rot 0
+part R8 value = text 10k @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R9 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R9 field Value = "2.2k 1%" @ sch bom-19_odd_one_out.kicad_sch
+part R9 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R9 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R9 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R9 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000ce line 633 at 111.76,193.04 rot 0
+part R9 value = text "2.2k 1%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R10 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R10 field Value = "2.2k 1%" @ sch bom-19_odd_one_out.kicad_sch
+part R10 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R10 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R10 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R10 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000d4 line 649 at 137.16,193.04 rot 0
+part R10 value = text "2.2k 1%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R11 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R11 field Value = "2.2k 0.1%" @ sch bom-19_odd_one_out.kicad_sch
+part R11 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R11 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R11 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R11 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000da line 665 at 162.56,193.04 rot 0
+part R11 value = text "2.2k 0.1%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R12 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R12 field Value = "100k 0.1%" @ sch bom-19_odd_one_out.kicad_sch
+part R12 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R12 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R12 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R12 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000e1 line 682 at 111.76,223.52 rot 0
+part R12 value = text "100k 0.1%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R13 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R13 field Value = "22k 1%" @ sch bom-19_odd_one_out.kicad_sch
+part R13 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R13 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R13 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R13 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000e7 line 698 at 137.16,223.52 rot 0
+part R13 value = text "22k 1%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R14 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R14 field Value = "47k 1%" @ sch bom-19_odd_one_out.kicad_sch
+part R14 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R14 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R14 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R14 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000ed line 714 at 162.56,223.52 rot 0
+part R14 value = text "47k 1%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R15 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R15 field Value = "12k 1%" @ sch bom-19_odd_one_out.kicad_sch
+part R15 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R15 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R15 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R15 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R15 lib Device:R sheet / symbol Device:R
+part R15 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000f3 line 730 at 187.96,223.52 rot 0
+part R15 value = text "12k 1%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part U1 field Value = STM32G0C1CCT6 @ sch bom-19_odd_one_out.kicad_sch
+part U1 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part U1 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part U1 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part U1 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part U1 lib MCU_ST_STM32G0:STM32G0C1CCTx sheet / symbol MCU_ST_STM32G0:STM32G0C1CCTx
+part U1 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000001 line 103 at 50.8,101.6 rot 0
+part U1 value = text STM32G0C1CCT6 @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part U2 field Value = STM32G0C1CCT6 @ sch bom-19_odd_one_out.kicad_sch
+part U2 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part U2 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part U2 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part U2 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part U2 lib MCU_ST_STM32G0:STM32G0C1CCTx sheet / symbol MCU_ST_STM32G0:STM32G0C1CCTx
+part U2 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-00000000001f line 153 at 50.8,193.04 rot 0
+part U2 value = text STM32G0C1CCT6 @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +3V3
+pin C1 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C2 1 name "" unit 1 net +3V3
+pin C2 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C3 1 name "" unit 1 net +3V3
+pin C3 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C4 1 name "" unit 1 net +3V3
+pin C4 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C5 1 name "" unit 1 net +3V3
+pin C5 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C6 1 name "" unit 1 net +3V3
+pin C6 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C7 1 name "" unit 1 net +3V3
+pin C7 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C7 2 name "" unit 1 net GND
+pin C7 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C8 1 name "" unit 1 net +12V
+pin C8 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C8 2 name "" unit 1 net GND
+pin C8 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C9 1 name "" unit 1 net +3V3
+pin C9 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C9 2 name "" unit 1 net GND
+pin C9 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C10 1 name "" unit 1 net +3V3
+pin C10 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C10 2 name "" unit 1 net GND
+pin C10 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C11 1 name "" unit 1 net +3V3
+pin C11 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C11 2 name "" unit 1 net GND
+pin C11 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C12 1 name "" unit 1 net +3V3
+pin C12 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C12 2 name "" unit 1 net GND
+pin C12 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C13 1 name "" unit 1 net +3V3
+pin C13 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin C13 2 name "" unit 1 net GND
+pin C13 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +12V
+pin J2 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R1 2 name "" unit 1 net /PULL_1
+pin R1 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R2 2 name "" unit 1 net /PULL_2
+pin R2 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R3 2 name "" unit 1 net /PULL_3
+pin R3 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R4 2 name "" unit 1 net /PULL_4
+pin R4 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R5 1 name "" unit 1 net /DOWN_1
+pin R5 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R6 1 name "" unit 1 net /DOWN_2
+pin R6 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R7 1 name "" unit 1 net /DOWN_3
+pin R7 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R8 1 name "" unit 1 net /DOWN_4
+pin R8 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R8 2 name "" unit 1 net GND
+pin R8 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R9 1 name "" unit 1 net +3V3
+pin R9 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R9 2 name "" unit 1 net /UP_1
+pin R9 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R10 1 name "" unit 1 net +3V3
+pin R10 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R10 2 name "" unit 1 net /UP_2
+pin R10 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R11 1 name "" unit 1 net +3V3
+pin R11 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R11 2 name "" unit 1 net /UP_3
+pin R11 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R12 1 name "" unit 1 net +12V
+pin R12 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R12 2 name "" unit 1 net /MEAS_1
+pin R12 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R13 1 name "" unit 1 net /MEAS_1
+pin R13 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R13 2 name "" unit 1 net GND
+pin R13 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R14 1 name "" unit 1 net +12V
+pin R14 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R14 2 name "" unit 1 net /MEAS_2
+pin R14 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R15 1 name "" unit 1 net /MEAS_2
+pin R15 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R15 2 name "" unit 1 net GND
+pin R15 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin U1 5 name VREF+ unit 1 net +3V3
+pin U1 5 type = input @ sch bom-19_odd_one_out.kicad_sch
+pin U1 6 name VDD unit 1 net +3V3
+pin U1 6 type = power_in @ sch bom-19_odd_one_out.kicad_sch
+pin U1 7 name VSS unit 1 net GND
+pin U1 7 type = power_in @ sch bom-19_odd_one_out.kicad_sch
+pin U1 11 name PA0 unit 1 net /PULL_1
+pin U1 11 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U1 12 name PA1 unit 1 net /PULL_2
+pin U1 12 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U1 13 name PA2 unit 1 net /PULL_3
+pin U1 13 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U1 14 name PA3 unit 1 net /PULL_4
+pin U1 14 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U1 15 name PA4 unit 1 net /DOWN_1
+pin U1 15 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U1 16 name PA5 unit 1 net /DOWN_2
+pin U1 16 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U1 17 name PA6 unit 1 net /DOWN_3
+pin U1 17 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U1 18 name PA7 unit 1 net /DOWN_4
+pin U1 18 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U1 19 name PB0 unit 1 alt PB0/ADC1_IN8 net /MEAS_1
+pin U1 19 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U1 20 name PB1 unit 1 alt PB1/ADC1_IN9 net /MEAS_2
+pin U1 20 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U2 5 name VREF+ unit 1 net +3V3
+pin U2 5 type = input @ sch bom-19_odd_one_out.kicad_sch
+pin U2 6 name VDD unit 1 net +3V3
+pin U2 6 type = power_in @ sch bom-19_odd_one_out.kicad_sch
+pin U2 7 name VSS unit 1 net GND
+pin U2 7 type = power_in @ sch bom-19_odd_one_out.kicad_sch
+pin U2 11 name PA0 unit 1 net /UP_1
+pin U2 11 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U2 12 name PA1 unit 1 net /UP_2
+pin U2 12 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U2 13 name PA2 unit 1 net /UP_3
+pin U2 13 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U2 14 name PA3 unit 1 nc net unconnected-(U2-PA3-Pad14)
+pin U2 14 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U2 15 name PA4 unit 1 nc net unconnected-(U2-PA4-Pad15)
+pin U2 15 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U2 16 name PA5 unit 1 nc net unconnected-(U2-PA5-Pad16)
+pin U2 16 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U2 17 name PA6 unit 1 nc net unconnected-(U2-PA6-Pad17)
+pin U2 17 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U2 18 name PA7 unit 1 nc net unconnected-(U2-PA7-Pad18)
+pin U2 18 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U2 19 name PB0 unit 1 nc net unconnected-(U2-PB0-Pad19)
+pin U2 19 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+pin U2 20 name PB1 unit 1 nc net unconnected-(U2-PB1-Pad20)
+pin U2 20 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
+sheet / name "" file bom-19_odd_one_out.kicad_sch uuid /
+source file bom-19_odd_one_out.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash d7cf7561910e7e08
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash eadd9ac16534473c
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 465e43fc073de719
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST_STM32G0:STM32G0C1CCTx description "STMicroelectronics Arm Cortex-M0+ microcontroller"
+symbol MCU_ST_STM32G0:STM32G0C1CCTx field Description "STMicroelectronics Arm Cortex-M0+ microcontroller"
+symbol MCU_ST_STM32G0:STM32G0C1CCTx field Reference U
+symbol MCU_ST_STM32G0:STM32G0C1CCTx field Value STM32G0C1CCTx
+symbol MCU_ST_STM32G0:STM32G0C1CCTx hash 7e2e15e937b4468c
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 5 unit 1 body 1 name VREF+ type input style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 11 unit 1 body 1 alt PA0/ADC1_IN0 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 11 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 12 unit 1 body 1 alt PA1/ADC1_IN1 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 12 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 13 unit 1 body 1 alt PA2/ADC1_IN2 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 13 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 14 unit 1 body 1 alt PA3/ADC1_IN3 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 14 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 15 unit 1 body 1 alt PA4/ADC1_IN4 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 15 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 16 unit 1 body 1 alt PA5/ADC1_IN5 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 16 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 17 unit 1 body 1 alt PA6/ADC1_IN6 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 17 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 18 unit 1 body 1 alt PA7/ADC1_IN7 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 18 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 19 unit 1 body 1 alt PB0/ADC1_IN8 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 19 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 20 unit 1 body 1 alt PB1/ADC1_IN9 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx pin 20 unit 1 body 1 name PB1 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0C1CCTx units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

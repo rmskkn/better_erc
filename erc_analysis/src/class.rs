@@ -3,8 +3,8 @@
 //!
 //! Resolution order (architecture §1.3):
 //!
-//! 1. The part database by MPN: a [`ClassSource`] given to [`PartClasses::with`] (CFG-5 plugs in here; none is
-//!    built yet, so [`PartClasses::of`] has no source).
+//! 1. The `class` of the part's entry in the part database (CFG-5): a [`ClassSource`] given to
+//!    [`PartClasses::with`]. [`PartClasses::of`] reads the schematic alone.
 //! 2. The library symbol: the library and symbol name (`Device:R`, `Transistor_FET:BSS138`,
 //!    `Regulator_Linear:AMS1117-3.3`).
 //! 3. The symbol's description and keywords, and the part's Description field (`N-Channel MOSFET`, `Dual
@@ -18,6 +18,7 @@
 
 use erc_model::class::*;
 use erc_model::{Board, Fact, PartId, Provenance};
+use erc_parts::db::BoardParts;
 use serde::{Deserialize, Serialize};
 
 pub use erc_model::PartClass;
@@ -27,6 +28,17 @@ pub trait ClassSource {
     /// The class of `part`, with its provenance (`Provenance::PartDb`, `Provenance::Store`), or `None` when the
     /// source does not know the part
     fn class(&self, board: &Board, part: PartId) -> Option<Fact<PartClass>>;
+}
+
+impl ClassSource for BoardParts {
+    fn class(&self, _board: &Board, part: PartId) -> Option<Fact<PartClass>> {
+        let found = self.get(part)?;
+        let source = Provenance::PartDb {
+            file: found.file.clone(),
+            entry: found.entry.clone(),
+        };
+        Some(Fact::new(found.data.class?, source))
+    }
 }
 
 /// The class of every part of a board, by [`PartId`]
@@ -134,11 +146,20 @@ pub fn classify(board: &Board, part: PartId) -> Fact<PartClass> {
     ));
     let described = by_description(&text);
     let own = own_library(lib).filter(|_| described != Some(PartClass::LoadSwitch));
-    if let Some(class) = by_library(own.unwrap_or(lib), name) {
-        return derived(refine(class, &text), BY_LIBRARY);
+    let pins = p.pins.len();
+    let led_driver = |c: PartClass| c.is_led() && drives_leds(lib, &text, &p.designator, pins);
+    let by_library = by_library(own.unwrap_or(lib), name).map(|c| refine(c, &text));
+    if let Some(class) = by_library.filter(|c| !led_driver(*c)) {
+        return derived(class, BY_LIBRARY);
     }
-    if let Some(class) = described.map(|c| plausible(c, &p.designator, p.pins.len())) {
-        return derived(refine(class, &text), BY_DESCRIPTION);
+    if let Some(class) = described.map(|c| plausible(c, &p.designator, pins)) {
+        let class = refine(class, &text);
+        let class = if led_driver(class) {
+            PartClass::Ic
+        } else {
+            class
+        };
+        return derived(class, BY_DESCRIPTION);
     }
     let jumper_pins =
         symbol.is_some_and(|s| s.duplicate_pins_are_jumpers || !s.jumper_pin_groups.is_empty());
@@ -168,6 +189,7 @@ fn own_library(lib: &str) -> Option<&'static str> {
         "Converter_DCDC",
         "Isolator",
         "Regulator_Switching",
+        "Relay_SolidState",
         "Transformer",
     ]
     .into_iter()
@@ -191,6 +213,19 @@ fn plausible(class: PartClass, designator: &str, pins: usize) -> PartClass {
             by_prefix(designator)
         }
         c => c,
+    }
+}
+
+/// Whether a part that is named after LEDs drives them instead: it calls itself a driver, or is a `U` with more pins
+/// than an RGB LED. KiCad's `LED` library also holds LEDs with a driver inside, so there both have to hold.
+fn drives_leds(lib: &str, text: &Text, designator: &str, pins: usize) -> bool {
+    const RGB_LED_PINS: usize = 4;
+    let is_ic = by_prefix(designator) == PartClass::Ic;
+    let driver = text.has("driver");
+    if lib == "LED" {
+        is_ic && driver
+    } else {
+        driver || is_ic && pins > RGB_LED_PINS
     }
 }
 
@@ -263,7 +298,8 @@ fn by_library(lib: &str, name: &str) -> Option<PartClass> {
         "Oscillator" => PartClass::Oscillator,
         "Fuse" => PartClass::Fuse { kind: None },
         "Switch" => PartClass::Switch { kind: None },
-        "Relay" | "Relay_SolidState" => PartClass::Relay,
+        "Relay" => PartClass::Relay,
+        "Relay_SolidState" => PartClass::SolidStateRelay,
         "Motor" => PartClass::Motor,
         "Jumper" => PartClass::Jumper,
         "Mechanical" if starts("MountingHole") => PartClass::MountingHole,
@@ -339,6 +375,20 @@ fn analog_switch(t: &Text) -> bool {
     ]) || (t.any(&["multiplexer", "demultiplexer", "mux"]) && t.any(&["switch", "usb"]))
 }
 
+/// What a relay switched by light is called
+const PHOTORELAYS: &[&str] = &[
+    "photorelay",
+    "photorelays",
+    "photo relay",
+    "photo-relay",
+    "photomos",
+    "photo-mos",
+    "optomos",
+    "opto-mos",
+    "solid state relay",
+    "solid-state relay",
+];
+
 /// From the description, keywords and symbol name, lower case; the order matters (a `gate driver` is no
 /// MOSFET, a `crystal oscillator` no crystal, a `load switch` no switch)
 fn by_description(t: &Text) -> Option<PartClass> {
@@ -346,6 +396,9 @@ fn by_description(t: &Text) -> Option<PartClass> {
     Some(if t.has("buzzer") {
         // KiCad's keywords call it a resonator
         P::Unknown
+    } else if t.any(PHOTORELAYS) {
+        // Its description names the MOSFETs of its output
+        P::SolidStateRelay
     } else if t.any(&[
         "translator",
         "level shifter",
@@ -575,6 +628,17 @@ fn connector_kind(t: &Text) -> Option<ConnectorKind> {
 fn refine(class: PartClass, t: &Text) -> PartClass {
     use PartClass as P;
     match class {
+        P::Relay
+            if t.any(PHOTORELAYS)
+                || t.any(&[
+                    "solid state",
+                    "solid-state",
+                    "photovoltaic",
+                    "mosfet output",
+                ]) =>
+        {
+            P::SolidStateRelay
+        }
         P::Thermistor { kind: None } => P::Thermistor {
             kind: if t.has("ntc") || t.word_starting("thermistor_ntc") {
                 Some(ThermistorKind::Ntc)
@@ -835,6 +899,74 @@ mod tests {
     fn lib(lib_id: &str, description: &str) -> Option<PartClass> {
         let (l, n) = lib_id.split_once(':').unwrap();
         by_library(l, n).map(|c| refine(c, &Text::new(&format!("{description} {n}"))))
+    }
+
+    #[test]
+    fn solid_state_relays() {
+        assert_eq!(
+            desc("Photorelay, MOSFET output, 60V 1A, SOP-4"),
+            Some(P::SolidStateRelay)
+        );
+        assert_eq!(desc("MOSFET Photorelay_1A_SOP-4"), Some(P::SolidStateRelay));
+        assert_eq!(desc("Solid State Relay, 40V"), Some(P::SolidStateRelay));
+        assert_eq!(
+            lib("Relay_SolidState:ASSR-1218", "Form A"),
+            Some(P::SolidStateRelay)
+        );
+        assert_eq!(
+            lib("Relay:EE2", "Relay, MOSFET output"),
+            Some(P::SolidStateRelay)
+        );
+        assert_eq!(lib("Relay:G5LE-1", "Relay SPDT"), Some(P::Relay));
+        assert_eq!(desc("Dual relay, 5V coil"), Some(P::Relay));
+        assert_eq!(
+            own_library("Acme_Relay_SolidState"),
+            Some("Relay_SolidState")
+        );
+    }
+
+    #[test]
+    fn a_class_from_the_part_data() {
+        let entry = |class| erc_model::part_data::PartEntry {
+            file: "parts.toml".into(),
+            entry: "EX100".into(),
+            data: erc_model::part_data::PartData {
+                class,
+                ..Default::default()
+            },
+        };
+        let parts = BoardParts {
+            entries: [
+                (PartId(0), entry(Some(P::LoadSwitch))),
+                (PartId(1), entry(None)),
+            ]
+            .into(),
+            errors: Vec::new(),
+        };
+        let board = Board::default();
+        let found = parts.class(&board, PartId(0)).unwrap();
+        assert_eq!(found.value, P::LoadSwitch);
+        assert!(matches!(found.source, Provenance::PartDb { .. }));
+        assert_eq!(parts.class(&board, PartId(1)), None);
+        assert_eq!(parts.class(&board, PartId(2)), None);
+    }
+
+    #[test]
+    fn led_drivers() {
+        let drives = |lib: &str, text: &str, designator: &str, pins| {
+            drives_leds(lib, &Text::new(text), designator, pins)
+        };
+        assert!(drives("Acme", "Constant-current driver LED_AB123", "U1", 6));
+        assert!(drives("Acme", "LED_AB123", "U1", 6));
+        assert!(!drives("Acme", "LED_RGBA", "D1", 4));
+        assert!(!drives("Acme", "LED_RGB_Array", "D1", 6));
+        assert!(!drives("LED", "RGB LED with integrated driver", "D1", 4));
+        assert!(!drives(
+            "LED",
+            "RGB LED with integrated controller",
+            "U1",
+            6
+        ));
     }
 
     #[test]

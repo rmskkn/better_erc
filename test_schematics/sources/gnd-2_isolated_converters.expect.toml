@@ -1,0 +1,166 @@
+# What better_erc finds on gnd-2_isolated_converters.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board gnd-2_isolated_converters"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VO_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VO_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VO_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VO_D"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net /VDD_E"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U2"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U4"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U5"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U6"]
+
+[[finding]]
+check = "GND-2"
+subjects = ["net /GND_A", "net GND"]
+
+[[finding]]
+check = "GND-2"
+subjects = ["net /GND_D", "net GND"]
+
+[[finding]]
+check = "GND-2"
+subjects = ["net /GND_F", "net GND"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /TX", "pin U5.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "LIB-15"
+subjects = ["part U7"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +5V", "net /VDD_E", "part U5"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C4", "part C9"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board gnd-2_isolated_converters"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net /VDD_E", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /CHASSIS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VO_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VO_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VO_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VO_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

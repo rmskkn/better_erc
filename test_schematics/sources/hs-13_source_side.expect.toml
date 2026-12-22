@@ -54,7 +54,23 @@ subjects = ["net +3V3"]
 
 [[finding]]
 check = "DBG-18"
+subjects = ["net /A_SCL", "net /A_SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /B_SCL", "net /B_SDA"]
+
+[[finding]]
+check = "DBG-18"
 subjects = ["net /B_SCL_3V3", "net /B_SDA_3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /C_SCL", "net /C_SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /D_SCL", "net /D_SDA"]
 
 [[finding]]
 check = "DBG-18"
@@ -272,7 +288,23 @@ subjects = ["net unconnected-(J5-+5V-Pad18)"]
 
 [[finding]]
 check = "TEST-5"
+subjects = ["net /A_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /A_SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /B_SCL"]
+
+[[finding]]
+check = "TEST-5"
 subjects = ["net /B_SCL_3V3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /B_SDA"]
 
 [[finding]]
 check = "TEST-5"
@@ -280,7 +312,23 @@ subjects = ["net /B_SDA_3V3"]
 
 [[finding]]
 check = "TEST-5"
+subjects = ["net /C_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /C_SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /D_SCL"]
+
+[[finding]]
+check = "TEST-5"
 subjects = ["net /D_SCL_3V3"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /D_SDA"]
 
 [[finding]]
 check = "TEST-5"

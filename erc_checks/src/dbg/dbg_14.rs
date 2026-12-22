@@ -1,6 +1,7 @@
 //! `DBG-14` No UART console reachable on a header or test points
 
-use super::{named_pins, pin_reach, programmable};
+use super::probe_points::{MIN_CONNECTOR_PITCH, PassedOver, note, probed, with_passed_over};
+use super::{named_pins, programmable};
 use crate::meta::*;
 use crate::text::designators;
 use crate::{Ctx, Finding};
@@ -18,7 +19,7 @@ static META: CheckMeta = CheckMeta {
     scope: Scope::Board,
     needs: &[Need::Graph, Need::PartClasses],
     overlaps: &[],
-    params: &[],
+    params: &[MIN_CONNECTOR_PITCH],
 };
 
 impl Check for Dbg14 {
@@ -27,9 +28,12 @@ impl Check for Dbg14 {
     }
 
     /// The UART TX/RX pairs (by pin name and peripheral instance) of the MCUs, SoCs and FPGAs: none whose two
-    /// lines reach a connector or test points. A board whose pin names state no UART is not judged (NET-12).
+    /// lines reach test points or a connector a probe goes to. A board whose pin names state no UART is not judged
+    /// (NET-12).
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
+        let b = cx.board();
         let mut with_uart: Vec<PartId> = Vec::new();
+        let mut passed_over = PassedOver::new();
         for part in programmable(cx) {
             // (instance) -> (TX pins, RX pins)
             let mut uarts: BTreeMap<String, (Vec<PinId>, Vec<PinId>)> = BTreeMap::new();
@@ -44,7 +48,11 @@ impl Check for Dbg14 {
             if uarts.is_empty() {
                 continue;
             }
-            let out = |pins: &[PinId]| pins.iter().any(|p| !pin_reach(cx, *p).is_empty());
+            let mut out = |pins: &[PinId]| {
+                pins.iter()
+                    .filter_map(|p| b.pin(*p).net)
+                    .any(|n| probed(cx, &META, n, &mut passed_over))
+            };
             if uarts.values().any(|(tx, rx)| out(tx) && out(rx)) {
                 return Vec::new();
             }
@@ -54,11 +62,12 @@ impl Check for Dbg14 {
             return Vec::new();
         }
         vec![
-            cx.finding(&META)
+            with_passed_over(cx, &META, cx.finding(&META), &passed_over)
                 .parts(with_uart.iter().copied())
                 .message(format!(
-                    "no UART of {} reaches a header or test points: no console for boot logs and a shell",
-                    designators(cx, with_uart.iter().copied())
+                    "no UART of {} reaches a header or test points: no console for boot logs and a shell{}",
+                    designators(cx, with_uart.iter().copied()),
+                    note(cx, &passed_over)
                 ))
                 .fix("three pads or a 3-pin header (TX, RX, GND) at the IO level, ideally a USB-UART cable's pinout")
                 .build(),
@@ -77,5 +86,11 @@ mod tests {
         // USART1 half on a test point, USART2 on a header: the console is there
         let found = crate::testing::fingerprints(&super::Dbg14, "test-5_bring_up_test_points");
         assert!(found.is_empty(), "{found:?}");
+    }
+
+    #[test]
+    fn a_console_on_a_fine_pitch_connector_is_none() {
+        let found = crate::testing::fingerprints(&super::Dbg14, "dbg-14_fine_pitch_console");
+        assert_eq!(found, ["DBG-14:part U1"], "{found:?}");
     }
 }

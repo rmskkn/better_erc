@@ -1,5 +1,7 @@
-use better_erc::analysis::{I2cBuses, PartClasses, Power, Values};
-use better_erc::model::{Board, Design};
+use better_erc::analysis::{I2cBuses, PartClasses, Power};
+use better_erc::checks::Ctx;
+use better_erc::checks::ctx::Config;
+use better_erc::model::{Board, BoardId, Design};
 use better_erc::{CheckOptions, CheckRun, Project};
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -78,20 +80,19 @@ impl Loaded {
     /// Runs the checks on an opened design and computes its analyses
     pub fn new(project: Project) -> Result<Loaded, better_erc::CheckError> {
         let run = project.check(&CheckOptions::default())?;
-        let analyses = project
-            .imported
-            .design
-            .boards
-            .iter()
-            .map(|b| {
-                let classes = PartClasses::of(b);
-                let view = b.view(None);
-                let i2c = I2cBuses::on(view, &classes);
-                let power = Power::of(view, &classes, &Values::of(view, &classes));
+        let mut config = project.config(&Config::default());
+        config
+            .read_paths(&project.dir)
+            .map_err(better_erc::CheckError::Setting)?;
+        let design = &project.imported.design;
+        let analyses = (0..design.boards.len())
+            .map(|i| {
+                // What the checks see: classes the part data states included
+                let cx = Ctx::new(design, BoardId::from_index(i), None, &config);
                 Analyses {
-                    classes,
-                    i2c,
-                    power,
+                    classes: cx.classes().clone(),
+                    i2c: cx.i2c().clone(),
+                    power: cx.power().clone(),
                 }
             })
             .collect();

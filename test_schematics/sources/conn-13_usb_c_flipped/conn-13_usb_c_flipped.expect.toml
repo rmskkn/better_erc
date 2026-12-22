@@ -17,10 +17,6 @@ check = "DBG-4"
 subjects = ["net VBUS = adapter/VBUS"]
 
 [[finding]]
-check = "IO-16"
-subjects = ["net /CC1 = adapter/CC", "part R1", "part adapter/R1"]
-
-[[finding]]
 check = "NAME-7"
 subjects = ["board adapter"]
 

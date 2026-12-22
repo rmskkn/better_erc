@@ -33,5 +33,6 @@ References used throughout:
 | [`BOOT-8` Part strapped for a configuration that assumes a controller (a hub strapped for SMBus config powers up with every register at zero): fine only if that controller is always there first](boot-8.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`BOOT-9` Strapping pin shared with a peripheral signal without a series resistor between them: the peripheral loads the strap during the latch window, the strap must win](boot-9.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOOT-10` FPGA configuration pins (mode select MSEL/CFG, nCONFIG/PROGRAM_B, nSTATUS/INIT_B, CONF_DONE/DONE, PUDC_B, nCE/nCEO) floating or without the pull-ups and pull-downs the configuration guide requires](boot-10.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`BOOT-11` Strapping pin that settles only after the reset releases: a capacitor on it, or on the gate of the transistor that sets it, still holds the other level when the chip reads it](boot-11.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

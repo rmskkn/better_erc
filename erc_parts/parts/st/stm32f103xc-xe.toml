@@ -59,6 +59,16 @@ current_max = 25e-3
 current_source = false
 doc = "DS5792 table 7 and table 8 p. 43, table 46 p. 89, output driving current p. 91, pinout note 5 p. 37"
 
+[[part.pin]]
+names = ["PA13", "PA15", "PB4"]
+pull = { side = "up", doc = "RM0008 p. 160, on after reset" }
+doc = "RM0008 p. 160, on after reset"
+
+[[part.pin]]
+names = ["PA14"]
+pull = { side = "down", doc = "RM0008 p. 160, on after reset" }
+doc = "RM0008 p. 160, on after reset"
+
 [[part.exclusive]]
 peripherals = ["USB", "CAN"]
 share = "one 512-byte SRAM"

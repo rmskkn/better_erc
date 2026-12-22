@@ -1,0 +1,12 @@
+[docs]
+SLUSBH1C = "Texas Instruments bq27441-G1, SLUSBH1C, December 2014"
+
+[[part]]
+name = "BQ27441-G1"
+match = ["BQ27441*"]
+
+[part.fuel_gauge]
+battery_pin = "SRP"
+load_pin = "SRN"
+leg = "high_side"
+doc = "SLUSBH1C section 7 p. 4"

@@ -1,0 +1,240 @@
+# What better_erc finds on lvl-3_dead_weight_translators.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lvl-3_dead_weight_translators"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_AUX_H", "net /SDA_AUX_H"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_AUX_L", "net /SDA_AUX_L"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_CAB_L", "net /SDA_CAB_L"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_EXP_H", "net /SDA_EXP_H"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_EXP_L", "net /SDA_EXP_L"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_PWR_H", "net /SDA_PWR_H"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_PWR_L", "net /SDA_PWR_L"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_SAME_A", "net /SDA_SAME_A"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_SAME_B", "net /SDA_SAME_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U1.8"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U10.8"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U5.8"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U8.8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /SCL_AUX_H", "net /SCL_AUX_L", "part U4"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /SCL_CAB_H", "net /SCL_CAB_L", "part J1", "part U9"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /SCL_EXP_H", "net /SCL_EXP_L", "part U6", "part U7"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /SCL_PWR_H", "net /SCL_PWR_L", "part U2"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /SDA_AUX_H", "net /SDA_AUX_L", "part U4"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /SDA_CAB_H", "net /SDA_CAB_L", "part J1", "part U9"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /SDA_EXP_H", "net /SDA_EXP_L", "part U6", "part U7"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /SDA_PWR_H", "net /SDA_PWR_L", "part U2"]
+
+[[finding]]
+check = "LVL-3"
+subjects = ["net /SCL_AUX_H", "net /SDA_AUX_H", "part Q1", "part Q2"]
+
+[[finding]]
+check = "LVL-3"
+subjects = ["net /SCL_PWR_H", "net /SDA_PWR_H", "part U1"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U1"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U5"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +1V8", "net +3V3", "part U8"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U2", "part U4"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +1V8"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_AUX_H"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_AUX_L"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_CAB_L"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_EXP_H"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_EXP_L"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_PWR_H"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_PWR_L"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_SAME_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_SAME_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_AUX_H"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_AUX_L"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_CAB_L"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_EXP_H"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_EXP_L"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_PWR_H"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_PWR_L"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_SAME_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_SAME_B"]

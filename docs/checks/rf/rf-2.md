@@ -64,6 +64,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a shunt, a series and a shunt footprint next to the feed point, the series one fitted with 0 Ω or a DC-block capacitor until the board is measured
 ```
 
-RF-2 also fires on the test schematics of other checks: `rf-1_tuning_network`.
+RF-2 also fires on the test schematics of other checks: `rf-1_tuning_network`, `rf-3_dc_blocks`, `rf-4_test_access`, `rf-8_dc_feeds`.
 
 <!-- berc:generated-end -->

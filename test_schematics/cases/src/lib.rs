@@ -154,6 +154,12 @@ impl Case {
                 .read_paths(&self.dir)
                 .map_err(CaseError::Setting)?;
         }
+        if erc_checks::libraries::asked(&opts.config) {
+            // The case's own library tables and models, never those of the PC
+            opts.libraries = Some(std::sync::Arc::new(
+                erc_checks::kicad_libraries::KicadLibraries::with_config(&self.dir, None),
+            ));
+        }
         Ok(opts)
     }
 

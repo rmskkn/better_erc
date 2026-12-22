@@ -10,9 +10,11 @@ use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
+mod compare;
 mod complete;
 mod guidance;
 mod lookup;
+mod many;
 mod progress;
 mod usage;
 
@@ -213,7 +215,7 @@ enum Command {
     /// names, so a schematic and a PDF of the same board compare even where the PDF names nets per sheet.
     #[command(after_help = DIFF_AFTER_HELP)]
     Diff(DiffArgs),
-    /// The check catalogue
+    /// The check catalogue, and the findings of two berc versions compared
     Checks {
         #[command(subcommand)]
         command: ChecksCommand,
@@ -223,7 +225,8 @@ enum Command {
         #[command(subcommand)]
         command: FpCommand,
     },
-    /// The parts snapshot: the part facts and footprint reviews the checks read (CFG-9)
+    /// The parts of designs as a list, and the parts snapshot: the part facts and footprint reviews the checks read
+    /// (CFG-9)
     Parts {
         #[command(subcommand)]
         command: PartsCommand,
@@ -313,6 +316,13 @@ struct FieldsSyncArgs {
 
 #[derive(Subcommand)]
 enum PartsCommand {
+    /// List every part of one or more designs: symbol, class, MPNs, footprint, and with JSON each pin
+    ///
+    /// The JSON holds for each part what `berc part` reports: its library symbol, class, MPNs and footprint, and
+    /// each pin's number, name, electrical type, net, use and no-connect flag. Each design is read once and no
+    /// check runs, so a script over many designs needs one call. Parts not fitted are listed and marked DNP.
+    #[command(after_help = lookup::PARTS_LIST_AFTER_HELP)]
+    List(lookup::PartsListArgs),
     /// Write parts.lock.toml again from a part source: the facts of every MPN on the board, the footprint reviews
     ///
     /// Every MPN field (Mpn1, MPN_2, ...) of the parts fitted in the base design or any variant, and each pair of a
@@ -753,6 +763,14 @@ enum ChecksCommand {
         #[arg(long, value_enum, default_value_t = ListFormat::Text)]
         format: ListFormat,
     },
+    /// Compare the findings of another berc version with this one's, over one or more designs
+    ///
+    /// Runs `check` of the berc that --against names and this berc's own checks on each design, with the design's
+    /// project file, and lists the findings gone and added per design, then their counts per check. Findings match
+    /// by board and fingerprint, as with `berc check --baseline`: a new message or severity alone is no
+    /// difference. For what a change to the checks does on real designs.
+    #[command(after_help = compare::COMPARE_AFTER_HELP)]
+    Compare(compare::CompareArgs),
 }
 
 #[derive(Clone, Copy, ValueEnum)]
@@ -841,6 +859,9 @@ fn main() -> ExitCode {
                     format,
                 },
         } => list(tier, status, project.as_deref(), format),
+        Command::Checks {
+            command: ChecksCommand::Compare(args),
+        } => compare::compare(&args),
         Command::Fp {
             command:
                 FpCommand::Hash {
@@ -862,6 +883,9 @@ fn main() -> ExitCode {
         Command::Fp {
             command: FpCommand::Model(args),
         } => fp_model(&args),
+        Command::Parts {
+            command: PartsCommand::List(args),
+        } => lookup::parts_list(&args),
         Command::Parts {
             command: PartsCommand::Refresh(args),
         } => parts_refresh(&args),
@@ -1203,6 +1227,8 @@ fn check(args: CheckArgs) -> ExitCode {
             config,
             // The project's own, read with it
             parts: None,
+            // KiCad's, when `libraries.read` asks
+            libraries: None,
         },
         require: args.require,
         fail_on: match args.fail_on {

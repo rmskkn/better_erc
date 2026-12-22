@@ -12,7 +12,7 @@
 
 **Looks at.** The schematic drawing (geometry).
 
-A section is a heading (free text of `drawing.heading_size`, bold or not), its grouped Spec note, and the parts, power symbols and labels nearest below and right of that heading, up to `drawing.section.reach` left of it; wires run between sections and are left out. Two section boxes less than `drawing.section_gap` apart are a finding.
+A section is a heading (free text of `drawing.heading_size`, bold or not), its grouped Spec note, and the parts, power symbols and labels nearest below and right of that heading, up to `drawing.section.reach` left of it. A part farther left of the heading nearest to it belongs to the section of the part it is wired to, the closest one first, or without such a wire to the section of the part beside it. Wires run between sections and are left out of the boxes. Two section boxes less than `drawing.section_gap` apart are a finding.
 
 <!-- berc:generated (written by `just book`) -->
 

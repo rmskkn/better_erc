@@ -1,0 +1,113 @@
+# What better_erc finds on short-8_ahead_of_the_fuse.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BAT-1"
+subjects = ["part BT1"]
+
+[[finding]]
+check = "BAT-1"
+subjects = ["part BT2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board short-8_ahead_of_the_fuse"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BAT_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BAT_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /BAT_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SYS_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /V33"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VIN_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VIN_AF"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VIN_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VIN_BF"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VIN_C"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board short-8_ahead_of_the_fuse"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net /BAT_B", "pin BT2.1"]
+
+[[finding]]
+check = "SHORT-8"
+subjects = ["net /BAT_A", "part BT1"]
+
+[[finding]]
+check = "SHORT-8"
+subjects = ["net /VIN_A", "part J1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BAT_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BAT_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /BAT_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SYS_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /V33"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VIN_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VIN_AF"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VIN_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VIN_BF"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VIN_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

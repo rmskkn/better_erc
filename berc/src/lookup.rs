@@ -1,8 +1,10 @@
-//! `berc net` and `berc part`: where a signal goes, and what a part's pins are on (`TOOL-26`).
+//! `berc net` and `berc part`: where a signal goes, and what a part's pins are on (`TOOL-26`); `berc parts list`: the
+//! same for every part of many designs.
 
+use crate::many::Jobs;
 use crate::{ListFormat, complete, error, progress};
 use better_erc::CheckError;
-use better_erc::lookup::{self, LookupOptions};
+use better_erc::lookup::{self, DesignParts, LookupOptions, PartsReport};
 use clap::ValueHint;
 use clap_complete::engine::ArgValueCandidates;
 use std::io::Write;
@@ -18,6 +20,12 @@ berc net usb_vbus --findings\n  berc net HUB_EN --sch --depth 2\n  berc net HUB_
 pub const PART_AFTER_HELP: &str = "Exit codes: 0 shown, 2 usage or read error, no part or several match the \
 reference.\n\nExamples:\n  berc part U2101\n  berc part U301 hw/board --pins 'PA*'\n  berc part U301 --pins usart\n  \
 berc part R303 --findings --format json";
+
+/// Exit codes and examples of `berc parts list`, under its --help
+pub const PARTS_LIST_AFTER_HELP: &str = "Exit codes: 0 listed, 2 usage error, or a design that could not be read \
+(the others are still listed).\n\nExamples:\n  berc parts list hw/board\n  \
+berc parts list hw/*/*.kicad_pro --format json > parts.json\n  \
+berc parts list --format json | jq '.designs[].parts[] | select(.class == \"MCU\") | .mpns'";
 
 /// What `berc net` takes
 #[derive(clap::Args)]
@@ -61,7 +69,23 @@ pub struct PartArgs {
     common: Common,
 }
 
-/// The options both commands share
+/// What `berc parts list` takes
+#[derive(clap::Args)]
+pub struct PartsListArgs {
+    /// The designs: each a directory with one design in it, or a design file
+    #[arg(value_hint = ValueHint::AnyPath, default_value = ".")]
+    projects: Vec<PathBuf>,
+    /// The variant whose fitted parts count (DNP is marked by it)
+    #[arg(long, value_name = "V", add = ArgValueCandidates::new(complete::variants))]
+    variant: Option<String>,
+    #[command(flatten)]
+    jobs: Jobs,
+    /// Text: one line per part; JSON: each part with its pins
+    #[arg(long, value_enum, default_value_t = ListFormat::Text)]
+    format: ListFormat,
+}
+
+/// The options `berc net` and `berc part` share
 #[derive(clap::Args)]
 struct Common {
     /// The variant whose fitted parts count (DNP is marked by it)
@@ -141,6 +165,39 @@ pub fn part(args: &PartArgs) -> ExitCode {
             |c| r.render(c),
         ),
         Err(e) => fail(&e.to_string()),
+    }
+}
+
+/// `berc parts list`
+pub fn parts_list(args: &PartsListArgs) -> ExitCode {
+    let opts = LookupOptions {
+        variant: args.variant.clone(),
+        ..LookupOptions::default()
+    };
+    let spinner = progress::Delayed::start();
+    spinner.set(format!("reading {} designs", args.projects.len()));
+    let designs = args.jobs.map(&args.projects, &spinner, |path| {
+        DesignParts::of(path, &opts)
+    });
+    spinner.finish();
+    let report = PartsReport::new(designs);
+    let json = matches!(args.format, ListFormat::Json);
+    let shown = show(
+        json.then(|| serde_json::to_string_pretty(&report)),
+        |colour| report.render(colour),
+    );
+    // The text names them itself
+    if json {
+        for d in &report.designs {
+            if let Some(e) = &d.error {
+                error(&format!("{}: {e}", d.path.display()));
+            }
+        }
+    }
+    if report.is_complete() {
+        shown
+    } else {
+        ExitCode::from(CheckError::EXIT_CODE)
     }
 }
 

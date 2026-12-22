@@ -5,6 +5,7 @@ use super::{
     resolve, unit_letter,
 };
 use erc_analysis::graph::net_pins;
+use erc_analysis::pins::PinUse;
 use erc_analysis::supply::part_rails;
 use erc_checks::Ctx;
 use erc_model::{PartId, PinId, natural_cmp};
@@ -55,6 +56,13 @@ pub struct PartPin {
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub alt: Option<String>,
     pub etype: Option<String>,
+    /// What the pin is for, as the checks read it from the part data and its name (`supply`, `chip_select`);
+    /// `None` when nothing says, or the part is not fitted
+    #[serde(default, rename = "use", skip_serializing_if = "Option::is_none")]
+    pub pin_use: Option<String>,
+    /// Whether a use with a level is active low (`enable`, `reset`, `chip_select`)
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub active_low: Option<bool>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub unit: Option<String>,
     /// The net's full name; `None` for a pin on no net
@@ -171,17 +179,47 @@ fn part_pin(cx: &Ctx, pin: PinId) -> PartPin {
             }
         }
     }
+    let (pin_use, active_low) = cx.pins().what(pin).map(use_name).unzip();
     PartPin {
         pin: p.number.clone(),
         name: p.name.clone(),
         alt: p.alt.clone(),
         etype: p.etype.get().map(|t| t.name().to_owned()),
+        pin_use,
+        active_low: active_low.flatten(),
         unit: unit_letter(b, p.part, p.unit),
         net: p.net.map(|n| b.net(n).name.clone()),
         power,
         no_connect: p.no_connect,
         others,
     }
+}
+
+/// A pin use as the reports name it, the name of its variant in snake case (`chip_select`), and its active level
+/// where it has one
+fn use_name(pin_use: PinUse) -> (String, Option<bool>) {
+    let (name, active_low) = match serde_json::to_value(pin_use) {
+        Ok(serde_json::Value::String(name)) => (name, None),
+        Ok(serde_json::Value::Object(variant)) => {
+            let (name, fields) = variant
+                .into_iter()
+                .next()
+                .expect("a variant with fields serialises as one entry");
+            let active_low = fields
+                .get("active_low")
+                .and_then(serde_json::Value::as_bool);
+            (name, active_low)
+        }
+        _ => unreachable!("an enum serialises as its variant's name or as one entry"),
+    };
+    let mut snake = String::with_capacity(name.len() + 4);
+    for c in name.chars() {
+        if c.is_ascii_uppercase() && !snake.is_empty() {
+            snake.push('_');
+        }
+        snake.push(c.to_ascii_lowercase());
+    }
+    (snake, active_low)
 }
 
 /// Whether a pin matches a `--pins` pattern: with `*` or `?`, a glob on its number, name, alternate or net (whole
@@ -234,7 +272,20 @@ fn glob(pattern: &str, text: &str) -> bool {
 
 #[cfg(test)]
 mod tests {
-    use super::glob;
+    use super::{PinUse, glob, use_name};
+
+    #[test]
+    fn uses_in_snake_case() {
+        assert_eq!(use_name(PinUse::Supply), ("supply".to_owned(), None));
+        assert_eq!(
+            use_name(PinUse::PowerOutput),
+            ("power_output".to_owned(), None)
+        );
+        assert_eq!(
+            use_name(PinUse::ChipSelect { active_low: true }),
+            ("chip_select".to_owned(), Some(true))
+        );
+    }
 
     #[test]
     fn globs() {

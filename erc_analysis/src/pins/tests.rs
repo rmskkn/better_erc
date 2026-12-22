@@ -251,6 +251,11 @@ fn memories() {
             ("SDA", T::Bidirectional, Some(U::Data)),
             ("SCL", T::Input, Some(U::Data)),
             ("WP", T::Input, Some(U::WriteProtect { active_low: false })),
+            (
+                "~{WC}",
+                T::Input,
+                Some(U::WriteProtect { active_low: false }),
+            ),
         ],
     );
     check(

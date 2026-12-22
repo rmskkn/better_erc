@@ -15,6 +15,14 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/adi/lt8304.toml"),
     ),
     (
+        "adi/ltc4267.toml",
+        include_str!("../../parts/adi/ltc4267.toml"),
+    ),
+    (
+        "adi/max2659.toml",
+        include_str!("../../parts/adi/max2659.toml"),
+    ),
+    (
         "aos/ao3400a.toml",
         include_str!("../../parts/aos/ao3400a.toml"),
     ),
@@ -256,6 +264,10 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/panjit/pjc138k.toml"),
     ),
     (
+        "psemi/pe4259.toml",
+        include_str!("../../parts/psemi/pe4259.toml"),
+    ),
+    (
         "raspberrypi/rp2040.toml",
         include_str!("../../parts/raspberrypi/rp2040.toml"),
     ),
@@ -280,6 +292,10 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/sitime/sit8008b.toml"),
     ),
     (
+        "skyworks/sky13351.toml",
+        include_str!("../../parts/skyworks/sky13351.toml"),
+    ),
+    (
         "slkor/slmt330v3cp.toml",
         include_str!("../../parts/slkor/slmt330v3cp.toml"),
     ),
@@ -288,8 +304,24 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/st/stm32f030.toml"),
     ),
     (
-        "st/stm32f04-f07.toml",
-        include_str!("../../parts/st/stm32f04-f07.toml"),
+        "st/stm32f042.toml",
+        include_str!("../../parts/st/stm32f042.toml"),
+    ),
+    (
+        "st/stm32f04x.toml",
+        include_str!("../../parts/st/stm32f04x.toml"),
+    ),
+    (
+        "st/stm32f070.toml",
+        include_str!("../../parts/st/stm32f070.toml"),
+    ),
+    (
+        "st/stm32f072.toml",
+        include_str!("../../parts/st/stm32f072.toml"),
+    ),
+    (
+        "st/stm32f078.toml",
+        include_str!("../../parts/st/stm32f078.toml"),
     ),
     (
         "st/stm32f103.toml",
@@ -300,16 +332,72 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/st/stm32f103xc-xe.toml"),
     ),
     (
-        "st/stm32f30-f37.toml",
-        include_str!("../../parts/st/stm32f30-f37.toml"),
+        "st/stm32f302x6-x8.toml",
+        include_str!("../../parts/st/stm32f302x6-x8.toml"),
+    ),
+    (
+        "st/stm32f302xb-xc.toml",
+        include_str!("../../parts/st/stm32f302xb-xc.toml"),
+    ),
+    (
+        "st/stm32f302xd-xe.toml",
+        include_str!("../../parts/st/stm32f302xd-xe.toml"),
+    ),
+    (
+        "st/stm32f303x6-x8.toml",
+        include_str!("../../parts/st/stm32f303x6-x8.toml"),
+    ),
+    (
+        "st/stm32f303xb-xc.toml",
+        include_str!("../../parts/st/stm32f303xb-xc.toml"),
+    ),
+    (
+        "st/stm32f303xd-xe.toml",
+        include_str!("../../parts/st/stm32f303xd-xe.toml"),
+    ),
+    (
+        "st/stm32f373.toml",
+        include_str!("../../parts/st/stm32f373.toml"),
     ),
     (
         "st/stm32f405-407.toml",
         include_str!("../../parts/st/stm32f405-407.toml"),
     ),
     (
-        "st/stm32f410-f479.toml",
-        include_str!("../../parts/st/stm32f410-f479.toml"),
+        "st/stm32f410.toml",
+        include_str!("../../parts/st/stm32f410.toml"),
+    ),
+    (
+        "st/stm32f411.toml",
+        include_str!("../../parts/st/stm32f411.toml"),
+    ),
+    (
+        "st/stm32f412.toml",
+        include_str!("../../parts/st/stm32f412.toml"),
+    ),
+    (
+        "st/stm32f413.toml",
+        include_str!("../../parts/st/stm32f413.toml"),
+    ),
+    (
+        "st/stm32f423.toml",
+        include_str!("../../parts/st/stm32f423.toml"),
+    ),
+    (
+        "st/stm32f446.toml",
+        include_str!("../../parts/st/stm32f446.toml"),
+    ),
+    (
+        "st/stm32f469.toml",
+        include_str!("../../parts/st/stm32f469.toml"),
+    ),
+    (
+        "st/stm32f479.toml",
+        include_str!("../../parts/st/stm32f479.toml"),
+    ),
+    (
+        "st/stm32g031.toml",
+        include_str!("../../parts/st/stm32g031.toml"),
     ),
     (
         "st/stm32g0b1.toml",
@@ -318,6 +406,10 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "st/stm32g0c1.toml",
         include_str!("../../parts/st/stm32g0c1.toml"),
+    ),
+    (
+        "st/stm32g431.toml",
+        include_str!("../../parts/st/stm32g431.toml"),
     ),
     (
         "st/stm32g474.toml",
@@ -332,12 +424,92 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/st/stm32h743.toml"),
     ),
     (
-        "st/stm32wb5mmg.toml",
-        include_str!("../../parts/st/stm32wb5mmg.toml"),
-    ),
-    (
         "st/stm32l4.toml",
         include_str!("../../parts/st/stm32l4.toml"),
+    ),
+    (
+        "st/stm32l412.toml",
+        include_str!("../../parts/st/stm32l412.toml"),
+    ),
+    (
+        "st/stm32l422.toml",
+        include_str!("../../parts/st/stm32l422.toml"),
+    ),
+    (
+        "st/stm32l431.toml",
+        include_str!("../../parts/st/stm32l431.toml"),
+    ),
+    (
+        "st/stm32l432.toml",
+        include_str!("../../parts/st/stm32l432.toml"),
+    ),
+    (
+        "st/stm32l433.toml",
+        include_str!("../../parts/st/stm32l433.toml"),
+    ),
+    (
+        "st/stm32l442.toml",
+        include_str!("../../parts/st/stm32l442.toml"),
+    ),
+    (
+        "st/stm32l443.toml",
+        include_str!("../../parts/st/stm32l443.toml"),
+    ),
+    (
+        "st/stm32l451.toml",
+        include_str!("../../parts/st/stm32l451.toml"),
+    ),
+    (
+        "st/stm32l452.toml",
+        include_str!("../../parts/st/stm32l452.toml"),
+    ),
+    (
+        "st/stm32l462.toml",
+        include_str!("../../parts/st/stm32l462.toml"),
+    ),
+    (
+        "st/stm32l471.toml",
+        include_str!("../../parts/st/stm32l471.toml"),
+    ),
+    (
+        "st/stm32l475.toml",
+        include_str!("../../parts/st/stm32l475.toml"),
+    ),
+    (
+        "st/stm32l476.toml",
+        include_str!("../../parts/st/stm32l476.toml"),
+    ),
+    (
+        "st/stm32l486.toml",
+        include_str!("../../parts/st/stm32l486.toml"),
+    ),
+    (
+        "st/stm32l496.toml",
+        include_str!("../../parts/st/stm32l496.toml"),
+    ),
+    (
+        "st/stm32l4a6.toml",
+        include_str!("../../parts/st/stm32l4a6.toml"),
+    ),
+    (
+        "st/stm32l4p5.toml",
+        include_str!("../../parts/st/stm32l4p5.toml"),
+    ),
+    (
+        "st/stm32l4q5.toml",
+        include_str!("../../parts/st/stm32l4q5.toml"),
+    ),
+    (
+        "st/stm32l4r5-l4r9.toml",
+        include_str!("../../parts/st/stm32l4r5-l4r9.toml"),
+    ),
+    (
+        "st/stm32l4s5-l4s9.toml",
+        include_str!("../../parts/st/stm32l4s5-l4s9.toml"),
+    ),
+    (
+        "st/stm32wb5mmg.toml",
+        include_str!("../../parts/st/stm32wb5mmg.toml"),
     ),
     (
         "ti/ads131m04.toml",
@@ -346,6 +518,14 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "ti/bq2407x.toml",
         include_str!("../../parts/ti/bq2407x.toml"),
+    ),
+    (
+        "ti/bq27441-g1.toml",
+        include_str!("../../parts/ti/bq27441-g1.toml"),
+    ),
+    (
+        "ti/bq34z100-g1.toml",
+        include_str!("../../parts/ti/bq34z100-g1.toml"),
     ),
     (
         "ti/bq76942.toml",
@@ -377,6 +557,10 @@ pub const FILES: &[(&str, &str)] = &[
     ("ti/ina229.toml", include_str!("../../parts/ti/ina229.toml")),
     ("ti/ina240.toml", include_str!("../../parts/ti/ina240.toml")),
     ("ti/ina826.toml", include_str!("../../parts/ti/ina826.toml")),
+    (
+        "ti/isom8610.toml",
+        include_str!("../../parts/ti/isom8610.toml"),
+    ),
     ("ti/lm2596.toml", include_str!("../../parts/ti/lm2596.toml")),
     (
         "ti/lm5109b.toml",
@@ -560,6 +744,10 @@ pub const FILES: &[(&str, &str)] = &[
         include_str!("../../parts/ti/tps62840.toml"),
     ),
     (
+        "ti/trf37x73.toml",
+        include_str!("../../parts/ti/trf37x73.toml"),
+    ),
+    (
         "ti/ts3a5223.toml",
         include_str!("../../parts/ti/ts3a5223.toml"),
     ),
@@ -630,6 +818,10 @@ pub const FILES: &[(&str, &str)] = &[
     (
         "toshiba/ssm3k16fv.toml",
         include_str!("../../parts/toshiba/ssm3k16fv.toml"),
+    ),
+    (
+        "u-blox/max-m10s.toml",
+        include_str!("../../parts/u-blox/max-m10s.toml"),
     ),
     (
         "u-blox/nina-w10.toml",

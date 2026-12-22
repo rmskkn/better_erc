@@ -18,7 +18,7 @@
 
 **Example.** An STM32F4 in LQFP100 with its VDD/VSS pairs on all four sides of the package, and four 100 nF on `+3V3` shared with a flash chip and a CAN transceiver: fewer capacitors than the MCU's supply pairs alone. AN4488 §8.3 asks one 100 nF per supply pair.
 
-**How to check.** Count power-input pins per part per rail and the capacitors of ≤ 1 µF on that rail; capacitors already counted for another part on the same rail reduce the pool. Report the deficit.
+**How to check.** Count power-input pins per part per rail and the capacitors of ≤ 1 µF on that rail; capacitors already counted for another part on the same rail reduce the pool. A part gets the capacitors on its own sheet first, then those left over on other sheets. A reference pin (`VREF_A` of a translator) and a contact of an analog switch are no supply pins. Report the deficit.
 
 Two kinds of capacitor count for one part only. A capacitor between two of a part's power pins on two rails counts for that part on both: an inverting regulator's input capacitor runs from VIN to its GND pin on the negative output. A regulator also counts the non-polarized capacitors above 1 µF on its input, the ceramic input capacitors its datasheet asks for, shared among the regulators on that rail. A finding names the capacitors on the rail that did not count and why: larger than 1 µF, polarized, or counted for another regulator.
 
@@ -55,6 +55,21 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one capacitor per power pin, placed at the pin
 ```
 
+### `dec-7_caps_per_sheet`
+
+<div class="berc-sheet" markdown>
+![The test schematic dec-7_caps_per_sheet](../../assets/schematics/dec-7_caps_per_sheet.svg#only-light){ width="1291" }
+![The test schematic dec-7_caps_per_sheet](../../assets/schematics/dec-7_caps_per_sheet-dark.svg#only-dark){ width="1291" }
+</div>
+
+```text
+  warning    DEC-7 #04h     U1 has 1 power pin on +3V3 (U1.1 (VDD)) and 0 of the 2 capacitors of at most 1 µF are left for it after U2
+                            net +3V3, part U1
+                            related: part U2, pin U1.1
+                            max_decoupling = 1 µF (derived DEC-7 default)
+                            fix: one capacitor per power pin, placed at the pin
+```
+
 ### `dec-7_regulator_caps`
 
 <div class="berc-sheet" markdown>
@@ -75,6 +90,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one capacitor per power pin, placed at the pin
 ```
 
-DEC-7 also fires on the test schematics of other checks: `conn-10_few_grounds`, `conn-4_no_ground`, `conn-8_micro_hdmi_pinout`, `drv-5_inverter_gate_resistor`, `drv-7_half_bridge_snubber`, `eth-3_mdio_pull_up`, `gnd-1_split_grounds`, `gnd-3_split_ground_joints`, `gnd-5_parts_across_barrier`, `hs-7_usb_dp_dm_swapped`, `i2c-21_bus_capacitance`, `i2c-4_pull_up_to_signal`, `i2c-6_coarse_connectors`, `i2c-8_weak_pull_ups`, `mem-10_ddr_reset_cke`, `mem-1_sd_pull_ups`, `mem-3_clk_and_detect_pulls`, `mem-8_ddr_zq`, `pin-3_unprotected_outputs`, `pin-6_unfiltered_inputs`, `rail-18_module_schematic`, `rail-19_unfiltered_analog_supply`, `rail-20_reference_inputs`, `rate-17_tantalum_and_electrolytic`, `rate-19_pd_vbus_ratings`, `seq-3_card_supply`, `seq-8_reset_by_rc`, `ser-10_rs485_idle_bias`, `ser-11_rs485_enable_pulls`, `ser-12_swapped_bus_lines`, `ser-13_can_termination_place`, `ser-14_can_split_termination`, `ser-15_can_mode_pins`, `ser-16_can_fd_data_rate`, `ser-1_uart_not_crossed`, `ser-20_rs232_into_mcu`, `ser-24_unit_loads`, `ser-3_can_termination_switch`, `ser-4_lvds_termination`, `ser-8_flow_control_not_crossed`, `ser-9_rs485_termination`, `short-6_logic_driven_names`, `test-1_unconnected_pins`, `test-4_bootstrap_nodes`, `usb-5_device_bulk`, `usb-6_host_bulk`.
+DEC-7 also fires on the test schematics of other checks: `conn-10_few_grounds`, `conn-4_no_ground`, `conn-8_micro_hdmi_pinout`, `drv-5_inverter_gate_resistor`, `drv-7_half_bridge_snubber`, `eth-3_mdio_pull_up`, `gnd-1_split_grounds`, `gnd-2_isolated_converters`, `gnd-3_split_ground_joints`, `gnd-5_parts_across_barrier`, `hs-7_usb_dp_dm_swapped`, `i2c-21_bus_capacitance`, `i2c-4_pull_up_to_signal`, `i2c-6_coarse_connectors`, `i2c-8_weak_pull_ups`, `mem-10_ddr_reset_cke`, `mem-1_sd_pull_ups`, `mem-3_clk_and_detect_pulls`, `mem-8_ddr_zq`, `pin-3_unprotected_outputs`, `pin-6_unfiltered_inputs`, `rail-18_module_schematic`, `rail-19_unfiltered_analog_supply`, `rail-20_reference_inputs`, `rate-17_tantalum_and_electrolytic`, `rate-19_pd_vbus_ratings`, `seq-3_card_supply`, `seq-8_reset_by_rc`, `ser-10_rs485_idle_bias`, `ser-11_rs485_enable_pulls`, `ser-12_swapped_bus_lines`, `ser-13_can_termination_place`, `ser-14_can_split_termination`, `ser-15_can_mode_pins`, `ser-16_can_fd_data_rate`, `ser-1_uart_not_crossed`, `ser-20_rs232_into_mcu`, `ser-24_unit_loads`, `ser-3_can_termination_switch`, `ser-4_lvds_termination`, `ser-8_flow_control_not_crossed`, `ser-9_rs485_termination`, `short-6_logic_driven_names`, `test-1_unconnected_pins`, `test-4_bootstrap_nodes`, `usb-5_device_bulk`, `usb-6_host_bulk`.
 
 <!-- berc:generated-end -->

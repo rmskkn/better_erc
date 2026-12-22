@@ -1,0 +1,166 @@
+board lay-9_no_free_edges
+fp J1 lib Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical value Conn_01x02 side front at 120,123 rot 90 mount through_hole
+fp J1 text F.Fab Conn_01x02 at 122.5,123 size 1
+fp J1 text F.SilkS J1 at 117.5,123 size 1
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 103.225,112 rot 0 mount smd
+fp R1 text F.Fab 10k at 103.225,114.5 size 1
+fp R1 text F.SilkS R1 at 103.225,109.5 size 1
+fp R2 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 136.775,112 rot 0 mount smd
+fp R2 text F.Fab 10k at 136.775,114.5 size 1
+fp R2 text F.SilkS R2 at 136.775,109.5 size 1
+fp U1 lib Package_SO:SOIC-8_3.9x4.9mm_P1.27mm value IC8 side front at 120,105 rot 0 mount smd
+fp U1 text F.Fab IC8 at 120,107.5 size 1
+fp U1 text F.SilkS U1 at 120,102.5 size 1
+gfx Edge.Cuts width 0.1 line 100,100 140,100
+gfx Edge.Cuts width 0.1 line 100,125 100,100
+gfx Edge.Cuts width 0.1 line 140,100 140,125
+gfx Edge.Cuts width 0.1 line 140,125 100,125
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 37 F.SilkS user user F.Silkscreen
+layer 39 F.Mask user
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-9_no_free_edges.kicad_pcb
+net unconnected-(J1-Pin_1-Pad1) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_1-Pad1) kind unconnected
+net unconnected-(J1-Pin_2-Pad2) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_2-Pad2) kind unconnected
+net unconnected-(R1-Pad1) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(R1-Pad1) kind unconnected
+net unconnected-(R1-Pad2) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(R1-Pad2) kind unconnected
+net unconnected-(R2-Pad1) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(R2-Pad1) kind unconnected
+net unconnected-(R2-Pad2) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(R2-Pad2) kind unconnected
+net unconnected-(U1-GND-Pad8) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(U1-GND-Pad8) kind unconnected
+net unconnected-(U1-IO1-Pad2) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(U1-IO1-Pad2) kind unconnected
+net unconnected-(U1-IO2-Pad3) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(U1-IO2-Pad3) kind unconnected
+net unconnected-(U1-IO3-Pad4) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(U1-IO3-Pad4) kind unconnected
+net unconnected-(U1-IO4-Pad5) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(U1-IO4-Pad5) kind unconnected
+net unconnected-(U1-IO5-Pad6) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(U1-IO5-Pad6) kind unconnected
+net unconnected-(U1-IO6-Pad7) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(U1-IO6-Pad7) kind unconnected
+net unconnected-(U1-VDD-Pad1) class = Default @ sch lay-9_no_free_edges.kicad_sch note "effective net class"
+net unconnected-(U1-VDD-Pad1) kind unconnected
+pad J1 1 kind thru_hole shape rect at 120,123 rot 90 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J1 2 kind thru_hole shape oval at 122.54,123 rot 90 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad R1 1 kind smd shape rect at 102.4,112 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R1 2 kind smd shape rect at 104.05,112 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R2 1 kind smd shape rect at 135.95,112 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R2 2 kind smd shape rect at 137.6,112 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad U1 1 kind smd shape rect at 117.525,103.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 2 kind smd shape rect at 117.525,104.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 3 kind smd shape rect at 117.525,105.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 4 kind smd shape rect at 117.525,106.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 5 kind smd shape rect at 122.475,106.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 6 kind smd shape rect at 122.475,105.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 7 kind smd shape rect at 122.475,104.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 8 kind smd shape rect at 122.475,103.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+part J1 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch lay-9_no_free_edges.kicad_sch
+part J1 field Value = Conn_01x02 @ sch lay-9_no_free_edges.kicad_sch
+part J1 flag dnp = no @ sch lay-9_no_free_edges.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lay-9_no_free_edges.kicad_sch
+part J1 flag in_bom = yes @ sch lay-9_no_free_edges.kicad_sch
+part J1 flag on_board = yes @ sch lay-9_no_free_edges.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 1a090000-0000-4000-8000-000000000017 line 72 at 127,50.8 rot 0
+part J1 value = text Conn_01x02 @ sch lay-9_no_free_edges.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-9_no_free_edges.kicad_sch
+part R1 field Value = 10k @ sch lay-9_no_free_edges.kicad_sch
+part R1 flag dnp = no @ sch lay-9_no_free_edges.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-9_no_free_edges.kicad_sch
+part R1 flag in_bom = yes @ sch lay-9_no_free_edges.kicad_sch
+part R1 flag on_board = yes @ sch lay-9_no_free_edges.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a090000-0000-4000-8000-000000000011 line 58 at 76.2,50.8 rot 0
+part R1 value = text 10k @ sch lay-9_no_free_edges.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-9_no_free_edges.kicad_sch
+part R2 field Value = 10k @ sch lay-9_no_free_edges.kicad_sch
+part R2 flag dnp = no @ sch lay-9_no_free_edges.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lay-9_no_free_edges.kicad_sch
+part R2 flag in_bom = yes @ sch lay-9_no_free_edges.kicad_sch
+part R2 flag on_board = yes @ sch lay-9_no_free_edges.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1a090000-0000-4000-8000-000000000014 line 65 at 101.6,50.8 rot 0
+part R2 value = text 10k @ sch lay-9_no_free_edges.kicad_sch note "from the Value field"
+part U1 field Footprint = Package_SO:SOIC-8_3.9x4.9mm_P1.27mm @ sch lay-9_no_free_edges.kicad_sch
+part U1 field Value = IC8 @ sch lay-9_no_free_edges.kicad_sch
+part U1 flag dnp = no @ sch lay-9_no_free_edges.kicad_sch
+part U1 flag exclude_from_sim = no @ sch lay-9_no_free_edges.kicad_sch
+part U1 flag in_bom = yes @ sch lay-9_no_free_edges.kicad_sch
+part U1 flag on_board = yes @ sch lay-9_no_free_edges.kicad_sch
+part U1 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U1 unit 1 sheet / uuid 1a090000-0000-4000-8000-000000000002 line 45 at 50.8,50.8 rot 0
+part U1 value = text IC8 @ sch lay-9_no_free_edges.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net unconnected-(J1-Pin_1-Pad1)
+pin J1 1 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin J1 2 name Pin_2 unit 1 net unconnected-(J1-Pin_2-Pad2)
+pin J1 2 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin R1 1 name "" unit 1 net unconnected-(R1-Pad1)
+pin R1 1 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin R1 2 name "" unit 1 net unconnected-(R1-Pad2)
+pin R1 2 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin R2 1 name "" unit 1 net unconnected-(R2-Pad1)
+pin R2 1 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin R2 2 name "" unit 1 net unconnected-(R2-Pad2)
+pin R2 2 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin U1 1 name VDD unit 1 net unconnected-(U1-VDD-Pad1)
+pin U1 1 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin U1 2 name IO1 unit 1 net unconnected-(U1-IO1-Pad2)
+pin U1 2 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin U1 3 name IO2 unit 1 net unconnected-(U1-IO2-Pad3)
+pin U1 3 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin U1 4 name IO3 unit 1 net unconnected-(U1-IO3-Pad4)
+pin U1 4 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin U1 5 name IO4 unit 1 net unconnected-(U1-IO4-Pad5)
+pin U1 5 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin U1 6 name IO5 unit 1 net unconnected-(U1-IO5-Pad6)
+pin U1 6 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin U1 7 name IO6 unit 1 net unconnected-(U1-IO6-Pad7)
+pin U1 7 type = passive @ sch lay-9_no_free_edges.kicad_sch
+pin U1 8 name GND unit 1 net unconnected-(U1-GND-Pad8)
+pin U1 8 type = passive @ sch lay-9_no_free_edges.kicad_sch
+sheet / name "" file lay-9_no_free_edges.kicad_sch uuid /
+source file lay-9_no_free_edges.kicad_pcb
+source file lay-9_no_free_edges.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 6643239f633e14ea
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Fixture:IC8 description "Integrated circuit"
+symbol Fixture:IC8 field Description "Integrated circuit"
+symbol Fixture:IC8 field Reference U
+symbol Fixture:IC8 field Value IC8
+symbol Fixture:IC8 hash 9498f7eedca9d96a
+symbol Fixture:IC8 pin 1 unit 1 body 1 name VDD type passive style line
+symbol Fixture:IC8 pin 2 unit 1 body 1 name IO1 type passive style line
+symbol Fixture:IC8 pin 3 unit 1 body 1 name IO2 type passive style line
+symbol Fixture:IC8 pin 4 unit 1 body 1 name IO3 type passive style line
+symbol Fixture:IC8 pin 5 unit 1 body 1 name IO4 type passive style line
+symbol Fixture:IC8 pin 6 unit 1 body 1 name IO5 type passive style line
+symbol Fixture:IC8 pin 7 unit 1 body 1 name IO6 type passive style line
+symbol Fixture:IC8 pin 8 unit 1 body 1 name GND type passive style line
+symbol Fixture:IC8 units 1
+text F.SilkS "Widget rev B, May 2026" at 120,115 size 1

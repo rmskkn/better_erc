@@ -47,13 +47,13 @@ pub(super) fn has_adc(cx: &Ctx, pin: PinId) -> bool {
 }
 
 /// What says that a pin is an analog input: its name, or the function chosen in the schematic
-pub(super) fn stated_analog(cx: &Ctx, pin: PinId) -> Option<Provenance> {
+pub(crate) fn stated_analog(cx: &Ctx, pin: PinId) -> Option<Provenance> {
     let what = cx.pins().get(pin)?.what.as_ref()?;
     (what.value == PinUse::AnalogInput).then(|| what.source.clone())
 }
 
 /// Whether a pin is an analog input, or a port that can be one and has no other use
-pub(super) fn may_be_analog(cx: &Ctx, pin: PinId) -> bool {
+pub(crate) fn may_be_analog(cx: &Ctx, pin: PinId) -> bool {
     match cx.pins().what(pin) {
         Some(PinUse::AnalogInput) => true,
         None | Some(PinUse::Gpio) => has_adc(cx, pin),

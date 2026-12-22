@@ -295,6 +295,9 @@ fn a_change_on_disk_reloads_by_itself() {
     }
     assert_eq!(status(&h, "Rev:Mixed"), "changed");
     assert_eq!(view(&h), before);
+    // The watcher has done its part: an event it still sends would ask for frames for as long as the files are to
+    // stay quiet, in real time
+    h.state_mut().rt.watch = watch::Watch::default();
     settle(&mut h);
     h.get_by_label_contains("the symbols and footprints changed on disk: reloaded at ");
 }

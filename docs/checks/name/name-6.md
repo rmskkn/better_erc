@@ -43,6 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: re-annotate the part with its sheet's series, or move it back
 ```
 
-NAME-6 also fires on the test schematics of other checks: `draw-13_sheet_pin_sides`, `draw-16_fill_and_frame`, `draw-17_off_centre`, `draw-57_repeated_circuit`, `wire-16_bus_members`, `wire-1_bus_member_named_deeper`, `wire-1_bus_member_named_on_root`, `wire-4_sheet_pins`, `wire-6_global_on_one_sheet`.
+NAME-6 also fires on the test schematics of other checks: `draw-13_sheet_pin_sides`, `draw-16_fill_and_frame`, `draw-17_off_centre`, `draw-18_dense_sheet`, `draw-57_repeated_circuit`, `wire-16_bus_members`, `wire-1_bus_member_named_deeper`, `wire-1_bus_member_named_on_root`, `wire-1_unlabelled_bus_apart`, `wire-4_sheet_pins`, `wire-6_global_on_one_sheet`.
 
 <!-- berc:generated-end -->

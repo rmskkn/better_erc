@@ -48,3 +48,13 @@ pub(crate) fn and_list<S: AsRef<str>>(items: &[S]) -> String {
         ),
     }
 }
+
+/// `a, b, c` or, past `max` names, `a, b and 7 more`
+pub(crate) fn first_of<S: AsRef<str>>(names: &[S], max: usize) -> String {
+    let more = names.len().saturating_sub(max);
+    if more == 0 {
+        return and_list(names);
+    }
+    let shown: Vec<&str> = names.iter().take(max).map(AsRef::as_ref).collect();
+    format!("{} and {more} more", shown.join(", "))
+}

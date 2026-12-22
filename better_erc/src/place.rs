@@ -166,7 +166,8 @@ fn plan_all(
         let board = planner(&cx, sheet).map_err(PlaceFieldsError::Style)?;
         for symbol in board.symbols {
             // A sheet placed twice draws its symbols once: the plan of its first copy is for all
-            if planned.insert((symbol.file.clone(), symbol.uuid.clone())) {
+            let drawn = (symbol.file.clone(), symbol.uuid.clone(), symbol.symbol_at);
+            if planned.insert(drawn) {
                 plan.symbols.push(symbol);
             }
         }
@@ -177,7 +178,9 @@ fn plan_all(
 /// The hides and the moves after them as one plan: a symbol in both takes the moves' plan, with both its hides
 fn merge(mut hides: FieldPlan, moves: FieldPlan) -> FieldPlan {
     for s in moves.symbols {
-        let same = |h: &&mut SymbolPlan| h.file == s.file && h.uuid == s.uuid;
+        let same = |h: &&mut SymbolPlan| {
+            h.file == s.file && h.uuid == s.uuid && h.symbol_at == s.symbol_at
+        };
         match hides.symbols.iter_mut().find(same) {
             Some(h) => {
                 let mut hidden = std::mem::take(&mut h.hidden);
@@ -224,6 +227,7 @@ pub(crate) fn edit(
         for (field, change) in moves.chain(hides) {
             by_file.entry(&s.file).or_default().push(FieldPlace {
                 symbol: s.uuid.clone(),
+                symbol_at: s.symbol_at,
                 field,
                 change,
             });

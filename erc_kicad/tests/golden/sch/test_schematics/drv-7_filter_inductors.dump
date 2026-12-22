@@ -1,0 +1,349 @@
+board drv-7_filter_inductors
+label / local BUCK_FB at 30.48,86.36 net /BUCK_FB
+label / local BUCK_FB at 99.06,90.17 net /BUCK_FB
+label / local BUCK_FB at 109.22,82.55 net /BUCK_FB
+label / local CANH at 109.22,40.64 net /CANH
+label / local CANH at 124.46,41.91 net /CANH
+label / local CANH_EXT at 124.46,49.53 net /CANH_EXT
+label / local CANH_EXT at 167.64,41.91 net /CANH_EXT
+label / local CANL at 109.22,43.18 net /CANL
+label / local CANL at 134.62,41.91 net /CANL
+label / local CANL_EXT at 134.62,49.53 net /CANL_EXT
+label / local CANL_EXT at 167.64,49.53 net /CANL_EXT
+label / local CAN_RX at 88.9,48.26 net /CAN_RX
+label / local CAN_TX at 88.9,45.72 net /CAN_TX
+label / local HUB_DM at 50.8,43.18 net /HUB_DM
+label / local HUB_DP at 50.8,40.64 net /HUB_DP
+label / local SW at 50.8,81.28 net /SW
+label / local SW at 66.04,82.55 net /SW
+label / local VIN_F at 30.48,81.28 net /VIN_F
+label / local VIN_F at 124.46,90.17 net /VIN_F
+label / local VPHY at 30.48,45.72 net /VPHY
+label / local VPHY at 66.04,49.53 net /VPHY
+label / power +3V3 at 30.48,40.64 net +3V3
+label / power +3V3 at 66.04,41.91 net +3V3
+label / power +3V3 at 66.04,90.17 net +3V3
+label / power +3V3 at 88.9,40.64 net +3V3
+label / power +3V3 at 99.06,82.55 net +3V3
+label / power +12V at 124.46,82.55 net +12V
+label / power +12V at 167.64,82.55 net +12V
+label / power GND at 30.48,43.18 net GND
+label / power GND at 30.48,83.82 net GND
+label / power GND at 88.9,43.18 net GND
+label / power GND at 109.22,90.17 net GND
+label / power GND at 167.64,90.17 net GND
+net +3V3 class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net +3V3 kind power
+net +12V class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net +12V kind power
+net /BUCK_FB class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /BUCK_FB kind named
+net /CANH class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /CANH kind named
+net /CANH_EXT class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /CANH_EXT kind named
+net /CANL class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /CANL kind named
+net /CANL_EXT class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /CANL_EXT kind named
+net /CAN_RX class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /CAN_RX kind named
+net /CAN_TX class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /CAN_TX kind named
+net /HUB_DM class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /HUB_DM kind named
+net /HUB_DP class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /HUB_DP kind named
+net /SW class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /SW kind named
+net /VIN_F class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /VIN_F kind named
+net /VPHY class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net /VPHY kind named
+net GND class = Default @ sch drv-7_filter_inductors.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Value = CAN @ sch drv-7_filter_inductors.kicad_sch
+part J1 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part J1 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part J1 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part J1 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000047 line 270 at 167.64,45.72 rot 0
+part J1 value = text CAN @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part J2 field Value = "+12V in" @ sch drv-7_filter_inductors.kicad_sch
+part J2 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part J2 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part J2 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part J2 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000087 line 365 at 167.64,86.36 rot 0
+part J2 value = qty 12 V @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part L1 field Value = 1u @ sch drv-7_filter_inductors.kicad_sch
+part L1 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part L1 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part L1 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part L1 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000015 line 203 at 66.04,45.72 rot 0
+part L1 value = text 1u @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part L2 field Value = 1u @ sch drv-7_filter_inductors.kicad_sch
+part L2 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part L2 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part L2 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part L2 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000037 line 250 at 124.46,45.72 rot 0
+part L2 value = text 1u @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part L3 field Value = 1u @ sch drv-7_filter_inductors.kicad_sch
+part L3 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part L3 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part L3 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part L3 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part L3 lib Device:L sheet / symbol Device:L
+part L3 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000042 line 260 at 134.62,45.72 rot 0
+part L3 value = text 1u @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part L4 field Value = 1u @ sch drv-7_filter_inductors.kicad_sch
+part L4 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part L4 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part L4 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part L4 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part L4 lib Device:L sheet / symbol Device:L
+part L4 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000053 line 281 at 124.46,86.36 rot 0
+part L4 value = text 1u @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part L5 field Value = 4u7 @ sch drv-7_filter_inductors.kicad_sch
+part L5 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part L5 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part L5 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part L5 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part L5 lib Device:L sheet / symbol Device:L
+part L5 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000069 line 317 at 66.04,86.36 rot 0
+part L5 value = text 4u7 @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part R1 field Value = 31k6 @ sch drv-7_filter_inductors.kicad_sch
+part R1 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part R1 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part R1 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part R1 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000075 line 333 at 99.06,86.36 rot 0
+part R1 value = text 31k6 @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch drv-7_filter_inductors.kicad_sch
+part R2 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part R2 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part R2 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part R2 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000081 line 349 at 109.22,86.36 rot 0
+part R2 value = text 10k @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part U1 field Value = Hub_Test @ sch drv-7_filter_inductors.kicad_sch
+part U1 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part U1 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part U1 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part U1 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part U1 lib Interface_USB:Hub_Test sheet / symbol Interface_USB:Hub_Test
+part U1 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000002 line 175 at 40.64,45.72 rot 0
+part U1 value = text Hub_Test @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part U2 field Value = CAN_Test @ sch drv-7_filter_inductors.kicad_sch
+part U2 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part U2 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part U2 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part U2 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part U2 lib Interface_CAN_LIN:CAN_Test sheet / symbol Interface_CAN_LIN:CAN_Test
+part U2 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000022 line 220 at 99.06,45.72 rot 0
+part U2 value = text CAN_Test @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+part U3 field Value = Buck_Test @ sch drv-7_filter_inductors.kicad_sch
+part U3 flag dnp = no @ sch drv-7_filter_inductors.kicad_sch
+part U3 flag exclude_from_sim = no @ sch drv-7_filter_inductors.kicad_sch
+part U3 flag in_bom = yes @ sch drv-7_filter_inductors.kicad_sch
+part U3 flag on_board = yes @ sch drv-7_filter_inductors.kicad_sch
+part U3 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U3 unit 1 sheet / uuid d7f11001-0000-4000-8000-000000000059 line 297 at 40.64,86.36 rot 0
+part U3 value = text Buck_Test @ sch drv-7_filter_inductors.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net /CANH_EXT
+pin J1 1 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /CANL_EXT
+pin J1 2 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +12V
+pin J2 1 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin L1 1 name "" unit 1 net +3V3
+pin L1 1 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin L1 2 name "" unit 1 net /VPHY
+pin L1 2 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin L2 1 name "" unit 1 net /CANH
+pin L2 1 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin L2 2 name "" unit 1 net /CANH_EXT
+pin L2 2 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin L3 1 name "" unit 1 net /CANL
+pin L3 1 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin L3 2 name "" unit 1 net /CANL_EXT
+pin L3 2 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin L4 1 name "" unit 1 net +12V
+pin L4 1 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin L4 2 name "" unit 1 net /VIN_F
+pin L4 2 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin L5 1 name "" unit 1 net /SW
+pin L5 1 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin L5 2 name "" unit 1 net +3V3
+pin L5 2 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin R1 2 name "" unit 1 net /BUCK_FB
+pin R1 2 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin R2 1 name "" unit 1 net /BUCK_FB
+pin R2 1 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch drv-7_filter_inductors.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch drv-7_filter_inductors.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch drv-7_filter_inductors.kicad_sch
+pin U1 3 name VPHY unit 1 net /VPHY
+pin U1 3 type = power_in @ sch drv-7_filter_inductors.kicad_sch
+pin U1 4 name DP unit 1 net /HUB_DP
+pin U1 4 type = bidirectional @ sch drv-7_filter_inductors.kicad_sch
+pin U1 5 name DM unit 1 net /HUB_DM
+pin U1 5 type = bidirectional @ sch drv-7_filter_inductors.kicad_sch
+pin U2 1 name VCC unit 1 net +3V3
+pin U2 1 type = power_in @ sch drv-7_filter_inductors.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch drv-7_filter_inductors.kicad_sch
+pin U2 3 name TXD unit 1 net /CAN_TX
+pin U2 3 type = input @ sch drv-7_filter_inductors.kicad_sch
+pin U2 4 name RXD unit 1 net /CAN_RX
+pin U2 4 type = output @ sch drv-7_filter_inductors.kicad_sch
+pin U2 5 name CANH unit 1 net /CANH
+pin U2 5 type = bidirectional @ sch drv-7_filter_inductors.kicad_sch
+pin U2 6 name CANL unit 1 net /CANL
+pin U2 6 type = bidirectional @ sch drv-7_filter_inductors.kicad_sch
+pin U3 1 name VIN unit 1 net /VIN_F
+pin U3 1 type = power_in @ sch drv-7_filter_inductors.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch drv-7_filter_inductors.kicad_sch
+pin U3 3 name FB unit 1 net /BUCK_FB
+pin U3 3 type = input @ sch drv-7_filter_inductors.kicad_sch
+pin U3 4 name SW unit 1 net /SW
+pin U3 4 type = output @ sch drv-7_filter_inductors.kicad_sch
+sheet / name "" file drv-7_filter_inductors.kicad_sch uuid /
+source file drv-7_filter_inductors.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Barrel_Jack description "DC barrel jack"
+symbol Connector:Barrel_Jack field Description "DC barrel jack"
+symbol Connector:Barrel_Jack field Reference J
+symbol Connector:Barrel_Jack field Value Barrel_Jack
+symbol Connector:Barrel_Jack hash 25eed80a12eee142
+symbol Connector:Barrel_Jack pin 1 unit 1 body 1 name VIN type passive style line
+symbol Connector:Barrel_Jack pin 2 unit 1 body 1 name GND type passive style line
+symbol Connector:Barrel_Jack units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D_Schottky description "Schottky diode"
+symbol Device:D_Schottky field Description "Schottky diode"
+symbol Device:D_Schottky field Reference D
+symbol Device:D_Schottky field Value D_Schottky
+symbol Device:D_Schottky hash 6464b201e05e61de
+symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Schottky units 1
+symbol Device:FerriteBead description "Ferrite bead"
+symbol Device:FerriteBead field Description "Ferrite bead"
+symbol Device:FerriteBead field Reference FB
+symbol Device:FerriteBead field Value FerriteBead
+symbol Device:FerriteBead hash 80acd11562c9b610
+symbol Device:FerriteBead pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_CAN_LIN:CAN_Test description "CAN transceiver, test symbol"
+symbol Interface_CAN_LIN:CAN_Test field Description "CAN transceiver, test symbol"
+symbol Interface_CAN_LIN:CAN_Test field Reference U
+symbol Interface_CAN_LIN:CAN_Test field Value CAN_Test
+symbol Interface_CAN_LIN:CAN_Test hash fd3f59eb90bff3d6
+symbol Interface_CAN_LIN:CAN_Test pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Interface_CAN_LIN:CAN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_CAN_LIN:CAN_Test pin 3 unit 1 body 1 name TXD type input style line
+symbol Interface_CAN_LIN:CAN_Test pin 4 unit 1 body 1 name RXD type output style line
+symbol Interface_CAN_LIN:CAN_Test pin 5 unit 1 body 1 name CANH type bidirectional style line
+symbol Interface_CAN_LIN:CAN_Test pin 6 unit 1 body 1 name CANL type bidirectional style line
+symbol Interface_CAN_LIN:CAN_Test units 1
+symbol Interface_USB:Hub_Test description "USB 2.0 hub, test symbol"
+symbol Interface_USB:Hub_Test field Description "USB 2.0 hub, test symbol"
+symbol Interface_USB:Hub_Test field Reference U
+symbol Interface_USB:Hub_Test field Value Hub_Test
+symbol Interface_USB:Hub_Test hash 3ad404c87dd1c8d3
+symbol Interface_USB:Hub_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Interface_USB:Hub_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_USB:Hub_Test pin 3 unit 1 body 1 name VPHY type power_in style line
+symbol Interface_USB:Hub_Test pin 4 unit 1 body 1 name DP type bidirectional style line
+symbol Interface_USB:Hub_Test pin 5 unit 1 body 1 name DM type bidirectional style line
+symbol Interface_USB:Hub_Test units 1
+symbol Regulator_Linear:LDO_Test description "LDO regulator, fixed output, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "LDO regulator, fixed output, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash af59baf5605af92c
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol Regulator_Switching:Buck_Test description "Buck converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Description "Buck converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Reference U
+symbol Regulator_Switching:Buck_Test field Value Buck_Test
+symbol Regulator_Switching:Buck_Test hash 3a7903bbcd7de234
+symbol Regulator_Switching:Buck_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_Test pin 3 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_Test pin 4 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

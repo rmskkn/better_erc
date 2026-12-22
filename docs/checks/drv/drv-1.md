@@ -64,6 +64,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:3a7d5fab833d8722
 ```
 
-DRV-1 also fires on the test schematics of other checks: `drv-20_on_resistance`.
+DRV-1 also fires on the test schematics of other checks: `drv-20_on_resistance`, `drv-21_gate_near_threshold`.
 
 <!-- berc:generated-end -->

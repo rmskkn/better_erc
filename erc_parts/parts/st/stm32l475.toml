@@ -1,0 +1,58 @@
+[docs]
+AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
+DS10969 = "STMicroelectronics STM32L475, DS10969 Rev 5, March 2019"
+
+[[part]]
+name = "STM32L475"
+match = ["STM32L475*"]
+
+[part.figures]
+frequency_in = { min = 4e6, max = 48e6, doc = "AN2867 table 6 p. 29" }
+low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "AN2867 table 5 p. 25, low to high drive" }
+
+[[part.pin]]
+names = [
+    "PA0", "PA1", "PA2", "PA6", "PA7", "PA8", "PA9", "PA10", "PA11", "PA12", "PA13", "PA14", "PA15",
+    "PB1", "PB2", "PB3", "PB4", "PB5", "PB6", "PB7", "PB8", "PB9", "PB10", "PB11", "PB12", "PB13",
+    "PB14", "PB15", "PC0", "PC1", "PC2", "PC3", "PC4", "PC5", "PC6", "PC7", "PC8", "PC9", "PC10",
+    "PC11", "PC12", "PD0", "PD1", "PD2", "PD3", "PD4", "PD5", "PD6", "PD7", "PD8", "PD9", "PD10",
+    "PD11", "PD12", "PD13", "PD14", "PD15", "PE0", "PE1", "PE2", "PE3", "PE4", "PE5", "PE6", "PE7",
+    "PE8", "PE9", "PE10", "PE11", "PE12", "PE13", "PE14", "PE15", "PH0", "PH1",
+]
+supply = "VDD"
+abs_max = { above_supply = 4.0 }
+sink_current = 8e-3
+current_max = 20e-3
+doc = "DS10969 table 20 p. 87, table 61 p. 135, table 21 p. 88, pinout table 16 p. 60 to 68"
+
+[[part.pin]]
+names = ["PA3", "PA4", "PA5", "PB0"]
+supply = "VDD"
+abs_max = { volts = 4.0 }
+sink_current = 8e-3
+current_max = 20e-3
+doc = "DS10969 table 20 p. 87, table 61 p. 135, table 21 p. 88, pinout table 16 p. 60 to 68"
+
+# Supplied through the switch of the backup domain
+[[part.pin]]
+names = ["PC13", "PC14", "PC15"]
+abs_max = { above_supply = 4.0 }
+sink_current = 3e-3
+current_max = 20e-3
+current_source = false
+doc = "DS10969 table 20 p. 87, table 21 p. 88, pinout table 16 p. 60 to 68, supply switch p. 68"
+
+[[part.pin]]
+names = ["BOOT0"]
+abs_max = { volts = 9.0 }
+doc = "DS10969 table 20 p. 87"
+
+[[part.pin]]
+names = ["PA13", "PA15", "PB4"]
+pull = { side = "up", doc = "DS10969 p. 68, on after reset" }
+doc = "DS10969 p. 68, on after reset"
+
+[[part.pin]]
+names = ["PA14"]
+pull = { side = "down", doc = "DS10969 p. 68, on after reset" }
+doc = "DS10969 p. 68, on after reset"

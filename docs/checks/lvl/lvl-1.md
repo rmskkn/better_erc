@@ -92,6 +92,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:a8a139da08e5d682
 ```
 
-LVL-1 also fires on the test schematics of other checks: `mux-8_tolerant_pins`.
+LVL-1 also fires on the test schematics of other checks: `mux-8_tolerant_pins`, `rf-8_dc_feeds`.
 
 <!-- berc:generated-end -->

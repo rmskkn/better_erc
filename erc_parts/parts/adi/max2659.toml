@@ -1,0 +1,21 @@
+[docs]
+19-0797 = "Maxim MAX2659, 19-0797 Rev 10, June 2021"
+
+[[part]]
+name = "MAX2659"
+match = ["MAX2659*"]
+
+[part.figures]
+vin = { min = 1.6, typ = 2.85, max = 3.6, doc = "19-0797 DC electrical characteristics p. 3" }
+vin_abs_max = { max = 4.2, doc = "19-0797 absolute maximum ratings p. 2" }
+
+[[part.pin]]
+names = ["RFIN"]
+abs_max = { volts = 1.0 }
+rf_dc = "must_block"
+doc = "19-0797 absolute maximum ratings p. 2, pin description p. 6"
+
+[[part.pin]]
+names = ["RFOUT"]
+rf_dc = "blocked"
+doc = "19-0797 pin description p. 6"

@@ -3,9 +3,11 @@
 //! fail the run; a waiver whose input hash no longer matches, or whose expiry has passed, is not applied and says
 //! why.
 
+use crate::catalogue::catalogue;
 use crate::finding::Finding;
 use crate::meta::Severity;
-use crate::report::Report;
+use crate::report::{Report, Status};
+use crate::short_id;
 use erc_model::Time;
 use serde::{Deserialize, Serialize};
 use std::fmt::Write as _;
@@ -62,8 +64,8 @@ pub struct FindingWaiver {
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct WaiverOutcome {
     pub waiver: Waiver,
-    /// What it did to the findings it matched; `None` when it matched none (the finding is fixed, or its
-    /// subjects changed)
+    /// What it did to the findings it matched; `None` when it matched none: the finding is fixed, its subjects
+    /// changed, or its check did not run
     pub status: Option<WaiverStatus>,
     /// The findings it matched
     pub findings: usize,
@@ -164,6 +166,24 @@ pub fn apply(report: &mut Report, waivers: &[Waiver], today: Time) {
         s.waived += 1;
     }
     report.waivers = outcomes;
+}
+
+/// Whether a run with the selectors `only` could show the finding of a waiver that matched none: its check ran, and
+/// no finding id (`#k3f`) left findings out. A check id the catalogue does not have never runs, so its waiver is
+/// always judged.
+pub(crate) fn judged(w: &Waiver, report: &Report, only: &[String]) -> bool {
+    let id = w
+        .fingerprint
+        .split_once(':')
+        .map_or(w.fingerprint.as_str(), |(id, _)| id);
+    if catalogue().entry(id).is_none() {
+        return true;
+    }
+    !only.iter().any(|o| short_id::is_query(o))
+        && report
+            .checks
+            .iter()
+            .any(|c| c.id == id && matches!(c.status, Status::Ran { .. }))
 }
 
 /// A day as `2026-11-25`

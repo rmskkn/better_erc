@@ -221,6 +221,8 @@ pub struct SymbolPlan {
     pub reference: String,
     /// The UUID of the placed symbol in its file
     pub uuid: String,
+    /// Where the symbol stands: with the UUID it names one symbol, also in a file that gives one UUID to several
+    pub symbol_at: Pt,
     /// Where its fields go; `None` when no place is better than where they are
     pub side: Option<Side>,
     /// Empty when the fields stay
@@ -314,6 +316,7 @@ pub fn plan_default_hides(cx: &Ctx, sheet: Option<&str>) -> Result<FieldPlan, St
                 file: scene.geometry.file.clone(),
                 reference: sym.reference.clone(),
                 uuid: sym.uuid.clone(),
+                symbol_at: sym.at,
                 side: Some(Side::InPlace),
                 moves: Vec::new(),
                 hidden,
@@ -701,6 +704,7 @@ fn new_plan(board: &Board, sym: &DrawnSymbol) -> SymbolPlan {
         file: board.scene.geometry.file.clone(),
         reference: sym.reference.clone(),
         uuid: sym.uuid.clone(),
+        symbol_at: sym.at,
         side: None,
         moves: Vec::new(),
         hidden: Vec::new(),

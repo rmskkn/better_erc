@@ -17,14 +17,19 @@ doc = "SBOS547C table 5.1 p. 4, table 5.5 p. 5"
 
 [[part.pin]]
 names = ["SDA"]
+supply = "VS"
 abs_max = { volts = 6.0 }
-doc = "SBOS547C table 5.1 p. 4"
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+doc = "SBOS547C table 5.1 p. 4, table 5.5 p. 5 and 6"
 
 [[part.pin]]
 names = ["SCL"]
 supply = "VS"
 abs_max = { above_supply = 0.3 }
-doc = "SBOS547C table 5.1 p. 4"
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+doc = "SBOS547C table 5.1 p. 4, table 5.5 p. 5 and 6"
 
 [part.i2c]
 address = 0x40

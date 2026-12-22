@@ -61,20 +61,12 @@ check = "ANA-4"
 subjects = ["net +12V", "part R7"]
 
 [[finding]]
-check = "BOM-10"
-subjects = ["part R1"]
-
-[[finding]]
-check = "BOM-10"
-subjects = ["part R3"]
-
-[[finding]]
-check = "BOM-10"
-subjects = ["part R6"]
-
-[[finding]]
 check = "BOM-14"
 subjects = ["board ana-15_shunt_range"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R1", "part R2", "part R3", "part R4", "part R6", "part R7"]
 
 [[finding]]
 check = "CONN-4"

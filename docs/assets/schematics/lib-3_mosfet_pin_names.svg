@@ -1,21 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="52.47mm" height="15.62mm" viewBox="3219 7219 5247 1562" stroke-linecap="round" stroke-linejoin="round" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="169">
+<svg xmlns="http://www.w3.org/2000/svg" width="82.59mm" height="15.62mm" viewBox="3219 7219 8259 1562" stroke-linecap="round" stroke-linejoin="round" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="169">
 <style>.a{fill:none;stroke:#966C00;stroke-width:15.24}.b{fill:#6E6E6E;text-anchor:middle}.c{fill:#1A1A1A;text-anchor:middle}.d{fill:#4A4A4A;text-anchor:middle}.e{fill:#1A1A1A}.f{fill:#1A1A1A;text-anchor:end}</style>
-<path class="a" d="M3746 8000h-127m381 254v127m0-635v-127m2746 381h-127m381 254v127m0-635v-127"/>
+<defs>
+<g id="a">
+<path class="a" d="M0 0h-127"/>
 <g transform="scale(1.15 1)">
-<text x="3203" y="7964" class="b">1</text>
+<text x="-55" y="-36" class="b">1</text>
+</g>
+</g>
+<g id="b">
+<path class="a" d="M0 0v127"/>
+<g transform="rotate(-90) scale(1.15 1)">
+<text x="-56" y="-36" class="b">2</text>
+</g>
+</g>
+</defs>
+<path class="a" d="M4000 7746v-127m2746 381h-127m381 254v127m0-635v-127m3000 127v-127m254 381h127"/>
+<use href="#a" x="3746" y="8000"/>
+<use href="#b" x="4000" y="8254"/>
+<use href="#a" x="9746" y="8000"/>
+<use href="#b" x="10000" y="8254"/>
+<g transform="scale(1.15 1)">
 <text x="3663" y="7964" class="c">Q1</text>
 <text x="3784" y="8164" class="d">NMOS</text>
 <text x="5910" y="8064" class="e">G</text>
 <text x="5811" y="7964" class="b">1</text>
 <text x="6272" y="7964" class="c">Q2</text>
 <text x="6598" y="8164" textLength="890" lengthAdjust="spacingAndGlyphs" class="d">NMOS_GSD</text>
+<text x="8972" y="7964" class="b">4</text>
+<text x="8881" y="7964" class="c">U1</text>
+<text x="9210" y="8164" textLength="896" lengthAdjust="spacingAndGlyphs" class="d">Photorelay</text>
 </g>
 <g transform="rotate(-90) scale(1.15 1)">
-<text x="-7233" y="3964" class="b">2</text>
 <text x="-6681" y="3964" class="b">3</text>
 <text x="-7133" y="7064" class="e">S</text>
 <text x="-7233" y="6964" class="b">2</text>
 <text x="-6780" y="7063" class="f">D</text>
 <text x="-6681" y="6964" class="b">3</text>
+<text x="-6681" y="9964" class="b">3</text>
 </g>
 </svg>

@@ -30,6 +30,11 @@ check = "BOM-14"
 subjects = ["board ana-13_adc_full_scale"]
 
 [[finding]]
+check = "BOM-16"
+subjects = ["part R1", "part R10", "part R2", "part R3", "part R4", "part R5", "part R6", "part R9"]
+confidence = "estimate"
+
+[[finding]]
 check = "DBG-3"
 subjects = ["part U1"]
 

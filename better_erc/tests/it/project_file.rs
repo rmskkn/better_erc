@@ -4,7 +4,7 @@
 use better_erc::checks::Ctx;
 use better_erc::checks::project_file::waiver::WaiverStatus;
 use better_erc::model::{BoardId, Provenance, Time};
-use better_erc::{CheckError, CheckOptions, Project};
+use better_erc::{CheckError, CheckOptions, Project, RunOptions};
 use std::path::{Path, PathBuf};
 
 fn scratch(name: &str) -> PathBuf {
@@ -224,5 +224,38 @@ fn a_wrong_file_is_an_error_naming_file_and_key() {
     assert!(
         msg.ends_with("/board.berc.toml: derating.resistor_p: a factor from 1 to 10, not 0"),
         "{msg}"
+    );
+}
+
+/// A waiver is called unmatched only by a run whose checks could have matched it
+#[test]
+fn a_waiver_is_judged_only_when_its_check_ran() {
+    let unknown = "[[waiver]]\nfingerprint = \"NOPE-1:net GONE\"\nwho = \"Jane Doe\"\n\
+                   date = 2026-11-01\nreason = \"no such check\"\n\n[intent]";
+    let file = FILE.replace("[intent]", unknown);
+    let p = Project::open(&design("waivers-only", &file)).unwrap();
+    let unmatched = |only: &str| -> Vec<String> {
+        let run = CheckOptions {
+            run: RunOptions {
+                only: vec![only.to_owned()],
+                ..RunOptions::default()
+            },
+            ..opts()
+        };
+        let report = p.check(&run).unwrap().report;
+        let notes = report.notes.iter().map(|n| n.message.as_str());
+        notes
+            .filter(|m| m.contains("matched no finding"))
+            .filter_map(|m| m.split(" (").next())
+            .map(str::to_owned)
+            .collect()
+    };
+    let nope = "waiver of NOPE-1:net GONE";
+    assert_eq!(unmatched("WIRE-1"), [nope]);
+    // A finding id leaves the other findings out of the report
+    assert_eq!(unmatched("#zzz"), [nope]);
+    assert_eq!(
+        unmatched("RAIL-1"),
+        ["waiver of RAIL-1:net GONE|part U9", nope]
     );
 }

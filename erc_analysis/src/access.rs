@@ -4,9 +4,12 @@
 
 use crate::class::PartClasses;
 use crate::graph::net_pins;
+use crate::package::Package;
 use crate::power::Power;
 use crate::value::Values;
-use erc_model::{NetId, PartClass, PartId, PinId, View};
+use erc_model::class::ConnectorKind;
+use erc_model::layout::{Footprint, Layout, Pt};
+use erc_model::{Board, NetId, PartClass, PartId, PinId, View};
 use std::collections::{BTreeMap, BTreeSet};
 
 /// A part whose pads a probe or a cable reaches: a test point or a connector. Fitted or not: a DNP header's
@@ -14,6 +17,82 @@ use std::collections::{BTreeMap, BTreeSet};
 pub fn is_access(classes: &PartClasses, part: PartId) -> bool {
     let c = classes.get(part);
     c == PartClass::TestPoint || c.is_connector()
+}
+
+/// The narrowest connector pad pitch a probe or a soldered wire still goes to by default, mm: 1.27 mm headers
+/// count, 1.0 mm and finer do not
+pub const CONNECTOR_PITCH_MM_MIN: f64 = 1.27;
+
+/// Why neither a probe nor a soldered wire goes to a connector's pads
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum OutOfReach {
+    /// Shielded, or fine pitch by nature
+    Kind(ConnectorKind),
+    /// Its pads are this far apart, mm: less than the minimum
+    Pitch(f64),
+}
+
+/// Why no probe goes to a part of `class` with its pads `pitch_mm` apart: a connector kind that is shielded or fine
+/// pitch by nature, or a connector with a pitch below `pitch_mm_min`. A connector of unknown pitch is in reach, and so
+/// is any other part.
+pub fn out_of_reach(
+    class: PartClass,
+    pitch_mm: Option<f64>,
+    pitch_mm_min: f64,
+) -> Option<OutOfReach> {
+    use ConnectorKind as K;
+    let PartClass::Connector { kind } = class else {
+        return None;
+    };
+    match kind {
+        Some(
+            k @ (K::UsbA
+            | K::UsbB
+            | K::UsbMicro
+            | K::UsbC
+            | K::Hdmi
+            | K::MicroHdmi
+            | K::Rj45
+            | K::Card
+            | K::Fpc
+            | K::Coax),
+        ) => Some(OutOfReach::Kind(k)),
+        Some(K::Barrel | K::TerminalBlock | K::Header) | None => pitch_mm
+            .filter(|p| *p < pitch_mm_min)
+            .map(OutOfReach::Pitch),
+    }
+}
+
+/// A footprint's pad pitch, mm: the nearest two of its numbered pads, centre to centre, rounded to the µm; none with
+/// fewer than two
+pub fn pad_pitch_mm(layout: &Layout, footprint: &Footprint) -> Option<f64> {
+    let at: Vec<Pt> = footprint
+        .pads
+        .iter()
+        .map(|p| layout.pad(*p))
+        .filter(|p| !p.number.is_empty() && p.kind != "np_thru_hole")
+        .map(|p| p.at)
+        .collect();
+    let mut nearest: Option<f64> = None;
+    for (i, a) in at.iter().enumerate() {
+        for b in &at[i + 1..] {
+            let d = ((a.x - b.x) as f64).hypot((a.y - b.y) as f64);
+            if d > 0.0 && nearest.is_none_or(|n| d < n) {
+                nearest = Some(d);
+            }
+        }
+    }
+    nearest.map(|d| (d / 1e3).round() / 1e3)
+}
+
+/// A part's pad pitch, mm: from its footprint on the board when the board file was read, else from the footprint's
+/// name
+pub fn part_pitch_mm(board: &Board, part: PartId) -> Option<f64> {
+    let placed = board.layout.as_ref().and_then(|l| {
+        let f = l.footprints.iter().find(|f| f.part == Some(part))?;
+        pad_pitch_mm(l, f)
+    });
+    placed.or_else(|| Package::of(board, part)?.pitch_mm())
 }
 
 /// The test point and connector pins on a net
@@ -143,4 +222,34 @@ pub fn zero_ohm_groups(
     nets.into_iter()
         .map(|n| (n, root(&mut parent, n)))
         .collect()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn connectors_out_of_reach() {
+        let judge = |kind, pitch_mm| {
+            out_of_reach(
+                PartClass::Connector { kind },
+                pitch_mm,
+                CONNECTOR_PITCH_MM_MIN,
+            )
+        };
+        let header = Some(ConnectorKind::Header);
+        assert_eq!(judge(header, Some(2.54)), None);
+        assert_eq!(judge(header, Some(1.27)), None, "the minimum itself counts");
+        assert_eq!(judge(header, Some(0.5)), Some(OutOfReach::Pitch(0.5)));
+        assert_eq!(judge(None, Some(0.4)), Some(OutOfReach::Pitch(0.4)));
+        assert_eq!(judge(None, None), None, "nothing tells");
+        assert_eq!(
+            judge(Some(ConnectorKind::UsbC), Some(2.0)),
+            Some(OutOfReach::Kind(ConnectorKind::UsbC))
+        );
+        assert_eq!(
+            out_of_reach(PartClass::TestPoint, Some(0.5), CONNECTOR_PITCH_MM_MIN),
+            None
+        );
+    }
 }

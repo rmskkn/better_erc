@@ -50,4 +50,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a pull resistor on each select input to the channel that is safe without firmware; if the driver holds a level in reset, state it in its `default_gpio_state` property
 ```
 
+IO-2 also fires on the test schematics of other checks: `dbg-6_unmeasured_rails`.
+
 <!-- berc:generated-end -->

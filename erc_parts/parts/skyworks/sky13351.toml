@@ -1,0 +1,11 @@
+[docs]
+201132I = "Skyworks SKY13351-378LF, 201132I, September 2017"
+
+[[part]]
+name = "SKY13351-378LF"
+match = ["SKY13351*"]
+
+[[part.pin]]
+names = ["INPUT", "OUTPUT1", "OUTPUT2"]
+rf_dc = "must_block"
+doc = "201132I table 1 p. 2"

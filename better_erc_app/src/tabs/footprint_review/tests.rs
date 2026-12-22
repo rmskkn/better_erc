@@ -1878,6 +1878,28 @@ fn ruler_snaps_to_the_drawing() {
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
+/// The most frames a test steps for a state to come: more than any needs, so one that never comes fails
+const FRAMES_MAX: usize = 8;
+
+/// Frames until the library search has answered and the tab has taken the answer in. The search is on a thread of
+/// its own: while it is out, its reply is waited for and put back for the next frame to take in
+fn settle_search(h: &mut Harness<'_, FootprintReview>) {
+    for _ in 0..FRAMES_MAX {
+        let rt = &mut h.state_mut().rt;
+        if rt.search_result.is_some() {
+            return;
+        }
+        if let Some(replies) = rt.searching.take() {
+            let reply = replies.recv().expect("the search answers");
+            let (tx, rx) = std::sync::mpsc::channel();
+            tx.send(reply).unwrap();
+            rt.searching = Some(rx);
+        }
+        h.step();
+    }
+    panic!("the library search is never taken in");
+}
+
 /// A part without a Datasheet field: the library search runs for its part number and the first datasheet it finds
 /// opens by itself, shown in the found panel as the one open
 #[test]
@@ -1920,16 +1942,7 @@ fn library_search_opens_the_first_hit() {
     h.get_by_label("Rev:Sot").click();
     h.step();
     assert_eq!(h.state().rt.query, "TEST-PART");
-    // Until the search has answered and the tab has taken the answer: the search thread may answer within a frame
-    // or after it, so wait on its reply when it is still out. Single frames: the datasheet it opens is read on a
-    // thread whose replies each ask for a frame, so a run would count them
-    while let Some(rx) = h.state_mut().rt.searching.take() {
-        let reply = rx.recv().expect("the search answers");
-        let (tx, rx) = std::sync::mpsc::channel();
-        tx.send(reply).unwrap();
-        h.state_mut().rt.searching = Some(rx);
-        h.step();
-    }
+    settle_search(&mut h);
     if let Some(p) = h.state_mut().rt.pdf.as_mut() {
         p.wait_idle(&ctx);
     }
@@ -2209,25 +2222,15 @@ fn the_review_records_where_it_was_made() {
     std::fs::remove_dir_all(&dir).unwrap();
 }
 
-/// The lookup and fetch still out answered and taken in. Their threads answer at any point of a run, and each
-/// answer taken in asks for a frame more, so a run may pass its step limit: it goes on, with each reply waited
-/// for, until one settles with nothing out
+/// Frames until the MPN lookup and fetch have answered and nothing more is asked: the frame that has the click or
+/// the library just opened, then the ones that ask and take the answers in ([`Runtime::sync_pdf`])
 fn settle_mpn_docs(h: &mut Harness<'_, FootprintReview>) {
-    // A lookup, a fetch and the lookup after it, with room to spare
-    for _ in 0..16 {
-        let settled = h.try_run().is_ok();
-        let d = &mut h.state_mut().rt.mpn_docs;
-        if let Some((asked, rx)) = d.asking.take() {
-            let reply = rx.recv().expect("the lookup answers");
-            let (tx, rx) = std::sync::mpsc::channel();
-            tx.send(reply).unwrap();
-            d.asking = Some((asked, rx));
-        } else if let Some((m, rx)) = d.fetching.take() {
-            let reply = rx.recv().expect("the fetch answers");
-            let (tx, rx) = std::sync::mpsc::channel();
-            tx.send(reply).unwrap();
-            d.fetching = Some((m, rx));
-        } else if settled {
+    h.step();
+    for _ in 0..FRAMES_MAX {
+        h.step();
+        let docs = &h.state().rt.mpn_docs;
+        if docs.asking.is_none() && docs.fetching.is_none() {
+            h.run();
             return;
         }
     }

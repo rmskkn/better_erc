@@ -1,0 +1,137 @@
+# What better_erc finds on rf-3_dc_blocks.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C2", "part C3", "part C4", "part C5", "part C6", "part C7", "part C9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rf-3_dc_blocks"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U5.5"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /FEED_H", "net /FEED_L", "part C6", "part U6"]
+
+[[finding]]
+check = "HS-4"
+subjects = ["net /FEED_N", "net /FEED_P", "part AE8", "part C9", "part J5", "part U8"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /FEED_E", "pin AE2.1"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /FEED_H", "pin AE4.1"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /FEED_K", "pin AE5.1"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /FEED_L", "pin AE6.1", "pin U6.11"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /PORT_G", "pin U3.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /PORT_H", "pin U4.2"]
+
+[[finding]]
+check = "NAME-2"
+subjects = ["net /FEED_H", "net /FEED_L"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE3"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE4"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE5"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE6"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE7"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE8"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part J4"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part J5"]
+
+[[finding]]
+check = "RF-3"
+subjects = ["pin U1.1"]
+
+[[finding]]
+check = "RF-3"
+subjects = ["pin U1.5"]
+
+[[finding]]
+check = "RF-3"
+subjects = ["pin U3.7"]
+
+[[finding]]
+check = "RF-3"
+subjects = ["pin U5.3"]
+
+[[finding]]
+check = "RF-3"
+subjects = ["pin U7.5"]
+
+[[finding]]
+check = "RF-4"
+subjects = ["part AE3"]
+
+[[finding]]
+check = "RF-4"
+subjects = ["part AE4"]
+
+[[finding]]
+check = "RF-4"
+subjects = ["part AE8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

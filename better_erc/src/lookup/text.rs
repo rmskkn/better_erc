@@ -1,7 +1,9 @@
 //! The reports as a terminal shows them: aligned columns, the tree drawn with box lines, colour on request.
 
 use super::art;
-use super::{Branch, Divider, FarNet, FindingLine, NetPower, NetReport, PartReport, PinEnd};
+use super::{
+    Branch, Divider, FarNet, FindingLine, NetPower, NetReport, PartReport, PartsReport, PinEnd,
+};
 use anstyle::{AnsiColor, Style};
 use std::fmt::Write as _;
 
@@ -344,6 +346,43 @@ fn findings(out: &mut String, findings: Option<&[FindingLine]>, colour: bool) {
         })
         .collect();
     table(out, "  ", &rows, colour);
+}
+
+impl PartsReport {
+    /// The lists as text, coloured when `colour`: each design with one line per part
+    pub fn render(&self, colour: bool) -> String {
+        let mut out = String::new();
+        for (i, d) in self.designs.iter().enumerate() {
+            if i > 0 {
+                out.push('\n');
+            }
+            let path = paint(colour, BOLD, &d.path.display().to_string());
+            if let Some(e) = &d.error {
+                let _ = writeln!(out, "{path}  {}: {e}", paint(colour, WARN, "not read"));
+                continue;
+            }
+            let _ = writeln!(out, "{path} ({} parts)", d.parts.len());
+            let rows: Vec<Vec<Cell>> = d.parts.iter().map(part_row).collect();
+            table(&mut out, "  ", &rows, colour);
+        }
+        out
+    }
+}
+
+/// A part of a list: reference, value, class, symbol, MPNs, footprint, pin count and `DNP`
+fn part_row(p: &PartReport) -> Vec<Cell> {
+    let dnp = if p.dnp { "DNP" } else { "" };
+    let mpns: Vec<&str> = p.mpns.iter().map(|(_, mpn)| mpn.as_str()).collect();
+    vec![
+        Cell(p.reference.clone(), BOLD),
+        plain(p.value.clone()),
+        plain(p.class.clone()),
+        plain(p.symbol.clone()),
+        plain(mpns.join(", ")),
+        plain(p.footprint.clone().unwrap_or_default()),
+        plain(format!("{} pins", p.pins.len())),
+        Cell(dnp.to_owned(), WARN),
+    ]
 }
 
 impl PartReport {

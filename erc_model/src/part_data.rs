@@ -3,7 +3,7 @@
 //!
 //! Every number names the document it was read from. A figure the datasheet does not state is absent, never a guess.
 
-use crate::{PartId, PinId};
+use crate::{PartClass, PartId, PinId};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 
@@ -162,6 +162,20 @@ pub struct LvdsInput {
     pub termination: Option<Figure>,
 }
 
+/// What the datasheet says of DC at an RF pin
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum RfDc {
+    /// The part has the series capacitor inside: the pin takes a DC voltage, up to its `abs_max`
+    Blocked,
+    /// The pin needs a series capacitor on the board
+    MustBlock,
+    /// The pin needs a series capacitor on the board, or a line at 0 V
+    BlockOrZero,
+    /// The part takes its supply through the pin, over a choke, and the signal goes on through a series capacitor
+    Supplied,
+}
+
 /// The datasheet facts of some pins of a part
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -232,6 +246,9 @@ pub struct PinData {
     /// The pin is one line of an LVDS receiver's input
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub lvds_input: Option<LvdsInput>,
+    /// What the datasheet says of DC at an RF pin
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub rf_dc: Option<RfDc>,
     /// Document, table and page of everything above that names none
     pub doc: String,
 }
@@ -434,10 +451,35 @@ pub struct GateDriver {
     pub doc: String,
 }
 
+/// The lead of the battery that a fuel gauge measures the current in
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum SenseLeg {
+    /// The positive lead, between the battery and the load
+    HighSide,
+    /// The return, between the battery's negative terminal and the ground of the board
+    LowSide,
+}
+
+/// How a battery fuel gauge measures the current through an external sense resistor
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct FuelGauge {
+    /// The sense input at the battery's end of the resistor (SRP), by name
+    pub battery_pin: String,
+    /// The sense input at the other end (SRN), by name
+    pub load_pin: String,
+    pub leg: SenseLeg,
+    pub doc: String,
+}
+
 /// One entry of the part database, as matched to a part
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct PartData {
+    /// What kind of part the datasheet describes, for a symbol that does not tell
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub class: Option<PartClass>,
     /// Figures by key; `erc_parts::db::FIGURES` lists the keys with their units
     #[serde(default)]
     pub figures: BTreeMap<String, Figure>,
@@ -449,6 +491,8 @@ pub struct PartData {
     pub i2c: Option<I2cData>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub gate_driver: Option<GateDriver>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub fuel_gauge: Option<FuelGauge>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub card_detect: Option<CardDetect>,
     #[serde(default, skip_serializing_if = "Option::is_none")]

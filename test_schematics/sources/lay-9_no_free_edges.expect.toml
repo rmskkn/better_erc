@@ -1,0 +1,50 @@
+# What better_erc finds on lay-9_no_free_edges.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-9_no_free_edges"]
+
+[[finding]]
+check = "LAY-9"
+subjects = ["board lay-9_no_free_edges"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part R1", "part R2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part R1", "part R2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.1", "pin J1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R1", "pin R1.1", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part R2", "pin R2.1", "pin R2.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3", "pin U1.4", "pin U1.5", "pin U1.6", "pin U1.7", "pin U1.8"]
+also = ["TEST-1"]

@@ -289,27 +289,23 @@ pub fn read(root: &Sexp, lines: &Lines, notes: &mut Notes) -> SchFile {
         }
     }
     let format = f.version.as_deref().and_then(|v| v.parse::<u32>().ok());
-    if format.is_none_or(|v| v < 20250318) {
+    if format.is_none_or(|v| v < TILDE_IS_TEXT) {
         tilde_is_empty(&mut f);
     }
     f
 }
 
-/// Before format 20250318 (KiCad 10) a field value, pin name or pin number of `~` means empty; since then `~`
-/// is the text itself
+/// The file format (KiCad 10) from which `~` is the text itself
+const TILDE_IS_TEXT: u32 = 20250318;
+
+/// Before format [`TILDE_IS_TEXT`] a field value, pin name or pin number of `~` means empty
 fn tilde_is_empty(f: &mut SchFile) {
     let clear = |s: &mut String| {
         if s == "~" {
             s.clear();
         }
     };
-    for l in f.lib_symbols.values_mut() {
-        l.fields.iter_mut().for_each(|(_, v)| clear(v));
-        for p in &mut l.pins {
-            clear(&mut p.name);
-            clear(&mut p.number);
-        }
-    }
+    f.lib_symbols.values_mut().for_each(symbol_tilde_is_empty);
     for s in &mut f.symbols {
         s.properties.iter_mut().for_each(|(_, v)| clear(v));
         for i in &mut s.instances {
@@ -318,6 +314,29 @@ fn tilde_is_empty(f: &mut SchFile) {
             }
         }
     }
+}
+
+/// [`tilde_is_empty`] for one library symbol
+fn symbol_tilde_is_empty(l: &mut LibSymbol) {
+    let texts = l
+        .pins
+        .iter_mut()
+        .flat_map(|p| [&mut p.name, &mut p.number])
+        .chain(l.fields.iter_mut().map(|(_, v)| v));
+    for s in texts {
+        if s == "~" {
+            s.clear();
+        }
+    }
+}
+
+/// A symbol of a library file of format `version`, read as a schematic's embedded copy is
+pub(crate) fn library_symbol(s: &Sexp, version: Option<u32>, notes: &mut Notes) -> LibSymbol {
+    let mut l = lib_symbol(s, notes);
+    if version.is_none_or(|v| v < TILDE_IS_TEXT) {
+        symbol_tilde_is_empty(&mut l);
+    }
+    l
 }
 
 /// `NAME_U_B` of a library sub-symbol: unit and body style

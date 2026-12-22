@@ -12,10 +12,12 @@ build = "build.rs"
 [features]
 default = ["import"]
 # `project`: open a design from a path through the importer registry, the entry `berc check` and the MCP server use
-import = ["dep:erc_import", "erc_model/fs"]
+import = ["dep:erc_import", "dep:erc_kicad", "dep:erc_step", "erc_model/fs"]
 
 [dependencies]
 erc_import = { path = "../erc_import", optional = true }
+erc_kicad = { path = "../erc_kicad", optional = true }
+erc_step = { path = "../erc_step", optional = true }
 anstyle = "1"
 erc_analysis = { path = "../erc_analysis" }
 draw_check = { path = "../draw_check" }

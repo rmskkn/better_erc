@@ -321,12 +321,12 @@ impl FootprintReview {
         }
     }
 
-    /// Takes in the lookup's and the fetch's answers, and asks about the symbol's MPNs not known yet
-    pub(super) fn poll_mpn_docs(&mut self, ctx: &egui::Context) {
-        let wake = self.threads_wake();
+    /// Takes in the lookup's and the fetch's answers (tests: waits for them)
+    fn take_mpn_replies(&mut self, ctx: &egui::Context) {
+        let wakes = self.threads_wake();
         let d = &mut self.rt.mpn_docs;
         if let Some((asked, rx)) = &d.asking
-            && let Ok(r) = rx.try_recv()
+            && let Some(r) = reply_of(rx, !wakes)
         {
             for m in asked {
                 let docs = match &r {
@@ -336,21 +336,26 @@ impl FootprintReview {
                 d.known.insert(m.clone(), docs);
             }
             d.asking = None;
-            if !wake {
+            if !wakes {
                 ctx.request_repaint();
             }
         }
         if let Some((m, rx)) = &d.fetching
-            && let Ok(r) = rx.try_recv()
+            && let Some(r) = reply_of(rx, !wakes)
         {
             // Asked again: the library may have it now
             d.known.remove(m);
             d.fetched = Some((m.clone(), r));
             d.fetching = None;
-            if !wake {
+            if !wakes {
                 ctx.request_repaint();
             }
         }
+    }
+
+    /// Takes in the lookup's and the fetch's answers, and asks about the symbol's MPNs not known yet
+    pub(super) fn poll_mpn_docs(&mut self, ctx: &egui::Context) {
+        self.take_mpn_replies(ctx);
         if self.rt.mpn_docs.asking.is_some() {
             return;
         }
@@ -366,7 +371,8 @@ impl FootprintReview {
             return;
         };
         let (tx, rx) = std::sync::mpsc::channel();
-        let wake = wake.then(|| ctx.clone());
+        let wakes = self.threads_wake();
+        let wake = wakes.then(|| ctx.clone());
         let asked = want.clone();
         std::thread::spawn(move || {
             let _ = tx.send(lookup(&asked));
@@ -375,6 +381,9 @@ impl FootprintReview {
             }
         });
         self.rt.mpn_docs.asking = Some((want, rx));
+        if !wakes {
+            self.take_mpn_replies(ctx);
+        }
     }
 
     /// Runs the library's fetch for `mpn` on a worker thread
@@ -383,7 +392,12 @@ impl FootprintReview {
             return;
         };
         let (tx, rx) = std::sync::mpsc::channel();
-        let wake = self.threads_wake().then(|| ctx.clone());
+        let wakes = self.threads_wake();
+        if !wakes {
+            // The next frame takes the answer in
+            ctx.request_repaint();
+        }
+        let wake = wakes.then(|| ctx.clone());
         let m = mpn.to_string();
         std::thread::spawn(move || {
             let _ = tx.send(fetch(&m));

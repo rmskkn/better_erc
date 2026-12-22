@@ -1,0 +1,49 @@
+[docs]
+AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
+AN4879 = "STMicroelectronics Introduction to USB hardware and PCB guidelines using STM32 MCUs, AN4879 Rev. 6, April 2023"
+DS9866 = "STMicroelectronics STM32F303x6/x8, DS9866 Rev 8, July 2018"
+
+[[part]]
+name = "STM32F303x6/x8"
+match = ["STM32F303?[68]*"]
+
+[part.figures]
+low_speed_gm_crit = { min = 1.0e-6, max = 5.0e-6, doc = "AN2867 table 5 p. 25, low to high drive" }
+usb_pull_up = { typ = 1500.0, doc = "AN4879 table 3 p. 4, to 3.0 V to 3.6 V" }
+usb_series_resistor = { typ = 0.0, doc = "AN4879 section 4 p. 19, matching impedance embedded" }
+
+[[part.pin]]
+names = [
+    "PA8", "PA9", "PA10", "PA11", "PA12", "PA13", "PA14", "PA15", "PB3", "PB4", "PB5", "PB6", "PB7",
+    "PB8", "PB9", "PC6", "PC7", "PC8", "PC9", "PC10", "PC11", "PC12", "PD2", "PF0", "PF1",
+]
+supply = "VDD"
+abs_max = { above_supply = 4.0 }
+sink_current = 8e-3
+current_max = 25e-3
+doc = "DS9866 table 16 p. 49, table 52 p. 80, table 17 p. 50, pinout table 13 p. 35 to 40"
+
+[[part.pin]]
+names = [
+    "PA0", "PA1", "PA2", "PA3", "PA4", "PA5", "PA6", "PA7", "PB0", "PB1", "PB2", "PB10", "PB11",
+    "PB12", "PB13", "PB14", "PB15", "PC0", "PC1", "PC2", "PC3", "PC4", "PC5",
+]
+supply = "VDD"
+abs_max = { volts = 4.0 }
+sink_current = 8e-3
+current_max = 25e-3
+doc = "DS9866 table 16 p. 49, table 52 p. 80, table 17 p. 50, pinout table 13 p. 35 to 40"
+
+# Supplied through the switch of the backup domain
+[[part.pin]]
+names = ["PC13", "PC14", "PC15"]
+abs_max = { volts = 4.0 }
+sink_current = 3e-3
+current_max = 25e-3
+current_source = false
+doc = "DS9866 table 16 p. 49, table 17 p. 50, pinout table 13 p. 35 to 40, supply switch p. 40"
+
+[[part.pin]]
+names = ["BOOT0"]
+abs_max = { volts = 9.0 }
+doc = "DS9866 table 16 p. 49"

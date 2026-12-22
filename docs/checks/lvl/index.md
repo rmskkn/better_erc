@@ -24,7 +24,7 @@ References used throughout:
 |---|---|---|
 | [`LVL-1` Pull-up, divider or other circuitry to a different voltage level (needs IO bank voltage; easy for single supply parts)](lvl-1.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`LVL-2` 1V8 output to 3V3 input and similar: compare thresholds](lvl-2.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`LVL-3` I2C thresholds may allow skipping a translator, e.g. 1V8 into a 3V3 device with Vth 1.4 V](lvl-3.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`LVL-3` I2C thresholds may allow skipping a translator, e.g. 1V8 into a 3V3 device with Vth 1.4 V](lvl-3.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LVL-4` I2C discrete translator pull-up to the wrong voltage](lvl-4.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`LVL-5` Bidirectional level shifter used for unidirectional signals (e.g. USART + boot mode)](lvl-5.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LVL-6` A better suited bank exists for the net voltage or target bank voltage](lvl-6.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |

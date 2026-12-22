@@ -1,0 +1,12 @@
+[docs]
+SLUSBZ5B = "Texas Instruments bq34z100-G1, SLUSBZ5B, July 2016"
+
+[[part]]
+name = "BQ34Z100-G1"
+match = ["BQ34Z100*"]
+
+[part.fuel_gauge]
+battery_pin = "SRP"
+load_pin = "SRN"
+leg = "low_side"
+doc = "SLUSBZ5B section 5 p. 3, low side section 7.1 p. 10"

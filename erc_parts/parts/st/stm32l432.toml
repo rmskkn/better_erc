@@ -1,0 +1,49 @@
+[docs]
+AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
+DS11451 = "STMicroelectronics STM32L432, DS11451 Rev 4, May 2018"
+
+[[part]]
+name = "STM32L432"
+match = ["STM32L432*"]
+
+[part.figures]
+frequency_in = { min = 4e6, max = 48e6, doc = "AN2867 table 6 p. 29" }
+low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "AN2867 table 5 p. 25, low to high drive" }
+
+[[part.pin]]
+names = [
+    "PA0", "PA1", "PA2", "PA6", "PA7", "PA8", "PA9", "PA10", "PA11", "PA12", "PA13", "PA14", "PA15",
+    "PB0", "PB1", "PB3", "PB4", "PB5", "PB6", "PB7", "PH3",
+]
+supply = "VDD"
+abs_max = { above_supply = 4.0 }
+sink_current = 8e-3
+current_max = 20e-3
+doc = "DS11451 table 18 p. 65, table 58 p. 109, table 19 p. 66, pinout table 14 p. 52 to 54"
+
+[[part.pin]]
+names = ["PA3", "PA4", "PA5"]
+supply = "VDD"
+abs_max = { volts = 4.0 }
+sink_current = 8e-3
+current_max = 20e-3
+doc = "DS11451 table 18 p. 65, table 58 p. 109, table 19 p. 66, pinout table 14 p. 52 to 54"
+
+# Supplied through the switch of the backup domain
+[[part.pin]]
+names = ["PC14", "PC15"]
+abs_max = { above_supply = 4.0 }
+sink_current = 3e-3
+current_max = 20e-3
+current_source = false
+doc = "DS11451 table 18 p. 65, table 19 p. 66, pinout table 14 p. 52 to 54, supply switch p. 54"
+
+[[part.pin]]
+names = ["PA13", "PA15", "PB4"]
+pull = { side = "up", doc = "DS11451 p. 54, on after reset" }
+doc = "DS11451 p. 54, on after reset"
+
+[[part.pin]]
+names = ["PA14"]
+pull = { side = "down", doc = "DS11451 p. 54, on after reset" }
+doc = "DS11451 p. 54, on after reset"

@@ -18,13 +18,21 @@
 
 **Example.** `5k` written for 5.1 kΩ (5.00 kΩ is in no E series, E96 has 4.99 kΩ), `10K` vs `10k` mixed, `2.2 K` with a space.
 
-**How to check.** Resistor, capacitor and inductor values are read in the unit their part class gives (`erc_analysis::value::Values`, `erc_checks/src/bom/bom_10.rs`), on the parts the variant fits: a value that does not read is reported, and so is odd notation (more than one space before the multiplier, a small `r`, an `R` after a multiplier, a decimal comma, the unit as a separate word, text after the value that is no tolerance, rating or dielectric). A value in no E series up to E192 is reported with the nearest E24 and E96 values. Values of other classes (a crystal's frequency, a fuse's current) are read but not held to a series.
+**How to check.** Resistor, capacitor and inductor values are read in the unit their part class gives (`erc_analysis::value::Values`, `erc_checks/src/bom/bom_10.rs`), on the parts the variant fits: a value that does not read is reported, and so is odd notation (more than one space before the multiplier, a small `r`, an `R` after a multiplier, a decimal comma, the unit as a separate word, text after the value that is no tolerance, rating or dielectric). A value in no E series up to E192 is reported with the nearest E24 and E96 values. A resistor below `max_shunt` (1 Ω) is a current shunt and is sold in round values such as 5 mΩ, so it is held to no series. Values of other classes (a crystal's frequency, a fuse's current) are read but not held to a series.
 
 **Fix.** One notation across the project (`4k7`, `100n`); values from the series the parts come from.
 
 **References.** E series (E24, E96 values); FEATURES.md (`BOM-10`, `IMP-6`).
 
 <!-- berc:generated (written by `just book`) -->
+
+## Settings
+
+Set them in the project file under `[checks."BOM-10"]`, or for one run with `--set BOM-10.NAME=VALUE`.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `BOM-10.max_shunt` | 1 ohm | a resistor below this value is a current shunt, sold in round values (5 mΩ) too: it is held to no E-series |
 
 ## Test schematics
 
@@ -85,6 +93,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one notation across the project (`4k7`, `100n`, `2R2`), values from the E-series the parts come from
 ```
 
-BOM-10 also fires on the test schematics of other checks: `ana-15_shunt_range`, `ana-16_gain_resistor_range`, `draw-23_dnp_text`, `gnd-5_parts_across_barrier`, `hs-9_choke_on_lanes`, `pin-13_series_diode`, `pin-16_sagging_inputs`, `rail-11_feedback_sense_point`, `rail-26_slow_rectifiers`, `ser-14_can_split_termination`.
+BOM-10 also fires on the test schematics of other checks: `ana-16_gain_resistor_range`, `draw-23_dnp_text`, `gnd-2_isolated_converters`, `gnd-5_parts_across_barrier`, `hs-9_choke_on_lanes`, `pin-13_series_diode`, `pin-16_sagging_inputs`, `rail-26_slow_rectifiers`, `ser-14_can_split_termination`.
 
 <!-- berc:generated-end -->

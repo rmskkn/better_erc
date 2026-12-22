@@ -4,6 +4,7 @@ AOZ1375DI = "Alpha & Omega Semiconductor AOZ1375DI, Rev. 2.1, February 2025"
 [[part]]
 name = "AOZ1375DI"
 match = ["AOZ1375DI*"]
+class = "load switch"
 
 [part.figures]
 vin = { min = 3.4, max = 23.0, doc = "AOZ1375DI p. 3" }
@@ -40,6 +41,7 @@ doc = "AOZ1375DI p. 3"
 pins = ["SS"]
 kind = "capacitor"
 to = "ground"
+value = { max = 1.5e-9, doc = "AOZ1375DI p. 13" }
 doc = "AOZ1375DI p. 2"
 
 [[part.required]]

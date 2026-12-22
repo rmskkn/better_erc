@@ -99,6 +99,67 @@ The analyses have test schematics of their own in `test_schematics/analyses` (`p
 
 `just check` runs `berc check` on all test schematics against the committed baseline, since they have findings on purpose. `just netlists` exports the pictures that the check pages show.
 
+## Comparing two versions on real designs
+
+A change to a check or an analysis can alter findings on designs that no test schematic resembles. `berc checks compare` runs two berc versions on the same designs and lists the findings that are gone and those that were added. Keep a copy of the binary from before the change, then name it with `--against`:
+
+```console
+$ berc checks compare --against ~/old/berc hw/sensor hw/motor
+old: berc 0.12.0 (a96fb016, commit 23 Dec 2026 01:10 UTC)
+new: berc 0.13.0 (dd9f3646, commit 23 Dec 2026 03:20 UTC)
+
+hw/sensor: 1 gone, 1 added, 14 same
+  gone   warning     I2C-9     I2C bus /I2C: pull-up R301 1 kΩ, R302 1 kΩ outside 2.2 kΩ..10 kΩ
+  added  warning     BOM-5     R7 has no value
+hw/motor: 0 gone, 0 added, 31 same
+
+check      gone  added  designs
+BOM-5         0      1        1
+I2C-9         1      0        1
+
+2 designs compared, 0 not: 1 findings gone, 1 added
+```
+
+Findings match by board and fingerprint, as they do with `berc check --baseline`, so a finding whose message or severity alone changed counts as the same. Waived findings are compared like the others. The candidates of the judgement checks are not compared.
+
+Each version reads the design's project file and its parts snapshot itself. `--only I2C,BOM-5` limits the comparison to some checks and categories; every check still runs, because one check can take over the finding of another. `--variant` checks a variant, and `--jobs` sets how many designs are checked at a time, 4 by default.
+
+The exit code is 0 when the findings are the same on every design, and 1 when any is gone or added. It is 2 for a usage error or when one of the versions could not check a design; the other designs are still compared.
+
+`--format json` gives the comparison to a script:
+
+```json
+{
+  "schema": 1,
+  "old": "berc 0.12.0 (a96fb016, commit 23 Dec 2026 01:10 UTC)",
+  "new": "berc 0.13.0 (dd9f3646, commit 23 Dec 2026 03:20 UTC)",
+  "checks": [
+    { "check": "BOM-5", "gone": 0, "added": 1, "designs": 1 }
+  ],
+  "designs": [
+    {
+      "path": "hw/sensor",
+      "same": 14,
+      "gone": [],
+      "added": [
+        { "check": "BOM-5", "severity": "warning", "board": "sensor",
+          "fingerprint": "BOM-5:part R7", "message": "R7 has no value" }
+      ]
+    }
+  ]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `old`, `new` | the `--version` line of the binary named with `--against`, and of the one that runs the comparison |
+| `checks[]` | each check with a finding gone or added: the counts, and the number of designs they are on |
+| `designs[].same` | the number of findings both versions have |
+| `designs[].gone`, `designs[].added` | the findings only the old version has, and those only the new one has |
+| `designs[].error` | why a design was not compared, starting with `old:` or `new:` for the version that failed. Absent when it was compared |
+
+`schema` changes when a field changes meaning or goes away. In Rust, `better_erc::diff::findings` holds the comparison.
+
 ## The differential test against KiCad
 
 The KiCad reader is tested against kicad-cli: `erc_kicad/tests/differential.rs` compares its connectivity with KiCad's own netlist of the same schematic, net by net. It runs on the reader's fixtures, on the test schematics and, where `~/git/hw` (or `BERC_HW_DIR`) exists, on a sample of real boards. Where KiCad is not installed the test is skipped with a message. [The board model](model.md#the-differential-test-against-kicad) has the details.

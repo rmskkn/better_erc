@@ -48,6 +48,7 @@ pub mod i2c_capacitance;
 pub mod interface;
 pub mod internal_pull;
 pub mod names;
+pub mod outline;
 pub mod package;
 pub mod pin_name;
 pub mod pins;

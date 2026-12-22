@@ -1,0 +1,52 @@
+[docs]
+AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
+AN4488 = "STMicroelectronics STM32F4xxxx hardware development, AN4488 Rev. 7"
+DS10314 = "STMicroelectronics STM32F411, DS10314 Rev 8, January 2024"
+
+[[part]]
+name = "STM32F411"
+match = ["STM32F411*"]
+
+[part.figures]
+frequency_in = { min = 4e6, max = 26e6, doc = "AN2867 table 6 p. 29" }
+low_speed_gm_crit = { min = 0.56e-6, max = 1.5e-6, doc = "AN2867 table 5 p. 25, low and high drive" }
+
+[[part.pin]]
+names = [
+    "PA0", "PA1", "PA2", "PA3", "PA4", "PA5", "PA6", "PA7", "PA8", "PA9", "PA10", "PA11", "PA12",
+    "PA13", "PA14", "PA15", "PB0", "PB1", "PB2", "PB3", "PB4", "PB5", "PB6", "PB7", "PB8", "PB9",
+    "PB10", "PB11", "PB12", "PB13", "PB14", "PB15", "PC0", "PC1", "PC2", "PC3", "PC4", "PC5", "PC6",
+    "PC7", "PC8", "PC9", "PC10", "PC11", "PC12", "PD0", "PD1", "PD2", "PD3", "PD4", "PD5", "PD6",
+    "PD7", "PD8", "PD9", "PD10", "PD11", "PD12", "PD13", "PD14", "PD15", "PE0", "PE1", "PE2", "PE3",
+    "PE4", "PE5", "PE6", "PE7", "PE8", "PE9", "PE10", "PE11", "PE12", "PE13", "PE14", "PE15", "PH0",
+    "PH1",
+]
+supply = "VDD"
+abs_max = { above_supply = 4.0 }
+sink_current = 8e-3
+current_max = 25e-3
+doc = "DS10314 table 11 p. 61, table 54 p. 101, table 12 p. 62, pinout table 8 p. 39 to 47"
+
+# Supplied through the switch of the backup domain
+[[part.pin]]
+names = ["PC13", "PC14", "PC15"]
+abs_max = { above_supply = 4.0 }
+sink_current = 3e-3
+current_max = 25e-3
+current_source = false
+doc = "DS10314 table 11 p. 61, table 12 p. 62, pinout table 8 p. 39 to 47, supply switch p. 47"
+
+[[part.pin]]
+names = ["BOOT0"]
+abs_max = { volts = 9.0 }
+doc = "DS10314 table 11 p. 61"
+
+[[part.pin]]
+names = ["PA13", "PA15", "PB4"]
+pull = { side = "up", doc = "AN4488 p. 30, on after reset" }
+doc = "AN4488 p. 30, on after reset"
+
+[[part.pin]]
+names = ["PA14"]
+pull = { side = "down", doc = "AN4488 p. 30, on after reset" }
+doc = "AN4488 p. 30, on after reset"

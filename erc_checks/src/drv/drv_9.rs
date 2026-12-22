@@ -3,7 +3,7 @@
 use super::{designators, unclamped};
 use crate::meta::*;
 use crate::{Ctx, Finding};
-use erc_model::{PartClass, PartId};
+use erc_model::PartClass;
 
 pub struct Drv9;
 
@@ -18,29 +18,6 @@ static META: CheckMeta = CheckMeta {
     params: &[],
 };
 
-/// A solid-state or photo-MOS relay: an LED input, no coil
-pub(crate) fn solid_state(cx: &Ctx, part: PartId) -> bool {
-    let b = cx.board();
-    let p = b.part(part);
-    let desc = p
-        .symbol
-        .map(|s| b.symbols[s.index()].description.to_lowercase())
-        .unwrap_or_default();
-    p.lib_id.starts_with("Relay_SolidState:")
-        || [
-            "solid state",
-            "solid-state",
-            "photomos",
-            "photo-mos",
-            "optomos",
-            "photorelay",
-            "photovoltaic",
-            "mosfet output",
-        ]
-        .iter()
-        .any(|w| desc.contains(w))
-}
-
 impl Check for Drv9 {
     fn meta(&self) -> &'static CheckMeta {
         &META
@@ -53,7 +30,7 @@ impl Check for Drv9 {
         let b = cx.board();
         let mut out = Vec::new();
         for k in cx.view().fitted_components() {
-            if cx.classes().get(k) != PartClass::Relay || solid_state(cx, k) {
+            if cx.classes().get(k) != PartClass::Relay {
                 continue;
             }
             for (net, switches) in unclamped(cx, k, true) {

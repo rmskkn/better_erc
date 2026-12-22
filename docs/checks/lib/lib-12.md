@@ -58,6 +58,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:ab810bccd819fa44
 ```
 
-LIB-12 also fires on the test schematics of other checks: `lay-10_large_pad_paste`, `lay-20_connector_orientation`, `lay-7_test_point_names`, `lay-8_fiducials`, `lib-31_mount_attribute`, `test-8_pogo_needles`.
+LIB-12 also fires on the test schematics of other checks: `lay-10_large_pad_paste`, `lay-12_solid_pads`, `lay-1_board_out_of_step`, `lay-20_connector_orientation`, `lay-21_no_revision`, `lay-21_revision_shown`, `lay-7_test_point_names`, `lay-8_fiducials`, `lay-9_no_free_edges`, `lib-23_model_off_courtyard`, `lib-31_mount_attribute`, `test-8_pogo_needles`.
 
 <!-- berc:generated-end -->

@@ -1,0 +1,240 @@
+# What better_erc finds on bom-16_precision_tolerance.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-3"
+subjects = ["part R15", "part U3"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R10", "part R11", "part R14", "part R2", "part R7", "part R8"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R4", "part R6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R11"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R12"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R13"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R14"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R15"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R16"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R17"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U5"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R1", "part R2"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R11", "part R12"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R13", "part R14"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R15"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R17"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R5"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW4", "part U4"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW5", "part U5"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /LOAD_IN", "pin U3.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /LOAD_OUT", "pin U3.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SENSOR", "pin U2.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R7", "part R8"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R5", "part R6"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V", "part J1", "part U4"]
+
+[[finding]]
+check = "RAIL-19"
+subjects = ["net +3V3", "pin U1.5"]
+
+[[finding]]
+check = "RAIL-22"
+subjects = ["part L5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

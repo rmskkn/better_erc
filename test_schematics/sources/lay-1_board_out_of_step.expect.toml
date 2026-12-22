@@ -1,0 +1,66 @@
+# What better_erc finds on lay-1_board_out_of_step.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-1_board_out_of_step"]
+
+[[finding]]
+check = "LAY-1"
+subjects = ["board lay-1_board_out_of_step"]
+
+[[finding]]
+check = "LAY-1"
+subjects = ["pad R9.1"]
+
+[[finding]]
+check = "LAY-1"
+subjects = ["part C1"]
+
+[[finding]]
+check = "LAY-1"
+subjects = ["part R1", "part R2"]
+
+[[finding]]
+check = "LAY-1"
+subjects = ["pin C2.1"]
+
+[[finding]]
+check = "LAY-1"
+subjects = ["pin U1.2", "pin U1.3"]
+
+[[finding]]
+check = "LAY-1"
+subjects = ["pin U1.7"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part C2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part R1", "part R2", "part R3", "part R4", "part R5"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part C2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part R1", "part R2", "part R3", "part R4", "part R5"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.6", "pin U1.7"]
+also = ["TEST-1"]

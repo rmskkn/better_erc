@@ -1,0 +1,94 @@
+board draw-44_left_of_heading
+label / power +3V3 at 129.54,38.1 net +3V3
+label / power +5V at 38.1,38.1 net +5V
+label / power +5V at 160.02,38.1 net +5V
+label / power GND at 38.1,53.34 net GND
+label / power GND at 129.54,53.34 net GND
+label / power GND at 160.02,53.34 net GND
+net +3V3 class = Default @ sch draw-44_left_of_heading.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch draw-44_left_of_heading.kicad_sch note "effective net class"
+net +5V kind power
+net GND class = Default @ sch draw-44_left_of_heading.kicad_sch note "effective net class"
+net GND kind power
+part R1 field Value = 10k @ sch draw-44_left_of_heading.kicad_sch
+part R1 flag dnp = no @ sch draw-44_left_of_heading.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-44_left_of_heading.kicad_sch
+part R1 flag in_bom = yes @ sch draw-44_left_of_heading.kicad_sch
+part R1 flag on_board = yes @ sch draw-44_left_of_heading.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d4410000-0000-4000-8000-000000000003 line 40 at 38.1,45.72 rot 0
+part R1 value = text 10k @ sch draw-44_left_of_heading.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-44_left_of_heading.kicad_sch
+part R2 flag dnp = no @ sch draw-44_left_of_heading.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-44_left_of_heading.kicad_sch
+part R2 flag in_bom = yes @ sch draw-44_left_of_heading.kicad_sch
+part R2 flag on_board = yes @ sch draw-44_left_of_heading.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d4410000-0000-4000-8000-00000000000c line 63 at 160.02,45.72 rot 0
+part R2 value = text 10k @ sch draw-44_left_of_heading.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch draw-44_left_of_heading.kicad_sch
+part R3 flag dnp = no @ sch draw-44_left_of_heading.kicad_sch
+part R3 flag exclude_from_sim = no @ sch draw-44_left_of_heading.kicad_sch
+part R3 flag in_bom = yes @ sch draw-44_left_of_heading.kicad_sch
+part R3 flag on_board = yes @ sch draw-44_left_of_heading.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid d4410000-0000-4000-8000-000000000015 line 86 at 142.24,45.72 rot 0
+part R3 value = text 10k @ sch draw-44_left_of_heading.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch draw-44_left_of_heading.kicad_sch
+part R4 flag dnp = no @ sch draw-44_left_of_heading.kicad_sch
+part R4 flag exclude_from_sim = no @ sch draw-44_left_of_heading.kicad_sch
+part R4 flag in_bom = yes @ sch draw-44_left_of_heading.kicad_sch
+part R4 flag on_board = yes @ sch draw-44_left_of_heading.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid d4410000-0000-4000-8000-00000000001c line 97 at 129.54,45.72 rot 0
+part R4 value = text 10k @ sch draw-44_left_of_heading.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net +5V
+pin R1 1 type = passive @ sch draw-44_left_of_heading.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch draw-44_left_of_heading.kicad_sch
+pin R2 1 name "" unit 1 net +5V
+pin R2 1 type = passive @ sch draw-44_left_of_heading.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch draw-44_left_of_heading.kicad_sch
+pin R3 1 name "" unit 1 net +5V
+pin R3 1 type = passive @ sch draw-44_left_of_heading.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch draw-44_left_of_heading.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch draw-44_left_of_heading.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch draw-44_left_of_heading.kicad_sch
+sheet / name "" file draw-44_left_of_heading.kicad_sch uuid /
+source file draw-44_left_of_heading.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7f7587bd4e54ea91
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol power:+3V3 description "Power symbol"
+symbol power:+3V3 field Description "Power symbol"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash f94b241f6d9ff54f
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol"
+symbol power:+5V field Description "Power symbol"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 60da888ae6e40bda
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash a8f8545b03134e81
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -63,7 +63,7 @@ A waiver with an input hash applies only while the finding's hash is the same. W
 project board.berc.toml: waiver of RATE-1:part C4 (Jane Doe, 2026-11-25) is stale, the finding stands: its inputs changed (in1:3f0c... then, in1:91aa... now)
 ```
 
-A waiver also stops applying after its `expires` day. A waiver that matches no finding, because the finding was fixed or its subjects renamed, is listed as a note, so the file can be cleaned up.
+A waiver also stops applying after its `expires` day. A waiver that matches no finding, because the finding was fixed or its subjects renamed, is listed as a note, so the file can be cleaned up. Only a check that ran can say so: a run with `--only` stays silent about the waivers of the other checks.
 
 ## Waivers in the JSON report
 

@@ -10,6 +10,7 @@ mod short_4;
 mod short_5;
 mod short_6;
 mod short_7;
+mod short_8;
 pub(crate) mod short_9;
 
 use erc_model::{Board, EcadPinType, PartClass, PartId, PinId};

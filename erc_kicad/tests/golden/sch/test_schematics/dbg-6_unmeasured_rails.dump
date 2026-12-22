@@ -1,0 +1,591 @@
+board dbg-6_unmeasured_rails
+label / local +3V3_SENS at 119.38,190.5 net /+3V3_SENS
+label / local +3V3_SENS at 223.52,186.69 net /+3V3_SENS
+label / local +5V_AUX at 22.86,137.16 net /+5V_AUX
+label / local +5V_AUX at 119.38,129.54 net /+5V_AUX
+label / local +5V_AUX at 175.26,133.35 net /+5V_AUX
+label / local +5V_EXT at 119.38,83.82 net /+5V_EXT
+label / local +5V_EXT at 215.9,76.2 net /+5V_EXT
+label / local +5V_USB at 71.12,182.88 net /+5V_USB
+label / local +5V_USB at 264.16,137.16 net /+5V_USB
+label / local +VIN_A at 71.12,22.86 net /+VIN_A
+label / local +VIN_A at 119.38,22.86 net /+VIN_A
+label / local +VIN_A at 175.26,26.67 net /+VIN_A
+label / local +VIN_B at 30.48,80.01 net /+VIN_B
+label / local +VIN_B at 264.16,22.86 net /+VIN_B
+label / local +VIN_B at 312.42,22.86 net /+VIN_B
+label / local +VREF_IO at 264.16,83.82 net /+VREF_IO
+label / local +VREF_IO at 312.42,76.2 net /+VREF_IO
+label / local AUX_S at 22.86,35.56 net /AUX_S
+label / local AUX_S at 175.26,140.97 net /AUX_S
+label / local AUX_S at 223.52,133.35 net /AUX_S
+label / local EN_AUX at 22.86,50.8 net /EN_AUX
+label / local EN_AUX at 22.86,134.62 net /EN_AUX
+label / local EN_AUX at 78.74,133.35 net /EN_AUX
+label / local EN_EXT at 22.86,43.18 net /EN_EXT
+label / local EN_EXT at 119.38,81.28 net /EN_EXT
+label / local EN_EXT at 175.26,80.01 net /EN_EXT
+label / local EN_FLAG at 22.86,40.64 net /EN_FLAG
+label / local EN_FLAG at 264.16,134.62 net /EN_FLAG
+label / local EN_FLAG at 320.04,133.35 net /EN_FLAG
+label / local EN_SENS at 22.86,53.34 net /EN_SENS
+label / local EN_SENS at 119.38,187.96 net /EN_SENS
+label / local EN_SENS at 175.26,186.69 net /EN_SENS
+label / local FAULT at 22.86,45.72 net /FAULT
+label / local FAULT at 30.48,194.31 net /FAULT
+label / local FAULT at 264.16,139.7 net /FAULT
+label / local SEL_IO at 22.86,48.26 net /SEL_IO
+label / local SEL_IO at 264.16,81.28 net /SEL_IO
+label / local VINB_S at 22.86,33.02 net /VINB_S
+label / local VINB_S at 30.48,87.63 net /VINB_S
+label / local VINB_S at 78.74,80.01 net /VINB_S
+label / local WAKE at 22.86,38.1 net /WAKE
+label / local WAKE at 175.26,34.29 net /WAKE
+label / local WAKE at 215.9,22.86 net /WAKE
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,25.4 net +3V3
+label / power +3V3 at 22.86,27.94 net +3V3
+label / power +3V3 at 30.48,186.69 net +3V3
+label / power +3V3 at 119.38,27.94 net +3V3
+label / power +3V3 at 119.38,182.88 net +3V3
+label / power +3V3 at 264.16,86.36 net +3V3
+label / power +5V at 22.86,129.54 net +5V
+label / power +5V at 119.38,76.2 net +5V
+label / power +5V at 264.16,76.2 net +5V
+label / power +5V at 264.16,88.9 net +5V
+label / power +5V at 264.16,129.54 net +5V
+label / power +5V at 312.42,27.94 net +5V
+label / power GND at 22.86,30.48 net GND
+label / power GND at 22.86,132.08 net GND
+label / power GND at 71.12,25.4 net GND
+label / power GND at 71.12,185.42 net GND
+label / power GND at 78.74,87.63 net GND
+label / power GND at 78.74,140.97 net GND
+label / power GND at 119.38,25.4 net GND
+label / power GND at 119.38,78.74 net GND
+label / power GND at 119.38,132.08 net GND
+label / power GND at 119.38,185.42 net GND
+label / power GND at 175.26,87.63 net GND
+label / power GND at 175.26,194.31 net GND
+label / power GND at 215.9,25.4 net GND
+label / power GND at 215.9,78.74 net GND
+label / power GND at 223.52,140.97 net GND
+label / power GND at 223.52,194.31 net GND
+label / power GND at 264.16,25.4 net GND
+label / power GND at 264.16,78.74 net GND
+label / power GND at 264.16,132.08 net GND
+label / power GND at 312.42,25.4 net GND
+label / power GND at 312.42,78.74 net GND
+label / power GND at 320.04,140.97 net GND
+net +3V3 class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net +5V kind power
+net /+3V3_SENS class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /+3V3_SENS kind named
+net /+5V_AUX class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /+5V_AUX kind named
+net /+5V_EXT class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /+5V_EXT kind named
+net /+5V_USB class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /+5V_USB kind named
+net /+VIN_A class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /+VIN_A kind named
+net /+VIN_B class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /+VIN_B kind named
+net /+VREF_IO class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /+VREF_IO kind named
+net /AUX_S class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /AUX_S kind named
+net /EN_AUX class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /EN_AUX kind named
+net /EN_EXT class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /EN_EXT kind named
+net /EN_FLAG class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /EN_FLAG kind named
+net /EN_SENS class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /EN_SENS kind named
+net /FAULT class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /FAULT kind named
+net /SEL_IO class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /SEL_IO kind named
+net /VINB_S class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /VINB_S kind named
+net /WAKE class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net /WAKE kind named
+net GND class = Default @ sch dbg-6_unmeasured_rails.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 1uF @ sch dbg-6_unmeasured_rails.kicad_sch
+part C1 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part C1 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part C1 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part C1 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000212 line 651 at 223.52,190.5 rot 0
+part C1 value = qty 0.000001 F @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part J1 field Value = Header @ sch dbg-6_unmeasured_rails.kicad_sch
+part J1 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J1 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J1 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J1 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000032 line 201 at 78.74,30.48 rot 0
+part J1 value = text Header @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part J2 field Value = Header @ sch dbg-6_unmeasured_rails.kicad_sch
+part J2 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J2 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J2 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J2 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000052 line 251 at 223.52,30.48 rot 0
+part J2 value = text Header @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part J3 field Value = Header @ sch dbg-6_unmeasured_rails.kicad_sch
+part J3 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J3 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J3 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J3 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000058 line 267 at 271.78,30.48 rot 0
+part J3 value = text Header @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part J4 field Value = Header @ sch dbg-6_unmeasured_rails.kicad_sch
+part J4 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J4 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J4 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J4 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000101 line 375 at 223.52,83.82 rot 0
+part J4 value = text Header @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part J5 field Value = Header @ sch dbg-6_unmeasured_rails.kicad_sch
+part J5 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J5 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J5 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J5 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000147 line 491 at 127,137.16 rot 0
+part J5 value = text Header @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part J6 field Value = Header @ sch dbg-6_unmeasured_rails.kicad_sch
+part J6 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J6 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J6 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J6 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000189 line 593 at 78.74,190.5 rot 0
+part J6 value = text Header @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part J7 field Value = Header @ sch dbg-6_unmeasured_rails.kicad_sch
+part J7 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J7 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part J7 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J7 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000124 line 433 at 320.04,83.82 rot 0
+part J7 value = text Header @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch dbg-6_unmeasured_rails.kicad_sch
+part R1 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R1 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R1 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R1 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000047 line 241 at 175.26,30.48 rot 0
+part R1 value = text 10k @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part R2 field Value = 100k @ sch dbg-6_unmeasured_rails.kicad_sch
+part R2 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R2 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R2 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R2 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000073 line 307 at 30.48,83.82 rot 0
+part R2 value = text 100k @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch dbg-6_unmeasured_rails.kicad_sch
+part R3 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R3 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R3 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R3 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000078 line 317 at 78.74,83.82 rot 0
+part R3 value = text 10k @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part R4 field Value = 100k @ sch dbg-6_unmeasured_rails.kicad_sch
+part R4 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R4 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R4 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R4 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000095 line 359 at 175.26,83.82 rot 0
+part R4 value = text 100k @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part R5 field Value = 100k @ sch dbg-6_unmeasured_rails.kicad_sch
+part R5 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R5 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R5 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R5 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000141 line 475 at 78.74,137.16 rot 0
+part R5 value = text 100k @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part R6 field Value = 100k @ sch dbg-6_unmeasured_rails.kicad_sch
+part R6 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R6 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R6 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R6 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000153 line 507 at 175.26,137.16 rot 0
+part R6 value = text 100k @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part R7 field Value = 47k @ sch dbg-6_unmeasured_rails.kicad_sch
+part R7 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R7 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R7 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R7 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000158 line 517 at 223.52,137.16 rot 0
+part R7 value = text 47k @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part R8 field Value = 100k @ sch dbg-6_unmeasured_rails.kicad_sch
+part R8 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R8 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R8 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R8 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000177 line 561 at 320.04,137.16 rot 0
+part R8 value = text 100k @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part R9 field Value = 10k @ sch dbg-6_unmeasured_rails.kicad_sch
+part R9 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R9 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R9 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R9 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000183 line 577 at 30.48,190.5 rot 0
+part R9 value = text 10k @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part R10 field Value = 100k @ sch dbg-6_unmeasured_rails.kicad_sch
+part R10 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R10 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part R10 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R10 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000206 line 635 at 175.26,190.5 rot 0
+part R10 value = text 100k @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part U1 field Value = STM32G0B1CETx @ sch dbg-6_unmeasured_rails.kicad_sch
+part U1 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U1 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U1 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U1 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U1 lib MCU_ST_STM32G0:STM32G0B1CETx sheet / symbol MCU_ST_STM32G0:STM32G0B1CETx
+part U1 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000001 line 145 at 30.48,30.48 rot 0
+part U1 value = text STM32G0B1CETx @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part U2 field Value = LDO_Fixed @ sch dbg-6_unmeasured_rails.kicad_sch
+part U2 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U2 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U2 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U2 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U2 lib Regulator_Linear:LDO_Fixed_Test sheet / symbol Regulator_Linear:LDO_Fixed_Test
+part U2 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000038 line 217 at 127,30.48 rot 0
+part U2 value = text LDO_Fixed @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part U3 field Value = LDO_Fixed @ sch dbg-6_unmeasured_rails.kicad_sch
+part U3 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U3 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U3 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U3 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U3 lib Regulator_Linear:LDO_Fixed_Test sheet / symbol Regulator_Linear:LDO_Fixed_Test
+part U3 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000064 line 283 at 320.04,30.48 rot 0
+part U3 value = text LDO_Fixed @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part U5 field Value = SW_HIGH @ sch dbg-6_unmeasured_rails.kicad_sch
+part U5 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U5 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U5 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U5 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U5 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U5 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000084 line 333 at 127,83.82 rot 0
+part U5 value = text SW_HIGH @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part U6 field Value = TS5A3160 @ sch dbg-6_unmeasured_rails.kicad_sch
+part U6 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U6 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U6 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U6 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U6 lib Analog_Switch:TS5A3160 sheet / symbol Analog_Switch:TS5A3160
+part U6 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000107 line 391 at 271.78,83.82 rot 0
+part U6 value = text TS5A3160 @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part U7 field Value = SW_HIGH @ sch dbg-6_unmeasured_rails.kicad_sch
+part U7 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U7 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U7 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U7 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U7 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U7 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000130 line 449 at 30.48,137.16 rot 0
+part U7 value = text SW_HIGH @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part U8 field Value = SW_FLAG @ sch dbg-6_unmeasured_rails.kicad_sch
+part U8 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U8 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U8 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U8 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U8 lib Power_Fixture:SW_FLAG sheet / symbol Power_Fixture:SW_FLAG
+part U8 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000164 line 533 at 271.78,137.16 rot 0
+part U8 value = text SW_FLAG @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+part U9 field Value = SW_HIGH @ sch dbg-6_unmeasured_rails.kicad_sch
+part U9 flag dnp = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U9 flag exclude_from_sim = no @ sch dbg-6_unmeasured_rails.kicad_sch
+part U9 flag in_bom = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U9 flag on_board = yes @ sch dbg-6_unmeasured_rails.kicad_sch
+part U9 lib Power_Fixture:SW_HIGH sheet / symbol Power_Fixture:SW_HIGH
+part U9 unit 1 sheet / uuid ae5b90b7-0000-4000-8000-000000000195 line 609 at 127,190.5 rot 0
+part U9 value = text SW_HIGH @ sch dbg-6_unmeasured_rails.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /+3V3_SENS
+pin C1 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /+VIN_A
+pin J1 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /WAKE
+pin J2 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /+VIN_B
+pin J3 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND
+pin J3 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /+5V_EXT
+pin J4 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /+5V_AUX
+pin J5 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J5 2 name Pin_2 unit 1 net GND
+pin J5 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J6 1 name Pin_1 unit 1 net /+5V_USB
+pin J6 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J6 2 name Pin_2 unit 1 net GND
+pin J6 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /+VREF_IO
+pin J7 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin J7 2 name Pin_2 unit 1 net GND
+pin J7 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R1 1 name "" unit 1 net /+VIN_A
+pin R1 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R1 2 name "" unit 1 net /WAKE
+pin R1 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R2 1 name "" unit 1 net /+VIN_B
+pin R2 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R2 2 name "" unit 1 net /VINB_S
+pin R2 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R3 1 name "" unit 1 net /VINB_S
+pin R3 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R4 1 name "" unit 1 net /EN_EXT
+pin R4 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R5 1 name "" unit 1 net /EN_AUX
+pin R5 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R6 1 name "" unit 1 net /+5V_AUX
+pin R6 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R6 2 name "" unit 1 net /AUX_S
+pin R6 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R7 1 name "" unit 1 net /AUX_S
+pin R7 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R8 1 name "" unit 1 net /EN_FLAG
+pin R8 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R8 2 name "" unit 1 net GND
+pin R8 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R9 1 name "" unit 1 net +3V3
+pin R9 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R9 2 name "" unit 1 net /FAULT
+pin R9 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R10 1 name "" unit 1 net /EN_SENS
+pin R10 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin R10 2 name "" unit 1 net GND
+pin R10 2 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 4 name VBAT unit 1 net +3V3
+pin U1 4 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 5 name VREF+ unit 1 net +3V3
+pin U1 5 type = input @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 6 name VDD/VDDA unit 1 net +3V3
+pin U1 6 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 7 name VSS/VSSA unit 1 net GND
+pin U1 7 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 11 name PA0 unit 1 net /VINB_S
+pin U1 11 type = bidirectional @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 12 name PA1 unit 1 net /AUX_S
+pin U1 12 type = bidirectional @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 14 name PA3 unit 1 net /WAKE
+pin U1 14 type = bidirectional @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 24 name PB12 unit 1 net /EN_FLAG
+pin U1 24 type = bidirectional @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 25 name PB13 unit 1 net /EN_EXT
+pin U1 25 type = bidirectional @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 26 name PB14 unit 1 net /FAULT
+pin U1 26 type = bidirectional @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 27 name PB15 unit 1 net /SEL_IO
+pin U1 27 type = bidirectional @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 28 name PA8 unit 1 net /EN_AUX
+pin U1 28 type = bidirectional @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U1 42 name PB3 unit 1 net /EN_SENS
+pin U1 42 type = bidirectional @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U2 1 name IN unit 1 net /+VIN_A
+pin U2 1 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U2 3 name OUT unit 1 net +3V3
+pin U2 3 type = power_out @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U3 1 name IN unit 1 net /+VIN_B
+pin U3 1 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U3 3 name OUT unit 1 net +5V
+pin U3 3 type = power_out @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U5 1 name IN unit 1 net +5V
+pin U5 1 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U5 3 name EN unit 1 net /EN_EXT
+pin U5 3 type = input @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U5 4 name OUT unit 1 net /+5V_EXT
+pin U5 4 type = power_out @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U6 1 name NO unit 1 net +3V3
+pin U6 1 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U6 3 name NC unit 1 net +5V
+pin U6 3 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U6 4 name COM unit 1 net /+VREF_IO
+pin U6 4 type = passive @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U6 5 name V+ unit 1 net +5V
+pin U6 5 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U6 6 name IN unit 1 net /SEL_IO
+pin U6 6 type = input @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U7 1 name IN unit 1 net +5V
+pin U7 1 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U7 3 name EN unit 1 net /EN_AUX
+pin U7 3 type = input @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U7 4 name OUT unit 1 net /+5V_AUX
+pin U7 4 type = power_out @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U8 1 name IN unit 1 net +5V
+pin U8 1 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U8 3 name EN unit 1 net /EN_FLAG
+pin U8 3 type = input @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U8 4 name OUT unit 1 net /+5V_USB
+pin U8 4 type = power_out @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U8 5 name ~{FAULT} unit 1 net /FAULT
+pin U8 5 type = open_collector @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U9 1 name IN unit 1 net +3V3
+pin U9 1 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U9 3 name EN unit 1 net /EN_SENS
+pin U9 3 type = input @ sch dbg-6_unmeasured_rails.kicad_sch
+pin U9 4 name OUT unit 1 net /+3V3_SENS
+pin U9 4 type = power_out @ sch dbg-6_unmeasured_rails.kicad_sch
+sheet / name "" file dbg-6_unmeasured_rails.kicad_sch uuid /
+source file dbg-6_unmeasured_rails.kicad_sch
+source tool kicad
+source version 8.0
+symbol Analog_Switch:TS5A3160 description "SPDT analog switch"
+symbol Analog_Switch:TS5A3160 field Description "SPDT analog switch"
+symbol Analog_Switch:TS5A3160 field Reference U
+symbol Analog_Switch:TS5A3160 field Value TS5A3160
+symbol Analog_Switch:TS5A3160 hash 25f21708430286ef
+symbol Analog_Switch:TS5A3160 pin 1 unit 1 body 1 name NO type passive style line
+symbol Analog_Switch:TS5A3160 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Analog_Switch:TS5A3160 pin 3 unit 1 body 1 name NC type passive style line
+symbol Analog_Switch:TS5A3160 pin 4 unit 1 body 1 name COM type passive style line
+symbol Analog_Switch:TS5A3160 pin 5 unit 1 body 1 name V+ type power_in style line
+symbol Analog_Switch:TS5A3160 pin 6 unit 1 body 1 name IN type input style line
+symbol Analog_Switch:TS5A3160 units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash bed2fb073d0f7ae4
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST_STM32G0:STM32G0B1CETx description "STMicroelectronics Arm Cortex-M0+ microcontroller, some of its pins"
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Description "STMicroelectronics Arm Cortex-M0+ microcontroller, some of its pins"
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Reference U
+symbol MCU_ST_STM32G0:STM32G0B1CETx field Value STM32G0B1CETx
+symbol MCU_ST_STM32G0:STM32G0B1CETx hash 792e256033f55ab8
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 4 unit 1 body 1 name VBAT type power_in style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 5 unit 1 body 1 name VREF+ type input style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 6 unit 1 body 1 name VDD/VDDA type power_in style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 7 unit 1 body 1 name VSS/VSSA type power_in style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 11 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 12 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 14 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 24 unit 1 body 1 name PB12 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 25 unit 1 body 1 name PB13 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 26 unit 1 body 1 name PB14 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 27 unit 1 body 1 name PB15 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 28 unit 1 body 1 name PA8 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx pin 42 unit 1 body 1 name PB3 type bidirectional style line
+symbol MCU_ST_STM32G0:STM32G0B1CETx units 1
+symbol Power_Fixture:SW_FLAG description "Load switch, enable active high, open-drain fault flag"
+symbol Power_Fixture:SW_FLAG field Description "Load switch, enable active high, open-drain fault flag"
+symbol Power_Fixture:SW_FLAG field Reference U
+symbol Power_Fixture:SW_FLAG field Value SW_FLAG
+symbol Power_Fixture:SW_FLAG hash 4bd32d4c2b91aeb8
+symbol Power_Fixture:SW_FLAG pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Fixture:SW_FLAG pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Fixture:SW_FLAG pin 3 unit 1 body 1 name EN type input style line
+symbol Power_Fixture:SW_FLAG pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Power_Fixture:SW_FLAG pin 5 unit 1 body 1 name ~{FAULT} type open_collector style line
+symbol Power_Fixture:SW_FLAG units 1
+symbol Power_Fixture:SW_HIGH description "Load switch, enable active high"
+symbol Power_Fixture:SW_HIGH field Description "Load switch, enable active high"
+symbol Power_Fixture:SW_HIGH field Reference U
+symbol Power_Fixture:SW_HIGH field Value SW_HIGH
+symbol Power_Fixture:SW_HIGH hash 58d8362c7039d6e2
+symbol Power_Fixture:SW_HIGH pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Fixture:SW_HIGH pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Fixture:SW_HIGH pin 3 unit 1 body 1 name EN type input style line
+symbol Power_Fixture:SW_HIGH pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Power_Fixture:SW_HIGH units 1
+symbol Regulator_Linear:LDO_Fixed_Test description "Fixed LDO regulator"
+symbol Regulator_Linear:LDO_Fixed_Test field Description "Fixed LDO regulator"
+symbol Regulator_Linear:LDO_Fixed_Test field Reference U
+symbol Regulator_Linear:LDO_Fixed_Test field Value LDO_Fixed_Test
+symbol Regulator_Linear:LDO_Fixed_Test hash 18b4d9f2b3baab4e
+symbol Regulator_Linear:LDO_Fixed_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_Fixed_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Fixed_Test pin 3 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_Fixed_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

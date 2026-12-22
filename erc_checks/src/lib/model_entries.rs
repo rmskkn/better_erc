@@ -20,17 +20,25 @@ pub(super) struct Group {
 /// The placed footprints of real components that `judge` finds something wrong with, one group per library
 /// footprint and verdict
 pub(super) fn groups(cx: &Ctx, judge: impl Fn(PartId, &Footprint) -> Option<String>) -> Vec<Group> {
+    groups_by_index(cx, |_, p, f| judge(p, f))
+}
+
+/// [`groups`] with each footprint's place in the layout, for what the context keeps per footprint
+pub(super) fn groups_by_index(
+    cx: &Ctx,
+    judge: impl Fn(usize, PartId, &Footprint) -> Option<String>,
+) -> Vec<Group> {
     let b = cx.board();
     let Some(layout) = b.layout.as_ref() else {
         return Vec::new();
     };
     let components: BTreeSet<PartId> = cx.components().collect();
     let mut found: BTreeMap<(String, String), Vec<PartId>> = BTreeMap::new();
-    for f in &layout.footprints {
+    for (i, f) in layout.footprints.iter().enumerate() {
         let Some(p) = f.part.filter(|p| components.contains(p)) else {
             continue;
         };
-        if let Some(what) = judge(p, f) {
+        if let Some(what) = judge(i, p, f) {
             found.entry((f.lib_id.clone(), what)).or_default().push(p);
         }
     }
@@ -71,7 +79,7 @@ pub(super) fn shown_models(
 }
 
 /// The file name of a model's path, which may be written with either separator
-fn file_name(path: &str) -> &str {
+pub(super) fn file_name(path: &str) -> &str {
     path.rsplit(['/', '\\']).next().unwrap_or(path)
 }
 

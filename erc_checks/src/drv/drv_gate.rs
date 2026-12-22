@@ -22,11 +22,11 @@ use erc_model::{NetId, PartId, PinId, Provenance, Unit};
 use std::collections::{BTreeMap, BTreeSet};
 
 /// Most nets of a gate's network; a larger one is not judged
-const NETS_MAX: usize = 12;
+pub(crate) const NETS_MAX: usize = 12;
 /// Most drivers of a gate's network; one with more is not judged
 const DRIVERS_MAX: usize = 5;
 /// What a joint without resistance counts as in the network, ohms
-const JOINT_OHMS: f64 = 1e-3;
+pub(crate) const JOINT_OHMS: f64 = 1e-3;
 /// Voltages closer than this are one level
 pub(super) const SAME_VOLTS: f64 = 0.01;
 
@@ -67,12 +67,12 @@ struct Clamp {
 }
 
 /// The main path of a MOSFET with its gate
-struct Fet {
-    part: PartId,
-    channel: Channel,
-    gate: NetId,
-    drain: NetId,
-    source: NetId,
+pub(crate) struct Fet {
+    pub part: PartId,
+    pub channel: Channel,
+    pub gate: NetId,
+    pub drain: NetId,
+    pub source: NetId,
 }
 
 /// What a driver does with its net
@@ -157,7 +157,7 @@ pub(super) fn gate_drives(cx: &Ctx) -> Vec<GateDrive> {
 }
 
 /// The MOSFET of a channel; its body diode tells N from P
-fn fet(cx: &Ctx, e: &Edge) -> Option<Fet> {
+pub(crate) fn fet(cx: &Ctx, e: &Edge) -> Option<Fet> {
     let Element::Transistor {
         control: Some(gate),
     } = e.element
@@ -263,7 +263,7 @@ fn on_power(cx: &Ctx, net: NetId) -> bool {
 }
 
 /// The voltage range of a rail; 0 for a ground, `None` for a rail without a voltage and for any other net
-pub(super) fn volts(cx: &Ctx, net: NetId) -> Option<Span> {
+pub(crate) fn volts(cx: &Ctx, net: NetId) -> Option<Span> {
     if cx.power().is_ground(net) {
         return Some(Span {
             min: 0.0,
@@ -518,7 +518,7 @@ impl Network {
 }
 
 /// Solves linear equations whose diagonal is the largest of each row, the right side in the last column
-fn eliminate(mut rows: Vec<Vec<f64>>) -> Option<Vec<f64>> {
+pub(crate) fn eliminate(mut rows: Vec<Vec<f64>>) -> Option<Vec<f64>> {
     for i in 0..rows.len() {
         let pivot = rows[i].clone();
         if pivot[i] <= f64::EPSILON {
@@ -773,12 +773,12 @@ fn range(v: &Span) -> String {
 }
 
 /// A figure of the part database with its source
-pub(super) struct Rated<'c> {
+pub(crate) struct Rated<'c> {
     pub figure: &'c Figure,
     source: Provenance,
 }
 
-pub(super) fn rated<'c>(cx: &'c Ctx, part: PartId, key: &str) -> Option<Rated<'c>> {
+pub(crate) fn rated<'c>(cx: &'c Ctx, part: PartId, key: &str) -> Option<Rated<'c>> {
     let entry = cx.part_data().get(part)?;
     Some(Rated {
         figure: entry.data.figures.get(key)?,

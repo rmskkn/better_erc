@@ -3,11 +3,13 @@
 use super::net_pulls;
 use crate::meta::*;
 use crate::text::designators;
+use crate::usb::cc_path;
 use crate::{Ctx, Finding};
 use erc_analysis::access::series_neighbours;
 use erc_analysis::analog::is_analog_input;
+use erc_analysis::connector::{TypeCPin, type_c_pins};
 use erc_analysis::graph::net_pins;
-use erc_analysis::pull::Pulls;
+use erc_analysis::pull::{Pull, Pulls};
 use erc_analysis::value::format_si;
 use erc_model::{NetId, PartClass, PartId, Unit};
 use std::collections::BTreeSet;
@@ -34,9 +36,9 @@ impl Check for Io16 {
     /// away reaches an analog input by name or by the alternate chosen on the placed symbol (`FB`, `ADC`, `VREF`,
     /// `PA5/ADC1_IN5`, amplifier inputs), a pin of an op-amp, comparator, regulator or load switch (feedback, enable
     /// and UVLO thresholds are dividers on purpose), a [`sense_divider`], a divider whose pull-ups all come from
-    /// rails above the supplies of its readers ([`above_readers`]), or a pull-up or pull-down that is a thermistor
-    /// ([`thermistor_divider`]): a temperature sensor divider, made on purpose; with the divided voltage where
-    /// values and the rail's voltage are known
+    /// rails above the supplies of its readers ([`above_readers`]), a CC line between two boards
+    /// ([`cc_of_two_boards`]), or a pull-up or pull-down that is a thermistor ([`thermistor_divider`]): a temperature
+    /// sensor divider, made on purpose; with the divided voltage where values and the rail's voltage are known
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let power = cx.power();
@@ -73,12 +75,13 @@ impl Check for Io16 {
                 || sense_divider(cx, net, &p.up)
                 || above_readers(cx, &reach, &p)
                 || thermistor_divider(cx, &p)
+                || cc_of_two_boards(cx, net, &p)
             {
                 continue;
             }
             let mut f = cx.finding(&META).net(net).parts(p.parts());
             let mut level = String::new();
-            let parallel = |rs: &[erc_analysis::pull::Pull]| -> Option<f64> {
+            let parallel = |rs: &[Pull]| -> Option<f64> {
                 rs.iter()
                     .map(|r| r.ohms(cx.classes(), cx.values()).filter(|v| *v > 0.0))
                     .try_fold(0.0, |g, v| v.map(|v| g + 1.0 / v))
@@ -118,7 +121,7 @@ impl Check for Io16 {
 /// Whether a fitted diode clamps `net` to a rail none of the pull-ups go to (anode on the net, cathode on the rail),
 /// and no pull-up's rail is known to sit at or below that rail: the pull-ups and pull-downs bring a higher rail down
 /// to the reader's level, a sense divider (VBUS detect)
-fn sense_divider(cx: &Ctx, net: NetId, ups: &[erc_analysis::pull::Pull]) -> bool {
+fn sense_divider(cx: &Ctx, net: NetId, ups: &[Pull]) -> bool {
     let b = cx.board();
     let power = cx.power();
     let side = |part: PartId, names: &[&str]| {
@@ -205,6 +208,28 @@ fn thermistor_divider(cx: &Ctx, p: &Pulls) -> bool {
         .any(|pull| cx.classes().get(pull.part).is_thermistor())
 }
 
+/// Whether `net` is a CC line through a mated Type-C connector with its pull-ups on one board and its pull-downs on the
+/// other: the source's Rp and the sink's Rd, a divider that USB Type-C asks for
+fn cc_of_two_boards(cx: &Ctx, net: NetId, p: &Pulls) -> bool {
+    let b = cx.board();
+    let line = cc_path(cx, net);
+    let mated_cc = line.iter().flat_map(|n| net_pins(b, *n)).any(|pin| {
+        let part = b.pin(pin).part;
+        cx.classes().get(part) == PartClass::Mated
+            && [TypeCPin::Cc1, TypeCPin::Cc2]
+                .iter()
+                .any(|cc| type_c_pins(b, part, *cc).contains(&pin))
+    });
+    // A linked board's parts carry its name in front (`adapter/R1`)
+    let boards = |pulls: &[Pull]| -> BTreeSet<Option<&str>> {
+        pulls
+            .iter()
+            .map(|r| b.part(r.part).designator.rsplit_once('/').map(|d| d.0))
+            .collect()
+    };
+    mated_cc && boards(&p.up).is_disjoint(&boards(&p.down))
+}
+
 inventory::submit!(Registered(&Io16));
 
 #[cfg(test)]
@@ -238,6 +263,13 @@ mod tests {
             ],
             "{found:?}"
         );
+    }
+
+    #[test]
+    fn cc_between_two_boards() {
+        // The host's Rd (R1) and the adapter's Rp (adapter/R1) meet on CC1 through the mated connectors
+        let found = crate::testing::fingerprints(&super::Io16, "conn-13_usb_c_flipped");
+        assert!(found.is_empty(), "{found:?}");
     }
 
     #[test]

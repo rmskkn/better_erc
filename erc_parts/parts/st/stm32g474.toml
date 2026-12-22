@@ -9,6 +9,7 @@ match = ["STM32G474*"]
 clock_error_can = { max = 0.02, doc = "DS12288 table 43 p. 120, drift over temperature" }
 frequency_in = { min = 4e6, max = 48e6, doc = "DS12288 table 41 p. 117" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "DS12288 table 42 p. 119, low to high drive" }
+reset_delay = { typ = 250e-6, max = 400e-6, doc = "DS12288 table 19 p. 85, tRSTTEMPO" }
 usb_pull_up = { typ = 0.0, doc = "DS12288 table 92 p. 179, embedded" }
 usb_series_resistor = { typ = 0.0, doc = "DS12288 table 92 note 4 p. 179, matching impedance embedded" }
 vin = { min = 1.71, max = 3.6, doc = "DS12288 table 17 p. 84" }
@@ -88,6 +89,14 @@ sink_current = 3e-3
 current_max = 20e-3
 current_source = false
 doc = "DS12288 table 15 p. 83, table 54 p. 128, table 14 p. 82, pinout table 12 p. 57 to 72, pinout note 2 p. 72"
+
+[[part.pin]]
+names = ["PG10", "NRST"]
+supply = "VDD"
+vih = { of_supply = 0.7 }
+vil = { of_supply = 0.3 }
+pull = { side = "up", ohms = { min = 25e3, typ = 40e3, max = 55e3, doc = "DS12288 table 58 p. 133" }, doc = "DS12288 table 58 p. 133" }
+doc = "DS12288 table 58 p. 133"
 
 [[part.required]]
 pins = ["VREF+"]

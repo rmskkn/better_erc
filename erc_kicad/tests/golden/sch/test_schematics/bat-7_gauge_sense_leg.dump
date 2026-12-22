@@ -1,0 +1,514 @@
+board bat-7_gauge_sense_leg
+label / local BAT1 at 40.64,46.99 net /BAT1
+label / local BAT1 at 104.14,48.26 net /BAT1
+label / local BAT1 at 149.86,48.26 net /BAT1
+label / local BAT2 at 40.64,82.55 net /BAT2
+label / local BAT2 at 71.12,82.55 net /BAT2
+label / local BAT2 at 104.14,83.82 net /BAT2
+label / local BAT2 at 119.38,86.36 net /BAT2
+label / local BAT3 at 40.64,118.11 net /BAT3
+label / local BAT3 at 71.12,118.11 net /BAT3
+label / local BAT3 at 104.14,119.38 net /BAT3
+label / local BAT3 at 119.38,119.38 net /BAT3
+label / local BAT4 at 40.64,153.67 net /BAT4
+label / local BAT4 at 71.12,153.67 net /BAT4
+label / local BAT4 at 104.14,154.94 net /BAT4
+label / local BAT4 at 119.38,154.94 net /BAT4
+label / local BAT5 at 40.64,189.23 net /BAT5
+label / local BAT5 at 104.14,190.5 net /BAT5
+label / local BAT5 at 149.86,190.5 net /BAT5
+label / local BATN1 at 40.64,54.61 net /BATN1
+label / local BATN1 at 71.12,46.99 net /BATN1
+label / local BATN1 at 119.38,48.26 net /BATN1
+label / local BATN5 at 40.64,196.85 net /BATN5
+label / local BATN5 at 71.12,189.23 net /BATN5
+label / local BATN5 at 195.58,189.23 net /BATN5
+label / local SRN5 at 119.38,193.04 net /SRN5
+label / local SRN5 at 213.36,196.85 net /SRN5
+label / local SRP5 at 119.38,190.5 net /SRP5
+label / local SRP5 at 195.58,196.85 net /SRP5
+label / local SYS2 at 71.12,90.17 net /SYS2
+label / local SYS2 at 119.38,83.82 net /SYS2
+label / local SYS2 at 149.86,83.82 net /SYS2
+label / local SYS3 at 71.12,125.73 net /SYS3
+label / local SYS3 at 119.38,121.92 net /SYS3
+label / local SYS3 at 149.86,119.38 net /SYS3
+label / local SYS4 at 71.12,161.29 net /SYS4
+label / local SYS4 at 119.38,157.48 net /SYS4
+label / local SYS4 at 149.86,154.94 net /SYS4
+label / local V33_1 at 149.86,53.34 net /V33_1
+label / local V33_1 at 228.6,46.99 net /V33_1
+label / local V33_2 at 149.86,88.9 net /V33_2
+label / local V33_2 at 241.3,82.55 net /V33_2
+label / local V33_3 at 149.86,124.46 net /V33_3
+label / local V33_3 at 241.3,118.11 net /V33_3
+label / local V33_4 at 149.86,160.02 net /V33_4
+label / local V33_4 at 241.3,153.67 net /V33_4
+label / local V33_5 at 149.86,195.58 net /V33_5
+label / local V33_5 at 241.3,189.23 net /V33_5
+label / power GND at 40.64,90.17 net GND
+label / power GND at 40.64,125.73 net GND
+label / power GND at 40.64,161.29 net GND
+label / power GND at 71.12,54.61 net GND
+label / power GND at 71.12,196.85 net GND
+label / power GND at 104.14,50.8 net GND
+label / power GND at 104.14,86.36 net GND
+label / power GND at 104.14,121.92 net GND
+label / power GND at 104.14,157.48 net GND
+label / power GND at 104.14,193.04 net GND
+label / power GND at 119.38,50.8 net GND
+label / power GND at 149.86,50.8 net GND
+label / power GND at 149.86,86.36 net GND
+label / power GND at 149.86,121.92 net GND
+label / power GND at 149.86,157.48 net GND
+label / power GND at 149.86,193.04 net GND
+label / power GND at 213.36,189.23 net GND
+label / power GND at 228.6,54.61 net GND
+label / power GND at 241.3,90.17 net GND
+label / power GND at 241.3,125.73 net GND
+label / power GND at 241.3,161.29 net GND
+label / power GND at 241.3,196.85 net GND
+net /BAT1 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /BAT1 kind named
+net /BAT2 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /BAT2 kind named
+net /BAT3 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /BAT3 kind named
+net /BAT4 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /BAT4 kind named
+net /BAT5 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /BAT5 kind named
+net /BATN1 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /BATN1 kind named
+net /BATN5 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /BATN5 kind named
+net /SRN5 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /SRN5 kind named
+net /SRP5 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /SRP5 kind named
+net /SYS2 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /SYS2 kind named
+net /SYS3 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /SYS3 kind named
+net /SYS4 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /SYS4 kind named
+net /V33_1 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /V33_1 kind named
+net /V33_2 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /V33_2 kind named
+net /V33_3 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /V33_3 kind named
+net /V33_4 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /V33_4 kind named
+net /V33_5 class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net /V33_5 kind named
+net GND class = Default @ sch bat-7_gauge_sense_leg.kicad_sch note "effective net class"
+net GND kind power
+part BT1 field Value = "18650 protected" @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT1 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT1 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT1 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT1 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT1 lib Device:Battery_Cell sheet / symbol Device:Battery_Cell
+part BT1 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000008 line 92 at 40.64,50.8 rot 0
+part BT1 value = text "18650 protected" @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part BT2 field Value = "18650 protected" @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT2 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT2 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT2 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT2 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT2 lib Device:Battery_Cell sheet / symbol Device:Battery_Cell
+part BT2 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000026 line 162 at 40.64,86.36 rot 0
+part BT2 value = text "18650 protected" @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part BT3 field Value = "18650 protected" @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT3 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT3 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT3 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT3 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT3 lib Device:Battery_Cell sheet / symbol Device:Battery_Cell
+part BT3 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000043 line 226 at 40.64,121.92 rot 0
+part BT3 value = text "18650 protected" @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part BT4 field Value = "18650 protected" @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT4 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT4 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT4 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT4 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT4 lib Device:Battery_Cell sheet / symbol Device:Battery_Cell
+part BT4 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000060 line 290 at 40.64,157.48 rot 0
+part BT4 value = text "18650 protected" @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part BT5 field Value = "18650 protected" @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT5 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT5 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT5 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT5 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part BT5 lib Device:Battery_Cell sheet / symbol Device:Battery_Cell
+part BT5 unit 1 sheet / uuid b7070001-0000-4000-8000-00000000007d line 354 at 40.64,193.04 rot 0
+part BT5 value = text "18650 protected" @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part J1 field Value = OUT @ sch bat-7_gauge_sense_leg.kicad_sch
+part J1 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part J1 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part J1 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part J1 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000002 line 76 at 228.6,50.8 rot 0
+part J1 value = text OUT @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part J2 field Value = OUT @ sch bat-7_gauge_sense_leg.kicad_sch
+part J2 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part J2 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part J2 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part J2 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid b7070001-0000-4000-8000-0000000000a5 line 444 at 241.3,86.36 rot 0
+part J2 value = text OUT @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part J3 field Value = OUT @ sch bat-7_gauge_sense_leg.kicad_sch
+part J3 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part J3 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part J3 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part J3 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid b7070001-0000-4000-8000-0000000000ab line 460 at 241.3,121.92 rot 0
+part J3 value = text OUT @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part J4 field Value = OUT @ sch bat-7_gauge_sense_leg.kicad_sch
+part J4 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part J4 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part J4 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part J4 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid b7070001-0000-4000-8000-0000000000b1 line 476 at 241.3,157.48 rot 0
+part J4 value = text OUT @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part J5 field Value = OUT @ sch bat-7_gauge_sense_leg.kicad_sch
+part J5 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part J5 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part J5 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part J5 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid b7070001-0000-4000-8000-0000000000b7 line 492 at 241.3,193.04 rot 0
+part J5 value = text OUT @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part R1 field Value = 10m @ sch bat-7_gauge_sense_leg.kicad_sch
+part R1 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R1 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R1 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R1 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid b7070001-0000-4000-8000-00000000000d line 102 at 71.12,50.8 rot 0
+part R1 value = text 10m @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part R2 field Value = 10m @ sch bat-7_gauge_sense_leg.kicad_sch
+part R2 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R2 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R2 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R2 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid b7070001-0000-4000-8000-00000000002c line 178 at 71.12,86.36 rot 0
+part R2 value = text 10m @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part R3 field Value = 10m @ sch bat-7_gauge_sense_leg.kicad_sch
+part R3 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R3 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R3 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R3 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000049 line 242 at 71.12,121.92 rot 0
+part R3 value = text 10m @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part R4 field Value = 10m @ sch bat-7_gauge_sense_leg.kicad_sch
+part R4 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R4 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R4 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R4 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000066 line 306 at 71.12,157.48 rot 0
+part R4 value = text 10m @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part R5 field Value = 10m @ sch bat-7_gauge_sense_leg.kicad_sch
+part R5 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R5 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R5 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R5 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000082 line 364 at 71.12,193.04 rot 0
+part R5 value = text 10m @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part R6 field Value = 100 @ sch bat-7_gauge_sense_leg.kicad_sch
+part R6 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R6 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R6 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R6 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid b7070001-0000-4000-8000-00000000009a line 418 at 195.58,193.04 rot 0
+part R6 value = text 100 @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part R7 field Value = 100 @ sch bat-7_gauge_sense_leg.kicad_sch
+part R7 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R7 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part R7 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R7 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid b7070001-0000-4000-8000-00000000009f line 428 at 213.36,193.04 rot 0
+part R7 value = text 100 @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part U1 field Value = BQ27441DRZR-G1A @ sch bat-7_gauge_sense_leg.kicad_sch
+part U1 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U1 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U1 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U1 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U1 lib Battery_Management:Gauge_Test sheet / symbol Battery_Management:Gauge_Test
+part U1 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000013 line 118 at 111.76,50.8 rot 0
+part U1 value = text BQ27441DRZR-G1A @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part U2 field Value = BQ27441DRZR-G1A @ sch bat-7_gauge_sense_leg.kicad_sch
+part U2 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U2 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U2 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U2 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U2 lib Battery_Management:Gauge_Test sheet / symbol Battery_Management:Gauge_Test
+part U2 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000031 line 188 at 111.76,86.36 rot 0
+part U2 value = text BQ27441DRZR-G1A @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part U3 field Value = BQ34Z100PWR-G1 @ sch bat-7_gauge_sense_leg.kicad_sch
+part U3 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U3 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U3 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U3 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U3 lib Battery_Management:Gauge_Test sheet / symbol Battery_Management:Gauge_Test
+part U3 unit 1 sheet / uuid b7070001-0000-4000-8000-00000000004e line 252 at 111.76,121.92 rot 0
+part U3 value = text BQ34Z100PWR-G1 @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part U4 field Value = BQ27441DRZR-G1A @ sch bat-7_gauge_sense_leg.kicad_sch
+part U4 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U4 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U4 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U4 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U4 lib Battery_Management:Gauge_Test sheet / symbol Battery_Management:Gauge_Test
+part U4 unit 1 sheet / uuid b7070001-0000-4000-8000-00000000006b line 316 at 111.76,157.48 rot 0
+part U4 value = text BQ27441DRZR-G1A @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part U5 field Value = BQ34Z100PWR-G1 @ sch bat-7_gauge_sense_leg.kicad_sch
+part U5 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U5 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U5 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U5 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U5 lib Battery_Management:Gauge_Test sheet / symbol Battery_Management:Gauge_Test
+part U5 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000088 line 380 at 111.76,193.04 rot 0
+part U5 value = text BQ34Z100PWR-G1 @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part U11 field Value = LDO_Test @ sch bat-7_gauge_sense_leg.kicad_sch
+part U11 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U11 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U11 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U11 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U11 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U11 unit 1 sheet / uuid b7070001-0000-4000-8000-00000000001e line 144 at 157.48,50.8 rot 0
+part U11 value = text LDO_Test @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part U12 field Value = LDO_Test @ sch bat-7_gauge_sense_leg.kicad_sch
+part U12 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U12 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U12 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U12 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U12 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U12 unit 1 sheet / uuid b7070001-0000-4000-8000-00000000003b line 208 at 157.48,86.36 rot 0
+part U12 value = text LDO_Test @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part U13 field Value = LDO_Test @ sch bat-7_gauge_sense_leg.kicad_sch
+part U13 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U13 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U13 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U13 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U13 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U13 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000058 line 272 at 157.48,121.92 rot 0
+part U13 value = text LDO_Test @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part U14 field Value = LDO_Test @ sch bat-7_gauge_sense_leg.kicad_sch
+part U14 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U14 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U14 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U14 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U14 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U14 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000075 line 336 at 157.48,157.48 rot 0
+part U14 value = text LDO_Test @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+part U15 field Value = LDO_Test @ sch bat-7_gauge_sense_leg.kicad_sch
+part U15 flag dnp = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U15 flag exclude_from_sim = no @ sch bat-7_gauge_sense_leg.kicad_sch
+part U15 flag in_bom = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U15 flag on_board = yes @ sch bat-7_gauge_sense_leg.kicad_sch
+part U15 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U15 unit 1 sheet / uuid b7070001-0000-4000-8000-000000000092 line 400 at 157.48,193.04 rot 0
+part U15 value = text LDO_Test @ sch bat-7_gauge_sense_leg.kicad_sch note "from the Value field"
+pin BT1 1 name + unit 1 net /BAT1
+pin BT1 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin BT1 2 name - unit 1 net /BATN1
+pin BT1 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin BT2 1 name + unit 1 net /BAT2
+pin BT2 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin BT2 2 name - unit 1 net GND
+pin BT2 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin BT3 1 name + unit 1 net /BAT3
+pin BT3 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin BT3 2 name - unit 1 net GND
+pin BT3 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin BT4 1 name + unit 1 net /BAT4
+pin BT4 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin BT4 2 name - unit 1 net GND
+pin BT4 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin BT5 1 name + unit 1 net /BAT5
+pin BT5 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin BT5 2 name - unit 1 net /BATN5
+pin BT5 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /V33_1
+pin J1 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /V33_2
+pin J2 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /V33_3
+pin J3 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND
+pin J3 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /V33_4
+pin J4 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /V33_5
+pin J5 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin J5 2 name Pin_2 unit 1 net GND
+pin J5 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R1 1 name "" unit 1 net /BATN1
+pin R1 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R2 1 name "" unit 1 net /BAT2
+pin R2 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R2 2 name "" unit 1 net /SYS2
+pin R2 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R3 1 name "" unit 1 net /BAT3
+pin R3 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R3 2 name "" unit 1 net /SYS3
+pin R3 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R4 1 name "" unit 1 net /BAT4
+pin R4 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R4 2 name "" unit 1 net /SYS4
+pin R4 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R5 1 name "" unit 1 net /BATN5
+pin R5 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R6 1 name "" unit 1 net /BATN5
+pin R6 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R6 2 name "" unit 1 net /SRP5
+pin R6 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R7 1 name "" unit 1 net GND
+pin R7 1 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin R7 2 name "" unit 1 net /SRN5
+pin R7 2 type = passive @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U1 1 name BAT unit 1 net /BAT1
+pin U1 1 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U1 3 name SRP unit 1 net /BATN1
+pin U1 3 type = input @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U1 4 name SRN unit 1 net GND
+pin U1 4 type = input @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U2 1 name BAT unit 1 net /BAT2
+pin U2 1 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U2 3 name SRP unit 1 net /SYS2
+pin U2 3 type = input @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U2 4 name SRN unit 1 net /BAT2
+pin U2 4 type = input @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U3 1 name BAT unit 1 net /BAT3
+pin U3 1 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U3 2 name VSS unit 1 net GND
+pin U3 2 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U3 3 name SRP unit 1 net /BAT3
+pin U3 3 type = input @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U3 4 name SRN unit 1 net /SYS3
+pin U3 4 type = input @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U4 1 name BAT unit 1 net /BAT4
+pin U4 1 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U4 2 name VSS unit 1 net GND
+pin U4 2 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U4 3 name SRP unit 1 net /BAT4
+pin U4 3 type = input @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U4 4 name SRN unit 1 net /SYS4
+pin U4 4 type = input @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U5 1 name BAT unit 1 net /BAT5
+pin U5 1 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U5 2 name VSS unit 1 net GND
+pin U5 2 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U5 3 name SRP unit 1 net /SRP5
+pin U5 3 type = input @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U5 4 name SRN unit 1 net /SRN5
+pin U5 4 type = input @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U11 1 name VIN unit 1 net /BAT1
+pin U11 1 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U11 3 name VOUT unit 1 net /V33_1
+pin U11 3 type = power_out @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U12 1 name VIN unit 1 net /SYS2
+pin U12 1 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U12 2 name GND unit 1 net GND
+pin U12 2 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U12 3 name VOUT unit 1 net /V33_2
+pin U12 3 type = power_out @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U13 1 name VIN unit 1 net /SYS3
+pin U13 1 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U13 2 name GND unit 1 net GND
+pin U13 2 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U13 3 name VOUT unit 1 net /V33_3
+pin U13 3 type = power_out @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U14 1 name VIN unit 1 net /SYS4
+pin U14 1 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U14 2 name GND unit 1 net GND
+pin U14 2 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U14 3 name VOUT unit 1 net /V33_4
+pin U14 3 type = power_out @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U15 1 name VIN unit 1 net /BAT5
+pin U15 1 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U15 2 name GND unit 1 net GND
+pin U15 2 type = power_in @ sch bat-7_gauge_sense_leg.kicad_sch
+pin U15 3 name VOUT unit 1 net /V33_5
+pin U15 3 type = power_out @ sch bat-7_gauge_sense_leg.kicad_sch
+sheet / name "" file bat-7_gauge_sense_leg.kicad_sch uuid /
+source file bat-7_gauge_sense_leg.kicad_sch
+source tool kicad
+source version 8.0
+symbol Battery_Management:Gauge_Test description "Fuel gauge, test symbol"
+symbol Battery_Management:Gauge_Test field Description "Fuel gauge, test symbol"
+symbol Battery_Management:Gauge_Test field Reference U
+symbol Battery_Management:Gauge_Test field Value Gauge_Test
+symbol Battery_Management:Gauge_Test hash a5f3e81541f87a1e
+symbol Battery_Management:Gauge_Test pin 1 unit 1 body 1 name BAT type power_in style line
+symbol Battery_Management:Gauge_Test pin 2 unit 1 body 1 name VSS type power_in style line
+symbol Battery_Management:Gauge_Test pin 3 unit 1 body 1 name SRP type input style line
+symbol Battery_Management:Gauge_Test pin 4 unit 1 body 1 name SRN type input style line
+symbol Battery_Management:Gauge_Test units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:Battery_Cell description "Single-cell battery"
+symbol Device:Battery_Cell field Description "Single-cell battery"
+symbol Device:Battery_Cell field Reference BT
+symbol Device:Battery_Cell field Value Battery_Cell
+symbol Device:Battery_Cell hash dc8745f430c99df8
+symbol Device:Battery_Cell pin 1 unit 1 body 1 name + type passive style line
+symbol Device:Battery_Cell pin 2 unit 1 body 1 name - type passive style line
+symbol Device:Battery_Cell units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash 21c208fd1fffd030
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol power:GND description "Power symbol"
+symbol power:GND field Description "Power symbol"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 65116084a432e28f
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

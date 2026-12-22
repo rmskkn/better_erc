@@ -90,4 +90,13 @@ mod tests {
             ["DRAW-44:item text \"First\"|item text \"Second\"|sheet /"]
         );
     }
+
+    /// Parts of `Second` left of its heading's reach: they do not widen `First`
+    #[test]
+    fn parts_left_of_their_heading() {
+        assert_eq!(
+            crate::testing::fingerprints(&super::Draw44, "draw-44_left_of_heading"),
+            Vec::<String>::new()
+        );
+    }
 }

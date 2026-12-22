@@ -488,6 +488,41 @@ fn geometry(
     Geometry { sheets }
 }
 
+/// Library symbol `l` in the model's terms under `name`, with the pins and unit names it has or takes from its parent
+pub(crate) fn symbol_def(
+    name: &str,
+    l: &parse::LibSymbol,
+    pins: &[parse::LibPin],
+    unit_names: Vec<(u32, String)>,
+) -> SymbolDef {
+    SymbolDef {
+        name: name.to_owned(),
+        description: l.description.clone(),
+        keywords: l.keywords.clone(),
+        footprint_filters: l.footprint_filters.clone(),
+        power: l.power,
+        units: l.units,
+        unit_names,
+        pins: pins
+            .iter()
+            .map(|p| PinDef {
+                number: p.number.clone(),
+                name: p.name.clone(),
+                unit: p.unit,
+                body_style: p.body_style,
+                etype: p.etype,
+                style: p.style.clone(),
+                hidden: p.hidden,
+                alternates: p.alternates.clone(),
+            })
+            .collect(),
+        fields: l.fields.clone(),
+        duplicate_pins_are_jumpers: l.duplicate_pins_are_jumpers,
+        jumper_pin_groups: l.jumper_pin_groups.clone(),
+        hash: Some(l.hash.clone()),
+    }
+}
+
 /// The board from the files, instances and connectivity
 fn assemble(
     sch: &[SchFile],
@@ -545,32 +580,7 @@ fn assemble(
                 }
             }
             symbol_ids.insert(k.clone(), SymbolId::from_index(b.symbols.len()));
-            b.symbols.push(SymbolDef {
-                name: k.clone(),
-                description: l.description.clone(),
-                keywords: l.keywords.clone(),
-                footprint_filters: l.footprint_filters.clone(),
-                power: l.power,
-                units: l.units,
-                unit_names,
-                pins: pins
-                    .iter()
-                    .map(|p| PinDef {
-                        number: p.number.clone(),
-                        name: p.name.clone(),
-                        unit: p.unit,
-                        body_style: p.body_style,
-                        etype: p.etype,
-                        style: p.style.clone(),
-                        hidden: p.hidden,
-                        alternates: p.alternates.clone(),
-                    })
-                    .collect(),
-                fields: l.fields.clone(),
-                duplicate_pins_are_jumpers: l.duplicate_pins_are_jumpers,
-                jumper_pin_groups: l.jumper_pin_groups.clone(),
-                hash: Some(l.hash.clone()),
-            });
+            b.symbols.push(symbol_def(k, l, &pins, unit_names));
         }
     }
     for (name, kind) in &conn.nets {

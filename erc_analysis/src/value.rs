@@ -175,7 +175,14 @@ pub fn read(view: View, part: PartId, unit: Option<Unit>) -> PartValue {
     let fact = t.map(|t| t.fact);
     let text = fact.map_or("", |f| f.value.as_str());
     let r = Value::read(text, unit);
-    let q = r.value.quantity();
+    let coded = || {
+        let value = (unit == Some(Unit::Henry)).then(|| inductance_code(text))??;
+        Some(Quantity {
+            value,
+            unit: Unit::Henry,
+        })
+    };
+    let q = r.value.quantity().or_else(coded);
     let mut v = PartValue {
         text: text.to_string(),
         value: q.map(|q| q.value),
@@ -194,6 +201,26 @@ pub fn read(view: View, part: PartId, unit: Option<Unit>) -> PartValue {
         v.series = v.value.and_then(ESeries::of);
     }
     v
+}
+
+/// The inductance in an inductor's order code: microhenries with `R` for the point and a tolerance letter, in a group
+/// of its own after the series (`DFE252010F-1R0M`, `DFE201610E-R47M`). A code without `R` (`-100M`) is left alone:
+/// it can be 100 or 10 µH.
+fn inductance_code(text: &str) -> Option<f64> {
+    let digits = |s: &str| s.len() <= 2 && s.chars().all(|c| c.is_ascii_digit());
+    let mut found = text
+        .split(|c: char| !c.is_ascii_alphanumeric())
+        .skip(1)
+        .filter_map(|group| {
+            let (whole, rest) = group.split_once('R')?;
+            let fraction = rest.strip_suffix(['J', 'K', 'L', 'M', 'N'])?;
+            if !digits(whole) || !digits(fraction) || fraction.is_empty() {
+                return None;
+            }
+            format!("0{whole}.{fraction}e-6").parse::<f64>().ok()
+        });
+    let value = found.next().filter(|v| *v > 0.0)?;
+    found.next().is_none().then_some(value)
 }
 
 /// `4.7 kΩ`, `100 nF`: a value with an SI prefix, for messages
@@ -243,6 +270,32 @@ mod tests {
         assert_eq!(format_si(1e-7, Unit::Farad), "100 nF");
         assert_eq!(format_si(2.2e6, Unit::Ohm), "2.2 MΩ");
         assert_eq!(format_si(-5.0, Unit::Volt), "-5 V");
+    }
+
+    #[test]
+    fn inductor_order_codes() {
+        assert_eq!(inductance_code("DFE252010F-1R0M"), Some(1e-6));
+        assert_eq!(inductance_code("DFE252010F-1R0M=P2"), Some(1e-6));
+        assert_eq!(inductance_code("DFE201610E-R47M"), Some(0.47e-6));
+        assert_eq!(inductance_code("SRN6045-100M"), None);
+        assert_eq!(inductance_code("SRN6045"), None);
+        assert_eq!(inductance_code("ABC-1R0M-2R2M"), None);
+        let board = Board {
+            parts: vec![
+                part("L1", "Device:L", "DFE252010F-1R0M"),
+                part("R1", "Device:R", "ABC252010F-1R0M"),
+            ],
+            ..Board::default()
+        };
+        let values = Values::of(board.view(None), &PartClasses::of(&board));
+        assert_eq!(
+            values.get(PartId(0)).quantity(),
+            Some(Quantity {
+                value: 1e-6,
+                unit: Unit::Henry
+            })
+        );
+        assert_eq!(values.get(PartId(1)).value, None);
     }
 
     fn part(designator: &str, lib: &str, value: &str) -> Part {

@@ -280,7 +280,7 @@ impl Wants {
 }
 
 /// `1%`, `±5 %`, `0.1` read as percent
-fn percent(text: &str) -> Option<f64> {
+pub(super) fn percent(text: &str) -> Option<f64> {
     let t: String = text
         .chars()
         .filter(|c| !matches!(c, '±' | '%' | '+' | ' '))

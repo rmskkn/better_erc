@@ -1,0 +1,11 @@
+[docs]
+DOC-03694-5 = "pSemi PE4259, DOC-03694-5.01, July 2026"
+
+[[part]]
+name = "PE4259"
+match = ["PE4259*"]
+
+[[part.pin]]
+names = ["RF1", "RF2", "RFC"]
+rf_dc = "block_or_zero"
+doc = "DOC-03694-5 table 7 p. 11"

@@ -18,7 +18,7 @@
 
 **Example.** A 48 V motor half bridge built with 60 V FETs: a switch-node overshoot of 15-20 V at turn-off, ringing at around 100 MHz, already takes the FETs into avalanche. A snubber sized from the measured ring (AN11160: a capacitor of 1-2 times the node's parasitic capacitance, then the resistor tuned for the lowest peak) damps it to a single overshoot, provided the footprint is there.
 
-**How to check.** Switching nodes (`NET-6`) without a series RC to ground or to the opposite rail.
+**How to check.** Switching nodes (`NET-6`) without a series RC to ground or to the opposite rail. A converter's switching node is the net between its switch pin (`SW`, `LX`, `PH`) and an inductor. A supply or signal pin behind a filter inductor or choke (`VPHY`, `CANH`) is none.
 
 **Fix.** Place a snubber footprint at each low-side FET (or across the high side); size it from the measured ring frequency (AN11160).
 
@@ -29,6 +29,19 @@
 ## Test schematics
 
 Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only DRV-7` reports on it.
+
+### `drv-7_filter_inductors`
+
+<div class="berc-sheet" markdown>
+![The test schematic drv-7_filter_inductors](../../assets/schematics/drv-7_filter_inductors.svg#only-light){ width="1309" }
+![The test schematic drv-7_filter_inductors](../../assets/schematics/drv-7_filter_inductors-dark.svg#only-dark){ width="1309" }
+</div>
+
+```text
+  warning    DRV-7 #etg     switching node /SW of U3 has no RC snubber to ground or a rail, not even a footprint
+                            net /SW, part U3
+                            fix: place a series RC footprint from the node to ground (across the low side); size it from the measured ring frequency (AN11160)
+```
 
 ### `drv-7_half_bridge_snubber`
 
@@ -46,6 +59,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: place a series RC footprint from the node to ground (across the low side); size it from the measured ring frequency (AN11160)
 ```
 
-DRV-7 also fires on the test schematics of other checks: `bat-6_low_lockout`, `dec-6_bulk_capacitance`, `drv-16_bootstrap`, `drv-6_back_to_back`, `hs-9_choke_on_lanes`, `io-16_pull_up_and_down`, `leak-1_rail_dividers`, `name-3_unnamed_voltage`, `pin-13_series_diode`, `pin-14_ringing_inputs`, `pin-16_sagging_inputs`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `pin-9_tvs_clamp`, `rail-11_feedback_sense_point`, `rail-12_on_time_and_duty`, `rail-14_power_good_pull_ups`, `rail-18_parallel_regulators`, `rail-20_reference_inputs`, `rail-22_inductor_values`, `rail-25_low_input`, `rail-26_slow_rectifiers`, `rail-2_divider_output`, `rail-3_wrong_voltage_names`, `rail-7_feedback_dividers`, `rate-12_regulator_input`, `seq-2_enable_loops`, `seq-8_reset_by_rc`, `test-4_bootstrap_nodes`, `wire-13_passive_loads`, `wire-14_ground_pin_not_ground`.
+DRV-7 also fires on the test schematics of other checks: `bat-6_low_lockout`, `bom-16_precision_tolerance`, `dec-6_bulk_capacitance`, `drv-16_bootstrap`, `drv-6_back_to_back`, `io-16_pull_up_and_down`, `leak-1_rail_dividers`, `name-3_unnamed_voltage`, `pin-13_series_diode`, `pin-14_ringing_inputs`, `pin-16_sagging_inputs`, `pin-3_unprotected_outputs`, `pin-4_unfused_inputs`, `pin-6_unfiltered_inputs`, `pin-9_tvs_clamp`, `rail-11_feedback_sense_point`, `rail-12_on_time_and_duty`, `rail-14_power_good_pull_ups`, `rail-18_parallel_regulators`, `rail-20_reference_inputs`, `rail-22_inductor_values`, `rail-23_sibling_voltages`, `rail-25_low_input`, `rail-26_slow_rectifiers`, `rail-2_divider_output`, `rail-3_wrong_voltage_names`, `rail-7_feedback_dividers`, `rate-12_regulator_input`, `seq-2_enable_loops`, `seq-8_reset_by_rc`, `test-4_bootstrap_nodes`, `wire-13_passive_loads`, `wire-14_ground_pin_not_ground`.
 
 <!-- berc:generated-end -->

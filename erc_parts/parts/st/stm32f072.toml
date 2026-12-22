@@ -1,0 +1,63 @@
+[docs]
+AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
+AN4879 = "STMicroelectronics Introduction to USB hardware and PCB guidelines using STM32 MCUs, AN4879 Rev. 6, April 2023"
+DS9826 = "STMicroelectronics STM32F072, DS9826 Rev 6, September 2019"
+
+[[part]]
+name = "STM32F072"
+match = ["STM32F072*"]
+
+[part.figures]
+low_speed_gm_crit = { min = 1.0e-6, max = 5.0e-6, doc = "AN2867 table 5 p. 25, low to high drive" }
+usb_pull_up = { typ = 0.0, doc = "AN4879 table 3 p. 4, embedded" }
+usb_series_resistor = { typ = 0.0, doc = "AN4879 section 4 p. 19, matching impedance embedded" }
+
+# Five-volt tolerant. VDD supplies some of them and VDDIO2 the others.
+[[part.pin]]
+names = [
+    "PA8", "PA9", "PA10", "PA11", "PA12", "PA13", "PA14", "PA15", "PB2", "PB3", "PB4", "PB5", "PB6",
+    "PB7", "PB8", "PB9", "PB10", "PB11", "PB12", "PB13", "PB14", "PB15", "PC6", "PC7", "PC8", "PC9",
+    "PC10", "PC11", "PC12", "PD0", "PD1", "PD2", "PD3", "PD4", "PD5", "PD6", "PD7", "PD8", "PD9",
+    "PD10", "PD11", "PD12", "PD13", "PD14", "PD15", "PE0", "PE1", "PE2", "PE3", "PE4", "PE5", "PE6",
+    "PE7", "PE8", "PE9", "PE10", "PE11", "PE12", "PE13", "PE14", "PE15", "PF0", "PF1", "PF2", "PF3",
+    "PF6", "PF9", "PF10",
+]
+abs_max = { above_supply = 4.0 }
+sink_current = 8e-3
+current_max = 25e-3
+doc = "DS9826 table 21 p. 51, table 54 p. 81, table 22 p. 52, pinout table 14 p. 36 to 43"
+
+[[part.pin]]
+names = [
+    "PA0", "PA1", "PA2", "PA3", "PA4", "PA5", "PA6", "PA7", "PB0", "PB1", "PC0", "PC1", "PC2", "PC3",
+    "PC4", "PC5",
+]
+supply = "VDD"
+abs_max = { volts = 4.0 }
+sink_current = 8e-3
+current_max = 25e-3
+doc = "DS9826 table 21 p. 51, table 54 p. 81, table 22 p. 52, pinout table 14 p. 36 to 43"
+
+# Supplied through the switch of the backup domain
+[[part.pin]]
+names = ["PC13", "PC14", "PC15"]
+abs_max = { volts = 4.0 }
+sink_current = 3e-3
+current_max = 25e-3
+current_source = false
+doc = "DS9826 table 21 p. 51, table 22 p. 52, pinout table 14 p. 36 to 43, supply switch p. 43"
+
+[[part.pin]]
+names = ["BOOT0"]
+abs_max = { volts = 9.0 }
+doc = "DS9826 table 21 p. 51"
+
+[[part.pin]]
+names = ["PA13"]
+pull = { side = "up", doc = "DS9826 p. 43, on after reset" }
+doc = "DS9826 p. 43, on after reset"
+
+[[part.pin]]
+names = ["PA14"]
+pull = { side = "down", doc = "DS9826 p. 43, on after reset" }
+doc = "DS9826 p. 43, on after reset"

@@ -18,11 +18,11 @@
 
 mod part_pad;
 
-use erc_analysis::access::{is_access, series_neighbours};
+pub use erc_analysis::access::CONNECTOR_PITCH_MM_MIN;
+use erc_analysis::access::{OutOfReach, is_access, out_of_reach, pad_pitch_mm, series_neighbours};
 pub use erc_analysis::package::CaseSize;
 use erc_checks::{CheckError, Config, Ctx, Project};
-use erc_model::class::ConnectorKind;
-use erc_model::layout::{FootprintId, Layout, Pad, PadId, Pt};
+use erc_model::layout::{FootprintId, Layout, Pad, PadId};
 use erc_model::{BoardId, Design, NetId, PartClass};
 use part_pad::PartFootprint;
 use serde::{Deserialize, Serialize};
@@ -36,10 +36,6 @@ pub const SCHEMA_VERSION: u32 = 1;
 
 /// The pad property KiCad gives a test point pad
 const TESTPOINT_PROPERTY: &str = "pad_prop_testpoint";
-
-/// The narrowest connector pad pitch a probe or a soldered wire still goes to by default, mm: 1.27 mm headers
-/// count, 1.0 mm and finer do not
-pub const CONNECTOR_PITCH_MM_MIN: f64 = 1.27;
 
 /// The smallest case size of a two-terminal passive whose pads count by default: 0402 (1005 metric), 0201 does not
 pub const PASSIVE_SIZE_MIN: CaseSize = CaseSize::IMPERIAL_0402;
@@ -416,7 +412,11 @@ fn direct_access<'l>(
     layout: &'l Layout,
     opts: &ProbeOptions,
 ) -> BTreeMap<&'l str, Vec<Access>> {
-    let pitch = pitches(layout);
+    let pitch: Vec<Option<f64>> = layout
+        .footprints
+        .iter()
+        .map(|f| pad_pitch_mm(layout, f))
+        .collect();
     let mut parts: BTreeMap<FootprintId, PartFootprint> = BTreeMap::new();
     let mut out: BTreeMap<&str, Vec<Access>> = BTreeMap::new();
     for (pad_index, pad) in layout.pads.iter().enumerate() {
@@ -473,63 +473,13 @@ fn connector_not_counted(
     pitch_mm: Option<f64>,
     opts: &ProbeOptions,
 ) -> Option<NotCounted> {
-    if let PartClass::Connector { kind: Some(k) } = class
-        && never_counts(k)
-    {
-        return Some(NotCounted::Kind {
-            kind: format!("{k:?}"),
-        });
-    }
     let min_mm = opts.connector_pitch_mm_min;
-    pitch_mm
-        .filter(|p| *p < min_mm)
-        .map(|pitch_mm| NotCounted::Pitch { pitch_mm, min_mm })
-}
-
-/// A connector kind a probe or wire never goes to: shielded, or fine pitch by nature
-fn never_counts(kind: ConnectorKind) -> bool {
-    use ConnectorKind as K;
-    match kind {
-        K::UsbA
-        | K::UsbB
-        | K::UsbMicro
-        | K::UsbC
-        | K::Hdmi
-        | K::MicroHdmi
-        | K::Rj45
-        | K::Card
-        | K::Fpc
-        | K::Coax => true,
-        K::Barrel | K::TerminalBlock | K::Header => false,
-    }
-}
-
-/// Each footprint's pad pitch, mm: the nearest two of its numbered pads, centre to centre, rounded to the µm;
-/// none with fewer than two
-fn pitches(layout: &Layout) -> Vec<Option<f64>> {
-    layout
-        .footprints
-        .iter()
-        .map(|fp| {
-            let at: Vec<Pt> = fp
-                .pads
-                .iter()
-                .map(|p| layout.pad(*p))
-                .filter(|p| !p.number.is_empty() && p.kind != "np_thru_hole")
-                .map(|p| p.at)
-                .collect();
-            let mut nearest: Option<f64> = None;
-            for (i, a) in at.iter().enumerate() {
-                for b in &at[i + 1..] {
-                    let d = ((a.x - b.x) as f64).hypot((a.y - b.y) as f64);
-                    if d > 0.0 && nearest.is_none_or(|n| d < n) {
-                        nearest = Some(d);
-                    }
-                }
-            }
-            nearest.map(|d| (d / 1e3).round() / 1e3)
-        })
-        .collect()
+    out_of_reach(class, pitch_mm, min_mm).map(|why| match why {
+        OutOfReach::Kind(k) => NotCounted::Kind {
+            kind: format!("{k:?}"),
+        },
+        OutOfReach::Pitch(pitch_mm) => NotCounted::Pitch { pitch_mm, min_mm },
+    })
 }
 
 /// The sides a pad has copper and a mask opening on
@@ -630,6 +580,7 @@ pub fn render(p: &ProbeAccess) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use erc_model::layout::Pt;
 
     pub(super) fn pad(layers: &[&str]) -> Pad {
         Pad {

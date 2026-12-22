@@ -47,5 +47,6 @@ References used throughout:
 | [`DRV-18` LED forward voltage above its rail (a white or blue LED on 1.8 V, two in series on 3.3 V): never lights](drv-18.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-19` No gate resistor between a gate driver and a MOSFET: ringing and EMI](drv-19.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DRV-20` Rds(on) only specified at a gate voltage above the drive available (a 10 V-rated FET driven at 3.3 V) ≈ DRV-1](drv-20.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`DRV-21` MOSFET gate held near its threshold in a steady state (a divider or a weak pull-down behind a switch): neither off nor on, it leaks into the strap or enable it drives](drv-21.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

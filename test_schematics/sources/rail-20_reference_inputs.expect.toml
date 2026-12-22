@@ -5,6 +5,10 @@ check = "BOM-14"
 subjects = ["board rail-20_reference_inputs"]
 
 [[finding]]
+check = "BOM-16"
+subjects = ["part R31", "part R32"]
+
+[[finding]]
 check = "DBG-3"
 subjects = ["part U1", "part U2", "part U4", "part U5", "part U6"]
 
@@ -22,19 +26,7 @@ subjects = ["net +5V"]
 
 [[finding]]
 check = "DBG-4"
-subjects = ["net /AREF_E"]
-
-[[finding]]
-check = "DBG-4"
 subjects = ["net /REF_A"]
-
-[[finding]]
-check = "DBG-4"
-subjects = ["net /VREF_A"]
-
-[[finding]]
-check = "DBG-4"
-subjects = ["net /VREF_D"]
 
 [[finding]]
 check = "DBG-7"

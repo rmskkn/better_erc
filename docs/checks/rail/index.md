@@ -30,7 +30,7 @@ References used throughout:
 | [`RAIL-1` Power input pins of parts not powered](rail-1.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-2` DC-DC or LDO ref voltage known: find the divider, calculate output, compare with net name or specified voltage ≈ RAIL-3](rail-2.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-3` Net name carries a voltage (e.g. `_3V3`) that is wrong](rail-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RAIL-4` Fixed-output regulator whose MPN voltage differs from the net it feeds (a 3.3 V TLV70233 on `+1V8`) ≈ RAIL-2](rail-4.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`RAIL-4` Fixed-output regulator whose MPN voltage differs from the net it feeds (a 3.3 V TLV70233 on `+1V8`) ≈ RAIL-3](rail-4.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`RAIL-5` Power net with loads but no source: no regulator output, connector, switch, ferrite or 0R from a sourced net (`+5V_F` with nothing feeding it) ≈ RAIL-1](rail-5.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-6` Current-limit resistor (ILIM, ISET, RLIM) vs the limit the design states: recompute from the datasheet formula](rail-6.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`RAIL-7` Feedback divider impedance outside the datasheet range: too high for the FB bias current and noise, too low for the quiescent budget](rail-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
@@ -49,7 +49,7 @@ References used throughout:
 | [`RAIL-20` Reference input (VREF+, REF, VREFIN) without its own decoupling, or sourced from a noisy rail](rail-20.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-21` Total output capacitance of a regulator outside its stable range after ceramic DC-bias derating (a 10 µF 0603 at 5 V is about 4 µF), or more than its soft-start and current limit can charge](rail-21.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
 | [`RAIL-22` Inductor value outside the datasheet range for the switching frequency and current](rail-22.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RAIL-23` Regulator symbol shared by orderable siblings with different VFB or Vout (0.6 / 0.8 V, 1.8 / 3.3 V): the divider or the net was computed for the other sibling, the MPN decides ≈ RAIL-2, RAIL-4](rail-23.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RAIL-23` Regulator symbol shared by orderable siblings with different VFB or Vout (0.6 / 0.8 V, 1.8 / 3.3 V): the divider or the net was computed for the other sibling, the MPN decides ≈ RAIL-2, RAIL-4](rail-23.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RAIL-24` Regulator EN pin floating on a part without an internal pull: never starts, or starts at random](rail-24.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-25` Input range below the regulator's minimum Vin or UVLO at the low end (a 4.5 V-minimum buck on a 3-cell battery) ≈ RATE-12](rail-25.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RAIL-26` Asynchronous converter rectifying through a slow diode or a MOSFET body diode instead of a Schottky: losses and reverse recovery](rail-26.md) | warning | <span class="berc-dot berc-done">●</span> done |

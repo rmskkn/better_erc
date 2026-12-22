@@ -131,6 +131,8 @@ pub enum Need {
     PartDb,
     /// The parts snapshot beside the project, `parts.lock.toml` (CFG-9)
     PartsLock,
+    /// The KiCad libraries and 3D model files of this PC, read on request (`libraries.read`)
+    Libraries,
     /// A key of the better_erc project file (CFG-2): a section (`nets`), a net's fact, or a setting (`drawing.notes`),
     /// which `--set` may give too
     Project(&'static str),
@@ -160,6 +162,7 @@ impl Need {
             Need::Variant => "fitted parts".into(),
             Need::PartDb => "part data".into(),
             Need::PartsLock => "parts snapshot".into(),
+            Need::Libraries => "libraries".into(),
             Need::Project(key) => format!("project file: {key}"),
             Need::MultiBoard => "multi-board".into(),
         }
@@ -187,6 +190,7 @@ impl Need {
         Need::Variant,
         Need::PartDb,
         Need::PartsLock,
+        Need::Libraries,
         Need::MultiBoard,
     ];
 
@@ -211,6 +215,7 @@ impl Need {
             Need::Variant => "variant".into(),
             Need::PartDb => "part-db".into(),
             Need::PartsLock => "parts-lock".into(),
+            Need::Libraries => "libraries".into(),
             Need::Project(key) => format!("project:{key}"),
             Need::MultiBoard => "multi-board".into(),
         }
@@ -251,6 +256,9 @@ impl Need {
             Need::Variant => "DNP flags and variant overrides: what is fitted",
             Need::PartDb => "part data (CFG-5)",
             Need::PartsLock => "the parts snapshot, parts.lock.toml (CFG-9)",
+            Need::Libraries => {
+                "the KiCad libraries and 3D model files of this PC, read with --set libraries.read=yes"
+            }
             Need::Project(_) => {
                 "a key of the better_erc project file (CFG-2), or a setting given with --set"
             }

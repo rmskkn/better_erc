@@ -815,15 +815,7 @@ impl FootprintReview {
         let Some(rx) = &self.rt.model.loading else {
             return;
         };
-        #[cfg(test)]
-        let got = if self.rt.sync_pdf {
-            rx.recv().ok()
-        } else {
-            rx.try_recv().ok()
-        };
-        #[cfg(not(test))]
-        let got = rx.try_recv().ok();
-        let Some(scene) = got else {
+        let Some(scene) = reply_of(rx, !self.threads_wake()) else {
             if !self.threads_wake() {
                 ctx.request_repaint();
             }

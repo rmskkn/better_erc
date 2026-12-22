@@ -37,18 +37,6 @@ check = "IO-1"
 subjects = ["net /IN7", "pin U6.2"]
 
 [[finding]]
-check = "LVL-7"
-subjects = ["net +3V3", "net +5V", "part U1"]
-
-[[finding]]
-check = "LVL-7"
-subjects = ["net +3V3", "net +5V", "part U3"]
-
-[[finding]]
-check = "LVL-7"
-subjects = ["net +3V3", "net +5V", "part U4"]
-
-[[finding]]
 check = "RAIL-5"
 subjects = ["net +3V3"]
 also = ["RAIL-1"]

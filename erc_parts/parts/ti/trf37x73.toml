@@ -1,0 +1,31 @@
+[docs]
+SLASE39 = "Texas Instruments TRF37A73, SLASE39, May 2014"
+SLASE43 = "Texas Instruments TRF37D73, SLASE43, May 2014"
+
+[[part]]
+name = "TRF37A73"
+match = ["TRF37A73*"]
+
+[[part.pin]]
+names = ["RFIN"]
+rf_dc = "must_block"
+doc = "SLASE39 pin functions p. 3"
+
+[[part.pin]]
+names = ["RFOUT"]
+rf_dc = "supplied"
+doc = "SLASE39 pin functions p. 3"
+
+[[part]]
+name = "TRF37D73"
+match = ["TRF37D73*"]
+
+[[part.pin]]
+names = ["RFIN"]
+rf_dc = "must_block"
+doc = "SLASE43 pin functions p. 3"
+
+[[part.pin]]
+names = ["RFOUT"]
+rf_dc = "supplied"
+doc = "SLASE43 pin functions p. 3"

@@ -28,6 +28,6 @@ References used throughout:
 | [`BAT-4` Primary cell (coin cell, alkaline) with a path that can charge it (a diode-less connection to a rail, a charger)](bat-4.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`BAT-5` Battery connector polarity vs the common convention for that connector (JST PH packs, barrel jacks)](bat-5.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`BAT-6` Regulator or boost running from a battery without undervoltage lockout: drains the cell to zero](bat-6.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`BAT-7` Fuel gauge sense resistor not in the leg the gauge expects (low side vs high side)](bat-7.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`BAT-7` Fuel gauge sense resistor not in the leg the gauge expects (low side vs high side)](bat-7.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

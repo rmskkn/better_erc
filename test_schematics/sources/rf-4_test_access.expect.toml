@@ -1,0 +1,77 @@
+# What better_erc finds on rf-4_test_access.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rf-4_test_access"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /FEED_F", "pin AE6.1", "pin U8.11"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE1"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE2"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE3"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE4"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE5"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part AE6"]
+
+[[finding]]
+check = "RF-2"
+subjects = ["part J3"]
+
+[[finding]]
+check = "RF-3"
+subjects = ["pin U3.5"]
+
+[[finding]]
+check = "RF-3"
+subjects = ["pin U7.5"]
+
+[[finding]]
+check = "RF-4"
+subjects = ["part AE1"]
+
+[[finding]]
+check = "RF-4"
+subjects = ["part AE2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

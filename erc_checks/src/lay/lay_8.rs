@@ -9,7 +9,7 @@ use erc_model::{PartClass, PartId, Provenance, Subject};
 
 pub struct Lay8;
 
-static META: CheckMeta = CheckMeta {
+pub(super) static META: CheckMeta = CheckMeta {
     id: "LAY-8",
     category: "LAY",
     severity: Severity::Warning,
@@ -111,7 +111,7 @@ fn fiducials(cx: &Ctx, layout: &Layout) -> Vec<Fiducial> {
 }
 
 /// The parts a machine places: fitted, with SMD pads, in the position files, and more than a copper feature
-fn placed<'l>(cx: &Ctx, layout: &'l Layout) -> Vec<(PartId, &'l Footprint)> {
+pub(super) fn placed<'l>(cx: &Ctx, layout: &'l Layout) -> Vec<(PartId, &'l Footprint)> {
     let b = cx.board();
     layout
         .footprints

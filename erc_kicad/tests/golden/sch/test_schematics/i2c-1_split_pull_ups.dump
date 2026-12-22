@@ -1,0 +1,246 @@
+board i2c-1_split_pull_ups
+label / local BUS_ON at 50.8,45.72 net /BUS_ON
+label / local BUS_ON at 172.72,41.91 net /BUS_ON
+label / local I2C1_SCL at 30.48,45.72 net /I2C1_SCL
+label / local I2C1_SCL at 109.22,40.64 net /I2C1_SCL
+label / local I2C1_SCL at 157.48,49.53 net /I2C1_SCL
+label / local I2C1_SDA at 30.48,48.26 net /I2C1_SDA
+label / local I2C1_SDA at 109.22,43.18 net /I2C1_SDA
+label / local I2C1_SDA at 172.72,49.53 net /I2C1_SDA
+label / local I2C2_SCL at 50.8,40.64 net /I2C2_SCL
+label / local I2C2_SCL at 109.22,81.28 net /I2C2_SCL
+label / local I2C2_SCL at 157.48,90.17 net /I2C2_SCL
+label / local I2C2_SDA at 50.8,43.18 net /I2C2_SDA
+label / local I2C2_SDA at 109.22,83.82 net /I2C2_SDA
+label / power +3V3 at 30.48,40.64 net +3V3
+label / power +3V3 at 88.9,40.64 net +3V3
+label / power +3V3 at 88.9,81.28 net +3V3
+label / power +3V3 at 157.48,41.91 net +3V3
+label / power +3V3 at 157.48,82.55 net +3V3
+label / power +3V3 at 274.32,41.91 net +3V3
+label / power GND at 30.48,43.18 net GND
+label / power GND at 88.9,43.18 net GND
+label / power GND at 88.9,83.82 net GND
+label / power GND at 274.32,49.53 net GND
+net +3V3 class = Default @ sch i2c-1_split_pull_ups.kicad_sch note "effective net class"
+net +3V3 kind power
+net /BUS_ON class = Default @ sch i2c-1_split_pull_ups.kicad_sch note "effective net class"
+net /BUS_ON kind named
+net /I2C1_SCL class = Default @ sch i2c-1_split_pull_ups.kicad_sch note "effective net class"
+net /I2C1_SCL kind named
+net /I2C1_SDA class = Default @ sch i2c-1_split_pull_ups.kicad_sch note "effective net class"
+net /I2C1_SDA kind named
+net /I2C2_SCL class = Default @ sch i2c-1_split_pull_ups.kicad_sch note "effective net class"
+net /I2C2_SCL kind named
+net /I2C2_SDA class = Default @ sch i2c-1_split_pull_ups.kicad_sch note "effective net class"
+net /I2C2_SDA kind named
+net GND class = Default @ sch i2c-1_split_pull_ups.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Value = "+3V3 in" @ sch i2c-1_split_pull_ups.kicad_sch
+part J1 flag dnp = no @ sch i2c-1_split_pull_ups.kicad_sch
+part J1 flag exclude_from_sim = no @ sch i2c-1_split_pull_ups.kicad_sch
+part J1 flag in_bom = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part J1 flag on_board = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 12c10001-0000-4000-8000-000000000018 line 182 at 274.32,45.72 rot 0
+part J1 value = qty 3.3 V @ sch i2c-1_split_pull_ups.kicad_sch note "from the Value field"
+part R1 field Value = 4k7 @ sch i2c-1_split_pull_ups.kicad_sch
+part R1 flag dnp = no @ sch i2c-1_split_pull_ups.kicad_sch
+part R1 flag exclude_from_sim = no @ sch i2c-1_split_pull_ups.kicad_sch
+part R1 flag in_bom = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part R1 flag on_board = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 12c10001-0000-4000-8000-000000000037 line 231 at 157.48,45.72 rot 0
+part R1 value = text 4k7 @ sch i2c-1_split_pull_ups.kicad_sch note "from the Value field"
+part R2 field Value = 4k7 @ sch i2c-1_split_pull_ups.kicad_sch
+part R2 flag dnp = no @ sch i2c-1_split_pull_ups.kicad_sch
+part R2 flag exclude_from_sim = no @ sch i2c-1_split_pull_ups.kicad_sch
+part R2 flag in_bom = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part R2 flag on_board = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 12c10001-0000-4000-8000-000000000043 line 247 at 172.72,45.72 rot 0
+part R2 value = text 4k7 @ sch i2c-1_split_pull_ups.kicad_sch note "from the Value field"
+part R3 field Value = 4k7 @ sch i2c-1_split_pull_ups.kicad_sch
+part R3 flag dnp = no @ sch i2c-1_split_pull_ups.kicad_sch
+part R3 flag exclude_from_sim = no @ sch i2c-1_split_pull_ups.kicad_sch
+part R3 flag in_bom = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part R3 flag on_board = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 12c10001-0000-4000-8000-000000000060 line 284 at 157.48,86.36 rot 0
+part R3 value = text 4k7 @ sch i2c-1_split_pull_ups.kicad_sch note "from the Value field"
+part U1 field Value = STM32G0B1 @ sch i2c-1_split_pull_ups.kicad_sch
+part U1 flag dnp = no @ sch i2c-1_split_pull_ups.kicad_sch
+part U1 flag exclude_from_sim = no @ sch i2c-1_split_pull_ups.kicad_sch
+part U1 flag in_bom = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part U1 flag on_board = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part U1 lib MCU_Fixture:MCU_Pins sheet / symbol MCU_Fixture:MCU_Pins
+part U1 unit 1 sheet / uuid 12c10001-0000-4000-8000-000000000001 line 150 at 40.64,45.72 rot 0
+part U1 value = text STM32G0B1 @ sch i2c-1_split_pull_ups.kicad_sch note "from the Value field"
+part U2 field Value = I2C_Test @ sch i2c-1_split_pull_ups.kicad_sch
+part U2 flag dnp = no @ sch i2c-1_split_pull_ups.kicad_sch
+part U2 flag exclude_from_sim = no @ sch i2c-1_split_pull_ups.kicad_sch
+part U2 flag in_bom = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part U2 flag on_board = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part U2 lib Sensor:I2C_Test sheet / symbol Sensor:I2C_Test
+part U2 unit 1 sheet / uuid 12c10001-0000-4000-8000-000000000026 line 205 at 99.06,45.72 rot 0
+part U2 value = text I2C_Test @ sch i2c-1_split_pull_ups.kicad_sch note "from the Value field"
+part U3 field Value = I2C_Test @ sch i2c-1_split_pull_ups.kicad_sch
+part U3 flag dnp = no @ sch i2c-1_split_pull_ups.kicad_sch
+part U3 flag exclude_from_sim = no @ sch i2c-1_split_pull_ups.kicad_sch
+part U3 flag in_bom = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part U3 flag on_board = yes @ sch i2c-1_split_pull_ups.kicad_sch
+part U3 lib Sensor:I2C_Test sheet / symbol Sensor:I2C_Test
+part U3 unit 1 sheet / uuid 12c10001-0000-4000-8000-000000000049 line 258 at 99.06,86.36 rot 0
+part U3 value = text I2C_Test @ sch i2c-1_split_pull_ups.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch i2c-1_split_pull_ups.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch i2c-1_split_pull_ups.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch i2c-1_split_pull_ups.kicad_sch
+pin R1 2 name "" unit 1 net /I2C1_SCL
+pin R1 2 type = passive @ sch i2c-1_split_pull_ups.kicad_sch
+pin R2 1 name "" unit 1 net /BUS_ON
+pin R2 1 type = passive @ sch i2c-1_split_pull_ups.kicad_sch
+pin R2 2 name "" unit 1 net /I2C1_SDA
+pin R2 2 type = passive @ sch i2c-1_split_pull_ups.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch i2c-1_split_pull_ups.kicad_sch
+pin R3 2 name "" unit 1 net /I2C2_SCL
+pin R3 2 type = passive @ sch i2c-1_split_pull_ups.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch i2c-1_split_pull_ups.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch i2c-1_split_pull_ups.kicad_sch
+pin U1 3 name PB6 unit 1 net /I2C1_SCL
+pin U1 3 type = bidirectional @ sch i2c-1_split_pull_ups.kicad_sch
+pin U1 4 name PB7 unit 1 net /I2C1_SDA
+pin U1 4 type = bidirectional @ sch i2c-1_split_pull_ups.kicad_sch
+pin U1 5 name PB10 unit 1 net /I2C2_SCL
+pin U1 5 type = bidirectional @ sch i2c-1_split_pull_ups.kicad_sch
+pin U1 6 name PB11 unit 1 net /I2C2_SDA
+pin U1 6 type = bidirectional @ sch i2c-1_split_pull_ups.kicad_sch
+pin U1 7 name PA4 unit 1 net /BUS_ON
+pin U1 7 type = bidirectional @ sch i2c-1_split_pull_ups.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch i2c-1_split_pull_ups.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch i2c-1_split_pull_ups.kicad_sch
+pin U2 3 name SCL unit 1 net /I2C1_SCL
+pin U2 3 type = input @ sch i2c-1_split_pull_ups.kicad_sch
+pin U2 4 name SDA unit 1 net /I2C1_SDA
+pin U2 4 type = bidirectional @ sch i2c-1_split_pull_ups.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch i2c-1_split_pull_ups.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch i2c-1_split_pull_ups.kicad_sch
+pin U3 3 name SCL unit 1 net /I2C2_SCL
+pin U3 3 type = input @ sch i2c-1_split_pull_ups.kicad_sch
+pin U3 4 name SDA unit 1 net /I2C2_SDA
+pin U3 4 type = bidirectional @ sch i2c-1_split_pull_ups.kicad_sch
+sheet / name "" file i2c-1_split_pull_ups.kicad_sch uuid /
+source file i2c-1_split_pull_ups.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Barrel_Jack description "DC barrel jack"
+symbol Connector:Barrel_Jack field Description "DC barrel jack"
+symbol Connector:Barrel_Jack field Reference J
+symbol Connector:Barrel_Jack field Value Barrel_Jack
+symbol Connector:Barrel_Jack hash 25eed80a12eee142
+symbol Connector:Barrel_Jack pin 1 unit 1 body 1 name VIN type passive style line
+symbol Connector:Barrel_Jack pin 2 unit 1 body 1 name GND type passive style line
+symbol Connector:Barrel_Jack units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D_Schottky description "Schottky diode"
+symbol Device:D_Schottky field Description "Schottky diode"
+symbol Device:D_Schottky field Reference D
+symbol Device:D_Schottky field Value D_Schottky
+symbol Device:D_Schottky hash 6464b201e05e61de
+symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Schottky units 1
+symbol Device:FerriteBead description "Ferrite bead"
+symbol Device:FerriteBead field Description "Ferrite bead"
+symbol Device:FerriteBead field Reference FB
+symbol Device:FerriteBead field Value FerriteBead
+symbol Device:FerriteBead hash 80acd11562c9b610
+symbol Device:FerriteBead pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_Pins description "Microcontroller, test symbol"
+symbol MCU_Fixture:MCU_Pins field Description "Microcontroller, test symbol"
+symbol MCU_Fixture:MCU_Pins field Reference U
+symbol MCU_Fixture:MCU_Pins field Value MCU_Pins
+symbol MCU_Fixture:MCU_Pins hash 4da48a78ab1b5d0c
+symbol MCU_Fixture:MCU_Pins pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_Pins pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_Pins pin 3 unit 1 body 1 name PB6 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 4 unit 1 body 1 name PB7 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 5 unit 1 body 1 name PB10 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 6 unit 1 body 1 name PB11 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_Pins units 1
+symbol Regulator_Linear:LDO_Test description "LDO regulator, fixed output, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "LDO regulator, fixed output, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash af59baf5605af92c
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol Sensor:I2C_Test description "I2C temperature sensor, test symbol"
+symbol Sensor:I2C_Test field Description "I2C temperature sensor, test symbol"
+symbol Sensor:I2C_Test field Reference U
+symbol Sensor:I2C_Test field Value I2C_Test
+symbol Sensor:I2C_Test hash 17385c511b2804cd
+symbol Sensor:I2C_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor:I2C_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor:I2C_Test pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor:I2C_Test pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor:I2C_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -11,16 +11,50 @@ low_speed_gm_crit = { min = 1.0e-6, max = 5.0e-6, doc = "AN2867 table 5 p. 25, l
 
 [[part.pin]]
 names = [
-    "PA0", "PA1", "PA2", "PA3", "PA4", "PA5", "PA6", "PA7",
-    "PA8", "PA9", "PA10", "PA11", "PA12", "PA13", "PA14", "PA15",
-    "PB0", "PB1", "PB2", "PB3", "PB4", "PB5", "PB6", "PB7",
-    "PB8", "PB9", "PB10", "PB11", "PB12", "PB13", "PB14", "PB15",
-    "PC0", "PC1", "PC2", "PC3", "PC4", "PC5", "PC6", "PC7",
-    "PC8", "PC9", "PC10", "PC11", "PC12", "PD2", "PF0", "PF1",
-    "PF4", "PF5", "PF6", "PF7",
+    "PA8", "PA9", "PA10", "PA11", "PA12", "PA13", "PA14", "PA15", "PB2", "PB3", "PB4", "PB5", "PB6",
+    "PB7", "PB8", "PB9", "PB10", "PB11", "PB12", "PB13", "PB14", "PB15", "PC6", "PC7", "PC8", "PC9",
+    "PC10", "PC11", "PC12", "PD2", "PF0", "PF1", "PF4", "PF5", "PF6", "PF7",
 ]
 supply = "VDD"
+abs_max = { above_supply = 4.0 }
 leakage = 0.1e-6
 sink_current = 8e-3
 current_max = 25e-3
-doc = "DS9773 table 19 p. 44, table 46 p. 62, table 47 p. 64, VDD supplies the I/Os p. 13"
+doc = "DS9773 table 18 p. 43, table 19 p. 44, table 46 p. 62, table 47 p. 64, pinout table 11 p. 28 to 33, VDD supplies the I/Os p. 13"
+
+[[part.pin]]
+names = [
+    "PA0", "PA1", "PA2", "PA3", "PA4", "PA5", "PA6", "PA7", "PB0", "PB1", "PC0", "PC1", "PC2", "PC3",
+    "PC4", "PC5",
+]
+supply = "VDD"
+abs_max = { volts = 4.0 }
+leakage = 0.1e-6
+sink_current = 8e-3
+current_max = 25e-3
+doc = "DS9773 table 18 p. 43, table 19 p. 44, table 46 p. 62, table 47 p. 64, pinout table 11 p. 28 to 33, VDD supplies the I/Os p. 13"
+
+# Supplied through the switch of the backup domain
+[[part.pin]]
+names = ["PC13", "PC14", "PC15"]
+abs_max = { volts = 4.0 }
+leakage = 0.1e-6
+sink_current = 3e-3
+current_max = 25e-3
+current_source = false
+doc = "DS9773 table 18 p. 43, table 19 p. 44, table 46 p. 62, supply switch p. 33"
+
+[[part.pin]]
+names = ["BOOT0"]
+abs_max = { above_supply = 4.0 }
+doc = "DS9773 table 18 p. 43"
+
+[[part.pin]]
+names = ["PA13"]
+pull = { side = "up", doc = "DS9773 p. 33, on after reset" }
+doc = "DS9773 p. 33, on after reset"
+
+[[part.pin]]
+names = ["PA14"]
+pull = { side = "down", doc = "DS9773 p. 33, on after reset" }
+doc = "DS9773 p. 33, on after reset"

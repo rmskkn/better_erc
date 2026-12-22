@@ -3,7 +3,10 @@
 //! file is found: [`crate::libtable`].
 
 use crate::edit::{Edits, Node, Tree, items, quote};
+use crate::notes::Notes;
+use crate::sch::parse::{LibSymbol, library_symbol};
 use crate::sexpr;
+use erc_model::SymbolDef;
 use std::fmt;
 
 /// The fields of symbol `name` in a `.kicad_sym` file, as name and value: a derived symbol's on top of its parent's.
@@ -77,6 +80,48 @@ pub fn resolve_fields(
         }
     }
     Some(fields)
+}
+
+/// How far an `extends` chain is followed
+const CHAIN_MAX: usize = 16;
+
+/// Symbol `name` as a schematic embeds it: a derived symbol (`extends`) with the pins, units and power flag of the
+/// first symbol up its chain that has pins. `read(n)` gives the text of a `.kicad_sym` file that may define symbol
+/// `n`, as for [`resolve_fields`]. `None` when `name` itself can't be read or found.
+pub fn symbol_def(name: &str, mut read: impl FnMut(&str) -> Option<String>) -> Option<SymbolDef> {
+    let mut one = |name: &str| -> Option<LibSymbol> {
+        let text = read(name)?;
+        let parsed = sexpr::parse(&text).ok()?;
+        let root = parsed
+            .iter()
+            .find(|r| r.head() == Some("kicad_symbol_lib"))?;
+        let version = root.value("version").and_then(|v| v.parse().ok());
+        let symbol = root.children("symbol").find(|s| s.arg(0) == Some(name))?;
+        // What the reader does not know in a library is no matter of the design's
+        Some(library_symbol(symbol, version, &mut Notes::new(name)))
+    };
+    let own = one(name)?;
+    let mut drawn = own.clone();
+    for _ in 0..CHAIN_MAX {
+        if !drawn.pins.is_empty() {
+            break;
+        }
+        let Some(parent) = drawn.extends.as_deref().and_then(&mut one) else {
+            break;
+        };
+        drawn = parent;
+    }
+    let unit_names = if own.unit_names.is_empty() {
+        drawn.unit_names.clone()
+    } else {
+        own.unit_names.clone()
+    };
+    let own = LibSymbol {
+        units: own.units.max(drawn.units),
+        power: own.power.or(drawn.power),
+        ..own
+    };
+    Some(crate::sch::symbol_def(name, &own, &drawn.pins, unit_names))
 }
 
 /// The oldest file version [`set_property`] writes: KiCad 8's (`20231120`, symbol libraries and schematics alike)

@@ -65,6 +65,22 @@ check = "DBG-4"
 subjects = ["net /VIO_C"]
 
 [[finding]]
+check = "DBG-6"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-6"
+subjects = ["net /VIO_A"]
+
+[[finding]]
+check = "DBG-6"
+subjects = ["net /VIO_B"]
+
+[[finding]]
+check = "DBG-6"
+subjects = ["net /VIO_C"]
+
+[[finding]]
 check = "DEC-1"
 subjects = ["net +3V3"]
 

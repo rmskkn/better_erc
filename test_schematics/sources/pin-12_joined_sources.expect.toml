@@ -85,6 +85,10 @@ check = "DEC-1"
 subjects = ["net +VSYS_D"]
 
 [[finding]]
+check = "NAME-8"
+subjects = ["net +9V_B", "part BT1"]
+
+[[finding]]
 check = "PIN-1"
 subjects = ["net +12V_A", "pin J1.1"]
 
