@@ -29,6 +29,34 @@ fn a_divider_in_each_format() {
     assert_eq!(report["sections"].as_array().map(Vec::len), Some(1));
 }
 
+/// Two of the three supplies have no known current: they are one group, with what they lack
+#[test]
+fn circuits_without_a_known_figure_are_one_group() {
+    let consumption = ["calc", &design(), "--only", "consumption"];
+    let with = |more: &[&str]| shown(&[&consumption[..], more].concat());
+    golden("unknowns.txt", &with(&[]));
+    golden("unknowns.md", &with(&["--format", "md"]));
+    let title = "+3V3_HUB current";
+    for all in [
+        &["--all"][..],
+        &["--part", "U2"],
+        &["--net", "+3V3_HUB"],
+        &["--all", "--format", "md"],
+    ] {
+        assert!(with(all).contains(title), "{all:?}");
+    }
+    let json: serde_json::Value = serde_json::from_str(&with(&["--format", "json"])).expect("JSON");
+    let section = &json["sections"][0];
+    let known = section["entries"].as_array().expect("entries").iter();
+    let known: Vec<_> = known.map(|e| e["has_known"].as_bool()).collect();
+    assert_eq!(known, [Some(true), Some(false), Some(false)]);
+    assert!(
+        section["missing"]
+            .as_str()
+            .is_some_and(|m| m.contains("U2"))
+    );
+}
+
 /// A calculation without a circuit shows with its reason
 #[test]
 fn all_of_them_show() {

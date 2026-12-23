@@ -39,6 +39,23 @@ fn a_narrow_view_has_the_open_entry_below() {
     h.snapshot("calc_narrow");
 }
 
+/// Only the entries without a known figure are folded away, under what they lack
+#[test]
+fn entries_that_say_nothing_open_with_a_click() {
+    let mut h = calc();
+    h.set_size(egui::vec2(1300.0, 1200.0));
+    settle(&mut h);
+    let entry = "+3V3 current";
+    assert!(h.query_by_label(entry).is_none());
+    h.snapshot("calc_unknowns");
+    h.get_by_label_contains("without a known figure").click();
+    settle(&mut h);
+    h.get_by_label(entry);
+    h.get_by_label_contains("without a known figure").click();
+    settle(&mut h);
+    assert!(h.query_by_label(entry).is_none());
+}
+
 #[test]
 fn a_click_on_a_part_selects_it() {
     let mut h = calc();

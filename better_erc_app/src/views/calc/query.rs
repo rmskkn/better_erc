@@ -73,6 +73,10 @@ pub(super) enum Line {
     /// Why a calculation has no entry
     Note(usize),
     Entry(usize, usize),
+    /// The group of the entries without a known figure
+    Unknowns(usize),
+    /// What they lack most often
+    Missing(usize),
 }
 
 /// What decides which lines show
@@ -81,9 +85,12 @@ pub(super) struct Choice {
     pub filter: String,
     /// The calculations whose entries are folded away, by name
     pub folded: BTreeSet<String>,
+    /// The calculations that show their entries without a known figure, by name
+    pub unknowns: BTreeSet<String>,
 }
 
-/// The lines of an answer; under a filter only the entries that have it in their title or an item, folded or not
+/// The lines of an answer; under a filter only the entries that have it in their title or an item, folded or not.
+/// Those without a known figure are a closed group under the others.
 pub(super) fn lines(sections: &Sections, choice: &Choice) -> Vec<Line> {
     let filter = choice.filter.trim().to_lowercase();
     let mut out = Vec::new();
@@ -105,7 +112,18 @@ pub(super) fn lines(sections: &Sections, choice: &Choice) -> Vec<Line> {
         if section.entries.is_empty() {
             out.push(Line::Note(at));
         } else if !choice.folded.contains(&section.name) {
-            out.extend(entries);
+            let (known, unknown) = entries.split_at(section.split().0.len());
+            out.extend(known);
+            if unknown.is_empty() {
+                continue;
+            }
+            out.push(Line::Unknowns(at));
+            if section.missing.is_some() {
+                out.push(Line::Missing(at));
+            }
+            if choice.unknowns.contains(&section.name) {
+                out.extend(unknown);
+            }
         }
     }
     out

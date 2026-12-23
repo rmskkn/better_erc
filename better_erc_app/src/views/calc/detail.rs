@@ -4,7 +4,7 @@ use super::curve;
 use super::query::Entry;
 use crate::draw;
 use crate::session::{Focus, Request};
-use better_erc::calc::{Cell, Figure, Input, Section, Table, Value};
+use better_erc::calc::{Cell, Figure, Input, Section, Table, Value, unknowns_title};
 use better_erc::workspace::query::CalcItem;
 use egui::{Grid, Label, RichText, ScrollArea, Ui};
 use ve_theme::props::notice;
@@ -25,6 +25,13 @@ pub(super) fn calculation(ui: &mut Ui, section: &Section<CalcItem>, inputs: impl
             notice(ui, Tone::Crit, error.as_str());
         }
         inputs(ui);
+        if let Some(missing) = &section.missing {
+            ui.section_header(
+                unknowns_title(section.split().1.len()),
+                "The data that most of them lack",
+            );
+            ve_basics::copyable(ui, |ui| ui.add(Label::new(missing).wrap()));
+        }
         notes(ui, &section.notes);
     });
 }

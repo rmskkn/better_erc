@@ -80,6 +80,29 @@ impl<S> Entry<S> {
         }
     }
 
+    /// Whether it says something: a figure is a number or a range, or no figure is unknown. The rest only says what
+    /// data is missing, so whoever lists entries puts it last and folds it away.
+    pub fn has_known(&self) -> bool {
+        let is_known = |f: &Figure| matches!(f.value, Value::Number { .. } | Value::Range { .. });
+        self.figures.iter().any(is_known) || self.figures.iter().all(|f| f.value.reason().is_none())
+    }
+
+    /// What data it lacks: the reasons of its tables, which are about one part each, else those of its figures. A
+    /// figure over a table only sums up what the table lacks.
+    pub fn reasons(&self) -> Vec<&str> {
+        let cells = self.tables.iter().flat_map(|t| t.rows.iter().flatten());
+        let cells = cells.filter_map(|cell| match cell {
+            Cell::Item { .. } => None,
+            Cell::Value { value } => value.reason(),
+        });
+        let cells: Vec<&str> = cells.collect();
+        if !cells.is_empty() {
+            return cells;
+        }
+        let figures = self.figures.iter();
+        figures.filter_map(|f| f.value.reason()).collect()
+    }
+
     /// The figure called `name`
     pub fn figure(&self, name: &str) -> Option<&Figure> {
         self.figures.iter().find(|f| f.name == name)

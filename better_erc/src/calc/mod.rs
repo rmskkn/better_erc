@@ -16,7 +16,7 @@ pub use markdown::markdown_list;
 pub use text::render_list;
 
 use crate::workspace::{Circuit, circuits_of};
-use erc_calc::{Answer, FindError};
+use erc_calc::{Answer, FindError, Gaps, Names};
 use erc_checks::project_file::nets::toml_key;
 use erc_checks::{CheckError, Config, Ctx, Project};
 use erc_model::system::primary_name;
@@ -54,12 +54,41 @@ pub struct Section<S> {
     pub name: String,
     pub title: String,
     pub summary: String,
+    /// Those with a known figure first
     pub entries: Vec<Placed<S>>,
+    /// What the entries without a known figure lack most often, a line; `None` without such entries
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub missing: Option<String>,
     /// What holds for all entries, or why there are none
     pub notes: Vec<String>,
     /// An input that a person gave and that does not read; there are no entries then
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub error: Option<String>,
+}
+
+impl<S> Section<S> {
+    /// The entries with a known figure, and those without one, which a list folds into one group
+    pub fn split(&self) -> (&[Placed<S>], &[Placed<S>]) {
+        let known = self.entries.partition_point(|placed| placed.has_known);
+        self.entries.split_at(known)
+    }
+}
+
+/// What a report does with the entries without a known figure
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum Unknowns {
+    /// One group for each calculation, with their count and what they lack most often
+    #[default]
+    Folded,
+    Shown,
+}
+
+/// The line for a group of entries without a known figure: `12 entries without a known figure`
+pub fn unknowns_title(count: usize) -> String {
+    match count {
+        1 => "1 entry without a known figure".to_owned(),
+        _ => format!("{count} entries without a known figure"),
+    }
 }
 
 /// An entry and the board it is on
@@ -68,6 +97,8 @@ pub struct Placed<S> {
     /// The board or project, when several are looked at
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub on: Option<String>,
+    /// See [`Entry::has_known`]
+    pub has_known: bool,
     #[serde(flatten)]
     pub entry: Entry<S>,
 }
@@ -173,9 +204,11 @@ pub(crate) fn section<S>(
         title: calc.title.to_owned(),
         summary: calc.summary.to_owned(),
         entries: Vec::new(),
+        missing: None,
         notes: Vec::new(),
         error: None,
     };
+    let mut gaps = Gaps::default();
     let (mut has_run, mut is_filtered, mut failed) = (false, false, None);
     for place in places {
         let Answer { entries, notes } = match calc.run(&place.cx, given) {
@@ -189,9 +222,17 @@ pub(crate) fn section<S>(
         let found = entries.len();
         let kept = entries.into_iter().filter(|e| (place.keep)(&e.subjects));
         let before = out.entries.len();
-        out.entries.extend(kept.map(|entry| Placed {
-            on: place.on.clone(),
-            entry: entry.map(&place.name),
+        let mut names = None;
+        out.entries.extend(kept.map(|entry| {
+            let has_known = entry.has_known();
+            if !has_known {
+                gaps.add(names.get_or_insert_with(|| Names::of(&place.cx)), &entry);
+            }
+            Placed {
+                on: place.on.clone(),
+                has_known,
+                entry: entry.map(&place.name),
+            }
         }));
         is_filtered |= out.entries.len() - before < found;
         for note in notes {
@@ -207,6 +248,8 @@ pub(crate) fn section<S>(
     if out.entries.is_empty() && is_filtered {
         out.notes = vec![FILTERED.to_owned()];
     }
+    out.entries.sort_by_key(|placed| !placed.has_known);
+    out.missing = gaps.line();
     Ok(out)
 }
 

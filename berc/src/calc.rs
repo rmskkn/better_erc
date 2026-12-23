@@ -2,7 +2,7 @@
 
 use crate::lookup::{fail, show};
 use crate::{complete, progress};
-use better_erc::calc::{self, CalcOptions, CalcReport};
+use better_erc::calc::{self, CalcOptions, CalcReport, Unknowns};
 use clap::{ValueEnum, ValueHint};
 use clap_complete::engine::ArgValueCandidates;
 use std::path::PathBuf;
@@ -32,7 +32,7 @@ pub struct CalcArgs {
     #[arg(value_hint = ValueHint::AnyPath, default_value = ".")]
     project: PathBuf,
     /// List the calculations with their inputs and read no design
-    #[arg(long, conflicts_with_all = ["project", "only", "part", "net", "state", "variant", "set"])]
+    #[arg(long, conflicts_with_all = ["project", "only", "part", "net", "state", "variant", "set", "all"])]
     list: bool,
     /// Only this calculation; give it again for more
     #[arg(long, value_name = "NAME", add = ArgValueCandidates::new(complete::calculations))]
@@ -53,6 +53,10 @@ pub struct CalcArgs {
     #[arg(long, value_name = "KEY=VALUE", value_parser = parse_input,
           add = ArgValueCandidates::new(complete::calculation_inputs))]
     set: Vec<(String, String)>,
+    /// Show the circuits without a known figure too, not only their number and what they lack. --part and --net do so
+    /// by themselves, and JSON always has them.
+    #[arg(long)]
+    all: bool,
     /// How to show them
     #[arg(long, value_enum, default_value_t = CalcFormat::Text)]
     format: CalcFormat,
@@ -71,6 +75,10 @@ pub fn calc(args: CalcArgs) -> ExitCode {
     if args.list {
         return list(format);
     }
+    let unknowns = match args.all || args.part.is_some() || args.net.is_some() {
+        true => Unknowns::Shown,
+        false => Unknowns::Folded,
+    };
     let opts = CalcOptions {
         variant: args.variant,
         only: args.only,
@@ -84,16 +92,16 @@ pub fn calc(args: CalcArgs) -> ExitCode {
     let report = calc::run(&args.project, &opts);
     spinner.finish();
     match report {
-        Ok(report) => print(&report, format),
+        Ok(report) => print(&report, unknowns, format),
         Err(e) => fail(&e.to_string()),
     }
 }
 
-fn print(report: &CalcReport, format: CalcFormat) -> ExitCode {
+fn print(report: &CalcReport, unknowns: Unknowns, format: CalcFormat) -> ExitCode {
     let json = (format == CalcFormat::Json).then(|| serde_json::to_string_pretty(report));
     show(json, |colour| match format {
-        CalcFormat::Md => report.markdown(),
-        CalcFormat::Text | CalcFormat::Json => report.render(colour),
+        CalcFormat::Md => report.markdown(unknowns),
+        CalcFormat::Text | CalcFormat::Json => report.render(unknowns, colour),
     })
 }
 

@@ -3,6 +3,7 @@
 use super::query::{Entry, Line, Sections, members};
 use crate::draw;
 use crate::session::Focus;
+use better_erc::calc::unknowns_title;
 use egui::{Align, Label, Layout, RichText, Sense, Ui};
 use egui_extras::{Column, TableBuilder, TableRow};
 use ve_theme::UiExt;
@@ -17,6 +18,8 @@ pub(super) enum Click {
     Fold(usize),
     Calculation(usize),
     Entry(usize, usize),
+    /// Show or hide the entries of a section without a known figure
+    Unknowns(usize),
 }
 
 /// What every line is drawn with
@@ -37,7 +40,7 @@ pub(super) fn show(ui: &mut Ui, all: Shared<'_>, follow: &mut draw::Follow) -> O
                 let entry = &all.sections[*section].entries[*at];
                 all.focus.selects(&members(entry))
             }
-            Line::Calculation(_) | Line::Note(_) => false,
+            _ => false,
         })
     };
     let mut table = TableBuilder::new(ui)
@@ -52,7 +55,7 @@ pub(super) fn show(ui: &mut Ui, all: Shared<'_>, follow: &mut draw::Follow) -> O
     let mut click = None;
     let heights = all.lines.iter().map(|line| match line {
         Line::Calculation(_) => HEAD_HEIGHT,
-        Line::Note(_) | Line::Entry(..) => ENTRY_HEIGHT,
+        _ => ENTRY_HEIGHT,
     });
     table.body(|body| {
         body.heterogeneous_rows(heights, |mut row| {
@@ -60,6 +63,11 @@ pub(super) fn show(ui: &mut Ui, all: Shared<'_>, follow: &mut draw::Follow) -> O
             let clicked = match all.lines[index] {
                 Line::Calculation(at) => head(&mut row, all, (index, at)),
                 Line::Note(at) => note(&mut row, all, at),
+                Line::Unknowns(at) => unknowns(&mut row, all, (index, at)),
+                Line::Missing(at) => {
+                    let missing = all.sections[at].missing.as_deref().unwrap_or_default();
+                    aside(&mut row, missing).then_some(Click::Calculation(at))
+                }
                 Line::Entry(section, at) => {
                     let entry = &all.sections[section].entries[at];
                     row.set_selected(all.open == Some((section, Some(at))));
@@ -76,7 +84,7 @@ fn head(row: &mut TableRow<'_, '_>, all: Shared<'_>, (index, at): (usize, usize)
     let section = &all.sections[at];
     let is_folded = !matches!(
         all.lines.get(index + 1),
-        Some(Line::Entry(..) | Line::Note(_))
+        Some(Line::Entry(..) | Line::Note(_) | Line::Unknowns(_))
     );
     row.set_selected(all.open == Some((at, None)));
     let mut folds = false;
@@ -128,14 +136,46 @@ fn note(row: &mut TableRow<'_, '_>, all: Shared<'_>, at: usize) -> Option<Click>
         (None, Some(note)) => note,
         (None, None) => "No such circuit",
     };
+    aside(row, why).then_some(Click::Calculation(at))
+}
+
+/// The head of the group of entries that say nothing; a click opens and closes it
+fn unknowns(
+    row: &mut TableRow<'_, '_>,
+    all: Shared<'_>,
+    (index, at): (usize, usize),
+) -> Option<Click> {
+    let mut after = all.lines[index + 1..].iter();
+    let next = after.find(|line| !matches!(line, Line::Missing(_)));
+    let is_open = matches!(next, Some(Line::Entry(..)));
+    let title = unknowns_title(all.sections[at].split().1.len());
+    row.col(|ui| {
+        let t = ui.tokens();
+        ui.add_space(t.space.xs + ARROW_SIZE + ui.spacing().item_spacing.x);
+        let size = egui::vec2(ARROW_SIZE, ARROW_SIZE);
+        let (_, arrow) = ui.allocate_exact_size(size, Sense::hover());
+        let openness = if is_open { 1.0 } else { 0.0 };
+        egui::collapsing_header::paint_default_icon(ui, openness, &arrow);
+        let text = RichText::new(title).color(t.colors.text_muted);
+        ui.add(Label::new(text).truncate());
+    });
+    let help = match is_open {
+        true => "Click: fold them away",
+        false => "Click: show them",
+    };
+    let response = row.response().on_hover_text(help);
+    response.clicked().then_some(Click::Unknowns(at))
+}
+
+/// A sentence under a head, cut to one line and whole on hover; whether it was clicked
+fn aside(row: &mut TableRow<'_, '_>, why: &str) -> bool {
     row.col(|ui| {
         let t = ui.tokens();
         ui.add_space(t.space.xs + ARROW_SIZE + ui.spacing().item_spacing.x);
         let text = RichText::new(why).color(t.colors.text_muted);
         ui.add(Label::new(text).truncate().show_tooltip_when_elided(false));
     });
-    let response = row.response().on_hover_text(why);
-    response.clicked().then_some(Click::Calculation(at))
+    row.response().on_hover_text(why).clicked()
 }
 
 fn line(row: &mut TableRow<'_, '_>, focus: &Focus, entry: &Entry) -> bool {
