@@ -76,7 +76,7 @@ impl Widget for FindingsView {
             }
             let answer = findings.value.as_deref();
             toolbar::show(ui, &mut self.choice, &mut self.kept.order, answer, |ui| {
-                draw::scope_picker(ui, &mut self.scope, &focus.scope, &projects);
+                draw::scope_picker(ui, &mut self.scope, &session);
             });
             draw::content(
                 ui,

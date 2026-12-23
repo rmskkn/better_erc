@@ -11,6 +11,16 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- `APP-1`: A `berc.toml`, `.kicad_prl` or `.kicad_dru` opens its design, in the app and in `berc`.
+
+### Changed
+
+- `APP-2`: The left panel lists the views as pages; the open projects are tabs in the top bar.
+- `APP-1`: The open dialog and the empty views name the files that open.
+- `VIEW-19`: The footprint review is an app of its own, `berc-footprints`.
+
 ## [0.18.0] - 2026-12-23
 
 ### Added

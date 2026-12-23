@@ -54,7 +54,7 @@ impl Widget for McuView {
             let place = answer.and_then(|m| self.choice.place(m));
             let shown = answer.zip(place).map(|(m, place)| &m.controllers[place]);
             toolbar(ui, &mut self.choice, answer, |ui| {
-                draw::scope_picker(ui, &mut self.scope, &focus.scope, &projects);
+                draw::scope_picker(ui, &mut self.scope, &session);
                 report_buttons(ui, &session, shown);
             });
             draw::content(

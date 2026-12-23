@@ -60,7 +60,7 @@ impl Widget for BoardsView {
         let mut out = Vec::new();
         ui.push_id(id, |ui| {
             ui.horizontal_wrapped(|ui| {
-                draw::scope_picker(ui, &mut self.scope, &focus.scope, &projects);
+                draw::scope_picker(ui, &mut self.scope, &session);
                 if let Some(b) = &boards.value {
                     let count = |n: usize, one: &str| match n {
                         1 => format!("1 {one}"),

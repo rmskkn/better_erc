@@ -1,14 +1,14 @@
-# Reviewing footprints in the app
+# Reviewing footprints in berc-footprints
 
-The app's Footprint review tab is where a footprint is compared with its datasheet. It draws the footprint over the datasheet's land pattern at the drawing's scale, so a pad that is too small, too far out or missing shows at a glance. When the footprint matches, Accept records the review in the part source, as [`berc fp accept`](footprint-review.md#recording-a-review) does.
+`berc-footprints` is the desktop app where a footprint is compared with its datasheet. It draws the footprint over the datasheet's land pattern at the drawing's scale, so a pad that is too small, too far out or missing shows at a glance. When the footprint matches, Accept records the review in the part source, as [`berc fp accept`](footprint-review.md#recording-a-review) does.
 
-Use the tab for the review step of [Footprint review](footprint-review.md): `berc fp todo` says what to review, the tab does the review, and `berc fp check` confirms the board.
+Use it for the review step of [Footprint review](footprint-review.md): `berc fp todo` says what to review, `berc-footprints` does the review, and `berc fp check` confirms the board.
 
 ## Before you start
 
-Accept needs a part source: a file in the parts snapshot's shape where reviews are recorded. Set it under Settings, Review record: part source. Without it the tab still draws and measures, but Accept is off and says so.
+Accept needs a part source: a file in the parts snapshot's shape where reviews are recorded. Set it under Settings, Review record: part source. Without it the app still draws and measures, but Accept is off and says so.
 
-Start the app with `better_erc` (or `just run` from a clone) and open the Footprint review tab. The review is nine steps; the keys named below are the defaults, collected in [Keys](#keys) at the end.
+Start it with `berc-footprints`, with what to review as its argument: `berc-footprints board.kicad_pro`. *File → Open* takes the same files. Without an argument it goes on with the last review. The review is nine steps; the keys named below are the defaults, collected in [Keys](#keys) at the end.
 
 ## 1. Pick what to review
 
@@ -31,7 +31,7 @@ A library row opens the library footprint its `Footprint` field names, found thr
 
 ## 2. Open the datasheet
 
-The tab finds the datasheet in this order:
+The app finds the datasheet in this order:
 
 1. The symbol's `Datasheet` field, when it names a local file.
 2. A search of the local document library: a command (a setting) is run with the datasheet's file name, a part name from its web address, the `Mpn` fields or the value, until one finds something. The command prints a JSON list of `{"path": ..., "page": ...}`.
@@ -59,7 +59,7 @@ The page search goes to the page with the land pattern, found by words such as "
 
 ## 3. Set the scale
 
-The footprint can only be laid over the drawing once the tab knows the drawing's scale. Measure one dimension of the drawing with the ruler:
+The footprint can only be laid over the drawing once the app knows the drawing's scale. Measure one dimension of the drawing with the ruler:
 
 1. Press R with the pointer at one end of a dimension, and R again at the other end. You can also pick Scale on the mode bar and drag along the dimension.
 2. Press Z to zoom in on the first end and place it exactly with a click or a drag; Z again does the same for the other end.
@@ -113,7 +113,7 @@ Holes and pad numbers are drawn over every view. The margins are the pad's own, 
 
 A package's vias are round plated pads without a number of their own, such as thermal vias in an exposed pad. They are part of the review hash, as the pads they are.
 
-Checkboxes show or hide Back pads, Courtyard, Fab, Silk and Board edge. The colours are settings only, with no picker in the tab.
+Checkboxes show or hide Back pads, Courtyard, Fab, Silk and Board edge. The colours are settings only, with no picker in the window.
 
 ### Moving around the page
 
@@ -191,7 +191,7 @@ When the footprint matches the drawing, Accept (A) records a review of its hash 
 
 Accept first asks which MPNs this datasheet covers, and for each whether alone or its whole family. A board row's MPNs share one cover, all ticked. A library row ticks the MPNs found in the PDF's text and those a review on this datasheet covers. The question shows what would be recorded: the part source, what the review covers, the references and the MPNs left out.
 
-Enter (or Record) records; Esc (or Cancel) records nothing. The tab then names the review and the snapshot refreshed, copies the hash to the clipboard and keeps the review in its list.
+Enter (or Record) records; Esc (or Cancel) records nothing. The app then names the review and the snapshot refreshed, copies the hash to the clipboard and keeps the review in its list.
 
 The review records where it was made: the datasheet by content hash, document number and revision, the page, the scale, the footprint's placement, the review note, the reviewer (setting `reviewer`, else the login name) and the day.
 
@@ -205,7 +205,7 @@ It warns, per file, when KiCad may overwrite that write on its next save: a file
 
 Accept stays disabled, and says why, until a row with MPNs and a footprint is picked, a part source is set, a datasheet is open and the scale is set on the page shown.
 
-Each datasheet keeps its own view of the row (page, zoom, scale, placements, ruler, note), saved with the tab. Opening another datasheet and coming back finds the first as it was left.
+Each datasheet keeps its own view of the row (page, zoom, scale, placements, ruler, note), saved with the review. Opening another datasheet and coming back finds the first as it was left.
 
 ## Previewing a footprint alone
 
@@ -213,7 +213,7 @@ Open a footprint alone (a `.kicad_mod`), or pick one from a board's footprint li
 
 ## When files change on disk
 
-The tab shows the files as they are on disk. It watches every file it read: the board and its schematics, the library tables, the symbol libraries, the footprint files, the 3D models and the datasheet.
+The app shows the files as they are on disk. It watches every file it read: the board and its schematics, the library tables, the symbol libraries, the footprint files, the 3D models and the datasheet.
 
 A file saved in KiCad or another editor is read again once it stays quiet for a moment. Reload (F5, or the button under the Open buttons) reads everything again, and a line beside it says what was read and when.
 
@@ -274,7 +274,7 @@ The keys act while the pointer is over the canvas. Each can be changed by name i
 
 ## Settings
 
-The settings are in `~/.config/better_erc/config.toml` (or under `$XDG_CONFIG_HOME`, or the file `$BERC_CONFIG` names), section `[footprint_review]`. The tab's Settings shows and saves them.
+The settings are in `~/.config/better_erc/config.toml` (or under `$XDG_CONFIG_HOME`, or the file `$BERC_CONFIG` names), section `[footprint_review]`. Its Settings shows and saves them.
 
 | Setting | Default | What it sets |
 |---|---|---|

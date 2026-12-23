@@ -44,7 +44,7 @@ impl Widget for NetsView {
         ui.push_id(id, |ui| {
             let total = nets.value.as_ref().map(|n| n.len());
             self.table.toolbar(ui, &mut self.filter, total, |ui| {
-                draw::scope_picker(ui, &mut self.scope, &focus.scope, &projects);
+                draw::scope_picker(ui, &mut self.scope, &session);
             });
             draw::content(
                 ui,

@@ -1,17 +1,76 @@
-//! The workspace panel, the inspector and the power state picker on a test schematic.
+//! The pages, the project tabs, the inspector and the power state picker on a test schematic.
 
 use crate::support::{app, nets_view, options, schematic, settle};
-use better_erc::workspace::Scope;
 use better_erc_app::BetterErcApp;
+use better_erc_app::pages::Page;
+use egui::{Key, Modifiers};
 use egui_kittest::Harness;
 use egui_kittest::kittest::Queryable;
+use std::path::PathBuf;
 
 const DESIGN: &str = "i2c-11_device_off_on_live_bus";
+const OTHER: &str = "i2c-10_non_equal_pull_ups";
 
 fn with_panels() -> Harness<'static, BetterErcApp> {
-    let mut options = options(vec![schematic(DESIGN)], nets_view);
+    with_projects(vec![schematic(DESIGN)])
+}
+
+/// The app with its panels, on the Nets page
+fn with_projects(paths: Vec<PathBuf>) -> Harness<'static, BetterErcApp> {
+    let mut options = options(paths, nets_view);
     options.shell = options.shell.slot_panels(true, true);
-    app(options)
+    let mut h = app(options);
+    h.key_press_modifiers(Modifiers::COMMAND, Key::Num3);
+    settle(&mut h);
+    h
+}
+
+fn in_front(h: &Harness<'static, BetterErcApp>) -> String {
+    let scope = h.state().session().focus().scope;
+    scope.project().map(ToString::to_string).unwrap_or_default()
+}
+
+#[test]
+fn a_page_shows_its_view() {
+    let mut h = app({
+        let mut options = options(vec![schematic(DESIGN)], nets_view);
+        options.shell = options.shell.slot_panels(true, true);
+        options
+    });
+    assert_eq!(h.state().shell().page(), Page::ALL[0].key());
+    for page in Page::ALL {
+        h.get_all_by_label(page.title()).next().unwrap().click();
+        settle(&mut h);
+        assert_eq!(h.state().shell().page(), page.key());
+        assert!(!h.state().shell().is_page_empty(page.key()));
+    }
+}
+
+#[test]
+fn the_views_show_the_project_in_front() {
+    let mut h = with_projects(vec![schematic(DESIGN), schematic(OTHER)]);
+    assert_eq!(in_front(&h), OTHER, "the one opened last");
+    h.snapshot("project_tabs");
+    // The long names leave room for one tab
+    h.get_by_label_contains("1 more projects").click();
+    settle(&mut h);
+    h.get_by_label(DESIGN).click();
+    settle(&mut h);
+    assert_eq!(in_front(&h), DESIGN);
+    h.get_by_label("/A_SDA");
+
+    let session = h.state().session().clone();
+    let name = session.workspace().projects()[0].name.clone();
+    session.close(&name);
+    settle(&mut h);
+    assert_eq!(in_front(&h), OTHER, "the neighbour of a closed one");
+}
+
+#[test]
+fn without_a_project_a_page_says_what_opens() {
+    let h = with_projects(Vec::new());
+    h.get_by_label("No project is open");
+    h.get_by_label_contains(".kicad_pro");
 }
 
 #[test]
@@ -22,16 +81,6 @@ fn a_selected_net_shows_in_the_inspector() {
     settle(&mut h);
     h.get_by_label("Pins (5)");
     h.snapshot("panels");
-}
-
-#[test]
-fn a_project_picked_is_the_scope_of_the_views() {
-    let mut h = with_panels();
-    h.get_by_label(DESIGN).click();
-    settle(&mut h);
-    let session = h.state().session().clone();
-    let project = session.workspace().projects()[0].name.clone();
-    assert_eq!(session.focus().scope, Scope::System(project));
 }
 
 #[test]

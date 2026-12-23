@@ -35,7 +35,6 @@ serde = { version = "1.0.219", features = ["derive"] }
 serde_json = "1"
 
 better_erc = { path = "../better_erc", features = ["mx3"] }
-better_erc_review = { path = "../better_erc_review" }
 
 # The shell: bars, side panels, tiles of registered widgets, the settings, about and debug windows
 ve_app = { git = "https://github.com/vhrdtech/vhrd_egui" }
@@ -51,6 +50,5 @@ ve_theme = { git = "https://github.com/vhrdtech/vhrd_egui", features = ["serde"]
 
 [dev-dependencies]
 egui_kittest = { version = "0.36", features = ["eframe", "snapshot", "wgpu"] }
-better_erc_review = { path = "../better_erc_review", features = ["test-support"] }
 ve_basics = { git = "https://github.com/vhrdtech/vhrd_egui", features = ["test-support"] }
 ve_os = { git = "https://github.com/vhrdtech/vhrd_egui", features = ["fakes"] }

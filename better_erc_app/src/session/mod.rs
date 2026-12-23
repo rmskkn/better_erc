@@ -23,7 +23,7 @@ pub use saved::SavedProject;
 pub(crate) use saved::{load, save};
 
 use better_erc::OpenOptions;
-use better_erc::workspace::{Events, OpenSpec, ProjectName, Workspace, WorkspaceOptions};
+use better_erc::workspace::{Events, OpenSpec, ProjectName, Scope, Workspace, WorkspaceOptions};
 use std::collections::BTreeMap;
 use std::path::PathBuf;
 use std::sync::{Arc, Mutex, MutexGuard, OnceLock, PoisonError, Weak};
@@ -139,10 +139,11 @@ impl Session {
             others,
             name: None,
             power_state: None,
+            in_front: true,
         })
     }
 
-    /// Opens a project as an earlier session had it
+    /// Opens a project as an earlier session had it. The first one stays in front until one comes that was.
     pub fn reopen(&self, saved: SavedProject) -> ProjectName {
         // A path of the command line stays right when the next start is in another directory
         let absolute = |p: PathBuf| std::path::absolute(&p).unwrap_or(p);
@@ -160,14 +161,26 @@ impl Session {
             others,
             power_state: saved.power_state,
         });
+        let mut focus = lock(&self.0.focus);
+        if saved.in_front || focus.scope().project().is_none() {
+            focus.set_scope(Scope::System(name.clone()));
+        }
         name
     }
 
     /// Closes a project
     pub fn close(&self, project: &ProjectName) {
+        let projects = self.0.workspace.projects();
+        let at = projects.iter().position(|p| p.name == *project);
+        // The tab after it, else the one before
+        let next = at.and_then(|at| {
+            projects
+                .get(at + 1)
+                .or_else(|| projects.get(at.checked_sub(1)?))
+        });
         self.0.workspace.close(project);
         lock(&self.0.opened).remove(project);
-        lock(&self.0.focus).forget(project);
+        lock(&self.0.focus).forget(project, next.map(|p| p.name.clone()));
     }
 
     /// Shows a message in the bottom bar
@@ -215,10 +228,12 @@ impl Session {
     pub fn saved(&self) -> Vec<SavedProject> {
         let opened = lock(&self.0.opened).clone();
         let projects = self.0.workspace.projects().into_iter();
+        let scope = self.focus().scope;
         projects
             .map(|p| {
                 let known = opened.get(&p.name).cloned().unwrap_or_default();
                 SavedProject {
+                    in_front: scope.project() == Some(&p.name),
                     path: p.path,
                     others: known.others,
                     name: Some(p.name),

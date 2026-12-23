@@ -871,7 +871,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [VIEW-16 Alterations](features/view/VIEW-16-alterations.md): Alterations: parts recognised as MCUs, pins converted to tristate, changes from config files.
 - 📋 [VIEW-17 Pedantic review mode](features/view/VIEW-17-pedantic-review-mode.md): Pedantic review mode: each net with its interface, approve or reject, comments by audience.
 - 📋 [VIEW-18 Net highlight in KiCad](features/view/VIEW-18-net-highlight-in-kicad.md): Highlight the selected net in KiCad, or in the browser for Altium 365.
-- ✅ [VIEW-19 Footprint review tab](features/view/VIEW-19-footprint-review-tab.md): Footprint review tab: a footprint drawn over its datasheet drawing, scaled by a ruler, with copper, mask and paste views; Accept records the review.
+- ✅ [VIEW-19 Footprint review app](features/view/VIEW-19-footprint-review-tab.md): Footprint review, the app `berc-footprints`: a footprint drawn over its datasheet drawing, scaled by a ruler, with copper, mask and paste views; Accept records the review.
 - 🚧 [VIEW-20 SpaceMouse in footprint review](features/view/VIEW-20-spacemouse-in-footprint-review.md): Footprint review on a SpaceMouse: pan, zoom, pie menus, shared `spacemouse.toml`.
 - ✅ [VIEW-21 Review notes](features/view/VIEW-21-review-notes.md): Footprint review notes and measurements appended to a Markdown file.
 - ✅ [VIEW-22 Drawing to DXF](features/view/VIEW-22-drawing-to-dxf.md): Footprint review: select pieces of the PDF drawing and save them as DXF.
@@ -899,11 +899,11 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 ## App (`APP`)
 
 - ✅ [APP-1 App window](features/app/APP-1-app-window.md): Desktop app on the `ve_app` shell of vhrd_egui: bars, side panels, tiles of views, settings, about and debug windows.
-- ✅ [APP-2 Workspace panel and status bar](features/app/APP-2-sidebar-and-status-bar.md): The open projects with their boards, links and findings in the left panel. Load and check progress as jobs, failures as messages in the status bar.
+- ✅ [APP-2 Pages, project tabs and status bar](features/app/APP-2-sidebar-and-status-bar.md): The views as pages in the left panel, the open projects as tabs in the top bar. Load and check progress as jobs, failures as messages in the status bar.
 - ✅ [APP-3 App version](features/app/APP-3-app-version.md): `better_erc --version` with version, git SHA and commit time, as `berc` has.
 - ✅ [APP-4 The vhrd look](features/app/APP-4-the-vhrd-look.md): The vhrd look in the whole app, dark and light, through the `ve_app` shell.
 - ✅ [APP-5 Desktop theme colours](features/app/APP-5-desktop-theme-colours.md): Colours follow the desktop theme, chosen in the *Settings* window.
-- ✅ [APP-6 Desktop launcher](features/app/APP-6-desktop-launcher.md): Desktop launcher entry and icon, installed by `just install`.
+- ✅ [APP-6 Desktop launcher](features/app/APP-6-desktop-launcher.md): Desktop launcher entries and icon of the two apps, installed by `just install`.
 - ✅ [APP-7 Brand strip](features/app/APP-7-brand-strip.md): Brand strip at the start of the top bar, with the app menu.
 - 🚧 [APP-8 Shared selection and hover](features/app/APP-8-shared-selection.md): One selection and one hover for all views: a name lights the same item everywhere, and a click selects it.
 - ✅ [APP-9 Power state picker](features/app/APP-9-power-state-picker.md): The power state of each project, picked in the top bar, applies to every view.

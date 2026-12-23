@@ -45,7 +45,7 @@ impl Widget for PartsView {
         ui.push_id(id, |ui| {
             let total = parts.value.as_ref().map(|p| p.len());
             self.table.toolbar(ui, &mut self.choice, total, |ui| {
-                draw::scope_picker(ui, &mut self.scope, &focus.scope, &projects);
+                draw::scope_picker(ui, &mut self.scope, &session);
             });
             draw::content(
                 ui,

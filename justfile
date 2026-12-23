@@ -90,18 +90,20 @@ skills:
         done
     done
 
-# Build the better_erc app and the berc command line tool and install them on this PC through binkeep (the sets of
-# deploy/binkeep.toml), the app with its launcher entry and icon, and link the agent skills
+# Build the better_erc app, the footprint review and the berc command line tool and install them on this PC through binkeep (the sets of
+# deploy/binkeep.toml), the two apps with launcher entry and icon, and link the agent skills
 install: skills
-    cargo build --profile deploy --locked -p better_erc_app -p berc --features berc/mx3
+    cargo build --profile deploy --locked -p better_erc_app -p better_erc_review -p berc --features berc/mx3
     # The build has the mx3 part source.
     install -Dm644 better_erc_app/deploy/better_erc.desktop target/deploy/deploy/better_erc.desktop
+    install -Dm644 better_erc_review/deploy/berc-footprints.desktop target/deploy/deploy/berc-footprints.desktop
     install -Dm644 better_erc_app/assets/icon-256.png ~/.local/share/icons/hicolor/256x256/apps/better_erc.png
     -gtk-update-icon-cache ~/.local/share/icons/hicolor
     binkeep list put better_erc {{justfile_directory()}}/deploy/binkeep.toml
     # the plain copy an older install put where binkeep now links (after the list is accepted, so a refusal keeps it)
     test -L ~/.local/share/applications/better_erc.desktop || rm -f ~/.local/share/applications/better_erc.desktop
     binkeep install better_erc {{justfile_directory()}}/target/deploy
+    binkeep install berc-footprints {{justfile_directory()}}/target/deploy
     binkeep install berc {{justfile_directory()}}/target/deploy
 
 # Refuses on local changes (names them, never discards them). No systemd units.
@@ -114,7 +116,7 @@ deploy:
     if [ -n "$dirty" ]; then echo "local changes, not deploying:"; echo "$dirty"; exit 1; fi
     git pull --ff-only
     just install
-    for bin in better_erc berc; do \
+    for bin in better_erc berc-footprints berc; do \
         $bin --version | grep -q "($(git rev-parse --short HEAD)" || { echo "$bin --version does not show $(git rev-parse --short HEAD):"; $bin --version; exit 1; }; \
         $bin --version; \
     done

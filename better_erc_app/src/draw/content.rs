@@ -72,11 +72,13 @@ fn nothing_open(ui: &mut Ui, (scope, what): (&Scope, &str), out: &mut Vec<Reques
         None => "No project is open".to_owned(),
     };
     let shown = EmptyState::new(title)
-        .text(format!("The {what} of the open designs show here."))
+        .text(format!(
+            "The {what} of a design show here. Open a KiCad project (.kicad_pro), or a netlist of Altium or OrCAD."
+        ))
         .action(EmptyAction::new(
             OPEN,
             "Open…",
-            "Open design files, each as a project",
+            "Open design files, each in a tab of its own",
         ))
         .show(ui);
     if shown.clicked.is_some() {

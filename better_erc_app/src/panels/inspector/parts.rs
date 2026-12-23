@@ -3,8 +3,8 @@
 use super::query::Statement;
 use super::source::Source;
 use crate::draw;
-use crate::panels::{count, counts_in_words};
 use crate::session::{Focus, Request};
+use crate::summary::{count, counts_in_words};
 use better_erc::analysis::power_tree::Span;
 use better_erc::checks::{Confidence, Severity};
 use better_erc::workspace::query::{FindingRow, Named, Supply};

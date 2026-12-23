@@ -74,7 +74,7 @@ impl Widget for PowerView {
         let mut out = Vec::new();
         ui.push_id(id, |ui| {
             ui.horizontal_wrapped(|ui| {
-                draw::scope_picker(ui, &mut self.scope, &focus.scope, &projects);
+                draw::scope_picker(ui, &mut self.scope, &session);
                 if let Some(maps) = &power.value {
                     states_shown(ui, maps, &mut out);
                     backfeeds_shown(ui, maps);

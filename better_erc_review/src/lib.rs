@@ -45,6 +45,7 @@ use std::sync::Arc;
 use std::sync::mpsc::Receiver;
 use ve_basics::Repainter;
 
+pub mod app;
 mod blend;
 mod centre;
 mod docindex;

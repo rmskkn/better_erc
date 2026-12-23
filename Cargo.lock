@@ -593,7 +593,6 @@ name = "better_erc_app"
 version = "0.18.0"
 dependencies = [
  "better_erc",
- "better_erc_review",
  "clap",
  "clap_complete",
  "eframe",
@@ -630,10 +629,13 @@ version = "0.18.0"
 dependencies = [
  "better_erc",
  "bytemuck",
+ "clap",
+ "clap_complete",
  "eframe",
  "egui",
  "egui-phosphor",
  "egui_kittest",
+ "env_logger",
  "erc_fake_mx3",
  "erc_step",
  "hayro",
@@ -648,7 +650,10 @@ dependencies = [
  "serde_json",
  "tempfile",
  "toml",
+ "ve_app",
  "ve_basics",
+ "ve_dash",
+ "ve_native",
  "ve_spacemouse",
  "ve_theme",
  "ve_view3d",
