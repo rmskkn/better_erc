@@ -2,6 +2,7 @@
 
 use crate::support::{app, copy, options, schematic, settle};
 use better_erc::diff::revision::Revision;
+use better_erc::workspace::Scope;
 use better_erc_app::BetterErcApp;
 use better_erc_app::pages::Page;
 use better_erc_app::session::{Query, Request, Session};
@@ -299,4 +300,112 @@ fn nothing_open_says_so_and_turns_the_choice_off() {
         let node = h.get_by_label(control);
         assert!(node.accesskit_node().is_disabled(), "{control}");
     }
+}
+
+#[test]
+fn read_again_notices_that_the_older_file_changed() {
+    let mut h = app(options(vec![schematic(DESIGN)], view));
+    let old = copy(DESIGN, "compare-again", "");
+    compare_with(&mut h, Revision::Path(old.clone()));
+    let nothing = format!("Nothing changed since {DESIGN}.kicad_sch");
+    h.get_by_label(&nothing);
+
+    std::fs::copy(changed("compare-again-from"), old).unwrap();
+    h.get_by_label("Read again").click();
+    // The click starts the load that `settle` waits for
+    h.run_steps(2);
+    settle(&mut h);
+    assert!(!is_there(&h, &nothing));
+    assert_eq!(shown(&h).len(), 5);
+}
+
+#[test]
+fn each_project_keeps_its_own_revision() {
+    let paths = vec![changed("compare-each"), schematic("rail-1_unpowered_pins")];
+    let mut h = app(options(paths, view));
+    let session = session(&h);
+    let names: Vec<_> = session
+        .workspace()
+        .projects()
+        .into_iter()
+        .map(|p| p.name)
+        .collect();
+    let to = |h: &mut App, at: usize| {
+        session.apply([Request::Scope(Scope::System(names[at].clone()))]);
+        settle(h);
+    };
+    to(&mut h, 0);
+    compare_with(&mut h, Revision::Path(schematic(DESIGN)));
+    assert_eq!(shown(&h).len(), 5);
+    to(&mut h, 1);
+    assert_eq!(older(&h), None);
+    h.get_by_label(&format!("Compare {} with another revision", names[1]));
+    to(&mut h, 0);
+    assert_eq!(shown(&h).len(), 5);
+}
+
+#[test]
+fn all_projects_at_once_ask_for_one() {
+    let mut h = app(options(vec![schematic(DESIGN)], view));
+    session(&h).apply([Request::Scope(Scope::Workspace)]);
+    settle(&mut h);
+    h.get_by_label("Choose one project");
+    assert!(h.get_by_label(FIELD).accesskit_node().is_disabled());
+}
+
+/// Types into the field without Enter
+fn draft_revision(h: &mut App) {
+    h.get_by_label(FIELD).focus();
+    h.run();
+    h.get_by_label(FIELD).type_text("draft");
+    h.run();
+}
+
+#[test]
+fn the_chip_clears_also_with_a_text_typed_in_the_field() {
+    let mut h = compared("compare-draft-chip");
+    draft_revision(&mut h);
+    h.get_by_label(&format!("Stop comparing with {DESIGN}.kicad_sch"))
+        .click();
+    settle(&mut h);
+    assert_eq!(older(&h), None);
+}
+
+#[test]
+fn a_text_typed_before_another_tab_came_is_not_a_revision() {
+    let paths = vec![
+        changed("compare-draft-tab"),
+        schematic("rail-1_unpowered_pins"),
+    ];
+    let mut h = app(options(paths, view));
+    let session = session(&h);
+    let projects = session.workspace().projects();
+    let to = |h: &mut App, at: usize| {
+        session.apply([Request::Scope(Scope::System(projects[at].name.clone()))]);
+        settle(h);
+    };
+    to(&mut h, 0);
+    let old = Revision::Path(schematic(DESIGN));
+    compare_with(&mut h, old.clone());
+    draft_revision(&mut h);
+    to(&mut h, 1);
+    assert_eq!(older(&h), None);
+    to(&mut h, 0);
+    assert_eq!(older(&h), Some(old));
+}
+
+#[test]
+fn a_view_can_show_a_project_of_its_own() {
+    let mut h = app(options(vec![schematic(DESIGN)], view));
+    session(&h).apply([Request::Scope(Scope::Workspace)]);
+    settle(&mut h);
+    let mut boxes = h.get_all_by_role(egui::accesskit::Role::ComboBox);
+    let picker = boxes.find(|b| b.accesskit_node().value().as_deref() == Some("Project in front"));
+    picker.unwrap().click();
+    drop(boxes);
+    settle(&mut h);
+    h.get_by_label(&format!("{DESIGN} with linked boards"))
+        .click();
+    settle(&mut h);
+    h.get_by_label(&format!("Compare {DESIGN} with another revision"));
 }
