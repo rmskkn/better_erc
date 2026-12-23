@@ -107,7 +107,7 @@ fn a_click_on_a_net_of_an_interface_selects_it() {
 fn the_filter_leaves_the_buses_it_names() {
     let mut h = buses(ADDRESSES);
     type_filter(&mut h, "0x20");
-    assert!(h.query_by_label("TCA9535").is_some());
+    assert!(h.query_all_by_label("TCA9535").count() > 0);
     assert!(h.query_by_label("0x41").is_none());
     type_filter(&mut h, "nothing has this");
     h.get_by_label("Nothing matches the filter");
@@ -125,7 +125,7 @@ fn type_filter(h: &mut Harness<'static, BetterErcApp>, text: &str) {
 
 #[test]
 fn a_design_without_i2c_says_so() {
-    let h = buses(OTHERS);
+    let h = buses("dbg-11_uart_spi_resistors");
     h.get_by_label("No I2C bus");
 }
 
