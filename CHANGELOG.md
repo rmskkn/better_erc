@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.20.0] - 2026-12-23
+
 ### Added
 
 - `VIEW-43`: An icon shows the type of each part, in the Parts view and the inspector.
