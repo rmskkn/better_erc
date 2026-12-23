@@ -15,6 +15,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 - `VIEW-43`: An icon shows the type of each part, in the Parts view and the inspector.
 
+### Changed
+
+- `DRAW-13`: One finding per sheet lists all its symbols and pins. Waivers of the old findings must be renewed.
+
 ## [0.19.0] - 2026-12-23
 
 ### Added
