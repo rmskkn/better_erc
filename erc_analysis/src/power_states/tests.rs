@@ -117,7 +117,10 @@ impl Bench {
         let state = GivenState {
             name: name.to_owned(),
             off: off.iter().map(|n| self.net(n)).collect(),
-            volts: volts.iter().map(|(n, v)| (self.net(n), exact(*v))).collect(),
+            volts: volts
+                .iter()
+                .map(|(n, v)| (self.net(n), exact(*v)))
+                .collect(),
             source: Provenance::ProjectFile {
                 file: "t.berc.toml".to_owned(),
                 key: format!("power_states.{name}"),
@@ -589,7 +592,11 @@ fn the_pull_decides_when_the_switching_mcu_has_no_supply() {
     ];
     for (pull, expected) in cases {
         let b = switched_from_usb(pull);
-        assert_eq!(b.level("everything on", "+1V8"), Some(Level::On), "{pull:?}");
+        assert_eq!(
+            b.level("everything on", "+1V8"),
+            Some(Level::On),
+            "{pull:?}"
+        );
         assert_eq!(b.level("J1 absent", "+3V3"), Some(Level::Off), "{pull:?}");
         assert_eq!(b.level("J1 absent", "+1V8"), Some(expected), "{pull:?}");
         assert_eq!(b.level("+1V8 off", "+1V8"), Some(Level::Off), "{pull:?}");

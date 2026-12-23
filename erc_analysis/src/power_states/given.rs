@@ -71,17 +71,20 @@ impl PowerStates {
 
 /// The parts that make a supply or take one: whether they run is not known, though what feeds them is on
 fn makers(tree: &PowerTree, board: &Board) -> BTreeSet<PartId> {
-    let loads = tree.loads.values().flatten().map(|pin| board.pin(*pin).part);
-    tree.converters.iter().map(|c| c.part).chain(loads).collect()
+    let loads = tree
+        .loads
+        .values()
+        .flatten()
+        .map(|pin| board.pin(*pin).part);
+    tree.converters
+        .iter()
+        .map(|c| c.part)
+        .chain(loads)
+        .collect()
 }
 
 /// What a feed brings its net in a state the project gives
-fn given_level(
-    feed: &Feed,
-    levels: &Levels,
-    stated: &Levels,
-    makers: &BTreeSet<PartId>,
-) -> Level {
+fn given_level(feed: &Feed, levels: &Levels, stated: &Levels, makers: &BTreeSet<PartId>) -> Level {
     let level = |net: &NetId| levels.get(net).copied().unwrap_or(Level::Off);
     let is_off = match &feed.control.value {
         Control::Never => true,
@@ -93,9 +96,7 @@ fn given_level(
         Control::Rails {
             rails,
             inverted: true,
-        } => rails
-            .iter()
-            .all(|net| stated.get(net) == Some(&Level::On)),
+        } => rails.iter().all(|net| stated.get(net) == Some(&Level::On)),
         Control::Always | Control::Driven { .. } | Control::Unknown => false,
     };
     let bias = feed.bias.as_ref().map_or(Level::On, |b| b.level(levels));

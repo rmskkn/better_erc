@@ -298,6 +298,27 @@ mod tests {
         assert_eq!(values.get(PartId(1)).value, None);
     }
 
+    #[test]
+    fn a_bead_drawn_as_an_inductor_has_its_impedance() {
+        let board = Board {
+            parts: vec![
+                part("L1", "Device:L", "1K5"),
+                part("L2", "Device:L", "600Ω"),
+                part("L3", "Device:L", "4R7"),
+                part("L4", "Device:L", "600"),
+                part("L5", "Device:L", "10uH"),
+            ],
+            ..Board::default()
+        };
+        let classes = PartClasses::of(&board);
+        let is_bead = |i| classes.get(PartId(i)) == PartClass::FerriteBead;
+        let beads: Vec<bool> = (0..5).map(is_bead).collect();
+        assert_eq!(beads, [true, true, false, false, false]);
+        let values = Values::of(board.view(None), &classes);
+        assert_eq!(values.get(PartId(0)).unit, Some(Unit::Ohm));
+        assert_eq!(values.get(PartId(0)).value, Some(1500.0));
+    }
+
     fn part(designator: &str, lib: &str, value: &str) -> Part {
         let sch = Provenance::Schematic {
             file: "a.kicad_sch".into(),

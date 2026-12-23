@@ -18,6 +18,7 @@ use crate::unit::Unit;
 use erc_analysis::calc::bias::fraction_left;
 use erc_analysis::calc::ripple::{Stage, Topology, Wave};
 use erc_analysis::conduction::{Edge, Element};
+use erc_analysis::graph::net_pins;
 use erc_analysis::pins::PinUse;
 use erc_analysis::power_tree::{Converter, ConverterKind};
 use erc_model::part_data::Figure as PartFigure;
@@ -355,6 +356,15 @@ fn is_sense(edge: &Edge) -> bool {
     matches!(edge.element, Element::Resistor(Some(ohms)) if ohms <= SENSE_OHMS_MAX)
 }
 
+/// Whether an edge passes a supply on: a bead, a fuse, a filter inductor, a current-sense resistor
+fn passes(edge: &Edge) -> bool {
+    is_sense(edge)
+        || matches!(
+            edge.element,
+            Element::Ferrite | Element::Short | Element::Fuse | Element::Inductor
+        )
+}
+
 /// A net with those that carry the same supply: behind beads, fuses, filter inductors and current-sense resistors
 fn rail(cx: &Circuit, net: NetId) -> BTreeSet<NetId> {
     let switches = |n: NetId| {
@@ -365,13 +375,8 @@ fn rail(cx: &Circuit, net: NetId) -> BTreeSet<NetId> {
     let mut open = vec![net];
     while let Some(at) = open.pop() {
         for edge in cx.conduction.edges_at(at) {
-            let passes = is_sense(edge)
-                || matches!(
-                    edge.element,
-                    Element::Ferrite | Element::Short | Element::Fuse | Element::Inductor
-                );
             let next = edge.far(at);
-            if passes && !cx.power.is_ground(next) && !switches(next) && found.insert(next) {
+            if passes(edge) && !cx.power.is_ground(next) && !switches(next) && found.insert(next) {
                 open.push(next);
             }
         }
@@ -697,10 +702,10 @@ impl Bank {
         nets: &BTreeSet<NetId>,
         volts: &Reading,
     ) -> Bank {
-        let mut found: Vec<(PartId, f64)> = Vec::new();
+        let mut found: Vec<(PartId, Option<f64>)> = Vec::new();
         for net in nets {
             for edge in cx.conduction.edges_at(*net) {
-                if let Element::Capacitor(Some(farads)) = edge.element
+                if let Element::Capacitor(farads) = edge.element
                     && cx.power.is_ground(edge.far(*net))
                     && !found.iter().any(|(part, _)| *part == edge.part)
                 {
@@ -709,13 +714,13 @@ impl Bank {
             }
         }
         let sheet = |part: PartId| cx.board().part(part).sheet;
-        let near = |(part, _): &(PartId, f64)| sheet(*part) == sheet(converter);
+        let near = |(part, _): &(PartId, Option<f64>)| sheet(*part) == sheet(converter);
         if found.iter().any(near) {
             found.retain(near);
         }
-        let largest = found.iter().map(|(_, f)| *f).fold(0.0, f64::max);
-        // A value read from text can be a rounding below the limit
-        found.retain(|(_, f)| *f >= FARADS_MIN.min(largest) * 0.999);
+        let largest = found.iter().filter_map(|(_, f)| *f).fold(0.0, f64::max);
+        // A value read from text can be a rounding below the limit. One without a value may be the largest.
+        found.retain(|(_, f)| f.is_none_or(|f| f >= FARADS_MIN.min(largest) * 0.999));
         found.sort_unstable_by_key(|(part, _)| *part);
         let parts: Vec<PartId> = found.into_iter().map(|(part, _)| part).collect();
         let left: Vec<(Reading, bool)> = parts.iter().map(|p| left(cx, *p, volts)).collect();
@@ -730,7 +735,7 @@ impl Bank {
             unsure: parts
                 .iter()
                 .zip(&left)
-                .filter(|(_, (_, is_sure))| !is_sure)
+                .filter(|(part, (_, is_sure))| !is_sure && cx.values.get(**part).value.is_some())
                 .map(|(part, _)| *part)
                 .collect(),
             parts,
@@ -905,6 +910,52 @@ fn frequency(cx: &Circuit, part: PartId) -> Reading {
     compute(Unit::Hertz, &[&factor, &ohms], |v| v[0] / v[1])
 }
 
+/// The nets that carry the whole output current: the output, and those before and behind it with one way on and nothing
+/// else that draws a current
+fn undivided(cx: &Circuit, layout: &Layout) -> BTreeSet<NetId> {
+    let own = |part: PartId| {
+        part == layout.part
+            || layout.coils.iter().any(|c| c.part == part)
+            || layout.switches.iter().any(|s| s.part == part)
+            || layout.diodes.contains(&part)
+    };
+    let mut found = BTreeSet::from([layout.output]);
+    if layout.topology == Topology::Buck {
+        found.extend(layout.coils.iter().map(|c| c.far));
+    }
+    let mut open: Vec<NetId> = found.iter().copied().collect();
+    while let Some(at) = open.pop() {
+        let ways: Vec<&Edge> = cx
+            .conduction
+            .edges_at(at)
+            .filter(|e| passes(e) && !own(e.part) && !found.contains(&e.far(at)))
+            .collect();
+        let [way] = ways.as_slice() else {
+            continue;
+        };
+        let draws = net_pins(cx.board(), at)
+            .map(|pin| cx.board().pin(pin).part)
+            .filter(|part| cx.view.fitted(*part) && *part != way.part && !own(*part))
+            .any(|part| {
+                let class = cx.classes.get(part);
+                let is_quiet =
+                    class.is_capacitor() || class.is_resistor() || class == PartClass::TestPoint;
+                // One that leads here from a net before it draws nothing either
+                let leads_here = cx
+                    .conduction
+                    .edges_at(at)
+                    .any(|e| e.part == part && passes(e) && found.contains(&e.far(at)));
+                !is_quiet && !leads_here
+            });
+        let next = way.far(at);
+        if !draws && !cx.power.is_ground(next) {
+            found.insert(next);
+            open.push(next);
+        }
+    }
+    found
+}
+
 /// The output current: the largest that the project states for the output's rail, else the most the part is rated for
 fn output_current(cx: &Circuit, layout: &Layout) -> (Reading, LoadSource) {
     let rail = rail(cx, layout.output);
@@ -920,8 +971,14 @@ fn output_current(cx: &Circuit, layout: &Layout) -> (Reading, LoadSource) {
         ));
         return (Err(missing), LoadSource::Stated);
     }
+    // The current of a branch alone, behind a bead of the rail, is only a part of the output current
+    let whole = undivided(cx, layout);
+    let is_stated = whole
+        .iter()
+        .any(|net| cx.project.currents.contains_key(net));
     let currents = rail
         .iter()
+        .filter(|_| is_stated)
         .filter_map(|net| Some((net, cx.project.currents.get(net)?)));
     if let Some((net, fact)) = currents.max_by(|a, b| a.1.value.total_cmp(&b.1.value)) {
         let name = format!("{} current", cx.net_name(*net));
@@ -1137,7 +1194,7 @@ impl<'a> Found<'a> {
     }
 
     /// A value computed from the two voltages, the frequency, the inductance, the load and more. Some of the formulas
-    /// have a peak where the switch is on for half of the period; when the input voltage passes that, it counts too.
+    /// have a peak between the ends of the input voltage, which counts too.
     fn at_load(
         &self,
         unit: Unit,
@@ -1156,32 +1213,7 @@ impl<'a> Found<'a> {
             let point = Point::of(topology, [v[0], v[1]], v[4] / phases, v[2], v[3]);
             point.map_or(f64::NAN, |p| formula(&p, &v[5..]))
         };
-        let found = compute(unit, &from, at)?;
-        let (input, output) = (
-            self.input.clone()?,
-            self.output.as_ref().map_err(Clone::clone)?,
-        );
-        let half = match topology {
-            Topology::Buck => output.spread.nominal * 2.0,
-            Topology::Boost => output.spread.nominal / 2.0,
-        };
-        if half <= input.spread.low || half >= input.spread.high {
-            return Ok(found);
-        }
-        let turn: Reading = Ok(Known {
-            spread: Spread::exact(half),
-            ..input
-        });
-        from[0] = &turn;
-        let turn = compute(unit, &from, at)?.spread;
-        Ok(Known {
-            spread: Spread {
-                low: found.spread.low.min(turn.low),
-                high: found.spread.high.max(turn.high),
-                ..found.spread
-            },
-            ..found
-        })
+        over_input(unit, topology, &from, at)
     }
 
     /// The same at the output current of the board
@@ -1234,7 +1266,7 @@ impl<'a> Found<'a> {
         if let (Ok(usual), Ok(rated)) = (usual, rated_current(self.cx, part)) {
             let (usual, rated) = (Ok(usual), Ok(rated));
             let from = [&stage[..], &[&usual, &rated]].concat();
-            return compute(Unit::Henry, &from, |v| {
+            return over_input(Unit::Henry, self.layout.topology, &from, |v| {
                 at(v, 1.0, &|_| v[3] * v[4] / self.phases())
             });
         }
@@ -1245,7 +1277,7 @@ impl<'a> Found<'a> {
             "30 % of the inductor current, between the usual 20 % and 40 %",
         ));
         let from = [&stage[..], &[&usual, &self.load]].concat();
-        compute(Unit::Henry, &from, |v| {
+        over_input(Unit::Henry, self.layout.topology, &from, |v| {
             at(v, v[4] / self.phases(), &|p| v[3] * p.stage.inductor_mean())
         })
     }
@@ -1992,6 +2024,12 @@ impl<'a> Found<'a> {
             "The MOSFET losses leave out the reverse recovery of the body diode and the charge of the output capacitance."
                 .to_owned(),
         ];
+        if losses.iter().any(|l| l.gate.is_ok()) {
+            notes.push(
+                "The gate charge is that at the lowest gate voltage of the datasheet. It grows with the gate drive, so the gate loss is higher when the drive is above that voltage."
+                    .to_owned(),
+            );
+        }
         for l in losses {
             let name = cx.part_name(l.switch.part);
             let limit = stated(
@@ -2021,6 +2059,42 @@ impl<'a> Found<'a> {
         }
         notes
     }
+}
+
+/// A value computed from the input voltage, the output voltage and others, in this order. The ripple of a step-up
+/// converter goes with `Vin · (1 - Vin / Vout)`, highest at half the output voltage, and its share of the inductor
+/// current with `Vin² · (1 - Vin / Vout)`, highest at two thirds. The input current of a step-down one is highest at
+/// twice the output voltage. Such a point between the ends of the input voltage counts beside them.
+fn over_input(
+    unit: Unit,
+    topology: Topology,
+    from: &[&Reading],
+    formula: impl Fn(&[f64]) -> f64,
+) -> Reading {
+    let mut found = compute(unit, from, &formula)?;
+    let [Ok(input), Ok(output), ..] = from else {
+        return Ok(found);
+    };
+    let turns: &[f64] = match topology {
+        Topology::Buck => &[2.0],
+        Topology::Boost => &[0.5, 2.0 / 3.0],
+    };
+    for turn in turns {
+        let volts = output.spread.nominal * turn;
+        if volts <= input.spread.low || volts >= input.spread.high {
+            continue;
+        }
+        let at_turn: Reading = Ok(Known {
+            spread: Spread::exact(volts),
+            ..input.clone()
+        });
+        let mut from = from.to_vec();
+        from[0] = &at_turn;
+        let there = compute(unit, &from, &formula)?.spread;
+        found.spread.low = found.spread.low.min(there.low);
+        found.spread.high = found.spread.high.max(there.high);
+    }
+    Ok(found)
 }
 
 /// The inductance of one phase
@@ -2087,6 +2161,37 @@ mod tests {
         close(s.overlap(20e-9), 0.6);
         close(s.gate(10e-9, 5.0), 0.025);
         close(s.dead_time(1.0, 20e-9), 0.1);
+    }
+
+    #[test]
+    fn a_peak_between_the_ends_of_the_input() {
+        // Vin² · (1 - Vin / 24 V) for 9 V to 20 V: 50.6 and 66.7 at the ends, 72 at 12 V, 85.3 at 16 V
+        let volts = |spread| -> Reading { Ok(Known::assumed("volts", spread, Unit::Volt, "test")) };
+        let (input, output) = (
+            volts(Spread::new(9.0, 12.0, 20.0)),
+            volts(Spread::exact(24.0)),
+        );
+        let share = |v: &[f64]| v[0] * v[0] * (1.0 - v[0] / v[1]);
+        let found = over_input(Unit::One, Topology::Boost, &[&input, &output], share);
+        let found = found.unwrap().spread;
+        close(found.low, 50.625);
+        close(found.nominal, 72.0);
+        close(found.high, 256.0 / 3.0);
+        // Vin · (1 - Vin / 24 V) is highest at 12 V; for 9 V to 11 V only the ends count
+        let ripple = |v: &[f64]| v[0] * (1.0 - v[0] / v[1]);
+        let found = over_input(Unit::One, Topology::Boost, &[&input, &output], ripple);
+        close(found.unwrap().spread.high, 6.0);
+        let input = volts(Spread::new(9.0, 10.0, 11.0));
+        let found = over_input(Unit::One, Topology::Boost, &[&input, &output], ripple);
+        close(found.unwrap().spread.high, 11.0 * 13.0 / 24.0);
+        // D · (1 - D) of 5 V from 6 V to 20 V is highest at 10 V
+        let (input, output) = (
+            volts(Spread::new(6.0, 8.0, 20.0)),
+            volts(Spread::exact(5.0)),
+        );
+        let pulses = |v: &[f64]| v[1] / v[0] * (1.0 - v[1] / v[0]);
+        let found = over_input(Unit::One, Topology::Buck, &[&input, &output], pulses);
+        close(found.unwrap().spread.high, 0.25);
     }
 
     #[test]

@@ -1,14 +1,16 @@
 //! The Findings view on the test schematics.
 
 use crate::support::{app, copy, no_views, options, schematic, settle};
+use better_erc::Severity;
 use better_erc::workspace::Scope;
 use better_erc_app::BetterErcApp;
 use better_erc_app::session::Request;
-use better_erc_app::views::FindingsView;
-use egui::OutputCommand;
+use better_erc_app::views::{FindingsFilter, FindingsView};
 use egui::accesskit::Role;
+use egui::{Key, Modifiers, OutputCommand};
 use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT, Queryable};
+use std::path::PathBuf;
 use ve_app::Layout;
 
 const DESIGN: &str = "i2c-11_device_off_on_live_bus";
@@ -227,4 +229,119 @@ fn nothing_open_is_no_empty_list() {
     h.get_by_label("No project is open");
     let h = app(options(Vec::new(), no_views));
     assert!(h.query_by_label("No project is open").is_none());
+}
+
+/// The Findings page with its panel, in a window with room for every group
+fn with_panel(paths: Vec<PathBuf>, layout: fn() -> Layout) -> App {
+    let mut options = options(paths, layout);
+    options.shell = options.shell.slot_panels(true, false);
+    let mut h = app(options);
+    h.set_size(egui::vec2(1300.0, 1800.0));
+    h.key_press_modifiers(Modifiers::COMMAND, Key::Num1);
+    settle(&mut h);
+    h
+}
+
+fn has_group(h: &App, name: &str) -> bool {
+    h.query_by_role_and_label(Role::Button, name).is_some()
+}
+
+fn click_group(h: &mut App, name: &str) {
+    h.get_by_role_and_label(Role::Button, name).click();
+    settle(h);
+}
+
+/// What the page is filtered by
+fn page_filter(h: &App) -> Option<FindingsFilter> {
+    let session = h.state().session();
+    session.filters(&session.focus().scope).findings
+}
+
+#[test]
+fn a_severity_of_the_panel_leaves_its_findings() {
+    let mut h = with_panel(vec![schematic(DESIGN)], view);
+    h.set_size(egui::vec2(1300.0, 800.0));
+    settle(&mut h);
+    h.get_by_label("155 of 155");
+    click_group(&mut h, "Errors");
+    h.get_by_label("3 of 155");
+    h.snapshot("findings_panel");
+    click_group(&mut h, "Errors");
+    h.get_by_label("155 of 155");
+    // No finding is an info: the group takes no click
+    click_group(&mut h, "Infos");
+    assert_eq!(page_filter(&h), None);
+}
+
+#[test]
+fn a_check_of_the_panel_leaves_its_findings() {
+    let mut h = with_panel(vec![schematic(DESIGN)], view);
+    click_group(&mut h, "DEC-1");
+    h.get_by_label("3 of 155");
+    let check = FindingsFilter::Check("DEC-1".to_owned());
+    assert_eq!(page_filter(&h), Some(check));
+    // Another group takes its place
+    click_group(&mut h, "I2C-5");
+    h.get_by_label("1 of 155");
+}
+
+#[test]
+fn a_sheet_of_the_panel_leaves_its_findings() {
+    let two_sheets = "i2c-11_sensors_on_second_sheet/i2c-11_sensors_on_second_sheet";
+    let mut h = with_panel(vec![schematic(two_sheets)], view);
+    assert!(has_group(&h, "Sheet /"));
+    click_group(&mut h, "Sheet /Sensors/");
+    let Some(FindingsFilter::Sheet(sheet)) = page_filter(&h) else {
+        panic!("the page is filtered by the sheet");
+    };
+    assert_eq!(sheet.name, "/Sensors/");
+    // The order code of a resistor on the first sheet
+    assert!(has_group(&h, "BOM-14"));
+    let about = |h: &App, text: &str| h.query_all_by_label_contains(text).count() > 0;
+    assert!(about(&h, "I2C-11 ") && !about(&h, "BOM-14 "));
+}
+
+#[test]
+fn the_panel_leaves_out_waived_findings() {
+    let waived = copy(DESIGN, "panel_waived", WAIVER);
+    let h = with_panel(vec![waived], view);
+    assert!(has_group(&h, "I2C-5") && !has_group(&h, "I2C-11"));
+    h.get_by_label("1 waived finding is not counted");
+}
+
+#[test]
+fn the_panel_says_that_a_project_was_not_checked() {
+    let project_file = "[drawing]\nnotes = \"no_such.toml\"\n";
+    let broken = copy(ESTIMATES, "panel_not_checked", project_file);
+    let mut h = with_panel(vec![schematic(DESIGN), broken], view);
+    h.state()
+        .session()
+        .apply([Request::Scope(Scope::Workspace)]);
+    settle(&mut h);
+    h.get_by_label_contains("so its findings are not known");
+    // A count that is not known is no 0: the group takes a click
+    click_group(&mut h, "Infos");
+    let infos = FindingsFilter::Severity(Severity::Info);
+    assert_eq!(page_filter(&h), Some(infos));
+    h.snapshot("findings_panel_not_checked");
+}
+
+#[test]
+fn a_filter_with_nothing_left_stays_in_the_panel() {
+    let mut h = with_panel(vec![schematic(DESIGN)], view);
+    let session = h.state().session().clone();
+    // The design has no USB data lines
+    let gone = FindingsFilter::Check("USB-7".to_owned());
+    session.apply([Request::Filter(session.focus().scope, gone.into())]);
+    settle(&mut h);
+    click_group(&mut h, "USB-7");
+    assert_eq!(page_filter(&h), None);
+    assert!(!has_group(&h, "USB-7"));
+}
+
+#[test]
+fn the_panel_without_a_project_says_so() {
+    let h = with_panel(Vec::new(), no_views);
+    h.get_by_label("No project is open");
+    assert!(!has_group(&h, "Errors"));
 }

@@ -307,6 +307,11 @@ pub(crate) fn panel(ui: &mut Ui, session: &Session, key: &str, out: &mut Vec<Req
     }
     let gap = ui.tokens().space.s;
     ui.add_space(gap);
+    // The page itself says what opens a project
+    if session.workspace().projects().is_empty() {
+        ui.muted_label("The page's groups show here once a project is open");
+        return;
+    }
     ui.push_id(key, |ui| draw(ui, session, out));
 }
 

@@ -108,12 +108,11 @@ pub fn absent_nets(config: &Config, design: &Design) -> Vec<String> {
     let mut out = Vec::new();
     for (state, def) in &config.power_states {
         let absent = def.off.iter().chain(def.voltages.keys());
-        out.extend(absent.filter(|net| !names.contains(net.as_str())).map(|net| {
-            format!(
-                "{TABLE}.{}: no board has a net {net}",
-                toml_key(state)
-            )
-        }));
+        out.extend(
+            absent
+                .filter(|net| !names.contains(net.as_str()))
+                .map(|net| format!("{TABLE}.{}: no board has a net {net}", toml_key(state))),
+        );
     }
     out
 }

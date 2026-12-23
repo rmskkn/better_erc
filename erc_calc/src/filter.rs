@@ -91,6 +91,8 @@ const CURVE_PAST: f64 = 1e3;
 const CURVE_POINTS: usize = 151;
 /// Up to this many parts, the curve also shows the ends of the tolerances: the work doubles with each
 const CURVE_ENDS_MAX: usize = 6;
+/// Up to this many values with a tolerance, the gain at a frequency is also searched between their ends
+const GAIN_RANGE_MAX: usize = 6;
 /// The most nets between the source and the pins that a filter is followed through
 const INNER_MAX: usize = 8;
 /// The frequency that a bead's impedance is stated at, Hz
@@ -193,6 +195,8 @@ pub enum Response {
     LowPass,
     HighPass,
     BandPass,
+    /// Passes all but a band: a notch
+    BandStop,
     /// Passes low and high frequencies, one of them weaker: a divider with a capacitor beside its top resistor
     Shelf,
 }
@@ -203,6 +207,7 @@ impl Response {
             Response::LowPass => "low-pass",
             Response::HighPass => "high-pass",
             Response::BandPass => "band-pass",
+            Response::BandStop => "band-stop",
             Response::Shelf => "step between two gains",
         }
     }
@@ -281,15 +286,19 @@ impl Network {
     /// How far the output is ahead of the source at each of some rising frequencies, degrees, without jumps by a
     /// full turn
     pub fn phases(&self, values: &[f64], hertz: &[f64]) -> Vec<f64> {
-        let mut last = 0.0;
+        // Where the gain goes with the nth power of the frequency, the output is about n quarter turns ahead
+        let slope = hertz.first().map_or(0.0, |f| {
+            (self.gain(values, f * 1.1) / self.gain(values, f / 1.1)).ln() / 1.21f64.ln()
+        });
+        let mut last = if slope.is_finite() { 90.0 * slope } else { 0.0 };
         let phase = hertz.iter().map(|f| {
             let out = self.transfer(values, *f);
             let mut phase = out.im.atan2(out.re).to_degrees();
             // Half a turn at once, at the resonance of parts without losses, is a lag
-            while phase - last > 179.0 {
+            while phase - last > 179.999 {
                 phase -= 360.0;
             }
-            while phase - last < -181.0 {
+            while phase - last < -180.001 {
                 phase += 360.0;
             }
             last = phase;
@@ -309,6 +318,9 @@ impl Network {
             (false, true) => Some(Response::LowPass),
             (true, false) => Some(Response::HighPass),
             (true, true) => Some(Response::BandPass),
+            (false, false) if gain(at_step(self.notch(values))) < low.min(high) / SQRT_2 => {
+                Some(Response::BandStop)
+            }
             (false, false) if (low - high).abs() > FLAT * low.max(high) => Some(Response::Shelf),
             (false, false) => None,
         }
@@ -320,36 +332,54 @@ impl Network {
             Response::LowPass => self.gain(values, LOWEST),
             Response::HighPass => self.gain(values, HIGHEST),
             Response::BandPass => self.top(values),
+            // The weaker side, so that the gain passes the level of the corners on both
+            Response::BandStop => self.gain(values, LOWEST).min(self.gain(values, HIGHEST)),
             Response::Shelf => self.gain(values, LOWEST).max(self.gain(values, HIGHEST)),
         }
     }
 
     /// The highest gain at any frequency
     pub fn top(&self, values: &[f64]) -> f64 {
-        let gain = |step: f64| self.gain(values, at_step(step));
-        let best = (0..=SCAN)
-            .map(|i| i as f64)
-            .max_by(|a, b| gain(*a).total_cmp(&gain(*b)))
-            .unwrap_or_default();
-        let (mut from, mut to) = ((best - 1.0).max(0.0), (best + 1.0).min(SCAN as f64));
-        for _ in 0..STEPS {
-            let third = (to - from) / 3.0;
-            if gain(from + third) < gain(to - third) {
-                from += third;
-            } else {
-                to -= third;
-            }
-        }
-        gain(from.midpoint(to)).max(gain(best))
+        self.gain(values, at_step(self.peak(values)))
+    }
+
+    /// The step of the scan with the highest gain, or the place between two
+    fn peak(&self, values: &[f64]) -> f64 {
+        highest(|step| self.gain(values, at_step(step)))
+    }
+
+    /// The same with the lowest gain
+    fn notch(&self, values: &[f64]) -> f64 {
+        highest(|step| -self.gain(values, at_step(step)))
+    }
+
+    /// The frequency of the lowest gain, Hz
+    pub fn notch_at(&self, values: &[f64]) -> f64 {
+        at_step(self.notch(values))
     }
 
     /// The highest frequency at which the gain is 3 dB below the pass band, Hz; no number when there is none
     pub fn upper_corner(&self, values: &[f64], response: Response) -> f64 {
         let level = self.pass_band(values, response) / SQRT_2;
         let passes = |step: f64| self.gain(values, at_step(step)) >= level;
-        let last = (0..=SCAN).rev().find(|i| passes(*i as f64));
-        match last {
-            Some(last) if last < SCAN => close_in(last as f64, last as f64 + 1.0, passes),
+        if response == Response::BandStop {
+            let notch = self.notch(values);
+            let first = (0..=SCAN)
+                .map(|i| i as f64)
+                .find(|i| *i > notch && passes(*i));
+            return match first {
+                Some(first) if !passes(notch) => close_in(first, (first - 1.0).max(notch), passes),
+                _ => f64::NAN,
+            };
+        }
+        let last = (0..=SCAN).rev().map(|i| i as f64).find(|i| passes(*i));
+        // A narrow band lies between two steps of the scan
+        let inside = match response {
+            Response::BandPass => Some(last.unwrap_or(0.0).max(self.peak(values))),
+            _ => last,
+        };
+        match inside {
+            Some(inside) if inside < SCAN as f64 => close_in(inside, inside.floor() + 1.0, passes),
             _ => f64::NAN,
         }
     }
@@ -358,12 +388,79 @@ impl Network {
     pub fn lower_corner(&self, values: &[f64], response: Response) -> f64 {
         let level = self.pass_band(values, response) / SQRT_2;
         let passes = |step: f64| self.gain(values, at_step(step)) >= level;
-        let first = (0..=SCAN).find(|i| passes(*i as f64));
-        match first {
-            Some(first) if first > 0 => close_in(first as f64, first as f64 - 1.0, passes),
+        if response == Response::BandStop {
+            let notch = self.notch(values);
+            let mut steps = (0..=SCAN).rev().map(|i| i as f64);
+            return match steps.find(|i| *i < notch && passes(*i)) {
+                Some(last) if !passes(notch) => close_in(last, (last + 1.0).min(notch), passes),
+                _ => f64::NAN,
+            };
+        }
+        let first = (0..=SCAN).map(|i| i as f64).find(|i| passes(*i));
+        let inside = match response {
+            Response::BandPass => Some(first.unwrap_or(SCAN as f64).min(self.peak(values))),
+            _ => first,
+        };
+        match inside {
+            Some(inside) if inside > 0.0 => close_in(inside, inside.ceil() - 1.0, passes),
             _ => f64::NAN,
         }
     }
+
+    /// The lowest and highest gain at a frequency with each value anywhere in its range. Near a resonance they are
+    /// not at the ends of the ranges, so each value is also varied between its ends, with the others at theirs.
+    pub fn gain_range(&self, ranges: &[(f64, f64)], hertz: f64) -> (f64, f64) {
+        let loose: Vec<usize> = (0..ranges.len())
+            .filter(|i| ranges[*i].0 < ranges[*i].1)
+            .collect();
+        let mut values: Vec<f64> = ranges.iter().map(|r| r.0).collect();
+        let first = self.gain(&values, hertz);
+        let (mut low, mut high) = (first, first);
+        for ends in 0..1usize << loose.len() {
+            for (bit, at) in loose.iter().enumerate() {
+                let (from, to) = ranges[*at];
+                values[*at] = if ends >> bit & 1 == 1 { to } else { from };
+            }
+            for (bit, at) in loose.iter().enumerate() {
+                // From the other end of this one it would be the same way
+                if ends >> bit & 1 == 1 {
+                    continue;
+                }
+                let (from, to) = ranges[*at];
+                let with = |step: f64| {
+                    let mut values = values.clone();
+                    values[*at] = from + (to - from) * step / SCAN as f64;
+                    self.gain(&values, hertz)
+                };
+                high = high.max(with(highest(with)));
+                low = low.min(with(highest(|step| -with(step))));
+            }
+        }
+        (low, high)
+    }
+}
+
+/// The step from 0 to [`SCAN`], or the place between two, at which `rule` is highest
+fn highest(rule: impl Fn(f64) -> f64) -> f64 {
+    let last = SCAN as f64;
+    let (mut best, mut most) = (0.0, f64::NEG_INFINITY);
+    for step in (0..=SCAN).map(|i| i as f64) {
+        let value = rule(step);
+        if value > most {
+            (best, most) = (step, value);
+        }
+    }
+    let (mut from, mut to) = ((best - 1.0).max(0.0), (best + 1.0).min(last));
+    for _ in 0..STEPS {
+        let third = (to - from) / 3.0;
+        if rule(from + third) < rule(to - third) {
+            from += third;
+        } else {
+            to -= third;
+        }
+    }
+    let middle = from.midpoint(to);
+    if rule(middle) > most { middle } else { best }
 }
 
 /// The frequency at a step of the scan, or between two, Hz
@@ -423,14 +520,44 @@ fn run(cx: &Circuit, inputs: &Inputs) -> Answer {
     let taken: BTreeSet<NetId> = supplies.iter().map(|f| f.output).collect();
     let signals = search.nets().filter(|net| !taken.contains(net));
     let signals: Vec<Filter> = signals.filter_map(|net| search.signal(net)).collect();
-    let entries = signals
-        .iter()
-        .chain(&supplies)
-        .filter_map(|filter| Some(Found::of(&search, filter, inputs)?.entry()));
-    Answer::of(
-        entries.collect(),
+    let mut notes = Vec::new();
+    let mut flat = Vec::new();
+    let mut found: Vec<Found> = Vec::new();
+    for filter in signals.iter().chain(&supplies) {
+        match Found::of(&search, filter, inputs) {
+            Some(filter) => found.push(filter),
+            // A coupling capacitor alone is not worth a word
+            None if filter.region.lumps.len() == 1 => {}
+            None => flat.push(search.name(filter.output)),
+        }
+    }
+    if !flat.is_empty() {
+        notes.push(format!(
+            "The capacitors and inductors at {} change nothing over the frequency: they are no filter.",
+            flat.join(", ")
+        ));
+    }
+    // Between two pins that may both drive, the parts can make a filter in both directions
+    let ends: BTreeSet<(NetId, NetId)> = found.iter().map(Found::ends).collect();
+    found.retain(|filter| {
+        let (output, source) = filter.ends();
+        let is_unclear = ends.contains(&(source, output));
+        if is_unclear && output < source {
+            notes.push(format!(
+                "Nothing says which way the filter between {} and {} goes: the pins at both ends may drive it.",
+                search.name(output),
+                search.name(source)
+            ));
+        }
+        !is_unclear
+    });
+    let entries = found.iter().map(Found::entry).collect();
+    let mut answer = Answer::of(
+        entries,
         "The board has no filter: no resistor or inductor with a capacitor between one source and a pin that reads it, and no divider with a capacitor.",
-    )
+    );
+    answer.notes.extend(notes);
+    answer
 }
 
 /// What a net is to a filter that reaches it
@@ -1196,6 +1323,8 @@ struct Found<'a> {
     /// One for each branch of the network
     values: Vec<Reading>,
     response: Response,
+    /// Why the kind of filter is not known: a value that it depends on is missing
+    unclear: Option<Missing>,
     /// The inductors whose DC resistance no source states
     lossless: Vec<PartId>,
     source: Option<Known>,
@@ -1230,24 +1359,33 @@ impl<'a> Found<'a> {
             },
             values: Vec::new(),
             response: Response::LowPass,
+            unclear: None,
             lossless: Vec::new(),
             source: inputs.known("source", "Source resistance"),
             load: inputs.known("load", "Load resistance"),
             at: inputs.known("at", "Frequency"),
         };
         found.fill();
-        let network = &found.network;
-        let likely: Vec<f64> = network
-            .branches
-            .iter()
-            .zip(&found.values)
-            .map(|(branch, value)| {
-                let known = value.as_ref().map(|v| v.spread.nominal);
-                known.unwrap_or_else(|_| stand_in(branch.element))
-            })
-            .collect();
-        found.response = network.response(&likely)?;
+        // Two sets of values for those that are not known: with one of them a divider can be balanced by chance
+        let guess = |factor: f64| {
+            let all = found.network.branches.iter().zip(&found.values);
+            let values = all.zip(0..).map(|((branch, value), at)| match value {
+                Ok(known) => known.spread.nominal,
+                Err(_) => stand_in(branch.element) * factor.powi(at),
+            });
+            found.network.response(&values.collect::<Vec<f64>>())
+        };
+        let kinds = [guess(1.0), guess(3.0)];
+        if kinds[0] != kinds[1] {
+            found.unclear = found.values.iter().find_map(|v| v.as_ref().err().cloned());
+        }
+        found.response = kinds[0].or(kinds[1])?;
         Some(found)
+    }
+
+    /// The net that is read and the one that drives it
+    fn ends(&self) -> (NetId, NetId) {
+        (self.filter.output, self.filter.source)
     }
 
     fn branch(&mut self, element: Element, [a, b]: [Node; 2], value: Reading) {
@@ -1376,7 +1514,7 @@ impl<'a> Found<'a> {
         match response {
             Response::LowPass => (None, upper()),
             Response::HighPass => (lower(), None),
-            Response::BandPass => (lower(), upper()),
+            Response::BandPass | Response::BandStop => (lower(), upper()),
             Response::Shelf => {
                 let gain = |hertz: f64| self.by_values(Unit::One, |v| network.gain(v, hertz));
                 let (low, high) = match (gain(LOWEST), gain(HIGHEST)) {
@@ -1403,26 +1541,30 @@ impl<'a> Found<'a> {
             _ => ("Corner", "Corner"),
         };
         let mut figures = Vec::new();
-        if let Some(lower) = lower {
+        let below = "Below this frequency the filter weakens the signal: here 70.7 % of its voltage is left, 3 dB less than in the pass band.";
+        let above = "Above this frequency the filter weakens the signal: here 70.7 % of its voltage is left, 3 dB less than in the pass band.";
+        let helps = match response {
+            Response::BandStop => (
+                "The band that the filter weakens begins here: 70.7 % of the voltage is left, 3 dB less than in the pass band.",
+                "The band that the filter weakens ends here: 70.7 % of the voltage is left, 3 dB less than in the pass band.",
+            ),
+            _ => (below, above),
+        };
+        for (corner, name, help) in [(lower, names.0, helps.0), (upper, names.1, helps.1)] {
+            figures.extend(corner.map(|corner| Figure::new(name, help, corner)));
+        }
+        let help = "Which frequencies the filter passes: the low ones, the high ones, a band between or all but a band.";
+        figures.push(match &self.unclear {
+            Some(missing) => Figure::new("Type", help, &Err(missing.clone())),
+            None => Figure::of("Type", help, Value::text(response.name()), Vec::new()),
+        });
+        if response == Response::BandStop {
             figures.push(Figure::new(
-                names.0,
-                "Below this frequency the filter weakens the signal: here 70.7 % of its voltage is left, 3 dB less than in the pass band.",
-                lower,
+                "Notch",
+                "The frequency that the filter weakens the most.",
+                &self.by_values(Unit::Hertz, |v| network.notch_at(v)),
             ));
         }
-        if let Some(upper) = upper {
-            figures.push(Figure::new(
-                names.1,
-                "Above this frequency the filter weakens the signal: here 70.7 % of its voltage is left, 3 dB less than in the pass band.",
-                upper,
-            ));
-        }
-        figures.push(Figure::of(
-            "Type",
-            "Which frequencies the filter passes: the low ones, the high ones or a band between.",
-            Value::text(response.name()),
-            Vec::new(),
-        ));
         figures.push(Figure::new(
             "Pass-band gain",
             "How much of the signal's voltage is left where the filter passes it, in decibels: 0 dB is all of it.",
@@ -1453,7 +1595,8 @@ impl<'a> Found<'a> {
                 &compute(Unit::Ohm, &both, |v| (v[0] / v[1]).sqrt()),
             ));
         }
-        if !inductors.is_empty() {
+        // The pass band of a band-pass is its peak
+        if !inductors.is_empty() && response != Response::BandPass {
             figures.push(Figure::new(
                 "Peak",
                 "How much stronger than in the pass band the signal gets at the resonance, in decibels: 0 dB is no peak.",
@@ -1461,9 +1604,7 @@ impl<'a> Found<'a> {
             ));
         }
         if let Some(at) = &self.at {
-            let hertz = at.spread.nominal;
-            let gain = self.by_values(Unit::Decibel, |v| decibels(network.gain(v, hertz)));
-            let gain = gain.map(|mut gain| {
+            let gain = self.gain_at(at.spread.nominal).map(|mut gain| {
                 gain.inputs.extend(at.inputs.iter().cloned());
                 gain
             });
@@ -1474,6 +1615,24 @@ impl<'a> Found<'a> {
             ));
         }
         figures
+    }
+
+    /// The gain at a frequency, dB
+    fn gain_at(&self, hertz: f64) -> Reading {
+        let network = &self.network;
+        let mut gain = self.by_values(Unit::Decibel, |v| decibels(network.gain(v, hertz)))?;
+        let spreads = self.values.iter().flatten().map(|v| v.spread);
+        let ranges: Vec<(f64, f64)> = spreads.map(|s| (s.low, s.high)).collect();
+        if ranges.iter().filter(|r| r.0 < r.1).count() <= GAIN_RANGE_MAX {
+            let (low, high) = network.gain_range(&ranges, hertz);
+            gain.spread.low = gain.spread.low.min(decibels(low));
+            gain.spread.high = gain.spread.high.max(decibels(high));
+        } else if !self.branches(Element::Inductor).is_empty() {
+            return Err(Missing::new(format!(
+                "More than {GAIN_RANGE_MAX} values have a tolerance: too many to search for the lowest and highest gain near a resonance."
+            )));
+        }
+        Ok(gain)
     }
 
     /// The highest gain over that of the pass band, dB
@@ -1719,16 +1878,20 @@ mod tests {
         assert!(ladder.phases(&values, &[100.0, 1e4, 1e6])[2] < -170.0);
     }
 
-    #[test]
-    fn a_damped_resonance_peaks() {
-        let lc = network(
+    fn loaded_lc() -> Network {
+        network(
             1,
             vec![
                 branch(Element::Inductor, Node::Source, OUT),
                 branch(Element::Capacitor, OUT, Node::Ground),
                 branch(Element::Resistor, OUT, Node::Ground),
             ],
-        );
+        )
+    }
+
+    #[test]
+    fn a_damped_resonance_peaks() {
+        let lc = loaded_lc();
         // √(L / C) = 1 Ω and a load of 2 Ω: Q = 2. The peak is Q / √(1 - 1 / 4Q²) = 2 / √(15 / 16) = 2.0655911
         let values = [10e-6, 10e-6, 2.0];
         close(lc.top(&values), 2.0655911);
@@ -1751,5 +1914,87 @@ mod tests {
             ],
         );
         assert_eq!(divider.response(&[1e3, 1e3]), None);
+    }
+
+    /// 1 kΩ into 10 µH beside a capacitor
+    fn tank() -> Network {
+        network(
+            1,
+            vec![
+                branch(Element::Resistor, Node::Source, OUT),
+                branch(Element::Inductor, OUT, Node::Ground),
+                branch(Element::Capacitor, OUT, Node::Ground),
+            ],
+        )
+    }
+
+    #[test]
+    fn a_narrow_band_has_both_corners() {
+        // f = f0 (√(1 + 1/4Q²) ∓ 1/2Q) with Q = R √(C / L), for bands at any place between the steps of the scan
+        for farads in [1e-9, 1.1e-9, 1.2e-9, 1.3e-9, 1.5e-9, 100e-9] {
+            let values = [1e3, 10e-6, farads];
+            assert_eq!(tank().response(&values), Some(Response::BandPass));
+            let half = 1.0 / (2e3 * (farads / 10e-6).sqrt());
+            let (middle, root) = (resonance(10e-6, farads), (1.0 + half * half).sqrt());
+            let lower = tank().lower_corner(&values, Response::BandPass);
+            let upper = tank().upper_corner(&values, Response::BandPass);
+            close(lower, middle * (root - half));
+            close(upper, middle * (root + half));
+        }
+    }
+
+    #[test]
+    fn two_high_passes_lead_by_half_a_turn() {
+        let (middle, out) = (Node::Inner(0), Node::Inner(1));
+        let ladder = network(
+            2,
+            vec![
+                branch(Element::Capacitor, Node::Source, middle),
+                branch(Element::Resistor, middle, Node::Ground),
+                branch(Element::Capacitor, middle, out),
+                branch(Element::Resistor, out, Node::Ground),
+            ],
+        );
+        let phases = ladder.phases(&[100e-9, 1e3, 100e-9, 1e3], &[1.0, 1591.549431, 1e7]);
+        assert!((179.0..180.0).contains(&phases[0]), "{phases:?}");
+        close(phases[1], 90.0);
+        assert!((0.0..1.0).contains(&phases[2]), "{phases:?}");
+    }
+
+    #[test]
+    fn a_trap_to_ground_is_a_notch() {
+        let (end, out) = (Node::Inner(0), Node::Inner(1));
+        let trap = network(
+            2,
+            vec![
+                branch(Element::Resistor, Node::Source, out),
+                branch(Element::Inductor, out, end),
+                branch(Element::Capacitor, end, Node::Ground),
+            ],
+        );
+        let values = [1e3, 10e-6, 1e-9];
+        assert_eq!(trap.response(&values), Some(Response::BandStop));
+        let middle = resonance(10e-6, 1e-9);
+        assert!((trap.notch_at(&values) / middle - 1.0).abs() < 1e-3);
+        // |X| = R at the corners: f = f0 (√(1 + 1/4Q²) ∓ 1/2Q) with Q = √(L / C) / R = 0.1
+        let root = 26f64.sqrt();
+        let lower = trap.lower_corner(&values, Response::BandStop);
+        close(lower, middle * (root - 5.0));
+        let upper = trap.upper_corner(&values, Response::BandStop);
+        close(upper, middle * (root + 5.0));
+        // The phase falls to a quarter turn behind, and comes from a quarter turn ahead
+        let phases = trap.phases(&values, &[1.0, middle * 0.9, middle * 1.1, 1e12]);
+        assert!(phases[1] < 0.0 && phases[2] > 0.0, "{phases:?}");
+    }
+
+    #[test]
+    fn the_highest_gain_can_lie_inside_the_tolerances() {
+        let lc = loaded_lc();
+        // At f0 of 10 µH and 10 µF the gain is Q = 10 Ω / 1 Ω, far more than with 8 or 12 µF
+        let ranges = [(10e-6, 10e-6), (8e-6, 12e-6), (10.0, 10.0)];
+        let (low, high) = lc.gain_range(&ranges, resonance(10e-6, 10e-6));
+        close(high, 10.0);
+        // 1 - ω²LC = -0.2, and 1 / Q = 0.1
+        close(low, 1.0 / 0.05f64.sqrt());
     }
 }

@@ -102,7 +102,11 @@ impl Draft {
             ui.add_space(8.0);
             self.net_field(ui, known);
             if let Some(why) = &self.refused {
-                ui.badge("not taken", Tone::Warn, "What was typed last is not in the state");
+                ui.badge(
+                    "not taken",
+                    Tone::Warn,
+                    "What was typed last is not in the state",
+                );
                 ui.label(why);
             }
             if self.is_given {
@@ -217,7 +221,8 @@ impl Draft {
             .flatten();
         let says_nothing = self.rows.iter().all(|r| !r.is_off && r.volts.is_none());
         name.or_else(|| {
-            says_nothing.then(|| "Say of one rail at least that it is off, or its voltage".to_owned())
+            says_nothing
+                .then(|| "Say of one rail at least that it is off, or its voltage".to_owned())
         })
     }
 
@@ -270,7 +275,10 @@ impl Row {
         if self.is_off {
             self.volts = None;
         }
-        let off = || self.is_off.then(|| "The rail is off in this state".to_owned());
+        let off = || {
+            self.is_off
+                .then(|| "The rail is off in this state".to_owned())
+        };
         let text = self.volts.map(|v| v.to_string()).unwrap_or_default();
         let field = TextField::new(&text)
             .id_salt(("power state volts", &self.net))

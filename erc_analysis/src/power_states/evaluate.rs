@@ -176,10 +176,9 @@ impl PowerStates {
     /// Whether the part of a driving pin has none of its supplies. Nothing in `before` is known in the first round, and
     /// the part has them.
     fn is_dead(&self, driver: PinId, before: &Levels) -> bool {
-        self.supplies.get(&driver).is_some_and(|nets| {
-            nets.iter()
-                .all(|net| before.get(net) == Some(&Level::Off))
-        })
+        self.supplies
+            .get(&driver)
+            .is_some_and(|nets| nets.iter().all(|net| before.get(net) == Some(&Level::Off)))
     }
 
     /// Fills in the states from the sources and feeds
