@@ -20,5 +20,4 @@ by part, number or name (`U3`, `U3.14`, `SDA`) in every open design, names the b
 signals before supplies, and shows what no trace starts from as disabled with the reason. It also starts from a net or
 pin selected in another view, and from a double click on a net or an end in the diagram. Back shows the start before.
 
-Missing: the workspace's analyses keep no conduction graph, so each trace works it out again, without the project's own
-part files and `parts.lock.toml`; a side part cannot be selected on its own; the position of a switch or mux is not known.
+Missing: a side part cannot be selected on its own; the position of a switch or mux is not known.

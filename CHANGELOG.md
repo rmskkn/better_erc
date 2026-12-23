@@ -49,6 +49,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ### Changed
 
+- `VIEW-6`: A signal trace shows at once and uses the project's own part data.
 - `RPT-28`: Text and Markdown show similar findings as one block that names every one of them.
 - `RPT-28`, `RPT-29`: The Findings page shows similar findings as one entry and consequences under their cause.
 
