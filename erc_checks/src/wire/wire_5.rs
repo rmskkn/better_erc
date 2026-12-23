@@ -76,7 +76,7 @@ fn pins_on(cx: &Ctx, on: &LabelTie, sheet: SheetId, net: NetId) -> Vec<PinId> {
     let mut out = Vec::new();
     for r in &on.tie.pins {
         let symbol = &on.geometry.symbols[r.symbol];
-        let number = &symbol.pins[r.pin].number;
+        let numbers = symbol.pins[r.pin].numbers();
         let part = cx.components().find(|p| {
             b.part(*p)
                 .units
@@ -86,7 +86,7 @@ fn pins_on(cx: &Ctx, on: &LabelTie, sheet: SheetId, net: NetId) -> Vec<PinId> {
         let Some(part) = part else { continue };
         out.extend(b.part(part).pins.iter().copied().filter(|p| {
             let pin = b.pin(*p);
-            pin.number == *number && pin.net == Some(net)
+            numbers.contains(&pin.number) && pin.net == Some(net)
         }));
     }
     out
@@ -167,6 +167,15 @@ inventory::submit!(Registered(&Wire5));
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn stacked_pin_numbers() {
+        // PA3 is drawn as one pin with the numbers [1,2]
+        assert_eq!(
+            crate::testing::fingerprints(&super::Wire5, "wire-5_stacked_pin"),
+            ["WIRE-5:label VIO|net VIO|pin U1.1|pin U1.2"]
+        );
+    }
+
     #[test]
     fn signal_labels_named_like_a_rail() {
         // Quiet: a label beside its symbol (VSYS), a label on passives and a supply pin (VMOT), a stated voltage

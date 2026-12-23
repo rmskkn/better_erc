@@ -22,6 +22,8 @@
 
 **How to check.** Either `rows_min` lines or more, and at least half of the note, have a word that starts in one column, two of them after two spaces or more. Or `rows_min` lines in a row start with a decimal, hexadecimal or binary number and `:` or `=`, and at least half of them go on with `cell_words` words or fewer: longer ones are the sentences of a numbered list.
 
+The defaults of `rows_min` (3) and `cell_words` (3) are chosen values, not taken from a standard.
+
 **Fix.** Make it a table (Place > Table).
 
 **Scope.** One value per line under a name (`Vin = 5 V`) is a parameter list and no table. Simulator directives are left out.

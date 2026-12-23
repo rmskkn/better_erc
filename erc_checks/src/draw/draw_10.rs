@@ -6,7 +6,7 @@ use crate::{Ctx, Finding};
 use draw_check::line_up;
 use erc_analysis::scene::{Item, ItemKind as K, Scene};
 use erc_model::LabelKind;
-use erc_model::geometry::DrawnLabel;
+use erc_model::geometry::{Dir, DrawnLabel};
 
 pub struct Draw10;
 
@@ -80,6 +80,15 @@ fn columns(scene: &Scene, row: i64, snap: i64) -> Vec<Vec<usize>> {
     out
 }
 
+/// Whether a label can move along its wire to `x`: the wire reaches it, or has an open end to draw on. A wire that
+/// bends or meets a pin before `x` holds the label where it is.
+fn reaches(scene: &Scene, l: &DrawnLabel, x: i64) -> bool {
+    let dir = if x < l.at.x { Dir::Left } else { Dir::Right };
+    let end = scene.run_end(l.at, dir);
+    let there = if x < l.at.x { end.x <= x } else { end.x >= x };
+    there || !scene.bends_at(end, dir) && scene.pins().all(|(_, p)| p.at != end)
+}
+
 /// The labels of a column that slipped off the x most of its labels share: that x, and each label alone on its own x.
 /// `None` when fewer than `aligned_min` labels share it, or as many are off it as on it. Labels that share another x
 /// are a column of their own.
@@ -123,9 +132,13 @@ impl Check for Draw10 {
             let labels = &scene.geometry.labels;
             let items: Vec<&Item> = scene.items.iter().filter(|i| i.kind == K::Label).collect();
             for column in columns(scene, row, snap) {
-                let Some((x, slips)) = slipped(labels, &column, snap, aligned_min) else {
+                let Some((x, mut slips)) = slipped(labels, &column, snap, aligned_min) else {
                     continue;
                 };
+                slips.retain(|i| reaches(scene, &labels[*i], x));
+                if slips.is_empty() {
+                    continue;
+                }
                 let on: Vec<usize> = column
                     .iter()
                     .copied()
@@ -174,6 +187,15 @@ mod tests {
             [
                 "DRAW-10:item label IN1|item label IN2|item label IN3|item label IN4|item label IN5|item label IN6|sheet /"
             ]
+        );
+    }
+
+    /// A label at the corner of its wire cannot move to the column (`BEND`); one at an open end can (`FREE`)
+    #[test]
+    fn wire_that_bends_before_the_column() {
+        assert_eq!(
+            crate::testing::fingerprints(&super::Draw10, "draw-10_bent_wire"),
+            ["DRAW-10:item label A|item label B|item label C|item label FREE|sheet /"]
         );
     }
 }

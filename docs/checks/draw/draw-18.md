@@ -20,6 +20,8 @@
 
 The default limits leave a large MCU with its capacitors on one A3 sheet alone. A paper of unknown size is skipped.
 
+The defaults of `density_max` (7) and `filled_max` (0.5) are chosen values, not taken from a standard.
+
 **Fix.** Split the sheet by function, one block or interface per sheet, or take a larger paper up to A3 (`DRAW-21`).
 
 <!-- berc:generated (written by `just book`) -->

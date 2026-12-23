@@ -20,6 +20,8 @@
 
 The frame and the title block are those of KiCad's default drawing sheet: 12 mm from the paper's edge to the inner line of the frame, a title block of 108 mm by 32 mm in the bottom right corner. A project with a drawing sheet of its own sets `drawing.frame.margin`, `drawing.frame.title_width` and `drawing.frame.title_height`; the drawing sheet file is not read. A Spec note is a text box in a group with a section heading or with the word `Spec`, or one whose text starts with it. Graphic lines and shapes are not tested, since a logo or a hand-drawn frame belongs there. A sheet without a symbol or a sheet symbol has no fill to judge, and a paper of unknown size is skipped.
 
+The default of `fill_min` (0.3) is a chosen value, not taken from a standard.
+
 <!-- berc:generated (written by `just book`) -->
 
 ## Settings

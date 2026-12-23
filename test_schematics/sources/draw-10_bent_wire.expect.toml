@@ -1,0 +1,74 @@
+# What better_erc finds on draw-10_bent_wire.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-10_bent_wire"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-28"
+subjects = ["item label FREE", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"BEND sits at the corner ...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"The wire of FREE has an ...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item label A", "item label B", "item label BEND", "item label C", "sheet /"]
+
+[[finding]]
+check = "DRAW-36"
+subjects = ["item label A", "item label B", "item label C", "item label FREE", "sheet /"]
+also = ["DRAW-10"]
+
+[[finding]]
+check = "DRAW-56"
+subjects = ["item R2 body", "part R2", "sheet /"]
+
+[[finding]]
+check = "DRAW-58"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item J1 Reference", "item J1 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item J1 Value", "item J1 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item J2 Reference", "item J2 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item J2 Value", "item J2 body", "sheet /"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

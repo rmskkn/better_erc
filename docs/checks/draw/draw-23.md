@@ -19,7 +19,7 @@
 **How to check.** Three forms count, upper or lower case:
 
 - The whole text of any field is `DNP`, `DNF` or `DNM`, or `NF` in capitals.
-- The Value has `DNP`, `DNF` or `DNM` as a word of its own: `10k DNP`, `100n (DNF)`. `NF` counts only alone, because `100 NF` is a capacitance.
+- The Value has `DNP`, `DNF` or `DNM` as a word of its own, with a space or any sign around it: `10k DNP`, `10k-DNP`, `100n (DNF)`. The text variable `${DNP}` shows the attribute itself and does not count. `NF` counts only alone, because `100 NF` is a capacitance.
 - A field named `DNP`, `DNF` or `DNM` says `yes`, `true`, `y`, `x` or `1`.
 
 A remark in another field ("DNP on rev B") is not a finding.
