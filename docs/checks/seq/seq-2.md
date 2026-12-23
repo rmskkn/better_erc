@@ -20,7 +20,7 @@
 
 **Example.** A 3.3 V buck converter whose EN comes from a 100k/100k divider on `+3V3`, meant as an undervoltage lockout: the divider sits on the converter's output net instead of its input net. The converter never switches on.
 
-**How to check.** For each regulator (pin roles from the library, `NET-7`), follow the EN net back through resistors and two-pin parts to every net that can raise it; if each is the regulator's own output rail or a rail only that output feeds (`NET-5`), report it.
+**How to check.** For each regulator (pin roles from the library, `NET-7`), follow the EN net back through resistors and two-pin parts to every net that can raise it; if each is the regulator's own output rail or a rail only that output feeds (`NET-5`), report it. `max_feed` (100 Ω) is a chosen value.
 
 **Fix.** Take EN from the input side (a divider on Vin for a UVLO, or tie it to Vin if allowed, `RAIL-15`) or from an upstream PG.
 

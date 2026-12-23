@@ -20,7 +20,7 @@
 
 **Example.** An LM61460-Q1 at 400 kHz that makes 5 V from 12 V has 1.1 A of ripple with 6.8 µH, 18 % of its rated 6 A. With 1 µH the ripple is 7.3 A, more than the rated current itself. An AP64060 takes 4.7 µH to 33 µH, so a 2.2 µH inductor from a faster converter is too small for it.
 
-**How to check.** Compute L = Vout · (Vin − Vout) / (Vin · ΔIL · fSW) at the highest input, with the ripple current ΔIL the datasheet recommends, usually 20 % to 40 % of the rated current. Compare it, and the range or table in the datasheet, with the fitted value.
+**How to check.** Compute L = Vout · (Vin − Vout) / (Vin · ΔIL · fSW) at the highest input, with the ripple current ΔIL the datasheet recommends, usually 20 % to 40 % of the rated current. Compare it, and the range or table in the datasheet, with the fitted value. The margin of 1.5 (`value_factor_max`) is a chosen value.
 
 **Fix.** The inductance the datasheet gives for this input, output and switching frequency.
 

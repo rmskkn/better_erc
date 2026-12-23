@@ -20,7 +20,7 @@
 
 **Example.** A `+1V8` net is fed by a 3.3 V LDO that runs in dropout from a 3.32 V rail, so it sits at about 3.2 V. Firmware that trusts the name offers "1.8 V" IO levels that are really 3.2 V.
 
-**How to check.** Parse the voltage from the name (`NET-5` already does), take the source's voltage from the regulator's part number or the divider's resistors, report a difference beyond the tolerance.
+**How to check.** Parse the voltage from the name (`NET-5` already does), take the source's voltage from the regulator's part number or the divider's resistors, report a difference beyond the tolerance. The tolerance of 5 % (`voltage_tolerance`) is a chosen value.
 
 **Fix.** Fix the part (usually) or rename the net; never both without deciding which was meant.
 
