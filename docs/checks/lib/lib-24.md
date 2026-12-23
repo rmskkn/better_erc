@@ -20,7 +20,7 @@
 
 **Example.** A SOT-23 model turned by 90° on its footprint: its three leads stand between the pads.
 
-**How to check.** Each triangle of the placed mesh clipped to the slice, projected down and counted on a grid (at most 2000 cells a side, 5 µm cells for a small package) against each pad's copper outline; a pad with no cell under a lead is the finding. Pads of one number count as one, so a footprint for two packages is right when either is covered. Several shown models are taken together. The check says nothing when a shown model is missing, is not a STEP file, or has faces that could not be meshed: the lead may be in what was not read. A body that rests on the board counts as a lead; the share of each pad in `berc fp model --details` tells it apart.
+**How to check.** The slice of 0.2 mm is a chosen value. Each triangle of the placed mesh clipped to the slice, projected down and counted on a grid (at most 2000 cells a side, 5 µm cells for a small package) against each pad's copper outline; a pad with no cell under a lead is the finding. Pads of one number count as one, so a footprint for two packages is right when either is covered. Several shown models are taken together. The check says nothing when a shown model is missing, is not a STEP file, or has faces that could not be meshed: the lead may be in what was not read. A body that rests on the board counts as a lead; the share of each pad in `berc fp model --details` tells it apart.
 
 The check reads files of the PC it runs on, so it runs only with `libraries.read` set to `yes` ([shared settings](../../project-file.md#shared-settings)), and otherwise reports itself as not run.
 

@@ -279,9 +279,19 @@ impl Wants {
     }
 }
 
-/// `1%`, `±5 %`, `0.1` read as percent
+/// `1%`, `±5 %`, `+/-1%`, `0.1` read as percent, and the letters of order codes that mean the same on a resistor and a
+/// capacitor (`F`, `J`, `K`, `M`)
 pub(super) fn percent(text: &str) -> Option<f64> {
+    let text = text.trim();
+    match text {
+        "F" => return Some(1.0),
+        "J" => return Some(5.0),
+        "K" => return Some(10.0),
+        "M" => return Some(20.0),
+        _ => {}
+    }
     let t: String = text
+        .trim_start_matches("+/-")
         .chars()
         .filter(|c| !matches!(c, '±' | '%' | '+' | ' '))
         .collect();
@@ -363,6 +373,12 @@ mod tests {
         assert_eq!(percent("1%"), Some(1.0));
         assert_eq!(percent("±5 %"), Some(5.0));
         assert_eq!(percent("0.1"), Some(0.1));
+        assert_eq!(percent("+/-1%"), Some(1.0));
+        assert_eq!(percent("+/- 0.5 %"), Some(0.5));
+        assert_eq!(percent("-1%"), None);
+        assert_eq!(percent("J"), Some(5.0));
+        // ±0.1 % on a resistor, ±0.1 pF on a capacitor
+        assert_eq!(percent("B"), None);
         assert_eq!(percent("tight"), None);
     }
 }

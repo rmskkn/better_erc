@@ -5,6 +5,34 @@ check = "BOM-14"
 subjects = ["board lib-11_diode_polarity"]
 
 [[finding]]
+check = "LAY-1"
+subjects = ["part D9"]
+
+[[finding]]
+check = "LAY-10"
+subjects = ["part D11"]
+
+[[finding]]
+check = "LAY-23"
+subjects = ["part D10"]
+
+[[finding]]
+check = "LAY-23"
+subjects = ["part D11"]
+
+[[finding]]
+check = "LAY-23"
+subjects = ["part D12"]
+
+[[finding]]
+check = "LAY-23"
+subjects = ["part D13"]
+
+[[finding]]
+check = "LIB-11"
+subjects = ["part D12"]
+
+[[finding]]
 check = "LIB-11"
 subjects = ["part D2", "part D3"]
 
@@ -13,12 +41,48 @@ check = "LIB-11"
 subjects = ["part D7"]
 
 [[finding]]
+check = "LIB-11"
+subjects = ["part D9"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part D10"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part D11"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part D12"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part D13"]
+
+[[finding]]
 check = "LIB-16"
 subjects = ["pad D7.3", "part D7"]
 
 [[finding]]
 check = "LIB-28"
 subjects = ["part D1", "part D2", "part D3", "part D5"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D10"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D11"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D12"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part D13"]
 
 [[finding]]
 check = "LIB-28"
@@ -35,6 +99,22 @@ subjects = ["part D7", "part D8"]
 [[finding]]
 check = "WIRE-8"
 subjects = ["part D1", "pin D1.1", "pin D1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D10", "pin D10.1", "pin D10.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D11", "pin D11.1", "pin D11.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D12", "pin D12.1", "pin D12.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D13", "pin D13.1", "pin D13.2"]
 
 [[finding]]
 check = "WIRE-8"
@@ -63,3 +143,7 @@ subjects = ["part D7", "pin D7.1", "pin D7.2"]
 [[finding]]
 check = "WIRE-8"
 subjects = ["part D8", "pin D8.1", "pin D8.2", "pin D8.3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part D9", "pin D9.1", "pin D9.2"]

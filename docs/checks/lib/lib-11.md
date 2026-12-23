@@ -14,13 +14,13 @@
 
 **Looks at.** Fitted diodes with one anode and one cathode pin. With a board file: the pad numbers of the placed footprint and the cathode bar on its silkscreen. The package that the footprint's name states. LEDs and bidirectional TVS diodes are left out.
 
-**What it catches.** A diode whose symbol has its anode on the pad at the footprint's cathode bar, one finding per footprint over all its parts. And a Schottky or rectifier diode with cathode 1 and anode 2 in a three-lead package (SOT-23, SOT-323), where no diode is connected that way.
+**What it catches.** A diode whose symbol has its anode on the pad at the footprint's cathode bar, one finding per footprint over all its parts. And a Schottky or rectifier diode with cathode 1 and anode 2 in a three-lead package (SOT-23, SOT-23-3, SOT-323), where no diode is connected that way.
 
 **Why it matters.** The layout matches the schematic, so ERC and DRC pass, yet the part is mounted reversed by design, or the symbol's pin names are swapped and mislead every review that reads them. A reversed TVS or Schottky conducts at power-up. It happens most where pin numbering differs between packages of the same function: diode symbols number cathode 1 in KiCad, but SOT-23 diodes put the cathode or the common pin on pin 3.
 
 **Example.** A BAT54 Schottky in SOT-23 (pin 1 anode, pin 3 cathode) drawn with KiCad's two-pin diode symbol, whose pin 1 is the cathode, on a three-pad SOT-23 footprint: pad 1 gets the cathode net and pad 2 (not connected inside the part) the anode. The diode is out of circuit; in a reverse-polarity protection the board is unprotected. LED orientation at assembly is a related question (`BOM-8`).
 
-**How to check.** Take the silkscreen's reach past each of the two pads. The bar is at the pad where it reaches further by at least `bar_offset`; a symmetric silkscreen says nothing. That pad must be the symbol's cathode. In a three-lead package, a single diode uses pad 3, and two in series have the anode on pad 1 and the cathode on pad 2, so cathode 1 with anode 2 is wrong. A Zener is not judged by its package: a shunt reference drawn as one may have that pinout.
+**How to check.** Take the silkscreen's reach past each of the two pads. The bar is at the pad where it reaches further by at least `bar_offset` (0.5 mm, a chosen value); a symmetric silkscreen says nothing, unless lines cross the body in one half only, as on an axial diode. A circle or arc round a pad is the outline of a diode that stands upright on it, and does not count. That pad must be the symbol's cathode. In a three-lead package, a single diode uses pad 3, and two in series have the anode on pad 1 and the cathode on pad 2, so cathode 1 with anode 2 is wrong. A Zener is not judged by its package: a shunt reference drawn as one may have that pinout.
 
 **Fix.** Use a symbol whose pin numbering matches the package (a three-pin diode symbol for SOT-23 diodes), or a footprint with the matching pad numbering; keep the pairing in the library part so it is chosen once.
 

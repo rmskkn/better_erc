@@ -44,8 +44,13 @@ impl Status {
             .collect();
         Some(match plain.as_str() {
             "active" | "production" | "inproduction" => Status::Production,
-            "nrnd" | "notfornewdesigns" | "notrecommendedfornewdesigns" => Status::NotForNewDesigns,
-            "lastbuy" | "lasttimebuy" => Status::LastBuy,
+            "nrnd"
+            | "notfornewdesign"
+            | "notfornewdesigns"
+            | "notrecommendedfornewdesign"
+            | "notrecommendedfornewdesigns" => Status::NotForNewDesigns,
+            // TI's `LIFEBUY`: a lifetime-buy period is in effect
+            "lastbuy" | "lasttimebuy" | "lifebuy" | "lifetimebuy" => Status::LastBuy,
             "obsolete" | "discontinued" | "endoflife" | "eol" => Status::Obsolete,
             _ => return None,
         })
@@ -198,6 +203,11 @@ mod tests {
             ("Not For New Designs", Some(Status::NotForNewDesigns)),
             ("Last Time Buy", Some(Status::LastBuy)),
             ("LastBuy", Some(Status::LastBuy)),
+            ("LIFEBUY", Some(Status::LastBuy)),
+            (
+                "Not Recommended for New Design",
+                Some(Status::NotForNewDesigns),
+            ),
             ("Obsolete", Some(Status::Obsolete)),
             ("Discontinued at DigiKey", None),
             ("Preview", None),
@@ -207,7 +217,7 @@ mod tests {
     }
 
     // R1: its only MPN is obsolete. C1, C2: one MPN not for new designs, which C1 has an active one beside. U1: a last
-    // time buy. Right: R2 (active), R3 (one distributor stopped selling it), R4 (no status known), R5 (obsolete, not
+    // time buy, R6: TI's word for one. R7: not recommended for new design, in the singular. Right: R2 (active), R3 (one distributor stopped selling it), R4 (no status known), R5 (obsolete, not
     // fitted).
     #[test]
     fn parts_on_their_way_out() {
@@ -217,6 +227,8 @@ mod tests {
             [
                 "BOM-15:item CAP-NRND|part C1|part C2",
                 "BOM-15:item IC-LTB|part U1",
+                "BOM-15:item RES-LIFEBUY|part R6",
+                "BOM-15:item RES-NRND|part R7",
                 "BOM-15:item RES-OBS|part R1",
             ],
             "{found:?}"

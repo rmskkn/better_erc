@@ -12,7 +12,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** The resistors that set an accuracy: feedback dividers of regulators, dividers on reference pins, dividers on ADC inputs, shunts between the inputs of a current-sense amplifier or monitor, and the gain network of an op-amp whose output an ADC reads. For each, the tolerance: the `Tolerance` field, else the value (`10k 1%`), else the widest among its part numbers in the parts snapshot.
+**Looks at.** The resistors that set an accuracy: feedback dividers of regulators, dividers on reference pins, dividers on ADC inputs, shunts between the inputs of a current-sense amplifier or monitor, and the gain network of an op-amp whose output an ADC reads. For each, the tolerance: the `Tolerance` field (`1%`, or the letter of an order code: `B` 0.1 %, `D` 0.5 %, `F` 1 %, `J` 5 %, `K` 10 %), else the value (`10k 1%`), else the widest among its part numbers in the parts snapshot.
 
 **What it catches.** Resistors in such a circuit that state no tolerance at all, and ones that are wider than `tolerance_max` (1 %). Missing tolerances are one finding per kind of circuit, wide ones one finding per kind and IC. Not judged: a part number whose tolerance the parts snapshot does not have, and a divider from the ADC's own supply, which tells board revisions apart and measures nothing.
 
@@ -20,7 +20,7 @@
 
 **Example.** Analog inputs scale 0-5 V into a 3.3 V ADC with 13.7 kΩ / 26.7 kΩ dividers (×0.661): the tolerance of these resistors goes straight into the measurement error of every channel.
 
-**How to check.** Find dividers into regulator FB pins, reference pins and ADC inputs, shunts with their amplifiers, and gain networks in front of an ADC; read the tolerance from the field, the value or the part number; flag missing and loose ones. A divider on an MCU pin that has an ADC input, without the function chosen in the schematic, is taken as measured, and the finding is an estimate.
+**How to check.** The limit of 1 % (`tolerance_max`) is a chosen value: no standard sets it, and a tight error budget needs less. Find dividers into regulator FB pins, reference pins and ADC inputs, shunts with their amplifiers, and gain networks in front of an ADC; read the tolerance from the field, the value or the part number; flag missing and loose ones. A divider on an MCU pin that has an ADC input, without the function chosen in the schematic, is taken as measured, and the finding is an estimate.
 
 **Fix.** 1 % (or 0.1 % for measurement) in precision roles, stated in the value or MPN; compute the error budget per SNVA112A.
 
