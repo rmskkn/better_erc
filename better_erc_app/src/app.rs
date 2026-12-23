@@ -195,7 +195,13 @@ impl eframe::App for BetterErcApp {
         if let Some(project) = out.bottom.action.as_deref().and_then(session::reload_asked) {
             self.session.workspace().reload(&project);
         }
+        if self.session.take_open_files() {
+            self.picker.open_files();
+        }
         self.picker.show(ui.ctx());
+        if self.session.end_frame() {
+            ui.ctx().request_repaint();
+        }
         if let Some(guard) = self.guard.take() {
             guard.first_frame_done();
         }

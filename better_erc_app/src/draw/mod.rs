@@ -1,0 +1,36 @@
+//! The parts every view draws with. Each takes plain data, draws it, and adds what the person asked for to a list of
+//! [`Request`](crate::session::Request)s; none keeps or changes anything.
+//!
+//! | Need | Part |
+//! |---|---|
+//! | A view's rows, or why there are none | [`content`] |
+//! | A part, pin, net or board to click and to find in the other views | [`name`], [`net_name`] |
+//! | Whether a net has its supply | [`supply`] |
+//! | A voltage, or a dash with what is missing | [`volts`], [`net_volts`] |
+//! | A text that may be missing | [`text_or_dash`] |
+//! | Which boards a view shows | [`scope_picker`] |
+
+mod content;
+mod name;
+mod scope;
+mod supply;
+
+pub use content::content;
+pub use name::{name, net_name};
+pub use scope::{scope_name, scope_picker};
+pub use supply::{net_volts, supply, volts};
+
+use egui::{Response, RichText, Ui};
+use ve_theme::UiExt;
+
+/// A text, or a dash that says on hover why there is none; a text that is cut shows whole on hover
+pub fn text_or_dash(ui: &mut Ui, text: Option<&str>, why_none: &str) -> Response {
+    match text {
+        Some(text) => ui.add(egui::Label::new(text).truncate()),
+        None => {
+            let muted = ui.tokens().colors.text_muted;
+            ui.label(RichText::new("—").color(muted))
+                .on_hover_text(why_none)
+        }
+    }
+}

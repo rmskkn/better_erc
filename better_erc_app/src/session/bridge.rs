@@ -6,6 +6,7 @@ use crate::task;
 use better_erc::Stage;
 use better_erc::workspace::{Event, Events, LoadState, ProjectName};
 use std::collections::BTreeMap;
+use std::fmt;
 use ve_app::Repainter;
 use ve_dash::{Job, Jobs, Message, Messages};
 use ve_theme::Tone;
@@ -14,6 +15,7 @@ use ve_theme::Tone;
 const RELOAD: &str = "reload:";
 
 /// Where the events show
+#[derive(Clone)]
 pub(crate) struct Bar {
     pub(crate) jobs: Jobs,
     pub(crate) messages: Messages,
@@ -25,11 +27,17 @@ pub(crate) fn reload_asked(id: &str) -> Option<ProjectName> {
     id.strip_prefix(RELOAD).and_then(ProjectName::new)
 }
 
+impl fmt::Debug for Bar {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.debug_struct("Bar").finish_non_exhaustive()
+    }
+}
+
 impl Session {
     /// Shows the workspace's events in `bar` until the session ends
     pub(crate) fn show_events(&self, events: Events, bar: Bar) {
         let session = self.downgrade();
-        let messages = bar.messages.clone();
+        self.0.bar.get_or_init(|| bar.clone());
         let mut bridge = Bridge {
             bar,
             running: BTreeMap::new(),
@@ -45,7 +53,7 @@ impl Session {
         });
         if let Err(e) = started {
             let text = format!("Loads do not show their progress: {e}");
-            messages.push(Message::new(Tone::Crit, text));
+            self.say(Message::new(Tone::Crit, text));
         }
     }
 }

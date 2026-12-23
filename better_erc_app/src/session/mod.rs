@@ -1,10 +1,23 @@
-//! What every view shares: the open projects. It sits in the shell's [`Context`]; a view takes it with
-//! [`Session::of`].
+//! What every view shares: the open projects, the selection and the hover, and the answers of the queries. It sits
+//! in the shell's [`Context`]; a view takes it with [`Session::of`].
+//!
+//! | Need | Call |
+//! |---|---|
+//! | The rows of a query | [`Session::ask`] with a [`Query`] |
+//! | What is selected or hovered, the shared scope | [`Session::focus`] |
+//! | To change something | [`Session::apply`] with [`Request`]s |
+//! | The projects and their state | [`Session::workspace`] |
 
+mod answers;
 mod bridge;
+mod focus;
+mod request;
 mod saved;
 
+pub use answers::{AnswerOptions, Query, Reply};
 pub(crate) use bridge::{Bar, reload_asked};
+pub use focus::{Focus, ViewScope};
+pub use request::Request;
 pub use saved::SavedProject;
 pub(crate) use saved::{load, save};
 
@@ -12,8 +25,9 @@ use better_erc::OpenOptions;
 use better_erc::workspace::{Events, OpenSpec, ProjectName, Workspace, WorkspaceOptions};
 use std::collections::BTreeMap;
 use std::path::PathBuf;
-use std::sync::{Arc, Mutex, MutexGuard, PoisonError, Weak};
+use std::sync::{Arc, Mutex, MutexGuard, OnceLock, PoisonError, Weak};
 use ve_app::prelude::Context;
+use ve_dash::Message;
 
 /// How the session works; the defaults are the app's, tests give their own
 #[derive(Clone, Debug)]
@@ -22,6 +36,8 @@ pub struct SessionOptions {
     pub workspace: WorkspaceOptions,
     /// The settings every design is opened with
     pub open: OpenOptions,
+    /// How the views' queries are answered
+    pub answers: AnswerOptions,
 }
 
 impl Default for SessionOptions {
@@ -33,6 +49,7 @@ impl Default for SessionOptions {
                 kicad_font: better_erc::kicad::settings::default_font(),
                 ..OpenOptions::default()
             },
+            answers: AnswerOptions::default(),
         }
     }
 }
@@ -46,6 +63,12 @@ struct Inner {
     workspace: Workspace,
     open: OpenOptions,
     opened: Mutex<BTreeMap<ProjectName, Opened>>,
+    focus: Mutex<focus::State>,
+    answers: answers::Answers,
+    /// A view asked for the dialog that opens files
+    open_files: Mutex<bool>,
+    /// The bottom bar and the window to repaint, once there is one
+    bar: OnceLock<Bar>,
 }
 
 /// What the workspace does not give back of a project
@@ -69,6 +92,10 @@ impl Session {
             workspace,
             open: options.open,
             opened: Mutex::default(),
+            focus: Mutex::default(),
+            answers: answers::Answers::new(options.answers),
+            open_files: Mutex::default(),
+            bar: OnceLock::new(),
         }));
         (session, events)
     }
@@ -131,6 +158,14 @@ impl Session {
     pub fn close(&self, project: &ProjectName) {
         self.0.workspace.close(project);
         lock(&self.0.opened).remove(project);
+        lock(&self.0.focus).forget(project);
+    }
+
+    /// Shows a message in the bottom bar
+    pub fn say(&self, message: Message) {
+        if let Some(bar) = self.0.bar.get() {
+            bar.messages.push(message);
+        }
     }
 
     /// The open projects, for the next session

@@ -39,6 +39,8 @@ better_erc_review = { path = "../better_erc_review" }
 ve_app = { git = "https://github.com/vhrdtech/vhrd_egui" }
 ve_basics = { git = "https://github.com/vhrdtech/vhrd_egui" }
 ve_dash = { git = "https://github.com/vhrdtech/vhrd_egui" }
+# The parts of a device panel: values with units, and one look per state
+ve_device = { git = "https://github.com/vhrdtech/vhrd_egui" }
 # The window options: no vsync on Wayland, where a hidden window would block the event loop
 ve_native = { git = "https://github.com/vhrdtech/vhrd_egui", default-features = false, features = ["wgpu"] }
 ve_theme = { git = "https://github.com/vhrdtech/vhrd_egui", features = ["serde"] }

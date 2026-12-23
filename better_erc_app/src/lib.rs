@@ -1,8 +1,10 @@
-//! The better_erc desktop app: `ve_app`'s shell around the open projects ([`session`]) and the [`views`] of them.
+//! The better_erc desktop app: `ve_app`'s shell around the open projects ([`session`]) and the [`views`] of them,
+//! which are drawn with the parts in [`draw`].
 
 #![warn(clippy::all, rust_2018_idioms)]
 
 mod app;
+pub mod draw;
 mod open_dialog;
 pub mod session;
 mod task;

@@ -2,7 +2,7 @@
 
 use better_erc::OpenOptions;
 use better_erc::workspace::WorkspaceOptions;
-use better_erc_app::session::SessionOptions;
+use better_erc_app::session::{AnswerOptions, SessionOptions};
 use better_erc_app::{AppOptions, BetterErcApp, shell_options};
 use egui_kittest::Harness;
 use std::path::{Path, PathBuf};
@@ -59,6 +59,7 @@ pub fn options(paths: Vec<PathBuf>, layout: fn() -> Layout) -> AppOptions {
                 ..WorkspaceOptions::default()
             },
             open: OpenOptions::default(),
+            answers: AnswerOptions::default(),
         },
         paths,
         guard: None,
