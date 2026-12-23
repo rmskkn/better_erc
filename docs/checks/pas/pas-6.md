@@ -25,11 +25,13 @@
 - from an `RT/CT` or `COSC` pin to ground, or from `CT` if the part has an `RT` pin too or is a switching converter
 - at the threshold pin of a 555 and at the `REXT/CEXT` pin of a one-shot
 - in a PLL loop filter with a resistor
-- in an active filter: a net that one resistor or capacitor joins to an op-amp's input and another to its output (Sallen-Key and multiple feedback)
+- in an active filter: a net that one resistor or capacitor joins to an op-amp's input and another to its output, with a third one through which the signal comes in (Sallen-Key and multiple feedback). Without the third one it is the compensation of an error amplifier, whose corners need not hold
 
 It reports a class 2 or 3 dielectric, one finding for each network. A capacitor that `PAS-1` reports against the datasheet's own words is left out.
 
 A `CT` pin alone is the delay of a reset or the slope of a load switch, which need not hold, and is not judged. Neither is a capacitor that keeps an amplifier stable on a capacitive load (its resistor is below `filter_resistance`), a PLL supply pin with a bypass capacitor alone, a passive RC low-pass, or an integrator, which mostly compensates a control loop. An integrator that a switch resets is `PAS-10`'s. LC oscillators and RC oscillators of logic gates are not recognized.
+
+The defaults of `filter_resistance` and `class1_largest` are chosen values: no source states them.
 
 **Fix.** C0G/NP0 (available up to about 0.1 µF in small cases), PPS or PP film above that; or redesign for a larger resistor and a smaller capacitor.
 
