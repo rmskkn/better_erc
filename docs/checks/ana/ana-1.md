@@ -26,6 +26,8 @@
 
 Pins of one part that see the same resistance are one finding. Two cases are not judged: a part without the figure, and a divider with a thermistor, whose resistance changes. A shorter sampling time or a higher resolution lowers the limit, so a source under it still has to be checked against the firmware's settings.
 
+The default of `reservoir_ratio` is a chosen value, not a datasheet figure.
+
 **Fix.** A follower in front of the ADC, a capacitor at the pin (≥ 1000 × the sampling capacitance, and accept the slower signal), lower divider values, or a longer sampling time where the part allows it.
 
 **References.** AN2834 §3.2.7 (effect of the analog signal source resistance), §4.2.7 (external analog buffer usage), §4.4 (high impedance source measurement); DS13560 Table 64 (maximum ADC RAIN); AoE3 chapter 13.

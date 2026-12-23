@@ -22,6 +22,8 @@
 
 **How to check.** Find the lithium cells and join those that share a terminal into one pack. Follow each terminal through resistors up to `protector_feed`, fuses, switches and transistors, and look for a protector: an IC whose description names the protection of a battery or lithium cell, or one with the two gate outputs of a protector (`OD` and `OC`, `DOUT` and `COUT`, `DSG` and `CHG`). A regulator or charger is not a protector, whatever its text says of its own protection. A pack with a protection circuit of its own is stated with `pack = "protected"`.
 
+The default of `protector_feed` is a chosen value, not a datasheet figure.
+
 **Fix.** Use protected packs and state it with `pack = "protected"` under `[checks."BAT-1"]` in the project file, or put a protector (BQ297xx class: overcharge, over-discharge, charge and discharge overcurrent, short circuit) with its two FETs on the board.
 
 **References.** BQ297xx §8.4 (normal, overcharge, over-discharge and overcurrent states), §9.2 (typical application); Adafruit, "Protection Circuitry" (raw cells are not protected); Wikipedia, Battery management system.

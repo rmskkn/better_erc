@@ -22,6 +22,8 @@
 
 **How to check.** Take the regulators whose power input is on the battery's net. Compare the highest falling lockout threshold with `cutoff`. When it is lower, look at the enable: tied or pulled up to the battery it never stops the regulator; with a divider to ground, the regulator is sure to be on while the divided voltage is above the enable's `vih`, and that battery voltage is compared with `cutoff` too.
 
+The default of `cutoff` is a chosen value, not a datasheet figure: a cell that must stop earlier needs its own.
+
 **Fix.** An EN-pin divider with hysteresis, a supervisor or a load switch with UVLO, or a protector whose over-discharge threshold is set at the run limit.
 
 **References.** SLVA769A §1 (UVLO in battery-powered applications), §3 (hysteresis); BQ297xx §4 (over-discharge thresholds of 2.0 V to 2.8 V), §8.4.3 (over-discharge status); TPS61023 datasheet (SLVSF14B) §7.3.1 (runs from an input down to 0.5 V once started); `PIN-16` for sagging inputs in general.

@@ -22,6 +22,8 @@
 
 **How to check.** For each MOSFET with its source on a rail or ground, solve the resistor network from the gate to the rails, once for each switch position. A gate network with a diode, a connector or an output that always drives is not judged, nor is a fixed divider that nothing switches: that one is a bias on purpose. A gate whose drive is too low to turn the transistor on is `DRV-1`'s, and a P-channel MOSFET that no level turns off is `DRV-2`'s.
 
+The default of `threshold_margin` is a chosen value, not a datasheet figure.
+
 **Fix.** Choose the resistors so that every position leaves the gate at its source, or well past the threshold: a pull-down of at least 20 times the pull-up, or a switch straight to ground.
 
 **References.** SSM3J35MFV data sheet p. 2 (Vth 0.4 V to 1.0 V); AN11158 §2.6.1 (VGS(th) over temperature, subthreshold current).

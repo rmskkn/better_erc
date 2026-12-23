@@ -24,6 +24,8 @@
 
 **How to check.** Find the minimum load in the converter's datasheet: it is a share of the full output, often 10 % for an unregulated module and 0.5 % to 2 % for primary-side regulation. Compare it with what the output draws in its quietest state.
 
+The default of `load_share_min` is a chosen value, not a datasheet figure.
+
 **Fix.** A minimum-load resistor or a zener clamp at the output, sized from the datasheet's no-load voltage; or a regulated topology.
 
 **References.** SN6501 §8.2.2 "Detailed Design Procedure" (LDO strongly advised), §8.2.2.2 "LDO Selection" (no-load output VIN-max × n); Wikipedia, Flyback converter "Operations" (primary-side sensing needs a minimum load).

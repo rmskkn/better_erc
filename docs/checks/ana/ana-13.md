@@ -37,6 +37,8 @@ One fault gives one finding, from one of three checks:
 
 These cases are left out: a net that anything but resistors or an op-amp follower may drive, an op-amp that reaches the level only in overload, and a net with a clamp diode, which clips on purpose. A pin whose ADC function the schematic does not choose gives an estimate.
 
+The defaults of `margin` and `clamp_resistor` are chosen values, not datasheet figures.
+
 **Fix.** A divider (with the source impedance of `ANA-1` in mind), an op-amp scaling stage, or an external reference that covers the range.
 
 **References.** AN2834 §3.2.6 and §4.2.5 (matching the ADC range to the signal amplitude); DS13560 Table 21 (VIN); AoE3 chapter 13.
