@@ -20,7 +20,7 @@
 
 **How to check.** Put the grounds that parts join into one domain. A domain with two or more named grounds is a finding, with the parts that join them. Not counted: a chassis or earth net, a ground with fewer than `min_parts` parts of its own (a sense line), and two grounds that an optocoupler, transformer or isolated gate driver may keep apart. Grounds that nothing joins are [GND-3](gnd-3.md)'s.
 
-The local ground of a single regulator is not reported either: the ground of its signal pins (`AGND`, `SGND`), with only the parts of that regulator on it (feedback divider, soft start, compensation), joined to its power ground at one point. A second IC on that ground or a second joint makes it a split again.
+The local ground of a single regulator is not reported either: the ground of its signal pins (`AGND`, `SGND`), with only the parts of that regulator on it (feedback divider, soft start, compensation), joined to its power ground at one point. A second IC on that ground or a second joint makes it a split again. `GND-3` leaves the same ground alone.
 
 The default of `min_parts` is a chosen value, not a datasheet figure.
 

@@ -1,15 +1,9 @@
 //! `SER-13` CAN termination wrong for the node's place
 
-use super::bus_termination::{
-    Bus, Ohms, Place, Termination, buses, doubled, missing, resistors, stated, unstated,
-};
+use super::bus_termination::{Ohms, Termination, buses, doubled, extra, missing, unstated};
 use super::bus_transceiver::{can_lines, can_transceivers};
-use super::line_resistance::Between;
 use crate::meta::*;
-use crate::text::designators;
 use crate::{Ctx, Finding};
-use erc_analysis::value::format_si;
-use erc_model::Unit;
 
 pub struct Ser13;
 
@@ -82,7 +76,15 @@ impl Check for Ser13 {
                         "120 Ω from CANH to CANL (or 2 × 60 Ω with 4.7 nF to ground), behind a switch, a mechanical relay or a solder jumper if the node can sit anywhere on the bus",
                     )),
                     (Termination::Fixed(fixed), Some(place)) if !place.end => {
-                        Some(extra(cx, bus, place, &fixed))
+                        Some(extra(
+                            cx,
+                            &META,
+                            bus,
+                            place,
+                            "CAN",
+                            &fixed,
+                            "lowers the dominant level at every node",
+                        ))
                     }
                     (Termination::Fixed(fixed), place) => {
                         doubled(cx, &META, bus, place, "CAN", ohms).or_else(|| {
@@ -96,32 +98,6 @@ impl Check for Ser13 {
             })
             .collect()
     }
-}
-
-/// The finding of a fixed termination on a node in the middle of the bus
-fn extra(cx: &Ctx, bus: &Bus, place: Place, fixed: &Between) -> Finding {
-    let resistors = resistors(cx, &fixed.parts);
-    let names = designators(cx, resistors.iter().copied());
-    let terminate = if resistors.len() == 1 {
-        "terminates"
-    } else {
-        "terminate"
-    };
-    let (name, value, source) = stated(cx, place);
-    cx.finding(&META)
-        .parts(bus.transceivers.iter().copied())
-        .part(place.connector)
-        .parts(resistors)
-        .related_nets(bus.lines.iter().flatten().copied())
-        .message(format!(
-            "CAN bus of {} on {}: this board sits in the middle of the bus, but {names} always {terminate} it with {}: a third termination lowers the dominant level at every node",
-            designators(cx, bus.transceivers.iter().copied()),
-            cx.board().part(place.connector).designator,
-            format_si(fixed.ohms, Unit::Ohm),
-        ))
-        .fact(name, value, source)
-        .fix("leave the termination to the two ends of the bus, or put it behind a switch, a mechanical relay or a solder jumper")
-        .build()
 }
 
 inventory::submit!(Registered(&Ser13));

@@ -6,7 +6,7 @@
 |---|---|---|
 | warning | <span class="berc-dot berc-done">●</span> done | easy, depends on NET-5 |
 
-**Data it needs:** graph, part classes, values, rails.
+**Data it needs:** graph, part classes, values, rails, pin roles, signal following.
 
 <!-- berc:facts-end -->
 
@@ -19,6 +19,8 @@
 **Example.** A board with an ADC that has separate AGND and DGND pins (ADS1256 class), both pins tied at the part as the datasheet says, plus a 0 Ω `NT1` near the regulator and a ferrite under the MCU: three joints between `AGND` and `DGND`, three loops.
 
 **How to check.** Parts and net ties with one pin on each of the two ground nets, plus IC pins (AGND/DGND roles) that join them; exactly one is expected (or zero if the project says the grounds are one plane by naming only).
+
+The local ground of a single regulator, as `GND-1` describes it, is not reported: only the parts of that regulator are on it, and one joint takes it to the power ground. The regulator's own pins on both grounds do not count as a second joint. A second IC on that ground or a second joint brings the finding back.
 
 **Fix.** One plane and no split (`GND-1`). The local ground of a single regulator keeps one joint, to its power ground.
 
@@ -46,6 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one plane and no split (GND-1); a local ground of a single regulator keeps one joint, to its power ground
 ```
 
-GND-3 also fires on the test schematics of other checks: `draw-1_ground_direction`, `gnd-1_regulator_grounds`, `gnd-7_two_bonds`, `lay-5_ground_stitching`.
+GND-3 also fires on the test schematics of other checks: `gnd-1_regulator_grounds`, `gnd-7_two_bonds`.
 
 <!-- berc:generated-end -->

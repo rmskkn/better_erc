@@ -9,10 +9,6 @@ check = "DBG-4"
 subjects = ["net /VOUT"]
 
 [[finding]]
-check = "GND-3"
-subjects = ["net /AGND", "net /GND"]
-
-[[finding]]
 check = "LAY-21"
 subjects = ["board lay-5_ground_stitching"]
 

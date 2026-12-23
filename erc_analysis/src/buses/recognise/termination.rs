@@ -3,6 +3,7 @@
 use super::reader::Reader;
 use crate::buses::{InterfaceKind, Line, Member, Termination, Terminator};
 use crate::conduction::Element;
+use crate::interface::termination_pins;
 use erc_model::{NetId, PartClass, PartId, natural_cmp};
 use std::collections::BTreeSet;
 
@@ -113,14 +114,10 @@ pub(super) fn termination(
     if !is_whole {
         return Termination::Unknown("Too many parts lie between the lines to follow".to_owned());
     }
-    let own = members
-        .iter()
-        .map(|m| m.part)
-        .filter(|p| ends_itself(reader, *p));
-    let own: BTreeSet<PartId> = own.collect();
+    let own: BTreeSet<PartId> = members.iter().map(|m| m.part).collect();
+    let own: Vec<String> = own.iter().filter_map(|p| inside(reader, *p)).collect();
     if !own.is_empty() {
-        let parts = designators(reader, &own);
-        return Termination::Unknown(format!("A pin of {parts} switches a termination inside"));
+        return Termination::Unknown(own.join("; "));
     }
     Termination::Missing
 }
@@ -146,16 +143,24 @@ fn designators(reader: &Reader<'_>, parts: &BTreeSet<PartId>) -> String {
     names.join(", ")
 }
 
-/// Whether a transceiver has a pin that switches a termination inside it (`TE`, `TERM`)
-fn ends_itself(reader: &Reader<'_>, part: PartId) -> bool {
+/// `U1 has a termination inside, switched by its pin TERM`, for an IC with such a pin
+fn inside(reader: &Reader<'_>, part: PartId) -> Option<String> {
     let board = reader.inputs.view.board;
-    let is_ic = reader.inputs.classes.get(part).is_ic();
-    let mut names = board
-        .part(part)
-        .pins
-        .iter()
-        .map(|p| board.pin(*p).name.as_str());
-    is_ic && names.any(|name| matches!(name, "TE" | "TERM" | "TERMEN" | "TERM_EN"))
+    if !reader.inputs.classes.get(part).is_ic() {
+        return None;
+    }
+    let pins = termination_pins(board, part);
+    let names: Vec<&str> = pins.iter().map(|p| board.pin(*p).name.as_str()).collect();
+    let word = match names.len() {
+        0 => return None,
+        1 => "pin",
+        _ => "pins",
+    };
+    let part = &board.part(part).designator;
+    let names = names.join(" and ");
+    Some(format!(
+        "{part} has a termination inside, switched by its {word} {names}"
+    ))
 }
 
 /// The terminations that fixed bridges make: each one that ends the bus alone, and the large ones in parallel as one

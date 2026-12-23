@@ -3,37 +3,15 @@
 
 use crate::Ctx;
 use erc_analysis::conduction::Element;
-use erc_analysis::interface::can_line;
-use erc_analysis::names::{Half, active_low};
+use erc_analysis::interface::{can_line, termination_pins};
+use erc_analysis::names::{self, Function, Half};
 use erc_model::class::TransceiverKind;
 use erc_model::{NetId, PartClass, PartId, PinId};
 use std::collections::BTreeSet;
 
-/// One function a pin name states: `DE/~{RE}` has two
-pub(super) struct Function {
-    /// Upper case, without marks and separators
-    pub name: String,
-    pub active_low: bool,
-}
-
 /// The functions of a pin's name, one per `/`-separated part
 pub(super) fn functions(cx: &Ctx, pin: PinId) -> Vec<Function> {
-    let raw = &cx.board().pin(pin).name;
-    raw.split(['/', '(', ')'])
-        .filter_map(|part| {
-            let marked = active_low(part);
-            let base = marked.as_ref().map_or(part, |m| m.base.as_str());
-            let name: String = base
-                .to_uppercase()
-                .chars()
-                .filter(char::is_ascii_alphanumeric)
-                .collect();
-            (!name.is_empty()).then_some(Function {
-                name,
-                active_low: marked.is_some(),
-            })
-        })
-        .collect()
+    names::functions(&cx.board().pin(pin).name)
 }
 
 /// The pins of a part that state the function `name`, in pin order
@@ -106,11 +84,9 @@ pub(super) fn rs485_lines(cx: &Ctx, part: PartId) -> Option<[NetId; 2]> {
     Some([net("A")?, net("B")?])
 }
 
-/// Whether a transceiver has a pin that switches a termination inside it (`TE`, `TERM`, `TERM_RX`)
+/// Whether a transceiver has a pin that switches a termination inside it
 pub(super) fn terminates_itself(cx: &Ctx, part: PartId) -> bool {
-    ["TE", "TERM", "TERMEN", "TERMRX", "TERMTX"]
-        .iter()
-        .any(|name| !pins_named(cx, part, name).is_empty())
+    !termination_pins(cx.board(), part).is_empty()
 }
 
 /// The nets joined to `start` by windings, ferrites, fuses, ties and resistors up to `ohms_max`, `start` among

@@ -25,8 +25,8 @@ and high-speed lanes. I2C has an analysis of its own.
 - Nets that lack the clock or the other half join the one interface that lacks theirs, across sheets too.
 - Each part has a role: controller, device, transceiver, connector or test point; unknown when nothing tells.
 - CAN and RS-485 have their termination: a single resistor, a split one, or several in parallel. One behind a switch, an
-  open jumper, a transistor or a relay is unknown, with the parts that switch it. So is a full-duplex RS-485 bus
-  whose receiver pair has none.
+  open jumper, a transistor or a relay is unknown, with the parts that switch it. So is one inside a transceiver, with
+  the pin that switches it, and a full-duplex RS-485 bus whose receiver pair has none.
 - Too few lines for an interface make a note with the names of the nets.
 
 Missing: the Buses view on it (`VIEW-12`); the SER and HS checks on it. Lines are not followed through level translators,

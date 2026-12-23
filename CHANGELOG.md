@@ -58,11 +58,13 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `RAIL-9`, `RAIL-12`, `RAIL-25`: The lowest VBUS is 4.75 V for Type-C and 4.40 V for older connectors.
 - `TEST-6`: The fix names a solder mask opening on fast and RF lines. A reset button is no test point.
 - `GND-1`: The local ground of a single regulator is not reported. No text advises to split a ground without isolation.
+- `GND-3`: The local ground of a single regulator, joined at one point, is not reported.
 - `SER-13`: A single 60 Ω on a CAN bus is a suggestion where the bus leaves the board, else fine.
 - `SER-13`: A fixed 120 Ω is a suggestion while the project does not state `bus_end`. The check needs no project file.
 - `SER-3`: The fix is 120 Ω behind a switch, a mechanical relay or a solder jumper, with reasons from data sheets.
 - `SER-3`: It covers RS-485 too, and says when the termination is absent until the board has power.
 - `SER-9`: On RS-485, a single 60 Ω and a fixed 120 Ω with no stated `bus_end` are suggestions.
+- `SER-9`: On RS-485, a fixed 120 Ω with `bus_end = false` is a warning.
 
 ## [0.19.0] - 2026-12-23
 
