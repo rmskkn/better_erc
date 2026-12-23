@@ -14,7 +14,7 @@
 
 **Split.** Five checks read the parts a datasheet requires at a pin, and each requirement belongs to one of them: bootstrap capacitors to `RAIL-10`; capacitors and resistors at soft-start, compensation and timing pins to `RAIL-16`; VCAP capacitors of an MCU to `DEC-3`; other capacitors to `DEC-5`; other resistors to `DEC-13`.
 
-**What it catches.** A VCAP net without a ceramic capacitor to ground, with less than `value_share_min` (0.8, the ±20 % the datasheets allow) of the typical value, or wired to VDD. Where another regulator or the MCU's own switching converter supplies the net, only the datasheet's minimum for that case applies.
+**What it catches.** A VCAP net without a ceramic capacitor to ground, with less than `value_share_min` (0.8: the STM32H743 datasheet, for one, allows ±20 % on 2.2 µF) of the typical value, or wired to VDD, directly or through 0 Ω. Where another regulator or the MCU's own switching converter supplies the net, only the datasheet's minimum for that case applies.
 
 **Why it matters.** VCAP is the output of the MCU's internal core regulator. The regulator is stable only with the specified low-ESR capacitor; without it the core supply oscillates or collapses, and the MCU does not start, resets at random or cannot be programmed. Treating VCAP as "another VDD" and putting 100 nF on it is the classic mistake.
 
@@ -24,7 +24,7 @@
 
 **Fix.** The datasheet value, X5R/X7R ceramic, next to the pin.
 
-**References.** AN4488 §2.2 (VCAP with the regulator on), §9.3 (VCAPs in the troubleshooting list).
+**References.** STM32H743 datasheet DS12110, table 15 (VCAP operating conditions); AN4488 §2.2 (VCAP with the regulator on), §9.3 (VCAPs in the troubleshooting list).
 
 <!-- berc:generated (written by `just book`) -->
 
