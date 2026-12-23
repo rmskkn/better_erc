@@ -48,6 +48,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 ### Changed
 
 - `RPT-28`: Text and Markdown show similar findings as one block that names every one of them.
+- `RPT-28`, `RPT-29`: The Findings page shows similar findings as one entry and consequences under their cause.
 
 ## [0.19.0] - 2026-12-23
 
