@@ -25,6 +25,10 @@ fn main() {
     watch_if_there(&format!("{common_dir}/packed-refs"));
     println!("cargo:rustc-env=GIT_SHA={}", git_sha());
     println!("cargo:rustc-env=BUILD_TIME={}", build_time());
+    // The commit's age in the app's build badge
+    if let Some(unix) = git(&["log", "-1", "--format=%ct"]) {
+        println!("cargo:rustc-env=GIT_COMMIT_UNIX={unix}");
+    }
 }
 
 /// `rerun-if-changed` on a path that does not exist makes cargo treat build.rs as stale on every build: a repo
