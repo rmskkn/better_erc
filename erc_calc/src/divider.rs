@@ -50,7 +50,7 @@ pub struct Chain {
 }
 
 impl Chain {
-    fn of(divider: &Divider) -> Chain {
+    pub(crate) fn of(divider: &Divider) -> Chain {
         let count = |e: &Element| e.resistors.len();
         Chain {
             top: divider.top.elements.iter().rev().map(count).collect(),

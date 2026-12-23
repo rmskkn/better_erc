@@ -662,8 +662,9 @@ mod tests {
         close(held(15.0, 10e3, &DIODE), 5.0);
         close(held(4.0, 0.0, &DIODE), 4.0);
         close(held(0.0, 10e3, &DIODE), 0.0);
-        // The current of the model is endless at 10 kV: the voltage stays a number near the zener voltage
-        assert!((5.0..7.0).contains(&held(10e3, 10e3, &DIODE)));
+        // 8 V is six decades above 1 µA: 1 A, 10 kV across 10 kΩ. The search starts at voltages where the current of
+        // the model is endless.
+        close(held(10_008.0, 10e3, &DIODE), 8.0);
     }
 
     #[test]

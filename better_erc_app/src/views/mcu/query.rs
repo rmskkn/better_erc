@@ -9,7 +9,7 @@ use crate::session::Query;
 use better_erc::Severity;
 use better_erc::model::{PartId, natural_cmp};
 use better_erc::workspace::query::{FindingFilter, FindingRow, GroupBy, I2cBusRow, Named};
-use better_erc::workspace::{ItemRef, Selection};
+use better_erc::workspace::{ItemRef, ProjectName, Selection};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeSet;
 
@@ -30,6 +30,8 @@ pub struct Mcus {
     pub controllers: Vec<Controller>,
     /// What was not read or not run, each with the project
     pub notes: Vec<String>,
+    /// The projects whose checks did not run, and why: their conflicts are not known
+    pub not_checked: Vec<(ProjectName, String)>,
 }
 
 /// A fitted MCU, SoC or FPGA
@@ -255,6 +257,7 @@ impl Query for McuQuery {
             out.notes.push(format!(
                 "{project}: the checks did not run, so conflicts are not known: {error}"
             ));
+            out.not_checked.push((project, error.to_string()));
         }
         for selected in &on.projects {
             let snapshot = &selected.snapshot;

@@ -266,10 +266,13 @@ impl Shunt {
     /// Whether one end has nothing but capacitors behind it: a damping resistor or a snubber
     fn is_damping(&self, cx: &Circuit) -> bool {
         self.ends.iter().any(|net| {
-            net_pins(cx.board(), *net)
+            let mut others = net_pins(cx.board(), *net)
                 .map(|pin| cx.board().pin(pin).part)
                 .filter(|part| cx.view.fitted(*part) && !self.parts.contains(part))
-                .all(|part| cx.classes.get(part).is_capacitor())
+                .map(|part| cx.classes.get(part).is_capacitor())
+                .peekable();
+            // A rail that only the shunt is drawn on has no capacitor to damp
+            others.peek().is_some() && others.all(|is_capacitor| is_capacitor)
         })
     }
 }
