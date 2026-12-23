@@ -33,9 +33,9 @@ static META: CheckMeta = CheckMeta {
     params: &[
         Param {
             name: "max_offset",
-            default: 0.01,
+            default: 0.005,
             unit: "ratio",
-            doc: "the largest distance of VREF from half of the memory's supply, as a part of that supply (SPRABI1 section 4.7.4)",
+            doc: "the largest distance of VREF from half of the memory's supply, as a part of that supply (SPRABI1 section 4.7.4: 1 % of VDD/2)",
             choices: &[],
         },
         Param {
@@ -49,7 +49,7 @@ static META: CheckMeta = CheckMeta {
             name: "max_termination",
             default: 100.0,
             unit: "ohm",
-            doc: "the largest resistor from an address line to a rail that counts as its termination",
+            doc: "the largest resistor from an address line to a rail that counts as its termination (chosen)",
             choices: &[],
         },
         Param {
@@ -242,8 +242,10 @@ fn terminations(cx: &Ctx, drams: &[PartId]) -> Vec<Finding> {
     groups
         .into_iter()
         .filter_map(|(parts, nets)| {
-            let (ended, open): (Vec<NetId>, Vec<NetId>) =
-                nets.into_iter().partition(|net| is_terminated(cx, *net));
+            let common = common_ends(cx, &nets);
+            let (ended, open): (Vec<NetId>, Vec<NetId>) = nets
+                .into_iter()
+                .partition(|net| is_terminated(cx, *net, &common));
             // A resistor on fewer than half of the lines may be a strap
             let some = ended.len() >= open.len();
             let none = ended.is_empty();
@@ -252,22 +254,44 @@ fn terminations(cx: &Ctx, drams: &[PartId]) -> Vec<Finding> {
         .collect()
 }
 
-/// Whether a small resistor joins the line to a rail, or a part behind it may end it: a resistor without a readable
-/// value, a connector to a module
-fn is_terminated(cx: &Ctx, net: NetId) -> bool {
-    let b = cx.board();
+/// The nets at the far end of the small resistors on a line
+fn small_resistor_ends(cx: &Ctx, line: NetId) -> BTreeSet<NetId> {
     let ohms_max = cx.param(&META, "max_termination");
-    line_nets(cx, net).into_iter().any(|net| {
-        let to_rail = cx.conduction().edges_at(net).any(|edge| {
-            let small = matches!(edge.element, Element::Resistor(ohms) if ohms.is_none_or(|ohms| ohms <= ohms_max));
-            small && cx.power().is_rail(edge.far(net))
-        });
-        to_rail
-            || net_pins(b, net).any(|p| {
+    let small = |element| matches!(element, Element::Resistor(ohms) if ohms.is_none_or(|ohms| ohms <= ohms_max));
+    line_nets(cx, line)
+        .into_iter()
+        .flat_map(|net| cx.conduction().edges_at(net).map(move |e| (net, e)))
+        .filter(|(_, edge)| small(edge.element))
+        .map(|(net, edge)| edge.far(net))
+        .collect()
+}
+
+/// The nets that resistors of several of the lines end on: a termination supply, also when nothing on the board says
+/// that the net is a rail
+fn common_ends(cx: &Ctx, lines: &[NetId]) -> BTreeSet<NetId> {
+    let mut lines_at: BTreeMap<NetId, usize> = BTreeMap::new();
+    for end in lines.iter().flat_map(|net| small_resistor_ends(cx, *net)) {
+        *lines_at.entry(end).or_default() += 1;
+    }
+    lines_at.retain(|net, lines| *lines > 1 && !cx.power().is_ground(*net));
+    lines_at.into_keys().collect()
+}
+
+/// Whether a small resistor joins the line to a rail or a common end, or a part behind it may end it: a resistor
+/// without a readable value, a connector to a module
+fn is_terminated(cx: &Ctx, net: NetId, common: &BTreeSet<NetId>) -> bool {
+    let b = cx.board();
+    let to_supply = small_resistor_ends(cx, net)
+        .iter()
+        .any(|end| cx.power().is_rail(*end) || common.contains(end));
+    to_supply
+        || line_nets(cx, net)
+            .into_iter()
+            .flat_map(|net| net_pins(b, net))
+            .any(|p| {
                 let part = b.pin(p).part;
                 cx.fitted(part) && cx.classes().get(part).is_connector()
             })
-    })
 }
 
 fn unterminated(cx: &Ctx, drams: &BTreeSet<PartId>, open: &[NetId], ended: &[NetId]) -> Finding {
@@ -312,14 +336,18 @@ inventory::submit!(Registered(&Mem9));
 mod tests {
     #[test]
     fn references_and_terminations() {
-        // Right: U2's VREF from two equal resistors, its lines without a second memory, U5 and U6 with VTT on every line
+        // Right: U2's VREF from two equal resistors, its lines without a second memory, U5 and U6 with VTT on every line,
+        // U11 and U12 with resistors to the output of a termination regulator that no name makes a rail. Wrong: U14 and
+        // U15 with resistors to ground, U16 with a VREF 0.7 % of the supply off
         let found = crate::testing::fingerprints(&super::Mem9, "mem-9_vref_vtt");
         assert_eq!(
             found,
             [
                 "MEM-9:net /VREF_B",
                 "MEM-9:net /VREF_C",
+                "MEM-9:net /VREF_H",
                 "MEM-9:part U10|part U9",
+                "MEM-9:part U14|part U15",
                 "MEM-9:part U7|part U8",
             ],
             "{found:?}"
