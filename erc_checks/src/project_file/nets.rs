@@ -22,11 +22,18 @@ pub struct NetFacts {
     /// The bit rate or clock of the signal, hertz
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub speed: Option<f64>,
+    /// The level the signal rests at while the product sleeps
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub sleep: Option<SleepLevel>,
+    /// The impedance the trace must have, ohms: of one line, or of the pair for a line of a differential pair
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub impedance: Option<f64>,
 }
 
 impl NetFacts {
     /// The keys of a `[nets."NAME"]` table
-    pub const KEYS: &'static [&'static str] = &["voltage", "current", "kind", "speed"];
+    pub const KEYS: &'static [&'static str] =
+        &["voltage", "current", "kind", "speed", "sleep", "impedance"];
 
     /// Whether the project states the fact `key`, one of [`NetFacts::KEYS`]
     pub fn sets(&self, key: &str) -> bool {
@@ -35,6 +42,8 @@ impl NetFacts {
             "current" => self.current.is_some(),
             "kind" => self.kind.is_some(),
             "speed" => self.speed.is_some(),
+            "sleep" => self.sleep.is_some(),
+            "impedance" => self.impedance.is_some(),
             _ => false,
         }
     }
@@ -45,6 +54,35 @@ impl NetFacts {
         self.current = other.current.or(self.current);
         self.kind = other.kind.or(self.kind);
         self.speed = other.speed.or(self.speed);
+        self.sleep = other.sleep.or(self.sleep);
+        self.impedance = other.impedance.or(self.impedance);
+    }
+}
+
+/// The level of a signal while the product sleeps, as `sleep` states it
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum SleepLevel {
+    Low,
+    High,
+}
+
+impl SleepLevel {
+    /// The level a name in the project file means
+    pub fn from_name(name: &str) -> Option<SleepLevel> {
+        Some(match name {
+            "low" => SleepLevel::Low,
+            "high" => SleepLevel::High,
+            _ => return None,
+        })
+    }
+
+    /// The name in the project file
+    pub fn name(self) -> &'static str {
+        match self {
+            SleepLevel::Low => "low",
+            SleepLevel::High => "high",
+        }
     }
 }
 

@@ -91,7 +91,7 @@ facts = { technology = "ta_polymer", polarized = true }
 [[series]]
 scheme = "nichicon.uwt"
 doc = "UWT p. 1"
-facts = { technology = "al_wet", polarized = true, temperature_min = -55 }
+facts = { technology = "al_wet", polarized = true, temperature_min = -55, temperature_max = 105, lifetime = 1000 }
 [series.by.voltage]
 cold_ratio_25 = { "0G" = 7, "0J" = 4, "1A" = 3, "1C" = 2, "1E" = 2, "1V" = 2, "1H" = 2 }
 cold_ratio_40 = { "0G" = 15, "0J" = 8, "1A" = 8, "1C" = 4, "1E" = 4, "1V" = 3, "1H" = 3 }
@@ -99,7 +99,7 @@ cold_ratio_40 = { "0G" = 15, "0J" = 8, "1A" = 8, "1C" = 4, "1E" = 4, "1V" = 3, "
 [[series]]
 scheme = "nichicon.uur"
 doc = "UUR p. 1"
-facts = { technology = "al_wet", polarized = true, temperature_min = -40 }
+facts = { technology = "al_wet", polarized = true, temperature_min = -40, temperature_max = 85, lifetime = 2000 }
 [series.by.voltage]
 cold_ratio_25 = { "0G" = 7, "0J" = 5, "1A" = 4, "1C" = 3, "1E" = 2, "1V" = 2, "1H" = 2, "1J" = 2, "2A" = 2 }
 cold_ratio_40 = { "0G" = 15, "0J" = 10, "1A" = 8, "1C" = 6, "1E" = 4, "1V" = 3, "1H" = 3, "1J" = 3, "2A" = 3 }
@@ -107,7 +107,13 @@ cold_ratio_40 = { "0G" = 15, "0J" = 10, "1A" = 8, "1C" = 6, "1E" = 4, "1V" = 3, 
 [[series]]
 scheme = "panasonic.eee_fk"
 doc = "FK p. 1"
-facts = { technology = "al_wet", polarized = true, temperature_min = -55, cold_ratio_25 = 2, cold_ratio_40 = 3 }
+facts = { technology = "al_wet", polarized = true, temperature_min = -55, temperature_max = 105, lifetime = 2000, cold_ratio_25 = 2, cold_ratio_40 = 3 }
+
+[[series]]
+scheme = "panasonic.eee_fk"
+when = { suffix = ["G*"] }
+doc = "FK p. 1"
+facts = { lifetime = 5000 }
 
 [[series]]
 scheme = "kemet.f881"

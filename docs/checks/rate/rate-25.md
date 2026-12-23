@@ -76,4 +76,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:b56534becd901d15
 ```
 
+RATE-25 also fires on the test schematics of other checks: `rate-26_electrolytic_life`.
+
 <!-- berc:generated-end -->

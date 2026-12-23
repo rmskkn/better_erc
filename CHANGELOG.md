@@ -11,6 +11,18 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- `BAT-5`: Battery connectors whose positive pole, `connectors.REF.positive_pin`, is not on the battery rail.
+- `ETH-2`: RGMII clock delays missing or added twice, from the PHY's straps and `parts.REF.rgmii_delay`.
+- `I2C-20`: Devices that stretch the clock on a controller that does not support it.
+- `IO-18`: Buttons without a debounce capacitor where `intent.debounce` is `"hardware"`.
+- `LAY-24`: Board files without a text giving the impedance stated in `nets.X.impedance`.
+- `LEAK-6`: Pull resistors that carry current in sleep, against the level in `nets.X.sleep`.
+- `PAS-39`: Iron powder inductors that run hot enough to age within `intent.life_years`.
+- `RATE-26`: Electrolytic capacitors that wear out before `intent.life_years` at the hottest ambient.
+- `TEST-3`: Harness pins the firmware can neither drive nor read, on connectors with `self_test`.
+
 ### Fixed
 
 - `BAT-1`: Cells and their protection are recognised by whole words.

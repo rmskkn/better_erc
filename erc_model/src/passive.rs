@@ -87,7 +87,7 @@ pub enum PassiveParam {
     Esr,
     /// Rated ripple current, RMS, at 100 kHz and the highest temperature
     RippleCurrent,
-    /// Rated life at the highest temperature
+    /// Rated life at [`PassiveParam::TemperatureMax`]
     Lifetime,
     /// Largest voltage slope of a film capacitor, V/s
     DvDt,
@@ -136,6 +136,8 @@ pub enum PassiveParam {
     ElementVoltage,
     /// The core of an inductor or bead
     Core,
+    /// Whether heat makes the core of an inductor lose more for good, as it does with an organic binder
+    ThermalAgeing,
     Shielding,
     /// How the winding is made
     Construction,
@@ -157,7 +159,8 @@ pub enum PassiveParam {
     Impedance,
     /// The lowest ambient temperature a capacitor is specified for, °C
     TemperatureMin,
-    /// The highest temperature an inductor may have, its own heating included, °C
+    /// The highest temperature an inductor may have, its own heating included, or the temperature that the rated life
+    /// of an electrolytic capacitor holds for, °C
     TemperatureMax,
     /// Impedance of an electrolytic capacitor at -25 °C over that at 20 °C, the most the maker allows
     ColdRatio25,
@@ -240,6 +243,7 @@ const SPECS: &[Spec] = {
                 "ceramic",
             ]),
         ),
+        spec(P::ThermalAgeing, "thermal_ageing", Flag),
         spec(P::Shielding, "shielding", Word(&["none", "semi", "full"])),
         spec(
             P::Construction,

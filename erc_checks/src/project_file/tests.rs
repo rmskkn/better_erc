@@ -1,4 +1,8 @@
-use super::intent::{ConnectorFacts, Environment, Intent, UsbRole, UsbUse, absent_connectors};
+use super::intent::{
+    ConnectorFacts, Debounce, Environment, Intent, UsbRole, UsbUse, absent_connectors,
+};
+use super::nets::SleepLevel;
+use super::rgmii::{DelaySide, RgmiiDelay};
 use super::*;
 use crate::finding::input_hash;
 use crate::{Availability, Ctx, Need};
@@ -567,6 +571,8 @@ keeps_time = true
 field_updatable = true
 environment = ["sulfur", "industrial"]
 audio = true
+debounce = "hardware"
+life_years = 7.5
 [connectors.J1]
 cable_length = "30 cm"
 hot_plug = true
@@ -576,6 +582,8 @@ bus_end = false
 usb_role = "otg"
 usb_uses = ["usb3", "usb2"]
 bus_nodes = 32
+self_test = true
+positive_pin = "2"
 [connectors.J2]
 cable_length = 0
 "#,
@@ -589,6 +597,8 @@ cable_length = 0
             keeps_time: Some(true),
             environment: Some([Environment::Industrial, Environment::Sulfur].into()),
             audio: Some(true),
+            debounce: Some(Debounce::Hardware),
+            life_years: Some(7.5),
         }
     );
     assert_eq!(
@@ -602,6 +612,8 @@ cable_length = 0
             usb_role: Some(UsbRole::Otg),
             usb_uses: Some([UsbUse::Usb2, UsbUse::Usb3].into()),
             bus_nodes: Some(32),
+            self_test: Some(true),
+            positive_pin: Some("2".to_owned()),
         }
     );
     assert_eq!(c.connectors["J2"].cable_length, Some(0.0));
@@ -663,11 +675,71 @@ fn intent_and_connector_mistakes() {
             "connectors.J1.usb_uses: usb2, usb3, alternate_mode or sideband, not \"hdmi\"",
         ),
         (
+            "[intent]\ndebounce = \"none\"\n",
+            "intent.debounce: hardware or software, not \"none\"",
+        ),
+        (
+            "[intent]\nlife_years = 0\n",
+            "intent.life_years: a number of years above 0, not 0",
+        ),
+        (
+            "[connectors.J1]\nself_test = \"yes\"\n",
+            "connectors.J1.self_test: true or false, not a string",
+        ),
+        (
+            "[connectors.J1]\npositive_pin = 1\n",
+            "connectors.J1.positive_pin: a pin number as text, like \"1\", not 1",
+        ),
+        (
             "[connectors]\nJ1 = 1\n",
             "connectors.J1: a table, not an integer",
         ),
     ] {
         assert_eq!(err(text), format!("b.berc.toml: {told}"));
+    }
+}
+
+#[test]
+fn sleep_levels_and_impedances() {
+    let c = config(
+        "[nets.INT]\nsleep = \"low\"\n[nets.USB_P]\nimpedance = \"90 Ω\"\n[nets.CS]\nsleep = \"high\"\nimpedance = 50\n",
+    );
+    assert_eq!(c.nets["INT"].sleep, Some(SleepLevel::Low));
+    assert_eq!(c.nets["CS"].sleep, Some(SleepLevel::High));
+    assert_eq!(c.nets["USB_P"].impedance, Some(90.0));
+    assert_eq!(c.nets["CS"].impedance, Some(50.0));
+    assert!(c.sets("nets.sleep") && c.sets("nets.INT.sleep") && !c.sets("nets.INT.impedance"));
+    assert_eq!(
+        err("[nets.X]\nsleep = \"off\"\n"),
+        "b.berc.toml: nets.X.sleep: low or high, not \"off\""
+    );
+    assert!(
+        err("[nets.X]\nimpedance = 0\n").starts_with("b.berc.toml: nets.X.impedance: ohms above 0")
+    );
+}
+
+#[test]
+fn rgmii_delays() {
+    let c = config(
+        "[parts.U1]\nrgmii_delay = \"phy\"\n[parts.U2]\nrgmii_delay = { tx = \"mac\", rx = \"trace\" }\n[parts.U3]\nvalue = \"X\"\n",
+    );
+    let both = |tx, rx| Some(RgmiiDelay { tx, rx });
+    assert_eq!(
+        c.parts["U1"].rgmii_delay,
+        both(DelaySide::Phy, DelaySide::Phy)
+    );
+    assert_eq!(
+        c.parts["U2"].rgmii_delay,
+        both(DelaySide::Mac, DelaySide::Trace)
+    );
+    assert!(c.sets("parts.rgmii_delay") && c.sets("parts.U1.rgmii_delay"));
+    assert!(!c.sets("parts.U3.rgmii_delay"));
+    for bad in ["\"both\"", "{ tx = \"mac\" }", "2"] {
+        let told = err(&format!("[parts.U1]\nrgmii_delay = {bad}\n"));
+        assert!(
+            told.starts_with("b.berc.toml: parts.U1.rgmii_delay"),
+            "{told}"
+        );
     }
 }
 

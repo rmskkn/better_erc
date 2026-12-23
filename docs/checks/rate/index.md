@@ -44,7 +44,7 @@ References used throughout:
 | [`RATE-23` Optocoupler LED current vs its CTR at the load: not enough drive, or over its maximum](rate-23.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-24` LED reverse voltage exceeded (LEDs across AC or a reversed supply)](rate-24.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-25` Capacitor ripple current rating (at the frequency and temperature) below the RMS current it carries: converter input and output, PFC bulk, snubber](rate-25.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`RATE-26` Electrolytic (wet, polymer, hybrid) lifetime at the board's ambient plus ripple self-heating below the product's life](rate-26.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`RATE-26` Electrolytic (wet, polymer, hybrid) lifetime at the board's ambient plus ripple self-heating below the product's life](rate-26.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-27` Resistor pulse energy above its pulse rating (pre-charge, inrush limiter, capacitor discharge, gate, snubber, surge) ≈ PAS-19](rate-27.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-28` Inductor RMS current above its thermal (Irms) rating, or ambient plus temperature rise above its maximum part temperature ≈ RATE-15](rate-28.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-29` Zero-ohm jumper or bridge carrying more than its current rating (0402: 1 A)](rate-29.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |

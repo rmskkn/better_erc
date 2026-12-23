@@ -10,6 +10,36 @@ lines = ["TD_P_A", "TD_M_A", "TD_P_B", "TD_M_B", "TD_P_C", "TD_M_C", "TD_P_D", "
 centre_taps = "capacitors"
 doc = "SNLS484J figure 9-2 note A p. 115"
 
+[part.ethernet_phy.rgmii_tx_delay]
+straps = ["LED_1", "LED_2"]
+windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }]
+delays = [
+    { modes = [[1, 3], [1]], ns = 2.0 },
+    { modes = [[1, 3], [2]], ns = 1.5 },
+    { modes = [[1, 3], [3]], ns = 1.0 },
+    { modes = [[1, 3], [4]], ns = 0.5 },
+    { modes = [[2, 4], [1]], ns = 0.0 },
+    { modes = [[2, 4], [2]], ns = 3.5 },
+    { modes = [[2, 4], [3]], ns = 3.0 },
+    { modes = [[2, 4], [4]], ns = 2.5 },
+]
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 44, table 7-9 p. 45"
+
+[part.ethernet_phy.rgmii_rx_delay]
+straps = ["GPIO_0", "GPIO_1"]
+windows = [{ min = 0.0, max = 0.098 }, { min = 0.140, max = 0.191 }, { min = 0.225, max = 0.284 }, { min = 0.694, max = 0.888 }]
+delays = [
+    { modes = [[1], [1]], ns = 2.0 },
+    { modes = [[3], [1]], ns = 1.5 },
+    { modes = [[1], [2]], ns = 1.0 },
+    { modes = [[3], [2]], ns = 0.5 },
+    { modes = [[1], [3]], ns = 0.0 },
+    { modes = [[3], [3]], ns = 3.5 },
+    { modes = [[1], [4]], ns = 3.0 },
+    { modes = [[3], [4]], ns = 2.5 },
+]
+doc = "SNLS484J table 7-5 p. 42, table 7-6 p. 44, table 7-10 p. 45"
+
 [[part.pin]]
 names = ["RX_D0"]
 supply = "VDDIO"

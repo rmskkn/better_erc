@@ -9,7 +9,7 @@ use erc_model::part_data::{
     Behaviour, BiasCurve, CardDetect, ClockOutputs, CoilData, ConfigPins, CurrentLimit, Erratum,
     ErratumWhen, EthernetPhy, Exclusive, Figure, FuelGauge, GateDriver, I2cData, Magnetics,
     OneWire, OptoChannel, PartData, PinData, PoweredDevice, PulsePower, RadioData, Required,
-    RequiredKind, RequiredTo, RomInterface, Selection, StrapWindow, SupplyOrder, UsbHub,
+    RequiredKind, RequiredTo, RgmiiSkew, RomInterface, Selection, StrapWindow, SupplyOrder, UsbHub,
 };
 use erc_model::passive::PassiveParam;
 use serde::Deserialize;
@@ -41,6 +41,8 @@ struct PartTable {
     load_disconnect: Option<Behaviour>,
     #[serde(default)]
     light_load_skips: Option<Behaviour>,
+    #[serde(default)]
+    i2c_stretch_unsupported: Option<Behaviour>,
     #[serde(default)]
     supply_order: Vec<SupplyOrder>,
     #[serde(default)]
@@ -380,6 +382,7 @@ impl Problems<'_> {
                 reverse_blocked: part.reverse_blocked,
                 load_disconnect: part.load_disconnect,
                 light_load_skips: part.light_load_skips,
+                i2c_stretch_unsupported: part.i2c_stretch_unsupported,
                 supply_order: part.supply_order,
                 exclusive: part.exclusive,
                 passive: part.passive,
@@ -696,6 +699,7 @@ impl Problems<'_> {
             ("reverse_blocked", &part.reverse_blocked),
             ("load_disconnect", &part.load_disconnect),
             ("light_load_skips", &part.light_load_skips),
+            ("i2c_stretch_unsupported", &part.i2c_stretch_unsupported),
         ] {
             if let Some(behaviour) = behaviour {
                 self.doc(key, &behaviour.doc);
@@ -721,6 +725,14 @@ impl Problems<'_> {
             }
             if let Some(ohms) = &phy.series_resistor {
                 self.figure("ethernet_phy.series_resistor", ohms);
+            }
+            for (name, skew) in [
+                ("rgmii_tx_delay", &phy.rgmii_tx_delay),
+                ("rgmii_rx_delay", &phy.rgmii_rx_delay),
+            ] {
+                if let Some(skew) = skew {
+                    self.skew(&format!("ethernet_phy.{name}"), skew);
+                }
             }
             self.doc("ethernet_phy", &phy.doc);
         }
@@ -757,6 +769,36 @@ impl Problems<'_> {
             self.figure(&format!("{key}.ohms"), &resistor.ohms);
         }
         self.doc("powered_device", &device.doc);
+    }
+
+    /// Delays from 0 up, each with one list of modes per strap pin
+    fn skew(&mut self, key: &str, skew: &RgmiiSkew) {
+        if !skew.straps.is_empty() {
+            self.names(&format!("{key}.straps"), &skew.straps);
+            self.windows(&format!("{key}.windows"), &skew.windows);
+        }
+        for (i, row) in skew.delays.iter().enumerate() {
+            let key = format!("{key}.delays[{i}]");
+            if !row.ns.is_finite() || row.ns < 0.0 {
+                self.add(format!("{key}.ns"), "not a number from 0");
+            }
+            if row.modes.len() != skew.straps.len()
+                || row
+                    .modes
+                    .iter()
+                    .flatten()
+                    .any(|m| *m == 0 || *m > skew.windows.len())
+            {
+                self.add(
+                    format!("{key}.modes"),
+                    "one list of modes, counted from 1 up to the number of `windows`, for each pin of `straps`",
+                );
+            }
+        }
+        if skew.delays.is_empty() {
+            self.add(format!("{key}.delays"), "no delay given");
+        }
+        self.doc(key, &skew.doc);
     }
 
     fn required(&mut self, key: &str, required: &Required) {
@@ -915,6 +957,9 @@ impl Problems<'_> {
             let names: Vec<String> = channels.pins.iter().flatten().cloned().collect();
             self.names(&format!("{key}.channels.pins"), &names);
             self.doc(&format!("{key}.channels"), &channels.doc);
+        }
+        if let Some(stretches) = &i2c.stretches {
+            self.doc(&format!("{key}.stretches"), &stretches.doc);
         }
         self.doc(key, &i2c.doc);
     }
@@ -1508,6 +1553,40 @@ doc = "DS1 p. 5"
             let (entries, errors) = errors_of(&with(bad));
             assert_eq!(entries, 0, "{bad}");
             let want = format!("ex.toml: part.EX100.pin[0].{key}: ");
+            assert!(errors[0].starts_with(&want), "{errors:?}");
+        }
+    }
+
+    #[test]
+    fn rgmii_delays_name_their_mistakes() {
+        let with = |skew: &str| {
+            format!(
+                "{FILE}\n[[part]]\nname = \"EX300\"\nmatch = [\"EX300*\"]\n[part.ethernet_phy]\nlines = [\"TXP\", \"TXN\"]\ncentre_taps = \"supply\"\ndoc = \"DS1 p. 1\"\nrgmii_tx_delay = {skew}\n"
+            )
+        };
+        let (entries, errors) = errors_of(&with(
+            "{ straps = [\"S1\"], windows = [{ min = 0.0, max = 0.1 }, { min = 0.5, max = 1.0 }], delays = [{ modes = [[1, 2]], ns = 2.0 }], doc = \"DS1 p. 4\" }",
+        ));
+        assert_eq!((entries, errors), (2, Vec::new()));
+        for (bad, key) in [
+            (
+                "{ delays = [{ ns = -1.0 }], doc = \"DS1 p. 4\" }",
+                ".delays[0].ns",
+            ),
+            ("{ delays = [], doc = \"DS1 p. 4\" }", ".delays"),
+            ("{ delays = [{ ns = 1.0 }], doc = \"DS1\" }", ".doc"),
+            (
+                "{ straps = [\"S1\"], windows = [{ min = 0.0, max = 0.1 }, { min = 0.5, max = 1.0 }], delays = [{ ns = 1.0 }], doc = \"DS1 p. 4\" }",
+                ".delays[0].modes",
+            ),
+            (
+                "{ straps = [\"S1\"], windows = [{ min = 0.0, max = 0.1 }, { min = 0.5, max = 1.0 }], delays = [{ modes = [[3]], ns = 1.0 }], doc = \"DS1 p. 4\" }",
+                ".delays[0].modes",
+            ),
+        ] {
+            let (entries, errors) = errors_of(&with(bad));
+            assert_eq!(entries, 1, "{bad}");
+            let want = format!("ex.toml: part.EX300.ethernet_phy.rgmii_tx_delay{key}: ");
             assert!(errors[0].starts_with(&want), "{errors:?}");
         }
     }

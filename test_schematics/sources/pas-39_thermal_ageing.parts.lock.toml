@@ -1,0 +1,16 @@
+# The parts snapshot of pas-39_thermal_ageing.kicad_sch: the maker of L4 states no thermal ageing
+version = 1
+source = "file parts.toml"
+keys = ["capacitance", "case_eia", "core", "dielectric", "inductance", "irms", "irms_rise", "lifetime", "power", "rated_voltage", "resistance", "technology", "temperature_max", "thermal_ageing", "tolerance"]
+unknown_keys = []
+
+[[part]]
+mpn = "SRP7050TA-100Y"
+match = "found"
+missing = []
+facts = [
+    { key = "core", text = "powder_iron", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+    { key = "irms", value = 4, unit = "A", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+    { key = "irms_rise", value = 40, unit = "K", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+    { key = "thermal_ageing", text = "no", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]

@@ -573,6 +573,9 @@ pub struct I2cData {
     pub straps: Vec<AddressStrap>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub channels: Option<I2cChannels>,
+    /// Whether the part holds SCL low to make the controller wait (clock stretching)
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub stretches: Option<Behaviour>,
     pub doc: String,
 }
 
@@ -807,8 +810,59 @@ pub struct EthernetPhy {
     /// That resistor, ohms
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub series_resistor: Option<Figure>,
+    /// The delay the PHY adds to GTX_CLK, which clocks the data from the MAC, out of reset
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub rgmii_tx_delay: Option<RgmiiSkew>,
+    /// The delay the PHY adds to RX_CLK, which clocks the data to the MAC, out of reset
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub rgmii_rx_delay: Option<RgmiiSkew>,
     /// Of `lines` and `centre_taps`
     pub doc: String,
+}
+
+/// The delay an Ethernet PHY adds to an RGMII clock before any register is written
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct RgmiiSkew {
+    /// The strap pins that select the delay, by name; none for a fixed one
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub straps: Vec<String>,
+    /// The voltages of the strap modes, mode 1 first. A strap pin's own `windows` leave out the modes it does not
+    /// have, so a position there is not a mode.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub windows: Vec<StrapWindow>,
+    pub delays: Vec<SkewRow>,
+    pub doc: String,
+}
+
+/// One delay with the strap modes that select it
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct SkewRow {
+    /// For each pin of [`RgmiiSkew::straps`] the modes it may be in, counted from 1
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub modes: Vec<Vec<usize>>,
+    /// Nanoseconds
+    pub ns: f64,
+}
+
+impl RgmiiSkew {
+    /// The delay with each strap in its mode, nanoseconds
+    pub fn at(&self, modes: &[usize]) -> Option<f64> {
+        let fits = |row: &&SkewRow| {
+            row.modes.len() == modes.len()
+                && row.modes.iter().zip(modes).all(|(any, m)| any.contains(m))
+        };
+        self.delays.iter().find(fits).map(|row| row.ns)
+    }
+
+    /// The mode a strap pin is in at a share of its supply, counted from 1
+    pub fn mode(&self, share: f64) -> Option<usize> {
+        self.windows
+            .iter()
+            .position(|w| share >= w.min && share <= w.max)
+            .map(|i| i + 1)
+    }
 }
 
 /// The transformer of an Ethernet port, alone or inside a jack, by pad numbers: datasheets often have several pins of
@@ -1030,6 +1084,9 @@ pub struct PartData {
     /// Whether a switching converter leaves out pulses at light load, so that its frequency falls with the load
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub light_load_skips: Option<Behaviour>,
+    /// The I2C controller of a processor does not wait while a target holds SCL low
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub i2c_stretch_unsupported: Option<Behaviour>,
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub supply_order: Vec<SupplyOrder>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
@@ -1230,5 +1287,37 @@ impl McuPins {
     /// source lacks.
     pub fn at_reset(&self, pin: PinId) -> &[ResetRole] {
         self.reset_roles.get(&pin).map_or(&[], Vec::as_slice)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{RgmiiSkew, SkewRow, StrapWindow};
+
+    #[test]
+    fn a_skew_follows_its_straps() {
+        let row = |modes: &[&[usize]], ns| SkewRow {
+            modes: modes.iter().map(|m| m.to_vec()).collect(),
+            ns,
+        };
+        let skew = |delays| RgmiiSkew {
+            straps: Vec::new(),
+            windows: vec![
+                StrapWindow { min: 0.0, max: 0.1 },
+                StrapWindow { min: 0.2, max: 0.3 },
+            ],
+            delays,
+            doc: String::new(),
+        };
+        let strapped = skew(vec![row(&[&[1, 3], &[1]], 2.0), row(&[&[2], &[1]], 0.0)]);
+        assert_eq!(strapped.at(&[3, 1]), Some(2.0));
+        assert_eq!(strapped.at(&[2, 1]), Some(0.0));
+        assert_eq!(strapped.at(&[4, 1]), None);
+        assert_eq!(strapped.at(&[1]), None);
+        assert_eq!(
+            [0.0, 0.15, 0.25].map(|share| strapped.mode(share)),
+            [Some(1), None, Some(2)]
+        );
+        assert_eq!(skew(vec![row(&[], 1.2)]).at(&[]), Some(1.2));
     }
 }

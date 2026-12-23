@@ -62,6 +62,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: print the board's name and revision from text variables (${REVISION}, ${ISSUE_DATE}), a date code, and a blank rectangle for the serial number and assembly revision
 ```
 
-LAY-21 also fires on the test schematics of other checks: `ana-23_kelvin_lines`, `lay-14_barrier_distance`, `lay-15_mounting_holes`, `lay-16_narrow_supply_tracks`, `lay-17_far_capacitor`, `lay-18_keepouts`, `lay-22_board_edge`, `lay-25_hot_neighbours`, `lay-4_split_power_plane`, `lay-4_two_ground_planes`, `lay-5_ground_stitching`, `pas-32_stray_fields`, `test-7_small_and_close_points`.
+LAY-21 also fires on the test schematics of other checks: `ana-23_kelvin_lines`, `lay-14_barrier_distance`, `lay-15_mounting_holes`, `lay-16_narrow_supply_tracks`, `lay-17_far_capacitor`, `lay-18_keepouts`, `lay-22_board_edge`, `lay-24_no_stackup`, `lay-24_stackup_stated`, `lay-25_hot_neighbours`, `lay-4_split_power_plane`, `lay-4_two_ground_planes`, `lay-5_ground_stitching`, `pas-32_stray_fields`, `test-7_small_and_close_points`.
 
 <!-- berc:generated-end -->
