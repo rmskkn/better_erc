@@ -103,11 +103,12 @@ pub(super) fn show(
         }
         scope(ui);
         if let Some(findings) = findings {
-            let total = findings.rows.len();
+            let total = findings.count();
             let ran: Vec<String> = findings.checked.iter().map(super::ran).collect();
             ui.muted_label(format!("{} of {total}", order.len()))
                 .on_hover_text(format!(
-                    "The findings that show, of those on the boards in scope\n{}",
+                    "The findings that show, of those on the boards in scope. What a finding leads to is listed \
+                     under it and not counted\n{}",
                     ran.join("\n")
                 ));
         }

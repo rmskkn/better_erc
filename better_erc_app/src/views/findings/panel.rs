@@ -56,7 +56,8 @@ impl FindingsFilter {
 #[derive(Clone, Debug, PartialEq, Eq, Hash)]
 struct GroupsQuery;
 
-/// The groups of a scope, without the waived findings: the page hides those at first
+/// The groups of a scope, without the waived findings, which the page hides at first, and without the consequences
+/// that stand under their cause
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 struct Groups {
     /// Only severities a finding has
@@ -97,6 +98,10 @@ impl Groups {
             let found = &row.found;
             if found.waived {
                 groups.waived += 1;
+                continue;
+            }
+            // The page shows it under its cause
+            if row.cause.is_some() {
                 continue;
             }
             *groups.severities.entry(found.severity).or_default() += 1;
@@ -343,7 +348,7 @@ mod tests {
         let severities = [
             (Severity::Error, 3),
             (Severity::Warning, 10),
-            (Severity::Suggestion, 142),
+            (Severity::Suggestion, 138),
         ];
         assert_eq!(groups.severities, BTreeMap::from(severities));
         for (check, expected) in [
@@ -357,7 +362,9 @@ mod tests {
         ] {
             assert_eq!(count(&groups, check), Some(expected), "{check}");
         }
-        assert_eq!(groups.checks.iter().map(|c| c.count).sum::<usize>(), 155);
+        assert_eq!(groups.checks.iter().map(|c| c.count).sum::<usize>(), 151);
+        // All four stand under the two DBG-18
+        assert_eq!(count(&groups, "TEST-5"), None);
         let place = |id: &str| groups.checks.iter().position(|c| c.id == id);
         assert!(place("I2C-5") < place("I2C-11"), "numbers in their order");
         assert_eq!(groups.count(3), GroupCount::Known(3));
