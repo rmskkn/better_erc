@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.19.0] - 2026-12-23
+
 ### Added
 
 - `APP-1`: A `berc.toml`, `.kicad_prl` or `.kicad_dru` opens its design, in the app and in `berc`.
