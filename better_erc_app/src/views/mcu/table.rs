@@ -1,6 +1,6 @@
 //! The drawing: the controllers, what conflicts, and the table of the shown one's pins.
 
-use super::panel::McuFilter;
+use super::panel::{McuFilter, gone};
 use super::query::{
     Conflict, Controller, FarEnd, Group, Mcus, PinFilter, PinFinding, PinRow, Told,
 };
@@ -98,16 +98,14 @@ impl Default for Choice {
     }
 }
 
-/// The place of the controller shown: the page's one, else the first
+/// The place of the controller shown: the page's one, or the first when the page has none. `None` when the page's
+/// one is gone: the pins of another would show under its name.
 pub(super) fn place(mcus: &Mcus, on_page: Option<&McuFilter>) -> Option<usize> {
-    let at = |f: &McuFilter| {
-        mcus.controllers
-            .iter()
-            .position(|c| c.part.item == f.0.item)
-    };
-    on_page
-        .and_then(at)
-        .or((!mcus.controllers.is_empty()).then_some(0))
+    let mut controllers = mcus.controllers.iter();
+    match on_page {
+        Some(filter) => controllers.position(|c| c.part.item == filter.0.item),
+        None => controllers.next().map(|_| 0),
+    }
 }
 
 /// A row of the table
@@ -152,13 +150,23 @@ impl Table {
         for note in &mcus.notes {
             ve_theme::props::notice(ui, Tone::Warn, note);
         }
-        let Some(place) = place(mcus, page.current) else {
+        let place = place(mcus, page.current);
+        if let (None, Some(filter)) = (place, page.current) {
+            controllers(ui, (focus, page), mcus, None, out);
+            let clear = EmptyAction::new(CLEAR, "Clear the filter", "Show the first controller");
+            let shown = EmptyState::new(gone(filter)).action(clear).show(ui);
+            if shown.clicked.is_some() {
+                page.clear(out);
+            }
+            return;
+        }
+        let Some(place) = place else {
             let _nothing_to_click = EmptyState::new("No controllers")
                 .text("The boards in scope have no fitted MCU, SoC or FPGA.")
                 .show(ui);
             return;
         };
-        controllers(ui, (focus, page), mcus, place, out);
+        controllers(ui, (focus, page), mcus, Some(place), out);
         let controller = &mcus.controllers[place];
         conflicts(ui, focus, controller, out);
         let key = (place, choice.filter.clone());
@@ -244,6 +252,10 @@ pub(super) fn toolbar(
         });
         ui.check(&mut choice.filter.free_only, "Free pins")
             .on_hover_text("Show the pins with nothing connected");
+        let why_none = match shown {
+            Some(_) => "No pin is known to be used by an interface",
+            None => "No controller is shown",
+        };
         let interfaces = shown.map_or(&[][..], |c| c.interfaces.as_slice());
         let interface = &mut choice.filter.interface;
         // Another controller may not have the interface: then every pin shows, not none
@@ -262,7 +274,7 @@ pub(super) fn toolbar(
             shown
                 .response
                 .on_hover_text("Show the pins of one interface")
-                .on_disabled_hover_text("No pin is known to be used by an interface");
+                .on_disabled_hover_text(why_none);
         });
         right(ui);
     });
@@ -279,18 +291,19 @@ fn controllers(
     ui: &mut Ui,
     (focus, page): (&Focus, Filtered<'_, McuFilter>),
     mcus: &Mcus,
-    place: usize,
+    place: Option<usize>,
     out: &mut Vec<Request>,
 ) {
     ui.horizontal_wrapped(|ui| {
         for (i, c) in mcus.controllers.iter().enumerate() {
             let value = c.value.as_deref().unwrap_or("no value");
             let text = format!("{} {value}", c.part.name);
-            let text = match i == place {
+            let is_shown = place == Some(i);
+            let text = match is_shown {
                 true => RichText::new(text).strong(),
                 false => RichText::new(text),
             };
-            let response = ui.selectable_label(i == place, text).on_hover_text(format!(
+            let response = ui.selectable_label(is_shown, text).on_hover_text(format!(
                 "Show the pins of {} in {}",
                 c.part.name, c.part.item.project
             ));
@@ -311,13 +324,17 @@ fn controllers(
 
 /// What stops a pin from doing its job, over the table
 fn conflicts(ui: &mut Ui, focus: &Focus, c: &Controller, out: &mut Vec<Request>) {
-    if !c.is_checked {
-        // The note over the controllers says why
-        return;
-    }
-    if c.conflicts.is_empty() {
+    if let Some(why) = &c.not_known {
+        let text = match c.conflicts.is_empty() {
+            true => "Conflicts are not known",
+            false => "There may be more conflicts",
+        };
+        ui.muted_label(text).on_hover_text(why);
+    } else if c.conflicts.is_empty() {
         ui.muted_label("No conflicts")
             .on_hover_text("The checks of boot pins and pin functions found nothing wrong");
+    }
+    if c.conflicts.is_empty() {
         return;
     }
     let height = ui.available_height() * CONFLICTS_SHARE;

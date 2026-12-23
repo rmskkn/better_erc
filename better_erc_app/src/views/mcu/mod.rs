@@ -13,6 +13,7 @@ pub use query::McuQuery;
 use crate::draw::{self, Filtered};
 use crate::session::{Session, ViewScope};
 use crate::task;
+use panel::gone;
 use query::Controller;
 use table::{Choice, Table, place, toolbar};
 use ve_app::prelude::*;
@@ -63,7 +64,11 @@ impl Widget for McuView {
             toolbar(ui, &mut self.choice, shown, |ui| {
                 page.chip(ui, &mut out);
                 draw::scope_picker(ui, &mut self.scope, &session);
-                report_buttons(ui, &session, shown);
+                let why_off = match page.current {
+                    Some(filter) if answer.is_some() => gone(filter),
+                    _ => "No controller is shown".to_owned(),
+                };
+                report_buttons(ui, &session, shown.ok_or(why_off));
             });
             draw::content(
                 ui,
@@ -97,14 +102,14 @@ inventory::submit!(WidgetInfo {
 });
 
 /// The report on the shown controller, to the clipboard or to a file
-fn report_buttons(ui: &mut Ui, session: &Session, shown: Option<&Controller>) {
-    let why_off = shown.is_none().then_some("No controller is shown");
+fn report_buttons(ui: &mut Ui, session: &Session, shown: Result<&Controller, String>) {
+    let why_off = shown.as_ref().err().map(String::as_str);
     let copy = ActionButton::new(
         "Copy as Markdown",
         "Copy the report on this controller for a firmware programmer: every pin, whatever the filter",
     );
     if ui.add(copy.disabled_because(why_off)).clicked()
-        && let Some(controller) = shown
+        && let Ok(controller) = shown
     {
         ui.ctx().copy_text(report::markdown(controller));
     }
@@ -113,7 +118,7 @@ fn report_buttons(ui: &mut Ui, session: &Session, shown: Option<&Controller>) {
         "Save the report on this controller in a file",
     );
     if ui.add(save.disabled_because(why_off)).clicked()
-        && let Some(controller) = shown
+        && let Ok(controller) = shown
     {
         save_report(session, controller);
     }
