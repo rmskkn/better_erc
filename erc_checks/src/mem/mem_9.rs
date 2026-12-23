@@ -33,9 +33,9 @@ static META: CheckMeta = CheckMeta {
     params: &[
         Param {
             name: "max_offset",
-            default: 0.005,
+            default: 0.01,
             unit: "ratio",
-            doc: "the largest distance of VREF from half of the memory's supply, as a part of that supply (SPRABI1 section 4.7.4: 1 % of VDD/2)",
+            doc: "the largest distance of VREF from half of the memory's supply, as a part of that supply (Micron 8Gb DDR4 data sheet p. 268: 0.49 to 0.51 of VDD)",
             choices: &[],
         },
         Param {
@@ -337,15 +337,14 @@ mod tests {
     #[test]
     fn references_and_terminations() {
         // Right: U2's VREF from two equal resistors, its lines without a second memory, U5 and U6 with VTT on every line,
-        // U11 and U12 with resistors to the output of a termination regulator that no name makes a rail. Wrong: U14 and
-        // U15 with resistors to ground, U16 with a VREF 0.7 % of the supply off
+        // U11 and U12 with resistors to the output of a termination regulator that no name makes a rail, U16 with a VREF
+        // 0.7 % of the supply off. Wrong: U14 and U15 with resistors to ground
         let found = crate::testing::fingerprints(&super::Mem9, "mem-9_vref_vtt");
         assert_eq!(
             found,
             [
                 "MEM-9:net /VREF_B",
                 "MEM-9:net /VREF_C",
-                "MEM-9:net /VREF_H",
                 "MEM-9:part U10|part U9",
                 "MEM-9:part U14|part U15",
                 "MEM-9:part U7|part U8",
