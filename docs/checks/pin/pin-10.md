@@ -24,9 +24,9 @@
 
 The project file has to state a current: `[nets."NAME"] current`. Without one the check does not run. It goes through the fuse when the fuse is the only way into the net's rail: no regulator on that side and no path around it. A current stated for the net in front counts when nothing else takes any of it. When the direction is not clear, nothing is reported.
 
-The hottest ambient is the `max` of `[intent] ambient`. Above 25 °C the hold current is read on a straight line between the datasheet's values at room temperature and at 85 °C, and the finding is an estimate. Without an ambient, the value at room temperature counts.
+The hottest ambient is the `max` of `[intent] ambient`. Above 25 °C the hold current is read on a straight line through the datasheet's values at room temperature and at 85 °C, and on past 85 °C, and the finding is an estimate. Without an ambient, the value at room temperature counts.
 
-A fuse that is not in the part data is not judged. A supply that has to be more accurate than `max_drop` allows is not known to the check: set a lower `max_drop` for such a board.
+A fuse that is not in the part data is not judged. A supply that has to be more accurate than `max_drop` allows is not known to the check: set a lower `max_drop` for such a board. The 5 % is a chosen value.
 
 **Fix.** A PTC with a hold current above the worst-case load at the hottest ambient, or an eFuse whose current limit is accurate and whose on-resistance is milliohms.
 
