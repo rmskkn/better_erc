@@ -91,7 +91,7 @@ fn list_reports_the_rest_as_planned() {
     assert_eq!(i2c3.link, "docs/checks/i2c/i2c-3.md");
     let e = erc_checks::explain("I2C-3").unwrap();
     assert!(e.implemented && e.text.contains("**What it catches.**"));
-    assert!(!erc_checks::explain("LEAK-6").unwrap().implemented);
+    assert!(!erc_checks::explain("SEQ-1").unwrap().implemented);
 }
 
 /// Every index line of `docs/checks.md` parses, whatever its severity (an info line too)

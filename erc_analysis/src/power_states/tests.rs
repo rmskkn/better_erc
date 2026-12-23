@@ -420,3 +420,13 @@ fn a_rail_from_nowhere_answers_nothing() {
     let level = b.states.states[0].level(b.net("+3V3"));
     assert_eq!(level, Some(Level::Unknown));
 }
+
+#[test]
+fn a_battery_on_a_net_without_a_rail_name() {
+    let b = Bench::of(&[
+        battery!("BT1", "Net-(BT1-+)"),
+        pmos!("Q1", "/PWR_ON", "+VSYS", "Net-(BT1-+)"),
+        ldo!("U1", "+VSYS", "+VSYS", "+3V3"),
+    ]);
+    assert!(b.states.has_origin(b.net("+3V3")));
+}

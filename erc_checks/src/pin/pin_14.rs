@@ -1,5 +1,6 @@
 //! `PIN-14` No bulk capacitance where a supply arrives through a long cable or is hot-plugged
 
+use super::pin_5::clamped;
 use super::power_input::{InputKind, PowerInput, loads, power_inputs};
 use super::{designators, pin_list};
 use crate::meta::*;
@@ -8,7 +9,6 @@ use erc_analysis::conduction::Element;
 use erc_analysis::graph::net_parts;
 use erc_analysis::supply::caps_to_ground;
 use erc_analysis::value::format_si;
-use erc_model::class::DiodeKind;
 use erc_model::{Fact, NetId, PartClass, PartId, PinId, Provenance, Unit};
 use std::collections::BTreeSet;
 
@@ -105,19 +105,10 @@ pub(super) fn stated(cx: &Ctx, part: PartId, key: &str) -> Provenance {
 /// Whether a switch, a clamp or a part of no known kind on the nets of an input may keep its voltage in bounds
 pub(crate) fn guarded(cx: &Ctx, input: &PowerInput) -> bool {
     let nets: Vec<NetId> = input.reached.keys().copied().collect();
-    net_parts(cx.board(), &nets)
-        .into_iter()
-        .filter(|p| cx.fitted(*p))
-        .any(|p| {
-            matches!(
-                cx.classes().get(p),
-                PartClass::LoadSwitch
-                    | PartClass::Unknown
-                    | PartClass::Diode {
-                        kind: None | Some(DiodeKind::Zener | DiodeKind::Tvs { .. })
-                    }
-            )
-        })
+    clamped(cx, input)
+        || net_parts(cx.board(), &nets)
+            .into_iter()
+            .any(|p| cx.fitted(p) && cx.classes().get(p) == PartClass::Unknown)
 }
 
 /// Why an input rings when power is applied
@@ -300,9 +291,11 @@ inventory::submit!(Registered(&Pin14));
 mod tests {
     #[test]
     fn ringing_inputs() {
-        // J1 a header on 3 m of cable, J2 a barrel jack, J3 plugged in live. Right: J4 (an electrolytic), J5 (a
+        // J1 a header on 3 m of cable, J2 a barrel jack, J3 plugged in live, J11 plugged in
+        // live with only a diode in series. Right: J4 (an electrolytic), J5 (a
         // TVS), J6 (a snubber), J7 (12 V doubles to 24 V, but the project says it is never plugged in live), J8 (a
-        // header of which nothing is said), J9 (5 V: the peak stays within the rating)
+        // header of which nothing is said), J9 (5 V: the peak stays within the rating), J10
+        // (a varistor)
         let found = crate::testing::fingerprints(&super::Pin14, "pin-14_ringing_inputs");
         assert_eq!(
             found,
@@ -310,6 +303,7 @@ mod tests {
                 "PIN-14:net +12V_A|pin J1.1",
                 "PIN-14:net +12V_B|pin J2.1",
                 "PIN-14:net +12V_C|pin J3.1",
+                "PIN-14:net +12V_K|pin J11.1",
             ],
             "{found:?}"
         );

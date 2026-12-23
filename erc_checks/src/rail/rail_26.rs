@@ -101,14 +101,6 @@ struct Slow {
 
 /// The recovery time in the part data against the limit; without one, what the part is described as
 fn slow(cx: &Ctx, part: PartId) -> Option<Slow> {
-    let kind = cx.classes().get(part);
-    if kind
-        == (PartClass::Diode {
-            kind: Some(DiodeKind::Schottky),
-        })
-    {
-        return None;
-    }
     let figure = cx
         .part_data()
         .get(part)
@@ -124,6 +116,12 @@ fn slow(cx: &Ctx, part: PartId) -> Option<Slow> {
             fact: ("reverse recovery time", text),
             source: datasheet(figure),
         });
+    }
+    let schottky = PartClass::Diode {
+        kind: Some(DiodeKind::Schottky),
+    };
+    if cx.classes().get(part) == schottky {
+        return None;
     }
     let word = described_slow(cx, part)?;
     Some(Slow {
@@ -286,9 +284,9 @@ mod tests {
 
     #[test]
     fn slow_and_missing_rectifiers() {
-        // D1 recovers in 1.8 µs; U3 has no diode; Q5 has its gate on its source; D7 is described as a general purpose
-        // rectifier, at the output of a boost converter. Right or not judged: D2 (Schottky), D4 (15 ns), U6
-        // (synchronous) and D8 (a diode that nothing says more about)
+        // D1 recovers in 1.8 µs, as does D9, drawn with a Schottky symbol; U3 has no diode; Q5 has its gate on its
+        // source; D7 is described as a general purpose rectifier, at the output of a boost converter. Right or not
+        // judged: D2 (Schottky), D4 (15 ns), U6 (synchronous) and D8 (a diode that nothing says more about)
         let found = fingerprints(&Rail26, "rail-26_slow_rectifiers");
         assert_eq!(
             found,
@@ -297,6 +295,7 @@ mod tests {
                 "RAIL-26:net /SW3|part U3",
                 "RAIL-26:net /SW5|part Q5|part U5",
                 "RAIL-26:net /SW7|part D7|part U7",
+                "RAIL-26:net /SW9|part D9|part U9",
             ],
             "{found:?}"
         );

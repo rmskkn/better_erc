@@ -22,7 +22,9 @@
 
 **How to check.** For NTCs in a divider (`RPT-6`), compute the power at the expected temperature range's ends and the error `P / δ`; report above the budget (the project's or a default of 0.5 K).
 
-better_erc (`erc_checks/src/pas/pas_28.rs`) takes the NTC thermistors that sit between a rail or ground and one resistor of known value to another rail or ground, with a known voltage across both. The power is that at 25 °C; with `intent.ambient` in the project file and a known B value it is the highest in that range, which is at one of its ends or where the thermistor's resistance equals the bias resistor's. The dissipation constant comes from the order code; a chip up to 0805 without one is taken at 1 mW/K (`chip_dissipation`) and the finding is an estimate, other parts are not judged. It reports a self-heating above 0.5 K (`error_max`). A thermistor biased by a current source or by a switched pin is not judged.
+better_erc (`erc_checks/src/pas/pas_28.rs`) takes the NTC thermistors that sit between a rail or ground and one or more resistors of known value to other rails or grounds, with known voltages on all of them; a resistor across the thermistor counts. The power is that at 25 °C; with `intent.ambient` in the project file and a known B value it is the highest in that range, which is at one of its ends or where the thermistor's resistance equals the bias resistor's. The dissipation constant comes from the order code; a chip up to 0805 without one is taken at 1 mW/K (`chip_dissipation`) and the finding is an estimate, other parts are not judged. It reports a self-heating above 0.5 K (`error_max`). A thermistor biased by a current source or by a switched pin is not judged.
+
+The defaults of `error_max` and `chip_dissipation` are chosen values: no source states them.
 
 **Fix.** A higher NTC and partner resistance, a lower bias voltage, or bias only while measuring.
 
@@ -67,6 +69,14 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             error_max = 0.5 K (derived PAS-28 default)
                             fix: a thermistor and partner of higher resistance, a lower bias voltage, or bias only while measuring
                             input in1:4dba38dfed964ccb
+  warning    PAS-28 #vhk    TH6 (1 kΩ) divides 5 V of +5V with R6 and R7 (500 Ω together): at 25 °C it turns 2.78 mW into heat, which at 1 mW/K makes it 2.8 K warmer than what it measures, more than 0.5 K (estimate)
+                            part TH6
+                            related: net +5V, part R6, part R7
+                            +5V voltage = 5 V (derived voltage from the net name)
+                            dissipation constant = 1 mW/K (assumed PAS-28.chip_dissipation)
+                            error_max = 0.5 K (derived PAS-28 default)
+                            fix: a thermistor and partner of higher resistance, a lower bias voltage, or bias only while measuring
+                            input in1:b153396be9981591
 ```
 
 <!-- berc:generated-end -->

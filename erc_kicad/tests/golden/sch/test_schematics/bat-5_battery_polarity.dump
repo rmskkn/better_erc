@@ -1,0 +1,265 @@
+board bat-5_battery_polarity
+label / local NTC at 50.8,92.71 net /NTC
+label / local NTC at 88.9,86.36 net /NTC
+label / local NTC at 271.78,45.72 net /NTC
+label / local PROG at 88.9,50.8 net /PROG
+label / local PROG at 142.24,46.99 net /PROG
+label / power +3V3 at 50.8,85.09 net +3V3
+label / power +3V3 at 88.9,81.28 net +3V3
+label / power +3V3 at 134.62,81.28 net +3V3
+label / power +5V at 43.18,43.18 net +5V
+label / power +5V at 88.9,43.18 net +5V
+label / power +BATT at 88.9,48.26 net +BATT
+label / power +BATT at 180.34,45.72 net +BATT
+label / power +BATT at 180.34,83.82 net +BATT
+label / power +BATT at 226.06,43.18 net +BATT
+label / power +BATT at 271.78,43.18 net +BATT
+label / power GND at 43.18,45.72 net GND
+label / power GND at 88.9,45.72 net GND
+label / power GND at 88.9,83.82 net GND
+label / power GND at 134.62,83.82 net GND
+label / power GND at 142.24,54.61 net GND
+label / power GND at 180.34,43.18 net GND
+label / power GND at 180.34,81.28 net GND
+label / power GND at 226.06,45.72 net GND
+label / power GND at 271.78,48.26 net GND
+nc / at 88.9,88.9 pin U2 4
+nc / at 88.9,91.44 pin U2 5
+nc / at 88.9,93.98 pin U2 6
+nc / at 88.9,96.52 pin U2 7
+net +3V3 class = Default @ sch bat-5_battery_polarity.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch bat-5_battery_polarity.kicad_sch note "effective net class"
+net +5V kind power
+net +BATT class = Default @ sch bat-5_battery_polarity.kicad_sch note "effective net class"
+net +BATT kind power
+net /NTC class = Default @ sch bat-5_battery_polarity.kicad_sch note "effective net class"
+net /NTC kind named
+net /PROG class = Default @ sch bat-5_battery_polarity.kicad_sch note "effective net class"
+net /PROG kind named
+net GND class = Default @ sch bat-5_battery_polarity.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U2-PA1-Pad4) class = Default @ sch bat-5_battery_polarity.kicad_sch note "effective net class"
+net unconnected-(U2-PA1-Pad4) kind unconnected
+net unconnected-(U2-PA2-Pad5) class = Default @ sch bat-5_battery_polarity.kicad_sch note "effective net class"
+net unconnected-(U2-PA2-Pad5) kind unconnected
+net unconnected-(U2-PA3-Pad6) class = Default @ sch bat-5_battery_polarity.kicad_sch note "effective net class"
+net unconnected-(U2-PA3-Pad6) kind unconnected
+net unconnected-(U2-PA4-Pad7) class = Default @ sch bat-5_battery_polarity.kicad_sch note "effective net class"
+net unconnected-(U2-PA4-Pad7) kind unconnected
+part J1 field Value = "LiPo battery" @ sch bat-5_battery_polarity.kicad_sch
+part J1 flag dnp = no @ sch bat-5_battery_polarity.kicad_sch
+part J1 flag exclude_from_sim = no @ sch bat-5_battery_polarity.kicad_sch
+part J1 flag in_bom = yes @ sch bat-5_battery_polarity.kicad_sch
+part J1 flag on_board = yes @ sch bat-5_battery_polarity.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid ba050000-0000-4000-8000-00000000001a line 179 at 187.96,50.8 rot 0
+part J1 value = text "LiPo battery" @ sch bat-5_battery_polarity.kicad_sch note "from the Value field"
+part J2 field Value = "LiPo battery" @ sch bat-5_battery_polarity.kicad_sch
+part J2 flag dnp = no @ sch bat-5_battery_polarity.kicad_sch
+part J2 flag exclude_from_sim = no @ sch bat-5_battery_polarity.kicad_sch
+part J2 flag in_bom = yes @ sch bat-5_battery_polarity.kicad_sch
+part J2 flag on_board = yes @ sch bat-5_battery_polarity.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid ba050000-0000-4000-8000-000000000021 line 201 at 233.68,50.8 rot 0
+part J2 value = text "LiPo battery" @ sch bat-5_battery_polarity.kicad_sch note "from the Value field"
+part J3 field Value = "LiPo battery" @ sch bat-5_battery_polarity.kicad_sch
+part J3 flag dnp = no @ sch bat-5_battery_polarity.kicad_sch
+part J3 flag exclude_from_sim = no @ sch bat-5_battery_polarity.kicad_sch
+part J3 flag in_bom = yes @ sch bat-5_battery_polarity.kicad_sch
+part J3 flag on_board = yes @ sch bat-5_battery_polarity.kicad_sch
+part J3 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J3 unit 1 sheet / uuid ba050000-0000-4000-8000-000000000028 line 223 at 279.4,50.8 rot 0
+part J3 value = text "LiPo battery" @ sch bat-5_battery_polarity.kicad_sch note "from the Value field"
+part J4 field Value = "LiPo battery" @ sch bat-5_battery_polarity.kicad_sch
+part J4 flag dnp = no @ sch bat-5_battery_polarity.kicad_sch
+part J4 flag exclude_from_sim = no @ sch bat-5_battery_polarity.kicad_sch
+part J4 flag in_bom = yes @ sch bat-5_battery_polarity.kicad_sch
+part J4 flag on_board = yes @ sch bat-5_battery_polarity.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid ba050000-0000-4000-8000-00000000004f line 317 at 187.96,88.9 rot 0
+part J4 value = text "LiPo battery" @ sch bat-5_battery_polarity.kicad_sch note "from the Value field"
+part J8 field Value = PWR @ sch bat-5_battery_polarity.kicad_sch
+part J8 flag dnp = no @ sch bat-5_battery_polarity.kicad_sch
+part J8 flag exclude_from_sim = no @ sch bat-5_battery_polarity.kicad_sch
+part J8 flag in_bom = yes @ sch bat-5_battery_polarity.kicad_sch
+part J8 flag on_board = yes @ sch bat-5_battery_polarity.kicad_sch
+part J8 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J8 unit 1 sheet / uuid ba050000-0000-4000-8000-000000000048 line 295 at 142.24,88.9 rot 0
+part J8 value = text PWR @ sch bat-5_battery_polarity.kicad_sch note "from the Value field"
+part J9 field Value = USB @ sch bat-5_battery_polarity.kicad_sch
+part J9 flag dnp = no @ sch bat-5_battery_polarity.kicad_sch
+part J9 flag exclude_from_sim = no @ sch bat-5_battery_polarity.kicad_sch
+part J9 flag in_bom = yes @ sch bat-5_battery_polarity.kicad_sch
+part J9 flag on_board = yes @ sch bat-5_battery_polarity.kicad_sch
+part J9 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J9 unit 1 sheet / uuid ba050000-0000-4000-8000-000000000001 line 109 at 50.8,50.8 rot 0
+part J9 value = text USB @ sch bat-5_battery_polarity.kicad_sch note "from the Value field"
+part R1 field Value = 2k @ sch bat-5_battery_polarity.kicad_sch
+part R1 flag dnp = no @ sch bat-5_battery_polarity.kicad_sch
+part R1 flag exclude_from_sim = no @ sch bat-5_battery_polarity.kicad_sch
+part R1 flag in_bom = yes @ sch bat-5_battery_polarity.kicad_sch
+part R1 flag on_board = yes @ sch bat-5_battery_polarity.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid ba050000-0000-4000-8000-000000000014 line 163 at 142.24,50.8 rot 0
+part R1 value = text 2k @ sch bat-5_battery_polarity.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch bat-5_battery_polarity.kicad_sch
+part R2 flag dnp = no @ sch bat-5_battery_polarity.kicad_sch
+part R2 flag exclude_from_sim = no @ sch bat-5_battery_polarity.kicad_sch
+part R2 flag in_bom = yes @ sch bat-5_battery_polarity.kicad_sch
+part R2 flag on_board = yes @ sch bat-5_battery_polarity.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid ba050000-0000-4000-8000-000000000031 line 247 at 50.8,88.9 rot 0
+part R2 value = text 10k @ sch bat-5_battery_polarity.kicad_sch note "from the Value field"
+part U1 field Value = Charger_Test @ sch bat-5_battery_polarity.kicad_sch
+part U1 flag dnp = no @ sch bat-5_battery_polarity.kicad_sch
+part U1 flag exclude_from_sim = no @ sch bat-5_battery_polarity.kicad_sch
+part U1 flag in_bom = yes @ sch bat-5_battery_polarity.kicad_sch
+part U1 flag on_board = yes @ sch bat-5_battery_polarity.kicad_sch
+part U1 lib Battery_Management:Charger_Test sheet / symbol Battery_Management:Charger_Test
+part U1 unit 1 sheet / uuid ba050000-0000-4000-8000-000000000008 line 131 at 96.52,50.8 rot 0
+part U1 value = text Charger_Test @ sch bat-5_battery_polarity.kicad_sch note "from the Value field"
+part U2 field Value = MCU_IO4 @ sch bat-5_battery_polarity.kicad_sch
+part U2 flag dnp = no @ sch bat-5_battery_polarity.kicad_sch
+part U2 flag exclude_from_sim = no @ sch bat-5_battery_polarity.kicad_sch
+part U2 flag in_bom = yes @ sch bat-5_battery_polarity.kicad_sch
+part U2 flag on_board = yes @ sch bat-5_battery_polarity.kicad_sch
+part U2 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U2 unit 1 sheet / uuid ba050000-0000-4000-8000-000000000037 line 263 at 96.52,88.9 rot 0
+part U2 value = text MCU_IO4 @ sch bat-5_battery_polarity.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net GND
+pin J1 1 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J1 2 name Pin_2 unit 1 net +BATT
+pin J1 2 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +BATT
+pin J2 1 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +BATT
+pin J3 1 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /NTC
+pin J3 2 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J3 3 name Pin_3 unit 1 net GND
+pin J3 3 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J4 1 name Pin_1 unit 1 net GND
+pin J4 1 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J4 2 name Pin_2 unit 1 net +BATT
+pin J4 2 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J8 1 name Pin_1 unit 1 net +3V3
+pin J8 1 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J8 2 name Pin_2 unit 1 net GND
+pin J8 2 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J9 1 name Pin_1 unit 1 net +5V
+pin J9 1 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin J9 2 name Pin_2 unit 1 net GND
+pin J9 2 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin R1 1 name "" unit 1 net /PROG
+pin R1 1 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin R2 2 name "" unit 1 net /NTC
+pin R2 2 type = passive @ sch bat-5_battery_polarity.kicad_sch
+pin U1 1 name VDD unit 1 net +5V
+pin U1 1 type = power_in @ sch bat-5_battery_polarity.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch bat-5_battery_polarity.kicad_sch
+pin U1 3 name VBAT unit 1 net +BATT
+pin U1 3 type = power_out @ sch bat-5_battery_polarity.kicad_sch
+pin U1 4 name PROG unit 1 net /PROG
+pin U1 4 type = input @ sch bat-5_battery_polarity.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch bat-5_battery_polarity.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch bat-5_battery_polarity.kicad_sch
+pin U2 3 name PA0 unit 1 net /NTC
+pin U2 3 type = bidirectional @ sch bat-5_battery_polarity.kicad_sch
+pin U2 4 name PA1 unit 1 nc net unconnected-(U2-PA1-Pad4)
+pin U2 4 type = bidirectional @ sch bat-5_battery_polarity.kicad_sch
+pin U2 5 name PA2 unit 1 nc net unconnected-(U2-PA2-Pad5)
+pin U2 5 type = bidirectional @ sch bat-5_battery_polarity.kicad_sch
+pin U2 6 name PA3 unit 1 nc net unconnected-(U2-PA3-Pad6)
+pin U2 6 type = bidirectional @ sch bat-5_battery_polarity.kicad_sch
+pin U2 7 name PA4 unit 1 nc net unconnected-(U2-PA4-Pad7)
+pin U2 7 type = bidirectional @ sch bat-5_battery_polarity.kicad_sch
+sheet / name "" file bat-5_battery_polarity.kicad_sch uuid /
+source file bat-5_battery_polarity.kicad_sch
+source tool kicad
+source version 8.0
+symbol Battery_Management:Charger_Test description "Single-cell Li-Ion battery charger, test symbol"
+symbol Battery_Management:Charger_Test field Description "Single-cell Li-Ion battery charger, test symbol"
+symbol Battery_Management:Charger_Test field Reference U
+symbol Battery_Management:Charger_Test field Value Charger_Test
+symbol Battery_Management:Charger_Test hash 0fd006669c9d2b81
+symbol Battery_Management:Charger_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Battery_Management:Charger_Test pin 2 unit 1 body 1 name VSS type power_in style line
+symbol Battery_Management:Charger_Test pin 3 unit 1 body 1 name VBAT type power_out style line
+symbol Battery_Management:Charger_Test pin 4 unit 1 body 1 name PROG type input style line
+symbol Battery_Management:Charger_Test units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash cca8b46adb5b3331
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x03 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Reference J
+symbol Connector_Generic:Conn_01x03 field Value Conn_01x03
+symbol Connector_Generic:Conn_01x03 hash 413aba5a4e317b82
+symbol Connector_Generic:Conn_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x03 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash fb9230566c8fed91
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+BATT description "Power symbol +BATT"
+symbol power:+BATT field Description "Power symbol +BATT"
+symbol power:+BATT field Reference "#PWR"
+symbol power:+BATT field Value +BATT
+symbol power:+BATT hash a49b67e6cf78626f
+symbol power:+BATT pin 1 unit 1 body 1 name +BATT type power_in style line
+symbol power:+BATT units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

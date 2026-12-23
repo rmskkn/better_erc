@@ -5,9 +5,17 @@ label / local HV_2 at 48.26,64.77 net /HV_2
 label / local HV_2 at 76.2,52.07 net /HV_2
 label / local HV_3 at 76.2,64.77 net /HV_3
 label / local HV_3 at 104.14,52.07 net /HV_3
+label / local HV_5 at 142.24,96.52 net /HV_5
+label / local HV_5 at 187.96,83.82 net /HV_5
+label / local HV_6 at 187.96,96.52 net /HV_6
+label / local HV_6 at 233.68,83.82 net /HV_6
+label / local HV_7 at 233.68,96.52 net /HV_7
+label / local HV_7 at 279.4,83.82 net /HV_7
 label / local HV_BUS at 20.32,52.07 net /HV_BUS
 label / local HV_BUS at 33.02,25.4 net /HV_BUS
 label / local HV_BUS at 160.02,52.07 net /HV_BUS
+label / local HV_NEG at 33.02,86.36 net /HV_NEG
+label / local HV_NEG at 142.24,83.82 net /HV_NEG
 label / local VSENSE1 at 104.14,64.77 net /VSENSE1
 label / local VSENSE1 at 132.08,52.07 net /VSENSE1
 label / local VSENSE1 at 215.9,30.48 net /VSENSE1
@@ -17,17 +25,26 @@ label / local VSENSE2 at 215.9,33.02 net /VSENSE2
 label / local VSENSE3 at 215.9,35.56 net /VSENSE3
 label / local VSENSE3 at 215.9,64.77 net /VSENSE3
 label / local VSENSE3 at 243.84,52.07 net /VSENSE3
+label / local VSENSE4 at 78.74,91.44 net /VSENSE4
+label / local VSENSE4 at 279.4,96.52 net /VSENSE4
+label / local VSENSE4 at 325.12,83.82 net /VSENSE4
+label / power +3V3 at 78.74,86.36 net +3V3
 label / power +3V3 at 93.98,25.4 net +3V3
 label / power +3V3 at 215.9,25.4 net +3V3
 label / power +24V at 154.94,25.4 net +24V
 label / power +24V at 215.9,52.07 net +24V
 label / power GND at 33.02,27.94 net GND
+label / power GND at 33.02,88.9 net GND
+label / power GND at 78.74,88.9 net GND
 label / power GND at 93.98,27.94 net GND
 label / power GND at 132.08,64.77 net GND
 label / power GND at 154.94,27.94 net GND
 label / power GND at 187.96,64.77 net GND
 label / power GND at 215.9,27.94 net GND
 label / power GND at 243.84,64.77 net GND
+label / power GND at 325.12,96.52 net GND
+nc / at 83.82,93.98 pin U2 4
+nc / at 83.82,96.52 pin U2 5
 net +3V3 class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
 net +3V3 kind power
 net +24V class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
@@ -38,16 +55,30 @@ net /HV_2 class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effe
 net /HV_2 kind named
 net /HV_3 class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
 net /HV_3 kind named
+net /HV_5 class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
+net /HV_5 kind named
+net /HV_6 class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
+net /HV_6 kind named
+net /HV_7 class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
+net /HV_7 kind named
 net /HV_BUS class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
 net /HV_BUS kind named
+net /HV_NEG class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
+net /HV_NEG kind named
 net /VSENSE1 class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
 net /VSENSE1 kind named
 net /VSENSE2 class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
 net /VSENSE2 kind named
 net /VSENSE3 class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
 net /VSENSE3 kind named
+net /VSENSE4 class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
+net /VSENSE4 kind named
 net GND class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
 net GND kind power
+net unconnected-(U2-ADC_IN2-Pad4) class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
+net unconnected-(U2-ADC_IN2-Pad4) kind unconnected
+net unconnected-(U2-ADC_IN3-Pad5) class = Default @ sch pas-23_high_voltage_divider.kicad_sch note "effective net class"
+net unconnected-(U2-ADC_IN3-Pad5) kind unconnected
 part J1 field Value = Conn_01x02 @ sch pas-23_high_voltage_divider.kicad_sch
 part J1 flag dnp = no @ sch pas-23_high_voltage_divider.kicad_sch
 part J1 flag exclude_from_sim = no @ sch pas-23_high_voltage_divider.kicad_sch
@@ -72,6 +103,14 @@ part J3 flag on_board = yes @ sch pas-23_high_voltage_divider.kicad_sch
 part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
 part J3 unit 1 sheet / uuid 5a230000-0000-4000-8000-000000000018 line 115 at 172.72,25.4 rot 0
 part J3 value = text Conn_01x02 @ sch pas-23_high_voltage_divider.kicad_sch note "from the Value field"
+part J4 field Value = Conn_01x02 @ sch pas-23_high_voltage_divider.kicad_sch
+part J4 flag dnp = no @ sch pas-23_high_voltage_divider.kicad_sch
+part J4 flag exclude_from_sim = no @ sch pas-23_high_voltage_divider.kicad_sch
+part J4 flag in_bom = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part J4 flag on_board = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 5a230000-0000-4000-8000-000000000112 line 322 at 50.8,86.36 rot 0
+part J4 value = text Conn_01x02 @ sch pas-23_high_voltage_divider.kicad_sch note "from the Value field"
 part R1 field Footprint = Resistor_SMD:R_1206_3216Metric @ sch pas-23_high_voltage_divider.kicad_sch
 part R1 field Technology = "Thick film" @ sch pas-23_high_voltage_divider.kicad_sch
 part R1 field Tolerance = 1% @ sch pas-23_high_voltage_divider.kicad_sch
@@ -171,6 +210,61 @@ part R9 flag on_board = yes @ sch pas-23_high_voltage_divider.kicad_sch
 part R9 lib Device:R sheet / symbol Device:R
 part R9 unit 1 sheet / uuid 5a230000-0000-4000-8000-000000000104 line 302 at 243.84,58.42 rot 0
 part R9 value = text 100k @ sch pas-23_high_voltage_divider.kicad_sch note "from the Value field"
+part R10 field Footprint = Resistor_SMD:R_1206_3216Metric @ sch pas-23_high_voltage_divider.kicad_sch
+part R10 field Technology = "Thick film" @ sch pas-23_high_voltage_divider.kicad_sch
+part R10 field Tolerance = 1% @ sch pas-23_high_voltage_divider.kicad_sch
+part R10 field Value = 1M @ sch pas-23_high_voltage_divider.kicad_sch
+part R10 flag dnp = no @ sch pas-23_high_voltage_divider.kicad_sch
+part R10 flag exclude_from_sim = no @ sch pas-23_high_voltage_divider.kicad_sch
+part R10 flag in_bom = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part R10 flag on_board = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 5a230000-0000-4000-8000-000000000136 line 371 at 142.24,90.17 rot 0
+part R10 value = text 1M @ sch pas-23_high_voltage_divider.kicad_sch note "from the Value field"
+part R11 field Footprint = Resistor_SMD:R_1206_3216Metric @ sch pas-23_high_voltage_divider.kicad_sch
+part R11 field Technology = "Thick film" @ sch pas-23_high_voltage_divider.kicad_sch
+part R11 field Tolerance = 1% @ sch pas-23_high_voltage_divider.kicad_sch
+part R11 field Value = 1M @ sch pas-23_high_voltage_divider.kicad_sch
+part R11 flag dnp = no @ sch pas-23_high_voltage_divider.kicad_sch
+part R11 flag exclude_from_sim = no @ sch pas-23_high_voltage_divider.kicad_sch
+part R11 flag in_bom = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part R11 flag on_board = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 5a230000-0000-4000-8000-000000000143 line 385 at 187.96,90.17 rot 0
+part R11 value = text 1M @ sch pas-23_high_voltage_divider.kicad_sch note "from the Value field"
+part R12 field Footprint = Resistor_SMD:R_1206_3216Metric @ sch pas-23_high_voltage_divider.kicad_sch
+part R12 field Technology = "Thick film" @ sch pas-23_high_voltage_divider.kicad_sch
+part R12 field Tolerance = 1% @ sch pas-23_high_voltage_divider.kicad_sch
+part R12 field Value = 1M @ sch pas-23_high_voltage_divider.kicad_sch
+part R12 flag dnp = no @ sch pas-23_high_voltage_divider.kicad_sch
+part R12 flag exclude_from_sim = no @ sch pas-23_high_voltage_divider.kicad_sch
+part R12 flag in_bom = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part R12 flag on_board = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 5a230000-0000-4000-8000-000000000150 line 399 at 233.68,90.17 rot 0
+part R12 value = text 1M @ sch pas-23_high_voltage_divider.kicad_sch note "from the Value field"
+part R13 field Footprint = Resistor_SMD:R_1206_3216Metric @ sch pas-23_high_voltage_divider.kicad_sch
+part R13 field Technology = "Thick film" @ sch pas-23_high_voltage_divider.kicad_sch
+part R13 field Tolerance = 1% @ sch pas-23_high_voltage_divider.kicad_sch
+part R13 field Value = 1M @ sch pas-23_high_voltage_divider.kicad_sch
+part R13 flag dnp = no @ sch pas-23_high_voltage_divider.kicad_sch
+part R13 flag exclude_from_sim = no @ sch pas-23_high_voltage_divider.kicad_sch
+part R13 flag in_bom = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part R13 flag on_board = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 5a230000-0000-4000-8000-000000000157 line 413 at 279.4,90.17 rot 0
+part R13 value = text 1M @ sch pas-23_high_voltage_divider.kicad_sch note "from the Value field"
+part R14 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-23_high_voltage_divider.kicad_sch
+part R14 field Technology = "Thick film" @ sch pas-23_high_voltage_divider.kicad_sch
+part R14 field Tolerance = 1% @ sch pas-23_high_voltage_divider.kicad_sch
+part R14 field Value = 10k @ sch pas-23_high_voltage_divider.kicad_sch
+part R14 flag dnp = no @ sch pas-23_high_voltage_divider.kicad_sch
+part R14 flag exclude_from_sim = no @ sch pas-23_high_voltage_divider.kicad_sch
+part R14 flag in_bom = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part R14 flag on_board = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 5a230000-0000-4000-8000-000000000164 line 427 at 325.12,90.17 rot 0
+part R14 value = text 10k @ sch pas-23_high_voltage_divider.kicad_sch note "from the Value field"
 part U1 field Value = MCU_Test @ sch pas-23_high_voltage_divider.kicad_sch
 part U1 flag dnp = no @ sch pas-23_high_voltage_divider.kicad_sch
 part U1 flag exclude_from_sim = no @ sch pas-23_high_voltage_divider.kicad_sch
@@ -179,6 +273,14 @@ part U1 flag on_board = yes @ sch pas-23_high_voltage_divider.kicad_sch
 part U1 lib MCU_Fixture:MCU_Test3 sheet / symbol MCU_Fixture:MCU_Test3
 part U1 unit 1 sheet / uuid 5a230000-0000-4000-8000-000000000027 line 139 at 233.68,25.4 rot 0
 part U1 value = text MCU_Test @ sch pas-23_high_voltage_divider.kicad_sch note "from the Value field"
+part U2 field Value = MCU_Test @ sch pas-23_high_voltage_divider.kicad_sch
+part U2 flag dnp = no @ sch pas-23_high_voltage_divider.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-23_high_voltage_divider.kicad_sch
+part U2 flag in_bom = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part U2 flag on_board = yes @ sch pas-23_high_voltage_divider.kicad_sch
+part U2 lib MCU_Fixture:MCU_Test3 sheet / symbol MCU_Fixture:MCU_Test3
+part U2 unit 1 sheet / uuid 5a230000-0000-4000-8000-000000000120 line 340 at 96.52,86.36 rot 0
+part U2 value = text MCU_Test @ sch pas-23_high_voltage_divider.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net /HV_BUS
 pin J1 1 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -191,6 +293,10 @@ pin J3 1 name Pin_1 unit 1 net +24V
 pin J3 1 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
 pin J3 2 name Pin_2 unit 1 net GND
 pin J3 2 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin J4 1 name Pin_1 unit 1 net /HV_NEG
+pin J4 1 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
 pin R1 1 name "" unit 1 net /HV_BUS
 pin R1 1 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
 pin R1 2 name "" unit 1 net /HV_1
@@ -227,6 +333,26 @@ pin R9 1 name "" unit 1 net /VSENSE3
 pin R9 1 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
 pin R9 2 name "" unit 1 net GND
 pin R9 2 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin R10 1 name "" unit 1 net /HV_NEG
+pin R10 1 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin R10 2 name "" unit 1 net /HV_5
+pin R10 2 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin R11 1 name "" unit 1 net /HV_5
+pin R11 1 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin R11 2 name "" unit 1 net /HV_6
+pin R11 2 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin R12 1 name "" unit 1 net /HV_6
+pin R12 1 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin R12 2 name "" unit 1 net /HV_7
+pin R12 2 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin R13 1 name "" unit 1 net /HV_7
+pin R13 1 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin R13 2 name "" unit 1 net /VSENSE4
+pin R13 2 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin R14 1 name "" unit 1 net /VSENSE4
+pin R14 1 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
+pin R14 2 name "" unit 1 net GND
+pin R14 2 type = passive @ sch pas-23_high_voltage_divider.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
 pin U1 1 type = power_in @ sch pas-23_high_voltage_divider.kicad_sch
 pin U1 2 name VSS unit 1 net GND
@@ -237,6 +363,16 @@ pin U1 4 name ADC_IN2 unit 1 net /VSENSE2
 pin U1 4 type = input @ sch pas-23_high_voltage_divider.kicad_sch
 pin U1 5 name ADC_IN3 unit 1 net /VSENSE3
 pin U1 5 type = input @ sch pas-23_high_voltage_divider.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch pas-23_high_voltage_divider.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch pas-23_high_voltage_divider.kicad_sch
+pin U2 3 name ADC_IN1 unit 1 net /VSENSE4
+pin U2 3 type = input @ sch pas-23_high_voltage_divider.kicad_sch
+pin U2 4 name ADC_IN2 unit 1 nc net unconnected-(U2-ADC_IN2-Pad4)
+pin U2 4 type = input @ sch pas-23_high_voltage_divider.kicad_sch
+pin U2 5 name ADC_IN3 unit 1 nc net unconnected-(U2-ADC_IN3-Pad5)
+pin U2 5 type = input @ sch pas-23_high_voltage_divider.kicad_sch
 sheet / name "" file pas-23_high_voltage_divider.kicad_sch uuid /
 source file pas-23_high_voltage_divider.kicad_sch
 source tool kicad

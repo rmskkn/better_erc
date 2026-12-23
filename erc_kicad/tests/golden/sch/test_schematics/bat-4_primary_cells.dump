@@ -15,6 +15,8 @@ label / local VB7 at 50.8,146.05 net /VB7
 label / local VB7 at 292.1,113.03 net /VB7
 label / local VB8 at 147.32,146.05 net /VB8
 label / local VB8 at 195.58,153.67 net /VB8
+label / local VB9 at 60.96,173.99 net /VB9
+label / local VB9 at 121.92,173.99 net /VB9
 label / local VRTC3 at 99.06,80.01 net /VRTC3
 label / local VRTC3 at 147.32,80.01 net /VRTC3
 label / local VRTC3 at 195.58,80.01 net /VRTC3
@@ -24,6 +26,7 @@ label / power +3V0 at 139.7,53.34 net +3V0
 label / power +3V0 at 292.1,46.99 net +3V0
 label / power +3V3 at 91.44,53.34 net +3V3
 label / power +3V3 at 99.06,120.65 net +3V3
+label / power +3V3 at 121.92,181.61 net +3V3
 label / power +3V3 at 147.32,87.63 net +3V3
 label / power +3V3 at 195.58,146.05 net +3V3
 label / power +3V3 at 243.84,54.61 net +3V3
@@ -35,6 +38,7 @@ label / power +5V at 139.7,48.26 net +5V
 label / power GND at 50.8,54.61 net GND
 label / power GND at 50.8,87.63 net GND
 label / power GND at 50.8,120.65 net GND
+label / power GND at 60.96,181.61 net GND
 label / power GND at 91.44,50.8 net GND
 label / power GND at 99.06,153.67 net GND
 label / power GND at 139.7,50.8 net GND
@@ -67,6 +71,8 @@ net /VB7 class = Default @ sch bat-4_primary_cells.kicad_sch note "effective net
 net /VB7 kind named
 net /VB8 class = Default @ sch bat-4_primary_cells.kicad_sch note "effective net class"
 net /VB8 kind named
+net /VB9 class = Default @ sch bat-4_primary_cells.kicad_sch note "effective net class"
+net /VB9 kind named
 net /VRTC3 class = Default @ sch bat-4_primary_cells.kicad_sch note "effective net class"
 net /VRTC3 kind named
 net /VRTC6 class = Default @ sch bat-4_primary_cells.kicad_sch note "effective net class"
@@ -137,6 +143,15 @@ part BT8 flag on_board = yes @ sch bat-4_primary_cells.kicad_sch
 part BT8 lib Device:Battery_Cell sheet / symbol Device:Battery_Cell
 part BT8 unit 1 sheet / uuid ba040000-0000-4000-8000-000000000130 line 446 at 147.32,149.86 rot 0
 part BT8 value = text CR2032 @ sch bat-4_primary_cells.kicad_sch note "from the Value field"
+part BT9 field Description = "Clip-on battery holder" @ sch bat-4_primary_cells.kicad_sch
+part BT9 field Value = CR2032 @ sch bat-4_primary_cells.kicad_sch
+part BT9 flag dnp = no @ sch bat-4_primary_cells.kicad_sch
+part BT9 flag exclude_from_sim = no @ sch bat-4_primary_cells.kicad_sch
+part BT9 flag in_bom = yes @ sch bat-4_primary_cells.kicad_sch
+part BT9 flag on_board = yes @ sch bat-4_primary_cells.kicad_sch
+part BT9 lib Device:Battery_Cell sheet / symbol Device:Battery_Cell
+part BT9 unit 1 sheet / uuid ba040000-0000-4000-8000-000000000142 line 478 at 60.96,177.8 rot 0
+part BT9 value = text CR2032 @ sch bat-4_primary_cells.kicad_sch note "from the Value field"
 part D1 field Value = D_Schottky @ sch bat-4_primary_cells.kicad_sch
 part D1 flag dnp = no @ sch bat-4_primary_cells.kicad_sch
 part D1 flag exclude_from_sim = no @ sch bat-4_primary_cells.kicad_sch
@@ -185,6 +200,14 @@ part D6 flag on_board = yes @ sch bat-4_primary_cells.kicad_sch
 part D6 lib Device:D_Schottky sheet / symbol Device:D_Schottky
 part D6 unit 1 sheet / uuid ba040000-0000-4000-8000-000000000107 line 388 at 243.84,116.84 rot 0
 part D6 value = text D_Schottky @ sch bat-4_primary_cells.kicad_sch note "from the Value field"
+part D7 field Value = D_Schottky @ sch bat-4_primary_cells.kicad_sch
+part D7 flag dnp = no @ sch bat-4_primary_cells.kicad_sch
+part D7 flag exclude_from_sim = no @ sch bat-4_primary_cells.kicad_sch
+part D7 flag in_bom = yes @ sch bat-4_primary_cells.kicad_sch
+part D7 flag on_board = yes @ sch bat-4_primary_cells.kicad_sch
+part D7 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D7 unit 1 sheet / uuid ba040000-0000-4000-8000-000000000148 line 495 at 121.92,177.8 rot 0
+part D7 value = text D_Schottky @ sch bat-4_primary_cells.kicad_sch note "from the Value field"
 part J1 field Value = PWR @ sch bat-4_primary_cells.kicad_sch
 part J1 flag dnp = no @ sch bat-4_primary_cells.kicad_sch
 part J1 flag exclude_from_sim = no @ sch bat-4_primary_cells.kicad_sch
@@ -281,6 +304,10 @@ pin BT8 1 name + unit 1 net /VB8
 pin BT8 1 type = passive @ sch bat-4_primary_cells.kicad_sch
 pin BT8 2 name - unit 1 net GND
 pin BT8 2 type = passive @ sch bat-4_primary_cells.kicad_sch
+pin BT9 1 name + unit 1 net /VB9
+pin BT9 1 type = passive @ sch bat-4_primary_cells.kicad_sch
+pin BT9 2 name - unit 1 net GND
+pin BT9 2 type = passive @ sch bat-4_primary_cells.kicad_sch
 pin D1 1 name K unit 1 net /VB1
 pin D1 1 type = passive @ sch bat-4_primary_cells.kicad_sch
 pin D1 2 name A unit 1 net +3V3
@@ -305,6 +332,10 @@ pin D6 1 name K unit 1 net /VRTC6
 pin D6 1 type = passive @ sch bat-4_primary_cells.kicad_sch
 pin D6 2 name A unit 1 net +3V3
 pin D6 2 type = passive @ sch bat-4_primary_cells.kicad_sch
+pin D7 1 name K unit 1 net /VB9
+pin D7 1 type = passive @ sch bat-4_primary_cells.kicad_sch
+pin D7 2 name A unit 1 net +3V3
+pin D7 2 type = passive @ sch bat-4_primary_cells.kicad_sch
 pin J1 1 name Pin_1 unit 1 net +5V
 pin J1 1 type = passive @ sch bat-4_primary_cells.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND

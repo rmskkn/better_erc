@@ -1,12 +1,15 @@
 board pas-35_undamped_beads
 label / local DAMP at 187.96,130.81 net /DAMP
 label / local DAMP at 233.68,123.19 net /DAMP
+label / local DAMP_G at 142.24,198.12 net /DAMP_G
+label / local DAMP_G at 187.96,185.42 net /DAMP_G
 label / local FBK at 88.9,55.88 net /FBK
 label / local FBK at 187.96,54.61 net /FBK
 label / local FBK at 233.68,46.99 net /FBK
 label / local SW1 at 88.9,53.34 net /SW1
 label / local SW1 at 142.24,46.99 net /SW1
 label / power +3V3 at 50.8,161.29 net +3V3
+label / power +3V3 at 50.8,185.42 net +3V3
 label / power +3V3 at 96.52,85.09 net +3V3
 label / power +3V3 at 96.52,123.19 net +3V3
 label / power +3V3 at 142.24,54.61 net +3V3
@@ -38,6 +41,10 @@ label / power +3V3_E at 370.84,123.19 net +3V3_E
 label / power +3V3_F at 142.24,168.91 net +3V3_F
 label / power +3V3_F at 187.96,161.29 net +3V3_F
 label / power +3V3_F at 233.68,161.29 net +3V3_F
+label / power +3V3_G at 50.8,198.12 net +3V3_G
+label / power +3V3_G at 96.52,185.42 net +3V3_G
+label / power +3V3_G at 142.24,185.42 net +3V3_G
+label / power +3V3_G at 233.68,185.42 net +3V3_G
 label / power +5V at 50.8,46.99 net +5V
 label / power +5V at 88.9,48.26 net +5V
 label / power GND at 50.8,54.61 net GND
@@ -45,14 +52,17 @@ label / power GND at 50.8,92.71 net GND
 label / power GND at 50.8,130.81 net GND
 label / power GND at 88.9,50.8 net GND
 label / power GND at 96.52,168.91 net GND
+label / power GND at 96.52,198.12 net GND
 label / power GND at 142.24,92.71 net GND
 label / power GND at 142.24,130.81 net GND
 label / power GND at 187.96,92.71 net GND
 label / power GND at 187.96,168.91 net GND
+label / power GND at 187.96,198.12 net GND
 label / power GND at 233.68,54.61 net GND
 label / power GND at 233.68,92.71 net GND
 label / power GND at 233.68,130.81 net GND
 label / power GND at 233.68,168.91 net GND
+label / power GND at 233.68,198.12 net GND
 label / power GND at 279.4,54.61 net GND
 label / power GND at 279.4,130.81 net GND
 label / power GND at 325.12,92.71 net GND
@@ -73,10 +83,14 @@ net +3V3_E class = Default @ sch pas-35_undamped_beads.kicad_sch note "effective
 net +3V3_E kind power
 net +3V3_F class = Default @ sch pas-35_undamped_beads.kicad_sch note "effective net class"
 net +3V3_F kind power
+net +3V3_G class = Default @ sch pas-35_undamped_beads.kicad_sch note "effective net class"
+net +3V3_G kind power
 net +5V class = Default @ sch pas-35_undamped_beads.kicad_sch note "effective net class"
 net +5V kind power
 net /DAMP class = Default @ sch pas-35_undamped_beads.kicad_sch note "effective net class"
 net /DAMP kind named
+net /DAMP_G class = Default @ sch pas-35_undamped_beads.kicad_sch note "effective net class"
+net /DAMP_G kind named
 net /FBK class = Default @ sch pas-35_undamped_beads.kicad_sch note "effective net class"
 net /FBK kind named
 net /SW1 class = Default @ sch pas-35_undamped_beads.kicad_sch note "effective net class"
@@ -89,7 +103,7 @@ part C1 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part C1 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part C1 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000037 line 271 at 279.4,50.8 rot 0
+part C1 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000037 line 281 at 279.4,50.8 rot 0
 part C1 value = qty 0.000022 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part C11 field Mpn1 = GRM155R71H104KE14D @ sch pas-35_undamped_beads.kicad_sch
 part C11 field Value = 100nF @ sch pas-35_undamped_beads.kicad_sch
@@ -98,7 +112,7 @@ part C11 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part C11 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part C11 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part C11 lib Device:C sheet / symbol Device:C
-part C11 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000051 line 315 at 370.84,50.8 rot 0
+part C11 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000051 line 325 at 370.84,50.8 rot 0
 part C11 value = qty 0.0000001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part C21 field Mpn1 = GRM155R71H104KE14D @ sch pas-35_undamped_beads.kicad_sch
 part C21 field Value = 100nF @ sch pas-35_undamped_beads.kicad_sch
@@ -107,7 +121,7 @@ part C21 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part C21 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part C21 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part C21 lib Device:C sheet / symbol Device:C
-part C21 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000072 line 382 at 142.24,88.9 rot 0
+part C21 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000072 line 392 at 142.24,88.9 rot 0
 part C21 value = qty 0.0000001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part C22 field Mpn1 = GRM21BR61E106KA73L @ sch pas-35_undamped_beads.kicad_sch
 part C22 field Value = 10uF @ sch pas-35_undamped_beads.kicad_sch
@@ -116,7 +130,7 @@ part C22 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part C22 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part C22 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part C22 lib Device:C sheet / symbol Device:C
-part C22 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000079 line 405 at 187.96,88.9 rot 0
+part C22 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000079 line 415 at 187.96,88.9 rot 0
 part C22 value = qty 0.00001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part C31 field Mpn1 = GRM155R71H104KE14D @ sch pas-35_undamped_beads.kicad_sch
 part C31 field Value = 100nF @ sch pas-35_undamped_beads.kicad_sch
@@ -125,7 +139,7 @@ part C31 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part C31 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part C31 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part C31 lib Device:C sheet / symbol Device:C
-part C31 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000100 line 472 at 325.12,88.9 rot 0
+part C31 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000100 line 482 at 325.12,88.9 rot 0
 part C31 value = qty 0.0000001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part C32 field Mpn1 = T491B106K016AT @ sch pas-35_undamped_beads.kicad_sch
 part C32 field Value = 10uF @ sch pas-35_undamped_beads.kicad_sch
@@ -134,7 +148,7 @@ part C32 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part C32 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part C32 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part C32 lib Device:C_Polarized sheet / symbol Device:C_Polarized
-part C32 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000107 line 495 at 370.84,88.9 rot 0
+part C32 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000107 line 505 at 370.84,88.9 rot 0
 part C32 value = qty 0.00001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part C41 field Mpn1 = GRM155R71H104KE14D @ sch pas-35_undamped_beads.kicad_sch
 part C41 field Value = 100nF @ sch pas-35_undamped_beads.kicad_sch
@@ -143,7 +157,7 @@ part C41 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part C41 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part C41 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part C41 lib Device:C sheet / symbol Device:C
-part C41 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000128 line 562 at 142.24,127 rot 0
+part C41 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000128 line 572 at 142.24,127 rot 0
 part C41 value = qty 0.0000001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part C42 field Mpn1 = GRM21BR61E106KA73L @ sch pas-35_undamped_beads.kicad_sch
 part C42 field Value = 10uF @ sch pas-35_undamped_beads.kicad_sch
@@ -152,7 +166,7 @@ part C42 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part C42 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part C42 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part C42 lib Device:C sheet / symbol Device:C
-part C42 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000141 line 601 at 233.68,127 rot 0
+part C42 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000141 line 611 at 233.68,127 rot 0
 part C42 value = qty 0.00001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part C51 field Mpn1 = GRM155R71H104KE14D @ sch pas-35_undamped_beads.kicad_sch
 part C51 field Value = 100nF @ sch pas-35_undamped_beads.kicad_sch
@@ -161,7 +175,7 @@ part C51 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part C51 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part C51 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part C51 lib Device:C sheet / symbol Device:C
-part C51 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000161 line 662 at 370.84,127 rot 0
+part C51 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000161 line 672 at 370.84,127 rot 0
 part C51 value = qty 0.0000001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part C61 field Value = 100nF @ sch pas-35_undamped_beads.kicad_sch
 part C61 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -169,15 +183,32 @@ part C61 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part C61 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part C61 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part C61 lib Device:C sheet / symbol Device:C
-part C61 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000189 line 751 at 187.96,165.1 rot 0
+part C61 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000189 line 761 at 187.96,165.1 rot 0
 part C61 value = qty 0.0000001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
+part C71 field Mpn1 = GRM155R71H104KE14D @ sch pas-35_undamped_beads.kicad_sch
+part C71 field Value = 100nF @ sch pas-35_undamped_beads.kicad_sch
+part C71 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
+part C71 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
+part C71 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
+part C71 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
+part C71 lib Device:C sheet / symbol Device:C
+part C71 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000212 line 829 at 96.52,191.77 rot 0
+part C71 value = qty 0.0000001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
+part C72 field Value = 1nF @ sch pas-35_undamped_beads.kicad_sch
+part C72 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
+part C72 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
+part C72 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
+part C72 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
+part C72 lib Device:C sheet / symbol Device:C
+part C72 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000229 line 872 at 187.96,191.77 rot 0
+part C72 value = qty 0.000000001 F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part FB1 field Value = 60R @ sch pas-35_undamped_beads.kicad_sch
 part FB1 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
 part FB1 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part FB1 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB1 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB1 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB1 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000044 line 293 at 325.12,50.8 rot 0
+part FB1 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000044 line 303 at 325.12,50.8 rot 0
 part FB1 value = qty 60 ohm @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part FB2 field Value = 60R @ sch pas-35_undamped_beads.kicad_sch
 part FB2 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -185,7 +216,7 @@ part FB2 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part FB2 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB2 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB2 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB2 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000065 line 360 at 96.52,88.9 rot 0
+part FB2 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000065 line 370 at 96.52,88.9 rot 0
 part FB2 value = qty 60 ohm @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part FB3 field Value = 60R @ sch pas-35_undamped_beads.kicad_sch
 part FB3 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -193,7 +224,7 @@ part FB3 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part FB3 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB3 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB3 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB3 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000093 line 450 at 279.4,88.9 rot 0
+part FB3 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000093 line 460 at 279.4,88.9 rot 0
 part FB3 value = qty 60 ohm @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part FB4 field Value = 60R @ sch pas-35_undamped_beads.kicad_sch
 part FB4 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -201,7 +232,7 @@ part FB4 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part FB4 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB4 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB4 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB4 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000121 line 540 at 96.52,127 rot 0
+part FB4 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000121 line 550 at 96.52,127 rot 0
 part FB4 value = qty 60 ohm @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part FB5 field Value = 60R @ sch pas-35_undamped_beads.kicad_sch
 part FB5 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -209,7 +240,7 @@ part FB5 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part FB5 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB5 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB5 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB5 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000154 line 640 at 325.12,127 rot 0
+part FB5 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000154 line 650 at 325.12,127 rot 0
 part FB5 value = qty 60 ohm @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part FB6 field Value = 60R @ sch pas-35_undamped_beads.kicad_sch
 part FB6 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -217,15 +248,23 @@ part FB6 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part FB6 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB6 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part FB6 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB6 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000182 line 729 at 142.24,165.1 rot 0
+part FB6 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000182 line 739 at 142.24,165.1 rot 0
 part FB6 value = qty 60 ohm @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
+part FB7 field Value = 60R @ sch pas-35_undamped_beads.kicad_sch
+part FB7 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
+part FB7 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
+part FB7 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
+part FB7 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
+part FB7 lib Device:FerriteBead sheet / symbol Device:FerriteBead
+part FB7 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000203 line 805 at 50.8,191.77 rot 0
+part FB7 value = qty 60 ohm @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part J1 field Value = PWR @ sch pas-35_undamped_beads.kicad_sch
 part J1 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
 part J1 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part J1 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part J1 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000001 line 175 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000001 line 185 at 50.8,50.8 rot 0
 part J1 value = text PWR @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part J2 field Value = OUT_A @ sch pas-35_undamped_beads.kicad_sch
 part J2 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -233,7 +272,7 @@ part J2 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part J2 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part J2 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000058 line 338 at 50.8,88.9 rot 0
+part J2 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000058 line 348 at 50.8,88.9 rot 0
 part J2 value = text OUT_A @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part J3 field Value = OUT_B @ sch pas-35_undamped_beads.kicad_sch
 part J3 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -241,7 +280,7 @@ part J3 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part J3 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part J3 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J3 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000086 line 428 at 233.68,88.9 rot 0
+part J3 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000086 line 438 at 233.68,88.9 rot 0
 part J3 value = text OUT_B @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part J4 field Value = OUT_C @ sch pas-35_undamped_beads.kicad_sch
 part J4 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -249,7 +288,7 @@ part J4 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part J4 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part J4 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J4 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000114 line 518 at 50.8,127 rot 0
+part J4 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000114 line 528 at 50.8,127 rot 0
 part J4 value = text OUT_C @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part J5 field Value = OUT_D @ sch pas-35_undamped_beads.kicad_sch
 part J5 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -257,7 +296,7 @@ part J5 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part J5 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part J5 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J5 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000147 line 618 at 279.4,127 rot 0
+part J5 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000147 line 628 at 279.4,127 rot 0
 part J5 value = text OUT_D @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part J6 field Value = OUT_E @ sch pas-35_undamped_beads.kicad_sch
 part J6 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -265,7 +304,7 @@ part J6 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part J6 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part J6 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J6 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000175 line 707 at 96.52,165.1 rot 0
+part J6 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000175 line 717 at 96.52,165.1 rot 0
 part J6 value = text OUT_E @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part J7 field Value = OUT_F @ sch pas-35_undamped_beads.kicad_sch
 part J7 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -273,15 +312,23 @@ part J7 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part J7 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part J7 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J7 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000196 line 773 at 233.68,165.1 rot 0
+part J7 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000196 line 783 at 233.68,165.1 rot 0
 part J7 value = text OUT_F @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
+part J8 field Value = OUT_G @ sch pas-35_undamped_beads.kicad_sch
+part J8 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
+part J8 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
+part J8 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
+part J8 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
+part J8 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J8 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000237 line 890 at 233.68,191.77 rot 0
+part J8 value = text OUT_G @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part L1 field Value = 2.2uH @ sch pas-35_undamped_beads.kicad_sch
 part L1 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
 part L1 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part L1 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part L1 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part L1 lib Device:L sheet / symbol Device:L
-part L1 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000019 line 223 at 142.24,50.8 rot 0
+part L1 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000019 line 233 at 142.24,50.8 rot 0
 part L1 value = qty 0.0000022 H @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part R4 field Value = 1R @ sch pas-35_undamped_beads.kicad_sch
 part R4 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -289,7 +336,7 @@ part R4 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part R4 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part R4 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000135 line 585 at 187.96,127 rot 0
+part R4 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000135 line 595 at 187.96,127 rot 0
 part R4 value = qty 1 ohm @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part R5 field Value = 10R @ sch pas-35_undamped_beads.kicad_sch
 part R5 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -297,15 +344,23 @@ part R5 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part R5 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part R5 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000168 line 685 at 50.8,165.1 rot 0
+part R5 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000168 line 695 at 50.8,165.1 rot 0
 part R5 value = qty 10 ohm @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
+part R7 field Value = 1R @ sch pas-35_undamped_beads.kicad_sch
+part R7 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
+part R7 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
+part R7 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
+part R7 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000221 line 854 at 142.24,191.77 rot 0
+part R7 value = qty 1 ohm @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part R11 field Value = 45.3k @ sch pas-35_undamped_beads.kicad_sch
 part R11 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
 part R11 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part R11 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part R11 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000025 line 239 at 187.96,50.8 rot 0
+part R11 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000025 line 249 at 187.96,50.8 rot 0
 part R11 value = text 45.3k @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part R12 field Value = 10k @ sch pas-35_undamped_beads.kicad_sch
 part R12 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -313,7 +368,7 @@ part R12 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part R12 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part R12 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000031 line 255 at 233.68,50.8 rot 0
+part R12 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000031 line 265 at 233.68,50.8 rot 0
 part R12 value = text 10k @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 part U1 field Value = RT5760A @ sch pas-35_undamped_beads.kicad_sch
 part U1 flag dnp = no @ sch pas-35_undamped_beads.kicad_sch
@@ -321,7 +376,7 @@ part U1 flag exclude_from_sim = no @ sch pas-35_undamped_beads.kicad_sch
 part U1 flag in_bom = yes @ sch pas-35_undamped_beads.kicad_sch
 part U1 flag on_board = yes @ sch pas-35_undamped_beads.kicad_sch
 part U1 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U1 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000008 line 197 at 96.52,50.8 rot 0
+part U1 unit 1 sheet / uuid 5a350000-0000-4000-8000-000000000008 line 207 at 96.52,50.8 rot 0
 part U1 value = text RT5760A @ sch pas-35_undamped_beads.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net +3V3
 pin C1 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
@@ -363,6 +418,14 @@ pin C61 1 name "" unit 1 net +3V3_F
 pin C61 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin C61 2 name "" unit 1 net GND
 pin C61 2 type = passive @ sch pas-35_undamped_beads.kicad_sch
+pin C71 1 name "" unit 1 net +3V3_G
+pin C71 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
+pin C71 2 name "" unit 1 net GND
+pin C71 2 type = passive @ sch pas-35_undamped_beads.kicad_sch
+pin C72 1 name "" unit 1 net /DAMP_G
+pin C72 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
+pin C72 2 name "" unit 1 net GND
+pin C72 2 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin FB1 1 name "" unit 1 net +3V3
 pin FB1 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin FB1 2 name "" unit 1 net +3V3_A
@@ -387,6 +450,10 @@ pin FB6 1 name "" unit 1 net +3V3
 pin FB6 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin FB6 2 name "" unit 1 net +3V3_F
 pin FB6 2 type = passive @ sch pas-35_undamped_beads.kicad_sch
+pin FB7 1 name "" unit 1 net +3V3
+pin FB7 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
+pin FB7 2 name "" unit 1 net +3V3_G
+pin FB7 2 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin J1 1 name Pin_1 unit 1 net +5V
 pin J1 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -415,6 +482,10 @@ pin J7 1 name Pin_1 unit 1 net +3V3_F
 pin J7 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin J7 2 name Pin_2 unit 1 net GND
 pin J7 2 type = passive @ sch pas-35_undamped_beads.kicad_sch
+pin J8 1 name Pin_1 unit 1 net +3V3_G
+pin J8 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
+pin J8 2 name Pin_2 unit 1 net GND
+pin J8 2 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin L1 1 name "" unit 1 net /SW1
 pin L1 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin L1 2 name "" unit 1 net +3V3
@@ -427,6 +498,10 @@ pin R5 1 name "" unit 1 net +3V3
 pin R5 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin R5 2 name "" unit 1 net +3V3_E
 pin R5 2 type = passive @ sch pas-35_undamped_beads.kicad_sch
+pin R7 1 name "" unit 1 net +3V3_G
+pin R7 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
+pin R7 2 name "" unit 1 net /DAMP_G
+pin R7 2 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin R11 1 name "" unit 1 net +3V3
 pin R11 1 type = passive @ sch pas-35_undamped_beads.kicad_sch
 pin R11 2 name "" unit 1 net /FBK
@@ -554,6 +629,13 @@ symbol power:+3V3_F field Value +3V3_F
 symbol power:+3V3_F hash 4eb73022ea0771e8
 symbol power:+3V3_F pin 1 unit 1 body 1 name +3V3_F type power_in style line
 symbol power:+3V3_F units 1 power global
+symbol power:+3V3_G description "Power symbol +3V3_G"
+symbol power:+3V3_G field Description "Power symbol +3V3_G"
+symbol power:+3V3_G field Reference "#PWR"
+symbol power:+3V3_G field Value +3V3_G
+symbol power:+3V3_G hash f56888a3dba10ea9
+symbol power:+3V3_G pin 1 unit 1 body 1 name +3V3_G type power_in style line
+symbol power:+3V3_G units 1 power global
 symbol power:+5V description "Power symbol +5V"
 symbol power:+5V field Description "Power symbol +5V"
 symbol power:+5V field Reference "#PWR"

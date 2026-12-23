@@ -121,6 +121,17 @@ impl Cuts {
     }
 }
 
+/// The cuts a footprint does not bring itself: its pads stand at its own cutout as its maker drew them
+fn from_others(cuts: &[Copper], f: &Footprint) -> Vec<Copper> {
+    let own: Vec<Copper> = f
+        .graphics
+        .iter()
+        .filter(|s| s.layer == "Edge.Cuts")
+        .map(line)
+        .collect();
+    cuts.iter().filter(|c| !own.contains(c)).cloned().collect()
+}
+
 /// The distance from copper to the nearest of the cuts, nm, when it is less than `limit`
 fn short_of(copper: &[Copper], cuts: &[Copper], limit: f64) -> Option<f64> {
     let around = bbox(copper)?.grown(limit.ceil() as i64);
@@ -210,8 +221,9 @@ fn copper(cx: &Ctx, layout: &Layout, cuts: &Cuts) -> Option<Finding> {
         }
     }
     for (part, f) in placed(cx, layout) {
+        let around = from_others(&cuts.all, f);
         for pieces in soldered(layout, f) {
-            if let Some(gap) = short_of(&pieces, &cuts.all, limit).filter(|gap| *gap > 0.0) {
+            if let Some(gap) = short_of(&pieces, &around, limit).filter(|gap| *gap > 0.0) {
                 note(&mut parts, part, gap);
             }
         }
@@ -271,8 +283,9 @@ fn parts(cx: &Ctx, layout: &Layout, cuts: &Cuts) -> Option<Finding> {
     let limit = cx.param(&META, "parts") * NM_PER_MM;
     let mut near: BTreeMap<PartId, f64> = BTreeMap::new();
     for (part, f) in placed(cx, layout) {
+        let around = from_others(&cuts.scores, f);
         for pieces in soldered(layout, f) {
-            if let Some(gap) = short_of(&pieces, &cuts.scores, limit) {
+            if let Some(gap) = short_of(&pieces, &around, limit) {
                 note(&mut near, part, gap);
             }
         }
@@ -353,7 +366,8 @@ mod tests {
 
     // A 60 by 40 mm board with a V-score line labelled V-CUT across it. A track of /SIG and a via of /GND 0.3 mm
     // from the edge, R1 0.3 mm from it, C1 1 mm from the line. Right: a track of /SDA at 0.5 mm, J1 (a connector)
-    // at the edge, C2 1 mm from the edge and far from the line, C3 beside a line without a label.
+    // at the edge, C2 1 mm from the edge and far from the line, C3 beside a line without a label and with a slot of its
+    // own footprint 0.4 mm from its pads.
     #[test]
     fn copper_and_parts() {
         let found = fingerprints(&super::Lay22, SCHEMATIC);

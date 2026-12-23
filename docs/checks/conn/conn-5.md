@@ -20,7 +20,7 @@
 
 **Example.** A 2×15 IDC header puts a ground next to each of four IO lines in the ribbon (pins 3/4, 5/6, 7/8, 9/10), but SCK on pin 16 runs between TX (15) and MOSI (17) with grounds two conductors away on 14 and 18. At 20-30 MHz SPI over a 30 cm ribbon that is where crosstalk shows up first.
 
-**How to check.** A pair needs a ground when the name of one of its nets, or of an IC's pin on it, says PCIe, USB 3, SATA, HDMI, DisplayPort, SGMII or MIPI. Any other pair or single net needs one when the project file states a `speed` of `min_speed` (20 MHz) or more for it.
+**How to check.** A pair needs a ground when the name of one of its nets, or of an IC's pin on it, says PCIe, USB 3, SATA, HDMI, DisplayPort, SGMII or MIPI. Any other pair or single net needs one when the project file states a `speed` of `min_speed` (20 MHz, a chosen value) or more for it.
 
 A ground is beside a line when it is on the next contact along the row, straight across the rows, or next in number, which is the next conductor of a ribbon cable. For a pair one ground beside either line is enough. All pairs and lines without one on a connector are one finding.
 

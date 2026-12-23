@@ -18,7 +18,7 @@ subjects = ["part TH4"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1"]
+subjects = ["part U1", "part U2"]
 
 [[finding]]
 check = "DBG-4"
@@ -33,6 +33,14 @@ check = "DEC-1"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R8", "part R9"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R6", "part R7"]
+
+[[finding]]
 check = "PAS-28"
 subjects = ["part TH1"]
 confidence = "estimate"
@@ -40,6 +48,11 @@ confidence = "estimate"
 [[finding]]
 check = "PAS-28"
 subjects = ["part TH2"]
+confidence = "estimate"
+
+[[finding]]
+check = "PAS-28"
+subjects = ["part TH6"]
 confidence = "estimate"
 
 [[finding]]

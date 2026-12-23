@@ -239,7 +239,7 @@ mod tests {
     use crate::testing::{fingerprints, fingerprints_with, report_with, with_project};
 
     // A 40 by 25 mm board: R1 2 mm from the left edge, R2 from the right, U1 from the top. The bottom edge is
-    // free, with the through-hole J1 near it, which no machine places.
+    // free, with the through-hole J1 near it, which no machine places. The outline is drawn in a footprint.
     const SCHEMATIC: &str = "lay-9_no_free_edges";
 
     #[test]

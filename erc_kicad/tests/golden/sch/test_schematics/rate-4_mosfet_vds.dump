@@ -8,6 +8,10 @@ label / local CTRL at 284.48,43.18 net /CTRL
 label / local DIV5 at 43.18,83.82 net /DIV5
 label / local DIV5 at 99.06,90.17 net /DIV5
 label / local DIV5 at 147.32,82.55 net /DIV5
+label / local HI7 at 43.18,114.3 net /HI7
+label / local HI9 at 187.96,114.3 net /HI9
+label / local LO7 at 91.44,114.3 net /LO7
+label / local LO9 at 236.22,114.3 net /LO9
 label / local LOAD1 at 43.18,48.26 net /LOAD1
 label / local LOAD1 at 99.06,54.61 net /LOAD1
 label / local LOAD2 at 139.7,48.26 net /LOAD2
@@ -17,7 +21,17 @@ label / local LOAD6 at 243.84,90.17 net /LOAD6
 label / local LOAD6 at 292.1,82.55 net /LOAD6
 label / local OUT3 at 236.22,48.26 net /OUT3
 label / local OUT4 at 284.48,48.26 net /OUT4
+label / local SW7 at 43.18,116.84 net /SW7
+label / local SW7 at 91.44,119.38 net /SW7
+label / local SW7 at 147.32,118.11 net /SW7
+label / local SW9 at 187.96,116.84 net /SW9
+label / local SW9 at 236.22,119.38 net /SW9
+label / local SW9 at 292.1,118.11 net /SW9
+label / power +5V at 147.32,125.73 net +5V
+label / power +5V at 292.1,125.73 net +5V
+label / power +12V at 187.96,119.38 net +12V
 label / power +12V at 284.48,45.72 net +12V
+label / power +24V at 43.18,119.38 net +24V
 label / power +24V at 99.06,46.99 net +24V
 label / power +24V at 99.06,82.55 net +24V
 label / power +24V at 195.58,46.99 net +24V
@@ -25,10 +39,14 @@ label / power +24V at 243.84,82.55 net +24V
 label / power +28V at 236.22,45.72 net +28V
 label / power GND at 43.18,45.72 net GND
 label / power GND at 43.18,81.28 net GND
+label / power GND at 91.44,116.84 net GND
 label / power GND at 139.7,45.72 net GND
 label / power GND at 147.32,90.17 net GND
 label / power GND at 187.96,81.28 net GND
+label / power GND at 236.22,116.84 net GND
 label / power GND at 292.1,90.17 net GND
+net +5V class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
+net +5V kind power
 net +12V class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
 net +12V kind power
 net +24V class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
@@ -39,6 +57,14 @@ net /CTRL class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net 
 net /CTRL kind named
 net /DIV5 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
 net /DIV5 kind named
+net /HI7 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
+net /HI7 kind named
+net /HI9 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
+net /HI9 kind named
+net /LO7 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
+net /LO7 kind named
+net /LO9 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
+net /LO9 kind named
 net /LOAD1 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
 net /LOAD1 kind named
 net /LOAD2 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
@@ -49,6 +75,10 @@ net /OUT3 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net 
 net /OUT3 kind named
 net /OUT4 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
 net /OUT4 kind named
+net /SW7 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
+net /SW7 kind named
+net /SW9 class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
+net /SW9 kind named
 net GND class = Default @ sch rate-4_mosfet_vds.kicad_sch note "effective net class"
 net GND kind power
 part D1 field Value = BZX84C12 @ sch rate-4_mosfet_vds.kicad_sch
@@ -57,15 +87,31 @@ part D1 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part D1 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part D1 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part D1 lib Device:D_Zener sheet / symbol Device:D_Zener
-part D1 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000079 line 280 at 292.1,86.36 rot 0
+part D1 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000079 line 301 at 292.1,86.36 rot 0
 part D1 value = text BZX84C12 @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
+part L1 field Value = 10uH @ sch rate-4_mosfet_vds.kicad_sch
+part L1 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
+part L1 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
+part L1 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
+part L1 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000101 line 353 at 147.32,121.92 rot 0
+part L1 value = qty 0.00001 H @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
+part L2 field Value = 10uH @ sch rate-4_mosfet_vds.kicad_sch
+part L2 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
+part L2 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
+part L2 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
+part L2 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
+part L2 lib Device:L sheet / symbol Device:L
+part L2 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000123 line 405 at 292.1,121.92 rot 0
+part L2 value = qty 0.00001 H @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part Q1 field Value = SSM3K16FV @ sch rate-4_mosfet_vds.kicad_sch
 part Q1 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
 part Q1 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part Q1 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q1 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q1 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
-part Q1 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000001 line 92 at 50.8,50.8 rot 0
+part Q1 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000001 line 113 at 50.8,50.8 rot 0
 part Q1 value = text SSM3K16FV @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part Q2 field Value = 2N7002K-T1-GE3 @ sch rate-4_mosfet_vds.kicad_sch
 part Q2 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
@@ -73,7 +119,7 @@ part Q2 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part Q2 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q2 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q2 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
-part Q2 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000015 line 126 at 147.32,50.8 rot 0
+part Q2 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000015 line 147 at 147.32,50.8 rot 0
 part Q2 value = text 2N7002K-T1-GE3 @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part Q3 field Value = AO3401A @ sch rate-4_mosfet_vds.kicad_sch
 part Q3 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
@@ -81,7 +127,7 @@ part Q3 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part Q3 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q3 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q3 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
-part Q3 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000029 line 160 at 243.84,50.8 rot 0
+part Q3 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000029 line 181 at 243.84,50.8 rot 0
 part Q3 value = text AO3401A @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part Q4 field Value = AO3401A @ sch rate-4_mosfet_vds.kicad_sch
 part Q4 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
@@ -89,7 +135,7 @@ part Q4 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part Q4 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q4 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q4 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
-part Q4 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000037 line 178 at 292.1,50.8 rot 0
+part Q4 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000037 line 199 at 292.1,50.8 rot 0
 part Q4 value = text AO3401A @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part Q5 field Value = SSM3K16FV @ sch rate-4_mosfet_vds.kicad_sch
 part Q5 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
@@ -97,7 +143,7 @@ part Q5 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part Q5 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q5 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q5 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
-part Q5 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000045 line 196 at 50.8,86.36 rot 0
+part Q5 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000045 line 217 at 50.8,86.36 rot 0
 part Q5 value = text SSM3K16FV @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part Q6 field Value = SSM3K16FV @ sch rate-4_mosfet_vds.kicad_sch
 part Q6 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
@@ -105,15 +151,47 @@ part Q6 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part Q6 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q6 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part Q6 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
-part Q6 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000065 line 246 at 195.58,86.36 rot 0
+part Q6 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000065 line 267 at 195.58,86.36 rot 0
 part Q6 value = text SSM3K16FV @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
+part Q7 field Value = BSC0703LS @ sch rate-4_mosfet_vds.kicad_sch
+part Q7 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
+part Q7 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
+part Q7 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
+part Q7 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
+part Q7 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q7 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000085 line 317 at 50.8,121.92 rot 0
+part Q7 value = text BSC0703LS @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
+part Q8 field Value = SSM3K16FV @ sch rate-4_mosfet_vds.kicad_sch
+part Q8 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
+part Q8 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
+part Q8 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
+part Q8 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
+part Q8 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q8 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000093 line 335 at 99.06,121.92 rot 0
+part Q8 value = text SSM3K16FV @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
+part Q9 field Value = BSC0703LS @ sch rate-4_mosfet_vds.kicad_sch
+part Q9 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
+part Q9 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
+part Q9 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
+part Q9 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
+part Q9 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q9 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000107 line 369 at 195.58,121.92 rot 0
+part Q9 value = text BSC0703LS @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
+part Q10 field Value = SSM3K16FV @ sch rate-4_mosfet_vds.kicad_sch
+part Q10 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
+part Q10 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
+part Q10 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
+part Q10 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
+part Q10 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q10 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000115 line 387 at 243.84,121.92 rot 0
+part Q10 value = text SSM3K16FV @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part R1 field Value = 1k @ sch rate-4_mosfet_vds.kicad_sch
 part R1 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
 part R1 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part R1 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part R1 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000009 line 110 at 99.06,50.8 rot 0
+part R1 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000009 line 131 at 99.06,50.8 rot 0
 part R1 value = text 1k @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part R2 field Value = 1k @ sch rate-4_mosfet_vds.kicad_sch
 part R2 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
@@ -121,7 +199,7 @@ part R2 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part R2 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part R2 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000023 line 144 at 195.58,50.8 rot 0
+part R2 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000023 line 165 at 195.58,50.8 rot 0
 part R2 value = text 1k @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part R3 field Value = 10k @ sch rate-4_mosfet_vds.kicad_sch
 part R3 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
@@ -129,7 +207,7 @@ part R3 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part R3 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part R3 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000053 line 214 at 99.06,86.36 rot 0
+part R3 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000053 line 235 at 99.06,86.36 rot 0
 part R3 value = text 10k @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part R4 field Value = 1k @ sch rate-4_mosfet_vds.kicad_sch
 part R4 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
@@ -137,7 +215,7 @@ part R4 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part R4 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part R4 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000059 line 230 at 147.32,86.36 rot 0
+part R4 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000059 line 251 at 147.32,86.36 rot 0
 part R4 value = text 1k @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 part R5 field Value = 1k @ sch rate-4_mosfet_vds.kicad_sch
 part R5 flag dnp = no @ sch rate-4_mosfet_vds.kicad_sch
@@ -145,12 +223,20 @@ part R5 flag exclude_from_sim = no @ sch rate-4_mosfet_vds.kicad_sch
 part R5 flag in_bom = yes @ sch rate-4_mosfet_vds.kicad_sch
 part R5 flag on_board = yes @ sch rate-4_mosfet_vds.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000073 line 264 at 243.84,86.36 rot 0
+part R5 unit 1 sheet / uuid 8b040001-0000-4000-8000-000000000073 line 285 at 243.84,86.36 rot 0
 part R5 value = text 1k @ sch rate-4_mosfet_vds.kicad_sch note "from the Value field"
 pin D1 1 name K unit 1 net /LOAD6
 pin D1 1 type = passive @ sch rate-4_mosfet_vds.kicad_sch
 pin D1 2 name A unit 1 net GND
 pin D1 2 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin L1 1 name "" unit 1 net /SW7
+pin L1 1 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin L1 2 name "" unit 1 net +5V
+pin L1 2 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin L2 1 name "" unit 1 net /SW9
+pin L2 1 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin L2 2 name "" unit 1 net +5V
+pin L2 2 type = passive @ sch rate-4_mosfet_vds.kicad_sch
 pin Q1 1 name G unit 1 net /CTRL
 pin Q1 1 type = input @ sch rate-4_mosfet_vds.kicad_sch
 pin Q1 2 name S unit 1 net GND
@@ -187,6 +273,30 @@ pin Q6 2 name S unit 1 net GND
 pin Q6 2 type = passive @ sch rate-4_mosfet_vds.kicad_sch
 pin Q6 3 name D unit 1 net /LOAD6
 pin Q6 3 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin Q7 1 name G unit 1 net /HI7
+pin Q7 1 type = input @ sch rate-4_mosfet_vds.kicad_sch
+pin Q7 2 name S unit 1 net /SW7
+pin Q7 2 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin Q7 3 name D unit 1 net +24V
+pin Q7 3 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin Q8 1 name G unit 1 net /LO7
+pin Q8 1 type = input @ sch rate-4_mosfet_vds.kicad_sch
+pin Q8 2 name S unit 1 net GND
+pin Q8 2 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin Q8 3 name D unit 1 net /SW7
+pin Q8 3 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin Q9 1 name G unit 1 net /HI9
+pin Q9 1 type = input @ sch rate-4_mosfet_vds.kicad_sch
+pin Q9 2 name S unit 1 net /SW9
+pin Q9 2 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin Q9 3 name D unit 1 net +12V
+pin Q9 3 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin Q10 1 name G unit 1 net /LO9
+pin Q10 1 type = input @ sch rate-4_mosfet_vds.kicad_sch
+pin Q10 2 name S unit 1 net GND
+pin Q10 2 type = passive @ sch rate-4_mosfet_vds.kicad_sch
+pin Q10 3 name D unit 1 net /SW9
+pin Q10 3 type = passive @ sch rate-4_mosfet_vds.kicad_sch
 pin R1 1 name "" unit 1 net +24V
 pin R1 1 type = passive @ sch rate-4_mosfet_vds.kicad_sch
 pin R1 2 name "" unit 1 net /LOAD1
@@ -219,6 +329,14 @@ symbol Device:D_Zener hash 871258ea9bdb13d4
 symbol Device:D_Zener pin 1 unit 1 body 1 name K type passive style line
 symbol Device:D_Zener pin 2 unit 1 body 1 name A type passive style line
 symbol Device:D_Zener units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
 symbol Device:R description Resistor
 symbol Device:R field Description Resistor
 symbol Device:R field Reference R
@@ -245,6 +363,13 @@ symbol Transistor_FET:AO3401A pin 1 unit 1 body 1 name G type input style line
 symbol Transistor_FET:AO3401A pin 2 unit 1 body 1 name S type passive style line
 symbol Transistor_FET:AO3401A pin 3 unit 1 body 1 name D type passive style line
 symbol Transistor_FET:AO3401A units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
 symbol power:+12V description "Power symbol +12V"
 symbol power:+12V field Description "Power symbol +12V"
 symbol power:+12V field Reference "#PWR"

@@ -6,11 +6,43 @@ subjects = ["board mem-6_emmc_supply_and_reset"]
 
 [[finding]]
 check = "CLK-5"
+subjects = ["net /RST10", "pin U10.14"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /RST12", "pin U12.14"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /RST14", "pin U14.14"]
+
+[[finding]]
+check = "CLK-5"
+subjects = ["net /RST18", "pin U18.14"]
+
+[[finding]]
+check = "CLK-5"
 subjects = ["net /RST6", "pin U6.14"]
 
 [[finding]]
 check = "CLK-5"
 subjects = ["net /RST8", "pin U8.14"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /RST10", "pin U10.14"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /RST12", "pin U12.14"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /RST14", "pin U14.14"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /RST18", "pin U18.14"]
 
 [[finding]]
 check = "CLK-7"
@@ -26,7 +58,7 @@ subjects = ["net +3V3"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1", "part U3", "part U5", "part U7"]
+subjects = ["part U1", "part U11", "part U13", "part U15", "part U17", "part U3", "part U5", "part U7", "part U9"]
 
 [[finding]]
 check = "DBG-4"
@@ -46,7 +78,36 @@ subjects = ["net +3V3"]
 
 [[finding]]
 check = "IO-1"
+subjects = ["net /RST10", "pin U10.14"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /RST12", "pin U12.14"]
+
+[[finding]]
+check = "IO-1"
 subjects = ["net /RST8", "pin U8.14"]
+
+[[finding]]
+check = "IO-6"
+subjects = ["net /RST18", "pin U18.14"]
+also = ["IO-1"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RST10", "part U10"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RST12", "part U12"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RST14", "part U14"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /RST18", "part U18"]
 
 [[finding]]
 check = "LOGIC-8"
@@ -67,6 +128,46 @@ subjects = ["net +1V8", "net +3V3", "part U2"]
 [[finding]]
 check = "LVL-7"
 subjects = ["net +1V8", "net +3V3", "part U4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /B11_CMD", "part U12", "pin U12.4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /B11_D0", "part U12", "pin U12.6"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /B13_CMD", "part U14", "pin U14.4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /B13_D0", "part U14", "pin U14.6"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /B15_CMD", "part U16", "pin U16.4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /B15_D0", "part U16", "pin U16.6"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /B17_CMD", "part U18", "pin U18.4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /B17_D0", "part U18", "pin U18.6"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /B9_CMD", "part U10", "pin U10.4"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /B9_D0", "part U10", "pin U10.6"]
 
 [[finding]]
 check = "MEM-1"
@@ -154,11 +255,47 @@ subjects = ["net +1V8", "part U1", "part U2"]
 
 [[finding]]
 check = "MEM-6"
+subjects = ["net /RST10", "part U10", "pin U10.14"]
+
+[[finding]]
+check = "MEM-6"
+subjects = ["net /RST12", "part U12", "pin U12.14"]
+
+[[finding]]
+check = "MEM-6"
+subjects = ["net /RST14", "part U14", "pin U14.14"]
+
+[[finding]]
+check = "MEM-6"
+subjects = ["net /RST18", "part U18", "pin U18.14"]
+
+[[finding]]
+check = "MEM-6"
 subjects = ["net /RST8", "part U8", "pin U8.14"]
 
 [[finding]]
 check = "MEM-6"
+subjects = ["part U16", "pin U16.14"]
+
+[[finding]]
+check = "MEM-6"
 subjects = ["part U4", "pin U4.14"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST10", "pin U10.14"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST12", "pin U12.14"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST14", "pin U14.14"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RST18", "pin U18.14"]
 
 [[finding]]
 check = "NAME-10"
@@ -171,6 +308,14 @@ subjects = ["net /RST6", "pin U6.14"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /RST8", "pin U8.14"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C1", "part C10"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R1", "part R10", "part R14", "part R18"]
 
 [[finding]]
 check = "RAIL-5"
@@ -193,6 +338,18 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST10"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST12"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /RST14"]
 
 [[finding]]
 check = "TEST-6"

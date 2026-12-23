@@ -163,7 +163,7 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `switch_limit` | A | | The current at which a converter turns its own switch off in each cycle, at 25 °C or over temperature as the datasheet gives it. Leave it out for a controller, whose sense resistor sets the limit |
 | `theta_ja` | °C/W | `max` | The thermal resistance from junction to ambient of a regulator or MOSFET in its package, usually a figure of a variant. `doc` names the package and the board it was measured on |
 | `tripped_ohms` | Ω | `max` | The highest resistance of a resettable fuse after it has tripped once and cooled down (R1max) |
-| `ts_resistor` | Ω | | The fixed resistor to ground that replaces the thermistor on a charger's temperature input (TS), as `typ` |
+| `ts_resistor` | Ω | | The fixed resistor to ground that replaces the thermistor on a charger's temperature input (TS), as `typ`. `min` and `max`: the resistances that the charger still reads as a battery in its temperature range |
 | `unit_load` | | `max` | The load that an RS-485 transceiver puts on the bus, in unit loads: 0.125 for a 1/8 UL part |
 | `usb_pull_up` | Ω | | The external D+ pull-up that a USB 2.0 device needs, as `typ`: 0 if the part has one built in |
 | `usb_rate` | bit/s | `max` | The highest bit rate that a USB 2.0 transceiver signals at: 480e6 for one with high speed, 12e6 for one with full speed only |
@@ -254,6 +254,7 @@ scl = 3
 | `count` | How many addresses in a row the part answers to, 1 if left out. Some EEPROMs use the lowest address bits to select a block. |
 | `shared` | Addresses that every part of the type also answers to as delivered, such as a group call |
 | `channels` | The buses that a multiplexer or switch connects to its own. `pins` lists the SCL and SDA pin of each channel, and `together` is `true` if several channels can be on at the same time. It has a `doc` of its own. |
+| `stretches` | Whether the part holds SCL low to make the controller wait (clock stretching): `{ is = true, doc = "..." }` |
 
 Each `[[part.i2c.strap]]` table describes one address pin. `pin` is its name, and the other keys give what each connection adds to the address:
 
@@ -314,6 +315,17 @@ doc = "DS4567 figure 7 p. 31"
 | `lines` | The names of the pins of the twisted pairs: the positive line of each pair, then its negative one. The pairs are in the order of the jack's contacts 1/2, 3/6, 4/5 and 7/8 |
 | `centre_taps` | Where the datasheet connects the transformer's centre taps on the PHY's side: `"supply"` for a PHY whose line drivers get their bias from the analog supply, `"capacitors"` for one that wants each tap on a capacitor of its own to ground |
 | `series_outputs`, `series_resistor` | The outputs to the MAC that the datasheet recommends a series resistor at, and its value. Give both or neither |
+| `rgmii_tx_delay`, `rgmii_rx_delay` | The delay that the PHY adds to the RGMII clock from the MAC (`GTX_CLK`) and to the one to the MAC (`RX_CLK`), before any register is written |
+
+A delay names the strap pins that select it, the voltages of the strap modes, and one row per setting. `windows` gives the modes in the order of the datasheet, as shares of the supply. List every mode there, also one that a pin does not have. `modes` has a list for each pin of `straps`: the modes that the row holds for, counted from 1. `ns` is the delay in nanoseconds. A PHY with a fixed delay has one row and no straps.
+
+```toml
+[part.ethernet_phy.rgmii_rx_delay]
+straps = ["GPIO_0"]
+windows = [{ min = 0.0, max = 0.1 }, { min = 0.2, max = 0.3 }, { min = 0.7, max = 1.0 }]
+delays = [{ modes = [[1]], ns = 2.0 }, { modes = [[2, 3]], ns = 0.0 }]
+doc = "DS4567 table 8 p. 44"
+```
 
 ## Ethernet magnetics
 
@@ -666,6 +678,14 @@ doc = "DS1234 DC bias characteristic p. 2"
 
 ```toml
 light_load_skips = { is = true, doc = "DS1234 section 7.4.2 p. 11" }
+```
+
+## I2C controllers that do not wait
+
+`i2c_stretch_unsupported` marks a processor whose I2C controller does not wait correctly while a target holds SCL low. [I2C-20](checks/i2c/i2c-20.md) compares it with the `stretches` of the targets on the bus.
+
+```toml
+i2c_stretch_unsupported = { is = true, doc = "DS1234 erratum 5 p. 3" }
 ```
 
 ## Supplies that are off

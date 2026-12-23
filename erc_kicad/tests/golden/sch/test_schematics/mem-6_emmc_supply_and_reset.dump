@@ -1,4 +1,34 @@
 board mem-6_emmc_supply_and_reset
+label / local B9_CK at 43.18,213.36 net /B9_CK
+label / local B9_CK at 93.98,205.74 net /B9_CK
+label / local B9_CMD at 43.18,210.82 net /B9_CMD
+label / local B9_CMD at 93.98,203.2 net /B9_CMD
+label / local B9_D0 at 43.18,200.66 net /B9_D0
+label / local B9_D0 at 93.98,208.28 net /B9_D0
+label / local B11_CK at 246.38,213.36 net /B11_CK
+label / local B11_CK at 297.18,205.74 net /B11_CK
+label / local B11_CMD at 246.38,210.82 net /B11_CMD
+label / local B11_CMD at 297.18,203.2 net /B11_CMD
+label / local B11_D0 at 246.38,200.66 net /B11_D0
+label / local B11_D0 at 297.18,208.28 net /B11_D0
+label / local B13_CK at 93.98,276.86 net /B13_CK
+label / local B13_CK at 144.78,269.24 net /B13_CK
+label / local B13_CMD at 93.98,274.32 net /B13_CMD
+label / local B13_CMD at 144.78,266.7 net /B13_CMD
+label / local B13_D0 at 93.98,264.16 net /B13_D0
+label / local B13_D0 at 144.78,271.78 net /B13_D0
+label / local B15_CK at 246.38,276.86 net /B15_CK
+label / local B15_CK at 297.18,269.24 net /B15_CK
+label / local B15_CMD at 246.38,274.32 net /B15_CMD
+label / local B15_CMD at 297.18,266.7 net /B15_CMD
+label / local B15_D0 at 246.38,264.16 net /B15_D0
+label / local B15_D0 at 297.18,271.78 net /B15_D0
+label / local B17_CK at 43.18,340.36 net /B17_CK
+label / local B17_CK at 93.98,332.74 net /B17_CK
+label / local B17_CMD at 43.18,337.82 net /B17_CMD
+label / local B17_CMD at 93.98,330.2 net /B17_CMD
+label / local B17_D0 at 43.18,327.66 net /B17_D0
+label / local B17_D0 at 93.98,335.28 net /B17_D0
 label / local E1_CK at 31.75,59.69 net /E1_CK
 label / local E1_CK at 92.71,52.07 net /E1_CK
 label / local E1_CMD at 31.75,57.15 net /E1_CMD
@@ -53,31 +83,82 @@ label / local RST6 at 31.75,152.4 net /RST6
 label / local RST6 at 92.71,165.1 net /RST6
 label / local RST8 at 281.94,165.1 net /RST8
 label / local RST8 at 340.36,135.89 net /RST8
+label / local RST10 at 93.98,228.6 net /RST10
+label / local RST10 at 152.4,199.39 net /RST10
+label / local RST10_F at 152.4,207.01 net /RST10_F
+label / local RST10_F at 203.2,199.39 net /RST10_F
+label / local RST12 at 43.18,259.08 net /RST12
+label / local RST12 at 297.18,228.6 net /RST12
+label / local RST14 at 144.78,292.1 net /RST14
+label / local RST14 at 203.2,262.89 net /RST14
+label / local RST18 at 93.98,355.6 net /RST18
+label / local RST18 at 152.4,326.39 net /RST18
+label / local RST18 at 182.88,330.2 net /RST18
 label / power +1V8 at 92.71,44.45 net +1V8
 label / power +1V8 at 149.86,45.72 net +1V8
 label / power +1V8 at 222.25,41.91 net +1V8
 label / power +1V8 at 281.94,44.45 net +1V8
 label / power +3V3 at 31.75,41.91 net +3V3
 label / power +3V3 at 31.75,132.08 net +3V3
+label / power +3V3 at 43.18,195.58 net +3V3
+label / power +3V3 at 43.18,322.58 net +3V3
 label / power +3V3 at 92.71,41.91 net +3V3
 label / power +3V3 at 92.71,132.08 net +3V3
 label / power +3V3 at 92.71,134.62 net +3V3
+label / power +3V3 at 93.98,195.58 net +3V3
+label / power +3V3 at 93.98,198.12 net +3V3
+label / power +3V3 at 93.98,259.08 net +3V3
+label / power +3V3 at 93.98,322.58 net +3V3
+label / power +3V3 at 93.98,325.12 net +3V3
+label / power +3V3 at 144.78,259.08 net +3V3
+label / power +3V3 at 144.78,261.62 net +3V3
+label / power +3V3 at 152.4,334.01 net +3V3
 label / power +3V3 at 222.25,132.08 net +3V3
+label / power +3V3 at 246.38,195.58 net +3V3
+label / power +3V3 at 246.38,259.08 net +3V3
 label / power +3V3 at 281.94,41.91 net +3V3
 label / power +3V3 at 281.94,132.08 net +3V3
 label / power +3V3 at 281.94,134.62 net +3V3
+label / power +3V3 at 297.18,195.58 net +3V3
+label / power +3V3 at 297.18,198.12 net +3V3
+label / power +3V3 at 297.18,259.08 net +3V3
+label / power +3V3 at 297.18,261.62 net +3V3
 label / power GND at 31.75,44.45 net GND
 label / power GND at 31.75,134.62 net GND
+label / power GND at 43.18,198.12 net GND
+label / power GND at 43.18,261.62 net GND
+label / power GND at 43.18,325.12 net GND
 label / power GND at 92.71,46.99 net GND
 label / power GND at 92.71,137.16 net GND
+label / power GND at 93.98,200.66 net GND
+label / power GND at 93.98,261.62 net GND
+label / power GND at 93.98,327.66 net GND
+label / power GND at 144.78,264.16 net GND
+label / power GND at 203.2,207.01 net GND
+label / power GND at 203.2,270.51 net GND
 label / power GND at 222.25,44.45 net GND
 label / power GND at 222.25,134.62 net GND
+label / power GND at 246.38,198.12 net GND
+label / power GND at 246.38,261.62 net GND
 label / power GND at 281.94,46.99 net GND
 label / power GND at 281.94,137.16 net GND
+label / power GND at 297.18,200.66 net GND
+label / power GND at 297.18,264.16 net GND
+label / power GND at 297.18,292.1 net GND
 label / power GND at 340.36,143.51 net GND
 nc / at 31.75,62.23 pin U1 9
 nc / at 31.75,64.77 pin U1 10
 nc / at 31.75,154.94 pin U5 10
+nc / at 43.18,203.2 pin U9 4
+nc / at 43.18,205.74 pin U9 5
+nc / at 43.18,208.28 pin U9 6
+nc / at 43.18,215.9 pin U9 9
+nc / at 43.18,218.44 pin U9 10
+nc / at 43.18,330.2 pin U17 4
+nc / at 43.18,332.74 pin U17 5
+nc / at 43.18,335.28 pin U17 6
+nc / at 43.18,342.9 pin U17 9
+nc / at 43.18,345.44 pin U17 10
 nc / at 92.71,64.77 pin U2 10
 nc / at 92.71,67.31 pin U2 11
 nc / at 92.71,69.85 pin U2 12
@@ -86,10 +167,46 @@ nc / at 92.71,154.94 pin U6 10
 nc / at 92.71,157.48 pin U6 11
 nc / at 92.71,160.02 pin U6 12
 nc / at 92.71,162.56 pin U6 13
+nc / at 93.98,210.82 pin U10 7
+nc / at 93.98,213.36 pin U10 8
+nc / at 93.98,215.9 pin U10 9
+nc / at 93.98,218.44 pin U10 10
+nc / at 93.98,220.98 pin U10 11
+nc / at 93.98,223.52 pin U10 12
+nc / at 93.98,226.06 pin U10 13
+nc / at 93.98,266.7 pin U13 4
+nc / at 93.98,269.24 pin U13 5
+nc / at 93.98,271.78 pin U13 6
+nc / at 93.98,279.4 pin U13 9
+nc / at 93.98,281.94 pin U13 10
+nc / at 93.98,337.82 pin U18 7
+nc / at 93.98,340.36 pin U18 8
+nc / at 93.98,342.9 pin U18 9
+nc / at 93.98,345.44 pin U18 10
+nc / at 93.98,347.98 pin U18 11
+nc / at 93.98,350.52 pin U18 12
+nc / at 93.98,353.06 pin U18 13
+nc / at 144.78,274.32 pin U14 7
+nc / at 144.78,276.86 pin U14 8
+nc / at 144.78,279.4 pin U14 9
+nc / at 144.78,281.94 pin U14 10
+nc / at 144.78,284.48 pin U14 11
+nc / at 144.78,287.02 pin U14 12
+nc / at 144.78,289.56 pin U14 13
 nc / at 222.25,62.23 pin U3 9
 nc / at 222.25,64.77 pin U3 10
 nc / at 222.25,152.4 pin U7 9
 nc / at 222.25,154.94 pin U7 10
+nc / at 246.38,203.2 pin U11 4
+nc / at 246.38,205.74 pin U11 5
+nc / at 246.38,208.28 pin U11 6
+nc / at 246.38,215.9 pin U11 9
+nc / at 246.38,218.44 pin U11 10
+nc / at 246.38,266.7 pin U15 4
+nc / at 246.38,269.24 pin U15 5
+nc / at 246.38,271.78 pin U15 6
+nc / at 246.38,279.4 pin U15 9
+nc / at 246.38,281.94 pin U15 10
 nc / at 281.94,64.77 pin U4 10
 nc / at 281.94,67.31 pin U4 11
 nc / at 281.94,69.85 pin U4 12
@@ -99,10 +216,54 @@ nc / at 281.94,154.94 pin U8 10
 nc / at 281.94,157.48 pin U8 11
 nc / at 281.94,160.02 pin U8 12
 nc / at 281.94,162.56 pin U8 13
+nc / at 297.18,210.82 pin U12 7
+nc / at 297.18,213.36 pin U12 8
+nc / at 297.18,215.9 pin U12 9
+nc / at 297.18,218.44 pin U12 10
+nc / at 297.18,220.98 pin U12 11
+nc / at 297.18,223.52 pin U12 12
+nc / at 297.18,226.06 pin U12 13
+nc / at 297.18,274.32 pin U16 7
+nc / at 297.18,276.86 pin U16 8
+nc / at 297.18,279.4 pin U16 9
+nc / at 297.18,281.94 pin U16 10
+nc / at 297.18,284.48 pin U16 11
+nc / at 297.18,287.02 pin U16 12
+nc / at 297.18,289.56 pin U16 13
 net +1V8 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
 net +1V8 kind power
 net +3V3 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
 net +3V3 kind power
+net /B9_CK class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B9_CK kind named
+net /B9_CMD class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B9_CMD kind named
+net /B9_D0 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B9_D0 kind named
+net /B11_CK class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B11_CK kind named
+net /B11_CMD class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B11_CMD kind named
+net /B11_D0 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B11_D0 kind named
+net /B13_CK class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B13_CK kind named
+net /B13_CMD class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B13_CMD kind named
+net /B13_D0 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B13_D0 kind named
+net /B15_CK class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B15_CK kind named
+net /B15_CMD class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B15_CMD kind named
+net /B15_D0 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B15_D0 kind named
+net /B17_CK class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B17_CK kind named
+net /B17_CMD class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B17_CMD kind named
+net /B17_D0 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /B17_D0 kind named
 net /E1_CK class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
 net /E1_CK kind named
 net /E1_CMD class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
@@ -157,6 +318,16 @@ net /RST6 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effe
 net /RST6 kind named
 net /RST8 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
 net /RST8 kind named
+net /RST10 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /RST10 kind named
+net /RST10_F class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /RST10_F kind named
+net /RST12 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /RST12 kind named
+net /RST14 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /RST14 kind named
+net /RST18 class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net /RST18 kind named
 net GND class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(U1-PA0-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
@@ -207,29 +378,197 @@ net unconnected-(U8-DAT6-Pad12) class = Default @ sch mem-6_emmc_supply_and_rese
 net unconnected-(U8-DAT6-Pad12) kind unconnected
 net unconnected-(U8-DAT7-Pad13) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
 net unconnected-(U8-DAT7-Pad13) kind unconnected
+net unconnected-(U9-PA0-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U9-PA0-Pad9) kind unconnected
+net unconnected-(U9-PA1-Pad10) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U9-PA1-Pad10) kind unconnected
+net unconnected-(U9-PC9{slash}SDMMC1_D1-Pad4) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U9-PC9{slash}SDMMC1_D1-Pad4) kind unconnected
+net unconnected-(U9-PC10{slash}SDMMC1_D2-Pad5) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U9-PC10{slash}SDMMC1_D2-Pad5) kind unconnected
+net unconnected-(U9-PC11{slash}SDMMC1_D3-Pad6) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U9-PC11{slash}SDMMC1_D3-Pad6) kind unconnected
+net unconnected-(U10-DAT1-Pad7) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U10-DAT1-Pad7) kind unconnected
+net unconnected-(U10-DAT2-Pad8) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U10-DAT2-Pad8) kind unconnected
+net unconnected-(U10-DAT3-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U10-DAT3-Pad9) kind unconnected
+net unconnected-(U10-DAT4-Pad10) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U10-DAT4-Pad10) kind unconnected
+net unconnected-(U10-DAT5-Pad11) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U10-DAT5-Pad11) kind unconnected
+net unconnected-(U10-DAT6-Pad12) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U10-DAT6-Pad12) kind unconnected
+net unconnected-(U10-DAT7-Pad13) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U10-DAT7-Pad13) kind unconnected
+net unconnected-(U11-PA0-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U11-PA0-Pad9) kind unconnected
+net unconnected-(U11-PA1-Pad10) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U11-PA1-Pad10) kind unconnected
+net unconnected-(U11-PC9{slash}SDMMC1_D1-Pad4) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U11-PC9{slash}SDMMC1_D1-Pad4) kind unconnected
+net unconnected-(U11-PC10{slash}SDMMC1_D2-Pad5) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U11-PC10{slash}SDMMC1_D2-Pad5) kind unconnected
+net unconnected-(U11-PC11{slash}SDMMC1_D3-Pad6) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U11-PC11{slash}SDMMC1_D3-Pad6) kind unconnected
+net unconnected-(U12-DAT1-Pad7) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U12-DAT1-Pad7) kind unconnected
+net unconnected-(U12-DAT2-Pad8) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U12-DAT2-Pad8) kind unconnected
+net unconnected-(U12-DAT3-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U12-DAT3-Pad9) kind unconnected
+net unconnected-(U12-DAT4-Pad10) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U12-DAT4-Pad10) kind unconnected
+net unconnected-(U12-DAT5-Pad11) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U12-DAT5-Pad11) kind unconnected
+net unconnected-(U12-DAT6-Pad12) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U12-DAT6-Pad12) kind unconnected
+net unconnected-(U12-DAT7-Pad13) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U12-DAT7-Pad13) kind unconnected
+net unconnected-(U13-PA0-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U13-PA0-Pad9) kind unconnected
+net unconnected-(U13-PA1-Pad10) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U13-PA1-Pad10) kind unconnected
+net unconnected-(U13-PC9{slash}SDMMC1_D1-Pad4) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U13-PC9{slash}SDMMC1_D1-Pad4) kind unconnected
+net unconnected-(U13-PC10{slash}SDMMC1_D2-Pad5) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U13-PC10{slash}SDMMC1_D2-Pad5) kind unconnected
+net unconnected-(U13-PC11{slash}SDMMC1_D3-Pad6) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U13-PC11{slash}SDMMC1_D3-Pad6) kind unconnected
+net unconnected-(U14-DAT1-Pad7) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U14-DAT1-Pad7) kind unconnected
+net unconnected-(U14-DAT2-Pad8) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U14-DAT2-Pad8) kind unconnected
+net unconnected-(U14-DAT3-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U14-DAT3-Pad9) kind unconnected
+net unconnected-(U14-DAT4-Pad10) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U14-DAT4-Pad10) kind unconnected
+net unconnected-(U14-DAT5-Pad11) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U14-DAT5-Pad11) kind unconnected
+net unconnected-(U14-DAT6-Pad12) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U14-DAT6-Pad12) kind unconnected
+net unconnected-(U14-DAT7-Pad13) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U14-DAT7-Pad13) kind unconnected
+net unconnected-(U15-PA0-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U15-PA0-Pad9) kind unconnected
+net unconnected-(U15-PA1-Pad10) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U15-PA1-Pad10) kind unconnected
+net unconnected-(U15-PC9{slash}SDMMC1_D1-Pad4) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U15-PC9{slash}SDMMC1_D1-Pad4) kind unconnected
+net unconnected-(U15-PC10{slash}SDMMC1_D2-Pad5) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U15-PC10{slash}SDMMC1_D2-Pad5) kind unconnected
+net unconnected-(U15-PC11{slash}SDMMC1_D3-Pad6) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U15-PC11{slash}SDMMC1_D3-Pad6) kind unconnected
+net unconnected-(U16-DAT1-Pad7) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U16-DAT1-Pad7) kind unconnected
+net unconnected-(U16-DAT2-Pad8) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U16-DAT2-Pad8) kind unconnected
+net unconnected-(U16-DAT3-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U16-DAT3-Pad9) kind unconnected
+net unconnected-(U16-DAT4-Pad10) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U16-DAT4-Pad10) kind unconnected
+net unconnected-(U16-DAT5-Pad11) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U16-DAT5-Pad11) kind unconnected
+net unconnected-(U16-DAT6-Pad12) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U16-DAT6-Pad12) kind unconnected
+net unconnected-(U16-DAT7-Pad13) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U16-DAT7-Pad13) kind unconnected
+net unconnected-(U17-PA0-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U17-PA0-Pad9) kind unconnected
+net unconnected-(U17-PA1-Pad10) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U17-PA1-Pad10) kind unconnected
+net unconnected-(U17-PC9{slash}SDMMC1_D1-Pad4) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U17-PC9{slash}SDMMC1_D1-Pad4) kind unconnected
+net unconnected-(U17-PC10{slash}SDMMC1_D2-Pad5) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U17-PC10{slash}SDMMC1_D2-Pad5) kind unconnected
+net unconnected-(U17-PC11{slash}SDMMC1_D3-Pad6) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U17-PC11{slash}SDMMC1_D3-Pad6) kind unconnected
+net unconnected-(U18-DAT1-Pad7) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U18-DAT1-Pad7) kind unconnected
+net unconnected-(U18-DAT2-Pad8) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U18-DAT2-Pad8) kind unconnected
+net unconnected-(U18-DAT3-Pad9) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U18-DAT3-Pad9) kind unconnected
+net unconnected-(U18-DAT4-Pad10) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U18-DAT4-Pad10) kind unconnected
+net unconnected-(U18-DAT5-Pad11) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U18-DAT5-Pad11) kind unconnected
+net unconnected-(U18-DAT6-Pad12) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U18-DAT6-Pad12) kind unconnected
+net unconnected-(U18-DAT7-Pad13) class = Default @ sch mem-6_emmc_supply_and_reset.kicad_sch note "effective net class"
+net unconnected-(U18-DAT7-Pad13) kind unconnected
 part C1 field Value = 100nF @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part C1 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part C1 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part C1 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part C1 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000231 line 480 at 340.36,139.7 rot 0
+part C1 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000231 line 504 at 340.36,139.7 rot 0
 part C1 value = qty 0.0000001 F @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part C10 field Value = 1n @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part C10 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part C10 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part C10 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part C10 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000297 line 620 at 203.2,203.2 rot 0
+part C10 value = text 1n @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part D1 field Value = TVS @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part D1 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part D1 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part D1 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part D1 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part D1 lib Memory_Fixture:TVS sheet / symbol Memory_Fixture:TVS
+part D1 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000358 line 726 at 50.8,266.7 rot 0
+part D1 value = text TVS @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
 part R1 field Value = 10k @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part R1 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part R1 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part R1 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part R1 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000057 line 191 at 149.86,49.53 rot 0
+part R1 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000057 line 215 at 149.86,49.53 rot 0
 part R1 value = text 10k @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part R10 field Value = 100 @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R10 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R10 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R10 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R10 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000292 line 610 at 152.4,203.2 rot 0
+part R10 value = text 100 @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part R14 field Value = 10k @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R14 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R14 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R14 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R14 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000419 line 832 at 203.2,266.7 rot 0
+part R14 value = text 10k @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part R18 field Value = 10k @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R18 flag dnp = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R18 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R18 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R18 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part R18 lib Device:R sheet / symbol Device:R
+part R18 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000536 line 1034 at 152.4,330.2 rot 0
+part R18 value = text 10k @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part TP1 field Value = TP @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part TP1 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part TP1 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part TP1 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part TP1 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part TP1 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP1 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000542 line 1050 at 203.2,330.2 rot 0
+part TP1 value = text TP @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
 part U1 field Value = MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U1 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U1 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U1 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U1 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U1 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
-part U1 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000002 line 101 at 39.37,49.53 rot 0
+part U1 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000002 line 125 at 39.37,49.53 rot 0
 part U1 value = text MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
 part U2 field Value = EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U2 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
@@ -237,7 +576,7 @@ part U2 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U2 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U2 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U2 lib Memory_Flash:EMMC_RST_FIXTURE sheet / symbol Memory_Flash:EMMC_RST_FIXTURE
-part U2 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000025 line 139 at 100.33,49.53 rot 0
+part U2 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000025 line 163 at 100.33,49.53 rot 0
 part U2 value = text EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
 part U3 field Value = MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U3 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
@@ -245,7 +584,7 @@ part U3 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U3 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U3 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U3 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
-part U3 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000064 line 208 at 229.87,49.53 rot 0
+part U3 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000064 line 232 at 229.87,49.53 rot 0
 part U3 value = text MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
 part U4 field Value = EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U4 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
@@ -253,7 +592,7 @@ part U4 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U4 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U4 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U4 lib Memory_Flash:EMMC_RST_FIXTURE sheet / symbol Memory_Flash:EMMC_RST_FIXTURE
-part U4 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000087 line 246 at 289.56,49.53 rot 0
+part U4 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000087 line 270 at 289.56,49.53 rot 0
 part U4 value = text EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
 part U5 field Value = MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U5 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
@@ -261,7 +600,7 @@ part U5 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U5 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U5 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U5 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
-part U5 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000120 line 299 at 39.37,139.7 rot 0
+part U5 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000120 line 323 at 39.37,139.7 rot 0
 part U5 value = text MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
 part U6 field Value = EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U6 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
@@ -269,7 +608,7 @@ part U6 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U6 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U6 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U6 lib Memory_Flash:EMMC_RST_FIXTURE sheet / symbol Memory_Flash:EMMC_RST_FIXTURE
-part U6 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000143 line 337 at 100.33,139.7 rot 0
+part U6 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000143 line 361 at 100.33,139.7 rot 0
 part U6 value = text EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
 part U7 field Value = MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U7 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
@@ -277,7 +616,7 @@ part U7 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U7 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U7 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U7 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
-part U7 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000176 line 390 at 229.87,139.7 rot 0
+part U7 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000176 line 414 at 229.87,139.7 rot 0
 part U7 value = text MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
 part U8 field Value = EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U8 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
@@ -285,16 +624,118 @@ part U8 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U8 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U8 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
 part U8 lib Memory_Flash:EMMC_RST_FIXTURE sheet / symbol Memory_Flash:EMMC_RST_FIXTURE
-part U8 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000199 line 428 at 289.56,139.7 rot 0
+part U8 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000199 line 452 at 289.56,139.7 rot 0
 part U8 value = text EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part U9 field Value = MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U9 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U9 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U9 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U9 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U9 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U9 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000237 line 520 at 50.8,203.2 rot 0
+part U9 value = text MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part U10 field Value = EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U10 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U10 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U10 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U10 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U10 lib Memory_Flash:EMMC_RST_FIXTURE sheet / symbol Memory_Flash:EMMC_RST_FIXTURE
+part U10 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000260 line 558 at 101.6,203.2 rot 0
+part U10 value = text EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part U11 field Value = MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U11 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U11 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U11 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U11 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U11 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U11 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000303 line 636 at 254,203.2 rot 0
+part U11 value = text MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part U12 field Value = EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U12 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U12 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U12 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U12 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U12 lib Memory_Flash:EMMC_RST_FIXTURE sheet / symbol Memory_Flash:EMMC_RST_FIXTURE
+part U12 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000326 line 674 at 304.8,203.2 rot 0
+part U12 value = text EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part U13 field Value = MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U13 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U13 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U13 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U13 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U13 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U13 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000364 line 742 at 101.6,266.7 rot 0
+part U13 value = text MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part U14 field Value = EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U14 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U14 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U14 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U14 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U14 lib Memory_Flash:EMMC_RST_FIXTURE sheet / symbol Memory_Flash:EMMC_RST_FIXTURE
+part U14 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000387 line 780 at 152.4,266.7 rot 0
+part U14 value = text EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part U15 field Value = MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U15 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U15 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U15 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U15 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U15 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U15 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000425 line 848 at 254,266.7 rot 0
+part U15 value = text MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part U16 field Value = EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U16 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U16 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U16 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U16 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U16 lib Memory_Flash:EMMC_RST_FIXTURE sheet / symbol Memory_Flash:EMMC_RST_FIXTURE
+part U16 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000448 line 886 at 304.8,266.7 rot 0
+part U16 value = text EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part U17 field Value = MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U17 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U17 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U17 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U17 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U17 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U17 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000481 line 944 at 50.8,330.2 rot 0
+part U17 value = text MCU_SDMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
+part U18 field Value = EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U18 flag dnp = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U18 flag exclude_from_sim = no @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U18 flag in_bom = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U18 flag on_board = yes @ sch mem-6_emmc_supply_and_reset.kicad_sch
+part U18 lib Memory_Flash:EMMC_RST_FIXTURE sheet / symbol Memory_Flash:EMMC_RST_FIXTURE
+part U18 unit 1 sheet / uuid 4349f400-0000-4000-8000-000000000504 line 982 at 101.6,330.2 rot 0
+part U18 value = text EMMC @ sch mem-6_emmc_supply_and_reset.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net /RST8
 pin C1 1 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
 pin C1 2 name "" unit 1 net GND
 pin C1 2 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin C10 1 name "" unit 1 net /RST10_F
+pin C10 1 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin C10 2 name "" unit 1 net GND
+pin C10 2 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin D1 1 name K unit 1 net /RST12
+pin D1 1 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin D1 2 name A unit 1 net GND
+pin D1 2 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
 pin R1 1 name "" unit 1 net +1V8
 pin R1 1 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
 pin R1 2 name "" unit 1 net /RST2
 pin R1 2 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin R10 1 name "" unit 1 net /RST10
+pin R10 1 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin R10 2 name "" unit 1 net /RST10_F
+pin R10 2 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin R14 1 name "" unit 1 net /RST14
+pin R14 1 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin R14 2 name "" unit 1 net GND
+pin R14 2 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin R18 1 name "" unit 1 net /RST18
+pin R18 1 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin R18 2 name "" unit 1 net +3V3
+pin R18 2 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin TP1 1 name 1 unit 1 net /RST18
+pin TP1 1 type = passive @ sch mem-6_emmc_supply_and_reset.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
 pin U1 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -487,10 +928,257 @@ pin U8 13 name DAT7 unit 1 nc net unconnected-(U8-DAT7-Pad13)
 pin U8 13 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
 pin U8 14 name RST_n unit 1 net /RST8
 pin U8 14 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U9 3 name PC8/SDMMC1_D0 unit 1 net /B9_D0
+pin U9 3 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U9 4 name PC9/SDMMC1_D1 unit 1 nc net unconnected-(U9-PC9{slash}SDMMC1_D1-Pad4)
+pin U9 4 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U9 5 name PC10/SDMMC1_D2 unit 1 nc net unconnected-(U9-PC10{slash}SDMMC1_D2-Pad5)
+pin U9 5 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U9 6 name PC11/SDMMC1_D3 unit 1 nc net unconnected-(U9-PC11{slash}SDMMC1_D3-Pad6)
+pin U9 6 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U9 7 name PD2/SDMMC1_CMD unit 1 net /B9_CMD
+pin U9 7 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U9 8 name PC12/SDMMC1_CK unit 1 net /B9_CK
+pin U9 8 type = output @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U9 9 name PA0 unit 1 nc net unconnected-(U9-PA0-Pad9)
+pin U9 9 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U9 10 name PA1 unit 1 nc net unconnected-(U9-PA1-Pad10)
+pin U9 10 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 1 name VCC unit 1 net +3V3
+pin U10 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 2 name VCCQ unit 1 net +3V3
+pin U10 2 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 3 name VSS unit 1 net GND
+pin U10 3 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 4 name CMD unit 1 net /B9_CMD
+pin U10 4 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 5 name CLK unit 1 net /B9_CK
+pin U10 5 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 6 name DAT0 unit 1 net /B9_D0
+pin U10 6 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 7 name DAT1 unit 1 nc net unconnected-(U10-DAT1-Pad7)
+pin U10 7 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 8 name DAT2 unit 1 nc net unconnected-(U10-DAT2-Pad8)
+pin U10 8 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 9 name DAT3 unit 1 nc net unconnected-(U10-DAT3-Pad9)
+pin U10 9 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 10 name DAT4 unit 1 nc net unconnected-(U10-DAT4-Pad10)
+pin U10 10 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 11 name DAT5 unit 1 nc net unconnected-(U10-DAT5-Pad11)
+pin U10 11 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 12 name DAT6 unit 1 nc net unconnected-(U10-DAT6-Pad12)
+pin U10 12 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 13 name DAT7 unit 1 nc net unconnected-(U10-DAT7-Pad13)
+pin U10 13 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U10 14 name RST_n unit 1 net /RST10
+pin U10 14 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U11 1 name VDD unit 1 net +3V3
+pin U11 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U11 3 name PC8/SDMMC1_D0 unit 1 net /B11_D0
+pin U11 3 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U11 4 name PC9/SDMMC1_D1 unit 1 nc net unconnected-(U11-PC9{slash}SDMMC1_D1-Pad4)
+pin U11 4 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U11 5 name PC10/SDMMC1_D2 unit 1 nc net unconnected-(U11-PC10{slash}SDMMC1_D2-Pad5)
+pin U11 5 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U11 6 name PC11/SDMMC1_D3 unit 1 nc net unconnected-(U11-PC11{slash}SDMMC1_D3-Pad6)
+pin U11 6 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U11 7 name PD2/SDMMC1_CMD unit 1 net /B11_CMD
+pin U11 7 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U11 8 name PC12/SDMMC1_CK unit 1 net /B11_CK
+pin U11 8 type = output @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U11 9 name PA0 unit 1 nc net unconnected-(U11-PA0-Pad9)
+pin U11 9 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U11 10 name PA1 unit 1 nc net unconnected-(U11-PA1-Pad10)
+pin U11 10 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 1 name VCC unit 1 net +3V3
+pin U12 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 2 name VCCQ unit 1 net +3V3
+pin U12 2 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 3 name VSS unit 1 net GND
+pin U12 3 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 4 name CMD unit 1 net /B11_CMD
+pin U12 4 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 5 name CLK unit 1 net /B11_CK
+pin U12 5 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 6 name DAT0 unit 1 net /B11_D0
+pin U12 6 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 7 name DAT1 unit 1 nc net unconnected-(U12-DAT1-Pad7)
+pin U12 7 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 8 name DAT2 unit 1 nc net unconnected-(U12-DAT2-Pad8)
+pin U12 8 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 9 name DAT3 unit 1 nc net unconnected-(U12-DAT3-Pad9)
+pin U12 9 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 10 name DAT4 unit 1 nc net unconnected-(U12-DAT4-Pad10)
+pin U12 10 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 11 name DAT5 unit 1 nc net unconnected-(U12-DAT5-Pad11)
+pin U12 11 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 12 name DAT6 unit 1 nc net unconnected-(U12-DAT6-Pad12)
+pin U12 12 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 13 name DAT7 unit 1 nc net unconnected-(U12-DAT7-Pad13)
+pin U12 13 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U12 14 name RST_n unit 1 net /RST12
+pin U12 14 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U13 1 name VDD unit 1 net +3V3
+pin U13 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U13 2 name GND unit 1 net GND
+pin U13 2 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U13 3 name PC8/SDMMC1_D0 unit 1 net /B13_D0
+pin U13 3 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U13 4 name PC9/SDMMC1_D1 unit 1 nc net unconnected-(U13-PC9{slash}SDMMC1_D1-Pad4)
+pin U13 4 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U13 5 name PC10/SDMMC1_D2 unit 1 nc net unconnected-(U13-PC10{slash}SDMMC1_D2-Pad5)
+pin U13 5 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U13 6 name PC11/SDMMC1_D3 unit 1 nc net unconnected-(U13-PC11{slash}SDMMC1_D3-Pad6)
+pin U13 6 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U13 7 name PD2/SDMMC1_CMD unit 1 net /B13_CMD
+pin U13 7 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U13 8 name PC12/SDMMC1_CK unit 1 net /B13_CK
+pin U13 8 type = output @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U13 9 name PA0 unit 1 nc net unconnected-(U13-PA0-Pad9)
+pin U13 9 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U13 10 name PA1 unit 1 nc net unconnected-(U13-PA1-Pad10)
+pin U13 10 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 1 name VCC unit 1 net +3V3
+pin U14 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 2 name VCCQ unit 1 net +3V3
+pin U14 2 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 3 name VSS unit 1 net GND
+pin U14 3 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 4 name CMD unit 1 net /B13_CMD
+pin U14 4 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 5 name CLK unit 1 net /B13_CK
+pin U14 5 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 6 name DAT0 unit 1 net /B13_D0
+pin U14 6 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 7 name DAT1 unit 1 nc net unconnected-(U14-DAT1-Pad7)
+pin U14 7 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 8 name DAT2 unit 1 nc net unconnected-(U14-DAT2-Pad8)
+pin U14 8 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 9 name DAT3 unit 1 nc net unconnected-(U14-DAT3-Pad9)
+pin U14 9 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 10 name DAT4 unit 1 nc net unconnected-(U14-DAT4-Pad10)
+pin U14 10 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 11 name DAT5 unit 1 nc net unconnected-(U14-DAT5-Pad11)
+pin U14 11 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 12 name DAT6 unit 1 nc net unconnected-(U14-DAT6-Pad12)
+pin U14 12 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 13 name DAT7 unit 1 nc net unconnected-(U14-DAT7-Pad13)
+pin U14 13 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U14 14 name RST_n unit 1 net /RST14
+pin U14 14 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U15 1 name VDD unit 1 net +3V3
+pin U15 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U15 2 name GND unit 1 net GND
+pin U15 2 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U15 3 name PC8/SDMMC1_D0 unit 1 net /B15_D0
+pin U15 3 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U15 4 name PC9/SDMMC1_D1 unit 1 nc net unconnected-(U15-PC9{slash}SDMMC1_D1-Pad4)
+pin U15 4 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U15 5 name PC10/SDMMC1_D2 unit 1 nc net unconnected-(U15-PC10{slash}SDMMC1_D2-Pad5)
+pin U15 5 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U15 6 name PC11/SDMMC1_D3 unit 1 nc net unconnected-(U15-PC11{slash}SDMMC1_D3-Pad6)
+pin U15 6 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U15 7 name PD2/SDMMC1_CMD unit 1 net /B15_CMD
+pin U15 7 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U15 8 name PC12/SDMMC1_CK unit 1 net /B15_CK
+pin U15 8 type = output @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U15 9 name PA0 unit 1 nc net unconnected-(U15-PA0-Pad9)
+pin U15 9 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U15 10 name PA1 unit 1 nc net unconnected-(U15-PA1-Pad10)
+pin U15 10 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 1 name VCC unit 1 net +3V3
+pin U16 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 2 name VCCQ unit 1 net +3V3
+pin U16 2 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 3 name VSS unit 1 net GND
+pin U16 3 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 4 name CMD unit 1 net /B15_CMD
+pin U16 4 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 5 name CLK unit 1 net /B15_CK
+pin U16 5 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 6 name DAT0 unit 1 net /B15_D0
+pin U16 6 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 7 name DAT1 unit 1 nc net unconnected-(U16-DAT1-Pad7)
+pin U16 7 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 8 name DAT2 unit 1 nc net unconnected-(U16-DAT2-Pad8)
+pin U16 8 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 9 name DAT3 unit 1 nc net unconnected-(U16-DAT3-Pad9)
+pin U16 9 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 10 name DAT4 unit 1 nc net unconnected-(U16-DAT4-Pad10)
+pin U16 10 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 11 name DAT5 unit 1 nc net unconnected-(U16-DAT5-Pad11)
+pin U16 11 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 12 name DAT6 unit 1 nc net unconnected-(U16-DAT6-Pad12)
+pin U16 12 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 13 name DAT7 unit 1 nc net unconnected-(U16-DAT7-Pad13)
+pin U16 13 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U16 14 name RST_n unit 1 net GND
+pin U16 14 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U17 1 name VDD unit 1 net +3V3
+pin U17 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U17 2 name GND unit 1 net GND
+pin U17 2 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U17 3 name PC8/SDMMC1_D0 unit 1 net /B17_D0
+pin U17 3 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U17 4 name PC9/SDMMC1_D1 unit 1 nc net unconnected-(U17-PC9{slash}SDMMC1_D1-Pad4)
+pin U17 4 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U17 5 name PC10/SDMMC1_D2 unit 1 nc net unconnected-(U17-PC10{slash}SDMMC1_D2-Pad5)
+pin U17 5 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U17 6 name PC11/SDMMC1_D3 unit 1 nc net unconnected-(U17-PC11{slash}SDMMC1_D3-Pad6)
+pin U17 6 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U17 7 name PD2/SDMMC1_CMD unit 1 net /B17_CMD
+pin U17 7 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U17 8 name PC12/SDMMC1_CK unit 1 net /B17_CK
+pin U17 8 type = output @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U17 9 name PA0 unit 1 nc net unconnected-(U17-PA0-Pad9)
+pin U17 9 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U17 10 name PA1 unit 1 nc net unconnected-(U17-PA1-Pad10)
+pin U17 10 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 1 name VCC unit 1 net +3V3
+pin U18 1 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 2 name VCCQ unit 1 net +3V3
+pin U18 2 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 3 name VSS unit 1 net GND
+pin U18 3 type = power_in @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 4 name CMD unit 1 net /B17_CMD
+pin U18 4 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 5 name CLK unit 1 net /B17_CK
+pin U18 5 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 6 name DAT0 unit 1 net /B17_D0
+pin U18 6 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 7 name DAT1 unit 1 nc net unconnected-(U18-DAT1-Pad7)
+pin U18 7 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 8 name DAT2 unit 1 nc net unconnected-(U18-DAT2-Pad8)
+pin U18 8 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 9 name DAT3 unit 1 nc net unconnected-(U18-DAT3-Pad9)
+pin U18 9 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 10 name DAT4 unit 1 nc net unconnected-(U18-DAT4-Pad10)
+pin U18 10 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 11 name DAT5 unit 1 nc net unconnected-(U18-DAT5-Pad11)
+pin U18 11 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 12 name DAT6 unit 1 nc net unconnected-(U18-DAT6-Pad12)
+pin U18 12 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 13 name DAT7 unit 1 nc net unconnected-(U18-DAT7-Pad13)
+pin U18 13 type = bidirectional @ sch mem-6_emmc_supply_and_reset.kicad_sch
+pin U18 14 name RST_n unit 1 net /RST18
+pin U18 14 type = input @ sch mem-6_emmc_supply_and_reset.kicad_sch
 sheet / name "" file mem-6_emmc_supply_and_reset.kicad_sch uuid /
 source file mem-6_emmc_supply_and_reset.kicad_sch
 source tool kicad
 source version 8.0
+symbol Connector:TestPoint description "Test point"
+symbol Connector:TestPoint field Description "Test point"
+symbol Connector:TestPoint field Reference TP
+symbol Connector:TestPoint field Value TestPoint
+symbol Connector:TestPoint hash bb1b5d78f6eab1e0
+symbol Connector:TestPoint pin 1 unit 1 body 1 name 1 type passive style line
+symbol Connector:TestPoint units 1
 symbol Device:C description "Unpolarized capacitor"
 symbol Device:C field Description "Unpolarized capacitor"
 symbol Device:C field Reference C
@@ -523,6 +1211,14 @@ symbol MCU_Fixture:MCU_SDMMC pin 8 unit 1 body 1 name PC12/SDMMC1_CK type output
 symbol MCU_Fixture:MCU_SDMMC pin 9 unit 1 body 1 name PA0 type bidirectional style line
 symbol MCU_Fixture:MCU_SDMMC pin 10 unit 1 body 1 name PA1 type bidirectional style line
 symbol MCU_Fixture:MCU_SDMMC units 1
+symbol Memory_Fixture:TVS description "ESD protection diode, unidirectional"
+symbol Memory_Fixture:TVS field Description "ESD protection diode, unidirectional"
+symbol Memory_Fixture:TVS field Reference D
+symbol Memory_Fixture:TVS field Value TVS
+symbol Memory_Fixture:TVS hash e40ef6b70174be91
+symbol Memory_Fixture:TVS pin 1 unit 1 body 1 name K type passive style line
+symbol Memory_Fixture:TVS pin 2 unit 1 body 1 name A type passive style line
+symbol Memory_Fixture:TVS units 1
 symbol Memory_Flash:EMMC_RST_FIXTURE description "eMMC 5.1 flash"
 symbol Memory_Flash:EMMC_RST_FIXTURE field Description "eMMC 5.1 flash"
 symbol Memory_Flash:EMMC_RST_FIXTURE field Reference U

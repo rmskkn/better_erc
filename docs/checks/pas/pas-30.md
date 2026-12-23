@@ -24,6 +24,8 @@
 
 better_erc (`erc_checks/src/pas/pas_30.rs`) judges switching converters whose part data gives the current limit of the switch inside (`switch_limit`, its typical value) and that have one inductor at the switching node. Each order code is judged on its own. Its core, its saturation current and the loss of inductance that this current is given at come from the parts snapshot, a part file or the series table. The current is converted to a loss of 30 % (`drop`) with the shape of a ferrite's curve (`knee`: 1.5 times as much current at 30 % as at 10 %). A saturation current without a definition counts as given at 10 %. With an `ambient` in the project file the current is reduced by 0.25 %/K (`flux_drop`) up to the hottest ambient. An inductor whose core or saturation current is not known, or whose core is no ferrite, is not judged.
 
+The defaults of `drop`, `drop_unstated` and `knee` are chosen values: no source states them.
+
 **Fix.** An inductor with Isat above the current limit at temperature, or a powder or metal-composite part.
 
 **References.** Bourns SRN6045TA data sheet, inductance over current ([bourns.com](https://www.bourns.com/docs/Product-Datasheets/SRN6045TA.pdf)); Ferroxcube 3C90 material specification, saturation flux at 25 °C and 100 °C ([ferroxcube.com](https://www.ferroxcube.com/upload/media/product/file/MDS/3c90.pdf)); LV14360 data sheet, SNVSAZ1A, inductor selection (p. 18).

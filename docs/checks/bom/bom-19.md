@@ -8,7 +8,7 @@
 
 **Missing:** series and maker; blocks other than the same value and job, dividers and gain networks.
 
-**Data it needs:** graph, part classes, values, rails, pin roles, signal following. **Folds in:** [`BOM-3`](bom-3.md).
+**Data it needs:** graph, part classes, values, rails, pin roles, signal following, passive roles. **Folds in:** [`BOM-3`](bom-3.md).
 
 <!-- berc:facts-end -->
 
@@ -20,7 +20,7 @@
 
 **Example.** A regulator block with four 10 µF X7R 0805 output capacitors and one 10 µF X5R 0603 of another series: either the X5R one loses most of its capacitance at the rail voltage, or the other four could have been smaller.
 
-**How to check.** Go through each sheet by value: list the capacitors of one value on one rail voltage, and the pull-ups, pull-downs and series resistors of one value on one IC. Compare case size, mount type, dielectric and tolerance, and look at any single part that differs. Then compare the tolerances inside each divider and gain network. If `BOM-3` reports the same part as a board-wide minority, the two are one finding (`also BOM-3`).
+**How to check.** Go through each sheet by value: list the capacitors of one value on one rail voltage, and the pull-ups, pull-downs and series resistors of one value on one IC. Compare case size, mount type, dielectric and tolerance, and look at any single part that differs. Then compare the tolerances inside each divider and gain network. `siblings_min` and `tolerance_ratio_max` are chosen values; the ratio of 3 lets 1 % stand beside 0.5 % and not beside 0.1 %. If `BOM-3` reports the same part as a board-wide minority, the two are one finding (`also BOM-3`).
 
 **Fix.** Bring the odd part in line with its siblings, or write on the sheet why it differs.
 

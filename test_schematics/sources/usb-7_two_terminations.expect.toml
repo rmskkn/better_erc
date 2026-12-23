@@ -30,7 +30,7 @@ subjects = ["net /CC2_5", "pin J5.B5", "pin U5.27"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1", "part U5"]
+subjects = ["part U1", "part U5", "part U9"]
 
 [[finding]]
 check = "DBG-4"
@@ -71,6 +71,14 @@ subjects = ["net /VBUS_7"]
 [[finding]]
 check = "DBG-4"
 subjects = ["net /VBUS_8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_9"]
+
+[[finding]]
+check = "DBG-5"
+subjects = ["part U10", "pin U10.11"]
 
 [[finding]]
 check = "DEC-1"
@@ -94,16 +102,11 @@ subjects = ["net /VBUS_4", "part J4"]
 
 [[finding]]
 check = "NAME-5"
-subjects = ["part R12", "part R21", "part R23", "part R31", "part R33", "part R41", "part R42", "part R61", "part R62", "part R71", "part R72", "part R81"]
+subjects = ["part R12", "part R21", "part R23", "part R31", "part R33", "part R41", "part R42", "part R61", "part R62", "part R71", "part R72", "part R81", "part R82", "part R91"]
 
 [[finding]]
 check = "NAME-5"
-subjects = ["part U1", "part U5"]
-
-[[finding]]
-check = "RAIL-5"
-subjects = ["net +3V3"]
-also = ["RAIL-1"]
+subjects = ["part U1", "part U5", "part U9"]
 
 [[finding]]
 check = "TEST-4"
@@ -147,15 +150,11 @@ subjects = ["net /VBUS_8"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net /VBUS_9"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net GND"]
-
-[[finding]]
-check = "USB-1"
-subjects = ["net /CC1_5", "part J5", "pin J5.A5"]
-
-[[finding]]
-check = "USB-1"
-subjects = ["net /CC2_5", "part J5", "pin J5.B5"]
 
 [[finding]]
 check = "USB-2"
@@ -178,6 +177,10 @@ subjects = ["net /CC1_2", "part R21", "part R23"]
 [[finding]]
 check = "USB-7"
 subjects = ["net /CC1_3", "part R31", "part R33"]
+
+[[finding]]
+check = "USB-7"
+subjects = ["net /CC1_9", "part R91", "part U9"]
 
 [[finding]]
 check = "USB-7"
@@ -214,3 +217,7 @@ subjects = ["part J7", "pin J7.A6", "pin J7.A7", "pin J7.A8", "pin J7.B6", "pin 
 [[finding]]
 check = "WIRE-8"
 subjects = ["part J8", "pin J8.A6", "pin J8.A7", "pin J8.A8", "pin J8.B6", "pin J8.B7", "pin J8.B8"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J9", "pin J9.A6", "pin J9.A7", "pin J9.A8", "pin J9.B6", "pin J9.B7", "pin J9.B8"]

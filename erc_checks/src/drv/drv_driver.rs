@@ -27,6 +27,11 @@ const BOOTSTRAP_PAIRS: &[(&str, &str)] = &[
     ("BOOT", "PHASE"),
     ("BST", "SH"),
     ("BST", "HS"),
+    // LTC7065, L6498, L6387E and NCP5106
+    ("BST", "SW"),
+    ("BOOT", "OUT"),
+    ("VBOOT", "OUT"),
+    ("VBOOT", "BRIDGE"),
     ("BOOST", "TS"),
 ];
 

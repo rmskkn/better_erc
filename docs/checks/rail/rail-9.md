@@ -22,11 +22,11 @@ Without a stated current the regulator is taken as fully loaded, and the finding
 
 **Example.** 3.3 V from a Li-ion cell through a TLV70233: dropout 260 mV typical, 375 mV maximum at 300 mA, so the rail falls out of regulation below about 3.7 V, which is most of the cell's discharge curve. A TLV70233 fed from a 3.32 V rail has no headroom at all and sits at about 3.2 V.
 
-**How to check.** Take the lowest input from the source rail or the project file, the load current from `[nets."NAME"] current` of the output net, and the dropout from the datasheet at that current and temperature.
+**How to check.** Take the lowest input from the source rail or the project file, the load current from `[nets."NAME"] current` of the output net, and the dropout from the datasheet at that current and temperature. `usb_vbus_min` is what a high-power USB port supplies at its connector; the cable takes up to 125 mV more, and a low-power port or a bus-powered hub may supply 4.40 V.
 
 **Fix.** A lower output voltage, a part with less dropout, a buck-boost, or a higher input rail.
 
-**References.** SLVA079 §1 (dropout voltage); TLV702 §6.5 (VDO), §7.3.3, §7.4.2; TLV743P §8.1.2; Wikipedia, Low-dropout regulator.
+**References.** SLVA079 §1 (dropout voltage); TLV702 §6.5 (VDO), §7.3.3, §7.4.2; TLV743P §8.1.2; Wikipedia, Low-dropout regulator; USB 2.0 §7.2.2 (voltage drop budget), table 7-7 (VBUS of a high-power port).
 
 <!-- berc:generated (written by `just book`) -->
 

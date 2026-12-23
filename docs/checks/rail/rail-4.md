@@ -22,7 +22,7 @@
 
 **Example.** The project file states 1.2 V for `VCORE`, and a TLV70233 (3.3 V) feeds it. Nothing on the sheet shows the error, because the name holds no voltage. The part for a 1.2 V rail is the TLV70212.
 
-**How to check.** Take the output voltage from the datasheet's ordering table for the exact part number, and compare it with the voltage that the parts on the rail need. Do this for every part number that the BOM line allows, not only for the first.
+**How to check.** Take the output voltage from the datasheet's ordering table for the exact part number, and compare it with the voltage that the parts on the rail need. Do this for every part number that the BOM line allows, not only for the first. The tolerance of 5 % (`voltage_tolerance`) is a chosen value.
 
 **Fix.** Order the right voltage option, and put the voltage in the symbol's value so the sheet shows it.
 

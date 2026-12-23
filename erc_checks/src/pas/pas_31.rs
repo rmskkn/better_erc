@@ -57,18 +57,18 @@ impl Check for Pas31 {
 }
 
 /// What a converter puts on its inductor
-struct Power {
-    frequency: Frequency,
-    coil: Coil,
+pub(super) struct Power {
+    pub frequency: Frequency,
+    pub coil: Coil,
     /// From peak to peak, A
-    ripple: f64,
+    pub ripple: f64,
     volts: [(NetId, f64, Provenance); 2],
 }
 
 impl Power {
     /// `None` when a value is not known, and when the current of the inductor would stop within each period even at
     /// the full load: then the ripple is another one
-    fn of(cx: &Ctx, c: &Converter) -> Option<Power> {
+    pub fn of(cx: &Ctx, c: &Converter) -> Option<Power> {
         let topology = match c.kind {
             ConverterKind::Buck => Topology::Buck,
             ConverterKind::Boost => Topology::Boost,
@@ -106,7 +106,7 @@ impl Power {
 }
 
 /// The core loss of an inductor by its maker's figures
-struct Core<'c> {
+pub(super) struct Core<'c> {
     /// T/A
     flux: (&'c Figure, f64),
     /// W at 1 MHz and 0.1 T from peak to peak
@@ -114,11 +114,11 @@ struct Core<'c> {
     flux_exponent: f64,
     frequency_exponent: f64,
     /// The total loss for 40 K, W
-    limit: (&'c Figure, f64),
+    pub limit: (&'c Figure, f64),
 }
 
 impl<'c> Core<'c> {
-    fn of(cx: &'c Ctx, inductor: PartId) -> Option<Core<'c>> {
+    pub fn of(cx: &'c Ctx, inductor: PartId) -> Option<Core<'c>> {
         let figures: &'c BTreeMap<String, Figure> = &cx.part_data().get(inductor)?.data.figures;
         let figure = |key: &str| {
             let figure = figures.get(key)?;
@@ -134,7 +134,7 @@ impl<'c> Core<'c> {
     }
 
     /// The Steinmetz equation: the loss grows with a power of the frequency and of the flux swing, W
-    fn watts(&self, hertz: f64, ripple: f64) -> f64 {
+    pub fn watts(&self, hertz: f64, ripple: f64) -> f64 {
         let tesla = self.flux.1 * ripple;
         self.loss.1
             * (hertz / 1e6).powf(self.frequency_exponent)

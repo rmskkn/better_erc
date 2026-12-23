@@ -108,6 +108,9 @@ fn is_charger(cx: &Ctx, part: PartId) -> bool {
     )
 }
 
+/// The words that name a fault output
+const FAULTS: &[&str] = &["FAULT", "FLT", "FLG", "FLAG", "OC", "ERR", "ERROR"];
+
 /// Whether a pin tells of a fault, or of a charger's state: by its name, where the pin model does not say it is
 /// something else
 fn is_flag(cx: &Ctx, pin: PinId) -> bool {
@@ -123,7 +126,7 @@ fn is_flag(cx: &Ctx, pin: PinId) -> bool {
             .any(|w| words.contains(&w.as_str()))
     };
     match what {
-        Some(PinUse::Interrupt) => named(&["FAULT", "FLT", "FLG", "FLAG"]),
+        Some(PinUse::Interrupt) => named(FAULTS),
         Some(PinUse::PowerGood) => is_charger(cx, p.part),
         None => {
             matches!(
@@ -137,7 +140,7 @@ fn is_flag(cx: &Ctx, pin: PinId) -> bool {
 }
 
 /// The words of a pin name, upper case, without a number at the end and the mark of an active-low signal: `~{FLT}`,
-/// `nFAULT`, `FLTB`, `FAULT_N` and `STAT2`
+/// `nFAULT`, `FLTB`, `nFLTB`, `FAULT_N` and `STAT2`
 fn words_of(name: &str) -> Vec<String> {
     name.to_uppercase()
         .replace("~{", "")
@@ -145,12 +148,8 @@ fn words_of(name: &str) -> Vec<String> {
         .map(|w| w.trim_end_matches(|c: char| c.is_ascii_digit()))
         .filter(|w| !w.is_empty())
         .map(|w| {
-            let bare = w
-                .strip_prefix('N')
-                .or_else(|| w.strip_suffix('N'))
-                .or_else(|| w.strip_suffix('B'))
-                .unwrap_or(w);
-            bare.to_owned()
+            let bare = w.strip_prefix('N').unwrap_or(w);
+            bare.strip_suffix(['N', 'B']).unwrap_or(bare).to_owned()
         })
         .collect()
 }
@@ -203,7 +202,9 @@ inventory::submit!(Registered(&Dbg5));
 mod tests {
     #[test]
     fn flag_words() {
-        for name in ["~{FLT}", "nFAULT", "FLTB", "FAULT_N", "FLG#", "FAULT1"] {
+        for name in [
+            "~{FLT}", "nFAULT", "FLTB", "nFLTB", "FAULT_N", "FLG#", "FAULT1",
+        ] {
             let words = super::words_of(name);
             assert!(
                 words
@@ -221,6 +222,8 @@ mod tests {
             found,
             [
                 "DBG-5:part U1|pin U1.4",
+                "DBG-5:part U20|pin U20.5",
+                "DBG-5:part U22|pin U22.5",
                 "DBG-5:part U2|pin U2.4",
                 "DBG-5:part U8|pin U8.4|pin U8.5",
             ],

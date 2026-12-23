@@ -7,10 +7,23 @@ use erc_model::part_data::{PartEntry, RequiredKind, RequiredTo, WhenOpen};
 use erc_model::{NetId, PartId, PinId, Provenance};
 
 /// Endings of the names of package families whose leads are numbered from 1 without a gap
-const FAMILIES: &[&str] = &["QFN", "DFN", "SON", "QFP", "SOIC", "SOP", "DIP", "LCC"];
+const FAMILIES: &[&str] = &[
+    "QFN", "DFN", "SON", "QFP", "SOIC", "SOP", "DIP", "LCC", "LFCSP", "MLF", "SOJ", "SSO",
+];
 
 /// Families whose names have a number of their own before the pin count
-const NUMBERED_FAMILIES: &[&str] = &["TSOT-23-", "SOT-23-", "SC-70-"];
+const NUMBERED_FAMILIES: &[&str] = &[
+    "TSOT-23-",
+    "SOT-23-",
+    "SC-70-",
+    "SC-74-",
+    "SC-74A-",
+    "TSOP-I-",
+    "TSOP-II-",
+    "LFCSP-WD-",
+    "LFCSP-VQ-",
+    "LFCSP-UQ-",
+];
 
 /// The fewest leads of a package that is looked at
 const LEADS_MIN: u32 = 3;
@@ -210,6 +223,12 @@ mod tests {
             ("Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm", Some((16, 0))),
             ("Package_TO_SOT_SMD:SOT-23-5", Some((5, 0))),
             ("Package_TO_SOT_SMD:SOT-353_SC-70-5", Some((5, 0))),
+            (
+                "Package_CSP:LFCSP-WD-8-1EP_3x3mm_P0.65mm_EP1.6x2.44mm",
+                Some((8, 1)),
+            ),
+            ("Package_CSP:LFCSP-16_3x3mm_P0.5mm", Some((16, 0))),
+            ("Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm", Some((54, 0))),
             ("Package_SO:MSOP-12-16_3x4mm_P0.5mm", None),
             ("Package_TO_SOT_SMD:SOT-23", None),
             ("Package_BGA:BGA-144_13.0x13.0mm", None),

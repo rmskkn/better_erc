@@ -31,9 +31,26 @@ const THREE_LEADS: &[&str] = &[
     "SOT-23-3",
     "TSOT-23",
     "TSOT-23-3",
+    "SOT-23W",
     "SOT-323",
+    "SOT-346",
+    "SOT-416",
+    "SOT-523",
+    "SOT-723",
+    "SC-59",
     "SC-70",
     "SC-70-3",
+];
+
+/// Packages whose name does not state the count of their leads, which go around counter-clockwise. The `R` of
+/// `SOT-143R` stands for the reverse order, so it is another word.
+const FIXED_LEADS: &[(&str, u32)] = &[
+    ("SOT-143", 4),
+    ("SOT-553", 5),
+    ("SOT-563", 6),
+    ("SOT-665", 5),
+    ("SOT-666", 6),
+    ("SOT-963", 6),
 ];
 
 /// The smallest turn from one lead to the next that has a direction, radians
@@ -50,9 +67,13 @@ enum Numbering {
 }
 
 impl Numbering {
-    /// `None` for a name that tells no package with a common order
+    /// `None` for a name that tells no package with a common order, or that states the other order
     fn of(lib_id: &str) -> Option<Numbering> {
         let name = lib_id.rsplit(':').next()?;
+        let lower = name.to_lowercase();
+        if lower.contains("reverse") || lower.contains("clockwise") {
+            return None;
+        }
         let leads = PackagePins::of_footprint(name)
             .map(|p| p.leads)
             .filter(|n| *n >= LEADS_MIN);
@@ -62,7 +83,14 @@ impl Numbering {
         if name.split('_').any(|word| THREE_LEADS.contains(&word)) {
             return Some(Numbering::Around(3));
         }
-        (name.contains("BGA") || name.contains("CSP")).then_some(Numbering::Grid)
+        let fixed = |word: &str| FIXED_LEADS.iter().find(|(name, _)| *name == word);
+        if let Some((_, leads)) = name.split('_').find_map(fixed) {
+            return Some(Numbering::Around(*leads));
+        }
+        ["BGA", "CSP", "WLP", "LGA"]
+            .iter()
+            .any(|grid| name.contains(grid))
+            .then_some(Numbering::Grid)
     }
 }
 
@@ -242,6 +270,13 @@ mod tests {
                 "Package_BGA:BGA-9_1.6x1.6mm_Layout3x3_P0.5mm",
                 Some(Numbering::Grid),
             ),
+            (
+                "Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+                Some(Numbering::Around(16)),
+            ),
+            ("Package_TO_SOT_SMD:SOT-563", Some(Numbering::Around(6))),
+            ("Package_TO_SOT_SMD:SOT-143R", None),
+            ("Package_SO:TSOP-I-32_18.4x8mm_P0.5mm_Reverse", None),
             ("Package_DFN_QFN:DFN-3_1x1mm_P0.65mm", None),
             ("Package_TO_SOT_SMD:TO-263-2", None),
         ] {
@@ -270,13 +305,18 @@ mod tests {
     }
 
     // U1: SOIC-8 drawn from below. Q1: the same mistake on a SOT-23. U3: a BGA with its columns from right to left.
-    // Right: U2 (SOIC-8), Q2 (SOT-23 on the back of the board), U4 (BGA), J1 (a header numbered clockwise).
+    // U5: an LFCSP, which is no ball grid. Right: U2 (SOIC-8), Q2 (SOT-23 on the back of the board), U4 (BGA), J1 (a header numbered clockwise).
     #[test]
     fn mirrored_footprints() {
         let found = crate::testing::fingerprints(&Lib18, "lib-18_mirrored_footprint");
         assert_eq!(
             found,
-            ["LIB-18:part Q1", "LIB-18:part U1", "LIB-18:part U3"],
+            [
+                "LIB-18:part Q1",
+                "LIB-18:part U1",
+                "LIB-18:part U3",
+                "LIB-18:part U5"
+            ],
             "{found:?}"
         );
     }

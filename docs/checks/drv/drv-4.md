@@ -14,7 +14,7 @@
 
 **Looks at.** The drivers whose datasheet gives the current of their charge pump (`gate_current` in the part database), and the MOSFETs whose gates their output reaches, directly or through gate resistors up to `gate_resistor_max`. For two MOSFETs or more it adds up the gate charges, and the current that resistors from the gates to the sources or to ground take at full gate voltage.
 
-**What it catches.** Several gates on the charge pump of an ideal-diode, hot-swap or high-side controller, if charging them takes longer than `turn_on_max` (1 ms) or the resistors at the gates take more than `load_share_max` (half) of the pump's current.
+**What it catches.** Several gates on the charge pump of an ideal-diode, hot-swap or high-side controller, if charging them takes longer than `turn_on_max` (1 ms) or the resistors at the gates take more than `load_share_max` (half) of the lowest current the datasheet gives for the pump. Both limits are chosen values, not datasheet figures. An ideal-diode controller turns on slowly by design, its load current in the body diode meanwhile: raise `turn_on_max` where that is acceptable.
 
 **What it leaves out.** A driver without data in the part database, and a charge pump that supplies its gates from a reservoir capacitor: there the capacitor counts, not the current. A single MOSFET is not judged. A MOSFET without a gate charge in the part database adds nothing to the time, so the real time is longer.
 
@@ -37,7 +37,7 @@ Set them in the project file under `[checks."DRV-4"]`, or for one run with `--se
 | Setting | Default | Meaning |
 |---|---|---|
 | `DRV-4.turn_on_max` | 0.001 s | the longest time that the driver's current may take to charge all of its gates |
-| `DRV-4.load_share_max` | 0.5 | the largest share of the driver's current that the resistors at the gates may take |
+| `DRV-4.load_share_max` | 0.5 | the largest share of the driver's lowest current that the resistors at the gates may take |
 | `DRV-4.gate_resistor_max` | 1000 ohm | the largest resistor between the driver and a gate that counts as a gate resistor |
 
 ## Test schematics
@@ -59,13 +59,20 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             Q2 gate charge = 48 nC (datasheet IRLZ44N p. 2, at 5 V)
                             fix: a driver with a stronger charge pump, fewer MOSFETs with a lower gate charge, or larger resistors at the gates
                             input in1:b654491919391499
-  warning    DRV-4 #pd9     U2.5 (GATE) gives 32 µA to the gates of Q3 and Q4: R3 and R4 take 240 µA of it at full gate voltage
+  warning    DRV-4 #pd9     U2.5 (GATE) gives 32 µA to the gates of Q3 and Q4: R3 and R4 take 240 µA at full gate voltage, of 20 µA that the driver gives at least
                             part Q3, part Q4, pin U2.5
                             related: part R3, part R4
                             U2 gate current = 32 µA (datasheet SNVS629F table 6.6 p. 5, at 12 V to 75 V)
                             U2 gate drive = 12 V (datasheet SNVS629F table 6.6 p. 5, at 12 V to 75 V)
                             fix: a driver with a stronger charge pump, fewer MOSFETs with a lower gate charge, or larger resistors at the gates
-                            input in1:c2a06ca6c4694d00
+                            input in1:e967f42a27584968
+  warning    DRV-4 #twd     U5.5 (GATE) gives 32 µA to the gates of Q8 and Q9: R5 takes 12 µA at full gate voltage, of 20 µA that the driver gives at least
+                            part Q8, part Q9, pin U5.5
+                            related: part R5
+                            U5 gate current = 32 µA (datasheet SNVS629F table 6.6 p. 5, at 12 V to 75 V)
+                            U5 gate drive = 12 V (datasheet SNVS629F table 6.6 p. 5, at 12 V to 75 V)
+                            fix: a driver with a stronger charge pump, fewer MOSFETs with a lower gate charge, or larger resistors at the gates
+                            input in1:e2dfce3cc64a519b
 ```
 
 <!-- berc:generated-end -->

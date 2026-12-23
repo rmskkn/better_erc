@@ -19,6 +19,12 @@ label / power +3V3_G at 96.52,123.19 net +3V3_G
 label / power +3V3_G at 363.22,91.44 net +3V3_G
 label / power +3V3_H at 134.62,129.54 net +3V3_H
 label / power +3V3_H at 187.96,123.19 net +3V3_H
+label / power +3V3_I at 43.18,172.72 net +3V3_I
+label / power +3V3_I at 99.06,166.37 net +3V3_I
+label / power +3V3_I at 147.32,166.37 net +3V3_I
+label / power +3V3_IA at 147.32,173.99 net +3V3_IA
+label / power +3V3_IA at 195.58,166.37 net +3V3_IA
+label / power +5V at 43.18,167.64 net +5V
 label / power +5V at 50.8,46.99 net +5V
 label / power +5V at 88.9,48.26 net +5V
 label / power +5V at 88.9,86.36 net +5V
@@ -28,18 +34,21 @@ label / power +5V at 271.78,48.26 net +5V
 label / power +5V at 271.78,86.36 net +5V
 label / power +5V at 363.22,48.26 net +5V
 label / power +5V at 363.22,86.36 net +5V
+label / power GND at 43.18,170.18 net GND
 label / power GND at 50.8,54.61 net GND
 label / power GND at 50.8,92.71 net GND
 label / power GND at 50.8,130.81 net GND
 label / power GND at 88.9,50.8 net GND
 label / power GND at 88.9,88.9 net GND
 label / power GND at 96.52,130.81 net GND
+label / power GND at 99.06,173.99 net GND
 label / power GND at 134.62,127 net GND
 label / power GND at 142.24,54.61 net GND
 label / power GND at 142.24,92.71 net GND
 label / power GND at 180.34,50.8 net GND
 label / power GND at 187.96,92.71 net GND
 label / power GND at 187.96,130.81 net GND
+label / power GND at 195.58,173.99 net GND
 label / power GND at 233.68,54.61 net GND
 label / power GND at 271.78,50.8 net GND
 label / power GND at 271.78,88.9 net GND
@@ -63,6 +72,10 @@ net +3V3_G class = Default @ sch rail-8_output_capacitors.kicad_sch note "effect
 net +3V3_G kind power
 net +3V3_H class = Default @ sch rail-8_output_capacitors.kicad_sch note "effective net class"
 net +3V3_H kind power
+net +3V3_I class = Default @ sch rail-8_output_capacitors.kicad_sch note "effective net class"
+net +3V3_I kind power
+net +3V3_IA class = Default @ sch rail-8_output_capacitors.kicad_sch note "effective net class"
+net +3V3_IA kind power
 net +5V class = Default @ sch rail-8_output_capacitors.kicad_sch note "effective net class"
 net +5V kind power
 net /ESR_E class = Default @ sch rail-8_output_capacitors.kicad_sch note "effective net class"
@@ -75,7 +88,7 @@ part C1 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part C1 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part C1 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000018 line 214 at 142.24,50.8 rot 0
+part C1 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000018 line 245 at 142.24,50.8 rot 0
 part C1 value = qty 0.000001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part C2 field Value = 10uF @ sch rail-8_output_capacitors.kicad_sch
 part C2 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -83,7 +96,7 @@ part C2 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part C2 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part C2 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part C2 lib Device:C sheet / symbol Device:C
-part C2 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000035 line 266 at 233.68,50.8 rot 0
+part C2 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000035 line 297 at 233.68,50.8 rot 0
 part C2 value = qty 0.00001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part C3 field Value = 10uF @ sch rail-8_output_capacitors.kicad_sch
 part C3 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -91,7 +104,7 @@ part C3 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part C3 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part C3 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part C3 lib Device:C_Polarized sheet / symbol Device:C_Polarized
-part C3 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000052 line 318 at 325.12,50.8 rot 0
+part C3 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000052 line 349 at 325.12,50.8 rot 0
 part C3 value = qty 0.00001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part C4 field Value = 10uF @ sch rail-8_output_capacitors.kicad_sch
 part C4 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -99,7 +112,7 @@ part C4 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part C4 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part C4 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part C4 lib Device:C_Polarized sheet / symbol Device:C_Polarized
-part C4 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000069 line 370 at 50.8,88.9 rot 0
+part C4 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000069 line 401 at 50.8,88.9 rot 0
 part C4 value = qty 0.00001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part C5 field Value = 100nF @ sch rail-8_output_capacitors.kicad_sch
 part C5 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -107,7 +120,7 @@ part C5 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part C5 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part C5 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part C5 lib Device:C sheet / symbol Device:C
-part C5 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000086 line 422 at 142.24,88.9 rot 0
+part C5 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000086 line 453 at 142.24,88.9 rot 0
 part C5 value = qty 0.0000001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part C6 field Value = 10uF @ sch rail-8_output_capacitors.kicad_sch
 part C6 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -115,7 +128,7 @@ part C6 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part C6 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part C6 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part C6 lib Device:C sheet / symbol Device:C
-part C6 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000093 line 444 at 187.96,88.9 rot 0
+part C6 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000093 line 475 at 187.96,88.9 rot 0
 part C6 value = qty 0.00001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part C7 field Value = 1uF @ sch rail-8_output_capacitors.kicad_sch
 part C7 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -123,7 +136,7 @@ part C7 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part C7 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part C7 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part C7 lib Device:C sheet / symbol Device:C
-part C7 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000115 line 506 at 325.12,88.9 rot 0
+part C7 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000115 line 537 at 325.12,88.9 rot 0
 part C7 value = qty 0.000001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part C8 field Value = 10uF @ sch rail-8_output_capacitors.kicad_sch
 part C8 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -131,7 +144,7 @@ part C8 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part C8 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part C8 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part C8 lib Device:C_Polarized sheet / symbol Device:C_Polarized
-part C8 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000132 line 558 at 50.8,127 rot 0
+part C8 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000132 line 589 at 50.8,127 rot 0
 part C8 value = qty 0.00001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part C9 field Value = 100nF @ sch rail-8_output_capacitors.kicad_sch
 part C9 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -139,7 +152,7 @@ part C9 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part C9 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part C9 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part C9 lib Device:C sheet / symbol Device:C
-part C9 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000139 line 580 at 96.52,127 rot 0
+part C9 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000139 line 611 at 96.52,127 rot 0
 part C9 value = qty 0.0000001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part C10 field Value = 10nF @ sch rail-8_output_capacitors.kicad_sch
 part C10 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -147,15 +160,39 @@ part C10 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part C10 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part C10 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part C10 lib Device:C sheet / symbol Device:C
-part C10 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000156 line 632 at 187.96,127 rot 0
+part C10 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000156 line 663 at 187.96,127 rot 0
 part C10 value = qty 0.00000001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
+part C11 field Value = 10uF @ sch rail-8_output_capacitors.kicad_sch
+part C11 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
+part C11 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
+part C11 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
+part C11 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000175 line 715 at 99.06,170.18 rot 0
+part C11 value = qty 0.00001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
+part C12 field Value = 1uF @ sch rail-8_output_capacitors.kicad_sch
+part C12 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
+part C12 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
+part C12 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
+part C12 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000189 line 759 at 195.58,170.18 rot 0
+part C12 value = qty 0.000001 F @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
+part FB1 field Value = 600R @ sch rail-8_output_capacitors.kicad_sch
+part FB1 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
+part FB1 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
+part FB1 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
+part FB1 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
+part FB1 lib Device:FerriteBead sheet / symbol Device:FerriteBead
+part FB1 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000182 line 737 at 147.32,170.18 rot 0
+part FB1 value = qty 600 ohm @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part J1 field Value = PWR @ sch rail-8_output_capacitors.kicad_sch
 part J1 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
 part J1 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part J1 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part J1 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000001 line 162 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000001 line 193 at 50.8,50.8 rot 0
 part J1 value = text PWR @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part R1 field Value = 0.1 @ sch rail-8_output_capacitors.kicad_sch
 part R1 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -163,7 +200,7 @@ part R1 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part R1 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part R1 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000099 line 460 at 233.68,88.9 rot 0
+part R1 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000099 line 491 at 233.68,88.9 rot 0
 part R1 value = text 0.1 @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part U1 field Value = NCP1117ST25T3G @ sch rail-8_output_capacitors.kicad_sch
 part U1 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -171,7 +208,7 @@ part U1 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part U1 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part U1 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part U1 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U1 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000008 line 184 at 96.52,50.8 rot 0
+part U1 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000008 line 215 at 96.52,50.8 rot 0
 part U1 value = text NCP1117ST25T3G @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part U2 field Value = NCP1117ST33T3G @ sch rail-8_output_capacitors.kicad_sch
 part U2 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -179,7 +216,7 @@ part U2 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part U2 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part U2 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part U2 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U2 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000025 line 236 at 187.96,50.8 rot 0
+part U2 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000025 line 267 at 187.96,50.8 rot 0
 part U2 value = text NCP1117ST33T3G @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part U3 field Value = TLV70233DBVR @ sch rail-8_output_capacitors.kicad_sch
 part U3 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -187,7 +224,7 @@ part U3 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part U3 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part U3 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part U3 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U3 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000042 line 288 at 279.4,50.8 rot 0
+part U3 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000042 line 319 at 279.4,50.8 rot 0
 part U3 value = text TLV70233DBVR @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part U4 field Value = NCP1117ST33T3G @ sch rail-8_output_capacitors.kicad_sch
 part U4 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -195,7 +232,7 @@ part U4 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part U4 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part U4 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part U4 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U4 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000059 line 340 at 370.84,50.8 rot 0
+part U4 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000059 line 371 at 370.84,50.8 rot 0
 part U4 value = text NCP1117ST33T3G @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part U5 field Value = NCP1117ST33T3G @ sch rail-8_output_capacitors.kicad_sch
 part U5 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -203,7 +240,7 @@ part U5 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part U5 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part U5 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part U5 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U5 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000076 line 392 at 96.52,88.9 rot 0
+part U5 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000076 line 423 at 96.52,88.9 rot 0
 part U5 value = text NCP1117ST33T3G @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part U6 field Value = TLV70233DBVR @ sch rail-8_output_capacitors.kicad_sch
 part U6 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -211,7 +248,7 @@ part U6 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part U6 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part U6 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part U6 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U6 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000105 line 476 at 279.4,88.9 rot 0
+part U6 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000105 line 507 at 279.4,88.9 rot 0
 part U6 value = text TLV70233DBVR @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part U7 field Value = TLV70233DBVR @ sch rail-8_output_capacitors.kicad_sch
 part U7 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -219,7 +256,7 @@ part U7 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part U7 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part U7 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part U7 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U7 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000122 line 528 at 370.84,88.9 rot 0
+part U7 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000122 line 559 at 370.84,88.9 rot 0
 part U7 value = text TLV70233DBVR @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 part U8 field Value = LDO_Test @ sch rail-8_output_capacitors.kicad_sch
 part U8 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
@@ -227,8 +264,16 @@ part U8 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
 part U8 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
 part U8 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
 part U8 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U8 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000146 line 602 at 142.24,127 rot 0
+part U8 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000146 line 633 at 142.24,127 rot 0
 part U8 value = text LDO_Test @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
+part U9 field Value = NCP1117ST33T3G @ sch rail-8_output_capacitors.kicad_sch
+part U9 flag dnp = no @ sch rail-8_output_capacitors.kicad_sch
+part U9 flag exclude_from_sim = no @ sch rail-8_output_capacitors.kicad_sch
+part U9 flag in_bom = yes @ sch rail-8_output_capacitors.kicad_sch
+part U9 flag on_board = yes @ sch rail-8_output_capacitors.kicad_sch
+part U9 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U9 unit 1 sheet / uuid 3c080000-0000-4000-8000-000000000166 line 685 at 50.8,170.18 rot 0
+part U9 value = text NCP1117ST33T3G @ sch rail-8_output_capacitors.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net +2V5_A
 pin C1 1 type = passive @ sch rail-8_output_capacitors.kicad_sch
 pin C1 2 name "" unit 1 net GND
@@ -269,6 +314,18 @@ pin C10 1 name "" unit 1 net +3V3_H
 pin C10 1 type = passive @ sch rail-8_output_capacitors.kicad_sch
 pin C10 2 name "" unit 1 net GND
 pin C10 2 type = passive @ sch rail-8_output_capacitors.kicad_sch
+pin C11 1 name "" unit 1 net +3V3_I
+pin C11 1 type = passive @ sch rail-8_output_capacitors.kicad_sch
+pin C11 2 name "" unit 1 net GND
+pin C11 2 type = passive @ sch rail-8_output_capacitors.kicad_sch
+pin C12 1 name "" unit 1 net +3V3_IA
+pin C12 1 type = passive @ sch rail-8_output_capacitors.kicad_sch
+pin C12 2 name "" unit 1 net GND
+pin C12 2 type = passive @ sch rail-8_output_capacitors.kicad_sch
+pin FB1 1 name "" unit 1 net +3V3_I
+pin FB1 1 type = passive @ sch rail-8_output_capacitors.kicad_sch
+pin FB1 2 name "" unit 1 net +3V3_IA
+pin FB1 2 type = passive @ sch rail-8_output_capacitors.kicad_sch
 pin J1 1 name Pin_1 unit 1 net +5V
 pin J1 1 type = passive @ sch rail-8_output_capacitors.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -325,6 +382,12 @@ pin U8 2 name GND unit 1 net GND
 pin U8 2 type = power_in @ sch rail-8_output_capacitors.kicad_sch
 pin U8 3 name VOUT unit 1 net +3V3_H
 pin U8 3 type = power_out @ sch rail-8_output_capacitors.kicad_sch
+pin U9 1 name VIN unit 1 net +5V
+pin U9 1 type = power_in @ sch rail-8_output_capacitors.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch rail-8_output_capacitors.kicad_sch
+pin U9 3 name VOUT unit 1 net +3V3_I
+pin U9 3 type = power_out @ sch rail-8_output_capacitors.kicad_sch
 sheet / name "" file rail-8_output_capacitors.kicad_sch uuid /
 source file rail-8_output_capacitors.kicad_sch
 source tool kicad
@@ -353,6 +416,14 @@ symbol Device:C_Polarized hash 4715d104940be009
 symbol Device:C_Polarized pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:C_Polarized pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:C_Polarized units 1
+symbol Device:FerriteBead description "Ferrite bead"
+symbol Device:FerriteBead field Description "Ferrite bead"
+symbol Device:FerriteBead field Reference FB
+symbol Device:FerriteBead field Value FerriteBead
+symbol Device:FerriteBead hash 80acd11562c9b610
+symbol Device:FerriteBead pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead units 1
 symbol Device:R description Resistor
 symbol Device:R field Description Resistor
 symbol Device:R field Reference R
@@ -426,6 +497,20 @@ symbol power:+3V3_H field Value +3V3_H
 symbol power:+3V3_H hash cfaf96c0e87423be
 symbol power:+3V3_H pin 1 unit 1 body 1 name +3V3_H type power_in style line
 symbol power:+3V3_H units 1 power global
+symbol power:+3V3_I description "Power symbol +3V3_I"
+symbol power:+3V3_I field Description "Power symbol +3V3_I"
+symbol power:+3V3_I field Reference "#PWR"
+symbol power:+3V3_I field Value +3V3_I
+symbol power:+3V3_I hash 48bbfd946fd953df
+symbol power:+3V3_I pin 1 unit 1 body 1 name +3V3_I type power_in style line
+symbol power:+3V3_I units 1 power global
+symbol power:+3V3_IA description "Power symbol GND"
+symbol power:+3V3_IA field Description "Power symbol GND"
+symbol power:+3V3_IA field Reference "#PWR"
+symbol power:+3V3_IA field Value +3V3_IA
+symbol power:+3V3_IA hash f59ad4a725d72ed1
+symbol power:+3V3_IA pin 1 unit 1 body 1 name +3V3_IA type power_in style line
+symbol power:+3V3_IA units 1 power global
 symbol power:+5V description "Power symbol +5V"
 symbol power:+5V field Description "Power symbol +5V"
 symbol power:+5V field Reference "#PWR"

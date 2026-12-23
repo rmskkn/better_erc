@@ -20,6 +20,8 @@
 
 **How to check.** Multiply the stated current, the shunt and the gain. Compare the result with the room between the output at no current and the lower of two limits: the supply less the output's headroom, and the ADC's reference. With a reference pin above ground, the wider side counts, because the direction of the current is not stated. State the current on the net behind the shunt when the net in front of it also feeds other loads. Several amplifiers on one shunt are reported only when all of them have the same fault, since two gains on one shunt are usually two ranges. An output that a divider scales on its way to the ADC is checked for clipping only.
 
+The defaults of `min_range_use`, `max_shunt`, and `max_filter` are chosen values, not datasheet figures.
+
 **Fix.** Pick shunt and gain variant together so the full current lands at 70-90 % of the output range; move REF for asymmetric bidirectional currents.
 
 **References.** INA181 §8.1.2 (RSENSE and device gain selection, Equations 2-4), §7.4.4 (input differential overload); AN2834 §3.2.6.

@@ -16,7 +16,7 @@
 
 **What it catches.** CANH on the contact documented for CANL, or the transceiver's A on the contact documented for B, and the other way round.
 
-**Why it matters.** A swapped differential pair inverts every bit. CAN with H/L swapped holds the bus dominant from the first frame and every node goes error-passive; RS-485 swapped reads inverted data, which a UART turns into framing errors. RS-485 adds a naming trap: the standard's A is the inverting line, most transceiver datasheets name the non-inverting pin A, and Profibus calls the green wire A. Two products wired "A to A" can be inverted against each other.
+**Why it matters.** A swapped differential pair inverts every bit. A CAN node with H/L swapped reads the dominant bits of the others as recessive, and they read its dominant bits as recessive. No node acknowledges it, it goes error-passive, and it disturbs their frames while it sends; RS-485 swapped reads inverted data, which a UART turns into framing errors. RS-485 adds a naming trap: the standard's A is the inverting line, most transceiver datasheets name the non-inverting pin A, and Profibus calls the green wire A. Two products wired "A to A" can be inverted against each other.
 
 **Example.** A CAN adapter brings CAN out on a DE-9 plug: the de facto pinout (CiA 303-1) puts CAN_L on pin 2, ground on pin 3, CAN_H on pin 7. A footprint whose pin numbering runs mirrored (plug vs receptacle) swaps 2 and 7 without a single wrong label on the schematic.
 

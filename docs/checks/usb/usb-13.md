@@ -18,7 +18,7 @@
 
 **Example.** AN4879's recommended divider for 5 V VBUS sensing (33 kΩ to VBUS, 82 kΩ to GND, ratio 0.71) copied onto a PD sink: 20 V gives 14.3 V on PA9. A divider of 10 kΩ / 1.62 kΩ (÷7.17) fits a PD port: 2.8 V at 20 V, and still 3.35 V if an upstream switch cuts only at 24 V, right at the analog limit (`ANA-20`).
 
-**How to check.** Follow the nets from VBUS to IC pins through resistors and compute the ratio (`RPT-6`). Take the highest VBUS from the project file or from a PD controller on the port, and compare the result with the pin's rating, also with the part unpowered.
+**How to check.** Follow the nets from VBUS to IC pins through resistors and compute the ratio (`RPT-6`). Take the highest VBUS from the project file or from a PD controller on the port, and compare the result with the pin's rating, also with the part unpowered. The 1 mA (`off_current_max`) is a chosen value, not a figure of a standard: where the datasheet of the part states an injection current, set it to that.
 
 **Fix.** A divider sized for the highest VBUS plus margin, with a series resistor large enough to limit the clamp current with the MCU off; or a comparator or protector with a VBUS-rated input.
 

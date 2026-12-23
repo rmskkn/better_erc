@@ -1,0 +1,16 @@
+[docs]
+BST-BNO055-DS000-18 = "Bosch Sensortec BNO055 data sheet, BST-BNO055-DS000-18, revision 1.8, October 2021"
+
+[[part]]
+name = "BNO055"
+match = ["BNO055*"]
+
+[part.i2c]
+address = 0x28
+stretches = { is = true, doc = "BST-BNO055-DS000-18 section 4.6 p. 100" }
+doc = "BST-BNO055-DS000-18 table 4-7 p. 100"
+
+[[part.i2c.strap]]
+pin = "COM3"
+low = 0
+high = 1

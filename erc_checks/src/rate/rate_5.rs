@@ -7,6 +7,7 @@ use crate::losses::{
 };
 use crate::meta::*;
 use crate::{Ctx, Finding};
+use erc_analysis::conduction::Element;
 use erc_analysis::value::format_si;
 use erc_model::Unit;
 use erc_model::part_data::{Figure, PartEntry};
@@ -72,6 +73,15 @@ fn channel_current(cx: &Ctx, gate: &GateDrive) -> Option<Stated> {
         return None;
     }
     if power.is_ground(gate.source) {
+        // Two MOSFETs on one load share its current in an unknown ratio, or take turns
+        let shared = cx.conduction().edges_at(gate.drain).any(|e| {
+            matches!(e.element, Element::Transistor { .. })
+                && e.part != gate.part
+                && power.is_ground(e.far(gate.drain))
+        });
+        if shared {
+            return None;
+        }
         return net_current(cx, gate.drain);
     }
     Some(switched_current(cx, gate.part)?.stated)
@@ -166,7 +176,8 @@ mod tests {
     #[test]
     fn junctions_above_their_limit() {
         // At 60 °C ambient: Q1 switches 3 A of a 5 V rail with 60 mΩ, Q3 4 A to ground with 48 mΩ on a 3.3 V gate.
-        // Right or not judged: Q2 (as Q1, 1.5 A), Q4 (as Q3, 2 A), Q5 (no stated current), Q6 (no thermal data)
+        // Right or not judged: Q2 (as Q1, 1.5 A), Q4 (as Q3, 2 A), Q5 (no stated current), Q6 (no thermal data),
+        // Q7 and Q8 (they share 4 A)
         let found = fingerprints(&Rate5, SCH);
         assert_eq!(
             found,

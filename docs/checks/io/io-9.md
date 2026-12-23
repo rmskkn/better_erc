@@ -20,7 +20,7 @@
 
 **Example.** On a board with an STM32G0B1, PA9 selects a USB data switch for a connected device, with a pull-down for "connected". PA9 is USART1_TX of the G0B1 ROM bootloader, which drives it high while it runs, so every firmware update through the ROM disconnects that device's USB data.
 
-**How to check.** For each pin in the part data that the bootloader drives high, better_erc takes a net that resistors hold low and that no resistor pulls up, and lists the control inputs of other parts there or behind a series resistor that still leaves them a high level. Not covered: a pin that fights another output, an input without a pull (`IO-3`), the pins of a factory test or of a fault state, and controllers without this part data.
+**How to check.** For each pin in the part data that the bootloader drives high, better_erc takes a net that resistors hold low and that no resistor pulls up, and lists the control inputs of other parts there or behind a series resistor that still leaves them a high level. Only the resistance ahead of the pull-down divides the level: with the pull-down at the pin, a series resistor on to a gate takes nothing off it. `high_min` is the high threshold of a CMOS input, 0.7 of its supply (DS12110 Table 50). Not covered: a pin that fights another output, an input without a pull (`IO-3`), the pins of a factory test or of a fault state, and controllers without this part data.
 
 **Fix.** Move the control to a pin the ROM leaves alone, or make the bootloader's level the harmless one.
 
@@ -52,6 +52,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             net /GATE_DRV, pin U1.39
                             related: part R2, part R3, part U1, pin Q1.1
                             U1.39 in the ROM bootloader = driven high (datasheet AN2606 table 112 p. 272, TX push-pull with a pull-up)
+                            fix: move the control to a pin that the ROM bootloader leaves alone, or make its high level the harmless one
+  error      IO-9 #zpp      R200 holds Q20.1 (G) low until firmware runs, but the ROM bootloader of U20 drives U20.29 (PA9) high on USART1 while it looks for a host
+                            net /LOAD_ON, pin U20.29
+                            related: part R200, part U20, pin Q20.1
+                            U20.29 in the ROM bootloader = driven high (datasheet AN2606 table 112 p. 270, TX push-pull with a pull-up)
                             fix: move the control to a pin that the ROM bootloader leaves alone, or make its high level the harmless one
   error      IO-9 #vgr      R1 holds U2.9 (S) low until firmware runs, but the ROM bootloader of U1 drives U1.29 (PA9) high on USART1 while it looks for a host
                             net /USB_SEL, pin U1.29

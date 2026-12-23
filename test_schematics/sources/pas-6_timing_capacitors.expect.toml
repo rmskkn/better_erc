@@ -1,8 +1,12 @@
 # What better_erc finds on pas-6_timing_capacitors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "ANA-22"
+subjects = ["net /N10", "part R12", "part R13"]
+
+[[finding]]
 check = "BOM-1"
-subjects = ["part C10", "part C4", "part C5", "part C7", "part C9"]
+subjects = ["part C10", "part C15", "part C4", "part C5", "part C7", "part C9"]
 
 [[finding]]
 check = "BOM-1"
@@ -15,6 +19,10 @@ subjects = ["part U4"]
 [[finding]]
 check = "BOM-14"
 subjects = ["board pas-6_timing_capacitors"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J7"]
 
 [[finding]]
 check = "DBG-10"
@@ -31,6 +39,10 @@ subjects = ["net +5V"]
 [[finding]]
 check = "DEC-1"
 subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V", "part U10"]
 
 [[finding]]
 check = "DEC-7"
@@ -75,6 +87,11 @@ also = ["IO-6"]
 
 [[finding]]
 check = "IO-10"
+subjects = ["net /REF10", "pin U10.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
 subjects = ["net /REF5", "pin U5.3"]
 also = ["IO-6"]
 
@@ -82,6 +99,10 @@ also = ["IO-6"]
 check = "IO-10"
 subjects = ["net /TRIG3", "pin U3.2"]
 also = ["IO-6"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +12V", "part R12", "part R13"]
 
 [[finding]]
 check = "NAME-7"

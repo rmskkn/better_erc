@@ -30,6 +30,12 @@ label / local RX1 at 93.98,50.8 net /RX1
 label / local RX1 at 195.58,152.4 net /RX1
 label / local RX2 at 43.18,152.4 net /RX2
 label / local RX2 at 195.58,157.48 net /RX2
+label / local RX_A at 43.18,254 net /RX_A
+label / local RX_A at 93.98,248.92 net /RX_A
+label / local RX_A at 203.2,250.19 net /RX_A
+label / local RX_B at 43.18,264.16 net /RX_B
+label / local RX_B at 93.98,264.16 net /RX_B
+label / local RX_B at 304.8,250.19 net /RX_B
 label / local SENSE at 144.78,93.98 net /SENSE
 label / local SENSE at 203.2,97.79 net /SENSE
 label / local SENSE at 254,97.79 net /SENSE
@@ -39,7 +45,14 @@ label / local TX1 at 93.98,43.18 net /TX1
 label / local TX1 at 195.58,149.86 net /TX1
 label / local TX2 at 43.18,144.78 net /TX2
 label / local TX2 at 195.58,154.94 net /TX2
+label / local TX_A at 43.18,251.46 net /TX_A
+label / local TX_A at 93.98,251.46 net /TX_A
+label / local TX_A at 152.4,250.19 net /TX_A
+label / local TX_B at 43.18,261.62 net /TX_B
+label / local TX_B at 93.98,261.62 net /TX_B
+label / local TX_B at 254,250.19 net /TX_B
 label / power +3V3 at 43.18,154.94 net +3V3
+label / power +3V3 at 43.18,246.38 net +3V3
 label / power +3V3 at 93.98,53.34 net +3V3
 label / power +3V3 at 195.58,144.78 net +3V3
 label / power +3V3 at 297.18,60.96 net +3V3
@@ -49,23 +62,37 @@ label / power +5V at 93.98,48.26 net +5V
 label / power GND at 43.18,48.26 net GND
 label / power GND at 43.18,147.32 net GND
 label / power GND at 43.18,162.56 net GND
+label / power GND at 43.18,248.92 net GND
+label / power GND at 43.18,256.54 net GND
+label / power GND at 43.18,266.7 net GND
 label / power GND at 50.8,105.41 net GND
 label / power GND at 93.98,45.72 net GND
 label / power GND at 93.98,60.96 net GND
+label / power GND at 93.98,256.54 net GND
 label / power GND at 101.6,105.41 net GND
 label / power GND at 101.6,156.21 net GND
 label / power GND at 144.78,99.06 net GND
 label / power GND at 152.4,54.61 net GND
 label / power GND at 152.4,156.21 net GND
+label / power GND at 152.4,257.81 net GND
 label / power GND at 195.58,147.32 net GND
 label / power GND at 203.2,54.61 net GND
 label / power GND at 203.2,105.41 net GND
+label / power GND at 203.2,257.81 net GND
 label / power GND at 246.38,48.26 net GND
 label / power GND at 254,156.21 net GND
+label / power GND at 254,257.81 net GND
 label / power GND at 297.18,53.34 net GND
 label / power GND at 297.18,149.86 net GND
 label / power GND at 304.8,105.41 net GND
+label / power GND at 304.8,257.81 net GND
 label / power GND at 347.98,99.06 net GND
+nc / at 43.18,259.08 pin U5 6
+nc / at 43.18,269.24 pin U5 10
+nc / at 93.98,246.38 pin J6 1
+nc / at 93.98,254 pin J6 4
+nc / at 93.98,259.08 pin J6 6
+nc / at 93.98,266.7 pin J6 9
 nc / at 144.78,96.52 pin J3 2
 nc / at 195.58,162.56 pin U4 8
 nc / at 297.18,152.4 pin J5 4
@@ -100,6 +127,10 @@ net /RX1 class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective n
 net /RX1 kind named
 net /RX2 class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
 net /RX2 kind named
+net /RX_A class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
+net /RX_A kind named
+net /RX_B class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
+net /RX_B kind named
 net /SENSE class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
 net /SENSE kind named
 net /SENSE_ADC class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
@@ -108,6 +139,10 @@ net /TX1 class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective n
 net /TX1 kind named
 net /TX2 class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
 net /TX2 kind named
+net /TX_A class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
+net /TX_A kind named
+net /TX_B class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
+net /TX_B kind named
 net GND class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(J3-Pin_2-Pad2) class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
@@ -116,15 +151,27 @@ net unconnected-(J5-Pin_4-Pad4) class = Default @ sch conn-3_one_way_on_bus.kica
 net unconnected-(J5-Pin_4-Pad4) kind unconnected
 net unconnected-(J5-Pin_5-Pad5) class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
 net unconnected-(J5-Pin_5-Pad5) kind unconnected
+net unconnected-(J6-Pad1) class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
+net unconnected-(J6-Pad1) kind unconnected
+net unconnected-(J6-Pad4) class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
+net unconnected-(J6-Pad4) kind unconnected
+net unconnected-(J6-Pad6) class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
+net unconnected-(J6-Pad6) kind unconnected
+net unconnected-(J6-Pad9) class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
+net unconnected-(J6-Pad9) kind unconnected
 net unconnected-(U4-PA12{slash}USB_DP-Pad8) class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
 net unconnected-(U4-PA12{slash}USB_DP-Pad8) kind unconnected
+net unconnected-(U5-R2OUT-Pad10) class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
+net unconnected-(U5-R2OUT-Pad10) kind unconnected
+net unconnected-(U5-RX1OUT-Pad6) class = Default @ sch conn-3_one_way_on_bus.kicad_sch note "effective net class"
+net unconnected-(U5-RX1OUT-Pad6) kind unconnected
 part D1 field Value = SMF24A @ sch conn-3_one_way_on_bus.kicad_sch
 part D1 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
 part D1 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part D1 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D1 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D1 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
-part D1 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000030 line 210 at 152.4,50.8 rot 0
+part D1 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000030 line 247 at 152.4,50.8 rot 0
 part D1 value = text SMF24A @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part D2 field Value = SMF24A @ sch conn-3_one_way_on_bus.kicad_sch
 part D2 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -132,7 +179,7 @@ part D2 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part D2 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D2 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D2 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
-part D2 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000036 line 226 at 203.2,50.8 rot 0
+part D2 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000036 line 263 at 203.2,50.8 rot 0
 part D2 value = text SMF24A @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part D3 field Value = SMF12A @ sch conn-3_one_way_on_bus.kicad_sch
 part D3 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -140,7 +187,7 @@ part D3 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part D3 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D3 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D3 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
-part D3 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000074 line 304 at 50.8,101.6 rot 0
+part D3 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000074 line 341 at 50.8,101.6 rot 0
 part D3 value = text SMF12A @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part D4 field Value = SMF12A @ sch conn-3_one_way_on_bus.kicad_sch
 part D4 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -148,7 +195,7 @@ part D4 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part D4 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D4 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D4 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
-part D4 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000094 line 354 at 203.2,101.6 rot 0
+part D4 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000094 line 391 at 203.2,101.6 rot 0
 part D4 value = text SMF12A @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part D5 field Value = SMF24CA @ sch conn-3_one_way_on_bus.kicad_sch
 part D5 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -156,7 +203,7 @@ part D5 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part D5 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D5 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D5 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D5 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000140 line 460 at 101.6,152.4 rot 0
+part D5 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000140 line 497 at 101.6,152.4 rot 0
 part D5 value = text SMF24CA @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part D6 field Value = SMF24CA @ sch conn-3_one_way_on_bus.kicad_sch
 part D6 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -164,7 +211,7 @@ part D6 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part D6 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D6 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D6 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D6 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000146 line 476 at 152.4,152.4 rot 0
+part D6 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000146 line 513 at 152.4,152.4 rot 0
 part D6 value = text SMF24CA @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part D7 field Value = SMF5.0A @ sch conn-3_one_way_on_bus.kicad_sch
 part D7 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -172,7 +219,7 @@ part D7 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part D7 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D7 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D7 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
-part D7 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000171 line 526 at 254,152.4 rot 0
+part D7 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000171 line 563 at 254,152.4 rot 0
 part D7 value = text SMF5.0A @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part D8 field Value = SMF12CA @ sch conn-3_one_way_on_bus.kicad_sch
 part D8 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -180,15 +227,47 @@ part D8 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part D8 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D8 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part D8 lib Device:D_TVS sheet / symbol Device:D_TVS
-part D8 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000080 line 320 at 101.6,101.6 rot 0
+part D8 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000080 line 357 at 101.6,101.6 rot 0
 part D8 value = text SMF12CA @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
+part D9 field Value = SMF12A @ sch conn-3_one_way_on_bus.kicad_sch
+part D9 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
+part D9 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
+part D9 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part D9 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part D9 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D9 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000235 line 687 at 152.4,254 rot 0
+part D9 value = text SMF12A @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
+part D10 field Value = SMF12A @ sch conn-3_one_way_on_bus.kicad_sch
+part D10 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
+part D10 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
+part D10 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part D10 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part D10 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D10 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000241 line 703 at 203.2,254 rot 0
+part D10 value = text SMF12A @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
+part D11 field Value = SMF12A @ sch conn-3_one_way_on_bus.kicad_sch
+part D11 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
+part D11 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
+part D11 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part D11 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part D11 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D11 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000247 line 719 at 254,254 rot 0
+part D11 value = text SMF12A @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
+part D12 field Value = SMF12A @ sch conn-3_one_way_on_bus.kicad_sch
+part D12 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
+part D12 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
+part D12 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part D12 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part D12 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
+part D12 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000253 line 735 at 304.8,254 rot 0
+part D12 value = text SMF12A @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part J1 field Value = CAN @ sch conn-3_one_way_on_bus.kicad_sch
 part J1 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
 part J1 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part J1 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part J1 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part J1 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J1 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000001 line 146 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000001 line 183 at 50.8,50.8 rot 0
 part J1 value = text CAN @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part J2 field Value = RS485 @ sch conn-3_one_way_on_bus.kicad_sch
 part J2 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -196,7 +275,7 @@ part J2 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part J2 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part J2 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part J2 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J2 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000042 line 242 at 254,50.8 rot 0
+part J2 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000042 line 279 at 254,50.8 rot 0
 part J2 value = text RS485 @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part J3 field Value = ANALOG @ sch conn-3_one_way_on_bus.kicad_sch
 part J3 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -204,7 +283,7 @@ part J3 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part J3 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part J3 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part J3 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J3 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000086 line 336 at 152.4,101.6 rot 0
+part J3 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000086 line 373 at 152.4,101.6 rot 0
 part J3 value = text ANALOG @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part J4 field Value = CAN @ sch conn-3_one_way_on_bus.kicad_sch
 part J4 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -212,7 +291,7 @@ part J4 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part J4 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part J4 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part J4 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J4 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000111 line 396 at 355.6,101.6 rot 0
+part J4 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000111 line 433 at 355.6,101.6 rot 0
 part J4 value = text CAN @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part J5 field Value = KEYS @ sch conn-3_one_way_on_bus.kicad_sch
 part J5 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -220,15 +299,23 @@ part J5 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part J5 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part J5 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part J5 lib Connector_Generic:Conn_01x05 sheet / symbol Connector_Generic:Conn_01x05
-part J5 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000177 line 542 at 304.8,152.4 rot 0
+part J5 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000177 line 579 at 304.8,152.4 rot 0
 part J5 value = text KEYS @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
+part J6 field Value = RS232 @ sch conn-3_one_way_on_bus.kicad_sch
+part J6 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
+part J6 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
+part J6 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part J6 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part J6 lib Connector:DE9_Plug sheet / symbol Connector:DE9_Plug
+part J6 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000215 line 657 at 101.6,254 rot 0
+part J6 value = text RS232 @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part R1 field Value = 10 @ sch conn-3_one_way_on_bus.kicad_sch
 part R1 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
 part R1 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part R1 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part R1 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000069 line 294 at 355.6,50.8 rot 0
+part R1 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000069 line 331 at 355.6,50.8 rot 0
 part R1 value = text 10 @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part R2 field Value = 100k @ sch conn-3_one_way_on_bus.kicad_sch
 part R2 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -236,7 +323,7 @@ part R2 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part R2 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part R2 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000100 line 370 at 254,101.6 rot 0
+part R2 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000100 line 407 at 254,101.6 rot 0
 part R2 value = text 100k @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part R3 field Value = 10k @ sch conn-3_one_way_on_bus.kicad_sch
 part R3 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -244,7 +331,7 @@ part R3 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part R3 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part R3 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000105 line 380 at 304.8,101.6 rot 0
+part R3 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000105 line 417 at 304.8,101.6 rot 0
 part R3 value = text 10k @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part U1 field Value = TCAN1042 @ sch conn-3_one_way_on_bus.kicad_sch
 part U1 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -252,7 +339,7 @@ part U1 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part U1 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part U1 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part U1 lib Interface_CAN_LIN:TCAN1042 sheet / symbol Interface_CAN_LIN:TCAN1042
-part U1 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000009 line 164 at 101.6,50.8 rot 0
+part U1 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000009 line 201 at 101.6,50.8 rot 0
 part U1 value = text TCAN1042 @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part U2 field Value = THVD1450D @ sch conn-3_one_way_on_bus.kicad_sch
 part U2 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -260,7 +347,7 @@ part U2 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part U2 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part U2 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part U2 lib Interface_UART:THVD1450D sheet / symbol Interface_UART:THVD1450D
-part U2 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000050 line 260 at 304.8,50.8 rot 0
+part U2 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000050 line 297 at 304.8,50.8 rot 0
 part U2 value = text THVD1450D @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part U3 field Value = TCAN1042 @ sch conn-3_one_way_on_bus.kicad_sch
 part U3 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -268,7 +355,7 @@ part U3 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part U3 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part U3 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part U3 lib Interface_CAN_LIN:TCAN1042 sheet / symbol Interface_CAN_LIN:TCAN1042
-part U3 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000119 line 414 at 50.8,152.4 rot 0
+part U3 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000119 line 451 at 50.8,152.4 rot 0
 part U3 value = text TCAN1042 @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 part U4 field Value = MCU @ sch conn-3_one_way_on_bus.kicad_sch
 part U4 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
@@ -276,8 +363,16 @@ part U4 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
 part U4 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part U4 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
 part U4 lib MCU_Fixture:MCU_GPIO sheet / symbol MCU_Fixture:MCU_GPIO
-part U4 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000152 line 492 at 203.2,152.4 rot 0
+part U4 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000152 line 529 at 203.2,152.4 rot 0
 part U4 value = text MCU @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
+part U5 field Value = MAX3232 @ sch conn-3_one_way_on_bus.kicad_sch
+part U5 flag dnp = no @ sch conn-3_one_way_on_bus.kicad_sch
+part U5 flag exclude_from_sim = no @ sch conn-3_one_way_on_bus.kicad_sch
+part U5 flag in_bom = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part U5 flag on_board = yes @ sch conn-3_one_way_on_bus.kicad_sch
+part U5 lib Fx:RS232 sheet / symbol Fx:RS232
+part U5 unit 1 sheet / uuid c0030000-0000-4000-8000-000000000190 line 607 at 50.8,254 rot 0
+part U5 value = text MAX3232 @ sch conn-3_one_way_on_bus.kicad_sch note "from the Value field"
 pin D1 1 name K unit 1 net /CAN1_H
 pin D1 1 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
 pin D1 2 name A unit 1 net GND
@@ -310,6 +405,22 @@ pin D8 1 name A1 unit 1 net /BUS_B
 pin D8 1 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
 pin D8 2 name A2 unit 1 net GND
 pin D8 2 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin D9 1 name K unit 1 net /TX_A
+pin D9 1 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin D9 2 name A unit 1 net GND
+pin D9 2 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin D10 1 name K unit 1 net /RX_A
+pin D10 1 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin D10 2 name A unit 1 net GND
+pin D10 2 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin D11 1 name K unit 1 net /TX_B
+pin D11 1 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin D11 2 name A unit 1 net GND
+pin D11 2 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin D12 1 name K unit 1 net /RX_B
+pin D12 1 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin D12 2 name A unit 1 net GND
+pin D12 2 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
 pin J1 1 name Pin_1 unit 1 net /CAN1_H
 pin J1 1 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
 pin J1 2 name Pin_2 unit 1 net /CAN1_L
@@ -344,6 +455,24 @@ pin J5 4 name Pin_4 unit 1 nc net unconnected-(J5-Pin_4-Pad4)
 pin J5 4 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
 pin J5 5 name Pin_5 unit 1 nc net unconnected-(J5-Pin_5-Pad5)
 pin J5 5 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin J6 1 name "" unit 1 nc net unconnected-(J6-Pad1)
+pin J6 1 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin J6 2 name "" unit 1 net /RX_A
+pin J6 2 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin J6 3 name "" unit 1 net /TX_A
+pin J6 3 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin J6 4 name "" unit 1 nc net unconnected-(J6-Pad4)
+pin J6 4 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin J6 5 name "" unit 1 net GND
+pin J6 5 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin J6 6 name "" unit 1 nc net unconnected-(J6-Pad6)
+pin J6 6 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin J6 7 name "" unit 1 net /TX_B
+pin J6 7 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin J6 8 name "" unit 1 net /RX_B
+pin J6 8 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
+pin J6 9 name "" unit 1 nc net unconnected-(J6-Pad9)
+pin J6 9 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
 pin R1 1 name "" unit 1 net /BUS_A
 pin R1 1 type = passive @ sch conn-3_one_way_on_bus.kicad_sch
 pin R1 2 name "" unit 1 net /LINE_A
@@ -420,10 +549,45 @@ pin U4 7 name PA11/USB_DM unit 1 net /KEY
 pin U4 7 type = bidirectional @ sch conn-3_one_way_on_bus.kicad_sch
 pin U4 8 name PA12/USB_DP unit 1 nc net unconnected-(U4-PA12{slash}USB_DP-Pad8)
 pin U4 8 type = bidirectional @ sch conn-3_one_way_on_bus.kicad_sch
+pin U5 1 name VCC unit 1 net +3V3
+pin U5 1 type = power_in @ sch conn-3_one_way_on_bus.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch conn-3_one_way_on_bus.kicad_sch
+pin U5 3 name TX1OUT unit 1 net /TX_A
+pin U5 3 type = output @ sch conn-3_one_way_on_bus.kicad_sch
+pin U5 4 name RX1IN unit 1 net /RX_A
+pin U5 4 type = input @ sch conn-3_one_way_on_bus.kicad_sch
+pin U5 5 name TX1IN unit 1 net GND
+pin U5 5 type = input @ sch conn-3_one_way_on_bus.kicad_sch
+pin U5 6 name RX1OUT unit 1 nc net unconnected-(U5-RX1OUT-Pad6)
+pin U5 6 type = output @ sch conn-3_one_way_on_bus.kicad_sch
+pin U5 7 name T2OUT unit 1 net /TX_B
+pin U5 7 type = output @ sch conn-3_one_way_on_bus.kicad_sch
+pin U5 8 name R2IN unit 1 net /RX_B
+pin U5 8 type = input @ sch conn-3_one_way_on_bus.kicad_sch
+pin U5 9 name T2IN unit 1 net GND
+pin U5 9 type = input @ sch conn-3_one_way_on_bus.kicad_sch
+pin U5 10 name R2OUT unit 1 nc net unconnected-(U5-R2OUT-Pad10)
+pin U5 10 type = output @ sch conn-3_one_way_on_bus.kicad_sch
 sheet / name "" file conn-3_one_way_on_bus.kicad_sch uuid /
 source file conn-3_one_way_on_bus.kicad_sch
 source tool kicad
 source version 8.0
+symbol Connector:DE9_Plug description "9-pin D-SUB plug"
+symbol Connector:DE9_Plug field Description "9-pin D-SUB plug"
+symbol Connector:DE9_Plug field Reference J
+symbol Connector:DE9_Plug field Value DE9_Plug
+symbol Connector:DE9_Plug hash 20162d51d729d029
+symbol Connector:DE9_Plug pin 1 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 2 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 3 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 4 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 5 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 6 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 7 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 8 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug pin 9 unit 1 body 1 name "" type passive style line
+symbol Connector:DE9_Plug units 1
 symbol Connector:Screw_Terminal_01x03 description "Generic screw terminal, single row"
 symbol Connector:Screw_Terminal_01x03 field Description "Generic screw terminal, single row"
 symbol Connector:Screw_Terminal_01x03 field Reference J
@@ -468,6 +632,22 @@ symbol Diode:SMAJ5.0A hash 15709fd207cae869
 symbol Diode:SMAJ5.0A pin 1 unit 1 body 1 name K type passive style line
 symbol Diode:SMAJ5.0A pin 2 unit 1 body 1 name A type passive style line
 symbol Diode:SMAJ5.0A units 1
+symbol Fx:RS232 description "RS-232 transceiver, two drivers and two receivers"
+symbol Fx:RS232 field Description "RS-232 transceiver, two drivers and two receivers"
+symbol Fx:RS232 field Reference U
+symbol Fx:RS232 field Value RS232
+symbol Fx:RS232 hash dbfe68fe5eed8c9f
+symbol Fx:RS232 pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Fx:RS232 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Fx:RS232 pin 3 unit 1 body 1 name TX1OUT type output style line
+symbol Fx:RS232 pin 4 unit 1 body 1 name RX1IN type input style line
+symbol Fx:RS232 pin 5 unit 1 body 1 name TX1IN type input style line
+symbol Fx:RS232 pin 6 unit 1 body 1 name RX1OUT type output style line
+symbol Fx:RS232 pin 7 unit 1 body 1 name T2OUT type output style line
+symbol Fx:RS232 pin 8 unit 1 body 1 name R2IN type input style line
+symbol Fx:RS232 pin 9 unit 1 body 1 name T2IN type input style line
+symbol Fx:RS232 pin 10 unit 1 body 1 name R2OUT type output style line
+symbol Fx:RS232 units 1
 symbol Interface_CAN_LIN:TCAN1042 description "CAN transceiver"
 symbol Interface_CAN_LIN:TCAN1042 field Description "CAN transceiver"
 symbol Interface_CAN_LIN:TCAN1042 field Reference U

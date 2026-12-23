@@ -22,6 +22,8 @@
 
 **How to check.** For each op-amp input, the lowest and highest level that rails, dividers and nets with a `voltage` range in the project file (`CFG-2`) set there, against the common-mode range in the part data (`in_footroom`, `in_headroom`). An input that another IC, a transistor or a connector without a stated range drives has no known level and needs a look by hand. An input tied straight to a net far beyond the supply is reported by `ANA-8` instead.
 
+The defaults of `clamp_margin` and `clamp_resistor` are chosen values, not datasheet figures.
+
 **Fix.** A rail-to-rail input part, an input divider that brings the signal into range, a higher supply for the op-amp, or a current-sense amplifier made for the common-mode range.
 
 **References.** MT-035 "Op amp input stages" (single-supply and rail-to-rail inputs); LM358 §5.3 (recommended VCM V− to V+ − 2 V); TLV9004 §7.10 (VCM), §8.3.2 (rail-to-rail input); AoE3 chapter 4.

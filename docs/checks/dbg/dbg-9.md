@@ -18,7 +18,7 @@
 
 **Example.** A radio runs from a 3.3 V rail behind a load switch, and a GPIO of the MCU drives the enable, with a pull-down. Until the firmware sets that GPIO, the radio has no supply and its rail cannot be tested. An unfitted 0 Ω resistor from the 3.3 V rail to the switched one gives it power with a soldering iron.
 
-**How to check.** Follow the enable or gate back through resistors, driver transistors and buffers. If it ends at GPIOs alone, look for a resistor, jumper, fuse or header that connects the same two rails, unfitted ones included.
+**How to check.** Follow the enable or gate back through resistors, driver transistors and buffers. If it ends at GPIOs of a controller or an I/O expander alone, look for a resistor, jumper, fuse or header that connects the same two rails, unfitted ones included.
 
 **Fix.** A DNM 0 Ω (sized for the current, 0805 or larger) or a solder jumper across the switch. A test point on the enable line also lets the rail be turned on by hand, but does not help when the switch itself is at fault.
 
@@ -42,6 +42,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             part Q1
                             related: net +5V, net +5V_SENS, part U4, pin U1.4
                             fix: an unfitted 0 Ω resistor sized for the current, or a solder jumper, from +5V to +5V_SENS; a test point on the enable helps too
+  suggestion DBG-9 #xps     U15 on /VDD_EXP has no supply until the firmware behind U13.5 (P0) turns U14 on, and no footprint bypasses U14
+                            part U14
+                            related: net +3V3, net /VDD_EXP, part U15, pin U13.5
+                            fix: an unfitted 0 Ω resistor sized for the current, or a solder jumper, from +3V3 to /VDD_EXP; a test point on the enable helps too
   suggestion DBG-9 #8w1     U3 on +3V3_RF has no supply until the firmware behind U1.3 (PA0) turns U2 on, and no footprint bypasses U2
                             part U2
                             related: net +3V3, net +3V3_RF, part U3, pin U1.3

@@ -2,7 +2,7 @@
 
 use super::bus_transceiver::wired;
 use crate::Ctx;
-use erc_analysis::conduction::{Edge, Element, Limits, Mode};
+use erc_analysis::conduction::{Edge, Element, Limits, Mode, Path};
 use erc_analysis::graph::net_pins;
 use erc_analysis::pins::Drive;
 use erc_model::part_data::ResetState;
@@ -13,6 +13,8 @@ use erc_model::{Fact, NetId, PartClass, PartId, PinId, Provenance};
 pub(super) struct Wiring {
     /// The pin sits at a ground, or DC paths over parts lead to one
     pub to_ground: bool,
+    /// The least resistance of those paths to a ground; `None` when there is none or a value on one does not read
+    pub ground_ohms: Option<f64>,
     /// The same for a rail
     pub to_rail: bool,
     /// A rail or ground is behind a switch, a transistor or an open jumper
@@ -37,17 +39,21 @@ pub(super) fn wiring(cx: &Ctx, pin: PinId) -> Wiring {
         out.to_rail = !out.to_ground;
         return out;
     }
-    let ends = |mode: Mode| -> Vec<NetId> {
-        cx.conduction()
-            .reach(power, net, mode, Limits::default())
-            .into_iter()
-            .map(|path| path.end)
-            .filter(|n| power.is_power_net(*n))
-            .collect()
+    let ends = |mode: Mode| -> Vec<Path> {
+        let mut paths = cx.conduction().reach(power, net, mode, Limits::default());
+        paths.retain(|path| power.is_power_net(path.end));
+        paths
     };
-    let steady = ends(Mode::Dc);
-    out.to_ground = steady.iter().any(|n| power.is_ground(*n));
-    out.to_rail = steady.iter().any(|n| !power.is_ground(*n));
+    let (grounds, rails): (Vec<Path>, Vec<Path>) = ends(Mode::Dc)
+        .into_iter()
+        .partition(|path| power.is_ground(path.end));
+    out.to_ground = !grounds.is_empty();
+    out.ground_ohms = grounds
+        .iter()
+        .map(|path| path.ohms)
+        .collect::<Option<Vec<f64>>>()
+        .and_then(|ohms| ohms.into_iter().reduce(f64::min));
+    out.to_rail = !rails.is_empty();
     out.switched = !ends(Mode::Logic).is_empty();
     for wire in wired(cx, net, f64::INFINITY) {
         out.others |= cx.conduction().edges_at(wire).any(|e| leads_on(cx, e));

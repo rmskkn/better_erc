@@ -13,6 +13,18 @@ check = "DBG-4"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U13"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U14"]
+
+[[finding]]
+check = "HS-16"
+subjects = ["part U13", "pin U13.1", "pin U13.2"]
+
+[[finding]]
 check = "HS-16"
 subjects = ["part U3", "pin U3.1", "pin U3.2"]
 
@@ -72,3 +84,16 @@ subjects = ["net /B_N"]
 [[finding]]
 check = "TEST-6"
 subjects = ["net /B_P"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /J_N"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /J_P"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U13", "pin U13.3", "pin U13.4"]
+also = ["TEST-1"]

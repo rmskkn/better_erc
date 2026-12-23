@@ -7,6 +7,10 @@ label / local IO_1 at 43.18,124.46 net /IO_1
 label / local IO_1 at 246.38,58.42 net /IO_1
 label / local IO_2 at 43.18,127 net /IO_2
 label / local IO_2 at 246.38,60.96 net /IO_2
+label / local OUT_1 at 43.18,203.2 net /OUT_1
+label / local OUT_1 at 99.06,194.31 net /OUT_1
+label / local OUT_2 at 139.7,203.2 net /OUT_2
+label / local OUT_2 at 195.58,194.31 net /OUT_2
 label / local PULL_1 at 101.6,125.73 net /PULL_1
 label / local PULL_1 at 144.78,124.46 net /PULL_1
 label / local PULL_2 at 203.2,125.73 net /PULL_2
@@ -18,10 +22,16 @@ label / local PULL_4 at 93.98,160.02 net /PULL_4
 label / power +3V3 at 50.8,153.67 net +3V3
 label / power +3V3 at 93.98,55.88 net +3V3
 label / power +3V3 at 93.98,154.94 net +3V3
+label / power +3V3 at 99.06,201.93 net +3V3
 label / power +3V3 at 101.6,118.11 net +3V3
+label / power +3V3 at 195.58,201.93 net +3V3
 label / power +3V3 at 203.2,118.11 net +3V3
 label / power +3V3 at 246.38,48.26 net +3V3
 label / power +3V3_A at 43.18,119.38 net +3V3_A
+label / power +3V3_A at 43.18,195.58 net +3V3_A
+label / power +3V3_A at 43.18,200.66 net +3V3_A
+label / power +3V3_A at 139.7,195.58 net +3V3_A
+label / power +3V3_A at 139.7,200.66 net +3V3_A
 label / power +3V3_A at 144.78,55.88 net +3V3_A
 label / power +3V3_C at 144.78,119.38 net +3V3_C
 label / power +3V3_C at 195.58,55.88 net +3V3_C
@@ -35,8 +45,10 @@ label / power +5V_USB at 144.78,48.26 net +5V_USB
 label / power +5V_USB at 195.58,48.26 net +5V_USB
 label / power GND at 43.18,50.8 net GND
 label / power GND at 43.18,121.92 net GND
+label / power GND at 43.18,198.12 net GND
 label / power GND at 93.98,50.8 net GND
 label / power GND at 93.98,157.48 net GND
+label / power GND at 139.7,198.12 net GND
 label / power GND at 144.78,50.8 net GND
 label / power GND at 144.78,121.92 net GND
 label / power GND at 195.58,50.8 net GND
@@ -59,6 +71,10 @@ net /IO_1 class = Default @ sch bkf-2_lines_across_domains.kicad_sch note "effec
 net /IO_1 kind named
 net /IO_2 class = Default @ sch bkf-2_lines_across_domains.kicad_sch note "effective net class"
 net /IO_2 kind named
+net /OUT_1 class = Default @ sch bkf-2_lines_across_domains.kicad_sch note "effective net class"
+net /OUT_1 kind named
+net /OUT_2 class = Default @ sch bkf-2_lines_across_domains.kicad_sch note "effective net class"
+net /OUT_2 kind named
 net /PULL_1 class = Default @ sch bkf-2_lines_across_domains.kicad_sch note "effective net class"
 net /PULL_1 kind named
 net /PULL_2 class = Default @ sch bkf-2_lines_across_domains.kicad_sch note "effective net class"
@@ -135,6 +151,22 @@ part R4 flag on_board = yes @ sch bkf-2_lines_across_domains.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
 part R4 unit 1 sheet / uuid b0b02000-0000-4000-8000-000000000128 line 453 at 50.8,157.48 rot 0
 part R4 value = text 4.7k @ sch bkf-2_lines_across_domains.kicad_sch note "from the Value field"
+part R5 field Value = 4.7k @ sch bkf-2_lines_across_domains.kicad_sch
+part R5 flag dnp = no @ sch bkf-2_lines_across_domains.kicad_sch
+part R5 flag exclude_from_sim = no @ sch bkf-2_lines_across_domains.kicad_sch
+part R5 flag in_bom = yes @ sch bkf-2_lines_across_domains.kicad_sch
+part R5 flag on_board = yes @ sch bkf-2_lines_across_domains.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid b0b02000-0000-4000-8000-000000000158 line 526 at 99.06,198.12 rot 0
+part R5 value = text 4.7k @ sch bkf-2_lines_across_domains.kicad_sch note "from the Value field"
+part R6 field Value = 100k @ sch bkf-2_lines_across_domains.kicad_sch
+part R6 flag dnp = no @ sch bkf-2_lines_across_domains.kicad_sch
+part R6 flag exclude_from_sim = no @ sch bkf-2_lines_across_domains.kicad_sch
+part R6 flag in_bom = yes @ sch bkf-2_lines_across_domains.kicad_sch
+part R6 flag on_board = yes @ sch bkf-2_lines_across_domains.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid b0b02000-0000-4000-8000-000000000176 line 574 at 195.58,198.12 rot 0
+part R6 value = text 100k @ sch bkf-2_lines_across_domains.kicad_sch note "from the Value field"
 part U1 field Value = "LDO 3.3V" @ sch bkf-2_lines_across_domains.kicad_sch
 part U1 flag dnp = no @ sch bkf-2_lines_across_domains.kicad_sch
 part U1 flag exclude_from_sim = no @ sch bkf-2_lines_across_domains.kicad_sch
@@ -207,6 +239,22 @@ part U9 flag on_board = yes @ sch bkf-2_lines_across_domains.kicad_sch
 part U9 lib 74xx:74HC14_1G sheet / symbol 74xx:74HC14_1G
 part U9 unit 1 sheet / uuid b0b02000-0000-4000-8000-000000000134 line 469 at 101.6,157.48 rot 0
 part U9 value = text 74HC14 @ sch bkf-2_lines_across_domains.kicad_sch note "from the Value field"
+part U10 field Value = 74HC14 @ sch bkf-2_lines_across_domains.kicad_sch
+part U10 flag dnp = no @ sch bkf-2_lines_across_domains.kicad_sch
+part U10 flag exclude_from_sim = no @ sch bkf-2_lines_across_domains.kicad_sch
+part U10 flag in_bom = yes @ sch bkf-2_lines_across_domains.kicad_sch
+part U10 flag on_board = yes @ sch bkf-2_lines_across_domains.kicad_sch
+part U10 lib 74xx:74HC14_1G sheet / symbol 74xx:74HC14_1G
+part U10 unit 1 sheet / uuid b0b02000-0000-4000-8000-000000000148 line 494 at 50.8,198.12 rot 0
+part U10 value = text 74HC14 @ sch bkf-2_lines_across_domains.kicad_sch note "from the Value field"
+part U11 field Value = 74HC14 @ sch bkf-2_lines_across_domains.kicad_sch
+part U11 flag dnp = no @ sch bkf-2_lines_across_domains.kicad_sch
+part U11 flag exclude_from_sim = no @ sch bkf-2_lines_across_domains.kicad_sch
+part U11 flag in_bom = yes @ sch bkf-2_lines_across_domains.kicad_sch
+part U11 flag on_board = yes @ sch bkf-2_lines_across_domains.kicad_sch
+part U11 lib 74xx:74HC14_1G sheet / symbol 74xx:74HC14_1G
+part U11 unit 1 sheet / uuid b0b02000-0000-4000-8000-000000000166 line 542 at 147.32,198.12 rot 0
+part U11 value = text 74HC14 @ sch bkf-2_lines_across_domains.kicad_sch note "from the Value field"
 pin J1 1 name VBUS unit 1 net +5V_USB
 pin J1 1 type = passive @ sch bkf-2_lines_across_domains.kicad_sch
 pin J1 2 name GND unit 1 net GND
@@ -227,6 +275,14 @@ pin R4 1 name "" unit 1 net +3V3
 pin R4 1 type = passive @ sch bkf-2_lines_across_domains.kicad_sch
 pin R4 2 name "" unit 1 net /PULL_4
 pin R4 2 type = passive @ sch bkf-2_lines_across_domains.kicad_sch
+pin R5 1 name "" unit 1 net /OUT_1
+pin R5 1 type = passive @ sch bkf-2_lines_across_domains.kicad_sch
+pin R5 2 name "" unit 1 net +3V3
+pin R5 2 type = passive @ sch bkf-2_lines_across_domains.kicad_sch
+pin R6 1 name "" unit 1 net /OUT_2
+pin R6 1 type = passive @ sch bkf-2_lines_across_domains.kicad_sch
+pin R6 2 name "" unit 1 net +3V3
+pin R6 2 type = passive @ sch bkf-2_lines_across_domains.kicad_sch
 pin U1 1 name IN unit 1 net +5V_USB
 pin U1 1 type = power_in @ sch bkf-2_lines_across_domains.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -321,6 +377,22 @@ pin U9 3 name A unit 1 net /PULL_4
 pin U9 3 type = input @ sch bkf-2_lines_across_domains.kicad_sch
 pin U9 4 name Y unit 1 net unconnected-(U9-Y-Pad4)
 pin U9 4 type = output @ sch bkf-2_lines_across_domains.kicad_sch
+pin U10 1 name VCC unit 1 net +3V3_A
+pin U10 1 type = power_in @ sch bkf-2_lines_across_domains.kicad_sch
+pin U10 2 name GND unit 1 net GND
+pin U10 2 type = power_in @ sch bkf-2_lines_across_domains.kicad_sch
+pin U10 3 name A unit 1 net +3V3_A
+pin U10 3 type = input @ sch bkf-2_lines_across_domains.kicad_sch
+pin U10 4 name Y unit 1 net /OUT_1
+pin U10 4 type = output @ sch bkf-2_lines_across_domains.kicad_sch
+pin U11 1 name VCC unit 1 net +3V3_A
+pin U11 1 type = power_in @ sch bkf-2_lines_across_domains.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch bkf-2_lines_across_domains.kicad_sch
+pin U11 3 name A unit 1 net +3V3_A
+pin U11 3 type = input @ sch bkf-2_lines_across_domains.kicad_sch
+pin U11 4 name Y unit 1 net /OUT_2
+pin U11 4 type = output @ sch bkf-2_lines_across_domains.kicad_sch
 sheet / name "" file bkf-2_lines_across_domains.kicad_sch uuid /
 source file bkf-2_lines_across_domains.kicad_sch
 source tool kicad

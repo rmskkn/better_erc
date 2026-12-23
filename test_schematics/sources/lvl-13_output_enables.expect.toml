@@ -136,6 +136,10 @@ subjects = ["net +3V3_SW"]
 
 [[finding]]
 check = "IO-1"
+subjects = ["net unconnected-(U11-2~{OE}-Pad14)", "pin U11.14"]
+
+[[finding]]
+check = "IO-1"
 subjects = ["net unconnected-(U2-OE-Pad6)", "pin U2.6"]
 
 [[finding]]
@@ -158,6 +162,11 @@ subjects = ["net +3V3_SW", "pin U4.6"]
 
 [[finding]]
 check = "LVL-13"
+subjects = ["pin U11.14"]
+confidence = "estimate"
+
+[[finding]]
+check = "LVL-13"
 subjects = ["pin U2.6"]
 
 [[finding]]
@@ -175,6 +184,10 @@ subjects = ["net +3V3", "pin J1.1"]
 [[finding]]
 check = "PIN-4"
 subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U11", "pin U11.14"]
 
 [[finding]]
 check = "TEST-1"
@@ -203,3 +216,8 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-6"
 subjects = ["net /SW_EN"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U11", "pin U11.10", "pin U11.11", "pin U11.12", "pin U11.13", "pin U11.4", "pin U11.5", "pin U11.6", "pin U11.7"]
+also = ["TEST-1"]

@@ -18,7 +18,7 @@
 
 **Example.** A Modbus RTU sensor board with a THVD1450 at 115 200 baud on 300 m of cable, the last device on the line, with no termination footprint: the installer adds a resistor in the terminal block, or the link runs with errors on hot days.
 
-**How to check.** Find the RS-485 transceivers by their pins (`A` and `B`, with `DE` and `RE` where the description does not say RS-485) and search the ways from A to B. The check is not run when no connector states `bus_end`. A bus whose connectors state nothing gets a note, not a finding, and `bus_end = false` is quiet.
+**How to check.** Find the RS-485 transceivers by their pins (`A` and `B`, with `DE` and `RE` where the description does not say RS-485) and search the ways from A to B. The check is not run when no connector states `bus_end`. A bus whose connectors state nothing gets a note, not a finding, and `bus_end = false` is quiet. Resistors in parallel count together: two of 240 Ω are one termination. Its limits (`min_termination` 100 Ω, `max_termination` 130 Ω) and the 47 Ω of `max_series` are chosen values around the 120 Ω of the cable.
 
 **Fix.** A 120 Ω across A-B at the node, switchable (jumper, DIP switch) if the board can sit anywhere on the bus. Size the resistor for a driver short (RS-485 drivers deliver up to ~250 mA into a short).
 

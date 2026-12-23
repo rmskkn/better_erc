@@ -24,6 +24,8 @@
 
 better_erc (`erc_checks/src/pas/pas_22.rs`) judges two cases. A resistor alone at a pin whose data states the current that it drives (`source_current`, such as the SET pin of an LT3045) may drift by `passive_share`, a quarter by default, of the spread of that current. And a feedback, reference or ADC input divider, or the gain network of an op-amp that an ADC reads, whose resistors differ in technology or in a stated temperature coefficient: their drifts, each by its share in the ratio, are added and compared with the same share of the regulator's feedback voltage error. Where that error is not known, the bound is what the resistors' own tolerances move the ratio by. Resistors of one technology and one coefficient are taken to drift together. A thick film part without a stated coefficient is taken at ±100 ppm/K (`thick_film_tcr`), and without `intent.ambient` in the project file the range is 25 ± 30 °C (`temperature_swing`); both make the finding an estimate. The drift over life counts where a source states it. A network with a tolerance above 1 % is left to `BOM-16`, one of two grades to `PAS-40`. Bridges are not judged.
 
+The defaults of `passive_share` and `temperature_swing` are chosen values: no source states them.
+
 **Fix.** Thin-film or foil parts, matched networks for ratios (ratio TCR of a few ppm/K), or the same technology and series for both resistors of a ratio.
 
 **References.** LT3045 p. 15; V-BASICS (TCR and stability by technology); V-CRCW and V-TNPW (load-life drift); V-ACAS (tracking).

@@ -18,7 +18,7 @@
 
 **Example.** A 2×3 header at 2.54 mm with a pinout of its own (1 SWDIO, 3 SWCLK, 5 RST, 6 +3V3, 2 and 4 GND) claims no standard and is not reported. The same signals in the same order on a 2×5 header at 1.27 mm are: a Cortex Debug cable fits it, and puts the probe's VTref on SWDIO.
 
-**How to check.** Read what each pin carries: a rail, a ground, or a debug line by its net name (also behind one series part), else by the MCU's pin name. Report a pin that carries a supply, a ground or another line than the standard has there, and any other named signal on a ground pin. A missing line is `DBG-1` and `DBG-17`, a VTref pin that is on no rail `DBG-19`; the key, RTCK, DBGRQ, DBGACK and the trace pins of the 20-pin Cortex connector are not judged. A connector with its own pin roles under `[parts.REF.pins]` in the project file, or with another `Internals` name, is a declared custom pinout and is accepted.
+**How to check.** Read what each pin carries: a rail, a ground, or a debug line by its net name (also behind one series part), else by the MCU's pin name. Report a pin that carries a supply, a ground or another line than the standard has there, and any other named signal on a ground pin. A missing line is `DBG-1` and `DBG-17`, a VTref pin that is on no rail `DBG-19`; the key, RTCK, DBGRQ, DBGACK, a net named VTREF and the trace pins of the 20-pin Cortex connector are not judged. A connector with its own pin roles under `[parts.REF.pins]` in the project file, or with another `Internals` name, is a declared custom pinout and is accepted.
 
 **Fix.** The standard pinout of the probe you use; if a custom one is needed, a different connector type so no standard cable fits, and the pinout in silk.
 
@@ -38,6 +38,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  warning    CONN-15 #29p   debug header J11 looks like the ARM JTAG 20-pin connector but is wired differently: pin 7 is /JTCK, not TMS/SWDIO, pin 9 is /JTMS, not TCK/SWCLK; a standard probe cable connects the wrong lines
+                            part J11
+                            related: net /JTCK, net /JTMS, pin J11.7, pin J11.9
+                            standard = ARM JTAG 20-pin (derived footprint Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical)
+                            fix: the standard pinout; for a custom one, a connector no standard probe cable fits, and its pin roles under [parts.REF.pins] in the project file
   warning    CONN-15 #2bh   debug header J2 looks like the ARM Cortex Debug 10-pin connector but is wired differently: pin 1 is /SWDIO, not VTref, pin 2 is +3V3, not SWDIO/TMS, pin 3 is /SWCLK, not GND, pin 4 is GND, not SWCLK/TCK, pin 5 is /SWO, not GND, pin 6 is GND, not SWO/TDO, pin 10 is GND, not nRESET; a standard probe cable connects the wrong lines
                             part J2
                             related: net +3V3, net /SWCLK, net /SWDIO, net /SWO, net GND, pin J2.1, pin J2.2, pin J2.3, pin J2.4, pin J2.5, pin J2.6, pin J2.10

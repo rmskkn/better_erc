@@ -75,6 +75,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: add the facts to the part source and run `berc parts refresh`
 ```
 
-RATE-1 also fires on the test schematics of other checks: `rate-17_tantalum_and_electrolytic`.
+RATE-1 also fires on the test schematics of other checks: `rate-17_tantalum_and_electrolytic`, `rate-26_electrolytic_life`.
 
 <!-- berc:generated-end -->

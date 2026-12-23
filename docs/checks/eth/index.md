@@ -24,7 +24,7 @@ References used throughout:
 | Check | Severity | Status |
 |---|---|---|
 | [`ETH-1` Magnetics centre taps terminated for the wrong PHY type (current-mode PHYs want the taps tied to the supply, voltage-mode PHYs want separate taps to ground through capacitors; DP83848C §7.2, KSZ9031 §12), or only two of the four taps terminated on a gigabit design copied from 10/100](eth-1.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`ETH-2` RGMII delay: neither the PHY's internal delay strap nor the MAC provides the 2 ns skew, or both do](eth-2.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`ETH-2` RGMII delay: neither the PHY's internal delay strap nor the MAC provides the 2 ns skew, or both do](eth-2.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`ETH-3` MDIO without a pull-up (1.5k-10k)](eth-3.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`ETH-4` PHY address straps unset, two PHYs on one MDIO bus with the same address, or address 0 on a PHY that treats it as broadcast](eth-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`ETH-5` Unused pairs and centre taps without Bob Smith termination (75 Ω to a 1 nF 2 kV capacitor to chassis), or with it returned to signal ground, on the PHY side, or through a cap below 2 kV](eth-5.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |

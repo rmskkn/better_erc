@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** The VBAT pin of each microcontroller, what supplies it, and what is on the input of its 32 kHz oscillator. A battery that supplies nothing but VBAT shows that the RTC is in use. So does `keeps_time = true` under `[intent]` in the [project file](../../project-file.md).
+**Looks at.** The VBAT pin of each microcontroller, what supplies it, and what is on the input of its 32 kHz oscillator. A battery that supplies nothing but VBAT shows that the RTC is in use, also where a diode brings a rail to VBAT beside it. So does `keeps_time = true` under `[intent]` in the [project file](../../project-file.md).
 
 **What it catches.** A design that uses the RTC (timestamps, wake-up, calendar) while VBAT is unconnected, tied to nothing that holds it across power loss, or the RTC has no 32.768 kHz crystal.
 
@@ -21,6 +21,8 @@
 **How to check.** with the RTC in use, a 32 kHz oscillator input without a crystal or another clock source is a finding (`NET-12`).
 
 If the project file says that the product keeps the time, a VBAT that only a converter's rail supplies is a finding too. It is not one with a battery or a supercapacitor behind the rail or on VBAT. A board with an RTC part of its own keeps the time there. An unconnected VBAT is reported by `RAIL-1`.
+
+`supercap_min` is a chosen value: far more than a bypass capacitor has, and less than the smallest usual supercapacitor.
 
 **Fix.** A coin cell, a supercap or VDD on VBAT, and a 32.768 kHz crystal (`CLK-11`).
 
@@ -53,6 +55,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: part BT1, pin U1.1
                             U1.1 VBAT backup source = BT1 (derived battery that supplies nothing else)
                             fix: a 32.768 kHz crystal on the low-speed oscillator pins; the internal RC oscillator is off by percent
+  warning    CLK-16 #y3j    BT4 backs up the RTC of U6, which has no 32.768 kHz crystal on U6.3 PC14
+                            pin U6.3
+                            related: part BT4, pin U6.1
+                            U6.1 VBAT backup source = BT4 (derived battery that supplies nothing else)
+                            fix: a 32.768 kHz crystal on the low-speed oscillator pins; the internal RC oscillator is off by percent
 ```
 
 ### `clk-16_time_lost`
@@ -74,5 +81,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             keeps time = yes (project clk-16_time_lost.berc.toml intent.keeps_time)
                             fix: a 32.768 kHz crystal on the low-speed oscillator pins; the internal RC oscillator is off by percent
 ```
+
+CLK-16 also fires on the test schematics of other checks: `pas-4_backup_leakage`.
 
 <!-- berc:generated-end -->

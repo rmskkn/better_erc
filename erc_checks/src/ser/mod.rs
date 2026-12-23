@@ -5,6 +5,7 @@ mod bus_lines;
 mod bus_termination;
 mod bus_transceiver;
 pub(crate) mod can_links;
+mod line_resistance;
 pub(crate) mod rate_20_terminations;
 mod ser_1;
 mod ser_10;

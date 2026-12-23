@@ -1,10 +1,17 @@
 board dbg-13_card_without_warning
+label / local +3V3 at 182.88,201.93 net +3V3
+label / local +5V at 59.69,208.28 net +5V
 label / local EN_AUX at 144.78,68.58 net /EN_AUX
 label / local EN_AUX at 246.38,83.82 net /EN_AUX
 label / local EN_AUX at 304.8,82.55 net /EN_AUX
+label / local FAN_TACH at 59.69,200.66 net /FAN_TACH
+label / local FAN_TACH at 119.38,200.66 net /FAN_TACH
+label / local FAN_TACH at 182.88,207.01 net /FAN_TACH
 label / local GATE at 144.78,83.82 net /GATE
 label / local GATE at 203.2,90.17 net /GATE
 label / local GATE at 246.38,88.9 net /GATE
+label / local GND at 119.38,208.28 net GND
+label / local GND at 182.88,204.47 net GND
 label / local SD_CLK at 144.78,53.34 net /SD_CLK
 label / local SD_CLK at 195.58,58.42 net /SD_CLK
 label / local SD_CMD at 144.78,55.88 net /SD_CMD
@@ -44,6 +51,13 @@ label / power GND at 195.58,60.96 net GND
 label / power GND at 246.38,86.36 net GND
 label / power GND at 304.8,90.17 net GND
 label / power GND at 355.6,90.17 net GND
+nc / at 182.88,209.55 pin U20 4
+nc / at 182.88,212.09 pin U20 5
+nc / at 182.88,214.63 pin U20 6
+nc / at 182.88,217.17 pin U20 7
+nc / at 182.88,219.71 pin U20 8
+nc / at 182.88,222.25 pin U20 9
+nc / at 182.88,224.79 pin U20 10
 net +3V3 class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
 net +3V3 kind power
 net +5V class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
@@ -52,6 +66,8 @@ net +5V_AUX class = Default @ sch dbg-13_card_without_warning.kicad_sch note "ef
 net +5V_AUX kind power
 net /EN_AUX class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
 net /EN_AUX kind named
+net /FAN_TACH class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
+net /FAN_TACH kind named
 net /GATE class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
 net /GATE kind named
 net /SD_CLK class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
@@ -70,13 +86,27 @@ net GND class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effect
 net GND kind power
 net unconnected-(U1-PA7-Pad10) class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
 net unconnected-(U1-PA7-Pad10) kind unconnected
+net unconnected-(U20-PA1-Pad4) class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
+net unconnected-(U20-PA1-Pad4) kind unconnected
+net unconnected-(U20-PA2-Pad5) class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
+net unconnected-(U20-PA2-Pad5) kind unconnected
+net unconnected-(U20-PA3-Pad6) class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
+net unconnected-(U20-PA3-Pad6) kind unconnected
+net unconnected-(U20-PA4-Pad7) class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
+net unconnected-(U20-PA4-Pad7) kind unconnected
+net unconnected-(U20-PA5-Pad8) class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
+net unconnected-(U20-PA5-Pad8) kind unconnected
+net unconnected-(U20-PA6-Pad9) class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
+net unconnected-(U20-PA6-Pad9) kind unconnected
+net unconnected-(U20-PA7-Pad10) class = Default @ sch dbg-13_card_without_warning.kicad_sch note "effective net class"
+net unconnected-(U20-PA7-Pad10) kind unconnected
 part J1 field Value = PWR @ sch dbg-13_card_without_warning.kicad_sch
 part J1 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
 part J1 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part J1 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part J1 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000001 line 141 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000001 line 155 at 50.8,50.8 rot 0
 part J1 value = text PWR @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part J2 field Value = microSD @ sch dbg-13_card_without_warning.kicad_sch
 part J2 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -84,7 +114,7 @@ part J2 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part J2 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part J2 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part J2 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
-part J2 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000043 line 238 at 203.2,50.8 rot 0
+part J2 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000043 line 252 at 203.2,50.8 rot 0
 part J2 value = text microSD @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part J3 field Value = AUX @ sch dbg-13_card_without_warning.kicad_sch
 part J3 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -92,15 +122,24 @@ part J3 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part J3 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part J3 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J3 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000121 line 426 at 355.6,86.36 rot 0
+part J3 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000121 line 440 at 355.6,86.36 rot 0
 part J3 value = text AUX @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
+part J20 field Description = "Generic connector, single row, 01x02" @ sch dbg-13_card_without_warning.kicad_sch
+part J20 field Value = FAN @ sch dbg-13_card_without_warning.kicad_sch
+part J20 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
+part J20 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
+part J20 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
+part J20 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
+part J20 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J20 unit 1 sheet / uuid 3c513008-0000-4000-8000-000000000000 line 472 at 119.38,204.47 rot 0
+part J20 value = text FAN @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part Q1 field Value = PMOS @ sch dbg-13_card_without_warning.kicad_sch
 part Q1 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
 part Q1 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part Q1 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part Q1 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part Q1 lib Transistor_FET:Q_PMOS_Test sheet / symbol Transistor_FET:Q_PMOS_Test
-part Q1 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000092 line 352 at 152.4,86.36 rot 0
+part Q1 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000092 line 366 at 152.4,86.36 rot 0
 part Q1 value = text PMOS @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part Q2 field Value = NMOS @ sch dbg-13_card_without_warning.kicad_sch
 part Q2 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -108,7 +147,7 @@ part Q2 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part Q2 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part Q2 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part Q2 lib Transistor_FET:Q_NMOS_Test sheet / symbol Transistor_FET:Q_NMOS_Test
-part Q2 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000107 line 392 at 254,86.36 rot 0
+part Q2 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000107 line 406 at 254,86.36 rot 0
 part Q2 value = text NMOS @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part R1 field Value = 47k @ sch dbg-13_card_without_warning.kicad_sch
 part R1 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -116,7 +155,7 @@ part R1 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part R1 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R1 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000062 line 272 at 254,50.8 rot 0
+part R1 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000062 line 286 at 254,50.8 rot 0
 part R1 value = text 47k @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part R2 field Value = 47k @ sch dbg-13_card_without_warning.kicad_sch
 part R2 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -124,7 +163,7 @@ part R2 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part R2 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R2 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000068 line 288 at 304.8,50.8 rot 0
+part R2 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000068 line 302 at 304.8,50.8 rot 0
 part R2 value = text 47k @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part R3 field Value = 47k @ sch dbg-13_card_without_warning.kicad_sch
 part R3 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -132,7 +171,7 @@ part R3 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part R3 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R3 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000074 line 304 at 355.6,50.8 rot 0
+part R3 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000074 line 318 at 355.6,50.8 rot 0
 part R3 value = text 47k @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part R4 field Value = 47k @ sch dbg-13_card_without_warning.kicad_sch
 part R4 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -140,7 +179,7 @@ part R4 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part R4 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R4 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000080 line 320 at 50.8,86.36 rot 0
+part R4 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000080 line 334 at 50.8,86.36 rot 0
 part R4 value = text 47k @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part R5 field Value = 47k @ sch dbg-13_card_without_warning.kicad_sch
 part R5 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -148,7 +187,7 @@ part R5 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part R5 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R5 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000086 line 336 at 101.6,86.36 rot 0
+part R5 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000086 line 350 at 101.6,86.36 rot 0
 part R5 value = text 47k @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part R6 field Value = 100k @ sch dbg-13_card_without_warning.kicad_sch
 part R6 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -156,7 +195,7 @@ part R6 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part R6 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R6 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000101 line 376 at 203.2,86.36 rot 0
+part R6 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000101 line 390 at 203.2,86.36 rot 0
 part R6 value = text 100k @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part R7 field Value = 100k @ sch dbg-13_card_without_warning.kicad_sch
 part R7 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -164,15 +203,24 @@ part R7 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part R7 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R7 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000115 line 410 at 304.8,86.36 rot 0
+part R7 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000115 line 424 at 304.8,86.36 rot 0
 part R7 value = text 100k @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
+part R20 field Description = Resistor @ sch dbg-13_card_without_warning.kicad_sch
+part R20 field Value = 10k @ sch dbg-13_card_without_warning.kicad_sch
+part R20 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
+part R20 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
+part R20 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
+part R20 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
+part R20 lib Device:R sheet / symbol Device:R
+part R20 unit 1 sheet / uuid 3c513003-0000-4000-8000-000000000000 line 462 at 59.69,204.47 rot 0
+part R20 value = text 10k @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part U1 field Value = MCU @ sch dbg-13_card_without_warning.kicad_sch
 part U1 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
 part U1 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part U1 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part U1 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part U1 lib MCU_ST_STM32G0:MCU_IO8_Test sheet / symbol MCU_ST_STM32G0:MCU_IO8_Test
-part U1 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000021 line 201 at 152.4,50.8 rot 0
+part U1 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000021 line 215 at 152.4,50.8 rot 0
 part U1 value = text MCU @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 part U2 field Value = LDO @ sch dbg-13_card_without_warning.kicad_sch
 part U2 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
@@ -180,8 +228,17 @@ part U2 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
 part U2 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
 part U2 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
 part U2 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
-part U2 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000008 line 163 at 101.6,50.8 rot 0
+part U2 unit 1 sheet / uuid 3c513000-0000-4000-8000-000000000008 line 177 at 101.6,50.8 rot 0
 part U2 value = text LDO @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
+part U20 field Description = "Microcontroller, test symbol" @ sch dbg-13_card_without_warning.kicad_sch
+part U20 field Value = STM32G0 @ sch dbg-13_card_without_warning.kicad_sch
+part U20 flag dnp = no @ sch dbg-13_card_without_warning.kicad_sch
+part U20 flag exclude_from_sim = no @ sch dbg-13_card_without_warning.kicad_sch
+part U20 flag in_bom = yes @ sch dbg-13_card_without_warning.kicad_sch
+part U20 flag on_board = yes @ sch dbg-13_card_without_warning.kicad_sch
+part U20 lib MCU_ST_STM32G0:MCU_IO8_Test sheet / symbol MCU_ST_STM32G0:MCU_IO8_Test
+part U20 unit 1 sheet / uuid 3c513015-0000-4000-8000-000000000000 line 482 at 190.5,204.47 rot 0
+part U20 value = text STM32G0 @ sch dbg-13_card_without_warning.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +5V
 pin J1 1 type = passive @ sch dbg-13_card_without_warning.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -206,6 +263,10 @@ pin J3 1 name Pin_1 unit 1 net +5V_AUX
 pin J3 1 type = passive @ sch dbg-13_card_without_warning.kicad_sch
 pin J3 2 name Pin_2 unit 1 net GND
 pin J3 2 type = passive @ sch dbg-13_card_without_warning.kicad_sch
+pin J20 1 name Pin_1 unit 1 net /FAN_TACH
+pin J20 1 type = passive @ sch dbg-13_card_without_warning.kicad_sch
+pin J20 2 name Pin_2 unit 1 net GND
+pin J20 2 type = passive @ sch dbg-13_card_without_warning.kicad_sch
 pin Q1 1 name G unit 1 net /GATE
 pin Q1 1 type = input @ sch dbg-13_card_without_warning.kicad_sch
 pin Q1 2 name S unit 1 net +5V
@@ -246,6 +307,10 @@ pin R7 1 name "" unit 1 net /EN_AUX
 pin R7 1 type = passive @ sch dbg-13_card_without_warning.kicad_sch
 pin R7 2 name "" unit 1 net GND
 pin R7 2 type = passive @ sch dbg-13_card_without_warning.kicad_sch
+pin R20 1 name "" unit 1 net /FAN_TACH
+pin R20 1 type = passive @ sch dbg-13_card_without_warning.kicad_sch
+pin R20 2 name "" unit 1 net +5V
+pin R20 2 type = passive @ sch dbg-13_card_without_warning.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
 pin U1 1 type = power_in @ sch dbg-13_card_without_warning.kicad_sch
 pin U1 2 name VSS unit 1 net GND
@@ -274,6 +339,26 @@ pin U2 3 name EN unit 1 net +5V
 pin U2 3 type = input @ sch dbg-13_card_without_warning.kicad_sch
 pin U2 4 name OUT unit 1 net +3V3
 pin U2 4 type = power_out @ sch dbg-13_card_without_warning.kicad_sch
+pin U20 1 name VDD unit 1 net +3V3
+pin U20 1 type = power_in @ sch dbg-13_card_without_warning.kicad_sch
+pin U20 2 name VSS unit 1 net GND
+pin U20 2 type = power_in @ sch dbg-13_card_without_warning.kicad_sch
+pin U20 3 name PA0 unit 1 net /FAN_TACH
+pin U20 3 type = bidirectional @ sch dbg-13_card_without_warning.kicad_sch
+pin U20 4 name PA1 unit 1 nc net unconnected-(U20-PA1-Pad4)
+pin U20 4 type = bidirectional @ sch dbg-13_card_without_warning.kicad_sch
+pin U20 5 name PA2 unit 1 nc net unconnected-(U20-PA2-Pad5)
+pin U20 5 type = bidirectional @ sch dbg-13_card_without_warning.kicad_sch
+pin U20 6 name PA3 unit 1 nc net unconnected-(U20-PA3-Pad6)
+pin U20 6 type = bidirectional @ sch dbg-13_card_without_warning.kicad_sch
+pin U20 7 name PA4 unit 1 nc net unconnected-(U20-PA4-Pad7)
+pin U20 7 type = bidirectional @ sch dbg-13_card_without_warning.kicad_sch
+pin U20 8 name PA5 unit 1 nc net unconnected-(U20-PA5-Pad8)
+pin U20 8 type = bidirectional @ sch dbg-13_card_without_warning.kicad_sch
+pin U20 9 name PA6 unit 1 nc net unconnected-(U20-PA6-Pad9)
+pin U20 9 type = bidirectional @ sch dbg-13_card_without_warning.kicad_sch
+pin U20 10 name PA7 unit 1 nc net unconnected-(U20-PA7-Pad10)
+pin U20 10 type = bidirectional @ sch dbg-13_card_without_warning.kicad_sch
 sheet / name "" file dbg-13_card_without_warning.kicad_sch uuid /
 source file dbg-13_card_without_warning.kicad_sch
 source tool kicad

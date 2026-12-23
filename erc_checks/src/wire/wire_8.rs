@@ -43,9 +43,10 @@ fn undecided(cx: &Ctx, pin: PinId) -> bool {
     on_net.len() == 1 || stacked(b, &on_net)
 }
 
-/// The inputs IO-1 reports as floating; none when it does not run on this board
+/// The inputs IO-1 reports as floating; none when it is disabled or does not run on this board
 fn floating_inputs(cx: &Ctx) -> BTreeSet<PinId> {
-    if matches!(cx.availability(Need::Rails), Availability::Missing { .. }) {
+    let disabled = cx.config().disabled.contains("IO-1");
+    if disabled || matches!(cx.availability(Need::Rails), Availability::Missing { .. }) {
         return BTreeSet::new();
     }
     crate::io::undriven_inputs(cx)
@@ -104,6 +105,19 @@ inventory::submit!(Registered(&Wire8));
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn open_inputs_with_io_1_disabled() {
+        let mut opts = crate::RunOptions::default();
+        opts.config.disabled.insert("IO-1".to_owned());
+        assert_eq!(
+            crate::testing::fingerprints_with(&super::Wire8, "wire-8_open_pins", &opts),
+            [
+                "WIRE-8:part R1|pin R1.2",
+                "WIRE-8:part U1|pin U1.1|pin U1.2|pin U1.3|pin U1.4",
+            ]
+        );
+    }
+
     #[test]
     fn open_pins() {
         // U1's ground is two stacked pins; its open input is IO-1's and its N.C. pin decides nothing. Quiet: U2's

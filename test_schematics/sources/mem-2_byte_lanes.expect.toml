@@ -10,7 +10,7 @@ subjects = ["net +1V35"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1", "part U3", "part U5", "part U7"]
+subjects = ["part U1", "part U11", "part U13", "part U3", "part U5", "part U7", "part U9"]
 
 [[finding]]
 check = "DBG-4"
@@ -19,6 +19,54 @@ subjects = ["net +1V35"]
 [[finding]]
 check = "DEC-10"
 subjects = ["net +1V35"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +1V35", "part U10"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +1V35", "part U11"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +1V35", "part U12"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +1V35", "part U13"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +1V35", "part U14"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +1V35", "part U9"]
+
+[[finding]]
+check = "MEM-2"
+subjects = ["part U10", "pin U10.12", "pin U10.4"]
+
+[[finding]]
+check = "MEM-2"
+subjects = ["part U10", "pin U10.17", "pin U10.18"]
+
+[[finding]]
+check = "MEM-2"
+subjects = ["part U10", "pin U10.24", "pin U10.25"]
+
+[[finding]]
+check = "MEM-2"
+subjects = ["part U12", "pin U12.12", "pin U12.4"]
+
+[[finding]]
+check = "MEM-2"
+subjects = ["part U12", "pin U12.17", "pin U12.18"]
+
+[[finding]]
+check = "MEM-2"
+subjects = ["part U12", "pin U12.24", "pin U12.25"]
 
 [[finding]]
 check = "MEM-2"
@@ -31,6 +79,30 @@ subjects = ["part U6", "pin U6.17", "pin U6.18"]
 [[finding]]
 check = "MEM-2"
 subjects = ["part U8", "pin U8.23", "pin U8.24"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /I_17", "pin U10.18"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /I_20", "pin U10.20"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /J_17", "pin U12.18"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /J_20", "pin U12.20"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /K_18", "pin U14.18"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /K_20", "pin U14.20"]
 
 [[finding]]
 check = "NAME-10"

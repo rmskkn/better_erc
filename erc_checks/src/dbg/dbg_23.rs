@@ -12,7 +12,7 @@ use erc_model::class::ConnectorKind;
 use erc_model::{NetId, PartClass, PartId, PinId, natural_cmp};
 
 /// Ends of the names of packages with their contacts under the body
-const LEADLESS: &[&str] = &["QFN", "DFN", "BGA", "LGA", "CSP"];
+const LEADLESS: &[&str] = &["QFN", "DFN", "SON", "MLF", "BGA", "LGA", "CSP"];
 
 /// The most free pins a message names
 const NAMED_MAX: usize = 4;
@@ -149,6 +149,6 @@ mod tests {
     #[test]
     fn no_spare_pad() {
         let found = crate::testing::fingerprints(&super::Dbg23, "dbg-23_spare_gpios");
-        assert_eq!(found, ["DBG-23:part U1"], "{found:?}");
+        assert_eq!(found, ["DBG-23:part U1", "DBG-23:part U6"], "{found:?}");
     }
 }

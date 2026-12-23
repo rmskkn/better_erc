@@ -18,10 +18,12 @@
 
 **Why it matters.** A connector is where the board ends. With the connector at the edge of its circuit and its protection beside it, a reviewer sees at once that every line passes its protection first.
 
-**How to check.** Each connector is judged against its own circuit, the parts wired to it straight or over other parts on the sheet. Another circuit drawn beyond the connector does not count: a sheet holds several blocks side by side.
+**How to check.** Each connector is judged against its own circuit, the parts wired to it straight or over other parts on the sheet. The way does not lead through another connector: what hangs on that one is its circuit. Another circuit drawn beyond the connector does not count: a sheet holds several blocks side by side.
 
 - Parts behind the connector: the connector's pins leave on one side, left or right. A part of its circuit wholly on the other side, at the connector's height, is a finding. A connector with pins on both sides has no back and is not judged. Other connectors, test points and jumpers behind it are fine.
 - Protection far away: for each line of the connector, the nearest TVS diode from that net to a ground, drawn on the same sheet. It is a finding when the gap between the two symbols is above `protection_max`. A second TVS farther along the line is fine, and so is one that stands nearer to another connector of the same line. Zener diodes and protection on another sheet are not judged.
+
+The default of `protection_max` (80 mm) is a chosen value: about a quarter of an A3 sheet's height.
 
 **Fix.** Put the connector at the outer edge of its circuit with the circuit on the side of its pins, and draw the TVS between the connector and the first part it protects.
 
@@ -56,6 +58,15 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: net /LINE_4
                             fix: draw the protection beside the connector, before the parts it protects
                             input in1:1b2dd5201da9de06
+```
+
+### `draw-14_two_connectors`
+
+```text
+  suggestion DRAW-14 #cav   R2 stands behind J3, on its right, and is wired to it: the connector is in the middle of its circuit
+                            sheet /, part J3, item J3 body
+                            related: part R2
+                            fix: put the connector at the outer edge of its circuit, all its parts on the side of its pins
 ```
 
 <!-- berc:generated-end -->

@@ -3,6 +3,7 @@
 use super::pasres_volts::volts;
 use crate::losses::{about, assumed};
 use crate::meta::*;
+use crate::text::designators;
 use crate::{Ctx, Finding};
 use erc_analysis::calc::drift::{ROOM, divided_power, ntc_celsius, ntc_ohms, self_heating};
 use erc_analysis::conduction::{Edge, Element};
@@ -54,11 +55,15 @@ struct Biased {
     part: PartId,
     /// At 25 °C
     ohms: f64,
-    partner: PartId,
+    /// The resistors from the thermistor's other end to rails and grounds
+    partners: Vec<PartId>,
+    /// All of them in parallel
     partner_ohms: f64,
+    /// Over the thermistor and the partners, with the thermistor as an open circuit
     volts: f64,
     /// The net the voltage is of
     supply: NetId,
+    supply_volts: f64,
     source: Provenance,
 }
 
@@ -81,7 +86,7 @@ impl Check for Pas28 {
         &META
     }
 
-    /// Each NTC thermistor between a rail or ground and a resistor to another one, with a known voltage across both: the
+    /// Each NTC thermistor between a rail or ground and resistors to others, with known voltages on all: the
     /// power in it at 25 °C divided by its dissipation constant. With the ambient temperatures in the project file and
     /// a known B value, the temperature in that range counts at which the power is highest.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
@@ -98,20 +103,20 @@ impl Check for Pas28 {
     }
 }
 
-/// The one resistor of known value from `tap` to a rail or a ground, other than `own`, with its far net
-fn partner(cx: &Ctx, tap: NetId, own: &Edge) -> Option<(PartId, f64, NetId)> {
-    let mut found = cx
+/// The resistors from `tap` to rails and grounds, other than `own`, each with its value and its far net. `None` when
+/// there is none, or one of unknown value or of 0 Ω.
+fn partners(cx: &Ctx, tap: NetId, own: &Edge) -> Option<Vec<(PartId, f64, NetId)>> {
+    let found = cx
         .conduction()
         .edges_at(tap)
         .filter(|e| e.part != own.part && matches!(e.element, Element::Resistor(_)))
-        .filter(|e| cx.power().is_power_net(e.far(tap)));
-    let (edge, None) = (found.next()?, found.next()) else {
-        return None;
-    };
-    match edge.element {
-        Element::Resistor(Some(ohms)) if ohms > 0.0 => Some((edge.part, ohms, edge.far(tap))),
-        _ => None,
-    }
+        .filter(|e| cx.power().is_power_net(e.far(tap)))
+        .map(|e| match e.element {
+            Element::Resistor(Some(ohms)) if ohms > 0.0 => Some((e.part, ohms, e.far(tap))),
+            _ => None,
+        })
+        .collect::<Option<Vec<_>>>()?;
+    (!found.is_empty()).then_some(found)
 }
 
 fn biased(cx: &Ctx, part: PartId) -> Option<Biased> {
@@ -126,21 +131,27 @@ fn biased(cx: &Ctx, part: PartId) -> Option<Biased> {
         (false, true) => (edge.b, edge.a),
         _ => return None,
     };
-    let (partner, partner_ohms, far) = partner(cx, tap, edge)?;
-    let ((here, one), (there, two)) = (volts(cx, end)?, volts(cx, far)?);
-    let (supply, source) = if power.is_ground(end) {
-        (far, two)
-    } else {
-        (end, one)
-    };
+    let partners = partners(cx, tap, edge)?;
+    let (here, at_end) = volts(cx, end)?;
+    let mut supply = (end, here, at_end);
+    let (mut siemens, mut amperes) = (0.0, 0.0);
+    for (_, ohms, far) in &partners {
+        let (there, source) = volts(cx, *far)?;
+        siemens += 1.0 / ohms;
+        amperes += there / ohms;
+        if there.abs() > supply.1.abs() {
+            supply = (*far, there, source);
+        }
+    }
     Some(Biased {
         part,
         ohms,
-        partner,
-        partner_ohms,
-        volts: (here - there).abs(),
-        supply,
-        source,
+        partners: partners.iter().map(|(part, _, _)| *part).collect(),
+        partner_ohms: 1.0 / siemens,
+        volts: (here - amperes / siemens).abs(),
+        supply: supply.0,
+        supply_volts: supply.1,
+        source: supply.2,
     })
 }
 
@@ -218,6 +229,12 @@ fn judge(cx: &Ctx, bias: &Biased) -> Option<Finding> {
     }
     let name = |p: PartId| &b.part(p).designator;
     let supply = &b.net(bias.supply).name;
+    let partners = designators(cx, bias.partners.iter().copied());
+    let together = if bias.partners.len() > 1 {
+        " together"
+    } else {
+        ""
+    };
     let constant = format!("{}/K", about(cooling.constant, Unit::Watt));
     let mut f = cx.finding(&META);
     if let Some((value, source)) = &at.b {
@@ -232,21 +249,20 @@ fn judge(cx: &Ctx, bias: &Biased) -> Option<Finding> {
     }
     Some(
         f.part(bias.part)
-            .related_parts([bias.partner])
+            .related_parts(bias.partners.iter().copied())
             .related_nets([bias.supply])
             .message(format!(
-                "{} ({}) divides {} of {supply} with {} ({}): at {:.0} °C it turns {} into heat, which at {constant} makes it {kelvin:.1} K warmer than what it measures, more than {max} K",
+                "{} ({}) divides {} of {supply} with {partners} ({}{together}): at {:.0} °C it turns {} into heat, which at {constant} makes it {kelvin:.1} K warmer than what it measures, more than {max} K",
                 name(bias.part),
                 format_si(bias.ohms, Unit::Ohm),
-                about(bias.volts, Unit::Volt),
-                name(bias.partner),
+                about(bias.supply_volts, Unit::Volt),
                 format_si(bias.partner_ohms, Unit::Ohm),
                 at.celsius,
                 about(at.watts, Unit::Watt),
             ))
             .fact(
                 format!("{supply} voltage"),
-                format_si(bias.volts, Unit::Volt),
+                format_si(bias.supply_volts, Unit::Volt),
                 bias.source.clone(),
             )
             .fact("dissipation constant", &constant, cooling.source)
@@ -270,10 +286,15 @@ inventory::submit!(Registered(&Pas28));
 mod tests {
     #[test]
     fn a_thermistor_that_warms_itself() {
-        // TH1 is 1 kΩ with 1 kΩ from 5 V: 6.25 mW. TH2 is 2.2 kΩ on the rail with 2.2 kΩ to ground. Right: TH3 with
+        // TH1 is 1 kΩ with 1 kΩ from 5 V: 6.25 mW. TH2 is 2.2 kΩ on the rail with 2.2 kΩ to ground. TH6 has
+        // 1 kΩ from 5 V and 1 kΩ across it: 2.8 mW. Right: TH3 with
         // 10 kΩ and 10 kΩ from 3.3 V, 0.27 K; TH4, a leaded part whose dissipation constant is not known; TH5 biased
-        // by a net of unknown voltage
+        // by a net of unknown voltage; TH7, 10 kΩ with 10 kΩ across it, from 3.3 V
         let found = crate::testing::fingerprints(&super::Pas28, "pas-28_ntc_self_heating");
-        assert_eq!(found, ["PAS-28:part TH1", "PAS-28:part TH2"], "{found:?}");
+        assert_eq!(
+            found,
+            ["PAS-28:part TH1", "PAS-28:part TH2", "PAS-28:part TH6"],
+            "{found:?}"
+        );
     }
 }

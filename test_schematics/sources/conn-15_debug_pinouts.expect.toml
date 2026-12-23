@@ -5,12 +5,20 @@ check = "BOM-14"
 subjects = ["board conn-15_debug_pinouts"]
 
 [[finding]]
+check = "BOM-3"
+subjects = ["part J4", "part J5"]
+
+[[finding]]
 check = "CLK-5"
 subjects = ["net /NRST", "pin U1.5"]
 
 [[finding]]
 check = "CLK-7"
 subjects = ["net /NRST", "pin U1.5"]
+
+[[finding]]
+check = "CONN-15"
+subjects = ["part J11"]
 
 [[finding]]
 check = "CONN-15"
@@ -38,6 +46,14 @@ subjects = ["part J1", "part J7"]
 
 [[finding]]
 check = "CONN-17"
+subjects = ["part J10", "part J8"]
+
+[[finding]]
+check = "CONN-17"
+subjects = ["part J11", "part J8"]
+
+[[finding]]
+check = "CONN-17"
 subjects = ["part J4", "part J5"]
 
 [[finding]]
@@ -46,7 +62,7 @@ subjects = ["part J6"]
 
 [[finding]]
 check = "CONN-2"
-subjects = ["net /NRST", "pin J1.10", "pin J2.9", "pin J3.6", "pin J4.5", "pin J5.3", "pin J6.9", "pin J7.9", "pin J8.16", "pin J9.15", "pin U1.5"]
+subjects = ["net /NRST", "pin J1.10", "pin J10.15", "pin J11.15", "pin J2.9", "pin J3.6", "pin J4.5", "pin J5.3", "pin J6.9", "pin J7.9", "pin J8.16", "pin J9.15", "pin U1.5"]
 
 [[finding]]
 check = "CONN-2"
@@ -105,6 +121,10 @@ check = "DBG-4"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
 check = "DBG-8"
 subjects = ["net /SWO", "pin J3.10"]
 
@@ -132,6 +152,14 @@ subjects = ["net /SWO", "pin J3.10"]
 [[finding]]
 check = "PIN-4"
 subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J10.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J11.1"]
 
 [[finding]]
 check = "PIN-4"
@@ -168,6 +196,10 @@ subjects = ["net /SWCLK", "part J3", "part J7", "pin J3.4", "pin J7.3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
 
 [[finding]]
 check = "TEST-4"

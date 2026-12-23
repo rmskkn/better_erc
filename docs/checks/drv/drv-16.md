@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** Gate drivers with a high side, the parts between the bootstrap pin (HB, VB, or BOOT) and the switch pin (HS, VS, or PHASE), and whether the bootstrap diode is internal (part data).
+**Looks at.** Gate drivers with a high side, the parts between the bootstrap pin (HB, VB, BST, BOOT, or VBOOT) and the switch pin (HS, VS, SW, PHASE, OUT, or BRIDGE), and whether the bootstrap diode is internal (part data).
 
 **What it catches.** A half-bridge or high-side gate driver whose bootstrap capacitor (between its bootstrap pin and the switch node) is missing, or whose bootstrap diode (from the driver supply to the bootstrap pin) is missing on a part without an internal one.
 
@@ -22,7 +22,7 @@
 
 **Fix.** Add both; size the capacitor for the high-side gate charge and the longest on time (SLUA887).
 
-**References.** SLUA887 §2 "Basic Operation of Bootstrap Circuit", §3.1 "Bootstrap Capacitor", §3.3 "External Bootstrap Diode"; SLUA618 §5.2.2 "Bootstrap Gate-Drive Technique"; Toshiba gate drive §3.2 "Bootstrap circuit".
+**References.** SLUA887 §2 "Basic Operation of Bootstrap Circuit", §3.1 "Bootstrap Capacitor", §3.3 "External Bootstrap Diode"; SLUA618 §5.2.2 "Bootstrap Gate-Drive Technique"; Toshiba gate drive §3.2 "Bootstrap circuit"; pin names from the LTC7065, L6498 (DocID030318), L6387E (DocID13990) and NCP5106 datasheets.
 
 <!-- berc:generated (written by `just book`) -->
 
@@ -44,6 +44,16 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             U1 type = gate driver (partdb builtin:ti/lm5109b.toml LM5109B)
                             fix: a capacitor from the bootstrap pin to the switch pin, close to the driver
                             input in1:10e20c490890f945
+  error      DRV-16 #0j7    bootstrap pin U10.8 (VBOOT) has no capacitor to U10.6 (BRIDGE): the high side has no supply to turn its transistor on with
+                            pin U10.8
+                            related: pin U10.6
+                            U10 type = gate driver (derived gate driver from the symbol's description)
+                            fix: a capacitor from the bootstrap pin to the switch pin, close to the driver
+  error      DRV-16 #t6q    bootstrap pin U12.8 (VBOOT) has no capacitor to U12.6 (OUT): the high side has no supply to turn its transistor on with
+                            pin U12.8
+                            related: pin U12.6
+                            U12 type = gate driver (derived gate driver from the symbol's description)
+                            fix: a capacitor from the bootstrap pin to the switch pin, close to the driver
   error      DRV-16 #vjj    bootstrap pin U2.8 (HB) has no diode from the driver's supply: the high side has no supply to turn its transistor on with
                             pin U2.8
                             related: pin U2.6
@@ -66,6 +76,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             pin U7.8
                             related: pin U7.6
                             U7 type = gate driver (derived gate driver from the symbol's description)
+                            fix: a capacitor from the bootstrap pin to the switch pin, close to the driver
+  error      DRV-16 #zht    bootstrap pin U9.8 (BST) has no capacitor to U9.6 (SW): the high side has no supply to turn its transistor on with
+                            pin U9.8
+                            related: pin U9.6
+                            U9 type = gate driver (derived gate driver from the symbol's description)
                             fix: a capacitor from the bootstrap pin to the switch pin, close to the driver
 ```
 

@@ -12,6 +12,7 @@ mod i2c_17;
 mod i2c_18;
 mod i2c_19;
 mod i2c_2;
+mod i2c_20;
 mod i2c_21;
 mod i2c_22;
 mod i2c_3;

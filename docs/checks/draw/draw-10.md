@@ -16,7 +16,9 @@
 
 **Why it matters.** A column of labels reads like a pin list; a step off looks careless.
 
-**How to check.** Labels are clustered into columns first: the same kind and justification, each within `row_gap` (7.62 mm) in y of the next one, and all anchors less than `drawing.align.snap` (5.08 mm) apart in x. Labels far apart on the sheet that merely share an x band are never paired, and larger offsets are taken as meant. A finding needs at least `aligned_min` (3) labels on one x and fewer off it than on it. It names each label that stands alone on another x. Two labels are no column, and labels that share another x are a column of their own, so neither is reported. The aligned edge is the anchor: the left end of left-justified labels, the right end of right-justified ones (`DRAW-28`). Only a label on a horizontal wire counts, because it can slide along it; a label straight on a pin or on a bus is left out.
+**How to check.** Labels are clustered into columns first: the same kind and justification, each within `row_gap` (7.62 mm) in y of the next one, and all anchors less than `drawing.align.snap` (5.08 mm) apart in x. Labels far apart on the sheet that merely share an x band are never paired, and larger offsets are taken as meant. A finding needs at least `aligned_min` (3) labels on one x and fewer off it than on it. It names each label that stands alone on another x. Two labels are no column, and labels that share another x are a column of their own, so neither is reported. The aligned edge is the anchor: the left end of left-justified labels, the right end of right-justified ones (`DRAW-28`). Only a label on a horizontal wire counts, because it can slide along it; a label straight on a pin or on a bus is left out. So is one whose wire bends or meets a pin before it reaches the column's x.
+
+The defaults of `row_gap`, `aligned_min` and `drawing.align.snap` are chosen values, not taken from a standard.
 
 <!-- berc:generated (written by `just book`) -->
 

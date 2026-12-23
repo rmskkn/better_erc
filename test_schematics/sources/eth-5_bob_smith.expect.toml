@@ -29,6 +29,18 @@ check = "CONN-4"
 subjects = ["part J6"]
 
 [[finding]]
+check = "CONN-4"
+subjects = ["part J7"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J8"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J9"]
+
+[[finding]]
 check = "DBG-11"
 subjects = ["net /RXN1", "pin J1.6", "pin T1.10"]
 
@@ -47,6 +59,14 @@ subjects = ["net /RXN4", "pin J4.6", "pin T4.10"]
 [[finding]]
 check = "DBG-11"
 subjects = ["net /RXN5", "pin J5.6", "pin T5.10"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RXN7", "pin J7.6", "pin T6.10"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RXN8", "pin J8.6", "pin T7.10"]
 
 [[finding]]
 check = "DBG-11"
@@ -69,6 +89,14 @@ check = "DBG-11"
 subjects = ["net /TXN5", "pin J5.2", "pin T5.13"]
 
 [[finding]]
+check = "DBG-11"
+subjects = ["net /TXN7", "pin J7.2", "pin T6.13"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /TXN8", "pin J8.2", "pin T7.13"]
+
+[[finding]]
 check = "ETH-5"
 subjects = ["net GND", "part C3"]
 
@@ -83,6 +111,10 @@ subjects = ["part C5", "pin T4.7"]
 [[finding]]
 check = "ETH-5"
 subjects = ["part J2", "pin J2.4", "pin J2.5", "pin J2.7", "pin J2.8", "pin T2.12", "pin T2.9"]
+
+[[finding]]
+check = "ETH-5"
+subjects = ["part J7", "pin J7.4", "pin J7.5", "pin J7.7", "pin J7.8", "pin T6.12", "pin T6.9"]
 
 [[finding]]
 check = "NAME-5"
@@ -106,4 +138,20 @@ subjects = ["net /RCT5", "pin T5.9"]
 
 [[finding]]
 check = "WIRE-1"
+subjects = ["net /RCT8", "pin T7.9"]
+
+[[finding]]
+check = "WIRE-1"
 subjects = ["net /TCT5", "pin T5.12"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /TCT8", "pin T7.12"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part T6", "pin T6.1", "pin T6.2", "pin T6.3", "pin T6.4", "pin T6.5", "pin T6.7"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part T7", "pin T7.1", "pin T7.2", "pin T7.3", "pin T7.4", "pin T7.5", "pin T7.7"]

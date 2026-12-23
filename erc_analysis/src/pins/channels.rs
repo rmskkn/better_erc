@@ -44,22 +44,22 @@ pub fn transistors(pins: &Pins, view: View, part: PartId) -> Vec<TransistorPins>
     let Some(first) = controls.first() else {
         return Vec::new();
     };
+    let key_of = |key: Key, pin: &PinId| key.of(view.board.pin(*pin));
+    let key = [Key::Unit, Key::Number].into_iter().find(|key| {
+        let keys: BTreeSet<u32> = controls.iter().filter_map(|c| key_of(*key, c)).collect();
+        keys.len() == controls.len()
+    });
+    // Without numbers, gates on one net are the pads of one gate. `G1` and `G2` are two, also with both on one rail
     let net = |pin: &PinId| view.board.pin(*pin).net;
-    // Several pads of one gate
-    let one = controls.len() == 1
-        || net(first).is_some() && controls.iter().all(|c| net(c) == net(first));
-    if one {
+    let pads = net(first).is_some() && controls.iter().all(|c| net(c) == net(first));
+    if controls.len() == 1 || key.is_none() && pads {
         return vec![TransistorPins {
             control: *first,
             source: sources,
             drain: drains,
         }];
     }
-    let key_of = |key: Key, pin: &PinId| key.of(view.board.pin(*pin));
-    let Some(key) = [Key::Unit, Key::Number].into_iter().find(|key| {
-        let keys: BTreeSet<u32> = controls.iter().filter_map(|c| key_of(*key, c)).collect();
-        keys.len() == controls.len()
-    }) else {
+    let Some(key) = key else {
         return Vec::new();
     };
     // A pin without a key is common to all (one `S` for two gates)

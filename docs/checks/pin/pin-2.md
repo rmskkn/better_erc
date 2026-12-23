@@ -20,7 +20,7 @@
 
 **Example.** A 1 A very-fast-acting chip fuse on a hot-plugged 24 V input followed by 2 × 220 µF. Only the cable and the capacitors' ESR limit the plug-in current: tens of amperes for a few hundred microseconds, an I²t in the range of the fuse's own melting I²t.
 
-**How to check.** Charging a capacitance C to a voltage V turns C·V²/2 into heat in the resistance on the way, however the current runs, so the I²t of the pulse is C·V²/(2·R). R is `loop_ohms` (0.2 Ω unless the project sets it: supply, cable, contacts, capacitor ESR) plus the resistors on the way. The capacitors are those that direct current reaches from the fuse without a switch or a regulator.
+**How to check.** Charging a capacitance C to a voltage V turns C·V²/2 into heat in the resistance on the way, however the current runs, so the I²t of the pulse is C·V²/(2·R). R is `loop_ohms` (0.2 Ω, a chosen value, unless the project sets it: supply, cable, contacts, capacitor ESR) plus the resistors on the way. The capacitors are those that direct current reaches from the fuse without a switch or a regulator.
 
 The pulse must stay below `pulse_share` of the nominal melting I²t, 0.38 by default: the Littelfuse guide gives 38 % for 1,000 pulses, 29 % for 10,000 and 22 % for 100,000. A fast fuse and a time-lag fuse of the same rating differ in their melting I²t, so the type needs no check of its own.
 

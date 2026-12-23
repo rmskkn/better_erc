@@ -10,6 +10,10 @@ subjects = ["part D1", "part D2", "part U1"]
 
 [[finding]]
 check = "CONN-3"
+subjects = ["part D10", "part D11", "part D12", "part D9", "part U5"]
+
+[[finding]]
+check = "CONN-3"
 subjects = ["part D3", "part U2"]
 
 [[finding]]
@@ -63,6 +67,16 @@ subjects = ["net /DI", "pin U2.4"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /DIR", "pin U2.2", "pin U2.3"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /RX_A", "pin U5.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /RX_B", "pin U5.8"]
+also = ["IO-6"]
 
 [[finding]]
 check = "IO-16"

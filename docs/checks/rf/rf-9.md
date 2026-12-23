@@ -20,7 +20,7 @@
 
 **Example.** An SX1262 board whose antenna is a PCB trace drawn only in the layout: the schematic RF net ends at the last matching capacitor, and nothing tells a reviewer (or better_erc) whether an antenna is there. Or a variant where the u.FL is DNP to save cost while the firmware still transmits.
 
-**How to check.** From each RF pin follow the fitted series parts. One of the pins must reach a part that is not a passive one, or a resistor to ground between `load_min` and `load_max`. An open pin counts on a radio chip and on a module whose part data says that it needs an antenna; on another module it may be right. Not reported: an RF pin on ground, a module with an antenna of its own, and an MCU whose RF pins all have a no-connect flag, because its radio is not used. One open port beside a port in use is not covered. A layout-only antenna should be in the schematic as a part (an `AE` designator, net-tie style), so the check can see it.
+**How to check.** From each RF pin follow the fitted series parts. One of the pins must reach a part that is not a passive one, or a resistor to ground between `load_min` and `load_max`: chosen values around 50 Ω that also accept two 100 Ω resistors in parallel. An open pin counts on a radio chip and on a module whose part data says that it needs an antenna; on another module it may be right. Not reported: an RF pin on ground, a module with an antenna of its own, and an MCU whose RF pins all have a no-connect flag, because its radio is not used. One open port beside a port in use is not covered. A layout-only antenna should be in the schematic as a part (an `AE` designator, net-tie style), so the check can see it.
 
 **Fix.** Put every antenna in the schematic as a part, fit a 50 Ω load or connector on variants without one, and keep the radio's transmitter off in firmware when no antenna is fitted.
 
@@ -55,6 +55,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             pin U1.4
                             RF port = U1.4 (RF_IO) (derived RF port by the pin's name on a radio)
                             fix: an antenna, a connector or a 50 Ω load; a no-connect flag on an MCU whose radio is never turned on
+  warning    RF-9 #gv9      U11.4 (RF_IO) reaches only D1: no antenna, connector or load, and transmitting into an open can damage the power amplifier
+                            pin U11.4
+                            related: part D1
+                            RF port = U11.4 (RF_IO) (derived RF port by the pin's name on a radio)
+                            fix: the antenna as a part in the schematic, also one drawn in copper only, or a connector or a 50 Ω load
   warning    RF-9 #qgh      U2.4 (RF_IO) reaches only C1 and L1: no antenna, connector or load, and transmitting into an open can damage the power amplifier
                             pin U2.4
                             related: part C1, part L1
@@ -71,6 +76,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: an antenna, a connector or a 50 Ω load; a no-connect flag on an MCU whose radio is never turned on
 ```
 
-RF-9 also fires on the test schematics of other checks: `rf-5_front_end_controls`, `rf-6_radio_crystal_tolerance`.
+RF-9 also fires on the test schematics of other checks: `rf-2_pi_network`, `rf-5_front_end_controls`, `rf-6_radio_crystal_tolerance`.
 
 <!-- berc:generated-end -->

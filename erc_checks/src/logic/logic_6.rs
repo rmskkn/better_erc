@@ -230,6 +230,16 @@ pub(super) fn total(cx: &Ctx, net: NetId, level: f64, high: bool, drives: bool) 
     }
 }
 
+/// How many pins of the part share the load of `net`, `pin` among them: ports tied together to carry more
+fn beside(cx: &Ctx, pin: PinId, net: NetId) -> usize {
+    let b = cx.board();
+    let drives = |p: &PinId| cx.pins().drive(*p) == cx.pins().drive(pin);
+    net_pins(b, net)
+        .filter(|p| b.pin(*p).part == b.pin(pin).part && drives(p))
+        .count()
+        .max(1)
+}
+
 /// Whether the pin surely drives: by its type, or because an input of another part reads its net. A port that only
 /// has a resistor to a rail may be an input.
 pub(super) fn surely_drives(cx: &Ctx, pin: PinId, net: NetId, drive: Drive) -> bool {
@@ -273,9 +283,14 @@ impl Check for Logic6 {
                     .and_then(|s| volts(cx, s))
                     .map(|level| total(cx, net, level, true, sure));
                 let low = (drive != Drive::OpenSource).then(|| total(cx, net, 0.0, false, sure));
+                let beside = beside(cx, *pin, net);
                 let Some(worst) = high
                     .into_iter()
                     .chain(low)
+                    .map(|t| Total {
+                        amps: t.amps / beside as f64,
+                        ..t
+                    })
                     .max_by(|x, y| x.amps.total_cmp(&y.amps))
                     .filter(|t| t.amps > max.value)
                 else {
@@ -349,7 +364,8 @@ mod tests {
     #[test]
     fn overloaded_pins() {
         // PA0 through one LED, PA2 into a strong pull-up of a line it drives, PA3 through two LEDs that are each
-        // fine. Right: PA1 with 330 Ω, PA4 with a resistor that may only be read, U3 within its 50 mA
+        // fine. Right: PA1 with 330 Ω, PA4 with a resistor that may only be read, U3 within its 50 mA,
+        // PA0 and PA1 of U20 that share one LED
         let found = crate::testing::fingerprints(&super::Logic6, "logic-6_pin_currents");
         assert_eq!(
             found,

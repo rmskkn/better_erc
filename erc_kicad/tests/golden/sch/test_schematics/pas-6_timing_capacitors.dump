@@ -23,9 +23,16 @@ label / local M7 at 302.26,148.59 net /M7
 label / local M8 at 261.62,219.71 net /M8
 label / local M8 at 281.94,212.09 net /M8
 label / local M8 at 302.26,212.09 net /M8
+label / local M10 at 187.96,312.42 net /M10
+label / local M10 at 233.68,299.72 net /M10
 label / local N9 at 43.18,279.4 net /N9
 label / local N9 at 114.3,283.21 net /N9
 label / local N9 at 165.1,275.59 net /N9
+label / local N10 at 38.1,309.88 net /N10
+label / local N10 at 96.52,312.42 net /N10
+label / local N10 at 142.24,299.72 net /N10
+label / local N10 at 187.96,299.72 net /N10
+label / local N10 at 279.4,299.72 net /N10
 label / local NRST at 43.18,215.9 net /NRST
 label / local NRST at 88.9,219.71 net /NRST
 label / local OUT7 at 220.98,144.78 net /OUT7
@@ -37,6 +44,10 @@ label / local OUT8 at 302.26,219.71 net /OUT8
 label / local OUT9 at 43.18,271.78 net /OUT9
 label / local OUT9 at 88.9,275.59 net /OUT9
 label / local OUT9 at 165.1,283.21 net /OUT9
+label / local OUT10 at 38.1,302.26 net /OUT10
+label / local OUT10 at 233.68,312.42 net /OUT10
+label / local OUT10 at 279.4,312.42 net /OUT10
+label / local OUT10 at 325.12,312.42 net /OUT10
 label / local P7 at 220.98,149.86 net /P7
 label / local P7 at 281.94,156.21 net /P7
 label / local P7 at 322.58,148.59 net /P7
@@ -47,6 +58,8 @@ label / local PLLF6 at 220.98,99.06 net /PLLF6
 label / local PLLF6 at 266.7,97.79 net /PLLF6
 label / local REF5 at 220.98,48.26 net /REF5
 label / local REF5 at 330.2,46.99 net /REF5
+label / local REF10 at 38.1,307.34 net /REF10
+label / local REF10 at 325.12,299.72 net /REF10
 label / local RTCT1 at 43.18,48.26 net /RTCT1
 label / local RTCT1 at 88.9,54.61 net /RTCT1
 label / local RTCT1 at 114.3,46.99 net /RTCT1
@@ -61,6 +74,7 @@ label / local TRIG3 at 43.18,147.32 net /TRIG3
 label / local TRIG3 at 165.1,148.59 net /TRIG3
 label / local ZERO5 at 284.48,54.61 net /ZERO5
 label / local ZERO5 at 304.8,46.99 net /ZERO5
+label / power +5V at 38.1,312.42 net +5V
 label / power +5V at 43.18,152.4 net +5V
 label / power +5V at 43.18,162.56 net +5V
 label / power +5V at 43.18,208.28 net +5V
@@ -75,6 +89,8 @@ label / power +5V at 220.98,154.94 net +5V
 label / power +5V at 220.98,218.44 net +5V
 label / power +12V at 43.18,43.18 net +12V
 label / power +12V at 43.18,93.98 net +12V
+label / power +12V at 96.52,299.72 net +12V
+label / power GND at 38.1,304.8 net GND
 label / power GND at 43.18,45.72 net GND
 label / power GND at 43.18,96.52 net GND
 label / power GND at 43.18,144.78 net GND
@@ -86,6 +102,7 @@ label / power GND at 114.3,156.21 net GND
 label / power GND at 114.3,219.71 net GND
 label / power GND at 139.7,156.21 net GND
 label / power GND at 139.7,283.21 net GND
+label / power GND at 142.24,312.42 net GND
 label / power GND at 165.1,156.21 net GND
 label / power GND at 190.5,283.21 net GND
 label / power GND at 215.9,283.21 net GND
@@ -128,8 +145,12 @@ net /M7 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective 
 net /M7 kind named
 net /M8 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
 net /M8 kind named
+net /M10 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
+net /M10 kind named
 net /N9 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
 net /N9 kind named
+net /N10 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
+net /N10 kind named
 net /NRST class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
 net /NRST kind named
 net /OUT7 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
@@ -138,6 +159,8 @@ net /OUT8 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effectiv
 net /OUT8 kind named
 net /OUT9 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
 net /OUT9 kind named
+net /OUT10 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
+net /OUT10 kind named
 net /P7 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
 net /P7 kind named
 net /P8 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
@@ -146,6 +169,8 @@ net /PLLF6 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effecti
 net /PLLF6 kind named
 net /REF5 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
 net /REF5 kind named
+net /REF10 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
+net /REF10 kind named
 net /RTCT1 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
 net /RTCT1 kind named
 net /RTCT2 class = Default @ sch pas-6_timing_capacitors.kicad_sch note "effective net class"
@@ -294,6 +319,24 @@ part C14 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
 part C14 lib Device:C sheet / symbol Device:C
 part C14 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000278 line 819 at 165.1,279.4 rot 0
 part C14 value = text 100p @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
+part C15 field Dielectric = X7R @ sch pas-6_timing_capacitors.kicad_sch
+part C15 field Value = 10n @ sch pas-6_timing_capacitors.kicad_sch
+part C15 flag dnp = no @ sch pas-6_timing_capacitors.kicad_sch
+part C15 flag exclude_from_sim = no @ sch pas-6_timing_capacitors.kicad_sch
+part C15 flag in_bom = yes @ sch pas-6_timing_capacitors.kicad_sch
+part C15 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
+part C15 lib Device:C sheet / symbol Device:C
+part C15 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000336 line 943 at 233.68,306.07 rot 0
+part C15 value = text 10n @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
+part C16 field Dielectric = X7R @ sch pas-6_timing_capacitors.kicad_sch
+part C16 field Value = 100p @ sch pas-6_timing_capacitors.kicad_sch
+part C16 flag dnp = no @ sch pas-6_timing_capacitors.kicad_sch
+part C16 flag exclude_from_sim = no @ sch pas-6_timing_capacitors.kicad_sch
+part C16 flag in_bom = yes @ sch pas-6_timing_capacitors.kicad_sch
+part C16 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
+part C16 lib Device:C sheet / symbol Device:C
+part C16 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000343 line 956 at 279.4,306.07 rot 0
+part C16 value = text 100p @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
 part J1 field Value = TRIGGER @ sch pas-6_timing_capacitors.kicad_sch
 part J1 flag dnp = no @ sch pas-6_timing_capacitors.kicad_sch
 part J1 flag exclude_from_sim = no @ sch pas-6_timing_capacitors.kicad_sch
@@ -342,6 +385,14 @@ part J6 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
 part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
 part J6 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000289 line 846 at 215.9,279.4 rot 0
 part J6 value = text LOAD @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
+part J7 field Value = "ERROR AMP" @ sch pas-6_timing_capacitors.kicad_sch
+part J7 flag dnp = no @ sch pas-6_timing_capacitors.kicad_sch
+part J7 flag exclude_from_sim = no @ sch pas-6_timing_capacitors.kicad_sch
+part J7 flag in_bom = yes @ sch pas-6_timing_capacitors.kicad_sch
+part J7 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000350 line 969 at 325.12,306.07 rot 0
+part J7 value = text "ERROR AMP" @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
 part R1 field Value = 10k @ sch pas-6_timing_capacitors.kicad_sch
 part R1 flag dnp = no @ sch pas-6_timing_capacitors.kicad_sch
 part R1 flag exclude_from_sim = no @ sch pas-6_timing_capacitors.kicad_sch
@@ -430,6 +481,30 @@ part R11 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
 part R11 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000267 line 792 at 114.3,279.4 rot 0
 part R11 value = text 10k @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
+part R12 field Value = 10k @ sch pas-6_timing_capacitors.kicad_sch
+part R12 flag dnp = no @ sch pas-6_timing_capacitors.kicad_sch
+part R12 flag exclude_from_sim = no @ sch pas-6_timing_capacitors.kicad_sch
+part R12 flag in_bom = yes @ sch pas-6_timing_capacitors.kicad_sch
+part R12 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000313 line 895 at 96.52,306.07 rot 0
+part R12 value = text 10k @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
+part R13 field Value = 2k61 @ sch pas-6_timing_capacitors.kicad_sch
+part R13 flag dnp = no @ sch pas-6_timing_capacitors.kicad_sch
+part R13 flag exclude_from_sim = no @ sch pas-6_timing_capacitors.kicad_sch
+part R13 flag in_bom = yes @ sch pas-6_timing_capacitors.kicad_sch
+part R13 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000321 line 913 at 142.24,306.07 rot 0
+part R13 value = text 2k61 @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
+part R14 field Value = 10k @ sch pas-6_timing_capacitors.kicad_sch
+part R14 flag dnp = no @ sch pas-6_timing_capacitors.kicad_sch
+part R14 flag exclude_from_sim = no @ sch pas-6_timing_capacitors.kicad_sch
+part R14 flag in_bom = yes @ sch pas-6_timing_capacitors.kicad_sch
+part R14 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000329 line 931 at 187.96,306.07 rot 0
+part R14 value = text 10k @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
 part U1 field Value = PWM_OSC @ sch pas-6_timing_capacitors.kicad_sch
 part U1 flag dnp = no @ sch pas-6_timing_capacitors.kicad_sch
 part U1 flag exclude_from_sim = no @ sch pas-6_timing_capacitors.kicad_sch
@@ -502,6 +577,14 @@ part U9 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
 part U9 lib Amplifier_Operational:OPA340NA sheet / symbol Amplifier_Operational:OPA340NA
 part U9 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000249 line 754 at 50.8,279.4 rot 0
 part U9 value = text OPA340NA @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
+part U10 field Value = OPA340NA @ sch pas-6_timing_capacitors.kicad_sch
+part U10 flag dnp = no @ sch pas-6_timing_capacitors.kicad_sch
+part U10 flag exclude_from_sim = no @ sch pas-6_timing_capacitors.kicad_sch
+part U10 flag in_bom = yes @ sch pas-6_timing_capacitors.kicad_sch
+part U10 flag on_board = yes @ sch pas-6_timing_capacitors.kicad_sch
+part U10 lib Amplifier_Operational:OPA340NA sheet / symbol Amplifier_Operational:OPA340NA
+part U10 unit 1 sheet / uuid 9a060001-0000-4000-8000-000000000295 line 862 at 50.8,309.88 rot 0
+part U10 value = text OPA340NA @ sch pas-6_timing_capacitors.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net /RTCT1
 pin C1 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
 pin C1 2 name "" unit 1 net GND
@@ -558,6 +641,14 @@ pin C14 1 name "" unit 1 net /N9
 pin C14 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
 pin C14 2 name "" unit 1 net /OUT9
 pin C14 2 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin C15 1 name "" unit 1 net /M10
+pin C15 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin C15 2 name "" unit 1 net /OUT10
+pin C15 2 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin C16 1 name "" unit 1 net /N10
+pin C16 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin C16 2 name "" unit 1 net /OUT10
+pin C16 2 type = passive @ sch pas-6_timing_capacitors.kicad_sch
 pin J1 1 name Pin_1 unit 1 net /TRIG3
 pin J1 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -582,6 +673,10 @@ pin J6 1 name Pin_1 unit 1 net /LOAD9
 pin J6 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
 pin J6 2 name Pin_2 unit 1 net GND
 pin J6 2 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /REF10
+pin J7 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin J7 2 name Pin_2 unit 1 net /OUT10
+pin J7 2 type = passive @ sch pas-6_timing_capacitors.kicad_sch
 pin R1 1 name "" unit 1 net +5V
 pin R1 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
 pin R1 2 name "" unit 1 net /RTCT1
@@ -626,6 +721,18 @@ pin R11 1 name "" unit 1 net /LOAD9
 pin R11 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
 pin R11 2 name "" unit 1 net /N9
 pin R11 2 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin R12 1 name "" unit 1 net +12V
+pin R12 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin R12 2 name "" unit 1 net /N10
+pin R12 2 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin R13 1 name "" unit 1 net /N10
+pin R13 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin R13 2 name "" unit 1 net GND
+pin R13 2 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin R14 1 name "" unit 1 net /N10
+pin R14 1 type = passive @ sch pas-6_timing_capacitors.kicad_sch
+pin R14 2 name "" unit 1 net /M10
+pin R14 2 type = passive @ sch pas-6_timing_capacitors.kicad_sch
 pin U1 1 name VCC unit 1 net +12V
 pin U1 1 type = power_in @ sch pas-6_timing_capacitors.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -716,6 +823,16 @@ pin U9 4 name - unit 1 net /N9
 pin U9 4 type = input @ sch pas-6_timing_capacitors.kicad_sch
 pin U9 5 name V+ unit 1 net +5V
 pin U9 5 type = power_in @ sch pas-6_timing_capacitors.kicad_sch
+pin U10 1 name "" unit 1 net /OUT10
+pin U10 1 type = output @ sch pas-6_timing_capacitors.kicad_sch
+pin U10 2 name V- unit 1 net GND
+pin U10 2 type = power_in @ sch pas-6_timing_capacitors.kicad_sch
+pin U10 3 name + unit 1 net /REF10
+pin U10 3 type = input @ sch pas-6_timing_capacitors.kicad_sch
+pin U10 4 name - unit 1 net /N10
+pin U10 4 type = input @ sch pas-6_timing_capacitors.kicad_sch
+pin U10 5 name V+ unit 1 net +5V
+pin U10 5 type = power_in @ sch pas-6_timing_capacitors.kicad_sch
 sheet / name "" file pas-6_timing_capacitors.kicad_sch uuid /
 source file pas-6_timing_capacitors.kicad_sch
 source tool kicad

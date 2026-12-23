@@ -1,4 +1,10 @@
 board rail-11_feedback_sense_point
+label / local FB21 at 43.18,322.58 net /FB21
+label / local FB21 at 147.32,321.31 net /FB21
+label / local FB21 at 195.58,313.69 net /FB21
+label / local FB22 at 332.74,322.58 net /FB22
+label / local FB22 at 436.88,321.31 net /FB22
+label / local FB22 at 485.14,313.69 net /FB22
 label / local FB_1 at 88.9,55.88 net /FB_1
 label / local FB_1 at 187.96,54.61 net /FB_1
 label / local FB_1 at 233.68,46.99 net /FB_1
@@ -39,6 +45,15 @@ label / local SW7 at 271.78,205.74 net /SW7
 label / local SW7 at 325.12,199.39 net /SW7
 label / local SW8 at 180.34,243.84 net /SW8
 label / local SW8 at 233.68,237.49 net /SW8
+label / local SW21 at 43.18,320.04 net /SW21
+label / local SW21 at 99.06,313.69 net /SW21
+label / local SW22 at 332.74,320.04 net /SW22
+label / local SW22 at 388.62,313.69 net /SW22
+label / local VOUT_J at 99.06,321.31 net /VOUT_J
+label / local VOUT_J at 147.32,313.69 net /VOUT_J
+label / local VOUT_J at 243.84,313.69 net /VOUT_J
+label / local VOUT_K at 388.62,321.31 net /VOUT_K
+label / local VOUT_K at 533.4,313.69 net /VOUT_K
 label / power +1V8_D at 233.68,130.81 net +1V8_D
 label / power +1V8_D at 363.22,119.38 net +1V8_D
 label / power +1V8_G at 134.62,243.84 net +1V8_G
@@ -79,7 +94,13 @@ label / power +3V3_H at 279.4,237.49 net +3V3_H
 label / power +3V3_H at 370.84,237.49 net +3V3_H
 label / power +3V3_H1 at 43.18,271.78 net +3V3_H1
 label / power +3V3_H1 at 370.84,245.11 net +3V3_H1
+label / power +3V3_J at 243.84,321.31 net +3V3_J
+label / power +3V3_J at 284.48,314.96 net +3V3_J
+label / power +3V3_K at 43.18,350.52 net +3V3_K
+label / power +3V3_K at 436.88,313.69 net +3V3_K
+label / power +3V3_K at 533.4,321.31 net +3V3_K
 label / power +5V at 43.18,162.56 net +5V
+label / power +5V at 43.18,314.96 net +5V
 label / power +5V at 50.8,46.99 net +5V
 label / power +5V at 88.9,48.26 net +5V
 label / power +5V at 180.34,124.46 net +5V
@@ -87,9 +108,12 @@ label / power +5V at 180.34,238.76 net +5V
 label / power +5V at 271.78,86.36 net +5V
 label / power +5V at 271.78,200.66 net +5V
 label / power +5V at 317.5,162.56 net +5V
+label / power +5V at 332.74,314.96 net +5V
 label / power +5V at 363.22,48.26 net +5V
 label / power GND at 43.18,165.1 net GND
 label / power GND at 43.18,274.32 net GND
+label / power GND at 43.18,317.5 net GND
+label / power GND at 43.18,353.06 net GND
 label / power GND at 50.8,54.61 net GND
 label / power GND at 50.8,130.81 net GND
 label / power GND at 50.8,245.11 net GND
@@ -103,24 +127,32 @@ label / power GND at 142.24,92.71 net GND
 label / power GND at 180.34,127 net GND
 label / power GND at 180.34,241.3 net GND
 label / power GND at 187.96,168.91 net GND
+label / power GND at 195.58,321.31 net GND
 label / power GND at 226.06,83.82 net GND
 label / power GND at 226.06,198.12 net GND
 label / power GND at 233.68,54.61 net GND
 label / power GND at 271.78,88.9 net GND
 label / power GND at 271.78,160.02 net GND
 label / power GND at 271.78,203.2 net GND
+label / power GND at 284.48,317.5 net GND
 label / power GND at 317.5,45.72 net GND
 label / power GND at 317.5,165.1 net GND
 label / power GND at 325.12,130.81 net GND
 label / power GND at 325.12,245.11 net GND
+label / power GND at 332.74,317.5 net GND
 label / power GND at 363.22,50.8 net GND
 label / power GND at 363.22,121.92 net GND
+label / power GND at 485.14,321.31 net GND
 nc / at 43.18,276.86 pin U19 3
+nc / at 43.18,355.6 pin U32 3
+nc / at 43.18,358.14 pin U32 4
 nc / at 134.62,124.46 pin U13 3
 nc / at 134.62,200.66 pin U16 3
 nc / at 226.06,86.36 pin U12 3
 nc / at 226.06,200.66 pin U17 3
 nc / at 271.78,162.56 pin U15 3
+nc / at 284.48,320.04 pin U31 3
+nc / at 284.48,322.58 pin U31 4
 nc / at 317.5,48.26 pin U11 3
 nc / at 363.22,124.46 pin U14 3
 net +1V8_D class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
@@ -155,8 +187,16 @@ net +3V3_H class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "ef
 net +3V3_H kind power
 net +3V3_H1 class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
 net +3V3_H1 kind power
+net +3V3_J class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net +3V3_J kind power
+net +3V3_K class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net +3V3_K kind power
 net +5V class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
 net +5V kind power
+net /FB21 class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net /FB21 kind named
+net /FB22 class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net /FB22 kind named
 net /FB_1 class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
 net /FB_1 kind named
 net /FB_2 class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
@@ -189,6 +229,14 @@ net /SW7 class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effe
 net /SW7 kind named
 net /SW8 class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
 net /SW8 kind named
+net /SW21 class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net /SW21 kind named
+net /SW22 class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net /SW22 kind named
+net /VOUT_J class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net /VOUT_J kind named
+net /VOUT_K class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net /VOUT_K kind named
 net GND class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(U11-INT-Pad3) class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
@@ -207,13 +255,21 @@ net unconnected-(U17-INT-Pad3) class = Default @ sch rail-11_feedback_sense_poin
 net unconnected-(U17-INT-Pad3) kind unconnected
 net unconnected-(U19-INT-Pad3) class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
 net unconnected-(U19-INT-Pad3) kind unconnected
+net unconnected-(U31-PA0-Pad3) class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net unconnected-(U31-PA0-Pad3) kind unconnected
+net unconnected-(U31-PA1-Pad4) class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net unconnected-(U31-PA1-Pad4) kind unconnected
+net unconnected-(U32-PA0-Pad3) class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net unconnected-(U32-PA0-Pad3) kind unconnected
+net unconnected-(U32-PA1-Pad4) class = Default @ sch rail-11_feedback_sense_point.kicad_sch note "effective net class"
+net unconnected-(U32-PA1-Pad4) kind unconnected
 part FB1 field Value = 600R @ sch rail-11_feedback_sense_point.kicad_sch
 part FB1 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
 part FB1 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part FB1 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part FB1 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part FB1 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000037 line 375 at 279.4,50.8 rot 0
+part FB1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000037 line 408 at 279.4,50.8 rot 0
 part FB1 value = qty 600 ohm @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part FB2 field Value = 600R @ sch rail-11_feedback_sense_point.kicad_sch
 part FB2 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -221,7 +277,7 @@ part FB2 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part FB2 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part FB2 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part FB2 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB2 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000213 line 841 at 233.68,165.1 rot 0
+part FB2 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000213 line 874 at 233.68,165.1 rot 0
 part FB2 value = qty 600 ohm @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part FB3 field Value = 600R @ sch rail-11_feedback_sense_point.kicad_sch
 part FB3 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -229,7 +285,7 @@ part FB3 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part FB3 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part FB3 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part FB3 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB3 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000267 line 985 at 187.96,203.2 rot 0
+part FB3 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000267 line 1018 at 187.96,203.2 rot 0
 part FB3 value = qty 600 ohm @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part FB4 field Value = 600R @ sch rail-11_feedback_sense_point.kicad_sch
 part FB4 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -237,15 +293,31 @@ part FB4 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part FB4 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part FB4 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part FB4 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB4 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000312 line 1105 at 96.52,241.3 rot 0
+part FB4 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000312 line 1138 at 96.52,241.3 rot 0
 part FB4 value = qty 600 ohm @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part FB21 field Value = 600R @ sch rail-11_feedback_sense_point.kicad_sch
+part FB21 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part FB21 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part FB21 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part FB21 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part FB21 lib Device:FerriteBead sheet / symbol Device:FerriteBead
+part FB21 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000403 line 1372 at 243.84,317.5 rot 0
+part FB21 value = qty 600 ohm @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part FB22 field Value = 600R @ sch rail-11_feedback_sense_point.kicad_sch
+part FB22 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part FB22 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part FB22 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part FB22 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part FB22 lib Device:FerriteBead sheet / symbol Device:FerriteBead
+part FB22 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000448 line 1482 at 533.4,317.5 rot 0
+part FB22 value = qty 600 ohm @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part J1 field Value = PWR @ sch rail-11_feedback_sense_point.kicad_sch
 part J1 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
 part J1 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part J1 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part J1 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000001 line 279 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000001 line 312 at 50.8,50.8 rot 0
 part J1 value = text PWR @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part L1 field Value = 1u @ sch rail-11_feedback_sense_point.kicad_sch
 part L1 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -253,7 +325,7 @@ part L1 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part L1 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L1 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L1 lib Device:L sheet / symbol Device:L
-part L1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000019 line 327 at 142.24,50.8 rot 0
+part L1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000019 line 360 at 142.24,50.8 rot 0
 part L1 value = text 1u @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part L2 field Value = 1u @ sch rail-11_feedback_sense_point.kicad_sch
 part L2 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -261,7 +333,7 @@ part L2 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part L2 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L2 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L2 lib Device:L sheet / symbol Device:L
-part L2 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000064 line 447 at 50.8,88.9 rot 0
+part L2 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000064 line 480 at 50.8,88.9 rot 0
 part L2 value = text 1u @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part L3 field Value = 1u @ sch rail-11_feedback_sense_point.kicad_sch
 part L3 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -269,7 +341,7 @@ part L3 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part L3 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L3 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L3 lib Device:L sheet / symbol Device:L
-part L3 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000109 line 567 at 325.12,88.9 rot 0
+part L3 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000109 line 600 at 325.12,88.9 rot 0
 part L3 value = text 1u @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part L4 field Value = 1u @ sch rail-11_feedback_sense_point.kicad_sch
 part L4 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -277,7 +349,7 @@ part L4 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part L4 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L4 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L4 lib Device:L sheet / symbol Device:L
-part L4 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000157 line 695 at 233.68,127 rot 0
+part L4 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000157 line 728 at 233.68,127 rot 0
 part L4 value = text 1u @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part L5 field Value = 1u @ sch rail-11_feedback_sense_point.kicad_sch
 part L5 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -285,7 +357,7 @@ part L5 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part L5 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L5 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L5 lib Device:L sheet / symbol Device:L
-part L5 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000195 line 793 at 96.52,165.1 rot 0
+part L5 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000195 line 826 at 96.52,165.1 rot 0
 part L5 value = text 1u @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part L6 field Value = 1u @ sch rail-11_feedback_sense_point.kicad_sch
 part L6 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -293,7 +365,7 @@ part L6 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part L6 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L6 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L6 lib Device:L sheet / symbol Device:L
-part L6 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000240 line 913 at 370.84,165.1 rot 0
+part L6 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000240 line 946 at 370.84,165.1 rot 0
 part L6 value = text 1u @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part L7 field Value = 1u @ sch rail-11_feedback_sense_point.kicad_sch
 part L7 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -301,7 +373,7 @@ part L7 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part L7 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L7 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L7 lib Device:L sheet / symbol Device:L
-part L7 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000294 line 1057 at 325.12,203.2 rot 0
+part L7 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000294 line 1090 at 325.12,203.2 rot 0
 part L7 value = text 1u @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part L8 field Value = 1u @ sch rail-11_feedback_sense_point.kicad_sch
 part L8 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -309,15 +381,31 @@ part L8 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part L8 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L8 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part L8 lib Device:L sheet / symbol Device:L
-part L8 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000340 line 1183 at 233.68,241.3 rot 0
+part L8 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000340 line 1216 at 233.68,241.3 rot 0
 part L8 value = text 1u @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part L21 field Value = 1uH @ sch rail-11_feedback_sense_point.kicad_sch
+part L21 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part L21 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part L21 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part L21 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part L21 lib Device:L sheet / symbol Device:L
+part L21 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000387 line 1336 at 99.06,317.5 rot 0
+part L21 value = qty 0.000001 H @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part L22 field Value = 1uH @ sch rail-11_feedback_sense_point.kicad_sch
+part L22 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part L22 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part L22 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part L22 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part L22 lib Device:L sheet / symbol Device:L
+part L22 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000431 line 1440 at 388.62,317.5 rot 0
+part L22 value = qty 0.000001 H @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part Q1 field Value = PMOS @ sch rail-11_feedback_sense_point.kicad_sch
 part Q1 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
 part Q1 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part Q1 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part Q1 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part Q1 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
-part Q1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000127 line 615 at 96.52,127 rot 0
+part Q1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000127 line 648 at 96.52,127 rot 0
 part Q1 value = text PMOS @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R1 field Value = 45.3k @ sch rail-11_feedback_sense_point.kicad_sch
 part R1 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -325,7 +413,7 @@ part R1 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R1 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R1 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000025 line 343 at 187.96,50.8 rot 0
+part R1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000025 line 376 at 187.96,50.8 rot 0
 part R1 value = text 45.3k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R2 field Value = 10k @ sch rail-11_feedback_sense_point.kicad_sch
 part R2 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -333,7 +421,7 @@ part R2 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R2 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R2 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000031 line 359 at 233.68,50.8 rot 0
+part R2 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000031 line 392 at 233.68,50.8 rot 0
 part R2 value = text 10k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R3 field Value = 45.3k @ sch rail-11_feedback_sense_point.kicad_sch
 part R3 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -341,7 +429,7 @@ part R3 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R3 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R3 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000070 line 463 at 96.52,88.9 rot 0
+part R3 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000070 line 496 at 96.52,88.9 rot 0
 part R3 value = text 45.3k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R4 field Value = 10k @ sch rail-11_feedback_sense_point.kicad_sch
 part R4 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -349,7 +437,7 @@ part R4 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R4 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R4 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000076 line 479 at 142.24,88.9 rot 0
+part R4 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000076 line 512 at 142.24,88.9 rot 0
 part R4 value = text 10k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R5 field Value = 45.3k @ sch rail-11_feedback_sense_point.kicad_sch
 part R5 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -357,7 +445,7 @@ part R5 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R5 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R5 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000115 line 583 at 370.84,88.9 rot 0
+part R5 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000115 line 616 at 370.84,88.9 rot 0
 part R5 value = text 45.3k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R6 field Value = 10k @ sch rail-11_feedback_sense_point.kicad_sch
 part R6 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -365,7 +453,7 @@ part R6 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R6 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R6 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000121 line 599 at 50.8,127 rot 0
+part R6 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000121 line 632 at 50.8,127 rot 0
 part R6 value = text 10k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R7 field Value = 20k @ sch rail-11_feedback_sense_point.kicad_sch
 part R7 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -373,7 +461,7 @@ part R7 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R7 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R7 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000163 line 711 at 279.4,127 rot 0
+part R7 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000163 line 744 at 279.4,127 rot 0
 part R7 value = text 20k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R8 field Value = 10k @ sch rail-11_feedback_sense_point.kicad_sch
 part R8 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -381,7 +469,7 @@ part R8 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R8 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R8 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000169 line 727 at 325.12,127 rot 0
+part R8 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000169 line 760 at 325.12,127 rot 0
 part R8 value = text 10k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R9 field Value = 45.3k @ sch rail-11_feedback_sense_point.kicad_sch
 part R9 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -389,7 +477,7 @@ part R9 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R9 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R9 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R9 lib Device:R sheet / symbol Device:R
-part R9 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000201 line 809 at 142.24,165.1 rot 0
+part R9 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000201 line 842 at 142.24,165.1 rot 0
 part R9 value = text 45.3k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R10 field Value = 10k @ sch rail-11_feedback_sense_point.kicad_sch
 part R10 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -397,7 +485,7 @@ part R10 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R10 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R10 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R10 lib Device:R sheet / symbol Device:R
-part R10 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000207 line 825 at 187.96,165.1 rot 0
+part R10 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000207 line 858 at 187.96,165.1 rot 0
 part R10 value = text 10k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R11 field Value = 45.3k @ sch rail-11_feedback_sense_point.kicad_sch
 part R11 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -405,7 +493,7 @@ part R11 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R11 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R11 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000246 line 929 at 50.8,203.2 rot 0
+part R11 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000246 line 962 at 50.8,203.2 rot 0
 part R11 value = text 45.3k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R12 field Value = 10k @ sch rail-11_feedback_sense_point.kicad_sch
 part R12 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -413,7 +501,7 @@ part R12 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R12 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R12 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000252 line 945 at 96.52,203.2 rot 0
+part R12 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000252 line 978 at 96.52,203.2 rot 0
 part R12 value = text 10k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R13 field Value = 45.3k @ sch rail-11_feedback_sense_point.kicad_sch
 part R13 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -421,7 +509,7 @@ part R13 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R13 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R13 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R13 lib Device:R sheet / symbol Device:R
-part R13 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000300 line 1073 at 370.84,203.2 rot 0
+part R13 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000300 line 1106 at 370.84,203.2 rot 0
 part R13 value = text 45.3k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R14 field Value = 10k @ sch rail-11_feedback_sense_point.kicad_sch
 part R14 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -429,7 +517,7 @@ part R14 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R14 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R14 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R14 lib Device:R sheet / symbol Device:R
-part R14 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000306 line 1089 at 50.8,241.3 rot 0
+part R14 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000306 line 1122 at 50.8,241.3 rot 0
 part R14 value = text 10k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R15 field Value = 45.3k @ sch rail-11_feedback_sense_point.kicad_sch
 part R15 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -437,7 +525,7 @@ part R15 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R15 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R15 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R15 lib Device:R sheet / symbol Device:R
-part R15 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000346 line 1199 at 279.4,241.3 rot 0
+part R15 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000346 line 1232 at 279.4,241.3 rot 0
 part R15 value = text 45.3k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R16 field Value = 10k @ sch rail-11_feedback_sense_point.kicad_sch
 part R16 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -445,7 +533,7 @@ part R16 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R16 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R16 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R16 lib Device:R sheet / symbol Device:R
-part R16 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000352 line 1215 at 325.12,241.3 rot 0
+part R16 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000352 line 1248 at 325.12,241.3 rot 0
 part R16 value = text 10k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R20 field Value = 0.05 @ sch rail-11_feedback_sense_point.kicad_sch
 part R20 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -453,7 +541,7 @@ part R20 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R20 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R20 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R20 lib Device:R sheet / symbol Device:R
-part R20 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000082 line 495 at 187.96,88.9 rot 0
+part R20 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000082 line 528 at 187.96,88.9 rot 0
 part R20 value = text 0.05 @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part R21 field Value = 0.01 @ sch rail-11_feedback_sense_point.kicad_sch
 part R21 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -461,15 +549,47 @@ part R21 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part R21 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R21 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part R21 lib Device:R sheet / symbol Device:R
-part R21 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000358 line 1231 at 370.84,241.3 rot 0
+part R21 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000358 line 1264 at 370.84,241.3 rot 0
 part R21 value = text 0.01 @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part R211 field Value = 45.3k @ sch rail-11_feedback_sense_point.kicad_sch
+part R211 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part R211 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part R211 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part R211 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part R211 lib Device:R sheet / symbol Device:R
+part R211 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000392 line 1346 at 147.32,317.5 rot 0
+part R211 value = text 45.3k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part R212 field Value = 10k @ sch rail-11_feedback_sense_point.kicad_sch
+part R212 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part R212 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part R212 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part R212 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part R212 lib Device:R sheet / symbol Device:R
+part R212 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000397 line 1356 at 195.58,317.5 rot 0
+part R212 value = text 10k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part R221 field Value = 45.3k @ sch rail-11_feedback_sense_point.kicad_sch
+part R221 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part R221 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part R221 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part R221 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part R221 lib Device:R sheet / symbol Device:R
+part R221 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000436 line 1450 at 436.88,317.5 rot 0
+part R221 value = text 45.3k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part R222 field Value = 10k @ sch rail-11_feedback_sense_point.kicad_sch
+part R222 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part R222 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part R222 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part R222 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part R222 lib Device:R sheet / symbol Device:R
+part R222 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000442 line 1466 at 485.14,317.5 rot 0
+part R222 value = text 10k @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U1 field Value = RT5760A @ sch rail-11_feedback_sense_point.kicad_sch
 part U1 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U1 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U1 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U1 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U1 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000008 line 301 at 96.52,50.8 rot 0
+part U1 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000008 line 334 at 96.52,50.8 rot 0
 part U1 value = text RT5760A @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U2 field Value = RT5760A @ sch rail-11_feedback_sense_point.kicad_sch
 part U2 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -477,7 +597,7 @@ part U2 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U2 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U2 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U2 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U2 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000053 line 421 at 370.84,50.8 rot 0
+part U2 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000053 line 454 at 370.84,50.8 rot 0
 part U2 value = text RT5760A @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U3 field Value = RT5760A @ sch rail-11_feedback_sense_point.kicad_sch
 part U3 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -485,7 +605,7 @@ part U3 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U3 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U3 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U3 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U3 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000098 line 541 at 279.4,88.9 rot 0
+part U3 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000098 line 574 at 279.4,88.9 rot 0
 part U3 value = text RT5760A @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U4 field Value = RT5760A @ sch rail-11_feedback_sense_point.kicad_sch
 part U4 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -493,7 +613,7 @@ part U4 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U4 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U4 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U4 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U4 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000146 line 669 at 187.96,127 rot 0
+part U4 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000146 line 702 at 187.96,127 rot 0
 part U4 value = text RT5760A @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U5 field Value = RT5760A @ sch rail-11_feedback_sense_point.kicad_sch
 part U5 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -501,7 +621,7 @@ part U5 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U5 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U5 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U5 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U5 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000184 line 767 at 50.8,165.1 rot 0
+part U5 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000184 line 800 at 50.8,165.1 rot 0
 part U5 value = text RT5760A @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U6 field Value = RT5760A @ sch rail-11_feedback_sense_point.kicad_sch
 part U6 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -509,7 +629,7 @@ part U6 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U6 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U6 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U6 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U6 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000229 line 887 at 325.12,165.1 rot 0
+part U6 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000229 line 920 at 325.12,165.1 rot 0
 part U6 value = text RT5760A @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U7 field Value = RT5760A @ sch rail-11_feedback_sense_point.kicad_sch
 part U7 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -517,7 +637,7 @@ part U7 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U7 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U7 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U7 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U7 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000283 line 1031 at 279.4,203.2 rot 0
+part U7 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000283 line 1064 at 279.4,203.2 rot 0
 part U7 value = text RT5760A @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U8 field Value = RT5760A @ sch rail-11_feedback_sense_point.kicad_sch
 part U8 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -525,7 +645,7 @@ part U8 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U8 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U8 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U8 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U8 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000329 line 1157 at 187.96,241.3 rot 0
+part U8 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000329 line 1190 at 187.96,241.3 rot 0
 part U8 value = text RT5760A @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U11 field Value = Accel @ sch rail-11_feedback_sense_point.kicad_sch
 part U11 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -533,7 +653,7 @@ part U11 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U11 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U11 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U11 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
-part U11 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000044 line 397 at 325.12,50.8 rot 0
+part U11 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000044 line 430 at 325.12,50.8 rot 0
 part U11 value = text Accel @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U12 field Value = Accel @ sch rail-11_feedback_sense_point.kicad_sch
 part U12 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -541,7 +661,7 @@ part U12 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U12 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U12 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U12 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
-part U12 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000089 line 517 at 233.68,88.9 rot 0
+part U12 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000089 line 550 at 233.68,88.9 rot 0
 part U12 value = text Accel @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U13 field Value = Accel @ sch rail-11_feedback_sense_point.kicad_sch
 part U13 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -549,7 +669,7 @@ part U13 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U13 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U13 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U13 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
-part U13 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000137 line 645 at 142.24,127 rot 0
+part U13 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000137 line 678 at 142.24,127 rot 0
 part U13 value = text Accel @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U14 field Value = Accel @ sch rail-11_feedback_sense_point.kicad_sch
 part U14 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -557,7 +677,7 @@ part U14 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U14 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U14 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U14 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
-part U14 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000175 line 743 at 370.84,127 rot 0
+part U14 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000175 line 776 at 370.84,127 rot 0
 part U14 value = text Accel @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U15 field Value = Accel @ sch rail-11_feedback_sense_point.kicad_sch
 part U15 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -565,7 +685,7 @@ part U15 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U15 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U15 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U15 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
-part U15 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000220 line 863 at 279.4,165.1 rot 0
+part U15 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000220 line 896 at 279.4,165.1 rot 0
 part U15 value = text Accel @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U16 field Value = Accel @ sch rail-11_feedback_sense_point.kicad_sch
 part U16 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -573,7 +693,7 @@ part U16 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U16 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U16 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U16 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
-part U16 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000258 line 961 at 142.24,203.2 rot 0
+part U16 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000258 line 994 at 142.24,203.2 rot 0
 part U16 value = text Accel @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U17 field Value = Accel @ sch rail-11_feedback_sense_point.kicad_sch
 part U17 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -581,7 +701,7 @@ part U17 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U17 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U17 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U17 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
-part U17 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000274 line 1007 at 233.68,203.2 rot 0
+part U17 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000274 line 1040 at 233.68,203.2 rot 0
 part U17 value = text Accel @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U18 field Value = TLV75518P @ sch rail-11_feedback_sense_point.kicad_sch
 part U18 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -589,7 +709,7 @@ part U18 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U18 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U18 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U18 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U18 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000319 line 1127 at 142.24,241.3 rot 0
+part U18 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000319 line 1160 at 142.24,241.3 rot 0
 part U18 value = text TLV75518P @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 part U19 field Value = Accel @ sch rail-11_feedback_sense_point.kicad_sch
 part U19 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
@@ -597,8 +717,40 @@ part U19 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
 part U19 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U19 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
 part U19 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
-part U19 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000365 line 1253 at 50.8,279.4 rot 0
+part U19 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000365 line 1286 at 50.8,279.4 rot 0
 part U19 value = text Accel @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part U21 field Value = RT5760A @ sch rail-11_feedback_sense_point.kicad_sch
+part U21 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part U21 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part U21 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part U21 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part U21 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U21 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000378 line 1310 at 50.8,317.5 rot 0
+part U21 value = text RT5760A @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part U22 field Value = RT5760A @ sch rail-11_feedback_sense_point.kicad_sch
+part U22 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part U22 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part U22 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part U22 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part U22 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U22 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000422 line 1414 at 340.36,317.5 rot 0
+part U22 value = text RT5760A @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part U31 field Value = MCU123 @ sch rail-11_feedback_sense_point.kicad_sch
+part U31 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part U31 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part U31 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part U31 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part U31 lib MCU_ST_STM32G0:MCU_Test sheet / symbol MCU_ST_STM32G0:MCU_Test
+part U31 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000411 line 1388 at 292.1,317.5 rot 0
+part U31 value = text MCU123 @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
+part U32 field Value = MCU123 @ sch rail-11_feedback_sense_point.kicad_sch
+part U32 flag dnp = no @ sch rail-11_feedback_sense_point.kicad_sch
+part U32 flag exclude_from_sim = no @ sch rail-11_feedback_sense_point.kicad_sch
+part U32 flag in_bom = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part U32 flag on_board = yes @ sch rail-11_feedback_sense_point.kicad_sch
+part U32 lib MCU_ST_STM32G0:MCU_Test sheet / symbol MCU_ST_STM32G0:MCU_Test
+part U32 unit 1 sheet / uuid 3b110000-0000-4000-8000-000000000456 line 1498 at 50.8,353.06 rot 0
+part U32 value = text MCU123 @ sch rail-11_feedback_sense_point.kicad_sch note "from the Value field"
 pin FB1 1 name "" unit 1 net +3V3_A
 pin FB1 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
 pin FB1 2 name "" unit 1 net +3V3_A1
@@ -615,6 +767,14 @@ pin FB4 1 name "" unit 1 net +3V3_G
 pin FB4 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
 pin FB4 2 name "" unit 1 net +3V3_G1
 pin FB4 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin FB21 1 name "" unit 1 net /VOUT_J
+pin FB21 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin FB21 2 name "" unit 1 net +3V3_J
+pin FB21 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin FB22 1 name "" unit 1 net /VOUT_K
+pin FB22 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin FB22 2 name "" unit 1 net +3V3_K
+pin FB22 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
 pin J1 1 name Pin_1 unit 1 net +5V
 pin J1 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -651,6 +811,14 @@ pin L8 1 name "" unit 1 net /SW8
 pin L8 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
 pin L8 2 name "" unit 1 net +3V3_H
 pin L8 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin L21 1 name "" unit 1 net /SW21
+pin L21 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin L21 2 name "" unit 1 net /VOUT_J
+pin L21 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin L22 1 name "" unit 1 net /SW22
+pin L22 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin L22 2 name "" unit 1 net /VOUT_K
+pin L22 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
 pin Q1 1 name G unit 1 net GND
 pin Q1 1 type = input @ sch rail-11_feedback_sense_point.kicad_sch
 pin Q1 2 name S unit 1 net +3V3_C
@@ -729,6 +897,22 @@ pin R21 1 name "" unit 1 net +3V3_H
 pin R21 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
 pin R21 2 name "" unit 1 net +3V3_H1
 pin R21 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin R211 1 name "" unit 1 net /VOUT_J
+pin R211 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin R211 2 name "" unit 1 net /FB21
+pin R211 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin R212 1 name "" unit 1 net /FB21
+pin R212 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin R212 2 name "" unit 1 net GND
+pin R212 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin R221 1 name "" unit 1 net +3V3_K
+pin R221 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin R221 2 name "" unit 1 net /FB22
+pin R221 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin R222 1 name "" unit 1 net /FB22
+pin R222 1 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
+pin R222 2 name "" unit 1 net GND
+pin R222 2 type = passive @ sch rail-11_feedback_sense_point.kicad_sch
 pin U1 1 name VIN unit 1 net +5V
 pin U1 1 type = power_in @ sch rail-11_feedback_sense_point.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -847,6 +1031,38 @@ pin U19 2 name GND unit 1 net GND
 pin U19 2 type = power_in @ sch rail-11_feedback_sense_point.kicad_sch
 pin U19 3 name INT unit 1 nc net unconnected-(U19-INT-Pad3)
 pin U19 3 type = open_collector @ sch rail-11_feedback_sense_point.kicad_sch
+pin U21 1 name VIN unit 1 net +5V
+pin U21 1 type = power_in @ sch rail-11_feedback_sense_point.kicad_sch
+pin U21 2 name GND unit 1 net GND
+pin U21 2 type = power_in @ sch rail-11_feedback_sense_point.kicad_sch
+pin U21 3 name SW unit 1 net /SW21
+pin U21 3 type = output @ sch rail-11_feedback_sense_point.kicad_sch
+pin U21 4 name FB unit 1 net /FB21
+pin U21 4 type = input @ sch rail-11_feedback_sense_point.kicad_sch
+pin U22 1 name VIN unit 1 net +5V
+pin U22 1 type = power_in @ sch rail-11_feedback_sense_point.kicad_sch
+pin U22 2 name GND unit 1 net GND
+pin U22 2 type = power_in @ sch rail-11_feedback_sense_point.kicad_sch
+pin U22 3 name SW unit 1 net /SW22
+pin U22 3 type = output @ sch rail-11_feedback_sense_point.kicad_sch
+pin U22 4 name FB unit 1 net /FB22
+pin U22 4 type = input @ sch rail-11_feedback_sense_point.kicad_sch
+pin U31 1 name VDD unit 1 net +3V3_J
+pin U31 1 type = power_in @ sch rail-11_feedback_sense_point.kicad_sch
+pin U31 2 name VSS unit 1 net GND
+pin U31 2 type = power_in @ sch rail-11_feedback_sense_point.kicad_sch
+pin U31 3 name PA0 unit 1 nc net unconnected-(U31-PA0-Pad3)
+pin U31 3 type = bidirectional @ sch rail-11_feedback_sense_point.kicad_sch
+pin U31 4 name PA1 unit 1 nc net unconnected-(U31-PA1-Pad4)
+pin U31 4 type = bidirectional @ sch rail-11_feedback_sense_point.kicad_sch
+pin U32 1 name VDD unit 1 net +3V3_K
+pin U32 1 type = power_in @ sch rail-11_feedback_sense_point.kicad_sch
+pin U32 2 name VSS unit 1 net GND
+pin U32 2 type = power_in @ sch rail-11_feedback_sense_point.kicad_sch
+pin U32 3 name PA0 unit 1 nc net unconnected-(U32-PA0-Pad3)
+pin U32 3 type = bidirectional @ sch rail-11_feedback_sense_point.kicad_sch
+pin U32 4 name PA1 unit 1 nc net unconnected-(U32-PA1-Pad4)
+pin U32 4 type = bidirectional @ sch rail-11_feedback_sense_point.kicad_sch
 sheet / name "" file rail-11_feedback_sense_point.kicad_sch uuid /
 source file rail-11_feedback_sense_point.kicad_sch
 source tool kicad
@@ -892,6 +1108,16 @@ symbol Device:R hash 8d4237cb2cb756ad
 symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:R units 1
+symbol MCU_ST_STM32G0:MCU_Test description "Microcontroller, test symbol"
+symbol MCU_ST_STM32G0:MCU_Test field Description "Microcontroller, test symbol"
+symbol MCU_ST_STM32G0:MCU_Test field Reference U
+symbol MCU_ST_STM32G0:MCU_Test field Value MCU_Test
+symbol MCU_ST_STM32G0:MCU_Test hash 5745bda9dd191fc3
+symbol MCU_ST_STM32G0:MCU_Test pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32G0:MCU_Test pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32G0:MCU_Test pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_Test pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32G0:MCU_Test units 1
 symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
 symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
 symbol Regulator_Linear:LDO_Test field Reference U
@@ -1032,6 +1258,20 @@ symbol power:+3V3_H1 field Value +3V3_H1
 symbol power:+3V3_H1 hash 9f2ed193a8af79db
 symbol power:+3V3_H1 pin 1 unit 1 body 1 name +3V3_H1 type power_in style line
 symbol power:+3V3_H1 units 1 power global
+symbol power:+3V3_J description "Power symbol GND"
+symbol power:+3V3_J field Description "Power symbol GND"
+symbol power:+3V3_J field Reference "#PWR"
+symbol power:+3V3_J field Value +3V3_J
+symbol power:+3V3_J hash 3a0e6656ac631197
+symbol power:+3V3_J pin 1 unit 1 body 1 name +3V3_J type power_in style line
+symbol power:+3V3_J units 1 power global
+symbol power:+3V3_K description "Power symbol GND"
+symbol power:+3V3_K field Description "Power symbol GND"
+symbol power:+3V3_K field Reference "#PWR"
+symbol power:+3V3_K field Value +3V3_K
+symbol power:+3V3_K hash 84254876b93e0577
+symbol power:+3V3_K pin 1 unit 1 body 1 name +3V3_K type power_in style line
+symbol power:+3V3_K units 1 power global
 symbol power:+5V description "Power symbol +5V"
 symbol power:+5V field Description "Power symbol +5V"
 symbol power:+5V field Reference "#PWR"

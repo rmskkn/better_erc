@@ -22,6 +22,8 @@
 
 **How to check.** For each analog input on an op-amp behind a resistor, or on a divider from a rail, take the resistance the pin sees (`min_source`, 1 kΩ) and the capacitance at the pin (below `quiet_capacitance`, 1 nF). Then look at the pins beside it: the next numbers on the same side of the package, or the balls above, below, left and right. A clock output, a clock input or an SPI clock on one of them, at most `max_series` (100 Ω) away, is a finding. Data buses, PWM, UARTs, crystals, switching nodes and diagonal balls are for the reviewer.
 
+The defaults of `min_source`, `quiet_capacitance`, and `max_series` are chosen values, not datasheet figures.
+
 **Fix.** Swap pins so the analog input has quiet neighbours (a ground, a static GPIO, another slow analog signal), slow the edges of the neighbour, or route the two apart right at the package.
 
 **References.** AN2834 §3.2.11 (I/O pin crosstalk), §4.2.11 (minimizing I/O pin crosstalk); MT-031 "Treat the ADC digital outputs with care".

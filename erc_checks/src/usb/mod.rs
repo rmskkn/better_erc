@@ -215,20 +215,32 @@ fn two_way(b: &Board, part: PartId) -> bool {
 pub(crate) const CC_SERIES_OHMS_MAX: f64 = 1000.0;
 
 /// The pin names a port protector may give the other side of the CC or SBU line whose pin is `name`: `C_CC1` and
-/// `CC1`, or `CC1C` and `CC1S`, for connector and system side
-fn other_side(name: &str) -> Option<String> {
+/// `CC1`, `CC1C` and `CC1S`, or `CC1c` and `CC1` (TCPP01), for connector and system side
+fn other_sides(name: &str) -> Vec<String> {
     let name = name.to_uppercase();
     let is_line = |line: &str| line.starts_with("CC") || line.starts_with("SBU");
     let is_numbered = |line: &str| matches!(line, "CC1" | "CC2" | "SBU1" | "SBU2");
     if let Some(line) = name.strip_prefix("C_") {
-        return is_line(line).then(|| line.to_owned());
+        return if is_line(line) {
+            vec![line.to_owned()]
+        } else {
+            Vec::new()
+        };
     }
-    for (own, other) in [('C', 'S'), ('S', 'C')] {
-        if let Some(line) = name.strip_suffix(own).filter(|line| is_numbered(line)) {
-            return Some(format!("{line}{other}"));
-        }
+    if let Some(line) = name.strip_suffix('C').filter(|line| is_numbered(line)) {
+        return vec![format!("{line}S"), line.to_owned()];
     }
-    is_line(&name).then(|| format!("C_{name}"))
+    if let Some(line) = name.strip_suffix('S').filter(|line| is_numbered(line)) {
+        return vec![format!("{line}C")];
+    }
+    if is_numbered(&name) {
+        return vec![format!("C_{name}"), format!("{name}C")];
+    }
+    if is_line(&name) {
+        vec![format!("C_{name}")]
+    } else {
+        Vec::new()
+    }
 }
 
 /// The nets behind a port protector from its CC or SBU pin `pin`, on whichever side the pin is. Empty for a pin of
@@ -239,14 +251,12 @@ pub(crate) fn behind_protector(cx: &Ctx, pin: PinId) -> Vec<NetId> {
     if !cx.fitted(p.part) || !cx.classes().get(p.part).is_ic() {
         return Vec::new();
     }
-    let Some(other) = other_side(&p.name) else {
-        return Vec::new();
-    };
+    let others = other_sides(&p.name);
     b.part(p.part)
         .pins
         .iter()
         .map(|q| b.pin(*q))
-        .filter(|q| q.name.eq_ignore_ascii_case(&other))
+        .filter(|q| others.iter().any(|o| q.name.eq_ignore_ascii_case(o)))
         .filter_map(|q| q.net)
         .collect()
 }
@@ -314,18 +324,18 @@ mod tests {
 
     #[test]
     fn protector_pin_names() {
-        for (name, other) in [
-            ("C_CC1", "CC1"),
-            ("CC2", "C_CC2"),
-            ("CC1C", "CC1S"),
-            ("CC2S", "CC2C"),
-            ("SBU1C", "SBU1S"),
-            ("C_SBU2", "SBU2"),
+        for (name, others) in [
+            ("C_CC1", &["CC1"][..]),
+            ("CC2", &["C_CC2", "CC2C"]),
+            ("CC1c", &["CC1S", "CC1"]),
+            ("CC2S", &["CC2C"]),
+            ("SBU1C", &["SBU1S", "SBU1"]),
+            ("C_SBU2", &["SBU2"]),
         ] {
-            assert_eq!(other_side(name).as_deref(), Some(other), "{name}");
+            assert_eq!(other_sides(name), others, "{name}");
         }
         for name in ["VCC", "C_FLT", "RPD_G1", "SCL"] {
-            assert_eq!(other_side(name), None, "{name}");
+            assert!(other_sides(name).is_empty(), "{name}");
         }
     }
 

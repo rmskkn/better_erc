@@ -9,6 +9,8 @@ match = ["KSZ9031RNX*"]
 lines = ["TXRXP_A", "TXRXM_A", "TXRXP_B", "TXRXM_B", "TXRXP_C", "TXRXM_C", "TXRXP_D", "TXRXM_D"]
 centre_taps = "capacitors"
 doc = "DS00002117F section 12.0 p. 67"
+rgmii_tx_delay = { delays = [{ ns = 0.0 }], doc = "DS00002117F section 3.9.3 p. 22" }
+rgmii_rx_delay = { delays = [{ ns = 1.2 }], doc = "DS00002117F section 3.9.3 p. 22" }
 
 [[part.supply_order]]
 first = ["AVDDH", "DVDDH"]

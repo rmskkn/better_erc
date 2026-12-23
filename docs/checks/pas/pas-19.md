@@ -22,7 +22,9 @@
 
 **How to check.** For resistors in role `ConnectorSeries` ahead of the protection, report thin film and thick film below a case size (default 0603) not of an anti-surge series.
 
-better_erc (`erc_checks/src/pas/pas_19.rs`) reads the connectors that leave the board from their kind, `cable_length` and `hot_plug` under `[connectors]`; a plain header counts as internal. It reports a resistor between such a connector and a diode or protection IC when nothing on the connector side takes the strike, and an order code is a chip below case 0603 (`min_length`, 1.6 mm) of thin film, or of thick film of a series known as general-purpose. One finding for a connector. A resistor behind the clamp, on a supply net or on a line without any protection (`CONN-1`) is not reported, nor one without an order code. Inrush limiters, discharge resistors and snubbers see a pulse that can be computed, which is the work of `RATE-27`. A thin film chip of case 0603 and up passes: its rated discharge voltage is that of a thick film chip of the same size.
+better_erc (`erc_checks/src/pas/pas_19.rs`) reads the connectors that leave the board from their kind, `cable_length` and `hot_plug` under `[connectors]`; a plain header counts as internal. It reports a resistor between such a connector and a diode or protection IC when nothing on the connector side takes the strike, and an order code is a chip below case 0603 (`min_length`, 1.6 mm) of thin film, or of thick film of a series known as general-purpose. One finding for a connector. Capacitors of 10 nF and more from the connector side to ground take the strike (a chosen value: the 150 pF of the IEC 61000-4-2 generator at 8 kV charge them to 120 V), and the resistor behind them is right. A resistor behind the clamp, on a supply net or on a line without any protection (`CONN-1`) is not reported, nor one without an order code. Inrush limiters, discharge resistors and snubbers see a pulse that can be computed, which is the work of `RATE-27`. A thin film chip of case 0603 and up passes: its rated discharge voltage is that of a thick film chip of the same size.
+
+The default of `min_length` is a chosen value: no source states it.
 
 **Fix.** Anti-surge thick-film (Panasonic ERJ-P, Rohm ESR, Vishay CRCW-HP), thin-film MELF (Vishay MMA, MMB), or a larger case.
 
@@ -50,6 +52,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  warning    PAS-19 #96t    R10 (RC0402FR-07100RL) is a small chip resistor between J5 and the protection of the line: it takes every discharge into the connector, and the value drifts or the film opens
+                            part R10
+                            related: net /IN10, part J5, pin J5.1
+                            R10 technology = thick_film (datasheet Yageo data sheet: General purpose chip resistors RC_L series, product specification V.14 (14 Nov 2025), p. 2, 4-7)
+                            fix: the ESD diode on the connector side of the resistor; else an anti-surge thick film resistor, a MELF resistor or a larger case
+                            input in1:6579919b40634594
   warning    PAS-19 #z97    R1 (RC0402FR-07100RL) and R2 (RT0402BRD07100RL) are small chip resistors between J1 and the protection of the line: they take every discharge into the connector, and the value drifts or the film opens
                             part R1, part R2
                             related: net /IN1, net /IN2, part J1, pin J1.1, pin J1.2

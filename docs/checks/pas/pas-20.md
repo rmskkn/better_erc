@@ -24,6 +24,8 @@
 
 better_erc (`erc_checks/src/pas/pas_20.rs`) is not run on a board whose project file states no `environment` under `[intent]`. It reports the passives with an order code of a series known to have no qualification, in one finding for each kind of part: a warning for `automotive`, a suggestion for `industrial`, `vibration` or an `ambient` beyond −40 to 85 °C (`min_ambient`, `max_ambient`). A series counts as not qualified when its own document says nothing of AEC-Q200 or its maker sells the qualified parts as another series; an order code of an unknown series says nothing.
 
+The defaults of `min_ambient` and `max_ambient` are chosen values: no source states them.
+
 **Fix.** The AEC-Q200 series of the same vendor and size.
 
 **References.** Murata, *Chip Multilayer Ceramic Capacitors for General Purpose*, GRM series; Yageo, *General purpose chip resistors RC_L series* and *Anti-sulfurated chip resistors, automotive grade, AF series*; KEMET, *Technical Overview of Flex Mitigation Solutions*, qualification per AEC-Q200 ([PDF](https://www.mouser.com/pdfdocs/TechnicalOverviewofFlexMitigationSolutions.pdf)).

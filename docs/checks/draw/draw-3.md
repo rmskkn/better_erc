@@ -20,6 +20,8 @@
 
 **Scope.** Hidden pins of parts and pins of type N.C. take no wire and are not looked at. Buses and bus entries are left out.
 
+The 1.27 mm of `grid` is KiCad's default connection grid (50 mil).
+
 **Fix.** Move the item onto the grid (KiCad: Align Elements to Grid), then check that its wires still touch it. A symbol with only some pins off the grid needs its library symbol fixed.
 
 **References.** KiCad ERC "Symbol pin or wire end off connection grid" (`endpoint_off_grid`).

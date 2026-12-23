@@ -4,18 +4,29 @@ label / local +3V3 at 43.18,72.39 net /+3V3
 label / local +3V3 at 43.18,80.01 net /+3V3
 label / local +3V3 at 43.18,109.22 net /+3V3
 label / local +3V3 at 43.18,148.59 net /+3V3
+label / local +3V3 at 43.18,191.77 net /+3V3
+label / local +3V3 at 43.18,231.14 net /+3V3
 label / local +3V3 at 88.9,34.29 net /+3V3
 label / local +3V3 at 88.9,110.49 net /+3V3
+label / local +3V3 at 88.9,231.14 net /+3V3
 label / local +3V3 at 107.95,34.29 net /+3V3
+label / local +3V3 at 107.95,191.77 net /+3V3
+label / local +3V3 at 107.95,231.14 net /+3V3
 label / local +3V3 at 132.08,34.29 net /+3V3
 label / local +3V3 at 195.58,33.02 net /+3V3
 label / local +3V3 at 195.58,71.12 net /+3V3
 label / local +3V3 at 195.58,107.95 net /+3V3
 label / local +3V3 at 195.58,148.59 net /+3V3
+label / local +3V3 at 195.58,191.77 net /+3V3
+label / local +3V3 at 195.58,231.14 net /+3V3
 label / local +3V3 at 241.3,72.39 net /+3V3
 label / local +3V3 at 241.3,110.49 net /+3V3
 label / local +3V3 at 241.3,148.59 net /+3V3
+label / local +3V3 at 241.3,191.77 net /+3V3
 label / local +3V3 at 265.43,73.66 net /+3V3
+label / local +3V3 at 285.75,238.76 net /+3V3
+label / local +3V3 at 320.04,191.77 net /+3V3
+label / local +3V3 at 364.49,191.77 net /+3V3
 label / local BOOT_LOW at 195.58,43.18 net /BOOT_LOW
 label / local BOOT_LOW at 241.3,34.29 net /BOOT_LOW
 label / local BOOT_SEL at 195.58,81.28 net /BOOT_SEL
@@ -25,15 +36,40 @@ label / local GND at 43.18,35.56 net /GND
 label / local GND at 43.18,74.93 net /GND
 label / local GND at 43.18,111.76 net /GND
 label / local GND at 43.18,151.13 net /GND
+label / local GND at 43.18,194.31 net /GND
+label / local GND at 43.18,233.68 net /GND
 label / local GND at 88.9,156.21 net /GND
 label / local GND at 107.95,118.11 net /GND
+label / local GND at 127,199.39 net /GND
+label / local GND at 127,238.76 net /GND
 label / local GND at 132.08,36.83 net /GND
 label / local GND at 195.58,35.56 net /GND
 label / local GND at 195.58,73.66 net /GND
 label / local GND at 195.58,110.49 net /GND
 label / local GND at 195.58,151.13 net /GND
+label / local GND at 195.58,194.31 net /GND
+label / local GND at 195.58,233.68 net /GND
 label / local GND at 241.3,41.91 net /GND
+label / local GND at 241.3,238.76 net /GND
 label / local GND at 265.43,78.74 net /GND
+label / local GND at 285.75,199.39 net /GND
+label / local GND at 320.04,194.31 net /GND
+label / local GND at 384.81,234.95 net /GND
+label / local KEY at 195.58,199.39 net /KEY
+label / local KEY at 241.3,199.39 net /KEY
+label / local KEY at 285.75,191.77 net /KEY
+label / local KEY_UP at 195.58,238.76 net /KEY_UP
+label / local KEY_UP at 241.3,231.14 net /KEY_UP
+label / local KEY_UP at 285.75,231.14 net /KEY_UP
+label / local LONG at 43.18,199.39 net /LONG
+label / local LONG at 88.9,191.77 net /LONG
+label / local MID at 88.9,199.39 net /MID
+label / local MID at 107.95,199.39 net /MID
+label / local MID at 127,191.77 net /MID
+label / local PAIR at 43.18,238.76 net /PAIR
+label / local PAIR at 88.9,238.76 net /PAIR
+label / local PAIR at 107.95,238.76 net /PAIR
+label / local PAIR at 127,231.14 net /PAIR
 label / local QSPI_SS1 at 43.18,156.21 net /QSPI_SS1
 label / local QSPI_SS1 at 88.9,148.59 net /QSPI_SS1
 label / local QSPI_SS2 at 195.58,156.21 net /QSPI_SS2
@@ -43,11 +79,19 @@ label / local SCL at 88.9,41.91 net /SCL
 label / local SCL at 132.08,39.37 net /SCL
 label / local SDA at 107.95,41.91 net /SDA
 label / local SDA at 132.08,41.91 net /SDA
+label / local SLIDE at 320.04,199.39 net /SLIDE
+label / local SLIDE at 344.17,234.95 net /SLIDE
+label / local SLIDE at 364.49,199.39 net /SLIDE
 label / local STRAP at 43.18,119.38 net /STRAP
 label / local STRAP at 88.9,118.11 net /STRAP
 label / local STRAP at 107.95,110.49 net /STRAP
 label / local UNREAD at 195.58,118.11 net /UNREAD
 label / local UNREAD at 241.3,118.11 net /UNREAD
+nc / at 43.18,196.85 pin U10 14
+nc / at 43.18,236.22 pin U11 14
+nc / at 195.58,196.85 pin U12 14
+nc / at 195.58,236.22 pin U13 14
+nc / at 320.04,196.85 pin U14 14
 net /+3V3 class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
 net /+3V3 kind named
 net /BOOT_LOW class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
@@ -56,6 +100,16 @@ net /BOOT_SEL class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effe
 net /BOOT_SEL kind named
 net /GND class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
 net /GND kind named
+net /KEY class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net /KEY kind named
+net /KEY_UP class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net /KEY_UP kind named
+net /LONG class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net /LONG kind named
+net /MID class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net /MID kind named
+net /PAIR class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net /PAIR kind named
 net /QSPI_SS1 class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
 net /QSPI_SS1 kind named
 net /QSPI_SS2 class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
@@ -64,6 +118,8 @@ net /SCL class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective
 net /SCL kind named
 net /SDA class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
 net /SDA kind named
+net /SLIDE class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net /SLIDE kind named
 net /STRAP class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
 net /STRAP kind named
 net /UNREAD class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
@@ -96,6 +152,16 @@ net unconnected-(U7-PF2-NRST-Pad10) class = Default @ sch boot-3_wrong_boot_leve
 net unconnected-(U7-PF2-NRST-Pad10) kind unconnected
 net unconnected-(U8-RUN-Pad26) class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
 net unconnected-(U8-RUN-Pad26) kind unconnected
+net unconnected-(U10-NRST-Pad14) class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net unconnected-(U10-NRST-Pad14) kind unconnected
+net unconnected-(U11-NRST-Pad14) class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net unconnected-(U11-NRST-Pad14) kind unconnected
+net unconnected-(U12-NRST-Pad14) class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net unconnected-(U12-NRST-Pad14) kind unconnected
+net unconnected-(U13-NRST-Pad14) class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net unconnected-(U13-NRST-Pad14) kind unconnected
+net unconnected-(U14-NRST-Pad14) class = Default @ sch boot-3_wrong_boot_level.kicad_sch note "effective net class"
+net unconnected-(U14-NRST-Pad14) kind unconnected
 part J1 field Description = "Generic connector, single row" @ sch boot-3_wrong_boot_level.kicad_sch
 part J1 field Value = Conn_01x03 @ sch boot-3_wrong_boot_level.kicad_sch
 part J1 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
@@ -103,7 +169,7 @@ part J1 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part J1 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part J1 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part J1 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
-part J1 unit 1 sheet / uuid b0030062-0000-4000-8000-000000000000 line 333 at 285.75,76.2 rot 0
+part J1 unit 1 sheet / uuid b0030062-0000-4000-8000-000000000000 line 400 at 285.75,76.2 rot 0
 part J1 value = text Conn_01x03 @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part R1 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
 part R1 field Value = 2.2k @ sch boot-3_wrong_boot_level.kicad_sch
@@ -112,7 +178,7 @@ part R1 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part R1 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R1 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid b003000b-0000-4000-8000-000000000000 line 188 at 88.9,38.1 rot 0
+part R1 unit 1 sheet / uuid b003000b-0000-4000-8000-000000000000 line 255 at 88.9,38.1 rot 0
 part R1 value = text 2.2k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part R2 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
 part R2 field Value = 2.2k @ sch boot-3_wrong_boot_level.kicad_sch
@@ -121,7 +187,7 @@ part R2 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part R2 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R2 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid b0030010-0000-4000-8000-000000000000 line 198 at 107.95,38.1 rot 0
+part R2 unit 1 sheet / uuid b0030010-0000-4000-8000-000000000000 line 265 at 107.95,38.1 rot 0
 part R2 value = text 2.2k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part R3 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
 part R3 field Value = 1k @ sch boot-3_wrong_boot_level.kicad_sch
@@ -130,7 +196,7 @@ part R3 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part R3 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R3 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid b003002f-0000-4000-8000-000000000000 line 245 at 88.9,114.3 rot 0
+part R3 unit 1 sheet / uuid b003002f-0000-4000-8000-000000000000 line 312 at 88.9,114.3 rot 0
 part R3 value = text 1k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part R4 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
 part R4 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
@@ -139,7 +205,7 @@ part R4 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part R4 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R4 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid b0030034-0000-4000-8000-000000000000 line 255 at 107.95,114.3 rot 0
+part R4 unit 1 sheet / uuid b0030034-0000-4000-8000-000000000000 line 322 at 107.95,114.3 rot 0
 part R4 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part R5 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
 part R5 field Value = 4.7k @ sch boot-3_wrong_boot_level.kicad_sch
@@ -148,7 +214,7 @@ part R5 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part R5 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R5 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid b0030041-0000-4000-8000-000000000000 line 277 at 88.9,152.4 rot 0
+part R5 unit 1 sheet / uuid b0030041-0000-4000-8000-000000000000 line 344 at 88.9,152.4 rot 0
 part R5 value = text 4.7k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part R6 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
 part R6 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
@@ -157,7 +223,7 @@ part R6 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part R6 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R6 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid b003004f-0000-4000-8000-000000000000 line 300 at 241.3,38.1 rot 0
+part R6 unit 1 sheet / uuid b003004f-0000-4000-8000-000000000000 line 367 at 241.3,38.1 rot 0
 part R6 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part R7 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
 part R7 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
@@ -166,7 +232,7 @@ part R7 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part R7 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R7 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid b003005d-0000-4000-8000-000000000000 line 323 at 241.3,76.2 rot 0
+part R7 unit 1 sheet / uuid b003005d-0000-4000-8000-000000000000 line 390 at 241.3,76.2 rot 0
 part R7 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part R8 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
 part R8 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
@@ -175,7 +241,7 @@ part R8 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part R8 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R8 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid b0030073-0000-4000-8000-000000000000 line 358 at 241.3,114.3 rot 0
+part R8 unit 1 sheet / uuid b0030073-0000-4000-8000-000000000000 line 425 at 241.3,114.3 rot 0
 part R8 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part R9 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
 part R9 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
@@ -184,8 +250,116 @@ part R9 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part R9 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R9 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part R9 lib Device:R sheet / symbol Device:R
-part R9 unit 1 sheet / uuid b0030080-0000-4000-8000-000000000000 line 380 at 241.3,152.4 rot 0
+part R9 unit 1 sheet / uuid b0030080-0000-4000-8000-000000000000 line 447 at 241.3,152.4 rot 0
 part R9 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part R10 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
+part R10 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
+part R10 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R10 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R10 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R10 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid b0030090-0000-4000-8000-000000000000 line 469 at 88.9,195.58 rot 0
+part R10 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part R11 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
+part R11 field Value = 1k @ sch boot-3_wrong_boot_level.kicad_sch
+part R11 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R11 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R11 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R11 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid b0030095-0000-4000-8000-000000000000 line 479 at 107.95,195.58 rot 0
+part R11 value = text 1k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part R12 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
+part R12 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
+part R12 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R12 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R12 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R12 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid b003009a-0000-4000-8000-000000000000 line 489 at 127,195.58 rot 0
+part R12 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part R13 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
+part R13 field Value = 8.2k @ sch boot-3_wrong_boot_level.kicad_sch
+part R13 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R13 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R13 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R13 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid b00300a8-0000-4000-8000-000000000000 line 511 at 88.9,234.95 rot 0
+part R13 value = text 8.2k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part R14 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
+part R14 field Value = 8.2k @ sch boot-3_wrong_boot_level.kicad_sch
+part R14 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R14 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R14 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R14 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid b00300ad-0000-4000-8000-000000000000 line 521 at 107.95,234.95 rot 0
+part R14 value = text 8.2k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part R15 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
+part R15 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
+part R15 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R15 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R15 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R15 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R15 lib Device:R sheet / symbol Device:R
+part R15 unit 1 sheet / uuid b00300b2-0000-4000-8000-000000000000 line 531 at 127,234.95 rot 0
+part R15 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part R16 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
+part R16 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
+part R16 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R16 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R16 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R16 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R16 lib Device:R sheet / symbol Device:R
+part R16 unit 1 sheet / uuid b00300c0-0000-4000-8000-000000000000 line 553 at 241.3,195.58 rot 0
+part R16 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part R17 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
+part R17 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
+part R17 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R17 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R17 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R17 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R17 lib Device:R sheet / symbol Device:R
+part R17 unit 1 sheet / uuid b00300d3-0000-4000-8000-000000000000 line 585 at 241.3,234.95 rot 0
+part R17 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part R18 field Description = Resistor @ sch boot-3_wrong_boot_level.kicad_sch
+part R18 field Value = 10k @ sch boot-3_wrong_boot_level.kicad_sch
+part R18 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R18 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part R18 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R18 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part R18 lib Device:R sheet / symbol Device:R
+part R18 unit 1 sheet / uuid b00300e6-0000-4000-8000-000000000000 line 617 at 364.49,195.58 rot 0
+part R18 value = text 10k @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part SW1 field Description = "Push button switch" @ sch boot-3_wrong_boot_level.kicad_sch
+part SW1 field Value = SW_Push @ sch boot-3_wrong_boot_level.kicad_sch
+part SW1 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part SW1 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part SW1 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid b00300c5-0000-4000-8000-000000000000 line 563 at 285.75,195.58 rot 0
+part SW1 value = text SW_Push @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part SW2 field Description = "Push button switch" @ sch boot-3_wrong_boot_level.kicad_sch
+part SW2 field Value = SW_Push @ sch boot-3_wrong_boot_level.kicad_sch
+part SW2 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part SW2 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part SW2 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part SW2 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part SW2 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW2 unit 1 sheet / uuid b00300d8-0000-4000-8000-000000000000 line 595 at 285.75,234.95 rot 0
+part SW2 value = text SW_Push @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part SW3 field Description = "1x DIP Switch, Single Pole Single Throw (SPST) switch" @ sch boot-3_wrong_boot_level.kicad_sch
+part SW3 field Value = SW_DIP_x01 @ sch boot-3_wrong_boot_level.kicad_sch
+part SW3 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part SW3 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part SW3 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part SW3 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part SW3 lib Switch:SW_DIP_x01 sheet / symbol Switch:SW_DIP_x01
+part SW3 unit 1 sheet / uuid b00300eb-0000-4000-8000-000000000000 line 627 at 364.49,234.95 rot 0
+part SW3 value = text SW_DIP_x01 @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part U1 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
 part U1 field Value = STM32G474RETx @ sch boot-3_wrong_boot_level.kicad_sch
 part U1 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
@@ -193,7 +367,7 @@ part U1 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part U1 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U1 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U1 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
-part U1 unit 1 sheet / uuid b0030002-0000-4000-8000-000000000000 line 175 at 63.5,38.1 rot 0
+part U1 unit 1 sheet / uuid b0030002-0000-4000-8000-000000000000 line 242 at 63.5,38.1 rot 0
 part U1 value = text STM32G474RETx @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part U2 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
 part U2 field Value = STM32H743VITx @ sch boot-3_wrong_boot_level.kicad_sch
@@ -202,7 +376,7 @@ part U2 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part U2 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U2 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U2 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
-part U2 unit 1 sheet / uuid b003001e-0000-4000-8000-000000000000 line 220 at 63.5,76.2 rot 0
+part U2 unit 1 sheet / uuid b003001e-0000-4000-8000-000000000000 line 287 at 63.5,76.2 rot 0
 part U2 value = text STM32H743VITx @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part U3 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
 part U3 field Value = STM32G474RETx @ sch boot-3_wrong_boot_level.kicad_sch
@@ -211,7 +385,7 @@ part U3 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part U3 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U3 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U3 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
-part U3 unit 1 sheet / uuid b0030026-0000-4000-8000-000000000000 line 232 at 63.5,114.3 rot 0
+part U3 unit 1 sheet / uuid b0030026-0000-4000-8000-000000000000 line 299 at 63.5,114.3 rot 0
 part U3 value = text STM32G474RETx @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part U4 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
 part U4 field Value = RP2350A @ sch boot-3_wrong_boot_level.kicad_sch
@@ -220,7 +394,7 @@ part U4 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part U4 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U4 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U4 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
-part U4 unit 1 sheet / uuid b0030039-0000-4000-8000-000000000000 line 265 at 63.5,152.4 rot 0
+part U4 unit 1 sheet / uuid b0030039-0000-4000-8000-000000000000 line 332 at 63.5,152.4 rot 0
 part U4 value = text RP2350A @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part U5 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
 part U5 field Value = STM32G474RETx @ sch boot-3_wrong_boot_level.kicad_sch
@@ -229,7 +403,7 @@ part U5 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part U5 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U5 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U5 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
-part U5 unit 1 sheet / uuid b0030046-0000-4000-8000-000000000000 line 287 at 215.9,38.1 rot 0
+part U5 unit 1 sheet / uuid b0030046-0000-4000-8000-000000000000 line 354 at 215.9,38.1 rot 0
 part U5 value = text STM32G474RETx @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part U6 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
 part U6 field Value = STM32G474RETx @ sch boot-3_wrong_boot_level.kicad_sch
@@ -238,7 +412,7 @@ part U6 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part U6 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U6 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U6 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
-part U6 unit 1 sheet / uuid b0030054-0000-4000-8000-000000000000 line 310 at 215.9,76.2 rot 0
+part U6 unit 1 sheet / uuid b0030054-0000-4000-8000-000000000000 line 377 at 215.9,76.2 rot 0
 part U6 value = text STM32G474RETx @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part U7 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
 part U7 field Value = STM32G0B1CETx @ sch boot-3_wrong_boot_level.kicad_sch
@@ -247,7 +421,7 @@ part U7 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part U7 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U7 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U7 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
-part U7 unit 1 sheet / uuid b0030069-0000-4000-8000-000000000000 line 344 at 215.9,114.3 rot 0
+part U7 unit 1 sheet / uuid b0030069-0000-4000-8000-000000000000 line 411 at 215.9,114.3 rot 0
 part U7 value = text STM32G0B1CETx @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part U8 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
 part U8 field Value = RP2350A @ sch boot-3_wrong_boot_level.kicad_sch
@@ -256,7 +430,7 @@ part U8 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part U8 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U8 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U8 lib MCU_Fixture:RP2350A sheet / symbol MCU_Fixture:RP2350A
-part U8 unit 1 sheet / uuid b0030078-0000-4000-8000-000000000000 line 368 at 215.9,152.4 rot 0
+part U8 unit 1 sheet / uuid b0030078-0000-4000-8000-000000000000 line 435 at 215.9,152.4 rot 0
 part U8 value = text RP2350A @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 part U9 field Description = "Temperature sensor with an I2C interface" @ sch boot-3_wrong_boot_level.kicad_sch
 part U9 field Value = I2C_SENSOR @ sch boot-3_wrong_boot_level.kicad_sch
@@ -265,8 +439,53 @@ part U9 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
 part U9 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U9 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
 part U9 lib Sensor:I2C_SENSOR sheet / symbol Sensor:I2C_SENSOR
-part U9 unit 1 sheet / uuid b0030015-0000-4000-8000-000000000000 line 208 at 152.4,38.1 rot 0
+part U9 unit 1 sheet / uuid b0030015-0000-4000-8000-000000000000 line 275 at 152.4,38.1 rot 0
 part U9 value = text I2C_SENSOR @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part U10 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
+part U10 field Value = STM32H743VIT6 @ sch boot-3_wrong_boot_level.kicad_sch
+part U10 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part U10 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part U10 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part U10 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part U10 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U10 unit 1 sheet / uuid b0030089-0000-4000-8000-000000000000 line 457 at 63.5,195.58 rot 0
+part U10 value = text STM32H743VIT6 @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part U11 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
+part U11 field Value = STM32H743VIT6 @ sch boot-3_wrong_boot_level.kicad_sch
+part U11 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part U11 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part U11 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part U11 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part U11 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U11 unit 1 sheet / uuid b00300a1-0000-4000-8000-000000000000 line 499 at 63.5,234.95 rot 0
+part U11 value = text STM32H743VIT6 @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part U12 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
+part U12 field Value = STM32H743VIT6 @ sch boot-3_wrong_boot_level.kicad_sch
+part U12 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part U12 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part U12 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part U12 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part U12 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U12 unit 1 sheet / uuid b00300b9-0000-4000-8000-000000000000 line 541 at 215.9,195.58 rot 0
+part U12 value = text STM32H743VIT6 @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part U13 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
+part U13 field Value = STM32H743VIT6 @ sch boot-3_wrong_boot_level.kicad_sch
+part U13 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part U13 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part U13 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part U13 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part U13 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U13 unit 1 sheet / uuid b00300cc-0000-4000-8000-000000000000 line 573 at 215.9,234.95 rot 0
+part U13 value = text STM32H743VIT6 @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
+part U14 field Description = Microcontroller @ sch boot-3_wrong_boot_level.kicad_sch
+part U14 field Value = STM32H743VIT6 @ sch boot-3_wrong_boot_level.kicad_sch
+part U14 flag dnp = no @ sch boot-3_wrong_boot_level.kicad_sch
+part U14 flag exclude_from_sim = no @ sch boot-3_wrong_boot_level.kicad_sch
+part U14 flag in_bom = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part U14 flag on_board = yes @ sch boot-3_wrong_boot_level.kicad_sch
+part U14 lib MCU_Fixture:H7 sheet / symbol MCU_Fixture:H7
+part U14 unit 1 sheet / uuid b00300df-0000-4000-8000-000000000000 line 605 at 340.36,195.58 rot 0
+part U14 value = text STM32H743VIT6 @ sch boot-3_wrong_boot_level.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net /+3V3
 pin J1 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
 pin J1 2 name Pin_2 unit 1 net /BOOT_SEL
@@ -309,6 +528,54 @@ pin R9 1 name "" unit 1 net /+3V3
 pin R9 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
 pin R9 2 name "" unit 1 net /QSPI_SS2
 pin R9 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R10 1 name "" unit 1 net /LONG
+pin R10 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R10 2 name "" unit 1 net /MID
+pin R10 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R11 1 name "" unit 1 net /+3V3
+pin R11 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R11 2 name "" unit 1 net /MID
+pin R11 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R12 1 name "" unit 1 net /MID
+pin R12 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R12 2 name "" unit 1 net /GND
+pin R12 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R13 1 name "" unit 1 net /+3V3
+pin R13 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R13 2 name "" unit 1 net /PAIR
+pin R13 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R14 1 name "" unit 1 net /+3V3
+pin R14 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R14 2 name "" unit 1 net /PAIR
+pin R14 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R15 1 name "" unit 1 net /PAIR
+pin R15 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R15 2 name "" unit 1 net /GND
+pin R15 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R16 1 name "" unit 1 net /+3V3
+pin R16 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R16 2 name "" unit 1 net /KEY
+pin R16 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R17 1 name "" unit 1 net /KEY_UP
+pin R17 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R17 2 name "" unit 1 net /GND
+pin R17 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R18 1 name "" unit 1 net /+3V3
+pin R18 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin R18 2 name "" unit 1 net /SLIDE
+pin R18 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin SW1 1 name "" unit 1 net /KEY
+pin SW1 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin SW1 2 name "" unit 1 net /GND
+pin SW1 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin SW2 1 name "" unit 1 net /KEY_UP
+pin SW2 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin SW2 2 name "" unit 1 net /+3V3
+pin SW2 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin SW3 1 name "" unit 1 net /SLIDE
+pin SW3 1 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
+pin SW3 2 name "" unit 1 net /GND
+pin SW3 2 type = passive @ sch boot-3_wrong_boot_level.kicad_sch
 pin U1 7 name PG10-NRST unit 1 net unconnected-(U1-PG10-NRST-Pad7)
 pin U1 7 type = bidirectional @ sch boot-3_wrong_boot_level.kicad_sch
 pin U1 15 name VSS unit 1 net /GND
@@ -393,6 +660,46 @@ pin U9 4 name GND unit 1 net /GND
 pin U9 4 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
 pin U9 8 name VDD unit 1 net /+3V3
 pin U9 8 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U10 10 name VSS unit 1 net /GND
+pin U10 10 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U10 11 name VDD unit 1 net /+3V3
+pin U10 11 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U10 14 name NRST unit 1 nc net unconnected-(U10-NRST-Pad14)
+pin U10 14 type = input @ sch boot-3_wrong_boot_level.kicad_sch
+pin U10 94 name BOOT0 unit 1 net /LONG
+pin U10 94 type = input @ sch boot-3_wrong_boot_level.kicad_sch
+pin U11 10 name VSS unit 1 net /GND
+pin U11 10 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U11 11 name VDD unit 1 net /+3V3
+pin U11 11 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U11 14 name NRST unit 1 nc net unconnected-(U11-NRST-Pad14)
+pin U11 14 type = input @ sch boot-3_wrong_boot_level.kicad_sch
+pin U11 94 name BOOT0 unit 1 net /PAIR
+pin U11 94 type = input @ sch boot-3_wrong_boot_level.kicad_sch
+pin U12 10 name VSS unit 1 net /GND
+pin U12 10 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U12 11 name VDD unit 1 net /+3V3
+pin U12 11 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U12 14 name NRST unit 1 nc net unconnected-(U12-NRST-Pad14)
+pin U12 14 type = input @ sch boot-3_wrong_boot_level.kicad_sch
+pin U12 94 name BOOT0 unit 1 net /KEY
+pin U12 94 type = input @ sch boot-3_wrong_boot_level.kicad_sch
+pin U13 10 name VSS unit 1 net /GND
+pin U13 10 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U13 11 name VDD unit 1 net /+3V3
+pin U13 11 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U13 14 name NRST unit 1 nc net unconnected-(U13-NRST-Pad14)
+pin U13 14 type = input @ sch boot-3_wrong_boot_level.kicad_sch
+pin U13 94 name BOOT0 unit 1 net /KEY_UP
+pin U13 94 type = input @ sch boot-3_wrong_boot_level.kicad_sch
+pin U14 10 name VSS unit 1 net /GND
+pin U14 10 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U14 11 name VDD unit 1 net /+3V3
+pin U14 11 type = power_in @ sch boot-3_wrong_boot_level.kicad_sch
+pin U14 14 name NRST unit 1 nc net unconnected-(U14-NRST-Pad14)
+pin U14 14 type = input @ sch boot-3_wrong_boot_level.kicad_sch
+pin U14 94 name BOOT0 unit 1 net /SLIDE
+pin U14 94 type = input @ sch boot-3_wrong_boot_level.kicad_sch
 sheet / name "" file boot-3_wrong_boot_level.kicad_sch uuid /
 source file boot-3_wrong_boot_level.kicad_sch
 source tool kicad
@@ -475,3 +782,19 @@ symbol Sensor:I2C_SENSOR pin 2 unit 1 body 1 name SCL type input style line
 symbol Sensor:I2C_SENSOR pin 4 unit 1 body 1 name GND type power_in style line
 symbol Sensor:I2C_SENSOR pin 8 unit 1 body 1 name VDD type power_in style line
 symbol Sensor:I2C_SENSOR units 1
+symbol Switch:SW_DIP_x01 description "1x DIP Switch, Single Pole Single Throw (SPST) switch"
+symbol Switch:SW_DIP_x01 field Description "1x DIP Switch, Single Pole Single Throw (SPST) switch"
+symbol Switch:SW_DIP_x01 field Reference SW
+symbol Switch:SW_DIP_x01 field Value SW_DIP_x01
+symbol Switch:SW_DIP_x01 hash a3d64349ccac9adb
+symbol Switch:SW_DIP_x01 pin 1 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_DIP_x01 pin 2 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_DIP_x01 units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 3694b3651a7123e3
+symbol Switch:SW_Push pin 1 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push units 1

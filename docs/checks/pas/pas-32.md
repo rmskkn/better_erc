@@ -22,6 +22,8 @@
 
 **How to check.** The shielding comes from the order code, the description or a drum core footprint; an inductor whose shielding nothing states is not judged. An unshielded one nearer than `unshielded` to a sensitive part is reported, and a semi-shielded one nearer than `semi_shielded`, from pad edge to pad edge. Magnetic sensors (Hall, magnetometer, reed, compass) and microphones are known by the description of the part or its symbol. Audio inputs, other inductors and the direction of the winding need a look by eye. Without a board file the check does not run.
 
+The defaults of `unshielded` and `semi_shielded` are chosen values: no source states them.
+
 **Fix.** A shielded or moulded inductor, more distance, or orientation that keeps the winding start on the switching node.
 
 **References.** WE047; WE118.

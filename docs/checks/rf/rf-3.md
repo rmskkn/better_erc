@@ -26,7 +26,7 @@
 - `block_or_zero`: an antenna or a connector brings no DC, and an inductor to ground holds the line at 0 V. Only another RF pin that may have a DC level counts.
 - A pin that a rail feeds through less than `feed_max` is [RF-8](rf-8.md)'s.
 
-A pin without `rf_dc` is not judged: many radios need no capacitor, and only the datasheet says so. Filters and baluns are not followed.
+A pin without `rf_dc` is not judged: many radios need no capacitor, and only the datasheet says so. Filters and baluns are not followed. The default of `feed_max` is a chosen value.
 
 **Fix.** A series C0G capacitor next to the pin, with the value of the datasheet's application circuit: tens of pF at 2.4 GHz, more at lower frequencies.
 

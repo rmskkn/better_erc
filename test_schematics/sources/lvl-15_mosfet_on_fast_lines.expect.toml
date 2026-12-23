@@ -6,11 +6,15 @@ subjects = ["net +3V3", "net +5V"]
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part R1", "part R10", "part R11", "part R12", "part R13", "part R14", "part R2", "part R3", "part R4", "part R7", "part R8", "part R9"]
+subjects = ["part R1", "part R10", "part R11", "part R12", "part R13", "part R14", "part R15", "part R16", "part R17", "part R18", "part R2", "part R3", "part R4", "part R7", "part R8", "part R9"]
 
 [[finding]]
 check = "BOM-14"
 subjects = ["board lvl-15_mosfet_on_fast_lines"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J92"]
 
 [[finding]]
 check = "DBG-10"
@@ -41,8 +45,26 @@ check = "DEC-1"
 subjects = ["net +5V"]
 
 [[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U7-~{CS}-Pad1)", "pin U7.1"]
+
+[[finding]]
 check = "IO-11"
 subjects = ["net /LOAD_ON", "part Q7"]
+
+[[finding]]
+check = "LIB-3"
+subjects = ["part Q8"]
+
+[[finding]]
+check = "LVL-15"
+subjects = ["net /DUAL_CLK_5V", "part Q8"]
+confidence = "estimate"
+
+[[finding]]
+check = "LVL-15"
+subjects = ["net /DUAL_MOSI_5V", "part Q8"]
+confidence = "estimate"
 
 [[finding]]
 check = "LVL-15"
@@ -63,6 +85,10 @@ check = "PIN-4"
 subjects = ["net +5V", "pin J91.1"]
 
 [[finding]]
+check = "RATE-11"
+subjects = ["net +5V", "part U7"]
+
+[[finding]]
 check = "SER-2"
 subjects = ["pin U2.1"]
 confidence = "estimate"
@@ -78,8 +104,17 @@ subjects = ["pin U6.1"]
 confidence = "estimate"
 
 [[finding]]
+check = "SER-6"
+subjects = ["pin U7.1"]
+confidence = "estimate"
+
+[[finding]]
 check = "TEST-1"
 subjects = ["part U1", "pin U1.5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U7", "pin U7.1"]
 
 [[finding]]
 check = "TEST-4"
@@ -115,7 +150,7 @@ subjects = ["net /SPI_CS", "pin U1.5"]
 
 [[finding]]
 check = "WIRE-8"
-subjects = ["part D1", "pin D1.2"]
+subjects = ["part D9", "pin D9.2"]
 
 [[finding]]
 check = "WIRE-8"
@@ -130,4 +165,9 @@ also = ["TEST-1"]
 [[finding]]
 check = "WIRE-8"
 subjects = ["part U6", "pin U6.2"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U7", "pin U7.2"]
 also = ["TEST-1"]

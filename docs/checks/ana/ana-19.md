@@ -22,6 +22,8 @@
 
 **How to check.** For each DAC output in use (its function chosen in the schematic, or a net named for a DAC), compare the resistance to rails and ground with `dac_load_ohms`, and the capacitance on the net with `dac_load_cap`. The capacitance matters only while the DAC's buffer is on: it is reported when the load needs the buffer, because it would take more than `unbuffered_error` (5 %) of the level behind `dac_out_ohms`, or when the DAC has no other mode. Pins with a current of their own, such as a regulator's feedback pin, are for the reviewer.
 
+The default of `unbuffered_error` is a chosen value, not a datasheet figure.
+
 **Fix.** An op-amp follower after the DAC, a higher-impedance load, or the DAC buffer enabled with the load inside its limits.
 
 **References.** DS13560 §5.3.19, Table 66 (DAC characteristics: RL, CL, output range, RO with buffer off); AoE3 chapter 13.

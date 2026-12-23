@@ -464,6 +464,7 @@ mod tests {
                 },
             ],
             channels: None,
+            stretches: None,
             doc: "table 1".to_owned(),
         };
         let chip = |a0, a1| {
@@ -539,6 +540,7 @@ mod tests {
                 ..strap("MODE")
             }],
             channels: None,
+            stretches: None,
             doc: "table 1".to_owned(),
         };
         let address = |ohms: &str| {

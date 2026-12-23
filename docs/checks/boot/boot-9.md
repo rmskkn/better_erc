@@ -25,6 +25,8 @@
 - A pull inside the other chip, opposite to a strap that has only its own internal pull. Both are tens of kiloohms, so the level between them is not certain. RP2350 GPIOs are pulled down in reset, which works against the pull-ups on the MODE straps of a LAN8720A. A strap resistor of a few kiloohms settles it.
 - An output: a pin that the part data says is driven at reset, the UART output of a chip that runs no firmware of the board (high while idle), or a clock output. The strap resistor and the series resistor make a divider; the finding needs a strap that moves by more than `load_share_max` of the supply. An output directly on a strap always does.
 
+`load_share_max` (30 %) is a chosen value: it keeps a strap inside the usual CMOS input levels of 30 % and 70 %.
+
 The pins of an MCU without reset data, a series resistor whose value does not read, and a pull against a strap resistor are not reported. An LED on a strap is `ETH-7`'s, an address strap of a PHY without its own resistor is `ETH-4`'s, the receive output of a bus transceiver on a boot pin is `MUX-4`'s.
 
 **Fix.** An external strap resistor against a pull; a series resistor of several times the strap resistor towards an output; or move one of the two functions.

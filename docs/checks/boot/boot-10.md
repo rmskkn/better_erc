@@ -29,7 +29,7 @@
 
 **Example.** An ECP5 board has CFGMDN0 and CFGMDN2 at ground through 10 kΩ. Against the internal pull-ups the pins can read high, and the FPGA does not start from its SPI flash.
 
-**How to check.** Read the configuration guide's pin table, and compare each pull with it: present, in the right direction and within the stated value. An open-drain output needs its resistor even if an MCU reads it, because the pull-up inside the MCU depends on firmware. For an input, another IC, a connector, a transistor or a switch on the net counts as a driver, and better_erc then stays quiet. It knows only the families above: other FPGAs, such as AMD 7 series and Intel, need a `[[part.config_pins]]` table first, see [The part database](../../part-database.md#fpga-configuration-pins). Whether the mode pins together select the mode the board needs is left to the reader.
+**How to check.** Read the configuration guide's pin table, and compare each pull with it: present, in the right direction and within the stated value. An open-drain output needs its resistor even if an MCU reads it, because the pull-up inside the MCU depends on firmware. For an input, another IC, a connector, a transistor or a latching switch on the net counts as a driver, and better_erc then stays quiet. A push button does not: it leaves the pin open at power-up. It knows only the families above: other FPGAs, such as AMD 7 series and Intel, need a `[[part.config_pins]]` table first, see [The part database](../../part-database.md#fpga-configuration-pins). Whether the mode pins together select the mode the board needs is left to the reader.
 
 **Fix.** The pulls from the configuration guide's reference schematic, with values as stated there.
 
@@ -55,7 +55,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             U1.34 rule = DST8 table 71 p. 48 (partdb builtin:efinix/t8.toml T8Q144)
                             fix: a pull-up at each of these pins, with the value of the configuration guide
                             input in1:b0a2e9e1c7285659
-  error      BOOT-10 #syy   R8 and R10 at U3.R4 (CFG_2) and U3.U4 (CFG_0) is above the 500 Ω pull-down that U3 is sure to read low with: against the pull-up inside, a mode pin can read high and select another configuration mode
+  error      BOOT-10 #syy   R8 and R10 at U3.R4 (CFG_2) and U3.U4 (CFG_0) are above 500 Ω, the largest pull-down that U3 is sure to read low: against the pull-up inside, a mode pin can read high and select another configuration mode
                             part U3
                             related: part R8, part R10, pin U3.R4, pin U3.U4
                             U3.R4 rule = FPGA-TN-02039 section 4.6.1 p. 15 (partdb builtin:lattice/ecp5.toml ECP5)
@@ -66,6 +66,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             part U5
                             related: pin U5.8
                             U5.8 rule = FPGA-TN-02001 section 5 p. 14, 10 kΩ where nothing or an open drain drives it (partdb builtin:lattice/ice40.toml iCE40)
+                            fix: a pull-up at each of these pins, with the value of the configuration guide
+                            input in1:b0a2e9e1c7285659
+  error      BOOT-10 #ph0   U9 has no external pull-up at U9.8 (CRESET_B), which its configuration guide asks for: the FPGA may not configure
+                            part U9
+                            related: pin U9.8
+                            U9.8 rule = FPGA-TN-02001 section 5 p. 14, 10 kΩ where nothing or an open drain drives it (partdb builtin:lattice/ice40.toml iCE40)
                             fix: a pull-up at each of these pins, with the value of the configuration guide
                             input in1:b0a2e9e1c7285659
 ```

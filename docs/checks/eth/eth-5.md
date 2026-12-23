@@ -14,7 +14,7 @@
 
 **Looks at.** RJ45 jacks wired to a discrete transformer: the jack contacts that are on no winding, the centre taps of the transformer (a tap named after its winding, such as `TXCT` beside `TX+` and `TX-`), and the resistors and capacitors from them to a ground.
 
-**What it catches.** Cable-side centre taps and unused pairs (4/5 and 7/8 on 10/100) left open, or terminated wrongly: returned to signal ground on a board that has a chassis ground, placed on the PHY side of the transformer, or through a capacitor rated below 2 kV (`min_capacitor_voltage`).
+**What it catches.** Cable-side centre taps and unused pairs (4/5 and 7/8 on 10/100) left open, on resistors that lead to no ground through a capacitor (the capacitor missing or not fitted), or terminated wrongly: returned to signal ground on a board that has a chassis ground, placed on the PHY side of the transformer, or through a capacitor rated below 2 kV (`min_capacitor_voltage`).
 
 **Why it matters.** The Bob Smith network (75 Ω per tap or pair into one 1 nF capacitor to chassis) gives the cable's common-mode currents a defined path to the shield and damps the resonance of unused pairs; without it they radiate and pick up noise (Ott, common-mode cable radiation). Returned to signal ground it carries that noise into the logic and defeats the transformer's isolation; a capacitor below 2 kV fails the 1500 V isolation test. TI notes it does not apply to PoE designs, where the pairs carry power.
 
@@ -64,6 +64,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   suggestion ETH-5 #9qm     Ethernet jack J2 with magnetics T2: J2.4 (4), J2.5 (5), J2.7 (7), J2.8 (8), T2.9 (RXCT) and T2.12 (TXCT) left open, without a Bob Smith termination
                             part J2, pin J2.4, pin J2.5, pin J2.7, pin J2.8, pin T2.9, pin T2.12
                             related: part T2
+                            fix: 75 Ω from each cable-side centre tap and each unused pair to one 1 nF 2 kV capacitor to the chassis ground
+  suggestion ETH-5 #t3j     Ethernet jack J7 with magnetics T6: J7.4 (4), J7.5 (5), J7.7 (7), J7.8 (8), T6.9 (RXCT) and T6.12 (TXCT) on resistors that lead to no ground through a capacitor, so the Bob Smith termination is not complete
+                            part J7, pin J7.4, pin J7.5, pin J7.7, pin J7.8, pin T6.9, pin T6.12
+                            related: part T6
                             fix: 75 Ω from each cable-side centre tap and each unused pair to one 1 nF 2 kV capacitor to the chassis ground
 ```
 

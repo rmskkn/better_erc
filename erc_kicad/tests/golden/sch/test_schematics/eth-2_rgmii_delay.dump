@@ -1,0 +1,754 @@
+board eth-2_rgmii_delay
+label / local LAMP_G at 233.68,130.81 net /LAMP_G
+label / local LAMP_G at 279.4,130.81 net /LAMP_G
+label / local LINK_C at 50.8,92.71 net /LINK_C
+label / local LINK_C at 96.52,85.09 net /LINK_C
+label / local LINK_C at 363.22,53.34 net /LINK_C
+label / local LINK_D at 226.06,91.44 net /LINK_D
+label / local LINK_D at 279.4,92.71 net /LINK_D
+label / local LINK_D at 325.12,85.09 net /LINK_D
+label / local LINK_G at 180.34,129.54 net /LINK_G
+label / local LINK_G at 279.4,123.19 net /LINK_G
+label / local MDC_A at 88.9,50.8 net /MDC_A
+label / local MDC_A at 271.78,50.8 net /MDC_A
+label / local MDC_B at 88.9,55.88 net /MDC_B
+label / local MDC_B at 317.5,50.8 net /MDC_B
+label / local MDC_C at 134.62,50.8 net /MDC_C
+label / local MDC_C at 363.22,50.8 net /MDC_C
+label / local MDC_D at 134.62,55.88 net /MDC_D
+label / local MDC_D at 226.06,88.9 net /MDC_D
+label / local MDC_E at 88.9,127 net /MDC_E
+label / local MDC_E at 180.34,50.8 net /MDC_E
+label / local MDC_F at 134.62,127 net /MDC_F
+label / local MDC_F at 180.34,55.88 net /MDC_F
+label / local MDC_G at 180.34,127 net /MDC_G
+label / local MDC_G at 226.06,50.8 net /MDC_G
+label / local MDIO_A at 88.9,48.26 net /MDIO_A
+label / local MDIO_A at 271.78,48.26 net /MDIO_A
+label / local MDIO_A at 325.12,130.81 net /MDIO_A
+label / local MDIO_B at 88.9,53.34 net /MDIO_B
+label / local MDIO_B at 317.5,48.26 net /MDIO_B
+label / local MDIO_B at 370.84,130.81 net /MDIO_B
+label / local MDIO_C at 50.8,168.91 net /MDIO_C
+label / local MDIO_C at 134.62,48.26 net /MDIO_C
+label / local MDIO_C at 363.22,48.26 net /MDIO_C
+label / local MDIO_D at 96.52,168.91 net /MDIO_D
+label / local MDIO_D at 134.62,53.34 net /MDIO_D
+label / local MDIO_D at 226.06,86.36 net /MDIO_D
+label / local MDIO_E at 88.9,124.46 net /MDIO_E
+label / local MDIO_E at 142.24,168.91 net /MDIO_E
+label / local MDIO_E at 180.34,48.26 net /MDIO_E
+label / local MDIO_F at 134.62,124.46 net /MDIO_F
+label / local MDIO_F at 180.34,53.34 net /MDIO_F
+label / local MDIO_F at 187.96,168.91 net /MDIO_F
+label / local MDIO_G at 180.34,124.46 net /MDIO_G
+label / local MDIO_G at 226.06,48.26 net /MDIO_G
+label / local MDIO_G at 233.68,168.91 net /MDIO_G
+label / local SKEW_C at 142.24,92.71 net /SKEW_C
+label / local SKEW_C at 187.96,85.09 net /SKEW_C
+label / local SKEW_C at 363.22,60.96 net /SKEW_C
+label / local SKEW_D at 50.8,123.19 net /SKEW_D
+label / local SKEW_D at 226.06,99.06 net /SKEW_D
+label / local SKEW_D at 370.84,92.71 net /SKEW_D
+label / power +3V3 at 43.18,43.18 net +3V3
+label / power +3V3 at 50.8,85.09 net +3V3
+label / power +3V3 at 50.8,161.29 net +3V3
+label / power +3V3 at 88.9,43.18 net +3V3
+label / power +3V3 at 88.9,119.38 net +3V3
+label / power +3V3 at 96.52,161.29 net +3V3
+label / power +3V3 at 134.62,43.18 net +3V3
+label / power +3V3 at 134.62,119.38 net +3V3
+label / power +3V3 at 142.24,85.09 net +3V3
+label / power +3V3 at 142.24,161.29 net +3V3
+label / power +3V3 at 180.34,43.18 net +3V3
+label / power +3V3 at 180.34,119.38 net +3V3
+label / power +3V3 at 187.96,161.29 net +3V3
+label / power +3V3 at 226.06,43.18 net +3V3
+label / power +3V3 at 226.06,81.28 net +3V3
+label / power +3V3 at 233.68,161.29 net +3V3
+label / power +3V3 at 271.78,43.18 net +3V3
+label / power +3V3 at 279.4,85.09 net +3V3
+label / power +3V3 at 317.5,43.18 net +3V3
+label / power +3V3 at 325.12,123.19 net +3V3
+label / power +3V3 at 363.22,43.18 net +3V3
+label / power +3V3 at 370.84,85.09 net +3V3
+label / power +3V3 at 370.84,123.19 net +3V3
+label / power GND at 43.18,45.72 net GND
+label / power GND at 50.8,130.81 net GND
+label / power GND at 88.9,45.72 net GND
+label / power GND at 88.9,121.92 net GND
+label / power GND at 96.52,92.71 net GND
+label / power GND at 134.62,45.72 net GND
+label / power GND at 134.62,121.92 net GND
+label / power GND at 180.34,45.72 net GND
+label / power GND at 180.34,121.92 net GND
+label / power GND at 187.96,92.71 net GND
+label / power GND at 226.06,45.72 net GND
+label / power GND at 226.06,83.82 net GND
+label / power GND at 233.68,123.19 net GND
+label / power GND at 271.78,45.72 net GND
+label / power GND at 317.5,45.72 net GND
+label / power GND at 325.12,92.71 net GND
+label / power GND at 363.22,45.72 net GND
+nc / at 88.9,58.42 pin U10 7
+nc / at 134.62,58.42 pin U11 7
+nc / at 134.62,129.54 pin U6 46
+nc / at 134.62,132.08 pin U6 45
+nc / at 134.62,134.62 pin U6 39
+nc / at 134.62,137.16 pin U6 40
+nc / at 180.34,58.42 pin U12 7
+nc / at 180.34,132.08 pin U7 45
+nc / at 180.34,134.62 pin U7 39
+nc / at 180.34,137.16 pin U7 40
+nc / at 226.06,53.34 pin U13 5
+nc / at 226.06,55.88 pin U13 6
+nc / at 226.06,58.42 pin U13 7
+nc / at 226.06,93.98 pin U4 45
+nc / at 226.06,96.52 pin U4 39
+nc / at 271.78,53.34 pin U1 46
+nc / at 271.78,55.88 pin U1 45
+nc / at 271.78,58.42 pin U1 39
+nc / at 271.78,60.96 pin U1 40
+nc / at 317.5,53.34 pin U2 46
+nc / at 317.5,55.88 pin U2 45
+nc / at 317.5,58.42 pin U2 39
+nc / at 317.5,60.96 pin U2 40
+nc / at 363.22,55.88 pin U3 45
+nc / at 363.22,58.42 pin U3 39
+net +3V3 class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net +3V3 kind power
+net /LAMP_G class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /LAMP_G kind named
+net /LINK_C class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /LINK_C kind named
+net /LINK_D class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /LINK_D kind named
+net /LINK_G class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /LINK_G kind named
+net /MDC_A class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDC_A kind named
+net /MDC_B class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDC_B kind named
+net /MDC_C class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDC_C kind named
+net /MDC_D class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDC_D kind named
+net /MDC_E class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDC_E kind named
+net /MDC_F class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDC_F kind named
+net /MDC_G class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDC_G kind named
+net /MDIO_A class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDIO_A kind named
+net /MDIO_B class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDIO_B kind named
+net /MDIO_C class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDIO_C kind named
+net /MDIO_D class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDIO_D kind named
+net /MDIO_E class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDIO_E kind named
+net /MDIO_F class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDIO_F kind named
+net /MDIO_G class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /MDIO_G kind named
+net /SKEW_C class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /SKEW_C kind named
+net /SKEW_D class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net /SKEW_D kind named
+net GND class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-GPIO_0-Pad39) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U1-GPIO_0-Pad39) kind unconnected
+net unconnected-(U1-GPIO_1-Pad40) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U1-GPIO_1-Pad40) kind unconnected
+net unconnected-(U1-LED_1-Pad46) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U1-LED_1-Pad46) kind unconnected
+net unconnected-(U1-LED_2-Pad45) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U1-LED_2-Pad45) kind unconnected
+net unconnected-(U2-GPIO_0-Pad39) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U2-GPIO_0-Pad39) kind unconnected
+net unconnected-(U2-GPIO_1-Pad40) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U2-GPIO_1-Pad40) kind unconnected
+net unconnected-(U2-LED_1-Pad46) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U2-LED_1-Pad46) kind unconnected
+net unconnected-(U2-LED_2-Pad45) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U2-LED_2-Pad45) kind unconnected
+net unconnected-(U3-GPIO_0-Pad39) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U3-GPIO_0-Pad39) kind unconnected
+net unconnected-(U3-LED_2-Pad45) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U3-LED_2-Pad45) kind unconnected
+net unconnected-(U4-GPIO_0-Pad39) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U4-GPIO_0-Pad39) kind unconnected
+net unconnected-(U4-LED_2-Pad45) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U4-LED_2-Pad45) kind unconnected
+net unconnected-(U6-GPIO_0-Pad39) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U6-GPIO_0-Pad39) kind unconnected
+net unconnected-(U6-GPIO_1-Pad40) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U6-GPIO_1-Pad40) kind unconnected
+net unconnected-(U6-LED_1-Pad46) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U6-LED_1-Pad46) kind unconnected
+net unconnected-(U6-LED_2-Pad45) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U6-LED_2-Pad45) kind unconnected
+net unconnected-(U7-GPIO_0-Pad39) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U7-GPIO_0-Pad39) kind unconnected
+net unconnected-(U7-GPIO_1-Pad40) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U7-GPIO_1-Pad40) kind unconnected
+net unconnected-(U7-LED_2-Pad45) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U7-LED_2-Pad45) kind unconnected
+net unconnected-(U10-PA4-Pad7) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U10-PA4-Pad7) kind unconnected
+net unconnected-(U11-PA4-Pad7) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U11-PA4-Pad7) kind unconnected
+net unconnected-(U12-PA4-Pad7) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U12-PA4-Pad7) kind unconnected
+net unconnected-(U13-PA2-Pad5) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U13-PA2-Pad5) kind unconnected
+net unconnected-(U13-PA3-Pad6) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U13-PA3-Pad6) kind unconnected
+net unconnected-(U13-PA4-Pad7) class = Default @ sch eth-2_rgmii_delay.kicad_sch note "effective net class"
+net unconnected-(U13-PA4-Pad7) kind unconnected
+part D7 field Value = GREEN @ sch eth-2_rgmii_delay.kicad_sch
+part D7 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part D7 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part D7 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part D7 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part D7 lib Device:LED sheet / symbol Device:LED
+part D7 unit 1 sheet / uuid e7020000-0000-4000-8000-0000000000f9 line 613 at 233.68,127 rot 0
+part D7 value = text GREEN @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch eth-2_rgmii_delay.kicad_sch
+part J1 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part J1 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part J1 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part J1 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000001 line 105 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R1 field Value = 1.5k @ sch eth-2_rgmii_delay.kicad_sch
+part R1 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R1 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R1 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R1 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000104 line 639 at 325.12,127 rot 0
+part R1 value = text 1.5k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R2 field Value = 1.5k @ sch eth-2_rgmii_delay.kicad_sch
+part R2 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R2 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R2 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R2 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid e7020000-0000-4000-8000-00000000010a line 655 at 370.84,127 rot 0
+part R2 value = text 1.5k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R3 field Value = 1.5k @ sch eth-2_rgmii_delay.kicad_sch
+part R3 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R3 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R3 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R3 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000110 line 671 at 50.8,165.1 rot 0
+part R3 value = text 1.5k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R4 field Value = 1.5k @ sch eth-2_rgmii_delay.kicad_sch
+part R4 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R4 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R4 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R4 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000116 line 687 at 96.52,165.1 rot 0
+part R4 value = text 1.5k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R5 field Value = 1.5k @ sch eth-2_rgmii_delay.kicad_sch
+part R5 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R5 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R5 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R5 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid e7020000-0000-4000-8000-00000000011c line 703 at 142.24,165.1 rot 0
+part R5 value = text 1.5k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R6 field Value = 1.5k @ sch eth-2_rgmii_delay.kicad_sch
+part R6 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R6 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R6 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R6 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000122 line 719 at 187.96,165.1 rot 0
+part R6 value = text 1.5k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R7 field Value = 1.5k @ sch eth-2_rgmii_delay.kicad_sch
+part R7 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R7 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R7 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R7 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000128 line 735 at 233.68,165.1 rot 0
+part R7 value = text 1.5k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R31 field Value = 10k @ sch eth-2_rgmii_delay.kicad_sch
+part R31 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R31 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R31 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R31 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R31 lib Device:R sheet / symbol Device:R
+part R31 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000085 line 357 at 50.8,88.9 rot 0
+part R31 value = text 10k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R32 field Value = 2.49k @ sch eth-2_rgmii_delay.kicad_sch
+part R32 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R32 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R32 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R32 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R32 lib Device:R sheet / symbol Device:R
+part R32 unit 1 sheet / uuid e7020000-0000-4000-8000-00000000008b line 373 at 96.52,88.9 rot 0
+part R32 value = text 2.49k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R33 field Value = 5.76k @ sch eth-2_rgmii_delay.kicad_sch
+part R33 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R33 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R33 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R33 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R33 lib Device:R sheet / symbol Device:R
+part R33 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000091 line 389 at 142.24,88.9 rot 0
+part R33 value = text 5.76k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R34 field Value = 2.49k @ sch eth-2_rgmii_delay.kicad_sch
+part R34 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R34 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R34 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R34 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R34 lib Device:R sheet / symbol Device:R
+part R34 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000097 line 405 at 187.96,88.9 rot 0
+part R34 value = text 2.49k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R41 field Value = 10k @ sch eth-2_rgmii_delay.kicad_sch
+part R41 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R41 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R41 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R41 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R41 lib Device:R sheet / symbol Device:R
+part R41 unit 1 sheet / uuid e7020000-0000-4000-8000-0000000000b0 line 455 at 279.4,88.9 rot 0
+part R41 value = text 10k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R42 field Value = 2.49k @ sch eth-2_rgmii_delay.kicad_sch
+part R42 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R42 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R42 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R42 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R42 lib Device:R sheet / symbol Device:R
+part R42 unit 1 sheet / uuid e7020000-0000-4000-8000-0000000000b6 line 471 at 325.12,88.9 rot 0
+part R42 value = text 2.49k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R43 field Value = 5.76k @ sch eth-2_rgmii_delay.kicad_sch
+part R43 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R43 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R43 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R43 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R43 lib Device:R sheet / symbol Device:R
+part R43 unit 1 sheet / uuid e7020000-0000-4000-8000-0000000000bc line 487 at 370.84,88.9 rot 0
+part R43 value = text 5.76k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R44 field Value = 2.49k @ sch eth-2_rgmii_delay.kicad_sch
+part R44 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R44 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R44 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R44 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R44 lib Device:R sheet / symbol Device:R
+part R44 unit 1 sheet / uuid e7020000-0000-4000-8000-0000000000c2 line 503 at 50.8,127 rot 0
+part R44 value = text 2.49k @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part R71 field Value = 470 @ sch eth-2_rgmii_delay.kicad_sch
+part R71 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part R71 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part R71 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R71 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part R71 lib Device:R sheet / symbol Device:R
+part R71 unit 1 sheet / uuid e7020000-0000-4000-8000-0000000000ff line 629 at 279.4,127 rot 0
+part R71 value = text 470 @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U1 field Value = DP83867IR @ sch eth-2_rgmii_delay.kicad_sch
+part U1 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U1 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U1 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U1 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U1 lib Interface_Ethernet:DP83867IR_Delays sheet / symbol Interface_Ethernet:DP83867IR_Delays
+part U1 unit 1 sheet / uuid e7020000-0000-4000-8000-00000000004c line 255 at 279.4,50.8 rot 0
+part U1 value = text DP83867IR @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U2 field Value = DP83867IR @ sch eth-2_rgmii_delay.kicad_sch
+part U2 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U2 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U2 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U2 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U2 lib Interface_Ethernet:DP83867IR_Delays sheet / symbol Interface_Ethernet:DP83867IR_Delays
+part U2 unit 1 sheet / uuid e7020000-0000-4000-8000-00000000005f line 289 at 325.12,50.8 rot 0
+part U2 value = text DP83867IR @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U3 field Value = DP83867IR @ sch eth-2_rgmii_delay.kicad_sch
+part U3 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U3 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U3 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U3 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U3 lib Interface_Ethernet:DP83867IR_Delays sheet / symbol Interface_Ethernet:DP83867IR_Delays
+part U3 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000072 line 323 at 370.84,50.8 rot 0
+part U3 value = text DP83867IR @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U4 field Value = DP83867IR @ sch eth-2_rgmii_delay.kicad_sch
+part U4 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U4 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U4 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U4 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U4 lib Interface_Ethernet:DP83867IR_Delays sheet / symbol Interface_Ethernet:DP83867IR_Delays
+part U4 unit 1 sheet / uuid e7020000-0000-4000-8000-00000000009d line 421 at 233.68,88.9 rot 0
+part U4 value = text DP83867IR @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U5 field Value = KSZ9031RNX @ sch eth-2_rgmii_delay.kicad_sch
+part U5 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U5 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U5 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U5 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U5 lib Interface_Ethernet:KSZ9031RNX_Mdio sheet / symbol Interface_Ethernet:KSZ9031RNX_Mdio
+part U5 unit 1 sheet / uuid e7020000-0000-4000-8000-0000000000c8 line 519 at 96.52,127 rot 0
+part U5 value = text KSZ9031RNX @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U6 field Value = DP83867IR @ sch eth-2_rgmii_delay.kicad_sch
+part U6 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U6 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U6 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U6 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U6 lib Interface_Ethernet:DP83867IR_Delays sheet / symbol Interface_Ethernet:DP83867IR_Delays
+part U6 unit 1 sheet / uuid e7020000-0000-4000-8000-0000000000d3 line 545 at 142.24,127 rot 0
+part U6 value = text DP83867IR @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U7 field Value = DP83867IR @ sch eth-2_rgmii_delay.kicad_sch
+part U7 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U7 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U7 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U7 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U7 lib Interface_Ethernet:DP83867IR_Delays sheet / symbol Interface_Ethernet:DP83867IR_Delays
+part U7 unit 1 sheet / uuid e7020000-0000-4000-8000-0000000000e6 line 579 at 187.96,127 rot 0
+part U7 value = text DP83867IR @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U10 field Value = MCU_IO4 @ sch eth-2_rgmii_delay.kicad_sch
+part U10 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U10 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U10 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U10 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U10 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U10 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000008 line 127 at 96.52,50.8 rot 0
+part U10 value = text MCU_IO4 @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U11 field Value = MCU_IO4 @ sch eth-2_rgmii_delay.kicad_sch
+part U11 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U11 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U11 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U11 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U11 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U11 unit 1 sheet / uuid e7020000-0000-4000-8000-000000000019 line 159 at 142.24,50.8 rot 0
+part U11 value = text MCU_IO4 @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U12 field Value = MCU_IO4 @ sch eth-2_rgmii_delay.kicad_sch
+part U12 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U12 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U12 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U12 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U12 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U12 unit 1 sheet / uuid e7020000-0000-4000-8000-00000000002a line 191 at 187.96,50.8 rot 0
+part U12 value = text MCU_IO4 @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+part U13 field Value = MCU_IO4 @ sch eth-2_rgmii_delay.kicad_sch
+part U13 flag dnp = no @ sch eth-2_rgmii_delay.kicad_sch
+part U13 flag exclude_from_sim = no @ sch eth-2_rgmii_delay.kicad_sch
+part U13 flag in_bom = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U13 flag on_board = yes @ sch eth-2_rgmii_delay.kicad_sch
+part U13 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U13 unit 1 sheet / uuid e7020000-0000-4000-8000-00000000003b line 223 at 233.68,50.8 rot 0
+part U13 value = text MCU_IO4 @ sch eth-2_rgmii_delay.kicad_sch note "from the Value field"
+pin D7 1 name K unit 1 net GND
+pin D7 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin D7 2 name A unit 1 net /LAMP_G
+pin D7 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R1 2 name "" unit 1 net /MDIO_A
+pin R1 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R2 2 name "" unit 1 net /MDIO_B
+pin R2 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R3 2 name "" unit 1 net /MDIO_C
+pin R3 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R4 2 name "" unit 1 net /MDIO_D
+pin R4 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R5 2 name "" unit 1 net /MDIO_E
+pin R5 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R6 2 name "" unit 1 net /MDIO_F
+pin R6 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R7 2 name "" unit 1 net /MDIO_G
+pin R7 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R31 1 name "" unit 1 net +3V3
+pin R31 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R31 2 name "" unit 1 net /LINK_C
+pin R31 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R32 1 name "" unit 1 net /LINK_C
+pin R32 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R32 2 name "" unit 1 net GND
+pin R32 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R33 1 name "" unit 1 net +3V3
+pin R33 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R33 2 name "" unit 1 net /SKEW_C
+pin R33 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R34 1 name "" unit 1 net /SKEW_C
+pin R34 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R34 2 name "" unit 1 net GND
+pin R34 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R41 1 name "" unit 1 net +3V3
+pin R41 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R41 2 name "" unit 1 net /LINK_D
+pin R41 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R42 1 name "" unit 1 net /LINK_D
+pin R42 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R42 2 name "" unit 1 net GND
+pin R42 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R43 1 name "" unit 1 net +3V3
+pin R43 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R43 2 name "" unit 1 net /SKEW_D
+pin R43 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R44 1 name "" unit 1 net /SKEW_D
+pin R44 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R44 2 name "" unit 1 net GND
+pin R44 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R71 1 name "" unit 1 net /LINK_G
+pin R71 1 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin R71 2 name "" unit 1 net /LAMP_G
+pin R71 2 type = passive @ sch eth-2_rgmii_delay.kicad_sch
+pin U1 16 name MDC unit 1 net /MDC_A
+pin U1 16 type = input @ sch eth-2_rgmii_delay.kicad_sch
+pin U1 17 name MDIO unit 1 net /MDIO_A
+pin U1 17 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U1 39 name GPIO_0 unit 1 nc net unconnected-(U1-GPIO_0-Pad39)
+pin U1 39 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U1 40 name GPIO_1 unit 1 nc net unconnected-(U1-GPIO_1-Pad40)
+pin U1 40 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U1 41 name VDDIO unit 1 net +3V3
+pin U1 41 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U1 45 name LED_2 unit 1 nc net unconnected-(U1-LED_2-Pad45)
+pin U1 45 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U1 46 name LED_1 unit 1 nc net unconnected-(U1-LED_1-Pad46)
+pin U1 46 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U1 49 name GND unit 1 net GND
+pin U1 49 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U2 16 name MDC unit 1 net /MDC_B
+pin U2 16 type = input @ sch eth-2_rgmii_delay.kicad_sch
+pin U2 17 name MDIO unit 1 net /MDIO_B
+pin U2 17 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U2 39 name GPIO_0 unit 1 nc net unconnected-(U2-GPIO_0-Pad39)
+pin U2 39 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U2 40 name GPIO_1 unit 1 nc net unconnected-(U2-GPIO_1-Pad40)
+pin U2 40 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U2 41 name VDDIO unit 1 net +3V3
+pin U2 41 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U2 45 name LED_2 unit 1 nc net unconnected-(U2-LED_2-Pad45)
+pin U2 45 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U2 46 name LED_1 unit 1 nc net unconnected-(U2-LED_1-Pad46)
+pin U2 46 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U2 49 name GND unit 1 net GND
+pin U2 49 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U3 16 name MDC unit 1 net /MDC_C
+pin U3 16 type = input @ sch eth-2_rgmii_delay.kicad_sch
+pin U3 17 name MDIO unit 1 net /MDIO_C
+pin U3 17 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U3 39 name GPIO_0 unit 1 nc net unconnected-(U3-GPIO_0-Pad39)
+pin U3 39 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U3 40 name GPIO_1 unit 1 net /SKEW_C
+pin U3 40 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U3 41 name VDDIO unit 1 net +3V3
+pin U3 41 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U3 45 name LED_2 unit 1 nc net unconnected-(U3-LED_2-Pad45)
+pin U3 45 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U3 46 name LED_1 unit 1 net /LINK_C
+pin U3 46 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U3 49 name GND unit 1 net GND
+pin U3 49 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U4 16 name MDC unit 1 net /MDC_D
+pin U4 16 type = input @ sch eth-2_rgmii_delay.kicad_sch
+pin U4 17 name MDIO unit 1 net /MDIO_D
+pin U4 17 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U4 39 name GPIO_0 unit 1 nc net unconnected-(U4-GPIO_0-Pad39)
+pin U4 39 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U4 40 name GPIO_1 unit 1 net /SKEW_D
+pin U4 40 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U4 41 name VDDIO unit 1 net +3V3
+pin U4 41 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U4 45 name LED_2 unit 1 nc net unconnected-(U4-LED_2-Pad45)
+pin U4 45 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U4 46 name LED_1 unit 1 net /LINK_D
+pin U4 46 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U4 49 name GND unit 1 net GND
+pin U4 49 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U5 16 name DVDDH unit 1 net +3V3
+pin U5 16 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U5 36 name MDC unit 1 net /MDC_E
+pin U5 36 type = input @ sch eth-2_rgmii_delay.kicad_sch
+pin U5 37 name MDIO unit 1 net /MDIO_E
+pin U5 37 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U5 49 name P_GND unit 1 net GND
+pin U5 49 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U6 16 name MDC unit 1 net /MDC_F
+pin U6 16 type = input @ sch eth-2_rgmii_delay.kicad_sch
+pin U6 17 name MDIO unit 1 net /MDIO_F
+pin U6 17 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U6 39 name GPIO_0 unit 1 nc net unconnected-(U6-GPIO_0-Pad39)
+pin U6 39 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U6 40 name GPIO_1 unit 1 nc net unconnected-(U6-GPIO_1-Pad40)
+pin U6 40 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U6 41 name VDDIO unit 1 net +3V3
+pin U6 41 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U6 45 name LED_2 unit 1 nc net unconnected-(U6-LED_2-Pad45)
+pin U6 45 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U6 46 name LED_1 unit 1 nc net unconnected-(U6-LED_1-Pad46)
+pin U6 46 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U6 49 name GND unit 1 net GND
+pin U6 49 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U7 16 name MDC unit 1 net /MDC_G
+pin U7 16 type = input @ sch eth-2_rgmii_delay.kicad_sch
+pin U7 17 name MDIO unit 1 net /MDIO_G
+pin U7 17 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U7 39 name GPIO_0 unit 1 nc net unconnected-(U7-GPIO_0-Pad39)
+pin U7 39 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U7 40 name GPIO_1 unit 1 nc net unconnected-(U7-GPIO_1-Pad40)
+pin U7 40 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U7 41 name VDDIO unit 1 net +3V3
+pin U7 41 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U7 45 name LED_2 unit 1 nc net unconnected-(U7-LED_2-Pad45)
+pin U7 45 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U7 46 name LED_1 unit 1 net /LINK_G
+pin U7 46 type = output @ sch eth-2_rgmii_delay.kicad_sch
+pin U7 49 name GND unit 1 net GND
+pin U7 49 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U10 1 name VDD unit 1 net +3V3
+pin U10 1 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U10 2 name VSS unit 1 net GND
+pin U10 2 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U10 3 name PA0 unit 1 net /MDIO_A
+pin U10 3 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U10 4 name PA1 unit 1 net /MDC_A
+pin U10 4 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U10 5 name PA2 unit 1 net /MDIO_B
+pin U10 5 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U10 6 name PA3 unit 1 net /MDC_B
+pin U10 6 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U10 7 name PA4 unit 1 nc net unconnected-(U10-PA4-Pad7)
+pin U10 7 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U11 1 name VDD unit 1 net +3V3
+pin U11 1 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U11 2 name VSS unit 1 net GND
+pin U11 2 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U11 3 name PA0 unit 1 net /MDIO_C
+pin U11 3 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U11 4 name PA1 unit 1 net /MDC_C
+pin U11 4 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U11 5 name PA2 unit 1 net /MDIO_D
+pin U11 5 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U11 6 name PA3 unit 1 net /MDC_D
+pin U11 6 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U11 7 name PA4 unit 1 nc net unconnected-(U11-PA4-Pad7)
+pin U11 7 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U12 1 name VDD unit 1 net +3V3
+pin U12 1 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U12 2 name VSS unit 1 net GND
+pin U12 2 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U12 3 name PA0 unit 1 net /MDIO_E
+pin U12 3 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U12 4 name PA1 unit 1 net /MDC_E
+pin U12 4 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U12 5 name PA2 unit 1 net /MDIO_F
+pin U12 5 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U12 6 name PA3 unit 1 net /MDC_F
+pin U12 6 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U12 7 name PA4 unit 1 nc net unconnected-(U12-PA4-Pad7)
+pin U12 7 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U13 1 name VDD unit 1 net +3V3
+pin U13 1 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U13 2 name VSS unit 1 net GND
+pin U13 2 type = power_in @ sch eth-2_rgmii_delay.kicad_sch
+pin U13 3 name PA0 unit 1 net /MDIO_G
+pin U13 3 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U13 4 name PA1 unit 1 net /MDC_G
+pin U13 4 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U13 5 name PA2 unit 1 nc net unconnected-(U13-PA2-Pad5)
+pin U13 5 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U13 6 name PA3 unit 1 nc net unconnected-(U13-PA3-Pad6)
+pin U13 6 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+pin U13 7 name PA4 unit 1 nc net unconnected-(U13-PA4-Pad7)
+pin U13 7 type = bidirectional @ sch eth-2_rgmii_delay.kicad_sch
+sheet / name "" file eth-2_rgmii_delay.kicad_sch uuid /
+source file eth-2_rgmii_delay.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash cca8b46adb5b3331
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:LED description "Light emitting diode"
+symbol Device:LED field Description "Light emitting diode"
+symbol Device:LED field Reference D
+symbol Device:LED field Value LED
+symbol Device:LED hash c4732379a7696cb3
+symbol Device:LED pin 1 unit 1 body 1 name K type passive style line
+symbol Device:LED pin 2 unit 1 body 1 name A type passive style line
+symbol Device:LED units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Ethernet:DP83867IR_Delays description "Gigabit Ethernet PHY, the strap pins of its RGMII delays"
+symbol Interface_Ethernet:DP83867IR_Delays field Description "Gigabit Ethernet PHY, the strap pins of its RGMII delays"
+symbol Interface_Ethernet:DP83867IR_Delays field Reference U
+symbol Interface_Ethernet:DP83867IR_Delays field Value DP83867IR_Delays
+symbol Interface_Ethernet:DP83867IR_Delays hash ef5e70f23ce6d2a8
+symbol Interface_Ethernet:DP83867IR_Delays pin 16 unit 1 body 1 name MDC type input style line
+symbol Interface_Ethernet:DP83867IR_Delays pin 17 unit 1 body 1 name MDIO type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Delays pin 39 unit 1 body 1 name GPIO_0 type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Delays pin 40 unit 1 body 1 name GPIO_1 type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Delays pin 41 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:DP83867IR_Delays pin 45 unit 1 body 1 name LED_2 type output style line
+symbol Interface_Ethernet:DP83867IR_Delays pin 46 unit 1 body 1 name LED_1 type output style line
+symbol Interface_Ethernet:DP83867IR_Delays pin 49 unit 1 body 1 name GND type power_in style line
+symbol Interface_Ethernet:DP83867IR_Delays units 1
+symbol Interface_Ethernet:KSZ9031RNX_Mdio description "Gigabit Ethernet PHY, management pins"
+symbol Interface_Ethernet:KSZ9031RNX_Mdio field Description "Gigabit Ethernet PHY, management pins"
+symbol Interface_Ethernet:KSZ9031RNX_Mdio field Reference U
+symbol Interface_Ethernet:KSZ9031RNX_Mdio field Value KSZ9031RNX_Mdio
+symbol Interface_Ethernet:KSZ9031RNX_Mdio hash 2f301d87653a4a39
+symbol Interface_Ethernet:KSZ9031RNX_Mdio pin 16 unit 1 body 1 name DVDDH type power_in style line
+symbol Interface_Ethernet:KSZ9031RNX_Mdio pin 36 unit 1 body 1 name MDC type input style line
+symbol Interface_Ethernet:KSZ9031RNX_Mdio pin 37 unit 1 body 1 name MDIO type bidirectional style line
+symbol Interface_Ethernet:KSZ9031RNX_Mdio pin 49 unit 1 body 1 name P_GND type power_in style line
+symbol Interface_Ethernet:KSZ9031RNX_Mdio units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

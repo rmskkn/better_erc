@@ -22,7 +22,7 @@
 
 The project file has to state a current: `[nets."NAME"] current`. Without one the check does not run. It counts when all of it goes through the diode. For a net behind the diode, there must be no other way in except other diodes, whose supplies may be off. For a net in front of it, nothing else may take any of the current.
 
-The dissipation is in the message when the diode's forward voltage is in the part data. The rectifier of a boost converter is not a protection diode and is left out.
+The dissipation is in the message when the diode's forward voltage is in the part data. The rectifier of a boost converter is not a protection diode and is left out. The 1 A of `max_current` is a chosen value: set it for the heat the board can take.
 
 **Fix.** A PMOS with its gate pulled to ground through a resistor and clamped by a zener (`PIN-17`), or an ideal-diode controller with an NMOS (LM74700-Q1).
 

@@ -20,7 +20,7 @@
 
 **How to check.** Multiply (Vin − Vout) by the output current and by the junction-to-ambient thermal resistance of the package (RθJA), and add the ambient temperature. The result must stay below the maximum junction temperature.
 
-The project file has to state a current: `[nets."NAME"] current`. Without one the check does not run. The current is the `current` of a net on the output's rail, the largest one if several are stated. The ambient is the `max` of `[intent] ambient`. If the project file has none, the check takes 25 °C, and the finding is an estimate.
+The project file has to state a current: `[nets."NAME"] current`. Without one the check does not run. The current is the `current` of a net on the output's rail, the largest one if several are stated. The ambient is the `max` of `[intent] ambient`. If the project file has none, the check takes 25 °C, a chosen value, and the finding is an estimate.
 
 The check says nothing about a regulator whose thermal resistance is not in the part data, one with a second supply on its output rail, or a negative regulator. It leaves out the regulator's own supply current, which is small beside the load. RθJA holds for the board in the datasheet: more copper lowers it, less copper raises it.
 

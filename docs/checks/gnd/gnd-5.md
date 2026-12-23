@@ -29,6 +29,8 @@ Left out as deliberate:
 
 A net that no IC and no barrier part places on a side is not judged: a relay contact on a connector, for example.
 
+The defaults of `min_bleed_resistance` and `min_capacitor_voltage` are chosen values, not datasheet figures.
+
 **Fix.** Keep each passive on one side; protection to the local ground of its side; separate debug grounds or an isolated debug probe; shields and mounting holes to one ground, decided (`GND-7`).
 
 **References.** TI SLLA284G "Digital Isolator Design Guide", 4.3 "Creepage Distance" (pages 10 and 11); TI SLLA353A "Isolation Glossary" (creepage, isolation resistance RIO); Wikipedia, Galvanic isolation.

@@ -192,12 +192,14 @@ mod tests {
     fn radios_without_an_antenna() {
         // U1 open, U2 into a matching network that stops, U3 with its connector not fitted, U6 a module that needs an
         // antenna. Right or not judged: U4 (antenna), U5 (50 Ω load), U7 (antenna on the module), U8 (an MCU whose RF
-        // pin is marked unused), U9 (a module without data)
+        // pin is marked unused), U9 (a module without data), U10 (RF1 is a port pin). U11 reaches only a diode for
+        // antenna lines.
         let found = crate::testing::fingerprints(&super::Rf9, "rf-9_open_ports");
         assert_eq!(
             found,
             [
                 "RF-9:pin U1.4",
+                "RF-9:pin U11.4",
                 "RF-9:pin U2.4",
                 "RF-9:pin U3.4",
                 "RF-9:pin U6.3"

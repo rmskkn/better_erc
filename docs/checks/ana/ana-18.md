@@ -22,6 +22,8 @@
 
 **How to check.** From each contact of a connector whose stated cable is at least `cable_min` (1 m), follow series resistors, inductors and ferrites and pass op-amps from input to output. Report the ADC inputs reached when no net of the way has a capacitor. An MCU pin counts when the schematic says that it is an analog input, or when an op-amp drives it. Other noisy sources (a motor, a sensor with RF pickup) and the corner frequency of a filter that is there are not judged.
 
+The default of `cable_min` is a chosen value, not a datasheet figure.
+
 **Fix.** An RC (or an active filter) with its corner below half the sample rate, sized for the attenuation needed at the noise frequency; synchronise sampling to known switching where possible.
 
 **References.** MT-002 "Baseband antialiasing filters"; AN2834 §4.2.3 (analog-input signal noise elimination); Wikipedia, Anti-aliasing filter; AoE3 chapter 13.

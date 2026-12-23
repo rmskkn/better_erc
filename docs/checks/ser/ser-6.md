@@ -54,4 +54,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: connect the chip select to the controller
 ```
 
+SER-6 also fires on the test schematics of other checks: `lvl-15_mosfet_on_fast_lines`.
+
 <!-- berc:generated-end -->

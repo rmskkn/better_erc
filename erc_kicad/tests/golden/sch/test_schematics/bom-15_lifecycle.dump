@@ -27,6 +27,14 @@ net unconnected-(R5-Pad1) class = Default @ sch bom-15_lifecycle.kicad_sch note 
 net unconnected-(R5-Pad1) kind unconnected
 net unconnected-(R5-Pad2) class = Default @ sch bom-15_lifecycle.kicad_sch note "effective net class"
 net unconnected-(R5-Pad2) kind unconnected
+net unconnected-(R6-Pad1) class = Default @ sch bom-15_lifecycle.kicad_sch note "effective net class"
+net unconnected-(R6-Pad1) kind unconnected
+net unconnected-(R6-Pad2) class = Default @ sch bom-15_lifecycle.kicad_sch note "effective net class"
+net unconnected-(R6-Pad2) kind unconnected
+net unconnected-(R7-Pad1) class = Default @ sch bom-15_lifecycle.kicad_sch note "effective net class"
+net unconnected-(R7-Pad1) kind unconnected
+net unconnected-(R7-Pad2) class = Default @ sch bom-15_lifecycle.kicad_sch note "effective net class"
+net unconnected-(R7-Pad2) kind unconnected
 net unconnected-(U1-GND-Pad3) class = Default @ sch bom-15_lifecycle.kicad_sch note "effective net class"
 net unconnected-(U1-GND-Pad3) kind unconnected
 net unconnected-(U1-IO-Pad2) class = Default @ sch bom-15_lifecycle.kicad_sch note "effective net class"
@@ -104,6 +112,26 @@ part R5 flag on_board = yes @ sch bom-15_lifecycle.kicad_sch
 part R5 lib Fixture:R sheet / symbol Fixture:R
 part R5 unit 1 sheet / uuid b0150000-0000-4000-8000-000000000024 line 98 at 203.2,101.6 rot 0
 part R5 value = text 10k @ sch bom-15_lifecycle.kicad_sch note "from the Value field"
+part R6 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-15_lifecycle.kicad_sch
+part R6 field Mpn1 = RES-LIFEBUY @ sch bom-15_lifecycle.kicad_sch
+part R6 field Value = 10k @ sch bom-15_lifecycle.kicad_sch
+part R6 flag dnp = no @ sch bom-15_lifecycle.kicad_sch
+part R6 flag exclude_from_sim = no @ sch bom-15_lifecycle.kicad_sch
+part R6 flag in_bom = yes @ sch bom-15_lifecycle.kicad_sch
+part R6 flag on_board = yes @ sch bom-15_lifecycle.kicad_sch
+part R6 lib Fixture:R sheet / symbol Fixture:R
+part R6 unit 1 sheet / uuid b0150000-0000-4000-8000-000000000027 line 106 at 50.8,152.4 rot 0
+part R6 value = text 10k @ sch bom-15_lifecycle.kicad_sch note "from the Value field"
+part R7 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-15_lifecycle.kicad_sch
+part R7 field Mpn1 = RES-NRND @ sch bom-15_lifecycle.kicad_sch
+part R7 field Value = 10k @ sch bom-15_lifecycle.kicad_sch
+part R7 flag dnp = no @ sch bom-15_lifecycle.kicad_sch
+part R7 flag exclude_from_sim = no @ sch bom-15_lifecycle.kicad_sch
+part R7 flag in_bom = yes @ sch bom-15_lifecycle.kicad_sch
+part R7 flag on_board = yes @ sch bom-15_lifecycle.kicad_sch
+part R7 lib Fixture:R sheet / symbol Fixture:R
+part R7 unit 1 sheet / uuid b0150000-0000-4000-8000-00000000002a line 115 at 101.6,152.4 rot 0
+part R7 value = text 10k @ sch bom-15_lifecycle.kicad_sch note "from the Value field"
 part U1 field Footprint = Package_TO_SOT_SMD:SOT-23 @ sch bom-15_lifecycle.kicad_sch
 part U1 field Mpn1 = IC-LTB @ sch bom-15_lifecycle.kicad_sch
 part U1 field Value = IC3 @ sch bom-15_lifecycle.kicad_sch
@@ -142,6 +170,14 @@ pin R5 1 name "" unit 1 net unconnected-(R5-Pad1)
 pin R5 1 type = passive @ sch bom-15_lifecycle.kicad_sch
 pin R5 2 name "" unit 1 net unconnected-(R5-Pad2)
 pin R5 2 type = passive @ sch bom-15_lifecycle.kicad_sch
+pin R6 1 name "" unit 1 net unconnected-(R6-Pad1)
+pin R6 1 type = passive @ sch bom-15_lifecycle.kicad_sch
+pin R6 2 name "" unit 1 net unconnected-(R6-Pad2)
+pin R6 2 type = passive @ sch bom-15_lifecycle.kicad_sch
+pin R7 1 name "" unit 1 net unconnected-(R7-Pad1)
+pin R7 1 type = passive @ sch bom-15_lifecycle.kicad_sch
+pin R7 2 name "" unit 1 net unconnected-(R7-Pad2)
+pin R7 2 type = passive @ sch bom-15_lifecycle.kicad_sch
 pin U1 1 name VDD unit 1 net unconnected-(U1-VDD-Pad1)
 pin U1 1 type = power_in @ sch bom-15_lifecycle.kicad_sch
 pin U1 2 name IO unit 1 net unconnected-(U1-IO-Pad2)

@@ -22,6 +22,8 @@
 
 **How to check.** Find the resistor below 1 Ω (`max_shunt`) between the two sense inputs, also behind filter resistors of up to 1 kΩ (`max_filter`). With one end on a ground it is in the return; with an end that supplies a part it is in the positive lead. Compare that with the leg in the datasheet. In the right leg, the battery must be at the end of the input that the datasheet puts there (SRP on many gauges). A battery part shows that end, or a connector of up to four pins if there is no battery part. Where the leg or the battery's end cannot be told, nothing is reported.
 
+The defaults of `max_shunt` and `max_filter` are chosen values, not datasheet figures.
+
 **Fix.** Move the sense resistor to the leg the gauge expects and Kelvin-connect SRP/SRN as the datasheet shows.
 
 **References.** bq27441-G1 §7 (pin functions: SRN, SRP, high-side current path), §10.2.2.3 (sense resistor selection); bq34z100-G1 §5 (SRP nearest BAT–, SRN nearest PACK–).

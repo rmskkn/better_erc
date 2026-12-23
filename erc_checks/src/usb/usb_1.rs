@@ -1,6 +1,7 @@
 //! `USB-1` Type-C without 5k1
 
-use super::{connected, pin, type_c, vbus_nets};
+use super::usb_vbus_ports::is_ucpd_cc;
+use super::{cc_path, connected, pin, type_c, vbus_nets};
 use crate::meta::*;
 use crate::text::pin_list;
 use crate::{Ctx, Finding};
@@ -39,19 +40,22 @@ static META: CheckMeta = CheckMeta {
 };
 
 /// A pin of a fitted IC (a CC or PD controller, a port protector with dead-battery Rd) named with a `CC` word
-/// (`CC1`, `C_CC2`, `UCPD1_CC1`): it terminates CC itself
+/// (`CC1`, `C_CC2`, `UCPD1_CC1`), or a CC pin of an MCU's UCPD: it terminates CC itself
 fn cc_controller_pin(cx: &Ctx, pin: PinId) -> bool {
     let b = cx.board();
     let p = b.pin(pin);
     let class = cx.classes().get(p.part);
     cx.fitted(p.part)
         && (class.is_ic() || class.is_programmable())
-        && p.name.split('/').any(|a| {
-            a.split(['_', ' ', '-']).any(|w| {
-                w.trim_end_matches(|c: char| c.is_ascii_digit())
-                    .eq_ignore_ascii_case("CC")
-            })
-        })
+        && (is_ucpd_cc(cx, pin) || named_cc(&p.name))
+}
+
+/// Whether a pin name has a `CC` word
+fn named_cc(name: &str) -> bool {
+    name.split(['/', '_', ' ', '-']).any(|w| {
+        w.trim_end_matches(|c: char| c.is_ascii_digit())
+            .eq_ignore_ascii_case("CC")
+    })
 }
 
 impl Check for Usb1 {
@@ -60,7 +64,7 @@ impl Check for Usb1 {
     }
 
     /// Each CC pin of a Type-C receptacle: a resistor of `rd` (within `tolerance`) to a ground, or a CC pin of an
-    /// IC on its net, must be there. A CC pin with a pull-up to a rail is a source's Rp (`USB-8` judges roles).
+    /// IC on its line, must be there. A CC pin with a pull-up to a rail is a source's Rp (`USB-8` judges roles).
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let rd = cx.param(&META, "rd");
@@ -76,7 +80,9 @@ impl Check for Usb1 {
                 let what = match connected(cx, cc) {
                     None => "is connected to nothing".to_string(),
                     Some(net) => {
-                        if net_pins(b, net).any(|p| cc_controller_pin(cx, p)) {
+                        let line = cc_path(cx, net);
+                        let mut pins = line.iter().flat_map(|n| net_pins(b, *n));
+                        if pins.any(|p| cc_controller_pin(cx, p)) {
                             continue;
                         }
                         let pulls = pulls(
@@ -157,11 +163,15 @@ inventory::submit!(Registered(&Usb1));
 mod tests {
     #[test]
     fn cc_without_rd() {
+        // Right among the others: J5 with a UCPD, on CC2 behind 100 Ω, and J6 with a TCPP01. J7 has a
+        // protector without an Rd and nothing behind it
         let found = crate::testing::fingerprints(&super::Usb1, "usb-1_no_rd");
         assert_eq!(
             found,
             [
+                "USB-1:net /CC1_7|part J7|pin J7.A5",
                 "USB-1:net /CC1_J1|part J1|pin J1.A5",
+                "USB-1:net /CC2_7|part J7|pin J7.B5",
                 "USB-1:net /CC2_J1|part J1|pin J1.B5",
             ],
             "{found:?}"
