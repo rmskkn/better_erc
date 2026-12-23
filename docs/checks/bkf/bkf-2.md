@@ -14,7 +14,7 @@
 
 **Looks at.** Which rails can be off while others are on (`NET-8`), the pins and pull-ups on each signal line, and what the part data says of a pin without supply.
 
-**What it catches.** A line between two power domains that feeds the one that is off, where no side certainly drives: the general form of `BKF-1`, for pins that go both ways and for pull-ups to a rail that stays on.
+**What it catches.** A line between two power domains that feeds the one that is off, where no side certainly drives: the general form of `BKF-1`, for pins that go both ways and for pull-ups to a rail that stays on. An output of the part that is off has the clamp diode too, so a pull-up on it counts.
 
 **Why it matters.** The protection diodes of the off side do not care about pin direction. Whatever holds the net high (an output, a pull-up, a bus) feeds the off rail through them, limited only by the series resistance. On the off side the rail creeps up to a level where some parts run and others do not.
 

@@ -155,8 +155,12 @@ impl Bank {
         let figure = self.figure(cx, "output_esr")?;
         let least = figure.min?;
         let ceramic = cx.param(&META, "ceramic_esr");
+        // The resistance in front of a capacitor adds a zero to the loop only when the capacitor outweighs those
+        // without one
+        let direct: f64 = self.near.values().sum();
+        let resistive: f64 = self.behind.values().sum();
         if least <= ceramic
-            || !self.behind.is_empty()
+            || resistive >= direct * (1.0 - SAME_REL)
             || !self.near.keys().all(|p| is_ceramic(cx, *p))
         {
             return None;
@@ -315,9 +319,10 @@ inventory::submit!(Registered(&Rail8));
 mod tests {
     #[test]
     fn output_capacitors() {
-        // U1: 1 µF of 4.7 µF; U2: ceramic alone on a part that needs 33 mΩ; U3: a tantalum alone on a part for at
-        // most 200 mΩ. Right: U4 (a tantalum on the part that needs 33 mΩ), U5 (ceramic behind 0.1 Ω beside a
-        // ceramic), U6 (ceramic), U7 (a tantalum with a ceramic beside it) and U8 without data
+        // U1: 1 µF of 4.7 µF; U2: ceramic alone on a part that needs 33 mΩ; U3: a tantalum alone on a part for at most
+        // 200 mΩ; U9: 10 µF of ceramic in front of a ferrite with 1 µF behind it. Right: U4 (a tantalum on the part
+        // that needs 33 mΩ), U5 (ceramic behind 0.1 Ω beside a ceramic), U6 (ceramic), U7 (a tantalum with a ceramic
+        // beside it) and U8 without data
         let found = crate::testing::fingerprints(&super::Rail8, "rail-8_output_capacitors");
         assert_eq!(
             found,
@@ -325,6 +330,7 @@ mod tests {
                 "RAIL-8:net +2V5_A|part U1",
                 "RAIL-8:net +3V3_B|part U2",
                 "RAIL-8:net +3V3_C|part U3",
+                "RAIL-8:net +3V3_I|part U9",
             ],
             "{found:?}"
         );

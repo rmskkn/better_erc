@@ -20,7 +20,7 @@
 
 **Example.** A debug adapter must not be powered by the device under test. Three kinds of path break this: the analog buffer's input clamps on the IO lines (255 Ω) and on RX, SDA and SCL (1.25 kΩ) into the buffer's 5 V supply; the body diode of each IO pull-up PMOS into the IO voltage rail (through 10 kΩ); and signals that go straight to MCU pins through 255 Ω into 3.3 V.
 
-**How to check.** A connector with no contact on a rail, also not through a ferrite, a fuse, a switch or a resistor of up to 10 Ω (`BKF-10.supply_ohms_max`), brings the device behind it no supply. That device has one of its own and may be on while this board is off. A connector with fewer than `signals_min` (2) signal nets may lead to a button or a contact and is left out, and so is a card socket.
+**How to check.** A connector with no contact on a rail, also not through a ferrite, a fuse, a switch or a resistor of up to 10 Ω (`BKF-10.supply_ohms_max`), brings the device behind it no supply. That device has one of its own and may be on while this board is off. A connector with fewer than `signals_min` (2) signal nets may lead to a button or a contact and is left out, and so is a card socket. `signals_min` (2) and `reference_ohms_max` (4.7 kΩ) are chosen values.
 
 A contact that a rail feeds through a resistor of up to `reference_ohms_max` (4.7 kΩ), with no other use on the board, also counts as a supply. It is a reference voltage, such as VTref of a debug connector (`DBG-19`): the outputs of the probe follow it and drive nothing while the board is off. A signal with a pull-up does not count, because another part is on it or a resistor leads on.
 

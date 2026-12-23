@@ -2,6 +2,11 @@
 
 [[finding]]
 check = "BKF-2"
+subjects = ["net +3V3", "net +3V3_A"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-2"
 subjects = ["net +3V3", "net +3V3_C"]
 confidence = "estimate"
 
@@ -118,6 +123,14 @@ subjects = ["net /A_EN"]
 [[finding]]
 check = "TEST-6"
 subjects = ["net /C_EN"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /OUT_1", "pin U10.4"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /OUT_2", "pin U11.4"]
 
 [[finding]]
 check = "WIRE-8"

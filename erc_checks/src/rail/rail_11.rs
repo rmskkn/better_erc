@@ -89,7 +89,7 @@ impl Check for Rail11 {
                 let (output, feedback) = (c.output?, c.feedback?);
                 let sensed = sensed(cx, feedback)?;
                 let node = node(cx, sensed.net);
-                if node.contains(&output) {
+                if node.contains(&output) || at_inductor(cx, c, &node) {
                     load_behind(cx, c, feedback, &sensed, &node)
                 } else {
                     other_rail(cx, c, output, feedback, &sensed)
@@ -121,6 +121,19 @@ fn node(cx: &Ctx, net: NetId) -> BTreeSet<NetId> {
         .region([net], &|l: &Link| l.transparent())
         .into_keys()
         .collect()
+}
+
+/// Whether the output inductor of a buck converter ends on `node`. A net with no rail's name there is not the
+/// converter's output in the power tree: the rail behind the ferrite is.
+fn at_inductor(cx: &Ctx, c: &Converter, node: &BTreeSet<NetId>) -> bool {
+    let Some(switch) = c.switch_node.filter(|_| c.kind == ConverterKind::Buck) else {
+        return false;
+    };
+    cx.feeds()
+        .links_at(switch)
+        .filter(|l| l.kind == LinkKind::Inductor)
+        .filter_map(|l| l.other(switch))
+        .any(|n| node.contains(&n))
 }
 
 /// The finding on a regulator that senses in front of the part its whole load sits behind
@@ -425,8 +438,8 @@ mod tests {
     #[test]
     fn sensing_in_front_of_the_load_path() {
         // The whole load behind the ferrite FB1, the 50 mΩ shunt R20 and the P-MOSFET Q1; U4 senses the rail of U1.
-        // Right: U5 senses behind its ferrite, U6 feeds one of two loads through one, U7 feeds a linear regulator
-        // through one, R21 is 10 mΩ
+        // U21 senses a net without a rail's name in front of FB21. Right: U5 senses behind its ferrite, U6 feeds one
+        // of two loads through one, U7 feeds a linear regulator through one, R21 is 10 mΩ, U22 senses behind FB22
         let found = crate::testing::fingerprints(&super::Rail11, "rail-11_feedback_sense_point");
         assert_eq!(
             found,
@@ -435,6 +448,7 @@ mod tests {
                 "RAIL-11:net +3V3_A|part FB1|pin U1.4",
                 "RAIL-11:net +3V3_B|part R20|pin U2.4",
                 "RAIL-11:net +3V3_C|part Q1|pin U3.4",
+                "RAIL-11:net /VOUT_J|part FB21|pin U21.4",
             ],
             "{found:?}"
         );

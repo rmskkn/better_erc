@@ -12,7 +12,7 @@
 
 **Looks at.** The capacitors from each linear regulator's output to ground, and the least output capacitance and the series resistance (ESR) range in the [part data](../../part-database.md). Capacitors behind a ferrite or a resistor up to `max_series` count too. The kind of a capacitor comes from its symbol, and from the technology of its MPN when the parts snapshot has it.
 
-**What it catches.** An LDO whose output capacitors together have less than the datasheet minimum. An LDO that needs some ESR to be stable and has ceramic capacitors alone. An LDO made for a low ESR whose capacitance is in tantalum or aluminium capacitors, without enough ceramic beside them.
+**What it catches.** An LDO whose output capacitors together have less than the datasheet minimum. An LDO that needs some ESR to be stable and has ceramic capacitors alone, or a larger ceramic one in front of the capacitor that sits behind a resistor or a ferrite. An LDO made for a low ESR whose capacitance is in tantalum or aluminium capacitors, without enough ceramic beside them.
 
 The ESR of a fitted capacitor is not known, so the last two compare typical values (`ceramic_esr`, `electrolytic_esr`) and are estimates.
 
@@ -22,7 +22,7 @@ The ESR of a fitted capacitor is not known, so the last two compare typical valu
 
 **Example.** An NCP1117 needs at least 4.7 µF with an ESR between 33 mΩ and 2.2 Ω. With one 10 µF ceramic, which has a few milliohms, it can oscillate; with a 10 µF tantalum it is stable. A TLV702 is the other way round: it wants a ceramic with an ESR below 200 mΩ.
 
-**How to check.** Add up the capacitors on the LDO's output and compare the sum with the part's minimum. Then compare their ESR with the range or the stability curve in the datasheet.
+**How to check.** Add up the capacitors on the LDO's output and compare the sum with the part's minimum. Then compare their ESR with the range or the stability curve in the datasheet. Capacitors behind a resistor or a ferrite count as series resistance only when they add up to at least the capacitance directly at the output (a chosen rule). The series resistances assumed for each kind of capacitor (`ceramic_esr`, `electrolytic_esr`) and `max_series` are chosen values.
 
 **Fix.** Follow the datasheet's capacitor section; X5R/X7R ceramics for modern LDOs, an ESR-tolerant part or a small series resistor where the datasheet asks for ESR.
 

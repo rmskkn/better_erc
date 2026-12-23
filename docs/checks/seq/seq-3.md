@@ -12,13 +12,13 @@
 
 **Looks at.** The VDD pin of each SD socket, what feeds its net (load switches, transistors, resistors, ferrite beads), the other parts on the same rail, and the capacitors on the card's side.
 
-**What it catches.** An SD or microSD socket whose VDD is on the rail of an MCU or another IC with no power switch or series resistor between. A ferrite bead, a fuse or a 0 Ω resistor counts as none. Also a socket behind a switch or resistor with no capacitor on the card's side of it. A rail that feeds the card alone, or the card and the parts on its signal lines, is not reported.
+**What it catches.** An SD or microSD socket whose VDD is on the rail of an MCU or another IC with no power switch or series resistor between. A ferrite bead, a fuse or a resistor below 1 Ω, such as a current shunt, counts as none. A switch or resistor that takes power from the rail to another load does not count either. Also a socket behind a switch or resistor with no capacitor on the card's side of it. A rail that feeds the card alone, or the card and the parts on its signal lines, is not reported.
 
 **Why it matters.** A card carries its own decoupling capacitance, and an inserted card charges it from the rail in microseconds. The rail dips, the MCU sharing it browns out or resets, and the card itself may not reach a clean power-on reset. A power switch also lets firmware power-cycle a card that hangs, which the SD protocol has no other way to recover.
 
 **Example.** A microSD socket on the MCU's `+3V3` with 100 nF: hot insertion of a card with ~10 µF dips `+3V3` by hundreds of mV and resets the MCU. With a TPS22918-class load switch with a slow rise time and the 4.7 µF on the card side, the dip stays in the noise.
 
-**How to check.** Find the socket and follow its VDD pin. If it reaches the rail of other ICs through nothing that limits the current, report it. If a switch or resistor is there, the capacitors must sit between it and the socket.
+**How to check.** Find the socket and follow its VDD pin. If it reaches the rail of other ICs through nothing that limits the current, report it. If a switch or resistor is there, the capacitors must sit between it and the socket. The limit of 1 Ω is a chosen value: a resistor that small lets more than 3 A through at 3.3 V.
 
 **Fix.** A load switch with slew-rate control (or a PMOS with an RC on the gate, `SEQ-6`) driven by a GPIO, card decoupling after it.
 

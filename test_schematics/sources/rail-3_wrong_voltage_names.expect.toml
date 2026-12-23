@@ -10,6 +10,10 @@ subjects = ["part J1"]
 
 [[finding]]
 check = "BOM-14"
+subjects = ["part J8"]
+
+[[finding]]
+check = "BOM-14"
 subjects = ["part L1"]
 
 [[finding]]
@@ -65,6 +69,14 @@ check = "BOM-14"
 subjects = ["part U6"]
 
 [[finding]]
+check = "BOM-14"
+subjects = ["part U8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U9"]
+
+[[finding]]
 check = "BOM-16"
 subjects = ["part R1", "part R2"]
 
@@ -98,6 +110,10 @@ subjects = ["net +1V8_M"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net +2V5"]
 
 [[finding]]
@@ -114,7 +130,19 @@ subjects = ["net +3V3_BUCK"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net +3V3_M"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V0_M"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +24V"]
 
 [[finding]]
 check = "DEC-1"
@@ -141,12 +169,32 @@ check = "NAME-13"
 subjects = ["net +2V5"]
 
 [[finding]]
+check = "NAME-13"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J1", "part J8"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +24V", "pin J8.1"]
+
+[[finding]]
 check = "PIN-1"
 subjects = ["net +5V", "pin J1.1"]
 
 [[finding]]
 check = "PIN-4"
+subjects = ["net +24V", "pin J8.1"]
+
+[[finding]]
+check = "PIN-4"
 subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +24V", "pin J8.1"]
 
 [[finding]]
 check = "PIN-5"
@@ -185,6 +233,10 @@ check = "RAIL-3"
 subjects = ["net +3V3_BUCK", "part U5"]
 
 [[finding]]
+check = "RAIL-3"
+subjects = ["net +3V3_M", "part U9"]
+
+[[finding]]
 check = "TEST-1"
 subjects = ["part U2", "pin U2.3"]
 
@@ -199,6 +251,14 @@ subjects = ["part U4", "pin U4.3"]
 [[finding]]
 check = "TEST-1"
 subjects = ["part U7", "pin U7.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U8", "pin U8.3"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U9", "pin U9.3"]
 
 [[finding]]
 check = "TEST-4"
@@ -226,6 +286,10 @@ subjects = ["net +1V8_M"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net +2V5"]
 
 [[finding]]
@@ -242,7 +306,15 @@ subjects = ["net +3V3_BUCK"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net +3V3_M"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V0_M"]
 
 [[finding]]
 check = "TEST-4"

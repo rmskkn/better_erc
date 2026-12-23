@@ -75,15 +75,20 @@ const OTHER_UNITS: &[&str] = &[
     "UH", "N", "NF", "NH", "P", "PF", "X", "C",
 ];
 
+/// What separates the words of a part number or a value
+const SEPARATORS: [char; 8] = [' ', '-', '_', '/', ',', '(', ')', '@'];
+
 /// The output voltage in a regulator's part number or value, volts
 pub fn fixed_output(text: &str) -> Option<f64> {
     let text = text.to_uppercase();
-    let words: Vec<&str> = text
-        .split([' ', '-', '_', '/', ',', '(', ')', '@'])
-        .filter(|w| !w.is_empty())
-        .collect();
+    let words: Vec<&str> = text.split(SEPARATORS).filter(|w| !w.is_empty()).collect();
     if words.iter().any(|w| w.starts_with("ADJ")) {
         return None;
+    }
+    if let ["R", code, ..] = words[..]
+        && let Some(volts) = recom(code)
+    {
+        return Some(volts);
     }
     let mut found = Vec::new();
     for (i, word) in words.iter().enumerate() {
@@ -91,6 +96,16 @@ pub fn fixed_output(text: &str) -> Option<f64> {
         found.extend(written(word, i == 0));
     }
     let first = *found.first()?;
+    // `OKI-78SR-5/1.5-W36-C`: the current follows the output
+    let current = text.split_once('/').is_some_and(|(before, _)| {
+        before
+            .rsplit(SEPARATORS)
+            .next()
+            .is_some_and(|w| w.parse::<u32>().is_ok())
+    });
+    if current {
+        return None;
+    }
     found
         .iter()
         .all(|v| (v - first).abs() < 1e-9)
@@ -155,6 +170,15 @@ fn family(word: &str, next: Option<&str>) -> Option<f64> {
     code_after(TENTHS).and_then(from_tenths)
 }
 
+/// The output in the second word of a RECOM converter in the 78xx outline: `78E5.0` of `R-78E5.0-0.5`, whose last
+/// number is the current (R-78E-0.5 datasheet, selection guide)
+fn recom(code: &str) -> Option<f64> {
+    code.strip_prefix("78")?
+        .trim_start_matches(|c: char| c.is_ascii_alphabetic())
+        .parse()
+        .ok()
+}
+
 /// The number of exactly two digits a text starts with
 fn two_digits(text: &str) -> Option<u32> {
     let digits = text.len() - text.trim_start_matches(|c: char| c.is_ascii_digit()).len();
@@ -195,6 +219,9 @@ mod tests {
             ("LM7805CT", 5.0),
             ("L78L12ACZ", 12.0),
             ("UA78M08CDCYR", 8.0),
+            ("R-78E5.0-0.5", 5.0),
+            ("R-78E3.3-1.0", 3.3),
+            ("R-78E12-0.5", 12.0),
         ] {
             assert_eq!(fixed_output(text), Some(volts), "{text}");
         }
@@ -230,6 +257,7 @@ mod tests {
             "LMR33630-2.1MHZ",
             "LDO 2.5-5.5V",
             "TPS78001",
+            "OKI-78SR-5/1.5-W36-C",
         ] {
             assert_eq!(fixed_output(text), None, "{text}");
         }

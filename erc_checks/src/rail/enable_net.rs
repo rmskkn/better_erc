@@ -24,6 +24,8 @@ pub(crate) struct ControlNet {
     pub parts: BTreeSet<PartId>,
     /// Something only pulls it low: an open-drain output, a transistor or a button to a ground
     pub pulled_low: bool,
+    /// The pins that do so
+    pub sinks: BTreeSet<PinId>,
     /// A connector or a pin of unknown use is on it, so it may be set from elsewhere
     pub open_ended: bool,
     /// A part whose effect on the level is not known: a zener, a base, a resistor without a value
@@ -88,7 +90,12 @@ impl ControlNet {
                 return Some(far);
             }
             Element::Capacitor(_) | Element::Coupled => {}
-            Element::Transistor { .. } | Element::Switch if ground => self.pulled_low = true,
+            Element::Transistor { .. } | Element::Switch if ground => {
+                let b = cx.board();
+                self.pulled_low = true;
+                self.sinks
+                    .extend(net_pins(b, net).filter(|p| b.pin(*p).part == edge.part));
+            }
             Element::BodyDiode if ground => {}
             _ => {
                 self.unsure = true;
@@ -118,6 +125,7 @@ impl ControlNet {
             Some(PinUse::Gate) => return,
             Some(PinUse::PowerGood | PinUse::Interrupt) => {
                 self.pulled_low = true;
+                self.sinks.insert(pin);
                 return;
             }
             Some(what) if what.is_enable() => return,
@@ -125,7 +133,10 @@ impl ControlNet {
         }
         match cx.pins().drive(pin) {
             Some(Drive::Input) => {}
-            Some(Drive::OpenDrain) => self.pulled_low = true,
+            Some(Drive::OpenDrain) => {
+                self.pulled_low = true;
+                self.sinks.insert(pin);
+            }
             Some(Drive::PushPull | Drive::Tristate | Drive::Bidirectional) => {
                 self.drivers.push(pin);
             }
@@ -140,11 +151,16 @@ impl ControlNet {
 
     /// Whether nothing sets the level while the drivers are off
     pub fn held_by_none(&self) -> bool {
-        self.ends.is_empty()
-            && self.feeds.is_empty()
-            && !self.pulled_low
-            && !self.open_ended
-            && !self.unsure
+        !self.pulled_low && self.held_by_no_level()
+    }
+
+    /// Whether something pulls it low and nothing sets the level once that lets go
+    pub fn only_pulled_low(&self) -> bool {
+        self.pulled_low && self.drivers.is_empty() && self.held_by_no_level()
+    }
+
+    fn held_by_no_level(&self) -> bool {
+        self.ends.is_empty() && self.feeds.is_empty() && !self.open_ended && !self.unsure
     }
 
     /// The highest level the pin sees, every rail at its maximum: from the drivers driving high, and from the

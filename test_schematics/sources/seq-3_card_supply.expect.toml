@@ -2,19 +2,83 @@
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part C1", "part C2"]
+subjects = ["part C1", "part C2", "part C21", "part C24"]
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part C2", "part C3", "part C4", "part C5", "part C6", "part C7"]
+subjects = ["part C2", "part C21", "part C24", "part C3", "part C4", "part C5", "part C6", "part C7"]
 
 [[finding]]
 check = "BOM-14"
 subjects = ["board seq-3_card_supply"]
 
 [[finding]]
+check = "CONN-1"
+subjects = ["part J21"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J22"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /CK_21", "pin J21.5", "pin U21.8"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /CK_22", "pin J22.5", "pin U22.8"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /CMD_21", "pin J21.3", "pin U21.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /CMD_22", "pin J22.3", "pin U22.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /D0_21", "pin J21.7", "pin U21.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /D0_22", "pin J22.7", "pin U22.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /D1_21", "pin J21.8", "pin U21.4"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /D1_22", "pin J22.8", "pin U22.4"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /D2_21", "pin J21.1", "pin U21.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /D2_22", "pin J22.1", "pin U22.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /D3_21", "pin J21.2", "pin U21.6"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /D3_22", "pin J22.2", "pin U22.6"]
+
+[[finding]]
+check = "DBG-13"
+subjects = ["part J21", "part J22"]
+
+[[finding]]
 check = "DBG-3"
-subjects = ["part U2"]
+subjects = ["part U2", "part U21", "part U22"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V0"]
 
 [[finding]]
 check = "DBG-4"
@@ -26,7 +90,15 @@ subjects = ["net +5V"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net /VDD_FILTERED"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net /VDD_SD2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_SD22"]
 
 [[finding]]
 check = "DBG-4"
@@ -41,6 +113,10 @@ check = "DBG-4"
 subjects = ["net /VDD_SD5"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net /VDD_SENSOR"]
+
+[[finding]]
 check = "DEC-10"
 subjects = ["net +5V"]
 
@@ -51,7 +127,55 @@ confidence = "estimate"
 
 [[finding]]
 check = "DEC-7"
+subjects = ["net +3V0", "part U21"]
+
+[[finding]]
+check = "DEC-7"
 subjects = ["net +3V3", "part U2"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U22"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /CMD_21", "part J21", "pin J21.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /CMD_22", "part J22", "pin J22.3"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /D0_21", "part J21", "pin J21.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /D0_22", "part J22", "pin J22.7"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /D1_21", "part J21", "pin J21.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /D1_22", "part J22", "pin J22.8"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /D2_21", "part J21", "pin J21.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /D2_22", "part J22", "pin J22.1"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /D3_21", "part J21", "pin J21.2"]
+
+[[finding]]
+check = "MEM-1"
+subjects = ["net /D3_22", "part J22", "pin J22.2"]
 
 [[finding]]
 check = "MEM-1"
@@ -154,6 +278,34 @@ check = "MEM-1"
 subjects = ["part J5", "pin J5.8"]
 
 [[finding]]
+check = "MEM-12"
+subjects = ["pin J21.4"]
+
+[[finding]]
+check = "MEM-12"
+subjects = ["pin J22.4"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C21", "part C7"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J20", "part J5"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part Q2", "part Q21"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R21", "part R3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U2", "part U21"]
+
+[[finding]]
 check = "PIN-3"
 subjects = ["net +3V3", "pin J1.4"]
 
@@ -170,9 +322,21 @@ check = "PIN-3"
 subjects = ["net /VDD_SD4", "pin J4.4"]
 
 [[finding]]
+check = "PIN-4"
+subjects = ["net +3V0", "pin J20.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V0", "pin J21.4"]
+
+[[finding]]
 check = "RAIL-5"
 subjects = ["net +5V"]
 also = ["RAIL-1"]
+
+[[finding]]
+check = "SEQ-3"
+subjects = ["net +3V0", "part J21"]
 
 [[finding]]
 check = "SEQ-3"
@@ -184,12 +348,24 @@ subjects = ["net /VDD_SD2", "part J2"]
 
 [[finding]]
 check = "SEQ-3"
+subjects = ["net /VDD_SD22", "part J22"]
+
+[[finding]]
+check = "SEQ-3"
 subjects = ["net /VDD_SD3", "part J3"]
 
 [[finding]]
 check = "SEQ-6"
 subjects = ["net /VDD_SD4", "part Q2"]
 confidence = "estimate"
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U22", "pin U22.9"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V0"]
 
 [[finding]]
 check = "TEST-4"
@@ -201,7 +377,15 @@ subjects = ["net +5V"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net /VDD_FILTERED"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net /VDD_SD2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VDD_SD22"]
 
 [[finding]]
 check = "TEST-4"
@@ -217,4 +401,12 @@ subjects = ["net /VDD_SD5"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net /VDD_SENSOR"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /ON22", "pin U22.9"]

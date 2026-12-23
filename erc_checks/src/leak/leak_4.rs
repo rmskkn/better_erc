@@ -40,6 +40,8 @@ const CLOSED_AT_REST: &[&str] = &[
     "normally-closed",
     "default-closed",
     "push-to-open",
+    "opener",
+    "break contact",
 ];
 
 const OPEN_AT_REST: &[&str] = &["normally open", "normally-open"];
@@ -60,6 +62,16 @@ struct Path {
     parts: Vec<PartId>,
 }
 
+/// Whether a text abbreviates a normally closed contact, `NC` as a word in capitals (`SW_NC`, `SPST-NC`), and no
+/// normally open one
+fn abbreviates_closed(text: &str) -> bool {
+    let word = |wanted: &str| {
+        text.split(|c: char| !c.is_ascii_alphanumeric())
+            .any(|w| w == wanted)
+    };
+    word("NC") && !word("NO")
+}
+
 /// What says that the contact is closed at rest: its pin names, or the text of a part with one contact
 pub(crate) fn closed_at_rest(cx: &Ctx, contact: &Edge) -> Option<Provenance> {
     let b = cx.board();
@@ -68,9 +80,9 @@ pub(crate) fn closed_at_rest(cx: &Ctx, contact: &Edge) -> Option<Provenance> {
     if named("NO") {
         return None;
     }
-    if named("NC") && named("COM") {
+    if named("NC") && (named("COM") || names.iter().any(|n| n == "C")) {
         return Some(Provenance::Derived {
-            rule: "pin names NC and COM".into(),
+            rule: "pin names NC and COM or C".into(),
         });
     }
     let contacts = cx
@@ -89,12 +101,16 @@ pub(crate) fn closed_at_rest(cx: &Ctx, contact: &Edge) -> Option<Provenance> {
         symbol.map_or("", |s| s.keywords.as_str()),
         cx.view().field(contact.part, "Description").unwrap_or(""),
         cx.view().value_text(contact.part).unwrap_or(""),
-    )
-    .to_lowercase();
+    );
+    let short = abbreviates_closed(&text);
+    let text = text.to_lowercase();
     if OPEN_AT_REST.iter().any(|w| text.contains(w)) {
         return None;
     }
-    let word = CLOSED_AT_REST.iter().find(|w| text.contains(**w))?;
+    let word = CLOSED_AT_REST
+        .iter()
+        .find(|w| text.contains(**w))
+        .or(short.then_some(&"NC"))?;
     Some(Provenance::Derived {
         rule: format!("the switch's description or keywords say `{word}`"),
     })
@@ -240,7 +256,8 @@ inventory::submit!(Registered(&Leak4));
 mod tests {
     #[test]
     fn closed_contacts() {
-        // SW1 a normally closed button, SW3 the NC throw of a changeover switch, SW5 in a divider. Right: SW2
+        // SW1 a normally closed button, SW3 the NC throw of a changeover switch, SW5 in a divider, SW7 whose value says
+        // `SPST-NC`. Right: SW2
         // normally open, SW4 on its NO throw, SW6 behind 1 MΩ
         let found = crate::testing::fingerprints(&super::Leak4, "leak-4_closed_contacts");
         assert_eq!(
@@ -248,7 +265,8 @@ mod tests {
             [
                 "LEAK-4:part R1|part SW1",
                 "LEAK-4:part R3|part SW3",
-                "LEAK-4:part R5|part R6|part SW5"
+                "LEAK-4:part R5|part R6|part SW5",
+                "LEAK-4:part R8|part SW7"
             ],
             "{found:?}"
         );

@@ -108,11 +108,16 @@ mod tests {
     #[test]
     fn lines_that_go_both_ways_and_pull_ups() {
         // The controllers U2 and U5 share two lines, and R1 pulls an input of U6 up to the rail that stays on. Right:
-        // R2 (100 kΩ), R3 (pulls to the rail of its input), R4 (the input stays on too)
+        // R2 (100 kΩ), R3 (pulls to the rail of its input), R4 (the input stays on too), R6 (100 kΩ). R5 pulls up the
+        // output of U10, which has a clamp diode as well
         let found = crate::testing::fingerprints(&super::Bkf2, "bkf-2_lines_across_domains");
         assert_eq!(
             found,
-            ["BKF-2:net +3V3_A|part U2", "BKF-2:net +3V3|net +3V3_C"],
+            [
+                "BKF-2:net +3V3_A|part U2",
+                "BKF-2:net +3V3|net +3V3_A",
+                "BKF-2:net +3V3|net +3V3_C"
+            ],
             "{found:?}"
         );
         // Outputs into inputs are BKF-1's
