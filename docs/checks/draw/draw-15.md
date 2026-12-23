@@ -23,6 +23,8 @@
 
 The rows of one rail on one sheet are one finding. A row on a hierarchical label or a sheet pin is not judged.
 
+The defaults of `distance_max` (50 mm) and `max_decoupling` (1 µF) are chosen values, not taken from a standard.
+
 **Fix.** Draw each capacitor beside the supply pin it serves, wired to it, in the order of the pins.
 
 <!-- berc:generated (written by `just book`) -->

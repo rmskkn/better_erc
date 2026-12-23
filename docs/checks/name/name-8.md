@@ -29,6 +29,8 @@
 
 A net that the project file gives one voltage counts as fixed. A regulator set over I2C, and a supply on a connector without a range in the project file, are not found.
 
+The default of `voltage_tolerance` (10 %) is a chosen value, not taken from a standard.
+
 **Fix.** Name the net by what it is (`VBUS_SW`, `VBAT`, `VIN`), and rate everything on it for the full range (`RATE-19`).
 
 **References.** Catalogue `RAIL-3`, `RATE-19`.

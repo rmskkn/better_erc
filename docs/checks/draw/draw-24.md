@@ -14,6 +14,8 @@
 
 Below 1.27 mm text disappears when an A3 is printed on A4.
 
+KiCad's default text size is 1.27 mm (50 mil). The limit is this default; a text of it printed at A3 on A4 is 0.9 mm high.
+
 **Scope.** Symbol and sheet fields, pin names, labels, sheet pins, free text, text boxes and table cells. Hidden text, pin numbers and the title block are not checked. There is one finding per drawn thing: a symbol with twenty small pin names is one finding. Sizes are compared to 0.01 mm, and `DRAW-24.min_size` sets the limit.
 
 <!-- berc:generated (written by `just book`) -->

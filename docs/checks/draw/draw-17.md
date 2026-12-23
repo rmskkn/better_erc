@@ -16,6 +16,8 @@ A drawing in a corner leaves the reader looking for it. Measured like `DRAW-16`,
 
 A circuit may also use the room beside the title block, which moves its centre down. Any height between the centre of the area above the title block and the centre of the whole frame counts as centred. The frame settings are those of `DRAW-16`.
 
+The default of `off_max` (0.1) is a chosen value, not taken from a standard.
+
 <!-- berc:generated (written by `just book`) -->
 
 ## Settings
