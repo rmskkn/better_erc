@@ -3,6 +3,11 @@
 
 use super::lookup::{design, golden_in, refused, shown};
 
+const STIFF_CAPACITORS: &str = concat!(
+    env!("CARGO_MANIFEST_DIR"),
+    "/../test_schematics/sources/pas-17_stiff_capacitors.kicad_sch"
+);
+
 fn golden(name: &str, out: &str) {
     golden_in("calc", name, out);
 }
@@ -27,6 +32,34 @@ fn a_divider_in_each_format() {
     golden("divider.json", &json);
     let report: serde_json::Value = serde_json::from_str(&json).expect("JSON");
     assert_eq!(report["sections"].as_array().map(Vec::len), Some(1));
+}
+
+/// The drift of the shunt has a figure. The leakages of the capacitors have none: they are one group, with what they lack
+#[test]
+fn circuits_without_a_known_figure_are_one_group() {
+    let passive = ["calc", STIFF_CAPACITORS, "--only", "passive"];
+    let with = |more: &[&str]| shown(&[&passive[..], more].concat());
+    golden("unknowns.txt", &with(&[]));
+    golden("unknowns.md", &with(&["--format", "md"]));
+    let title = "C2 leakage";
+    for closed in [&[][..], &["--format", "md"]] {
+        assert!(!with(closed).contains(title), "{closed:?}");
+    }
+    for open in [
+        &["--all"][..],
+        &["--part", "C2"],
+        &["--net", "+BATT"],
+        &["--all", "--format", "md"],
+    ] {
+        assert!(with(open).contains(title), "{open:?}");
+    }
+    let json: serde_json::Value = serde_json::from_str(&with(&["--format", "json"])).expect("JSON");
+    let section = &json["sections"][0];
+    let known = section["entries"].as_array().expect("entries").iter();
+    let known: Vec<_> = known.map(|e| e["has_known"].as_bool()).collect();
+    assert_eq!(known, [Some(true), Some(false), Some(false), Some(false)]);
+    let missing = section["missing"].as_str().expect("what is missing");
+    assert!(missing.contains("+BATT"), "{missing}");
 }
 
 /// A calculation without a circuit shows with its reason

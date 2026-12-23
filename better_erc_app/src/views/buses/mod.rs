@@ -303,6 +303,8 @@ impl Widget for BusesView {
                 |ui, buses, out| self.page(ui, (&focus, page), buses, out),
             );
         });
+        self.table.own(&out);
+        self.list.own(&out);
         session.apply(out);
     }
 

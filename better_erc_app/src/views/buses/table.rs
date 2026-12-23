@@ -68,6 +68,11 @@ struct ShownPlaces {
 }
 
 impl Table {
+    /// Stays where it is after a click of its own ([`draw::Follow::own`])
+    pub(super) fn own(&mut self, requests: &[Request]) {
+        self.follow.own(requests);
+    }
+
     /// The lines that show under the text and the page's filter; `false` when none is left
     pub(super) fn show(
         &mut self,

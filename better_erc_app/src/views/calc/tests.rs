@@ -66,6 +66,7 @@ fn low_pass() -> Entry {
     };
     Placed {
         on: Some("sensor".to_owned()),
+        has_known: true,
         entry: better_erc::calc::Entry {
             title: "Low-pass R1, C1".to_owned(),
             subjects: vec![item("R1"), item("net:OUT")],
@@ -114,6 +115,7 @@ fn sections() -> Vec<Section<CalcItem>> {
         title: name.to_owned(),
         summary: String::new(),
         entries,
+        missing: None,
         notes: Vec::new(),
         error: None,
     };
@@ -130,6 +132,7 @@ fn the_lines_follow_the_filter_and_the_folds() {
         let choice = Shown {
             filter: filter.to_owned(),
             folded: folded.iter().map(|f| (*f).to_owned()).collect(),
+            ..Shown::default()
         };
         lines(&sections, &choice)
     };
@@ -139,6 +142,39 @@ fn the_lines_follow_the_filter_and_the_folds() {
     assert_eq!(shown("", &["filter"]), [none, Line::Note(0), filter]);
     assert_eq!(shown("out", &["filter"]), [filter, entry], "by a net");
     assert_eq!(shown("R9", &[]), []);
+}
+
+/// An entry that says nothing, and the section with it
+fn with_unknown() -> Vec<Section<CalcItem>> {
+    let mut sections = sections();
+    let mut unknown = low_pass();
+    unknown.has_known = false;
+    unknown.entry.title = "Low-pass FB1, C2".to_owned();
+    sections[1].entries.push(unknown);
+    sections[1].missing = Some("Missing: The value of FB1 does not read as one.".to_owned());
+    sections
+}
+
+#[test]
+fn entries_without_a_known_figure_are_a_closed_group() {
+    let sections = with_unknown();
+    let shown = |filter: &str, is_open: bool| {
+        let choice = Shown {
+            filter: filter.to_owned(),
+            unknowns: is_open.then(|| "filter".to_owned()).into_iter().collect(),
+            ..Shown::default()
+        };
+        lines(&sections, &choice)
+    };
+    let (known, unknown) = (Line::Entry(1, 0), Line::Entry(1, 1));
+    let group = [Line::Unknowns(1), Line::Missing(1)];
+    assert_eq!(shown("", false)[3..], [&[known][..], &group].concat());
+    assert_eq!(
+        shown("", true)[3..],
+        [&[known][..], &group, &[unknown]].concat()
+    );
+    // The filter asks for them by name
+    assert_eq!(shown("fb1", false), [Line::Calculation(1), unknown]);
 }
 
 #[test]

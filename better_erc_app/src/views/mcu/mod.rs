@@ -81,6 +81,7 @@ impl Widget for McuView {
                 },
             );
         });
+        self.table.own(&out);
         session.apply(out);
     }
 

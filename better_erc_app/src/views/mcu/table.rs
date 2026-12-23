@@ -139,6 +139,12 @@ impl Table {
         }
     }
 
+    /// Stays where it is after a click of its own ([`draw::Follow::own`])
+    pub(super) fn own(&mut self, requests: &[Request]) {
+        self.follow_controller.own(requests);
+        self.follow_pin.own(requests);
+    }
+
     pub(super) fn show(
         &mut self,
         ui: &mut Ui,

@@ -97,6 +97,7 @@ impl Widget for FindingsView {
                 |ui, findings, out| self.show(ui, (&focus, page), findings, out),
             );
         });
+        self.kept.follow.own(&out);
         session.apply(out);
     }
 

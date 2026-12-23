@@ -7,6 +7,7 @@
 //! | What a calculation reads: the board, its analyses, the power state | [`Circuit`] |
 //! | A value with its tolerance and sources, and arithmetic on it | [`Known`], [`Reading`], [`compute`] |
 //! | What a calculation returns | [`Answer`], [`Entry`], [`Figure`], [`Table`], [`Curve`] |
+//! | Which entries say nothing, and what they lack | [`Entry::has_known`], [`Gaps`] |
 //! | What a person can give a calculation | [`InputSpec`], [`Inputs`] |
 //! | The list | [`calculations`], [`calculation`] |
 //!
@@ -17,6 +18,7 @@
 
 pub mod circuit;
 pub mod entry;
+pub mod gaps;
 pub mod input;
 pub mod reading;
 pub mod registry;
@@ -42,6 +44,7 @@ pub use circuit::{Circuit, FindError, ProjectFacts};
 pub use entry::{
     Axis, Cell, Column, Curve, Entry, Figure, Input, Item, Line, Mark, Scale, Table, Value,
 };
+pub use gaps::{Gaps, Names};
 pub use input::{Choice, Given, InputError, InputKind, InputSpec, Inputs};
 pub use reading::{Known, Missing, Reading, Spread, compute};
 pub use registry::{Answer, Calculation, calculation, calculations};

@@ -95,6 +95,7 @@ impl Selection {
                 title: calc.title.to_owned(),
                 summary: calc.summary.to_owned(),
                 entries: Vec::new(),
+                missing: None,
                 notes: Vec::new(),
                 error: Some(error.to_string()),
             })

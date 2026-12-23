@@ -20,7 +20,7 @@ use better_erc::workspace::Scope;
 use inputs::Typed;
 use list::{Click, Shared};
 use query::{Choice, Line, Open, Sections, members};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::sync::Arc;
 use ve_app::prelude::*;
 use ve_theme::props::filter_field;
@@ -112,6 +112,7 @@ impl Widget for CalcView {
                 |ui, sections, out| self.show(ui, (&session, &scope, &focus), sections, out),
             );
         });
+        self.kept.follow.own(&out);
         session.apply(out);
     }
 
@@ -148,7 +149,7 @@ impl CalcView {
         }
         let first = lines.iter().find_map(|line| match line {
             Line::Entry(section, at) => Some((*section, Some(*at))),
-            Line::Calculation(_) | Line::Note(_) => None,
+            _ => None,
         });
         let opened = open.as_ref().and_then(|o| o.find(sections));
         let opened = opened.or(first).unwrap_or((0, None));
@@ -188,10 +189,10 @@ impl CalcView {
             );
         match click {
             Some(Click::Fold(at)) => {
-                let name = &sections[at].name;
-                if !self.choice.folded.remove(name) {
-                    self.choice.folded.insert(name.clone());
-                }
+                toggle(&mut self.choice.folded, &sections[at].name);
+            }
+            Some(Click::Unknowns(at)) => {
+                toggle(&mut self.choice.unknowns, &sections[at].name);
             }
             Some(Click::Calculation(at)) => {
                 *open = Some(Open::Calculation(sections[at].name.clone()));
@@ -204,6 +205,13 @@ impl CalcView {
             }
             None => {}
         }
+    }
+}
+
+/// Puts a name in the set, or takes it out
+fn toggle(names: &mut BTreeSet<String>, name: &str) {
+    if !names.remove(name) {
+        names.insert(name.to_owned());
     }
 }
 

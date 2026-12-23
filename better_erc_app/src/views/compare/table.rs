@@ -55,6 +55,11 @@ enum Line {
 }
 
 impl Table {
+    /// Stays where it is after a click of its own ([`draw::Follow::own`])
+    pub(super) fn own(&mut self, requests: &[Request]) {
+        self.follow.own(requests);
+    }
+
     /// The filter and how many rows of `total` show; `total` is `None` while the changes are not known
     pub(super) fn filter(&self, ui: &mut Ui, text: &mut String, total: Option<usize>) {
         ui.allocate_ui(

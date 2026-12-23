@@ -1,7 +1,7 @@
 //! The calculations as Markdown, for a design document or a pull request.
 
 use super::text::{cell, in_words, inputs, title};
-use super::{CalcReport, Calculation, ItemName, Placed};
+use super::{CalcReport, Calculation, ItemName, Placed, Unknowns, unknowns_title};
 use std::fmt::Write as _;
 
 /// A text as the field of a table
@@ -24,7 +24,7 @@ fn head(out: &mut String, titles: &[&str]) {
 
 impl CalcReport {
     /// The report as Markdown
-    pub fn markdown(&self) -> String {
+    pub fn markdown(&self, unknowns: Unknowns) -> String {
         let mut out = format!("# Calculations of {}\n", self.design);
         if let Some(state) = &self.state {
             let _ = writeln!(out, "\nPower state: {state}");
@@ -34,8 +34,21 @@ impl CalcReport {
             for note in &section.notes {
                 let _ = writeln!(out, "\n{note}");
             }
-            for placed in &section.entries {
+            let (known, unknown) = section.split();
+            for placed in known {
                 entry(&mut out, placed);
+            }
+            if unknown.is_empty() {
+                continue;
+            }
+            let _ = writeln!(out, "\n**{}**", unknowns_title(unknown.len()));
+            if let Some(missing) = &section.missing {
+                let _ = writeln!(out, "\n{missing}");
+            }
+            if unknowns == Unknowns::Shown {
+                for placed in unknown {
+                    entry(&mut out, placed);
+                }
             }
         }
         out
