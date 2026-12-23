@@ -207,7 +207,7 @@ fn clashes(expected: Expected, carries: Carries) -> bool {
 }
 
 /// The standard a connector claims, and what says so
-pub(super) struct Claim {
+struct Claim {
     standard: &'static Standard,
     by: String,
 }
@@ -215,7 +215,7 @@ pub(super) struct Claim {
 /// The debug standard a connector claims: by its `Internals`, its symbol, or a footprint of the standard's size that
 /// carries SWDIO/TMS and SWCLK/TCK and nothing but debug lines and power. A connector whose internals or pin roles
 /// say another pinout claims none.
-pub(super) fn claimed(cx: &Ctx, part: PartId) -> Option<Claim> {
+fn claimed(cx: &Ctx, part: PartId) -> Option<Claim> {
     let b = cx.board();
     let p = b.part(part);
     let host = cx.board_id.index() == 0;
@@ -265,6 +265,21 @@ pub(super) fn claimed(cx: &Ctx, part: PartId) -> Option<Claim> {
     debug.then(|| Claim {
         standard,
         by: format!("footprint {footprint}"),
+    })
+}
+
+/// Whether a connector is wired as the debug standard it claims, as far as its key goes: a supply on the position the
+/// standard leaves without a pin (5 V on pin 7 of the 10-pin connector) is the designer's own pinout
+pub(super) fn is_standard(cx: &Ctx, part: PartId) -> bool {
+    let Some(pinout) = claimed(cx, part).and_then(|c| builtin::get(c.standard.entry)) else {
+        return false;
+    };
+    !contacts(cx, part).into_iter().any(|(pin, net)| {
+        cx.power().is_rail(net)
+            && pinout
+                .pins
+                .get(&cx.board().pin(pin).number)
+                .is_some_and(|p| p.role.signal == "KEY")
     })
 }
 
