@@ -11,6 +11,12 @@ pub(super) const DATA: &str = "data";
 /// Most data lines of a QSPI, SD or eMMC port
 const DATA_LINES_MAX: u8 = 8;
 
+/// Most digits of a port's number behind a signal
+const PORT_DIGITS_MAX: usize = 2;
+
+/// Reads the words of a name as a signal of one kind
+type Read = fn(&[String]) -> Option<Word>;
+
 /// Words and the signal each stands for
 type Table = [(&'static str, &'static str)];
 
@@ -84,6 +90,31 @@ pub(super) fn is_i2c(name: &str) -> bool {
     signals.any(|s| s.interface() == Interface::I2c)
 }
 
+/// Whether a net's name says that it is no line of an interface besides I2C, whatever the pins on it are called: a line
+/// of I2C, or something done to a line, such as its LED or its pull-up
+pub(super) fn is_no_line(name: &str) -> bool {
+    is_i2c(name) || is_beside(&split(name))
+}
+
+/// Whether the last word tells of something beside the line the others name: `CAN_RX_LED`, `USB_DP_PULLUP`, `CAN_STB_L`
+fn is_beside(words: &[String]) -> bool {
+    const BESIDE: [&str; 21] = [
+        "LED", "EN", "NEN", "ENA", "ENABLE", "PWR", "POWER", "PULLUP", "PULLDOWN", "PU", "STB",
+        "NSTB", "STBY", "STANDBY", "SLP", "SLEEP", "SHDN", "FAULT", "NFAULT", "ERR", "WAKE",
+    ];
+    let is_mark = |w: &str| matches!(w, "N" | "L" | "H") || w.parse::<u32>().is_ok();
+    let mut from_last = words
+        .iter()
+        .map(String::as_str)
+        .rev()
+        .skip_while(|w| is_mark(w));
+    let is_last = from_last
+        .next()
+        .is_some_and(|w| BESIDE.contains(&stem(w).0));
+    // `TX_EN` of a PHY is a line
+    is_last && from_last.next().is_some() && mii(words).is_none()
+}
+
 /// A name without KiCad's markup: `~{CS}` is `CS`, `IO_{1}` is `IO1`
 fn clean(name: &str) -> String {
     name.replace("_{", "")
@@ -132,17 +163,37 @@ pub(super) fn data_line(word: &str, stems: &[&str]) -> Option<u8> {
 
 fn read_one(name: &str) -> Option<Word> {
     let words = split(name);
+    if is_beside(&words) {
+        return None;
+    }
+    // `RS422_TX_P` is a line of a pair too
+    if let Some(word) = rs485(&words) {
+        return Some(word);
+    }
     if is_mipi_lane(name) {
         return lane(InterfaceKind::Mipi, &words);
     }
     if is_high_speed_lane(name) {
-        return lane(InterfaceKind::HighSpeed, &words);
+        let word = lane(InterfaceKind::HighSpeed, &words)?;
+        // The pair of USB 2 at the third port of a hub
+        let signal = match &*word.signal {
+            "D+" | "DP" => "D+",
+            "D-" | "DM" => "D-",
+            _ => return Some(word),
+        };
+        if prefix(&words, &["USB"]).is_none() {
+            return Some(word);
+        }
+        return Some(Word {
+            port: word.port,
+            ..Word::of(InterfaceKind::Usb, signal)
+        });
     }
-    let special: [fn(&[String]) -> Option<Word>; 10] = [
+    let special: [Read; 10] = [
+        ethernet_pair,
         management,
         debug,
         single_wire,
-        rs485,
         can,
         mii,
         qspi,
@@ -179,6 +230,15 @@ fn lane(kind: InterfaceKind, words: &[String]) -> Option<Word> {
     Some(Word::from(kind, format!("{name}{sign}"), words, &used))
 }
 
+/// One line of the four pairs of gigabit Ethernet: `BI_DA+` as `BIDA_P`, `MDI0_N`, `TRD2+`
+fn ethernet_pair(words: &[String]) -> Option<Word> {
+    let word = lane(InterfaceKind::HighSpeed, words)?;
+    let name = word.signal.strip_suffix(['+', '-'])?;
+    let is_pair = matches!(name, "BIDA" | "BIDB" | "BIDC" | "BIDD")
+        || matches!(stem(name), ("MDI" | "TRD", "0" | "1" | "2" | "3"));
+    is_pair.then_some(word)
+}
+
 /// The first word of `table`, those at `not` left out, with its place
 fn first(words: &[String], table: &Table, not: Option<usize>) -> Option<(usize, &'static str)> {
     let mut others = words.iter().enumerate().filter(|(i, _)| Some(*i) != not);
@@ -203,7 +263,9 @@ fn management(words: &[String]) -> Option<Word> {
 }
 
 fn debug(words: &[String]) -> Option<Word> {
-    const RESETS: &Table = &[
+    const OTHERS: &Table = &[
+        ("SWDCLK", "SWCLK"),
+        ("SWCK", "SWCLK"),
         ("TRST", "TRST"),
         ("NTRST", "TRST"),
         ("JTRST", "TRST"),
@@ -215,8 +277,10 @@ fn debug(words: &[String]) -> Option<Word> {
     };
     let mut signals: Vec<&str> = Vec::new();
     let mut used = Vec::new();
-    for (i, word) in words.iter().enumerate() {
-        if let Some(signal) = function(word).or_else(|| look_up(word, RESETS)) {
+    // `TMS320` is a processor
+    let is_numbered = |word: &str| stem(word).1.len() <= PORT_DIGITS_MAX;
+    for (i, word) in words.iter().enumerate().filter(|(_, w)| is_numbered(w)) {
+        if let Some(signal) = function(word).or_else(|| look_up(word, OTHERS)) {
             used.push((i, stem(word).1.to_owned()));
             if !signals.contains(&signal) {
                 signals.push(signal);
@@ -243,8 +307,11 @@ fn single_wire(words: &[String]) -> Option<Word> {
     Some(Word::from(InterfaceKind::Lin, "LIN", words, &used))
 }
 
-/// Whether a word names RS-485 or RS-422
+/// Whether a word names RS-485, RS-422 or a protocol that runs on them
 fn is_rs485(word: &str) -> bool {
+    if matches!(stem(word).0, "MODBUS" | "PROFIBUS" | "DMX") {
+        return true;
+    }
     ["RS485", "RS422", "485", "422"].iter().any(|name| {
         word.strip_prefix(name)
             .is_some_and(|rest| stem(rest).0.is_empty())
@@ -253,8 +320,32 @@ fn is_rs485(word: &str) -> bool {
 
 fn rs485(words: &[String]) -> Option<Word> {
     const LINES: &Table = &[("A", "A"), ("B", "B"), ("Y", "Y"), ("Z", "Z")];
+    let kind = InterfaceKind::Rs485;
     let at = words.iter().position(|w| is_rs485(w))?;
-    take(InterfaceKind::Rs485, words, LINES, Some(at))
+    if let Some(word) = take(kind, words, LINES, Some(at)) {
+        return Some(word);
+    }
+    // `D+` is the line that `A` of a transceiver drives high for a one
+    let word = lane(kind, words)?;
+    let sign = word.signal.chars().last()?;
+    let signal = match (word.signal.trim_end_matches(['+', '-']), sign) {
+        ("TX" | "TXD" | "T", '+') => "Y",
+        ("TX" | "TXD" | "T", '-') => "Z",
+        ("D" | "DATA" | "RX" | "RXD" | "R", '+') => "A",
+        ("D" | "DATA" | "RX" | "RXD" | "R", '-') => "B",
+        (name, '+') if name == words[at] => "A",
+        (name, '-') if name == words[at] => "B",
+        _ => return None,
+    };
+    let port = if word.port.is_empty() {
+        words[at].clone()
+    } else {
+        word.port
+    };
+    Some(Word {
+        port,
+        ..Word::of(kind, signal)
+    })
 }
 
 /// The bus line of a half
@@ -290,6 +381,13 @@ fn can(words: &[String]) -> Option<Word> {
         return Some(word);
     }
     let at = prefix(words, &["CAN", "FDCAN", "CANFD", "MCAN"])?;
+    let (i, _) = first(words, LINES, Some(at))?;
+    // `L` is a line in `CAN_BUS_L`, and active low in `CAN_INT_L`
+    let between = words.get(at + 1..i).unwrap_or_default();
+    let is_part_of_port = |w: &String| w == "BUS" || stem(w).0.len() <= 1;
+    if stem(&words[i]).0.len() == 1 && (i < at || !between.iter().all(is_part_of_port)) {
+        return None;
+    }
     take(kind, words, LINES, Some(at))
 }
 
@@ -504,6 +602,32 @@ fn handshake(words: &[String]) -> Option<Word> {
     take(kind, words, DIRECTION, Some(at))
 }
 
+/// The words of the other port in a name that has two, `UART7` and `RX` in `SPI1_SCK_UART7_RX`; the port is `SPI1`
+fn foreign_ports(interface: Interface, words: &[String]) -> Vec<usize> {
+    const PORTS: [(&str, Interface); 5] = [
+        ("SPI", Interface::Spi),
+        ("UART", Interface::Uart),
+        ("USART", Interface::Uart),
+        ("LPUART", Interface::Uart),
+        ("I2C", Interface::I2c),
+    ];
+    let port = |word: &str| {
+        let (stem, number) = stem(word);
+        let found = PORTS.iter().find(|(name, _)| *name == stem);
+        found.filter(|_| !number.is_empty()).map(|(_, of)| *of)
+    };
+    if !words.iter().any(|w| port(w) == Some(interface)) {
+        return Vec::new();
+    }
+    let is_other = |w: &str| {
+        let signals = name_signals(w);
+        port(w).is_some_and(|of| of != interface)
+            || !signals.is_empty() && signals.iter().all(|s| s.interface() != interface)
+    };
+    let others = words.iter().enumerate().filter(|(_, w)| is_other(w));
+    others.map(|(i, _)| i).collect()
+}
+
 /// SPI, UART and USB under their usual names
 fn plain(name: &str, words: &[String]) -> Option<Word> {
     let signals = name_signals(name);
@@ -511,9 +635,13 @@ fn plain(name: &str, words: &[String]) -> Option<Word> {
         return None;
     };
     let digits = |w: &str| w.chars().filter(char::is_ascii_digit).collect::<String>();
+    let foreign = foreign_ports(signal.interface(), words);
     let used = |is: &dyn Fn(&str) -> bool| -> Vec<(usize, String)> {
-        let taken = words.iter().enumerate().filter(|(_, w)| is(w));
-        taken.map(|(i, w)| (i, digits(w))).collect()
+        let taken = words.iter().enumerate();
+        let taken = taken.filter(|(i, w)| is(w) && !foreign.contains(i));
+        let taken = taken.map(|(i, w)| (i, digits(w)));
+        let foreign = foreign.iter().map(|i| (*i, String::new()));
+        taken.chain(foreign).collect()
     };
     let named = |w: &str| !name_signals(w).is_empty();
     match signal.interface() {
@@ -588,6 +716,16 @@ mod tests {
             ("DDR3_A12", Ddr, "A12", "DDR3"),
             ("PCIE_TX0_P", HighSpeed, "TX0+", "PCIE"),
             ("TX1_P", HighSpeed, "TX1+", ""),
+            ("ETH_BIDA_P", HighSpeed, "BIDA+", "ETH"),
+            ("USB3_D+", Usb, "D+", "USB3"),
+            ("USB3_DM", Usb, "D-", "USB3"),
+            ("USB3_TX_P", HighSpeed, "TX+", "USB3"),
+            ("SWDCLK_TCK", Debug, "SWCLK/TCK", ""),
+            ("RS485_D+", Rs485, "A", "RS485"),
+            ("MODBUS_D_N", Rs485, "B", "MODBUS"),
+            ("RS422_TX_P", Rs485, "Y", "RS422"),
+            ("CAN_BUS_L", Can, "CAN_L", "CAN_BUS"),
+            ("SPI1_SCK_UART7_RX", Spi, "SCK", "SPI1"),
         ] {
             let word = read(name);
             let told = word.map(|w| (w.kind, w.signal, w.port));
@@ -608,6 +746,16 @@ mod tests {
             "DDR_VREF",
             "ETH_RST",
             "SD_EN",
+            "TX_LED",
+            "SD_CLK_LED",
+            "RADIO_TX_EN",
+            "USB_DP_PULLUP",
+            "1WIRE_PWR_EN",
+            "LIN_BUS_EN",
+            "CAN_STB_L",
+            "CAN_INT_L",
+            "RS485_RE_N_EN",
+            "TMS320_RST",
             "A",
             "",
         ] {
