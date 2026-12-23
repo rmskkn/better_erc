@@ -421,7 +421,7 @@ checksum = "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5"
 
 [[package]]
 name = "berc"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "anstream",
  "anstyle",
@@ -435,7 +435,7 @@ dependencies = [
 
 [[package]]
 name = "better_erc"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "anstyle",
  "erc_analysis",
@@ -451,7 +451,7 @@ dependencies = [
 
 [[package]]
 name = "better_erc_app"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "better_erc",
  "bytemuck",
@@ -488,7 +488,7 @@ dependencies = [
 
 [[package]]
 name = "better_erc_cxx"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "cxx",
  "erc_checks",
@@ -1223,7 +1223,7 @@ checksum = "d8b14ccef22fc6f5a8f4d7d768562a182c04ce9a3b3157b91390b52ddfdf1a76"
 
 [[package]]
 name = "draw_check"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "serde",
 ]
@@ -1525,7 +1525,7 @@ checksum = "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826"
 
 [[package]]
 name = "erc_analysis"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "erc_kicad",
  "erc_model",
@@ -1536,7 +1536,7 @@ dependencies = [
 
 [[package]]
 name = "erc_book"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "erc_cases",
  "erc_checks",
@@ -1544,7 +1544,7 @@ dependencies = [
 
 [[package]]
 name = "erc_cases"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "erc_checks",
  "erc_kicad",
@@ -1556,7 +1556,7 @@ dependencies = [
 
 [[package]]
 name = "erc_checks"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "anstyle",
  "draw_check",
@@ -1576,7 +1576,7 @@ dependencies = [
 
 [[package]]
 name = "erc_fake_mx3"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "chrono",
  "mx3_api_lab",
@@ -1586,7 +1586,7 @@ dependencies = [
 
 [[package]]
 name = "erc_import"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "chardetng",
  "csv",
@@ -1601,7 +1601,7 @@ dependencies = [
 
 [[package]]
 name = "erc_kicad"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "draw_check",
  "erc_model",
@@ -1615,7 +1615,7 @@ dependencies = [
 
 [[package]]
 name = "erc_levels"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "exact_units",
  "serde",
@@ -1624,7 +1624,7 @@ dependencies = [
 
 [[package]]
 name = "erc_model"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "draw_check",
  "serde",
@@ -1633,7 +1633,7 @@ dependencies = [
 
 [[package]]
 name = "erc_parts"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "anyhow",
  "erc_fake_mx3",
@@ -1649,7 +1649,7 @@ dependencies = [
 
 [[package]]
 name = "erc_step"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "ruststep",
  "truck-geotrait",
@@ -1927,7 +1927,7 @@ dependencies = [
 
 [[package]]
 name = "generate_netlists"
-version = "0.16.0"
+version = "0.17.0"
 dependencies = [
  "hex",
  "sha2",

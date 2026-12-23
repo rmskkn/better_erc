@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.17.0] - 2026-12-23
+
 ### Added
 
 - `BAT-5`: Battery connectors whose positive pole, `connectors.REF.positive_pin`, is not on the battery rail.
