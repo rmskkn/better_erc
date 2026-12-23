@@ -18,11 +18,19 @@ subjects = ["part C1", "pin U2.38"]
 
 [[finding]]
 check = "ETH-14"
+subjects = ["part R12", "part R13", "pin U4.38"]
+
+[[finding]]
+check = "ETH-14"
 subjects = ["part R6", "part R7", "pin U2.35"]
 
 [[finding]]
 check = "ETH-14"
 subjects = ["part R8", "part R9", "pin U3.35"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U4-MDC-Pad16)", "pin U4.16"]
 
 [[finding]]
 check = "IO-16"
@@ -45,12 +53,20 @@ check = "IO-16"
 subjects = ["net /S3_B", "part R8", "part R9"]
 
 [[finding]]
+check = "IO-16"
+subjects = ["net /S4_C", "part R12", "part R13"]
+
+[[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R1", "part R2"]
 
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R10", "part R11"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R12", "part R13"]
 
 [[finding]]
 check = "LEAK-1"
@@ -68,6 +84,10 @@ subjects = ["net +3V3", "part R8", "part R9"]
 check = "RAIL-5"
 subjects = ["net +3V3"]
 also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U4", "pin U4.16"]
 
 [[finding]]
 check = "TEST-4"
@@ -100,3 +120,12 @@ subjects = ["net /S2_C", "pin U2.38"]
 [[finding]]
 check = "WIRE-13"
 subjects = ["net /S3_B", "pin U3.35"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /S4_C", "pin U4.38"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.17", "pin U4.33", "pin U4.35"]
+also = ["TEST-1"]

@@ -310,12 +310,14 @@ mod tests {
 
     #[test]
     fn strap_dividers() {
-        // Right: the datasheet's pairs on U1.33, U1.35 and U1.38, 10 pF on U1.35; U2.33 open
+        // Right: the datasheet's pairs on U1.33, U1.35 and U1.38, 10 pF on U1.35; U2.33 open. U4.38
+        // has the pair of mode 2, which that pin does not have
         let found = crate::testing::fingerprints(&super::Eth14, "eth-14_strap_dividers");
         assert_eq!(
             found,
             [
                 "ETH-14:part C1|pin U2.38",
+                "ETH-14:part R12|part R13|pin U4.38",
                 "ETH-14:part R6|part R7|pin U2.35",
                 "ETH-14:part R8|part R9|pin U3.35",
             ],
