@@ -2,13 +2,18 @@
 
 use better_erc::checks::{Confidence, Severity};
 use better_erc::workspace::query::{FindingCounts, FindingRow};
+use std::collections::BTreeSet;
 use ve_theme::Tone;
 
-/// Counts findings by severity, without the candidates that are for a person to judge
+/// Counts findings by severity, without the candidates that are for a person to judge and without the consequences
+/// that stand under their cause among the same rows
 pub(crate) fn count<'a>(rows: impl IntoIterator<Item = &'a FindingRow>) -> FindingCounts {
+    let rows: Vec<&FindingRow> = rows.into_iter().collect();
+    let shown: BTreeSet<&str> = rows.iter().map(|r| r.fingerprint.as_str()).collect();
     let mut counts = FindingCounts::default();
     for row in rows {
-        if row.confidence == Confidence::Candidate {
+        let under_its_cause = (row.cause.as_ref()).is_some_and(|c| shown.contains(&*c.fingerprint));
+        if row.confidence == Confidence::Candidate || under_its_cause {
             continue;
         }
         *match row.severity {

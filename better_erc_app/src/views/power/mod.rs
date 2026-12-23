@@ -52,6 +52,8 @@ struct Canvas {
     selection: Arc<BTreeSet<better_erc::workspace::ItemRef>>,
     /// The rail of the page's filter the view went to last
     rail: Option<PowerFilter>,
+    /// What the view selected for it
+    followed: BTreeSet<better_erc::workspace::ItemRef>,
 }
 
 /// The picture of an answer, made again only when that or a fold changes
@@ -141,7 +143,7 @@ impl PowerView {
         if let Some(item) = picked {
             self.canvas.go_to(&item);
         }
-        self.canvas.follow(page.current, maps, out);
+        self.canvas.follow(page.current, (focus, maps), out);
         self.canvas.menu.show(ui, maps, out);
     }
 }
@@ -209,8 +211,14 @@ impl Canvas {
         }
     }
 
-    /// Selects the rail of the page's filter and brings it into sight, once for each new filter
-    fn follow(&mut self, wanted: Option<&PowerFilter>, maps: &[PowerMap], out: &mut Vec<Request>) {
+    /// Selects the rail of the page's filter and brings it into sight, once for each new filter. A rail that is let go
+    /// leaves the selection, unless something else was selected since.
+    fn follow(
+        &mut self,
+        wanted: Option<&PowerFilter>,
+        (focus, maps): (&Focus, &[PowerMap]),
+        out: &mut Vec<Request>,
+    ) {
         let is_laid_out = self.view.as_ref().is_some_and(|v| v.layout().is_some());
         if self.rail.as_ref() == wanted || !is_laid_out {
             return;
@@ -218,9 +226,13 @@ impl Canvas {
         self.rail = wanted.cloned();
         let mut rails = maps.iter().flat_map(|m| &m.rails);
         let rail = wanted.and_then(|w| rails.find(|r| r.members.contains(&w.0.item)));
+        let followed = std::mem::take(&mut self.followed);
         if let Some(rail) = rail {
+            self.followed = rail.members.iter().cloned().collect();
             out.push(Request::Select(rail.members.clone()));
             self.go_to(&Picture::rail_node(rail));
+        } else if !followed.is_empty() && *focus.selection == followed {
+            out.push(Request::Select(Vec::new()));
         }
     }
 

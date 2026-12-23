@@ -2,7 +2,7 @@
 id: TOOL-25
 title: Placer
 status: wip
-summary: "Placer, cluster pass: each anchor's decoupling, switcher, crystal, ESD and pin parts placed by a priority cascade, grouped beside the board, escape-checked on 1 and 2 layers ([proto/placer](proto/placer/README.md))."
+summary: "Places the parts around each anchor by a priority cascade, grouped beside the board, with an escape check ([proto/placer](proto/placer/README.md))."
 code:
   - proto/placer/placer/cluster.py
 ---

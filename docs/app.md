@@ -31,6 +31,18 @@ A part or net that you select on one page is selected on all of them. The inspec
 
 A finding about several sheets counts on each of them. The panel does not count waived findings, but a line under the groups says how many there are.
 
+### Findings that belong together
+
+One mistake often causes several findings. The Findings page shows such a consequence under its cause, on a line that starts with "leads to". The cause takes the highest severity among them, and the open finding states its own severity as well. A consequence is not counted a second time. [When one mistake causes several findings](start.md#when-one-mistake-causes-several-findings) explains the rule.
+
+Similar findings are one entry that names every part and net concerned. A click on one of them selects that finding.
+
+### Groups of nets and controllers
+
+The group of nets with one pin counts pins over all linked boards. It has the pins that are left open and the nets that go nowhere. The unnamed nets are those that no label and no power symbol names.
+
+In the panel of the MCU pins page, a conflict is a finding about the boot pins or about the function of a pin. A click on a controller shows its pins, also when it has no conflicts. When a reload takes that controller away, the page says so, and "Clear the filter" shows the first controller again.
+
 ## Choose a power state
 
 A **power state** says which rails are on. "Everything on" is one state, and "the battery is unplugged" can be another. The list at the right of the top bar chooses the state of each project, and all pages follow it.
@@ -64,7 +76,9 @@ The I2C buses have a view with their addresses, pull-ups, and devices. The other
 
 better_erc recognises an interface by the names of nets and pins, by the kind of its parts, and by what the ports of a controller are after a reset. Each line says which of them it was. A line continues through series resistors, ferrite beads, chokes, fuses, and closed jumpers. It stops at level translators, isolators, buffers, and analog switches.
 
-Signals are named from the side of the controller, so the `TXD` pin of a GPS module is on the line `RX`. The page states the termination of CAN and RS-485 buses. A termination behind a switch or an open jumper is unknown, and the reason names the parts.
+Signals are named from the side of the controller, so the `TXD` pin of a GPS module is on the line `RX`. The page states the termination of CAN and RS-485 buses. A termination behind a switch, an open jumper, a transistor, or a relay is unknown, and the reason names the parts.
+
+A group of nets with too few lines for an interface, such as a lone reference clock, becomes a note instead.
 
 ## Compare with an older revision
 

@@ -1,9 +1,12 @@
 //! Which findings show and in which groups, worked out only when the answer or the choice changes.
+//!
+//! A cause and its consequences are one entry (RPT-29). The filters judge the cause, and the text may be in any of
+//! them; only what is waived is judged for each finding. The counts are of entries.
 
 use super::panel::FindingsFilter;
 use super::query::{Findings, Row};
 use better_erc::model::natural_cmp;
-use better_erc::workspace::query::{GroupBy, Waived};
+use better_erc::workspace::query::{FindingBlock, FindingRow, GroupBy, Waived, arrange};
 use better_erc::{Confidence, Severity};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
@@ -38,17 +41,26 @@ impl Choice {
         };
     }
 
-    /// Whether a finding passes all but the filter of severities, which has its counts from the rest
-    fn passes_but_severity(&self, row: &Row, text: &str) -> bool {
-        let waived = match self.waived {
+    fn passes_waived(&self, row: &Row) -> bool {
+        match self.waived {
             Waived::Hide => !row.found.waived,
             Waived::Show => true,
             Waived::Only => row.found.waived,
-        };
-        waived
-            && !self.hidden_confidences.contains(&row.found.confidence)
-            && (text.is_empty() || has(row, text))
+        }
     }
+}
+
+/// The findings that pass the filter of waived ones, each under the one it shows with: its cause when that passes
+/// too, else itself
+fn entries(rows: &[Row], choice: &Choice) -> BTreeMap<usize, Vec<usize>> {
+    let mut entries: BTreeMap<usize, Vec<usize>> = BTreeMap::new();
+    for (at, row) in rows.iter().enumerate() {
+        if choice.passes_waived(row) {
+            let cause = row.cause.filter(|c| choice.passes_waived(&rows[*c]));
+            entries.entry(cause.unwrap_or(at)).or_default().push(at);
+        }
+    }
+    entries
 }
 
 /// Whether `text`, in lower case, is in what a finding shows
@@ -67,10 +79,17 @@ pub(super) struct Group {
     pub key: GroupKey,
     /// `I2C-1 Pull-ups present`, `error`, `U1`, `sensor`
     pub name: String,
-    /// Places in [`Findings::rows`], worst first
-    pub rows: Vec<usize>,
-    /// By [`SEVERITIES`]
+    /// Worst first, with places in [`Findings::rows`]
+    pub blocks: Vec<FindingBlock>,
+    /// By [`SEVERITIES`], without the consequences
     pub counts: [usize; 4],
+}
+
+impl Group {
+    /// Its worst finding
+    fn first(&self) -> usize {
+        self.blocks[0].members[0].row
+    }
 }
 
 /// Tells groups apart: how they were made, the project where names repeat, and the name
@@ -81,8 +100,14 @@ pub(super) type GroupKey = (u8, String, String);
 pub(super) enum Line {
     /// A place in [`Order::groups`]
     Group(usize),
-    /// A place in [`Findings::rows`]
+    /// A finding that no other says the same as: a place in [`Findings::rows`]
     Finding(usize),
+    /// What several findings say: places in [`Order::groups`] and [`Group::blocks`]
+    Block(usize, usize),
+    /// One of them: the places of its block, and its own in [`FindingBlock::members`]
+    Member(usize, usize, usize),
+    /// What the finding above leads to: a place in [`Findings::rows`]
+    Consequence(usize),
 }
 
 /// The list as it shows
@@ -113,8 +138,14 @@ impl Order {
         self.counts = [0; 4];
         let mut places: BTreeMap<GroupKey, usize> = BTreeMap::new();
         self.groups.clear();
-        for (at, row) in findings.rows.iter().enumerate() {
-            if !on_page.is_none_or(|f| f.shows(row)) || !choice.passes_but_severity(row, &text) {
+        let mut rows: Vec<Vec<usize>> = Vec::new();
+        for (at, entry) in entries(&findings.rows, choice) {
+            let row = &findings.rows[at];
+            let has_text = || entry.iter().any(|at| has(&findings.rows[*at], &text));
+            if !on_page.is_none_or(|f| f.shows(row))
+                || choice.hidden_confidences.contains(&row.found.confidence)
+                || !(text.is_empty() || has_text())
+            {
                 continue;
             }
             let severity = place(row.found.severity);
@@ -127,16 +158,19 @@ impl Order {
                 self.groups.push(Group {
                     key,
                     name,
-                    rows: Vec::new(),
+                    blocks: Vec::new(),
                     counts: [0; 4],
                 });
+                rows.push(Vec::new());
                 self.groups.len() - 1
             });
-            self.groups[group].rows.push(at);
+            rows[group].extend(entry);
             self.groups[group].counts[severity] += 1;
         }
-        // A group's first row is its worst
-        let worst = |g: &Group| findings.rows[g.rows[0]].found.severity;
+        for (group, rows) in self.groups.iter_mut().zip(rows) {
+            group.blocks = blocks(findings, rows);
+        }
+        let worst = |g: &Group| findings.rows[g.first()].found.severity;
         self.groups.sort_by(|a, b| {
             let by_name = || natural_cmp(&a.name, &b.name).then_with(|| a.key.cmp(&b.key));
             worst(a).cmp(&worst(b)).then_with(by_name)
@@ -144,14 +178,14 @@ impl Order {
         self.of = Some((findings.clone(), choice.clone(), on_page.cloned()));
     }
 
-    /// How many findings show, those in folded groups among them
+    /// How many findings show, those in folded groups among them and the consequences not
     pub(super) fn len(&self) -> usize {
-        self.groups.iter().map(|g| g.rows.len()).sum()
+        self.groups.iter().flat_map(|g| g.counts).sum()
     }
 
     /// The first finding of the list, folded or not
     pub(super) fn first(&self) -> Option<usize> {
-        self.groups.first()?.rows.first().copied()
+        self.groups.first().map(Group::first)
     }
 
     pub(super) fn is_folded(&self, group: &Group) -> bool {
@@ -178,17 +212,56 @@ impl Order {
         }
     }
 
-    /// The lines: each group, and its findings unless it is folded
+    /// The lines: each group, and its findings with their consequences unless it is folded
     pub(super) fn lines(&self) -> Vec<Line> {
         let mut lines = Vec::with_capacity(self.groups.len() + self.len());
         for (at, group) in self.groups.iter().enumerate() {
             lines.push(Line::Group(at));
-            if !self.is_folded(group) {
-                lines.extend(group.rows.iter().map(|r| Line::Finding(*r)));
+            if self.is_folded(group) {
+                continue;
+            }
+            for (nth, block) in group.blocks.iter().enumerate() {
+                let is_alone = block.members.len() == 1;
+                if !is_alone {
+                    lines.push(Line::Block(at, nth));
+                }
+                for (place, member) in block.members.iter().enumerate() {
+                    lines.push(match is_alone {
+                        true => Line::Finding(member.row),
+                        false => Line::Member(at, nth, place),
+                    });
+                    lines.extend(member.consequences.iter().map(|r| Line::Consequence(*r)));
+                }
             }
         }
         lines
     }
+
+    /// The finding of a line, a place in [`Findings::rows`]; `None` for a line about several
+    pub(super) fn finding(&self, line: Line) -> Option<usize> {
+        match line {
+            Line::Group(_) | Line::Block(..) => None,
+            Line::Finding(row) | Line::Consequence(row) => Some(row),
+            Line::Member(group, block, member) => {
+                Some(self.groups[group].blocks[block].members[member].row)
+            }
+        }
+    }
+}
+
+/// The rows of a group in blocks (RPT-28), with their places in [`Findings::rows`]
+fn blocks(findings: &Findings, mut rows: Vec<usize>) -> Vec<FindingBlock> {
+    // Worst first, as the answer has them
+    rows.sort_unstable();
+    let found: Vec<&FindingRow> = rows.iter().map(|r| &findings.rows[*r].found).collect();
+    let mut blocks = arrange(&found);
+    for member in blocks.iter_mut().flat_map(|b| &mut b.members) {
+        member.row = rows[member.row];
+        for at in &mut member.consequences {
+            *at = rows[*at];
+        }
+    }
+    blocks
 }
 
 /// The place of a severity in [`SEVERITIES`]
@@ -224,5 +297,104 @@ fn group_of(row: &Row, by: GroupBy) -> (GroupKey, String) {
             }
         },
         GroupBy::Board => ((3, project, found.board.clone()), found.board.clone()),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::super::panel::answer;
+    use super::super::query::FindingsQuery;
+    use super::*;
+
+    /// Two buses without test points (DBG-18), each with its two lines (TEST-5)
+    const DESIGN: &str = "i2c-11_device_off_on_live_bus";
+
+    fn order(findings: Findings, choice: &Choice) -> (Arc<Findings>, Order) {
+        let findings = Arc::new(findings);
+        let mut order = Order::default();
+        order.update(&findings, choice, None);
+        (findings, order)
+    }
+
+    /// The lines of a check's group: `#` for a finding, `=` for a block and `>` for a consequence, with the check
+    fn told(findings: &Findings, order: &Order, check: &str) -> Vec<String> {
+        let name = |at: usize| findings.rows[at].found.check.as_str();
+        let lines = order.lines().into_iter();
+        let at = |l: &Line| matches!(l, Line::Group(g) if order.groups[*g].key.2 == check);
+        let lines = lines.skip_while(|l| !at(l)).skip(1);
+        lines
+            .take_while(|l| !matches!(l, Line::Group(_)))
+            .map(|line| match (line, order.finding(line)) {
+                (Line::Consequence(_), Some(at)) => format!("> {}", name(at)),
+                (_, Some(at)) => format!("# {}", name(at)),
+                (_, None) => "=".to_owned(),
+            })
+            .collect()
+    }
+
+    #[test]
+    fn a_block_names_each_finding_with_what_it_leads_to() {
+        let (findings, order) = order(answer(DESIGN, &FindingsQuery), &Choice::default());
+        assert_eq!(
+            told(&findings, &order, "DBG-18"),
+            [
+                "=", "# DBG-18", "> TEST-5", "> TEST-5", "# DBG-18", "> TEST-5", "> TEST-5"
+            ]
+        );
+        assert!(told(&findings, &order, "TEST-5").is_empty());
+        // One that nothing else says stays a line of its own
+        assert_eq!(told(&findings, &order, "I2C-11"), ["# I2C-11"]);
+        assert_eq!(order.len(), findings.rows.len() - 4);
+        assert_eq!(order.len(), findings.count());
+        assert_eq!(order.counts.iter().sum::<usize>(), order.len());
+    }
+
+    #[test]
+    fn every_finding_has_one_line() {
+        for by in [
+            GroupBy::Check,
+            GroupBy::Severity,
+            GroupBy::Item,
+            GroupBy::Board,
+        ] {
+            let choice = Choice {
+                by,
+                ..Choice::default()
+            };
+            let (findings, order) = order(answer(DESIGN, &FindingsQuery), &choice);
+            let lines = order.lines().into_iter();
+            let mut rows: Vec<usize> = lines.filter_map(|l| order.finding(l)).collect();
+            rows.sort_unstable();
+            assert_eq!(rows, (0..findings.rows.len()).collect::<Vec<_>>(), "{by:?}");
+            let worst = |g: &Group| findings.rows[g.first()].found.severity;
+            assert!(order.groups.is_sorted_by_key(worst), "{by:?}");
+        }
+    }
+
+    #[test]
+    fn a_text_in_a_consequence_shows_it_under_its_cause() {
+        let choice = Choice {
+            text: "test-5".to_owned(),
+            ..Choice::default()
+        };
+        let (findings, order) = order(answer(DESIGN, &FindingsQuery), &choice);
+        assert_eq!(order.len(), 2);
+        assert_eq!(told(&findings, &order, "DBG-18").len(), 7);
+    }
+
+    #[test]
+    fn a_waived_consequence_shows_alone_among_the_waived() {
+        let mut findings = answer(DESIGN, &FindingsQuery);
+        let row = findings.rows.iter_mut().find(|r| r.found.check == "TEST-5");
+        row.unwrap().found.waived = true;
+        let hidden = order(findings.clone(), &Choice::default());
+        assert_eq!(told(&hidden.0, &hidden.1, "DBG-18").len(), 6);
+        let only = Choice {
+            waived: Waived::Only,
+            ..Choice::default()
+        };
+        let only = order(findings, &only);
+        assert_eq!(told(&only.0, &only.1, "TEST-5"), ["# TEST-5"]);
+        assert_eq!(only.1.len(), 1);
     }
 }

@@ -13,8 +13,172 @@ use std::collections::{BTreeMap, BTreeSet};
 /// What stands between the words of a net's name
 const SEPARATORS: [char; 4] = ['_', '-', '.', ' '];
 
-/// The lines by interface: those that share a tie, over others too
-pub(super) fn together(found: Vec<Found>) -> Vec<Vec<Found>> {
+/// The lines by interface: those that share a tie, over others too, and those that complete one another
+pub(super) fn together(reader: &Reader<'_>, mut found: Vec<Found>) -> Vec<Vec<Found>> {
+    read_cards_on_spi(&mut found);
+    let mut groups = tied(found);
+    while let Some((part, whole)) = find_completed(reader, &groups) {
+        let lines = std::mem::take(&mut groups[part]);
+        groups[whole].extend(lines);
+        groups.remove(part);
+    }
+    groups
+}
+
+/// `SD_CLK` beside `SD_MOSI` is the clock of SPI, where no `SD_CMD` or `SD_D0` is
+fn read_cards_on_spi(found: &mut [Found]) {
+    let name = |f: &Found, kind: InterfaceKind| {
+        let mut ties = f.ties.iter();
+        ties.find_map(|tie| match tie {
+            Tie::Name(of, sheet, port) if *of == kind => Some((sheet.clone(), port.clone())),
+            _ => None,
+        })
+    };
+    let names = |kind: InterfaceKind, is: &dyn Fn(&str) -> bool| -> BTreeSet<(String, String)> {
+        let lines = found.iter().filter(|f| is(&f.word.signal));
+        lines.filter_map(|f| name(f, kind)).collect()
+    };
+    let on_spi = names(InterfaceKind::Spi, &|s| matches!(s, "MOSI" | "MISO"));
+    let on_card = names(InterfaceKind::Sd, &|s| s == "CMD" || s.starts_with('D'));
+    for f in found {
+        let is_spi = |name: &(String, String)| on_spi.contains(name) && !on_card.contains(name);
+        if !name(f, InterfaceKind::Sd).is_some_and(|n| is_spi(&n)) {
+            continue;
+        }
+        f.word.kind = InterfaceKind::Spi;
+        if f.word.signal == "CLK" {
+            "SCK".clone_into(&mut f.word.signal);
+        }
+        let ties = std::mem::take(&mut f.ties).into_iter();
+        f.ties = ties
+            .map(|tie| match tie {
+                Tie::Name(InterfaceKind::Sd, sheet, port) => {
+                    Tie::Name(InterfaceKind::Spi, sheet, port)
+                }
+                Tie::Port(InterfaceKind::Sd, part, port) => {
+                    Tie::Port(InterfaceKind::Spi, part, port)
+                }
+                tie => tie,
+            })
+            .collect();
+    }
+}
+
+/// What a group of lines has, to compare it with another
+struct Outline {
+    kind: InterfaceKind,
+    signals: BTreeSet<String>,
+    /// What the nets' names leave for the port
+    ports: BTreeSet<String>,
+    parts: BTreeSet<PartId>,
+}
+
+impl Outline {
+    fn of(reader: &Reader<'_>, group: &[Found]) -> Option<Outline> {
+        let signal = |f: &Found| match &*f.word.signal {
+            "IO0" => "MOSI".to_owned(),
+            "IO1" => "MISO".to_owned(),
+            signal => signal.to_owned(),
+        };
+        let ties = group.iter().flat_map(|f| &f.ties);
+        let ports = ties.filter_map(|tie| match tie {
+            Tie::Name(_, _, port) => Some(port.clone()),
+            _ => None,
+        });
+        Some(Outline {
+            kind: family(group.first()?.word.kind),
+            signals: group.iter().map(signal).collect(),
+            ports: ports.collect(),
+            parts: group.iter().flat_map(|f| reader.members(f.net)).collect(),
+        })
+    }
+
+    fn has(&self, signal: &str) -> bool {
+        self.signals.contains(signal)
+    }
+
+    /// Chip selects and nothing else
+    fn is_select(&self) -> bool {
+        self.kind == InterfaceKind::Spi && self.signals.iter().all(|s| s == "CS")
+    }
+
+    /// Whether the clock and the data of a debug port, or the halves of a pair, are not both there
+    fn is_half(&self) -> bool {
+        let any = |words: &[&str]| {
+            let mut all = self.signals.iter().flat_map(|s| s.split('/'));
+            all.any(|s| words.contains(&s))
+        };
+        match self.kind {
+            InterfaceKind::Usb => any(&["D+"]) != any(&["D-"]),
+            InterfaceKind::Debug => any(&["SWCLK", "TCK"]) != any(&["SWDIO", "TMS"]),
+            _ => false,
+        }
+    }
+
+    /// Whether these lines are of `other`, which has what they lack. A part on both is not enough, as a controller has
+    /// several ports.
+    fn completes(&self, other: &Outline) -> bool {
+        if self.kind != other.kind || self.parts.is_disjoint(&other.parts) {
+            return false;
+        }
+        let same_port = !self.ports.is_disjoint(&other.ports);
+        match self.kind {
+            // The number of a select is not one of the port: `SPI_CS0` beside `SPI_SCK`
+            InterfaceKind::Spi if self.is_select() => {
+                let bare = |ports: &BTreeSet<String>| -> BTreeSet<String> {
+                    ports.iter().map(|p| without_number(p).to_owned()).collect()
+                };
+                other.has("SCK") && !bare(&self.ports).is_disjoint(&bare(&other.ports))
+            }
+            InterfaceKind::Spi => {
+                !self.has("SCK")
+                    && other.has("SCK")
+                    && same_port
+                    && self.signals.is_disjoint(&other.signals)
+            }
+            InterfaceKind::Uart => {
+                !self.has("TX")
+                    && !self.has("RX")
+                    && (other.has("TX") || other.has("RX"))
+                    && same_port
+                    && self.signals.is_disjoint(&other.signals)
+            }
+            InterfaceKind::Usb | InterfaceKind::Debug => {
+                self.is_half() && other.is_half() && self.signals.is_disjoint(&other.signals)
+            }
+            _ => false,
+        }
+    }
+}
+
+/// `SPI` of `SPI_0`; the number of `SPI1` stays
+fn without_number(port: &str) -> &str {
+    match port.rsplit_once('_') {
+        Some((rest, number)) if number.parse::<u32>().is_ok() => rest,
+        _ if port.parse::<u32>().is_ok() => "",
+        _ => port,
+    }
+}
+
+/// A group that is a part of another and of that one only
+fn find_completed(reader: &Reader<'_>, groups: &[Vec<Found>]) -> Option<(usize, usize)> {
+    let outlines = groups.iter().map(|g| Outline::of(reader, g));
+    let outlines: Vec<Option<Outline>> = outlines.collect();
+    let all = || {
+        let known = outlines.iter().enumerate();
+        known.filter_map(|(i, outline)| Some((i, outline.as_ref()?)))
+    };
+    all().find_map(|(part, outline)| {
+        let mut wholes = all().filter(|(i, other)| *i != part && outline.completes(other));
+        match (wholes.next(), wholes.next()) {
+            (Some((whole, _)), None) => Some((part, whole)),
+            _ => None,
+        }
+    })
+}
+
+/// The lines by the ties they share
+fn tied(found: Vec<Found>) -> Vec<Vec<Found>> {
     fn root(group: &[usize], mut i: usize) -> usize {
         while group[i] != i {
             i = group[i];
@@ -70,8 +234,9 @@ pub(super) fn interface(
             .then_with(|| natural_cmp(&board.net(a.net).name, &board.net(b.net).name))
     });
     if let Some(lack) = lack(kind, &lines) {
-        // `CS`, `DIN` or `SS` alone can be anything
-        if lines.len() == 1 && kind == InterfaceKind::Spi {
+        // `CS`, `DIN` or `SS` alone can be anything, and `CSN` and `SS` of a power stage are
+        let is_select = lines.iter().all(|l| l.signal == "CS");
+        if kind == InterfaceKind::Spi && (lines.len() == 1 || is_select) {
             return Ok(None);
         }
         let nets: Vec<&str> = lines.iter().map(|l| &*board.net(l.net).name).collect();

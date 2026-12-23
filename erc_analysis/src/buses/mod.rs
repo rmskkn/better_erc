@@ -2,7 +2,7 @@
 //! [`InterfaceKind`], each with its lines, the parts on it and its termination.
 //!
 //! [`Interfaces`] is what the recogniser gives; the Buses page draws it and the SER and HS checks judge it. The
-//! recogniser (NET-28) is `recognise.rs`, which finds nothing yet.
+//! recogniser (NET-28) is `recognise.rs`.
 
 mod recognise;
 

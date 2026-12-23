@@ -1,5 +1,6 @@
 //! The list: groups that fold, and in each its findings with their items.
 
+use super::block;
 use super::order::{Group, Line, Order, SEVERITIES};
 use super::page;
 use super::query::{Findings, Item, Key, Row};
@@ -14,7 +15,7 @@ const GROUP_HEIGHT: f32 = 28.0;
 /// Two lines: the message, and its items
 const FINDING_HEIGHT: f32 = 46.0;
 /// The severity and the check's id, before the message
-const LEAD_WIDTH: f32 = 96.0;
+pub(super) const LEAD_WIDTH: f32 = 96.0;
 /// The room kept for the button with the items that do not fit
 const REST_WIDTH: f32 = 40.0;
 
@@ -43,11 +44,15 @@ pub(super) fn show(
     out: &mut Vec<Request>,
 ) -> Option<Click> {
     let lines = all.order.lines();
+    let finding = |line: &Line| all.order.finding(*line).map(|at| &all.findings.rows[at]);
     let place = || {
-        lines.iter().position(|line| match line {
-            Line::Finding(at) => all.focus.selects(&all.findings.rows[*at].members),
-            Line::Group(_) => false,
-        })
+        // A cause and its consequence can be about the same items: the open one is meant then
+        let selected = |line: &Line| {
+            let row = finding(line).filter(|r| all.focus.selects(&r.members))?;
+            Some(all.open == Some(&row.key()))
+        };
+        let open = lines.iter().position(|l| selected(l) == Some(true));
+        open.or_else(|| lines.iter().position(|l| selected(l).is_some()))
     };
     let mut table = TableBuilder::new(ui)
         .striped(false)
@@ -61,22 +66,31 @@ pub(super) fn show(
     let mut click = None;
     let heights = lines.iter().map(|line| match line {
         Line::Group(_) => GROUP_HEIGHT,
-        Line::Finding(_) => FINDING_HEIGHT,
+        Line::Finding(_) | Line::Block(..) => FINDING_HEIGHT,
+        Line::Member(..) | Line::Consequence(_) => block::LINE_HEIGHT,
     });
     table.body(|body| {
-        body.heterogeneous_rows(heights, |mut row| match lines[row.index()] {
-            Line::Group(at) => {
-                let group = &all.order.groups[at];
-                if group_line(&mut row, group, all.order.is_folded(group)) {
-                    click = Some(Click::Fold(at));
+        body.heterogeneous_rows(heights, |mut row| {
+            let of = |group: usize, nth: usize| &all.order.groups[group].blocks[nth];
+            let opened = match lines[row.index()] {
+                Line::Group(at) => {
+                    let group = &all.order.groups[at];
+                    if group_line(&mut row, group, all.order.is_folded(group)) {
+                        click = Some(Click::Fold(at));
+                    }
+                    None
                 }
-            }
-            Line::Finding(at) => {
-                let finding = &all.findings.rows[at];
-                if finding_line(&mut row, all, finding, out) {
-                    click = Some(Click::Open(finding.key()));
+                Line::Finding(at) => {
+                    let finding = &all.findings.rows[at];
+                    finding_line(&mut row, all, finding, out).then_some(finding)
                 }
-            }
+                Line::Block(group, nth) => block::head(&mut row, all, of(group, nth)),
+                Line::Member(group, nth, member) => {
+                    block::member(&mut row, all, (of(group, nth), member), out)
+                }
+                Line::Consequence(at) => block::consequence(&mut row, all, &all.findings.rows[at]),
+            };
+            click = opened.map(|r| Click::Open(r.key())).or(click.take());
         });
     });
     click
@@ -127,15 +141,10 @@ fn finding_line(
     finding: &Row,
     out: &mut Vec<Request>,
 ) -> bool {
-    row.set_selected(all.open == Some(&finding.key()));
-    row.set_hovered(all.focus.hovers(&finding.members));
+    set_state(row, all, finding);
     row.col(|ui| {
         let t = ui.tokens();
-        if all.focus.selects(&finding.members) {
-            let mut mark = ui.max_rect();
-            mark.set_width(t.stroke.thick);
-            ui.painter().rect_filled(mark, 0.0, t.colors.accent);
-        }
+        selected_mark(ui, all, finding);
         ui.add_space(t.space.xs);
         ui.horizontal_top(|ui| {
             ui.add_space(t.space.m);
@@ -150,16 +159,10 @@ fn finding_line(
                         ui.muted_label("Click: open it and select its items in every view");
                     });
                 ui.with_layout(Layout::right_to_left(Align::Min), |ui| {
-                    ui.add_space(t.space.s);
-                    if all.boards {
-                        ui.muted_label(&finding.found.board)
-                            .on_hover_text(format!("Board, of {}", finding.found.project));
-                    }
-                    for (word, help) in finding.marks() {
-                        ui.badge(word, Tone::Neutral, help);
-                    }
+                    tail(ui, all, finding);
                     ui.with_layout(Layout::left_to_right(Align::Min), |ui| {
-                        items_in_a_line(ui, all.focus, &finding.subjects, out);
+                        let items: Vec<&Item> = finding.subjects.iter().collect();
+                        items_in_a_line(ui, all.focus, &items, out);
                     });
                 });
             });
@@ -168,7 +171,37 @@ fn finding_line(
     row.response().clicked()
 }
 
-fn lead(ui: &mut Ui, finding: &Row) {
+/// Shows on a row whether its finding is open, and whether the pointer is on its items in another view
+pub(super) fn set_state(row: &mut TableRow<'_, '_>, all: Shared<'_>, finding: &Row) {
+    row.set_selected(all.open == Some(&finding.key()));
+    row.set_hovered(all.focus.hovers(&finding.members));
+}
+
+/// Marks a row whose items are selected at its left edge
+pub(super) fn selected_mark(ui: &mut Ui, all: Shared<'_>, finding: &Row) {
+    if all.focus.selects(&finding.members) {
+        let t = ui.tokens();
+        let mut mark = ui.max_rect();
+        mark.set_width(t.stroke.thick);
+        ui.painter().rect_filled(mark, 0.0, t.colors.accent);
+    }
+}
+
+/// The board and the marks of a finding, from the right edge on
+pub(super) fn tail(ui: &mut Ui, all: Shared<'_>, finding: &Row) {
+    let space = ui.tokens().space.s;
+    ui.add_space(space);
+    if all.boards {
+        ui.muted_label(&finding.found.board)
+            .on_hover_text(format!("Board, of {}", finding.found.project));
+    }
+    for (word, help) in finding.marks() {
+        ui.badge(word, Tone::Neutral, help);
+    }
+}
+
+/// The severity over the check's id
+pub(super) fn lead(ui: &mut Ui, finding: &Row) {
     let found = &finding.found;
     ui.allocate_ui_with_layout(
         egui::vec2(LEAD_WIDTH, FINDING_HEIGHT),
@@ -191,7 +224,7 @@ fn lead(ui: &mut Ui, finding: &Row) {
 }
 
 /// The names that fit, and a button that opens the others
-fn items_in_a_line(ui: &mut Ui, focus: &Focus, items: &[Item], out: &mut Vec<Request>) {
+pub(super) fn items_in_a_line(ui: &mut Ui, focus: &Focus, items: &[&Item], out: &mut Vec<Request>) {
     let mut left = items.iter().enumerate();
     let mut rest = None;
     for (at, item) in left.by_ref() {
@@ -224,6 +257,6 @@ pub(super) fn items_wrapped(ui: &mut Ui, focus: &Focus, items: &[Item], out: &mu
     draw::names(ui, focus, shown.iter().zip(members), out);
 }
 
-fn name(ui: &mut Ui, focus: &Focus, item: &Item, out: &mut Vec<Request>) {
+pub(super) fn name(ui: &mut Ui, focus: &Focus, item: &Item, out: &mut Vec<Request>) {
     draw::name(ui, focus, &item.shown(), &item.members, out);
 }
