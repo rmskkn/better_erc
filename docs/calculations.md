@@ -140,7 +140,7 @@ The gain comes from the whole network around the op-amp. A feedback of several r
 
 An op-amp without feedback, with more positive than negative feedback, or with a transistor in its loop gets no entry. A note names it and gives the reason. An unused channel gets a note too.
 
-The ranges come from the part files: `in_footroom`, `in_headroom`, `out_footroom`, and `out_headroom`. The part files cannot state the offset voltage and the gain-bandwidth product, so take these from the datasheet. The input `offset` sets the offset voltage, and `gbw` sets the gain-bandwidth product. The input `bias` sets the current of an input pin and replaces the leakage current in the part data. These three apply to every op-amp shown, so name one with the input `part`.
+The ranges come from the part files: `in_footroom`, `in_headroom`, `out_footroom`, and `out_headroom`. The part files cannot state the offset voltage and the gain-bandwidth product, so take these from the datasheet. The input `offset` sets the offset voltage, and `gbw` sets the gain-bandwidth product. The input `bias` sets the current of an input pin and replaces the leakage current in the part data. The input `capacitance` sets the capacitance at the inverting input of a transimpedance amplifier: that of the photodiode and of the op-amp's input. Without it, the bandwidth of such a stage is unknown. These four apply to every op-amp shown, so name one with the input `part`.
 
 ## Current shunts
 
