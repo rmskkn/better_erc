@@ -31,7 +31,7 @@ static META: CheckMeta = CheckMeta {
         name: "max_inner_pull",
         default: 100e3,
         unit: "ohm",
-        doc: "the largest pull-down inside the transceiver that holds the pin without an external one",
+        doc: "the largest pull-down that holds the pin, on the board or inside the transceiver",
         choices: &[],
     }],
 };
@@ -49,8 +49,8 @@ impl Check for Ser11 {
         &META
     }
 
-    /// Each net with the DE or ~RE pins of RS-485 transceivers that only a controller's pin sets, with no DC path to a
-    /// ground, no strong pull-down inside the transceiver and none known on the controller's pin in reset. A net with
+    /// Each net with the DE or ~RE pins of RS-485 transceivers that only a controller's pin sets, with no strong
+    /// pull-down on the board or inside the transceiver and none known on the controller's pin in reset. A net with
     /// another driver, a transistor or a switch on it is left alone.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let mut nets: BTreeMap<NetId, Enables> = BTreeMap::new();
@@ -77,13 +77,17 @@ fn judge(cx: &Ctx, net: NetId, enables: &Enables) -> Option<Finding> {
     let pins: Vec<PinId> = [&enables.driver[..], &enables.receiver[..]].concat();
     let Wiring {
         to_ground,
+        ground_ohms,
         to_rail,
         switched,
         controllers,
         others,
     } = wiring(cx, *pins.first()?);
+    let max = cx.param(&META, "max_inner_pull");
+    let held = to_ground && ground_ohms.is_none_or(|ohms| ohms <= max);
+    let weak = ground_ohms.filter(|_| !held);
     // A rail reached over a steady path is a pull to the wrong side, one behind a switch is somebody's choice
-    if to_ground || others || controllers.is_empty() || switched && !to_rail {
+    if held || others || controllers.is_empty() || switched && !to_rail && weak.is_none() {
         return None;
     }
     if pins.iter().any(|p| held_low(cx, *p)) {
@@ -92,17 +96,16 @@ fn judge(cx: &Ctx, net: NetId, enables: &Enables) -> Option<Finding> {
     let (state, source) = floats_in_reset(cx, &controllers)?;
     let b = cx.board();
     let driver = !enables.driver.is_empty();
+    let pull = match weak {
+        _ if to_rail => "and is pulled up".to_owned(),
+        Some(ohms) => format!("with a pull-down of only {}", format_si(ohms, Unit::Ohm)),
+        None => "without a pull-down".to_owned(),
+    };
     let why = match (driver, to_rail) {
-        (true, true) => {
-            "and is pulled up: the driver holds the bus while the controller is in reset"
-        }
-        (true, false) => {
-            "without a pull-down: the driver may turn on and hold the bus while the controller is in reset"
-        }
-        (false, true) => "and is pulled up: the receiver is off while the controller is in reset",
-        (false, false) => {
-            "without a pull-down: the receiver may be off while the controller is in reset"
-        }
+        (true, true) => "the driver holds the bus",
+        (true, false) => "the driver may turn on and hold the bus",
+        (false, true) => "the receiver is off",
+        (false, false) => "the receiver may be off",
     };
     let parts: BTreeSet<_> = pins.iter().map(|p| b.pin(*p).part).collect();
     let mut f = cx
@@ -111,7 +114,7 @@ fn judge(cx: &Ctx, net: NetId, enables: &Enables) -> Option<Finding> {
         .net(net)
         .related_pins(pins.iter().chain(&controllers).copied())
         .message(format!(
-            "RS-485 {} on {} is set by {} only, {why}",
+            "RS-485 {} on {} is set by {} only, {pull}: {why} while the controller is in reset",
             pin_list(cx, &pins),
             b.net(net).name,
             pin_list(cx, &controllers),
@@ -179,12 +182,14 @@ inventory::submit!(Registered(&Ser11));
 mod tests {
     #[test]
     fn enables_without_a_pull() {
+        // U7 has a pull-down of 1 MΩ; right: U8 with 100 kΩ
         let found = crate::testing::fingerprints(&super::Ser11, "ser-11_rs485_enable_pulls");
         assert_eq!(
             found,
             [
                 "SER-11:net /DE1|part U1",
                 "SER-11:net /DE3|part U3",
+                "SER-11:net /DE7|part U7",
                 "SER-11:net /RE5|part U5",
             ],
             "{found:?}"
