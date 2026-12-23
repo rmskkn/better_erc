@@ -247,6 +247,31 @@ fn too_many_revisions_are_said() {
     assert!(has_note(&many, "leave their windows"));
 }
 
+#[test]
+fn the_revision_goes_by_the_code() {
+    // A share of 0.33336 is past the first third, but its code of 12 bits is the last one of A
+    let bench = board("/BOARD_ID", "19.998k", "10k").build();
+    let entry = bench.entry("revision", &[("revisions", "3")]);
+    assert!(found(&entry, "Share of the top voltage")[1] > 1.0 / 3.0);
+    close([found(&entry, "ADC code")[1]], [1365.0]);
+    assert_eq!(words(&entry, "ADC codes")[0], "0 to 1365");
+    assert_eq!(text(&entry, "Revision"), "A");
+    assert!(has_note(&entry, "revision beside A"));
+}
+
+#[test]
+fn an_adc_with_fewer_codes_than_revisions_is_said() {
+    let bench = board("/BOARD_ID", "10k", "7.87k").build();
+    let entry = bench.entry("revision", &[("revisions", "26"), ("bits", "4")]);
+    let codes = column(&entry, "ADC codes");
+    assert_eq!(codes[0].show(), "0 to 0");
+    assert!(reason(codes[2]).contains("4 bits"));
+    assert_eq!(codes[25], &Value::unknown(reason(codes[2])));
+    assert!(has_note(&entry, "cannot tell 26 revisions apart"));
+    let fine = bench.entry("revision", &[("revisions", "26")]);
+    assert!(!has_note(&fine, "revisions apart"));
+}
+
 fn bench_with_loose_top() -> erc_calc::test_support::Built {
     Bench::new()
         .resistor("R1", "10k", ["+3V3", "/HW_REV"])
@@ -284,7 +309,14 @@ fn look_alikes_are_none() {
         assert!(answer.entries.is_empty(), "{what}: {:?}", answer.entries);
         assert_eq!(answer.notes.len(), 1, "{what}");
     };
-    for net in ["/VIN_REV", "/MOTOR_REV", "/USB_ID", "/ADC", "/BOARD_TEMP"] {
+    for net in [
+        "/VIN_REV",
+        "/MOTOR_REV",
+        "/USB_ID",
+        "/ADC",
+        "/REV_DET",
+        "/REV_SEL",
+    ] {
         none(board(net, "10k", "7.87k"), net);
     }
     let mcu = [Pin::input("1", "PA0", "/BOARD_ID")];
