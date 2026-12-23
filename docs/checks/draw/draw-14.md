@@ -60,4 +60,13 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:1b2dd5201da9de06
 ```
 
+### `draw-14_two_connectors`
+
+```text
+  suggestion DRAW-14 #cav   R2 stands behind J3, on its right, and is wired to it: the connector is in the middle of its circuit
+                            sheet /, part J3, item J3 body
+                            related: part R2
+                            fix: put the connector at the outer edge of its circuit, all its parts on the side of its pins
+```
+
 <!-- berc:generated-end -->

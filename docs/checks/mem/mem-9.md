@@ -34,9 +34,9 @@ Set them in the project file under `[checks."MEM-9"]`, or for one run with `--se
 
 | Setting | Default | Meaning |
 |---|---|---|
-| `MEM-9.max_offset` | 0.01 ratio | the largest distance of VREF from half of the memory's supply, as a part of that supply (SPRABI1 section 4.7.4) |
+| `MEM-9.max_offset` | 0.01 ratio | the largest distance of VREF from half of the memory's supply, as a part of that supply (Micron 8Gb DDR4 data sheet p. 268: 0.49 to 0.51 of VDD) |
 | `MEM-9.max_tolerance` | 1 % | the largest tolerance of the resistors of a VREF divider, where their value states one (SPRABI1 section 4.7.4) |
-| `MEM-9.max_termination` | 100 ohm | the largest resistor from an address line to a rail that counts as its termination |
+| `MEM-9.max_termination` | 100 ohm | the largest resistor from an address line to a rail that counts as its termination (chosen) |
 | `MEM-9.fly_by_drams` | 2 | the number of memories on the same address lines from which on the lines need a termination |
 
 ## Test schematics
@@ -69,6 +69,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             part U9, part U10
                             related: net /G6_A3, net /G6_BA0
                             max_termination = 100 Ω (derived MEM-9 default)
+                            fix: a resistor of 39 Ω to 56 Ω from each address, bank and command line to VTT, behind the last memory
+  warning    MEM-9 #tn6     address lines /G9_A0, /G9_A1, /G9_A2, /G9_A3 and /G9_BA0 run to U14 and U15 and have no termination resistor: in a fly-by layout the open end reflects (estimate)
+                            part U14, part U15
+                            related: net /G9_A0, net /G9_A1, net /G9_A2, net /G9_A3, net /G9_BA0
+                            max_termination = 100 Ω (derived MEM-9 default)
+                            topology = fly-by (assumed address lines that several memories share run from one to the next)
                             fix: a resistor of 39 Ω to 56 Ω from each address, bank and command line to VTT, behind the last memory
   warning    MEM-9 #rph     address lines /G5_A0, /G5_A1, /G5_A2, /G5_A3 and /G5_BA0 run to U7 and U8 and have no termination resistor: in a fly-by layout the open end reflects (estimate)
                             part U7, part U8

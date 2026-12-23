@@ -32,7 +32,7 @@ Set them in the project file under `[checks."SER-11"]`, or for one run with `--s
 
 | Setting | Default | Meaning |
 |---|---|---|
-| `SER-11.max_inner_pull` | 100000 ohm | the largest pull-down inside the transceiver that holds the pin without an external one |
+| `SER-11.max_inner_pull` | 100000 ohm | the largest pull-down that holds the pin, on the board or inside the transceiver |
 
 ## Test schematics
 
@@ -59,6 +59,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             U10.5 (PA2) in reset = an input without a pull (assumed a controller's pin floats from reset until firmware sets it)
                             U3.3 (DE) internal pull = down, 2 MΩ (partdb builtin:ti/thvd1450.toml THVD1450)
                             fix: 1-10 kΩ from /DE3 to the ground of U3, so it receives until firmware takes over
+  error      SER-11 #bnn    RS-485 U7.3 (DE) on /DE7 is set by U11.3 (PA0) only, with a pull-down of only 1 MΩ: the driver may turn on and hold the bus while the controller is in reset (estimate)
+                            net /DE7, part U7
+                            related: pin U7.3, pin U11.3
+                            U11.3 (PA0) in reset = an input without a pull (assumed a controller's pin floats from reset until firmware sets it)
+                            U7.3 (DE) internal pull = down, 2 MΩ (partdb builtin:ti/thvd1450.toml THVD1450)
+                            fix: 1-10 kΩ from /DE7 to the ground of U7, so it receives until firmware takes over
   warning    SER-11 #gcn    RS-485 U5.2 (~{RE}) on /RE5 is set by U10.6 (PA3) only, without a pull-down: the receiver may be off while the controller is in reset (estimate)
                             net /RE5, part U5
                             related: pin U5.2, pin U10.6

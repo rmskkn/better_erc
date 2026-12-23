@@ -69,6 +69,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             net +3V3_C, part Q1, pin U3.4
                             related: net +3V3_C1, part R5, part R6, pin U13.1
                             fix: take the feedback from the load side, with the datasheet's guidance for a filter or a switch inside the loop, or take the part out of the load's path
+  warning    RAIL-11 #e6s   U21 regulates /VOUT_J, but its whole load U31.1 (VDD) sits behind FB21 on +3V3_J: its drop is not regulated
+                            net /VOUT_J, part FB21, pin U21.4
+                            related: net +3V3_J, part R211, part R212, pin U31.1
+                            fix: take the feedback from the load side, with the datasheet's guidance for a filter or a switch inside the loop, or take the part out of the load's path
 ```
 
 <!-- berc:generated-end -->

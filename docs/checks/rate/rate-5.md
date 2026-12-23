@@ -6,7 +6,7 @@
 |---|---|---|
 | warning | <span class="berc-dot berc-in-progress">◐</span> in progress | hard, depends on CFG-2, CFG-5, RPT-4 |
 
-**Missing:** switching losses, dual FETs, gates with an unknown state.
+**Missing:** switching losses, dual FETs, parallel FETs to ground, gates with an unknown state.
 
 **Data it needs:** graph, part classes, values, rails, rail voltages, pin roles, signal following, part data, project file: nets.current.
 

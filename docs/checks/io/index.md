@@ -38,6 +38,6 @@ References used throughout:
 | [`IO-15` Open-drain interrupt or fault output without a pull-up](io-15.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`IO-16` Pull-up and pull-down both on one net: an accidental divider, neither level clean](io-16.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`IO-17` Pull value too weak for the leakage on the net (1 MΩ against ESD diode and input leakage) or too strong for the driver (1 kΩ on an open-drain output)](io-17.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`IO-18` Button without a debounce capacitor where the firmware assumes an RC filter](io-18.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`IO-18` Button without a debounce capacitor where the firmware assumes an RC filter](io-18.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

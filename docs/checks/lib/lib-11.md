@@ -34,7 +34,7 @@ Set them in the project file under `[checks."LIB-11"]`, or for one run with `--s
 
 | Setting | Default | Meaning |
 |---|---|---|
-| `LIB-11.bar_offset` | 0.5 mm | how much further the silkscreen of a diode's footprint reaches past one pad than past the other to count as its cathode bar |
+| `LIB-11.bar_offset` | 0.5 mm | how much further the silkscreen of a diode's footprint reaches past one pad than past the other to count as its cathode bar, or a bar across the body lies from its middle |
 
 ## Test schematics
 
@@ -48,6 +48,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  error      LIB-11 #8ez    D12 on footprint Fixture:D_Axial_Bar2: the cathode bar on the silkscreen is at pad 2, which is the anode in the symbol
+                            part D12
+                            cathode bar = pad 2 (pcb lib-11_diode_polarity.kicad_pcb)
+                            fix: compare the symbol's pin names and drawing with the datasheet: give the cathode the number of the pad at the bar, then check the nets on both pins
+                            input in1:6302c58c675e5282
   error      LIB-11 #21t    D2 and D3 on footprint Fixture:D_SOD-523: the cathode bar on the silkscreen is at pad 1, which is the anode in the symbol
                             part D2, part D3
                             cathode bar = pad 1 (pcb lib-11_diode_polarity.kicad_pcb)
@@ -58,6 +63,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: pin D7.1, pin D7.2
                             fix: use a three-pin symbol with the pinout of the part's datasheet
                             input in1:55480b23c52c62a9
+  error      LIB-11 #epr    D9 is a diode in a three-lead package with its cathode on pad 1, its anode on pad 2 and nothing on pad 3: no diode of such a package is connected that way
+                            part D9
+                            related: pin D9.1, pin D9.2
+                            fix: use a three-pin symbol with the pinout of the part's datasheet
+                            input in1:8f61d7a2cd72c3ea
 ```
 
 <!-- berc:generated-end -->

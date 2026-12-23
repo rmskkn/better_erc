@@ -50,6 +50,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             open pin = not allowed (DS5760-04 p. 9 and 10, open pin p. 3) (partdb builtin:richtek/rt5760.toml RT5760)
                             fix: a pull to the state the rail needs at reset, or a tie to the input supply if the pin allows its voltage
                             input in1:7801686c82f1cd0a
+  error      RAIL-24 #8fp   U9.3 (EN) of RT5760A floats whenever Q9.3 (D) does not pull it low: neither the part nor the board has a pull on it
+                            pin U9.3
+                            related: pin Q9.3
+                            open pin = not allowed (DS5760-04 p. 9 and 10, open pin p. 3) (partdb builtin:richtek/rt5760.toml RT5760)
+                            fix: a pull to the state the rail needs at reset, or a tie to the input supply if the pin allows its voltage
+                            input in1:7801686c82f1cd0a
 ```
 
 <!-- berc:generated-end -->

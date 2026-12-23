@@ -6,7 +6,7 @@
 |---|---|---|
 | warning | <span class="berc-dot berc-in-progress">◐</span> in progress | hard, depends on TOOL-3 |
 
-**Missing:** zone fill, cut-outs drawn in footprints, parts near a routed edge.
+**Missing:** zone fill, parts near a routed edge.
 
 **Data it needs:** graph, part classes, layout.
 

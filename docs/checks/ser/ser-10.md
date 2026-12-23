@@ -69,6 +69,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: net /RS6_A, net /RS6_B, part R61
                             U6 certainly reads high above = 200 mV (partdb builtin:ti/sn75176b.toml SN75176B)
                             fix: a transceiver with a fail-safe receiver, or at one node of the bus a resistor from A to the supply and one from B to ground
+  warning    SER-10 #jkm    RS-485 bus of U8: R83 and R84 hold A only 29.821 mV above B across the 120 Ω termination, where 200 mV is needed; on an idle bus its receiver output is undefined
+                            part U8
+                            related: net +5V, net /RS8_A, net /RS8_B, part R83, part R84
+                            U8 certainly reads high above = 200 mV (partdb builtin:ti/sn75176b.toml SN75176B)
+                            +5V = 5 V (derived voltage from the net name)
+                            fix: a transceiver with a fail-safe receiver, or at one node of the bus a resistor from A to the supply and one from B to ground
 ```
 
 SER-10 also fires on the test schematics of other checks: `ser-24_unit_loads`.

@@ -6,7 +6,7 @@
 |---|---|---|
 | warning | <span class="berc-dot berc-done">●</span> done | mid, depends on NET-5, CFG-5 |
 
-**Data it needs:** graph, part classes, values, rails, rail voltages, signal following, part data.
+**Data it needs:** graph, part classes, values, rails, rail voltages, signal following, part data. **Folds in:** [`RATE-7`](rate-7.md).
 
 <!-- berc:facts-end -->
 
@@ -40,7 +40,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  warning    RATE-10 #aeq   D1 (150060RS75000) carries about 44.1 mA from +5V through R1, above its maximum forward current of 30 mA
+  warning    RATE-10 #aeq   D1 (150060RS75000) carries about 44.1 mA from +5V through R1, above its maximum forward current of 30 mA (also RATE-7)
                             part D1
                             related: net +5V, part R1
                             +5V voltage = 5 V (derived voltage from the net name)
@@ -48,7 +48,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             maximum forward current = 30 mA (150060RS75000 absolute maximum ratings p. 1, continuous) (partdb builtin:wurth/wl-smcw-red-green.toml 150060RS75000)
                             fix: a larger series resistor, or a constant-current driver for a power LED
                             input in1:25fa302f5bf935f0
-  warning    RATE-10 #t36   D3 (150060VS75000) carries about 66.7 mA from +12V through R3, above its maximum forward current of 30 mA
+  warning    RATE-10 #t36   D3 (150060VS75000) carries about 66.7 mA from +12V through R3, above its maximum forward current of 30 mA (also RATE-7)
                             part D3
                             related: net +12V, part R3
                             +12V voltage = 12 V (derived voltage from the net name)
@@ -56,7 +56,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             maximum forward current = 30 mA (150060VS75000 absolute maximum ratings p. 1, continuous) (partdb builtin:wurth/wl-smcw-red-green.toml 150060VS75000)
                             fix: a larger series resistor, or a constant-current driver for a power LED
                             input in1:e9971ecbab7f62ef
-  warning    RATE-10 #cne   D5 (150060RS75000) carries about 53.3 mA from +12V through R5, above its maximum forward current of 30 mA
+  warning    RATE-10 #cne   D5 (150060RS75000) carries about 53.3 mA from +12V through R5, above its maximum forward current of 30 mA (also RATE-7)
                             part D5
                             related: net +12V, part D6, part R5
                             +12V voltage = 12 V (derived voltage from the net name)
@@ -65,7 +65,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             maximum forward current = 30 mA (150060RS75000 absolute maximum ratings p. 1, continuous) (partdb builtin:wurth/wl-smcw-red-green.toml 150060RS75000)
                             fix: a larger series resistor, or a constant-current driver for a power LED
                             input in1:6aaabcd73f23d29c
-  warning    RATE-10 #3at   D6 (150060RS75000) carries about 53.3 mA from +12V through R5, above its maximum forward current of 30 mA
+  warning    RATE-10 #3at   D6 (150060RS75000) carries about 53.3 mA from +12V through R5, above its maximum forward current of 30 mA (also RATE-7)
                             part D6
                             related: net +12V, part D5, part R5
                             +12V voltage = 12 V (derived voltage from the net name)

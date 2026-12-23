@@ -65,6 +65,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             part J2, pin J2.4, pin J2.5, pin J2.7, pin J2.8, pin T2.9, pin T2.12
                             related: part T2
                             fix: 75 Ω from each cable-side centre tap and each unused pair to one 1 nF 2 kV capacitor to the chassis ground
+  suggestion ETH-5 #t3j     Ethernet jack J7 with magnetics T6: J7.4 (4), J7.5 (5), J7.7 (7), J7.8 (8), T6.9 (RXCT) and T6.12 (TXCT) on resistors that lead to no ground through a capacitor, so the Bob Smith termination is not complete
+                            part J7, pin J7.4, pin J7.5, pin J7.7, pin J7.8, pin T6.9, pin T6.12
+                            related: part T6
+                            fix: 75 Ω from each cable-side centre tap and each unused pair to one 1 nF 2 kV capacitor to the chassis ground
 ```
 
 <!-- berc:generated-end -->

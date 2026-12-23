@@ -4,7 +4,11 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| suggestion | <span class="berc-dot berc-planned">○</span> planned | hard, depends on NET-8, NET-7 |
+| suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress | hard, depends on NET-8, NET-7 |
+
+**Missing:** pulls inside parts, such as those the firmware turns on in an MCU.
+
+**Data it needs:** graph, part classes, values, rails, rail voltages, project file: nets.sleep.
 
 <!-- berc:facts-end -->
 
@@ -30,4 +34,38 @@ The check takes each resistor that pulls such a net to the opposite level and co
 **References.** AN4899 §5.1.3 "GPIO current consumption", §7.4 "Configure GPIO when entering low-power modes".
 
 <!-- berc:generated (written by `just book`) -->
+
+## Settings
+
+Set them in the project file under `[checks."LEAK-6"]`, or for one run with `--set LEAK-6.NAME=VALUE`.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `LEAK-6.max_current` | 0.00005 A | the current one pull resistor may carry while the product sleeps |
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only LEAK-6` reports on it.
+
+### `leak-6_pulls_in_sleep`
+
+```text
+  suggestion LEAK-6 #vnk    /EN_B is held high in sleep, and the pull-down R5 (10 kΩ) carries 330 µA all that time
+                            net /EN_B, part R5
+                            related: net +3V3, net GND
+                            level of /EN_B in sleep = high (project leak-6_pulls_in_sleep.berc.toml nets."/EN_B".sleep)
+                            +3V3 voltage = 3.3 V (derived voltage from the net name)
+                            max_current = 50 µA (derived LEAK-6 default)
+                            fix: a higher resistance, a pull up instead, or firmware that leaves the line at the level of its pull
+                            input in1:34446b874ca2ed3e
+  suggestion LEAK-6 #nyx    /INT_A is held low in sleep, and the pull-up R1 (10 kΩ) carries 330 µA all that time
+                            net /INT_A, part R1
+                            related: net +3V3
+                            level of /INT_A in sleep = low (project leak-6_pulls_in_sleep.berc.toml nets."/INT_A".sleep)
+                            +3V3 voltage = 3.3 V (derived voltage from the net name)
+                            max_current = 50 µA (derived LEAK-6 default)
+                            fix: a higher resistance, a pull down instead, or firmware that leaves the line at the level of its pull
+                            input in1:34446b874ca2ed3e
+```
+
 <!-- berc:generated-end -->

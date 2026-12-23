@@ -69,6 +69,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: connect the consumer, or note why the output is spare (a test point if it should be measurable)
 ```
 
-WIRE-13 also fires on the test schematics of other checks: `ana-5_reference_divider`, `ana-7_output_swing`, `bom-4_placement`, `boot-3_wrong_boot_level`, `boot-7_flash_on_second_select`, `dbg-5_silent_flags`, `draw-40_carried_cluster`, `draw-40_signal_branch`, `draw-56_wire_would_do`, `drv-14_fan_connector`, `eth-10_powered_device`, `eth-13_magnetics_ratings`, `eth-14_strap_dividers`, `eth-6_ref_clk_direction`, `hs-12_lane_directions`, `hs-9_choke_on_lanes`, `name-4_uart_names`, `pas-36_choke_for_a_slow_bus`, `pas-6_timing_capacitors`, `ser-5_incomplete_buses`, `wire-7_flag_on_wired_pin`.
+WIRE-13 also fires on the test schematics of other checks: `ana-5_reference_divider`, `ana-7_output_swing`, `bkf-2_lines_across_domains`, `bom-4_placement`, `boot-10_fpga_configuration_pins`, `boot-3_wrong_boot_level`, `boot-7_flash_on_second_select`, `dbg-5_silent_flags`, `draw-40_carried_cluster`, `draw-40_signal_branch`, `draw-56_wire_would_do`, `drv-14_fan_connector`, `eth-10_powered_device`, `eth-13_magnetics_ratings`, `eth-14_strap_dividers`, `eth-2_rgmii_delay`, `eth-6_ref_clk_direction`, `hs-12_lane_directions`, `hs-9_choke_on_lanes`, `name-4_uart_names`, `pas-36_choke_for_a_slow_bus`, `pas-6_timing_capacitors`, `rf-1_tuning_network`, `ser-5_incomplete_buses`, `wire-7_flag_on_wired_pin`.
 
 <!-- berc:generated-end -->

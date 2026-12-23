@@ -51,6 +51,9 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  warning    BKF-11 #9k9    VBUS of USB device port J10 (/VBUS_10) is joined to the supply from J11 with no diode or switch: the board feeds the host's VBUS
+                            net /VBUS_10, part J10, part J11
+                            fix: an ideal diode, a Schottky diode or a load switch with reverse blocking between VBUS and the rail, or a power multiplexer
   warning    BKF-11 #dv6e   VBUS of USB device port J1 (/VBUS_1) is joined to the supply from J2 with no diode or switch: the board feeds the host's VBUS
                             net /VBUS_1, part J1, part J2
                             fix: an ideal diode, a Schottky diode or a load switch with reverse blocking between VBUS and the rail, or a power multiplexer

@@ -59,6 +59,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             direction = B to A (assumed a high direction pin drives A to B, as usual on translators)
                             U1.3 (PA9) = drives (derived the function in the net's name, one the vendor's pin data gives the pin)
                             fix: the direction pin at the other level, or the two sides swapped
+  error      LVL-12 #2gs    direction pin U14.2 (1DIR) floats: nothing drives or pulls it (estimate)
+                            pin U14.2
+                            open direction pin = not allowed (assumed no pull inside the part is known)
+                            fix: a pull to the level at which the translator drives no other output, or a tie where the direction never changes
   error      LVL-12 #rtw    direction pin U2.5 (DIR) floats: nothing drives or pulls it
                             pin U2.5
                             open direction pin = not allowed (partdb builtin:ti/sn74lvc1t45.toml SN74LVC1T45)

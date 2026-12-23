@@ -69,4 +69,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:3624845e899f5f7d
 ```
 
+ANA-14 also fires on the test schematics of other checks: `pas-29_inrush_bypass`.
+
 <!-- berc:generated-end -->

@@ -4,7 +4,11 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| warning | <span class="berc-dot berc-planned">○</span> planned | hard, depends on NET-7, CFG-2 |
+| warning | <span class="berc-dot berc-in-progress">◐</span> in progress | hard, depends on NET-7, CFG-2 |
+
+**Missing:** the length of the clock trace; only the DP83867 and KSZ9031 have delay data.
+
+**Data it needs:** graph, part classes, values, rails, signal following, part data, project file: parts.rgmii_delay.
 
 <!-- berc:facts-end -->
 
@@ -35,4 +39,46 @@ A PHY with such data and no `rgmii_delay` gets a note that names the missing key
 **References.** RGMII 2.0 §3.3 and Table 2 (TskewR, note 1: clock trace delay 1.5-2.0 ns; note 4: RGMII-ID); DP83867 §6.9 note 2, §7.4.1.1, Table 7-9 (RGMII clock skew straps); KSZ9031 features (on-chip delay per RGMII v2.0); Linux ethernet-controller binding (`rgmii`, `rgmii-id`, `rgmii-rxid`, `rgmii-txid`).
 
 <!-- berc:generated (written by `just book`) -->
+
+## Settings
+
+Set them in the project file under `[checks."ETH-2"]`, or for one run with `--set ETH-2.NAME=VALUE`.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `ETH-2.min_delay` | 1 ns | the least delay of the clock against the data at the receiver (TskewR of RGMII 2.0) |
+| `ETH-2.max_delay` | 2.6 ns | the largest delay of the clock against the data at the receiver (TskewR of RGMII 2.0) |
+| `ETH-2.other_delay` | 1.5 ns | the least delay that a MAC or a longer clock trace adds (RGMII 2.0, note 1 of table 2) |
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only ETH-2` reports on it.
+
+### `eth-2_rgmii_delay`
+
+```text
+  warning    ETH-2 #q9q     RGMII link of U1: the MAC delays the transmit clock and the PHY adds 2 ns more and the MAC delays the receive clock and the PHY adds 2 ns more. The receiver wants its clock 1 to 2.6 ns after the data
+                            part U1
+                            related: pin U1.39, pin U1.40, pin U1.45, pin U1.46
+                            delay of the transmit clock = mac (project eth-2_rgmii_delay.berc.toml parts.U1.rgmii_delay)
+                            tx delay of the PHY out of reset = 2 ns (datasheet SNLS484J table 7-5 p. 42, table 7-6 p. 44, table 7-9 p. 45)
+                            delay of the receive clock = mac (project eth-2_rgmii_delay.berc.toml parts.U1.rgmii_delay)
+                            rx delay of the PHY out of reset = 2 ns (datasheet SNLS484J table 7-5 p. 42, table 7-6 p. 44, table 7-10 p. 45)
+                            min_delay = 1 ns (derived ETH-2 default)
+                            max_delay = 2.6 ns (derived ETH-2 default)
+                            fix: one side that delays each clock: change the PHY's straps, or the MAC's setting with the devicetree's phy-mode; if the firmware sets the PHY's delay registers, waive this
+                            input in1:f58a7eb7bf1804ab
+  warning    ETH-2 #y8j     RGMII link of U3: the PHY is to delay the transmit clock and adds nothing, so that no side does and the PHY is to delay the receive clock and adds nothing, so that no side does. The receiver wants its clock 1 to 2.6 ns after the data
+                            part U3
+                            related: pin U3.39, pin U3.40, pin U3.45, pin U3.46
+                            delay of the transmit clock = phy (project eth-2_rgmii_delay.berc.toml parts.U3.rgmii_delay)
+                            tx delay of the PHY out of reset = 0 ns (datasheet SNLS484J table 7-5 p. 42, table 7-6 p. 44, table 7-9 p. 45)
+                            delay of the receive clock = phy (project eth-2_rgmii_delay.berc.toml parts.U3.rgmii_delay)
+                            rx delay of the PHY out of reset = 0 ns (datasheet SNLS484J table 7-5 p. 42, table 7-6 p. 44, table 7-10 p. 45)
+                            min_delay = 1 ns (derived ETH-2 default)
+                            max_delay = 2.6 ns (derived ETH-2 default)
+                            fix: one side that delays each clock: change the PHY's straps, or the MAC's setting with the devicetree's phy-mode; if the firmware sets the PHY's delay registers, waive this
+                            input in1:d010f166e1deab53
+```
+
 <!-- berc:generated-end -->

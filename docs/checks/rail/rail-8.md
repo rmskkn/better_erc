@@ -72,6 +72,13 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             electrolytic capacitor series resistance = up to 300 mΩ (assumed RAIL-8.electrolytic_esr)
                             fix: a ceramic capacitor of the datasheet's value close to the output pin
                             input in1:22559fff17891402
+  warning    RAIL-8 #bfa    U9 needs an output capacitor with at least 33 mΩ of series resistance to be stable, and its output +3V3_I has only ceramic ones (C11) (estimate)
+                            net +3V3_I, part U9
+                            related: part C11
+                            U9 least capacitor series resistance = 33 mΩ (datasheet NCP1117-D p. 9)
+                            ceramic capacitor series resistance = below 20 mΩ (assumed RAIL-8.ceramic_esr)
+                            fix: a tantalum capacitor within the datasheet's window, or a resistor of that size in series with the ceramic one
+                            input in1:35b41149cd91f8da
 ```
 
 RAIL-8 also fires on the test schematics of other checks: `seq-4_soft_start`, `seq-6_hard_turn_on`.

@@ -50,6 +50,18 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  warning    CLK-12 #7c1    oscillator X7 drives crystal pin U8.3 (XIN), but C11 still loads it with 18 pF: the clock edges are distorted
+                            part C11, pin U8.3
+                            related: part X7
+                            C11 = 18p (sch clk-12_driven_crystal_pin.kicad_sch)
+                            fix: the crystal and its load capacitors not fitted, and the crystal oscillator set to bypass in the firmware
+                            input in1:e316e03f058dc779
+  warning    CLK-12 #7t5    the clock output of U9 drives crystal pin U10.3 (XIN), but C12 still loads it with 18 pF: the clock edges are distorted
+                            part C12, pin U10.3
+                            related: part U9
+                            C12 = 18p (sch clk-12_driven_crystal_pin.kicad_sch)
+                            fix: the crystal and its load capacitors not fitted, and the crystal oscillator set to bypass in the firmware
+                            input in1:e316e03f058dc779
   warning    CLK-12 #1vk    oscillator X1 drives crystal pin U1.3 (XIN), but C1 still loads it with 18 pF: the clock edges are distorted
                             part C1, pin U1.3
                             related: part X1

@@ -53,6 +53,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: part R2, part R3, part U1, pin Q1.1
                             U1.39 in the ROM bootloader = driven high (datasheet AN2606 table 112 p. 272, TX push-pull with a pull-up)
                             fix: move the control to a pin that the ROM bootloader leaves alone, or make its high level the harmless one
+  error      IO-9 #zpp      R200 holds Q20.1 (G) low until firmware runs, but the ROM bootloader of U20 drives U20.29 (PA9) high on USART1 while it looks for a host
+                            net /LOAD_ON, pin U20.29
+                            related: part R200, part U20, pin Q20.1
+                            U20.29 in the ROM bootloader = driven high (datasheet AN2606 table 112 p. 270, TX push-pull with a pull-up)
+                            fix: move the control to a pin that the ROM bootloader leaves alone, or make its high level the harmless one
   error      IO-9 #vgr      R1 holds U2.9 (S) low until firmware runs, but the ROM bootloader of U1 drives U1.29 (PA9) high on USART1 while it looks for a host
                             net /USB_SEL, pin U1.29
                             related: part R1, part U1, pin U2.9

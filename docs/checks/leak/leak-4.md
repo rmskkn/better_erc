@@ -58,7 +58,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   warning    LEAK-4 #vb5    SW3 is closed at rest: R3 (10 kΩ) from +3V3 to GND through it draws 330 µA all the time
                             part R3, part SW3
                             related: net +3V3, net GND
-                            SW3 contact = normally closed (derived pin names NC and COM)
+                            SW3 contact = normally closed (derived pin names NC and COM or C)
                             resistance = 10 kΩ (derived the Value fields along the path, in series)
                             max_current = 100 µA (derived LEAK-4 default)
                             +3V3 voltage = 3.3 V (sch leak-4_closed_contacts.kicad_sch)
@@ -73,6 +73,15 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             +5V voltage = 5 V (derived voltage from the net name)
                             fix: the normally open contact with the logic inverted, a larger resistor, or a pull-up that is switched on only to read the contact
                             input in1:87cb8a1a7f9215d3
+  warning    LEAK-4 #9sk    SW7 is closed at rest: R8 (10 kΩ) from +3V3 to GND through it draws 330 µA all the time
+                            part R8, part SW7
+                            related: net +3V3, net GND
+                            SW7 contact = normally closed (derived the switch's description or keywords say `NC`)
+                            resistance = 10 kΩ (derived the Value fields along the path, in series)
+                            max_current = 100 µA (derived LEAK-4 default)
+                            +3V3 voltage = 3.3 V (sch leak-4_closed_contacts.kicad_sch)
+                            fix: the normally open contact with the logic inverted, a larger resistor, or a pull-up that is switched on only to read the contact
+                            input in1:bdd27cc0ac6f3140
 ```
 
 <!-- berc:generated-end -->

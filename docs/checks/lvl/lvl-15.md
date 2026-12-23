@@ -48,6 +48,20 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  warning    LVL-15 #zq3    MOSFET Q8 shifts the level of a fast line (SPI), and only R16 (10 kΩ) raises /DUAL_CLK_5V: about 439 ns from 10 % to 90 %, more than 100 ns (estimate)
+                            net /DUAL_CLK_5V, part Q8
+                            related: part R16, pin Q8.6, pin U7.6
+                            signal = SPI (derived pin U7.6 (CLK) on the line)
+                            line capacitance = 20 pF (assumed LVL-15.line_capacitance and the capacitors on the line)
+                            fix: a buffer on the higher supply with TTL inputs, or a translator with a direction pin or fixed directions
+                            input in1:3a4d98fda67eb2b6
+  warning    LVL-15 #fm4    MOSFET Q8 shifts the level of a fast line (SPI), and only R18 (10 kΩ) raises /DUAL_MOSI_5V: about 439 ns from 10 % to 90 %, more than 100 ns (estimate)
+                            net /DUAL_MOSI_5V, part Q8
+                            related: part R18, pin Q8.3, pin U7.5
+                            signal = SPI (derived pin U7.5 (DI) on the line)
+                            line capacitance = 20 pF (assumed LVL-15.line_capacitance and the capacitors on the line)
+                            fix: a buffer on the higher supply with TTL inputs, or a translator with a direction pin or fixed directions
+                            input in1:3a4d98fda67eb2b6
   warning    LVL-15 #byt    MOSFET Q1 shifts the level of a fast line (SPI), and only R2 (10 kΩ) raises /FLASH_CLK: about 439 ns from 10 % to 90 %, more than 100 ns (estimate)
                             net /FLASH_CLK, part Q1
                             related: part R2, pin Q1.3, pin U2.6
@@ -57,8 +71,8 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:3a4d98fda67eb2b6
   warning    LVL-15 #zmb    MOSFET Q2 shifts the level of a fast line (LED data), and only R4 (10 kΩ) raises /LED_DATA: about 439 ns from 10 % to 90 %, more than 100 ns (estimate)
                             net /LED_DATA, part Q2
-                            related: part R4, pin D1.4, pin Q2.3
-                            signal = LED data (derived pin D1.4 (DIN) on the line)
+                            related: part R4, pin D9.4, pin Q2.3
+                            signal = LED data (derived pin D9.4 (DIN) on the line)
                             line capacitance = 20 pF (assumed LVL-15.line_capacitance and the capacitors on the line)
                             fix: a buffer on the higher supply with TTL inputs, or a translator with a direction pin or fixed directions
                             input in1:3a4d98fda67eb2b6

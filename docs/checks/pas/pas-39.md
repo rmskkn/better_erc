@@ -4,7 +4,11 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| warning | <span class="berc-dot berc-planned">○</span> planned | hard, depends on NET-24, CFG-2, RPT-3 |
+| warning | <span class="berc-dot berc-in-progress">◐</span> in progress | hard, depends on NET-24, CFG-2, RPT-3 |
+
+**Missing:** AC winding loss; only one inductor series has core loss figures.
+
+**Data it needs:** graph, part classes, values, rail voltages, pin roles, signal following, passive technology, part data, project file: intent.ambient, project file: intent.life_years.
 
 <!-- berc:facts-end -->
 
@@ -29,4 +33,34 @@ An inductor whose maker states that its core does not age is cleared with `therm
 **References.** MMcat; CC1192; WE128.
 
 <!-- berc:generated (written by `just book`) -->
+
+## Settings
+
+Set them in the project file under `[checks."PAS-39"]`, or for one run with `--set PAS-39.NAME=VALUE`.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `PAS-39.max_temperature` | 100 °C | the highest core temperature of an iron-powder inductor over the product's life |
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only PAS-39` reports on it.
+
+### `pas-39_thermal_ageing`
+
+```text
+  warning    PAS-39 #1qw    the core of L1 SRP7050TA-100M gets to about 110 °C at 70 °C ambient, over 100 °C: iron powder with an organic binder ages at that temperature, and in 10 years its core loss rises for good
+                            part L1
+                            related: net +5V_A
+                            ambient = 70 °C (project pas-39_thermal_ageing.berc.toml intent.ambient)
+                            product life = 10 years (project pas-39_thermal_ageing.berc.toml intent.life_years)
+                            max_temperature = 100 °C (derived PAS-39 default)
+                            L1 SRP7050TA-100M core = iron powder (datasheet Bourns data sheet: SRP1265CC series, shielded power inductors, p. 1)
+                            L1 SRP7050TA-100M heating current = 4 A (datasheet Bourns data sheet: SRP7050TA series, shielded power inductors, p. 1)
+                            L1 SRP7050TA-100M temperature rise at that current = 40 K (datasheet Bourns data sheet: SRP7050TA series, shielded power inductors, p. 1)
+                            +5V_A current = 4 A (project pas-39_thermal_ageing.berc.toml nets."+5V_A".current)
+                            fix: an inductor with a ferrite core or one whose maker states no thermal ageing, a larger one with less loss, or a cooler place
+                            input in1:db0b01f9313cf4cf
+```
+
 <!-- berc:generated-end -->

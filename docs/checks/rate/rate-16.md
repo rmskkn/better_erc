@@ -42,7 +42,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  warning    RATE-16 #ypa   U1 needs 4.7 µF of effective capacitance at its input +12V_A, where C1 have at most 4 µF at 12.0 V and 10 µF without bias: C1 keeps 4 µF of 10 µF
+  warning    RATE-16 #ypa   U1 needs 4.7 µF of effective capacitance at its input +12V_A, where C1 has at most 4 µF at 12.0 V and 10 µF without bias: C1 keeps 4 µF of 10 µF
                             net +12V_A, part U1
                             related: part C1
                             C1 at 12.0 V = 4 µF (24HA08 DC bias characteristic p. 2, typical, read from the graph) (partdb builtin:taiyo-yuden/mk.toml GMK316BJ106ML bias)

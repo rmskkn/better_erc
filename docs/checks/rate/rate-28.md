@@ -70,4 +70,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:00646749b534ac79
 ```
 
+RATE-28 also fires on the test schematics of other checks: `pas-39_thermal_ageing`.
+
 <!-- berc:generated-end -->

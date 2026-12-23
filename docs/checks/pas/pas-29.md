@@ -8,7 +8,7 @@
 
 **Missing:** a restart within the cooling time.
 
-**Data it needs:** graph, part classes, values, rails, signal following, passive roles.
+**Data it needs:** graph, part classes, values, rails, signal following, passive roles, pin roles.
 
 <!-- berc:facts-end -->
 
@@ -45,6 +45,24 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   suggestion PAS-29 #8ha    TH1 (5 Ω) limits the inrush current from +48V to +48V_A and nothing bridges it afterwards: it stays hot while the supply runs, and still hot it does not limit the next inrush when the supply comes back soon (estimate)
                             part TH1
                             related: net +48V, net +48V_A
+                            role = inrush limiter (assumed passive role: inrush limiter)
+                            fix: a relay contact or a transistor across it that closes once the supply is up, or an active inrush limiter
+                            input in1:aacc2ca18189cd6c
+  suggestion PAS-29 #nb6    TH4 (5 Ω) limits the inrush current from +48V to +48V_D and nothing bridges it afterwards: it stays hot while the supply runs, and still hot it does not limit the next inrush when the supply comes back soon (estimate)
+                            part TH4
+                            related: net +48V, net +48V_D
+                            role = inrush limiter (assumed passive role: inrush limiter)
+                            fix: a relay contact or a transistor across it that closes once the supply is up, or an active inrush limiter
+                            input in1:aacc2ca18189cd6c
+  suggestion PAS-29 #1cf    TH5 (5 Ω) limits the inrush current from +48V to +48V_E and nothing bridges it afterwards: it stays hot while the supply runs, and still hot it does not limit the next inrush when the supply comes back soon (estimate)
+                            part TH5
+                            related: net +48V, net +48V_E
+                            role = inrush limiter (assumed passive role: inrush limiter)
+                            fix: a relay contact or a transistor across it that closes once the supply is up, or an active inrush limiter
+                            input in1:aacc2ca18189cd6c
+  suggestion PAS-29 #4pa    TH6 (5 Ω) limits the inrush current from +48V to +48V_F and nothing bridges it afterwards: it stays hot while the supply runs, and still hot it does not limit the next inrush when the supply comes back soon (estimate)
+                            part TH6
+                            related: net +48V, net +48V_F
                             role = inrush limiter (assumed passive role: inrush limiter)
                             fix: a relay contact or a transistor across it that closes once the supply is up, or an active inrush limiter
                             input in1:aacc2ca18189cd6c

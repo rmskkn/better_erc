@@ -58,10 +58,15 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: net /CAN4_H, net /CAN4_L
                             J4 ends the bus = false (project ser-13_can_termination_place.berc.toml connectors.J4.bus_end)
                             fix: leave the termination to the two ends of the bus, or put it behind a jumper, a switch or a relay
-  warning    SER-13 #vkh    CAN bus of U5 on J5: this board sits in the middle of the bus, but R5 and R6 always terminates it with 120.8 Ω: a third termination lowers the dominant level at every node
+  warning    SER-13 #vkh    CAN bus of U5 on J5: this board sits in the middle of the bus, but R5 and R6 always terminate it with 120.8 Ω: a third termination lowers the dominant level at every node
                             part J5, part R5, part R6, part U5
                             related: net /CAN5_H, net /CAN5_L
                             J5 ends the bus = false (project ser-13_can_termination_place.berc.toml connectors.J5.bus_end)
+                            fix: leave the termination to the two ends of the bus, or put it behind a jumper, a switch or a relay
+  warning    SER-13 #ytv    CAN bus of U9 on J9: this board sits in the middle of the bus, but R11 always terminates it with 60 Ω: a third termination lowers the dominant level at every node
+                            part J9, part R11, part U9
+                            related: net /CAN9_H, net /CAN9_L
+                            J9 ends the bus = false (project ser-13_can_termination_place.berc.toml connectors.J9.bus_end)
                             fix: leave the termination to the two ends of the bus, or put it behind a jumper, a switch or a relay
 ```
 

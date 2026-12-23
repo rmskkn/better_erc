@@ -46,6 +46,14 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  error      CONN-3 #hd4    D9, D10, D11 and D12 (SMF12A) conduct from a diode drop below ground, each on a line of the RS-232 bus of U5, which goes below ground: the clamp cuts that half of the signal off on /RX_A, /RX_B, /TX_A and /TX_B
+                            part D9, part D10, part D11, part D12, part U5
+                            related: net /RX_A, net /RX_B, net /TX_A, net /TX_B, pin U5.3
+                            direction of D9 = one way (derived described as unidirectional)
+                            direction of D10 = one way (derived described as unidirectional)
+                            direction of D11 = one way (derived described as unidirectional)
+                            direction of D12 = one way (derived described as unidirectional)
+                            fix: a bidirectional protector with a standoff voltage above the range of the signal on both sides
   error      CONN-3 #qwr    D1 and D2 (SMF24A) conduct from a diode drop below ground, each on a line of the CAN bus of U1, which goes below ground: the clamp cuts that half of the signal off on /CAN1_H and /CAN1_L
                             part D1, part D2, part U1
                             related: net /CAN1_H, net /CAN1_L, pin U1.7

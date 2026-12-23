@@ -52,6 +52,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  warning    PAS-19 #96t    R10 (RC0402FR-07100RL) is a small chip resistor between J5 and the protection of the line: it takes every discharge into the connector, and the value drifts or the film opens
+                            part R10
+                            related: net /IN10, part J5, pin J5.1
+                            R10 technology = thick_film (datasheet Yageo data sheet: General purpose chip resistors RC_L series, product specification V.14 (14 Nov 2025), p. 2, 4-7)
+                            fix: the ESD diode on the connector side of the resistor; else an anti-surge thick film resistor, a MELF resistor or a larger case
+                            input in1:6579919b40634594
   warning    PAS-19 #z97    R1 (RC0402FR-07100RL) and R2 (RT0402BRD07100RL) are small chip resistors between J1 and the protection of the line: they take every discharge into the connector, and the value drifts or the film opens
                             part R1, part R2
                             related: net /IN1, net /IN2, part J1, pin J1.1, pin J1.2

@@ -56,7 +56,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 ```text
   warning    PIN-10 #8vv    F1 (MF-MSMF010) carries the 120 mA of +3V3_A and holds only 59.2 mA at 60 °C: it can trip in normal use (estimate)
                             net +3V3, net +3V3_A, part F1
-                            F1 hold current at 60 °C = 59.2 mA (assumed on a line between MFMSMF electrical characteristics p. 1, 23 °C and MFMSMF thermal derating table p. 9, 85 °C)
+                            F1 hold current at 60 °C = 59.2 mA (assumed on a line through MFMSMF electrical characteristics p. 1, 23 °C and MFMSMF thermal derating table p. 9, 85 °C)
                             ambient = 60 °C (project pin-10_polyfuse_hold.berc.toml intent.ambient)
                             +3V3_A current = 120 mA (project pin-10_polyfuse_hold.berc.toml nets."+3V3_A".current)
                             fix: a fuse that holds the load's current at the hottest ambient, or an eFuse with a set current limit
@@ -71,7 +71,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:97bcbc585733e843
   warning    PIN-10 #9zw    F2 (MF-MSMF110/16) carries the 900 mA of +5V_B and holds only 808 mA at 60 °C: it can trip in normal use (estimate)
                             net +5V, net +5V_B, part F2
-                            F2 hold current at 60 °C = 808 mA (assumed on a line between MFMSMF electrical characteristics p. 1, 23 °C and MFMSMF thermal derating table p. 9, 85 °C)
+                            F2 hold current at 60 °C = 808 mA (assumed on a line through MFMSMF electrical characteristics p. 1, 23 °C and MFMSMF thermal derating table p. 9, 85 °C)
                             ambient = 60 °C (project pin-10_polyfuse_hold.berc.toml intent.ambient)
                             +5V_B current = 900 mA (project pin-10_polyfuse_hold.berc.toml nets."+5V_B".current)
                             fix: a fuse that holds the load's current at the hottest ambient, or an eFuse with a set current limit

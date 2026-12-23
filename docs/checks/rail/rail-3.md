@@ -73,6 +73,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             +3V3_BUCK voltage by name = 3.3 V (derived voltage from the net name)
                             fix: the part for the voltage in the name, or a net name with the voltage the part makes
                             input in1:c1f09968ed05a919
+  warning    RAIL-3 #xqz    +3V3_M is named for 3.3 V but U9 (R-78E5.0-0.5) makes 5 V
+                            net +3V3_M, part U9
+                            U9 output = 5 V (sch rail-3_wrong_voltage_names.kicad_sch)
+                            +3V3_M voltage by name = 3.3 V (derived voltage from the net name)
+                            fix: the part for the voltage in the name, or a net name with the voltage the part makes
+                            input in1:31fa666d89dea929
 ```
 
 RAIL-3 also fires on the test schematics of other checks: `rail-2_divider_output`, `rail-4_fixed_output`, `rate-11_supply_range`.

@@ -53,6 +53,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             required at VCAP = a capacitor of 2.2 µF to ground (DS12110 table 114 p. 211, 100 nF where the regulator is bypassed) (partdb builtin:st/stm32h743.toml STM32H743)
                             fix: the datasheet's capacitor from each VCAP pin to ground, an X5R or X7R ceramic next to the pin
                             input in1:de24f09834199063
+  error      DEC-3 #d6t     U8.48 (VCAP) and U8.73 (VCAP) is wired to +3V3, the MCU's VDD: VCAP is the output of its core regulator
+                            net +3V3, pin U8.48, pin U8.73
+                            required at VCAP = a capacitor of 2.2 µF to ground (DS12110 table 114 p. 211, 100 nF where the regulator is bypassed) (partdb builtin:st/stm32h743.toml STM32H743)
+                            fix: the datasheet's capacitor from each VCAP pin to ground, an X5R or X7R ceramic next to the pin
+                            input in1:de24f09834199063
   error      DEC-3 #svx     C4 at U2.73 (VCAP): 100 nF; the datasheet asks for a capacitor of 2.2 µF to ground
                             part C4, pin U2.73
                             required at VCAP = a capacitor of 2.2 µF to ground (DS12110 table 114 p. 211, 100 nF where the regulator is bypassed) (partdb builtin:st/stm32h743.toml STM32H743)

@@ -54,7 +54,7 @@ cable_capacitance = 100
 | [`I2C-17` Address straps (A0-A2, ADDR, SA0) floating: the address is undefined, or read at power-up only](i2c-17.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-18` Bus segment behind a translator, isolator, buffer or mux with no pull-ups of its own ≈ I2C-1](i2c-18.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-19` Pull-ups of a segment to a rail that can be off while the rest of the bus is on ≈ BKF-12](i2c-19.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`I2C-20` Device that stretches the clock for its conversions on a master known not to support stretching (BCM2835 and its errata)](i2c-20.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`I2C-20` Device that stretches the clock for its conversions on a master known not to support stretching (BCM2835 and its errata)](i2c-20.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`I2C-21` Estimated bus capacitance over 400 pF (long cable, many devices): needs a buffer or a slower mode ≈ I2C-8](i2c-21.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`I2C-22` Several masters on one bus: all controllers must support multi-master arbitration, and the firmware must handle bus-busy](i2c-22.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 

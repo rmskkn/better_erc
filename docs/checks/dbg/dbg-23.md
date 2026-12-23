@@ -40,6 +40,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             part U1
                             related: pin U1.4, pin U1.6
                             fix: a test point, or a pad of an unfitted header, on one or two of the free GPIOs
+  suggestion DBG-23 #nv3    U6.4 (PA1), U6.5 (PA2) and U6.6 (PA3) are free, and no GPIO of U6 is on a test point or header for spare use: in its package (WSON-8-1EP_3x3mm_P0.5mm_EP1.6x2.0mm) none can be reached for a rework
+                            part U6
+                            related: pin U6.4, pin U6.5, pin U6.6
+                            fix: a test point, or a pad of an unfitted header, on one or two of the free GPIOs
 ```
 
 <!-- berc:generated-end -->

@@ -4,7 +4,9 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| suggestion | <span class="berc-dot berc-planned">○</span> planned | hard, depends on `NET-10`, `NET-12`, `CFG-2` |
+| suggestion | <span class="berc-dot berc-done">●</span> done | hard, depends on `NET-10`, `NET-12`, `CFG-2` |
+
+**Data it needs:** graph, part classes, rails, signal following, project file: connectors.self_test.
 
 <!-- berc:facts-end -->
 
@@ -32,4 +34,26 @@ Pins on rails and grounds are left out, as are pins that are not connected. The 
 **References.** XJTAG DFT "Extend 1149.x testing through connectors" (loopbacks for signals the tester cannot reach).
 
 <!-- berc:generated (written by `just book`) -->
+
+## Settings
+
+Set them in the project file under `[checks."TEST-3"]`, or for one run with `--set TEST-3.NAME=VALUE`.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `TEST-3.max_stages` | 2 | the most active parts, such as buffers and transistors, between a connector pin and the firmware |
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only TEST-3` reports on it.
+
+### `test-3_harness_pins`
+
+```text
+  suggestion TEST-3 #g76    the firmware can neither drive nor read J1.5 (Pin_5) and J1.6 (Pin_6): a loopback plug on J1 does not test them
+                            pin J1.5, pin J1.6
+                            tested by the board = yes (project test-3_harness_pins.berc.toml connectors.J1.self_test)
+                            fix: a path to an IO or ADC pin: through a resistor, or a divider for a higher voltage
+```
+
 <!-- berc:generated-end -->

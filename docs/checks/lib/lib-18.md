@@ -59,6 +59,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             pad order = mirrored (pcb lib-18_mirrored_footprint.kicad_pcb)
                             fix: draw the pads from the top view of the package, or mirror the bottom view first; then update the board from the library and route the part again
                             input in1:7e1a026def768828
+  error      LIB-18 #ph5    Fixture:LFCSP-8_3x3mm_FromBelow (U5) is the mirror image of its package: pads 1 to 8 go clockwise seen from the top, and the leads of this package counter-clockwise
+                            part U5
+                            pad order = mirrored (pcb lib-18_mirrored_footprint.kicad_pcb)
+                            fix: draw the pads from the top view of the package, or mirror the bottom view first; then update the board from the library and route the part again
+                            input in1:a7c6dbe38f962771
 ```
 
 <!-- berc:generated-end -->

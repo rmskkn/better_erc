@@ -4,7 +4,9 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| suggestion | <span class="berc-dot berc-planned">○</span> planned | judgement, depends on netlist |
+| suggestion | <span class="berc-dot berc-done">●</span> done | judgement, depends on netlist |
+
+**Data it needs:** graph, rails, project file: connectors.positive_pin.
 
 <!-- berc:facts-end -->
 
@@ -30,4 +32,24 @@ The check reports the connector when that pin is on a ground, and when it is on 
 **References.** Particle community, *Why isn't battery polarity always the same in JST pins?* (2018: no standard; Particle, SparkFun and Adafruit use the same polarity) [community.particle.io](https://community.particle.io/t/why-isnt-battery-polarity-always-the-same-in-jst-pins/44474); DigiKey TechForum, *Polarity standard for JST PH connectors on LiPo batteries* (2026) [forum.digikey.com](https://forum.digikey.com/t/polarity-standard-for-jst-ph-connectors-on-lipo-batteries/64548); Adafruit, Li-Ion & LiPoly Batteries ("Do NOT install the battery in reverse polarity").
 
 <!-- berc:generated (written by `just book`) -->
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only BAT-5` reports on it.
+
+### `bat-5_battery_polarity`
+
+```text
+  suggestion BAT-5 #cdy     the packs for J1 have their positive pole on pin 1, and the board has that pin on GND and pin 2 on +BATT: a pack is connected in reverse
+                            pin J1.1
+                            related: net +BATT, net GND, pin J1.2
+                            positive pin of the pack = 1 (project bat-5_battery_polarity.berc.toml connectors.J1.positive_pin)
+                            fix: swap the pins of the connector, or state the pin of the packs that ship with the product; print the polarity beside the connector
+  suggestion BAT-5 #dba     the packs for J3 have their positive pole on pin 2, and the board has that pin on /NTC and pin 1 on +BATT: a pack is connected in reverse
+                            pin J3.2
+                            related: net +BATT, net /NTC, pin J3.1
+                            positive pin of the pack = 2 (project bat-5_battery_polarity.berc.toml connectors.J3.positive_pin)
+                            fix: swap the pins of the connector, or state the pin of the packs that ship with the product; print the polarity beside the connector
+```
+
 <!-- berc:generated-end -->

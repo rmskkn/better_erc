@@ -4,7 +4,11 @@
 
 | Severity | Status | Implementation |
 |---|---|---|
-| suggestion | <span class="berc-dot berc-planned">○</span> planned | judgement, depends on CFG-2 |
+| suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress | judgement, depends on CFG-2 |
+
+**Missing:** the cells of KiCad tables, IPC-D-356 netlists.
+
+**Data it needs:** graph, layout, project file: nets.impedance.
 
 <!-- berc:facts-end -->
 
@@ -32,4 +36,20 @@ A finding is a reminder, because the notes may be in a document that better_erc 
 **References.** IPC-D-356A (bare substrate electrical test data format), by title; KiCad PCB "Fabrication outputs and plotting" and "Configuring board stackup and physical parameters".
 
 <!-- berc:generated (written by `just book`) -->
+
+## Test schematics
+
+Each schematic below is in `test_schematics/sources`. The block under it is what `berc check --only LAY-24` reports on it.
+
+### `lay-24_no_stackup`
+
+```text
+  suggestion LAY-24 #t2z    the board has lines of a stated impedance, and its board file lacks a stackup with the thickness of each dielectric and a text with the 50 Ω of /RF: the manufacturer builds its own stack and does not tune the widths
+                            board lay-24_no_stackup
+                            related: net /RF
+                            board file = stackup and texts (pcb lay-24_no_stackup.kicad_pcb)
+                            impedance of /RF = 50 Ω (project lay-24_no_stackup.berc.toml nets."/RF".impedance)
+                            fix: fill in the stackup under Board Setup, place it and an impedance table on the board, and send an IPC-D-356 netlist with the Gerbers
+```
+
 <!-- berc:generated-end -->
