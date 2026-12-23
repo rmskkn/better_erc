@@ -10,7 +10,7 @@ subjects = ["net +3V3_C", "part R33"]
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part R13", "part R23", "part R24", "part R43"]
+subjects = ["part R13", "part R23", "part R24", "part R43", "part R53"]
 
 [[finding]]
 check = "BOM-14"
@@ -18,7 +18,7 @@ subjects = ["board pas-38_dcr_sensing"]
 
 [[finding]]
 check = "BOM-16"
-subjects = ["part R11", "part R12", "part R21", "part R22", "part R31", "part R32", "part R41", "part R42"]
+subjects = ["part R11", "part R12", "part R21", "part R22", "part R31", "part R32", "part R41", "part R42", "part R51", "part R52"]
 
 [[finding]]
 check = "DBG-4"
@@ -41,6 +41,10 @@ check = "DBG-4"
 subjects = ["net +3V3_D"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_E"]
+
+[[finding]]
 check = "DEC-1"
 subjects = ["net +12V"]
 
@@ -49,16 +53,24 @@ check = "DRV-7"
 subjects = ["net /SW3", "part U3"]
 
 [[finding]]
-check = "NAME-5"
-subjects = ["part C11", "part C13", "part C21", "part C23", "part C31", "part C41", "part C43"]
+check = "DRV-7"
+subjects = ["net /SW5", "part U5"]
 
 [[finding]]
 check = "NAME-5"
-subjects = ["part R13", "part R21", "part R24", "part R31", "part R33", "part R41"]
+subjects = ["part C11", "part C13", "part C21", "part C23", "part C31", "part C41", "part C43", "part C44", "part C51", "part C53"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R13", "part R21", "part R24", "part R31", "part R33", "part R41", "part R43", "part R51"]
 
 [[finding]]
 check = "PAS-38"
 subjects = ["part L1", "part U1"]
+
+[[finding]]
+check = "PAS-38"
+subjects = ["part L5", "part U5"]
 
 [[finding]]
 check = "PIN-1"
@@ -74,7 +86,7 @@ subjects = ["net +12V", "pin J1.1"]
 
 [[finding]]
 check = "PIN-6"
-subjects = ["net +12V", "part J1", "part U1", "part U2", "part U3", "part U4"]
+subjects = ["net +12V", "part J1", "part U1", "part U2", "part U3", "part U4", "part U5"]
 
 [[finding]]
 check = "TEST-4"
@@ -95,6 +107,10 @@ subjects = ["net +3V3_C"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +3V3_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_E"]
 
 [[finding]]
 check = "TEST-4"
