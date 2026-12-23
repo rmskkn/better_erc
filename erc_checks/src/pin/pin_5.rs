@@ -39,16 +39,24 @@ impl Check for Pin5 {
         power_inputs(cx)
             .iter()
             .filter(|i| i.kind != InputKind::Battery)
-            .filter(|i| {
-                let returns = part_nets(cx.board(), i.port.part);
-                !i.reached.keys().any(|n| limited(cx, *n, &returns))
-            })
+            .filter(|i| !clamped(cx, i))
             .map(|i| unclamped(cx, i))
             .collect()
     }
 }
 
-/// Whether a part on `net` may hold its voltage down or switch it off; `returns` are the nets of the connector
+/// Whether a part may hold the voltage of an input down or switch it off
+pub(super) fn clamped(cx: &Ctx, input: &PowerInput) -> bool {
+    // A series diode goes from one net of the input to the next: neither is a return
+    let returns: BTreeSet<NetId> = part_nets(cx.board(), input.port.part)
+        .into_iter()
+        .filter(|n| !input.reached.contains_key(n))
+        .collect();
+    input.reached.keys().any(|n| limited(cx, *n, &returns))
+}
+
+/// Whether a part on `net` may hold its voltage down or switch it off; `returns` are the connector's nets the input does not
+/// reach
 fn limited(cx: &Ctx, net: NetId, returns: &BTreeSet<NetId>) -> bool {
     net_parts(cx.board(), &[net])
         .into_iter()
@@ -83,7 +91,7 @@ fn says(words: &[String], phrases: &[&[&str]]) -> bool {
 }
 
 /// Whether an IC is there to cut an input off above a voltage (LTC4365, LTC4366), as its description says
-pub(super) fn overvoltage_controller(cx: &Ctx, part: PartId) -> bool {
+fn overvoltage_controller(cx: &Ctx, part: PartId) -> bool {
     cx.classes().get(part) == PartClass::Ic
         && says(
             &description_words(cx, part),
@@ -97,7 +105,7 @@ pub(super) fn overvoltage_controller(cx: &Ctx, part: PartId) -> bool {
 }
 
 /// Whether a resistor is a varistor, which the library describes as `Voltage dependent resistor`
-pub(super) fn is_varistor(cx: &Ctx, part: PartId) -> bool {
+fn is_varistor(cx: &Ctx, part: PartId) -> bool {
     cx.classes().get(part) == PartClass::Resistor
         && says(
             &description_words(cx, part),
@@ -152,7 +160,8 @@ inventory::submit!(Registered(&Pin5));
 mod tests {
     #[test]
     fn unclamped_inputs() {
-        // J1 a header straight to a regulator, J2 a USB port, J3 a barrel jack with only a Schottky to ground.
+        // J1 a header straight to a regulator, J2 a USB port, J3 a barrel jack with only a Schottky to ground,
+        // J23 a header with only a diode of no stated kind in series.
         // Right: J4 (a TVS), J5 (a TVS behind the fuse), J6 (an eFuse), BT1, J7 (an output),
         // J20 (a varistor), J21 (an overvoltage controller), J22 (a TVS to a return behind a shunt)
         let found = crate::testing::fingerprints(&super::Pin5, "pin-5_unclamped_inputs");
@@ -161,6 +170,7 @@ mod tests {
             [
                 "PIN-5:net +12V_A|pin J1.1",
                 "PIN-5:net +12V_C|pin J3.1",
+                "PIN-5:net +12V_N|pin J23.1",
                 "PIN-5:net +5V_USB|pin J2.A9",
             ],
             "{found:?}"

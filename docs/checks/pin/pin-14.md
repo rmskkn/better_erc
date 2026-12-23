@@ -20,7 +20,7 @@
 
 **Example.** A board fed with 24 V over 2 m of cable with 2 × 4.7 µF ceramics at a 40 V buck: the plug-in spike can approach 48 V. An aluminium electrolytic of 47 µF across the input damps it to a clean rise.
 
-**How to check.** Set `[connectors.REF]` in the project file. A polarized capacitor, any capacitor of `bulk_min` or more, or a resistor of up to `damping_max` in series with a capacitor counts as damping. A TVS, a zener, a varistor, a load switch or an overvoltage controller also keeps an input quiet. What is left is an input that rings: compare twice its voltage with the lowest absolute maximum on it (`vin_abs_max` of a converter, `abs_max` of a pin). The factor of two is the one of AN88. The 1 m of `cable_min`, the 47 µF of `bulk_min` and the 10 Ω of `damping_max` are chosen values.
+**How to check.** Set `[connectors.REF]` in the project file. A polarized capacitor, any capacitor of `bulk_min` or more, or a resistor of up to `damping_max` in series with a capacitor counts as damping. A TVS, a zener, a varistor, a load switch or an overvoltage controller also keeps an input quiet. A diode in series does not. What is left is an input that rings: compare twice its voltage with the lowest absolute maximum on it (`vin_abs_max` of a converter, `abs_max` of a pin). The factor of two is the one of AN88. The 1 m of `cable_min`, the 47 µF of `bulk_min` and the 10 Ω of `damping_max` are chosen values.
 
 **Fix.** A bulk electrolytic or polymer capacitor of several times the ceramic capacitance at the input, an RC snubber, a TVS (`PIN-5`), or an inrush limiter that ramps the input.
 
