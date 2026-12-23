@@ -1,6 +1,8 @@
 //! `SER-13` CAN termination wrong for the node's place
 
-use super::bus_termination::{Bus, Ohms, Place, Termination, buses, missing, stated, ways};
+use super::bus_termination::{
+    Bus, CAN_SWITCHED, Ohms, Place, Termination, buses, missing, stated, ways,
+};
 use super::bus_transceiver::{can_lines, can_transceivers};
 use super::line_resistance::Between;
 use crate::meta::*;
@@ -24,7 +26,6 @@ static META: CheckMeta = CheckMeta {
         Need::Values,
         Need::Rails,
         Need::Conduction,
-        Need::Project("connectors.bus_end"),
     ],
     overlaps: &[],
     params: &[
@@ -59,8 +60,9 @@ impl Check for Ser13 {
 
     /// The CANH and CANL lines of each transceiver, over chokes, fuses and small series resistors to a connector whose
     /// place on the bus the project states: at an end with no termination between the lines, or in the middle with one
-    /// that nothing opens. Both terminations of the bus in one resistor are fine on a bus that stays on the board, one
-    /// without a connector; on another that is not stated as the middle they are a suggestion.
+    /// that nothing opens. A bus without a connector stays on the board and is fine with any termination. On one that
+    /// leaves the board, both terminations in one resistor are a suggestion, and so is a fixed termination while the
+    /// project states no place.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let ohms = Ohms {
             min: cx.param(&META, "min_termination"),
@@ -78,12 +80,13 @@ impl Check for Ser13 {
                         bus,
                         place,
                         "CAN",
-                        "120 Ω from CANH to CANL (or 2 × 60 Ω with 4.7 nF to ground), switchable if the node can sit anywhere on the bus",
+                        "120 Ω from CANH to CANL (or 2 × 60 Ω with 4.7 nF to ground), behind a switch, a mechanical relay or a solder jumper if the node can sit anywhere on the bus",
                     )),
                     (Termination::Fixed(fixed), Some(place)) if !place.end => {
                         Some(extra(cx, bus, place, &fixed))
                     }
-                    (Termination::Fixed(_), place) => doubled(cx, bus, place, ohms),
+                    (Termination::Fixed(fixed), place) => doubled(cx, bus, place, ohms)
+                        .or_else(|| place.is_none().then(|| unstated(cx, bus, &fixed))?),
                     _ => None,
                 }
             })
@@ -93,12 +96,7 @@ impl Check for Ser13 {
 
 /// The finding of a fixed termination on a node in the middle of the bus
 fn extra(cx: &Ctx, bus: &Bus, place: Place, fixed: &Between) -> Finding {
-    let resistors: BTreeSet<PartId> = fixed
-        .parts
-        .iter()
-        .copied()
-        .filter(|p| cx.classes().get(*p).is_resistor())
-        .collect();
+    let resistors = resistors(cx, &fixed.parts);
     let names = designators(cx, resistors.iter().copied());
     let terminate = if resistors.len() == 1 {
         "terminates"
@@ -118,8 +116,46 @@ fn extra(cx: &Ctx, bus: &Bus, place: Place, fixed: &Between) -> Finding {
             format_si(fixed.ohms, Unit::Ohm),
         ))
         .fact(name, value, source)
-        .fix("leave the termination to the two ends of the bus, or put it behind a jumper, a switch or a relay")
+        .fix("leave the termination to the two ends of the bus, or put it behind a switch, a mechanical relay or a solder jumper")
         .build()
+}
+
+fn resistors<'a>(cx: &Ctx, parts: impl IntoIterator<Item = &'a PartId>) -> BTreeSet<PartId> {
+    parts
+        .into_iter()
+        .copied()
+        .filter(|p| cx.classes().get(*p).is_resistor())
+        .collect()
+}
+
+/// The suggestion on a fixed termination of a bus that leaves the board, where the project states no place
+fn unstated(cx: &Ctx, bus: &Bus, fixed: &Between) -> Option<Finding> {
+    let connector = *bus.connectors.first()?;
+    let resistors = resistors(cx, &fixed.parts);
+    let reference = &cx.board().part(connector).designator;
+    let terminate = if resistors.len() == 1 {
+        "terminates"
+    } else {
+        "terminate"
+    };
+    Some(
+        cx.finding(&META)
+            .severity(Severity::Suggestion)
+            .parts(bus.transceivers.iter().copied())
+            .part(connector)
+            .parts(resistors.iter().copied())
+            .related_nets(bus.lines.iter().flatten().copied())
+            .message(format!(
+                "CAN bus of {} leaves the board on {reference}, and {} always {terminate} it with {}: that is right only at an end of the bus",
+                designators(cx, bus.transceivers.iter().copied()),
+                designators(cx, resistors.iter().copied()),
+                format_si(fixed.ohms, Unit::Ohm),
+            ))
+            .fix(format!(
+                "{CAN_SWITCHED}; on a board that always ends the bus, set `connectors.{reference}.bus_end = true`"
+            ))
+            .build(),
+    )
 }
 
 /// The suggestion on one fixed resistance that stands for both terminations, about 60 Ω, where the bus leaves the
@@ -131,11 +167,7 @@ fn doubled(cx: &Ctx, bus: &Bus, place: Option<Place>, ohms: Ohms) -> Option<Find
     let way = ways(cx, &bus.lines, ohms)
         .into_iter()
         .find(|way| way.fixed && way.ohms < ohms.min)?;
-    let resistors: BTreeSet<PartId> = way
-        .parts
-        .into_iter()
-        .filter(|p| cx.classes().get(*p).is_resistor())
-        .collect();
+    let resistors = resistors(cx, &way.parts);
     let finding = cx
         .finding(&META)
         .severity(Severity::Suggestion)
@@ -150,7 +182,7 @@ fn doubled(cx: &Ctx, bus: &Bus, place: Option<Place>, ohms: Ohms) -> Option<Find
             designators(cx, resistors.iter().copied()),
             format_si(way.ohms, Unit::Ohm),
         ))
-        .fix("120 Ω here and 120 Ω at the other end of the bus");
+        .fix(CAN_SWITCHED);
     let finding = match place {
         Some(place) => {
             let (name, value, source) = stated(cx, place);
@@ -168,12 +200,15 @@ mod tests {
     #[test]
     fn termination_by_place() {
         // Right: J8 ends the bus with two 240 Ω in parallel, J10 has 1.3 kΩ in the middle, U12 has 60 Ω and U13
-        // two 120 Ω on a bus without a connector. Wrong: J9 has 60 Ω in the middle. A suggestion: J11 at an end
+        // two 120 Ω on a bus without a connector. Wrong: J9 has 60 Ω in the middle. Suggestions: 60 Ω on J11 at an end,
+        // and on J14 and J15, whose place is not stated, 120 Ω and 60 Ω. Right: 120 Ω behind a jumper on J16
         let found = crate::testing::fingerprints(&super::Ser13, "ser-13_can_termination_place");
         assert_eq!(
             found,
             [
                 "SER-13:part J11|part R13|part U11",
+                "SER-13:part J14|part R17|part U14",
+                "SER-13:part J15|part R18|part U15",
                 "SER-13:part J1|part U1",
                 "SER-13:part J4|part R4|part U4",
                 "SER-13:part J5|part R5|part R6|part U5",
@@ -181,5 +216,13 @@ mod tests {
             ],
             "{found:?}"
         );
+    }
+
+    #[test]
+    fn without_a_stated_place() {
+        // No project file. The terminations behind Q1, Q2 and Q3, K3, K4 and JP5 are not reported here (SER-3 has the
+        // first three), only the fixed 120 Ω of U6
+        let found = crate::testing::fingerprints(&super::Ser13, "ser-3_can_termination_switch");
+        assert_eq!(found, ["SER-13:part J6|part R8|part U6"], "{found:?}");
     }
 }

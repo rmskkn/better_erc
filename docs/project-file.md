@@ -132,7 +132,7 @@ bus_nodes = 32
 | `rated_voltage` | the voltage the connector is rated for: a number in volts, or a text with its unit |
 | `usb_role` | `device`, `host`, or `otg`: what a USB port is on the bus |
 | `usb_uses` | what a Type-C port carries, as a list: `usb2`, `usb3`, `alternate_mode` (DisplayPort, Thunderbolt, USB4), or `sideband` (a protocol of your own on SBU) |
-| `bus_end` | `true` when this board is an end of the bus the connector carries, such as CAN or RS-485 |
+| `bus_end` | `true` when this board is an end of the bus the connector carries, such as CAN or RS-485; `false` when it sits in the middle |
 | `bus_nodes` | how many nodes the bus the connector carries has at most, this board among them: a whole number from 1 |
 | `self_test` | `true` when a production test or the firmware tests every pin with a loopback plug, as on a harness connector |
 | `positive_pin` | the pin of a battery connector that the positive terminal of your packs meets, as text: `"1"` |

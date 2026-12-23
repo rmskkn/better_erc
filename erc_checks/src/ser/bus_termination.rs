@@ -16,6 +16,10 @@ const STEPS_MAX: usize = 20_000;
 /// The most resistors in parallel that make up a termination behind a switch
 const PARALLEL_MAX: f64 = 4.0;
 
+/// How a termination goes on a node that can sit anywhere on a CAN bus
+pub(super) const CAN_SWITCHED: &str =
+    "120 Ω behind a switch, a mechanical relay or a solder jumper";
+
 /// A bus as this board carries it
 pub(super) struct Bus {
     pub transceivers: Vec<PartId>,

@@ -46,7 +46,7 @@ References used throughout:
 | [`SER-10` RS-485 without fail-safe biasing (A pulled up, B pulled down) on a transceiver without built-in fail-safe: idle bus reads noise](ser-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`SER-11` RS-485 DE / ~RE without a pull to the receive state: the transceiver may drive the bus while the MCU is in reset](ser-11.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-12` RS-485 A/B or CAN H/L swapped against the connector's documented pinout](ser-12.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`SER-13` CAN termination wrong for the node's place: none at a bus end, or a 120 Ω on a node in the middle; a single 60 Ω on a bus that leaves the board](ser-13.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`SER-13` CAN termination wrong for the node's place: none at a bus end, or a 120 Ω on a node in the middle; on a bus that leaves the board a single 60 Ω, or a fixed 120 Ω with no stated place](ser-13.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`SER-14` CAN split termination (2 × 60 Ω) without the centre capacitor to ground](ser-14.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`SER-15` CAN transceiver STB, S or EN pin floating: it stays in standby or silent mode](ser-15.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-16` CAN FD data rate above the transceiver's class (a classic 1 Mbit/s transceiver on a 5 Mbit/s FD bus)](ser-16.md) | warning | <span class="berc-dot berc-done">●</span> done |

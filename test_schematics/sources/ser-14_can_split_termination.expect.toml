@@ -107,6 +107,22 @@ subjects = ["net +5V"]
 also = ["RAIL-1"]
 
 [[finding]]
+check = "SER-13"
+subjects = ["part J1", "part R1", "part R2", "part U1"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J2", "part R3", "part R4", "part U2"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J3", "part R5", "part R6", "part U3"]
+
+[[finding]]
+check = "SER-13"
+subjects = ["part J4", "part R7", "part U4"]
+
+[[finding]]
 check = "SER-14"
 subjects = ["net /CAN1_SPLIT", "part R1", "part R2"]
 

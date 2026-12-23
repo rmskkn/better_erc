@@ -1,6 +1,6 @@
 //! `SER-3` CAN terminator based on MOSFETs or SSRs
 
-use super::bus_termination::{Bus, Ohms, Way, buses, is_connector, unread, ways};
+use super::bus_termination::{Bus, CAN_SWITCHED, Ohms, Way, buses, is_connector, unread, ways};
 use super::bus_transceiver::{can_lines, can_transceivers};
 use crate::meta::*;
 use crate::text::designators;
@@ -130,12 +130,12 @@ fn judge(cx: &Ctx, bus: &Bus, ohms: Ohms) -> Option<Finding> {
             .related_parts(bus.transceivers.iter().copied())
             .related_nets(bus.lines.iter().flatten().copied())
             .message(format!(
-                "CAN bus of {}: {} {verb} the termination {}: a semiconductor there must block the bus fault voltage in both directions, and its capacitance and leakage load the bus",
+                "CAN bus of {}: {} {verb} the termination {}: a semiconductor there must block the bus fault voltage in both directions, and its on-resistance adds to the termination",
                 designators(cx, bus.transceivers.iter().copied()),
                 designators(cx, switches.iter().copied()),
                 designators(cx, resistors.iter().copied()),
             ))
-            .fix("a signal relay, a jumper or a DIP switch in its place, or a transceiver with a switchable termination inside")
+            .fix(CAN_SWITCHED)
             .build(),
     )
 }

@@ -14,15 +14,22 @@
 
 **What it catches.** A switchable CAN termination whose switch is a MOSFET pair, an analog switch or a solid-state relay (photo-MOS) in series with the 120 Ω.
 
-**Why it matters.** The termination sits on the bus lines, which in a fault see the supply wires of the harness (12 V or 24 V; transceivers such as the TCAN1042 are built to survive ±58 V to ±70 V on the bus). A semiconductor switch has to block those in both polarities, its capacitance and leakage load the bus when "off", its on-resistance adds to the 120 Ω and varies with temperature, and its gate drive must reference a node that moves with the CAN common mode. An SSR also has an output capacitance of tens of pF that unbalances the pair. The bus "works on the bench" and fails at the first ground shift or miswire.
+**Why it matters.** The switch sits on the bus lines and has to live with what the transceiver lives with.
 
-**Example.** A CAN adapter switches its split termination (2 × 60 Ω and a 4.7 nF centre capacitor) with a pair of BSS138 back-to-back driven from the MCU: the CANL side swings below the FET's source and the body diodes conduct. A double-coil latching DPDT signal relay, its set and reset coils driven by two FETs, does the same job with no leakage and no gate drive on the bus side, and the setting survives power-off.
+- **Bus faults.** A TCAN1042 survives ±58 V on the bus and between its lines, the H variants ±70 V. Common switches are rated for less than the H variants: a BSS138 for 50 V, the photorelays G3VM-61 and AQY282S for 60 V. One MOSFET blocks in one direction only, because its body diode conducts in the other.
+- **On-resistance.** It adds to the 120 Ω and varies from part to part and with temperature. Photorelays for a higher voltage have more of it: the 350 V AQY280S has 20 Ω, 25 Ω at most. The ISOM8610 (70 V) has about 6 Ω, and up to 13 Ω over temperature at its lowest drive current. A signal relay contact starts at 75 mΩ or less.
+- **Common mode.** The lines move against the board's ground: the receiver of a TCAN1042 works at ±30 V. The gate of a MOSFET has to follow them. A photorelay drives its own gates, but its rating still counts: TI states ±12 V of common mode for the ISOM8610 as a CAN termination.
+- **No power.** A normally open photorelay needs its LED current, and a MOSFET its gate voltage. When the node loses power, the termination is gone, though two must always exist on the bus. A solder jumper, a switch and a latching relay keep their setting.
+
+The off capacitance is a small load: 8 pF at most for the ISOM8610 at 60 V, 25 pF at most for a BSS138 at 10 V.
+
+**Example.** A CAN adapter switches its split termination (2 × 60 Ω and a 4.7 nF centre capacitor) with a pair of BSS138 back-to-back driven from the MCU. A fault that the ±70 V transceiver survives breaks the 50 V MOSFETs, and the gate voltage changes with the common mode of the bus. A double-coil latching DPDT signal relay, its set and reset coils driven by two FETs, does the same job with no gate drive on the bus side, and the setting survives power-off.
 
 **How to check.** Search the ways from CANH to CANL over one resistor or two halves. A way that leads through a MOSFET, a bipolar transistor, an analog switch, a load switch, an isolator or a relay whose symbol says solid state or photo-MOS is reported, one finding per bus. A mechanical relay, a jumper and a switch are right. A way over a connector or an IC of unknown function is left alone, because it may belong to another bus. The check does not compare the switch's blocking voltage with the transceiver's bus fault rating.
 
-**Fix.** A signal relay, a solder jumper or a DIP switch; or a CAN transceiver with switchable termination built in. If a semiconductor switch is a must, check its blocking voltage against the transceiver's bus fault rating and its off capacitance against the bit rate.
+**Fix.** 120 Ω behind a switch, a mechanical relay or a solder jumper. TI shows the ISOM8610 as a switchable CAN termination, so a semiconductor can work: if it must be one, compare its blocking voltage with the bus fault rating of the transceiver, subtract its on-resistance from the 120 Ω, and make sure that the bus can lose this termination. Then waive the finding with these numbers.
 
-**References.** TCAN1042H §10.2.2.1 (CAN Termination); SLOA101 §5 (the CAN bus); ADM3050E features (±40 V bus fault protection); ISO 11898-2:2016.
+**References.** TCAN1042-Q1 data sheet, SLLSES9D, §7.1 (bus and differential voltage), §7 (receiver common mode), §10.2.2.1 (CAN Termination); ISOM8610 data sheet, SLLSFW0C, output characteristics and §8.2 (switchable CAN termination); Omron G3VM-61G/61VY data sheet, ratings; Panasonic AQY28xS data sheet, ratings and on-resistance; Diodes BSS138 data sheet, Rev. 25; KEMET EC2/EE2 relay data sheet, R7002 (contact resistance); ISO 11898-2:2016.
 
 <!-- berc:generated (written by `just book`) -->
 
@@ -48,18 +55,18 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  warning    SER-3 #88c     CAN bus of U3: K3 switches the termination R4: a semiconductor there must block the bus fault voltage in both directions, and its capacitance and leakage load the bus
+  warning    SER-3 #88c     CAN bus of U3: K3 switches the termination R4: a semiconductor there must block the bus fault voltage in both directions, and its on-resistance adds to the termination
                             part K3
                             related: net /CAN3_H, net /CAN3_L, part R4, part U3
-                            fix: a signal relay, a jumper or a DIP switch in its place, or a transceiver with a switchable termination inside
-  warning    SER-3 #b45     CAN bus of U1: Q1 switches the termination R1: a semiconductor there must block the bus fault voltage in both directions, and its capacitance and leakage load the bus
+                            fix: 120 Ω behind a switch, a mechanical relay or a solder jumper
+  warning    SER-3 #b45     CAN bus of U1: Q1 switches the termination R1: a semiconductor there must block the bus fault voltage in both directions, and its on-resistance adds to the termination
                             part Q1
                             related: net /CAN1_H, net /CAN1_L, part R1, part U1
-                            fix: a signal relay, a jumper or a DIP switch in its place, or a transceiver with a switchable termination inside
-  warning    SER-3 #mke     CAN bus of U2: Q2 and Q3 switch the termination R2 and R3: a semiconductor there must block the bus fault voltage in both directions, and its capacitance and leakage load the bus
+                            fix: 120 Ω behind a switch, a mechanical relay or a solder jumper
+  warning    SER-3 #mke     CAN bus of U2: Q2 and Q3 switch the termination R2 and R3: a semiconductor there must block the bus fault voltage in both directions, and its on-resistance adds to the termination
                             part Q2, part Q3
                             related: net /CAN2_H, net /CAN2_L, part R2, part R3, part U2
-                            fix: a signal relay, a jumper or a DIP switch in its place, or a transceiver with a switchable termination inside
+                            fix: 120 Ω behind a switch, a mechanical relay or a solder jumper
 ```
 
 <!-- berc:generated-end -->
