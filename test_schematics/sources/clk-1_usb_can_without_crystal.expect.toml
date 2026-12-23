@@ -49,6 +49,26 @@ check = "DEC-1"
 subjects = ["net /+3V3"]
 
 [[finding]]
+check = "LEAK-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U4"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U5"]
+
+[[finding]]
 check = "NAME-2"
 subjects = ["net /CAN3_H", "net /CAN3_L", "net /CAN4_H", "net /CAN4_L"]
 

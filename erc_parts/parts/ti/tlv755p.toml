@@ -4,11 +4,13 @@ SBVS320D = "Texas Instruments TLV755P, SBVS320D, September 2024"
 [[part]]
 name = "TLV755P"
 match = ["TLV755*"]
+reverse_blocked = { is = false, doc = "SBVS320D section 7.1.4 p. 17, body diode of the pass transistor" }
 
 [part.figures]
 vin = { min = 1.45, max = 5.5, doc = "SBVS320D table 5.3 p. 4" }
 vin_abs_max = { max = 6.0, doc = "SBVS320D table 5.1 p. 4" }
 output_cap = { min = 1e-6, max = 200e-6, doc = "SBVS320D table 5.3 p. 4" }
+output_cap_effective = { min = 0.47e-6, doc = "SBVS320D table 4-1 p. 3" }
 iout_max = { max = 0.5, doc = "SBVS320D table 5.3 p. 4" }
 
 [[part.pin]]

@@ -6,6 +6,7 @@ name = "INA226"
 match = ["INA226*"]
 
 [part.figures]
+i2c_timeout = { min = 28e-3, max = 35e-3, doc = "SBOS547C table 5.5 p. 5" }
 vin = { min = 2.7, max = 5.5, doc = "SBOS547C table 5.5 p. 6" }
 vin_abs_max = { max = 6.0, doc = "SBOS547C table 5.1 p. 4" }
 

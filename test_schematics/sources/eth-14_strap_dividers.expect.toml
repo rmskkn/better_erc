@@ -1,0 +1,102 @@
+# What better_erc finds on eth-14_strap_dividers.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board eth-14_strap_dividers"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "ETH-14"
+subjects = ["part C1", "pin U2.38"]
+
+[[finding]]
+check = "ETH-14"
+subjects = ["part R6", "part R7", "pin U2.35"]
+
+[[finding]]
+check = "ETH-14"
+subjects = ["part R8", "part R9", "pin U3.35"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /S1_A", "part R1", "part R2"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /S1_B", "part R3", "part R4"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /S2_B", "part R6", "part R7"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /S2_C", "part R10", "part R11"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /S3_B", "part R8", "part R9"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R1", "part R2"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R10", "part R11"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R3", "part R4"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R6", "part R7"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R8", "part R9"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /S1_A", "pin U1.33"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /S1_B", "pin U1.35"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /S1_C", "pin U1.38"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /S2_B", "pin U2.35"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /S2_C", "pin U2.38"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /S3_B", "pin U3.35"]

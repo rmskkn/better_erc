@@ -49,7 +49,7 @@ pub const FACT_KEYS: &[FactKey] = &[
     FactKey {
         key: "rated_current",
         unit: "A",
-        used_by: &["DEC-9"],
+        used_by: &["DEC-9", "PIN-7"],
     },
     FactKey {
         key: "rated_voltage",

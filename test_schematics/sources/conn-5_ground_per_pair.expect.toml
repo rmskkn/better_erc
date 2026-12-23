@@ -1,0 +1,117 @@
+# What better_erc finds on conn-5_ground_per_pair.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board conn-5_ground_per_pair"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-17"
+subjects = ["part J1", "part J2"]
+
+[[finding]]
+check = "CONN-17"
+subjects = ["part J3", "part J5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /MISO_B", "pin J4.6", "pin U1.17"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /MOSI", "pin J3.3", "pin U1.12"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /MOSI_B", "pin J4.2", "pin U1.16"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SCK", "pin J3.2", "pin U1.11"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SCK_B", "pin J4.3", "pin U1.15"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SCL", "pin J1.8", "pin J5.4", "pin U1.13"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /SDA", "pin J1.7", "pin J5.3", "pin U1.14"]
+
+[[finding]]
+check = "CONN-5"
+subjects = ["net /DSI_D1_N", "net /DSI_D1_P", "part J1"]
+
+[[finding]]
+check = "CONN-5"
+subjects = ["net /SCK", "part J3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /MISO_B", "pin J4.6", "pin U1.17"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /MOSI", "pin J3.3", "pin U1.12"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /MOSI_B", "pin J4.2", "pin U1.16"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "I2C-1"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "I2C-6"
+subjects = ["net /SCL", "net /SDA", "part J1"]
+
+[[finding]]
+check = "I2C-6"
+subjects = ["net /SCL", "net /SDA", "part J5"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.4"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J2.8"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J3.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J4.1", "pin J4.4"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J5.2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

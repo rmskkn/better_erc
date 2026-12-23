@@ -69,6 +69,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:63f9f09ba5404534
 ```
 
-PIN-16 also fires on the test schematics of other checks: `pin-14_ringing_inputs`.
+PIN-16 also fires on the test schematics of other checks: `pas-16_ceramic_bulk`, `pin-14_ringing_inputs`.
 
 <!-- berc:generated-end -->

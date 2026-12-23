@@ -1,0 +1,477 @@
+board ana-2_clock_beside_analog
+label / local AMP_A at 29.21,48.26 net /AMP_A
+label / local AMP_A at 201.93,92.71 net /AMP_A
+label / local AMP_OUT at 156.21,27.94 net /AMP_OUT
+label / local AMP_OUT at 156.21,35.56 net /AMP_OUT
+label / local AMP_OUT at 201.93,85.09 net /AMP_OUT
+label / local CLK_A at 29.21,38.1 net /CLK_A
+label / local CLK_A at 161.29,92.71 net /CLK_A
+label / local CLK_B at 29.21,50.8 net /CLK_B
+label / local CLK_B at 181.61,92.71 net /CLK_B
+label / local FLASH_CS at 29.21,60.96 net /FLASH_CS
+label / local FLASH_CS at 92.71,27.94 net /FLASH_CS
+label / local MISO at 29.21,63.5 net /MISO
+label / local MISO at 92.71,30.48 net /MISO
+label / local MOSI at 29.21,66.04 net /MOSI
+label / local MOSI at 92.71,38.1 net /MOSI
+label / local OSC at 161.29,85.09 net /OSC
+label / local OSC at 181.61,85.09 net /OSC
+label / local OSC at 219.71,33.02 net /OSC
+label / local SCK at 29.21,43.18 net /SCK
+label / local SCK at 92.71,40.64 net /SCK
+label / local SENSE_A at 29.21,45.72 net /SENSE_A
+label / local SENSE_A at 293.37,34.29 net /SENSE_A
+label / local SENSE_A at 313.69,26.67 net /SENSE_A
+label / local SENSE_B at 29.21,40.64 net /SENSE_B
+label / local SENSE_B at 222.25,85.09 net /SENSE_B
+label / local SENSE_B at 334.01,34.29 net /SENSE_B
+label / local SENSE_B at 354.33,26.67 net /SENSE_B
+label / local SENSE_C at 29.21,35.56 net /SENSE_C
+label / local SENSE_C at 39.37,92.71 net /SENSE_C
+label / local SENSE_C at 59.69,85.09 net /SENSE_C
+label / local SENSE_D at 29.21,33.02 net /SENSE_D
+label / local SENSE_D at 80.01,92.71 net /SENSE_D
+label / local SENSE_D at 100.33,85.09 net /SENSE_D
+label / local SENSE_E at 29.21,53.34 net /SENSE_E
+label / local SENSE_E at 120.65,92.71 net /SENSE_E
+label / local SENSE_E at 140.97,85.09 net /SENSE_E
+label / local SIGNAL at 156.21,33.02 net /SIGNAL
+label / local SIGNAL at 242.57,85.09 net /SIGNAL
+label / power +3V3 at 29.21,30.48 net +3V3
+label / power +3V3 at 29.21,58.42 net +3V3
+label / power +3V3 at 39.37,85.09 net +3V3
+label / power +3V3 at 80.01,85.09 net +3V3
+label / power +3V3 at 92.71,33.02 net +3V3
+label / power +3V3 at 92.71,43.18 net +3V3
+label / power +3V3 at 92.71,45.72 net +3V3
+label / power +3V3 at 120.65,85.09 net +3V3
+label / power +3V3 at 156.21,38.1 net +3V3
+label / power +3V3 at 219.71,27.94 net +3V3
+label / power +3V3 at 219.71,35.56 net +3V3
+label / power +3V3 at 293.37,26.67 net +3V3
+label / power +3V3 at 334.01,26.67 net +3V3
+label / power GND at 29.21,27.94 net GND
+label / power GND at 29.21,55.88 net GND
+label / power GND at 59.69,92.71 net GND
+label / power GND at 92.71,35.56 net GND
+label / power GND at 100.33,92.71 net GND
+label / power GND at 140.97,92.71 net GND
+label / power GND at 156.21,30.48 net GND
+label / power GND at 219.71,30.48 net GND
+label / power GND at 222.25,92.71 net GND
+label / power GND at 242.57,92.71 net GND
+label / power GND at 313.69,34.29 net GND
+label / power GND at 354.33,34.29 net GND
+net +3V3 class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net +3V3 kind power
+net /AMP_A class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /AMP_A kind named
+net /AMP_OUT class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /AMP_OUT kind named
+net /CLK_A class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /CLK_A kind named
+net /CLK_B class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /CLK_B kind named
+net /FLASH_CS class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /FLASH_CS kind named
+net /MISO class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /MISO kind named
+net /MOSI class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /MOSI kind named
+net /OSC class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /OSC kind named
+net /SCK class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /SCK kind named
+net /SENSE_A class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /SENSE_A kind named
+net /SENSE_B class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /SENSE_B kind named
+net /SENSE_C class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /SENSE_C kind named
+net /SENSE_D class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /SENSE_D kind named
+net /SENSE_E class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /SENSE_E kind named
+net /SIGNAL class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net /SIGNAL kind named
+net GND class = Default @ sch ana-2_clock_beside_analog.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 100n @ sch ana-2_clock_beside_analog.kicad_sch
+part C1 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part C1 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part C1 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part C1 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000159 line 507 at 222.25,88.9 rot 0
+part C1 value = text 100n @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part J1 field Value = Conn_01x02 @ sch ana-2_clock_beside_analog.kicad_sch
+part J1 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part J1 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part J1 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part J1 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000165 line 523 at 242.57,88.9 rot 0
+part J1 value = text Conn_01x02 @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R1 field Value = 100k @ sch ana-2_clock_beside_analog.kicad_sch
+part R1 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R1 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R1 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000084 line 317 at 293.37,30.48 rot 0
+part R1 value = text 100k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R2 field Value = 100k @ sch ana-2_clock_beside_analog.kicad_sch
+part R2 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R2 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R2 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000090 line 333 at 313.69,30.48 rot 0
+part R2 value = text 100k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R3 field Value = 100k @ sch ana-2_clock_beside_analog.kicad_sch
+part R3 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R3 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R3 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000096 line 349 at 334.01,30.48 rot 0
+part R3 value = text 100k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R4 field Value = 100k @ sch ana-2_clock_beside_analog.kicad_sch
+part R4 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R4 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R4 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000102 line 365 at 354.33,30.48 rot 0
+part R4 value = text 100k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R5 field Value = 100k @ sch ana-2_clock_beside_analog.kicad_sch
+part R5 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R5 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R5 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R5 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000108 line 381 at 39.37,88.9 rot 0
+part R5 value = text 100k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R6 field Value = 100k @ sch ana-2_clock_beside_analog.kicad_sch
+part R6 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R6 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R6 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R6 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000114 line 397 at 59.69,88.9 rot 0
+part R6 value = text 100k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R7 field Value = 100k @ sch ana-2_clock_beside_analog.kicad_sch
+part R7 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R7 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R7 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R7 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000120 line 413 at 80.01,88.9 rot 0
+part R7 value = text 100k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R8 field Value = 100k @ sch ana-2_clock_beside_analog.kicad_sch
+part R8 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R8 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R8 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R8 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000126 line 429 at 100.33,88.9 rot 0
+part R8 value = text 100k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R9 field Value = 1k @ sch ana-2_clock_beside_analog.kicad_sch
+part R9 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R9 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R9 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R9 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000132 line 445 at 120.65,88.9 rot 0
+part R9 value = text 1k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R10 field Value = 1k @ sch ana-2_clock_beside_analog.kicad_sch
+part R10 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R10 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R10 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R10 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000138 line 461 at 140.97,88.9 rot 0
+part R10 value = text 1k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R11 field Value = 33 @ sch ana-2_clock_beside_analog.kicad_sch
+part R11 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R11 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R11 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R11 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000144 line 477 at 161.29,88.9 rot 0
+part R11 value = text 33 @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R12 field Value = 33 @ sch ana-2_clock_beside_analog.kicad_sch
+part R12 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R12 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R12 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R12 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000149 line 487 at 181.61,88.9 rot 0
+part R12 value = text 33 @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part R13 field Value = 10k @ sch ana-2_clock_beside_analog.kicad_sch
+part R13 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R13 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part R13 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R13 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000154 line 497 at 201.93,88.9 rot 0
+part R13 value = text 10k @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part U1 field Footprint = Package_QFP:LQFP-48_7x7mm_P0.5mm @ sch ana-2_clock_beside_analog.kicad_sch
+part U1 field Value = STM32F051C8Tx @ sch ana-2_clock_beside_analog.kicad_sch
+part U1 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part U1 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part U1 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part U1 lib MCU_ST_STM32F0:STM32F051C8Tx sheet / symbol MCU_ST_STM32F0:STM32F051C8Tx
+part U1 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000001 line 149 at 39.37,48.26 rot 0
+part U1 value = text STM32F051C8Tx @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part U2 field Value = W25Q128JVS @ sch ana-2_clock_beside_analog.kicad_sch
+part U2 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part U2 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part U2 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part U2 lib Memory_Flash:W25Q128JVS sheet / symbol Memory_Flash:W25Q128JVS
+part U2 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000038 line 211 at 102.87,38.1 rot 0
+part U2 value = text W25Q128JVS @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part U3 field Value = TLV9001 @ sch ana-2_clock_beside_analog.kicad_sch
+part U3 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part U3 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part U3 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part U3 lib Amplifier_Operational:TLV9001 sheet / symbol Amplifier_Operational:TLV9001
+part U3 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000059 line 257 at 166.37,33.02 rot 0
+part U3 value = text TLV9001 @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+part X1 field Value = ASE_Fixture @ sch ana-2_clock_beside_analog.kicad_sch
+part X1 flag dnp = no @ sch ana-2_clock_beside_analog.kicad_sch
+part X1 flag exclude_from_sim = no @ sch ana-2_clock_beside_analog.kicad_sch
+part X1 flag in_bom = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part X1 flag on_board = yes @ sch ana-2_clock_beside_analog.kicad_sch
+part X1 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
+part X1 unit 1 sheet / uuid a0020001-0000-4000-8000-000000000072 line 285 at 229.87,33.02 rot 0
+part X1 value = text ASE_Fixture @ sch ana-2_clock_beside_analog.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /SENSE_B
+pin C1 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /SIGNAL
+pin J1 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R1 2 name "" unit 1 net /SENSE_A
+pin R1 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R2 1 name "" unit 1 net /SENSE_A
+pin R2 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R3 2 name "" unit 1 net /SENSE_B
+pin R3 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R4 1 name "" unit 1 net /SENSE_B
+pin R4 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R5 2 name "" unit 1 net /SENSE_C
+pin R5 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R6 1 name "" unit 1 net /SENSE_C
+pin R6 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R7 2 name "" unit 1 net /SENSE_D
+pin R7 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R8 1 name "" unit 1 net /SENSE_D
+pin R8 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R8 2 name "" unit 1 net GND
+pin R8 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R9 1 name "" unit 1 net +3V3
+pin R9 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R9 2 name "" unit 1 net /SENSE_E
+pin R9 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R10 1 name "" unit 1 net /SENSE_E
+pin R10 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R10 2 name "" unit 1 net GND
+pin R10 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R11 1 name "" unit 1 net /OSC
+pin R11 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R11 2 name "" unit 1 net /CLK_A
+pin R11 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R12 1 name "" unit 1 net /OSC
+pin R12 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R12 2 name "" unit 1 net /CLK_B
+pin R12 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R13 1 name "" unit 1 net /AMP_OUT
+pin R13 1 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin R13 2 name "" unit 1 net /AMP_A
+pin R13 2 type = passive @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 8 name VSSA unit 1 net GND
+pin U1 8 type = power_in @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 9 name VDDA unit 1 net +3V3
+pin U1 9 type = power_in @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 10 name PA0 unit 1 net /SENSE_D
+pin U1 10 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 12 name PA2 unit 1 net /SENSE_C
+pin U1 12 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 13 name PA3 unit 1 net /CLK_A
+pin U1 13 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 14 name PA4 unit 1 net /SENSE_B
+pin U1 14 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 15 name PA5 unit 1 net /SCK
+pin U1 15 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 16 name PA6 unit 1 net /SENSE_A
+pin U1 16 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 17 name PA7 unit 1 net /AMP_A
+pin U1 17 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 18 name PB0 unit 1 net /CLK_B
+pin U1 18 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 19 name PB1 unit 1 net /SENSE_E
+pin U1 19 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 23 name VSS unit 1 net GND
+pin U1 23 type = power_in @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 24 name VDD unit 1 net +3V3
+pin U1 24 type = power_in @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 38 name PA15 unit 1 net /FLASH_CS
+pin U1 38 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 40 name PB4 unit 1 net /MISO
+pin U1 40 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U1 41 name PB5 unit 1 net /MOSI
+pin U1 41 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U2 1 name ~{CS} unit 1 net /FLASH_CS
+pin U2 1 type = input @ sch ana-2_clock_beside_analog.kicad_sch
+pin U2 2 name DO/IO_{1} unit 1 net /MISO
+pin U2 2 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U2 3 name ~{WP}/IO_{2} unit 1 net +3V3
+pin U2 3 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U2 4 name GND unit 1 net GND
+pin U2 4 type = power_in @ sch ana-2_clock_beside_analog.kicad_sch
+pin U2 5 name DI/IO_{0} unit 1 net /MOSI
+pin U2 5 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U2 6 name CLK unit 1 net /SCK
+pin U2 6 type = input @ sch ana-2_clock_beside_analog.kicad_sch
+pin U2 7 name ~{HOLD}/IO_{3} unit 1 net +3V3
+pin U2 7 type = bidirectional @ sch ana-2_clock_beside_analog.kicad_sch
+pin U2 8 name VCC unit 1 net +3V3
+pin U2 8 type = power_in @ sch ana-2_clock_beside_analog.kicad_sch
+pin U3 1 name "" unit 1 net /AMP_OUT
+pin U3 1 type = output @ sch ana-2_clock_beside_analog.kicad_sch
+pin U3 2 name V- unit 1 net GND
+pin U3 2 type = power_in @ sch ana-2_clock_beside_analog.kicad_sch
+pin U3 3 name + unit 1 net /SIGNAL
+pin U3 3 type = input @ sch ana-2_clock_beside_analog.kicad_sch
+pin U3 4 name - unit 1 net /AMP_OUT
+pin U3 4 type = input @ sch ana-2_clock_beside_analog.kicad_sch
+pin U3 5 name V+ unit 1 net +3V3
+pin U3 5 type = power_in @ sch ana-2_clock_beside_analog.kicad_sch
+pin X1 1 name EN unit 1 net +3V3
+pin X1 1 type = input @ sch ana-2_clock_beside_analog.kicad_sch
+pin X1 2 name GND unit 1 net GND
+pin X1 2 type = power_in @ sch ana-2_clock_beside_analog.kicad_sch
+pin X1 3 name OUT unit 1 net /OSC
+pin X1 3 type = output @ sch ana-2_clock_beside_analog.kicad_sch
+pin X1 4 name VDD unit 1 net +3V3
+pin X1 4 type = power_in @ sch ana-2_clock_beside_analog.kicad_sch
+sheet / name "" file ana-2_clock_beside_analog.kicad_sch uuid /
+source file ana-2_clock_beside_analog.kicad_sch
+source tool kicad
+source version 8.0
+symbol Amplifier_Operational:TLV9001 description "Single operational amplifier"
+symbol Amplifier_Operational:TLV9001 field Description "Single operational amplifier"
+symbol Amplifier_Operational:TLV9001 field Reference U
+symbol Amplifier_Operational:TLV9001 field Value TLV9001
+symbol Amplifier_Operational:TLV9001 hash 6777242f994afeb0
+symbol Amplifier_Operational:TLV9001 pin 1 unit 1 body 1 name "" type output style line
+symbol Amplifier_Operational:TLV9001 pin 2 unit 1 body 1 name V- type power_in style line
+symbol Amplifier_Operational:TLV9001 pin 3 unit 1 body 1 name + type input style line
+symbol Amplifier_Operational:TLV9001 pin 4 unit 1 body 1 name - type input style line
+symbol Amplifier_Operational:TLV9001 pin 5 unit 1 body 1 name V+ type power_in style line
+symbol Amplifier_Operational:TLV9001 units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash a15575b139d70c85
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash eadd9ac16534473c
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 465e43fc073de719
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST_STM32F0:STM32F051C8Tx description "STMicroelectronics Arm Cortex-M0 microcontroller"
+symbol MCU_ST_STM32F0:STM32F051C8Tx field Description "STMicroelectronics Arm Cortex-M0 microcontroller"
+symbol MCU_ST_STM32F0:STM32F051C8Tx field Reference U
+symbol MCU_ST_STM32F0:STM32F051C8Tx field Value STM32F051C8Tx
+symbol MCU_ST_STM32F0:STM32F051C8Tx hash 851868a6ca4fe35f
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 8 unit 1 body 1 name VSSA type power_in style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 9 unit 1 body 1 name VDDA type power_in style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 10 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 12 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 13 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 14 unit 1 body 1 alt PA4/DAC_OUT1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 14 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 15 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 16 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 17 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 18 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 19 unit 1 body 1 name PB1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 23 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 24 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 38 unit 1 body 1 name PA15 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 40 unit 1 body 1 name PB4 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 41 unit 1 body 1 name PB5 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx units 1
+symbol Memory_Flash:W25Q128JVS description "128Mb serial flash memory, SPI"
+symbol Memory_Flash:W25Q128JVS field Description "128Mb serial flash memory, SPI"
+symbol Memory_Flash:W25Q128JVS field Reference U
+symbol Memory_Flash:W25Q128JVS field Value W25Q128JVS
+symbol Memory_Flash:W25Q128JVS hash 3ce18e73505d4268
+symbol Memory_Flash:W25Q128JVS pin 1 unit 1 body 1 name ~{CS} type input style line
+symbol Memory_Flash:W25Q128JVS pin 2 unit 1 body 1 name DO/IO_{1} type bidirectional style line
+symbol Memory_Flash:W25Q128JVS pin 3 unit 1 body 1 name ~{WP}/IO_{2} type bidirectional style line
+symbol Memory_Flash:W25Q128JVS pin 4 unit 1 body 1 name GND type power_in style line
+symbol Memory_Flash:W25Q128JVS pin 5 unit 1 body 1 name DI/IO_{0} type bidirectional style line
+symbol Memory_Flash:W25Q128JVS pin 6 unit 1 body 1 name CLK type input style line
+symbol Memory_Flash:W25Q128JVS pin 7 unit 1 body 1 name ~{HOLD}/IO_{3} type bidirectional style line
+symbol Memory_Flash:W25Q128JVS pin 8 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:W25Q128JVS units 1
+symbol Oscillator:ASE_Fixture description "Crystal clock oscillator"
+symbol Oscillator:ASE_Fixture field Description "Crystal clock oscillator"
+symbol Oscillator:ASE_Fixture field Reference X
+symbol Oscillator:ASE_Fixture field Value ASE_Fixture
+symbol Oscillator:ASE_Fixture hash 039b6b404e16587d
+symbol Oscillator:ASE_Fixture pin 1 unit 1 body 1 name EN type input style line
+symbol Oscillator:ASE_Fixture pin 2 unit 1 body 1 name GND type power_in style line
+symbol Oscillator:ASE_Fixture pin 3 unit 1 body 1 name OUT type output style line
+symbol Oscillator:ASE_Fixture pin 4 unit 1 body 1 name VDD type power_in style line
+symbol Oscillator:ASE_Fixture units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

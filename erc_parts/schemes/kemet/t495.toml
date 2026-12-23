@@ -1,0 +1,75 @@
+# KEMET T495: surge robust low ESR tantalum capacitors with an MnO2 cathode.
+# The language has no technology word for tantalum with MnO2.
+[scheme]
+id = "kemet.t495"
+version = 1
+maker = "KEMET"
+aliases = ["KEMET Electronics", "KEMET Electronics Corporation", "YAGEO KEMET"]
+class = "capacitor.tantalum"
+title = "KEMET T495 low ESR tantalum MnO2 capacitors"
+sources = [
+  { doc = "KEMET data sheet: Tantalum surface mount capacitors, low ESR, T495 surge robust MnO2, T2009 (8 Jul 2026)", url = "https://content.kemet.com/datasheets/KEM_T2009_T495.pdf", fetched = "2026-12-23", pages = "2, 5" },
+]
+min_stem = "case"
+
+[implies]
+series = "T495"
+
+[[segment]]
+name = "series"
+literal = "T495"
+
+[[segment]]
+name = "case"
+param = "case_metric"
+note = "p. 2 and the ratings table"
+table = { A = "3216-18", B = "3528-21", C = "6032-28", D = "7343-31", E = "7360-38", M = "3528-15", T = "3528-12", U = "6032-15", V = "7343-20", W = "7343-15", X = "7343-43" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 2"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 2"
+table = { K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 2"
+table = { "2R5" = "2.5V", "004" = "4V", "006" = "6.3V", "010" = "10V", "016" = "16V", "020" = "20V", "025" = "25V", "035" = "35V", "050" = "50V" }
+
+[[segment]]
+name = "failure_rate"
+note = "not applicable"
+literal = "A"
+
+[[segment]]
+name = "termination"
+table = { T = "100 % matte Sn", H = "SnPb", G = "gold", N = "non-magnetic Sn", M = "non-magnetic SnPb" }
+
+[[segment]]
+name = "esr_mark"
+note = "p. 2"
+literal = "E"
+
+[[segment]]
+name = "esr"
+note = "the last three digits give the ESR in mOhm; the language has no key for it"
+free = { chars = "A-Z0-9", len = 3 }
+
+[[segment]]
+name = "reel"
+optional = true
+note = "nothing for a 7 inch reel"
+table = { "7280" = "13 inch reel" }
+
+[[example]]
+mpn = "T495X107M010ATE045"
+params = { case_metric = "7343-43", capacitance = "100µF", tolerance = "±20%", rated_voltage = "10V" }
+source = "data sheet p. 2, ordering information"

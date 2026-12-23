@@ -1,0 +1,66 @@
+# Panasonic ERJP6W: anti-surge thick film chip resistors with a resistive element on both sides. Not recommended for new designs.
+# The language has no key for the surge grade.
+[scheme]
+id = "panasonic.erj_p6w"
+version = 1
+maker = "Panasonic Industry Co., Ltd."
+aliases = ["Panasonic", "Panasonic Electronic Components", "Panasonic Industry"]
+class = "resistor.chip"
+title = "Panasonic ERJP6W anti-surge thick film resistors"
+sources = [
+  { doc = "Panasonic data sheet: Anti-surge thick film chip resistors, double-sided resistive elements structure, ERJP6W (1 Feb 2014)", url = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDO0000/RDO0000C337.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "type"
+
+[implies]
+technology = "thick_film"
+
+[[segment]]
+name = "product"
+literal = "ERJ"
+
+[[segment]]
+name = "dash"
+optional = true
+note = "the maker writes the number without it"
+table = { "-" = "as distributors write it" }
+
+[[segment]]
+name = "type"
+param = "case_eia"
+note = "p. 1"
+table = { "P6W" = "0805" }
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { F = "±1%", J = "±5%" }
+
+[[segment]]
+name = "resistance"
+param = "resistance"
+note = "p. 1: three digits at 5 %, four at 1 %"
+[[segment.alternatives]]
+when = { tolerance = ["±1%"] }
+code = "eia4"
+unit = "Ω"
+[[segment.alternatives]]
+when = { tolerance = ["±5%"] }
+code = "eia3"
+unit = "Ω"
+
+[[segment]]
+name = "packing"
+note = "p. 1"
+table = { V = "punched carrier taping, 4 mm pitch" }
+
+[[example]]
+mpn = "ERJP6WF1002V"
+params = { case_eia = "0805", tolerance = "±1%", resistance = "10kΩ" }
+source = "data sheet p. 1, explanation of part numbers"
+
+[[example]]
+mpn = "ERJ-P6WF1201V"
+params = { case_eia = "0805", tolerance = "±1%", resistance = "1.2kΩ" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

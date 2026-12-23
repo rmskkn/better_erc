@@ -1,0 +1,254 @@
+# What better_erc finds on err-1_errata_in_the_circuit.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R11", "part R12", "part R3", "part R7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Q4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Q6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R11"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R12"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part SW1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part SW2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part SW3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part SW4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part SW5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U10"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Y4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Y5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part Y6"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /HUB_RST_A", "pin U7.26"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U10", "part U2", "part U4", "part U5", "part U6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /SDA", "pin U7.22"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /SDA", "pin U8.22"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "ERR-1"
+subjects = ["part U1"]
+
+[[finding]]
+check = "ERR-1"
+subjects = ["part U10"]
+
+[[finding]]
+check = "ERR-1"
+subjects = ["part U4"]
+
+[[finding]]
+check = "ERR-1"
+subjects = ["part U7"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /FAN_EN", "part Q4"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /VALVE_EN", "part Q6"]
+
+[[finding]]
+check = "IO-8"
+subjects = ["net /KEY_A", "part SW1"]
+
+[[finding]]
+check = "IO-8"
+subjects = ["net /KEY_D", "part SW4"]
+
+[[finding]]
+check = "IO-8"
+subjects = ["net /KEY_E", "part SW5"]
+
+[[finding]]
+check = "LIB-1"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-1"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LIB-1"
+subjects = ["part U6"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /HUB_RST_A", "part U7"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /HUB_RST_B", "part U8"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /HUB_RST_A", "pin U7.26"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /HUB_RST_B", "pin U8.26"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part Q4", "part Q6"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R11", "part R4", "part R6", "part R8"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U2", "part U4"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net GND", "part U5", "pin U5.2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /HUB_RST_A"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /HUB_RST_B"]

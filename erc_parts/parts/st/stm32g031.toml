@@ -6,6 +6,7 @@ name = "STM32G031"
 match = ["STM32G031*"]
 
 [part.figures]
+osc_gm_crit = { max = 1.5e-3, doc = "DS12992 table 39 p. 62, at startup" }
 reset_delay = { typ = 250e-6, max = 400e-6, doc = "DS12992 table 23 p. 47, tRSTTEMPO" }
 vin = { min = 1.7, max = 3.6, doc = "DS12992 table 21 p. 46" }
 vin_abs_max = { max = 4.0, doc = "DS12992 table 18 p. 45" }

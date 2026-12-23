@@ -1,0 +1,83 @@
+# Yageo PA: metal substrate current sense resistors, 0100 to 2512, sulfur resistant.
+# Not covered yet: the jumpers PA0402-R-070RL (data sheet PYU-PA_JUMPER_L_51_ROHS).
+# The technology word for a metal element that is not a foil is missing in the language, so [implies] has none.
+[scheme]
+id = "yageo.pa"
+version = 1
+maker = "YAGEO"
+aliases = ["Yageo Corporation", "Phycomp"]
+class = "resistor.current_sense"
+title = "Yageo PA metal current sense resistors"
+sources = [
+  { doc = "Yageo data sheet: Current sensor, low TCR PA series, product specification V.11 (24 Jun 2026)", url = "https://yageogroup.com/content/datasheet/asset/file/PYU-PA0100_2512_51_ROHS", fetched = "2026-12-23", pages = "2" },
+]
+min_stem = "size"
+
+[implies]
+series = "PA"
+aec_q200 = "yes"
+
+[[segment]]
+name = "series"
+literal = "PA"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 2"
+table = { "0100" = "01005", "0201" = "0201", "0402" = "0402", "0603" = "0603", "0805" = "0805", "1206" = "1206", "2010" = "2010", "2512" = "2512" }
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 2"
+table = { B = "±0.1%", D = "±0.5%", F = "±1%", J = "±5%" }
+
+[[segment]]
+name = "packing"
+note = "p. 2"
+table = { R = "paper taping reel", K = "embossed taping reel" }
+
+[[segment]]
+name = "tcr"
+param = "tcr"
+note = "p. 2"
+table = { E = "±50ppm/K", M = "±75ppm/K", F = "±100ppm/K", L = "±150ppm/K", G = "±200ppm/K", I = "±300ppm/K" }
+
+[[segment]]
+name = "reel"
+note = "p. 2: the code also names the power grade of table 2 (p. 5)"
+table = { "07" = "7 inch", "7W" = "7 inch, higher power", "7T" = "7 inch, higher power", "47" = "7 inch, higher power", "57" = "7 inch, higher power", "87" = "7 inch, higher power", "0L" = "7 inch, low profile", WL = "7 inch, low profile, higher power", "4L" = "7 inch, low profile, higher power" }
+
+[[segment]]
+name = "value"
+note = "p. 2: 0U5 is 0.5 mOhm"
+[[segment.alternatives]]
+group = [
+  { name = "zero", literal = "0" },
+  { name = "resistance", param = "resistance", code = "rkm", letters = { R = 0 } },
+]
+[[segment.alternatives]]
+group = [
+  { name = "zero", literal = "0" },
+  { name = "resistance", param = "resistance", code = "rkm", letters = { U = -3 } },
+]
+[[segment.alternatives]]
+group = [
+  { name = "resistance", param = "resistance", code = "rkm", letters = { U = -3 } },
+]
+
+[[segment]]
+name = "default"
+note = "p. 2"
+table = { L = "0100 to 0805", Z = "1206 to 2512" }
+
+[[example]]
+mpn = "PA0805FRE070R01L"
+params = { case_eia = "0805", tolerance = "±1%", tcr = "±50ppm/K", resistance = "10mΩ" }
+source = "data sheet p. 2, ordering example"
+
+[[example]]
+mpn = "PA0603FRE570R01L"
+params = { case_eia = "0603", tolerance = "±1%", tcr = "±50ppm/K", resistance = "10mΩ" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

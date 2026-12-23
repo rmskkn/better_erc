@@ -1,0 +1,100 @@
+board lay-5_ground_stitching
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 150,115 rot 0 mount smd
+fp R1 text F.Fab 10k at 150,117.5 size 1
+fp R1 text F.SilkS R1 at 150,112.5 size 1
+fp R2 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 140,155 rot 0 mount smd
+fp R2 text F.Fab 10k at 140,157.5 size 1
+fp R2 text F.SilkS R2 at 140,152.5 size 1
+fp R3 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 170,115 rot 0 mount smd
+fp R3 text F.Fab 10k at 170,117.5 size 1
+fp R3 text F.SilkS R3 at 170,112.5 size 1
+gfx Edge.Cuts width 0.1 rect 98,98 282,172
+label / local AGND at 76.2,54.61 net /AGND
+label / local AGND at 101.6,54.61 net /AGND
+label / local GND at 50.8,54.61 net /GND
+label / local GND at 101.6,46.99 net /GND
+label / local VOUT at 50.8,46.99 net /VOUT
+label / local VOUT at 76.2,46.99 net /VOUT
+layout file lay-5_ground_stitching.kicad_pcb
+net /AGND class = Default @ sch lay-5_ground_stitching.kicad_sch note "effective net class"
+net /AGND kind named
+net /GND class = Default @ sch lay-5_ground_stitching.kicad_sch note "effective net class"
+net /GND kind named
+net /VOUT class = Default @ sch lay-5_ground_stitching.kicad_sch note "effective net class"
+net /VOUT kind named
+pad R1 1 kind smd shape rect at 149.175,115 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /VOUT
+pad R1 2 kind smd shape rect at 150.825,115 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad R2 1 kind smd shape rect at 139.175,155 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /VOUT
+pad R2 2 kind smd shape rect at 140.825,155 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /AGND
+pad R3 1 kind smd shape rect at 169.175,115 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad R3 2 kind smd shape rect at 170.825,115 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /AGND
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-5_ground_stitching.kicad_sch
+part R1 field Value = 10k @ sch lay-5_ground_stitching.kicad_sch
+part R1 flag dnp = no @ sch lay-5_ground_stitching.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-5_ground_stitching.kicad_sch
+part R1 flag in_bom = yes @ sch lay-5_ground_stitching.kicad_sch
+part R1 flag on_board = yes @ sch lay-5_ground_stitching.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a050000-0000-4000-8000-000000000003 line 18 at 50.8,50.8 rot 0
+part R1 value = text 10k @ sch lay-5_ground_stitching.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-5_ground_stitching.kicad_sch
+part R2 field Value = 10k @ sch lay-5_ground_stitching.kicad_sch
+part R2 flag dnp = no @ sch lay-5_ground_stitching.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lay-5_ground_stitching.kicad_sch
+part R2 flag in_bom = yes @ sch lay-5_ground_stitching.kicad_sch
+part R2 flag on_board = yes @ sch lay-5_ground_stitching.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1a050000-0000-4000-8000-000000000013 line 27 at 76.2,50.8 rot 0
+part R2 value = text 10k @ sch lay-5_ground_stitching.kicad_sch note "from the Value field"
+part R3 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-5_ground_stitching.kicad_sch
+part R3 field Value = 10k @ sch lay-5_ground_stitching.kicad_sch
+part R3 flag dnp = no @ sch lay-5_ground_stitching.kicad_sch
+part R3 flag exclude_from_sim = no @ sch lay-5_ground_stitching.kicad_sch
+part R3 flag in_bom = yes @ sch lay-5_ground_stitching.kicad_sch
+part R3 flag on_board = yes @ sch lay-5_ground_stitching.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1a050000-0000-4000-8000-000000000023 line 36 at 101.6,50.8 rot 0
+part R3 value = text 10k @ sch lay-5_ground_stitching.kicad_sch note "from the Value field"
+pcbnet /AGND
+pcbnet /GND
+pcbnet /VOUT
+pin R1 1 name "" unit 1 net /VOUT
+pin R1 1 type = passive @ sch lay-5_ground_stitching.kicad_sch
+pin R1 2 name "" unit 1 net /GND
+pin R1 2 type = passive @ sch lay-5_ground_stitching.kicad_sch
+pin R2 1 name "" unit 1 net /VOUT
+pin R2 1 type = passive @ sch lay-5_ground_stitching.kicad_sch
+pin R2 2 name "" unit 1 net /AGND
+pin R2 2 type = passive @ sch lay-5_ground_stitching.kicad_sch
+pin R3 1 name "" unit 1 net /GND
+pin R3 1 type = passive @ sch lay-5_ground_stitching.kicad_sch
+pin R3 2 name "" unit 1 net /AGND
+pin R3 2 type = passive @ sch lay-5_ground_stitching.kicad_sch
+sheet / name "" file lay-5_ground_stitching.kicad_sch uuid /
+source file lay-5_ground_stitching.kicad_pcb
+source file lay-5_ground_stitching.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+via at 102,105 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /GND
+via at 102,115 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /GND
+via at 102,125 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /GND
+via at 110,145 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /AGND
+via at 110,165 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /AGND
+via at 130,145 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /AGND
+via at 130,165 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /AGND
+via at 150,145 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /AGND
+via at 150,165 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /AGND
+zone net /AGND layers B.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 100,140 160,140 160,170 100,170
+zone net /AGND layers F.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 100,140 160,140 160,170 100,170
+zone net /GND layers B.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 100,100 180,100 180,130 100,130
+zone net /GND layers F.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 100,100 180,100 180,130 100,130
+zone net /VOUT layers B.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 200,100 280,100 280,130 200,130
+zone net /VOUT layers F.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 200,100 280,100 280,130 200,130

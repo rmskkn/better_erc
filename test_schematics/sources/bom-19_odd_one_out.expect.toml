@@ -47,10 +47,6 @@ subjects = ["part R11"]
 
 [[finding]]
 check = "BOM-19"
-subjects = ["part R13"]
-
-[[finding]]
-check = "BOM-19"
 subjects = ["part R4"]
 
 [[finding]]
@@ -92,6 +88,12 @@ subjects = ["net +3V3", "part C10", "part C5", "part C6", "part C7", "part C9"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +12V", "part R14", "part R15"]
+
+[[finding]]
+check = "PAS-40"
+subjects = ["part R13"]
+confidence = "estimate"
+also = ["BOM-19"]
 
 [[finding]]
 check = "PIN-4"

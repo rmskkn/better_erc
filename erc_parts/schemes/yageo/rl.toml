@@ -1,0 +1,75 @@
+# Yageo RL: low resistance thick film chip resistors, 0402 to 2512, 10 mOhm to 1 Ohm.
+[scheme]
+id = "yageo.rl"
+version = 1
+maker = "YAGEO"
+aliases = ["Yageo Corporation", "Phycomp"]
+class = "resistor.chip"
+title = "Yageo RL low resistance thick film chip resistors"
+sources = [
+  { doc = "Yageo data sheet: Low ohmic chip resistors RL series, product specification V.3 (7 Apr 2023)", url = "https://www.yageo.com/upload/media/product/app/datasheet/rchip/pyu-rl_group_521_rohs_l.pdf", fetched = "2026-12-23", pages = "2" },
+]
+min_stem = "size"
+
+[implies]
+technology = "thick_film"
+series = "RL"
+
+[[segment]]
+name = "series"
+literal = "RL"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 2"
+table = { "0402" = "0402", "0603" = "0603", "0805" = "0805", "1206" = "1206", "1210" = "1210", "1218" = "1218", "2010" = "2010", "2512" = "2512" }
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 2"
+table = { F = "±1%", G = "±2%", J = "±5%" }
+
+[[segment]]
+name = "packing"
+note = "p. 2"
+table = { R = "paper taping reel", K = "embossed taping reel" }
+
+[[segment]]
+name = "tcr"
+note = "p. 2: based on the specification"
+literal = "-"
+
+[[segment]]
+name = "reel"
+note = "p. 2"
+table = { "07" = "7 inch", "10" = "10 inch", "13" = "13 inch", "7W" = "7 inch, twice the standard power" }
+
+[[segment]]
+name = "value"
+note = "p. 2: 0R1, 1R5, 100R, 1K"
+[[segment.alternatives]]
+group = [
+  { name = "zero", literal = "0" },
+  { name = "resistance", param = "resistance", code = "rkm", letters = { R = 0 } },
+]
+[[segment.alternatives]]
+group = [
+  { name = "resistance", param = "resistance", code = "rkm", letters = { R = 0, K = 3 } },
+]
+
+[[segment]]
+name = "default"
+note = "p. 2: system default code"
+literal = "L"
+
+[[example]]
+mpn = "RL0603FR-070R56L"
+params = { case_eia = "0603", tolerance = "±1%", resistance = "560mΩ" }
+source = "data sheet p. 2, ordering example"
+
+[[example]]
+mpn = "RL1206JR-070R12L"
+params = { case_eia = "1206", tolerance = "±5%", resistance = "120mΩ" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

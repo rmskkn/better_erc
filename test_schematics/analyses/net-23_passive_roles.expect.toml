@@ -1,0 +1,525 @@
+# What the analyses find on net-23_passive_roles.kicad_sch (erc_analysis/tests/analyses.rs; BLESS=1 rewrites it)
+
+ground_groups = [
+    "/CHASSIS",
+    "GND",
+    "GND_ISO",
+]
+ground_links = [
+    "C28 Capacitor: GND GND_ISO",
+    "R28 Resistor: /CHASSIS GND",
+]
+switching_nodes = ["/SW1"]
+labels = [
+    "/ directive `Netclass=Mains`: directive in /, net /AC_L",
+    "/ directive `Netclass=Mains`: directive in /, net /AC_N",
+    "/ local `AC_L`: sheet /, net /AC_L",
+    "/ local `AC_L`: sheet /, net /AC_L",
+    "/ local `AC_N`: sheet /, net /AC_N",
+    "/ local `AC_N`: sheet /, net /AC_N",
+    "/ local `ADC1`: sheet /, net /ADC1",
+    "/ local `ADC1`: sheet /, net /ADC1",
+    "/ local `ADC1`: sheet /, net /ADC1",
+    "/ local `ADC1`: sheet /, net /ADC1",
+    "/ local `ADC2`: sheet /, net /ADC2",
+    "/ local `ADC2`: sheet /, net /ADC2",
+    "/ local `ADC2`: sheet /, net /ADC2",
+    "/ local `BST1`: sheet /, net /BST1",
+    "/ local `BST1`: sheet /, net /BST1",
+    "/ local `BTN`: sheet /, net /BTN",
+    "/ local `BTN`: sheet /, net /BTN",
+    "/ local `BUS_H`: sheet /, net /BUS_H",
+    "/ local `BUS_H`: sheet /, net /BUS_H",
+    "/ local `BUS_H`: sheet /, net /BUS_H",
+    "/ local `BUS_L`: sheet /, net /BUS_L",
+    "/ local `BUS_L`: sheet /, net /BUS_L",
+    "/ local `BUS_L`: sheet /, net /BUS_L",
+    "/ local `CAN_H`: sheet /, net /CAN_H",
+    "/ local `CAN_H`: sheet /, net /CAN_H",
+    "/ local `CAN_L`: sheet /, net /CAN_L",
+    "/ local `CAN_L`: sheet /, net /CAN_L",
+    "/ local `CAN_RX`: sheet /, net /CAN_RX",
+    "/ local `CAN_RX`: sheet /, net /CAN_RX",
+    "/ local `CAN_TX`: sheet /, net /CAN_TX",
+    "/ local `CAN_TX`: sheet /, net /CAN_TX",
+    "/ local `CHASSIS`: sheet /, net /CHASSIS",
+    "/ local `CMPO`: sheet /, net /CMPO",
+    "/ local `CMPO`: sheet /, net /CMPO",
+    "/ local `CMPO`: sheet /, net /CMPO",
+    "/ local `CMPO`: sheet /, net /CMPO",
+    "/ local `CMPP`: sheet /, net /CMPP",
+    "/ local `CMPP`: sheet /, net /CMPP",
+    "/ local `CMPP`: sheet /, net /CMPP",
+    "/ local `COMP1`: sheet /, net /COMP1",
+    "/ local `COMP1`: sheet /, net /COMP1",
+    "/ local `COMP1`: sheet /, net /COMP1",
+    "/ local `COMP_RC`: sheet /, net /COMP_RC",
+    "/ local `COMP_RC`: sheet /, net /COMP_RC",
+    "/ local `CPOUT`: sheet /, net /CPOUT",
+    "/ local `CPOUT`: sheet /, net /CPOUT",
+    "/ local `CPOUT`: sheet /, net /CPOUT",
+    "/ local `CT1`: sheet /, net /CT1",
+    "/ local `CT1`: sheet /, net /CT1",
+    "/ local `DAMP`: sheet /, net /DAMP",
+    "/ local `DAMP`: sheet /, net /DAMP",
+    "/ local `EN1`: sheet /, net /EN1",
+    "/ local `EN1`: sheet /, net /EN1",
+    "/ local `EN1`: sheet /, net /EN1",
+    "/ local `EXT_IO`: sheet /, net /EXT_IO",
+    "/ local `EXT_IO`: sheet /, net /EXT_IO",
+    "/ local `EXT_X`: sheet /, net /EXT_X",
+    "/ local `EXT_X`: sheet /, net /EXT_X",
+    "/ local `FB1`: sheet /, net /FB1",
+    "/ local `FB1`: sheet /, net /FB1",
+    "/ local `FB1`: sheet /, net /FB1",
+    "/ local `FB1`: sheet /, net /FB1",
+    "/ local `FLYN`: sheet /, net /FLYN",
+    "/ local `FLYN`: sheet /, net /FLYN",
+    "/ local `FLYP`: sheet /, net /FLYP",
+    "/ local `FLYP`: sheet /, net /FLYP",
+    "/ local `GATE1`: sheet /, net /GATE1",
+    "/ local `GATE1`: sheet /, net /GATE1",
+    "/ local `GATE1`: sheet /, net /GATE1",
+    "/ local `GATE1`: sheet /, net /GATE1",
+    "/ local `GATE1`: sheet /, net /GATE1",
+    "/ local `GATE_DRV`: sheet /, net /GATE_DRV",
+    "/ local `GATE_DRV`: sheet /, net /GATE_DRV",
+    "/ local `INN1`: sheet /, net /INN1",
+    "/ local `INN1`: sheet /, net /INN1",
+    "/ local `INN1`: sheet /, net /INN1",
+    "/ local `INN1`: sheet /, net /INN1",
+    "/ local `INN2`: sheet /, net /INN2",
+    "/ local `INN2`: sheet /, net /INN2",
+    "/ local `INN2`: sheet /, net /INN2",
+    "/ local `ISNS`: sheet /, net /ISNS",
+    "/ local `ISNS`: sheet /, net /ISNS",
+    "/ local `ISNS`: sheet /, net /ISNS",
+    "/ local `ISO_OUT`: sheet /, net /ISO_OUT",
+    "/ local `ISO_OUT`: sheet /, net /ISO_OUT",
+    "/ local `LED_A`: sheet /, net /LED_A",
+    "/ local `LED_A`: sheet /, net /LED_A",
+    "/ local `LED_K`: sheet /, net /LED_K",
+    "/ local `LED_K`: sheet /, net /LED_K",
+    "/ local `LINE_X`: sheet /, net /LINE_X",
+    "/ local `LINE_X`: sheet /, net /LINE_X",
+    "/ local `LOAD`: sheet /, net /LOAD",
+    "/ local `LOAD`: sheet /, net /LOAD",
+    "/ local `LOOP_RC`: sheet /, net /LOOP_RC",
+    "/ local `LOOP_RC`: sheet /, net /LOOP_RC",
+    "/ local `MEM_CLK_R`: sheet /, net /MEM_CLK_R",
+    "/ local `MEM_CLK_R`: sheet /, net /MEM_CLK_R",
+    "/ local `MEM_CLK`: sheet /, net /MEM_CLK",
+    "/ local `MEM_CLK`: sheet /, net /MEM_CLK",
+    "/ local `NR1`: sheet /, net /NR1",
+    "/ local `NR1`: sheet /, net /NR1",
+    "/ local `NRST1`: sheet /, net /NRST1",
+    "/ local `NRST1`: sheet /, net /NRST1",
+    "/ local `NRST1`: sheet /, net /NRST1",
+    "/ local `NTC1`: sheet /, net /NTC1",
+    "/ local `NTC1`: sheet /, net /NTC1",
+    "/ local `NTC1`: sheet /, net /NTC1",
+    "/ local `OSC_IN`: sheet /, net /OSC_IN",
+    "/ local `OSC_IN`: sheet /, net /OSC_IN",
+    "/ local `OSC_IN`: sheet /, net /OSC_IN",
+    "/ local `OSC_OUT`: sheet /, net /OSC_OUT",
+    "/ local `OSC_OUT`: sheet /, net /OSC_OUT",
+    "/ local `OUT1`: sheet /, net /OUT1",
+    "/ local `OUT1`: sheet /, net /OUT1",
+    "/ local `OUT1`: sheet /, net /OUT1",
+    "/ local `OUT1`: sheet /, net /OUT1",
+    "/ local `OUT2`: sheet /, net /OUT2",
+    "/ local `OUT2`: sheet /, net /OUT2",
+    "/ local `OUT2`: sheet /, net /OUT2",
+    "/ local `OUT3`: sheet /, net /OUT3",
+    "/ local `OUT3`: sheet /, net /OUT3",
+    "/ local `OUT3`: sheet /, net /OUT3",
+    "/ local `OUT3`: sheet /, net /OUT3",
+    "/ local `PEAK`: sheet /, net /PEAK",
+    "/ local `PEAK`: sheet /, net /PEAK",
+    "/ local `PEAK`: sheet /, net /PEAK",
+    "/ local `PROBE`: sheet /, net /PROBE",
+    "/ local `PROBE`: sheet /, net /PROBE",
+    "/ local `REF2`: sheet /, net /REF2",
+    "/ local `REF2`: sheet /, net /REF2",
+    "/ local `REF2`: sheet /, net /REF2",
+    "/ local `REF2`: sheet /, net /REF2",
+    "/ local `RF_DC`: sheet /, net /RF_DC",
+    "/ local `RF_DC`: sheet /, net /RF_DC",
+    "/ local `RF_X`: sheet /, net /RF_X",
+    "/ local `RF_X`: sheet /, net /RF_X",
+    "/ local `RT1`: sheet /, net /RT1",
+    "/ local `RT1`: sheet /, net /RT1",
+    "/ local `SENS_X`: sheet /, net /SENS_X",
+    "/ local `SENS_X`: sheet /, net /SENS_X",
+    "/ local `SET1`: sheet /, net /SET1",
+    "/ local `SET1`: sheet /, net /SET1",
+    "/ local `SET1`: sheet /, net /SET1",
+    "/ local `SIG_AC`: sheet /, net /SIG_AC",
+    "/ local `SIG_AC`: sheet /, net /SIG_AC",
+    "/ local `SIG_AC`: sheet /, net /SIG_AC",
+    "/ local `SIG_X`: sheet /, net /SIG_X",
+    "/ local `SIG_X`: sheet /, net /SIG_X",
+    "/ local `SLOW_IO`: sheet /, net /SLOW_IO",
+    "/ local `SLOW_IO`: sheet /, net /SLOW_IO",
+    "/ local `SLOW_IO`: sheet /, net /SLOW_IO",
+    "/ local `SLOW_X`: sheet /, net /SLOW_X",
+    "/ local `SLOW_X`: sheet /, net /SLOW_X",
+    "/ local `SLOW_X`: sheet /, net /SLOW_X",
+    "/ local `SNUB`: sheet /, net /SNUB",
+    "/ local `SNUB`: sheet /, net /SNUB",
+    "/ local `SS1`: sheet /, net /SS1",
+    "/ local `SS1`: sheet /, net /SS1",
+    "/ local `SW1`: sheet /, net /SW1",
+    "/ local `SW1`: sheet /, net /SW1",
+    "/ local `SW1`: sheet /, net /SW1",
+    "/ local `SW1`: sheet /, net /SW1",
+    "/ local `VCAP1`: sheet /, net /VCAP1",
+    "/ local `VCAP1`: sheet /, net /VCAP1",
+    "/ local `VREF1`: sheet /, net /VREF1",
+    "/ local `VREF1`: sheet /, net /VREF1",
+    "/ local `VREF1`: sheet /, net /VREF1",
+    "/ local `VREF1`: sheet /, net /VREF1",
+    "/ local `VREF1`: sheet /, net /VREF1",
+    "/ local `XTAL_OUT`: sheet /, net /XTAL_OUT",
+    "/ local `XTAL_OUT`: sheet /, net /XTAL_OUT",
+    "/ local `XTAL_OUT`: sheet /, net /XTAL_OUT",
+    "/ power `+12V`: global, net +12V",
+    "/ power `+12V`: global, net +12V",
+    "/ power `+12V`: global, net +12V",
+    "/ power `+12V`: global, net +12V",
+    "/ power `+12V`: global, net +12V",
+    "/ power `+12V`: global, net +12V",
+    "/ power `+24V_SW`: global, net +24V_SW",
+    "/ power `+24V_SW`: global, net +24V_SW",
+    "/ power `+24V`: global, net +24V",
+    "/ power `+24V`: global, net +24V",
+    "/ power `+3V3_AUX`: global, net +3V3_AUX",
+    "/ power `+3V3_AUX`: global, net +3V3_AUX",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+3V3`: global, net +3V3",
+    "/ power `+5V_F`: global, net +5V_F",
+    "/ power `+5V`: global, net +5V",
+    "/ power `+5V`: global, net +5V",
+    "/ power `+5V`: global, net +5V",
+    "/ power `+5V`: global, net +5V",
+    "/ power `+5V`: global, net +5V",
+    "/ power `+5V`: global, net +5V",
+    "/ power `+5V`: global, net +5V",
+    "/ power `+5V`: global, net +5V",
+    "/ power `+5V`: global, net +5V",
+    "/ power `+5V`: global, net +5V",
+    "/ power `GND_ISO`: global, net GND_ISO",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `GND`: global, net GND",
+    "/ power `VBAT`: global, net VBAT",
+    "/ power `VBAT`: global, net VBAT",
+]
+
+[classes]
+BT1 = "battery (derived class from the library symbol)"
+C1 = "capacitor (derived class from the library symbol)"
+C10 = "capacitor (derived class from the library symbol)"
+C11 = "capacitor (derived class from the library symbol)"
+C12 = "capacitor (derived class from the library symbol)"
+C13 = "capacitor (derived class from the library symbol)"
+C14 = "capacitor (derived class from the library symbol)"
+C15 = "capacitor (derived class from the library symbol)"
+C16 = "capacitor (derived class from the library symbol)"
+C17 = "capacitor (derived class from the library symbol)"
+C18 = "capacitor (derived class from the library symbol)"
+C19 = "capacitor (derived class from the library symbol)"
+C2 = "capacitor (derived class from the library symbol)"
+C20 = "capacitor (derived class from the library symbol)"
+C21 = "capacitor (derived class from the library symbol)"
+C23 = "capacitor (derived class from the library symbol)"
+C24 = "capacitor (derived class from the library symbol)"
+C25 = "capacitor (derived class from the library symbol)"
+C26 = "capacitor (derived class from the library symbol)"
+C27 = "capacitor (derived class from the library symbol)"
+C28 = "capacitor (derived class from the library symbol)"
+C29 = "capacitor (derived class from the library symbol)"
+C3 = "capacitor (derived class from the library symbol)"
+C30 = "capacitor (derived class from the library symbol)"
+C31 = "capacitor (derived class from the library symbol)"
+C32 = "capacitor (derived class from the library symbol)"
+C33 = "capacitor (derived class from the library symbol)"
+C34 = "capacitor (derived class from the library symbol)"
+C35 = "capacitor (derived class from the library symbol)"
+C36 = "capacitor (derived class from the library symbol)"
+C37 = "capacitor (derived class from the library symbol)"
+C38 = "capacitor (derived class from the library symbol)"
+C39 = "capacitor (derived class from the library symbol)"
+C4 = "capacitor (derived class from the library symbol)"
+C5 = "capacitor (derived class from the library symbol)"
+C6 = "capacitor (derived class from the library symbol)"
+C7 = "capacitor (derived class from the library symbol)"
+C8 = "capacitor (derived class from the library symbol)"
+C9 = "capacitor (derived class from the library symbol)"
+D1 = "LED (derived class from the library symbol)"
+D2 = "Schottky diode (derived class from the library symbol)"
+FB1 = "ferrite bead (derived class from the library symbol)"
+J1 = "header connector (derived class from the library symbol)"
+J2 = "header connector (derived class from the library symbol)"
+J3 = "header connector (derived class from the library symbol)"
+J4 = "header connector (derived class from the library symbol)"
+L1 = "inductor (derived class from the library symbol)"
+L2 = "inductor (assumed class from the designator prefix)"
+L3 = "inductor (derived class from the library symbol)"
+Q1 = "N-channel MOSFET (derived class from the library symbol)"
+Q2 = "N-channel MOSFET (derived class from the library symbol)"
+R1 = "resistor (derived class from the library symbol)"
+R10 = "resistor (derived class from the library symbol)"
+R11 = "resistor (derived class from the library symbol)"
+R12 = "resistor (derived class from the library symbol)"
+R13 = "resistor (derived class from the library symbol)"
+R14 = "resistor (derived class from the library symbol)"
+R15 = "resistor (derived class from the library symbol)"
+R16 = "resistor (derived class from the library symbol)"
+R17 = "resistor (derived class from the library symbol)"
+R18 = "resistor (derived class from the library symbol)"
+R19 = "resistor (derived class from the library symbol)"
+R2 = "resistor (derived class from the library symbol)"
+R20 = "resistor (derived class from the library symbol)"
+R21 = "resistor (derived class from the library symbol)"
+R22 = "resistor (derived class from the library symbol)"
+R23 = "resistor (derived class from the library symbol)"
+R24 = "resistor (derived class from the library symbol)"
+R25 = "resistor (derived class from the library symbol)"
+R26 = "resistor (derived class from the library symbol)"
+R27 = "resistor (derived class from the library symbol)"
+R28 = "resistor (derived class from the library symbol)"
+R29 = "resistor (derived class from the library symbol)"
+R3 = "resistor (derived class from the library symbol)"
+R30 = "resistor (derived class from the library symbol)"
+R31 = "resistor (derived class from the library symbol)"
+R32 = "resistor (derived class from the library symbol)"
+R33 = "resistor (derived class from the library symbol)"
+R34 = "resistor (derived class from the library symbol)"
+R35 = "resistor (derived class from the library symbol)"
+R36 = "resistor (derived class from the library symbol)"
+R37 = "resistor (derived class from the library symbol)"
+R38 = "resistor (derived class from the library symbol)"
+R39 = "resistor (derived class from the library symbol)"
+R4 = "resistor (derived class from the library symbol)"
+R40 = "resistor (derived class from the library symbol)"
+R5 = "resistor (derived class from the library symbol)"
+R6 = "resistor (derived class from the library symbol)"
+R7 = "resistor (derived class from the library symbol)"
+R8 = "resistor (derived class from the library symbol)"
+R9 = "resistor (derived class from the library symbol)"
+TH1 = "NTC thermistor (derived class from the library symbol)"
+TP1 = "test point (derived class from the library symbol)"
+U1 = "buck regulator (derived class from the library symbol)"
+U10 = "CAN transceiver (derived class from the library symbol)"
+U11 = "IC (assumed class from the designator prefix)"
+U12 = "IC (assumed class from the designator prefix)"
+U13 = "IC (assumed class from the designator prefix)"
+U2 = "LDO regulator (derived class from the library symbol)"
+U3 = "MCU (derived class from the library symbol)"
+U4 = "flash memory (derived class from the library symbol)"
+U5 = "IC (assumed class from the designator prefix)"
+U6 = "op-amp (derived class from the library symbol)"
+U7 = "op-amp (derived class from the library symbol)"
+U8 = "op-amp (derived class from the library symbol)"
+U9 = "comparator (derived class from the library symbol)"
+Y1 = "crystal (derived class from the library symbol)"
+
+[values]
+BT1 = "CR2032 (text)"
+C1 = "22u = 22 µF E3"
+C10 = "10n = 10 nF E3"
+C11 = "10n = 10 nF E3"
+C12 = "1u = 1 µF E3"
+C13 = "2u2 = 2.2 µF E3"
+C14 = "1u = 1 µF E3"
+C15 = "100n = 100 nF E3"
+C16 = "18p = 18 pF E12"
+C17 = "18p = 18 pF E12"
+C18 = "100n = 100 nF E3"
+C19 = "100n = 100 nF E3"
+C2 = "100n = 100 nF E3"
+C20 = "10n = 10 nF E3"
+C21 = "1n = 1 nF E3"
+C23 = "10p = 10 pF E3"
+C24 = "100n = 100 nF E3"
+C25 = "1n = 1 nF E3"
+C26 = "100n = 100 nF E3"
+C27 = "100p = 100 pF E3"
+C28 = "1n = 1 nF E3"
+C29 = "100n = 100 nF E3"
+C3 = "22u = 22 µF E3"
+C30 = "100m = 100 mF E3"
+C31 = "100n = 100 nF E3"
+C32 = "10u = 10 µF E3"
+C33 = "100n = 100 nF E3"
+C34 = "10n = 10 nF E3"
+C35 = "100p = 100 pF E3"
+C36 = "1u = 1 µF E3"
+C37 = "100p = 100 pF E3"
+C38 = "10n = 10 nF E3"
+C39 = "100p = 100 pF E3"
+C4 = "100n = 100 nF E3"
+C5 = "22p = 22 pF E3"
+C6 = "1n = 1 nF E3"
+C7 = "4n7 = 4.7 nF E3"
+C8 = "47p = 47 pF E3"
+C9 = "470p = 470 pF E3"
+D1 = "LED (text)"
+D2 = "D_Schottky (text)"
+FB1 = "600R = 600 Ω"
+J1 = "Conn_01x02 (text)"
+J2 = "Conn_01x06 (text)"
+J3 = "Conn_01x03 (text)"
+J4 = "Conn_01x02 (text)"
+L1 = "4u7 = 4.7 µH E3"
+L2 = "100u = 100 µH E3"
+L3 = "100u = 100 µH E3"
+Q1 = "Q_NMOS (text)"
+Q2 = "Q_NMOS (text)"
+R1 = "39k = 39 kΩ E12"
+R10 = "10k = 10 kΩ E3"
+R11 = "1k = 1 kΩ E3"
+R12 = "33 = 33 Ω E6"
+R13 = "100 = 100 Ω E3"
+R14 = "100k = 100 kΩ E3"
+R15 = "10m = 10 mΩ E3"
+R16 = "1k = 1 kΩ E3"
+R17 = "10k = 10 kΩ E3"
+R18 = "0 = 0 Ω"
+R19 = "10k = 10 kΩ E3"
+R2 = "10k = 10 kΩ E3"
+R20 = "100k = 100 kΩ E3"
+R21 = "100k = 100 kΩ E3"
+R22 = "10k = 10 kΩ E3"
+R23 = "10k = 10 kΩ E3"
+R24 = "1M = 1 MΩ E3"
+R25 = "10k = 10 kΩ E3"
+R26 = "120 = 120 Ω E12"
+R27 = "10 = 10 Ω E3"
+R28 = "1M = 1 MΩ E3"
+R29 = "10k = 10 kΩ E3"
+R3 = "47k = 47 kΩ E3"
+R30 = "10k = 10 kΩ E3"
+R31 = "1 = 1 Ω E3"
+R32 = "47 = 47 Ω E3"
+R33 = "100k = 100 kΩ E3"
+R34 = "22k = 22 kΩ E3"
+R35 = "1k = 1 kΩ E3"
+R36 = "1k = 1 kΩ E3"
+R37 = "1k = 1 kΩ E3"
+R38 = "100 = 100 Ω E3"
+R39 = "10k = 10 kΩ E3"
+R4 = "10k = 10 kΩ E3"
+R40 = "47k = 47 kΩ E3"
+R5 = "4R7 = 4.7 Ω E3"
+R6 = "49k9 = 49.9 kΩ E96"
+R7 = "10k = 10 kΩ E3"
+R8 = "470 = 470 Ω E3"
+R9 = "100k = 100 kΩ E3"
+TH1 = "10k = 10 kΩ"
+TP1 = "TestPoint (text)"
+U1 = "Buck_Roles (text)"
+U10 = "CAN_Roles (text)"
+U11 = "ADC_Roles (text)"
+U12 = "PLL_Roles (text)"
+U13 = "Pump_Roles (text)"
+U2 = "LDO_Roles (text)"
+U3 = "MCU_Roles (text)"
+U4 = "Flash_Roles (text)"
+U5 = "Sense_Roles (text)"
+U6 = "OpAmp_Roles (text)"
+U7 = "OpAmp_Roles (text)"
+U8 = "OpAmp_Roles (text)"
+U9 = "Comparator_Roles (text)"
+Y1 = "8MHz = 8 MHz"
+
+[rails]
+"+12V" = "12 V (derived voltage from the net name), Supply, by Name PowerSymbol PowerPin"
+"+24V" = "24 V (derived voltage from the net name), Supply, by Name PowerSymbol"
+"+24V_SW" = "24 V (derived voltage from the net name), Supply, by Name PowerSymbol"
+"+3V3" = "3.3 V (derived voltage from the net name), Supply, by Name PowerSymbol PowerPin"
+"+3V3_AUX" = "3.3 V (derived voltage from the net name), Supply, by Name PowerSymbol"
+"+5V" = "5 V (derived voltage from the net name), Supply, by Name PowerSymbol PowerPin"
+"+5V_F" = "5 V (derived voltage from the net name), Supply, by Name PowerSymbol"
+"/VREF1" = "no voltage, Reference, by Name"
+VBAT = "no voltage, Battery, by Name PowerSymbol"
+
+[grounds]
+"/CHASSIS" = "Chassis, by Name"
+GND = "Signal, by Name PowerSymbol GroundPin"
+GND_ISO = "Isolated, by Name PowerSymbol"

@@ -1,0 +1,484 @@
+board eth-13_magnetics_ratings
+label / local E1_VA at 167.64,27.94 net /E1_VA
+label / local E1_VA at 223.52,34.29 net /E1_VA
+label / local E1_VB at 167.64,30.48 net /E1_VB
+label / local E1_VB at 271.78,26.67 net /E1_VB
+label / local E2_TERM at 78.74,74.93 net /E2_TERM
+label / local E2_TERM at 127,74.93 net /E2_TERM
+label / local E2_TERM at 175.26,67.31 net /E2_TERM
+label / local E2_VA at 22.86,68.58 net /E2_VA
+label / local E2_VA at 78.74,67.31 net /E2_VA
+label / local E2_VB at 22.86,71.12 net /E2_VB
+label / local E2_VB at 127,67.31 net /E2_VB
+label / local E3_VA at 215.9,73.66 net /E3_VA
+label / local E3_VA at 215.9,78.74 net /E3_VA
+label / local E3_VA at 271.78,74.93 net /E3_VA
+label / local E3_VB at 30.48,107.95 net /E3_VB
+label / local E3_VB at 215.9,76.2 net /E3_VB
+label / local E3_VB at 215.9,81.28 net /E3_VB
+label / local E4_VA at 71.12,106.68 net /E4_VA
+label / local E4_VA at 127,115.57 net /E4_VA
+label / local E4_VB at 71.12,109.22 net /E4_VB
+label / local E4_VB at 175.26,107.95 net /E4_VB
+label / local E5_VA at 215.9,109.22 net /E5_VA
+label / local E5_VA at 271.78,115.57 net /E5_VA
+label / local E5_VB at 30.48,148.59 net /E5_VB
+label / local E5_VB at 215.9,111.76 net /E5_VB
+label / local PD_CLS at 22.86,27.94 net /PD_CLS
+label / local PD_CLS at 78.74,26.67 net /PD_CLS
+label / local PD_DEN at 22.86,25.4 net /PD_DEN
+label / local PD_DEN at 127,34.29 net /PD_DEN
+label / local PD_RTN at 22.86,33.02 net /PD_RTN
+label / local PD_VDD at 22.86,22.86 net /PD_VDD
+label / local PD_VDD at 127,26.67 net /PD_VDD
+label / local PD_VDD at 127,107.95 net /PD_VDD
+label / local PD_VDD at 223.52,26.67 net /PD_VDD
+label / local PD_VDD at 271.78,67.31 net /PD_VDD
+label / local PD_VDD at 271.78,107.95 net /PD_VDD
+label / local PD_VSS at 22.86,30.48 net /PD_VSS
+label / local PD_VSS at 30.48,115.57 net /PD_VSS
+label / local PD_VSS at 30.48,156.21 net /PD_VSS
+label / local PD_VSS at 78.74,34.29 net /PD_VSS
+label / local PD_VSS at 175.26,115.57 net /PD_VSS
+label / local PD_VSS at 271.78,34.29 net /PD_VSS
+label / power GND at 175.26,74.93 net GND
+nc / at 22.86,35.56 pin U1 6
+nc / at 22.86,38.1 pin U1 7
+nc / at 22.86,40.64 pin U1 8
+nc / at 22.86,63.5 pin T2 2
+nc / at 22.86,66.04 pin T2 7
+nc / at 71.12,104.14 pin J1 5
+nc / at 167.64,22.86 pin T1 2
+nc / at 167.64,25.4 pin T1 7
+nc / at 215.9,63.5 pin T3 1
+nc / at 215.9,66.04 pin T3 4
+nc / at 215.9,68.58 pin T3 7
+nc / at 215.9,71.12 pin T3 10
+nc / at 215.9,104.14 pin J2 9
+nc / at 215.9,106.68 pin J2 4
+net /E1_VA class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E1_VA kind named
+net /E1_VB class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E1_VB kind named
+net /E2_TERM class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E2_TERM kind named
+net /E2_VA class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E2_VA kind named
+net /E2_VB class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E2_VB kind named
+net /E3_VA class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E3_VA kind named
+net /E3_VB class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E3_VB kind named
+net /E4_VA class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E4_VA kind named
+net /E4_VB class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E4_VB kind named
+net /E5_VA class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E5_VA kind named
+net /E5_VB class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /E5_VB kind named
+net /PD_CLS class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /PD_CLS kind named
+net /PD_DEN class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /PD_DEN kind named
+net /PD_RTN class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /PD_RTN kind named
+net /PD_VDD class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /PD_VDD kind named
+net /PD_VSS class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net /PD_VSS kind named
+net GND class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-CT1-Pad5) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(J1-CT1-Pad5) kind unconnected
+net unconnected-(J2-CT1-Pad9) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(J2-CT1-Pad9) kind unconnected
+net unconnected-(J2-CT2-Pad4) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(J2-CT2-Pad4) kind unconnected
+net unconnected-(T1-CT_PHY1-Pad2) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(T1-CT_PHY1-Pad2) kind unconnected
+net unconnected-(T1-CT_PHY2-Pad7) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(T1-CT_PHY2-Pad7) kind unconnected
+net unconnected-(T2-CT_PHY1-Pad2) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(T2-CT_PHY1-Pad2) kind unconnected
+net unconnected-(T2-CT_PHY2-Pad7) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(T2-CT_PHY2-Pad7) kind unconnected
+net unconnected-(T3-CD1-Pad1) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(T3-CD1-Pad1) kind unconnected
+net unconnected-(T3-CD2-Pad4) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(T3-CD2-Pad4) kind unconnected
+net unconnected-(T3-CD3-Pad7) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(T3-CD3-Pad7) kind unconnected
+net unconnected-(T3-CD4-Pad10) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(T3-CD4-Pad10) kind unconnected
+net unconnected-(U1-APD-Pad8) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(U1-APD-Pad8) kind unconnected
+net unconnected-(U1-CDB-Pad6) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(U1-CDB-Pad6) kind unconnected
+net unconnected-(U1-T2P-Pad7) class = Default @ sch eth-13_magnetics_ratings.kicad_sch note "effective net class"
+net unconnected-(U1-T2P-Pad7) kind unconnected
+part C14 field Value = 1n @ sch eth-13_magnetics_ratings.kicad_sch
+part C14 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part C14 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part C14 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part C14 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part C14 lib Device:C sheet / symbol Device:C
+part C14 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000066 line 233 at 175.26,71.12 rot 0
+part C14 value = text 1n @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part D1 field Value = S1B @ sch eth-13_magnetics_ratings.kicad_sch
+part D1 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D1 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D1 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D1 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D1 lib Device:D sheet / symbol Device:D
+part D1 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000037 line 178 at 223.52,30.48 rot 0
+part D1 value = text S1B @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part D2 field Value = S1B @ sch eth-13_magnetics_ratings.kicad_sch
+part D2 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D2 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D2 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D2 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D2 lib Device:D sheet / symbol Device:D
+part D2 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000042 line 188 at 271.78,30.48 rot 0
+part D2 value = text S1B @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part D3 field Value = S1B @ sch eth-13_magnetics_ratings.kicad_sch
+part D3 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D3 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D3 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D3 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D3 lib Device:D sheet / symbol Device:D
+part D3 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000089 line 272 at 271.78,71.12 rot 0
+part D3 value = text S1B @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part D4 field Value = S1B @ sch eth-13_magnetics_ratings.kicad_sch
+part D4 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D4 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D4 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D4 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D4 lib Device:D sheet / symbol Device:D
+part D4 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000094 line 282 at 30.48,111.76 rot 0
+part D4 value = text S1B @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part D5 field Value = S1B @ sch eth-13_magnetics_ratings.kicad_sch
+part D5 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D5 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D5 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D5 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D5 lib Device:D sheet / symbol Device:D
+part D5 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000106 line 305 at 127,111.76 rot 0
+part D5 value = text S1B @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part D6 field Value = S1B @ sch eth-13_magnetics_ratings.kicad_sch
+part D6 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D6 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D6 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D6 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D6 lib Device:D sheet / symbol Device:D
+part D6 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000111 line 315 at 175.26,111.76 rot 0
+part D6 value = text S1B @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part D7 field Value = S1B @ sch eth-13_magnetics_ratings.kicad_sch
+part D7 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D7 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D7 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D7 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D7 lib Device:D sheet / symbol Device:D
+part D7 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000125 line 341 at 271.78,111.76 rot 0
+part D7 value = text S1B @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part D8 field Value = S1B @ sch eth-13_magnetics_ratings.kicad_sch
+part D8 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D8 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part D8 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D8 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part D8 lib Device:D sheet / symbol Device:D
+part D8 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000130 line 351 at 30.48,152.4 rot 0
+part D8 value = text S1B @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part J1 field Mpn1 = ARJM11D7-104-AB-EW2 @ sch eth-13_magnetics_ratings.kicad_sch
+part J1 field Value = ARJM11D7-104-AB-EW2 @ sch eth-13_magnetics_ratings.kicad_sch
+part J1 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part J1 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part J1 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part J1 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part J1 lib Connector:RJ45_Fixture sheet / symbol Connector:RJ45_Fixture
+part J1 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000099 line 292 at 78.74,111.76 rot 0
+part J1 value = text ARJM11D7-104-AB-EW2 @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part J2 field Mpn1 = ARJM11D7-114-AB-EW2 @ sch eth-13_magnetics_ratings.kicad_sch
+part J2 field Mpn2 = ARJM11D7-009-AB-EW2 @ sch eth-13_magnetics_ratings.kicad_sch
+part J2 field Value = ARJM11D7-114-AB-EW2 @ sch eth-13_magnetics_ratings.kicad_sch
+part J2 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part J2 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part J2 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part J2 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part J2 lib Connector:RJ45_114_Fixture sheet / symbol Connector:RJ45_114_Fixture
+part J2 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000116 line 325 at 223.52,111.76 rot 0
+part J2 value = text ARJM11D7-114-AB-EW2 @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part R1 field Value = 63.4 @ sch eth-13_magnetics_ratings.kicad_sch
+part R1 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part R1 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part R1 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part R1 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000018 line 143 at 78.74,30.48 rot 0
+part R1 value = text 63.4 @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part R2 field Value = 24.9k @ sch eth-13_magnetics_ratings.kicad_sch
+part R2 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part R2 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part R2 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part R2 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000023 line 153 at 127,30.48 rot 0
+part R2 value = text 24.9k @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part R3 field Value = 75 @ sch eth-13_magnetics_ratings.kicad_sch
+part R3 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part R3 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part R3 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part R3 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000056 line 213 at 78.74,71.12 rot 0
+part R3 value = text 75 @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part R4 field Value = 75 @ sch eth-13_magnetics_ratings.kicad_sch
+part R4 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part R4 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part R4 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part R4 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000061 line 223 at 127,71.12 rot 0
+part R4 value = text 75 @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part T1 field Mpn1 = 749010012A @ sch eth-13_magnetics_ratings.kicad_sch
+part T1 field Value = 749010012A @ sch eth-13_magnetics_ratings.kicad_sch
+part T1 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part T1 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part T1 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part T1 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part T1 lib Fixture_Transformer:LAN_Taps sheet / symbol Fixture_Transformer:LAN_Taps
+part T1 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000028 line 163 at 175.26,30.48 rot 0
+part T1 value = qty 749010012 A @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part T2 field Mpn1 = 749010012A @ sch eth-13_magnetics_ratings.kicad_sch
+part T2 field Value = 749010012A @ sch eth-13_magnetics_ratings.kicad_sch
+part T2 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part T2 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part T2 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part T2 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part T2 lib Fixture_Transformer:LAN_Taps sheet / symbol Fixture_Transformer:LAN_Taps
+part T2 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000047 line 198 at 30.48,71.12 rot 0
+part T2 value = qty 749010012 A @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part T3 field Mpn1 = 7490220122 @ sch eth-13_magnetics_ratings.kicad_sch
+part T3 field Value = 7490220122 @ sch eth-13_magnetics_ratings.kicad_sch
+part T3 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part T3 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part T3 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part T3 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part T3 lib Fixture_Transformer:LAN_1000_Taps sheet / symbol Fixture_Transformer:LAN_1000_Taps
+part T3 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000072 line 249 at 223.52,71.12 rot 0
+part T3 value = text 7490220122 @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+part U1 field Value = TPS2378 @ sch eth-13_magnetics_ratings.kicad_sch
+part U1 flag dnp = no @ sch eth-13_magnetics_ratings.kicad_sch
+part U1 flag exclude_from_sim = no @ sch eth-13_magnetics_ratings.kicad_sch
+part U1 flag in_bom = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part U1 flag on_board = yes @ sch eth-13_magnetics_ratings.kicad_sch
+part U1 lib Interface_PoE:TPS2378 sheet / symbol Interface_PoE:TPS2378
+part U1 unit 1 sheet / uuid bf2c0331-0000-4000-8000-000000000001 line 121 at 30.48,30.48 rot 0
+part U1 value = text TPS2378 @ sch eth-13_magnetics_ratings.kicad_sch note "from the Value field"
+pin C14 1 name "" unit 1 net /E2_TERM
+pin C14 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin C14 2 name "" unit 1 net GND
+pin C14 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D1 1 name K unit 1 net /PD_VDD
+pin D1 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D1 2 name A unit 1 net /E1_VA
+pin D1 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D2 1 name K unit 1 net /E1_VB
+pin D2 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D2 2 name A unit 1 net /PD_VSS
+pin D2 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D3 1 name K unit 1 net /PD_VDD
+pin D3 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D3 2 name A unit 1 net /E3_VA
+pin D3 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D4 1 name K unit 1 net /E3_VB
+pin D4 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D4 2 name A unit 1 net /PD_VSS
+pin D4 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D5 1 name K unit 1 net /PD_VDD
+pin D5 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D5 2 name A unit 1 net /E4_VA
+pin D5 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D6 1 name K unit 1 net /E4_VB
+pin D6 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D6 2 name A unit 1 net /PD_VSS
+pin D6 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D7 1 name K unit 1 net /PD_VDD
+pin D7 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D7 2 name A unit 1 net /E5_VA
+pin D7 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D8 1 name K unit 1 net /E5_VB
+pin D8 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin D8 2 name A unit 1 net /PD_VSS
+pin D8 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin J1 5 name CT1 unit 1 nc net unconnected-(J1-CT1-Pad5)
+pin J1 5 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin J1 9 name VC1 unit 1 net /E4_VA
+pin J1 9 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin J1 10 name VC2 unit 1 net /E4_VB
+pin J1 10 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin J2 2 name VC1- unit 1 net /E5_VB
+pin J2 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin J2 4 name CT2 unit 1 nc net unconnected-(J2-CT2-Pad4)
+pin J2 4 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin J2 7 name VC1+ unit 1 net /E5_VA
+pin J2 7 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin J2 9 name CT1 unit 1 nc net unconnected-(J2-CT1-Pad9)
+pin J2 9 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin R1 1 name "" unit 1 net /PD_CLS
+pin R1 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin R1 2 name "" unit 1 net /PD_VSS
+pin R1 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin R2 1 name "" unit 1 net /PD_VDD
+pin R2 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin R2 2 name "" unit 1 net /PD_DEN
+pin R2 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin R3 1 name "" unit 1 net /E2_VA
+pin R3 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin R3 2 name "" unit 1 net /E2_TERM
+pin R3 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin R4 1 name "" unit 1 net /E2_VB
+pin R4 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin R4 2 name "" unit 1 net /E2_TERM
+pin R4 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T1 2 name CT_PHY1 unit 1 nc net unconnected-(T1-CT_PHY1-Pad2)
+pin T1 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T1 7 name CT_PHY2 unit 1 nc net unconnected-(T1-CT_PHY2-Pad7)
+pin T1 7 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T1 10 name CT_LINE2 unit 1 net /E1_VB
+pin T1 10 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T1 15 name CT_LINE1 unit 1 net /E1_VA
+pin T1 15 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T2 2 name CT_PHY1 unit 1 nc net unconnected-(T2-CT_PHY1-Pad2)
+pin T2 2 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T2 7 name CT_PHY2 unit 1 nc net unconnected-(T2-CT_PHY2-Pad7)
+pin T2 7 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T2 10 name CT_LINE2 unit 1 net /E2_VB
+pin T2 10 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T2 15 name CT_LINE1 unit 1 net /E2_VA
+pin T2 15 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T3 1 name CD1 unit 1 nc net unconnected-(T3-CD1-Pad1)
+pin T3 1 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T3 4 name CD2 unit 1 nc net unconnected-(T3-CD2-Pad4)
+pin T3 4 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T3 7 name CD3 unit 1 nc net unconnected-(T3-CD3-Pad7)
+pin T3 7 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T3 10 name CD4 unit 1 nc net unconnected-(T3-CD4-Pad10)
+pin T3 10 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T3 15 name CX4 unit 1 net /E3_VB
+pin T3 15 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T3 18 name CX3 unit 1 net /E3_VA
+pin T3 18 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T3 21 name CX2 unit 1 net /E3_VB
+pin T3 21 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin T3 24 name CX1 unit 1 net /E3_VA
+pin T3 24 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin U1 1 name VDD unit 1 net /PD_VDD
+pin U1 1 type = power_in @ sch eth-13_magnetics_ratings.kicad_sch
+pin U1 2 name DEN unit 1 net /PD_DEN
+pin U1 2 type = bidirectional @ sch eth-13_magnetics_ratings.kicad_sch
+pin U1 3 name CLS unit 1 net /PD_CLS
+pin U1 3 type = output @ sch eth-13_magnetics_ratings.kicad_sch
+pin U1 4 name VSS unit 1 net /PD_VSS
+pin U1 4 type = power_in @ sch eth-13_magnetics_ratings.kicad_sch
+pin U1 5 name RTN unit 1 net /PD_RTN
+pin U1 5 type = passive @ sch eth-13_magnetics_ratings.kicad_sch
+pin U1 6 name CDB unit 1 nc net unconnected-(U1-CDB-Pad6)
+pin U1 6 type = open_collector @ sch eth-13_magnetics_ratings.kicad_sch
+pin U1 7 name T2P unit 1 nc net unconnected-(U1-T2P-Pad7)
+pin U1 7 type = open_collector @ sch eth-13_magnetics_ratings.kicad_sch
+pin U1 8 name APD unit 1 nc net unconnected-(U1-APD-Pad8)
+pin U1 8 type = input @ sch eth-13_magnetics_ratings.kicad_sch
+sheet / name "" file eth-13_magnetics_ratings.kicad_sch uuid /
+source file eth-13_magnetics_ratings.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:RJ45_114_Fixture description "RJ45 jack with transformer, its centre taps"
+symbol Connector:RJ45_114_Fixture field Description "RJ45 jack with transformer, its centre taps"
+symbol Connector:RJ45_114_Fixture field Reference J
+symbol Connector:RJ45_114_Fixture field Value RJ45_114_Fixture
+symbol Connector:RJ45_114_Fixture hash e8e3babdd937071f
+symbol Connector:RJ45_114_Fixture pin 2 unit 1 body 1 name VC1- type passive style line
+symbol Connector:RJ45_114_Fixture pin 4 unit 1 body 1 name CT2 type passive style line
+symbol Connector:RJ45_114_Fixture pin 7 unit 1 body 1 name VC1+ type passive style line
+symbol Connector:RJ45_114_Fixture pin 9 unit 1 body 1 name CT1 type passive style line
+symbol Connector:RJ45_114_Fixture units 1
+symbol Connector:RJ45_Fixture description "RJ45 jack with transformer, its centre taps"
+symbol Connector:RJ45_Fixture field Description "RJ45 jack with transformer, its centre taps"
+symbol Connector:RJ45_Fixture field Reference J
+symbol Connector:RJ45_Fixture field Value RJ45_Fixture
+symbol Connector:RJ45_Fixture hash e932397d68646fb6
+symbol Connector:RJ45_Fixture pin 5 unit 1 body 1 name CT1 type passive style line
+symbol Connector:RJ45_Fixture pin 9 unit 1 body 1 name VC1 type passive style line
+symbol Connector:RJ45_Fixture pin 10 unit 1 body 1 name VC2 type passive style line
+symbol Connector:RJ45_Fixture units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D description Diode
+symbol Device:D field Description Diode
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash a2cd49c810dae14f
+symbol Device:D pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Fixture_Transformer:LAN_1000_Taps description "Gigabit Ethernet transformer, its centre taps"
+symbol Fixture_Transformer:LAN_1000_Taps field Description "Gigabit Ethernet transformer, its centre taps"
+symbol Fixture_Transformer:LAN_1000_Taps field Reference T
+symbol Fixture_Transformer:LAN_1000_Taps field Value LAN_1000_Taps
+symbol Fixture_Transformer:LAN_1000_Taps hash 2850e3bc3a24b178
+symbol Fixture_Transformer:LAN_1000_Taps pin 1 unit 1 body 1 name CD1 type passive style line
+symbol Fixture_Transformer:LAN_1000_Taps pin 4 unit 1 body 1 name CD2 type passive style line
+symbol Fixture_Transformer:LAN_1000_Taps pin 7 unit 1 body 1 name CD3 type passive style line
+symbol Fixture_Transformer:LAN_1000_Taps pin 10 unit 1 body 1 name CD4 type passive style line
+symbol Fixture_Transformer:LAN_1000_Taps pin 15 unit 1 body 1 name CX4 type passive style line
+symbol Fixture_Transformer:LAN_1000_Taps pin 18 unit 1 body 1 name CX3 type passive style line
+symbol Fixture_Transformer:LAN_1000_Taps pin 21 unit 1 body 1 name CX2 type passive style line
+symbol Fixture_Transformer:LAN_1000_Taps pin 24 unit 1 body 1 name CX1 type passive style line
+symbol Fixture_Transformer:LAN_1000_Taps units 1
+symbol Fixture_Transformer:LAN_Taps description "Ethernet transformer, its centre taps"
+symbol Fixture_Transformer:LAN_Taps field Description "Ethernet transformer, its centre taps"
+symbol Fixture_Transformer:LAN_Taps field Reference T
+symbol Fixture_Transformer:LAN_Taps field Value LAN_Taps
+symbol Fixture_Transformer:LAN_Taps hash 18216d6987000559
+symbol Fixture_Transformer:LAN_Taps pin 2 unit 1 body 1 name CT_PHY1 type passive style line
+symbol Fixture_Transformer:LAN_Taps pin 7 unit 1 body 1 name CT_PHY2 type passive style line
+symbol Fixture_Transformer:LAN_Taps pin 10 unit 1 body 1 name CT_LINE2 type passive style line
+symbol Fixture_Transformer:LAN_Taps pin 15 unit 1 body 1 name CT_LINE1 type passive style line
+symbol Fixture_Transformer:LAN_Taps units 1
+symbol Interface_PoE:TPS2378 description "PoE powered device interface"
+symbol Interface_PoE:TPS2378 field Description "PoE powered device interface"
+symbol Interface_PoE:TPS2378 field Reference U
+symbol Interface_PoE:TPS2378 field Value TPS2378
+symbol Interface_PoE:TPS2378 hash 681eafeeb0e6083f
+symbol Interface_PoE:TPS2378 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Interface_PoE:TPS2378 pin 2 unit 1 body 1 name DEN type bidirectional style line
+symbol Interface_PoE:TPS2378 pin 3 unit 1 body 1 name CLS type output style line
+symbol Interface_PoE:TPS2378 pin 4 unit 1 body 1 name VSS type power_in style line
+symbol Interface_PoE:TPS2378 pin 5 unit 1 body 1 name RTN type passive style line
+symbol Interface_PoE:TPS2378 pin 6 unit 1 body 1 name CDB type open_collector style line
+symbol Interface_PoE:TPS2378 pin 7 unit 1 body 1 name T2P type open_collector style line
+symbol Interface_PoE:TPS2378 pin 8 unit 1 body 1 name APD type input style line
+symbol Interface_PoE:TPS2378 units 1
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -2,6 +2,7 @@
 AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
 DS12470 = "STMicroelectronics STM32L422, DS12470 Rev 6, December 2022"
 RM0394 = "STMicroelectronics STM32L41xxx to STM32L46xxx reference manual, RM0394 Rev 5"
+ES0456 = "STMicroelectronics STM32L412xx/422xB device errata, ES0456 Rev 6, November 2024"
 
 [[part]]
 name = "STM32L422"
@@ -10,6 +11,7 @@ match = ["STM32L422*"]
 [part.figures]
 frequency_in = { min = 4e6, max = 48e6, doc = "AN2867 table 6 p. 29" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "AN2867 table 5 p. 25, low to high drive" }
+osc_gm_crit = { max = 1.5e-3, doc = "DS12470 table 45 p. 108, at startup" }
 
 [[part.pin]]
 names = [
@@ -50,3 +52,11 @@ doc = "RM0394 p. 266, on after reset"
 names = ["PA14"]
 pull = { side = "down", doc = "RM0394 p. 266, on after reset" }
 doc = "RM0394 p. 266, on after reset"
+
+[[part.erratum]]
+id = "2.2.9"
+match = ["STM32L422??[TU]*"]
+when = { beside_crystal = { crystal = ["PC14", "PC15"], signal = ["PC13"] } }
+effect = "each edge on it disturbs the 32 kHz oscillator, and the clock runs wrong"
+fix = "a signal on it that keeps its level while the crystal runs, or another pin for the signal"
+doc = "ES0456 section 2.2.9 p. 9"

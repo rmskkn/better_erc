@@ -1,0 +1,13 @@
+# The parts snapshot of pin-7_fuse_load.kicad_sch: a made-up fuse with its rated current
+version = 1
+source = "file parts.toml"
+keys = ["capacitance", "case_eia", "dcr", "dielectric", "inductance", "power", "rated_current", "rated_voltage", "resistance", "saturation_current", "technology", "tolerance"]
+unknown_keys = []
+
+[[part]]
+mpn = "FUSE-1A"
+match = "found"
+missing = []
+facts = [
+    { key = "rated_current", value = 1.0, unit = "A", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]

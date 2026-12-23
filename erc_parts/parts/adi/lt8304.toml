@@ -8,6 +8,7 @@ match = ["LT8304*"]
 [part.figures]
 vin = { min = 3.0, max = 100.0, doc = "8304FA p. 3" }
 vin_abs_max = { max = 100.0, doc = "8304FA p. 2" }
+load_min = { max = 0.005, doc = "8304FA minimum load requirement p. 16" }
 
 [[part.pin]]
 names = ["EN/UVLO"]
@@ -34,3 +35,7 @@ kind = "resistor"
 to = "ground"
 value = { min = 9.09e3, typ = 10e3, max = 11.0e3, doc = "8304FA p. 7" }
 doc = "8304FA p. 7"
+
+[[part.variant]]
+match = ["LT8304*-1*"]
+figures.load_min = { max = 0.02, doc = "8304FA minimum load requirement p. 16" }

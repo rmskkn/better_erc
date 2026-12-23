@@ -1,0 +1,465 @@
+board hs-2_exchanged_lanes
+label / local DSI_A_N at 22.86,96.52 net /DSI_A_N
+label / local DSI_A_N at 73.66,93.98 net /DSI_A_N
+label / local DSI_A_P at 22.86,93.98 net /DSI_A_P
+label / local DSI_A_P at 73.66,96.52 net /DSI_A_P
+label / local DSI_B_N at 124.46,96.52 net /DSI_B_N
+label / local DSI_B_N at 175.26,96.52 net /DSI_B_N
+label / local DSI_B_P at 124.46,93.98 net /DSI_B_P
+label / local DSI_B_P at 175.26,93.98 net /DSI_B_P
+label / local HUB_DM at 226.06,93.98 net /HUB_DM
+label / local HUB_DM at 287.02,96.52 net /HUB_DM
+label / local HUB_DP at 226.06,96.52 net /HUB_DP
+label / local HUB_DP at 287.02,93.98 net /HUB_DP
+label / local PCIE_0C_N at 91.44,44.45 net /PCIE_0C_N
+label / local PCIE_0C_N at 246.38,40.64 net /PCIE_0C_N
+label / local PCIE_0C_P at 71.12,44.45 net /PCIE_0C_P
+label / local PCIE_0C_P at 246.38,38.1 net /PCIE_0C_P
+label / local PCIE_0_N at 22.86,35.56 net /PCIE_0_N
+label / local PCIE_0_N at 91.44,36.83 net /PCIE_0_N
+label / local PCIE_0_P at 22.86,33.02 net /PCIE_0_P
+label / local PCIE_0_P at 71.12,36.83 net /PCIE_0_P
+label / local PCIE_1C_N at 132.08,44.45 net /PCIE_1C_N
+label / local PCIE_1C_N at 246.38,35.56 net /PCIE_1C_N
+label / local PCIE_1C_P at 111.76,44.45 net /PCIE_1C_P
+label / local PCIE_1C_P at 246.38,33.02 net /PCIE_1C_P
+label / local PCIE_1_N at 22.86,40.64 net /PCIE_1_N
+label / local PCIE_1_N at 132.08,36.83 net /PCIE_1_N
+label / local PCIE_1_P at 22.86,38.1 net /PCIE_1_P
+label / local PCIE_1_P at 111.76,36.83 net /PCIE_1_P
+label / local PCIE_2C_N at 172.72,44.45 net /PCIE_2C_N
+label / local PCIE_2C_N at 307.34,35.56 net /PCIE_2C_N
+label / local PCIE_2C_P at 152.4,44.45 net /PCIE_2C_P
+label / local PCIE_2C_P at 307.34,33.02 net /PCIE_2C_P
+label / local PCIE_2_N at 22.86,45.72 net /PCIE_2_N
+label / local PCIE_2_N at 172.72,36.83 net /PCIE_2_N
+label / local PCIE_2_P at 22.86,43.18 net /PCIE_2_P
+label / local PCIE_2_P at 152.4,36.83 net /PCIE_2_P
+label / local PCIE_3C_N at 213.36,44.45 net /PCIE_3C_N
+label / local PCIE_3C_N at 307.34,40.64 net /PCIE_3C_N
+label / local PCIE_3C_P at 193.04,44.45 net /PCIE_3C_P
+label / local PCIE_3C_P at 307.34,38.1 net /PCIE_3C_P
+label / local PCIE_3_N at 22.86,50.8 net /PCIE_3_N
+label / local PCIE_3_N at 213.36,36.83 net /PCIE_3_N
+label / local PCIE_3_P at 22.86,48.26 net /PCIE_3_P
+label / local PCIE_3_P at 193.04,36.83 net /PCIE_3_P
+label / power +3V3 at 22.86,53.34 net +3V3
+label / power +3V3 at 22.86,99.06 net +3V3
+label / power +3V3 at 73.66,99.06 net +3V3
+label / power +3V3 at 124.46,99.06 net +3V3
+label / power +3V3 at 175.26,99.06 net +3V3
+label / power +3V3 at 226.06,99.06 net +3V3
+label / power +3V3 at 246.38,43.18 net +3V3
+label / power +3V3 at 287.02,99.06 net +3V3
+label / power +3V3 at 307.34,43.18 net +3V3
+label / power GND at 22.86,55.88 net GND
+label / power GND at 22.86,101.6 net GND
+label / power GND at 73.66,101.6 net GND
+label / power GND at 124.46,101.6 net GND
+label / power GND at 175.26,101.6 net GND
+label / power GND at 226.06,101.6 net GND
+label / power GND at 246.38,45.72 net GND
+label / power GND at 287.02,101.6 net GND
+label / power GND at 307.34,45.72 net GND
+net +3V3 class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net +3V3 kind power
+net /DSI_A_N class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /DSI_A_N kind named
+net /DSI_A_P class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /DSI_A_P kind named
+net /DSI_B_N class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /DSI_B_N kind named
+net /DSI_B_P class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /DSI_B_P kind named
+net /HUB_DM class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /HUB_DM kind named
+net /HUB_DP class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /HUB_DP kind named
+net /PCIE_0C_N class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_0C_N kind named
+net /PCIE_0C_P class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_0C_P kind named
+net /PCIE_0_N class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_0_N kind named
+net /PCIE_0_P class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_0_P kind named
+net /PCIE_1C_N class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_1C_N kind named
+net /PCIE_1C_P class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_1C_P kind named
+net /PCIE_1_N class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_1_N kind named
+net /PCIE_1_P class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_1_P kind named
+net /PCIE_2C_N class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_2C_N kind named
+net /PCIE_2C_P class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_2C_P kind named
+net /PCIE_2_N class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_2_N kind named
+net /PCIE_2_P class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_2_P kind named
+net /PCIE_3C_N class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_3C_N kind named
+net /PCIE_3C_P class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_3C_P kind named
+net /PCIE_3_N class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_3_N kind named
+net /PCIE_3_P class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net /PCIE_3_P kind named
+net GND class = Default @ sch hs-2_exchanged_lanes.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 100n @ sch hs-2_exchanged_lanes.kicad_sch
+part C1 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C1 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C1 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C1 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000024 line 179 at 71.12,40.64 rot 0
+part C1 value = text 100n @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch hs-2_exchanged_lanes.kicad_sch
+part C2 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C2 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C2 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C2 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000029 line 189 at 91.44,40.64 rot 0
+part C2 value = text 100n @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part C3 field Value = 100n @ sch hs-2_exchanged_lanes.kicad_sch
+part C3 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C3 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C3 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C3 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000034 line 199 at 111.76,40.64 rot 0
+part C3 value = text 100n @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part C4 field Value = 100n @ sch hs-2_exchanged_lanes.kicad_sch
+part C4 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C4 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C4 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C4 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000039 line 209 at 132.08,40.64 rot 0
+part C4 value = text 100n @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part C5 field Value = 100n @ sch hs-2_exchanged_lanes.kicad_sch
+part C5 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C5 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C5 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C5 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000044 line 219 at 152.4,40.64 rot 0
+part C5 value = text 100n @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part C6 field Value = 100n @ sch hs-2_exchanged_lanes.kicad_sch
+part C6 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C6 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C6 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C6 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000049 line 229 at 172.72,40.64 rot 0
+part C6 value = text 100n @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part C7 field Value = 100n @ sch hs-2_exchanged_lanes.kicad_sch
+part C7 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C7 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C7 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C7 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000054 line 239 at 193.04,40.64 rot 0
+part C7 value = text 100n @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part C8 field Value = 100n @ sch hs-2_exchanged_lanes.kicad_sch
+part C8 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C8 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part C8 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C8 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000059 line 249 at 213.36,40.64 rot 0
+part C8 value = text 100n @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part U1 field Value = PCIE_ROOT @ sch hs-2_exchanged_lanes.kicad_sch
+part U1 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U1 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U1 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U1 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U1 lib Interface_Fixture:PCIE_ROOT sheet / symbol Interface_Fixture:PCIE_ROOT
+part U1 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000001 line 141 at 30.48,40.64 rot 0
+part U1 value = text PCIE_ROOT @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part U2 field Value = PCIE_ENDPOINT @ sch hs-2_exchanged_lanes.kicad_sch
+part U2 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U2 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U2 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U2 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U2 lib Interface_Fixture:PCIE_ENDPOINT sheet / symbol Interface_Fixture:PCIE_ENDPOINT
+part U2 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000064 line 259 at 254,40.64 rot 0
+part U2 value = text PCIE_ENDPOINT @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part U3 field Value = PCIE_ENDPOINT @ sch hs-2_exchanged_lanes.kicad_sch
+part U3 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U3 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U3 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U3 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U3 lib Interface_Fixture:PCIE_ENDPOINT sheet / symbol Interface_Fixture:PCIE_ENDPOINT
+part U3 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000079 line 289 at 314.96,40.64 rot 0
+part U3 value = text PCIE_ENDPOINT @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part U4 field Value = DSI_HOST @ sch hs-2_exchanged_lanes.kicad_sch
+part U4 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U4 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U4 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U4 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U4 lib Video_Fixture:DSI_HOST sheet / symbol Video_Fixture:DSI_HOST
+part U4 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000094 line 319 at 30.48,101.6 rot 0
+part U4 value = text DSI_HOST @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part U5 field Value = DSI_BRIDGE @ sch hs-2_exchanged_lanes.kicad_sch
+part U5 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U5 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U5 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U5 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U5 lib Video_Fixture:DSI_BRIDGE sheet / symbol Video_Fixture:DSI_BRIDGE
+part U5 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000105 line 345 at 81.28,101.6 rot 0
+part U5 value = text DSI_BRIDGE @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part U6 field Value = DSI_HOST @ sch hs-2_exchanged_lanes.kicad_sch
+part U6 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U6 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U6 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U6 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U6 lib Video_Fixture:DSI_HOST sheet / symbol Video_Fixture:DSI_HOST
+part U6 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000116 line 371 at 132.08,101.6 rot 0
+part U6 value = text DSI_HOST @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part U7 field Value = DSI_BRIDGE @ sch hs-2_exchanged_lanes.kicad_sch
+part U7 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U7 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U7 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U7 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U7 lib Video_Fixture:DSI_BRIDGE sheet / symbol Video_Fixture:DSI_BRIDGE
+part U7 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000127 line 397 at 182.88,101.6 rot 0
+part U7 value = text DSI_BRIDGE @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part U8 field Value = USB2514B @ sch hs-2_exchanged_lanes.kicad_sch
+part U8 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U8 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U8 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U8 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U8 lib Interface_USB:USB2514B_Fixture sheet / symbol Interface_USB:USB2514B_Fixture
+part U8 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000138 line 423 at 233.68,101.6 rot 0
+part U8 value = text USB2514B @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+part U9 field Value = USB_UART @ sch hs-2_exchanged_lanes.kicad_sch
+part U9 flag dnp = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U9 flag exclude_from_sim = no @ sch hs-2_exchanged_lanes.kicad_sch
+part U9 flag in_bom = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U9 flag on_board = yes @ sch hs-2_exchanged_lanes.kicad_sch
+part U9 lib Interface_Fixture:USB_UART sheet / symbol Interface_Fixture:USB_UART
+part U9 unit 1 sheet / uuid c0a00052-0000-4000-8000-000000000149 line 449 at 294.64,101.6 rot 0
+part U9 value = text USB_UART @ sch hs-2_exchanged_lanes.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /PCIE_0_P
+pin C1 1 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C1 2 name "" unit 1 net /PCIE_0C_P
+pin C1 2 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C2 1 name "" unit 1 net /PCIE_0_N
+pin C2 1 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C2 2 name "" unit 1 net /PCIE_0C_N
+pin C2 2 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C3 1 name "" unit 1 net /PCIE_1_P
+pin C3 1 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C3 2 name "" unit 1 net /PCIE_1C_P
+pin C3 2 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C4 1 name "" unit 1 net /PCIE_1_N
+pin C4 1 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C4 2 name "" unit 1 net /PCIE_1C_N
+pin C4 2 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C5 1 name "" unit 1 net /PCIE_2_P
+pin C5 1 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C5 2 name "" unit 1 net /PCIE_2C_P
+pin C5 2 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C6 1 name "" unit 1 net /PCIE_2_N
+pin C6 1 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C6 2 name "" unit 1 net /PCIE_2C_N
+pin C6 2 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C7 1 name "" unit 1 net /PCIE_3_P
+pin C7 1 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C7 2 name "" unit 1 net /PCIE_3C_P
+pin C7 2 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C8 1 name "" unit 1 net /PCIE_3_N
+pin C8 1 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin C8 2 name "" unit 1 net /PCIE_3C_N
+pin C8 2 type = passive @ sch hs-2_exchanged_lanes.kicad_sch
+pin U1 1 name PETP0 unit 1 net /PCIE_0_P
+pin U1 1 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U1 2 name PETN0 unit 1 net /PCIE_0_N
+pin U1 2 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U1 3 name PETP1 unit 1 net /PCIE_1_P
+pin U1 3 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U1 4 name PETN1 unit 1 net /PCIE_1_N
+pin U1 4 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U1 5 name PETP2 unit 1 net /PCIE_2_P
+pin U1 5 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U1 6 name PETN2 unit 1 net /PCIE_2_N
+pin U1 6 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U1 7 name PETP3 unit 1 net /PCIE_3_P
+pin U1 7 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U1 8 name PETN3 unit 1 net /PCIE_3_N
+pin U1 8 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U1 9 name VDD unit 1 net +3V3
+pin U1 9 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U1 10 name VSS unit 1 net GND
+pin U1 10 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U2 1 name PERP0 unit 1 net /PCIE_1C_P
+pin U2 1 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U2 2 name PERN0 unit 1 net /PCIE_1C_N
+pin U2 2 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U2 3 name PERP1 unit 1 net /PCIE_0C_P
+pin U2 3 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U2 4 name PERN1 unit 1 net /PCIE_0C_N
+pin U2 4 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U2 5 name VDD unit 1 net +3V3
+pin U2 5 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U2 6 name VSS unit 1 net GND
+pin U2 6 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U3 1 name PERP0 unit 1 net /PCIE_2C_P
+pin U3 1 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U3 2 name PERN0 unit 1 net /PCIE_2C_N
+pin U3 2 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U3 3 name PERP1 unit 1 net /PCIE_3C_P
+pin U3 3 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U3 4 name PERN1 unit 1 net /PCIE_3C_N
+pin U3 4 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U3 5 name VDD unit 1 net +3V3
+pin U3 5 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U3 6 name VSS unit 1 net GND
+pin U3 6 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U4 1 name DSI_D0_P unit 1 net /DSI_A_P
+pin U4 1 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U4 2 name DSI_D0_N unit 1 net /DSI_A_N
+pin U4 2 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U4 3 name VDD unit 1 net +3V3
+pin U4 3 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U4 4 name VSS unit 1 net GND
+pin U4 4 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U5 1 name DSI_D0_P unit 1 net /DSI_A_N
+pin U5 1 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U5 2 name DSI_D0_N unit 1 net /DSI_A_P
+pin U5 2 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U5 3 name VDD unit 1 net +3V3
+pin U5 3 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U5 4 name VSS unit 1 net GND
+pin U5 4 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U6 1 name DSI_D0_P unit 1 net /DSI_B_P
+pin U6 1 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U6 2 name DSI_D0_N unit 1 net /DSI_B_N
+pin U6 2 type = output @ sch hs-2_exchanged_lanes.kicad_sch
+pin U6 3 name VDD unit 1 net +3V3
+pin U6 3 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U6 4 name VSS unit 1 net GND
+pin U6 4 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U7 1 name DSI_D0_P unit 1 net /DSI_B_P
+pin U7 1 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U7 2 name DSI_D0_N unit 1 net /DSI_B_N
+pin U7 2 type = input @ sch hs-2_exchanged_lanes.kicad_sch
+pin U7 3 name VDD unit 1 net +3V3
+pin U7 3 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U7 4 name VSS unit 1 net GND
+pin U7 4 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U8 1 name USBDM_DN1 unit 1 net /HUB_DM
+pin U8 1 type = bidirectional @ sch hs-2_exchanged_lanes.kicad_sch
+pin U8 2 name USBDP_DN1 unit 1 net /HUB_DP
+pin U8 2 type = bidirectional @ sch hs-2_exchanged_lanes.kicad_sch
+pin U8 3 name VDD33 unit 1 net +3V3
+pin U8 3 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U8 4 name VSS unit 1 net GND
+pin U8 4 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U9 1 name USBDM unit 1 net /HUB_DP
+pin U9 1 type = bidirectional @ sch hs-2_exchanged_lanes.kicad_sch
+pin U9 2 name USBDP unit 1 net /HUB_DM
+pin U9 2 type = bidirectional @ sch hs-2_exchanged_lanes.kicad_sch
+pin U9 3 name VDD unit 1 net +3V3
+pin U9 3 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+pin U9 4 name VSS unit 1 net GND
+pin U9 4 type = power_in @ sch hs-2_exchanged_lanes.kicad_sch
+sheet / name "" file hs-2_exchanged_lanes.kicad_sch uuid /
+source file hs-2_exchanged_lanes.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 4f61469a234b07ab
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Interface_Fixture:PCIE_ENDPOINT description "PCIe endpoint, two lanes"
+symbol Interface_Fixture:PCIE_ENDPOINT field Description "PCIe endpoint, two lanes"
+symbol Interface_Fixture:PCIE_ENDPOINT field Reference U
+symbol Interface_Fixture:PCIE_ENDPOINT field Value PCIE_ENDPOINT
+symbol Interface_Fixture:PCIE_ENDPOINT hash 5ff36932966ebac6
+symbol Interface_Fixture:PCIE_ENDPOINT pin 1 unit 1 body 1 name PERP0 type input style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 2 unit 1 body 1 name PERN0 type input style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 3 unit 1 body 1 name PERP1 type input style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 4 unit 1 body 1 name PERN1 type input style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 5 unit 1 body 1 name VDD type power_in style line
+symbol Interface_Fixture:PCIE_ENDPOINT pin 6 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Fixture:PCIE_ENDPOINT units 1
+symbol Interface_Fixture:PCIE_ROOT description "PCIe root port, four lanes"
+symbol Interface_Fixture:PCIE_ROOT field Description "PCIe root port, four lanes"
+symbol Interface_Fixture:PCIE_ROOT field Reference U
+symbol Interface_Fixture:PCIE_ROOT field Value PCIE_ROOT
+symbol Interface_Fixture:PCIE_ROOT hash d4dbbd8ed2c925da
+symbol Interface_Fixture:PCIE_ROOT pin 1 unit 1 body 1 name PETP0 type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 2 unit 1 body 1 name PETN0 type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 3 unit 1 body 1 name PETP1 type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 4 unit 1 body 1 name PETN1 type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 5 unit 1 body 1 name PETP2 type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 6 unit 1 body 1 name PETN2 type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 7 unit 1 body 1 name PETP3 type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 8 unit 1 body 1 name PETN3 type output style line
+symbol Interface_Fixture:PCIE_ROOT pin 9 unit 1 body 1 name VDD type power_in style line
+symbol Interface_Fixture:PCIE_ROOT pin 10 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Fixture:PCIE_ROOT units 1
+symbol Interface_Fixture:USB_UART description "USB to UART bridge"
+symbol Interface_Fixture:USB_UART field Description "USB to UART bridge"
+symbol Interface_Fixture:USB_UART field Reference U
+symbol Interface_Fixture:USB_UART field Value USB_UART
+symbol Interface_Fixture:USB_UART hash d925fbe6c9646803
+symbol Interface_Fixture:USB_UART pin 1 unit 1 body 1 name USBDM type bidirectional style line
+symbol Interface_Fixture:USB_UART pin 2 unit 1 body 1 name USBDP type bidirectional style line
+symbol Interface_Fixture:USB_UART pin 3 unit 1 body 1 name VDD type power_in style line
+symbol Interface_Fixture:USB_UART pin 4 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Fixture:USB_UART units 1
+symbol Interface_USB:USB2514B_Fixture description "USB 2.0 hub controller"
+symbol Interface_USB:USB2514B_Fixture field Description "USB 2.0 hub controller"
+symbol Interface_USB:USB2514B_Fixture field Reference U
+symbol Interface_USB:USB2514B_Fixture field Value USB2514B_Fixture
+symbol Interface_USB:USB2514B_Fixture hash 18ee19a66064f9d3
+symbol Interface_USB:USB2514B_Fixture pin 1 unit 1 body 1 name USBDM_DN1 type bidirectional style line
+symbol Interface_USB:USB2514B_Fixture pin 2 unit 1 body 1 name USBDP_DN1 type bidirectional style line
+symbol Interface_USB:USB2514B_Fixture pin 3 unit 1 body 1 name VDD33 type power_in style line
+symbol Interface_USB:USB2514B_Fixture pin 4 unit 1 body 1 name VSS type power_in style line
+symbol Interface_USB:USB2514B_Fixture units 1
+symbol Video_Fixture:DSI_BRIDGE description "MIPI DSI bridge"
+symbol Video_Fixture:DSI_BRIDGE field Description "MIPI DSI bridge"
+symbol Video_Fixture:DSI_BRIDGE field Reference U
+symbol Video_Fixture:DSI_BRIDGE field Value DSI_BRIDGE
+symbol Video_Fixture:DSI_BRIDGE hash 80e796cf90045b4a
+symbol Video_Fixture:DSI_BRIDGE pin 1 unit 1 body 1 name DSI_D0_P type input style line
+symbol Video_Fixture:DSI_BRIDGE pin 2 unit 1 body 1 name DSI_D0_N type input style line
+symbol Video_Fixture:DSI_BRIDGE pin 3 unit 1 body 1 name VDD type power_in style line
+symbol Video_Fixture:DSI_BRIDGE pin 4 unit 1 body 1 name VSS type power_in style line
+symbol Video_Fixture:DSI_BRIDGE units 1
+symbol Video_Fixture:DSI_HOST description "MIPI DSI host"
+symbol Video_Fixture:DSI_HOST field Description "MIPI DSI host"
+symbol Video_Fixture:DSI_HOST field Reference U
+symbol Video_Fixture:DSI_HOST field Value DSI_HOST
+symbol Video_Fixture:DSI_HOST hash 63c2dae4da3dbaef
+symbol Video_Fixture:DSI_HOST pin 1 unit 1 body 1 name DSI_D0_P type output style line
+symbol Video_Fixture:DSI_HOST pin 2 unit 1 body 1 name DSI_D0_N type output style line
+symbol Video_Fixture:DSI_HOST pin 3 unit 1 body 1 name VDD type power_in style line
+symbol Video_Fixture:DSI_HOST pin 4 unit 1 body 1 name VSS type power_in style line
+symbol Video_Fixture:DSI_HOST units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

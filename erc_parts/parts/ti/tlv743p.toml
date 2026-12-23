@@ -4,6 +4,7 @@ SBVS310C = "Texas Instruments TLV743P, SBVS310C, June 2019"
 [[part]]
 name = "TLV743P"
 match = ["TLV743*"]
+reverse_blocked = { is = false, doc = "SBVS310C section 7.3.3 p. 14, body diode of the pass transistor" }
 
 [part.figures]
 vin = { min = 1.4, max = 5.5, doc = "SBVS310C table 6.3 p. 5" }

@@ -297,8 +297,8 @@ pub fn pad_copper(pad: &Pad) -> Vec<Vec<P>> {
     out
 }
 
-/// A drawn shape's points: a polygon, or a line with its width
-fn shape_points(geom: &Geom) -> (Vec<P>, bool) {
+/// The points of a drawn shape, mm, and whether they close to an outline
+pub fn shape_points(geom: &Geom) -> (Vec<P>, bool) {
     match geom {
         Geom::Line(a, b) => (vec![mm(*a), mm(*b)], false),
         Geom::Rect(a, b) => {

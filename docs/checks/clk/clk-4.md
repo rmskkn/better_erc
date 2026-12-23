@@ -56,12 +56,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   warning    CLK-4 #dvd     U1.2 PC13 supplies LED D1, but its datasheet rules the pin out as a current source
                             part D1, pin U1.2
                             related: part R1
-                            U1.2 PC13 as a current source = not allowed (DS5792 table 7 and table 8 p. 43, table 46 p. 89, output driving current p. 91, pinout note 5 p. 37) (partdb builtin:st/stm32f103xc-xe.toml STM32F103xC/xD/xE)
+                            U1.2 PC13 as a current source = not allowed (DS5792 table 7 and table 8 p. 43, table 46 p. 89, output driving current p. 91, pinout note 5 p. 37; RM0008 section 9.1.1 p. 160) (partdb builtin:st/stm32f103xc-xe.toml STM32F103xC/xD/xE)
                             fix: move the LED to another pin; use this one for a slow input or a light logic load
   warning    CLK-4 #bk2     U1.3 PC14 sinks about 11 mA from /+3V3 through D2 and R2, more than the 3 mA that this pin gives (estimate)
                             part D2, part R2, pin U1.3
                             related: net /+3V3
-                            U1.3 PC14 sink current = 3 mA (DS5792 table 7 and table 8 p. 43, table 46 p. 89, output driving current p. 91, pinout note 5 p. 37) (partdb builtin:st/stm32f103xc-xe.toml STM32F103xC/xD/xE)
+                            U1.3 PC14 sink current = 3 mA (DS5792 table 7 and table 8 p. 43, table 46 p. 89, output driving current p. 91, pinout note 5 p. 37; RM0008 section 9.1.1 p. 160) (partdb builtin:st/stm32f103xc-xe.toml STM32F103xC/xD/xE)
                             /+3V3 voltage = 3.3 V (derived voltage from the net name)
                             D2 forward voltage = 2.2 V (assumed highest usual forward voltage by colour (red), CLK-4 default)
                             fix: move the load to another pin, or a larger resistor
@@ -69,7 +69,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   warning    CLK-4 #j2z     U1.4 PC15 sinks about 10 mA from /+3V3 through R3, more than the 3 mA that this pin gives
                             part R3, pin U1.4
                             related: net /+3V3
-                            U1.4 PC15 sink current = 3 mA (DS5792 table 7 and table 8 p. 43, table 46 p. 89, output driving current p. 91, pinout note 5 p. 37) (partdb builtin:st/stm32f103xc-xe.toml STM32F103xC/xD/xE)
+                            U1.4 PC15 sink current = 3 mA (DS5792 table 7 and table 8 p. 43, table 46 p. 89, output driving current p. 91, pinout note 5 p. 37; RM0008 section 9.1.1 p. 160) (partdb builtin:st/stm32f103xc-xe.toml STM32F103xC/xD/xE)
                             /+3V3 voltage = 3.3 V (derived voltage from the net name)
                             fix: move the load to another pin, or a larger resistor
                             input in1:cdcd696c35703337

@@ -1,6 +1,26 @@
 # What better_erc finds on ser-4_lvds_termination.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-9"
+subjects = ["part J1"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-9"
+subjects = ["part J2"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-9"
+subjects = ["part J3"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-9"
+subjects = ["part J5"]
+confidence = "estimate"
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board ser-4_lvds_termination"]
 

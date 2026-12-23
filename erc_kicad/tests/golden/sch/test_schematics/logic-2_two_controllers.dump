@@ -1,0 +1,478 @@
+board logic-2_two_controllers
+label / local LAMP_KEY at 22.86,40.64 net /LAMP_KEY
+label / local LAMP_KEY at 71.12,35.56 net /LAMP_KEY
+label / local LAMP_KEY at 127,87.63 net /LAMP_KEY
+label / local LAMP_KEY at 175.26,80.01 net /LAMP_KEY
+label / local LATCH_B at 71.12,38.1 net /LATCH_B
+label / local LATCH_B at 320.04,80.01 net /LATCH_B
+label / local LINK at 22.86,45.72 net /LINK
+label / local LINK at 71.12,40.64 net /LINK
+label / local MOTION at 22.86,33.02 net /MOTION
+label / local MOTION at 78.74,87.63 net /MOTION
+label / local MOTION at 119.38,27.94 net /MOTION
+label / local MOTION at 215.9,27.94 net /MOTION
+label / local NRST_A at 22.86,27.94 net /NRST_A
+label / local NRST_A at 30.48,140.97 net /NRST_A
+label / local SR_CLK at 22.86,35.56 net /SR_CLK
+label / local SR_CLK at 71.12,30.48 net /SR_CLK
+label / local SR_CLK at 167.64,33.02 net /SR_CLK
+label / local SR_DATA at 22.86,38.1 net /SR_DATA
+label / local SR_DATA at 71.12,33.02 net /SR_DATA
+label / local SR_DATA at 167.64,38.1 net /SR_DATA
+label / local SR_LATCH at 22.86,43.18 net /SR_LATCH
+label / local SR_LATCH at 167.64,35.56 net /SR_LATCH
+label / local SR_LATCH at 320.04,87.63 net /SR_LATCH
+label / local SUP_RESET at 22.86,48.26 net /SUP_RESET
+label / local SUP_RESET at 223.52,87.63 net /SUP_RESET
+label / local SUP_RESET at 264.16,27.94 net /SUP_RESET
+label / local SUP_RESET at 271.78,80.01 net /SUP_RESET
+label / local WAKE at 22.86,30.48 net /WAKE
+label / local WAKE at 30.48,80.01 net /WAKE
+label / local WAKE at 71.12,27.94 net /WAKE
+label / local WAKE at 320.04,34.29 net /WAKE
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 30.48,133.35 net +3V3
+label / power +3V3 at 71.12,22.86 net +3V3
+label / power +3V3 at 78.74,80.01 net +3V3
+label / power +3V3 at 119.38,22.86 net +3V3
+label / power +3V3 at 127,80.01 net +3V3
+label / power +3V3 at 167.64,22.86 net +3V3
+label / power +3V3 at 167.64,30.48 net +3V3
+label / power +3V3 at 215.9,22.86 net +3V3
+label / power +3V3 at 223.52,80.01 net +3V3
+label / power +3V3 at 264.16,22.86 net +3V3
+label / power +3V3 at 320.04,26.67 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 30.48,87.63 net GND
+label / power GND at 71.12,25.4 net GND
+label / power GND at 119.38,25.4 net GND
+label / power GND at 167.64,25.4 net GND
+label / power GND at 167.64,27.94 net GND
+label / power GND at 175.26,87.63 net GND
+label / power GND at 215.9,25.4 net GND
+label / power GND at 264.16,25.4 net GND
+label / power GND at 271.78,87.63 net GND
+nc / at 71.12,43.18 pin U2 9
+nc / at 71.12,45.72 pin U2 10
+nc / at 71.12,48.26 pin U2 11
+nc / at 167.64,40.64 pin U4 15
+nc / at 215.9,30.48 pin U5 4
+nc / at 215.9,33.02 pin U5 5
+nc / at 215.9,35.56 pin U5 6
+nc / at 215.9,38.1 pin U5 7
+nc / at 215.9,40.64 pin U5 8
+nc / at 215.9,43.18 pin U5 9
+nc / at 215.9,45.72 pin U5 10
+nc / at 215.9,48.26 pin U5 11
+nc / at 264.16,30.48 pin U6 4
+nc / at 264.16,33.02 pin U6 5
+nc / at 264.16,35.56 pin U6 6
+nc / at 264.16,38.1 pin U6 7
+nc / at 264.16,40.64 pin U6 8
+nc / at 264.16,43.18 pin U6 9
+nc / at 264.16,45.72 pin U6 10
+nc / at 264.16,48.26 pin U6 11
+net +3V3 class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net +3V3 kind power
+net /LAMP_KEY class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net /LAMP_KEY kind named
+net /LATCH_B class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net /LATCH_B kind named
+net /LINK class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net /LINK kind named
+net /MOTION class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net /MOTION kind named
+net /NRST_A class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net /NRST_A kind named
+net /SR_CLK class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net /SR_CLK kind named
+net /SR_DATA class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net /SR_DATA kind named
+net /SR_LATCH class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net /SR_LATCH kind named
+net /SUP_RESET class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net /SUP_RESET kind named
+net /WAKE class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net /WAKE kind named
+net GND class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U2-PA5-Pad9) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U2-PA5-Pad9) kind unconnected
+net unconnected-(U2-PA6-Pad10) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U2-PA6-Pad10) kind unconnected
+net unconnected-(U2-PA7-Pad11) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U2-PA7-Pad11) kind unconnected
+net unconnected-(U4-QA-Pad15) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U4-QA-Pad15) kind unconnected
+net unconnected-(U5-PA0-Pad4) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U5-PA0-Pad4) kind unconnected
+net unconnected-(U5-PA1-Pad5) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U5-PA1-Pad5) kind unconnected
+net unconnected-(U5-PA2-Pad6) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U5-PA2-Pad6) kind unconnected
+net unconnected-(U5-PA3-Pad7) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U5-PA3-Pad7) kind unconnected
+net unconnected-(U5-PA4-Pad8) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U5-PA4-Pad8) kind unconnected
+net unconnected-(U5-PA5-Pad9) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U5-PA5-Pad9) kind unconnected
+net unconnected-(U5-PA6-Pad10) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U5-PA6-Pad10) kind unconnected
+net unconnected-(U5-PA7-Pad11) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U5-PA7-Pad11) kind unconnected
+net unconnected-(U6-PA0-Pad4) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-PA0-Pad4) kind unconnected
+net unconnected-(U6-PA1-Pad5) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-PA1-Pad5) kind unconnected
+net unconnected-(U6-PA2-Pad6) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-PA2-Pad6) kind unconnected
+net unconnected-(U6-PA3-Pad7) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-PA3-Pad7) kind unconnected
+net unconnected-(U6-PA4-Pad8) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-PA4-Pad8) kind unconnected
+net unconnected-(U6-PA5-Pad9) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-PA5-Pad9) kind unconnected
+net unconnected-(U6-PA6-Pad10) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-PA6-Pad10) kind unconnected
+net unconnected-(U6-PA7-Pad11) class = Default @ sch logic-2_two_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-PA7-Pad11) kind unconnected
+part R1 field Value = 10k @ sch logic-2_two_controllers.kicad_sch
+part R1 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part R1 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part R1 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part R1 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000131 line 327 at 320.04,30.48 rot 0
+part R1 value = text 10k @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch logic-2_two_controllers.kicad_sch
+part R2 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part R2 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part R2 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part R2 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000143 line 359 at 78.74,83.82 rot 0
+part R2 value = text 10k @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch logic-2_two_controllers.kicad_sch
+part R3 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part R3 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part R3 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part R3 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000149 line 375 at 127,83.82 rot 0
+part R3 value = text 10k @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch logic-2_two_controllers.kicad_sch
+part R4 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part R4 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part R4 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part R4 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000161 line 407 at 223.52,83.82 rot 0
+part R4 value = text 10k @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part R5 field Value = 330 @ sch logic-2_two_controllers.kicad_sch
+part R5 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part R5 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part R5 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part R5 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000173 line 439 at 320.04,83.82 rot 0
+part R5 value = text 330 @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch logic-2_two_controllers.kicad_sch
+part R6 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part R6 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part R6 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part R6 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000178 line 449 at 30.48,137.16 rot 0
+part R6 value = text 10k @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part SW1 field Value = SW_Push @ sch logic-2_two_controllers.kicad_sch
+part SW1 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part SW1 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part SW1 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000137 line 343 at 30.48,83.82 rot 0
+part SW1 value = text SW_Push @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part SW2 field Value = SW_Push @ sch logic-2_two_controllers.kicad_sch
+part SW2 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part SW2 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part SW2 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part SW2 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part SW2 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW2 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000155 line 391 at 175.26,83.82 rot 0
+part SW2 value = text SW_Push @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part SW3 field Value = SW_Push @ sch logic-2_two_controllers.kicad_sch
+part SW3 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part SW3 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part SW3 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part SW3 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part SW3 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW3 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000167 line 423 at 271.78,83.82 rot 0
+part SW3 value = text SW_Push @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part U1 field Value = MCU_RST8 @ sch logic-2_two_controllers.kicad_sch
+part U1 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part U1 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part U1 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part U1 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part U1 lib MCU_Fixture:MCU_RST8 sheet / symbol MCU_Fixture:MCU_RST8
+part U1 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000001 line 97 at 30.48,30.48 rot 0
+part U1 value = text MCU_RST8 @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part U2 field Value = MCU_RST8 @ sch logic-2_two_controllers.kicad_sch
+part U2 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part U2 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part U2 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part U2 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part U2 lib MCU_Fixture:MCU_RST8 sheet / symbol MCU_Fixture:MCU_RST8
+part U2 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000026 line 137 at 78.74,30.48 rot 0
+part U2 value = text MCU_RST8 @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part U3 field Value = Motion @ sch logic-2_two_controllers.kicad_sch
+part U3 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part U3 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part U3 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part U3 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part U3 lib Sensor_Fixture:Motion sheet / symbol Sensor_Fixture:Motion
+part U3 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000051 line 177 at 127,30.48 rot 0
+part U3 value = text Motion @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part U4 field Value = 74HC595 @ sch logic-2_two_controllers.kicad_sch
+part U4 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part U4 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part U4 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part U4 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part U4 lib 74xx:74HC595 sheet / symbol 74xx:74HC595
+part U4 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000060 line 201 at 175.26,30.48 rot 0
+part U4 value = text 74HC595 @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part U5 field Value = MCU_RST8 @ sch logic-2_two_controllers.kicad_sch
+part U5 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part U5 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part U5 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part U5 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part U5 lib MCU_Fixture:MCU_RST8 sheet / symbol MCU_Fixture:MCU_RST8
+part U5 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000081 line 247 at 223.52,30.48 rot 0
+part U5 value = text MCU_RST8 @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+part U6 field Value = MCU_RST8 @ sch logic-2_two_controllers.kicad_sch
+part U6 flag dnp = no @ sch logic-2_two_controllers.kicad_sch
+part U6 flag exclude_from_sim = no @ sch logic-2_two_controllers.kicad_sch
+part U6 flag in_bom = yes @ sch logic-2_two_controllers.kicad_sch
+part U6 flag on_board = yes @ sch logic-2_two_controllers.kicad_sch
+part U6 lib MCU_Fixture:MCU_RST8 sheet / symbol MCU_Fixture:MCU_RST8
+part U6 unit 1 sheet / uuid c1064d2f-0000-4000-8000-000000000106 line 287 at 271.78,30.48 rot 0
+part U6 value = text MCU_RST8 @ sch logic-2_two_controllers.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R1 2 name "" unit 1 net /WAKE
+pin R1 2 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R2 2 name "" unit 1 net /MOTION
+pin R2 2 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R3 2 name "" unit 1 net /LAMP_KEY
+pin R3 2 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R4 2 name "" unit 1 net /SUP_RESET
+pin R4 2 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R5 1 name "" unit 1 net /LATCH_B
+pin R5 1 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R5 2 name "" unit 1 net /SR_LATCH
+pin R5 2 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin R6 2 name "" unit 1 net /NRST_A
+pin R6 2 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin SW1 1 name 1 unit 1 net /WAKE
+pin SW1 1 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin SW1 2 name 2 unit 1 net GND
+pin SW1 2 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin SW2 1 name 1 unit 1 net /LAMP_KEY
+pin SW2 1 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin SW2 2 name 2 unit 1 net GND
+pin SW2 2 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin SW3 1 name 1 unit 1 net /SUP_RESET
+pin SW3 1 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin SW3 2 name 2 unit 1 net GND
+pin SW3 2 type = passive @ sch logic-2_two_controllers.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U1 3 name ~{NRST} unit 1 net /NRST_A
+pin U1 3 type = input @ sch logic-2_two_controllers.kicad_sch
+pin U1 4 name PA0 unit 1 net /WAKE
+pin U1 4 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U1 5 name PA1 unit 1 net /MOTION
+pin U1 5 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U1 6 name PA2 unit 1 net /SR_CLK
+pin U1 6 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U1 7 name PA3 unit 1 net /SR_DATA
+pin U1 7 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U1 8 name PA4 unit 1 net /LAMP_KEY
+pin U1 8 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U1 9 name PA5 unit 1 net /SR_LATCH
+pin U1 9 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U1 10 name PA6 unit 1 net /LINK
+pin U1 10 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U1 11 name PA7 unit 1 net /SUP_RESET
+pin U1 11 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U2 3 name ~{NRST} unit 1 net /WAKE
+pin U2 3 type = input @ sch logic-2_two_controllers.kicad_sch
+pin U2 4 name PA0 unit 1 net /SR_CLK
+pin U2 4 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U2 5 name PA1 unit 1 net /SR_DATA
+pin U2 5 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U2 6 name PA2 unit 1 net /LAMP_KEY
+pin U2 6 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U2 7 name PA3 unit 1 net /LATCH_B
+pin U2 7 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U2 8 name PA4 unit 1 net /LINK
+pin U2 8 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U2 9 name PA5 unit 1 nc net unconnected-(U2-PA5-Pad9)
+pin U2 9 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U2 10 name PA6 unit 1 nc net unconnected-(U2-PA6-Pad10)
+pin U2 10 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U2 11 name PA7 unit 1 nc net unconnected-(U2-PA7-Pad11)
+pin U2 11 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U3 3 name ~{INT} unit 1 net /MOTION
+pin U3 3 type = open_collector @ sch logic-2_two_controllers.kicad_sch
+pin U4 8 name GND unit 1 net GND
+pin U4 8 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U4 10 name ~{SRCLR} unit 1 net +3V3
+pin U4 10 type = input @ sch logic-2_two_controllers.kicad_sch
+pin U4 11 name SRCLK unit 1 net /SR_CLK
+pin U4 11 type = input @ sch logic-2_two_controllers.kicad_sch
+pin U4 12 name RCLK unit 1 net /SR_LATCH
+pin U4 12 type = input @ sch logic-2_two_controllers.kicad_sch
+pin U4 13 name ~{OE} unit 1 net GND
+pin U4 13 type = input @ sch logic-2_two_controllers.kicad_sch
+pin U4 14 name SER unit 1 net /SR_DATA
+pin U4 14 type = input @ sch logic-2_two_controllers.kicad_sch
+pin U4 15 name QA unit 1 nc net unconnected-(U4-QA-Pad15)
+pin U4 15 type = tri_state @ sch logic-2_two_controllers.kicad_sch
+pin U4 16 name VCC unit 1 net +3V3
+pin U4 16 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U5 2 name VSS unit 1 net GND
+pin U5 2 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U5 3 name ~{NRST} unit 1 net /MOTION
+pin U5 3 type = input @ sch logic-2_two_controllers.kicad_sch
+pin U5 4 name PA0 unit 1 nc net unconnected-(U5-PA0-Pad4)
+pin U5 4 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U5 5 name PA1 unit 1 nc net unconnected-(U5-PA1-Pad5)
+pin U5 5 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U5 6 name PA2 unit 1 nc net unconnected-(U5-PA2-Pad6)
+pin U5 6 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U5 7 name PA3 unit 1 nc net unconnected-(U5-PA3-Pad7)
+pin U5 7 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U5 8 name PA4 unit 1 nc net unconnected-(U5-PA4-Pad8)
+pin U5 8 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U5 9 name PA5 unit 1 nc net unconnected-(U5-PA5-Pad9)
+pin U5 9 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U5 10 name PA6 unit 1 nc net unconnected-(U5-PA6-Pad10)
+pin U5 10 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U5 11 name PA7 unit 1 nc net unconnected-(U5-PA7-Pad11)
+pin U5 11 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U6 2 name VSS unit 1 net GND
+pin U6 2 type = power_in @ sch logic-2_two_controllers.kicad_sch
+pin U6 3 name ~{NRST} unit 1 net /SUP_RESET
+pin U6 3 type = input @ sch logic-2_two_controllers.kicad_sch
+pin U6 4 name PA0 unit 1 nc net unconnected-(U6-PA0-Pad4)
+pin U6 4 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U6 5 name PA1 unit 1 nc net unconnected-(U6-PA1-Pad5)
+pin U6 5 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U6 6 name PA2 unit 1 nc net unconnected-(U6-PA2-Pad6)
+pin U6 6 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U6 7 name PA3 unit 1 nc net unconnected-(U6-PA3-Pad7)
+pin U6 7 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U6 8 name PA4 unit 1 nc net unconnected-(U6-PA4-Pad8)
+pin U6 8 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U6 9 name PA5 unit 1 nc net unconnected-(U6-PA5-Pad9)
+pin U6 9 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U6 10 name PA6 unit 1 nc net unconnected-(U6-PA6-Pad10)
+pin U6 10 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+pin U6 11 name PA7 unit 1 nc net unconnected-(U6-PA7-Pad11)
+pin U6 11 type = bidirectional @ sch logic-2_two_controllers.kicad_sch
+sheet / name "" file logic-2_two_controllers.kicad_sch uuid /
+source file logic-2_two_controllers.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xx:74HC595 description "8-bit serial in, parallel out shift register, tri-state outputs"
+symbol 74xx:74HC595 field Description "8-bit serial in, parallel out shift register, tri-state outputs"
+symbol 74xx:74HC595 field Reference U
+symbol 74xx:74HC595 field Value 74HC595
+symbol 74xx:74HC595 hash d6a1fbfaea6b1350
+symbol 74xx:74HC595 pin 8 unit 1 body 1 name GND type power_in style line
+symbol 74xx:74HC595 pin 10 unit 1 body 1 name ~{SRCLR} type input style line
+symbol 74xx:74HC595 pin 11 unit 1 body 1 name SRCLK type input style line
+symbol 74xx:74HC595 pin 12 unit 1 body 1 name RCLK type input style line
+symbol 74xx:74HC595 pin 13 unit 1 body 1 name ~{OE} type input style line
+symbol 74xx:74HC595 pin 14 unit 1 body 1 name SER type input style line
+symbol 74xx:74HC595 pin 15 unit 1 body 1 name QA type tri_state style line
+symbol 74xx:74HC595 pin 16 unit 1 body 1 name VCC type power_in style line
+symbol 74xx:74HC595 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_RST8 description "Fixture microcontroller with a reset input"
+symbol MCU_Fixture:MCU_RST8 field Description "Fixture microcontroller with a reset input"
+symbol MCU_Fixture:MCU_RST8 field Reference U
+symbol MCU_Fixture:MCU_RST8 field Value MCU_RST8
+symbol MCU_Fixture:MCU_RST8 hash a846817f1a3f54b3
+symbol MCU_Fixture:MCU_RST8 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_RST8 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_RST8 pin 3 unit 1 body 1 name ~{NRST} type input style line
+symbol MCU_Fixture:MCU_RST8 pin 4 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 5 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 6 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 7 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 8 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 9 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 10 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 pin 11 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:MCU_RST8 units 1
+symbol Sensor_Fixture:Motion description "Motion sensor with an interrupt output"
+symbol Sensor_Fixture:Motion field Description "Motion sensor with an interrupt output"
+symbol Sensor_Fixture:Motion field Reference U
+symbol Sensor_Fixture:Motion field Value Motion
+symbol Sensor_Fixture:Motion hash 6cedf75116afe0ff
+symbol Sensor_Fixture:Motion pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor_Fixture:Motion pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Fixture:Motion pin 3 unit 1 body 1 name ~{INT} type open_collector style line
+symbol Sensor_Fixture:Motion units 1
+symbol Switch:SW_Push description "Push button switch, generic, two pins"
+symbol Switch:SW_Push field Description "Push button switch, generic, two pins"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash b034fc69a532597f
+symbol Switch:SW_Push pin 1 unit 1 body 1 name 1 type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name 2 type passive style line
+symbol Switch:SW_Push units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

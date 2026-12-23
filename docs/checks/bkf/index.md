@@ -24,17 +24,17 @@ References used throughout:
 
 | Check | Severity | Status |
 |---|---|---|
-| [`BKF-1` Power backfeed through IO, suggest Ioff capable buffers](bkf-1.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`BKF-2` General case: two power domains, IO across, one domain goes off, IO powers it through protection diodes ≈ BKF-1](bkf-2.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`BKF-3` Same through a MOSFET body diode, e.g. in an I2C voltage translator](bkf-3.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`BKF-4` Backfeed through MOSFETs, e.g. in DC-DC converters](bkf-4.md) | error | <span class="berc-dot berc-planned">○</span> planned |
-| [`BKF-5` Backfeed through LDOs](bkf-5.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`BKF-1` Power backfeed through IO, suggest Ioff capable buffers](bkf-1.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`BKF-2` General case: two power domains, IO across, one domain goes off, IO powers it through protection diodes ≈ BKF-1](bkf-2.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`BKF-3` Same through a MOSFET body diode, e.g. in an I2C voltage translator](bkf-3.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`BKF-4` Backfeed through MOSFETs, e.g. in DC-DC converters](bkf-4.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
+| [`BKF-5` Backfeed through LDOs](bkf-5.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BKF-6` Backfeed through internal IC structure where known (beyond IO protection diodes)](bkf-6.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`BKF-7` Power through IO or I2C lines; also spots 1-Wire, can exclude](bkf-7.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`BKF-8` I2C device on a rail that can be off (backfeed should catch this)](bkf-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`BKF-9` Pins on a connector that an external device can drive while this board is unpowered: op-amp and MCU input clamps, pull-up PMOS body diodes and ESD diodes feed the rails. Needs powered-off-safe inputs, large series resistance or back-to-back switches](bkf-9.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`BKF-7` Power through IO or I2C lines; also spots 1-Wire, can exclude](bkf-7.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`BKF-8` I2C device on a rail that can be off (backfeed should catch this)](bkf-8.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`BKF-9` Pins on a connector that an external device can drive while this board is unpowered: op-amp and MCU input clamps, pull-up PMOS body diodes and ESD diodes feed the rails. Needs powered-off-safe inputs, large series resistance or back-to-back switches](bkf-9.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BKF-10` Level shifter or buffer whose own pull-ups feed an unpowered target through its outputs](bkf-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`BKF-11` USB VBUS joined to a system rail without a diode or switch on a board that can also be externally powered or act as host](bkf-11.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`BKF-12` Pull-up from a rail that can be off onto a bus that stays on: the bus feeds the off rail through the resistor and drags low ≈ BKF-7](bkf-12.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`BKF-12` Pull-up from a rail that can be off onto a bus that stays on: the bus feeds the off rail through the resistor and drags low ≈ BKF-7](bkf-12.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

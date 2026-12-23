@@ -104,6 +104,10 @@ check = "PIN-5"
 subjects = ["net +12V", "pin J1.1"]
 
 [[finding]]
+check = "PIN-7"
+subjects = ["net +5V", "net +5V_G", "part F7"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net +12V"]
 

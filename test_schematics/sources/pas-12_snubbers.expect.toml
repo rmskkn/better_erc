@@ -1,0 +1,182 @@
+# What better_erc finds on pas-12_snubbers.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R10"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R11"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R12"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R1", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7", "part R8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +48V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_D"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +48V"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board pas-12_snubbers"]
+
+[[finding]]
+check = "PAS-12"
+subjects = ["part C1"]
+
+[[finding]]
+check = "PAS-12"
+subjects = ["part C4"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +12V", "part U3"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +48V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U3", "pin U3.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +48V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

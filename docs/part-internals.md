@@ -215,6 +215,7 @@ Each built-in cites the vendor document or standard its pinout was checked again
 | `arduino-nano` | Arduino Nano (ATmega328P): two 15-pin rows (J1, J2), VIN to +5V by LM1117-5.0, USB to +5V through a diode, 3V3 from the FT232RL (headers J1, J2) |
 | `blackpill-f411` | WeAct STM32F411CEU6 Black Pill V3.1: two 20-pin rows (P1, P2), SWD header P3, USB-C to 5V through a diode, onboard 3.3 V LDO (headers P1, P2, P3) |
 | `bluepill` | STM32F103C8T6 Blue Pill: two 20-pin rows (P3, P4), SWD header P2, onboard 3.3 V regulator from 5V (headers P2, P3, P4) |
+| `displayport` | DisplayPort external connector, 20-pin, source or sink |
 | `esp32-c3-devkitc` | ESP32-C3-DevKitC-02: two 15-pin rows (J1, J3), USB VBUS to 5V through a Schottky diode, SGM2212-3.3 LDO onboard (headers J1, J3) |
 | `esp32-devkitc` | ESP32-DevKitC V4: two 19-pin rows (J2, J3), USB VBUS to 5V through a Schottky diode, AMS1117-3.3 onboard (headers J2, J3) |
 | `esp32-s3-devkitc` | ESP32-S3-DevKitC-1 v1.1: two 22-pin rows (J1, J3), both USB VBUS inputs to 5V through Schottky diodes, SGM2212-3.3 LDO onboard (headers J1, J3) |
@@ -231,6 +232,7 @@ Each built-in cites the vendor document or standard its pinout was checked again
 | `qwiic` | SparkFun Qwiic / Adafruit STEMMA QT I2C, JST-SH 4-pin |
 | `rpi-pico` | Raspberry Pi Pico: 40-pin DIP/castellated module (J0) plus 3-pin SWD (J2), VBUS to VSYS through a Schottky diode, onboard 3.3 V buck-boost (headers J0, J2) |
 | `rpi-pico-w` | Raspberry Pi Pico W: 40-pin DIP/castellated module (J0) plus 3-pin SWD (J2), VBUS to VSYS through a Schottky diode, onboard 3.3 V buck-boost (headers J0, J2) |
+| `sata-data` | Serial ATA signal connector, 7-pin, named from the host's side |
 | `servo-3pin` | Hobby RC servo, 3-wire (Futaba, Hitec, JR order: signal, power, ground) |
 | `swd-10` | ARM Cortex Debug 10-pin (1.27 mm), SWD/JTAG, seen from the debug probe |
 | `tc2030` | Tag-Connect TC2030 (TC2030-CTX SWD cable), seen from the debug probe |

@@ -64,16 +64,13 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: part R9, part R10
                             fix: the same kind of part as its siblings, or a note on the sheet that says why it differs
                             input in1:58a69b8b7ebad78d
-  suggestion BOM-19 #v8f    R13 is ±1 % where R12 in the ADC input divider of U1 is ±0.1 %: the widest tolerance sets the accuracy
-                            part R13
-                            related: part R12, part U1
-                            fix: the same kind of part as its siblings, or a note on the sheet that says why it differs
-                            input in1:104b0af2cc1342bd
   suggestion BOM-19 #spf    R4 is 0402 where R1, R2 and R3 of the same value and job are 0603: less power and voltage allowed
                             part R4
                             related: part R1, part R2, part R3
                             fix: the same kind of part as its siblings, or a note on the sheet that says why it differs
                             input in1:92fbee4e90400376
 ```
+
+BOM-19 also fires on the test schematics of other checks: `pas-1_datasheet_kind`, `pas-40_mixed_grades`.
 
 <!-- berc:generated-end -->

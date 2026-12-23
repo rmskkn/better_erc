@@ -1,0 +1,150 @@
+# What better_erc finds on bkf-2_lines_across_domains.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BKF-2"
+subjects = ["net +3V3", "net +3V3_C"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-2"
+subjects = ["net +3V3_A", "part U2"]
+confidence = "estimate"
+also = ["LEAK-2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board bkf-2_lines_across_domains"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U2", "part U5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V_USB", "pin U1.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /A_EN", "pin U3.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /C_EN", "pin U4.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /A_EN", "pin U3.3"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /C_EN", "pin U4.3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V_USB", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V_USB", "pin J1.1"]
+
+[[finding]]
+check = "SHORT-7"
+subjects = ["net /IO_1", "pin U2.5", "pin U5.3"]
+
+[[finding]]
+check = "SHORT-7"
+subjects = ["net /IO_2", "pin U2.6", "pin U5.4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /A_EN"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /C_EN"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.10", "pin U2.11", "pin U2.12", "pin U2.13", "pin U2.14", "pin U2.7", "pin U2.8", "pin U2.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.4"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U7", "pin U7.4"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U8", "pin U8.4"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U9", "pin U9.4"]
+also = ["TEST-1"]

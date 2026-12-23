@@ -56,6 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: move them to the common case size unless a power, voltage or DC-bias rating needs it
 ```
 
-BOM-3 also fires on the test schematics of other checks: `bom-19_odd_one_out`, `bom-1_different_parts`, `bom-4_resistor_arrays`, `conn-18_supply_next_to_ground`, `lay-7_test_point_names`, `lib-12_missing_courtyard`, `lib-22_missing_model`, `lib-23_model_off_courtyard`, `lib-24_bare_pad`, `lib-25_scaled_model`, `lib-27_turned_model`, `lib-28_no_model_shown`, `lib-6_package_vs_footprint`, `rate-1_capacitor_voltage`, `rate-2_resistor_power`, `test-8_pogo_needles`.
+BOM-3 also fires on the test schematics of other checks: `bom-19_odd_one_out`, `bom-1_different_parts`, `bom-2_second_ratings`, `bom-4_resistor_arrays`, `conn-18_supply_next_to_ground`, `conn-5_ground_per_pair`, `lay-11_tight_small_parts`, `lay-13_sliver_contacts`, `lay-17_far_capacitor`, `lay-22_board_edge`, `lay-7_test_point_names`, `lib-12_missing_courtyard`, `lib-22_missing_model`, `lib-23_model_off_courtyard`, `lib-24_bare_pad`, `lib-25_scaled_model`, `lib-27_turned_model`, `lib-28_no_model_shown`, `lib-6_package_vs_footprint`, `pas-17_stiff_capacitors`, `pas-19_resistor_ahead_of_clamp`, `pas-23_high_voltage_divider`, `pas-28_ntc_self_heating`, `rate-1_capacitor_voltage`, `rate-29_zero_ohm_current`, `rate-2_resistor_power`, `test-7_small_and_close_points`, `test-8_pogo_needles`.
 
 <!-- berc:generated-end -->

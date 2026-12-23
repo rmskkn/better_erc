@@ -10,8 +10,12 @@ match = ["STM32H743*"]
 adc_sample_cap = { typ = 4e-12, doc = "DS12110 table 174 p. 273" }
 adc_source_ohms = { max = 1150.0, doc = "DS12110 table 174 p. 273, silicon rev V, 12 bits, 125 °C; rev Y allows 50 kΩ, table 77 p. 167" }
 clock_error_can = { max = 0.02, doc = "DS12110 table 37 p. 128, drift over temperature" }
+dac_load_cap = { max = 50e-12, doc = "DS12110 table 177 p. 281, buffer on, condition of the settling time" }
+dac_load_ohms = { min = 5e3, doc = "DS12110 table 177 p. 281, buffer on, to ground; 25 kΩ to the supply" }
+dac_out_ohms = { min = 10.3e3, typ = 13e3, max = 16e3, doc = "DS12110 table 177 p. 281, buffer off" }
 frequency_in = { min = 4e6, max = 48e6, doc = "DS12110 table 34 p. 125" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "DS12110 table 35 p. 126, low to high drive" }
+osc_gm_crit = { max = 1.5e-3, doc = "DS12110 table 34 p. 125, at startup" }
 reset_delay = { typ = 377e-6, doc = "DS12110 table 17 p. 107, tRSTTEMPO" }
 usb_pull_up = { typ = 0.0, doc = "DS12110 table 102 p. 199, embedded" }
 usb_series_resistor = { typ = 0.0, doc = "DS12110 table 102 note 2 p. 199, matching impedance embedded" }
@@ -125,6 +129,12 @@ kind = "capacitor"
 to = "ground"
 value = { min = 100e-9, typ = 2.2e-6, doc = "DS12110 table 114 p. 211, 100 nF where the regulator is bypassed" }
 doc = "DS12110 table 114 p. 211, 100 nF where the regulator is bypassed"
+
+[[part.required.select]]
+param = "esr"
+max = 0.1
+says = "ESR of external capacitor < 100 mΩ"
+doc = "DS12110 table 15 p. 106"
 
 [[part.required]]
 pins = ["VREF+"]

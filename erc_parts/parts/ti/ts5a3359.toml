@@ -14,7 +14,8 @@ names = ["COM", "NO0", "NO1", "NO2"]
 supply = "VCC"
 abs_max = { above_supply = 0.5 }
 operating_max = { of_supply = 1.0 }
-doc = "SCDS214F tables 6.1 and 6.3 p. 4"
+fail_safe = true
+doc = "SCDS214F tables 6.1 and 6.3 p. 4, power-off leakage at 0 V to 5.5 V table 6.5 p. 5, isolation with VCC = 0 section 8.3 p. 22"
 
 [[part.pin]]
 names = ["IN1", "IN2"]

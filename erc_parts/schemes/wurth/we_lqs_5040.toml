@@ -1,0 +1,30 @@
+# Würth WE-LQS: semi-shielded power inductors, size 5040.
+[scheme]
+id = "wurth.we_lqs_5040"
+version = 1
+maker = "Würth Elektronik eiSos GmbH & Co. KG"
+aliases = ["Würth Elektronik", "Wurth Elektronik", "Würth"]
+class = "inductor.power"
+title = "Würth WE-LQS semi-shielded power inductors, 5040"
+sources = [
+  { doc = "Würth Elektronik data sheet 74404054100: WE-LQS SMT semi-shielded power inductor (1 Oct 2022)", url = "https://www.we-online.com/components/products/datasheet/74404054100.pdf", fetched = "2026-12-23", pages = "1" },
+]
+
+[implies]
+series = "WE-LQS"
+
+[[segment]]
+name = "series"
+note = "the order number of WE-LQS size 5040"
+literal = "74404054"
+
+[[segment]]
+name = "inductance"
+param = "inductance"
+code = "eia3"
+unit = "µH"
+
+[[example]]
+mpn = "74404054100"
+params = { inductance = "10µH" }
+source = "data sheet p. 1, order code"

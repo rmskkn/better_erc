@@ -1,0 +1,306 @@
+board conn-5_ground_per_pair
+label / local CSI_D0_N at 22.86,50.8 net /CSI_D0_N
+label / local CSI_D0_N at 144.78,38.1 net /CSI_D0_N
+label / local CSI_D0_P at 22.86,48.26 net /CSI_D0_P
+label / local CSI_D0_P at 144.78,35.56 net /CSI_D0_P
+label / local CSI_D1_N at 22.86,55.88 net /CSI_D1_N
+label / local CSI_D1_N at 144.78,45.72 net /CSI_D1_N
+label / local CSI_D1_P at 22.86,53.34 net /CSI_D1_P
+label / local CSI_D1_P at 144.78,43.18 net /CSI_D1_P
+label / local DSI_D0_N at 22.86,40.64 net /DSI_D0_N
+label / local DSI_D0_N at 83.82,38.1 net /DSI_D0_N
+label / local DSI_D0_P at 22.86,38.1 net /DSI_D0_P
+label / local DSI_D0_P at 83.82,35.56 net /DSI_D0_P
+label / local DSI_D1_N at 22.86,45.72 net /DSI_D1_N
+label / local DSI_D1_N at 83.82,45.72 net /DSI_D1_N
+label / local DSI_D1_P at 22.86,43.18 net /DSI_D1_P
+label / local DSI_D1_P at 83.82,43.18 net /DSI_D1_P
+label / local MISO_B at 22.86,73.66 net /MISO_B
+label / local MISO_B at 266.7,45.72 net /MISO_B
+label / local MOSI at 22.86,60.96 net /MOSI
+label / local MOSI at 205.74,38.1 net /MOSI
+label / local MOSI_B at 22.86,71.12 net /MOSI_B
+label / local MOSI_B at 266.7,35.56 net /MOSI_B
+label / local SCK at 22.86,58.42 net /SCK
+label / local SCK at 205.74,35.56 net /SCK
+label / local SCK_B at 22.86,68.58 net /SCK_B
+label / local SCK_B at 266.7,38.1 net /SCK_B
+label / local SCL at 22.86,63.5 net /SCL
+label / local SCL at 83.82,50.8 net /SCL
+label / local SCL at 327.66,40.64 net /SCL
+label / local SDA at 22.86,66.04 net /SDA
+label / local SDA at 83.82,48.26 net /SDA
+label / local SDA at 327.66,38.1 net /SDA
+label / power +3V3 at 22.86,33.02 net +3V3
+label / power +3V3 at 83.82,40.64 net +3V3
+label / power +3V3 at 144.78,50.8 net +3V3
+label / power +3V3 at 205.74,33.02 net +3V3
+label / power +3V3 at 266.7,33.02 net +3V3
+label / power +3V3 at 266.7,40.64 net +3V3
+label / power +3V3 at 327.66,35.56 net +3V3
+label / power GND at 22.86,35.56 net GND
+label / power GND at 83.82,33.02 net GND
+label / power GND at 144.78,33.02 net GND
+label / power GND at 144.78,40.64 net GND
+label / power GND at 144.78,48.26 net GND
+label / power GND at 205.74,40.64 net GND
+label / power GND at 266.7,43.18 net GND
+label / power GND at 327.66,33.02 net GND
+net +3V3 class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net +3V3 kind power
+net /CSI_D0_N class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /CSI_D0_N kind named
+net /CSI_D0_P class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /CSI_D0_P kind named
+net /CSI_D1_N class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /CSI_D1_N kind named
+net /CSI_D1_P class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /CSI_D1_P kind named
+net /DSI_D0_N class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /DSI_D0_N kind named
+net /DSI_D0_P class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /DSI_D0_P kind named
+net /DSI_D1_N class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /DSI_D1_N kind named
+net /DSI_D1_P class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /DSI_D1_P kind named
+net /MISO_B class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /MISO_B kind named
+net /MOSI class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /MOSI kind named
+net /MOSI_B class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /MOSI_B kind named
+net /SCK class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /SCK kind named
+net /SCK_B class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /SCK_B kind named
+net /SCL class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /SCL kind named
+net /SDA class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net /SDA kind named
+net GND class = Default @ sch conn-5_ground_per_pair.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Footprint = Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical @ sch conn-5_ground_per_pair.kicad_sch
+part J1 field Value = "Second pair without ground" @ sch conn-5_ground_per_pair.kicad_sch
+part J1 flag dnp = no @ sch conn-5_ground_per_pair.kicad_sch
+part J1 flag exclude_from_sim = no @ sch conn-5_ground_per_pair.kicad_sch
+part J1 flag in_bom = yes @ sch conn-5_ground_per_pair.kicad_sch
+part J1 flag on_board = yes @ sch conn-5_ground_per_pair.kicad_sch
+part J1 lib Connector_Generic:Conn_01x08 sheet / symbol Connector_Generic:Conn_01x08
+part J1 unit 1 sheet / uuid c0a00005-0000-4000-8000-000000000038 line 161 at 91.44,40.64 rot 0
+part J1 value = text "Second pair without ground" @ sch conn-5_ground_per_pair.kicad_sch note "from the Value field"
+part J2 field Footprint = Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical @ sch conn-5_ground_per_pair.kicad_sch
+part J2 field Value = "Ground for each pair" @ sch conn-5_ground_per_pair.kicad_sch
+part J2 flag dnp = no @ sch conn-5_ground_per_pair.kicad_sch
+part J2 flag exclude_from_sim = no @ sch conn-5_ground_per_pair.kicad_sch
+part J2 flag in_bom = yes @ sch conn-5_ground_per_pair.kicad_sch
+part J2 flag on_board = yes @ sch conn-5_ground_per_pair.kicad_sch
+part J2 lib Connector_Generic:Conn_01x08 sheet / symbol Connector_Generic:Conn_01x08
+part J2 unit 1 sheet / uuid c0a00005-0000-4000-8000-000000000057 line 195 at 152.4,40.64 rot 0
+part J2 value = text "Ground for each pair" @ sch conn-5_ground_per_pair.kicad_sch note "from the Value field"
+part J3 field Footprint = Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical @ sch conn-5_ground_per_pair.kicad_sch
+part J3 field Value = "Clock without ground" @ sch conn-5_ground_per_pair.kicad_sch
+part J3 flag dnp = no @ sch conn-5_ground_per_pair.kicad_sch
+part J3 flag exclude_from_sim = no @ sch conn-5_ground_per_pair.kicad_sch
+part J3 flag in_bom = yes @ sch conn-5_ground_per_pair.kicad_sch
+part J3 flag on_board = yes @ sch conn-5_ground_per_pair.kicad_sch
+part J3 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J3 unit 1 sheet / uuid c0a00005-0000-4000-8000-000000000078 line 241 at 213.36,40.64 rot 0
+part J3 value = text "Clock without ground" @ sch conn-5_ground_per_pair.kicad_sch note "from the Value field"
+part J4 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical @ sch conn-5_ground_per_pair.kicad_sch
+part J4 field Value = "Ground next in the row" @ sch conn-5_ground_per_pair.kicad_sch
+part J4 flag dnp = no @ sch conn-5_ground_per_pair.kicad_sch
+part J4 flag exclude_from_sim = no @ sch conn-5_ground_per_pair.kicad_sch
+part J4 flag in_bom = yes @ sch conn-5_ground_per_pair.kicad_sch
+part J4 flag on_board = yes @ sch conn-5_ground_per_pair.kicad_sch
+part J4 lib Connector_Generic:Conn_02x03_Odd_Even sheet / symbol Connector_Generic:Conn_02x03_Odd_Even
+part J4 unit 1 sheet / uuid c0a00005-0000-4000-8000-000000000089 line 267 at 274.32,40.64 rot 0
+part J4 value = text "Ground next in the row" @ sch conn-5_ground_per_pair.kicad_sch note "from the Value field"
+part J5 field Footprint = Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical @ sch conn-5_ground_per_pair.kicad_sch
+part J5 field Value = "Slow lines" @ sch conn-5_ground_per_pair.kicad_sch
+part J5 flag dnp = no @ sch conn-5_ground_per_pair.kicad_sch
+part J5 flag exclude_from_sim = no @ sch conn-5_ground_per_pair.kicad_sch
+part J5 flag in_bom = yes @ sch conn-5_ground_per_pair.kicad_sch
+part J5 flag on_board = yes @ sch conn-5_ground_per_pair.kicad_sch
+part J5 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J5 unit 1 sheet / uuid c0a00005-0000-4000-8000-000000000105 line 303 at 335.28,40.64 rot 0
+part J5 value = text "Slow lines" @ sch conn-5_ground_per_pair.kicad_sch note "from the Value field"
+part U1 field Value = MCU_DISPLAY @ sch conn-5_ground_per_pair.kicad_sch
+part U1 flag dnp = no @ sch conn-5_ground_per_pair.kicad_sch
+part U1 flag exclude_from_sim = no @ sch conn-5_ground_per_pair.kicad_sch
+part U1 flag in_bom = yes @ sch conn-5_ground_per_pair.kicad_sch
+part U1 flag on_board = yes @ sch conn-5_ground_per_pair.kicad_sch
+part U1 lib MCU_Fixture:MCU_DISPLAY sheet / symbol MCU_Fixture:MCU_DISPLAY
+part U1 unit 1 sheet / uuid c0a00005-0000-4000-8000-000000000001 line 109 at 30.48,40.64 rot 0
+part U1 value = text MCU_DISPLAY @ sch conn-5_ground_per_pair.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net GND
+pin J1 1 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /DSI_D0_P
+pin J1 2 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /DSI_D0_N
+pin J1 3 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J1 4 name Pin_4 unit 1 net +3V3
+pin J1 4 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J1 5 name Pin_5 unit 1 net /DSI_D1_P
+pin J1 5 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J1 6 name Pin_6 unit 1 net /DSI_D1_N
+pin J1 6 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J1 7 name Pin_7 unit 1 net /SDA
+pin J1 7 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J1 8 name Pin_8 unit 1 net /SCL
+pin J1 8 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J2 1 name Pin_1 unit 1 net GND
+pin J2 1 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /CSI_D0_P
+pin J2 2 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /CSI_D0_N
+pin J2 3 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J2 4 name Pin_4 unit 1 net GND
+pin J2 4 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J2 5 name Pin_5 unit 1 net /CSI_D1_P
+pin J2 5 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J2 6 name Pin_6 unit 1 net /CSI_D1_N
+pin J2 6 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J2 7 name Pin_7 unit 1 net GND
+pin J2 7 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J2 8 name Pin_8 unit 1 net +3V3
+pin J2 8 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +3V3
+pin J3 1 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /SCK
+pin J3 2 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J3 3 name Pin_3 unit 1 net /MOSI
+pin J3 3 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J3 4 name Pin_4 unit 1 net GND
+pin J3 4 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J4 1 name Pin_1 unit 1 net +3V3
+pin J4 1 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /MOSI_B
+pin J4 2 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J4 3 name Pin_3 unit 1 net /SCK_B
+pin J4 3 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J4 4 name Pin_4 unit 1 net +3V3
+pin J4 4 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J4 5 name Pin_5 unit 1 net GND
+pin J4 5 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J4 6 name Pin_6 unit 1 net /MISO_B
+pin J4 6 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J5 1 name Pin_1 unit 1 net GND
+pin J5 1 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J5 2 name Pin_2 unit 1 net +3V3
+pin J5 2 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J5 3 name Pin_3 unit 1 net /SDA
+pin J5 3 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin J5 4 name Pin_4 unit 1 net /SCL
+pin J5 4 type = passive @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 3 name DSI_D0_P unit 1 net /DSI_D0_P
+pin U1 3 type = output @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 4 name DSI_D0_N unit 1 net /DSI_D0_N
+pin U1 4 type = output @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 5 name DSI_D1_P unit 1 net /DSI_D1_P
+pin U1 5 type = output @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 6 name DSI_D1_N unit 1 net /DSI_D1_N
+pin U1 6 type = output @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 7 name CSI_D0_P unit 1 net /CSI_D0_P
+pin U1 7 type = output @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 8 name CSI_D0_N unit 1 net /CSI_D0_N
+pin U1 8 type = output @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 9 name CSI_D1_P unit 1 net /CSI_D1_P
+pin U1 9 type = output @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 10 name CSI_D1_N unit 1 net /CSI_D1_N
+pin U1 10 type = output @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 11 name PB3/SPI1_SCK unit 1 net /SCK
+pin U1 11 type = bidirectional @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 12 name PB5/SPI1_MOSI unit 1 net /MOSI
+pin U1 12 type = bidirectional @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 13 name PB6/I2C1_SCL unit 1 net /SCL
+pin U1 13 type = bidirectional @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 14 name PB7/I2C1_SDA unit 1 net /SDA
+pin U1 14 type = bidirectional @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 15 name PB13/SPI2_SCK unit 1 net /SCK_B
+pin U1 15 type = bidirectional @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 16 name PB15/SPI2_MOSI unit 1 net /MOSI_B
+pin U1 16 type = bidirectional @ sch conn-5_ground_per_pair.kicad_sch
+pin U1 17 name PB14/SPI2_MISO unit 1 net /MISO_B
+pin U1 17 type = bidirectional @ sch conn-5_ground_per_pair.kicad_sch
+sheet / name "" file conn-5_ground_per_pair.kicad_sch uuid /
+source file conn-5_ground_per_pair.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x04 description "Generic connector"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 1c4c2874337f5dbb
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Connector_Generic:Conn_01x08 description "Generic connector"
+symbol Connector_Generic:Conn_01x08 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x08 field Reference J
+symbol Connector_Generic:Conn_01x08 field Value Conn_01x08
+symbol Connector_Generic:Conn_01x08 hash b494f060c81eb30d
+symbol Connector_Generic:Conn_01x08 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 7 unit 1 body 1 name Pin_7 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 8 unit 1 body 1 name Pin_8 type passive style line
+symbol Connector_Generic:Conn_01x08 units 1
+symbol Connector_Generic:Conn_02x03_Odd_Even description "Generic connector"
+symbol Connector_Generic:Conn_02x03_Odd_Even field Description "Generic connector"
+symbol Connector_Generic:Conn_02x03_Odd_Even field Reference J
+symbol Connector_Generic:Conn_02x03_Odd_Even field Value Conn_02x03_Odd_Even
+symbol Connector_Generic:Conn_02x03_Odd_Even hash d81c7dbca4b2a2a3
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even units 1
+symbol MCU_Fixture:MCU_DISPLAY description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_DISPLAY field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_DISPLAY field Reference U
+symbol MCU_Fixture:MCU_DISPLAY field Value MCU_DISPLAY
+symbol MCU_Fixture:MCU_DISPLAY hash dbe70c8e241fe85a
+symbol MCU_Fixture:MCU_DISPLAY pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_DISPLAY pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_DISPLAY pin 3 unit 1 body 1 name DSI_D0_P type output style line
+symbol MCU_Fixture:MCU_DISPLAY pin 4 unit 1 body 1 name DSI_D0_N type output style line
+symbol MCU_Fixture:MCU_DISPLAY pin 5 unit 1 body 1 name DSI_D1_P type output style line
+symbol MCU_Fixture:MCU_DISPLAY pin 6 unit 1 body 1 name DSI_D1_N type output style line
+symbol MCU_Fixture:MCU_DISPLAY pin 7 unit 1 body 1 name CSI_D0_P type output style line
+symbol MCU_Fixture:MCU_DISPLAY pin 8 unit 1 body 1 name CSI_D0_N type output style line
+symbol MCU_Fixture:MCU_DISPLAY pin 9 unit 1 body 1 name CSI_D1_P type output style line
+symbol MCU_Fixture:MCU_DISPLAY pin 10 unit 1 body 1 name CSI_D1_N type output style line
+symbol MCU_Fixture:MCU_DISPLAY pin 11 unit 1 body 1 name PB3/SPI1_SCK type bidirectional style line
+symbol MCU_Fixture:MCU_DISPLAY pin 12 unit 1 body 1 name PB5/SPI1_MOSI type bidirectional style line
+symbol MCU_Fixture:MCU_DISPLAY pin 13 unit 1 body 1 name PB6/I2C1_SCL type bidirectional style line
+symbol MCU_Fixture:MCU_DISPLAY pin 14 unit 1 body 1 name PB7/I2C1_SDA type bidirectional style line
+symbol MCU_Fixture:MCU_DISPLAY pin 15 unit 1 body 1 name PB13/SPI2_SCK type bidirectional style line
+symbol MCU_Fixture:MCU_DISPLAY pin 16 unit 1 body 1 name PB15/SPI2_MOSI type bidirectional style line
+symbol MCU_Fixture:MCU_DISPLAY pin 17 unit 1 body 1 name PB14/SPI2_MISO type bidirectional style line
+symbol MCU_Fixture:MCU_DISPLAY units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

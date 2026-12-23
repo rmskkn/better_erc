@@ -55,6 +55,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: connect every VBUS and GND contact, with copper sized for the current
 ```
 
-USB-16 also fires on the test schematics of other checks: `gnd-7_two_bonds`.
+USB-16 also fires on the test schematics of other checks: `eth-10_powered_device`, `gnd-7_two_bonds`.
 
 <!-- berc:generated-end -->

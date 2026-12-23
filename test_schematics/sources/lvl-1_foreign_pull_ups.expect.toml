@@ -1,6 +1,18 @@
 # What better_erc finds on lvl-1_foreign_pull_ups.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-12"
+subjects = ["net +5V", "net /OD_HIGH"]
+
+[[finding]]
+check = "BKF-2"
+subjects = ["net +1V8", "net +3V3"]
+
+[[finding]]
+check = "BKF-2"
+subjects = ["net +3V3", "net +5V"]
+
+[[finding]]
 check = "BOM-1"
 subjects = ["part R1", "part R12", "part R2", "part R4", "part R5", "part R6", "part R9"]
 

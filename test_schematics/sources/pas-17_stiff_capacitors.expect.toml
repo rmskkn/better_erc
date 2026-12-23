@@ -1,0 +1,133 @@
+# What better_erc finds on pas-17_stiff_capacitors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BAT-1"
+subjects = ["part BT1"]
+
+[[finding]]
+check = "BOM-11"
+subjects = ["part C1", "part C10", "part C2", "part C4", "part C5", "part C6", "part C7", "part C8", "part C9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part BT1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part F1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part C11", "part C3"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part C2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +20V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +BATT"]
+
+[[finding]]
+check = "DEC-11"
+subjects = ["net +BATT", "part C1", "part C2", "part C3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "PAS-17"
+subjects = ["part C1"]
+
+[[finding]]
+check = "PAS-17"
+subjects = ["part C5", "part C6"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +BATT", "pin BT1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +BATT", "pin BT1.1"]
+
+[[finding]]
+check = "SHORT-8"
+subjects = ["net +BATT", "part BT1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +20V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +BATT"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J2", "pin J2.A5"]
+
+[[finding]]
+check = "USB-1"
+subjects = ["part J2", "pin J2.B5"]

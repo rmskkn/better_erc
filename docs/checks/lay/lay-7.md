@@ -60,6 +60,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: print the net name beside the test point; the text variable ${NET_NAME(1)} on the footprint's silk keeps it in step with the schematic
 ```
 
-LAY-7 also fires on the test schematics of other checks: `test-8_pogo_needles`.
+LAY-7 also fires on the test schematics of other checks: `test-7_small_and_close_points`, `test-8_pogo_needles`.
 
 <!-- berc:generated-end -->

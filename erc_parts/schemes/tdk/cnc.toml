@@ -1,0 +1,89 @@
+# TDK CNC: soft termination multilayer ceramic capacitors, resin only on the board side.
+# The language has no key for the termination.
+[scheme]
+id = "tdk.cnc"
+version = 1
+maker = "TDK Corporation"
+aliases = ["TDK"]
+class = "capacitor.ceramic"
+title = "TDK CNC soft termination MLCC"
+sources = [
+  { doc = "TDK, Multilayer ceramic chip capacitors CNC series, commercial grade, soft termination, low resistance type (21 Aug 2026)", url = "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_soft_cnc_en.pdf", fetched = "2026-12-23", pages = "2, 4" },
+]
+min_stem = "size"
+
+[implies]
+technology = "mlcc"
+series = "CNC"
+
+[[segment]]
+name = "series"
+literal = "CNC"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 4 (2)"
+table = { "5" = "1206", "6" = "1210" }
+
+[[segment]]
+name = "thickness_code"
+note = "p. 4 (3)"
+table = { L = "1.60 mm", P = "2.50 mm" }
+
+[[segment]]
+name = "life_test"
+note = "p. 4 (4)"
+table = { "1" = "rated voltage", "4" = "1.2 x rated voltage" }
+
+[[segment]]
+name = "dielectric"
+param = "dielectric"
+note = "p. 4 (5)"
+table = { "NP0" = "C0G", "C0G" = "C0G", "X7R" = "X7R", "X7S" = "X7S" }
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 4 (6)"
+table = { "1A" = "10V", "1C" = "16V", "1E" = "25V", "1H" = "50V", "1N" = "75V", "2A" = "100V" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 4 (7)"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 4 (8)"
+table = { G = "±2%", J = "±5%", K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "thickness"
+param = "height"
+note = "p. 4 (9)"
+table = { "160" = "1.6mm", "250" = "2.5mm" }
+
+[[segment]]
+name = "packaging"
+param = "packaging"
+note = "p. 4 (10): 178 mm reel"
+table = { A = "reel_7in_embossed" }
+
+[[segment]]
+name = "special"
+note = "p. 4 (11): soft termination"
+literal = "E"
+
+[[example]]
+mpn = "CNC6P1X7S1A476M250AE"
+params = { case_eia = "1210", dielectric = "X7S", rated_voltage = "10V", capacitance = "47µF", tolerance = "±20%", height = "2.5mm", packaging = "reel_7in_embossed" }
+source = "catalog p. 4, catalog number construction"
+
+[[example]]
+mpn = "CNC6P1X7R2A475K250AE"
+params = { case_eia = "1210", dielectric = "X7R", rated_voltage = "100V", capacitance = "4.7µF", tolerance = "±10%", height = "2.5mm", packaging = "reel_7in_embossed" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

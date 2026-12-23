@@ -1,0 +1,164 @@
+board lay-22_board_edge
+fp C1 lib Capacitor_SMD:C_0603_1608Metric value 100nF side front at 142.225,120 rot 0 mount smd
+fp C1 text F.Fab 100nF at 142.225,122.5 size 1
+fp C1 text F.SilkS C1 at 142.225,118.6 size 1
+fp C2 lib Capacitor_SMD:C_0603_1608Metric value 100nF side front at 125,138.525 rot 0 mount smd
+fp C2 text F.Fab 100nF at 125,141.025 size 1
+fp C2 text F.SilkS C2 at 125,137.125 size 1
+fp C3 lib Capacitor_SMD:C_0603_1608Metric value 100nF side front at 112.225,120 rot 0 mount smd
+fp C3 text F.Fab 100nF at 112.225,122.5 size 1
+fp C3 text F.SilkS C3 at 112.225,118.6 size 1
+fp J1 lib Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical value Conn_01x03 side front at 158.9,112.54 rot 0 mount through_hole
+fp J1 text F.Fab Conn_01x03 at 158.9,115.04 size 1
+fp J1 text F.SilkS J1 at 155.9,112.54 size 1
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 101.525,110 rot 0 mount smd
+fp R1 text F.Fab 10k at 101.525,112.5 size 1
+fp R1 text F.SilkS R1 at 101.525,108.6 size 1
+gfx Cmts.User width 0.12 line 110,100 110,140
+gfx Cmts.User width 0.12 line 140,98 140,142
+gfx Edge.Cuts width 0.12 line 100,100 160,100
+gfx Edge.Cuts width 0.12 line 100,140 100,100
+gfx Edge.Cuts width 0.12 line 160,100 160,140
+gfx Edge.Cuts width 0.12 line 160,140 100,140
+label / local GND at 43.18,101.6 net /GND
+label / local GND at 50.8,54.61 net /GND
+label / local GND at 81.28,54.61 net /GND
+label / local GND at 111.76,54.61 net /GND
+label / local GND at 142.24,54.61 net /GND
+label / local SDA at 43.18,99.06 net /SDA
+label / local SDA at 111.76,46.99 net /SDA
+label / local SDA at 142.24,46.99 net /SDA
+label / local SIG at 43.18,96.52 net /SIG
+label / local SIG at 50.8,46.99 net /SIG
+label / local SIG at 81.28,46.99 net /SIG
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 36 B.SilkS user user B.Silkscreen
+layer 37 F.SilkS user user F.Silkscreen
+layer 38 B.Mask user
+layer 39 F.Mask user
+layer 41 Cmts.User user user User.Comments
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-22_board_edge.kicad_pcb
+net /GND class = Default @ sch lay-22_board_edge.kicad_sch note "effective net class"
+net /GND kind named
+net /SDA class = Default @ sch lay-22_board_edge.kicad_sch note "effective net class"
+net /SDA kind named
+net /SIG class = Default @ sch lay-22_board_edge.kicad_sch note "effective net class"
+net /SIG kind named
+pad C1 1 kind smd shape rect at 141.4,120 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /SIG
+pad C1 2 kind smd shape rect at 143.05,120 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad C2 1 kind smd shape rect at 124.175,138.525 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /SDA
+pad C2 2 kind smd shape rect at 125.825,138.525 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad C3 1 kind smd shape rect at 111.4,120 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /SDA
+pad C3 2 kind smd shape rect at 113.05,120 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+pad J1 1 kind thru_hole shape rect at 158.9,110 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /SIG
+pad J1 2 kind thru_hole shape circle at 158.9,112.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /SDA
+pad J1 3 kind thru_hole shape circle at 158.9,115.08 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /GND
+pad R1 1 kind smd shape rect at 100.7,110 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /SIG
+pad R1 2 kind smd shape rect at 102.35,110 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /GND
+part C1 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch lay-22_board_edge.kicad_sch
+part C1 field Value = 100nF @ sch lay-22_board_edge.kicad_sch
+part C1 flag dnp = no @ sch lay-22_board_edge.kicad_sch
+part C1 flag exclude_from_sim = no @ sch lay-22_board_edge.kicad_sch
+part C1 flag in_bom = yes @ sch lay-22_board_edge.kicad_sch
+part C1 flag on_board = yes @ sch lay-22_board_edge.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 1a220000-0000-4000-8000-000000000012 line 49 at 81.28,50.8 rot 0
+part C1 value = qty 0.0000001 F @ sch lay-22_board_edge.kicad_sch note "from the Value field"
+part C2 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch lay-22_board_edge.kicad_sch
+part C2 field Value = 100nF @ sch lay-22_board_edge.kicad_sch
+part C2 flag dnp = no @ sch lay-22_board_edge.kicad_sch
+part C2 flag exclude_from_sim = no @ sch lay-22_board_edge.kicad_sch
+part C2 flag in_bom = yes @ sch lay-22_board_edge.kicad_sch
+part C2 flag on_board = yes @ sch lay-22_board_edge.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 1a220000-0000-4000-8000-000000000022 line 58 at 111.76,50.8 rot 0
+part C2 value = qty 0.0000001 F @ sch lay-22_board_edge.kicad_sch note "from the Value field"
+part C3 field Footprint = Capacitor_SMD:C_0603_1608Metric @ sch lay-22_board_edge.kicad_sch
+part C3 field Value = 100nF @ sch lay-22_board_edge.kicad_sch
+part C3 flag dnp = no @ sch lay-22_board_edge.kicad_sch
+part C3 flag exclude_from_sim = no @ sch lay-22_board_edge.kicad_sch
+part C3 flag in_bom = yes @ sch lay-22_board_edge.kicad_sch
+part C3 flag on_board = yes @ sch lay-22_board_edge.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 1a220000-0000-4000-8000-000000000032 line 67 at 142.24,50.8 rot 0
+part C3 value = qty 0.0000001 F @ sch lay-22_board_edge.kicad_sch note "from the Value field"
+part J1 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical @ sch lay-22_board_edge.kicad_sch
+part J1 field Value = Conn_01x03 @ sch lay-22_board_edge.kicad_sch
+part J1 flag dnp = no @ sch lay-22_board_edge.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lay-22_board_edge.kicad_sch
+part J1 flag in_bom = yes @ sch lay-22_board_edge.kicad_sch
+part J1 flag on_board = yes @ sch lay-22_board_edge.kicad_sch
+part J1 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J1 unit 1 sheet / uuid 1a220000-0000-4000-8000-000000000042 line 76 at 50.8,101.6 rot 0
+part J1 value = text Conn_01x03 @ sch lay-22_board_edge.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-22_board_edge.kicad_sch
+part R1 field Value = 10k @ sch lay-22_board_edge.kicad_sch
+part R1 flag dnp = no @ sch lay-22_board_edge.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-22_board_edge.kicad_sch
+part R1 flag in_bom = yes @ sch lay-22_board_edge.kicad_sch
+part R1 flag on_board = yes @ sch lay-22_board_edge.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a220000-0000-4000-8000-000000000002 line 40 at 50.8,50.8 rot 0
+part R1 value = text 10k @ sch lay-22_board_edge.kicad_sch note "from the Value field"
+pcbnet /GND
+pcbnet /SDA
+pcbnet /SIG
+pin C1 1 name "" unit 1 net /SIG
+pin C1 1 type = passive @ sch lay-22_board_edge.kicad_sch
+pin C1 2 name "" unit 1 net /GND
+pin C1 2 type = passive @ sch lay-22_board_edge.kicad_sch
+pin C2 1 name "" unit 1 net /SDA
+pin C2 1 type = passive @ sch lay-22_board_edge.kicad_sch
+pin C2 2 name "" unit 1 net /GND
+pin C2 2 type = passive @ sch lay-22_board_edge.kicad_sch
+pin C3 1 name "" unit 1 net /SDA
+pin C3 1 type = passive @ sch lay-22_board_edge.kicad_sch
+pin C3 2 name "" unit 1 net /GND
+pin C3 2 type = passive @ sch lay-22_board_edge.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /SIG
+pin J1 1 type = passive @ sch lay-22_board_edge.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /SDA
+pin J1 2 type = passive @ sch lay-22_board_edge.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /GND
+pin J1 3 type = passive @ sch lay-22_board_edge.kicad_sch
+pin R1 1 name "" unit 1 net /SIG
+pin R1 1 type = passive @ sch lay-22_board_edge.kicad_sch
+pin R1 2 name "" unit 1 net /GND
+pin R1 2 type = passive @ sch lay-22_board_edge.kicad_sch
+sheet / name "" file lay-22_board_edge.kicad_sch uuid /
+source file lay-22_board_edge.kicad_pcb
+source file lay-22_board_edge.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x03 description "Generic connector"
+symbol Connector_Generic:Conn_01x03 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x03 field Reference J
+symbol Connector_Generic:Conn_01x03 field Value Conn_01x03
+symbol Connector_Generic:Conn_01x03 hash cf1dfd5393e139a1
+symbol Connector_Generic:Conn_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x03 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+text Cmts.User V-CUT at 140,96 size 1
+track F.Cu 120,100.4 130,100.4 width 0.2 net /SIG
+track F.Cu 120,139.4 130,139.4 width 0.2 net /SDA
+via at 100.6,120 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /GND

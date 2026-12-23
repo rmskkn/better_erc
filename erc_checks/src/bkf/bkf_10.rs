@@ -153,7 +153,7 @@ fn level(cx: &Ctx, net: NetId, reader: PinId) -> Option<bool> {
 
 /// Whether a contact of the connector other than `lines` is on a rail, or on a net that a rail feeds or that feeds
 /// one: through a fuse, a ferrite, a jumper or a switch
-fn carries_supply(cx: &Ctx, connector: PartId, lines: &BTreeSet<PinId>) -> bool {
+pub(super) fn carries_supply(cx: &Ctx, connector: PartId, lines: &BTreeSet<PinId>) -> bool {
     let b = cx.board();
     let power = cx.power();
     let graph = cx.conduction();

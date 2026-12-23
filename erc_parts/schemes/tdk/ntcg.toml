@@ -1,0 +1,64 @@
+# TDK NTCG: multilayer chip NTC thermistors, commercial grade.
+[scheme]
+id = "tdk.ntcg"
+version = 1
+maker = "TDK Corporation"
+aliases = ["TDK"]
+class = "thermistor.ntc"
+title = "TDK NTCG chip NTC thermistors"
+sources = [
+  { doc = "TDK catalog: NTC thermistors, chip type, commercial grade, NTCG series (Jul 2026)", url = "https://product.tdk.com/system/files/dam/doc/product/sensor/ntc/chip-ntc-thermistor/catalog/tpd_commercial_ntc-thermistor_ntcg_en.pdf", fetched = "2026-12-23", pages = "4" },
+]
+min_stem = "size"
+
+[implies]
+series = "NTCG"
+
+[[segment]]
+name = "series"
+literal = "NTCG"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 4: metric 0402 to 2012"
+table = { "04" = "01005", "06" = "0201", "10" = "0402", "16" = "0603", "20" = "0805" }
+
+[[segment]]
+name = "b_constant"
+note = "p. 4: a range of 50 K, 3J is 3401 to 3450 K; the language has no key for it"
+free = { chars = "0-9A-Z", len = 2 }
+
+[[segment]]
+name = "b_tolerance"
+note = "p. 4"
+table = { X = "±0.7 %", F = "±1 %", H = "±3 %", J = "±5 %" }
+
+[[segment]]
+name = "resistance"
+param = "resistance"
+note = "p. 4: at 25 °C"
+code = "eia3"
+unit = "Ω"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 4"
+table = { D = "±0.5%", F = "±1%", H = "±3%", J = "±5%" }
+
+[[segment]]
+name = "taping"
+note = "p. 4"
+table = { T = "taping" }
+
+[[segment]]
+name = "b_reference"
+optional = true
+note = "p. 4: temperatures of the B constant"
+free = { chars = "0-9A-Z", len = { min = 1, max = 2 } }
+
+[[example]]
+mpn = "NTCG103JF103FT1"
+params = { case_eia = "0402", resistance = "10kΩ", tolerance = "±1%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

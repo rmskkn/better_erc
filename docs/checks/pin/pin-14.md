@@ -80,6 +80,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:700a97aa5d367b94
 ```
 
-PIN-14 also fires on the test schematics of other checks: `pin-16_sagging_inputs`.
+PIN-14 also fires on the test schematics of other checks: `pas-16_ceramic_bulk`, `pin-16_sagging_inputs`.
 
 <!-- berc:generated-end -->

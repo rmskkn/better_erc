@@ -1,0 +1,71 @@
+# Panasonic EEE-FK and FKS: surface mount aluminium electrolytic capacitors with a liquid electrolyte.
+# The language has no technology word for aluminium electrolytic.
+[scheme]
+id = "panasonic.eee_fk"
+version = 1
+maker = "Panasonic Industry Co., Ltd."
+aliases = ["Panasonic", "Panasonic Electronic Components", "Panasonic Industry"]
+class = "capacitor.aluminium"
+title = "Panasonic EEE-FK aluminium electrolytic capacitors"
+sources = [
+  { doc = "Panasonic data sheet: Aluminum electrolytic capacitors, surface mount type, FK series", url = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1181.pdf", fetched = "2026-12-23", pages = "1, 3" },
+  { doc = "Panasonic data sheet: Aluminum electrolytic capacitors, surface mount type, halogen-free FKS series (1 Sep 2025)", url = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/RDE0000C1263.pdf", fetched = "2026-12-23", pages = "1-2" },
+]
+min_stem = "voltage"
+
+[implies]
+series = "FK"
+aec_q200 = "yes"
+tolerance = "±20%"
+
+[[segment]]
+name = "product"
+literal = "EEE"
+
+[[segment]]
+name = "dash"
+optional = true
+note = "the maker writes the number without it"
+table = { "-" = "as distributors write it" }
+
+[[segment]]
+name = "series"
+literal = "FK"
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "FK p. 3; the 0 or 1 is omitted when the number exceeds 12 figures"
+table = { "0J" = "6.3V", "1A" = "10V", "1C" = "16V", "1E" = "25V", "1V" = "35V", "1H" = "50V", "1J" = "63V", "1K" = "80V", "2A" = "100V", J = "6.3V", A = "10V", C = "16V", E = "25V", V = "35V", H = "50V", K = "80V" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "FK p. 3: two digits and a multiplier, in uF"
+code = "eia3"
+unit = "µF"
+
+[[segment]]
+name = "suffix"
+note = "FK p. 3, FKS p. 2: U miniaturized, X size D8, S FKS series, then the tape width R, P, Q or M, or L halogen-free"
+free = { chars = "A-Z", len = { min = 1, max = 3 } }
+
+[[example]]
+mpn = "EEEFK0J470UR"
+params = { rated_voltage = "6.3V", capacitance = "47µF" }
+source = "FK data sheet p. 3, part number system"
+
+[[example]]
+mpn = "EEEFKA331XSL"
+params = { rated_voltage = "10V", capacitance = "330µF" }
+source = "FKS data sheet p. 2, part number system"
+
+[[example]]
+mpn = "EEE-FK1J220XP"
+params = { rated_voltage = "63V", capacitance = "22µF" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "EEE-FKV121XSL"
+params = { rated_voltage = "35V", capacitance = "120µF" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

@@ -5,6 +5,18 @@ check = "BOM-14"
 subjects = ["board lib-20_board_footprint"]
 
 [[finding]]
+check = "LAY-23"
+subjects = ["part J1", "part J5"]
+
+[[finding]]
+check = "LAY-23"
+subjects = ["part J2", "part J4"]
+
+[[finding]]
+check = "LAY-23"
+subjects = ["part J3"]
+
+[[finding]]
 check = "LIB-20"
 subjects = ["part J2"]
 

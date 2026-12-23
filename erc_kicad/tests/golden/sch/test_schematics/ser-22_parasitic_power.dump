@@ -1,0 +1,242 @@
+board ser-22_parasitic_power
+label / local HARD_G at 22.86,35.56 net /HARD_G
+label / local HARD_G at 71.12,76.2 net /HARD_G
+label / local HARD_G at 127,87.63 net /HARD_G
+label / local TEMP_BUS at 22.86,27.94 net /TEMP_BUS
+label / local TEMP_BUS at 71.12,25.4 net /TEMP_BUS
+label / local TEMP_BUS at 119.38,25.4 net /TEMP_BUS
+label / local TEMP_BUS at 175.26,34.29 net /TEMP_BUS
+label / local TEMP_HARD at 22.86,33.02 net /TEMP_HARD
+label / local TEMP_HARD at 30.48,87.63 net /TEMP_HARD
+label / local TEMP_HARD at 71.12,81.28 net /TEMP_HARD
+label / local TEMP_HARD at 312.42,25.4 net /TEMP_HARD
+label / local TEMP_WIRED at 22.86,30.48 net /TEMP_WIRED
+label / local TEMP_WIRED at 215.9,25.4 net /TEMP_WIRED
+label / local TEMP_WIRED at 271.78,34.29 net /TEMP_WIRED
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 30.48,80.01 net +3V3
+label / power +3V3 at 71.12,78.74 net +3V3
+label / power +3V3 at 127,80.01 net +3V3
+label / power +3V3 at 175.26,26.67 net +3V3
+label / power +3V3 at 215.9,27.94 net +3V3
+label / power +3V3 at 271.78,26.67 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 71.12,22.86 net GND
+label / power GND at 71.12,27.94 net GND
+label / power GND at 119.38,22.86 net GND
+label / power GND at 119.38,27.94 net GND
+label / power GND at 215.9,22.86 net GND
+label / power GND at 312.42,22.86 net GND
+label / power GND at 312.42,27.94 net GND
+nc / at 22.86,38.1 pin U1 7
+net +3V3 class = Default @ sch ser-22_parasitic_power.kicad_sch note "effective net class"
+net +3V3 kind power
+net /HARD_G class = Default @ sch ser-22_parasitic_power.kicad_sch note "effective net class"
+net /HARD_G kind named
+net /TEMP_BUS class = Default @ sch ser-22_parasitic_power.kicad_sch note "effective net class"
+net /TEMP_BUS kind named
+net /TEMP_HARD class = Default @ sch ser-22_parasitic_power.kicad_sch note "effective net class"
+net /TEMP_HARD kind named
+net /TEMP_WIRED class = Default @ sch ser-22_parasitic_power.kicad_sch note "effective net class"
+net /TEMP_WIRED kind named
+net GND class = Default @ sch ser-22_parasitic_power.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA4-Pad7) class = Default @ sch ser-22_parasitic_power.kicad_sch note "effective net class"
+net unconnected-(U1-PA4-Pad7) kind unconnected
+part Q1 field Value = Q_PMOS @ sch ser-22_parasitic_power.kicad_sch
+part Q1 flag dnp = no @ sch ser-22_parasitic_power.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch ser-22_parasitic_power.kicad_sch
+part Q1 flag in_bom = yes @ sch ser-22_parasitic_power.kicad_sch
+part Q1 flag on_board = yes @ sch ser-22_parasitic_power.kicad_sch
+part Q1 lib Transistor_FET:Q_PMOS_Test sheet / symbol Transistor_FET:Q_PMOS_Test
+part Q1 unit 1 sheet / uuid 51cfa971-0000-4000-8000-000000000072 line 253 at 78.74,83.82 rot 0
+part Q1 value = text Q_PMOS @ sch ser-22_parasitic_power.kicad_sch note "from the Value field"
+part R1 field Value = 4.7k @ sch ser-22_parasitic_power.kicad_sch
+part R1 flag dnp = no @ sch ser-22_parasitic_power.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ser-22_parasitic_power.kicad_sch
+part R1 flag in_bom = yes @ sch ser-22_parasitic_power.kicad_sch
+part R1 flag on_board = yes @ sch ser-22_parasitic_power.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 51cfa971-0000-4000-8000-000000000036 line 157 at 175.26,30.48 rot 0
+part R1 value = text 4.7k @ sch ser-22_parasitic_power.kicad_sch note "from the Value field"
+part R2 field Value = 4.7k @ sch ser-22_parasitic_power.kicad_sch
+part R2 flag dnp = no @ sch ser-22_parasitic_power.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ser-22_parasitic_power.kicad_sch
+part R2 flag in_bom = yes @ sch ser-22_parasitic_power.kicad_sch
+part R2 flag on_board = yes @ sch ser-22_parasitic_power.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 51cfa971-0000-4000-8000-000000000051 line 197 at 271.78,30.48 rot 0
+part R2 value = text 4.7k @ sch ser-22_parasitic_power.kicad_sch note "from the Value field"
+part R3 field Value = 4.7k @ sch ser-22_parasitic_power.kicad_sch
+part R3 flag dnp = no @ sch ser-22_parasitic_power.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ser-22_parasitic_power.kicad_sch
+part R3 flag in_bom = yes @ sch ser-22_parasitic_power.kicad_sch
+part R3 flag on_board = yes @ sch ser-22_parasitic_power.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 51cfa971-0000-4000-8000-000000000066 line 237 at 30.48,83.82 rot 0
+part R3 value = text 4.7k @ sch ser-22_parasitic_power.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch ser-22_parasitic_power.kicad_sch
+part R4 flag dnp = no @ sch ser-22_parasitic_power.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ser-22_parasitic_power.kicad_sch
+part R4 flag in_bom = yes @ sch ser-22_parasitic_power.kicad_sch
+part R4 flag on_board = yes @ sch ser-22_parasitic_power.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 51cfa971-0000-4000-8000-000000000080 line 271 at 127,83.82 rot 0
+part R4 value = text 10k @ sch ser-22_parasitic_power.kicad_sch note "from the Value field"
+part U1 field Value = MCU_IO4 @ sch ser-22_parasitic_power.kicad_sch
+part U1 flag dnp = no @ sch ser-22_parasitic_power.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ser-22_parasitic_power.kicad_sch
+part U1 flag in_bom = yes @ sch ser-22_parasitic_power.kicad_sch
+part U1 flag on_board = yes @ sch ser-22_parasitic_power.kicad_sch
+part U1 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U1 unit 1 sheet / uuid 51cfa971-0000-4000-8000-000000000001 line 77 at 30.48,30.48 rot 0
+part U1 value = text MCU_IO4 @ sch ser-22_parasitic_power.kicad_sch note "from the Value field"
+part U2 field Value = DS18B20 @ sch ser-22_parasitic_power.kicad_sch
+part U2 flag dnp = no @ sch ser-22_parasitic_power.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ser-22_parasitic_power.kicad_sch
+part U2 flag in_bom = yes @ sch ser-22_parasitic_power.kicad_sch
+part U2 flag on_board = yes @ sch ser-22_parasitic_power.kicad_sch
+part U2 lib Sensor_Temperature:DS18B20 sheet / symbol Sensor_Temperature:DS18B20
+part U2 unit 1 sheet / uuid 51cfa971-0000-4000-8000-000000000018 line 109 at 78.74,30.48 rot 0
+part U2 value = text DS18B20 @ sch ser-22_parasitic_power.kicad_sch note "from the Value field"
+part U3 field Value = DS18B20 @ sch ser-22_parasitic_power.kicad_sch
+part U3 flag dnp = no @ sch ser-22_parasitic_power.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ser-22_parasitic_power.kicad_sch
+part U3 flag in_bom = yes @ sch ser-22_parasitic_power.kicad_sch
+part U3 flag on_board = yes @ sch ser-22_parasitic_power.kicad_sch
+part U3 lib Sensor_Temperature:DS18B20 sheet / symbol Sensor_Temperature:DS18B20
+part U3 unit 1 sheet / uuid 51cfa971-0000-4000-8000-000000000027 line 133 at 127,30.48 rot 0
+part U3 value = text DS18B20 @ sch ser-22_parasitic_power.kicad_sch note "from the Value field"
+part U4 field Value = DS18B20 @ sch ser-22_parasitic_power.kicad_sch
+part U4 flag dnp = no @ sch ser-22_parasitic_power.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ser-22_parasitic_power.kicad_sch
+part U4 flag in_bom = yes @ sch ser-22_parasitic_power.kicad_sch
+part U4 flag on_board = yes @ sch ser-22_parasitic_power.kicad_sch
+part U4 lib Sensor_Temperature:DS18B20 sheet / symbol Sensor_Temperature:DS18B20
+part U4 unit 1 sheet / uuid 51cfa971-0000-4000-8000-000000000042 line 173 at 223.52,30.48 rot 0
+part U4 value = text DS18B20 @ sch ser-22_parasitic_power.kicad_sch note "from the Value field"
+part U5 field Value = DS18B20 @ sch ser-22_parasitic_power.kicad_sch
+part U5 flag dnp = no @ sch ser-22_parasitic_power.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ser-22_parasitic_power.kicad_sch
+part U5 flag in_bom = yes @ sch ser-22_parasitic_power.kicad_sch
+part U5 flag on_board = yes @ sch ser-22_parasitic_power.kicad_sch
+part U5 lib Sensor_Temperature:DS18B20 sheet / symbol Sensor_Temperature:DS18B20
+part U5 unit 1 sheet / uuid 51cfa971-0000-4000-8000-000000000057 line 213 at 320.04,30.48 rot 0
+part U5 value = text DS18B20 @ sch ser-22_parasitic_power.kicad_sch note "from the Value field"
+pin Q1 1 name G unit 1 net /HARD_G
+pin Q1 1 type = input @ sch ser-22_parasitic_power.kicad_sch
+pin Q1 2 name S unit 1 net +3V3
+pin Q1 2 type = passive @ sch ser-22_parasitic_power.kicad_sch
+pin Q1 3 name D unit 1 net /TEMP_HARD
+pin Q1 3 type = passive @ sch ser-22_parasitic_power.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch ser-22_parasitic_power.kicad_sch
+pin R1 2 name "" unit 1 net /TEMP_BUS
+pin R1 2 type = passive @ sch ser-22_parasitic_power.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch ser-22_parasitic_power.kicad_sch
+pin R2 2 name "" unit 1 net /TEMP_WIRED
+pin R2 2 type = passive @ sch ser-22_parasitic_power.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch ser-22_parasitic_power.kicad_sch
+pin R3 2 name "" unit 1 net /TEMP_HARD
+pin R3 2 type = passive @ sch ser-22_parasitic_power.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch ser-22_parasitic_power.kicad_sch
+pin R4 2 name "" unit 1 net /HARD_G
+pin R4 2 type = passive @ sch ser-22_parasitic_power.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch ser-22_parasitic_power.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch ser-22_parasitic_power.kicad_sch
+pin U1 3 name PA0 unit 1 net /TEMP_BUS
+pin U1 3 type = bidirectional @ sch ser-22_parasitic_power.kicad_sch
+pin U1 4 name PA1 unit 1 net /TEMP_WIRED
+pin U1 4 type = bidirectional @ sch ser-22_parasitic_power.kicad_sch
+pin U1 5 name PA2 unit 1 net /TEMP_HARD
+pin U1 5 type = bidirectional @ sch ser-22_parasitic_power.kicad_sch
+pin U1 6 name PA3 unit 1 net /HARD_G
+pin U1 6 type = bidirectional @ sch ser-22_parasitic_power.kicad_sch
+pin U1 7 name PA4 unit 1 nc net unconnected-(U1-PA4-Pad7)
+pin U1 7 type = bidirectional @ sch ser-22_parasitic_power.kicad_sch
+pin U2 1 name GND unit 1 net GND
+pin U2 1 type = power_in @ sch ser-22_parasitic_power.kicad_sch
+pin U2 2 name DQ unit 1 net /TEMP_BUS
+pin U2 2 type = bidirectional @ sch ser-22_parasitic_power.kicad_sch
+pin U2 3 name VDD unit 1 net GND
+pin U2 3 type = power_in @ sch ser-22_parasitic_power.kicad_sch
+pin U3 1 name GND unit 1 net GND
+pin U3 1 type = power_in @ sch ser-22_parasitic_power.kicad_sch
+pin U3 2 name DQ unit 1 net /TEMP_BUS
+pin U3 2 type = bidirectional @ sch ser-22_parasitic_power.kicad_sch
+pin U3 3 name VDD unit 1 net GND
+pin U3 3 type = power_in @ sch ser-22_parasitic_power.kicad_sch
+pin U4 1 name GND unit 1 net GND
+pin U4 1 type = power_in @ sch ser-22_parasitic_power.kicad_sch
+pin U4 2 name DQ unit 1 net /TEMP_WIRED
+pin U4 2 type = bidirectional @ sch ser-22_parasitic_power.kicad_sch
+pin U4 3 name VDD unit 1 net +3V3
+pin U4 3 type = power_in @ sch ser-22_parasitic_power.kicad_sch
+pin U5 1 name GND unit 1 net GND
+pin U5 1 type = power_in @ sch ser-22_parasitic_power.kicad_sch
+pin U5 2 name DQ unit 1 net /TEMP_HARD
+pin U5 2 type = bidirectional @ sch ser-22_parasitic_power.kicad_sch
+pin U5 3 name VDD unit 1 net GND
+pin U5 3 type = power_in @ sch ser-22_parasitic_power.kicad_sch
+sheet / name "" file ser-22_parasitic_power.kicad_sch uuid /
+source file ser-22_parasitic_power.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol Sensor_Temperature:DS18B20 description "Programmable Resolution 1-Wire Digital Thermometer TO-92"
+symbol Sensor_Temperature:DS18B20 field Description "Programmable Resolution 1-Wire Digital Thermometer TO-92"
+symbol Sensor_Temperature:DS18B20 field Reference U
+symbol Sensor_Temperature:DS18B20 field Value DS18B20
+symbol Sensor_Temperature:DS18B20 hash e41940fdbd93a519
+symbol Sensor_Temperature:DS18B20 pin 1 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Temperature:DS18B20 pin 2 unit 1 body 1 name DQ type bidirectional style line
+symbol Sensor_Temperature:DS18B20 pin 3 unit 1 body 1 name VDD type power_in style line
+symbol Sensor_Temperature:DS18B20 units 1
+symbol Transistor_FET:Q_PMOS_Test description "P-Channel MOSFET"
+symbol Transistor_FET:Q_PMOS_Test field Description "P-Channel MOSFET"
+symbol Transistor_FET:Q_PMOS_Test field Reference Q
+symbol Transistor_FET:Q_PMOS_Test field Value Q_PMOS_Test
+symbol Transistor_FET:Q_PMOS_Test hash 51967ed923e91a0d
+symbol Transistor_FET:Q_PMOS_Test pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:Q_PMOS_Test pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:Q_PMOS_Test pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:Q_PMOS_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

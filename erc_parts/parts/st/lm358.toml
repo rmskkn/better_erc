@@ -1,0 +1,14 @@
+[docs]
+DocID2163 = "STMicroelectronics LM158, LM258, LM358, LM158A, LM258A, LM358A, DocID2163 Rev 15, November 2017"
+
+[[part]]
+name = "LM358"
+match = [
+    "LM358", "LM358DT", "LM358YDT", "LM358PT", "LM358ST", "LM358QT", "LM358ADT", "LM358APT", "LM358AST",
+]
+
+[part.figures]
+in_footroom = { max = 0.0, doc = "DocID2163 table 2 p. 6" }
+in_headroom = { min = 1.5, max = 2.0, doc = "DocID2163 table 2 p. 6, 1.5 V at 25 °C, 2 V over temperature" }
+out_footroom = { typ = 0.005, max = 0.02, doc = "DocID2163 table 3 p. 8, 10 kΩ to the negative supply" }
+out_headroom = { min = 1.5, max = 2.0, doc = "DocID2163 table 3 p. 8, 2 kΩ at 5 V, 1.5 V at 25 °C, 2 V over temperature" }

@@ -1,0 +1,82 @@
+# Johanson SC: safety certified multilayer ceramic capacitors, X2 and X1/Y2, 1808 to 2220.
+[scheme]
+id = "johanson.sc"
+version = 1
+maker = "Johanson Dielectrics Inc."
+aliases = ["Johanson Dielectrics", "Johanson"]
+class = "capacitor.ceramic"
+title = "Johanson SC AC safety MLCC"
+sources = [
+  { doc = "Johanson Dielectrics: AC safety capacitors (UL and TUV certified), pp. 16-18 of the catalog", url = "https://www.johansondielectrics.com/ac-safety-capacitors", fetched = "2026-12-23", pages = "2", note = "read as the PDF excerpt johanson-ac-safety-ul-tuv-certified.pdf" },
+]
+min_stem = "size"
+
+[implies]
+technology = "mlcc"
+series = "SC"
+
+[[segment]]
+name = "series"
+note = "p. 2: AC safety capacitors, PME"
+literal = "SC"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 2"
+table = { DP = "1808", ED = "2211", DR = "1812", EF = "2220" }
+
+[[segment]]
+name = "voltage"
+note = "p. 2: the language has no key for an AC rating or the impulse voltage"
+table = { "302" = "250 VAC, 2500 V impulse", "502" = "250 VAC, 5000 V impulse" }
+
+[[segment]]
+name = "dielectric"
+param = "dielectric"
+note = "p. 2"
+table = { G = "C0G", W = "X7R" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 2"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 2"
+table = { J = "±5%", K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "mark"
+note = "p. 2: required safety mark"
+literal = "4"
+
+[[segment]]
+name = "termination"
+note = "p. 2 and p. 1"
+table = { GV = "Ni/Sn", GF = "Polyterm Sn, soft termination" }
+
+[[segment]]
+name = "special"
+note = "p. 2: default catalog item"
+literal = "001"
+
+[[segment]]
+name = "packaging"
+param = "packaging"
+note = "p. 2"
+table = { B = "bulk", E = "reel_7in_embossed", U = "reel_13in_embossed" }
+
+[[example]]
+mpn = "SCDP502W102J4GF001E"
+params = { case_eia = "1808", dielectric = "X7R", capacitance = "1nF", tolerance = "±5%", packaging = "reel_7in_embossed" }
+source = "catalog, how to order"
+
+[[example]]
+mpn = "SCED502G330J4GV001E"
+params = { case_eia = "2211", dielectric = "C0G", capacitance = "33pF", tolerance = "±5%", packaging = "reel_7in_embossed" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

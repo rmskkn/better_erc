@@ -57,4 +57,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:c4106fbdc7d29ba8
 ```
 
+GND-2 also fires on the test schematics of other checks: `drv-8_minimum_load`.
+
 <!-- berc:generated-end -->

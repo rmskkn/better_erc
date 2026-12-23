@@ -1,0 +1,452 @@
+board rate-3_shunt_power
+label / local GATE at 43.18,86.36 net /GATE
+label / local GATE at 187.96,123.19 net /GATE
+label / local GATE at 271.78,48.26 net /GATE
+label / local LOAD2_D at 226.06,53.34 net /LOAD2_D
+label / local LOAD2_D at 271.78,53.34 net /LOAD2_D
+label / local LOAD2_S at 271.78,50.8 net /LOAD2_S
+label / local LOAD2_S at 325.12,46.99 net /LOAD2_S
+label / local LOAD3_D at 43.18,91.44 net /LOAD3_D
+label / local LOAD3_D at 363.22,53.34 net /LOAD3_D
+label / local LOAD3_S at 43.18,88.9 net /LOAD3_S
+label / local LOAD3_S at 96.52,85.09 net /LOAD3_S
+label / local LOAD3_S at 142.24,85.09 net /LOAD3_S
+label / power +5V at 88.9,53.34 net +5V
+label / power +5V at 96.52,123.19 net +5V
+label / power +5V at 142.24,46.99 net +5V
+label / power +5V at 187.96,85.09 net +5V
+label / power +5V at 279.4,85.09 net +5V
+label / power +5V at 370.84,85.09 net +5V
+label / power +5V_A at 142.24,54.61 net +5V_A
+label / power +5V_A at 180.34,43.18 net +5V_A
+label / power +5V_B at 187.96,92.71 net +5V_B
+label / power +5V_B at 226.06,81.28 net +5V_B
+label / power +5V_C at 279.4,92.71 net +5V_C
+label / power +5V_C at 317.5,81.28 net +5V_C
+label / power +5V_D at 43.18,119.38 net +5V_D
+label / power +5V_D at 370.84,92.71 net +5V_D
+label / power +5V_E at 96.52,130.81 net +5V_E
+label / power +5V_E at 134.62,119.38 net +5V_E
+label / power +12V at 43.18,50.8 net +12V
+label / power +12V at 88.9,48.26 net +12V
+label / power +12V at 226.06,50.8 net +12V
+label / power +12V at 363.22,50.8 net +12V
+label / power GND at 43.18,53.34 net GND
+label / power GND at 43.18,121.92 net GND
+label / power GND at 88.9,50.8 net GND
+label / power GND at 96.52,92.71 net GND
+label / power GND at 134.62,121.92 net GND
+label / power GND at 142.24,92.71 net GND
+label / power GND at 180.34,45.72 net GND
+label / power GND at 187.96,130.81 net GND
+label / power GND at 226.06,83.82 net GND
+label / power GND at 317.5,83.82 net GND
+label / power GND at 325.12,54.61 net GND
+nc / at 43.18,124.46 pin U17 3
+nc / at 134.62,124.46 pin U18 3
+nc / at 180.34,48.26 pin U11 3
+nc / at 226.06,86.36 pin U15 3
+nc / at 317.5,86.36 pin U16 3
+net +5V class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net +5V kind power
+net +5V_A class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net +5V_A kind power
+net +5V_B class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net +5V_B kind power
+net +5V_C class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net +5V_C kind power
+net +5V_D class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net +5V_D kind power
+net +5V_E class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net +5V_E kind power
+net +12V class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net +12V kind power
+net /GATE class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net /GATE kind named
+net /LOAD2_D class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net /LOAD2_D kind named
+net /LOAD2_S class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net /LOAD2_S kind named
+net /LOAD3_D class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net /LOAD3_D kind named
+net /LOAD3_S class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net /LOAD3_S kind named
+net GND class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U11-INT-Pad3) class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net unconnected-(U11-INT-Pad3) kind unconnected
+net unconnected-(U15-INT-Pad3) class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net unconnected-(U15-INT-Pad3) kind unconnected
+net unconnected-(U16-INT-Pad3) class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net unconnected-(U16-INT-Pad3) kind unconnected
+net unconnected-(U17-INT-Pad3) class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net unconnected-(U17-INT-Pad3) kind unconnected
+net unconnected-(U18-INT-Pad3) class = Default @ sch rate-3_shunt_power.kicad_sch note "effective net class"
+net unconnected-(U18-INT-Pad3) kind unconnected
+part J1 field Value = PWR @ sch rate-3_shunt_power.kicad_sch
+part J1 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part J1 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part J1 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000001 line 144 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part J2 field Value = LOAD2 @ sch rate-3_shunt_power.kicad_sch
+part J2 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part J2 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part J2 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part J2 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000034 line 243 at 233.68,50.8 rot 0
+part J2 value = text LOAD2 @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part J3 field Value = LOAD3 @ sch rate-3_shunt_power.kicad_sch
+part J3 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part J3 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part J3 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part J3 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000053 line 288 at 370.84,50.8 rot 0
+part J3 value = text LOAD3 @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part Q2 field Value = NMOS @ sch rate-3_shunt_power.kicad_sch
+part Q2 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part Q2 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part Q2 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part Q2 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q2 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000040 line 259 at 279.4,50.8 rot 0
+part Q2 value = text NMOS @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part Q3 field Value = NMOS @ sch rate-3_shunt_power.kicad_sch
+part Q3 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part Q3 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part Q3 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part Q3 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part Q3 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q3 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000059 line 304 at 50.8,88.9 rot 0
+part Q3 value = text NMOS @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part R1 field Power = 0.5W @ sch rate-3_shunt_power.kicad_sch
+part R1 field Value = 10m @ sch rate-3_shunt_power.kicad_sch
+part R1 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part R1 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part R1 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000018 line 196 at 142.24,50.8 rot 0
+part R1 value = text 10m @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part R2 field Mpn1 = SHUNT-R05-HALFWATT @ sch rate-3_shunt_power.kicad_sch
+part R2 field Value = 50m @ sch rate-3_shunt_power.kicad_sch
+part R2 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part R2 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part R2 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part R2 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000047 line 271 at 325.12,50.8 rot 0
+part R2 value = text 50m @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part R3 field Power = 0.25W @ sch rate-3_shunt_power.kicad_sch
+part R3 field Value = 10m @ sch rate-3_shunt_power.kicad_sch
+part R3 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part R3 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part R3 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000066 line 316 at 96.52,88.9 rot 0
+part R3 value = text 10m @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part R4 field Power = 0.25W @ sch rate-3_shunt_power.kicad_sch
+part R4 field Value = 10m @ sch rate-3_shunt_power.kicad_sch
+part R4 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part R4 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part R4 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part R4 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000072 line 333 at 142.24,88.9 rot 0
+part R4 value = text 10m @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part R5 field Power = 1W @ sch rate-3_shunt_power.kicad_sch
+part R5 field Value = 10m @ sch rate-3_shunt_power.kicad_sch
+part R5 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part R5 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part R5 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part R5 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000078 line 350 at 187.96,88.9 rot 0
+part R5 value = text 10m @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part R6 field Power = 0.25W @ sch rate-3_shunt_power.kicad_sch
+part R6 field Value = 10m @ sch rate-3_shunt_power.kicad_sch
+part R6 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part R6 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part R6 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part R6 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000094 line 397 at 279.4,88.9 rot 0
+part R6 value = text 10m @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part R7 field Value = 10m @ sch rate-3_shunt_power.kicad_sch
+part R7 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part R7 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part R7 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part R7 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000110 line 444 at 370.84,88.9 rot 0
+part R7 value = text 10m @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part R8 field Power = 0.5W @ sch rate-3_shunt_power.kicad_sch
+part R8 field Pworking = 0.64W @ sch rate-3_shunt_power.kicad_sch
+part R8 field Value = 10m @ sch rate-3_shunt_power.kicad_sch
+part R8 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part R8 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part R8 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part R8 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000126 line 490 at 96.52,127 rot 0
+part R8 value = text 10m @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part R9 field Value = 100k @ sch rate-3_shunt_power.kicad_sch
+part R9 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part R9 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part R9 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part R9 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000142 line 538 at 187.96,127 rot 0
+part R9 value = text 100k @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part U1 field Value = LDO @ sch rate-3_shunt_power.kicad_sch
+part U1 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part U1 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part U1 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part U1 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U1 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000008 line 166 at 96.52,50.8 rot 0
+part U1 value = text LDO @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part U11 field Value = Accel @ sch rate-3_shunt_power.kicad_sch
+part U11 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part U11 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part U11 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part U11 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part U11 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
+part U11 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000025 line 219 at 187.96,50.8 rot 0
+part U11 value = text Accel @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part U15 field Value = Accel @ sch rate-3_shunt_power.kicad_sch
+part U15 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part U15 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part U15 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part U15 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part U15 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
+part U15 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000085 line 373 at 233.68,88.9 rot 0
+part U15 value = text Accel @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part U16 field Value = Accel @ sch rate-3_shunt_power.kicad_sch
+part U16 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part U16 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part U16 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part U16 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part U16 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
+part U16 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000101 line 420 at 325.12,88.9 rot 0
+part U16 value = text Accel @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part U17 field Value = Accel @ sch rate-3_shunt_power.kicad_sch
+part U17 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part U17 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part U17 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part U17 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part U17 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
+part U17 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000117 line 466 at 50.8,127 rot 0
+part U17 value = text Accel @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+part U18 field Value = Accel @ sch rate-3_shunt_power.kicad_sch
+part U18 flag dnp = no @ sch rate-3_shunt_power.kicad_sch
+part U18 flag exclude_from_sim = no @ sch rate-3_shunt_power.kicad_sch
+part U18 flag in_bom = yes @ sch rate-3_shunt_power.kicad_sch
+part U18 flag on_board = yes @ sch rate-3_shunt_power.kicad_sch
+part U18 lib Sensor_Fixture:Accel sheet / symbol Sensor_Fixture:Accel
+part U18 unit 1 sheet / uuid 6c030000-0000-4000-8000-000000000133 line 514 at 142.24,127 rot 0
+part U18 value = text Accel @ sch rate-3_shunt_power.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +12V
+pin J2 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /LOAD2_D
+pin J2 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +12V
+pin J3 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /LOAD3_D
+pin J3 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin Q2 1 name G unit 1 net /GATE
+pin Q2 1 type = input @ sch rate-3_shunt_power.kicad_sch
+pin Q2 2 name S unit 1 net /LOAD2_S
+pin Q2 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin Q2 3 name D unit 1 net /LOAD2_D
+pin Q2 3 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin Q3 1 name G unit 1 net /GATE
+pin Q3 1 type = input @ sch rate-3_shunt_power.kicad_sch
+pin Q3 2 name S unit 1 net /LOAD3_S
+pin Q3 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin Q3 3 name D unit 1 net /LOAD3_D
+pin Q3 3 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R1 1 name "" unit 1 net +5V
+pin R1 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R1 2 name "" unit 1 net +5V_A
+pin R1 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R2 1 name "" unit 1 net /LOAD2_S
+pin R2 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R3 1 name "" unit 1 net /LOAD3_S
+pin R3 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R4 1 name "" unit 1 net /LOAD3_S
+pin R4 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R5 1 name "" unit 1 net +5V
+pin R5 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R5 2 name "" unit 1 net +5V_B
+pin R5 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R6 1 name "" unit 1 net +5V
+pin R6 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R6 2 name "" unit 1 net +5V_C
+pin R6 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R7 1 name "" unit 1 net +5V
+pin R7 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R7 2 name "" unit 1 net +5V_D
+pin R7 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R8 1 name "" unit 1 net +5V
+pin R8 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R8 2 name "" unit 1 net +5V_E
+pin R8 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R9 1 name "" unit 1 net /GATE
+pin R9 1 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin R9 2 name "" unit 1 net GND
+pin R9 2 type = passive @ sch rate-3_shunt_power.kicad_sch
+pin U1 1 name VIN unit 1 net +12V
+pin U1 1 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U1 3 name VOUT unit 1 net +5V
+pin U1 3 type = power_out @ sch rate-3_shunt_power.kicad_sch
+pin U11 1 name VDD unit 1 net +5V_A
+pin U11 1 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U11 3 name INT unit 1 nc net unconnected-(U11-INT-Pad3)
+pin U11 3 type = open_collector @ sch rate-3_shunt_power.kicad_sch
+pin U15 1 name VDD unit 1 net +5V_B
+pin U15 1 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U15 2 name GND unit 1 net GND
+pin U15 2 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U15 3 name INT unit 1 nc net unconnected-(U15-INT-Pad3)
+pin U15 3 type = open_collector @ sch rate-3_shunt_power.kicad_sch
+pin U16 1 name VDD unit 1 net +5V_C
+pin U16 1 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U16 2 name GND unit 1 net GND
+pin U16 2 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U16 3 name INT unit 1 nc net unconnected-(U16-INT-Pad3)
+pin U16 3 type = open_collector @ sch rate-3_shunt_power.kicad_sch
+pin U17 1 name VDD unit 1 net +5V_D
+pin U17 1 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U17 2 name GND unit 1 net GND
+pin U17 2 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U17 3 name INT unit 1 nc net unconnected-(U17-INT-Pad3)
+pin U17 3 type = open_collector @ sch rate-3_shunt_power.kicad_sch
+pin U18 1 name VDD unit 1 net +5V_E
+pin U18 1 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U18 2 name GND unit 1 net GND
+pin U18 2 type = power_in @ sch rate-3_shunt_power.kicad_sch
+pin U18 3 name INT unit 1 nc net unconnected-(U18-INT-Pad3)
+pin U18 3 type = open_collector @ sch rate-3_shunt_power.kicad_sch
+sheet / name "" file rate-3_shunt_power.kicad_sch uuid /
+source file rate-3_shunt_power.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash f6569b522b0c24d1
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:Q_NMOS_GSD description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Reference Q
+symbol Device:Q_NMOS_GSD field Value Q_NMOS_GSD
+symbol Device:Q_NMOS_GSD hash 06dd853b5ca1d89f
+symbol Device:Q_NMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Device:Q_NMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Device:Q_NMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Device:Q_NMOS_GSD units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Linear:LDO_Test description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Description "Low dropout regulator, test symbol"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash 21c208fd1fffd030
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol Sensor_Fixture:Accel description Accelerometer
+symbol Sensor_Fixture:Accel field Description Accelerometer
+symbol Sensor_Fixture:Accel field Reference U
+symbol Sensor_Fixture:Accel field Value Accel
+symbol Sensor_Fixture:Accel hash 230cd809ef44bdcd
+symbol Sensor_Fixture:Accel pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor_Fixture:Accel pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Fixture:Accel pin 3 unit 1 body 1 name INT type open_collector style line
+symbol Sensor_Fixture:Accel units 1
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+5V_A description "Power symbol +5V_A"
+symbol power:+5V_A field Description "Power symbol +5V_A"
+symbol power:+5V_A field Reference "#PWR"
+symbol power:+5V_A field Value +5V_A
+symbol power:+5V_A hash 5e83fa91a5d57efa
+symbol power:+5V_A pin 1 unit 1 body 1 name +5V_A type power_in style line
+symbol power:+5V_A units 1 power global
+symbol power:+5V_B description "Power symbol +5V_B"
+symbol power:+5V_B field Description "Power symbol +5V_B"
+symbol power:+5V_B field Reference "#PWR"
+symbol power:+5V_B field Value +5V_B
+symbol power:+5V_B hash f27c62048212a979
+symbol power:+5V_B pin 1 unit 1 body 1 name +5V_B type power_in style line
+symbol power:+5V_B units 1 power global
+symbol power:+5V_C description "Power symbol +5V_C"
+symbol power:+5V_C field Description "Power symbol +5V_C"
+symbol power:+5V_C field Reference "#PWR"
+symbol power:+5V_C field Value +5V_C
+symbol power:+5V_C hash 9396b52a27f85c54
+symbol power:+5V_C pin 1 unit 1 body 1 name +5V_C type power_in style line
+symbol power:+5V_C units 1 power global
+symbol power:+5V_D description "Power symbol +5V_D"
+symbol power:+5V_D field Description "Power symbol +5V_D"
+symbol power:+5V_D field Reference "#PWR"
+symbol power:+5V_D field Value +5V_D
+symbol power:+5V_D hash 09610d355b20704b
+symbol power:+5V_D pin 1 unit 1 body 1 name +5V_D type power_in style line
+symbol power:+5V_D units 1 power global
+symbol power:+5V_E description "Power symbol +5V_E"
+symbol power:+5V_E field Description "Power symbol +5V_E"
+symbol power:+5V_E field Reference "#PWR"
+symbol power:+5V_E field Value +5V_E
+symbol power:+5V_E hash 2b7783668ef3c16e
+symbol power:+5V_E pin 1 unit 1 body 1 name +5V_E type power_in style line
+symbol power:+5V_E units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

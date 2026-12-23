@@ -1,0 +1,642 @@
+board err-1_errata_in_the_circuit
+label / local FAN_EN at 119.38,68.58 net /FAN_EN
+label / local FAN_EN at 215.9,63.5 net /FAN_EN
+label / local FAN_RET at 215.9,68.58 net /FAN_RET
+label / local FAN_RET at 271.78,74.93 net /FAN_RET
+label / local HUB_RST_A at 264.16,114.3 net /HUB_RST_A
+label / local HUB_RST_A at 320.04,115.57 net /HUB_RST_A
+label / local HUB_RST_B at 22.86,154.94 net /HUB_RST_B
+label / local HUB_RST_B at 78.74,156.21 net /HUB_RST_B
+label / local HUB_RST_B at 127,148.59 net /HUB_RST_B
+label / local KEY_A at 22.86,27.94 net /KEY_A
+label / local KEY_A at 78.74,34.29 net /KEY_A
+label / local KEY_B at 22.86,30.48 net /KEY_B
+label / local KEY_B at 127,34.29 net /KEY_B
+label / local KEY_B at 175.26,26.67 net /KEY_B
+label / local KEY_C at 22.86,33.02 net /KEY_C
+label / local KEY_C at 223.52,34.29 net /KEY_C
+label / local KEY_C at 271.78,26.67 net /KEY_C
+label / local KEY_D at 22.86,35.56 net /KEY_D
+label / local KEY_D at 320.04,26.67 net /KEY_D
+label / local KEY_E at 22.86,68.58 net /KEY_E
+label / local KEY_E at 78.74,74.93 net /KEY_E
+label / local LF4_IN at 119.38,71.12 net /LF4_IN
+label / local LF4_IN at 175.26,67.31 net /LF4_IN
+label / local LF4_OUT at 119.38,73.66 net /LF4_OUT
+label / local LF4_OUT at 175.26,74.93 net /LF4_OUT
+label / local LF5_IN at 30.48,107.95 net /LF5_IN
+label / local LF5_IN at 312.42,71.12 net /LF5_IN
+label / local LF5_OUT at 30.48,115.57 net /LF5_OUT
+label / local LF5_OUT at 312.42,73.66 net /LF5_OUT
+label / local LF6_IN at 71.12,111.76 net /LF6_IN
+label / local LF6_IN at 127,107.95 net /LF6_IN
+label / local LF6_OUT at 71.12,114.3 net /LF6_OUT
+label / local LF6_OUT at 127,115.57 net /LF6_OUT
+label / local SCL at 22.86,152.4 net /SCL
+label / local SCL at 167.64,149.86 net /SCL
+label / local SCL at 215.9,149.86 net /SCL
+label / local SCL at 264.16,111.76 net /SCL
+label / local SCL at 271.78,156.21 net /SCL
+label / local SDA at 22.86,149.86 net /SDA
+label / local SDA at 167.64,152.4 net /SDA
+label / local SDA at 215.9,152.4 net /SDA
+label / local SDA at 264.16,109.22 net /SDA
+label / local SDA at 320.04,156.21 net /SDA
+label / local VALVE_EN at 71.12,109.22 net /VALVE_EN
+label / local VALVE_EN at 167.64,104.14 net /VALVE_EN
+label / local VALVE_RET at 167.64,109.22 net /VALVE_RET
+label / local VALVE_RET at 223.52,115.57 net /VALVE_RET
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,63.5 net +3V3
+label / power +3V3 at 22.86,144.78 net +3V3
+label / power +3V3 at 71.12,104.14 net +3V3
+label / power +3V3 at 78.74,26.67 net +3V3
+label / power +3V3 at 78.74,67.31 net +3V3
+label / power +3V3 at 78.74,148.59 net +3V3
+label / power +3V3 at 119.38,63.5 net +3V3
+label / power +3V3 at 127,26.67 net +3V3
+label / power +3V3 at 167.64,144.78 net +3V3
+label / power +3V3 at 215.9,144.78 net +3V3
+label / power +3V3 at 223.52,26.67 net +3V3
+label / power +3V3 at 223.52,107.95 net +3V3
+label / power +3V3 at 264.16,104.14 net +3V3
+label / power +3V3 at 271.78,67.31 net +3V3
+label / power +3V3 at 271.78,148.59 net +3V3
+label / power +3V3 at 312.42,63.5 net +3V3
+label / power +3V3 at 320.04,107.95 net +3V3
+label / power +3V3 at 320.04,148.59 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 22.86,66.04 net GND
+label / power GND at 22.86,147.32 net GND
+label / power GND at 71.12,106.68 net GND
+label / power GND at 119.38,66.04 net GND
+label / power GND at 127,156.21 net GND
+label / power GND at 167.64,106.68 net GND
+label / power GND at 167.64,147.32 net GND
+label / power GND at 175.26,34.29 net GND
+label / power GND at 215.9,66.04 net GND
+label / power GND at 215.9,147.32 net GND
+label / power GND at 264.16,106.68 net GND
+label / power GND at 271.78,34.29 net GND
+label / power GND at 312.42,66.04 net GND
+label / power GND at 312.42,68.58 net GND
+label / power GND at 320.04,34.29 net GND
+nc / at 22.86,71.12 pin U2 80
+nc / at 22.86,73.66 pin U2 2
+nc / at 22.86,76.2 pin U2 3
+net +3V3 class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net +3V3 kind power
+net /FAN_EN class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /FAN_EN kind named
+net /FAN_RET class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /FAN_RET kind named
+net /HUB_RST_A class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /HUB_RST_A kind named
+net /HUB_RST_B class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /HUB_RST_B kind named
+net /KEY_A class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /KEY_A kind named
+net /KEY_B class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /KEY_B kind named
+net /KEY_C class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /KEY_C kind named
+net /KEY_D class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /KEY_D kind named
+net /KEY_E class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /KEY_E kind named
+net /LF4_IN class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /LF4_IN kind named
+net /LF4_OUT class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /LF4_OUT kind named
+net /LF5_IN class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /LF5_IN kind named
+net /LF5_OUT class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /LF5_OUT kind named
+net /LF6_IN class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /LF6_IN kind named
+net /LF6_OUT class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /LF6_OUT kind named
+net /SCL class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /SCL kind named
+net /SDA class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /SDA kind named
+net /VALVE_EN class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /VALVE_EN kind named
+net /VALVE_RET class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net /VALVE_RET kind named
+net GND class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U2-GPIO3-Pad80) class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net unconnected-(U2-GPIO3-Pad80) kind unconnected
+net unconnected-(U2-GPIO4-Pad2) class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net unconnected-(U2-GPIO4-Pad2) kind unconnected
+net unconnected-(U2-GPIO5-Pad3) class = Default @ sch err-1_errata_in_the_circuit.kicad_sch note "effective net class"
+net unconnected-(U2-GPIO5-Pad3) kind unconnected
+part C8 field Value = 220nF @ sch err-1_errata_in_the_circuit.kicad_sch
+part C8 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part C8 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part C8 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part C8 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000194 line 600 at 127,152.4 rot 0
+part C8 value = qty 0.00000022 F @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part Q4 field Value = 2N7002 @ sch err-1_errata_in_the_circuit.kicad_sch
+part Q4 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part Q4 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part Q4 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part Q4 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part Q4 lib Transistor_FET:NMOS_GSD sheet / symbol Transistor_FET:NMOS_GSD
+part Q4 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000091 line 362 at 223.52,71.12 rot 0
+part Q4 value = text 2N7002 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part Q6 field Value = 2N7002 @ sch err-1_errata_in_the_circuit.kicad_sch
+part Q6 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part Q6 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part Q6 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part Q6 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part Q6 lib Transistor_FET:NMOS_GSD sheet / symbol Transistor_FET:NMOS_GSD
+part Q6 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000142 line 478 at 175.26,111.76 rot 0
+part Q6 value = text 2N7002 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part R2 field Value = 100k @ sch err-1_errata_in_the_circuit.kicad_sch
+part R2 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R2 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R2 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R2 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000028 line 213 at 175.26,30.48 rot 0
+part R2 value = text 100k @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part R3 field Value = 4k7 @ sch err-1_errata_in_the_circuit.kicad_sch
+part R3 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R3 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R3 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R3 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000040 line 245 at 271.78,30.48 rot 0
+part R3 value = text 4k7 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part R4 field Value = 100R @ sch err-1_errata_in_the_circuit.kicad_sch
+part R4 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R4 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R4 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R4 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000099 line 380 at 271.78,71.12 rot 0
+part R4 value = qty 100 ohm @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part R6 field Value = 100R @ sch err-1_errata_in_the_circuit.kicad_sch
+part R6 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R6 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R6 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R6 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000150 line 496 at 223.52,111.76 rot 0
+part R6 value = qty 100 ohm @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch err-1_errata_in_the_circuit.kicad_sch
+part R7 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R7 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R7 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R7 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000169 line 540 at 320.04,111.76 rot 0
+part R7 value = text 10k @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part R8 field Value = 100k @ sch err-1_errata_in_the_circuit.kicad_sch
+part R8 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R8 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R8 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R8 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000188 line 584 at 78.74,152.4 rot 0
+part R8 value = text 100k @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part R11 field Value = 4k7 @ sch err-1_errata_in_the_circuit.kicad_sch
+part R11 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R11 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R11 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R11 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000222 line 668 at 271.78,152.4 rot 0
+part R11 value = text 4k7 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part R12 field Value = 4k7 @ sch err-1_errata_in_the_circuit.kicad_sch
+part R12 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R12 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part R12 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R12 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000228 line 684 at 320.04,152.4 rot 0
+part R12 value = text 4k7 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part SW1 field Value = Key @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW1 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW1 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW1 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000016 line 181 at 78.74,30.48 rot 0
+part SW1 value = text Key @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part SW2 field Value = Key @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW2 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW2 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW2 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW2 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW2 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW2 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000022 line 197 at 127,30.48 rot 0
+part SW2 value = text Key @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part SW3 field Value = Key @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW3 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW3 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW3 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW3 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW3 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW3 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000034 line 229 at 223.52,30.48 rot 0
+part SW3 value = text Key @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part SW4 field Value = Key @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW4 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW4 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW4 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW4 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW4 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW4 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000046 line 261 at 320.04,30.48 rot 0
+part SW4 value = text Key @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part SW5 field Value = Key @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW5 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW5 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW5 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW5 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part SW5 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW5 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000067 line 308 at 78.74,71.12 rot 0
+part SW5 value = text Key @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part U1 field Value = RP2350B @ sch err-1_errata_in_the_circuit.kicad_sch
+part U1 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U1 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U1 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U1 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U1 lib MCU_Fixture:RP2350B_IO sheet / symbol MCU_Fixture:RP2350B_IO
+part U1 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000001 line 151 at 30.48,30.48 rot 0
+part U1 value = text RP2350B @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part U2 field Mpn1 = SC1512-A4 @ sch err-1_errata_in_the_circuit.kicad_sch
+part U2 field Value = RP2350B @ sch err-1_errata_in_the_circuit.kicad_sch
+part U2 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U2 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U2 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U2 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U2 lib MCU_Fixture:RP2350B_IO sheet / symbol MCU_Fixture:RP2350B_IO
+part U2 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000052 line 277 at 30.48,71.12 rot 0
+part U2 value = text RP2350B @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part U4 field Value = STM32G474CET6 @ sch err-1_errata_in_the_circuit.kicad_sch
+part U4 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U4 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U4 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U4 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U4 lib MCU_Fixture:STM32G4_48 sheet / symbol MCU_Fixture:STM32G4_48
+part U4 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000073 line 324 at 127,71.12 rot 0
+part U4 value = text STM32G474CET6 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part U5 field Value = STM32G474CET6 @ sch err-1_errata_in_the_circuit.kicad_sch
+part U5 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U5 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U5 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U5 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U5 lib MCU_Fixture:STM32G4_48 sheet / symbol MCU_Fixture:STM32G4_48
+part U5 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000105 line 396 at 320.04,71.12 rot 0
+part U5 value = text STM32G474CET6 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part U6 field Value = STM32G474PEI6 @ sch err-1_errata_in_the_circuit.kicad_sch
+part U6 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U6 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U6 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U6 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U6 lib MCU_Fixture:STM32G4_48 sheet / symbol MCU_Fixture:STM32G4_48
+part U6 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000124 line 440 at 78.74,111.76 rot 0
+part U6 value = text STM32G474PEI6 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part U7 field Value = USB2514B-I/M2 @ sch err-1_errata_in_the_circuit.kicad_sch
+part U7 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U7 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U7 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U7 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U7 lib Interface_Fixture:USB2514B_BUS sheet / symbol Interface_Fixture:USB2514B_BUS
+part U7 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000156 line 512 at 271.78,111.76 rot 0
+part U7 value = text USB2514B-I/M2 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part U8 field Value = USB2514B-I/M2 @ sch err-1_errata_in_the_circuit.kicad_sch
+part U8 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U8 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U8 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U8 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U8 lib Interface_Fixture:USB2514B_BUS sheet / symbol Interface_Fixture:USB2514B_BUS
+part U8 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000175 line 556 at 30.48,152.4 rot 0
+part U8 value = text USB2514B-I/M2 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part U9 field Value = Temp @ sch err-1_errata_in_the_circuit.kicad_sch
+part U9 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U9 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U9 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U9 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U9 lib Sensor_Fixture:Temp_I2C sheet / symbol Sensor_Fixture:Temp_I2C
+part U9 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000200 line 616 at 175.26,152.4 rot 0
+part U9 value = text Temp @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part U10 field Value = STM32F103RCT6 @ sch err-1_errata_in_the_circuit.kicad_sch
+part U10 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U10 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part U10 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U10 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part U10 lib MCU_Fixture:STM32F103_64 sheet / symbol MCU_Fixture:STM32F103_64
+part U10 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000211 line 642 at 223.52,152.4 rot 0
+part U10 value = text STM32F103RCT6 @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part Y4 field Value = 32.768kHz @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y4 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y4 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y4 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y4 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y4 lib Device:Crystal sheet / symbol Device:Crystal
+part Y4 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000086 line 352 at 175.26,71.12 rot 0
+part Y4 value = qty 32768 Hz @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part Y5 field Value = 32.768kHz @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y5 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y5 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y5 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y5 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y5 lib Device:Crystal sheet / symbol Device:Crystal
+part Y5 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000119 line 430 at 30.48,111.76 rot 0
+part Y5 value = qty 32768 Hz @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+part Y6 field Value = 32.768kHz @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y6 flag dnp = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y6 flag exclude_from_sim = no @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y6 flag in_bom = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y6 flag on_board = yes @ sch err-1_errata_in_the_circuit.kicad_sch
+part Y6 lib Device:Crystal sheet / symbol Device:Crystal
+part Y6 unit 1 sheet / uuid fe5457dc-0000-4000-8000-000000000137 line 468 at 127,111.76 rot 0
+part Y6 value = qty 32768 Hz @ sch err-1_errata_in_the_circuit.kicad_sch note "from the Value field"
+pin C8 1 name "" unit 1 net /HUB_RST_B
+pin C8 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin C8 2 name "" unit 1 net GND
+pin C8 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Q4 1 name G unit 1 net /FAN_EN
+pin Q4 1 type = input @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Q4 2 name S unit 1 net GND
+pin Q4 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Q4 3 name D unit 1 net /FAN_RET
+pin Q4 3 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Q6 1 name G unit 1 net /VALVE_EN
+pin Q6 1 type = input @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Q6 2 name S unit 1 net GND
+pin Q6 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Q6 3 name D unit 1 net /VALVE_RET
+pin Q6 3 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R2 1 name "" unit 1 net /KEY_B
+pin R2 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R3 1 name "" unit 1 net /KEY_C
+pin R3 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R4 2 name "" unit 1 net /FAN_RET
+pin R4 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R6 1 name "" unit 1 net +3V3
+pin R6 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R6 2 name "" unit 1 net /VALVE_RET
+pin R6 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R7 1 name "" unit 1 net +3V3
+pin R7 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R7 2 name "" unit 1 net /HUB_RST_A
+pin R7 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R8 2 name "" unit 1 net /HUB_RST_B
+pin R8 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R11 1 name "" unit 1 net +3V3
+pin R11 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R11 2 name "" unit 1 net /SCL
+pin R11 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R12 1 name "" unit 1 net +3V3
+pin R12 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin R12 2 name "" unit 1 net /SDA
+pin R12 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin SW1 1 name 1 unit 1 net +3V3
+pin SW1 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin SW1 2 name 2 unit 1 net /KEY_A
+pin SW1 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin SW2 1 name 1 unit 1 net +3V3
+pin SW2 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin SW2 2 name 2 unit 1 net /KEY_B
+pin SW2 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin SW3 1 name 1 unit 1 net +3V3
+pin SW3 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin SW3 2 name 2 unit 1 net /KEY_C
+pin SW3 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin SW4 1 name 1 unit 1 net /KEY_D
+pin SW4 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin SW4 2 name 2 unit 1 net GND
+pin SW4 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin SW5 1 name 1 unit 1 net +3V3
+pin SW5 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin SW5 2 name 2 unit 1 net /KEY_E
+pin SW5 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U1 1 name IOVDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U1 2 name GPIO4 unit 1 net /KEY_C
+pin U1 2 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U1 3 name GPIO5 unit 1 net /KEY_D
+pin U1 3 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U1 79 name GPIO2 unit 1 net /KEY_A
+pin U1 79 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U1 80 name GPIO3 unit 1 net /KEY_B
+pin U1 80 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U1 81 name GND unit 1 net GND
+pin U1 81 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U2 1 name IOVDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U2 2 name GPIO4 unit 1 nc net unconnected-(U2-GPIO4-Pad2)
+pin U2 2 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U2 3 name GPIO5 unit 1 nc net unconnected-(U2-GPIO5-Pad3)
+pin U2 3 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U2 79 name GPIO2 unit 1 net /KEY_E
+pin U2 79 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U2 80 name GPIO3 unit 1 nc net unconnected-(U2-GPIO3-Pad80)
+pin U2 80 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U2 81 name GND unit 1 net GND
+pin U2 81 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U4 2 name PC13 unit 1 net /FAN_EN
+pin U4 2 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U4 3 name PC14-OSC32_IN unit 1 net /LF4_IN
+pin U4 3 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U4 4 name PC15-OSC32_OUT unit 1 net /LF4_OUT
+pin U4 4 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U4 23 name VDD unit 1 net +3V3
+pin U4 23 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U4 24 name VSS unit 1 net GND
+pin U4 24 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U5 2 name PC13 unit 1 net GND
+pin U5 2 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U5 3 name PC14-OSC32_IN unit 1 net /LF5_IN
+pin U5 3 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U5 4 name PC15-OSC32_OUT unit 1 net /LF5_OUT
+pin U5 4 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U5 23 name VDD unit 1 net +3V3
+pin U5 23 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U5 24 name VSS unit 1 net GND
+pin U5 24 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U6 2 name PC13 unit 1 net /VALVE_EN
+pin U6 2 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U6 3 name PC14-OSC32_IN unit 1 net /LF6_IN
+pin U6 3 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U6 4 name PC15-OSC32_OUT unit 1 net /LF6_OUT
+pin U6 4 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U6 23 name VDD unit 1 net +3V3
+pin U6 23 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U6 24 name VSS unit 1 net GND
+pin U6 24 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U7 5 name VDD33 unit 1 net +3V3
+pin U7 5 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U7 22 name SDA/SMBDATA/NON_REM1 unit 1 net /SDA
+pin U7 22 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U7 24 name SCL/SMBCLK/CFG_SEL0 unit 1 net /SCL
+pin U7 24 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U7 26 name RESET_N unit 1 net /HUB_RST_A
+pin U7 26 type = input @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U7 37 name VSS unit 1 net GND
+pin U7 37 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U8 5 name VDD33 unit 1 net +3V3
+pin U8 5 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U8 22 name SDA/SMBDATA/NON_REM1 unit 1 net /SDA
+pin U8 22 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U8 24 name SCL/SMBCLK/CFG_SEL0 unit 1 net /SCL
+pin U8 24 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U8 26 name RESET_N unit 1 net /HUB_RST_B
+pin U8 26 type = input @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U8 37 name VSS unit 1 net GND
+pin U8 37 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U9 3 name SCL unit 1 net /SCL
+pin U9 3 type = input @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U9 4 name SDA unit 1 net /SDA
+pin U9 4 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U10 58 name PB6 unit 1 net /SCL
+pin U10 58 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U10 59 name PB7 unit 1 net /SDA
+pin U10 59 type = bidirectional @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U10 63 name VSS unit 1 net GND
+pin U10 63 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin U10 64 name VDD unit 1 net +3V3
+pin U10 64 type = power_in @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Y4 1 name 1 unit 1 net /LF4_IN
+pin Y4 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Y4 2 name 2 unit 1 net /LF4_OUT
+pin Y4 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Y5 1 name 1 unit 1 net /LF5_IN
+pin Y5 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Y5 2 name 2 unit 1 net /LF5_OUT
+pin Y5 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Y6 1 name 1 unit 1 net /LF6_IN
+pin Y6 1 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+pin Y6 2 name 2 unit 1 net /LF6_OUT
+pin Y6 2 type = passive @ sch err-1_errata_in_the_circuit.kicad_sch
+sheet / name "" file err-1_errata_in_the_circuit.kicad_sch uuid /
+source file err-1_errata_in_the_circuit.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:Crystal description "Two pin crystal"
+symbol Device:Crystal field Description "Two pin crystal"
+symbol Device:Crystal field Reference Y
+symbol Device:Crystal field Value Crystal
+symbol Device:Crystal hash 588b12466ac4a06f
+symbol Device:Crystal pin 1 unit 1 body 1 name 1 type passive style line
+symbol Device:Crystal pin 2 unit 1 body 1 name 2 type passive style line
+symbol Device:Crystal units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Fixture:USB2514B_BUS description "USB 2.0 hub, its bus and reset"
+symbol Interface_Fixture:USB2514B_BUS field Description "USB 2.0 hub, its bus and reset"
+symbol Interface_Fixture:USB2514B_BUS field Reference U
+symbol Interface_Fixture:USB2514B_BUS field Value USB2514B_BUS
+symbol Interface_Fixture:USB2514B_BUS hash 3201008bb0a183f6
+symbol Interface_Fixture:USB2514B_BUS pin 5 unit 1 body 1 name VDD33 type power_in style line
+symbol Interface_Fixture:USB2514B_BUS pin 22 unit 1 body 1 name SDA/SMBDATA/NON_REM1 type bidirectional style line
+symbol Interface_Fixture:USB2514B_BUS pin 24 unit 1 body 1 name SCL/SMBCLK/CFG_SEL0 type bidirectional style line
+symbol Interface_Fixture:USB2514B_BUS pin 26 unit 1 body 1 name RESET_N type input style line
+symbol Interface_Fixture:USB2514B_BUS pin 37 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Fixture:USB2514B_BUS units 1
+symbol MCU_Fixture:RP2350B_IO description "Microcontroller, four of its ports"
+symbol MCU_Fixture:RP2350B_IO field Description "Microcontroller, four of its ports"
+symbol MCU_Fixture:RP2350B_IO field Reference U
+symbol MCU_Fixture:RP2350B_IO field Value RP2350B_IO
+symbol MCU_Fixture:RP2350B_IO hash 582fa7c0af447b07
+symbol MCU_Fixture:RP2350B_IO pin 1 unit 1 body 1 name IOVDD type power_in style line
+symbol MCU_Fixture:RP2350B_IO pin 2 unit 1 body 1 name GPIO4 type bidirectional style line
+symbol MCU_Fixture:RP2350B_IO pin 3 unit 1 body 1 name GPIO5 type bidirectional style line
+symbol MCU_Fixture:RP2350B_IO pin 79 unit 1 body 1 name GPIO2 type bidirectional style line
+symbol MCU_Fixture:RP2350B_IO pin 80 unit 1 body 1 name GPIO3 type bidirectional style line
+symbol MCU_Fixture:RP2350B_IO pin 81 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:RP2350B_IO units 1
+symbol MCU_Fixture:STM32F103_64 description "Microcontroller, one of its I2C ports"
+symbol MCU_Fixture:STM32F103_64 field Description "Microcontroller, one of its I2C ports"
+symbol MCU_Fixture:STM32F103_64 field Reference U
+symbol MCU_Fixture:STM32F103_64 field Value STM32F103_64
+symbol MCU_Fixture:STM32F103_64 hash c30aa30683c67171
+symbol MCU_Fixture:STM32F103_64 pin 58 unit 1 body 1 name PB6 type bidirectional style line
+symbol MCU_Fixture:STM32F103_64 pin 59 unit 1 body 1 name PB7 type bidirectional style line
+symbol MCU_Fixture:STM32F103_64 pin 63 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:STM32F103_64 pin 64 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:STM32F103_64 units 1
+symbol MCU_Fixture:STM32G4_48 description "Microcontroller, the ports of its backup domain"
+symbol MCU_Fixture:STM32G4_48 field Description "Microcontroller, the ports of its backup domain"
+symbol MCU_Fixture:STM32G4_48 field Reference U
+symbol MCU_Fixture:STM32G4_48 field Value STM32G4_48
+symbol MCU_Fixture:STM32G4_48 hash fd937c8a0377a226
+symbol MCU_Fixture:STM32G4_48 pin 2 unit 1 body 1 name PC13 type bidirectional style line
+symbol MCU_Fixture:STM32G4_48 pin 3 unit 1 body 1 name PC14-OSC32_IN type bidirectional style line
+symbol MCU_Fixture:STM32G4_48 pin 4 unit 1 body 1 name PC15-OSC32_OUT type bidirectional style line
+symbol MCU_Fixture:STM32G4_48 pin 23 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:STM32G4_48 pin 24 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:STM32G4_48 units 1
+symbol Sensor_Fixture:Temp_I2C description "Temperature sensor with an I2C interface"
+symbol Sensor_Fixture:Temp_I2C field Description "Temperature sensor with an I2C interface"
+symbol Sensor_Fixture:Temp_I2C field Reference U
+symbol Sensor_Fixture:Temp_I2C field Value Temp_I2C
+symbol Sensor_Fixture:Temp_I2C hash 420a4212d699e6a7
+symbol Sensor_Fixture:Temp_I2C pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Sensor_Fixture:Temp_I2C pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Fixture:Temp_I2C pin 3 unit 1 body 1 name SCL type input style line
+symbol Sensor_Fixture:Temp_I2C pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor_Fixture:Temp_I2C units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 2554083f271494f6
+symbol Switch:SW_Push pin 1 unit 1 body 1 name 1 type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name 2 type passive style line
+symbol Switch:SW_Push units 1
+symbol Transistor_FET:NMOS_GSD description "N-channel MOSFET"
+symbol Transistor_FET:NMOS_GSD field Description "N-channel MOSFET"
+symbol Transistor_FET:NMOS_GSD field Reference Q
+symbol Transistor_FET:NMOS_GSD field Value NMOS_GSD
+symbol Transistor_FET:NMOS_GSD hash ca8769b078866a1f
+symbol Transistor_FET:NMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:NMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:NMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:NMOS_GSD units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

@@ -8,6 +8,9 @@ match = ["TPS55288*"]
 [part.figures]
 vin = { min = 2.7, max = 36.0, doc = "SLVSF01B table 6.3 p. 5" }
 vin_abs_max = { max = 40.0, doc = "SLVSF01B table 6.1 p. 5" }
+input_cap_effective = { min = 4.7e-6, typ = 22e-6, doc = "SLVSF01B table 6.3 p. 5" }
+output_cap_effective = { min = 10e-6, typ = 100e-6, max = 1000e-6, doc = "SLVSF01B table 6.3 p. 5" }
+soft_start_time = { min = 3e-3, typ = 4e-3, max = 5e-3, doc = "SLVSF01B table 6.5 p. 8" }
 output_cap = { min = 10e-6, typ = 100e-6, max = 1000e-6, doc = "SLVSF01B table 6.3 p. 5, effective capacitance" }
 frequency_resistor = { typ = 2.0e10, doc = "SLVSF01B table 6.5 p. 7, 100 kΩ and 9.09 kΩ" }
 inductance = { min = 0.7e-6, typ = 4.7e-6, max = 13e-6, doc = "SLVSF01B table 6.3 p. 5" }

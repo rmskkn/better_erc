@@ -1,0 +1,60 @@
+# KOA RK73B: metal glaze thick film chip resistors, 01005 to 2512.
+# Not covered yet: the jumper RK73Z.
+[scheme]
+id = "koa.rk73b"
+version = 1
+maker = "KOA Corporation"
+aliases = ["KOA", "KOA Speer", "KOA Speer Electronics, Inc."]
+class = "resistor.chip"
+title = "KOA RK73B thick film chip resistors"
+sources = [
+  { doc = "KOA Speer data sheet: RK73B thick film chip resistors", url = "https://www.koaspeer.com/pdfs/RK73B.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "size"
+
+[implies]
+technology = "thick_film"
+series = "RK73B"
+
+[[segment]]
+name = "series"
+literal = "RK73B"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 1"
+table = { "1F" = "01005", "1H" = "0201", "1E" = "0402", "1J" = "0603", "2A" = "0805", "2B" = "1206", "2E" = "1210", "2H" = "2010", "3A" = "2512", "W2H" = "2010", "W3A" = "2512", "W3A2" = "2512" }
+
+[[segment]]
+name = "characteristics"
+optional = true
+note = "p. 1; nothing for the standard type"
+table = { A = "heat shock resistance" }
+
+[[segment]]
+name = "termination"
+note = "p. 1"
+table = { T = "Sn", G = "Au", L = "Sn/Pb" }
+
+[[segment]]
+name = "taping"
+note = "p. 1"
+table = { TX = "4 mm wide, 1 mm pitch plastic embossed", TBL = "2 mm pitch press paper", TCM = "2 mm pitch press paper", TPL = "2 mm pitch punch paper", TP = "2 mm pitch punch paper", TD = "4 mm pitch punch paper", TE = "4 mm pitch plastic embossed" }
+
+[[segment]]
+name = "resistance"
+param = "resistance"
+note = "p. 1: significant figures and a multiplier, R as the point"
+code = "eia3"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { G = "±2%", J = "±5%" }
+
+[[example]]
+mpn = "RK73B2BTTD102J"
+params = { case_eia = "1206", resistance = "1kΩ", tolerance = "±5%" }
+source = "data sheet p. 1, ordering information"

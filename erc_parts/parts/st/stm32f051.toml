@@ -1,0 +1,11 @@
+[docs]
+DocID022265 = "STMicroelectronics STM32F051x4, STM32F051x6, STM32F051x8, DocID022265 Rev 6, December 2015"
+
+[[part]]
+name = "STM32F051"
+match = ["STM32F051*"]
+
+[part.figures]
+dac_load_cap = { max = 50e-12, doc = "DocID022265 table 55 p. 80, buffer on" }
+dac_load_ohms = { min = 5e3, doc = "DocID022265 table 55 p. 80, buffer on, to ground" }
+dac_out_ohms = { max = 15e3, doc = "DocID022265 table 55 p. 80, buffer off" }

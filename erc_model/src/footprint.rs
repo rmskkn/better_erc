@@ -294,6 +294,8 @@ impl Layout {
                 .map(|z| Zone {
                     layers: u.layers(&z.layers, false),
                     outline: z.outline.iter().map(|p| u.pt(*p)).collect(),
+                    // How far a pour reaches is the board's, not the footprint's
+                    fills: Vec::new(),
                     ..z.clone()
                 })
                 .collect(),

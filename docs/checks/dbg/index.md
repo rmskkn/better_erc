@@ -42,7 +42,7 @@ References used throughout:
 | [`DBG-17` SWD header without NRST (and SWO): the probe cannot reset a stuck target or trace](dbg-17.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-18` I2C or SPI buses not reachable at a header or test points for a bus analyser](dbg-18.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-19` Debug header VTref not wired straight to the target rail (a series resistor, or not connected): the probe senses level and power through it; and a header VCC pin able to source current into the rail back-powers the board to a half-alive state](dbg-19.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`DBG-20` No hardware way to reset or power-cycle bus peripherals after an MCU-only reset: a stuck I2C slave stays stuck](dbg-20.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DBG-20` No hardware way to reset or power-cycle bus peripherals after an MCU-only reset: a stuck I2C slave stays stuck](dbg-20.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`DBG-21` JTAG pulls: TCK without a pull-down, TMS and TDI without pull-ups, nTRST floating where the header has no nTRST pin (the debug logic resets)](dbg-21.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`DBG-22` SWDIO without a pull-up or SWCLK without a pull-down (10k-100k): noise on an unplugged header enters the debug port ≈ DBG-2](dbg-22.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-23` Spare GPIOs not brought to pads or a header for bodges and debug](dbg-23.md) | suggestion | <span class="berc-dot berc-done">●</span> done |

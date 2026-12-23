@@ -1,0 +1,54 @@
+# Murata DFE252010F: power inductors 2.5 x 2.0 x 1.0 mm.
+# The other DFE sizes have sheets of their own.
+[scheme]
+id = "murata.dfe252010f"
+version = 1
+maker = "Murata Manufacturing Co., Ltd."
+aliases = ["Murata", "Murata Electronics", "Murata Electronics North America"]
+class = "inductor.power"
+title = "Murata DFE252010F power inductors"
+sources = [
+  { doc = "Murata reference specification: Chip coil DFE252010F, J(E)TE243A-0012D-01", url = "https://pim.murata.com/asset/pim4/inductor/J(E)TE243A-0012_PDF_INDUCTOR", fetched = "2026-12-23", pages = "1-2" },
+]
+
+[implies]
+series = "DFE252010F"
+case_eia = "1008"
+case_metric = "2520"
+height = "1.0mm"
+
+[[segment]]
+name = "series"
+literal = "DFE252010F"
+
+[[segment]]
+name = "dash"
+literal = "-"
+
+[[segment]]
+name = "inductance"
+param = "inductance"
+note = "p. 2"
+code = "eia3"
+unit = "µH"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 2"
+table = { M = "±20%" }
+
+[[segment]]
+name = "packing"
+note = "p. 2"
+literal = "=P2"
+
+[[example]]
+mpn = "DFE252010F-1R0M=P2"
+params = { inductance = "1µH", tolerance = "±20%" }
+source = "reference specification p. 2, ratings"
+
+[[example]]
+mpn = "DFE252010F-R47M=P2"
+params = { inductance = "470nH", tolerance = "±20%" }
+source = "reference specification p. 2, ratings"

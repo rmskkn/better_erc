@@ -58,7 +58,7 @@ pub(super) fn end_net(cx: &Ctx, pin: PinId) -> Option<NetId> {
 
 /// The USB 2.0 data line a USB connector's or an IC's pin is: by a Type-C contact's number, by its name, or by the
 /// MCU vendor's pin data (`PA12`)
-pub(super) fn usb_half(cx: &Ctx, pin: PinId) -> Option<Half> {
+pub(crate) fn usb_half(cx: &Ctx, pin: PinId) -> Option<Half> {
     let p = cx.board().pin(pin);
     let class = cx.classes().get(p.part);
     if is_usb_connector(class) {

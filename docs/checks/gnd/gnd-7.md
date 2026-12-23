@@ -69,6 +69,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: shield and case bond pins straight on GND at the connector, with several vias; a project that wants a series part waives this finding
 ```
 
-GND-7 also fires on the test schematics of other checks: `usb-4_shield`, `wire-14_ground_pin_not_ground`.
+GND-7 also fires on the test schematics of other checks: `pas-21_unrated_safety_capacitors`, `usb-4_shield`, `wire-14_ground_pin_not_ground`.
 
 <!-- berc:generated-end -->

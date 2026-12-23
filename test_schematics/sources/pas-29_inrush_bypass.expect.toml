@@ -1,0 +1,75 @@
+# What better_erc finds on pas-29_inrush_bypass.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board pas-29_inrush_bypass"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +48V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +48V_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +48V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +48V_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /GATE", "pin Q1.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /GATE", "part Q1"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +48V"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board pas-29_inrush_bypass"]
+
+[[finding]]
+check = "PAS-29"
+subjects = ["part TH1"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +48V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +48V_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +48V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +48V_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

@@ -75,6 +75,14 @@ check = "LEAK-1"
 subjects = ["net /+5V", "part R3", "part R4"]
 
 [[finding]]
+check = "LEAK-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LEAK-3"
+subjects = ["part U3"]
+
+[[finding]]
 check = "LVL-1"
 subjects = ["net /BUSY", "part U2"]
 

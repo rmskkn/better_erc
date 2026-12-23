@@ -105,6 +105,10 @@ pub struct Finding {
     pub locations: Vec<Location>,
     /// Overlapping checks whose findings on the same subjects this one supersedes (`also RAIL-1`)
     pub also: Vec<String>,
+    /// The subject sets of narrower findings that this one says too, from [`FindingBuilder::covers`]. The engine
+    /// folds those in and empties the list, so a report never has it
+    #[serde(skip)]
+    pub covers: Vec<Vec<SubjectRef>>,
     /// New or unchanged against the baseline, when the run was compared with one ([`crate::Report::compare`])
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub baseline: Option<BaselineState>,
@@ -175,10 +179,15 @@ impl Finding {
 
     /// The subject names as a sorted set, for comparing findings of different checks
     pub fn subject_names(&self) -> Vec<String> {
-        let mut v: Vec<String> = self.subjects.iter().map(|s| s.to_string()).collect();
-        v.sort();
-        v
+        sorted_names(&self.subjects)
     }
+}
+
+/// The names of subjects, sorted
+pub(crate) fn sorted_names(subjects: &[SubjectRef]) -> Vec<String> {
+    let mut v: Vec<String> = subjects.iter().map(|s| s.to_string()).collect();
+    v.sort();
+    v
 }
 
 /// A check that did not run: which need was missing and what would provide it
@@ -208,6 +217,8 @@ pub struct FindingBuilder<'c, 'a> {
     /// What tells this finding from another of the check over the same subject names: drawn items' UUIDs, an
     /// axis. Folded into the fingerprint, never shown
     keys: Vec<String>,
+    /// What [`Finding::covers`] names
+    covers: Vec<Vec<Subject>>,
 }
 
 impl<'c, 'a> FindingBuilder<'c, 'a> {
@@ -227,6 +238,7 @@ impl<'c, 'a> FindingBuilder<'c, 'a> {
             locations: Vec::new(),
             inputs: Vec::new(),
             keys: Vec::new(),
+            covers: Vec::new(),
         }
     }
 
@@ -322,6 +334,14 @@ impl<'c, 'a> FindingBuilder<'c, 'a> {
         if !key.is_empty() && !self.keys.contains(&key) {
             self.keys.push(key);
         }
+        self
+    }
+
+    /// The subjects of a finding of an overlapping check that this one says too, one call for each: a finding on a
+    /// group of lines covers the other check's finding on each line. Only a check in this one's `overlaps` is folded
+    /// in, on exactly these subjects, and never a more severe finding. Out of the fingerprint.
+    pub fn covers(mut self, subjects: impl IntoIterator<Item = Subject>) -> Self {
+        self.covers.push(subjects.into_iter().collect());
         self
     }
 
@@ -456,6 +476,11 @@ impl<'c, 'a> FindingBuilder<'c, 'a> {
             fix: self.fix,
             locations,
             also: Vec::new(),
+            covers: self
+                .covers
+                .iter()
+                .map(|set| set.iter().map(|s| subject_ref(board, *s)).collect())
+                .collect(),
             baseline: None,
             input_hash: (!self.inputs.is_empty()).then(|| input_hash(&self.inputs)),
             waiver: None,

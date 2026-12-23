@@ -1,0 +1,22 @@
+[docs]
+LT8302G = "Analog Devices LT8302, LT8302-3, Rev. G"
+
+[[part]]
+name = "LT8302"
+match = ["LT8302*"]
+
+[part.figures]
+vin = { min = 3.0, max = 42.0, doc = "LT8302G p. 3" }
+vin_abs_max = { max = 42.0, doc = "LT8302G p. 2" }
+load_min = { max = 0.005, doc = "LT8302G p. 17, of the full output power" }
+
+[[part.pin]]
+names = ["EN/UVLO"]
+supply = "VIN"
+abs_max = { of_supply = 1.0 }
+doc = "LT8302G p. 2"
+
+[[part.pin]]
+names = ["INTVCC", "RREF", "TC"]
+abs_max = { volts = 4.0 }
+doc = "LT8302G p. 2"

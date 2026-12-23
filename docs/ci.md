@@ -99,7 +99,7 @@ The exit code is then 3. `--require` takes need names, repeated or comma-separat
 | `multi-board` | boards joined through connectors |
 | `project:KEY` | a project setting a check needs, such as `project:drawing.notes` |
 
-`pin-roles`, `pin-thresholds`, `pin-functions` and `conduction` name what better_erc works out from pin names, part data and the parts between two nets. `power-states` names data it cannot provide yet.
+`pin-roles`, `pin-thresholds`, `pin-functions`, `conduction`, `passive-roles`, `passive-tech` and `power-states` name what better_erc works out from pin names, part data and the parts between two nets.
 
 ## Output formats
 
@@ -158,6 +158,6 @@ berc check [PROJECT] [--variant V] [--only CAT,ID] [--format text|json|sarif|md]
 | `--no-related` | leave out the parts and nets a message names besides its subjects (the `related:` line); JSON always has them |
 | `--no-merge` | show every finding in full in text and Markdown; by default the findings of one check and severity past the first three share one `more of the same` line |
 
-`--state` is reserved for power states and refused until they exist.
+`--state` is reserved for a named power state and refused until the project file can name one.
 
 In the better_erc repository, `just check` runs `berc check` on the test schematics against the committed `test_schematics/berc-baseline.json`, since they have findings on purpose, and `just check-baseline` rewrites it.

@@ -1,0 +1,38 @@
+# What better_erc finds on pas-7_signal_capacitors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board pas-7_signal_capacitors"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +5V", "part R7", "part R8"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board pas-7_signal_capacitors"]
+
+[[finding]]
+check = "PAS-7"
+subjects = ["part C1", "part C2"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

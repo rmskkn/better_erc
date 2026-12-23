@@ -1,0 +1,75 @@
+# What better_erc finds on lay-17_far_capacitor.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-17_far_capacitor"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part C4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "DEC-10"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net /+5V", "part U5"]
+
+[[finding]]
+check = "LAY-17"
+subjects = ["net /+3V3", "part U1"]
+
+[[finding]]
+check = "LAY-21"
+subjects = ["board lay-17_far_capacitor"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part C1", "part C2", "part C3", "part C4", "part C5"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part C1", "part C2", "part C3", "part C4", "part C5"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net /+5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /+5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]

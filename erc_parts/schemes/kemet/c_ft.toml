@@ -1,0 +1,79 @@
+# KEMET FT-CAP: multilayer ceramic capacitors with flexible termination, X7R, commercial grade.
+# Not covered yet: the C0G and X8R sheets and the automotive grade.
+[scheme]
+id = "kemet.c_ft"
+version = 1
+maker = "KEMET"
+aliases = ["KEMET Electronics", "KEMET Electronics Corporation", "YAGEO KEMET"]
+class = "capacitor.ceramic"
+title = "KEMET C FT-CAP flexible termination MLCC"
+sources = [
+  { doc = "KEMET data sheet: SMD MLCCs, flexible termination system (FT-CAP), X7R dielectric, 6.3-250 VDC, commercial grade, C1013 (3 Nov 2025)", url = "https://content.kemet.com/datasheets/KEM_C1013_X7R_FT-CAP_SMD.pdf", fetched = "2026-12-23", pages = "1-2" },
+]
+min_stem = "size"
+
+[implies]
+technology = "mlcc"
+
+[[segment]]
+name = "series"
+literal = "C"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 1"
+table = { "0603" = "0603", "0805" = "0805", "1206" = "1206", "1210" = "1210", "1808" = "1808", "1812" = "1812", "1825" = "1825", "2220" = "2220", "2225" = "2225" }
+
+[[segment]]
+name = "spec"
+note = "p. 1: flexible termination"
+literal = "X"
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 1"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { J = "±5%", K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "p. 1"
+table = { "9" = "6.3V", "8" = "10V", "4" = "16V", "3" = "25V", "5" = "50V", "1" = "100V", "2" = "200V", A = "250V" }
+
+[[segment]]
+name = "dielectric"
+param = "dielectric"
+note = "p. 1"
+table = { R = "X7R" }
+
+[[segment]]
+name = "failure_rate"
+note = "p. 1: not applicable"
+literal = "A"
+
+[[segment]]
+name = "termination"
+note = "p. 1"
+table = { C = "100 % matte Sn", L = "SnPb" }
+
+[[segment]]
+name = "packaging"
+param = "packaging"
+optional = true
+absent = "bulk"
+note = "p. 2: the tape material is not named"
+table = { TU = "reel_7in_paper", TM = "reel_7in_paper", "7411" = "reel_13in_paper", "7210" = "reel_13in_paper" }
+
+[[example]]
+mpn = "C1206X106K4RACTU"
+params = { case_eia = "1206", capacitance = "10µF", tolerance = "±10%", rated_voltage = "16V", dielectric = "X7R", packaging = "reel_7in_paper" }
+source = "data sheet p. 1, ordering information"

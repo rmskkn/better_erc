@@ -48,4 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: keep one per side; move the spare to a net that has none (TEST-4)
 ```
 
+TEST-2 also fires on the test schematics of other checks: `test-7_small_and_close_points`.
+
 <!-- berc:generated-end -->

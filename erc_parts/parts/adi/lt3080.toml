@@ -1,0 +1,16 @@
+[docs]
+LT3080 = "Linear Technology LT3080, 3080fc"
+
+[[part]]
+name = "LT3080"
+match = ["LT3080", "LT3080[EIX]*"]
+
+[part.figures]
+iout_max = { max = 1.1, doc = "LT3080 p. 4, load regulation" }
+output_cap = { min = 2.2e-6, doc = "LT3080 p. 10, stability and output capacitance" }
+output_esr = { max = 0.5, doc = "LT3080 p. 10, stability and output capacitance" }
+
+[[part.pin]]
+names = ["SET"]
+source_current = { min = 9.8e-6, typ = 10e-6, max = 10.2e-6, doc = "LT3080 p. 4, SET pin current over temperature" }
+doc = "LT3080 p. 4"

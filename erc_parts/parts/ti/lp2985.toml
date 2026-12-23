@@ -4,10 +4,12 @@ SLVS522S = "Texas Instruments LP2985, LP2985A, SLVS522S, May 2025"
 [[part]]
 name = "LP2985"
 match = ["LP2985*"]
+reverse_blocked = { is = false, doc = "SLVS522S section 7.1.4 p. 21, body diode of the pass transistor" }
 
 [part.figures]
 vin = { min = 2.5, max = 16.0, doc = "SLVS522S table 5.3 p. 4, new chip" }
 vin_abs_max = { max = 16.0, doc = "SLVS522S table 5.1 p. 4, legacy chip" }
 iout_max = { max = 0.15, doc = "SLVS522S table 5.3 p. 4" }
+output_cap_effective = { min = 1e-6, doc = "SLVS522S table 5.3 p. 4, new chip" }
 output_cap = { min = 1e-6, typ = 2.2e-6, max = 200e-6, doc = "SLVS522S table 5.3 p. 4, new chip, effective capacitance" }
 output_esr = { max = 1.0, doc = "SLVS522S table 5.3 p. 4, new chip" }

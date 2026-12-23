@@ -1,0 +1,22 @@
+[docs]
+19-7487 = "Maxim Integrated DS18B20, 19-7487, Rev. 6, July 2019"
+
+[[part]]
+name = "DS18B20"
+match = ["DS18B20*"]
+
+[[part.pin]]
+names = ["DQ"]
+abs_max = { volts = 6.0 }
+operating_max = { volts = 5.5 }
+vil = { volts = 0.8 }
+leakage = 5e-6
+sink_current = 4e-3
+doc = "19-7487 absolute maximum ratings and DC electrical characteristics p. 2"
+
+[part.one_wire]
+data = "DQ"
+supply = "VDD"
+current = 1.5e-3
+volts_min = 3.0
+doc = "19-7487 DC electrical characteristics p. 2, powering the DS18B20 p. 7"

@@ -34,12 +34,12 @@ static META: CheckMeta = CheckMeta {
 
 /// One line of a pair at a part that ends it
 #[derive(Clone, Copy)]
-struct End {
-    net: NetId,
-    half: Half,
-    usb: bool,
+pub(super) struct End {
+    pub net: NetId,
+    pub half: Half,
+    pub usb: bool,
     /// The pair among the part's own, the same for its two pins; 0 for USB, whose halves say enough
-    pair: usize,
+    pub pair: usize,
 }
 
 /// A pin and the pin of the other part it reaches
@@ -141,7 +141,7 @@ fn joints(cx: &Ctx) -> BTreeMap<JointKey, Joint> {
 }
 
 /// The pins that end a line of a pair, on the connectors and ICs of the board
-fn ends(cx: &Ctx) -> BTreeMap<PinId, End> {
+pub(super) fn ends(cx: &Ctx) -> BTreeMap<PinId, End> {
     let b = cx.board();
     let mut out = BTreeMap::new();
     for part in cx.view().fitted_components() {
@@ -185,7 +185,11 @@ fn ends(cx: &Ctx) -> BTreeMap<PinId, End> {
 }
 
 /// What runs between two pins, when it is a link whose receivers cannot invert polarity
-fn link(cx: &Ctx, (p, end): (PinId, &End), (q, far): (PinId, &End)) -> Option<&'static str> {
+pub(super) fn link(
+    cx: &Ctx,
+    (p, end): (PinId, &End),
+    (q, far): (PinId, &End),
+) -> Option<&'static str> {
     let b = cx.board();
     if end.usb || far.usb {
         return (end.usb && far.usb).then_some("USB 2.0");
@@ -214,7 +218,7 @@ fn link(cx: &Ctx, (p, end): (PinId, &End), (q, far): (PinId, &End)) -> Option<&'
 }
 
 /// Whether the part data says a setting exchanges the pin with the other of its pair
-fn can_swap(cx: &Ctx, pin: PinId) -> bool {
+pub(super) fn can_swap(cx: &Ctx, pin: PinId) -> bool {
     let part = cx.board().pin(pin).part;
     cx.part_data().get(part).is_some_and(|entry| {
         entry.data.pins.iter().any(|data| {
@@ -226,7 +230,7 @@ fn can_swap(cx: &Ctx, pin: PinId) -> bool {
 
 /// Whether `HS-7` follows this line too: from a USB connector through parts of two pins to an IC pin whose name
 /// says D+ or D-
-fn followed_by_hs_7(cx: &Ctx, p: PinId, q: PinId, path: &Path) -> bool {
+pub(super) fn followed_by_hs_7(cx: &Ctx, p: PinId, q: PinId, path: &Path) -> bool {
     let b = cx.board();
     let is_connector = |pin: &PinId| is_usb_connector(cx.classes().get(b.pin(*pin).part));
     let named = [p, q]

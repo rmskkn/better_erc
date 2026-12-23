@@ -46,4 +46,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: run `berc parts refresh` and commit parts.lock.toml
 ```
 
+BOM-20 also fires on the test schematics of other checks: `pas-30_ferrite_saturation`.
+
 <!-- berc:generated-end -->

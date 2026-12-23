@@ -20,7 +20,7 @@ References used throughout:
 | Check | Severity | Status |
 |---|---|---|
 | [`DEC-1` No decoupling capacitors on power nets](dec-1.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`DEC-2` Recommended decoupling values](dec-2.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DEC-2` Recommended decoupling values](dec-2.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DEC-3` STM32 VCAP pins need 2.2 µF ceramic caps](dec-3.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`DEC-4` Caution against ferrite beads without measurements](dec-4.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DEC-5` Datasheet-specified filter or bypass capacitors (PLL, CRFILT, VCORE, VCAP, VDDA filter) missing or at a different value than the datasheet gives](dec-5.md) | error | <span class="berc-dot berc-done">●</span> done |

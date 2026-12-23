@@ -1,5 +1,6 @@
 [docs]
 DS13564 = "STMicroelectronics STM32G0C1, DS13564 Rev 5, November 2024"
+ES0549 = "STMicroelectronics STM32G0C1xC/xE device errata, ES0549 Rev 4, September 2026"
 
 [[part]]
 name = "STM32G0C1"
@@ -9,4 +10,15 @@ match = ["STM32G0C1*"]
 adc_in_max = { max = 4.0, doc = "DS13564 table 21 p. 67, note 3" }
 adc_sample_cap = { typ = 5e-12, doc = "DS13564 table 63 p. 101" }
 adc_source_ohms = { max = 50e3, doc = "DS13564 table 64 p. 103, 12 bits, 160.5 cycles at 35 MHz" }
+dac_load_cap = { max = 50e-12, doc = "DS13564 table 66 p. 108, buffer on" }
+dac_load_ohms = { min = 5e3, doc = "DS13564 table 66 p. 108, buffer on, to ground; 25 kΩ to the supply" }
+dac_out_ohms = { min = 9.6e3, typ = 11.7e3, max = 13.8e3, doc = "DS13564 table 66 p. 108, buffer off" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "DS13564 table 43 p. 86, low to high drive" }
+osc_gm_crit = { max = 1.5e-3, doc = "DS13564 table 42 p. 84, at startup" }
+
+[[part.erratum]]
+id = "2.2.6"
+when = { beside_crystal = { crystal = ["PC14", "PC15"], signal = ["PC13"] } }
+effect = "each edge on it disturbs the 32 kHz oscillator, and the clock runs wrong"
+fix = "a signal on it that keeps its level while the crystal runs, or another pin for the signal"
+doc = "ES0549 section 2.2.6 p. 6"

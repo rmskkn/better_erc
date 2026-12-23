@@ -1,0 +1,56 @@
+[docs]
+SC0004 = "KYOCERA AVX SCM Series, Series-Connected Supercapacitor Modules, TDS-SC-0004 Rev 6"
+
+[[part]]
+name = "SCMQ14C474"
+match = ["SCMQ14C474*"]
+
+[part.passive]
+technology = { is = "supercap", doc = "SC0004 p. 1" }
+rated_voltage = { is = 5.0, doc = "SC0004 p. 2, up to 65 °C" }
+leakage = { is = 3e-6, doc = "SC0004 p. 2, after 72 hours at 25 °C" }
+
+[[part]]
+name = "SCMQ14D474"
+match = ["SCMQ14D474*"]
+
+[part.passive]
+technology = { is = "supercap", doc = "SC0004 p. 1" }
+rated_voltage = { is = 5.4, doc = "SC0004 p. 2, up to 65 °C" }
+leakage = { is = 6e-6, doc = "SC0004 p. 2, after 72 hours at 25 °C" }
+
+[[part]]
+name = "SCMR14C474"
+match = ["SCMR14C474*"]
+
+[part.passive]
+technology = { is = "supercap", doc = "SC0004 p. 1" }
+rated_voltage = { is = 5.0, doc = "SC0004 p. 2, up to 65 °C" }
+leakage = { is = 5e-6, doc = "SC0004 p. 2, after 72 hours at 25 °C" }
+
+[[part]]
+name = "SCMR14D474"
+match = ["SCMR14D474*"]
+
+[part.passive]
+technology = { is = "supercap", doc = "SC0004 p. 1" }
+rated_voltage = { is = 5.4, doc = "SC0004 p. 2, up to 65 °C" }
+leakage = { is = 6e-6, doc = "SC0004 p. 2, after 72 hours at 25 °C" }
+
+[[part]]
+name = "SCMR18C105"
+match = ["SCMR18C105*"]
+
+[part.passive]
+technology = { is = "supercap", doc = "SC0004 p. 1" }
+rated_voltage = { is = 5.0, doc = "SC0004 p. 2, up to 65 °C" }
+leakage = { is = 8e-6, doc = "SC0004 p. 2, after 72 hours at 25 °C" }
+
+[[part]]
+name = "SCMR18D105"
+match = ["SCMR18D105*"]
+
+[part.passive]
+technology = { is = "supercap", doc = "SC0004 p. 1" }
+rated_voltage = { is = 5.4, doc = "SC0004 p. 2, up to 65 °C" }
+leakage = { is = 10e-6, doc = "SC0004 p. 2, after 72 hours at 25 °C" }

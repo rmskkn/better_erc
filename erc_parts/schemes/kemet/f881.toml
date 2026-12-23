@@ -1,0 +1,70 @@
+# KEMET F881: metallized polypropylene safety capacitors, class Y2, 300 VAC.
+# The language has no technology word for film.
+[scheme]
+id = "kemet.f881"
+version = 1
+maker = "KEMET"
+aliases = ["KEMET Electronics", "KEMET Electronics Corporation", "YAGEO KEMET"]
+class = "capacitor.film"
+title = "KEMET F881 class Y2 film capacitors"
+sources = [
+  { doc = "KEMET data sheet: F881, class Y2, 300 VAC, F3005 (18 Jun 2026)", url = "https://content.kemet.com/datasheets/KEM_F3005_F881_Y2_300.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "size"
+
+[implies]
+series = "F881"
+
+[[segment]]
+name = "series"
+note = "p. 1: metallized polypropylene, Y2"
+literal = "F881"
+
+[[segment]]
+name = "lead_spacing"
+note = "p. 1"
+table = { K = "7.5 mm", A = "10 mm", B = "15 mm", D = "22.5 mm", F = "27.5 mm", R = "37.5 mm" }
+
+[[segment]]
+name = "size"
+note = "p. 1: dimension table"
+free = { chars = "A-Z", len = 1 }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+note = "p. 1"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "voltage"
+note = "p. 1: 300 VAC; the language has no key for an AC rating"
+literal = "300"
+
+[[segment]]
+name = "packing"
+note = "p. 2: ordering options table"
+free = { chars = "A-Z0-9", len = 1 }
+
+[[segment]]
+name = "cspec"
+optional = true
+note = "p. 1"
+table = { "V272" = "lead spacing 7.5 mm and 10 mm" }
+
+[[example]]
+mpn = "F881BC103M300C"
+params = { capacitance = "10nF", tolerance = "±20%" }
+source = "data sheet p. 1, part number system"
+
+[[example]]
+mpn = "F881KF102M300A"
+params = { capacitance = "1nF", tolerance = "±20%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

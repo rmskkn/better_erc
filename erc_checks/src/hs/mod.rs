@@ -6,7 +6,9 @@ mod hs_10;
 mod hs_11;
 mod hs_12;
 mod hs_13;
+mod hs_14;
 mod hs_15;
+mod hs_2;
 mod hs_4;
 mod hs_5;
 mod hs_6;
@@ -15,7 +17,7 @@ mod hs_8;
 mod hs_9;
 mod hs_hdmi;
 mod hs_lines;
-mod pair_links;
+pub(crate) mod pair_links;
 
 use crate::Ctx;
 use erc_model::{PartClass, PartId};

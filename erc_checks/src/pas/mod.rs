@@ -1,0 +1,45 @@
+//! `PAS` - passive selection: whether the technology of a passive suits the place it sits in, from
+//! [`erc_analysis::passive_role`] and [`erc_analysis::passive_tech`]
+
+mod pas_1;
+mod pas_10;
+mod pas_11;
+mod pas_12;
+mod pas_13;
+mod pas_14;
+mod pas_15;
+mod pas_16;
+mod pas_17;
+mod pas_18;
+mod pas_19;
+mod pas_2;
+mod pas_20;
+mod pas_21;
+mod pas_22;
+mod pas_23;
+mod pas_25;
+mod pas_26;
+mod pas_27;
+mod pas_28;
+mod pas_29;
+mod pas_3;
+mod pas_30;
+mod pas_34;
+mod pas_35;
+mod pas_36;
+mod pas_38;
+mod pas_4;
+mod pas_40;
+mod pas_41;
+mod pas_5;
+mod pas_6;
+mod pas_7;
+mod pas_8;
+mod pas_9;
+mod pas_leak;
+pub(crate) mod pasdiel;
+pub(crate) mod paspower_circuit;
+mod pasres_grade;
+pub(crate) mod pasres_net;
+mod pasres_volts;
+mod pasrobust_codes;

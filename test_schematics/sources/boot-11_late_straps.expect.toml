@@ -5,11 +5,6 @@ check = "BOM-14"
 subjects = ["board boot-11_late_straps"]
 
 [[finding]]
-check = "BOM-16"
-subjects = ["part R12", "part R13"]
-confidence = "estimate"
-
-[[finding]]
 check = "BOOT-11"
 subjects = ["pin U1.45"]
 

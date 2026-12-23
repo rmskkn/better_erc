@@ -1,0 +1,45 @@
+# What better_erc finds on lay-15_mounting_holes.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-15_mounting_holes"]
+
+[[finding]]
+check = "LAY-15"
+subjects = ["part H1"]
+
+[[finding]]
+check = "LAY-15"
+subjects = ["part H2"]
+
+[[finding]]
+check = "LAY-15"
+subjects = ["part H3"]
+
+[[finding]]
+check = "LAY-15"
+subjects = ["part H7"]
+
+[[finding]]
+check = "LAY-21"
+subjects = ["board lay-15_mounting_holes"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part R1", "part R2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part R1", "part R2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /VMAIN", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part H1", "pin H1.1"]

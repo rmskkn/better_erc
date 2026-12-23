@@ -1,0 +1,182 @@
+# What better_erc finds on i2c-19_segment_pull_ups_off.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board i2c-19_segment_pull_ups_off"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /A_SCL", "net /A_SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /B_SCL", "net /B_SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /C_SCL", "net /C_SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /D_SCL", "net /D_SDA"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /E_SCL", "net /E_SDA"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_SENS"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U4.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U5.8"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3_SENS", "pin U6.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V_USB", "pin U1.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /SEG_EN", "pin U7.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /SENS_EN", "pin U3.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_SENS"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "I2C-13"
+subjects = ["part U4", "part U6", "part U7"]
+
+[[finding]]
+check = "I2C-19"
+subjects = ["net +3V3_SENS", "net /B_SCL", "net /B_SDA"]
+
+[[finding]]
+check = "I2C-19"
+subjects = ["net +3V3_SENS", "net /C_SCL", "net /C_SDA"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /SEG_EN", "pin U7.3"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /SENS_EN", "pin U3.3"]
+
+[[finding]]
+check = "LVL-7"
+subjects = ["net +3V3", "net +3V3_SENS", "part U5"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V_USB", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V_USB", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_SENS"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /A_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /A_SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /B_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /B_SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /C_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /C_SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /D_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /D_SDA"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /E_SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /E_SDA"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /SEG_EN"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /SENS_EN"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.10", "pin U2.11", "pin U2.12", "pin U2.13", "pin U2.14", "pin U2.7", "pin U2.8", "pin U2.9"]
+also = ["TEST-1"]

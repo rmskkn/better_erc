@@ -1,0 +1,796 @@
+board eth-1_centre_taps
+label / local P1_CTR at 71.12,33.02 net /P1_CTR
+label / local P1_CTR at 175.26,34.29 net /P1_CTR
+label / local P1_CTR at 271.78,26.67 net /P1_CTR
+label / local P1_CTT at 71.12,25.4 net /P1_CTT
+label / local P1_CTT at 127,34.29 net /P1_CTT
+label / local P1_CTT at 223.52,26.67 net /P1_CTT
+label / local P1_RXN at 22.86,40.64 net /P1_RXN
+label / local P1_RXN at 71.12,35.56 net /P1_RXN
+label / local P1_RXP at 22.86,38.1 net /P1_RXP
+label / local P1_RXP at 71.12,30.48 net /P1_RXP
+label / local P1_TXN at 22.86,35.56 net /P1_TXN
+label / local P1_TXN at 71.12,27.94 net /P1_TXN
+label / local P1_TXP at 22.86,33.02 net /P1_TXP
+label / local P1_TXP at 71.12,22.86 net /P1_TXP
+label / local P2_CTR at 71.12,73.66 net /P2_CTR
+label / local P2_CTR at 175.26,67.31 net /P2_CTR
+label / local P2_CTT at 71.12,66.04 net /P2_CTT
+label / local P2_CTT at 127,67.31 net /P2_CTT
+label / local P2_RXN at 22.86,81.28 net /P2_RXN
+label / local P2_RXN at 71.12,76.2 net /P2_RXN
+label / local P2_RXP at 22.86,78.74 net /P2_RXP
+label / local P2_RXP at 71.12,71.12 net /P2_RXP
+label / local P2_TXN at 22.86,76.2 net /P2_TXN
+label / local P2_TXN at 71.12,68.58 net /P2_TXN
+label / local P2_TXP at 22.86,73.66 net /P2_TXP
+label / local P2_TXP at 71.12,63.5 net /P2_TXP
+label / local P3_CTA at 30.48,107.95 net /P3_CTA
+label / local P3_CTA at 264.16,63.5 net /P3_CTA
+label / local P3_CTB at 78.74,107.95 net /P3_CTB
+label / local P3_CTB at 264.16,71.12 net /P3_CTB
+label / local P3_CTC at 127,107.95 net /P3_CTC
+label / local P3_CTC at 264.16,78.74 net /P3_CTC
+label / local P3_CTD at 175.26,107.95 net /P3_CTD
+label / local P3_CTD at 264.16,86.36 net /P3_CTD
+label / local P3_NA at 215.9,71.12 net /P3_NA
+label / local P3_NA at 264.16,68.58 net /P3_NA
+label / local P3_NB at 215.9,76.2 net /P3_NB
+label / local P3_NB at 264.16,76.2 net /P3_NB
+label / local P3_NC at 215.9,81.28 net /P3_NC
+label / local P3_NC at 264.16,83.82 net /P3_NC
+label / local P3_ND at 215.9,86.36 net /P3_ND
+label / local P3_ND at 264.16,91.44 net /P3_ND
+label / local P3_PA at 215.9,68.58 net /P3_PA
+label / local P3_PA at 264.16,66.04 net /P3_PA
+label / local P3_PB at 215.9,73.66 net /P3_PB
+label / local P3_PB at 264.16,73.66 net /P3_PB
+label / local P3_PC at 215.9,78.74 net /P3_PC
+label / local P3_PC at 264.16,81.28 net /P3_PC
+label / local P3_PD at 215.9,83.82 net /P3_PD
+label / local P3_PD at 264.16,88.9 net /P3_PD
+label / local P4_CT at 30.48,148.59 net /P4_CT
+label / local P4_CT at 264.16,104.14 net /P4_CT
+label / local P4_CT at 264.16,111.76 net /P4_CT
+label / local P4_CT at 264.16,119.38 net /P4_CT
+label / local P4_CT at 264.16,127 net /P4_CT
+label / local P4_NA at 215.9,111.76 net /P4_NA
+label / local P4_NA at 264.16,109.22 net /P4_NA
+label / local P4_NB at 215.9,116.84 net /P4_NB
+label / local P4_NB at 264.16,116.84 net /P4_NB
+label / local P4_NC at 215.9,121.92 net /P4_NC
+label / local P4_NC at 264.16,124.46 net /P4_NC
+label / local P4_ND at 215.9,127 net /P4_ND
+label / local P4_ND at 264.16,132.08 net /P4_ND
+label / local P4_PA at 215.9,109.22 net /P4_PA
+label / local P4_PA at 264.16,106.68 net /P4_PA
+label / local P4_PB at 215.9,114.3 net /P4_PB
+label / local P4_PB at 264.16,114.3 net /P4_PB
+label / local P4_PC at 215.9,119.38 net /P4_PC
+label / local P4_PC at 264.16,121.92 net /P4_PC
+label / local P4_PD at 215.9,124.46 net /P4_PD
+label / local P4_PD at 264.16,129.54 net /P4_PD
+label / local P5_NA at 71.12,152.4 net /P5_NA
+label / local P5_NA at 119.38,149.86 net /P5_NA
+label / local P5_NB at 71.12,157.48 net /P5_NB
+label / local P5_NB at 119.38,157.48 net /P5_NB
+label / local P5_NC at 71.12,162.56 net /P5_NC
+label / local P5_NC at 119.38,165.1 net /P5_NC
+label / local P5_ND at 71.12,167.64 net /P5_ND
+label / local P5_ND at 119.38,172.72 net /P5_ND
+label / local P5_PA at 71.12,149.86 net /P5_PA
+label / local P5_PA at 119.38,147.32 net /P5_PA
+label / local P5_PB at 71.12,154.94 net /P5_PB
+label / local P5_PB at 119.38,154.94 net /P5_PB
+label / local P5_PC at 71.12,160.02 net /P5_PC
+label / local P5_PC at 119.38,162.56 net /P5_PC
+label / local P5_PD at 71.12,165.1 net /P5_PD
+label / local P5_PD at 119.38,170.18 net /P5_PD
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,63.5 net +3V3
+label / power +3V3 at 71.12,144.78 net +3V3
+label / power +3V3 at 119.38,144.78 net +3V3
+label / power +3V3 at 119.38,152.4 net +3V3
+label / power +3V3 at 127,26.67 net +3V3
+label / power +3V3 at 175.26,26.67 net +3V3
+label / power +3V3 at 215.9,63.5 net +3V3
+label / power +3V3 at 215.9,104.14 net +3V3
+label / power GND at 22.86,25.4 net GND
+label / power GND at 22.86,66.04 net GND
+label / power GND at 30.48,115.57 net GND
+label / power GND at 30.48,156.21 net GND
+label / power GND at 71.12,147.32 net GND
+label / power GND at 78.74,115.57 net GND
+label / power GND at 127,74.93 net GND
+label / power GND at 127,115.57 net GND
+label / power GND at 175.26,74.93 net GND
+label / power GND at 175.26,115.57 net GND
+label / power GND at 215.9,66.04 net GND
+label / power GND at 215.9,106.68 net GND
+label / power GND at 223.52,34.29 net GND
+label / power GND at 271.78,34.29 net GND
+nc / at 22.86,27.94 pin U1 12
+nc / at 22.86,30.48 pin U1 13
+nc / at 22.86,68.58 pin U2 12
+nc / at 22.86,71.12 pin U2 13
+nc / at 71.12,38.1 pin T1 9
+nc / at 71.12,40.64 pin T1 10
+nc / at 71.12,43.18 pin T1 11
+nc / at 71.12,45.72 pin T1 14
+nc / at 71.12,48.26 pin T1 15
+nc / at 71.12,50.8 pin T1 16
+nc / at 71.12,78.74 pin T2 9
+nc / at 71.12,81.28 pin T2 10
+nc / at 71.12,83.82 pin T2 11
+nc / at 71.12,86.36 pin T2 14
+nc / at 71.12,88.9 pin T2 15
+nc / at 71.12,91.44 pin T2 16
+nc / at 119.38,160.02 pin T5 7
+nc / at 119.38,167.64 pin T5 10
+net +3V3 class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net +3V3 kind power
+net /P1_CTR class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P1_CTR kind named
+net /P1_CTT class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P1_CTT kind named
+net /P1_RXN class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P1_RXN kind named
+net /P1_RXP class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P1_RXP kind named
+net /P1_TXN class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P1_TXN kind named
+net /P1_TXP class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P1_TXP kind named
+net /P2_CTR class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P2_CTR kind named
+net /P2_CTT class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P2_CTT kind named
+net /P2_RXN class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P2_RXN kind named
+net /P2_RXP class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P2_RXP kind named
+net /P2_TXN class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P2_TXN kind named
+net /P2_TXP class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P2_TXP kind named
+net /P3_CTA class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_CTA kind named
+net /P3_CTB class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_CTB kind named
+net /P3_CTC class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_CTC kind named
+net /P3_CTD class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_CTD kind named
+net /P3_NA class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_NA kind named
+net /P3_NB class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_NB kind named
+net /P3_NC class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_NC kind named
+net /P3_ND class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_ND kind named
+net /P3_PA class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_PA kind named
+net /P3_PB class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_PB kind named
+net /P3_PC class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_PC kind named
+net /P3_PD class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P3_PD kind named
+net /P4_CT class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P4_CT kind named
+net /P4_NA class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P4_NA kind named
+net /P4_NB class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P4_NB kind named
+net /P4_NC class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P4_NC kind named
+net /P4_ND class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P4_ND kind named
+net /P4_PA class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P4_PA kind named
+net /P4_PB class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P4_PB kind named
+net /P4_PC class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P4_PC kind named
+net /P4_PD class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P4_PD kind named
+net /P5_NA class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P5_NA kind named
+net /P5_NB class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P5_NB kind named
+net /P5_NC class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P5_NC kind named
+net /P5_ND class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P5_ND kind named
+net /P5_PA class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P5_PA kind named
+net /P5_PB class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P5_PB kind named
+net /P5_PC class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P5_PC kind named
+net /P5_PD class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net /P5_PD kind named
+net GND class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(T1-CRX-Pad10) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T1-CRX-Pad10) kind unconnected
+net unconnected-(T1-CTX-Pad15) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T1-CTX-Pad15) kind unconnected
+net unconnected-(T1-RX+-Pad11) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T1-RX+-Pad11) kind unconnected
+net unconnected-(T1-RX--Pad9) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T1-RX--Pad9) kind unconnected
+net unconnected-(T1-TX+-Pad16) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T1-TX+-Pad16) kind unconnected
+net unconnected-(T1-TX--Pad14) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T1-TX--Pad14) kind unconnected
+net unconnected-(T2-CRX-Pad10) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T2-CRX-Pad10) kind unconnected
+net unconnected-(T2-CTX-Pad15) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T2-CTX-Pad15) kind unconnected
+net unconnected-(T2-RX+-Pad11) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T2-RX+-Pad11) kind unconnected
+net unconnected-(T2-RX--Pad9) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T2-RX--Pad9) kind unconnected
+net unconnected-(T2-TX+-Pad16) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T2-TX+-Pad16) kind unconnected
+net unconnected-(T2-TX--Pad14) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T2-TX--Pad14) kind unconnected
+net unconnected-(T5-CD3-Pad7) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T5-CD3-Pad7) kind unconnected
+net unconnected-(T5-CD4-Pad10) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(T5-CD4-Pad10) kind unconnected
+net unconnected-(U1-MDC-Pad13) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(U1-MDC-Pad13) kind unconnected
+net unconnected-(U1-MDIO-Pad12) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(U1-MDIO-Pad12) kind unconnected
+net unconnected-(U2-MDC-Pad13) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(U2-MDC-Pad13) kind unconnected
+net unconnected-(U2-MDIO-Pad12) class = Default @ sch eth-1_centre_taps.kicad_sch note "effective net class"
+net unconnected-(U2-MDIO-Pad12) kind unconnected
+part C1 field Value = 100n @ sch eth-1_centre_taps.kicad_sch
+part C1 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part C1 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part C1 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part C1 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000057 line 242 at 223.52,30.48 rot 0
+part C1 value = text 100n @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch eth-1_centre_taps.kicad_sch
+part C2 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part C2 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part C2 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part C2 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000063 line 258 at 271.78,30.48 rot 0
+part C2 value = text 100n @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part C3 field Value = 100n @ sch eth-1_centre_taps.kicad_sch
+part C3 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part C3 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part C3 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part C3 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000113 line 339 at 127,71.12 rot 0
+part C3 value = text 100n @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part C4 field Value = 100n @ sch eth-1_centre_taps.kicad_sch
+part C4 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part C4 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part C4 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part C4 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000119 line 355 at 175.26,71.12 rot 0
+part C4 value = text 100n @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part C5 field Value = 100n @ sch eth-1_centre_taps.kicad_sch
+part C5 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part C5 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part C5 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part C5 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000173 line 440 at 30.48,111.76 rot 0
+part C5 value = text 100n @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part C6 field Value = 100n @ sch eth-1_centre_taps.kicad_sch
+part C6 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part C6 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part C6 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part C6 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000179 line 456 at 78.74,111.76 rot 0
+part C6 value = text 100n @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part C7 field Value = 100n @ sch eth-1_centre_taps.kicad_sch
+part C7 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part C7 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part C7 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part C7 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part C7 lib Device:C sheet / symbol Device:C
+part C7 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000185 line 472 at 127,111.76 rot 0
+part C7 value = text 100n @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part C8 field Value = 100n @ sch eth-1_centre_taps.kicad_sch
+part C8 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part C8 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part C8 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part C8 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000191 line 488 at 175.26,111.76 rot 0
+part C8 value = text 100n @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part C9 field Value = 100n @ sch eth-1_centre_taps.kicad_sch
+part C9 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part C9 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part C9 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part C9 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000245 line 573 at 30.48,152.4 rot 0
+part C9 value = text 100n @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part FB1 field Value = 600R@100MHz @ sch eth-1_centre_taps.kicad_sch
+part FB1 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part FB1 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part FB1 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part FB1 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part FB1 lib Device:FerriteBead sheet / symbol Device:FerriteBead
+part FB1 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000045 line 210 at 127,30.48 rot 0
+part FB1 value = qty 600 ohm @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part FB2 field Value = 600R@100MHz @ sch eth-1_centre_taps.kicad_sch
+part FB2 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part FB2 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part FB2 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part FB2 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part FB2 lib Device:FerriteBead sheet / symbol Device:FerriteBead
+part FB2 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000051 line 226 at 175.26,30.48 rot 0
+part FB2 value = qty 600 ohm @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part T1 field Mpn1 = 749010012A @ sch eth-1_centre_taps.kicad_sch
+part T1 field Value = 749010012A @ sch eth-1_centre_taps.kicad_sch
+part T1 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part T1 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part T1 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part T1 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part T1 lib Fixture_Transformer:LAN_10_100 sheet / symbol Fixture_Transformer:LAN_10_100
+part T1 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000020 line 179 at 78.74,30.48 rot 0
+part T1 value = qty 749010012 A @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part T2 field Mpn1 = 749010012A @ sch eth-1_centre_taps.kicad_sch
+part T2 field Value = 749010012A @ sch eth-1_centre_taps.kicad_sch
+part T2 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part T2 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part T2 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part T2 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part T2 lib Fixture_Transformer:LAN_10_100 sheet / symbol Fixture_Transformer:LAN_10_100
+part T2 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000088 line 308 at 78.74,71.12 rot 0
+part T2 value = qty 749010012 A @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part T3 field Mpn1 = 749020023A @ sch eth-1_centre_taps.kicad_sch
+part T3 field Value = 749020023A @ sch eth-1_centre_taps.kicad_sch
+part T3 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part T3 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part T3 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part T3 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part T3 lib Fixture_Transformer:LAN_1000 sheet / symbol Fixture_Transformer:LAN_1000
+part T3 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000148 line 409 at 271.78,71.12 rot 0
+part T3 value = qty 749020023 A @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part T4 field Mpn1 = 749020023A @ sch eth-1_centre_taps.kicad_sch
+part T4 field Value = 749020023A @ sch eth-1_centre_taps.kicad_sch
+part T4 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part T4 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part T4 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part T4 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part T4 lib Fixture_Transformer:LAN_1000 sheet / symbol Fixture_Transformer:LAN_1000
+part T4 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000220 line 542 at 271.78,111.76 rot 0
+part T4 value = qty 749020023 A @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part T5 field Mpn1 = 749020023A @ sch eth-1_centre_taps.kicad_sch
+part T5 field Value = 749020023A @ sch eth-1_centre_taps.kicad_sch
+part T5 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part T5 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part T5 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part T5 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part T5 lib Fixture_Transformer:LAN_1000 sheet / symbol Fixture_Transformer:LAN_1000
+part T5 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000274 line 627 at 127,152.4 rot 0
+part T5 value = qty 749020023 A @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part U1 field Value = LAN8720A @ sch eth-1_centre_taps.kicad_sch
+part U1 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part U1 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part U1 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part U1 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part U1 lib Interface_Ethernet:LAN8720A_Lines sheet / symbol Interface_Ethernet:LAN8720A_Lines
+part U1 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000001 line 145 at 30.48,30.48 rot 0
+part U1 value = text LAN8720A @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part U2 field Value = LAN8720A @ sch eth-1_centre_taps.kicad_sch
+part U2 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part U2 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part U2 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part U2 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part U2 lib Interface_Ethernet:LAN8720A_Lines sheet / symbol Interface_Ethernet:LAN8720A_Lines
+part U2 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000069 line 274 at 30.48,71.12 rot 0
+part U2 value = text LAN8720A @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part U3 field Value = KSZ9031RNX @ sch eth-1_centre_taps.kicad_sch
+part U3 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part U3 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part U3 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part U3 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part U3 lib Interface_Ethernet:KSZ9031RNX_Lines sheet / symbol Interface_Ethernet:KSZ9031RNX_Lines
+part U3 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000125 line 371 at 223.52,71.12 rot 0
+part U3 value = text KSZ9031RNX @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part U4 field Value = DP83867IR @ sch eth-1_centre_taps.kicad_sch
+part U4 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part U4 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part U4 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part U4 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part U4 lib Interface_Ethernet:DP83867IR_Lines sheet / symbol Interface_Ethernet:DP83867IR_Lines
+part U4 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000197 line 504 at 223.52,111.76 rot 0
+part U4 value = text DP83867IR @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+part U5 field Value = KSZ9031RNX @ sch eth-1_centre_taps.kicad_sch
+part U5 flag dnp = no @ sch eth-1_centre_taps.kicad_sch
+part U5 flag exclude_from_sim = no @ sch eth-1_centre_taps.kicad_sch
+part U5 flag in_bom = yes @ sch eth-1_centre_taps.kicad_sch
+part U5 flag on_board = yes @ sch eth-1_centre_taps.kicad_sch
+part U5 lib Interface_Ethernet:KSZ9031RNX_Lines sheet / symbol Interface_Ethernet:KSZ9031RNX_Lines
+part U5 unit 1 sheet / uuid a42d63fd-0000-4000-8000-000000000251 line 589 at 78.74,152.4 rot 0
+part U5 value = text KSZ9031RNX @ sch eth-1_centre_taps.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /P1_CTT
+pin C1 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C2 1 name "" unit 1 net /P1_CTR
+pin C2 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C3 1 name "" unit 1 net /P2_CTT
+pin C3 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C4 1 name "" unit 1 net /P2_CTR
+pin C4 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C5 1 name "" unit 1 net /P3_CTA
+pin C5 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C6 1 name "" unit 1 net /P3_CTB
+pin C6 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C7 1 name "" unit 1 net /P3_CTC
+pin C7 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C7 2 name "" unit 1 net GND
+pin C7 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C8 1 name "" unit 1 net /P3_CTD
+pin C8 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C8 2 name "" unit 1 net GND
+pin C8 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C9 1 name "" unit 1 net /P4_CT
+pin C9 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin C9 2 name "" unit 1 net GND
+pin C9 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin FB1 1 name "" unit 1 net +3V3
+pin FB1 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin FB1 2 name "" unit 1 net /P1_CTT
+pin FB1 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin FB2 1 name "" unit 1 net +3V3
+pin FB2 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin FB2 2 name "" unit 1 net /P1_CTR
+pin FB2 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 1 name TD+ unit 1 net /P1_TXP
+pin T1 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 2 name CTD unit 1 net /P1_CTT
+pin T1 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 3 name TD- unit 1 net /P1_TXN
+pin T1 3 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 6 name RD+ unit 1 net /P1_RXP
+pin T1 6 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 7 name CRD unit 1 net /P1_CTR
+pin T1 7 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 8 name RD- unit 1 net /P1_RXN
+pin T1 8 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 9 name RX- unit 1 nc net unconnected-(T1-RX--Pad9)
+pin T1 9 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 10 name CRX unit 1 nc net unconnected-(T1-CRX-Pad10)
+pin T1 10 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 11 name RX+ unit 1 nc net unconnected-(T1-RX+-Pad11)
+pin T1 11 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 14 name TX- unit 1 nc net unconnected-(T1-TX--Pad14)
+pin T1 14 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 15 name CTX unit 1 nc net unconnected-(T1-CTX-Pad15)
+pin T1 15 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T1 16 name TX+ unit 1 nc net unconnected-(T1-TX+-Pad16)
+pin T1 16 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 1 name TD+ unit 1 net /P2_TXP
+pin T2 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 2 name CTD unit 1 net /P2_CTT
+pin T2 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 3 name TD- unit 1 net /P2_TXN
+pin T2 3 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 6 name RD+ unit 1 net /P2_RXP
+pin T2 6 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 7 name CRD unit 1 net /P2_CTR
+pin T2 7 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 8 name RD- unit 1 net /P2_RXN
+pin T2 8 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 9 name RX- unit 1 nc net unconnected-(T2-RX--Pad9)
+pin T2 9 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 10 name CRX unit 1 nc net unconnected-(T2-CRX-Pad10)
+pin T2 10 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 11 name RX+ unit 1 nc net unconnected-(T2-RX+-Pad11)
+pin T2 11 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 14 name TX- unit 1 nc net unconnected-(T2-TX--Pad14)
+pin T2 14 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 15 name CTX unit 1 nc net unconnected-(T2-CTX-Pad15)
+pin T2 15 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T2 16 name TX+ unit 1 nc net unconnected-(T2-TX+-Pad16)
+pin T2 16 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 1 name CD1 unit 1 net /P3_CTA
+pin T3 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 2 name D1+ unit 1 net /P3_PA
+pin T3 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 3 name D1- unit 1 net /P3_NA
+pin T3 3 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 4 name CD2 unit 1 net /P3_CTB
+pin T3 4 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 5 name D2+ unit 1 net /P3_PB
+pin T3 5 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 6 name D2- unit 1 net /P3_NB
+pin T3 6 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 7 name CD3 unit 1 net /P3_CTC
+pin T3 7 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 8 name D3+ unit 1 net /P3_PC
+pin T3 8 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 9 name D3- unit 1 net /P3_NC
+pin T3 9 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 10 name CD4 unit 1 net /P3_CTD
+pin T3 10 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 11 name D4+ unit 1 net /P3_PD
+pin T3 11 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T3 12 name D4- unit 1 net /P3_ND
+pin T3 12 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 1 name CD1 unit 1 net /P4_CT
+pin T4 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 2 name D1+ unit 1 net /P4_PA
+pin T4 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 3 name D1- unit 1 net /P4_NA
+pin T4 3 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 4 name CD2 unit 1 net /P4_CT
+pin T4 4 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 5 name D2+ unit 1 net /P4_PB
+pin T4 5 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 6 name D2- unit 1 net /P4_NB
+pin T4 6 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 7 name CD3 unit 1 net /P4_CT
+pin T4 7 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 8 name D3+ unit 1 net /P4_PC
+pin T4 8 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 9 name D3- unit 1 net /P4_NC
+pin T4 9 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 10 name CD4 unit 1 net /P4_CT
+pin T4 10 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 11 name D4+ unit 1 net /P4_PD
+pin T4 11 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T4 12 name D4- unit 1 net /P4_ND
+pin T4 12 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 1 name CD1 unit 1 net +3V3
+pin T5 1 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 2 name D1+ unit 1 net /P5_PA
+pin T5 2 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 3 name D1- unit 1 net /P5_NA
+pin T5 3 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 4 name CD2 unit 1 net +3V3
+pin T5 4 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 5 name D2+ unit 1 net /P5_PB
+pin T5 5 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 6 name D2- unit 1 net /P5_NB
+pin T5 6 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 7 name CD3 unit 1 nc net unconnected-(T5-CD3-Pad7)
+pin T5 7 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 8 name D3+ unit 1 net /P5_PC
+pin T5 8 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 9 name D3- unit 1 net /P5_NC
+pin T5 9 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 10 name CD4 unit 1 nc net unconnected-(T5-CD4-Pad10)
+pin T5 10 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 11 name D4+ unit 1 net /P5_PD
+pin T5 11 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin T5 12 name D4- unit 1 net /P5_ND
+pin T5 12 type = passive @ sch eth-1_centre_taps.kicad_sch
+pin U1 9 name VDDIO unit 1 net +3V3
+pin U1 9 type = power_in @ sch eth-1_centre_taps.kicad_sch
+pin U1 12 name MDIO unit 1 nc net unconnected-(U1-MDIO-Pad12)
+pin U1 12 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U1 13 name MDC unit 1 nc net unconnected-(U1-MDC-Pad13)
+pin U1 13 type = input @ sch eth-1_centre_taps.kicad_sch
+pin U1 20 name TXN unit 1 net /P1_TXN
+pin U1 20 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U1 21 name TXP unit 1 net /P1_TXP
+pin U1 21 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U1 22 name RXN unit 1 net /P1_RXN
+pin U1 22 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U1 23 name RXP unit 1 net /P1_RXP
+pin U1 23 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U1 25 name VSS unit 1 net GND
+pin U1 25 type = power_in @ sch eth-1_centre_taps.kicad_sch
+pin U2 9 name VDDIO unit 1 net +3V3
+pin U2 9 type = power_in @ sch eth-1_centre_taps.kicad_sch
+pin U2 12 name MDIO unit 1 nc net unconnected-(U2-MDIO-Pad12)
+pin U2 12 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U2 13 name MDC unit 1 nc net unconnected-(U2-MDC-Pad13)
+pin U2 13 type = input @ sch eth-1_centre_taps.kicad_sch
+pin U2 20 name TXN unit 1 net /P2_TXN
+pin U2 20 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U2 21 name TXP unit 1 net /P2_TXP
+pin U2 21 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U2 22 name RXN unit 1 net /P2_RXN
+pin U2 22 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U2 23 name RXP unit 1 net /P2_RXP
+pin U2 23 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U2 25 name VSS unit 1 net GND
+pin U2 25 type = power_in @ sch eth-1_centre_taps.kicad_sch
+pin U3 2 name TXRXP_A unit 1 net /P3_PA
+pin U3 2 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U3 3 name TXRXM_A unit 1 net /P3_NA
+pin U3 3 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U3 5 name TXRXP_B unit 1 net /P3_PB
+pin U3 5 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U3 6 name TXRXM_B unit 1 net /P3_NB
+pin U3 6 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U3 7 name TXRXP_C unit 1 net /P3_PC
+pin U3 7 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U3 8 name TXRXM_C unit 1 net /P3_NC
+pin U3 8 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U3 10 name TXRXP_D unit 1 net /P3_PD
+pin U3 10 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U3 11 name TXRXM_D unit 1 net /P3_ND
+pin U3 11 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U3 16 name DVDDH unit 1 net +3V3
+pin U3 16 type = power_in @ sch eth-1_centre_taps.kicad_sch
+pin U3 49 name P_GND unit 1 net GND
+pin U3 49 type = power_in @ sch eth-1_centre_taps.kicad_sch
+pin U4 1 name TD_P_A unit 1 net /P4_PA
+pin U4 1 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U4 2 name TD_M_A unit 1 net /P4_NA
+pin U4 2 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U4 4 name TD_P_B unit 1 net /P4_PB
+pin U4 4 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U4 5 name TD_M_B unit 1 net /P4_NB
+pin U4 5 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U4 7 name TD_P_C unit 1 net /P4_PC
+pin U4 7 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U4 8 name TD_M_C unit 1 net /P4_NC
+pin U4 8 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U4 10 name TD_P_D unit 1 net /P4_PD
+pin U4 10 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U4 11 name TD_M_D unit 1 net /P4_ND
+pin U4 11 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U4 41 name VDDIO unit 1 net +3V3
+pin U4 41 type = power_in @ sch eth-1_centre_taps.kicad_sch
+pin U4 49 name GND unit 1 net GND
+pin U4 49 type = power_in @ sch eth-1_centre_taps.kicad_sch
+pin U5 2 name TXRXP_A unit 1 net /P5_PA
+pin U5 2 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U5 3 name TXRXM_A unit 1 net /P5_NA
+pin U5 3 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U5 5 name TXRXP_B unit 1 net /P5_PB
+pin U5 5 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U5 6 name TXRXM_B unit 1 net /P5_NB
+pin U5 6 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U5 7 name TXRXP_C unit 1 net /P5_PC
+pin U5 7 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U5 8 name TXRXM_C unit 1 net /P5_NC
+pin U5 8 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U5 10 name TXRXP_D unit 1 net /P5_PD
+pin U5 10 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U5 11 name TXRXM_D unit 1 net /P5_ND
+pin U5 11 type = bidirectional @ sch eth-1_centre_taps.kicad_sch
+pin U5 16 name DVDDH unit 1 net +3V3
+pin U5 16 type = power_in @ sch eth-1_centre_taps.kicad_sch
+pin U5 49 name P_GND unit 1 net GND
+pin U5 49 type = power_in @ sch eth-1_centre_taps.kicad_sch
+sheet / name "" file eth-1_centre_taps.kicad_sch uuid /
+source file eth-1_centre_taps.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:FerriteBead description "Ferrite bead"
+symbol Device:FerriteBead field Description "Ferrite bead"
+symbol Device:FerriteBead field Reference FB
+symbol Device:FerriteBead field Value FerriteBead
+symbol Device:FerriteBead hash 80acd11562c9b610
+symbol Device:FerriteBead pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead units 1
+symbol Fixture_Transformer:LAN_10_100 description "10/100 Ethernet transformer"
+symbol Fixture_Transformer:LAN_10_100 field Description "10/100 Ethernet transformer"
+symbol Fixture_Transformer:LAN_10_100 field Reference T
+symbol Fixture_Transformer:LAN_10_100 field Value LAN_10_100
+symbol Fixture_Transformer:LAN_10_100 hash 270cc40cd1dcf084
+symbol Fixture_Transformer:LAN_10_100 pin 1 unit 1 body 1 name TD+ type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 2 unit 1 body 1 name CTD type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 3 unit 1 body 1 name TD- type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 6 unit 1 body 1 name RD+ type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 7 unit 1 body 1 name CRD type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 8 unit 1 body 1 name RD- type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 9 unit 1 body 1 name RX- type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 10 unit 1 body 1 name CRX type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 11 unit 1 body 1 name RX+ type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 14 unit 1 body 1 name TX- type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 15 unit 1 body 1 name CTX type passive style line
+symbol Fixture_Transformer:LAN_10_100 pin 16 unit 1 body 1 name TX+ type passive style line
+symbol Fixture_Transformer:LAN_10_100 units 1
+symbol Fixture_Transformer:LAN_1000 description "Gigabit Ethernet transformer, PHY side"
+symbol Fixture_Transformer:LAN_1000 field Description "Gigabit Ethernet transformer, PHY side"
+symbol Fixture_Transformer:LAN_1000 field Reference T
+symbol Fixture_Transformer:LAN_1000 field Value LAN_1000
+symbol Fixture_Transformer:LAN_1000 hash e6efe9ab524724aa
+symbol Fixture_Transformer:LAN_1000 pin 1 unit 1 body 1 name CD1 type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 2 unit 1 body 1 name D1+ type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 3 unit 1 body 1 name D1- type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 4 unit 1 body 1 name CD2 type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 5 unit 1 body 1 name D2+ type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 6 unit 1 body 1 name D2- type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 7 unit 1 body 1 name CD3 type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 8 unit 1 body 1 name D3+ type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 9 unit 1 body 1 name D3- type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 10 unit 1 body 1 name CD4 type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 11 unit 1 body 1 name D4+ type passive style line
+symbol Fixture_Transformer:LAN_1000 pin 12 unit 1 body 1 name D4- type passive style line
+symbol Fixture_Transformer:LAN_1000 units 1
+symbol Interface_Ethernet:DP83867IR_Lines description "Gigabit Ethernet PHY, line pins"
+symbol Interface_Ethernet:DP83867IR_Lines field Description "Gigabit Ethernet PHY, line pins"
+symbol Interface_Ethernet:DP83867IR_Lines field Reference U
+symbol Interface_Ethernet:DP83867IR_Lines field Value DP83867IR_Lines
+symbol Interface_Ethernet:DP83867IR_Lines hash 578b203bb6ae68af
+symbol Interface_Ethernet:DP83867IR_Lines pin 1 unit 1 body 1 name TD_P_A type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Lines pin 2 unit 1 body 1 name TD_M_A type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Lines pin 4 unit 1 body 1 name TD_P_B type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Lines pin 5 unit 1 body 1 name TD_M_B type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Lines pin 7 unit 1 body 1 name TD_P_C type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Lines pin 8 unit 1 body 1 name TD_M_C type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Lines pin 10 unit 1 body 1 name TD_P_D type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Lines pin 11 unit 1 body 1 name TD_M_D type bidirectional style line
+symbol Interface_Ethernet:DP83867IR_Lines pin 41 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:DP83867IR_Lines pin 49 unit 1 body 1 name GND type power_in style line
+symbol Interface_Ethernet:DP83867IR_Lines units 1
+symbol Interface_Ethernet:KSZ9031RNX_Lines description "Gigabit Ethernet PHY, line pins"
+symbol Interface_Ethernet:KSZ9031RNX_Lines field Description "Gigabit Ethernet PHY, line pins"
+symbol Interface_Ethernet:KSZ9031RNX_Lines field Reference U
+symbol Interface_Ethernet:KSZ9031RNX_Lines field Value KSZ9031RNX_Lines
+symbol Interface_Ethernet:KSZ9031RNX_Lines hash da662e9fa2313bd4
+symbol Interface_Ethernet:KSZ9031RNX_Lines pin 2 unit 1 body 1 name TXRXP_A type bidirectional style line
+symbol Interface_Ethernet:KSZ9031RNX_Lines pin 3 unit 1 body 1 name TXRXM_A type bidirectional style line
+symbol Interface_Ethernet:KSZ9031RNX_Lines pin 5 unit 1 body 1 name TXRXP_B type bidirectional style line
+symbol Interface_Ethernet:KSZ9031RNX_Lines pin 6 unit 1 body 1 name TXRXM_B type bidirectional style line
+symbol Interface_Ethernet:KSZ9031RNX_Lines pin 7 unit 1 body 1 name TXRXP_C type bidirectional style line
+symbol Interface_Ethernet:KSZ9031RNX_Lines pin 8 unit 1 body 1 name TXRXM_C type bidirectional style line
+symbol Interface_Ethernet:KSZ9031RNX_Lines pin 10 unit 1 body 1 name TXRXP_D type bidirectional style line
+symbol Interface_Ethernet:KSZ9031RNX_Lines pin 11 unit 1 body 1 name TXRXM_D type bidirectional style line
+symbol Interface_Ethernet:KSZ9031RNX_Lines pin 16 unit 1 body 1 name DVDDH type power_in style line
+symbol Interface_Ethernet:KSZ9031RNX_Lines pin 49 unit 1 body 1 name P_GND type power_in style line
+symbol Interface_Ethernet:KSZ9031RNX_Lines units 1
+symbol Interface_Ethernet:LAN8720A_Lines description "RMII Ethernet PHY, line pins"
+symbol Interface_Ethernet:LAN8720A_Lines field Description "RMII Ethernet PHY, line pins"
+symbol Interface_Ethernet:LAN8720A_Lines field Reference U
+symbol Interface_Ethernet:LAN8720A_Lines field Value LAN8720A_Lines
+symbol Interface_Ethernet:LAN8720A_Lines hash a48968a338d37049
+symbol Interface_Ethernet:LAN8720A_Lines pin 9 unit 1 body 1 name VDDIO type power_in style line
+symbol Interface_Ethernet:LAN8720A_Lines pin 12 unit 1 body 1 name MDIO type bidirectional style line
+symbol Interface_Ethernet:LAN8720A_Lines pin 13 unit 1 body 1 name MDC type input style line
+symbol Interface_Ethernet:LAN8720A_Lines pin 20 unit 1 body 1 name TXN type bidirectional style line
+symbol Interface_Ethernet:LAN8720A_Lines pin 21 unit 1 body 1 name TXP type bidirectional style line
+symbol Interface_Ethernet:LAN8720A_Lines pin 22 unit 1 body 1 name RXN type bidirectional style line
+symbol Interface_Ethernet:LAN8720A_Lines pin 23 unit 1 body 1 name RXP type bidirectional style line
+symbol Interface_Ethernet:LAN8720A_Lines pin 25 unit 1 body 1 name VSS type power_in style line
+symbol Interface_Ethernet:LAN8720A_Lines units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

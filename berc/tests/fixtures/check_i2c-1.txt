@@ -11,6 +11,11 @@ I2C - I2C
                             net /I2C3_P, net /SCL3, net /SDA3, part R203, part R204
                             fix: pull up straight from the rail
 
+Not run
+  I2C-11   needs rail voltages: no rail name carries a voltage (`+3V3`, `VDD_1V8`, `-5V`); set them under `[nets]` in the project file (CFG-2) (the check looks at: the I2C buses with their pull-ups, the supply of each device, which rails can be off while others are on, and the part data of SCL and SDA)
+  I2C-12   needs rail voltages: no rail name carries a voltage (`+3V3`, `VDD_1V8`, `-5V`); set them under `[nets]` in the project file (CFG-2) (the check looks at: the I2C functions of the controller's pins, the clock timeout and the fixed input thresholds of the devices in the part data, the pull-ups, series resistors and rails)
+  I2C-19   needs power states: no connector or battery brings a rail in, so no rail is followed back to a source (NET-8) (the check looks at: the bus segments on both sides of a translator, buffer or isolator, the rails of their pull-ups, the supplies and enables of the part between them, and which rails can be off while others are on)
+
 Notes
   import i2c-1_no_pull_ups.kicad_sch: symbol U204 in i2c-1_no_pull_ups.kicad_sch: missing: no instance for sheet path /de541268-6318-4200-9bfc-af7855f4819c; the Reference field is used
   import i2c-1_no_pull_ups.kicad_sch: symbol U201 in i2c-1_no_pull_ups.kicad_sch: missing: no instance for sheet path /de541268-6318-4200-9bfc-af7855f4819c; the Reference field is used
@@ -23,4 +28,4 @@ Notes
   import i2c-1_no_pull_ups.kicad_sch: symbol R201 in i2c-1_no_pull_ups.kicad_sch: missing: no instance for sheet path /de541268-6318-4200-9bfc-af7855f4819c; the Reference field is used
   coverage i2c-1_no_pull_ups: part classes: 6 of 9 parts have a class from the library symbol or its description (3 by designator prefix, assumed; 0 unknown); checks ran on those
 
-3 errors, 0 warnings, 0 suggestions, 0 info, 0 candidates · checks: 17 ran, 0 not run, N planned · N ms
+3 errors, 0 warnings, 0 suggestions, 0 info, 0 candidates · checks: 18 ran, 3 not run, N planned · N ms

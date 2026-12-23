@@ -1,0 +1,734 @@
+board ana-19_dac_load
+label / local DAC_BIAS at 245.11,85.09 net /DAC_BIAS
+label / local DAC_BIAS at 283.21,40.64 net /DAC_BIAS
+label / local FILTERED at 184.15,92.71 net /FILTERED
+label / local FILTERED at 204.47,85.09 net /FILTERED
+label / local FILTERED at 224.79,85.09 net /FILTERED
+label / local LAMP at 265.43,85.09 net /LAMP
+label / local LAMP at 346.71,40.64 net /LAMP
+label / local LEVEL_A at 29.21,40.64 net /LEVEL_A
+label / local LEVEL_A at 102.87,85.09 net /LEVEL_A
+label / local LEVEL_B at 92.71,40.64 net /LEVEL_B
+label / local LEVEL_B at 123.19,85.09 net /LEVEL_B
+label / local LEVEL_B at 143.51,85.09 net /LEVEL_B
+label / local LEVEL_C at 29.21,91.44 net /LEVEL_C
+label / local LEVEL_C at 156.21,40.64 net /LEVEL_C
+label / local LEVEL_C at 163.83,85.09 net /LEVEL_C
+label / local LEVEL_D at 184.15,85.09 net /LEVEL_D
+label / local LEVEL_D at 219.71,40.64 net /LEVEL_D
+label / local OUT7 at 29.21,86.36 net /OUT7
+label / local OUT7 at 29.21,93.98 net /OUT7
+label / local OUT7 at 285.75,85.09 net /OUT7
+label / power +3V3 at 29.21,30.48 net +3V3
+label / power +3V3 at 29.21,58.42 net +3V3
+label / power +3V3 at 29.21,96.52 net +3V3
+label / power +3V3 at 92.71,30.48 net +3V3
+label / power +3V3 at 92.71,58.42 net +3V3
+label / power +3V3 at 156.21,30.48 net +3V3
+label / power +3V3 at 156.21,58.42 net +3V3
+label / power +3V3 at 219.71,30.48 net +3V3
+label / power +3V3 at 219.71,58.42 net +3V3
+label / power +3V3 at 283.21,30.48 net +3V3
+label / power +3V3 at 283.21,58.42 net +3V3
+label / power +3V3 at 346.71,30.48 net +3V3
+label / power +3V3 at 346.71,58.42 net +3V3
+label / power GND at 29.21,27.94 net GND
+label / power GND at 29.21,55.88 net GND
+label / power GND at 29.21,88.9 net GND
+label / power GND at 92.71,27.94 net GND
+label / power GND at 92.71,55.88 net GND
+label / power GND at 102.87,92.71 net GND
+label / power GND at 123.19,92.71 net GND
+label / power GND at 143.51,92.71 net GND
+label / power GND at 156.21,27.94 net GND
+label / power GND at 156.21,55.88 net GND
+label / power GND at 163.83,92.71 net GND
+label / power GND at 204.47,92.71 net GND
+label / power GND at 219.71,27.94 net GND
+label / power GND at 219.71,55.88 net GND
+label / power GND at 224.79,92.71 net GND
+label / power GND at 245.11,92.71 net GND
+label / power GND at 265.43,92.71 net GND
+label / power GND at 283.21,27.94 net GND
+label / power GND at 283.21,55.88 net GND
+label / power GND at 285.75,92.71 net GND
+label / power GND at 346.71,27.94 net GND
+label / power GND at 346.71,55.88 net GND
+nc / at 29.21,33.02 pin U1 10
+nc / at 29.21,35.56 pin U1 12
+nc / at 29.21,38.1 pin U1 13
+nc / at 29.21,43.18 pin U1 15
+nc / at 29.21,45.72 pin U1 16
+nc / at 29.21,48.26 pin U1 17
+nc / at 29.21,50.8 pin U1 18
+nc / at 29.21,53.34 pin U1 19
+nc / at 29.21,60.96 pin U1 38
+nc / at 29.21,63.5 pin U1 40
+nc / at 29.21,66.04 pin U1 41
+nc / at 92.71,33.02 pin U2 10
+nc / at 92.71,35.56 pin U2 12
+nc / at 92.71,38.1 pin U2 13
+nc / at 92.71,43.18 pin U2 15
+nc / at 92.71,45.72 pin U2 16
+nc / at 92.71,48.26 pin U2 17
+nc / at 92.71,50.8 pin U2 18
+nc / at 92.71,53.34 pin U2 19
+nc / at 92.71,60.96 pin U2 38
+nc / at 92.71,63.5 pin U2 40
+nc / at 92.71,66.04 pin U2 41
+nc / at 156.21,33.02 pin U3 10
+nc / at 156.21,35.56 pin U3 12
+nc / at 156.21,38.1 pin U3 13
+nc / at 156.21,43.18 pin U3 15
+nc / at 156.21,45.72 pin U3 16
+nc / at 156.21,48.26 pin U3 17
+nc / at 156.21,50.8 pin U3 18
+nc / at 156.21,53.34 pin U3 19
+nc / at 156.21,60.96 pin U3 38
+nc / at 156.21,63.5 pin U3 40
+nc / at 156.21,66.04 pin U3 41
+nc / at 219.71,33.02 pin U4 10
+nc / at 219.71,35.56 pin U4 12
+nc / at 219.71,38.1 pin U4 13
+nc / at 219.71,43.18 pin U4 15
+nc / at 219.71,45.72 pin U4 16
+nc / at 219.71,48.26 pin U4 17
+nc / at 219.71,50.8 pin U4 18
+nc / at 219.71,53.34 pin U4 19
+nc / at 219.71,60.96 pin U4 38
+nc / at 219.71,63.5 pin U4 40
+nc / at 219.71,66.04 pin U4 41
+nc / at 283.21,33.02 pin U5 10
+nc / at 283.21,35.56 pin U5 12
+nc / at 283.21,38.1 pin U5 13
+nc / at 283.21,43.18 pin U5 15
+nc / at 283.21,45.72 pin U5 16
+nc / at 283.21,48.26 pin U5 17
+nc / at 283.21,50.8 pin U5 18
+nc / at 283.21,53.34 pin U5 19
+nc / at 283.21,60.96 pin U5 38
+nc / at 283.21,63.5 pin U5 40
+nc / at 283.21,66.04 pin U5 41
+nc / at 346.71,33.02 pin U6 10
+nc / at 346.71,35.56 pin U6 12
+nc / at 346.71,38.1 pin U6 13
+nc / at 346.71,43.18 pin U6 15
+nc / at 346.71,45.72 pin U6 16
+nc / at 346.71,48.26 pin U6 17
+nc / at 346.71,50.8 pin U6 18
+nc / at 346.71,53.34 pin U6 19
+nc / at 346.71,60.96 pin U6 38
+nc / at 346.71,63.5 pin U6 40
+nc / at 346.71,66.04 pin U6 41
+net +3V3 class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net +3V3 kind power
+net /DAC_BIAS class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net /DAC_BIAS kind named
+net /FILTERED class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net /FILTERED kind named
+net /LAMP class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net /LAMP kind named
+net /LEVEL_A class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net /LEVEL_A kind named
+net /LEVEL_B class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net /LEVEL_B kind named
+net /LEVEL_C class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net /LEVEL_C kind named
+net /LEVEL_D class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net /LEVEL_D kind named
+net /OUT7 class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net /OUT7 kind named
+net GND class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA0-Pad10) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PA0-Pad10) kind unconnected
+net unconnected-(U1-PA2-Pad12) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PA2-Pad12) kind unconnected
+net unconnected-(U1-PA3-Pad13) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PA3-Pad13) kind unconnected
+net unconnected-(U1-PA5-Pad15) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PA5-Pad15) kind unconnected
+net unconnected-(U1-PA6-Pad16) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PA6-Pad16) kind unconnected
+net unconnected-(U1-PA7-Pad17) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PA7-Pad17) kind unconnected
+net unconnected-(U1-PA15-Pad38) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PA15-Pad38) kind unconnected
+net unconnected-(U1-PB0-Pad18) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PB0-Pad18) kind unconnected
+net unconnected-(U1-PB1-Pad19) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PB1-Pad19) kind unconnected
+net unconnected-(U1-PB4-Pad40) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PB4-Pad40) kind unconnected
+net unconnected-(U1-PB5-Pad41) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U1-PB5-Pad41) kind unconnected
+net unconnected-(U2-PA0-Pad10) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PA0-Pad10) kind unconnected
+net unconnected-(U2-PA2-Pad12) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PA2-Pad12) kind unconnected
+net unconnected-(U2-PA3-Pad13) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PA3-Pad13) kind unconnected
+net unconnected-(U2-PA5-Pad15) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PA5-Pad15) kind unconnected
+net unconnected-(U2-PA6-Pad16) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PA6-Pad16) kind unconnected
+net unconnected-(U2-PA7-Pad17) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PA7-Pad17) kind unconnected
+net unconnected-(U2-PA15-Pad38) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PA15-Pad38) kind unconnected
+net unconnected-(U2-PB0-Pad18) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PB0-Pad18) kind unconnected
+net unconnected-(U2-PB1-Pad19) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PB1-Pad19) kind unconnected
+net unconnected-(U2-PB4-Pad40) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PB4-Pad40) kind unconnected
+net unconnected-(U2-PB5-Pad41) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U2-PB5-Pad41) kind unconnected
+net unconnected-(U3-PA0-Pad10) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PA0-Pad10) kind unconnected
+net unconnected-(U3-PA2-Pad12) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PA2-Pad12) kind unconnected
+net unconnected-(U3-PA3-Pad13) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PA3-Pad13) kind unconnected
+net unconnected-(U3-PA5-Pad15) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PA5-Pad15) kind unconnected
+net unconnected-(U3-PA6-Pad16) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PA6-Pad16) kind unconnected
+net unconnected-(U3-PA7-Pad17) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PA7-Pad17) kind unconnected
+net unconnected-(U3-PA15-Pad38) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PA15-Pad38) kind unconnected
+net unconnected-(U3-PB0-Pad18) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PB0-Pad18) kind unconnected
+net unconnected-(U3-PB1-Pad19) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PB1-Pad19) kind unconnected
+net unconnected-(U3-PB4-Pad40) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PB4-Pad40) kind unconnected
+net unconnected-(U3-PB5-Pad41) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U3-PB5-Pad41) kind unconnected
+net unconnected-(U4-PA0-Pad10) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PA0-Pad10) kind unconnected
+net unconnected-(U4-PA2-Pad12) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PA2-Pad12) kind unconnected
+net unconnected-(U4-PA3-Pad13) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PA3-Pad13) kind unconnected
+net unconnected-(U4-PA5-Pad15) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PA5-Pad15) kind unconnected
+net unconnected-(U4-PA6-Pad16) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PA6-Pad16) kind unconnected
+net unconnected-(U4-PA7-Pad17) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PA7-Pad17) kind unconnected
+net unconnected-(U4-PA15-Pad38) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PA15-Pad38) kind unconnected
+net unconnected-(U4-PB0-Pad18) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PB0-Pad18) kind unconnected
+net unconnected-(U4-PB1-Pad19) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PB1-Pad19) kind unconnected
+net unconnected-(U4-PB4-Pad40) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PB4-Pad40) kind unconnected
+net unconnected-(U4-PB5-Pad41) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U4-PB5-Pad41) kind unconnected
+net unconnected-(U5-PA0-Pad10) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PA0-Pad10) kind unconnected
+net unconnected-(U5-PA2-Pad12) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PA2-Pad12) kind unconnected
+net unconnected-(U5-PA3-Pad13) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PA3-Pad13) kind unconnected
+net unconnected-(U5-PA5-Pad15) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PA5-Pad15) kind unconnected
+net unconnected-(U5-PA6-Pad16) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PA6-Pad16) kind unconnected
+net unconnected-(U5-PA7-Pad17) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PA7-Pad17) kind unconnected
+net unconnected-(U5-PA15-Pad38) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PA15-Pad38) kind unconnected
+net unconnected-(U5-PB0-Pad18) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PB0-Pad18) kind unconnected
+net unconnected-(U5-PB1-Pad19) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PB1-Pad19) kind unconnected
+net unconnected-(U5-PB4-Pad40) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PB4-Pad40) kind unconnected
+net unconnected-(U5-PB5-Pad41) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U5-PB5-Pad41) kind unconnected
+net unconnected-(U6-PA0-Pad10) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PA0-Pad10) kind unconnected
+net unconnected-(U6-PA2-Pad12) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PA2-Pad12) kind unconnected
+net unconnected-(U6-PA3-Pad13) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PA3-Pad13) kind unconnected
+net unconnected-(U6-PA5-Pad15) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PA5-Pad15) kind unconnected
+net unconnected-(U6-PA6-Pad16) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PA6-Pad16) kind unconnected
+net unconnected-(U6-PA7-Pad17) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PA7-Pad17) kind unconnected
+net unconnected-(U6-PA15-Pad38) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PA15-Pad38) kind unconnected
+net unconnected-(U6-PB0-Pad18) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PB0-Pad18) kind unconnected
+net unconnected-(U6-PB1-Pad19) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PB1-Pad19) kind unconnected
+net unconnected-(U6-PB4-Pad40) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PB4-Pad40) kind unconnected
+net unconnected-(U6-PB5-Pad41) class = Default @ sch ana-19_dac_load.kicad_sch note "effective net class"
+net unconnected-(U6-PB5-Pad41) kind unconnected
+part C1 field Value = 100n @ sch ana-19_dac_load.kicad_sch
+part C1 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part C1 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part C1 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part C1 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000248 line 545 at 143.51,88.9 rot 0
+part C1 value = text 100n @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part C2 field Value = 100n @ sch ana-19_dac_load.kicad_sch
+part C2 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part C2 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part C2 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part C2 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000254 line 561 at 163.83,88.9 rot 0
+part C2 value = text 100n @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part C3 field Value = 100n @ sch ana-19_dac_load.kicad_sch
+part C3 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part C3 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part C3 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part C3 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000265 line 587 at 204.47,88.9 rot 0
+part C3 value = text 100n @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part J1 field Value = Conn_01x02 @ sch ana-19_dac_load.kicad_sch
+part J1 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part J1 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part J1 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part J1 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000271 line 603 at 224.79,88.9 rot 0
+part J1 value = text Conn_01x02 @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part R1 field Value = 2k @ sch ana-19_dac_load.kicad_sch
+part R1 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part R1 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part R1 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part R1 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000236 line 513 at 102.87,88.9 rot 0
+part R1 value = text 2k @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch ana-19_dac_load.kicad_sch
+part R2 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part R2 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part R2 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part R2 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000242 line 529 at 123.19,88.9 rot 0
+part R2 value = text 10k @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch ana-19_dac_load.kicad_sch
+part R3 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part R3 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part R3 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part R3 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000260 line 577 at 184.15,88.9 rot 0
+part R3 value = text 10k @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part R4 field Value = 1k @ sch ana-19_dac_load.kicad_sch
+part R4 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part R4 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part R4 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part R4 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000277 line 619 at 245.11,88.9 rot 0
+part R4 value = text 1k @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part R5 field Value = 330 @ sch ana-19_dac_load.kicad_sch
+part R5 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part R5 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part R5 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part R5 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000283 line 635 at 265.43,88.9 rot 0
+part R5 value = text 330 @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch ana-19_dac_load.kicad_sch
+part R6 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part R6 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part R6 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part R6 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000289 line 651 at 285.75,88.9 rot 0
+part R6 value = text 10k @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part U1 field Footprint = Package_QFP:LQFP-48_7x7mm_P0.5mm @ sch ana-19_dac_load.kicad_sch
+part U1 field Value = STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch
+part U1 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part U1 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part U1 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part U1 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part U1 lib MCU_ST_STM32F0:STM32F051C8Tx sheet / symbol MCU_ST_STM32F0:STM32F051C8Tx
+part U1 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000001 line 113 at 39.37,48.26 rot 0
+part U1 value = text STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part U2 field Footprint = Package_QFP:LQFP-48_7x7mm_P0.5mm @ sch ana-19_dac_load.kicad_sch
+part U2 field Value = STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch
+part U2 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part U2 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part U2 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part U2 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part U2 lib MCU_ST_STM32F0:STM32F051C8Tx sheet / symbol MCU_ST_STM32F0:STM32F051C8Tx
+part U2 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000038 line 175 at 102.87,48.26 rot 0
+part U2 value = text STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part U3 field Footprint = Package_QFP:LQFP-48_7x7mm_P0.5mm @ sch ana-19_dac_load.kicad_sch
+part U3 field Value = STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch
+part U3 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part U3 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part U3 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part U3 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part U3 lib MCU_ST_STM32F0:STM32F051C8Tx sheet / symbol MCU_ST_STM32F0:STM32F051C8Tx
+part U3 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000075 line 237 at 166.37,48.26 rot 0
+part U3 value = text STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part U4 field Footprint = Package_QFP:LQFP-48_7x7mm_P0.5mm @ sch ana-19_dac_load.kicad_sch
+part U4 field Value = STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch
+part U4 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part U4 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part U4 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part U4 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part U4 lib MCU_ST_STM32F0:STM32F051C8Tx sheet / symbol MCU_ST_STM32F0:STM32F051C8Tx
+part U4 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000112 line 299 at 229.87,48.26 rot 0
+part U4 value = text STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part U5 field Footprint = Package_QFP:LQFP-48_7x7mm_P0.5mm @ sch ana-19_dac_load.kicad_sch
+part U5 field Value = STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch
+part U5 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part U5 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part U5 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part U5 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part U5 lib MCU_ST_STM32F0:STM32F051C8Tx sheet / symbol MCU_ST_STM32F0:STM32F051C8Tx
+part U5 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000149 line 361 at 293.37,48.26 rot 0
+part U5 value = text STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part U6 field Footprint = Package_QFP:LQFP-48_7x7mm_P0.5mm @ sch ana-19_dac_load.kicad_sch
+part U6 field Value = STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch
+part U6 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part U6 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part U6 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part U6 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part U6 lib MCU_ST_STM32F0:STM32F051C8Tx sheet / symbol MCU_ST_STM32F0:STM32F051C8Tx
+part U6 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000186 line 423 at 356.87,48.26 rot 0
+part U6 value = text STM32F051C8Tx @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+part U7 field Value = TLV9001 @ sch ana-19_dac_load.kicad_sch
+part U7 flag dnp = no @ sch ana-19_dac_load.kicad_sch
+part U7 flag exclude_from_sim = no @ sch ana-19_dac_load.kicad_sch
+part U7 flag in_bom = yes @ sch ana-19_dac_load.kicad_sch
+part U7 flag on_board = yes @ sch ana-19_dac_load.kicad_sch
+part U7 lib Amplifier_Operational:TLV9001 sheet / symbol Amplifier_Operational:TLV9001
+part U7 unit 1 sheet / uuid a0190001-0000-4000-8000-000000000223 line 485 at 39.37,91.44 rot 0
+part U7 value = text TLV9001 @ sch ana-19_dac_load.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /LEVEL_B
+pin C1 1 type = passive @ sch ana-19_dac_load.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch ana-19_dac_load.kicad_sch
+pin C2 1 name "" unit 1 net /LEVEL_C
+pin C2 1 type = passive @ sch ana-19_dac_load.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch ana-19_dac_load.kicad_sch
+pin C3 1 name "" unit 1 net /FILTERED
+pin C3 1 type = passive @ sch ana-19_dac_load.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch ana-19_dac_load.kicad_sch
+pin J1 1 name Pin_1 unit 1 net /FILTERED
+pin J1 1 type = passive @ sch ana-19_dac_load.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R1 1 name "" unit 1 net /LEVEL_A
+pin R1 1 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R2 1 name "" unit 1 net /LEVEL_B
+pin R2 1 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R3 1 name "" unit 1 net /LEVEL_D
+pin R3 1 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R3 2 name "" unit 1 net /FILTERED
+pin R3 2 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R4 1 name "" unit 1 net /DAC_BIAS
+pin R4 1 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R5 1 name "" unit 1 net /LAMP
+pin R5 1 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R6 1 name "" unit 1 net /OUT7
+pin R6 1 type = passive @ sch ana-19_dac_load.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch ana-19_dac_load.kicad_sch
+pin U1 8 name VSSA unit 1 net GND
+pin U1 8 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U1 9 name VDDA unit 1 net +3V3
+pin U1 9 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U1 10 name PA0 unit 1 nc net unconnected-(U1-PA0-Pad10)
+pin U1 10 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 12 name PA2 unit 1 nc net unconnected-(U1-PA2-Pad12)
+pin U1 12 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 13 name PA3 unit 1 nc net unconnected-(U1-PA3-Pad13)
+pin U1 13 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 14 name PA4 unit 1 alt PA4/DAC_OUT1 net /LEVEL_A
+pin U1 14 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 15 name PA5 unit 1 nc net unconnected-(U1-PA5-Pad15)
+pin U1 15 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 16 name PA6 unit 1 nc net unconnected-(U1-PA6-Pad16)
+pin U1 16 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 17 name PA7 unit 1 nc net unconnected-(U1-PA7-Pad17)
+pin U1 17 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 18 name PB0 unit 1 nc net unconnected-(U1-PB0-Pad18)
+pin U1 18 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 19 name PB1 unit 1 nc net unconnected-(U1-PB1-Pad19)
+pin U1 19 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 23 name VSS unit 1 net GND
+pin U1 23 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U1 24 name VDD unit 1 net +3V3
+pin U1 24 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U1 38 name PA15 unit 1 nc net unconnected-(U1-PA15-Pad38)
+pin U1 38 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 40 name PB4 unit 1 nc net unconnected-(U1-PB4-Pad40)
+pin U1 40 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U1 41 name PB5 unit 1 nc net unconnected-(U1-PB5-Pad41)
+pin U1 41 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 8 name VSSA unit 1 net GND
+pin U2 8 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U2 9 name VDDA unit 1 net +3V3
+pin U2 9 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U2 10 name PA0 unit 1 nc net unconnected-(U2-PA0-Pad10)
+pin U2 10 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 12 name PA2 unit 1 nc net unconnected-(U2-PA2-Pad12)
+pin U2 12 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 13 name PA3 unit 1 nc net unconnected-(U2-PA3-Pad13)
+pin U2 13 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 14 name PA4 unit 1 alt PA4/DAC_OUT1 net /LEVEL_B
+pin U2 14 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 15 name PA5 unit 1 nc net unconnected-(U2-PA5-Pad15)
+pin U2 15 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 16 name PA6 unit 1 nc net unconnected-(U2-PA6-Pad16)
+pin U2 16 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 17 name PA7 unit 1 nc net unconnected-(U2-PA7-Pad17)
+pin U2 17 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 18 name PB0 unit 1 nc net unconnected-(U2-PB0-Pad18)
+pin U2 18 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 19 name PB1 unit 1 nc net unconnected-(U2-PB1-Pad19)
+pin U2 19 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 23 name VSS unit 1 net GND
+pin U2 23 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U2 24 name VDD unit 1 net +3V3
+pin U2 24 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U2 38 name PA15 unit 1 nc net unconnected-(U2-PA15-Pad38)
+pin U2 38 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 40 name PB4 unit 1 nc net unconnected-(U2-PB4-Pad40)
+pin U2 40 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U2 41 name PB5 unit 1 nc net unconnected-(U2-PB5-Pad41)
+pin U2 41 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 8 name VSSA unit 1 net GND
+pin U3 8 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U3 9 name VDDA unit 1 net +3V3
+pin U3 9 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U3 10 name PA0 unit 1 nc net unconnected-(U3-PA0-Pad10)
+pin U3 10 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 12 name PA2 unit 1 nc net unconnected-(U3-PA2-Pad12)
+pin U3 12 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 13 name PA3 unit 1 nc net unconnected-(U3-PA3-Pad13)
+pin U3 13 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 14 name PA4 unit 1 alt PA4/DAC_OUT1 net /LEVEL_C
+pin U3 14 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 15 name PA5 unit 1 nc net unconnected-(U3-PA5-Pad15)
+pin U3 15 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 16 name PA6 unit 1 nc net unconnected-(U3-PA6-Pad16)
+pin U3 16 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 17 name PA7 unit 1 nc net unconnected-(U3-PA7-Pad17)
+pin U3 17 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 18 name PB0 unit 1 nc net unconnected-(U3-PB0-Pad18)
+pin U3 18 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 19 name PB1 unit 1 nc net unconnected-(U3-PB1-Pad19)
+pin U3 19 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 23 name VSS unit 1 net GND
+pin U3 23 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U3 24 name VDD unit 1 net +3V3
+pin U3 24 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U3 38 name PA15 unit 1 nc net unconnected-(U3-PA15-Pad38)
+pin U3 38 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 40 name PB4 unit 1 nc net unconnected-(U3-PB4-Pad40)
+pin U3 40 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U3 41 name PB5 unit 1 nc net unconnected-(U3-PB5-Pad41)
+pin U3 41 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 8 name VSSA unit 1 net GND
+pin U4 8 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U4 9 name VDDA unit 1 net +3V3
+pin U4 9 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U4 10 name PA0 unit 1 nc net unconnected-(U4-PA0-Pad10)
+pin U4 10 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 12 name PA2 unit 1 nc net unconnected-(U4-PA2-Pad12)
+pin U4 12 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 13 name PA3 unit 1 nc net unconnected-(U4-PA3-Pad13)
+pin U4 13 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 14 name PA4 unit 1 alt PA4/DAC_OUT1 net /LEVEL_D
+pin U4 14 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 15 name PA5 unit 1 nc net unconnected-(U4-PA5-Pad15)
+pin U4 15 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 16 name PA6 unit 1 nc net unconnected-(U4-PA6-Pad16)
+pin U4 16 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 17 name PA7 unit 1 nc net unconnected-(U4-PA7-Pad17)
+pin U4 17 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 18 name PB0 unit 1 nc net unconnected-(U4-PB0-Pad18)
+pin U4 18 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 19 name PB1 unit 1 nc net unconnected-(U4-PB1-Pad19)
+pin U4 19 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 23 name VSS unit 1 net GND
+pin U4 23 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U4 24 name VDD unit 1 net +3V3
+pin U4 24 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U4 38 name PA15 unit 1 nc net unconnected-(U4-PA15-Pad38)
+pin U4 38 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 40 name PB4 unit 1 nc net unconnected-(U4-PB4-Pad40)
+pin U4 40 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U4 41 name PB5 unit 1 nc net unconnected-(U4-PB5-Pad41)
+pin U4 41 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 8 name VSSA unit 1 net GND
+pin U5 8 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U5 9 name VDDA unit 1 net +3V3
+pin U5 9 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U5 10 name PA0 unit 1 nc net unconnected-(U5-PA0-Pad10)
+pin U5 10 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 12 name PA2 unit 1 nc net unconnected-(U5-PA2-Pad12)
+pin U5 12 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 13 name PA3 unit 1 nc net unconnected-(U5-PA3-Pad13)
+pin U5 13 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 14 name PA4 unit 1 net /DAC_BIAS
+pin U5 14 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 15 name PA5 unit 1 nc net unconnected-(U5-PA5-Pad15)
+pin U5 15 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 16 name PA6 unit 1 nc net unconnected-(U5-PA6-Pad16)
+pin U5 16 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 17 name PA7 unit 1 nc net unconnected-(U5-PA7-Pad17)
+pin U5 17 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 18 name PB0 unit 1 nc net unconnected-(U5-PB0-Pad18)
+pin U5 18 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 19 name PB1 unit 1 nc net unconnected-(U5-PB1-Pad19)
+pin U5 19 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 23 name VSS unit 1 net GND
+pin U5 23 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U5 24 name VDD unit 1 net +3V3
+pin U5 24 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U5 38 name PA15 unit 1 nc net unconnected-(U5-PA15-Pad38)
+pin U5 38 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 40 name PB4 unit 1 nc net unconnected-(U5-PB4-Pad40)
+pin U5 40 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U5 41 name PB5 unit 1 nc net unconnected-(U5-PB5-Pad41)
+pin U5 41 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 8 name VSSA unit 1 net GND
+pin U6 8 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U6 9 name VDDA unit 1 net +3V3
+pin U6 9 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U6 10 name PA0 unit 1 nc net unconnected-(U6-PA0-Pad10)
+pin U6 10 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 12 name PA2 unit 1 nc net unconnected-(U6-PA2-Pad12)
+pin U6 12 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 13 name PA3 unit 1 nc net unconnected-(U6-PA3-Pad13)
+pin U6 13 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 14 name PA4 unit 1 net /LAMP
+pin U6 14 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 15 name PA5 unit 1 nc net unconnected-(U6-PA5-Pad15)
+pin U6 15 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 16 name PA6 unit 1 nc net unconnected-(U6-PA6-Pad16)
+pin U6 16 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 17 name PA7 unit 1 nc net unconnected-(U6-PA7-Pad17)
+pin U6 17 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 18 name PB0 unit 1 nc net unconnected-(U6-PB0-Pad18)
+pin U6 18 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 19 name PB1 unit 1 nc net unconnected-(U6-PB1-Pad19)
+pin U6 19 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 23 name VSS unit 1 net GND
+pin U6 23 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U6 24 name VDD unit 1 net +3V3
+pin U6 24 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U6 38 name PA15 unit 1 nc net unconnected-(U6-PA15-Pad38)
+pin U6 38 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 40 name PB4 unit 1 nc net unconnected-(U6-PB4-Pad40)
+pin U6 40 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U6 41 name PB5 unit 1 nc net unconnected-(U6-PB5-Pad41)
+pin U6 41 type = bidirectional @ sch ana-19_dac_load.kicad_sch
+pin U7 1 name "" unit 1 net /OUT7
+pin U7 1 type = output @ sch ana-19_dac_load.kicad_sch
+pin U7 2 name V- unit 1 net GND
+pin U7 2 type = power_in @ sch ana-19_dac_load.kicad_sch
+pin U7 3 name + unit 1 net /LEVEL_C
+pin U7 3 type = input @ sch ana-19_dac_load.kicad_sch
+pin U7 4 name - unit 1 net /OUT7
+pin U7 4 type = input @ sch ana-19_dac_load.kicad_sch
+pin U7 5 name V+ unit 1 net +3V3
+pin U7 5 type = power_in @ sch ana-19_dac_load.kicad_sch
+sheet / name "" file ana-19_dac_load.kicad_sch uuid /
+source file ana-19_dac_load.kicad_sch
+source tool kicad
+source version 8.0
+symbol Amplifier_Operational:TLV9001 description "Single operational amplifier"
+symbol Amplifier_Operational:TLV9001 field Description "Single operational amplifier"
+symbol Amplifier_Operational:TLV9001 field Reference U
+symbol Amplifier_Operational:TLV9001 field Value TLV9001
+symbol Amplifier_Operational:TLV9001 hash 6777242f994afeb0
+symbol Amplifier_Operational:TLV9001 pin 1 unit 1 body 1 name "" type output style line
+symbol Amplifier_Operational:TLV9001 pin 2 unit 1 body 1 name V- type power_in style line
+symbol Amplifier_Operational:TLV9001 pin 3 unit 1 body 1 name + type input style line
+symbol Amplifier_Operational:TLV9001 pin 4 unit 1 body 1 name - type input style line
+symbol Amplifier_Operational:TLV9001 pin 5 unit 1 body 1 name V+ type power_in style line
+symbol Amplifier_Operational:TLV9001 units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash a15575b139d70c85
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash eadd9ac16534473c
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 465e43fc073de719
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST_STM32F0:STM32F051C8Tx description "STMicroelectronics Arm Cortex-M0 microcontroller"
+symbol MCU_ST_STM32F0:STM32F051C8Tx field Description "STMicroelectronics Arm Cortex-M0 microcontroller"
+symbol MCU_ST_STM32F0:STM32F051C8Tx field Reference U
+symbol MCU_ST_STM32F0:STM32F051C8Tx field Value STM32F051C8Tx
+symbol MCU_ST_STM32F0:STM32F051C8Tx hash 851868a6ca4fe35f
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 8 unit 1 body 1 name VSSA type power_in style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 9 unit 1 body 1 name VDDA type power_in style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 10 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 12 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 13 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 14 unit 1 body 1 alt PA4/DAC_OUT1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 14 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 15 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 16 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 17 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 18 unit 1 body 1 name PB0 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 19 unit 1 body 1 name PB1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 23 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 24 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 38 unit 1 body 1 name PA15 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 40 unit 1 body 1 name PB4 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx pin 41 unit 1 body 1 name PB5 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F051C8Tx units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

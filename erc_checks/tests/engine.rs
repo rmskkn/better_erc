@@ -162,6 +162,101 @@ fn needs_overlaps_and_ordering() {
     assert!(text.contains("LAY-1    needs layout: no layout"), "{text}");
 }
 
+/// One finding for all parts whose Value is `?`, which covers the one on each part
+struct Grouped(&'static CheckMeta);
+static GROUPED: CheckMeta = CheckMeta {
+    id: "BOM-7",
+    category: "BOM",
+    severity: Severity::Error,
+    tier: Tier::Easy,
+    scope: Scope::Board,
+    needs: &[Need::Graph, Need::Values],
+    overlaps: &["BOM-5"],
+    params: &[],
+};
+/// The same without an overlap declared
+static GROUPED_ALONE: CheckMeta = CheckMeta {
+    id: "BOM-8",
+    category: "BOM",
+    severity: Severity::Error,
+    tier: Tier::Easy,
+    scope: Scope::Board,
+    needs: &[Need::Graph, Need::Values],
+    overlaps: &[],
+    params: &[],
+};
+static COVERING: Grouped = Grouped(&GROUPED);
+static BY_ITSELF: Grouped = Grouped(&GROUPED_ALONE);
+impl Check for Grouped {
+    fn meta(&self) -> &'static CheckMeta {
+        self.0
+    }
+    fn run(&self, cx: &Ctx) -> Vec<Finding> {
+        let b = cx.board();
+        let parts: Vec<erc_model::PartId> = cx
+            .components()
+            .filter(|p| b.field(*p, "Value", cx.variant) == Some("?"))
+            .collect();
+        let mut f = cx.finding(self.0).parts(parts.iter().copied());
+        for p in parts {
+            f = f.covers([erc_model::Subject::Part(cx.board_id, p)]);
+        }
+        vec![f.message("grouped").build()]
+    }
+}
+
+/// The fingerprint and `also` of each finding
+fn folded(checks: &[&'static dyn Check], opts: &RunOptions) -> Vec<(String, Vec<String>)> {
+    let report = run_with(checks, &import("bom-10_values").design, opts).unwrap();
+    assert!(report.findings.iter().all(|f| f.covers.is_empty()));
+    assert_eq!(Report::from_json(&report.to_json()).unwrap(), report);
+    report
+        .findings
+        .into_iter()
+        .map(|f| (f.fingerprint, f.also))
+        .collect()
+}
+
+fn alone(fingerprint: &str) -> (String, Vec<String>) {
+    (fingerprint.to_owned(), Vec::new())
+}
+
+#[test]
+fn a_finding_on_a_group_folds_what_it_covers() {
+    assert_eq!(
+        folded(&[&Placeholder, &COVERING], &RunOptions::default()),
+        [("BOM-7:part R3|part R9".to_owned(), vec!["BOM-5".to_owned()])]
+    );
+}
+
+#[test]
+fn covering_folds_only_a_check_named_in_overlaps() {
+    assert_eq!(
+        folded(&[&Placeholder, &BY_ITSELF], &RunOptions::default()),
+        [
+            alone("BOM-5:part R3"),
+            alone("BOM-5:part R9"),
+            alone("BOM-8:part R3|part R9"),
+        ]
+    );
+}
+
+#[test]
+fn covering_never_folds_a_more_severe_finding() {
+    let mut opts = RunOptions::default();
+    opts.config
+        .severity
+        .insert("BOM-7".into(), Severity::Suggestion);
+    assert_eq!(
+        folded(&[&Placeholder, &COVERING], &opts),
+        [
+            alone("BOM-5:part R3"),
+            alone("BOM-5:part R9"),
+            alone("BOM-7:part R3|part R9"),
+        ]
+    );
+}
+
 #[test]
 fn overrides_and_selection() {
     let imported = import("bom-10_values");

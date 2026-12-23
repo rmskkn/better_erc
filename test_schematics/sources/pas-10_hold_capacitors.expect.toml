@@ -1,0 +1,98 @@
+# What better_erc finds on pas-10_hold_capacitors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-21"
+subjects = ["part U2", "pin U2.3"]
+
+[[finding]]
+check = "ANA-21"
+subjects = ["part U3", "pin U3.3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board pas-10_hold_capacitors"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /HELD2", "pin U2.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /HELD3", "pin U3.3"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /N5", "pin U5.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /RESET4", "pin Q3.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SAMPLE2", "pin Q1.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SAMPLE3", "pin Q2.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /RESET4", "part Q3"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /SAMPLE2", "part Q1"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /SAMPLE3", "part Q2"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board pas-10_hold_capacitors"]
+
+[[finding]]
+check = "PAS-10"
+subjects = ["part C1"]
+
+[[finding]]
+check = "PAS-10"
+subjects = ["part C3"]
+
+[[finding]]
+check = "PAS-10"
+subjects = ["part C4"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

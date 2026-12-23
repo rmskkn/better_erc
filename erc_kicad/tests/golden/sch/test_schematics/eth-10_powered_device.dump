@@ -1,0 +1,402 @@
+board eth-10_powered_device
+label / local PD1_CLS at 22.86,27.94 net /PD1_CLS
+label / local PD1_CLS at 78.74,26.67 net /PD1_CLS
+label / local PD1_DEN at 22.86,25.4 net /PD1_DEN
+label / local PD1_DEN at 127,34.29 net /PD1_DEN
+label / local PD1_RTN at 22.86,33.02 net /PD1_RTN
+label / local PD1_VDD at 22.86,22.86 net /PD1_VDD
+label / local PD1_VDD at 127,26.67 net /PD1_VDD
+label / local PD1_VDD at 175.26,26.67 net /PD1_VDD
+label / local PD1_VSS at 22.86,30.48 net /PD1_VSS
+label / local PD1_VSS at 78.74,34.29 net /PD1_VSS
+label / local PD1_VSS at 175.26,34.29 net /PD1_VSS
+label / local PD2_DEN at 22.86,66.04 net /PD2_DEN
+label / local PD2_DEN at 78.74,74.93 net /PD2_DEN
+label / local PD2_VDD at 22.86,63.5 net /PD2_VDD
+label / local PD2_VDD at 78.74,67.31 net /PD2_VDD
+label / local PD2_VDD at 127,67.31 net /PD2_VDD
+label / local PD2_VSS at 22.86,71.12 net /PD2_VSS
+label / local PD2_VSS at 127,74.93 net /PD2_VSS
+label / local PD3_CLS at 22.86,109.22 net /PD3_CLS
+label / local PD3_CLS at 78.74,107.95 net /PD3_CLS
+label / local PD3_DEN at 22.86,106.68 net /PD3_DEN
+label / local PD3_DEN at 127,115.57 net /PD3_DEN
+label / local PD3_RTN at 22.86,114.3 net /PD3_RTN
+label / local PD3_VDD at 22.86,104.14 net /PD3_VDD
+label / local PD3_VDD at 127,107.95 net /PD3_VDD
+label / local PD3_VDD at 175.26,107.95 net /PD3_VDD
+label / local PD3_VSS at 22.86,111.76 net /PD3_VSS
+label / local PD3_VSS at 78.74,115.57 net /PD3_VSS
+label / local PD3_VSS at 175.26,115.57 net /PD3_VSS
+label / local PD4_RTN at 22.86,152.4 net /PD4_RTN
+label / local PD4_RTN at 22.86,154.94 net /PD4_RTN
+label / local PD4_VDD at 22.86,144.78 net /PD4_VDD
+label / local PD4_VDD at 78.74,148.59 net /PD4_VDD
+label / local PD4_VSS at 22.86,147.32 net /PD4_VSS
+label / local PD4_VSS at 78.74,156.21 net /PD4_VSS
+label / power GND at 22.86,73.66 net GND
+label / power GND at 167.64,66.04 net GND
+nc / at 22.86,35.56 pin U1 6
+nc / at 22.86,38.1 pin U1 7
+nc / at 22.86,40.64 pin U1 8
+nc / at 22.86,68.58 pin U2 3
+nc / at 22.86,76.2 pin U2 6
+nc / at 22.86,78.74 pin U2 7
+nc / at 22.86,81.28 pin U2 8
+nc / at 22.86,116.84 pin U3 6
+nc / at 22.86,119.38 pin U3 7
+nc / at 22.86,121.92 pin U3 8
+nc / at 22.86,149.86 pin U4 5
+nc / at 167.64,63.5 pin J1 A4
+nc / at 167.64,68.58 pin J1 A5
+nc / at 167.64,71.12 pin J1 B5
+nc / at 167.64,73.66 pin J1 A6
+nc / at 167.64,76.2 pin J1 A7
+net /PD1_CLS class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD1_CLS kind named
+net /PD1_DEN class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD1_DEN kind named
+net /PD1_RTN class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD1_RTN kind named
+net /PD1_VDD class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD1_VDD kind named
+net /PD1_VSS class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD1_VSS kind named
+net /PD2_DEN class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD2_DEN kind named
+net /PD2_VDD class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD2_VDD kind named
+net /PD2_VSS class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD2_VSS kind named
+net /PD3_CLS class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD3_CLS kind named
+net /PD3_DEN class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD3_DEN kind named
+net /PD3_RTN class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD3_RTN kind named
+net /PD3_VDD class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD3_VDD kind named
+net /PD3_VSS class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD3_VSS kind named
+net /PD4_RTN class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD4_RTN kind named
+net /PD4_VDD class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD4_VDD kind named
+net /PD4_VSS class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net /PD4_VSS kind named
+net GND class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-CC1-PadA5) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(J1-CC1-PadA5) kind unconnected
+net unconnected-(J1-CC2-PadB5) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(J1-CC2-PadB5) kind unconnected
+net unconnected-(J1-D+-PadA6) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(J1-D+-PadA6) kind unconnected
+net unconnected-(J1-D--PadA7) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(J1-D--PadA7) kind unconnected
+net unconnected-(J1-VBUS-PadA4) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(J1-VBUS-PadA4) kind unconnected
+net unconnected-(U1-APD-Pad8) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U1-APD-Pad8) kind unconnected
+net unconnected-(U1-CDB-Pad6) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U1-CDB-Pad6) kind unconnected
+net unconnected-(U1-T2P-Pad7) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U1-T2P-Pad7) kind unconnected
+net unconnected-(U2-APD-Pad8) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U2-APD-Pad8) kind unconnected
+net unconnected-(U2-CDB-Pad6) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U2-CDB-Pad6) kind unconnected
+net unconnected-(U2-CLS-Pad3) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U2-CLS-Pad3) kind unconnected
+net unconnected-(U2-T2P-Pad7) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U2-T2P-Pad7) kind unconnected
+net unconnected-(U3-APD-Pad8) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U3-APD-Pad8) kind unconnected
+net unconnected-(U3-CDB-Pad6) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U3-CDB-Pad6) kind unconnected
+net unconnected-(U3-T2P-Pad7) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U3-T2P-Pad7) kind unconnected
+net unconnected-(U4-RCLASS-Pad5) class = Default @ sch eth-10_powered_device.kicad_sch note "effective net class"
+net unconnected-(U4-RCLASS-Pad5) kind unconnected
+part C10 field Value = 100n @ sch eth-10_powered_device.kicad_sch
+part C10 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part C10 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part C10 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part C10 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000028 line 126 at 175.26,30.48 rot 0
+part C10 value = text 100n @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part C11 field Value = 100n @ sch eth-10_powered_device.kicad_sch
+part C11 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part C11 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part C11 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part C11 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000056 line 174 at 127,71.12 rot 0
+part C11 value = text 100n @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part C12 field Value = 100n @ sch eth-10_powered_device.kicad_sch
+part C12 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part C12 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part C12 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part C12 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000102 line 250 at 175.26,111.76 rot 0
+part C12 value = text 100n @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part C13 field Value = 100n @ sch eth-10_powered_device.kicad_sch
+part C13 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part C13 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part C13 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part C13 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part C13 lib Device:C sheet / symbol Device:C
+part C13 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000118 line 276 at 78.74,152.4 rot 0
+part C13 value = text 100n @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part J1 field Value = USB-C @ sch eth-10_powered_device.kicad_sch
+part J1 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part J1 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part J1 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part J1 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part J1 lib Connector:USB_C_Fixture sheet / symbol Connector:USB_C_Fixture
+part J1 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000061 line 184 at 175.26,71.12 rot 0
+part J1 value = text USB-C @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part R1 field Value = 63.4 @ sch eth-10_powered_device.kicad_sch
+part R1 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part R1 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part R1 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part R1 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000018 line 106 at 78.74,30.48 rot 0
+part R1 value = text 63.4 @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part R2 field Value = 24.9k @ sch eth-10_powered_device.kicad_sch
+part R2 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part R2 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part R2 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part R2 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000023 line 116 at 127,30.48 rot 0
+part R2 value = text 24.9k @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part R3 field Value = 24.9k @ sch eth-10_powered_device.kicad_sch
+part R3 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part R3 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part R3 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part R3 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000051 line 164 at 78.74,71.12 rot 0
+part R3 value = text 24.9k @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part R4 field Value = 63.4 @ sch eth-10_powered_device.kicad_sch
+part R4 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part R4 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part R4 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part R4 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000092 line 230 at 78.74,111.76 rot 0
+part R4 value = text 63.4 @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch eth-10_powered_device.kicad_sch
+part R5 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part R5 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part R5 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part R5 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000097 line 240 at 127,111.76 rot 0
+part R5 value = text 10k @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part U1 field Value = TPS2378 @ sch eth-10_powered_device.kicad_sch
+part U1 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part U1 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part U1 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part U1 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part U1 lib Interface_PoE:TPS2378 sheet / symbol Interface_PoE:TPS2378
+part U1 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000001 line 84 at 30.48,30.48 rot 0
+part U1 value = text TPS2378 @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part U2 field Value = TPS2378 @ sch eth-10_powered_device.kicad_sch
+part U2 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part U2 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part U2 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part U2 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part U2 lib Interface_PoE:TPS2378 sheet / symbol Interface_PoE:TPS2378
+part U2 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000033 line 136 at 30.48,71.12 rot 0
+part U2 value = text TPS2378 @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part U3 field Value = TPS2378 @ sch eth-10_powered_device.kicad_sch
+part U3 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part U3 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part U3 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part U3 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part U3 lib Interface_PoE:TPS2378 sheet / symbol Interface_PoE:TPS2378
+part U3 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000075 line 208 at 30.48,111.76 rot 0
+part U3 value = text TPS2378 @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+part U4 field Value = LTC4267 @ sch eth-10_powered_device.kicad_sch
+part U4 flag dnp = no @ sch eth-10_powered_device.kicad_sch
+part U4 flag exclude_from_sim = no @ sch eth-10_powered_device.kicad_sch
+part U4 flag in_bom = yes @ sch eth-10_powered_device.kicad_sch
+part U4 flag on_board = yes @ sch eth-10_powered_device.kicad_sch
+part U4 lib Interface_PoE:LTC4267 sheet / symbol Interface_PoE:LTC4267
+part U4 unit 1 sheet / uuid 31eda9de-0000-4000-8000-000000000107 line 260 at 30.48,152.4 rot 0
+part U4 value = text LTC4267 @ sch eth-10_powered_device.kicad_sch note "from the Value field"
+pin C10 1 name "" unit 1 net /PD1_VDD
+pin C10 1 type = passive @ sch eth-10_powered_device.kicad_sch
+pin C10 2 name "" unit 1 net /PD1_VSS
+pin C10 2 type = passive @ sch eth-10_powered_device.kicad_sch
+pin C11 1 name "" unit 1 net /PD2_VDD
+pin C11 1 type = passive @ sch eth-10_powered_device.kicad_sch
+pin C11 2 name "" unit 1 net /PD2_VSS
+pin C11 2 type = passive @ sch eth-10_powered_device.kicad_sch
+pin C12 1 name "" unit 1 net /PD3_VDD
+pin C12 1 type = passive @ sch eth-10_powered_device.kicad_sch
+pin C12 2 name "" unit 1 net /PD3_VSS
+pin C12 2 type = passive @ sch eth-10_powered_device.kicad_sch
+pin C13 1 name "" unit 1 net /PD4_VDD
+pin C13 1 type = passive @ sch eth-10_powered_device.kicad_sch
+pin C13 2 name "" unit 1 net /PD4_VSS
+pin C13 2 type = passive @ sch eth-10_powered_device.kicad_sch
+pin J1 A1 name GND unit 1 net GND
+pin J1 A1 type = passive @ sch eth-10_powered_device.kicad_sch
+pin J1 A4 name VBUS unit 1 nc net unconnected-(J1-VBUS-PadA4)
+pin J1 A4 type = passive @ sch eth-10_powered_device.kicad_sch
+pin J1 A5 name CC1 unit 1 nc net unconnected-(J1-CC1-PadA5)
+pin J1 A5 type = passive @ sch eth-10_powered_device.kicad_sch
+pin J1 A6 name D+ unit 1 nc net unconnected-(J1-D+-PadA6)
+pin J1 A6 type = bidirectional @ sch eth-10_powered_device.kicad_sch
+pin J1 A7 name D- unit 1 nc net unconnected-(J1-D--PadA7)
+pin J1 A7 type = bidirectional @ sch eth-10_powered_device.kicad_sch
+pin J1 B5 name CC2 unit 1 nc net unconnected-(J1-CC2-PadB5)
+pin J1 B5 type = passive @ sch eth-10_powered_device.kicad_sch
+pin R1 1 name "" unit 1 net /PD1_CLS
+pin R1 1 type = passive @ sch eth-10_powered_device.kicad_sch
+pin R1 2 name "" unit 1 net /PD1_VSS
+pin R1 2 type = passive @ sch eth-10_powered_device.kicad_sch
+pin R2 1 name "" unit 1 net /PD1_VDD
+pin R2 1 type = passive @ sch eth-10_powered_device.kicad_sch
+pin R2 2 name "" unit 1 net /PD1_DEN
+pin R2 2 type = passive @ sch eth-10_powered_device.kicad_sch
+pin R3 1 name "" unit 1 net /PD2_VDD
+pin R3 1 type = passive @ sch eth-10_powered_device.kicad_sch
+pin R3 2 name "" unit 1 net /PD2_DEN
+pin R3 2 type = passive @ sch eth-10_powered_device.kicad_sch
+pin R4 1 name "" unit 1 net /PD3_CLS
+pin R4 1 type = passive @ sch eth-10_powered_device.kicad_sch
+pin R4 2 name "" unit 1 net /PD3_VSS
+pin R4 2 type = passive @ sch eth-10_powered_device.kicad_sch
+pin R5 1 name "" unit 1 net /PD3_VDD
+pin R5 1 type = passive @ sch eth-10_powered_device.kicad_sch
+pin R5 2 name "" unit 1 net /PD3_DEN
+pin R5 2 type = passive @ sch eth-10_powered_device.kicad_sch
+pin U1 1 name VDD unit 1 net /PD1_VDD
+pin U1 1 type = power_in @ sch eth-10_powered_device.kicad_sch
+pin U1 2 name DEN unit 1 net /PD1_DEN
+pin U1 2 type = bidirectional @ sch eth-10_powered_device.kicad_sch
+pin U1 3 name CLS unit 1 net /PD1_CLS
+pin U1 3 type = output @ sch eth-10_powered_device.kicad_sch
+pin U1 4 name VSS unit 1 net /PD1_VSS
+pin U1 4 type = power_in @ sch eth-10_powered_device.kicad_sch
+pin U1 5 name RTN unit 1 net /PD1_RTN
+pin U1 5 type = passive @ sch eth-10_powered_device.kicad_sch
+pin U1 6 name CDB unit 1 nc net unconnected-(U1-CDB-Pad6)
+pin U1 6 type = open_collector @ sch eth-10_powered_device.kicad_sch
+pin U1 7 name T2P unit 1 nc net unconnected-(U1-T2P-Pad7)
+pin U1 7 type = open_collector @ sch eth-10_powered_device.kicad_sch
+pin U1 8 name APD unit 1 nc net unconnected-(U1-APD-Pad8)
+pin U1 8 type = input @ sch eth-10_powered_device.kicad_sch
+pin U2 1 name VDD unit 1 net /PD2_VDD
+pin U2 1 type = power_in @ sch eth-10_powered_device.kicad_sch
+pin U2 2 name DEN unit 1 net /PD2_DEN
+pin U2 2 type = bidirectional @ sch eth-10_powered_device.kicad_sch
+pin U2 3 name CLS unit 1 nc net unconnected-(U2-CLS-Pad3)
+pin U2 3 type = output @ sch eth-10_powered_device.kicad_sch
+pin U2 4 name VSS unit 1 net /PD2_VSS
+pin U2 4 type = power_in @ sch eth-10_powered_device.kicad_sch
+pin U2 5 name RTN unit 1 net GND
+pin U2 5 type = passive @ sch eth-10_powered_device.kicad_sch
+pin U2 6 name CDB unit 1 nc net unconnected-(U2-CDB-Pad6)
+pin U2 6 type = open_collector @ sch eth-10_powered_device.kicad_sch
+pin U2 7 name T2P unit 1 nc net unconnected-(U2-T2P-Pad7)
+pin U2 7 type = open_collector @ sch eth-10_powered_device.kicad_sch
+pin U2 8 name APD unit 1 nc net unconnected-(U2-APD-Pad8)
+pin U2 8 type = input @ sch eth-10_powered_device.kicad_sch
+pin U3 1 name VDD unit 1 net /PD3_VDD
+pin U3 1 type = power_in @ sch eth-10_powered_device.kicad_sch
+pin U3 2 name DEN unit 1 net /PD3_DEN
+pin U3 2 type = bidirectional @ sch eth-10_powered_device.kicad_sch
+pin U3 3 name CLS unit 1 net /PD3_CLS
+pin U3 3 type = output @ sch eth-10_powered_device.kicad_sch
+pin U3 4 name VSS unit 1 net /PD3_VSS
+pin U3 4 type = power_in @ sch eth-10_powered_device.kicad_sch
+pin U3 5 name RTN unit 1 net /PD3_RTN
+pin U3 5 type = passive @ sch eth-10_powered_device.kicad_sch
+pin U3 6 name CDB unit 1 nc net unconnected-(U3-CDB-Pad6)
+pin U3 6 type = open_collector @ sch eth-10_powered_device.kicad_sch
+pin U3 7 name T2P unit 1 nc net unconnected-(U3-T2P-Pad7)
+pin U3 7 type = open_collector @ sch eth-10_powered_device.kicad_sch
+pin U3 8 name APD unit 1 nc net unconnected-(U3-APD-Pad8)
+pin U3 8 type = input @ sch eth-10_powered_device.kicad_sch
+pin U4 5 name RCLASS unit 1 nc net unconnected-(U4-RCLASS-Pad5)
+pin U4 5 type = input @ sch eth-10_powered_device.kicad_sch
+pin U4 7 name VPORTN unit 1 net /PD4_VSS
+pin U4 7 type = power_in @ sch eth-10_powered_device.kicad_sch
+pin U4 8 name PGND unit 1 net /PD4_RTN
+pin U4 8 type = power_in @ sch eth-10_powered_device.kicad_sch
+pin U4 10 name POUT unit 1 net /PD4_RTN
+pin U4 10 type = passive @ sch eth-10_powered_device.kicad_sch
+pin U4 13 name VPORTP unit 1 net /PD4_VDD
+pin U4 13 type = power_in @ sch eth-10_powered_device.kicad_sch
+sheet / name "" file eth-10_powered_device.kicad_sch uuid /
+source file eth-10_powered_device.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:USB_C_Fixture description "USB-C receptacle, supply and data"
+symbol Connector:USB_C_Fixture field Description "USB-C receptacle, supply and data"
+symbol Connector:USB_C_Fixture field Reference J
+symbol Connector:USB_C_Fixture field Value USB_C_Fixture
+symbol Connector:USB_C_Fixture hash ba641b8a06c143a5
+symbol Connector:USB_C_Fixture pin A1 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Fixture pin A4 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Fixture pin A5 unit 1 body 1 name CC1 type passive style line
+symbol Connector:USB_C_Fixture pin A6 unit 1 body 1 name D+ type bidirectional style line
+symbol Connector:USB_C_Fixture pin A7 unit 1 body 1 name D- type bidirectional style line
+symbol Connector:USB_C_Fixture pin B5 unit 1 body 1 name CC2 type passive style line
+symbol Connector:USB_C_Fixture units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_PoE:LTC4267 description "PoE powered device interface with a switching regulator"
+symbol Interface_PoE:LTC4267 field Description "PoE powered device interface with a switching regulator"
+symbol Interface_PoE:LTC4267 field Reference U
+symbol Interface_PoE:LTC4267 field Value LTC4267
+symbol Interface_PoE:LTC4267 hash 5245b71e2d6c947d
+symbol Interface_PoE:LTC4267 pin 5 unit 1 body 1 name RCLASS type input style line
+symbol Interface_PoE:LTC4267 pin 7 unit 1 body 1 name VPORTN type power_in style line
+symbol Interface_PoE:LTC4267 pin 8 unit 1 body 1 name PGND type power_in style line
+symbol Interface_PoE:LTC4267 pin 10 unit 1 body 1 name POUT type passive style line
+symbol Interface_PoE:LTC4267 pin 13 unit 1 body 1 name VPORTP type power_in style line
+symbol Interface_PoE:LTC4267 units 1
+symbol Interface_PoE:TPS2378 description "PoE powered device interface"
+symbol Interface_PoE:TPS2378 field Description "PoE powered device interface"
+symbol Interface_PoE:TPS2378 field Reference U
+symbol Interface_PoE:TPS2378 field Value TPS2378
+symbol Interface_PoE:TPS2378 hash 681eafeeb0e6083f
+symbol Interface_PoE:TPS2378 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Interface_PoE:TPS2378 pin 2 unit 1 body 1 name DEN type bidirectional style line
+symbol Interface_PoE:TPS2378 pin 3 unit 1 body 1 name CLS type output style line
+symbol Interface_PoE:TPS2378 pin 4 unit 1 body 1 name VSS type power_in style line
+symbol Interface_PoE:TPS2378 pin 5 unit 1 body 1 name RTN type passive style line
+symbol Interface_PoE:TPS2378 pin 6 unit 1 body 1 name CDB type open_collector style line
+symbol Interface_PoE:TPS2378 pin 7 unit 1 body 1 name T2P type open_collector style line
+symbol Interface_PoE:TPS2378 pin 8 unit 1 body 1 name APD type input style line
+symbol Interface_PoE:TPS2378 units 1
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

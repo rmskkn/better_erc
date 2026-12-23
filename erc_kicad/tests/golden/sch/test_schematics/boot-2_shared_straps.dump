@@ -1,0 +1,307 @@
+board boot-2_shared_straps
+label / local +3V3 at 40.64,45.72 net /+3V3
+label / local +3V3 at 40.64,96.52 net /+3V3
+label / local +3V3 at 40.64,149.86 net /+3V3
+label / local +3V3 at 88.9,153.67 net /+3V3
+label / local +3V3 at 109.22,153.67 net /+3V3
+label / local +3V3 at 116.84,45.72 net /+3V3
+label / local +3V3 at 142.24,96.52 net /+3V3
+label / local +3V3 at 142.24,154.94 net /+3V3
+label / local +3V3 at 190.5,44.45 net /+3V3
+label / local ANT_STATE at 40.64,157.48 net /ANT_STATE
+label / local ANT_STATE at 88.9,166.37 net /ANT_STATE
+label / local ANT_STATE at 142.24,162.56 net /ANT_STATE
+label / local DATA_IN at 40.64,160.02 net /DATA_IN
+label / local DATA_IN at 142.24,165.1 net /DATA_IN
+label / local GND at 40.64,48.26 net /GND
+label / local GND at 40.64,99.06 net /GND
+label / local GND at 40.64,152.4 net /GND
+label / local GND at 88.9,57.15 net /GND
+label / local GND at 88.9,107.95 net /GND
+label / local GND at 116.84,48.26 net /GND
+label / local GND at 142.24,99.06 net /GND
+label / local GND at 142.24,157.48 net /GND
+label / local LOG_OFF at 40.64,167.64 net /LOG_OFF
+label / local LOG_OFF at 109.22,166.37 net /LOG_OFF
+label / local NRST at 40.64,50.8 net /NRST
+label / local NRST at 40.64,101.6 net /NRST
+label / local NRST at 40.64,154.94 net /NRST
+label / local NRST at 190.5,57.15 net /NRST
+label / local PULSE_A at 40.64,55.88 net /PULSE_A
+label / local PULSE_A at 88.9,44.45 net /PULSE_A
+label / local PULSE_A at 116.84,50.8 net /PULSE_A
+label / local PULSE_B at 40.64,106.68 net /PULSE_B
+label / local PULSE_B at 88.9,95.25 net /PULSE_B
+label / local PULSE_B at 109.22,95.25 net /PULSE_B
+label / local PULSE_C at 109.22,107.95 net /PULSE_C
+label / local PULSE_C at 142.24,101.6 net /PULSE_C
+label / local PULSE_D at 40.64,165.1 net /PULSE_D
+label / local PULSE_D at 142.24,160.02 net /PULSE_D
+net /+3V3 class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net /+3V3 kind named
+net /ANT_STATE class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net /ANT_STATE kind named
+net /DATA_IN class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net /DATA_IN kind named
+net /GND class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net /GND kind named
+net /LOG_OFF class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net /LOG_OFF kind named
+net /NRST class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net /NRST kind named
+net /PULSE_A class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net /PULSE_A kind named
+net /PULSE_B class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net /PULSE_B kind named
+net /PULSE_C class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net /PULSE_C kind named
+net /PULSE_D class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net /PULSE_D kind named
+net unconnected-(U1-PA13-SWDIO-Pad49) class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net unconnected-(U1-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U2-ANT_OK-Pad4) class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net unconnected-(U2-ANT_OK-Pad4) kind unconnected
+net unconnected-(U2-MISO-Pad5) class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net unconnected-(U2-MISO-Pad5) kind unconnected
+net unconnected-(U3-PA13-SWDIO-Pad49) class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net unconnected-(U3-PA13-SWDIO-Pad49) kind unconnected
+net unconnected-(U4-ANT_OK-Pad4) class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net unconnected-(U4-ANT_OK-Pad4) kind unconnected
+net unconnected-(U4-MISO-Pad5) class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net unconnected-(U4-MISO-Pad5) kind unconnected
+net unconnected-(U5-IO5-Pad29) class = Default @ sch boot-2_shared_straps.kicad_sch note "effective net class"
+net unconnected-(U5-IO5-Pad29) kind unconnected
+part R1 field Value = 10k @ sch boot-2_shared_straps.kicad_sch
+part R1 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part R1 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part R1 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part R1 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000016 line 157 at 88.9,50.8 rot 0
+part R1 value = text 10k @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch boot-2_shared_straps.kicad_sch
+part R2 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part R2 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part R2 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part R2 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000049 line 184 at 88.9,101.6 rot 0
+part R2 value = text 10k @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part R3 field Value = 100k @ sch boot-2_shared_straps.kicad_sch
+part R3 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part R3 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part R3 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part R3 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000056 line 191 at 109.22,101.6 rot 0
+part R3 value = text 100k @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch boot-2_shared_straps.kicad_sch
+part R4 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part R4 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part R4 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part R4 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000098 line 221 at 88.9,160.02 rot 0
+part R4 value = text 10k @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch boot-2_shared_straps.kicad_sch
+part R5 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part R5 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part R5 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part R5 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000105 line 228 at 109.22,160.02 rot 0
+part R5 value = text 10k @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch boot-2_shared_straps.kicad_sch
+part R6 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part R6 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part R6 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part R6 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000112 line 235 at 190.5,50.8 rot 0
+part R6 value = text 10k @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part U1 field Value = STM32G474RETx @ sch boot-2_shared_straps.kicad_sch
+part U1 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part U1 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part U1 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part U1 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part U1 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U1 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000002 line 147 at 63.5,50.8 rot 0
+part U1 value = text STM32G474RETx @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part U2 field Value = GNSS @ sch boot-2_shared_straps.kicad_sch
+part U2 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part U2 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part U2 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part U2 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part U2 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U2 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000023 line 164 at 139.7,50.8 rot 0
+part U2 value = text GNSS @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part U3 field Value = STM32G474RETx @ sch boot-2_shared_straps.kicad_sch
+part U3 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part U3 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part U3 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part U3 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part U3 lib MCU_Fixture:G4 sheet / symbol MCU_Fixture:G4
+part U3 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000035 line 174 at 63.5,101.6 rot 0
+part U3 value = text STM32G474RETx @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part U4 field Value = GNSS @ sch boot-2_shared_straps.kicad_sch
+part U4 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part U4 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part U4 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part U4 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part U4 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U4 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000063 line 198 at 165.1,101.6 rot 0
+part U4 value = text GNSS @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part U5 field Value = ESP32-WROOM-32E @ sch boot-2_shared_straps.kicad_sch
+part U5 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part U5 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part U5 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part U5 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part U5 lib RF_Module:ESP32-WROOM-32E sheet / symbol RF_Module:ESP32-WROOM-32E
+part U5 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000075 line 208 at 63.5,160.02 rot 0
+part U5 value = text ESP32-WROOM-32E @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+part U6 field Value = GNSS @ sch boot-2_shared_straps.kicad_sch
+part U6 flag dnp = no @ sch boot-2_shared_straps.kicad_sch
+part U6 flag exclude_from_sim = no @ sch boot-2_shared_straps.kicad_sch
+part U6 flag in_bom = yes @ sch boot-2_shared_straps.kicad_sch
+part U6 flag on_board = yes @ sch boot-2_shared_straps.kicad_sch
+part U6 lib RF_GPS:GNSS sheet / symbol RF_GPS:GNSS
+part U6 unit 1 sheet / uuid b0020000-0000-4000-8000-000000000119 line 242 at 165.1,160.02 rot 0
+part U6 value = text GNSS @ sch boot-2_shared_straps.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net /PULSE_A
+pin R1 1 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R1 2 name "" unit 1 net /GND
+pin R1 2 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R2 1 name "" unit 1 net /PULSE_B
+pin R2 1 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R2 2 name "" unit 1 net /GND
+pin R2 2 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R3 1 name "" unit 1 net /PULSE_B
+pin R3 1 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R3 2 name "" unit 1 net /PULSE_C
+pin R3 2 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R4 1 name "" unit 1 net /+3V3
+pin R4 1 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R4 2 name "" unit 1 net /ANT_STATE
+pin R4 2 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R5 1 name "" unit 1 net /+3V3
+pin R5 1 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R5 2 name "" unit 1 net /LOG_OFF
+pin R5 2 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R6 1 name "" unit 1 net /+3V3
+pin R6 1 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin R6 2 name "" unit 1 net /NRST
+pin R6 2 type = passive @ sch boot-2_shared_straps.kicad_sch
+pin U1 7 name PG10-NRST unit 1 net /NRST
+pin U1 7 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U1 15 name VSS unit 1 net /GND
+pin U1 15 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U1 16 name VDD unit 1 net /+3V3
+pin U1 16 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U1 49 name PA13-SWDIO unit 1 net unconnected-(U1-PA13-SWDIO-Pad49)
+pin U1 49 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U1 61 name PB8-BOOT0 unit 1 net /PULSE_A
+pin U1 61 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U2 1 name VCC unit 1 net /+3V3
+pin U2 1 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U2 2 name GND unit 1 net /GND
+pin U2 2 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U2 3 name TIMEPULSE unit 1 net /PULSE_A
+pin U2 3 type = output @ sch boot-2_shared_straps.kicad_sch
+pin U2 4 name ANT_OK unit 1 net unconnected-(U2-ANT_OK-Pad4)
+pin U2 4 type = open_collector @ sch boot-2_shared_straps.kicad_sch
+pin U2 5 name MISO unit 1 net unconnected-(U2-MISO-Pad5)
+pin U2 5 type = output @ sch boot-2_shared_straps.kicad_sch
+pin U3 7 name PG10-NRST unit 1 net /NRST
+pin U3 7 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U3 15 name VSS unit 1 net /GND
+pin U3 15 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U3 16 name VDD unit 1 net /+3V3
+pin U3 16 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U3 49 name PA13-SWDIO unit 1 net unconnected-(U3-PA13-SWDIO-Pad49)
+pin U3 49 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U3 61 name PB8-BOOT0 unit 1 net /PULSE_B
+pin U3 61 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U4 1 name VCC unit 1 net /+3V3
+pin U4 1 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U4 2 name GND unit 1 net /GND
+pin U4 2 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U4 3 name TIMEPULSE unit 1 net /PULSE_C
+pin U4 3 type = output @ sch boot-2_shared_straps.kicad_sch
+pin U4 4 name ANT_OK unit 1 net unconnected-(U4-ANT_OK-Pad4)
+pin U4 4 type = open_collector @ sch boot-2_shared_straps.kicad_sch
+pin U4 5 name MISO unit 1 net unconnected-(U4-MISO-Pad5)
+pin U4 5 type = output @ sch boot-2_shared_straps.kicad_sch
+pin U5 1 name GND unit 1 net /GND
+pin U5 1 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U5 2 name 3V3 unit 1 net /+3V3
+pin U5 2 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U5 3 name EN unit 1 net /NRST
+pin U5 3 type = input @ sch boot-2_shared_straps.kicad_sch
+pin U5 14 name IO12 unit 1 net /PULSE_D
+pin U5 14 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U5 23 name IO15 unit 1 net /LOG_OFF
+pin U5 23 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U5 24 name IO2 unit 1 net /DATA_IN
+pin U5 24 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U5 25 name IO0 unit 1 net /ANT_STATE
+pin U5 25 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U5 29 name IO5 unit 1 net unconnected-(U5-IO5-Pad29)
+pin U5 29 type = bidirectional @ sch boot-2_shared_straps.kicad_sch
+pin U6 1 name VCC unit 1 net /+3V3
+pin U6 1 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U6 2 name GND unit 1 net /GND
+pin U6 2 type = power_in @ sch boot-2_shared_straps.kicad_sch
+pin U6 3 name TIMEPULSE unit 1 net /PULSE_D
+pin U6 3 type = output @ sch boot-2_shared_straps.kicad_sch
+pin U6 4 name ANT_OK unit 1 net /ANT_STATE
+pin U6 4 type = open_collector @ sch boot-2_shared_straps.kicad_sch
+pin U6 5 name MISO unit 1 net /DATA_IN
+pin U6 5 type = output @ sch boot-2_shared_straps.kicad_sch
+sheet / name "" file boot-2_shared_straps.kicad_sch uuid /
+source file boot-2_shared_straps.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:G4 description Microcontroller
+symbol MCU_Fixture:G4 field Description Microcontroller
+symbol MCU_Fixture:G4 field Reference U
+symbol MCU_Fixture:G4 field Value G4
+symbol MCU_Fixture:G4 hash a2eeef15b1e4a828
+symbol MCU_Fixture:G4 pin 7 unit 1 body 1 name PG10-NRST type bidirectional style line
+symbol MCU_Fixture:G4 pin 15 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G4 pin 16 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G4 pin 49 unit 1 body 1 name PA13-SWDIO type bidirectional style line
+symbol MCU_Fixture:G4 pin 61 unit 1 body 1 name PB8-BOOT0 type bidirectional style line
+symbol MCU_Fixture:G4 units 1
+symbol RF_GPS:GNSS description "GNSS receiver module"
+symbol RF_GPS:GNSS field Description "GNSS receiver module"
+symbol RF_GPS:GNSS field Reference U
+symbol RF_GPS:GNSS field Value GNSS
+symbol RF_GPS:GNSS hash 24f180a9f0c46338
+symbol RF_GPS:GNSS pin 1 unit 1 body 1 name VCC type power_in style line
+symbol RF_GPS:GNSS pin 2 unit 1 body 1 name GND type power_in style line
+symbol RF_GPS:GNSS pin 3 unit 1 body 1 name TIMEPULSE type output style line
+symbol RF_GPS:GNSS pin 4 unit 1 body 1 name ANT_OK type open_collector style line
+symbol RF_GPS:GNSS pin 5 unit 1 body 1 name MISO type output style line
+symbol RF_GPS:GNSS units 1
+symbol RF_Module:ESP32-WROOM-32E description "Wi-Fi module"
+symbol RF_Module:ESP32-WROOM-32E field Description "Wi-Fi module"
+symbol RF_Module:ESP32-WROOM-32E field Reference U
+symbol RF_Module:ESP32-WROOM-32E field Value ESP32-WROOM-32E
+symbol RF_Module:ESP32-WROOM-32E hash 6d16bcfa4bfae16b
+symbol RF_Module:ESP32-WROOM-32E pin 1 unit 1 body 1 name GND type power_in style line
+symbol RF_Module:ESP32-WROOM-32E pin 2 unit 1 body 1 name 3V3 type power_in style line
+symbol RF_Module:ESP32-WROOM-32E pin 3 unit 1 body 1 name EN type input style line
+symbol RF_Module:ESP32-WROOM-32E pin 14 unit 1 body 1 name IO12 type bidirectional style line
+symbol RF_Module:ESP32-WROOM-32E pin 23 unit 1 body 1 name IO15 type bidirectional style line
+symbol RF_Module:ESP32-WROOM-32E pin 24 unit 1 body 1 name IO2 type bidirectional style line
+symbol RF_Module:ESP32-WROOM-32E pin 25 unit 1 body 1 name IO0 type bidirectional style line
+symbol RF_Module:ESP32-WROOM-32E pin 29 unit 1 body 1 name IO5 type bidirectional style line
+symbol RF_Module:ESP32-WROOM-32E units 1

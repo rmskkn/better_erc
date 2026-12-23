@@ -1,0 +1,12 @@
+[docs]
+FPGA-TN-02001 = "Lattice iCE40 Programming and Configuration, FPGA-TN-02001-3.5, August 2026"
+
+[[part]]
+name = "iCE40"
+class = "FPGA"
+match = ["ICE40*"]
+
+[[part.config_pins]]
+pins = ["CRESET_B"]
+pull = "up"
+doc = "FPGA-TN-02001 section 5 p. 14, 10 kΩ where nothing or an open drain drives it"

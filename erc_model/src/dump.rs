@@ -702,7 +702,7 @@ pub fn via_tokens(t: &Via) -> Vec<String> {
     v
 }
 
-/// Tokens of a zone; the outline last
+/// Tokens of a zone; the outline last, before it each polygon of the fill with the number of its corners
 pub fn zone_tokens(z: &Zone) -> Vec<String> {
     let mut v = Vec::new();
     if let Some(n) = &z.name {
@@ -734,6 +734,11 @@ pub fn zone_tokens(z: &Zone) -> Vec<String> {
     }
     for (k, x) in &z.keepout {
         v.extend(["keepout".into(), tok(k), tok(x)]);
+    }
+    for f in &z.fills {
+        let corners = f.corners();
+        v.extend(["fill".into(), tok(&f.layer), corners.len().to_string()]);
+        v.extend(corners.map(|p| MmPt(p).to_string()));
     }
     v.push("outline".into());
     v.extend(z.outline.iter().map(|p| MmPt(*p).to_string()));
@@ -2170,6 +2175,7 @@ fn read_zone(c: &mut Cur) -> R<Zone> {
         thermal_bridge_width: None,
         keepout: Vec::new(),
         filled: false,
+        fills: Vec::new(),
     };
     while !c.done() {
         match c.next()? {
@@ -2187,6 +2193,13 @@ fn read_zone(c: &mut Cur) -> R<Zone> {
                 let k = c.next()?.to_string();
                 let v = c.next()?.to_string();
                 z.keepout.push((k, v));
+            }
+            "fill" => {
+                let layer = c.next()?;
+                let count: usize = c.num()?;
+                let corners = (0..count).map(|_| c.pt()).collect::<R<Vec<Pt>>>()?;
+                let fill = ZoneFill::new(layer, &corners).ok_or("a zone fill is out of range")?;
+                z.fills.push(fill);
             }
             "outline" => {
                 while !c.done() {

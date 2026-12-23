@@ -1,0 +1,28 @@
+# DisplayPort external connector, 20 pins. Source: VESA, "DisplayPort Standard", version 1, revision 1a, 11 Jan 2008,
+# section 4.2.1.1, tables 4-3 (source side, p. 195) and 4-4 (sink side, p. 196); section 3.2, p. 146 (DP_PWR 3.0 to 3.6 V).
+# Only what both tables share has a signal of its own. The main link lanes are numbered in opposite orders at a source
+# and at a sink, so their pins are passive here. Both ends provide DP_PWR and a standard cable has no wire on it, so its
+# direction is not fixed. CONFIG1 and CONFIG2 are pulled down on the board and may be pulled up by a cable adaptor.
+description = "DisplayPort external connector, 20-pin, source or sink"
+
+[pins]
+"1" = { role = "passive", signal = "ML" }
+"2" = { role = "ground", signal = "GND" }
+"3" = { role = "passive", signal = "ML" }
+"4" = { role = "passive", signal = "ML" }
+"5" = { role = "ground", signal = "GND" }
+"6" = { role = "passive", signal = "ML" }
+"7" = { role = "passive", signal = "ML" }
+"8" = { role = "ground", signal = "GND" }
+"9" = { role = "passive", signal = "ML" }
+"10" = { role = "passive", signal = "ML" }
+"11" = { role = "ground", signal = "GND" }
+"12" = { role = "passive", signal = "ML" }
+"13" = { role = "passive", signal = "CONFIG1" }
+"14" = { role = "passive", signal = "CONFIG2" }
+"15" = { role = "bidirectional", signal = "AUX+" }
+"16" = { role = "ground", signal = "GND" }
+"17" = { role = "bidirectional", signal = "AUX-" }
+"18" = { role = "passive", signal = "HPD" }
+"19" = { role = "ground", signal = "RTN" }
+"20" = { role = "supply", volts = 3.3, signal = "DP_PWR" }

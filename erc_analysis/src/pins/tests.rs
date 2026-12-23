@@ -407,6 +407,8 @@ fn transceivers_and_sensors() {
             ("SDA", T::Bidirectional, Some(U::Data)),
             ("A0", T::Input, Some(U::Address)),
             ("AIN0", T::Input, Some(U::AnalogInput)),
+            ("ADC_IN1", T::Input, Some(U::AnalogInput)),
+            ("ADC1_IN3", T::Bidirectional, Some(U::AnalogInput)),
             ("IN+", T::Input, Some(U::Sense)),
             ("RBIAS", T::Passive, Some(U::Setting)),
             ("REGOUT", T::Passive, Some(U::InternalSupply)),

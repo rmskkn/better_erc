@@ -1,0 +1,57 @@
+# Bourns SRP: shielded power inductors with a carbonyl powder core.
+# Not covered yet: the other SRP sizes, SRP1265C among them.
+[scheme]
+id = "bourns.srp"
+version = 1
+maker = "Bourns, Inc."
+aliases = ["Bourns", "Bourns Inc."]
+class = "inductor.power"
+title = "Bourns SRP shielded power inductors"
+sources = [
+  { doc = "Bourns data sheet: SRP1265CC series, shielded power inductors", url = "https://www.bourns.com/docs/Product-Datasheets/SRP1265CC.pdf", fetched = "2026-12-23", pages = "1-2" },
+  { doc = "Bourns data sheet: SRP7050TA series, shielded power inductors", url = "https://www.bourns.com/docs/Product-Datasheets/SRP7050TA.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "model"
+
+[[segment]]
+name = "model"
+param = "series"
+note = "how to order"
+table = { "SRP1265CC" = "SRP1265CC", "SRP7050TA" = "SRP7050TA" }
+
+[[segment]]
+name = "dash"
+literal = "-"
+
+[[segment]]
+name = "inductance"
+param = "inductance"
+note = "how to order"
+code = "eia3"
+unit = "µH"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "ratings table"
+table = { M = "±20%" }
+
+[[example]]
+mpn = "SRP1265CC-R22M"
+params = { series = "SRP1265CC", inductance = "220nH", tolerance = "±20%" }
+source = "data sheet p. 2, how to order"
+
+[[example]]
+mpn = "SRP7050TA-100M"
+params = { series = "SRP7050TA", inductance = "10µH", tolerance = "±20%" }
+source = "data sheet p. 1, how to order"
+
+[[example]]
+mpn = "SRP1265CC-6R8M"
+params = { series = "SRP1265CC", inductance = "6.8µH", tolerance = "±20%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "SRP7050TA-1R5M"
+params = { series = "SRP7050TA", inductance = "1.5µH", tolerance = "±20%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

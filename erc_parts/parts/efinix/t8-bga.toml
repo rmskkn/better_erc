@@ -10,3 +10,20 @@ names = ["CRESET_N"]
 pull = { side = "up", doc = "DST8 table 71 p. 48, weak" }
 held_until_powered = true
 doc = "DST8 power up sequence p. 28: held low for tCRESET_N after all power supplies are stable"
+
+[[part.config_pins]]
+pins = ["CDONE"]
+pull = "up"
+open_drain = true
+doc = "DST8 table 71 p. 48"
+
+[[part.config_pins]]
+pins = ["CRESET_N", "TEST_N", "CSI"]
+pull = "up"
+doc = "DST8 table 71 p. 48, table 72 p. 49"
+
+[[part.pin]]
+names = ["VCC"]
+abs_max = { volts = 1.42 }
+operating_max = { volts = 1.15 }
+doc = "DST8 table 30 and table 31 p. 32"

@@ -1,0 +1,9 @@
+[docs]
+MMBT3904LT1 = "onsemi MMBT3904L, SMMBT3904L, Rev. 15, September 2026"
+
+[[part]]
+name = "MMBT3904L"
+match = ["MMBT3904LT*", "SMMBT3904LT*"]
+
+[part.figures]
+switch_current_max = { max = 0.2, doc = "MMBT3904LT1 maximum ratings p. 1" }

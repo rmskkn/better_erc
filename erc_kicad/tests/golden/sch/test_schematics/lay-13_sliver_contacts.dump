@@ -1,0 +1,355 @@
+board lay-13_sliver_contacts
+fp J1 lib Connector_PinHeader_2.54mm:Fixture_1x06_P5.00mm value Conn_01x06 side front at 100,100 rot 0 mount through_hole
+fp J1 text F.Fab Conn_01x06 at 100,102.5 size 1
+fp J1 text F.SilkS J1 at 100,97.5 size 1
+fp J2 lib Connector_PinHeader_2.54mm:Fixture_1x04_P5.00mm value Conn_01x04 side front at 100,130 rot 0 mount through_hole
+fp J2 text F.Fab Conn_01x04 at 100,132.5 size 1
+fp J2 text F.SilkS J2 at 100,127.5 size 1
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,100 rot 180 mount smd
+fp R1 text F.Fab 10k at 120,97.5 size 1
+fp R1 text F.SilkS R1 at 120,102.5 size 1
+fp R2 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,105 rot 180 mount smd
+fp R2 text F.Fab 10k at 120,102.5 size 1
+fp R2 text F.SilkS R2 at 120,107.5 size 1
+fp R3 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,110 rot 180 mount smd
+fp R3 text F.Fab 10k at 120,107.5 size 1
+fp R3 text F.SilkS R3 at 120,112.5 size 1
+fp R4 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,115 rot 180 mount smd
+fp R4 text F.Fab 10k at 120,112.5 size 1
+fp R4 text F.SilkS R4 at 120,117.5 size 1
+fp R5 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,120 rot 180 mount smd
+fp R5 text F.Fab 10k at 120,117.5 size 1
+fp R5 text F.SilkS R5 at 120,122.5 size 1
+fp R6 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,125 rot 180 mount smd
+fp R6 text F.Fab 10k at 120,122.5 size 1
+fp R6 text F.SilkS R6 at 120,127.5 size 1
+fp R7 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,130 rot 180 mount smd
+fp R7 text F.Fab 10k at 120,127.5 size 1
+fp R7 text F.SilkS R7 at 120,132.5 size 1
+fp R8 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,135 rot 180 mount smd
+fp R8 text F.Fab 10k at 120,132.5 size 1
+fp R8 text F.SilkS R8 at 120,137.5 size 1
+fp R9 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,140 rot 180 mount smd
+fp R9 text F.Fab 10k at 120,137.5 size 1
+fp R9 text F.SilkS R9 at 120,142.5 size 1
+fp R10 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 120,145 rot 180 mount smd
+fp R10 text F.Fab 10k at 120,142.5 size 1
+fp R10 text F.SilkS R10 at 120,147.5 size 1
+label / local A at 43.18,38.1 net /A
+label / local A at 76.2,54.61 net /A
+label / local B at 43.18,40.64 net /B
+label / local B at 101.6,54.61 net /B
+label / local C at 43.18,43.18 net /C
+label / local C at 127,54.61 net /C
+label / local COM at 76.2,46.99 net /COM
+label / local COM at 76.2,97.79 net /COM
+label / local COM at 101.6,46.99 net /COM
+label / local COM at 101.6,97.79 net /COM
+label / local COM at 127,46.99 net /COM
+label / local COM at 127,97.79 net /COM
+label / local COM at 152.4,46.99 net /COM
+label / local COM at 152.4,97.79 net /COM
+label / local COM at 177.8,46.99 net /COM
+label / local COM at 203.2,46.99 net /COM
+label / local D at 43.18,45.72 net /D
+label / local D at 152.4,54.61 net /D
+label / local E at 43.18,48.26 net /E
+label / local E at 177.8,54.61 net /E
+label / local F at 43.18,50.8 net /F
+label / local F at 203.2,54.61 net /F
+label / local G at 43.18,93.98 net /G
+label / local G at 76.2,105.41 net /G
+label / local H at 43.18,96.52 net /H
+label / local H at 101.6,105.41 net /H
+label / local I at 43.18,99.06 net /I
+label / local I at 127,105.41 net /I
+label / local J at 43.18,101.6 net /J
+label / local J at 152.4,105.41 net /J
+layout file lay-13_sliver_contacts.kicad_pcb
+net /A class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /A kind named
+net /B class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /B kind named
+net /C class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /C kind named
+net /COM class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /COM kind named
+net /D class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /D kind named
+net /E class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /E kind named
+net /F class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /F kind named
+net /G class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /G kind named
+net /H class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /H kind named
+net /I class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /I kind named
+net /J class = Default @ sch lay-13_sliver_contacts.kicad_sch note "effective net class"
+net /J kind named
+pad J1 1 kind thru_hole shape circle at 100,100 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /A
+pad J1 2 kind thru_hole shape circle at 100,105 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /B
+pad J1 3 kind thru_hole shape circle at 100,110 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /C
+pad J1 4 kind thru_hole shape circle at 100,115 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /D
+pad J1 5 kind thru_hole shape circle at 100,120 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /E
+pad J1 6 kind thru_hole shape circle at 100,125 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /F
+pad J2 1 kind thru_hole shape circle at 100,130 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /G
+pad J2 2 kind thru_hole shape circle at 100,135 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /H
+pad J2 3 kind thru_hole shape circle at 100,140 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /I
+pad J2 4 kind thru_hole shape circle at 100,145 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask net /J
+pad R1 1 kind smd shape rect at 120.825,100 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /COM
+pad R1 2 kind smd shape rect at 119.175,100 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /A
+pad R2 1 kind smd shape rect at 120.825,105 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /COM
+pad R2 2 kind smd shape rect at 119.175,105 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /B
+pad R3 1 kind smd shape rect at 120.825,110 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /COM
+pad R3 2 kind smd shape rect at 119.175,110 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /C
+pad R4 1 kind smd shape rect at 120.825,115 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /COM
+pad R4 2 kind smd shape rect at 119.175,115 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /D
+pad R5 1 kind smd shape rect at 120.825,120 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /COM
+pad R5 2 kind smd shape rect at 119.175,120 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /E
+pad R6 1 kind smd shape rect at 120.825,125 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /COM
+pad R6 2 kind smd shape rect at 119.175,125 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /F
+pad R7 1 kind smd shape rect at 120.825,130 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /COM
+pad R7 2 kind smd shape rect at 119.175,130 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /G
+pad R8 1 kind smd shape rect at 120.825,135 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /COM
+pad R8 2 kind smd shape rect at 119.175,135 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /H
+pad R9 1 kind smd shape rect at 120.825,140 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /COM
+pad R9 2 kind smd shape rect at 119.175,140 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /I
+pad R10 1 kind smd shape rect at 120.825,145 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /COM
+pad R10 2 kind smd shape rect at 119.175,145 rot 180 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /J
+part J1 field Footprint = Connector_PinHeader_2.54mm:Fixture_1x06_P5.00mm @ sch lay-13_sliver_contacts.kicad_sch
+part J1 field Value = Conn_01x06 @ sch lay-13_sliver_contacts.kicad_sch
+part J1 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part J1 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part J1 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part J1 lib Connector_Generic:Conn_01x06 sheet / symbol Connector_Generic:Conn_01x06
+part J1 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000003 line 46 at 50.8,50.8 rot 0
+part J1 value = text Conn_01x06 @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part J2 field Footprint = Connector_PinHeader_2.54mm:Fixture_1x04_P5.00mm @ sch lay-13_sliver_contacts.kicad_sch
+part J2 field Value = Conn_01x04 @ sch lay-13_sliver_contacts.kicad_sch
+part J2 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part J2 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part J2 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part J2 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000100 line 117 at 50.8,101.6 rot 0
+part J2 value = text Conn_01x04 @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-13_sliver_contacts.kicad_sch
+part R1 field Value = 10k @ sch lay-13_sliver_contacts.kicad_sch
+part R1 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part R1 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R1 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000025 line 63 at 76.2,50.8 rot 0
+part R1 value = text 10k @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-13_sliver_contacts.kicad_sch
+part R2 field Value = 10k @ sch lay-13_sliver_contacts.kicad_sch
+part R2 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part R2 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R2 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000035 line 72 at 101.6,50.8 rot 0
+part R2 value = text 10k @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part R3 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-13_sliver_contacts.kicad_sch
+part R3 field Value = 10k @ sch lay-13_sliver_contacts.kicad_sch
+part R3 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part R3 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part R3 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R3 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000045 line 81 at 127,50.8 rot 0
+part R3 value = text 10k @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part R4 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-13_sliver_contacts.kicad_sch
+part R4 field Value = 10k @ sch lay-13_sliver_contacts.kicad_sch
+part R4 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part R4 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part R4 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R4 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000055 line 90 at 152.4,50.8 rot 0
+part R4 value = text 10k @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part R5 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-13_sliver_contacts.kicad_sch
+part R5 field Value = 10k @ sch lay-13_sliver_contacts.kicad_sch
+part R5 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part R5 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part R5 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R5 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000065 line 99 at 177.8,50.8 rot 0
+part R5 value = text 10k @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part R6 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-13_sliver_contacts.kicad_sch
+part R6 field Value = 10k @ sch lay-13_sliver_contacts.kicad_sch
+part R6 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part R6 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part R6 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R6 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000075 line 108 at 203.2,50.8 rot 0
+part R6 value = text 10k @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part R7 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-13_sliver_contacts.kicad_sch
+part R7 field Value = 10k @ sch lay-13_sliver_contacts.kicad_sch
+part R7 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part R7 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part R7 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R7 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000116 line 130 at 76.2,101.6 rot 0
+part R7 value = text 10k @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part R8 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-13_sliver_contacts.kicad_sch
+part R8 field Value = 10k @ sch lay-13_sliver_contacts.kicad_sch
+part R8 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part R8 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part R8 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R8 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000126 line 139 at 101.6,101.6 rot 0
+part R8 value = text 10k @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part R9 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-13_sliver_contacts.kicad_sch
+part R9 field Value = 10k @ sch lay-13_sliver_contacts.kicad_sch
+part R9 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part R9 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part R9 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R9 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000136 line 148 at 127,101.6 rot 0
+part R9 value = text 10k @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+part R10 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-13_sliver_contacts.kicad_sch
+part R10 field Value = 10k @ sch lay-13_sliver_contacts.kicad_sch
+part R10 flag dnp = no @ sch lay-13_sliver_contacts.kicad_sch
+part R10 flag exclude_from_sim = no @ sch lay-13_sliver_contacts.kicad_sch
+part R10 flag in_bom = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R10 flag on_board = yes @ sch lay-13_sliver_contacts.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 1a130000-0000-4000-8000-000000000146 line 157 at 152.4,101.6 rot 0
+part R10 value = text 10k @ sch lay-13_sliver_contacts.kicad_sch note "from the Value field"
+pcbnet /A
+pcbnet /B
+pcbnet /C
+pcbnet /COM
+pcbnet /D
+pcbnet /E
+pcbnet /F
+pcbnet /G
+pcbnet /H
+pcbnet /I
+pcbnet /J
+pin J1 1 name Pin_1 unit 1 net /A
+pin J1 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /B
+pin J1 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /C
+pin J1 3 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin J1 4 name Pin_4 unit 1 net /D
+pin J1 4 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin J1 5 name Pin_5 unit 1 net /E
+pin J1 5 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin J1 6 name Pin_6 unit 1 net /F
+pin J1 6 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /G
+pin J2 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /H
+pin J2 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /I
+pin J2 3 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin J2 4 name Pin_4 unit 1 net /J
+pin J2 4 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R1 1 name "" unit 1 net /COM
+pin R1 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R1 2 name "" unit 1 net /A
+pin R1 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R2 1 name "" unit 1 net /COM
+pin R2 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R2 2 name "" unit 1 net /B
+pin R2 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R3 1 name "" unit 1 net /COM
+pin R3 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R3 2 name "" unit 1 net /C
+pin R3 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R4 1 name "" unit 1 net /COM
+pin R4 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R4 2 name "" unit 1 net /D
+pin R4 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R5 1 name "" unit 1 net /COM
+pin R5 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R5 2 name "" unit 1 net /E
+pin R5 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R6 1 name "" unit 1 net /COM
+pin R6 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R6 2 name "" unit 1 net /F
+pin R6 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R7 1 name "" unit 1 net /COM
+pin R7 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R7 2 name "" unit 1 net /G
+pin R7 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R8 1 name "" unit 1 net /COM
+pin R8 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R8 2 name "" unit 1 net /H
+pin R8 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R9 1 name "" unit 1 net /COM
+pin R9 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R9 2 name "" unit 1 net /I
+pin R9 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R10 1 name "" unit 1 net /COM
+pin R10 1 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+pin R10 2 name "" unit 1 net /J
+pin R10 2 type = passive @ sch lay-13_sliver_contacts.kicad_sch
+sheet / name "" file lay-13_sliver_contacts.kicad_sch uuid /
+source file lay-13_sliver_contacts.kicad_pcb
+source file lay-13_sliver_contacts.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x04 description "Generic connector"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 4bcd91571f5d22fc
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Connector_Generic:Conn_01x06 description "Generic connector"
+symbol Connector_Generic:Conn_01x06 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x06 field Reference J
+symbol Connector_Generic:Conn_01x06 field Value Conn_01x06
+symbol Connector_Generic:Conn_01x06 hash 6b2272868109fec8
+symbol Connector_Generic:Conn_01x06 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x06 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+track B.Cu 110,105 115,105 width 0.2 net /B
+track F.Cu 100,100 118.705,100 width 0.2 net /A
+track F.Cu 100,105 109.63,105 width 0.2 net /B
+track F.Cu 100,110 119.175,110 width 0.2 net /C
+track F.Cu 100,110.92 100,112.5 width 0.2 net /C
+track F.Cu 100,115 118.775,115 width 0.2 net /D
+track F.Cu 100,120 100,121.5 width 0.2 net /E
+track F.Cu 100,120 118.705,120 width 0.2 net /E
+track F.Cu 100,121.5 119.175,121.5 width 0.2 net /E
+track F.Cu 100,125 118.705,125 width 0.2 net /F
+track F.Cu 100,140 118.705,140 width 0.2 net /I
+track F.Cu 112.07,130 119.175,130 width 0.2 net /G
+track F.Cu 115,105 119.175,105 width 0.2 net /B
+track F.Cu 119.175,121.5 119.175,120 width 0.2 net /E
+via at 110,105 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /B
+via at 115,105 size 0.6 drill 0.3 layers F.Cu,B.Cu kind through net /B
+zone net /F layers F.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled outline 98,123.5 121,123.5 121,126.5 98,126.5
+zone net /G layers F.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled fill F.Cu 4 98,128.5 112,128.5 112,131.5 98,131.5 outline 97.8,128.3 112.2,128.3 112.2,131.7 97.8,131.7
+zone net /H layers F.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled fill F.Cu 4 98,133.5 118.875,133.5 118.875,134.575 98,134.575 outline 97.8,133.3 119.075,133.3 119.075,134.775 97.8,134.775
+zone net /I layers F.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled fill F.Cu 4 110,138.5 120.1,138.5 120.1,141.5 110,141.5 outline 109.8,138.3 120.3,138.3 120.3,141.7 109.8,141.7
+zone net /J layers F.Cu priority 0 connect thermal clearance 0.3 min-thickness 0.25 thermal-gap 0.5 thermal-bridge 0.5 filled fill F.Cu 8 98,143.5 118.3,143.5 118.3,144.75 118.83,144.75 118.83,145.25 118.3,145.25 118.3,146.5 98,146.5 outline 97.8,143.3 118.5,143.3 118.5,146.7 97.8,146.7

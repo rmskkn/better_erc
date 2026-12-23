@@ -20,8 +20,8 @@ References used throughout:
 | Check | Severity | Status |
 |---|---|---|
 | [`LEAK-1` Resistor divider straight on a power rail, draining power all the time](leak-1.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`LEAK-2` Pins that can't be high in some power states (go to another domain): list them even if the warning is suppressed](leak-2.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`LEAK-3` NC pins: suggest setting them to analog or pulling them to cut power draw](leak-3.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`LEAK-2` Pins that can't be high in some power states (go to another domain): list them even if the warning is suppressed ≈ BKF-1, ≈ BKF-2](leak-2.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
+| [`LEAK-3` NC pins: suggest setting them to analog or pulling them to cut power draw](leak-3.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LEAK-4` Resistor divider or pull through a normally closed button or switch: current flows in the rest state](leak-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`LEAK-5` Indicator LED permanently on a battery rail](leak-5.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`LEAK-6` Pull-up on a line that is held low in sleep (or pull-down on one held high): steady current in the low power state](leak-6.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |

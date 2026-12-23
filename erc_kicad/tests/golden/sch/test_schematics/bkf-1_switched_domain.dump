@@ -1,0 +1,420 @@
+board bkf-1_switched_domain
+label / local A_EN at 144.78,53.34 net /A_EN
+label / local A_EN at 246.38,53.34 net /A_EN
+label / local BUF_A at 246.38,73.66 net /BUF_A
+label / local BUF_A at 297.18,124.46 net /BUF_A
+label / local C_EN at 195.58,53.34 net /C_EN
+label / local C_EN at 246.38,55.88 net /C_EN
+label / local M_CLK at 43.18,127 net /M_CLK
+label / local M_CLK at 246.38,60.96 net /M_CLK
+label / local M_CS at 43.18,124.46 net /M_CS
+label / local M_CS at 246.38,58.42 net /M_CS
+label / local M_DI at 43.18,129.54 net /M_DI
+label / local M_DI at 246.38,63.5 net /M_DI
+label / local N_CLK at 246.38,78.74 net /N_CLK
+label / local N_CLK at 347.98,127 net /N_CLK
+label / local N_CS at 246.38,76.2 net /N_CS
+label / local N_CS at 347.98,124.46 net /N_CS
+label / local N_DI at 246.38,81.28 net /N_DI
+label / local N_DI at 347.98,129.54 net /N_DI
+label / local W_CLK at 152.4,118.11 net /W_CLK
+label / local W_CLK at 246.38,68.58 net /W_CLK
+label / local W_CS at 101.6,118.11 net /W_CS
+label / local W_CS at 246.38,66.04 net /W_CS
+label / local W_DI at 203.2,118.11 net /W_DI
+label / local W_DI at 246.38,71.12 net /W_DI
+label / local X_CLK at 152.4,125.73 net /X_CLK
+label / local X_CLK at 246.38,127 net /X_CLK
+label / local X_CS at 101.6,125.73 net /X_CS
+label / local X_CS at 246.38,124.46 net /X_CS
+label / local X_DI at 203.2,125.73 net /X_DI
+label / local X_DI at 246.38,129.54 net /X_DI
+label / power +3V3 at 93.98,55.88 net +3V3
+label / power +3V3 at 246.38,48.26 net +3V3
+label / power +3V3 at 347.98,119.38 net +3V3
+label / power +3V3_A at 43.18,119.38 net +3V3_A
+label / power +3V3_A at 144.78,55.88 net +3V3_A
+label / power +3V3_A at 297.18,119.38 net +3V3_A
+label / power +3V3_C at 195.58,55.88 net +3V3_C
+label / power +3V3_C at 246.38,119.38 net +3V3_C
+label / power +5V_USB at 43.18,48.26 net +5V_USB
+label / power +5V_USB at 93.98,48.26 net +5V_USB
+label / power +5V_USB at 93.98,53.34 net +5V_USB
+label / power +5V_USB at 144.78,48.26 net +5V_USB
+label / power +5V_USB at 195.58,48.26 net +5V_USB
+label / power GND at 43.18,50.8 net GND
+label / power GND at 43.18,121.92 net GND
+label / power GND at 93.98,50.8 net GND
+label / power GND at 144.78,50.8 net GND
+label / power GND at 195.58,50.8 net GND
+label / power GND at 246.38,50.8 net GND
+label / power GND at 246.38,121.92 net GND
+label / power GND at 297.18,121.92 net GND
+label / power GND at 297.18,127 net GND
+label / power GND at 347.98,121.92 net GND
+net +3V3 class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net +3V3 kind power
+net +3V3_A class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +3V3_C class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net +3V3_C kind power
+net +5V_USB class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net +5V_USB kind power
+net /A_EN class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /A_EN kind named
+net /BUF_A class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /BUF_A kind named
+net /C_EN class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /C_EN kind named
+net /M_CLK class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /M_CLK kind named
+net /M_CS class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /M_CS kind named
+net /M_DI class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /M_DI kind named
+net /N_CLK class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /N_CLK kind named
+net /N_CS class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /N_CS kind named
+net /N_DI class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /N_DI kind named
+net /W_CLK class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /W_CLK kind named
+net /W_CS class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /W_CS kind named
+net /W_DI class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /W_DI kind named
+net /X_CLK class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /X_CLK kind named
+net /X_CS class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /X_CS kind named
+net /X_DI class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net /X_DI kind named
+net GND class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U5-DO-Pad6) class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net unconnected-(U5-DO-Pad6) kind unconnected
+net unconnected-(U6-DO-Pad6) class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net unconnected-(U6-DO-Pad6) kind unconnected
+net unconnected-(U7-Y-Pad5) class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net unconnected-(U7-Y-Pad5) kind unconnected
+net unconnected-(U8-DO-Pad6) class = Default @ sch bkf-1_switched_domain.kicad_sch note "effective net class"
+net unconnected-(U8-DO-Pad6) kind unconnected
+part J1 field Value = USB @ sch bkf-1_switched_domain.kicad_sch
+part J1 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part J1 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part J1 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part J1 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part J1 lib Connector:USB_C_Receptacle_PowerOnly_6P sheet / symbol Connector:USB_C_Receptacle_PowerOnly_6P
+part J1 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000001 line 143 at 50.8,50.8 rot 0
+part J1 value = text USB @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part R1 field Value = 47k @ sch bkf-1_switched_domain.kicad_sch
+part R1 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part R1 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part R1 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part R1 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000090 line 342 at 101.6,121.92 rot 0
+part R1 value = text 47k @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part R2 field Value = 47k @ sch bkf-1_switched_domain.kicad_sch
+part R2 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part R2 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part R2 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part R2 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000095 line 352 at 152.4,121.92 rot 0
+part R2 value = text 47k @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part R3 field Value = 47k @ sch bkf-1_switched_domain.kicad_sch
+part R3 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part R3 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part R3 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part R3 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000100 line 362 at 203.2,121.92 rot 0
+part R3 value = text 47k @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part U1 field Value = "LDO 3.3V" @ sch bkf-1_switched_domain.kicad_sch
+part U1 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part U1 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part U1 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part U1 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part U1 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U1 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000008 line 165 at 101.6,50.8 rot 0
+part U1 value = text "LDO 3.3V" @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part U2 field Value = MCU_IO12 @ sch bkf-1_switched_domain.kicad_sch
+part U2 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part U2 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part U2 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part U2 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part U2 lib MCU_Fixture:MCU_IO12 sheet / symbol MCU_Fixture:MCU_IO12
+part U2 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000045 line 267 at 254,50.8 rot 0
+part U2 value = text MCU_IO12 @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part U3 field Value = "LDO 3.3V" @ sch bkf-1_switched_domain.kicad_sch
+part U3 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part U3 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part U3 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part U3 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part U3 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U3 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000021 line 203 at 152.4,50.8 rot 0
+part U3 value = text "LDO 3.3V" @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part U4 field Value = "LDO 3.3V" @ sch bkf-1_switched_domain.kicad_sch
+part U4 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part U4 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part U4 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part U4 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part U4 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U4 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000033 line 235 at 203.2,50.8 rot 0
+part U4 value = text "LDO 3.3V" @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part U5 field Value = "SPI flash" @ sch bkf-1_switched_domain.kicad_sch
+part U5 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part U5 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part U5 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part U5 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part U5 lib Memory_Flash:SPI_NOR sheet / symbol Memory_Flash:SPI_NOR
+part U5 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000076 line 313 at 50.8,121.92 rot 0
+part U5 value = text "SPI flash" @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part U6 field Value = "SPI flash" @ sch bkf-1_switched_domain.kicad_sch
+part U6 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part U6 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part U6 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part U6 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part U6 lib Memory_Flash:SPI_NOR sheet / symbol Memory_Flash:SPI_NOR
+part U6 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000105 line 372 at 254,121.92 rot 0
+part U6 value = text "SPI flash" @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part U7 field Value = SN74LVC1G125DBVR @ sch bkf-1_switched_domain.kicad_sch
+part U7 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part U7 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part U7 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part U7 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part U7 lib 74xGxx:74LVC1G125 sheet / symbol 74xGxx:74LVC1G125
+part U7 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000119 line 401 at 304.8,121.92 rot 0
+part U7 value = text SN74LVC1G125DBVR @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+part U8 field Value = "SPI flash" @ sch bkf-1_switched_domain.kicad_sch
+part U8 flag dnp = no @ sch bkf-1_switched_domain.kicad_sch
+part U8 flag exclude_from_sim = no @ sch bkf-1_switched_domain.kicad_sch
+part U8 flag in_bom = yes @ sch bkf-1_switched_domain.kicad_sch
+part U8 flag on_board = yes @ sch bkf-1_switched_domain.kicad_sch
+part U8 lib Memory_Flash:SPI_NOR sheet / symbol Memory_Flash:SPI_NOR
+part U8 unit 1 sheet / uuid b0b01000-0000-4000-8000-000000000132 line 434 at 355.6,121.92 rot 0
+part U8 value = text "SPI flash" @ sch bkf-1_switched_domain.kicad_sch note "from the Value field"
+pin J1 1 name VBUS unit 1 net +5V_USB
+pin J1 1 type = passive @ sch bkf-1_switched_domain.kicad_sch
+pin J1 2 name GND unit 1 net GND
+pin J1 2 type = passive @ sch bkf-1_switched_domain.kicad_sch
+pin R1 1 name "" unit 1 net /W_CS
+pin R1 1 type = passive @ sch bkf-1_switched_domain.kicad_sch
+pin R1 2 name "" unit 1 net /X_CS
+pin R1 2 type = passive @ sch bkf-1_switched_domain.kicad_sch
+pin R2 1 name "" unit 1 net /W_CLK
+pin R2 1 type = passive @ sch bkf-1_switched_domain.kicad_sch
+pin R2 2 name "" unit 1 net /X_CLK
+pin R2 2 type = passive @ sch bkf-1_switched_domain.kicad_sch
+pin R3 1 name "" unit 1 net /W_DI
+pin R3 1 type = passive @ sch bkf-1_switched_domain.kicad_sch
+pin R3 2 name "" unit 1 net /X_DI
+pin R3 2 type = passive @ sch bkf-1_switched_domain.kicad_sch
+pin U1 1 name IN unit 1 net +5V_USB
+pin U1 1 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U1 3 name EN unit 1 net +5V_USB
+pin U1 3 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U1 4 name OUT unit 1 net +3V3
+pin U1 4 type = power_out @ sch bkf-1_switched_domain.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U2 3 name PA0 unit 1 net /A_EN
+pin U2 3 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 4 name PA1 unit 1 net /C_EN
+pin U2 4 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 5 name PA2 unit 1 net /M_CS
+pin U2 5 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 6 name PA3 unit 1 net /M_CLK
+pin U2 6 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 7 name PA4 unit 1 net /M_DI
+pin U2 7 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 8 name PA5 unit 1 net /W_CS
+pin U2 8 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 9 name PA6 unit 1 net /W_CLK
+pin U2 9 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 10 name PA7 unit 1 net /W_DI
+pin U2 10 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 11 name PA8 unit 1 net /BUF_A
+pin U2 11 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 12 name PA9 unit 1 net /N_CS
+pin U2 12 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 13 name PA10 unit 1 net /N_CLK
+pin U2 13 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U2 14 name PA11 unit 1 net /N_DI
+pin U2 14 type = bidirectional @ sch bkf-1_switched_domain.kicad_sch
+pin U3 1 name IN unit 1 net +5V_USB
+pin U3 1 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U3 3 name EN unit 1 net /A_EN
+pin U3 3 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U3 4 name OUT unit 1 net +3V3_A
+pin U3 4 type = power_out @ sch bkf-1_switched_domain.kicad_sch
+pin U4 1 name IN unit 1 net +5V_USB
+pin U4 1 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U4 3 name EN unit 1 net /C_EN
+pin U4 3 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U4 4 name OUT unit 1 net +3V3_C
+pin U4 4 type = power_out @ sch bkf-1_switched_domain.kicad_sch
+pin U5 1 name VCC unit 1 net +3V3_A
+pin U5 1 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U5 3 name ~{CS} unit 1 net /M_CS
+pin U5 3 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U5 4 name CLK unit 1 net /M_CLK
+pin U5 4 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U5 5 name DI unit 1 net /M_DI
+pin U5 5 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U5 6 name DO unit 1 net unconnected-(U5-DO-Pad6)
+pin U5 6 type = output @ sch bkf-1_switched_domain.kicad_sch
+pin U6 1 name VCC unit 1 net +3V3_C
+pin U6 1 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U6 3 name ~{CS} unit 1 net /X_CS
+pin U6 3 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U6 4 name CLK unit 1 net /X_CLK
+pin U6 4 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U6 5 name DI unit 1 net /X_DI
+pin U6 5 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U6 6 name DO unit 1 net unconnected-(U6-DO-Pad6)
+pin U6 6 type = output @ sch bkf-1_switched_domain.kicad_sch
+pin U7 1 name VCC unit 1 net +3V3_A
+pin U7 1 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U7 2 name GND unit 1 net GND
+pin U7 2 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U7 3 name A unit 1 net /BUF_A
+pin U7 3 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U7 4 name ~{OE} unit 1 net GND
+pin U7 4 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U7 5 name Y unit 1 net unconnected-(U7-Y-Pad5)
+pin U7 5 type = output @ sch bkf-1_switched_domain.kicad_sch
+pin U8 1 name VCC unit 1 net +3V3
+pin U8 1 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch bkf-1_switched_domain.kicad_sch
+pin U8 3 name ~{CS} unit 1 net /N_CS
+pin U8 3 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U8 4 name CLK unit 1 net /N_CLK
+pin U8 4 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U8 5 name DI unit 1 net /N_DI
+pin U8 5 type = input @ sch bkf-1_switched_domain.kicad_sch
+pin U8 6 name DO unit 1 net unconnected-(U8-DO-Pad6)
+pin U8 6 type = output @ sch bkf-1_switched_domain.kicad_sch
+sheet / name "" file bkf-1_switched_domain.kicad_sch uuid /
+source file bkf-1_switched_domain.kicad_sch
+source tool kicad
+source version 8.0
+symbol 74xGxx:74LVC1G125 description "Single buffer gate, tri-state, low-voltage CMOS"
+symbol 74xGxx:74LVC1G125 field Description "Single buffer gate, tri-state, low-voltage CMOS"
+symbol 74xGxx:74LVC1G125 field Reference U
+symbol 74xGxx:74LVC1G125 field Value 74LVC1G125
+symbol 74xGxx:74LVC1G125 hash 6372b66f0795fd41
+symbol 74xGxx:74LVC1G125 pin 1 unit 1 body 1 name VCC type power_in style line
+symbol 74xGxx:74LVC1G125 pin 2 unit 1 body 1 name GND type power_in style line
+symbol 74xGxx:74LVC1G125 pin 3 unit 1 body 1 name A type input style line
+symbol 74xGxx:74LVC1G125 pin 4 unit 1 body 1 name ~{OE} type input style line
+symbol 74xGxx:74LVC1G125 pin 5 unit 1 body 1 name Y type output style line
+symbol 74xGxx:74LVC1G125 units 1
+symbol Connector:USB_C_Receptacle_PowerOnly_6P description "USB Type-C receptacle, power only"
+symbol Connector:USB_C_Receptacle_PowerOnly_6P field Description "USB Type-C receptacle, power only"
+symbol Connector:USB_C_Receptacle_PowerOnly_6P field Reference U
+symbol Connector:USB_C_Receptacle_PowerOnly_6P field Value USB_C_Receptacle_PowerOnly_6P
+symbol Connector:USB_C_Receptacle_PowerOnly_6P hash 5ee7ab25b12f71e6
+symbol Connector:USB_C_Receptacle_PowerOnly_6P pin 1 unit 1 body 1 name VBUS type passive style line
+symbol Connector:USB_C_Receptacle_PowerOnly_6P pin 2 unit 1 body 1 name GND type passive style line
+symbol Connector:USB_C_Receptacle_PowerOnly_6P units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_IO12 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO12 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO12 field Reference U
+symbol MCU_Fixture:MCU_IO12 field Value MCU_IO12
+symbol MCU_Fixture:MCU_IO12 hash bc6a1b7d61eb4c16
+symbol MCU_Fixture:MCU_IO12 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO12 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO12 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 8 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 9 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 10 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 11 unit 1 body 1 name PA8 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 12 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 13 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 pin 14 unit 1 body 1 name PA11 type bidirectional style line
+symbol MCU_Fixture:MCU_IO12 units 1
+symbol Memory_Flash:SPI_NOR description "SPI NOR flash memory"
+symbol Memory_Flash:SPI_NOR field Description "SPI NOR flash memory"
+symbol Memory_Flash:SPI_NOR field Reference U
+symbol Memory_Flash:SPI_NOR field Value SPI_NOR
+symbol Memory_Flash:SPI_NOR hash c0bddfece0fe386a
+symbol Memory_Flash:SPI_NOR pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Memory_Flash:SPI_NOR pin 2 unit 1 body 1 name GND type power_in style line
+symbol Memory_Flash:SPI_NOR pin 3 unit 1 body 1 name ~{CS} type input style line
+symbol Memory_Flash:SPI_NOR pin 4 unit 1 body 1 name CLK type input style line
+symbol Memory_Flash:SPI_NOR pin 5 unit 1 body 1 name DI type input style line
+symbol Memory_Flash:SPI_NOR pin 6 unit 1 body 1 name DO type output style line
+symbol Memory_Flash:SPI_NOR units 1
+symbol Regulator_Linear:LDO_EN_Test description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Reference U
+symbol Regulator_Linear:LDO_EN_Test field Value LDO_EN_Test
+symbol Regulator_Linear:LDO_EN_Test hash 1397a0b6fd00f81b
+symbol Regulator_Linear:LDO_EN_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_EN_Test pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_EN_Test units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+3V3_C description "Power symbol +3V3_C"
+symbol power:+3V3_C field Description "Power symbol +3V3_C"
+symbol power:+3V3_C field Reference "#PWR"
+symbol power:+3V3_C field Value +3V3_C
+symbol power:+3V3_C hash 4b154a8e4eba071d
+symbol power:+3V3_C pin 1 unit 1 body 1 name +3V3_C type power_in style line
+symbol power:+3V3_C units 1 power global
+symbol power:+5V_USB description "Power symbol +5V_USB"
+symbol power:+5V_USB field Description "Power symbol +5V_USB"
+symbol power:+5V_USB field Reference "#PWR"
+symbol power:+5V_USB field Value +5V_USB
+symbol power:+5V_USB hash 4f38f5507cd27851
+symbol power:+5V_USB pin 1 unit 1 body 1 name +5V_USB type power_in style line
+symbol power:+5V_USB units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

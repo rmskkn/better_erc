@@ -1,4 +1,4 @@
-use super::intent::{ConnectorFacts, Intent, UsbRole, UsbUse, absent_connectors};
+use super::intent::{ConnectorFacts, Environment, Intent, UsbRole, UsbUse, absent_connectors};
 use super::*;
 use crate::finding::input_hash;
 use crate::{Availability, Ctx, Need};
@@ -565,6 +565,8 @@ ambient = { min = -20, max = 60.5 }
 isolation_voltage = "1.5 kV"
 keeps_time = true
 field_updatable = true
+environment = ["sulfur", "industrial"]
+audio = true
 [connectors.J1]
 cable_length = "30 cm"
 hot_plug = true
@@ -585,6 +587,8 @@ cable_length = 0
             isolation_voltage: Some(1500.0),
             field_updatable: Some(true),
             keeps_time: Some(true),
+            environment: Some([Environment::Industrial, Environment::Sulfur].into()),
+            audio: Some(true),
         }
     );
     assert_eq!(
@@ -625,6 +629,10 @@ fn intent_and_connector_mistakes() {
         (
             "[intent]\nisolation_voltage = \"2 A\"\n",
             "intent.isolation_voltage: volts above 0, a number or a text like \"60 V\", not \"2 A\"",
+        ),
+        (
+            "[intent]\nenvironment = [\"marine\"]\n",
+            "intent.environment: automotive, industrial, sulfur or vibration, not \"marine\"",
         ),
         (
             "[intent]\nfield_updatable = \"yes\"\n",

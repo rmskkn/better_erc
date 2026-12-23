@@ -1,0 +1,173 @@
+# What better_erc finds on lib-2_standard_pinouts.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lib-2_standard_pinouts"]
+
+[[finding]]
+check = "CONN-17"
+subjects = ["part J1", "part J2"]
+
+[[finding]]
+check = "CONN-17"
+subjects = ["part J5", "part J6"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /MCU_CTS", "pin J5.6", "pin J6.1", "pin U1.15"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /MCU_RTS", "pin J5.2", "pin J6.5", "pin U1.16"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /MCU_RX", "pin J5.4", "pin J6.3", "pin U1.13"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /MCU_TX", "pin J5.5", "pin J6.2", "pin U1.14"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "I2C-1"
+subjects = ["net /SCL", "net /SDA"]
+
+[[finding]]
+check = "I2C-6"
+subjects = ["net /SCL", "net /SDA", "part J1"]
+
+[[finding]]
+check = "I2C-6"
+subjects = ["net /SCL", "net /SDA", "part J2"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SATA_A_RX_N", "pin U1.8"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SATA_A_RX_P", "pin U1.7"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SATA_B_RX_N", "pin U1.12"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SATA_B_RX_P", "pin U1.11"]
+also = ["IO-6"]
+
+[[finding]]
+check = "LIB-2"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LIB-2"
+subjects = ["part J3"]
+
+[[finding]]
+check = "LIB-2"
+subjects = ["part J6"]
+
+[[finding]]
+check = "LIB-2"
+subjects = ["part J7"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /MCU_RX", "pin U1.13"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /MCU_TX", "pin U1.14"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /SATA_A_RX_N", "pin U1.8"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /SATA_A_RX_P", "pin U1.7"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /SATA_A_TX_N", "pin U1.6"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /SATA_A_TX_P", "pin U1.5"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /SATA_B_RX_N", "pin U1.12"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /SATA_B_RX_P", "pin U1.11"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /SATA_B_TX_N", "pin U1.10"]
+
+[[finding]]
+check = "NAME-4"
+subjects = ["net /SATA_B_TX_P", "pin U1.9"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J2.2"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J7.19"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J8.20"]
+
+[[finding]]
+check = "SHORT-5"
+subjects = ["net GND", "part J7", "pin J7.20"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA"]

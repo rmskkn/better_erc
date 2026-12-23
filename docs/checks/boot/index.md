@@ -24,7 +24,7 @@ References used throughout:
 | Check | Severity | Status |
 |---|---|---|
 | [`BOOT-1` Boot or strapping pin with no defined level at reset (no pull, no driver that is up at that moment)](boot-1.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`BOOT-2` Strapping pin shared with a signal that another device may drive at reset: a UART bridge on ESP32 GPIO0, a card or display on an i.MX boot config pin, a PHY LED with a pull that changes its mode strap](boot-2.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`BOOT-2` Strapping pin shared with a signal that another device may drive at reset: a UART bridge on ESP32 GPIO0, a card or display on an i.MX boot config pin, a PHY LED with a pull that changes its mode strap](boot-2.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOOT-3` Strapping pin pulled to a mode the design does not want (STM32 BOOT0 high boots the ROM, ESP32 GPIO12 high selects 1.8 V flash)](boot-3.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOOT-4` Boot pin wired but ignored by the factory option bytes or fuses (STM32G0 nBOOT_SEL): a programming step must enable it, say so in the bring-up notes](boot-4.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOOT-5` No way to force the ROM bootloader (button, jumper, header pin) on a board updated in the field](boot-5.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
@@ -32,7 +32,7 @@ References used throughout:
 | [`BOOT-7` Boot memory on pins or a bus the ROM cannot boot from (QSPI flash on a non-boot CS, SD on a non-boot SDIO instance), or a flash whose command set the ROM's loader does not support](boot-7.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOOT-8` Part strapped for a configuration that assumes a controller (a hub strapped for SMBus config powers up with every register at zero): fine only if that controller is always there first](boot-8.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`BOOT-9` Strapping pin shared with a peripheral signal without a series resistor between them: the peripheral loads the strap during the latch window, the strap must win](boot-9.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`BOOT-10` FPGA configuration pins (mode select MSEL/CFG, nCONFIG/PROGRAM_B, nSTATUS/INIT_B, CONF_DONE/DONE, PUDC_B, nCE/nCEO) floating or without the pull-ups and pull-downs the configuration guide requires](boot-10.md) | error | <span class="berc-dot berc-planned">○</span> planned |
+| [`BOOT-10` FPGA configuration pins (mode select MSEL/CFG, nCONFIG/PROGRAM_B, nSTATUS/INIT_B, CONF_DONE/DONE, PUDC_B, nCE/nCEO) floating or without the pull-ups and pull-downs the configuration guide requires](boot-10.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`BOOT-11` Strapping pin that settles only after the reset releases: a capacitor on it, or on the gate of the transistor that sets it, still holds the other level when the chip reads it](boot-11.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

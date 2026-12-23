@@ -1,0 +1,43 @@
+[docs]
+749010012A = "Würth Elektronik WE-LAN 749010012A, rev. 004.000, 11 April 2024"
+749020023A = "Würth Elektronik WE-LAN 749020023A, rev. 005.000, 2 July 2024"
+7490220122 = "Würth Elektronik WE-LAN 7490220122, rev. 004.000, 9 August 2024"
+
+[[part]]
+name = "749010012A"
+match = ["749010012A"]
+
+[part.figures]
+isolation_rms = { max = 1500.0, doc = "749010012A electrical properties p. 2, 1 min" }
+
+[part.magnetics]
+phy_taps = ["2", "7"]
+cable_taps = ["15", "10"]
+poe = false
+doc = "749010012A schematic p. 1, no current rating for PoE among the properties p. 2"
+
+[[part]]
+name = "749020023A"
+match = ["749020023A"]
+
+[part.figures]
+isolation_rms = { max = 1500.0, doc = "749020023A electrical properties p. 2, 1 min" }
+
+[part.magnetics]
+phy_taps = ["1", "4", "7", "10"]
+cable_taps = ["24", "21", "18", "15"]
+poe = false
+doc = "749020023A schematic p. 1, no PoE rating among the properties p. 2"
+
+[[part]]
+name = "7490220122"
+match = ["7490220122"]
+
+[part.figures]
+isolation_rms = { max = 1500.0, doc = "7490220122 electrical properties p. 2, 1 min" }
+
+[part.magnetics]
+phy_taps = ["1", "4", "7", "10"]
+cable_taps = ["24", "21", "18", "15"]
+poe = true
+doc = "7490220122 schematic p. 1, PoE properties p. 2, 1 A per centre tap"

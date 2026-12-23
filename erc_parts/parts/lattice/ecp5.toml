@@ -1,0 +1,12 @@
+[docs]
+FPGA-TN-02039 = "Lattice ECP5 and ECP5-5G sysCONFIG User Guide, FPGA-TN-02039-2.6, 2026"
+
+[[part]]
+name = "ECP5"
+class = "FPGA"
+match = ["LFE5U-*", "LFE5UM-*", "LFE5UM5G-*"]
+
+[[part.config_pins]]
+pins = ["CFGMDN0", "CFGMDN1", "CFGMDN2", "CFG_0", "CFG_1", "CFG_2"]
+pull_down_max = 500.0
+doc = "FPGA-TN-02039 section 4.6.1 p. 15"

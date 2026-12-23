@@ -1,0 +1,95 @@
+# Murata LQ: chip inductors LQG, LQH, LQM, LQP and LQW.
+# The language has no keys for the core, the construction and the shielding.
+# Not covered yet: the metal alloy types and the automotive letters, which are newer than the catalog.
+[scheme]
+id = "murata.lq"
+version = 1
+maker = "Murata Manufacturing Co., Ltd."
+aliases = ["Murata", "Murata Electronics", "Murata Electronics North America"]
+class = "inductor.chip"
+title = "Murata LQ chip inductors"
+sources = [
+  { doc = "Murata, Chip Inductors catalog (Cat.No.O05E-21), part numbering (13 Nov 2009)", url = "https://www.mouser.com/datasheet/2/281/murata_01082019_LQ_Series_Part_Numbering_Catalog-1517930.pdf", fetched = "2026-12-23", pages = "2-3" },
+]
+min_stem = "size"
+
+[[segment]]
+name = "product"
+literal = "LQ"
+
+[[segment]]
+name = "structure"
+param = "series"
+note = "p. 2: multilayer air core, wire wound ferrite core, multilayer ferrite core, film, wire wound air core"
+table = { G = "LQG", H = "LQH", M = "LQM", P = "LQP", W = "LQW" }
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 2"
+table = { "02" = "01005", "03" = "0201", "04" = "03015", "15" = "0402", "18" = "0603", "21" = "0805", "2B" = "0805", "2M" = "0806", "2H" = "1008", "3N" = "1212", "31" = "1206", "32" = "1210", "43" = "1812", "44" = "1515", "55" = "2220", "6P" = "2424", "66" = "2525", "88" = "3131" }
+
+[[segment]]
+name = "application"
+note = "p. 2: P power line, S magnetically shielded choke"
+free = { chars = "A-Z", len = 1 }
+
+[[segment]]
+name = "category"
+note = "p. 2"
+table = { N = "standard", S = "standard" }
+
+[[segment]]
+name = "inductance"
+param = "inductance"
+note = "p. 2: in uH, or with N as the point in nH"
+[[segment.alternatives]]
+code = "eia3"
+unit = "µH"
+[[segment.alternatives]]
+code = "rkm"
+unit = "H"
+digits = 3
+letters = { N = -9 }
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 2"
+table = { B = "±0.1nH", C = "±0.2nH", S = "±0.3nH", W = "±0.05nH", D = "±0.5nH", G = "±2%", H = "±3%", J = "±5%", K = "±10%", M = "±20%", N = "±30%" }
+
+[[segment]]
+name = "features"
+note = "p. 2-3: features and electrode, or thickness and specification"
+free = { chars = "A-Z0-9", len = 2 }
+
+[[segment]]
+name = "packaging"
+param = "packaging"
+note = "p. 3"
+table = { K = "reel_13in_embossed", L = "reel_7in_embossed", B = "bulk", J = "reel_13in_paper", D = "reel_7in_paper" }
+
+[[example]]
+mpn = "LQH32MN331K23L"
+params = { series = "LQH", case_eia = "1210", inductance = "330µH", tolerance = "±10%", packaging = "reel_7in_embossed" }
+source = "catalog p. 2, the part numbering example"
+
+[[example]]
+mpn = "LQM2MPN2R2NG0L"
+params = { series = "LQM", case_eia = "0806", inductance = "2.2µH", tolerance = "±30%", packaging = "reel_7in_embossed" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "LQM21PN3R3NG0D"
+params = { series = "LQM", case_eia = "0805", inductance = "3.3µH", tolerance = "±30%", packaging = "reel_7in_paper" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "LQG15HN3N0S02D"
+params = { series = "LQG", case_eia = "0402", inductance = "3nH", tolerance = "±300pH", packaging = "reel_7in_paper" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "LQG15HS10NJ02D"
+params = { series = "LQG", case_eia = "0402", inductance = "10nH", tolerance = "±5%", packaging = "reel_7in_paper" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

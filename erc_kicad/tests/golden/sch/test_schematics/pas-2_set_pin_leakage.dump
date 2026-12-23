@@ -1,0 +1,576 @@
+board pas-2_set_pin_leakage
+label / local SET1 at 88.9,63.5 net /SET1
+label / local SET1 at 187.96,46.99 net /SET1
+label / local SET1 at 233.68,46.99 net /SET1
+label / local SET2 at 50.8,85.09 net /SET2
+label / local SET2 at 271.78,63.5 net /SET2
+label / local SET2 at 370.84,46.99 net /SET2
+label / local SET3 at 88.9,93.98 net /SET3
+label / local SET3 at 187.96,85.09 net /SET3
+label / local SET3 at 233.68,85.09 net /SET3
+label / local SET4 at 50.8,123.19 net /SET4
+label / local SET4 at 271.78,93.98 net /SET4
+label / local SET4 at 370.84,85.09 net /SET4
+label / local SET5 at 88.9,139.7 net /SET5
+label / local SET5 at 187.96,123.19 net /SET5
+label / local SET5 at 233.68,123.19 net /SET5
+label / local SET5 at 279.4,123.19 net /SET5
+label / power +3V3_A at 88.9,68.58 net +3V3_A
+label / power +3V3_A at 88.9,71.12 net +3V3_A
+label / power +3V3_A at 142.24,46.99 net +3V3_A
+label / power +3V3_B at 271.78,68.58 net +3V3_B
+label / power +3V3_B at 271.78,71.12 net +3V3_B
+label / power +3V3_B at 325.12,46.99 net +3V3_B
+label / power +3V3_C at 88.9,86.36 net +3V3_C
+label / power +3V3_C at 88.9,88.9 net +3V3_C
+label / power +3V3_C at 88.9,91.44 net +3V3_C
+label / power +3V3_C at 142.24,85.09 net +3V3_C
+label / power +3V3_D at 271.78,86.36 net +3V3_D
+label / power +3V3_D at 271.78,88.9 net +3V3_D
+label / power +3V3_D at 271.78,91.44 net +3V3_D
+label / power +3V3_D at 325.12,85.09 net +3V3_D
+label / power +3V3_E at 88.9,144.78 net +3V3_E
+label / power +3V3_E at 88.9,147.32 net +3V3_E
+label / power +3V3_E at 142.24,123.19 net +3V3_E
+label / power +5V at 50.8,46.99 net +5V
+label / power +5V at 88.9,48.26 net +5V
+label / power +5V at 88.9,50.8 net +5V
+label / power +5V at 88.9,53.34 net +5V
+label / power +5V at 88.9,60.96 net +5V
+label / power +5V at 88.9,96.52 net +5V
+label / power +5V at 88.9,101.6 net +5V
+label / power +5V at 88.9,104.14 net +5V
+label / power +5V at 88.9,124.46 net +5V
+label / power +5V at 88.9,127 net +5V
+label / power +5V at 88.9,129.54 net +5V
+label / power +5V at 88.9,137.16 net +5V
+label / power +5V at 271.78,48.26 net +5V
+label / power +5V at 271.78,50.8 net +5V
+label / power +5V at 271.78,53.34 net +5V
+label / power +5V at 271.78,60.96 net +5V
+label / power +5V at 271.78,96.52 net +5V
+label / power +5V at 271.78,101.6 net +5V
+label / power +5V at 271.78,104.14 net +5V
+label / power GND at 50.8,54.61 net GND
+label / power GND at 50.8,92.71 net GND
+label / power GND at 50.8,130.81 net GND
+label / power GND at 88.9,58.42 net GND
+label / power GND at 88.9,66.04 net GND
+label / power GND at 88.9,134.62 net GND
+label / power GND at 88.9,142.24 net GND
+label / power GND at 142.24,54.61 net GND
+label / power GND at 142.24,92.71 net GND
+label / power GND at 142.24,130.81 net GND
+label / power GND at 187.96,54.61 net GND
+label / power GND at 187.96,92.71 net GND
+label / power GND at 187.96,130.81 net GND
+label / power GND at 233.68,54.61 net GND
+label / power GND at 233.68,92.71 net GND
+label / power GND at 233.68,130.81 net GND
+label / power GND at 271.78,58.42 net GND
+label / power GND at 271.78,66.04 net GND
+label / power GND at 279.4,130.81 net GND
+label / power GND at 325.12,54.61 net GND
+label / power GND at 325.12,92.71 net GND
+label / power GND at 370.84,54.61 net GND
+label / power GND at 370.84,92.71 net GND
+nc / at 88.9,55.88 pin U1 4
+nc / at 88.9,99.06 pin U3 6
+nc / at 88.9,132.08 pin U5 4
+nc / at 271.78,55.88 pin U2 4
+nc / at 271.78,99.06 pin U4 6
+net +3V3_A class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +3V3_B class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net +3V3_B kind power
+net +3V3_C class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net +3V3_C kind power
+net +3V3_D class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net +3V3_D kind power
+net +3V3_E class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net +3V3_E kind power
+net +5V class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net +5V kind power
+net /SET1 class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net /SET1 kind named
+net /SET2 class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net /SET2 kind named
+net /SET3 class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net /SET3 kind named
+net /SET4 class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net /SET4 kind named
+net /SET5 class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net /SET5 kind named
+net GND class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PG-Pad4) class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net unconnected-(U1-PG-Pad4) kind unconnected
+net unconnected-(U2-PG-Pad4) class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net unconnected-(U2-PG-Pad4) kind unconnected
+net unconnected-(U3-NC-Pad6) class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net unconnected-(U3-NC-Pad6) kind unconnected
+net unconnected-(U4-NC-Pad6) class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net unconnected-(U4-NC-Pad6) kind unconnected
+net unconnected-(U5-PG-Pad4) class = Default @ sch pas-2_set_pin_leakage.kicad_sch note "effective net class"
+net unconnected-(U5-PG-Pad4) kind unconnected
+part C1 field Mpn1 = T520A475M010ATE100 @ sch pas-2_set_pin_leakage.kicad_sch
+part C1 field Value = 4.7uF @ sch pas-2_set_pin_leakage.kicad_sch
+part C1 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C1 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C1 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C1 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C1 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C1 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000050 line 291 at 233.68,50.8 rot 0
+part C1 value = qty 0.0000047 F @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part C2 field Mpn1 = CL21B475KPFNNNE @ sch pas-2_set_pin_leakage.kicad_sch
+part C2 field Value = 4.7uF @ sch pas-2_set_pin_leakage.kicad_sch
+part C2 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C2 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C2 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C2 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000098 line 421 at 50.8,88.9 rot 0
+part C2 value = qty 0.0000047 F @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part C3 field Mpn1 = T491A105K016AT @ sch pas-2_set_pin_leakage.kicad_sch
+part C3 field Value = 1uF @ sch pas-2_set_pin_leakage.kicad_sch
+part C3 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C3 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C3 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C3 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C3 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C3 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000140 line 535 at 233.68,88.9 rot 0
+part C3 value = qty 0.000001 F @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part C4 field Mpn1 = CL10B104KB8NNNC @ sch pas-2_set_pin_leakage.kicad_sch
+part C4 field Value = 100nF @ sch pas-2_set_pin_leakage.kicad_sch
+part C4 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C4 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C4 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C4 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000182 line 649 at 50.8,127 rot 0
+part C4 value = qty 0.0000001 F @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part C5 field Mpn1 = T520A475M010ATE100 @ sch pas-2_set_pin_leakage.kicad_sch
+part C5 field Value = 4.7uF @ sch pas-2_set_pin_leakage.kicad_sch
+part C5 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C5 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C5 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C5 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C5 lib Device:C_Polarized sheet / symbol Device:C_Polarized
+part C5 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000230 line 779 at 233.68,127 rot 0
+part C5 value = qty 0.0000047 F @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part C10 field Dielectric = X7R @ sch pas-2_set_pin_leakage.kicad_sch
+part C10 field Value = 10uF @ sch pas-2_set_pin_leakage.kicad_sch
+part C10 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C10 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C10 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C10 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000037 line 252 at 142.24,50.8 rot 0
+part C10 value = qty 0.00001 F @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part C20 field Dielectric = X7R @ sch pas-2_set_pin_leakage.kicad_sch
+part C20 field Value = 10uF @ sch pas-2_set_pin_leakage.kicad_sch
+part C20 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C20 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C20 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C20 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C20 lib Device:C sheet / symbol Device:C
+part C20 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000085 line 382 at 325.12,50.8 rot 0
+part C20 value = qty 0.00001 F @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part C30 field Dielectric = X7R @ sch pas-2_set_pin_leakage.kicad_sch
+part C30 field Value = 10uF @ sch pas-2_set_pin_leakage.kicad_sch
+part C30 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C30 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C30 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C30 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C30 lib Device:C sheet / symbol Device:C
+part C30 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000127 line 496 at 142.24,88.9 rot 0
+part C30 value = qty 0.00001 F @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part C40 field Dielectric = X7R @ sch pas-2_set_pin_leakage.kicad_sch
+part C40 field Value = 10uF @ sch pas-2_set_pin_leakage.kicad_sch
+part C40 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C40 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C40 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C40 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C40 lib Device:C sheet / symbol Device:C
+part C40 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000169 line 610 at 325.12,88.9 rot 0
+part C40 value = qty 0.00001 F @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part C50 field Dielectric = X7R @ sch pas-2_set_pin_leakage.kicad_sch
+part C50 field Value = 10uF @ sch pas-2_set_pin_leakage.kicad_sch
+part C50 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C50 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part C50 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C50 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part C50 lib Device:C sheet / symbol Device:C
+part C50 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000217 line 740 at 142.24,127 rot 0
+part C50 value = qty 0.00001 F @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch pas-2_set_pin_leakage.kicad_sch
+part J1 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part J1 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part J1 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part J1 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000001 line 156 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part J2 field Value = TRIM @ sch pas-2_set_pin_leakage.kicad_sch
+part J2 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part J2 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part J2 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part J2 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000236 line 796 at 279.4,127 rot 0
+part J2 value = text TRIM @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part R1 field Value = 33.2k @ sch pas-2_set_pin_leakage.kicad_sch
+part R1 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part R1 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part R1 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part R1 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000044 line 275 at 187.96,50.8 rot 0
+part R1 value = text 33.2k @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part R2 field Value = 33.2k @ sch pas-2_set_pin_leakage.kicad_sch
+part R2 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part R2 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part R2 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part R2 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000092 line 405 at 370.84,50.8 rot 0
+part R2 value = text 33.2k @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part R3 field Value = 332k @ sch pas-2_set_pin_leakage.kicad_sch
+part R3 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part R3 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part R3 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part R3 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000134 line 519 at 187.96,88.9 rot 0
+part R3 value = text 332k @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part R4 field Value = 332k @ sch pas-2_set_pin_leakage.kicad_sch
+part R4 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part R4 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part R4 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part R4 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000176 line 633 at 370.84,88.9 rot 0
+part R4 value = text 332k @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part R5 field Value = 33.2k @ sch pas-2_set_pin_leakage.kicad_sch
+part R5 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part R5 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part R5 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part R5 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000224 line 763 at 187.96,127 rot 0
+part R5 value = text 33.2k @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part U1 field Value = LT3045xDD @ sch pas-2_set_pin_leakage.kicad_sch
+part U1 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part U1 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part U1 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part U1 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part U1 lib Regulator_Linear:LT3045xDD sheet / symbol Regulator_Linear:LT3045xDD
+part U1 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000008 line 178 at 96.52,50.8 rot 0
+part U1 value = text LT3045xDD @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part U2 field Value = LT3045xDD @ sch pas-2_set_pin_leakage.kicad_sch
+part U2 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part U2 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part U2 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part U2 lib Regulator_Linear:LT3045xDD sheet / symbol Regulator_Linear:LT3045xDD
+part U2 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000056 line 308 at 279.4,50.8 rot 0
+part U2 value = text LT3045xDD @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part U3 field Value = LT3080xDD @ sch pas-2_set_pin_leakage.kicad_sch
+part U3 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part U3 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part U3 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part U3 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part U3 lib Regulator_Linear:LT3080xDD sheet / symbol Regulator_Linear:LT3080xDD
+part U3 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000104 line 438 at 96.52,88.9 rot 0
+part U3 value = text LT3080xDD @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part U4 field Value = LT3080xDD @ sch pas-2_set_pin_leakage.kicad_sch
+part U4 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part U4 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part U4 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part U4 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part U4 lib Regulator_Linear:LT3080xDD sheet / symbol Regulator_Linear:LT3080xDD
+part U4 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000146 line 552 at 279.4,88.9 rot 0
+part U4 value = text LT3080xDD @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+part U5 field Value = LT3045xDD @ sch pas-2_set_pin_leakage.kicad_sch
+part U5 flag dnp = no @ sch pas-2_set_pin_leakage.kicad_sch
+part U5 flag exclude_from_sim = no @ sch pas-2_set_pin_leakage.kicad_sch
+part U5 flag in_bom = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part U5 flag on_board = yes @ sch pas-2_set_pin_leakage.kicad_sch
+part U5 lib Regulator_Linear:LT3045xDD sheet / symbol Regulator_Linear:LT3045xDD
+part U5 unit 1 sheet / uuid 7ea20000-0000-4000-8000-000000000188 line 666 at 96.52,127 rot 0
+part U5 value = text LT3045xDD @ sch pas-2_set_pin_leakage.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /SET1
+pin C1 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C2 1 name "" unit 1 net /SET2
+pin C2 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C3 1 name "" unit 1 net /SET3
+pin C3 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C4 1 name "" unit 1 net /SET4
+pin C4 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C5 1 name "" unit 1 net /SET5
+pin C5 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C10 1 name "" unit 1 net +3V3_A
+pin C10 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C10 2 name "" unit 1 net GND
+pin C10 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C20 1 name "" unit 1 net +3V3_B
+pin C20 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C20 2 name "" unit 1 net GND
+pin C20 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C30 1 name "" unit 1 net +3V3_C
+pin C30 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C30 2 name "" unit 1 net GND
+pin C30 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C40 1 name "" unit 1 net +3V3_D
+pin C40 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C40 2 name "" unit 1 net GND
+pin C40 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C50 1 name "" unit 1 net +3V3_E
+pin C50 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin C50 2 name "" unit 1 net GND
+pin C50 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /SET5
+pin J2 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin R1 1 name "" unit 1 net /SET1
+pin R1 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin R2 1 name "" unit 1 net /SET2
+pin R2 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin R3 1 name "" unit 1 net /SET3
+pin R3 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin R4 1 name "" unit 1 net /SET4
+pin R4 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin R5 1 name "" unit 1 net /SET5
+pin R5 1 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U1 1 name IN unit 1 net +5V
+pin U1 1 type = power_in @ sch pas-2_set_pin_leakage.kicad_sch
+pin U1 2 name IN unit 1 net +5V
+pin U1 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U1 3 name EN/UV unit 1 net +5V
+pin U1 3 type = input @ sch pas-2_set_pin_leakage.kicad_sch
+pin U1 4 name PG unit 1 nc net unconnected-(U1-PG-Pad4)
+pin U1 4 type = open_collector @ sch pas-2_set_pin_leakage.kicad_sch
+pin U1 5 name ILIM unit 1 net GND
+pin U1 5 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U1 6 name PGFB unit 1 net +5V
+pin U1 6 type = input @ sch pas-2_set_pin_leakage.kicad_sch
+pin U1 7 name SET unit 1 net /SET1
+pin U1 7 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U1 8 name GND unit 1 net GND
+pin U1 8 type = power_in @ sch pas-2_set_pin_leakage.kicad_sch
+pin U1 9 name OUTS unit 1 net +3V3_A
+pin U1 9 type = input @ sch pas-2_set_pin_leakage.kicad_sch
+pin U1 10 name OUT unit 1 net +3V3_A
+pin U1 10 type = power_out @ sch pas-2_set_pin_leakage.kicad_sch
+pin U2 1 name IN unit 1 net +5V
+pin U2 1 type = power_in @ sch pas-2_set_pin_leakage.kicad_sch
+pin U2 2 name IN unit 1 net +5V
+pin U2 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U2 3 name EN/UV unit 1 net +5V
+pin U2 3 type = input @ sch pas-2_set_pin_leakage.kicad_sch
+pin U2 4 name PG unit 1 nc net unconnected-(U2-PG-Pad4)
+pin U2 4 type = open_collector @ sch pas-2_set_pin_leakage.kicad_sch
+pin U2 5 name ILIM unit 1 net GND
+pin U2 5 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U2 6 name PGFB unit 1 net +5V
+pin U2 6 type = input @ sch pas-2_set_pin_leakage.kicad_sch
+pin U2 7 name SET unit 1 net /SET2
+pin U2 7 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U2 8 name GND unit 1 net GND
+pin U2 8 type = power_in @ sch pas-2_set_pin_leakage.kicad_sch
+pin U2 9 name OUTS unit 1 net +3V3_B
+pin U2 9 type = input @ sch pas-2_set_pin_leakage.kicad_sch
+pin U2 10 name OUT unit 1 net +3V3_B
+pin U2 10 type = power_out @ sch pas-2_set_pin_leakage.kicad_sch
+pin U3 1 name OUT unit 1 net +3V3_C
+pin U3 1 type = power_out @ sch pas-2_set_pin_leakage.kicad_sch
+pin U3 2 name OUT unit 1 net +3V3_C
+pin U3 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U3 3 name OUT unit 1 net +3V3_C
+pin U3 3 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U3 4 name SET unit 1 net /SET3
+pin U3 4 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U3 5 name VCONTROL unit 1 net +5V
+pin U3 5 type = power_in @ sch pas-2_set_pin_leakage.kicad_sch
+pin U3 6 name NC unit 1 nc net unconnected-(U3-NC-Pad6)
+pin U3 6 type = no_connect @ sch pas-2_set_pin_leakage.kicad_sch
+pin U3 7 name IN unit 1 net +5V
+pin U3 7 type = power_in @ sch pas-2_set_pin_leakage.kicad_sch
+pin U3 8 name IN unit 1 net +5V
+pin U3 8 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U4 1 name OUT unit 1 net +3V3_D
+pin U4 1 type = power_out @ sch pas-2_set_pin_leakage.kicad_sch
+pin U4 2 name OUT unit 1 net +3V3_D
+pin U4 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U4 3 name OUT unit 1 net +3V3_D
+pin U4 3 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U4 4 name SET unit 1 net /SET4
+pin U4 4 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U4 5 name VCONTROL unit 1 net +5V
+pin U4 5 type = power_in @ sch pas-2_set_pin_leakage.kicad_sch
+pin U4 6 name NC unit 1 nc net unconnected-(U4-NC-Pad6)
+pin U4 6 type = no_connect @ sch pas-2_set_pin_leakage.kicad_sch
+pin U4 7 name IN unit 1 net +5V
+pin U4 7 type = power_in @ sch pas-2_set_pin_leakage.kicad_sch
+pin U4 8 name IN unit 1 net +5V
+pin U4 8 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U5 1 name IN unit 1 net +5V
+pin U5 1 type = power_in @ sch pas-2_set_pin_leakage.kicad_sch
+pin U5 2 name IN unit 1 net +5V
+pin U5 2 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U5 3 name EN/UV unit 1 net +5V
+pin U5 3 type = input @ sch pas-2_set_pin_leakage.kicad_sch
+pin U5 4 name PG unit 1 nc net unconnected-(U5-PG-Pad4)
+pin U5 4 type = open_collector @ sch pas-2_set_pin_leakage.kicad_sch
+pin U5 5 name ILIM unit 1 net GND
+pin U5 5 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U5 6 name PGFB unit 1 net +5V
+pin U5 6 type = input @ sch pas-2_set_pin_leakage.kicad_sch
+pin U5 7 name SET unit 1 net /SET5
+pin U5 7 type = passive @ sch pas-2_set_pin_leakage.kicad_sch
+pin U5 8 name GND unit 1 net GND
+pin U5 8 type = power_in @ sch pas-2_set_pin_leakage.kicad_sch
+pin U5 9 name OUTS unit 1 net +3V3_E
+pin U5 9 type = input @ sch pas-2_set_pin_leakage.kicad_sch
+pin U5 10 name OUT unit 1 net +3V3_E
+pin U5 10 type = power_out @ sch pas-2_set_pin_leakage.kicad_sch
+sheet / name "" file pas-2_set_pin_leakage.kicad_sch uuid /
+source file pas-2_set_pin_leakage.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 5d37b768c270626e
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:C_Polarized description "Polarized capacitor"
+symbol Device:C_Polarized field Description "Polarized capacitor"
+symbol Device:C_Polarized field Reference C
+symbol Device:C_Polarized field Value C_Polarized
+symbol Device:C_Polarized hash 4715d104940be009
+symbol Device:C_Polarized pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C_Polarized pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C_Polarized units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Linear:LT3045xDD description "20 V, 500 mA, ultralow noise LDO regulator"
+symbol Regulator_Linear:LT3045xDD field Description "20 V, 500 mA, ultralow noise LDO regulator"
+symbol Regulator_Linear:LT3045xDD field Reference U
+symbol Regulator_Linear:LT3045xDD field Value LT3045xDD
+symbol Regulator_Linear:LT3045xDD hash bfe2bea1c55e4adc
+symbol Regulator_Linear:LT3045xDD pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LT3045xDD pin 2 unit 1 body 1 name IN type passive style line
+symbol Regulator_Linear:LT3045xDD pin 3 unit 1 body 1 name EN/UV type input style line
+symbol Regulator_Linear:LT3045xDD pin 4 unit 1 body 1 name PG type open_collector style line
+symbol Regulator_Linear:LT3045xDD pin 5 unit 1 body 1 name ILIM type passive style line
+symbol Regulator_Linear:LT3045xDD pin 6 unit 1 body 1 name PGFB type input style line
+symbol Regulator_Linear:LT3045xDD pin 7 unit 1 body 1 name SET type passive style line
+symbol Regulator_Linear:LT3045xDD pin 8 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LT3045xDD pin 9 unit 1 body 1 name OUTS type input style line
+symbol Regulator_Linear:LT3045xDD pin 10 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LT3045xDD units 1
+symbol Regulator_Linear:LT3080xDD description "1.1 A LDO regulator, output set by one resistor"
+symbol Regulator_Linear:LT3080xDD field Description "1.1 A LDO regulator, output set by one resistor"
+symbol Regulator_Linear:LT3080xDD field Reference U
+symbol Regulator_Linear:LT3080xDD field Value LT3080xDD
+symbol Regulator_Linear:LT3080xDD hash f3314093446af15f
+symbol Regulator_Linear:LT3080xDD pin 1 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LT3080xDD pin 2 unit 1 body 1 name OUT type passive style line
+symbol Regulator_Linear:LT3080xDD pin 3 unit 1 body 1 name OUT type passive style line
+symbol Regulator_Linear:LT3080xDD pin 4 unit 1 body 1 name SET type passive style line
+symbol Regulator_Linear:LT3080xDD pin 5 unit 1 body 1 name VCONTROL type power_in style line
+symbol Regulator_Linear:LT3080xDD pin 6 unit 1 body 1 name NC type no_connect style line
+symbol Regulator_Linear:LT3080xDD pin 7 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LT3080xDD pin 8 unit 1 body 1 name IN type passive style line
+symbol Regulator_Linear:LT3080xDD units 1
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+3V3_B description "Power symbol +3V3_B"
+symbol power:+3V3_B field Description "Power symbol +3V3_B"
+symbol power:+3V3_B field Reference "#PWR"
+symbol power:+3V3_B field Value +3V3_B
+symbol power:+3V3_B hash 9c6019b51f184efc
+symbol power:+3V3_B pin 1 unit 1 body 1 name +3V3_B type power_in style line
+symbol power:+3V3_B units 1 power global
+symbol power:+3V3_C description "Power symbol +3V3_C"
+symbol power:+3V3_C field Description "Power symbol +3V3_C"
+symbol power:+3V3_C field Reference "#PWR"
+symbol power:+3V3_C field Value +3V3_C
+symbol power:+3V3_C hash 4b154a8e4eba071d
+symbol power:+3V3_C pin 1 unit 1 body 1 name +3V3_C type power_in style line
+symbol power:+3V3_C units 1 power global
+symbol power:+3V3_D description "Power symbol +3V3_D"
+symbol power:+3V3_D field Description "Power symbol +3V3_D"
+symbol power:+3V3_D field Reference "#PWR"
+symbol power:+3V3_D field Value +3V3_D
+symbol power:+3V3_D hash 62ff7dfd206abec2
+symbol power:+3V3_D pin 1 unit 1 body 1 name +3V3_D type power_in style line
+symbol power:+3V3_D units 1 power global
+symbol power:+3V3_E description "Power symbol +3V3_E"
+symbol power:+3V3_E field Description "Power symbol +3V3_E"
+symbol power:+3V3_E field Reference "#PWR"
+symbol power:+3V3_E field Value +3V3_E
+symbol power:+3V3_E hash 65d2fc438b0eb5a3
+symbol power:+3V3_E pin 1 unit 1 body 1 name +3V3_E type power_in style line
+symbol power:+3V3_E units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

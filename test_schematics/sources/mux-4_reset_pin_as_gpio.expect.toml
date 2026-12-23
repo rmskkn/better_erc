@@ -69,6 +69,14 @@ check = "IO-1"
 subjects = ["net /CAN_TX", "pin U10.1"]
 
 [[finding]]
+check = "IO-13"
+subjects = ["net /HUB2_RESET", "pin U12.26"]
+
+[[finding]]
+check = "IO-13"
+subjects = ["net /HUB_RESET", "pin U8.26"]
+
+[[finding]]
 check = "IO-8"
 subjects = ["net /NRST", "part SW1"]
 

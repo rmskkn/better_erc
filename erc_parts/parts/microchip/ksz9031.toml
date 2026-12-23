@@ -1,0 +1,16 @@
+[docs]
+DS00002117F = "Microchip KSZ9031RNX, DS00002117F, 2017"
+
+[[part]]
+name = "KSZ9031RNX"
+match = ["KSZ9031RNX*"]
+
+[part.ethernet_phy]
+lines = ["TXRXP_A", "TXRXM_A", "TXRXP_B", "TXRXM_B", "TXRXP_C", "TXRXM_C", "TXRXP_D", "TXRXM_D"]
+centre_taps = "capacitors"
+doc = "DS00002117F section 12.0 p. 67"
+
+[[part.supply_order]]
+first = ["AVDDH", "DVDDH"]
+then = ["DVDDL", "AVDDL", "AVDDL_PLL"]
+doc = "DS00002117F figure 7-5 p. 62, note 1"

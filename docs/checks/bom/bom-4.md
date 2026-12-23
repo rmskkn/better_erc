@@ -94,4 +94,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: 0402 isolated resistor arrays (Panasonic EXB class) where the routing allows; keep discrete parts where rework or precision matters
 ```
 
+BOM-4 also fires on the test schematics of other checks: `pas-18_resistors_in_sulfur`, `pas-19_resistor_ahead_of_clamp`.
+
 <!-- berc:generated-end -->

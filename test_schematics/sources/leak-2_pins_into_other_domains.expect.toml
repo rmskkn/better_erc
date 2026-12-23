@@ -1,0 +1,176 @@
+# What better_erc finds on leak-2_pins_into_other_domains.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R2", "part R3", "part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board leak-2_pins_into_other_domains"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V_USB", "pin U1.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /A_EN", "pin U3.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /C_EN", "pin U4.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /A_EN", "pin U3.3"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /C_EN", "pin U4.3"]
+
+[[finding]]
+check = "LEAK-2"
+subjects = ["net +3V3_A", "part U2"]
+confidence = "estimate"
+
+[[finding]]
+check = "LEAK-2"
+subjects = ["net +3V3_C", "part U2"]
+confidence = "estimate"
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /N_CS", "part U8"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /X_CS", "part U5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /N_CS", "pin U8.3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /X_CS", "pin U5.3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V_USB", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V_USB", "pin J1.1"]
+
+[[finding]]
+check = "SER-19"
+subjects = ["net /N_CS", "pin U8.3"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-19"
+subjects = ["net /X_CS", "pin U5.3"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-5"
+subjects = ["pin U5.6"]
+confidence = "estimate"
+
+[[finding]]
+check = "SER-5"
+subjects = ["pin U8.6"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_USB"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /A_EN"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /C_EN"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.13", "pin U2.14"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U5", "pin U5.6"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.4"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U7", "pin U7.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U8", "pin U8.6"]
+also = ["TEST-1"]

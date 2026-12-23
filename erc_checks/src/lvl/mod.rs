@@ -16,6 +16,7 @@ mod lvl_3;
 mod lvl_4;
 mod lvl_5;
 mod lvl_7;
+mod lvl_8;
 mod lvl_9;
 mod signal_direction;
 

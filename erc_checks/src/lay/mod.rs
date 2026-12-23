@@ -1,10 +1,23 @@
 //! `LAY` - layout, placement and fabrication, on the board file as [`erc_model::layout::Layout`] keeps it
 
+pub(crate) mod copper;
 mod lay_1;
 mod lay_10;
+mod lay_11;
 mod lay_12;
+mod lay_13;
+mod lay_14;
+mod lay_15;
+mod lay_17;
+mod lay_18;
 mod lay_20;
 mod lay_21;
+mod lay_22;
+mod lay_23;
+mod lay_4;
+mod lay_5;
+mod lay_6;
+pub(crate) mod lay_6_marks;
 mod lay_7;
 mod lay_8;
 mod lay_9;

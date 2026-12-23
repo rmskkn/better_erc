@@ -1,0 +1,101 @@
+# What better_erc finds on ana-7_output_swing.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-11"
+subjects = ["part U4", "pin U4.5"]
+confidence = "estimate"
+
+[[finding]]
+check = "ANA-22"
+subjects = ["net /MID", "part R1", "part R2"]
+
+[[finding]]
+check = "ANA-7"
+subjects = ["part U1", "pin U1.1"]
+
+[[finding]]
+check = "ANA-7"
+subjects = ["part U2", "pin U2.1"]
+
+[[finding]]
+check = "ANA-7"
+subjects = ["part U4", "pin U4.1"]
+confidence = "estimate"
+
+[[finding]]
+check = "ANA-7"
+subjects = ["part U6", "pin U6.1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ana-7_output_swing"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /LINE"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SIGNAL", "pin U4.3", "pin U7.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R1", "part R2"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +3V3", "part R11", "part R5", "part R6"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +5V", "part U1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /LINE"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /GATE", "pin U5.4"]

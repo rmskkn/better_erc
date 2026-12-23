@@ -176,7 +176,7 @@ fn judge(cx: &Ctx, crystal: &Crystal, part: PartId, pins: &[PinId]) -> Option<Fi
 }
 
 /// The series resistance a crystal states, ohms: a field for it, else the part database
-fn series_resistance(cx: &Ctx, part: PartId) -> Option<Stated> {
+pub(super) fn series_resistance(cx: &Ctx, part: PartId) -> Option<Stated> {
     let field = stated_field(cx, part, ESR_FIELDS).and_then(|(text, source)| {
         let quantity = Value::read(&text, Some(Unit::Ohm)).value.quantity()?;
         (quantity.unit == Unit::Ohm && quantity.value > 0.0).then_some(Stated {

@@ -60,6 +60,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:be13add47221b17f
 ```
 
-LIB-28 also fires on the test schematics of other checks: `lay-10_large_pad_paste`, `lay-12_solid_pads`, `lay-1_board_out_of_step`, `lay-20_connector_orientation`, `lay-21_no_revision`, `lay-21_revision_shown`, `lay-7_test_point_names`, `lay-8_fiducials`, `lay-9_no_free_edges`, `lib-11_diode_polarity`, `lib-12_missing_courtyard`, `lib-16_pins_and_pads`, `lib-20_board_footprint`, `lib-31_mount_attribute`, `test-8_pogo_needles`.
+LIB-28 also fires on the test schematics of other checks: `lay-10_large_pad_paste`, `lay-11_tight_small_parts`, `lay-12_solid_pads`, `lay-13_sliver_contacts`, `lay-14_barrier_distance`, `lay-15_mounting_holes`, `lay-17_far_capacitor`, `lay-18_keepouts`, `lay-1_board_out_of_step`, `lay-20_connector_orientation`, `lay-21_no_revision`, `lay-21_revision_shown`, `lay-22_board_edge`, `lay-23_silk_print`, `lay-4_split_power_plane`, `lay-4_two_ground_planes`, `lay-5_ground_stitching`, `lay-6_hidden_marks`, `lay-7_test_point_names`, `lay-8_fiducials`, `lay-9_no_free_edges`, `lib-11_diode_polarity`, `lib-12_missing_courtyard`, `lib-16_pins_and_pads`, `lib-20_board_footprint`, `lib-31_mount_attribute`, `lib-9_no_marks`, `test-8_pogo_needles`.
 
 <!-- berc:generated-end -->

@@ -46,6 +46,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one joint, at the mixed-signal part or the supply entry; or one plane and no split (GND-1)
 ```
 
-GND-3 also fires on the test schematics of other checks: `draw-1_ground_direction`, `gnd-7_two_bonds`.
+GND-3 also fires on the test schematics of other checks: `draw-1_ground_direction`, `gnd-7_two_bonds`, `lay-5_ground_stitching`.
 
 <!-- berc:generated-end -->

@@ -1,0 +1,65 @@
+# Vishay WFCP: metal foil current sense resistors, very high power.
+[scheme]
+id = "vishay.wfcp"
+version = 1
+maker = "Vishay Dale"
+aliases = ["Vishay", "Vishay / Dale"]
+class = "resistor.current_sense"
+title = "Vishay WFCP metal foil current sense resistors"
+sources = [
+  { doc = "Vishay Dale data sheet: WFCP metal foil current sense resistors, very high power, document 30417", url = "https://www.vishay.com/docs/30417/wfcp.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "size"
+
+[implies]
+technology = "metal_foil"
+series = "WFCP"
+
+[[segment]]
+name = "series"
+literal = "WFCP"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 1; 1206 only in the numbering example"
+table = { "0402" = "0402", "0508" = "0508", "0603" = "0603", "0612" = "0612", "1206" = "1206" }
+
+[[segment]]
+name = "value"
+note = "p. 1"
+[[segment.alternatives]]
+group = [
+  { name = "resistance", param = "resistance", code = "rkm", digits = 5, letters = { L = -3 } },
+]
+[[segment.alternatives]]
+group = [
+  { name = "resistance", param = "resistance", code = "rkm", digits = 5, letters = { R = 0 } },
+]
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { F = "±1%", G = "±2%", J = "±5%" }
+
+[[segment]]
+name = "packaging"
+param = "packaging"
+note = "p. 1: lead-free, 7 inch; the tape material is not named"
+table = { "E66" = "reel_7in_paper" }
+
+[[example]]
+mpn = "WFCP1206R0100FE66"
+params = { case_eia = "1206", resistance = "10mΩ", tolerance = "±1%", packaging = "reel_7in_paper" }
+source = "data sheet p. 1, global part numbering example"
+
+[[example]]
+mpn = "WFCP06038L000FE66"
+params = { case_eia = "0603", resistance = "8mΩ", tolerance = "±1%", packaging = "reel_7in_paper" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "WFCP0402R0200FE66"
+params = { case_eia = "0402", resistance = "20mΩ", tolerance = "±1%", packaging = "reel_7in_paper" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

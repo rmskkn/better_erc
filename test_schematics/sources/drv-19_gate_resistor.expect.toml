@@ -1,6 +1,11 @@
 # What better_erc finds on drv-19_gate_resistor.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-9"
+subjects = ["part J1"]
+confidence = "estimate"
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board drv-19_gate_resistor"]
 

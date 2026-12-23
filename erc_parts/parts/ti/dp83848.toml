@@ -8,6 +8,13 @@ match = ["DP83848C*", "DP83848I*", "DP83848VYB*", "DP83848YB*"]
 [part.figures]
 phy_address_reserved = { typ = 0.0, doc = "SNLS266E section 4.9 p. 9, isolated from the MAC (MII isolate mode)" }
 
+[part.ethernet_phy]
+lines = ["TD+", "TD-", "RD+", "RD-"]
+centre_taps = "supply"
+series_outputs = ["TX_CLK", "RX_CLK", "RX_DV", "RX_ER", "RXD_0", "RXD_1", "RXD_2", "RXD_3", "CRS", "COL"]
+series_resistor = { typ = 50.0, doc = "SNLS266E section 7.2.2.1.1 p. 72, recommended for all MII outputs" }
+doc = "SNLS266E figure 7-2 p. 69"
+
 [[part.pin]]
 names = ["PHYAD0"]
 pull = { side = "up", doc = "SNLS266E section 4.9 p. 9" }

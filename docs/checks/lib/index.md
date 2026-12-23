@@ -19,14 +19,14 @@ References used throughout:
 | Check | Severity | Status |
 |---|---|---|
 | [`LIB-1` Symbol pin names differ from the same part elsewhere in the database](lib-1.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`LIB-2` Global pinout database for common connectors, check against it](lib-2.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`LIB-2` Global pinout database for common connectors, check against it](lib-2.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LIB-3` MOSFET symbol pins not named G/D/S (other checks need them)](lib-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`LIB-4` Pin electrical type wrong (a power pin as passive, an output as input): the type-based checks go blind](lib-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`LIB-5` Pins missing or duplicated against the package's pin count](lib-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`LIB-6` Footprint does not match the MPN's package (an inductor on the wrong footprint, a diode in another case size)](lib-6.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`LIB-7` Symbol pin name lacks a shared special function the pin has (`PF2` for a pin that is `PF2-NRST`): the reviewer and MUX-4 never see it](lib-7.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LIB-8` Footprint pads too small or too large for the part's terminals (poor wetting, tombstoning, bridging)](lib-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
-| [`LIB-9` Footprint without a pin-1 or polarity mark on silk and fab layers](lib-9.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`LIB-9` Footprint without a pin-1 or polarity mark on silk and fab layers](lib-9.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LIB-10` Exposed or thermal pad not connected (where it is the ground or substrate), or connected when the datasheet says float ≈ WIRE-8](lib-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`LIB-11` Footprint pad to symbol pin mapping wrong for a polarized part (anode and cathode, pin 1 of a diode package) ≈ BOM-8](lib-11.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LIB-12` Footprint without a courtyard ≈ LAY-3](lib-12.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
@@ -38,7 +38,7 @@ References used throughout:
 | [`LIB-18` Footprint built from a bottom-view drawing: the pinout is mirrored (regulators, transistors and connectors most often)](lib-18.md) | error | <span class="berc-dot berc-planned">○</span> planned |
 | [`LIB-19` Hidden symbol pin that is not grouped with a visible pin of the same meaning (an N.C. or a signal pin hidden under GND, a supply pin joining its net by name); strict: every hidden pin ≈ WIRE-10](lib-19.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`LIB-20` Board places a footprint other than the one its symbol's own `Footprint` field names (a library migration half done, or a deliberate per-instance override)](lib-20.md) | info | <span class="berc-dot berc-done">●</span> done |
-| [`LIB-21` Symbol or its footprint in a library outside the project's allowed set (a vendor library migration not finished, a stock part that should be a local copy)](lib-21.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`LIB-21` Symbol or its footprint in a library outside the project's allowed set (a vendor library migration not finished, a stock part that should be a local copy)](lib-21.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`LIB-22` Footprint's 3D model file missing or unreadable (a `${VAR}` nothing sets, no file at the path, not a STEP file the reader can parse)](lib-22.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LIB-23` 3D model reaches out of the footprint's courtyard ≈ LAY-3](lib-23.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LIB-24` Copper pad with no lead of the 3D model over it: the model is offset, turned or for another package](lib-24.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |

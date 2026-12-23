@@ -43,6 +43,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: note which pin drives and which stays an input, on the schematic and in the pin map; or put ≥ 330 Ω in series
 ```
 
-SHORT-7 also fires on the test schematics of other checks: `boot-5_no_bootloader_entry`, `short-12_pair_halves_tied`, `usb-20_dead_battery`.
+SHORT-7 also fires on the test schematics of other checks: `bkf-2_lines_across_domains`, `boot-10_fpga_configuration_pins`, `boot-2_shared_straps`, `boot-5_no_bootloader_entry`, `leak-3_spare_pins`, `logic-2_two_controllers`, `short-12_pair_halves_tied`, `usb-20_dead_battery`.
 
 <!-- berc:generated-end -->

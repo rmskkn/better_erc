@@ -5,6 +5,7 @@ mod usb_1;
 mod usb_10;
 mod usb_11;
 mod usb_13;
+mod usb_14;
 mod usb_15;
 mod usb_16;
 mod usb_17;

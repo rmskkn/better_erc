@@ -8,7 +8,7 @@ mod gnd_5;
 mod gnd_6;
 mod gnd_7;
 mod iso_spans;
-mod isolation;
+pub(crate) mod isolation;
 
 pub(crate) use crate::text::designators;
 

@@ -1,0 +1,97 @@
+# What better_erc finds on lay-18_keepouts.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-18_keepouts"]
+
+[[finding]]
+check = "LAY-18"
+subjects = ["part AE1"]
+
+[[finding]]
+check = "LAY-18"
+subjects = ["part Y1"]
+
+[[finding]]
+check = "LAY-18"
+subjects = ["part Y2"]
+
+[[finding]]
+check = "LAY-21"
+subjects = ["board lay-18_keepouts"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part AE1", "part AE2"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part R1"]
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part Y1", "part Y2", "part Y3", "part Y4"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part AE1", "part AE2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part R1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part Y1", "part Y2", "part Y3", "part Y4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /GND", "pin R1.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RF1", "pin AE1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RF2", "pin AE2.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /SIG", "pin R1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XTAL1_IN", "pin Y1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XTAL1_OUT", "pin Y1.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XTAL2_IN", "pin Y2.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XTAL2_OUT", "pin Y2.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XTAL3_IN", "pin Y3.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XTAL3_OUT", "pin Y3.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XTAL4_IN", "pin Y4.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /XTAL4_OUT", "pin Y4.2"]

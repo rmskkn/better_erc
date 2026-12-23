@@ -1,0 +1,382 @@
+board lay-6_hidden_marks
+fp D1 gfx F.Fab width 0.12 poly 99.1,99.1 101.4,99.1 101.4,100.9 98.6,100.9 98.6,99.6
+fp D1 gfx F.SilkS width 0.12 line 97.5,99.4 97.5,100.6
+fp D1 lib Fixture:D_SOD-123 value SCHOTTKY side front at 100,100 rot 0 mount smd
+fp D1 text F.Fab SCHOTTKY at 100,102.5 size 1
+fp D1 text F.SilkS D1 at 100,101.9 size 1
+fp D2 gfx F.Fab width 0.12 poly 99.1,114.1 101.4,114.1 101.4,115.9 98.6,115.9 98.6,114.6
+fp D2 gfx F.SilkS width 0.12 line 97.5,114.4 97.5,115.6
+fp D2 lib Fixture:D_SOD-123 value SCHOTTKY side front at 100,115 rot 0 mount smd
+fp D2 text F.Fab SCHOTTKY at 100,117.5 size 1
+fp D2 text F.SilkS D2 at 100,116.9 size 1
+fp D3 gfx F.Fab width 0.12 poly 119.1,114.1 121.4,114.1 121.4,115.9 118.6,115.9 118.6,114.6
+fp D3 gfx F.SilkS width 0.12 line 117.5,114.4 117.5,115.6
+fp D3 lib Fixture:D_SOD-123 value SCHOTTKY side front at 120,115 rot 0 mount smd
+fp D3 text F.Fab SCHOTTKY at 120,117.5 size 1
+fp D3 text F.SilkS D3 at 120,116.9 size 1
+fp D4 gfx F.Fab width 0.12 poly 139.1,114.1 141.4,114.1 141.4,115.9 138.6,115.9 138.6,114.6
+fp D4 gfx F.SilkS width 0.12 line 137.5,114.4 137.5,115.6
+fp D4 lib Fixture:D_SOD-123 value SCHOTTKY side front at 140,115 rot 0 mount smd
+fp D4 text F.Fab SCHOTTKY at 140,117.5 size 1
+fp D4 text F.SilkS D4 at 140,116.9 size 1
+fp D5 gfx F.Fab width 0.12 poly 159.1,114.1 161.4,114.1 161.4,115.9 158.6,115.9 158.6,114.6
+fp D5 lib Fixture:D_SOD-123_NoMark value SCHOTTKY side front at 160,115 rot 0 mount smd
+fp D5 text F.Fab SCHOTTKY at 160,117.5 size 1
+fp D5 text F.SilkS D5 at 160,116.9 size 1
+fp J1 gfx F.Fab width 0.12 rect 92.2,96 97.8,104
+fp J1 lib Fixture:Header_1x02_Shrouded value Conn_01x02 side front at 95,100 rot 0 mount through_hole
+fp J1 text F.Fab Conn_01x02 at 95,102.5 size 1
+fp J1 text F.SilkS J1 at 95,95.2 size 1
+fp J2 gfx F.Fab width 0.12 rect 112.2,111 117.8,119
+fp J2 lib Fixture:Header_1x02_Shrouded value Conn_01x02 side front at 115,115 rot 0 mount through_hole
+fp J2 text F.Fab Conn_01x02 at 115,117.5 size 1
+fp J2 text F.SilkS J2 at 115,110.2 size 1
+fp J3 gfx F.Fab width 0.12 rect 137.2,111 142.8,119
+fp J3 lib Fixture:LightPipe value Conn_01x02 side front at 140,115 rot 0 mount through_hole
+fp J3 text F.Fab Conn_01x02 at 140,117.5 size 1
+fp J3 text F.SilkS J3 at 140,110.2 size 1
+fp Q1 gfx F.Fab width 0.12 poly 159.65,98.55 160.65,98.55 160.65,101.45 159.35,101.45 159.35,98.85
+fp Q1 gfx F.SilkS width 0.12 line 160,98.44 160.65,98.44
+fp Q1 gfx F.SilkS width 0.12 line 160,101.56 160.65,101.56
+fp Q1 lib Fixture:SOT-23 value NMOS side front at 160,100 rot 0 mount smd
+fp Q1 text F.Fab NMOS at 160,102.5 size 1
+fp Q1 text F.SilkS Q1 at 160,97.6 size 1
+fp R1 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 126.7,97.25 rot 0 mount smd
+fp R1 text F.Fab 10k at 126.7,99.75 size 1
+fp R1 text F.SilkS R1 at 126.7,95.85 size 1
+fp R2 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 175,115 rot 0 mount smd
+fp R2 text F.Fab 10k at 175,117.5 size 1
+fp R2 text F.SilkS R2 at 175,113.6 size 1
+fp U1 gfx F.Fab width 0.12 poly 129,97.55 131.95,97.55 131.95,102.45 128.05,102.45 128.05,98.5
+fp U1 gfx F.SilkS width 0.12 filled circle 127.525,97.25 0.15
+fp U1 gfx F.SilkS width 0.12 line 128.05,97.44 131.95,97.44
+fp U1 gfx F.SilkS width 0.12 line 128.05,102.56 131.95,102.56
+fp U1 lib Fixture:SOIC-8 value IC8 side front at 130,100 rot 0 mount smd
+fp U1 text F.Fab IC8 at 130,102.5 size 1
+fp U1 text F.SilkS U1 at 130,96.4 size 1
+gfx F.SilkS width 0.12 line 117.95,113.9 118.75,113.9
+layer 0 F.Cu signal
+layer 31 B.Cu signal
+layer 36 B.SilkS user user B.Silkscreen
+layer 37 F.SilkS user user F.Silkscreen
+layer 38 B.Mask user
+layer 39 F.Mask user
+layer 41 Cmts.User user user User.Comments
+layer 44 Edge.Cuts user
+layer 49 F.Fab user
+layout file lay-6_hidden_marks.kicad_pcb
+net unconnected-(D1-A-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(D1-A-Pad2) kind unconnected
+net unconnected-(D1-K-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(D1-K-Pad1) kind unconnected
+net unconnected-(D2-A-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(D2-A-Pad2) kind unconnected
+net unconnected-(D2-K-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(D2-K-Pad1) kind unconnected
+net unconnected-(D3-A-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(D3-A-Pad2) kind unconnected
+net unconnected-(D3-K-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(D3-K-Pad1) kind unconnected
+net unconnected-(D4-A-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(D4-A-Pad2) kind unconnected
+net unconnected-(D4-K-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(D4-K-Pad1) kind unconnected
+net unconnected-(D5-A-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(D5-A-Pad2) kind unconnected
+net unconnected-(D5-K-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(D5-K-Pad1) kind unconnected
+net unconnected-(J1-Pin_1-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_1-Pad1) kind unconnected
+net unconnected-(J1-Pin_2-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(J1-Pin_2-Pad2) kind unconnected
+net unconnected-(J2-Pin_1-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_1-Pad1) kind unconnected
+net unconnected-(J2-Pin_2-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_2-Pad2) kind unconnected
+net unconnected-(J3-Pin_1-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_1-Pad1) kind unconnected
+net unconnected-(J3-Pin_2-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(J3-Pin_2-Pad2) kind unconnected
+net unconnected-(Q1-D-Pad3) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(Q1-D-Pad3) kind unconnected
+net unconnected-(Q1-G-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(Q1-G-Pad1) kind unconnected
+net unconnected-(Q1-S-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(Q1-S-Pad2) kind unconnected
+net unconnected-(R1-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(R1-Pad1) kind unconnected
+net unconnected-(R1-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(R1-Pad2) kind unconnected
+net unconnected-(R2-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(R2-Pad1) kind unconnected
+net unconnected-(R2-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(R2-Pad2) kind unconnected
+net unconnected-(U1-GND-Pad8) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(U1-GND-Pad8) kind unconnected
+net unconnected-(U1-IO1-Pad2) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO1-Pad2) kind unconnected
+net unconnected-(U1-IO2-Pad3) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO2-Pad3) kind unconnected
+net unconnected-(U1-IO3-Pad4) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO3-Pad4) kind unconnected
+net unconnected-(U1-IO4-Pad5) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO4-Pad5) kind unconnected
+net unconnected-(U1-IO5-Pad6) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO5-Pad6) kind unconnected
+net unconnected-(U1-IO6-Pad7) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(U1-IO6-Pad7) kind unconnected
+net unconnected-(U1-VDD-Pad1) class = Default @ sch lay-6_hidden_marks.kicad_sch note "effective net class"
+net unconnected-(U1-VDD-Pad1) kind unconnected
+pad D1 1 kind smd shape rect at 98.35,100 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D1 2 kind smd shape rect at 101.65,100 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D2 1 kind smd shape rect at 98.35,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D2 2 kind smd shape rect at 101.65,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D3 1 kind smd shape rect at 118.35,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D3 2 kind smd shape rect at 121.65,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D4 1 kind smd shape rect at 138.35,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D4 2 kind smd shape rect at 141.65,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D5 1 kind smd shape rect at 158.35,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D5 2 kind smd shape rect at 161.65,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad J1 1 kind thru_hole shape rect at 95,98.73 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J1 2 kind thru_hole shape circle at 95,101.27 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J2 1 kind thru_hole shape rect at 115,113.73 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J2 2 kind thru_hole shape circle at 115,116.27 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
+pad J3 1 kind thru_hole shape circle at 140,112 rot 0 size 1.4,1.4 drill 1,1 layers *.Cu,*.Mask
+pad J3 2 kind thru_hole shape circle at 140,118 rot 0 size 1.4,1.4 drill 1,1 layers *.Cu,*.Mask
+pad Q1 1 kind smd shape rect at 159.0625,99.05 rot 0 size 1.475,0.6 layers F.Cu,F.Paste,F.Mask
+pad Q1 2 kind smd shape rect at 159.0625,100.95 rot 0 size 1.475,0.6 layers F.Cu,F.Paste,F.Mask
+pad Q1 3 kind smd shape rect at 160.9375,100 rot 0 size 1.475,0.6 layers F.Cu,F.Paste,F.Mask
+pad R1 1 kind smd shape rect at 125.875,97.25 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R1 2 kind smd shape rect at 127.525,97.25 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R2 1 kind smd shape rect at 174.175,115 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad R2 2 kind smd shape rect at 175.825,115 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask
+pad U1 1 kind smd shape rect at 127.525,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 2 kind smd shape rect at 127.525,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 3 kind smd shape rect at 127.525,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 4 kind smd shape rect at 127.525,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 5 kind smd shape rect at 132.475,101.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 6 kind smd shape rect at 132.475,100.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 7 kind smd shape rect at 132.475,99.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U1 8 kind smd shape rect at 132.475,98.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+part D1 field Footprint = Fixture:D_SOD-123 @ sch lay-6_hidden_marks.kicad_sch
+part D1 field Value = SCHOTTKY @ sch lay-6_hidden_marks.kicad_sch
+part D1 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part D1 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part D1 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part D1 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part D1 lib Fixture:SCHOTTKY sheet / symbol Fixture:SCHOTTKY
+part D1 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000002 line 68 at 50.8,50.8 rot 0
+part D1 value = text SCHOTTKY @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part D2 field Footprint = Fixture:D_SOD-123 @ sch lay-6_hidden_marks.kicad_sch
+part D2 field Value = SCHOTTKY @ sch lay-6_hidden_marks.kicad_sch
+part D2 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part D2 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part D2 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part D2 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part D2 lib Fixture:SCHOTTKY sheet / symbol Fixture:SCHOTTKY
+part D2 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000021 line 82 at 91.44,50.8 rot 0
+part D2 value = text SCHOTTKY @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part D3 field Footprint = Fixture:D_SOD-123 @ sch lay-6_hidden_marks.kicad_sch
+part D3 field Value = SCHOTTKY @ sch lay-6_hidden_marks.kicad_sch
+part D3 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part D3 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part D3 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part D3 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part D3 lib Fixture:SCHOTTKY sheet / symbol Fixture:SCHOTTKY
+part D3 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000031 line 89 at 132.08,50.8 rot 0
+part D3 value = text SCHOTTKY @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part D4 field Footprint = Fixture:D_SOD-123 @ sch lay-6_hidden_marks.kicad_sch
+part D4 field Value = SCHOTTKY @ sch lay-6_hidden_marks.kicad_sch
+part D4 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part D4 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part D4 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part D4 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part D4 lib Fixture:SCHOTTKY sheet / symbol Fixture:SCHOTTKY
+part D4 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000051 line 103 at 172.72,50.8 rot 0
+part D4 value = text SCHOTTKY @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part D5 field Footprint = Fixture:D_SOD-123_NoMark @ sch lay-6_hidden_marks.kicad_sch
+part D5 field Value = SCHOTTKY @ sch lay-6_hidden_marks.kicad_sch
+part D5 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part D5 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part D5 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part D5 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part D5 lib Fixture:SCHOTTKY sheet / symbol Fixture:SCHOTTKY
+part D5 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000070 line 117 at 213.36,50.8 rot 0
+part D5 value = text SCHOTTKY @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part J1 field Footprint = Fixture:Header_1x02_Shrouded @ sch lay-6_hidden_marks.kicad_sch
+part J1 field Value = Conn_01x02 @ sch lay-6_hidden_marks.kicad_sch
+part J1 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part J1 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part J1 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part J1 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000012 line 75 at 50.8,101.6 rot 0
+part J1 value = text Conn_01x02 @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part J2 field Footprint = Fixture:Header_1x02_Shrouded @ sch lay-6_hidden_marks.kicad_sch
+part J2 field Value = Conn_01x02 @ sch lay-6_hidden_marks.kicad_sch
+part J2 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part J2 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part J2 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part J2 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000041 line 96 at 91.44,101.6 rot 0
+part J2 value = text Conn_01x02 @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part J3 field Footprint = Fixture:LightPipe @ sch lay-6_hidden_marks.kicad_sch
+part J3 field Value = Conn_01x02 @ sch lay-6_hidden_marks.kicad_sch
+part J3 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part J3 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part J3 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part J3 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000061 line 110 at 132.08,101.6 rot 0
+part J3 value = text Conn_01x02 @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part Q1 field Footprint = Fixture:SOT-23 @ sch lay-6_hidden_marks.kicad_sch
+part Q1 field Value = NMOS @ sch lay-6_hidden_marks.kicad_sch
+part Q1 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part Q1 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part Q1 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part Q1 lib Fixture:NMOS sheet / symbol Fixture:NMOS
+part Q1 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000103 line 137 at 91.44,152.4 rot 0
+part Q1 value = text NMOS @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-6_hidden_marks.kicad_sch
+part R1 field Value = 10k @ sch lay-6_hidden_marks.kicad_sch
+part R1 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part R1 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part R1 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000116 line 145 at 132.08,152.4 rot 0
+part R1 value = text 10k @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-6_hidden_marks.kicad_sch
+part R2 field Value = 10k @ sch lay-6_hidden_marks.kicad_sch
+part R2 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part R2 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part R2 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000124 line 152 at 162.56,152.4 rot 0
+part R2 value = text 10k @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+part U1 field Footprint = Fixture:SOIC-8 @ sch lay-6_hidden_marks.kicad_sch
+part U1 field Value = IC8 @ sch lay-6_hidden_marks.kicad_sch
+part U1 flag dnp = no @ sch lay-6_hidden_marks.kicad_sch
+part U1 flag exclude_from_sim = no @ sch lay-6_hidden_marks.kicad_sch
+part U1 flag in_bom = yes @ sch lay-6_hidden_marks.kicad_sch
+part U1 flag on_board = yes @ sch lay-6_hidden_marks.kicad_sch
+part U1 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U1 unit 1 sheet / uuid 1a060000-0000-4000-8000-000000000079 line 124 at 50.8,152.4 rot 0
+part U1 value = text IC8 @ sch lay-6_hidden_marks.kicad_sch note "from the Value field"
+pin D1 1 name K unit 1 net unconnected-(D1-K-Pad1)
+pin D1 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin D1 2 name A unit 1 net unconnected-(D1-A-Pad2)
+pin D1 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin D2 1 name K unit 1 net unconnected-(D2-K-Pad1)
+pin D2 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin D2 2 name A unit 1 net unconnected-(D2-A-Pad2)
+pin D2 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin D3 1 name K unit 1 net unconnected-(D3-K-Pad1)
+pin D3 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin D3 2 name A unit 1 net unconnected-(D3-A-Pad2)
+pin D3 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin D4 1 name K unit 1 net unconnected-(D4-K-Pad1)
+pin D4 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin D4 2 name A unit 1 net unconnected-(D4-A-Pad2)
+pin D4 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin D5 1 name K unit 1 net unconnected-(D5-K-Pad1)
+pin D5 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin D5 2 name A unit 1 net unconnected-(D5-A-Pad2)
+pin D5 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin J1 1 name Pin_1 unit 1 net unconnected-(J1-Pin_1-Pad1)
+pin J1 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin J1 2 name Pin_2 unit 1 net unconnected-(J1-Pin_2-Pad2)
+pin J1 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin J2 1 name Pin_1 unit 1 net unconnected-(J2-Pin_1-Pad1)
+pin J2 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin J2 2 name Pin_2 unit 1 net unconnected-(J2-Pin_2-Pad2)
+pin J2 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin J3 1 name Pin_1 unit 1 net unconnected-(J3-Pin_1-Pad1)
+pin J3 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin J3 2 name Pin_2 unit 1 net unconnected-(J3-Pin_2-Pad2)
+pin J3 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin Q1 1 name G unit 1 net unconnected-(Q1-G-Pad1)
+pin Q1 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin Q1 2 name S unit 1 net unconnected-(Q1-S-Pad2)
+pin Q1 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin Q1 3 name D unit 1 net unconnected-(Q1-D-Pad3)
+pin Q1 3 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin R1 1 name "" unit 1 net unconnected-(R1-Pad1)
+pin R1 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin R1 2 name "" unit 1 net unconnected-(R1-Pad2)
+pin R1 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin R2 1 name "" unit 1 net unconnected-(R2-Pad1)
+pin R2 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin R2 2 name "" unit 1 net unconnected-(R2-Pad2)
+pin R2 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin U1 1 name VDD unit 1 net unconnected-(U1-VDD-Pad1)
+pin U1 1 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin U1 2 name IO1 unit 1 net unconnected-(U1-IO1-Pad2)
+pin U1 2 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin U1 3 name IO2 unit 1 net unconnected-(U1-IO2-Pad3)
+pin U1 3 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin U1 4 name IO3 unit 1 net unconnected-(U1-IO3-Pad4)
+pin U1 4 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin U1 5 name IO4 unit 1 net unconnected-(U1-IO4-Pad5)
+pin U1 5 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin U1 6 name IO5 unit 1 net unconnected-(U1-IO5-Pad6)
+pin U1 6 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin U1 7 name IO6 unit 1 net unconnected-(U1-IO6-Pad7)
+pin U1 7 type = passive @ sch lay-6_hidden_marks.kicad_sch
+pin U1 8 name GND unit 1 net unconnected-(U1-GND-Pad8)
+pin U1 8 type = passive @ sch lay-6_hidden_marks.kicad_sch
+sheet / name "" file lay-6_hidden_marks.kicad_sch uuid /
+source file lay-6_hidden_marks.kicad_pcb
+source file lay-6_hidden_marks.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 6643239f633e14ea
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Fixture:IC8 description "Integrated circuit"
+symbol Fixture:IC8 field Description "Integrated circuit"
+symbol Fixture:IC8 field Reference U
+symbol Fixture:IC8 field Value IC8
+symbol Fixture:IC8 hash 9498f7eedca9d96a
+symbol Fixture:IC8 pin 1 unit 1 body 1 name VDD type passive style line
+symbol Fixture:IC8 pin 2 unit 1 body 1 name IO1 type passive style line
+symbol Fixture:IC8 pin 3 unit 1 body 1 name IO2 type passive style line
+symbol Fixture:IC8 pin 4 unit 1 body 1 name IO3 type passive style line
+symbol Fixture:IC8 pin 5 unit 1 body 1 name IO4 type passive style line
+symbol Fixture:IC8 pin 6 unit 1 body 1 name IO5 type passive style line
+symbol Fixture:IC8 pin 7 unit 1 body 1 name IO6 type passive style line
+symbol Fixture:IC8 pin 8 unit 1 body 1 name GND type passive style line
+symbol Fixture:IC8 units 1
+symbol Fixture:NMOS description "N-channel MOSFET"
+symbol Fixture:NMOS field Description "N-channel MOSFET"
+symbol Fixture:NMOS field Reference Q
+symbol Fixture:NMOS field Value NMOS
+symbol Fixture:NMOS hash 883e2a594be061c2
+symbol Fixture:NMOS pin 1 unit 1 body 1 name G type passive style line
+symbol Fixture:NMOS pin 2 unit 1 body 1 name S type passive style line
+symbol Fixture:NMOS pin 3 unit 1 body 1 name D type passive style line
+symbol Fixture:NMOS units 1
+symbol Fixture:SCHOTTKY description "Schottky diode"
+symbol Fixture:SCHOTTKY field Description "Schottky diode"
+symbol Fixture:SCHOTTKY field Reference D
+symbol Fixture:SCHOTTKY field Value SCHOTTKY
+symbol Fixture:SCHOTTKY hash 5c30600eb561fe5e
+symbol Fixture:SCHOTTKY pin 1 unit 1 body 1 name K type passive style line
+symbol Fixture:SCHOTTKY pin 2 unit 1 body 1 name A type passive style line
+symbol Fixture:SCHOTTKY units 1

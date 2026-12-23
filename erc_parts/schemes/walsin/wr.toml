@@ -1,0 +1,60 @@
+# Walsin WR: thick film general purpose chip resistors, 0201 to 2512, 1 %.
+# Not covered yet: the 5 % numbers and the jumpers, whose resistance code ends in a blank (WR12X472 JTL), the reels A, D and H of 0402 and 0201.
+[scheme]
+id = "walsin.wr"
+version = 1
+maker = "Walsin Technology Corporation"
+aliases = ["Walsin"]
+class = "resistor.chip"
+title = "Walsin WR thick film chip resistors"
+sources = [
+  { doc = "Walsin approval sheet: Thick film general purpose chip resistors WR25 to WR02, ASC_WR_V34 (Oct 2025)", url = "https://www.passivecomponent.com/wp-content/uploads/chipR/ASC_WR.pdf", fetched = "2026-12-23", pages = "4" },
+]
+min_stem = "size"
+
+[implies]
+technology = "thick_film"
+series = "WR"
+
+[[segment]]
+name = "series"
+literal = "WR"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 4"
+table = { "25" = "2512", "20" = "2010", "18" = "1218", "10" = "1210", "12" = "1206", "08" = "0805", "06" = "0603", "04" = "0402", "02" = "0201" }
+
+[[segment]]
+name = "type"
+note = "p. 4"
+table = { X = "E24, or 1 % from 10 Ohm", W = "1 % below 10 Ohm or above 1 MOhm" }
+
+[[segment]]
+name = "resistance"
+param = "resistance"
+note = "p. 4: 3 significant digits and the number of zeros"
+code = "eia4"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 4"
+table = { F = "±1%" }
+
+[[segment]]
+name = "packaging"
+param = "packaging"
+note = "p. 4"
+table = { T = "reel_7in_paper", Q = "reel_10in_paper", G = "reel_13in_paper", B = "bulk" }
+
+[[segment]]
+name = "termination"
+note = "p. 4: Sn base, lead-free"
+literal = "L"
+
+[[example]]
+mpn = "WR04X4992FTL"
+params = { case_eia = "0402", resistance = "49.9kΩ", tolerance = "±1%", packaging = "reel_7in_paper" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

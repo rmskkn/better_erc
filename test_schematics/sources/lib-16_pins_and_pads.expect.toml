@@ -65,6 +65,14 @@ check = "IO-1"
 subjects = ["net unconnected-(U2-EN-Pad3)", "pin U2.3"]
 
 [[finding]]
+check = "LAY-23"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LAY-23"
+subjects = ["part U4"]
+
+[[finding]]
 check = "LIB-16"
 subjects = ["pad U3.4", "part U3"]
 
@@ -94,6 +102,10 @@ subjects = ["part U3"]
 
 [[finding]]
 check = "LIB-28"
+subjects = ["part U4"]
+
+[[finding]]
+check = "LIB-9"
 subjects = ["part U4"]
 
 [[finding]]

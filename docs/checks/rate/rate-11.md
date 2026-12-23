@@ -71,6 +71,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:210d41b62bae4d1c
 ```
 
-RATE-11 also fires on the test schematics of other checks: `rail-15_enable_levels`, `rate-12_regulator_input`.
+RATE-11 also fires on the test schematics of other checks: `bkf-4_live_output`, `dbg-20_stuck_bus`, `rail-15_enable_levels`, `rate-12_regulator_input`, `seq-8_reset_by_rc`.
 
 <!-- berc:generated-end -->

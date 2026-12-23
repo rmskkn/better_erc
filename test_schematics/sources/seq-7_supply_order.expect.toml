@@ -1,0 +1,243 @@
+# What better_erc finds on seq-7_supply_order.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BKF-1"
+subjects = ["net +5V", "part U20"]
+also = ["LEAK-2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board seq-7_supply_order"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U20"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V2_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V2_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V2_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V2_G"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V2_H"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8_C"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U10.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +3V3", "pin U14.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U11.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U12.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_C", "pin U13.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_F", "pin U15.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_G", "pin U16.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /EN_H", "pin U17.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V2_B"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V2_E"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V2_F"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V2_G"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V2_H"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V8_A"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +1V8_C"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /EN_C", "pin U13.3"]
+
+[[finding]]
+check = "IO-3"
+subjects = ["net /EN_G", "pin U16.3"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U10", "part U17", "part U20", "part U8"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J2.1"]
+
+[[finding]]
+check = "SEQ-7"
+subjects = ["net +1V2_B", "net +3V3_B", "part U2"]
+
+[[finding]]
+check = "SEQ-7"
+subjects = ["net +1V8_A", "net +3V3", "part U1"]
+
+[[finding]]
+check = "SEQ-7"
+subjects = ["net +1V8_C", "net +3V3", "part U3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V2_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V2_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V2_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V2_G"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V2_H"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_C"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /EN_G"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U20", "pin U20.10", "pin U20.11", "pin U20.12", "pin U20.13", "pin U20.14", "pin U20.5", "pin U20.6", "pin U20.7", "pin U20.8", "pin U20.9"]
+also = ["TEST-1"]

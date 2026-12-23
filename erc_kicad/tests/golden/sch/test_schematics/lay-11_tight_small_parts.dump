@@ -1,0 +1,329 @@
+board lay-11_tight_small_parts
+fp C1 lib Capacitor_SMD:C_0402_1005Metric value 100n side front at 120,100 rot 0 mount smd
+fp C1 text F.Fab 100n at 120,102.5 size 1
+fp C1 text F.SilkS C1 at 120,97.5 size 1
+fp C2 lib Capacitor_SMD:C_0402_1005Metric value 100n side front at 120,100.94 rot 0 mount smd
+fp C2 text F.Fab 100n at 120,103.44 size 1
+fp C2 text F.SilkS C2 at 120,98.44 size 1
+fp R1 lib Resistor_SMD:R_0402_1005Metric value 10k side front at 100,100 rot 0 mount smd
+fp R1 text F.Fab 10k at 100,102.5 size 1
+fp R1 text F.SilkS R1 at 100,97.5 size 1
+fp R2 lib Resistor_SMD:R_0402_1005Metric value 10k side front at 100,100.94 rot 0 mount smd
+fp R2 text F.Fab 10k at 100,103.44 size 1
+fp R2 text F.SilkS R2 at 100,98.44 size 1
+fp R3 lib Resistor_SMD:R_0402_1005Metric value 10k side front at 100,101.88 rot 0 mount smd
+fp R3 text F.Fab 10k at 100,104.38 size 1
+fp R3 text F.SilkS R3 at 100,99.38 size 1
+fp R4 lib Resistor_SMD:R_0402_1005Metric value 10k side front at 100,102.82 rot 0 mount smd
+fp R4 text F.Fab 10k at 100,105.32 size 1
+fp R4 text F.SilkS R4 at 100,100.32 size 1
+fp R5 lib Resistor_SMD:R_0402_1005Metric value 10k side front at 110,100 rot 0 mount smd
+fp R5 text F.Fab 10k at 110,102.5 size 1
+fp R5 text F.SilkS R5 at 110,97.5 size 1
+fp R6 lib Resistor_SMD:R_0402_1005Metric value 10k side front at 110,101.24 rot 0 mount smd
+fp R6 text F.Fab 10k at 110,103.74 size 1
+fp R6 text F.SilkS R6 at 110,98.74 size 1
+fp R7 lib Resistor_SMD:R_0402_1005Metric value 10k side front at 110,102.48 rot 0 mount smd
+fp R7 text F.Fab 10k at 110,104.98 size 1
+fp R7 text F.SilkS R7 at 110,99.98 size 1
+fp R8 lib Resistor_SMD:R_0402_1005Metric value 10k side front at 110,103.72 rot 0 mount smd
+fp R8 text F.Fab 10k at 110,106.22 size 1
+fp R8 text F.SilkS R8 at 110,101.22 size 1
+fp R9 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 130,100 rot 0 mount smd
+fp R9 text F.Fab 10k at 130,102.5 size 1
+fp R9 text F.SilkS R9 at 130,97.5 size 1
+fp R10 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 130,101.25 rot 0 mount smd
+fp R10 text F.Fab 10k at 130,103.75 size 1
+fp R10 text F.SilkS R10 at 130,98.75 size 1
+fp R11 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 130,102.5 rot 0 mount smd
+fp R11 text F.Fab 10k at 130,105 size 1
+fp R11 text F.SilkS R11 at 130,100 size 1
+fp R12 lib Resistor_SMD:R_0603_1608Metric value 10k side front at 130,103.75 rot 0 mount smd
+fp R12 text F.Fab 10k at 130,106.25 size 1
+fp R12 text F.SilkS R12 at 130,101.25 size 1
+fp R13 lib Resistor_SMD:R_0402_1005Metric value 10k side back at 100,103.76 rot 0 mount smd
+fp R13 text B.Fab 10k at 100,106.26 size 1 mirrored
+fp R13 text B.SilkS R13 at 100,101.26 size 1 mirrored
+label / local IN at 50.8,46.99 net /IN
+label / local IN at 50.8,85.09 net /IN
+label / local IN at 76.2,46.99 net /IN
+label / local IN at 76.2,85.09 net /IN
+label / local IN at 101.6,46.99 net /IN
+label / local IN at 101.6,85.09 net /IN
+label / local IN at 127,46.99 net /IN
+label / local IN at 127,85.09 net /IN
+label / local IN at 152.4,46.99 net /IN
+label / local IN at 152.4,85.09 net /IN
+label / local IN at 177.8,46.99 net /IN
+label / local IN at 177.8,85.09 net /IN
+label / local IN at 203.2,46.99 net /IN
+label / local IN at 203.2,85.09 net /IN
+label / local IN at 228.6,46.99 net /IN
+label / local OUT at 50.8,54.61 net /OUT
+label / local OUT at 50.8,92.71 net /OUT
+label / local OUT at 76.2,54.61 net /OUT
+label / local OUT at 76.2,92.71 net /OUT
+label / local OUT at 101.6,54.61 net /OUT
+label / local OUT at 101.6,92.71 net /OUT
+label / local OUT at 127,54.61 net /OUT
+label / local OUT at 127,92.71 net /OUT
+label / local OUT at 152.4,54.61 net /OUT
+label / local OUT at 152.4,92.71 net /OUT
+label / local OUT at 177.8,54.61 net /OUT
+label / local OUT at 177.8,92.71 net /OUT
+label / local OUT at 203.2,54.61 net /OUT
+label / local OUT at 203.2,92.71 net /OUT
+label / local OUT at 228.6,54.61 net /OUT
+layout file lay-11_tight_small_parts.kicad_pcb
+net /IN class = Default @ sch lay-11_tight_small_parts.kicad_sch note "effective net class"
+net /IN kind named
+net /OUT class = Default @ sch lay-11_tight_small_parts.kicad_sch note "effective net class"
+net /OUT kind named
+pad C1 1 kind smd shape rect at 119.49,100 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /IN
+pad C1 2 kind smd shape rect at 120.51,100 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /OUT
+pad C2 1 kind smd shape rect at 119.49,100.94 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /IN
+pad C2 2 kind smd shape rect at 120.51,100.94 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R1 1 kind smd shape rect at 99.49,100 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /IN
+pad R1 2 kind smd shape rect at 100.51,100 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R2 1 kind smd shape rect at 99.49,100.94 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /IN
+pad R2 2 kind smd shape rect at 100.51,100.94 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R3 1 kind smd shape rect at 99.49,101.88 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /IN
+pad R3 2 kind smd shape rect at 100.51,101.88 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R4 1 kind smd shape rect at 99.49,102.82 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /IN
+pad R4 2 kind smd shape rect at 100.51,102.82 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R5 1 kind smd shape rect at 109.49,100 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /IN
+pad R5 2 kind smd shape rect at 110.51,100 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R6 1 kind smd shape rect at 109.49,101.24 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /IN
+pad R6 2 kind smd shape rect at 110.51,101.24 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R7 1 kind smd shape rect at 109.49,102.48 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /IN
+pad R7 2 kind smd shape rect at 110.51,102.48 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R8 1 kind smd shape rect at 109.49,103.72 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /IN
+pad R8 2 kind smd shape rect at 110.51,103.72 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R9 1 kind smd shape rect at 129.175,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /IN
+pad R9 2 kind smd shape rect at 130.825,100 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R10 1 kind smd shape rect at 129.175,101.25 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /IN
+pad R10 2 kind smd shape rect at 130.825,101.25 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R11 1 kind smd shape rect at 129.175,102.5 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /IN
+pad R11 2 kind smd shape rect at 130.825,102.5 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R12 1 kind smd shape rect at 129.175,103.75 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /IN
+pad R12 2 kind smd shape rect at 130.825,103.75 rot 0 size 0.8,0.95 layers F.Cu,F.Paste,F.Mask net /OUT
+pad R13 1 kind smd shape rect at 99.49,103.76 rot 0 size 0.54,0.64 layers B.Cu,B.Paste,B.Mask net /IN
+pad R13 2 kind smd shape rect at 100.51,103.76 rot 0 size 0.54,0.64 layers B.Cu,B.Paste,B.Mask net /OUT
+part C1 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part C1 field Value = 100n @ sch lay-11_tight_small_parts.kicad_sch
+part C1 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part C1 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part C1 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part C1 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000083 line 101 at 50.8,88.9 rot 0
+part C1 value = text 100n @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part C2 field Footprint = Capacitor_SMD:C_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part C2 field Value = 100n @ sch lay-11_tight_small_parts.kicad_sch
+part C2 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part C2 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part C2 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part C2 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000093 line 110 at 76.2,88.9 rot 0
+part C2 value = text 100n @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R1 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R1 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R1 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R1 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R1 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000003 line 29 at 50.8,50.8 rot 0
+part R1 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R2 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R2 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R2 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R2 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R2 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000013 line 38 at 76.2,50.8 rot 0
+part R2 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R3 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R3 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R3 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R3 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R3 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R3 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000023 line 47 at 101.6,50.8 rot 0
+part R3 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R4 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R4 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R4 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R4 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R4 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R4 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000033 line 56 at 127,50.8 rot 0
+part R4 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R5 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R5 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R5 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R5 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R5 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R5 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000043 line 65 at 152.4,50.8 rot 0
+part R5 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R6 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R6 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R6 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R6 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R6 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R6 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000053 line 74 at 177.8,50.8 rot 0
+part R6 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R7 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R7 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R7 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R7 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R7 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R7 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000063 line 83 at 203.2,50.8 rot 0
+part R7 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R8 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R8 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R8 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R8 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R8 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R8 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000073 line 92 at 228.6,50.8 rot 0
+part R8 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R9 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R9 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R9 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R9 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R9 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R9 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000103 line 119 at 101.6,88.9 rot 0
+part R9 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R10 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R10 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R10 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R10 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R10 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R10 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000113 line 128 at 127,88.9 rot 0
+part R10 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R11 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R11 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R11 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R11 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R11 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R11 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000123 line 137 at 152.4,88.9 rot 0
+part R11 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R12 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R12 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R12 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R12 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R12 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R12 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000133 line 146 at 177.8,88.9 rot 0
+part R12 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+part R13 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch lay-11_tight_small_parts.kicad_sch
+part R13 field Value = 10k @ sch lay-11_tight_small_parts.kicad_sch
+part R13 flag dnp = no @ sch lay-11_tight_small_parts.kicad_sch
+part R13 flag exclude_from_sim = no @ sch lay-11_tight_small_parts.kicad_sch
+part R13 flag in_bom = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R13 flag on_board = yes @ sch lay-11_tight_small_parts.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 1a110000-0000-4000-8000-000000000143 line 155 at 203.2,88.9 rot 0
+part R13 value = text 10k @ sch lay-11_tight_small_parts.kicad_sch note "from the Value field"
+pcbnet /IN
+pcbnet /OUT
+pin C1 1 name "" unit 1 net /IN
+pin C1 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin C1 2 name "" unit 1 net /OUT
+pin C1 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin C2 1 name "" unit 1 net /IN
+pin C2 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin C2 2 name "" unit 1 net /OUT
+pin C2 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R1 1 name "" unit 1 net /IN
+pin R1 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R1 2 name "" unit 1 net /OUT
+pin R1 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R2 1 name "" unit 1 net /IN
+pin R2 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R2 2 name "" unit 1 net /OUT
+pin R2 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R3 1 name "" unit 1 net /IN
+pin R3 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R3 2 name "" unit 1 net /OUT
+pin R3 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R4 1 name "" unit 1 net /IN
+pin R4 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R4 2 name "" unit 1 net /OUT
+pin R4 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R5 1 name "" unit 1 net /IN
+pin R5 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R5 2 name "" unit 1 net /OUT
+pin R5 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R6 1 name "" unit 1 net /IN
+pin R6 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R6 2 name "" unit 1 net /OUT
+pin R6 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R7 1 name "" unit 1 net /IN
+pin R7 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R7 2 name "" unit 1 net /OUT
+pin R7 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R8 1 name "" unit 1 net /IN
+pin R8 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R8 2 name "" unit 1 net /OUT
+pin R8 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R9 1 name "" unit 1 net /IN
+pin R9 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R9 2 name "" unit 1 net /OUT
+pin R9 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R10 1 name "" unit 1 net /IN
+pin R10 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R10 2 name "" unit 1 net /OUT
+pin R10 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R11 1 name "" unit 1 net /IN
+pin R11 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R11 2 name "" unit 1 net /OUT
+pin R11 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R12 1 name "" unit 1 net /IN
+pin R12 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R12 2 name "" unit 1 net /OUT
+pin R12 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R13 1 name "" unit 1 net /IN
+pin R13 1 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+pin R13 2 name "" unit 1 net /OUT
+pin R13 2 type = passive @ sch lay-11_tight_small_parts.kicad_sch
+sheet / name "" file lay-11_tight_small_parts.kicad_sch uuid /
+source file lay-11_tight_small_parts.kicad_pcb
+source file lay-11_tight_small_parts.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1

@@ -1,0 +1,150 @@
+# What better_erc finds on usb-14_hub_straps.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board usb-14_hub_straps"]
+
+[[finding]]
+check = "BOOT-8"
+subjects = ["part U4"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J5"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /NR0_1", "pin U1.28"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /NR0_2", "pin U2.28"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /NR0_3", "pin U3.28"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /NR0_4", "pin U4.28"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /NR0_5", "pin U5.28"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /NR1_1", "pin U1.22"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /NR1_3", "pin U3.22"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /NR1_4", "pin U4.22"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net /NR1_5", "pin U5.22"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net unconnected-(U2-SDA{slash}SMBDATA{slash}NON_REM1-Pad22)", "pin U2.22"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /DET_5", "part R18", "part R23"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /VBUS_1", "part J1"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J1", "part J3", "part J5"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "USB-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "USB-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "USB-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "USB-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /VBUS_1", "pin J1.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /VBUS_3", "pin J3.1"]

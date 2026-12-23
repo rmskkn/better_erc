@@ -1,0 +1,627 @@
+board drv-8_minimum_load
+label / local INTVCC2 at 203.2,82.55 net /INTVCC2
+label / local INTVCC2 at 246.38,50.8 net /INTVCC2
+label / local RFB2 at 101.6,90.17 net /RFB2
+label / local RFB2 at 246.38,60.96 net /RFB2
+label / local RREF2 at 152.4,82.55 net /RREF2
+label / local RREF2 at 246.38,63.5 net /RREF2
+label / local SEC2 at 297.18,53.34 net /SEC2
+label / local SEC2 at 355.6,54.61 net /SEC2
+label / local SW2 at 101.6,82.55 net /SW2
+label / local SW2 at 246.38,58.42 net /SW2
+label / local SW2 at 297.18,50.8 net /SW2
+label / local TC2 at 246.38,66.04 net /TC2
+label / power +3V3_F at 43.18,162.56 net +3V3_F
+label / power +3V3_F at 101.6,153.67 net +3V3_F
+label / power +5V at 43.18,119.38 net +5V
+label / power +5V at 50.8,46.99 net +5V
+label / power +5V at 144.78,48.26 net +5V
+label / power +5V at 195.58,119.38 net +5V
+label / power +5V at 246.38,83.82 net +5V
+label / power +5V at 347.98,119.38 net +5V
+label / power +5V_A at 144.78,55.88 net +5V_A
+label / power +5V_A at 203.2,46.99 net +5V_A
+label / power +5V_B at 50.8,82.55 net +5V_B
+label / power +5V_B at 355.6,46.99 net +5V_B
+label / power +5V_C at 246.38,91.44 net +5V_C
+label / power +5V_C at 304.8,82.55 net +5V_C
+label / power +5V_C at 355.6,82.55 net +5V_C
+label / power +5V_D at 43.18,127 net +5V_D
+label / power +5V_D at 101.6,118.11 net +5V_D
+label / power +5V_D at 152.4,118.11 net +5V_D
+label / power +5V_E at 195.58,127 net +5V_E
+label / power +5V_E at 254,118.11 net +5V_E
+label / power +5V_E at 304.8,118.11 net +5V_E
+label / power +5V_F at 43.18,154.94 net +5V_F
+label / power +5V_F at 43.18,160.02 net +5V_F
+label / power +5V_F at 347.98,127 net +5V_F
+label / power +12V at 101.6,46.99 net +12V
+label / power +12V at 246.38,48.26 net +12V
+label / power +12V at 246.38,53.34 net +12V
+label / power +12V at 297.18,48.26 net +12V
+label / power GND at 43.18,121.92 net GND
+label / power GND at 50.8,54.61 net GND
+label / power GND at 101.6,54.61 net GND
+label / power GND at 144.78,50.8 net GND
+label / power GND at 152.4,90.17 net GND
+label / power GND at 195.58,121.92 net GND
+label / power GND at 203.2,90.17 net GND
+label / power GND at 246.38,55.88 net GND
+label / power GND at 246.38,86.36 net GND
+label / power GND at 347.98,121.92 net GND
+label / power GND_A at 144.78,53.34 net GND_A
+label / power GND_A at 203.2,54.61 net GND_A
+label / power GND_B at 50.8,90.17 net GND_B
+label / power GND_B at 297.18,55.88 net GND_B
+label / power GND_C at 246.38,88.9 net GND_C
+label / power GND_C at 304.8,90.17 net GND_C
+label / power GND_C at 355.6,90.17 net GND_C
+label / power GND_D at 43.18,124.46 net GND_D
+label / power GND_D at 101.6,125.73 net GND_D
+label / power GND_D at 152.4,125.73 net GND_D
+label / power GND_E at 195.58,124.46 net GND_E
+label / power GND_E at 254,125.73 net GND_E
+label / power GND_E at 304.8,125.73 net GND_E
+label / power GND_F at 43.18,157.48 net GND_F
+label / power GND_F at 101.6,161.29 net GND_F
+label / power GND_F at 347.98,124.46 net GND_F
+net +3V3_F class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net +3V3_F kind power
+net +5V class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net +5V kind power
+net +5V_A class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net +5V_A kind power
+net +5V_B class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net +5V_B kind power
+net +5V_C class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net +5V_C kind power
+net +5V_D class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net +5V_D kind power
+net +5V_E class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net +5V_E kind power
+net +5V_F class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net +5V_F kind power
+net +12V class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net +12V kind power
+net /INTVCC2 class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net /INTVCC2 kind named
+net /RFB2 class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net /RFB2 kind named
+net /RREF2 class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net /RREF2 kind named
+net /SEC2 class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net /SEC2 kind named
+net /SW2 class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net /SW2 kind named
+net /TC2 class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net /TC2 kind named
+net GND class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net GND kind power
+net GND_A class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net GND_A kind power
+net GND_B class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net GND_B kind power
+net GND_C class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net GND_C kind power
+net GND_D class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net GND_D kind power
+net GND_E class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net GND_E kind power
+net GND_F class = Default @ sch drv-8_minimum_load.kicad_sch note "effective net class"
+net GND_F kind power
+part C1 field Value = 1uF @ sch drv-8_minimum_load.kicad_sch
+part C1 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part C1 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part C1 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part C1 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000090 line 511 at 203.2,86.36 rot 0
+part C1 value = qty 0.000001 F @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part D1 field Value = B140 @ sch drv-8_minimum_load.kicad_sch
+part D1 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part D1 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part D1 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part D1 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part D1 lib Device:D sheet / symbol Device:D
+part D1 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000066 line 447 at 355.6,50.8 rot 0
+part D1 value = text B140 @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part D2 field Value = 5.6V @ sch drv-8_minimum_load.kicad_sch
+part D2 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part D2 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part D2 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part D2 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part D2 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D2 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000170 line 751 at 304.8,121.92 rot 0
+part D2 value = qty 5.6 V @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch drv-8_minimum_load.kicad_sch
+part J1 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part J1 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part J1 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part J1 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000001 line 277 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part J2 field Value = PWR @ sch drv-8_minimum_load.kicad_sch
+part J2 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part J2 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part J2 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part J2 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000008 line 299 at 101.6,50.8 rot 0
+part J2 value = text PWR @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part J3 field Value = LOAD @ sch drv-8_minimum_load.kicad_sch
+part J3 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part J3 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part J3 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part J3 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000028 line 359 at 203.2,50.8 rot 0
+part J3 value = text LOAD @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part J4 field Value = LOAD @ sch drv-8_minimum_load.kicad_sch
+part J4 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part J4 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part J4 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part J4 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000072 line 463 at 50.8,86.36 rot 0
+part J4 value = text LOAD @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part J5 field Value = LOAD @ sch drv-8_minimum_load.kicad_sch
+part J5 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part J5 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part J5 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part J5 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J5 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000109 line 565 at 304.8,86.36 rot 0
+part J5 value = text LOAD @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part J6 field Value = LOAD @ sch drv-8_minimum_load.kicad_sch
+part J6 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part J6 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part J6 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part J6 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J6 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000136 line 647 at 101.6,121.92 rot 0
+part J6 value = text LOAD @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part J7 field Value = LOAD @ sch drv-8_minimum_load.kicad_sch
+part J7 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part J7 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part J7 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part J7 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J7 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000163 line 729 at 254,121.92 rot 0
+part J7 value = text LOAD @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part J8 field Value = LOAD @ sch drv-8_minimum_load.kicad_sch
+part J8 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part J8 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part J8 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part J8 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part J8 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J8 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000203 line 849 at 101.6,157.48 rot 0
+part J8 value = text LOAD @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part R1 field Value = 154k @ sch drv-8_minimum_load.kicad_sch
+part R1 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part R1 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part R1 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part R1 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000079 line 485 at 101.6,86.36 rot 0
+part R1 value = text 154k @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch drv-8_minimum_load.kicad_sch
+part R2 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part R2 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part R2 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part R2 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000084 line 495 at 152.4,86.36 rot 0
+part R2 value = text 10k @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch drv-8_minimum_load.kicad_sch
+part R3 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part R3 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part R3 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part R3 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000116 line 587 at 355.6,86.36 rot 0
+part R3 value = text 10k @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part R4 field Value = 220 @ sch drv-8_minimum_load.kicad_sch
+part R4 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part R4 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part R4 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part R4 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000143 line 669 at 152.4,121.92 rot 0
+part R4 value = text 220 @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part T1 field Value = 1:1 @ sch drv-8_minimum_load.kicad_sch
+part T1 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part T1 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part T1 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part T1 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part T1 lib Transformer:TRANSF_Test sheet / symbol Transformer:TRANSF_Test
+part T1 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000055 line 421 at 304.8,50.8 rot 0
+part T1 value = text 1:1 @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part U1 field Value = B0505MT-1WR4 @ sch drv-8_minimum_load.kicad_sch
+part U1 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part U1 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part U1 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part U1 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part U1 lib Converter_DCDC:Iso_Module_Test sheet / symbol Converter_DCDC:Iso_Module_Test
+part U1 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000015 line 321 at 152.4,50.8 rot 0
+part U1 value = text B0505MT-1WR4 @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part U2 field Value = LT8302 @ sch drv-8_minimum_load.kicad_sch
+part U2 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part U2 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part U2 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part U2 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part U2 lib Regulator_Switching:Flyback_Test sheet / symbol Regulator_Switching:Flyback_Test
+part U2 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000035 line 381 at 254,50.8 rot 0
+part U2 value = text LT8302 @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part U3 field Value = B0505MT-1WR4 @ sch drv-8_minimum_load.kicad_sch
+part U3 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part U3 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part U3 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part U3 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part U3 lib Converter_DCDC:Iso_Module_Test sheet / symbol Converter_DCDC:Iso_Module_Test
+part U3 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000096 line 527 at 254,86.36 rot 0
+part U3 value = text B0505MT-1WR4 @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part U4 field Value = B0505MT-1WR4 @ sch drv-8_minimum_load.kicad_sch
+part U4 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part U4 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part U4 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part U4 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part U4 lib Converter_DCDC:Iso_Module_Test sheet / symbol Converter_DCDC:Iso_Module_Test
+part U4 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000123 line 609 at 50.8,121.92 rot 0
+part U4 value = text B0505MT-1WR4 @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part U5 field Value = B0505MT-1WR4 @ sch drv-8_minimum_load.kicad_sch
+part U5 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part U5 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part U5 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part U5 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part U5 lib Converter_DCDC:Iso_Module_Test sheet / symbol Converter_DCDC:Iso_Module_Test
+part U5 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000150 line 691 at 203.2,121.92 rot 0
+part U5 value = text B0505MT-1WR4 @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part U6 field Value = B0505MT-1WR4 @ sch drv-8_minimum_load.kicad_sch
+part U6 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part U6 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part U6 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part U6 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part U6 lib Converter_DCDC:Iso_Module_Test sheet / symbol Converter_DCDC:Iso_Module_Test
+part U6 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000177 line 773 at 355.6,121.92 rot 0
+part U6 value = text B0505MT-1WR4 @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+part U7 field Value = TLV70233 @ sch drv-8_minimum_load.kicad_sch
+part U7 flag dnp = no @ sch drv-8_minimum_load.kicad_sch
+part U7 flag exclude_from_sim = no @ sch drv-8_minimum_load.kicad_sch
+part U7 flag in_bom = yes @ sch drv-8_minimum_load.kicad_sch
+part U7 flag on_board = yes @ sch drv-8_minimum_load.kicad_sch
+part U7 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U7 unit 1 sheet / uuid 3d408000-0000-4000-8000-000000000190 line 811 at 50.8,157.48 rot 0
+part U7 value = text TLV70233 @ sch drv-8_minimum_load.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /INTVCC2
+pin C1 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin D1 1 name K unit 1 net +5V_B
+pin D1 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin D1 2 name A unit 1 net /SEC2
+pin D1 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin D2 1 name K unit 1 net +5V_E
+pin D2 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin D2 2 name A unit 1 net GND_E
+pin D2 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +12V
+pin J2 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +5V_A
+pin J3 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND_A
+pin J3 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J4 1 name Pin_1 unit 1 net +5V_B
+pin J4 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND_B
+pin J4 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J5 1 name Pin_1 unit 1 net +5V_C
+pin J5 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J5 2 name Pin_2 unit 1 net GND_C
+pin J5 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J6 1 name Pin_1 unit 1 net +5V_D
+pin J6 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J6 2 name Pin_2 unit 1 net GND_D
+pin J6 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J7 1 name Pin_1 unit 1 net +5V_E
+pin J7 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J7 2 name Pin_2 unit 1 net GND_E
+pin J7 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J8 1 name Pin_1 unit 1 net +3V3_F
+pin J8 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin J8 2 name Pin_2 unit 1 net GND_F
+pin J8 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin R1 1 name "" unit 1 net /SW2
+pin R1 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin R1 2 name "" unit 1 net /RFB2
+pin R1 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin R2 1 name "" unit 1 net /RREF2
+pin R2 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin R3 1 name "" unit 1 net +5V_C
+pin R3 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin R3 2 name "" unit 1 net GND_C
+pin R3 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin R4 1 name "" unit 1 net +5V_D
+pin R4 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin R4 2 name "" unit 1 net GND_D
+pin R4 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin T1 1 name AA unit 1 net +12V
+pin T1 1 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin T1 2 name AB unit 1 net /SW2
+pin T1 2 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin T1 3 name SA unit 1 net /SEC2
+pin T1 3 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin T1 4 name SB unit 1 net GND_B
+pin T1 4 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin U1 1 name Vin unit 1 net +5V
+pin U1 1 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U1 3 name 0V unit 1 net GND_A
+pin U1 3 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U1 4 name +Vo unit 1 net +5V_A
+pin U1 4 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U2 1 name EN/UVLO unit 1 net +12V
+pin U2 1 type = input @ sch drv-8_minimum_load.kicad_sch
+pin U2 2 name INTVCC unit 1 net /INTVCC2
+pin U2 2 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U2 3 name VIN unit 1 net +12V
+pin U2 3 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U2 4 name GND unit 1 net GND
+pin U2 4 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U2 5 name SW unit 1 net /SW2
+pin U2 5 type = output @ sch drv-8_minimum_load.kicad_sch
+pin U2 6 name RFB unit 1 net /RFB2
+pin U2 6 type = input @ sch drv-8_minimum_load.kicad_sch
+pin U2 7 name RREF unit 1 net /RREF2
+pin U2 7 type = input @ sch drv-8_minimum_load.kicad_sch
+pin U2 8 name TC unit 1 net /TC2
+pin U2 8 type = passive @ sch drv-8_minimum_load.kicad_sch
+pin U3 1 name Vin unit 1 net +5V
+pin U3 1 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U3 3 name 0V unit 1 net GND_C
+pin U3 3 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U3 4 name +Vo unit 1 net +5V_C
+pin U3 4 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U4 1 name Vin unit 1 net +5V
+pin U4 1 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U4 3 name 0V unit 1 net GND_D
+pin U4 3 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U4 4 name +Vo unit 1 net +5V_D
+pin U4 4 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U5 1 name Vin unit 1 net +5V
+pin U5 1 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U5 3 name 0V unit 1 net GND_E
+pin U5 3 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U5 4 name +Vo unit 1 net +5V_E
+pin U5 4 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U6 1 name Vin unit 1 net +5V
+pin U6 1 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U6 2 name GND unit 1 net GND
+pin U6 2 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U6 3 name 0V unit 1 net GND_F
+pin U6 3 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U6 4 name +Vo unit 1 net +5V_F
+pin U6 4 type = power_out @ sch drv-8_minimum_load.kicad_sch
+pin U7 1 name IN unit 1 net +5V_F
+pin U7 1 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U7 2 name GND unit 1 net GND_F
+pin U7 2 type = power_in @ sch drv-8_minimum_load.kicad_sch
+pin U7 3 name EN unit 1 net +5V_F
+pin U7 3 type = input @ sch drv-8_minimum_load.kicad_sch
+pin U7 4 name OUT unit 1 net +3V3_F
+pin U7 4 type = power_out @ sch drv-8_minimum_load.kicad_sch
+sheet / name "" file drv-8_minimum_load.kicad_sch uuid /
+source file drv-8_minimum_load.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 14c525a21a3448bf
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Converter_DCDC:Iso_Module_Test description "Isolated DC/DC converter module, test symbol"
+symbol Converter_DCDC:Iso_Module_Test field Description "Isolated DC/DC converter module, test symbol"
+symbol Converter_DCDC:Iso_Module_Test field Reference U
+symbol Converter_DCDC:Iso_Module_Test field Value Iso_Module_Test
+symbol Converter_DCDC:Iso_Module_Test hash bcfd89f86e749798
+symbol Converter_DCDC:Iso_Module_Test pin 1 unit 1 body 1 name Vin type power_in style line
+symbol Converter_DCDC:Iso_Module_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Converter_DCDC:Iso_Module_Test pin 3 unit 1 body 1 name 0V type power_out style line
+symbol Converter_DCDC:Iso_Module_Test pin 4 unit 1 body 1 name +Vo type power_out style line
+symbol Converter_DCDC:Iso_Module_Test units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 4f61469a234b07ab
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D description Diode
+symbol Device:D field Description Diode
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash bf1f831fcfef1133
+symbol Device:D pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D units 1
+symbol Device:D_Zener description "Zener diode"
+symbol Device:D_Zener field Description "Zener diode"
+symbol Device:D_Zener field Reference D
+symbol Device:D_Zener field Value D_Zener
+symbol Device:D_Zener hash 871258ea9bdb13d4
+symbol Device:D_Zener pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Zener pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Zener units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 7be2b59127b371a9
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Linear:LDO_EN_Test description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Reference U
+symbol Regulator_Linear:LDO_EN_Test field Value LDO_EN_Test
+symbol Regulator_Linear:LDO_EN_Test hash 1397a0b6fd00f81b
+symbol Regulator_Linear:LDO_EN_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_EN_Test pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_EN_Test units 1
+symbol Regulator_Switching:Flyback_Test description "Isolated flyback converter without optocoupler, test symbol"
+symbol Regulator_Switching:Flyback_Test field Description "Isolated flyback converter without optocoupler, test symbol"
+symbol Regulator_Switching:Flyback_Test field Reference U
+symbol Regulator_Switching:Flyback_Test field Value Flyback_Test
+symbol Regulator_Switching:Flyback_Test hash b99aa1f057b9e664
+symbol Regulator_Switching:Flyback_Test pin 1 unit 1 body 1 name EN/UVLO type input style line
+symbol Regulator_Switching:Flyback_Test pin 2 unit 1 body 1 name INTVCC type power_out style line
+symbol Regulator_Switching:Flyback_Test pin 3 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Flyback_Test pin 4 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Flyback_Test pin 5 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Flyback_Test pin 6 unit 1 body 1 name RFB type input style line
+symbol Regulator_Switching:Flyback_Test pin 7 unit 1 body 1 name RREF type input style line
+symbol Regulator_Switching:Flyback_Test pin 8 unit 1 body 1 name TC type passive style line
+symbol Regulator_Switching:Flyback_Test units 1
+symbol Transformer:TRANSF_Test description "Transformer, test symbol"
+symbol Transformer:TRANSF_Test field Description "Transformer, test symbol"
+symbol Transformer:TRANSF_Test field Reference T
+symbol Transformer:TRANSF_Test field Value TRANSF_Test
+symbol Transformer:TRANSF_Test hash 88b2efeda2a1fc54
+symbol Transformer:TRANSF_Test pin 1 unit 1 body 1 name AA type passive style line
+symbol Transformer:TRANSF_Test pin 2 unit 1 body 1 name AB type passive style line
+symbol Transformer:TRANSF_Test pin 3 unit 1 body 1 name SA type passive style line
+symbol Transformer:TRANSF_Test pin 4 unit 1 body 1 name SB type passive style line
+symbol Transformer:TRANSF_Test units 1
+symbol power:+3V3_F description "Power symbol +3V3_F"
+symbol power:+3V3_F field Description "Power symbol +3V3_F"
+symbol power:+3V3_F field Reference "#PWR"
+symbol power:+3V3_F field Value +3V3_F
+symbol power:+3V3_F hash 4eb73022ea0771e8
+symbol power:+3V3_F pin 1 unit 1 body 1 name +3V3_F type power_in style line
+symbol power:+3V3_F units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:+5V_A description "Power symbol +5V_A"
+symbol power:+5V_A field Description "Power symbol +5V_A"
+symbol power:+5V_A field Reference "#PWR"
+symbol power:+5V_A field Value +5V_A
+symbol power:+5V_A hash 5e83fa91a5d57efa
+symbol power:+5V_A pin 1 unit 1 body 1 name +5V_A type power_in style line
+symbol power:+5V_A units 1 power global
+symbol power:+5V_B description "Power symbol +5V_B"
+symbol power:+5V_B field Description "Power symbol +5V_B"
+symbol power:+5V_B field Reference "#PWR"
+symbol power:+5V_B field Value +5V_B
+symbol power:+5V_B hash f27c62048212a979
+symbol power:+5V_B pin 1 unit 1 body 1 name +5V_B type power_in style line
+symbol power:+5V_B units 1 power global
+symbol power:+5V_C description "Power symbol +5V_C"
+symbol power:+5V_C field Description "Power symbol +5V_C"
+symbol power:+5V_C field Reference "#PWR"
+symbol power:+5V_C field Value +5V_C
+symbol power:+5V_C hash 9396b52a27f85c54
+symbol power:+5V_C pin 1 unit 1 body 1 name +5V_C type power_in style line
+symbol power:+5V_C units 1 power global
+symbol power:+5V_D description "Power symbol +5V_D"
+symbol power:+5V_D field Description "Power symbol +5V_D"
+symbol power:+5V_D field Reference "#PWR"
+symbol power:+5V_D field Value +5V_D
+symbol power:+5V_D hash 09610d355b20704b
+symbol power:+5V_D pin 1 unit 1 body 1 name +5V_D type power_in style line
+symbol power:+5V_D units 1 power global
+symbol power:+5V_E description "Power symbol +5V_E"
+symbol power:+5V_E field Description "Power symbol +5V_E"
+symbol power:+5V_E field Reference "#PWR"
+symbol power:+5V_E field Value +5V_E
+symbol power:+5V_E hash 2b7783668ef3c16e
+symbol power:+5V_E pin 1 unit 1 body 1 name +5V_E type power_in style line
+symbol power:+5V_E units 1 power global
+symbol power:+5V_F description "Power symbol +5V_F"
+symbol power:+5V_F field Description "Power symbol +5V_F"
+symbol power:+5V_F field Reference "#PWR"
+symbol power:+5V_F field Value +5V_F
+symbol power:+5V_F hash 48cc45243d6f77a5
+symbol power:+5V_F pin 1 unit 1 body 1 name +5V_F type power_in style line
+symbol power:+5V_F units 1 power global
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:GND_A description "Power symbol GND_A"
+symbol power:GND_A field Description "Power symbol GND_A"
+symbol power:GND_A field Reference "#PWR"
+symbol power:GND_A field Value GND_A
+symbol power:GND_A hash 4ba4e5561420cc91
+symbol power:GND_A pin 1 unit 1 body 1 name GND_A type power_in style line
+symbol power:GND_A units 1 power global
+symbol power:GND_B description "Power symbol GND_B"
+symbol power:GND_B field Description "Power symbol GND_B"
+symbol power:GND_B field Reference "#PWR"
+symbol power:GND_B field Value GND_B
+symbol power:GND_B hash 1231409092ed72ca
+symbol power:GND_B pin 1 unit 1 body 1 name GND_B type power_in style line
+symbol power:GND_B units 1 power global
+symbol power:GND_C description "Power symbol GND_C"
+symbol power:GND_C field Description "Power symbol GND_C"
+symbol power:GND_C field Reference "#PWR"
+symbol power:GND_C field Value GND_C
+symbol power:GND_C hash ad1fdde4b3db0977
+symbol power:GND_C pin 1 unit 1 body 1 name GND_C type power_in style line
+symbol power:GND_C units 1 power global
+symbol power:GND_D description "Power symbol GND_D"
+symbol power:GND_D field Description "Power symbol GND_D"
+symbol power:GND_D field Reference "#PWR"
+symbol power:GND_D field Value GND_D
+symbol power:GND_D hash d360db4c1f3115d8
+symbol power:GND_D pin 1 unit 1 body 1 name GND_D type power_in style line
+symbol power:GND_D units 1 power global
+symbol power:GND_E description "Power symbol GND_E"
+symbol power:GND_E field Description "Power symbol GND_E"
+symbol power:GND_E field Reference "#PWR"
+symbol power:GND_E field Value GND_E
+symbol power:GND_E hash 2a530d01fbe5b16d
+symbol power:GND_E pin 1 unit 1 body 1 name GND_E type power_in style line
+symbol power:GND_E units 1 power global
+symbol power:GND_F description "Power symbol GND_F"
+symbol power:GND_F field Description "Power symbol GND_F"
+symbol power:GND_F field Reference "#PWR"
+symbol power:GND_F field Value GND_F
+symbol power:GND_F hash 89f7362f8048bb26
+symbol power:GND_F pin 1 unit 1 body 1 name GND_F type power_in style line
+symbol power:GND_F units 1 power global

@@ -378,8 +378,41 @@ pub struct Zone {
     pub thermal_bridge_width: Option<i64>,
     /// A rule area: the keepouts it sets (`tracks`, `vias`, `pads`, `copperpour`, `footprints`), `not_allowed`
     pub keepout: Vec<(String, String)>,
-    /// Whether it is filled (the fill itself is not kept)
+    /// Whether it is filled
     pub filled: bool,
+    /// The copper of the fill, one polygon for each island on each layer; empty when the zone was never filled, or
+    /// no copper is left of it
+    #[serde(default)]
+    pub fills: Vec<ZoneFill>,
+}
+
+/// One filled polygon of a zone. A hole in it is joined to its outer edge by a slit without width.
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+pub struct ZoneFill {
+    pub layer: String,
+    /// In nm, 32 bits each as in KiCad itself: the fills of a large board have hundreds of thousands of corners
+    corners: Vec<[i32; 2]>,
+}
+
+impl ZoneFill {
+    /// `None` when a corner is farther out than the 2.1 m that 32 bits hold
+    pub fn new(layer: &str, corners: &[Pt]) -> Option<ZoneFill> {
+        let narrow = |v: i64| i32::try_from(v).ok();
+        let mut kept = Vec::with_capacity(corners.len());
+        for p in corners {
+            kept.push([narrow(p.x)?, narrow(p.y)?]);
+        }
+        Some(ZoneFill {
+            layer: layer.to_owned(),
+            corners: kept,
+        })
+    }
+
+    pub fn corners(&self) -> impl ExactSizeIterator<Item = Pt> + '_ {
+        self.corners
+            .iter()
+            .map(|[x, y]| Pt::new(i64::from(*x), i64::from(*y)))
+    }
 }
 
 /// The board as read from a `.kicad_pcb`

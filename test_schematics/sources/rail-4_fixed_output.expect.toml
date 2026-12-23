@@ -1,0 +1,129 @@
+# What better_erc finds on rail-4_fixed_output.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board rail-4_fixed_output"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +1V8_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +2V5_LDO"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VCORE"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VIO"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U1.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U2.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U3.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U4.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +5V", "pin U5.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-4"
+subjects = ["net +1V8", "net +1V8_A", "part FB1"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J1.1"]
+
+[[finding]]
+check = "RAIL-3"
+subjects = ["net +2V5_LDO", "part U3"]
+
+[[finding]]
+check = "RAIL-4"
+subjects = ["net +1V8", "net +1V8_A", "part U1"]
+
+[[finding]]
+check = "RAIL-4"
+subjects = ["net VCORE", "part U2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +1V8_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +2V5_LDO"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VCORE"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VIO"]

@@ -1,0 +1,45 @@
+# What better_erc finds on pas-20_commercial_passives.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "PAS-20"
+subjects = ["part C1"]
+
+[[finding]]
+check = "PAS-20"
+subjects = ["part R1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /N3", "pin J2.3"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /N4", "pin J2.4"]

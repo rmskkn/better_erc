@@ -1,0 +1,135 @@
+# What better_erc finds on pas-36_choke_for_a_slow_bus.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part L1"]
+confidence = "estimate"
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part L2"]
+confidence = "estimate"
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part L3"]
+confidence = "estimate"
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part L4"]
+confidence = "estimate"
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part L5"]
+confidence = "estimate"
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J7"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_RX", "pin J6.2", "pin U2.4"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /CAN_TX", "pin J6.1", "pin U2.1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U2"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U3"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U4"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U5"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /CAN_TX", "pin U2.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "NAME-2"
+subjects = ["net /A_CN", "net /A_CP", "net /B_CN", "net /B_CP", "net /C_CN", "net /C_CP", "net /D_CN", "net /D_CP", "net /E_CN", "net /E_CP"]
+
+[[finding]]
+check = "PAS-36"
+subjects = ["part L1"]
+
+[[finding]]
+check = "PAS-36"
+subjects = ["part L4"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J7.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /D_N", "pin U4.4"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /D_P", "pin U4.3"]

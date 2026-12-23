@@ -1,5 +1,7 @@
 [docs]
 DS00001692E = "Microchip USB251xB, USB251xBi, DS00001692E, 2023"
+DS00004541A = "Microchip USB2514B Hardware Design Checklist, DS00004541A, 2022"
+DS80000627D = "Microchip USB251xB/xBi silicon errata, DS80000627D, March 2019"
 
 [[part]]
 name = "USB251xB"
@@ -7,6 +9,7 @@ match = ["USB2512B*", "USB2513B*", "USB2514B*"]
 
 [part.figures]
 clock_error_max = { max = 350e-6, doc = "DS00001692E section 7.1 p. 44, section 7.2 p. 45" }
+i2c_timeout = { min = 25e-3, max = 35e-3, doc = "DS00001692E section 5.3.3 p. 34" }
 usb_pull_up = { typ = 0.0, doc = "DS00001692E section 1.0 p. 4, built in" }
 usb_rate = { max = 480e6, doc = "DS00001692E section 1.0 p. 4, high speed" }
 usb_series_resistor = { typ = 0.0, doc = "DS00001692E section 1.0 p. 4, series terminations built in" }
@@ -43,3 +46,24 @@ kind = "resistor"
 to = "ground"
 value = { min = 11880.0, typ = 12000.0, max = 12120.0, doc = "DS00001692E table 3-2 p. 12, 1 %" }
 doc = "DS00001692E table 3-2 p. 12"
+
+[part.usb_hub]
+upstream = ["USBDP_UP", "USBDM_UP"]
+ports = [
+    ["USBDP_DN1", "USBDM_DN1"],
+    ["USBDP_DN2", "USBDM_DN2"],
+    ["USBDP_DN3", "USBDM_DN3"],
+    ["USBDP_DN4", "USBDM_DN4"],
+]
+vbus_detect = "VBUS_DET"
+mode = ["CFG_SEL0", "CFG_SEL1"]
+straps_when_low = "CFG_SEL0"
+non_removable = ["NON_REM0", "NON_REM1"]
+doc = "DS00001692E table 3-2 p. 12-14, table 5-1 p. 19; DS00004541A section 8.0 p. 11"
+
+[[part.erratum]]
+id = "module 3"
+when = { bus_without_held_reset = { bus = ["SDA", "SCL"], reset = "RESET_N" } }
+effect = "while its supply rises it pulls the bus low for a moment, which can upset the state of the other parts there"
+fix = "RESET_N held low through power-up: 100 kΩ to 3.3 V with 220 nF to ground, or a controller that drives it"
+doc = "DS80000627D module 3 p. 3"

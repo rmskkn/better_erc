@@ -9,6 +9,10 @@ check = "BOM-16"
 subjects = ["part R101", "part R102"]
 
 [[finding]]
+check = "BOOT-10"
+subjects = ["part U2"]
+
+[[finding]]
 check = "DBG-10"
 subjects = ["net +1V2"]
 
@@ -135,6 +139,30 @@ subjects = ["net +5V", "pin J1.1"]
 [[finding]]
 check = "PIN-6"
 subjects = ["net +5V", "part J1", "part U10"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +1V2", "part U1"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +1V2", "part U2"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +1V2", "part U3"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +1V2", "part U4"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +1V2", "part U5"]
+
+[[finding]]
+check = "RATE-11"
+subjects = ["net +1V2", "part U6"]
 
 [[finding]]
 check = "SEQ-8"

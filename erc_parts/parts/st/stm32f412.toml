@@ -10,6 +10,7 @@ match = ["STM32F412*"]
 [part.figures]
 frequency_in = { min = 4e6, max = 26e6, doc = "AN2867 table 6 p. 29" }
 low_speed_gm_crit = { min = 0.56e-6, max = 1.5e-6, doc = "AN2867 table 5 p. 25, low and high drive" }
+osc_gm_crit = { max = 1e-3, doc = "DS11139 table 41 p. 108, at startup" }
 
 [[part.pin]]
 names = [

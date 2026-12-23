@@ -28,7 +28,7 @@ References used throughout:
 | [`PIN-4` No overcurrent protection (fuse, polyfuse, eFuse) on a power input](pin-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-5` No overvoltage protection (TVS, clamp, OVP switch) on a power input](pin-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-6` No input filter (bulk capacitor, ferrite or LC) on a power input](pin-6.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`PIN-7` Fuse rating vs the expected current: holds the worst-case normal load, blows on the fault it is there for](pin-7.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`PIN-7` Fuse rating vs the expected current: holds the worst-case normal load, blows on the fault it is there for](pin-7.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`PIN-8` TVS standoff voltage below the input's operating maximum: it conducts in normal operation and burns](pin-8.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-9` TVS clamping voltage above the absolute maximum of what it protects (the regulator or part behind it)](pin-9.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`PIN-10` Polyfuse hold current below the load, or its resistance in series with a supply that needs to be accurate](pin-10.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |

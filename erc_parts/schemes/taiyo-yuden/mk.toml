@@ -1,0 +1,105 @@
+# Taiyo Yuden EMK, LMK, UMK and the like: multilayer ceramic capacitors of the high dielectric type, part numbers up to 2023.
+# The catalog with the old numbering was not at hand: the codes come from the old and new numbers the maker prints side by
+# side, from its spec sheets and from listings. Codes seen in none of them are left out.
+[scheme]
+id = "taiyo-yuden.mk"
+version = 1
+maker = "TAIYO YUDEN CO., LTD."
+aliases = ["Taiyo Yuden"]
+class = "capacitor.ceramic"
+title = "Taiyo Yuden MK multilayer ceramic capacitors, numbers up to 2023"
+sources = [
+  { doc = "Taiyo Yuden catalog: Multilayer ceramic capacitors for general electronic equipment for consumer, LW reversal type, c_mlcc_S_e-E10R01 (Mar 2023), which lists old numbers beside new ones", url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5731/MSR01_e.pdf", fetched = "2026-12-23", pages = "8-9" },
+  { doc = "Taiyo Yuden spec sheet UMK212BB7225KG-T (31 May 2022)", url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/992/UMK212BB7225KG-T_SS.pdf", fetched = "2026-12-23", pages = "1", note = "the maker's sheet as Digi-Key hosts it" },
+  { doc = "Taiyo Yuden spec sheet MSASG31LSB5106MTNA01, names its previous number GMK316BJ106ML-T", url = "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MSASG31LSB5106MTNA01", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "size"
+
+[implies]
+technology = "mlcc"
+
+[[segment]]
+name = "voltage"
+param = "rated_voltage"
+note = "P to T: old and new numbers side by side; G and U: the spec sheets"
+table = { P = "2.5V", A = "4V", J = "6.3V", L = "10V", E = "16V", T = "25V", G = "35V", U = "50V" }
+
+[[segment]]
+name = "series"
+literal = "MK"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "metric size: 212 and 316 in the spec sheets, 105, 107 and 325 as listed at Digi-Key"
+table = { "105" = "0402", "107" = "0603", "212" = "0805", "316" = "1206", "325" = "1210" }
+
+[[segment]]
+name = "dielectric"
+param = "dielectric"
+note = "a leading B is a dimension tolerance"
+table = { BJ = "X5R", BBJ = "X5R", "B7" = "X7R", "BB7" = "X7R", "C6" = "X6S", "C7" = "X7S" }
+
+[[segment]]
+name = "capacitance"
+param = "capacitance"
+code = "eia3"
+unit = "pF"
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+table = { K = "±10%", M = "±20%" }
+
+[[segment]]
+name = "thickness"
+note = "thickness code"
+free = { chars = "A-Z", len = 1 }
+
+[[segment]]
+name = "dash"
+literal = "-"
+
+[[segment]]
+name = "packaging"
+free = { chars = "A-Z", len = { min = 1, max = 2 } }
+
+[[example]]
+mpn = "UMK212BB7225KG-T"
+params = { rated_voltage = "50V", case_eia = "0805", dielectric = "X7R", capacitance = "2.2µF", tolerance = "±10%" }
+source = "spec sheet UMK212BB7225KG-T"
+
+[[example]]
+mpn = "GMK316BJ106ML-T"
+params = { rated_voltage = "35V", case_eia = "1206", dielectric = "X5R", capacitance = "10µF", tolerance = "±20%" }
+source = "spec sheet MSASG31LSB5106MTNA01, previous number"
+
+[[example]]
+mpn = "JMK105BJ105KV-F"
+params = { rated_voltage = "6.3V", case_eia = "0402", dielectric = "X5R", capacitance = "1µF", tolerance = "±10%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "JMK107BB7475KA-T"
+params = { rated_voltage = "6.3V", case_eia = "0603", dielectric = "X7R", capacitance = "4.7µF", tolerance = "±10%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "LMK325B7476MM-PR"
+params = { rated_voltage = "10V", case_eia = "1210", dielectric = "X7R", capacitance = "47µF", tolerance = "±20%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "EMK105B7224KV-FR"
+params = { rated_voltage = "16V", case_eia = "0402", dielectric = "X7R", capacitance = "220nF", tolerance = "±10%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "TMK316B7106KL-TD"
+params = { rated_voltage = "25V", case_eia = "1206", dielectric = "X7R", capacitance = "10µF", tolerance = "±10%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "UMK107BJ105KA-T"
+params = { rated_voltage = "50V", case_eia = "0603", dielectric = "X5R", capacitance = "1µF", tolerance = "±10%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

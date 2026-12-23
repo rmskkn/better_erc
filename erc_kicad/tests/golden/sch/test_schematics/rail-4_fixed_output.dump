@@ -1,0 +1,273 @@
+board rail-4_fixed_output
+label / power +1V8 at 93.98,55.88 net +1V8
+label / power +1V8 at 152.4,46.99 net +1V8
+label / power +1V8_A at 50.8,82.55 net +1V8_A
+label / power +1V8_A at 152.4,54.61 net +1V8_A
+label / power +1V8_B at 101.6,90.17 net +1V8_B
+label / power +1V8_B at 297.18,55.88 net +1V8_B
+label / power +2V5_LDO at 101.6,82.55 net +2V5_LDO
+label / power +2V5_LDO at 246.38,55.88 net +2V5_LDO
+label / power +5V at 50.8,46.99 net +5V
+label / power +5V at 93.98,48.26 net +5V
+label / power +5V at 93.98,53.34 net +5V
+label / power +5V at 195.58,48.26 net +5V
+label / power +5V at 195.58,53.34 net +5V
+label / power +5V at 246.38,48.26 net +5V
+label / power +5V at 246.38,53.34 net +5V
+label / power +5V at 297.18,48.26 net +5V
+label / power +5V at 297.18,53.34 net +5V
+label / power +5V at 347.98,48.26 net +5V
+label / power +5V at 347.98,53.34 net +5V
+label / power GND at 50.8,54.61 net GND
+label / power GND at 93.98,50.8 net GND
+label / power GND at 152.4,90.17 net GND
+label / power GND at 195.58,50.8 net GND
+label / power GND at 246.38,50.8 net GND
+label / power GND at 297.18,50.8 net GND
+label / power GND at 347.98,50.8 net GND
+label / power VCORE at 50.8,90.17 net VCORE
+label / power VCORE at 195.58,55.88 net VCORE
+label / power VIO at 152.4,82.55 net VIO
+label / power VIO at 347.98,55.88 net VIO
+net +1V8 class = Default @ sch rail-4_fixed_output.kicad_sch note "effective net class"
+net +1V8 kind power
+net +1V8_A class = Default @ sch rail-4_fixed_output.kicad_sch note "effective net class"
+net +1V8_A kind power
+net +1V8_B class = Default @ sch rail-4_fixed_output.kicad_sch note "effective net class"
+net +1V8_B kind power
+net +2V5_LDO class = Default @ sch rail-4_fixed_output.kicad_sch note "effective net class"
+net +2V5_LDO kind power
+net +5V class = Default @ sch rail-4_fixed_output.kicad_sch note "effective net class"
+net +5V kind power
+net GND class = Default @ sch rail-4_fixed_output.kicad_sch note "effective net class"
+net GND kind power
+net VCORE class = Default @ sch rail-4_fixed_output.kicad_sch note "effective net class"
+net VCORE kind power
+net VIO class = Default @ sch rail-4_fixed_output.kicad_sch note "effective net class"
+net VIO kind power
+part FB1 field Value = 600R @ sch rail-4_fixed_output.kicad_sch
+part FB1 flag dnp = no @ sch rail-4_fixed_output.kicad_sch
+part FB1 flag exclude_from_sim = no @ sch rail-4_fixed_output.kicad_sch
+part FB1 flag in_bom = yes @ sch rail-4_fixed_output.kicad_sch
+part FB1 flag on_board = yes @ sch rail-4_fixed_output.kicad_sch
+part FB1 lib Device:FerriteBead sheet / symbol Device:FerriteBead
+part FB1 unit 1 sheet / uuid 3a204000-0000-4000-8000-000000000021 line 181 at 152.4,50.8 rot 0
+part FB1 value = qty 600 ohm @ sch rail-4_fixed_output.kicad_sch note "from the Value field"
+part J1 field Value = PWR @ sch rail-4_fixed_output.kicad_sch
+part J1 flag dnp = no @ sch rail-4_fixed_output.kicad_sch
+part J1 flag exclude_from_sim = no @ sch rail-4_fixed_output.kicad_sch
+part J1 flag in_bom = yes @ sch rail-4_fixed_output.kicad_sch
+part J1 flag on_board = yes @ sch rail-4_fixed_output.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 3a204000-0000-4000-8000-000000000001 line 121 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch rail-4_fixed_output.kicad_sch note "from the Value field"
+part J2 field Value = LOAD @ sch rail-4_fixed_output.kicad_sch
+part J2 flag dnp = no @ sch rail-4_fixed_output.kicad_sch
+part J2 flag exclude_from_sim = no @ sch rail-4_fixed_output.kicad_sch
+part J2 flag in_bom = yes @ sch rail-4_fixed_output.kicad_sch
+part J2 flag on_board = yes @ sch rail-4_fixed_output.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 3a204000-0000-4000-8000-000000000080 line 355 at 50.8,86.36 rot 0
+part J2 value = text LOAD @ sch rail-4_fixed_output.kicad_sch note "from the Value field"
+part J3 field Value = LOAD @ sch rail-4_fixed_output.kicad_sch
+part J3 flag dnp = no @ sch rail-4_fixed_output.kicad_sch
+part J3 flag exclude_from_sim = no @ sch rail-4_fixed_output.kicad_sch
+part J3 flag in_bom = yes @ sch rail-4_fixed_output.kicad_sch
+part J3 flag on_board = yes @ sch rail-4_fixed_output.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 3a204000-0000-4000-8000-000000000087 line 377 at 101.6,86.36 rot 0
+part J3 value = text LOAD @ sch rail-4_fixed_output.kicad_sch note "from the Value field"
+part J4 field Value = LOAD @ sch rail-4_fixed_output.kicad_sch
+part J4 flag dnp = no @ sch rail-4_fixed_output.kicad_sch
+part J4 flag exclude_from_sim = no @ sch rail-4_fixed_output.kicad_sch
+part J4 flag in_bom = yes @ sch rail-4_fixed_output.kicad_sch
+part J4 flag on_board = yes @ sch rail-4_fixed_output.kicad_sch
+part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J4 unit 1 sheet / uuid 3a204000-0000-4000-8000-000000000094 line 399 at 152.4,86.36 rot 0
+part J4 value = text LOAD @ sch rail-4_fixed_output.kicad_sch note "from the Value field"
+part U1 field Value = NCP563SQ33T1G @ sch rail-4_fixed_output.kicad_sch
+part U1 flag dnp = no @ sch rail-4_fixed_output.kicad_sch
+part U1 flag exclude_from_sim = no @ sch rail-4_fixed_output.kicad_sch
+part U1 flag in_bom = yes @ sch rail-4_fixed_output.kicad_sch
+part U1 flag on_board = yes @ sch rail-4_fixed_output.kicad_sch
+part U1 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U1 unit 1 sheet / uuid 3a204000-0000-4000-8000-000000000008 line 143 at 101.6,50.8 rot 0
+part U1 value = text NCP563SQ33T1G @ sch rail-4_fixed_output.kicad_sch note "from the Value field"
+part U2 field Value = TLV70233 @ sch rail-4_fixed_output.kicad_sch
+part U2 flag dnp = no @ sch rail-4_fixed_output.kicad_sch
+part U2 flag exclude_from_sim = no @ sch rail-4_fixed_output.kicad_sch
+part U2 flag in_bom = yes @ sch rail-4_fixed_output.kicad_sch
+part U2 flag on_board = yes @ sch rail-4_fixed_output.kicad_sch
+part U2 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U2 unit 1 sheet / uuid 3a204000-0000-4000-8000-000000000028 line 203 at 203.2,50.8 rot 0
+part U2 value = text TLV70233 @ sch rail-4_fixed_output.kicad_sch note "from the Value field"
+part U3 field Value = TLV70233 @ sch rail-4_fixed_output.kicad_sch
+part U3 flag dnp = no @ sch rail-4_fixed_output.kicad_sch
+part U3 flag exclude_from_sim = no @ sch rail-4_fixed_output.kicad_sch
+part U3 flag in_bom = yes @ sch rail-4_fixed_output.kicad_sch
+part U3 flag on_board = yes @ sch rail-4_fixed_output.kicad_sch
+part U3 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U3 unit 1 sheet / uuid 3a204000-0000-4000-8000-000000000041 line 241 at 254,50.8 rot 0
+part U3 value = text TLV70233 @ sch rail-4_fixed_output.kicad_sch note "from the Value field"
+part U4 field Value = NCP563SQ18T1G @ sch rail-4_fixed_output.kicad_sch
+part U4 flag dnp = no @ sch rail-4_fixed_output.kicad_sch
+part U4 flag exclude_from_sim = no @ sch rail-4_fixed_output.kicad_sch
+part U4 flag in_bom = yes @ sch rail-4_fixed_output.kicad_sch
+part U4 flag on_board = yes @ sch rail-4_fixed_output.kicad_sch
+part U4 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U4 unit 1 sheet / uuid 3a204000-0000-4000-8000-000000000054 line 279 at 304.8,50.8 rot 0
+part U4 value = text NCP563SQ18T1G @ sch rail-4_fixed_output.kicad_sch note "from the Value field"
+part U5 field Value = TLV70218 @ sch rail-4_fixed_output.kicad_sch
+part U5 flag dnp = no @ sch rail-4_fixed_output.kicad_sch
+part U5 flag exclude_from_sim = no @ sch rail-4_fixed_output.kicad_sch
+part U5 flag in_bom = yes @ sch rail-4_fixed_output.kicad_sch
+part U5 flag on_board = yes @ sch rail-4_fixed_output.kicad_sch
+part U5 lib Regulator_Linear:LDO_EN_Test sheet / symbol Regulator_Linear:LDO_EN_Test
+part U5 unit 1 sheet / uuid 3a204000-0000-4000-8000-000000000067 line 317 at 355.6,50.8 rot 0
+part U5 value = text TLV70218 @ sch rail-4_fixed_output.kicad_sch note "from the Value field"
+pin FB1 1 name "" unit 1 net +1V8
+pin FB1 1 type = passive @ sch rail-4_fixed_output.kicad_sch
+pin FB1 2 name "" unit 1 net +1V8_A
+pin FB1 2 type = passive @ sch rail-4_fixed_output.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch rail-4_fixed_output.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch rail-4_fixed_output.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +1V8_A
+pin J2 1 type = passive @ sch rail-4_fixed_output.kicad_sch
+pin J2 2 name Pin_2 unit 1 net VCORE
+pin J2 2 type = passive @ sch rail-4_fixed_output.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +2V5_LDO
+pin J3 1 type = passive @ sch rail-4_fixed_output.kicad_sch
+pin J3 2 name Pin_2 unit 1 net +1V8_B
+pin J3 2 type = passive @ sch rail-4_fixed_output.kicad_sch
+pin J4 1 name Pin_1 unit 1 net VIO
+pin J4 1 type = passive @ sch rail-4_fixed_output.kicad_sch
+pin J4 2 name Pin_2 unit 1 net GND
+pin J4 2 type = passive @ sch rail-4_fixed_output.kicad_sch
+pin U1 1 name IN unit 1 net +5V
+pin U1 1 type = power_in @ sch rail-4_fixed_output.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch rail-4_fixed_output.kicad_sch
+pin U1 3 name EN unit 1 net +5V
+pin U1 3 type = input @ sch rail-4_fixed_output.kicad_sch
+pin U1 4 name OUT unit 1 net +1V8
+pin U1 4 type = power_out @ sch rail-4_fixed_output.kicad_sch
+pin U2 1 name IN unit 1 net +5V
+pin U2 1 type = power_in @ sch rail-4_fixed_output.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch rail-4_fixed_output.kicad_sch
+pin U2 3 name EN unit 1 net +5V
+pin U2 3 type = input @ sch rail-4_fixed_output.kicad_sch
+pin U2 4 name OUT unit 1 net VCORE
+pin U2 4 type = power_out @ sch rail-4_fixed_output.kicad_sch
+pin U3 1 name IN unit 1 net +5V
+pin U3 1 type = power_in @ sch rail-4_fixed_output.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch rail-4_fixed_output.kicad_sch
+pin U3 3 name EN unit 1 net +5V
+pin U3 3 type = input @ sch rail-4_fixed_output.kicad_sch
+pin U3 4 name OUT unit 1 net +2V5_LDO
+pin U3 4 type = power_out @ sch rail-4_fixed_output.kicad_sch
+pin U4 1 name IN unit 1 net +5V
+pin U4 1 type = power_in @ sch rail-4_fixed_output.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch rail-4_fixed_output.kicad_sch
+pin U4 3 name EN unit 1 net +5V
+pin U4 3 type = input @ sch rail-4_fixed_output.kicad_sch
+pin U4 4 name OUT unit 1 net +1V8_B
+pin U4 4 type = power_out @ sch rail-4_fixed_output.kicad_sch
+pin U5 1 name IN unit 1 net +5V
+pin U5 1 type = power_in @ sch rail-4_fixed_output.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch rail-4_fixed_output.kicad_sch
+pin U5 3 name EN unit 1 net +5V
+pin U5 3 type = input @ sch rail-4_fixed_output.kicad_sch
+pin U5 4 name OUT unit 1 net VIO
+pin U5 4 type = power_out @ sch rail-4_fixed_output.kicad_sch
+sheet / name "" file rail-4_fixed_output.kicad_sch uuid /
+source file rail-4_fixed_output.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row, 01x02"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 14c525a21a3448bf
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:FerriteBead description "Ferrite bead"
+symbol Device:FerriteBead field Description "Ferrite bead"
+symbol Device:FerriteBead field Reference FB
+symbol Device:FerriteBead field Value FerriteBead
+symbol Device:FerriteBead hash 813fc0ab1d317ee4
+symbol Device:FerriteBead pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead units 1
+symbol Regulator_Linear:LDO_EN_Test description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Description "Low dropout regulator with enable, test symbol"
+symbol Regulator_Linear:LDO_EN_Test field Reference U
+symbol Regulator_Linear:LDO_EN_Test field Value LDO_EN_Test
+symbol Regulator_Linear:LDO_EN_Test hash 1397a0b6fd00f81b
+symbol Regulator_Linear:LDO_EN_Test pin 1 unit 1 body 1 name IN type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_EN_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_EN_Test pin 4 unit 1 body 1 name OUT type power_out style line
+symbol Regulator_Linear:LDO_EN_Test units 1
+symbol power:+1V8 description "Power symbol +1V8"
+symbol power:+1V8 field Description "Power symbol +1V8"
+symbol power:+1V8 field Reference "#PWR"
+symbol power:+1V8 field Value +1V8
+symbol power:+1V8 hash a241c49db20b5bea
+symbol power:+1V8 pin 1 unit 1 body 1 name +1V8 type power_in style line
+symbol power:+1V8 units 1 power global
+symbol power:+1V8_A description "Power symbol +1V8_A"
+symbol power:+1V8_A field Description "Power symbol +1V8_A"
+symbol power:+1V8_A field Reference "#PWR"
+symbol power:+1V8_A field Value +1V8_A
+symbol power:+1V8_A hash d6bf3dec9edf75e6
+symbol power:+1V8_A pin 1 unit 1 body 1 name +1V8_A type power_in style line
+symbol power:+1V8_A units 1 power global
+symbol power:+1V8_B description "Power symbol +1V8_B"
+symbol power:+1V8_B field Description "Power symbol +1V8_B"
+symbol power:+1V8_B field Reference "#PWR"
+symbol power:+1V8_B field Value +1V8_B
+symbol power:+1V8_B hash 3baa1abb0ea6d10d
+symbol power:+1V8_B pin 1 unit 1 body 1 name +1V8_B type power_in style line
+symbol power:+1V8_B units 1 power global
+symbol power:+2V5_LDO description "Power symbol +2V5_LDO"
+symbol power:+2V5_LDO field Description "Power symbol +2V5_LDO"
+symbol power:+2V5_LDO field Reference "#PWR"
+symbol power:+2V5_LDO field Value +2V5_LDO
+symbol power:+2V5_LDO hash 7b6cfa9c2726c5a6
+symbol power:+2V5_LDO pin 1 unit 1 body 1 name +2V5_LDO type power_in style line
+symbol power:+2V5_LDO units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:VCORE description "Power symbol VCORE"
+symbol power:VCORE field Description "Power symbol VCORE"
+symbol power:VCORE field Reference "#PWR"
+symbol power:VCORE field Value VCORE
+symbol power:VCORE hash 8f7ae9ff62fc1683
+symbol power:VCORE pin 1 unit 1 body 1 name VCORE type power_in style line
+symbol power:VCORE units 1 power global
+symbol power:VIO description "Power symbol VIO"
+symbol power:VIO field Description "Power symbol VIO"
+symbol power:VIO field Reference "#PWR"
+symbol power:VIO field Value VIO
+symbol power:VIO hash 8cda85239ec47506
+symbol power:VIO pin 1 unit 1 body 1 name VIO type power_in style line
+symbol power:VIO units 1 power global

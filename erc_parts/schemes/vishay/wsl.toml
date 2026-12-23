@@ -1,0 +1,66 @@
+# Vishay WSL: Power Metal Strip current sense resistors.
+# The language has no technology word for a metal strip.
+[scheme]
+id = "vishay.wsl"
+version = 1
+maker = "Vishay Dale"
+aliases = ["Vishay", "Vishay / Dale"]
+class = "resistor.current_sense"
+title = "Vishay WSL Power Metal Strip resistors"
+sources = [
+  { doc = "Vishay Dale data sheet: WSL Power Metal Strip resistors, low value, surface mount, document 30100, 23 Nov 2023", url = "https://www.vishay.com/docs/30100/wsl.pdf", fetched = "2026-12-23", pages = "1" },
+]
+min_stem = "size"
+
+[implies]
+series = "WSL"
+aec_q200 = "yes"
+
+[[segment]]
+name = "series"
+literal = "WSL"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 1"
+table = { "0603" = "0603", "0805" = "0805", "1206" = "1206", "2010" = "2010", "2512" = "2512", "2816" = "2816" }
+
+[[segment]]
+name = "value"
+note = "p. 1: L is milliohm, R the decimal point"
+[[segment.alternatives]]
+group = [
+  { name = "resistance", param = "resistance", code = "rkm", digits = 5, letters = { L = -3 } },
+]
+[[segment.alternatives]]
+group = [
+  { name = "resistance", param = "resistance", code = "rkm", digits = 5, letters = { R = 0 } },
+]
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { D = "±0.5%", F = "±1%", G = "±2%", J = "±5%" }
+
+[[segment]]
+name = "packaging_code"
+note = "p. 1"
+table = { EA = "lead-free, reel", EB = "lead-free, reel of 1000", EH = "lead-free, reel (2816)", TA = "tin/lead, reel", TB = "tin/lead, reel of 1000", TG = "tin/lead, reel", TH = "tin/lead, reel (2816)", SB = "tin/lead, DLA drawings" }
+
+[[segment]]
+name = "special"
+optional = true
+note = "p. 1"
+free = { chars = "A-Z0-9", len = { min = 1, max = 2 } }
+
+[[example]]
+mpn = "WSL25124L000FEA"
+params = { case_eia = "2512", resistance = "4mΩ", tolerance = "±1%" }
+source = "data sheet p. 1, global part numbering example"
+
+[[example]]
+mpn = "WSL2010R0500FEA"
+params = { case_eia = "2010", resistance = "50mΩ", tolerance = "±1%" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

@@ -12,7 +12,10 @@ use crate::project_file::part_files;
 use crate::units::Units;
 use erc_analysis::conduction::Conduction;
 use erc_analysis::drawing::Drawing;
+use erc_analysis::passive_role::{Circuit, PassiveRoles};
+use erc_analysis::passive_tech::{PassiveTech, Sources};
 use erc_analysis::pins::Pins;
+use erc_analysis::power_states::PowerStates;
 use erc_analysis::power_tree::PowerTree;
 use erc_analysis::scene::Scene;
 use erc_analysis::{Feeds, I2cBuses, PartClasses, Power, PowerOptions, Values};
@@ -464,7 +467,25 @@ impl Availability {
             Need::PinRoles | Need::PinThresholds | Need::PinFunctions | Need::PartDb => {
                 pin_and_part_data(need, cx, &components)
             }
-            Need::PowerStates => missing("power states need the project file (NET-8, CFG-2)"),
+            Need::PowerStates => {
+                if cx.power_states().sources.is_empty() {
+                    missing(
+                        "no connector or battery brings a rail in, so no rail is followed back to a source (NET-8)",
+                    )
+                } else {
+                    Availability::Available
+                }
+            }
+            Need::PassiveRoles => match cx.passive_roles().coverage() {
+                (0, _) => missing("the circuit shows no role of any passive (NET-23)"),
+                (have, of) => count(have, of, "a passive role"),
+            },
+            Need::PassiveTech => match cx.passive_tech().coverage() {
+                (0, _) => missing(
+                    "nothing says what any passive is made of: add MPN fields, or `Dielectric` fields on the capacitors (NET-24)",
+                ),
+                (have, of) => count(have, of, "a passive technology"),
+            },
             Need::PartsLock => {
                 if cx.parts.is_some() {
                     Availability::Available
@@ -590,6 +611,9 @@ pub struct Ctx<'a> {
     pins: OnceLock<Pins>,
     power_tree: OnceLock<PowerTree>,
     conduction: OnceLock<Conduction>,
+    power_states: OnceLock<PowerStates>,
+    passive_roles: OnceLock<PassiveRoles>,
+    passive_tech: OnceLock<PassiveTech>,
     i2c: OnceLock<I2cBuses>,
     drawing: OnceLock<Drawing>,
     scenes: OnceLock<Vec<Scene<'a>>>,
@@ -622,6 +646,9 @@ impl<'a> Ctx<'a> {
             pins: OnceLock::new(),
             power_tree: OnceLock::new(),
             conduction: OnceLock::new(),
+            power_states: OnceLock::new(),
+            passive_roles: OnceLock::new(),
+            passive_tech: OnceLock::new(),
             i2c: OnceLock::new(),
             drawing: OnceLock::new(),
             scenes: OnceLock::new(),
@@ -793,6 +820,53 @@ impl<'a> Ctx<'a> {
                 self.power(),
                 self.pins(),
             )
+        })
+    }
+
+    /// Which rails can be off while others are on, and why (Need::PowerStates)
+    pub fn power_states(&self) -> &PowerStates {
+        self.power_states.get_or_init(|| {
+            PowerStates::of(
+                self.view(),
+                self.classes(),
+                self.power(),
+                self.feeds(),
+                self.pins(),
+                self.power_tree(),
+                self.conduction(),
+            )
+        })
+    }
+
+    /// What each resistor, capacitor, inductor and ferrite bead is for (Need::PassiveRoles)
+    pub fn passive_roles(&self) -> &PassiveRoles {
+        self.passive_roles.get_or_init(|| {
+            PassiveRoles::of(Circuit {
+                view: self.view(),
+                classes: self.classes(),
+                values: self.values(),
+                power: self.power(),
+                feeds: self.feeds(),
+                pins: self.pins(),
+                tree: self.power_tree(),
+                conduction: self.conduction(),
+                data: &self.part_data().entries,
+                mcu: self.mcu_pins(),
+            })
+        })
+    }
+
+    /// What each fitted resistor, capacitor, inductor and ferrite bead is made of, and its parameters with their
+    /// sources (Need::PassiveTech)
+    pub fn passive_tech(&self) -> &PassiveTech {
+        self.passive_tech.get_or_init(|| {
+            PassiveTech::of(Sources {
+                view: self.view(),
+                classes: self.classes(),
+                values: self.values(),
+                part_files: &self.config.part_files,
+                lock: self.parts,
+            })
         })
     }
 

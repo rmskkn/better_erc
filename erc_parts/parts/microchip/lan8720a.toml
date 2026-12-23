@@ -8,6 +8,11 @@ match = ["LAN8720A*"]
 [part.figures]
 clock_error_max = { max = 50e-6, doc = "DS00002165B table 5-13 p. 63, total budget" }
 
+[part.ethernet_phy]
+lines = ["TXP", "TXN", "RXP", "RXN"]
+centre_taps = "supply"
+doc = "DS00002165B figure 3-18 p. 39, section 7.1 p. 71"
+
 [[part.pin]]
 names = ["RXER", "PHYAD0"]
 pull = { side = "down", doc = "DS00002165B table 2-1 p. 7" }

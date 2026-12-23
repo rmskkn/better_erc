@@ -1,0 +1,109 @@
+# What better_erc finds on logic-2_two_controllers.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board logic-2_two_controllers"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /MOTION", "pin U5.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /NRST_A", "pin U1.3"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /SUP_RESET", "pin U6.3"]
+also = ["CLK-6"]
+
+[[finding]]
+check = "CLK-7"
+subjects = ["net /WAKE", "pin U2.3"]
+also = ["CLK-6"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U2", "part U5", "part U6"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "LOGIC-2"
+subjects = ["net /MOTION", "pin U1.5", "pin U5.3"]
+
+[[finding]]
+check = "LOGIC-2"
+subjects = ["net /WAKE", "pin U1.4", "pin U2.3"]
+
+[[finding]]
+check = "LOGIC-2"
+subjects = ["part U1", "part U2"]
+also = ["SHORT-7"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /SUP_RESET", "part U6"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /WAKE", "part U2"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /MOTION", "pin U3.3", "pin U5.3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /SUP_RESET", "pin U6.3"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /WAKE", "pin U2.3"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "SHORT-7"
+subjects = ["net /LAMP_KEY", "pin U1.8", "pin U2.6"]
+
+[[finding]]
+check = "SHORT-7"
+subjects = ["net /LINK", "pin U1.10", "pin U2.8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /MOTION"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /NRST_A"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /SUP_RESET"]
+
+[[finding]]
+check = "TEST-6"
+subjects = ["net /WAKE"]

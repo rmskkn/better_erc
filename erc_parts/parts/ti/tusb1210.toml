@@ -7,3 +7,8 @@ match = ["TUSB1210B*"]
 
 [part.figures]
 usb_rate = { max = 480e6, doc = "SLLSE09J p. 1" }
+
+[[part.supply_order]]
+first = ["VBAT"]
+then = ["VDDIO"]
+doc = "SLLSE09J section 9 p. 58"

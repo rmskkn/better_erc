@@ -44,6 +44,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a diode across the coil (cathode to the supply side), with a Zener in series for fast release; or a TVS where the driver has the headroom
 ```
 
-DRV-9 also fires on the test schematics of other checks: `drv-20_on_resistance`, `ser-3_can_termination_switch`, `ser-9_rs485_termination`.
+DRV-9 also fires on the test schematics of other checks: `drv-20_on_resistance`, `rate-18_load_current`, `ser-3_can_termination_switch`, `ser-9_rs485_termination`.
 
 <!-- berc:generated-end -->

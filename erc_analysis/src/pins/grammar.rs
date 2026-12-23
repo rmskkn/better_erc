@@ -398,7 +398,11 @@ fn analog_use(f: &Function, context: &Context) -> Option<PinUse> {
     if sensor && sense_pin(f.raw, f.etype).is_some() {
         return Some(PinUse::Sense);
     }
-    let channel = numbered && matches!(stem(half), "AIN" | "ADC" | "AN")
+    // `ADC_IN1`, `ADC1_IN3`, `ADC_CH2`
+    let of_adc = matches!(f.words.as_slice(), [adc, input, ..]
+        if stem(adc) == "ADC" && matches!(stem(input), "IN" | "AIN" | "VIN" | "CH"));
+    let channel = of_adc
+        || numbered && matches!(stem(half), "AIN" | "ADC" | "AN")
         || sensor
             && input
             && (numbered && matches!(stem(half), "VIN" | "AI")

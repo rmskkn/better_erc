@@ -666,6 +666,11 @@ impl<'a> Reader<'a> {
                     .collect()
             })
             .unwrap_or_default();
+        // Part of a fill would look like a gap in it: all of it or none
+        let fills: Option<Vec<ZoneFill>> = s
+            .children("filled_polygon")
+            .map(|f| ZoneFill::new(f.value("layer")?, &pts(f)))
+            .collect();
         Zone {
             name: s.value("name").map(String::from),
             net_name: self.net(s),
@@ -689,6 +694,7 @@ impl<'a> Reader<'a> {
             keepout,
             filled: fill.is_some_and(|f| f.arg(0) == Some("yes"))
                 || s.child("filled_polygon").is_some(),
+            fills: fills.unwrap_or_default(),
         }
     }
 
@@ -906,6 +912,30 @@ mod tests {
                 .collect();
             assert_eq!(f.pads, back, "footprint {}", f.reference);
         }
+    }
+
+    #[test]
+    fn zones_keep_their_fill() {
+        let text = r#"(kicad_pcb (version 20240108) (net 0 "") (net 1 "GND")
+            (zone (net 1) (net_name "GND") (layers "F.Cu" "B.Cu") (fill yes)
+              (polygon (pts (xy 0 0) (xy 9 0) (xy 9 9)))
+              (filled_polygon (layer "F.Cu") (pts (xy 0.1 0.1) (xy 8.9 0.1) (xy 8.900001 8.9)))
+              (filled_polygon (layer "F.Cu") (island) (pts (xy -1 0) (xy -2 0) (xy -2 1)))
+              (filled_polygon (layer "B.Cu") (pts (xy 1 1) (xy 2 1) (arc (start 2 1) (mid 3 2) (end 2 3)))))
+            (zone (net 1) (net_name "GND") (layer "F.Cu") (fill yes)
+              (polygon (pts (xy 20 0) (xy 29 0) (xy 29 9)))))"#;
+        let (lay, notes) = read(text, "b.kicad_pcb").unwrap();
+        assert!(notes.is_empty(), "{notes:?}");
+        let fills = &lay.zones[0].fills;
+        let layers: Vec<&str> = fills.iter().map(|f| f.layer.as_str()).collect();
+        assert_eq!(layers, ["F.Cu", "F.Cu", "B.Cu"]);
+        assert_eq!(
+            fills[0].corners().collect::<Vec<_>>(),
+            [pt_mm(0.1, 0.1), pt_mm(8.9, 0.1), pt_mm(8.900001, 8.9)]
+        );
+        assert_eq!(fills[2].corners().len(), 5);
+        // Drawn and to be filled, and never filled yet
+        assert!(lay.zones[1].filled && lay.zones[1].fills.is_empty());
     }
 
     #[test]

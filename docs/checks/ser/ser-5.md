@@ -58,6 +58,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: connect the pin, or put a no-connect flag on it if the link is one-way on purpose
 ```
 
-SER-5 also fires on the test schematics of other checks: `boot-9_loaded_straps`, `drv-13_switched_ground`, `lvl-11_loaded_shifters`, `lvl-5_one_way_signals`, `mux-4_reset_pin_as_gpio`.
+SER-5 also fires on the test schematics of other checks: `bkf-1_switched_domain`, `boot-9_loaded_straps`, `drv-13_switched_ground`, `leak-2_pins_into_other_domains`, `lvl-11_loaded_shifters`, `lvl-5_one_way_signals`, `mux-4_reset_pin_as_gpio`.
 
 <!-- berc:generated-end -->

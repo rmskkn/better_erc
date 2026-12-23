@@ -1,0 +1,21 @@
+# The parts snapshot of pas-30_ferrite_saturation.kicad_sch: L3 has a powder core, and nothing says at which loss of inductance L6 is rated
+version = 1
+source = "file parts.toml"
+keys = ["capacitance", "case_eia", "dielectric", "inductance", "power", "rated_voltage", "resistance", "saturation_current", "technology", "tolerance"]
+unknown_keys = []
+
+[[part]]
+mpn = "NRS5030T100MMGJ"
+match = "found"
+missing = []
+facts = [
+    { key = "saturation_current", value = 2.1, unit = "A", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "SRP7050TA-4R7M"
+match = "found"
+missing = []
+facts = [
+    { key = "saturation_current", value = 3.0, unit = "A", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]

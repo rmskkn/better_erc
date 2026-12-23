@@ -1,0 +1,76 @@
+# Yageo PE: metal foil on a ceramic substrate, 0603 to 4527.
+[scheme]
+id = "yageo.pe"
+version = 1
+maker = "YAGEO"
+aliases = ["Yageo Corporation", "Phycomp"]
+class = "resistor.current_sense"
+title = "Yageo PE metal foil current sense resistors"
+sources = [
+  { doc = "Yageo data sheet: Current sensor, low TCR PE series, product specification V.2 (22 Aug 2014)", url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5343/PE_Series_DS.pdf", fetched = "2026-12-23", pages = "2", note = "the maker's document as Digi-Key hosts it" },
+]
+min_stem = "size"
+
+[implies]
+technology = "metal_foil"
+series = "PE"
+
+[[segment]]
+name = "series"
+literal = "PE"
+
+[[segment]]
+name = "size"
+param = "case_eia"
+note = "p. 2"
+table = { "0603" = "0603", "0805" = "0805", "1206" = "1206", "2010" = "2010", "2512" = "2512", "4527" = "4527" }
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 2"
+table = { F = "±1%", J = "±5%" }
+
+[[segment]]
+name = "packing"
+note = "p. 2"
+table = { R = "paper taping reel", K = "embossed taping reel" }
+
+[[segment]]
+name = "tcr"
+param = "tcr"
+note = "p. 2"
+table = { E = "±50ppm/K", M = "±75ppm/K", F = "±100ppm/K" }
+
+[[segment]]
+name = "reel"
+note = "p. 2: 7 inch reels, the code also names the power grade of table 2"
+table = { "07" = "7 inch", "7W" = "7 inch, higher power", "7T" = "7 inch, higher power", "47" = "7 inch, higher power", "57" = "7 inch, higher power" }
+
+[[segment]]
+name = "value"
+note = "p. 2: 0R006 is 6 mOhm"
+[[segment.alternatives]]
+group = [
+  { name = "zero", literal = "0" },
+  { name = "resistance", param = "resistance", code = "rkm", letters = { R = 0 } },
+]
+[[segment.alternatives]]
+group = [
+  { name = "resistance", param = "resistance", code = "rkm", letters = { R = 0 } },
+]
+
+[[segment]]
+name = "default"
+note = "p. 2"
+literal = "Z"
+
+[[example]]
+mpn = "PE2512FKM070R006Z"
+params = { case_eia = "2512", tolerance = "±1%", tcr = "±75ppm/K", resistance = "6mΩ" }
+source = "data sheet p. 2, ordering example"
+
+[[example]]
+mpn = "PE1206FKM470R005Z"
+params = { case_eia = "1206", tolerance = "±1%", tcr = "±75ppm/K", resistance = "5mΩ" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

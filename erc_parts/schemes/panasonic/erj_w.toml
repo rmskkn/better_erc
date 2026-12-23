@@ -1,0 +1,66 @@
+# Panasonic ERJ 2LW to 8CW: low resistance thick film chip resistors with a resistive element on both sides.
+[scheme]
+id = "panasonic.erj_w"
+version = 1
+maker = "Panasonic Industry Co., Ltd."
+aliases = ["Panasonic", "Panasonic Electronic Components", "Panasonic Industry"]
+class = "resistor.current_sense"
+title = "Panasonic ERJ low resistance, double-sided thick film"
+sources = [
+  { doc = "Panasonic data sheet: Thick film chip resistors, low resistance type, ERJ (29 Sep 2023)", url = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf", fetched = "2026-12-23", pages = "1-2" },
+]
+min_stem = "type"
+
+[implies]
+technology = "thick_film"
+aec_q200 = "yes"
+
+[[segment]]
+name = "product"
+literal = "ERJ"
+
+[[segment]]
+name = "dash"
+optional = true
+note = "the maker writes the number without it"
+table = { "-" = "as distributors write it" }
+
+[[segment]]
+name = "type"
+param = "case_eia"
+note = "p. 1"
+table = { "2LW" = "0402", "3LW" = "0603", "6LW" = "0805", "2BW" = "0402", "3BW" = "0603", "6BW" = "0805", "8BW" = "1206", "6CW" = "0805", "8CW" = "1206" }
+
+[[segment]]
+name = "tolerance"
+param = "tolerance"
+note = "p. 1"
+table = { D = "±0.5%", F = "±1%", G = "±2%", J = "±5%" }
+
+[[segment]]
+name = "resistance"
+param = "resistance"
+note = "p. 1: R047 is 47 mOhm"
+code = "rkm"
+digits = 4
+letters = { R = 0 }
+
+[[segment]]
+name = "packing"
+note = "p. 1"
+table = { X = "2 mm pitch", V = "4 mm pitch paper" }
+
+[[example]]
+mpn = "ERJ2BWGR047X"
+params = { case_eia = "0402", tolerance = "±2%", resistance = "47mΩ" }
+source = "data sheet p. 1, explanation of part numbers"
+
+[[example]]
+mpn = "ERJ-3BWFR100V"
+params = { case_eia = "0603", tolerance = "±1%", resistance = "100mΩ" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"
+
+[[example]]
+mpn = "ERJ-2BWFR050X"
+params = { case_eia = "0402", tolerance = "±1%", resistance = "50mΩ" }
+source = "Digi-Key listing (mx3 corpus, 23 Dec 2026)"

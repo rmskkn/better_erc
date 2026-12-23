@@ -1,0 +1,13 @@
+[docs]
+SLVSB99C = "Texas Instruments TPS2378, SLVSB99C, March 2012, revised July 2015"
+
+[[part]]
+name = "TPS2378"
+match = ["TPS2378*"]
+
+[part.powered_device]
+inputs = ["VDD", "VSS"]
+output = "RTN"
+detection = { pin = "DEN", to = "VDD", ohms = { min = 23750.0, typ = 24900.0, max = 26250.0, doc = "SLVSB99C section 7.3.4 p. 11" } }
+classification = { pin = "CLS", to = "VSS", ohms = { min = 63.4, max = 1270.0, doc = "SLVSB99C table 1 p. 11" } }
+doc = "SLVSB99C pin functions p. 3"

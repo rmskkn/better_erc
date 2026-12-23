@@ -1,0 +1,112 @@
+# What better_erc finds on i2c-12_smbus_devices.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R2", "part R3", "part R4", "part R7", "part R8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board i2c-12_smbus_devices"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_CONV", "net /SDA_CONV"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_CONV_R", "net /SDA_CONV_R"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_HARD", "net /SDA_HARD"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_SOFT", "net /SDA_SOFT"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "I2C-12"
+subjects = ["net /SCL_CONV_R", "net /SDA_CONV_R", "part U4"]
+confidence = "estimate"
+
+[[finding]]
+check = "I2C-12"
+subjects = ["net /SCL_SOFT", "net /SDA_SOFT", "part U1"]
+
+[[finding]]
+check = "RAIL-19"
+subjects = ["net +3V3", "pin U1.5", "pin U1.6"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "RAIL-5"
+subjects = ["net +5V"]
+also = ["RAIL-1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_CONV"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_CONV_R"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_HARD"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_SOFT"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_CONV"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_CONV_R"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_HARD"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_SOFT"]
