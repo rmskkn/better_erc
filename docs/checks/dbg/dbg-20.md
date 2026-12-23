@@ -51,6 +51,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:d87256421eff4ba6
 ```
 
-DBG-20 also fires on the test schematics of other checks: `bkf-12_pull_ups_to_switched_rail`, `i2c-11_device_off_on_live_bus`, `seq-9_switched_supplies`.
+DBG-20 also fires on the test schematics of other checks: `bkf-12_pull_ups_to_switched_rail`, `i2c-11_device_off_on_live_bus`, `i2c-11_sensors_on_second_sheet`, `seq-9_switched_supplies`.
 
 <!-- berc:generated-end -->
