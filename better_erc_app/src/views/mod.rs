@@ -1,6 +1,7 @@
 //! The views, one module each. A view registers itself with the shell's menus.
 
 mod boards;
+mod buses;
 mod findings;
 mod footprint_review;
 mod mcu;
@@ -10,6 +11,7 @@ mod power;
 mod trace;
 
 pub use boards::{BoardsQuery, BoardsView};
+pub use buses::{BusesQuery, BusesView};
 pub use findings::{FindingsQuery, FindingsView};
 pub use footprint_review::FootprintReviewView;
 pub use mcu::{McuQuery, McuView};
@@ -29,6 +31,7 @@ pub(crate) fn fresh() -> Vec<Box<dyn Widget>> {
         Box::<PartsView>::default(),
         Box::<PowerView>::default(),
         Box::<BoardsView>::default(),
+        Box::<BusesView>::default(),
         Box::<TraceView>::default(),
         Box::<McuView>::default(),
         Box::<FootprintReviewView>::default(),

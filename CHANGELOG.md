@@ -20,8 +20,10 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `VIEW-1`: Nets view; a part or net selected in one view is selected in all.
 - `VIEW-6`: Trace view: follows a net or pin through parts and linked boards to its ends.
 - `VIEW-7`: Power view: sources, converters, rails, loads and backfeed paths as a diagram, saved as SVG.
+- `VIEW-8`: Buses view: I2C bus trees as a diagram and a table, with addresses, pull-ups, multiplexers and linked boards.
 - `VIEW-10`: Boards view: linked boards as a diagram, with the pins that meet at each link.
 - `VIEW-11`: The Boards view shows which net lands where when a plug is turned or flipped.
+- `VIEW-12`: The Buses view lists SPI, UART, CAN, USB, SWD and other interfaces with their parts and nets.
 - `VIEW-14`: A click on a switch in the Power view shows that power state, with what goes off.
 - `VIEW-41`: Findings view: groups, filters, the fix, the sources of figures and each check's page.
 - `VIEW-42`: MCU pins view: function, reset state, pulls, supply, far end and conflicts of every pin.

@@ -860,11 +860,11 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [VIEW-5 One-pin and unnamed nets](features/view/VIEW-5-one-pin-and-unnamed.md): One-pin nets and unnamed nets, click to see where they go.
 - 🚧 [VIEW-6 Signal tracing](features/view/VIEW-6-signal-tracing.md): Signal trace: the selected net or pin followed through series parts, switches, translators and connectors to its ends, across linked boards.
 - 🚧 [VIEW-7 Power diagram](features/view/VIEW-7-power-diagram.md): Power diagram: sources, converters, switches, rails and loads across linked boards, with backfeed paths and SVG export.
-- 📋 [VIEW-8 I2C device map](features/view/VIEW-8-i2c-device-map.md): I2C device map.
+- 🚧 [VIEW-8 I2C device map](features/view/VIEW-8-i2c-device-map.md): Buses view, I2C page: a diagram of one bus tree and a table of all buses, with addresses, pull-ups, multiplexers and linked boards.
 - 📋 [VIEW-9 Block diagram](features/view/VIEW-9-block-diagram.md): Block diagram: collapse sections into black boxes, virtual harnesses.
 - 🚧 [VIEW-10 Board-to-board diagram](features/view/VIEW-10-board-to-board-diagram.md): Boards view: the linked boards with their connectors, each link with the pins that meet, their nets and what clashes.
 - 🚧 [VIEW-11 Flipped insertion visualiser](features/view/VIEW-11-flipped-insertion-visualiser.md): Reverse or flipped insertion visualiser: which net lands where, and what then clashes.
-- 📋 [VIEW-12 Interface list](features/view/VIEW-12-interface-list.md): List of interfaces.
+- 🚧 [VIEW-12 Interface list](features/view/VIEW-12-interface-list.md): Buses view, Other interfaces page: SPI, UART, CAN, USB, SWD and more, each with its parts, nets and what told it.
 - 📋 [VIEW-13 Schematic viewer](features/view/VIEW-13-schematic-viewer.md): Schematic viewer from the netlist, or on top of the imported schematic.
 - 🚧 [VIEW-14 Power state view](features/view/VIEW-14-power-state-view.md): Power state view: a click on a switch shows a state, what goes down is grey with the reason on hover.
 - 📋 [VIEW-15 Parasitics](features/view/VIEW-15-parasitics.md): Parasitics and internal circuitry (transformers, transistors, passives, IC pins).
