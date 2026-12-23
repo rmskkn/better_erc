@@ -149,11 +149,10 @@ fn review_a_symbol_from_its_library() {
         parts_source: Some(parts.clone()),
         ..Default::default()
     };
-    let mut cx = Context::new();
     let mut h = Harness::builder()
         .with_size(vec2(1200.0, 1400.0))
         .build_ui_state(
-            move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new("fp test")),
+            move |ui, state: &mut FootprintReview| state.ui(ui, Id::new("fp test")),
             FootprintReview::with(settings, usage),
         );
     h.run();
@@ -339,11 +338,10 @@ fn a_footprint_alone_is_a_preview() {
         library_name: Vec::new(),
         ..Default::default()
     };
-    let mut cx = Context::new();
     let mut h = Harness::builder()
         .with_size(vec2(1200.0, 1400.0))
         .build_ui_state(
-            move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new("fp preview")),
+            move |ui, state: &mut FootprintReview| state.ui(ui, Id::new("fp preview")),
             FootprintReview::with(settings, Arc::new(|_: &str| {})),
         );
     h.run();
@@ -382,7 +380,6 @@ fn real_board() {
         serde_json::from_value(serde_json::Value::String(m))
             .expect("a blend mode: normal, multiply, screen, difference")
     });
-    let mut cx = Context::new();
     let mut b = Harness::builder().with_size(vec2(1400.0, 900.0));
     let rs = blend.map(|_| {
         egui_kittest::wgpu::create_render_state(
@@ -400,7 +397,7 @@ fn real_board() {
     // The real board's libraries: this PC's global tables too
     review.rt.config = better_erc::fp::kicad_config_dir();
     let mut h = b.build_ui_state(
-        move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new("fp real")),
+        move |ui, state: &mut FootprintReview| state.ui(ui, Id::new("fp real")),
         review,
     );
     if let Some(rs) = &rs {
@@ -531,14 +528,13 @@ fn blend_modes_mix_with_the_page() {
         egui_kittest::wgpu::default_wgpu_setup(),
         egui_wgpu::RendererOptions::PREDICTABLE,
     );
-    let mut cx = Context::new();
     let mut h = Harness::builder()
         .with_size(vec2(1200.0, 1400.0))
         .renderer(egui_kittest::wgpu::WgpuTestRenderer::from_render_state(
             rs.clone(),
         ))
         .build_ui_state(
-            move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new("fp blend")),
+            move |ui, state: &mut FootprintReview| state.ui(ui, Id::new("fp blend")),
             FootprintReview::with(settings, Arc::new(|_: &str| {})),
         );
     blend::register(&h.ctx, &rs, 1, None);
@@ -712,11 +708,10 @@ fn accept_records_in_the_part_source() {
         parts_source: Some(parts.clone()),
         ..Default::default()
     };
-    let mut cx = Context::new();
     let mut h = Harness::builder()
         .with_size(vec2(1200.0, 1400.0))
         .build_ui_state(
-            move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new("fp write")),
+            move |ui, state: &mut FootprintReview| state.ui(ui, Id::new("fp write")),
             FootprintReview::with(settings, usage),
         );
     h.run();
@@ -852,11 +847,10 @@ fn one_row_per_footprint() {
         parts_source: Some(dir.join("parts.toml")),
         ..Default::default()
     };
-    let mut cx = Context::new();
     let mut h = Harness::builder()
         .with_size(vec2(1200.0, 1400.0))
         .build_ui_state(
-            move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new("fp group")),
+            move |ui, state: &mut FootprintReview| state.ui(ui, Id::new("fp group")),
             FootprintReview::with(settings, Arc::new(|_: &str| {})),
         );
     h.run();
@@ -987,11 +981,10 @@ pub(super) fn harness(name: &'static str) -> Harness<'static, FootprintReview> {
         library_name: Vec::new(),
         ..Default::default()
     };
-    let mut cx = Context::new();
     Harness::builder()
         .with_size(vec2(1200.0, 1400.0))
         .build_ui_state(
-            move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new(name)),
+            move |ui, state: &mut FootprintReview| state.ui(ui, Id::new(name)),
             FootprintReview::with(settings, Arc::new(|_: &str| {})),
         )
 }
@@ -2041,11 +2034,10 @@ fn the_review_records_where_it_was_made() {
         parts_source: Some(parts.clone()),
         ..Default::default()
     };
-    let mut cx = Context::new();
     let mut h = Harness::builder()
         .with_size(vec2(1200.0, 1400.0))
         .build_ui_state(
-            move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new("fp record")),
+            move |ui, state: &mut FootprintReview| state.ui(ui, Id::new("fp record")),
             FootprintReview::with(settings, Arc::new(|_: &str| {})),
         );
     let root = dir.join("lib");

@@ -111,11 +111,10 @@ fn harness(name: &'static str, watch: bool) -> Harness<'static, FootprintReview>
     };
     let mut state = FootprintReview::with(settings, Arc::new(|_: &str| {}));
     state.rt.watch_files = watch;
-    let mut cx = Context::new();
     Harness::builder()
         .with_size(vec2(1200.0, 1400.0))
         .build_ui_state(
-            move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new(name)),
+            move |ui, state: &mut FootprintReview| state.ui(ui, Id::new(name)),
             state,
         )
 }

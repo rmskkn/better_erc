@@ -1,4 +1,5 @@
 use crate::BetterErcApp;
+use better_erc_review::settings::Settings;
 use egui::Ui;
 use ve_theme::topbar::{Brand, FieldMode, Logo, TopBar, TopBarSettings, WindowControls};
 
@@ -58,11 +59,11 @@ fn colors_menu(look: &Option<ve_theme::Look>, colors_note: &mut Option<String>, 
     };
     ui.menu_button("Colours", |ui| {
         if let Some(source) = look.ui(ui) {
-            let file = crate::settings::Settings::file();
+            let file = Settings::file();
             *colors_note = Some(match &file {
                 None => "not saved: neither BERC_CONFIG, XDG_CONFIG_HOME nor HOME is set".into(),
                 Some(f) => {
-                    let (mut all, _) = crate::settings::Settings::load_from(f);
+                    let (mut all, _) = Settings::load_from(f);
                     all.colors = source;
                     match all.save_to(f) {
                         Ok(()) => format!("saved to {}", f.display()),

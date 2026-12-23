@@ -454,13 +454,43 @@ name = "better_erc_app"
 version = "0.16.0"
 dependencies = [
  "better_erc",
+ "better_erc_review",
+ "eframe",
+ "egui",
+ "egui_kittest",
+ "egui_tiles",
+ "env_logger",
+ "image",
+ "log",
+ "rfd",
+ "serde",
+ "strum 0.27.2",
+ "tap",
+ "tokio",
+ "ve_basics",
+ "ve_theme",
+ "wasm-bindgen-futures",
+ "web-sys",
+]
+
+[[package]]
+name = "better_erc_cxx"
+version = "0.16.0"
+dependencies = [
+ "cxx",
+ "erc_checks",
+]
+
+[[package]]
+name = "better_erc_review"
+version = "0.16.0"
+dependencies = [
+ "better_erc",
  "bytemuck",
  "eframe",
  "egui",
  "egui-phosphor",
  "egui_kittest",
- "egui_tiles",
- "env_logger",
  "erc_fake_mx3",
  "erc_step",
  "hayro",
@@ -473,25 +503,11 @@ dependencies = [
  "rfd",
  "serde",
  "serde_json",
- "strum 0.27.2",
- "tap",
  "tempfile",
- "tokio",
  "toml",
- "ve_basics",
  "ve_spacemouse",
  "ve_theme",
  "ve_view3d",
- "wasm-bindgen-futures",
- "web-sys",
-]
-
-[[package]]
-name = "better_erc_cxx"
-version = "0.16.0"
-dependencies = [
- "cxx",
- "erc_checks",
 ]
 
 [[package]]

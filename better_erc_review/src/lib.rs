@@ -18,9 +18,7 @@
 //! them): the page at full width; the ruler placed coarsely at the pointer, then each end zoomed in on to place it
 //! exactly, and back; once the scale is set, the footprint is the one to move again.
 
-use crate::prelude::*;
 use crate::settings::{BlendMode, FootprintReviewSettings, Keys, LayerColors, Rgb, Settings};
-use crate::tabs::TabUi;
 use better_erc::fp::{
     AcceptRun, AcceptWhat, FootprintSource, LibCheckOptions, LibrarySearch, Sourced, SymbolEntry,
     SymbolLibraries, SymbolStatus, TodoEntry, TodoStatus, Written,
@@ -31,6 +29,9 @@ use better_erc::model::layout::{FootprintId, Layout};
 use better_erc::parts::lock::LockedReview;
 use better_erc::parts::{FileSource, Source};
 use egui::{Align2, FontId, Pos2, Rect, Shape, Stroke, pos2, vec2};
+use egui::{
+    Button, Color32, Grid, Id, Label, RichText, ScrollArea, Sense, TextEdit, Ui, WidgetText,
+};
 use geometry::{DimNumber, Snap, SnapKind};
 use outline::{Item, Kind};
 use pdf::{PageHit, PdfDoc};
@@ -38,11 +39,12 @@ pub use puck::PuckMoves;
 use puck::{Action, Puck};
 use recorded::{Indexer, Locator, MpnChoice};
 use rows::Row;
+use serde::{Deserialize, Serialize};
 use std::path::{Path, PathBuf};
 use std::sync::Arc;
 use std::sync::mpsc::Receiver;
 
-pub mod blend;
+mod blend;
 mod centre;
 mod docindex;
 mod docview;
@@ -51,8 +53,8 @@ mod geometry;
 mod grab;
 #[cfg(test)]
 mod mode_tests;
-pub mod model3d;
-pub mod modelviews;
+mod model3d;
+mod modelviews;
 mod mpndocs;
 mod mx3lib;
 mod notes;
@@ -71,11 +73,26 @@ mod recorded;
 #[cfg(test)]
 mod reload_tests;
 mod rows;
+pub mod settings;
 #[cfg(test)]
 mod testpdf;
 #[cfg(test)]
 mod tests;
 mod watch;
+
+/// Sets up the review's GPU passes for the window's renderer (no multisampling, no depth buffer); call once
+pub fn register_gpu(ctx: &egui::Context, render_state: &eframe::egui_wgpu::RenderState) {
+    blend::register(ctx, render_state, 1, None);
+    model3d::register(ctx, render_state);
+}
+
+/// Adds the phosphor icon fonts the review draws with; the app's style goes on top of them
+pub fn add_icon_fonts(ctx: &egui::Context) {
+    let mut fonts = egui::FontDefinitions::default();
+    egui_phosphor::add_to_fonts(&mut fonts, egui_phosphor::Variant::Regular);
+    egui_phosphor::add_to_fonts(&mut fonts, egui_phosphor::Variant::Fill);
+    ctx.set_fonts(fonts);
+}
 
 /// Around the page
 const CANVAS_BACKGROUND: Color32 = Color32::from_gray(60);
@@ -731,8 +748,9 @@ impl Default for Runtime {
     }
 }
 
-impl TabUi for FootprintReview {
-    fn init(&mut self, _cx: &Context) {
+impl FootprintReview {
+    /// Reads the settings and the SpaceMouse's mapping, once; call before the first [`FootprintReview::ui`]
+    pub fn init(&mut self) {
         if self.rt.started {
             return;
         }
@@ -752,7 +770,8 @@ impl TabUi for FootprintReview {
         };
     }
 
-    fn ui(&mut self, ui: &mut Ui, _cx: &mut Context, id: Id) {
+    /// Draws the review into `ui`, its widgets' ids under `id`
+    pub fn ui(&mut self, ui: &mut Ui, id: Id) {
         self.start(ui.ctx());
         self.poll(ui.ctx());
         let events = self.puck_poll(ui.ctx());
@@ -910,7 +929,7 @@ impl FootprintReview {
     }
 
     /// A review tab with these settings, recording usage through `usage` (tests)
-    #[cfg(test)]
+    #[cfg(any(test, feature = "test-support"))]
     pub fn with(settings: FootprintReviewSettings, usage: Usage) -> FootprintReview {
         let mut r = FootprintReview::default();
         r.set_settings(settings);
@@ -1627,7 +1646,7 @@ impl FootprintReview {
     }
 
     /// The Reload button and key: everything shown read again from disk (VIEW-31)
-    pub(super) fn reload_all(&mut self) {
+    fn reload_all(&mut self) {
         use watch::Group;
         self.reload(&[Group::List, Group::Model, Group::Pdf], true);
         self.rt.watch.restamp_all();

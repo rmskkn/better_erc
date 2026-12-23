@@ -6,6 +6,7 @@ mod side_panel;
 
 use crate::prelude::*;
 use crate::tabs::{Tab, TreeBehavior};
+use better_erc_review::settings::Settings;
 use egui::{Panel, Window};
 use egui_tiles::Tile;
 
@@ -60,13 +61,12 @@ impl BetterErcApp {
             }
         }
 
-        // The footprint review's blend pass, for the renderer eframe made (main.rs: no multisampling, no depth buffer)
+        // The footprint review's GPU passes, for the renderer eframe made (main.rs: no multisampling, no depth buffer)
         if let Some(rs) = cc.wgpu_render_state.as_ref() {
-            crate::tabs::footprint_review::blend::register(&cc.egui_ctx, rs, 1, None);
-            crate::tabs::footprint_review::model3d::register(&cc.egui_ctx, rs);
+            better_erc_review::register_gpu(&cc.egui_ctx, rs);
         }
 
-        let (settings, _) = crate::settings::Settings::load();
+        let (settings, _) = Settings::load();
         let look = follow_look(&cc.egui_ctx, settings.colors);
         let icon = ve_basics::load_icon(
             &cc.egui_ctx,
@@ -138,7 +138,7 @@ impl BetterErcApp {
 /// (tests)
 #[cfg(test)]
 pub fn setup_look(ctx: &egui::Context) {
-    icon_fonts(ctx);
+    better_erc_review::add_icon_fonts(ctx);
     ve_theme::setup(ctx);
 }
 
@@ -154,16 +154,8 @@ pub fn follow_look_with(
     source: ve_theme::ColorSource,
     path: Option<std::path::PathBuf>,
 ) -> ve_theme::Look {
-    icon_fonts(ctx);
+    better_erc_review::add_icon_fonts(ctx);
     ve_theme::Look::setup_with_path(ctx, source, path)
-}
-
-/// The phosphor icon fonts behind Plex (ve_theme adds Plex in front)
-fn icon_fonts(ctx: &egui::Context) {
-    let mut fonts = egui::FontDefinitions::default();
-    egui_phosphor::add_to_fonts(&mut fonts, egui_phosphor::Variant::Regular);
-    egui_phosphor::add_to_fonts(&mut fonts, egui_phosphor::Variant::Fill);
-    ctx.set_fonts(fonts);
 }
 
 impl eframe::App for BetterErcApp {
