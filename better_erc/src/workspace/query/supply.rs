@@ -296,7 +296,10 @@ impl On<'_> {
             let mut bias = feed.bias.iter().flat_map(|b| &b.rails);
             if let Some(rail) = bias.find(|r| !state.is_on(**r)) {
                 let rail = self.net(*rail);
-                let why = format!("{part} also needs {}, which is not known to be on", rail.name);
+                let why = format!(
+                    "{part} also needs {}, which is not known to be on",
+                    rail.name
+                );
                 return (why, vec![rail]);
             }
             match &feed.control.value {

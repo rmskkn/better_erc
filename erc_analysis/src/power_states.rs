@@ -177,7 +177,10 @@ impl OffWhile {
     /// The reason as a phrase that follows "off when": `U1.12 (PA3) switches off U5.3 (EN)`, `J1 is absent`
     pub fn reason(&self, board: &Board) -> String {
         if self.causes.is_empty() && self.state != EVERYTHING_ON {
-            return format!("the product is in the state `{}` of the project file", self.state);
+            return format!(
+                "the product is in the state `{}` of the project file",
+                self.state
+            );
         }
         // On only while another supply is absent
         if self.causes.is_empty() {
@@ -314,7 +317,9 @@ impl PowerStates {
         let is_followed = self.has_origin(off) && self.has_origin(on);
         let holds = |s: &&PowerState| s.is_on(on) && s.is_off(off);
         let mut derived = self.states.iter().filter(|s| s.source.is_none());
-        let derived = derived.find(holds).or_else(|| self.minor.iter().find(holds));
+        let derived = derived
+            .find(holds)
+            .or_else(|| self.minor.iter().find(holds));
         if let Some(state) = derived.filter(|_| is_followed) {
             return Some(self.explained(state, off, on, false));
         }

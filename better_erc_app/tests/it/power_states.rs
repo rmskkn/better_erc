@@ -34,8 +34,7 @@ fn a_power_state_applies_to_the_views() {
 
 /// USB feeds U1, which makes +3V3; the MCU switches +3V3_SENS from it
 const SENSORS: &str = "i2c-11_sensors_on_second_sheet/i2c-11_sensors_on_second_sheet";
-const SLEEP: &str =
-    "[power_states.sleep]\noff = [\"+3V3_SENS\"]\nvoltages = { \"+3V3\" = 1.8 }\n";
+const SLEEP: &str = "[power_states.sleep]\noff = [\"+3V3_SENS\"]\nvoltages = { \"+3V3\" = 1.8 }\n";
 const NAME_FIELD: &str = "Name of the power state";
 
 fn open(paths: Vec<PathBuf>) -> Harness<'static, BetterErcApp> {
