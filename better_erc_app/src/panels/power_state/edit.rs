@@ -7,8 +7,8 @@ use better_erc::checks::project_file::edit::Edit;
 use better_erc::checks::project_file::nets::NetVoltage;
 use better_erc::checks::project_file::power_states::PowerStateDef;
 use better_erc::workspace::ProjectName;
-use egui::{Context, Grid, ScrollArea, Ui};
-use ve_theme::props::TextField;
+use egui::{Context, Grid, Key, Modifiers, ScrollArea, Ui};
+use ve_theme::props::{TextField, TextFieldResponse};
 use ve_theme::{ActionButton, ConfirmButton, Dialog, DialogOutcome, Tone, UiExt};
 
 /// What a state says of the rails it does not name
@@ -24,11 +24,13 @@ const VOLTS_WIDTH: f32 = 140.0;
 pub(super) struct Draft {
     project: ProjectName,
     name: String,
-    /// The project file has it already
-    is_given: bool,
+    /// What the project file said of it when the dialog opened; `None` for a new state
+    given: Option<PowerStateDef>,
     rows: Vec<Row>,
-    /// Why what was typed last was not taken
+    /// Why the net typed last was not taken
     refused: Option<String>,
+    /// Tells the fields of this dialog apart from those of the dialogs before it, which may keep a refused text
+    opening: u64,
 }
 
 /// What the state says of a net: nothing, that it is off, or its voltage
@@ -37,6 +39,8 @@ struct Row {
     net: String,
     is_off: bool,
     volts: Option<NetVoltage>,
+    /// Why the text in the voltage's field was not taken
+    refused: Option<String>,
 }
 
 #[derive(Clone, Copy)]
@@ -49,7 +53,7 @@ impl Draft {
     /// A state without a name
     pub(super) fn new(known: &ProjectStates) -> Draft {
         let mut draft = Draft::of(known, "", &PowerStateDef::default());
-        draft.is_given = false;
+        draft.given = None;
         draft
     }
 
@@ -65,59 +69,82 @@ impl Draft {
             net: net.clone(),
             is_off: def.off.contains(net),
             volts: def.voltages.get(net).copied(),
+            refused: None,
         });
         Draft {
             project: known.project.clone(),
             name: name.to_owned(),
-            is_given: true,
+            given: Some(def.clone()),
             rows: rows.collect(),
             refused: None,
+            opening: 0,
         }
+    }
+
+    /// As the dialog opened the `opening`th time
+    pub(super) fn opened(self, opening: u64) -> Draft {
+        Draft { opening, ..self }
     }
 
     pub(super) fn project(&self) -> &ProjectName {
         &self.project
     }
 
-    /// Draws the dialog over the window; `None` once it is answered
+    /// Draws the dialog over the window; `None` once it is answered. `is_pending`: `known` is of the project before
+    /// its last reload.
     pub(super) fn show(
         mut self,
         ctx: &Context,
-        known: &ProjectStates,
+        (known, is_pending): (&ProjectStates, bool),
         out: &mut Vec<Request>,
     ) -> Option<Draft> {
-        let title = if self.is_given {
+        let title = if self.given.is_some() {
             format!("Power state {} of {}", self.name, self.project)
         } else {
             format!("New power state of {}", self.project)
         };
         let mut is_removed = false;
-        let dialog = Dialog::new("power-state", title).width(WIDTH);
+        let stale = self.stale(known).or_else(|| {
+            is_pending.then(|| "The project is being read again: wait for it to end".to_owned())
+        });
+        let dialog = Dialog::new(("power-state", self.opening), title).width(WIDTH);
         let asked = dialog.show(ctx, |ui, answers| {
-            self.name_field(ui, known);
+            let mut is_taken_back = self.name_field(ui, known);
             ui.add_space(8.0);
             ui.muted_label(OTHERS_UNKNOWN);
             ui.add_space(8.0);
-            self.list(ui, known);
+            is_taken_back |= self.list(ui, known);
             ui.add_space(8.0);
-            self.net_field(ui, known);
-            if let Some(why) = &self.refused {
+            is_taken_back |= self.net_field(ui, known);
+            if is_taken_back {
+                // The dialog would close on the Escape that took a text back
+                ui.input_mut(|i| i.consume_key(Modifiers::NONE, Key::Escape));
+            }
+            for why in self.refusals() {
                 ui.badge(
                     "not taken",
                     Tone::Warn,
-                    "What was typed last is not in the state",
+                    "The text in the field is not in the state",
                 );
                 ui.label(why);
             }
-            if self.is_given {
+            if let Some(why) = self.stale(known) {
+                ui.badge(
+                    "changed",
+                    Tone::Warn,
+                    "The project file was read again meanwhile",
+                );
+                ui.label(why);
+            }
+            if self.given.is_some() {
                 ui.add_space(8.0);
-                is_removed = self.remove_button(ui);
+                is_removed = self.remove_button(ui, stale.as_deref());
             }
             let cancel = ActionButton::new("Cancel", "Leaves the project file as it is");
             answers.button(cancel, Answer::Cancel);
             let save = ActionButton::new("Save", "Writes the state to the project file");
             // Not primary: Enter sets a field, and would save with it, also without a voltage it just refused
-            let save = save.disabled_because(self.problem(known));
+            let save = save.disabled_because(stale.or_else(|| self.problem(known)));
             answers.button(save, Answer::Save);
         });
         let state = match asked {
@@ -134,50 +161,72 @@ impl Draft {
         None
     }
 
-    fn name_field(&mut self, ui: &mut Ui, known: &ProjectStates) {
+    /// What the project file says of the state now, where that is not what the dialog began with
+    fn stale(&self, known: &ProjectStates) -> Option<String> {
+        let given = self.given.as_ref()?;
+        let again = "cancel, and edit it again";
+        match known.given.get(&self.name) {
+            Some(now) if now == given => None,
+            Some(_) => Some(format!(
+                "The project file says something else of {} now: {again}",
+                self.name
+            )),
+            None => Some(format!("The project file has no state {} now", self.name)),
+        }
+    }
+
+    /// Why each text that still shows in a field was not taken
+    fn refusals(&self) -> impl Iterator<Item = &String> {
+        let rows = self.rows.iter().filter_map(|r| r.refused.as_ref());
+        rows.chain(&self.refused)
+    }
+
+    /// Draws the field of the name; whether Escape took its text back
+    fn name_field(&mut self, ui: &mut Ui, known: &ProjectStates) -> bool {
         let fixed = "A state keeps its name: remove it and name a new one";
         let field = TextField::new(&self.name)
             .id_salt("power state name")
             .label("Name of the power state")
             .hint("sleep")
             .tooltip("What the picker calls the state")
-            .disabled_because(self.is_given.then_some(fixed))
+            .disabled_because(self.given.is_some().then_some(fixed))
             .trim()
             .show(ui);
         if let Some(name) = field.committed {
-            self.refused = None;
             self.name = name;
         }
-        if !self.is_given
+        if self.given.is_none()
             && !self.name.is_empty()
             && let Some(why) = name_problem(&self.name, known)
         {
             ui.label(why);
         }
+        field.taken_back
     }
 
-    /// Every rail, with what the state says of it
-    fn list(&mut self, ui: &mut Ui, known: &ProjectStates) {
+    /// Every rail, with what the state says of it; whether Escape took a text back
+    fn list(&mut self, ui: &mut Ui, known: &ProjectStates) -> bool {
         if self.rows.is_empty() {
             ui.muted_label("The design has no rail: name a net below.");
-            return;
+            return false;
         }
-        let refused = &mut self.refused;
+        let mut is_taken_back = false;
         let scroll = ScrollArea::vertical().max_height(LIST_HEIGHT_MAX);
         scroll.show(ui, |ui| {
             Grid::new("power state rails")
                 .num_columns(3)
                 .show(ui, |ui| {
                     for row in &mut self.rows {
-                        row.show(ui, known, refused);
+                        is_taken_back |= row.show(ui, known);
                         ui.end_row();
                     }
                 });
         });
+        is_taken_back
     }
 
-    /// Takes a net that is no rail into the list
-    fn net_field(&mut self, ui: &mut Ui, known: &ProjectStates) {
+    /// Takes a net that is no rail into the list; whether Escape took the text back
+    fn net_field(&mut self, ui: &mut Ui, known: &ProjectStates) -> bool {
         let field = TextField::new("")
             .id_salt("power state net")
             .label("Another net for the power state")
@@ -185,8 +234,11 @@ impl Draft {
             .tooltip("The full name of a net that is not in the list")
             .trim()
             .show(ui);
+        if is_touched(&field) {
+            self.refused = None;
+        }
         let Some(net) = &field.committed else {
-            return;
+            return field.taken_back;
         };
         self.refused = if self.rows.iter().any(|r| r.net == *net) {
             Some(format!("{net} is in the list already"))
@@ -197,33 +249,38 @@ impl Draft {
                 net: net.clone(),
                 is_off: false,
                 volts: None,
+                refused: None,
             });
             None
         };
         if self.refused.is_some() {
             field.refuse(ui.ctx());
         }
+        false
     }
 
-    /// Whether the person confirmed to remove the state
-    fn remove_button(&self, ui: &mut Ui) -> bool {
+    /// Whether the person confirmed to remove the state; `why_off` tells why it cannot be removed now
+    fn remove_button(&self, ui: &mut Ui, why_off: Option<&str>) -> bool {
         let tooltip = "Takes the state out of the project file";
         let question = format!("Remove {}? The project file loses what it says.", self.name);
         let button = ConfirmButton::new("remove power state", "Remove…", tooltip);
         let button = button.question(question).confirm("Remove state", tooltip);
+        let button = button.disabled_because(why_off);
         ui.horizontal(|ui| button.show(ui).confirmed).inner
     }
 
     /// Why the state cannot be saved as it is
     fn problem(&self, known: &ProjectStates) -> Option<String> {
-        let name = (!self.is_given)
-            .then(|| name_problem(&self.name, known))
-            .flatten();
+        let name = match self.given {
+            Some(_) => None,
+            None => name_problem(&self.name, known),
+        };
         let says_nothing = self.rows.iter().all(|r| !r.is_off && r.volts.is_none());
-        name.or_else(|| {
-            says_nothing
-                .then(|| "Say of one rail at least that it is off, or its voltage".to_owned())
-        })
+        name.or_else(|| self.refusals().next().cloned())
+            .or_else(|| {
+                says_nothing
+                    .then(|| "Say of one rail at least that it is off, or its voltage".to_owned())
+            })
     }
 
     fn def(&self) -> PowerStateDef {
@@ -251,8 +308,14 @@ fn name_problem(name: &str, known: &ProjectStates) -> Option<String> {
     is_derived.then(|| format!("The schematic gives a state {name} already"))
 }
 
+/// Whether a refused text is no longer what the field shows
+fn is_touched(field: &TextFieldResponse) -> bool {
+    field.response.changed() || field.taken_back || field.committed.is_some()
+}
+
 impl Row {
-    fn show(&mut self, ui: &mut Ui, known: &ProjectStates, refused: &mut Option<String>) {
+    /// Draws the net, and what the state says of it; whether Escape took the voltage's text back
+    fn show(&mut self, ui: &mut Ui, known: &ProjectStates) -> bool {
         let foreign = known.foreign.get(&self.net).map(|board| {
             format!("{board}, a linked board, has the rail: its own project file states it")
         });
@@ -274,6 +337,7 @@ impl Row {
         }
         if self.is_off {
             self.volts = None;
+            self.refused = None;
         }
         let off = || {
             self.is_off
@@ -291,20 +355,20 @@ impl Row {
             .width(VOLTS_WIDTH)
             .trim()
             .show(ui);
-        let Some(typed) = &field.committed else {
-            return;
-        };
-        *refused = None;
-        if typed.is_empty() {
-            self.volts = None;
-            return;
+        if is_touched(&field) {
+            self.refused = None;
         }
-        match typed.parse::<NetVoltage>() {
-            Ok(volts) => self.volts = Some(volts),
-            Err(e) => {
-                field.refuse(ui.ctx());
-                *refused = Some(format!("Voltage of {}: {e}", self.net));
-            }
+        match field.committed.as_deref() {
+            None => {}
+            Some("") => self.volts = None,
+            Some(typed) => match typed.parse::<NetVoltage>() {
+                Ok(volts) => self.volts = Some(volts),
+                Err(e) => {
+                    field.refuse(ui.ctx());
+                    self.refused = Some(format!("Voltage of {}: {e}", self.net));
+                }
+            },
         }
+        field.taken_back
     }
 }
