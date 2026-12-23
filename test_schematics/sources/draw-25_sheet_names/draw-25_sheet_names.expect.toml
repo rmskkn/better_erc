@@ -51,6 +51,7 @@ subjects = ["net Net-(R1-Pad2)", "part R1", "part R2"]
 [[finding]]
 check = "LEAK-1"
 subjects = ["net +3V3", "part R1", "part R2"]
+cause = "IO-16"
 
 [[finding]]
 check = "TEST-4"

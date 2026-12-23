@@ -40,10 +40,12 @@ subjects = ["net /GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /I2C_SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /I2C_SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-8"

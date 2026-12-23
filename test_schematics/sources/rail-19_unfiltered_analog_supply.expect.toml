@@ -68,10 +68,12 @@ subjects = ["net +3V3_VDDA", "part U2"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /AIN0", "pin U5.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "IO-1"
 subjects = ["net /AIN1", "pin U7.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "LVL-7"

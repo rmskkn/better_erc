@@ -31,6 +31,7 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /SPI_CLK", "pin U5.6"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "LOGIC-3"
@@ -47,10 +48,12 @@ subjects = ["net /CS_5", "part U5"]
 [[finding]]
 check = "NAME-10"
 subjects = ["net /CS_2", "pin U2.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "NAME-10"
 subjects = ["net /CS_5", "pin U5.1"]
+cause = "LOGIC-8"
 
 [[finding]]
 check = "RAIL-5"
@@ -111,34 +114,42 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_2"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_3"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_4"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_5"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_7"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /CS_SENSOR"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SPI_CLK"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SPI_SCK"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-1"

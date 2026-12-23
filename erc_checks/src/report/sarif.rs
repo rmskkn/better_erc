@@ -6,7 +6,7 @@
 
 use super::{Render, Report, Status};
 use crate::catalogue::{catalogue, detail};
-use crate::finding::{BaselineState, Confidence, Finding};
+use crate::finding::{BaselineState, Confidence, Finding, FindingRef};
 use crate::meta::Severity;
 use serde::Serialize;
 use std::collections::BTreeMap;
@@ -182,6 +182,12 @@ pub struct ResultProperties {
     pub facts: Vec<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub fix: Option<String>,
+    /// The severity by itself, where a consequence raised the level
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub own_severity: Option<Severity>,
+    /// The result that names its cause ([`Finding::folded_into`])
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub folded_into: Option<FindingRef>,
 }
 
 /// error → error, warning → warning, suggestion and info → note
@@ -400,6 +406,8 @@ fn result(
                 .map(|x| format!("{} = {} ({})", x.name, x.value, x.source))
                 .collect(),
             fix: f.fix.clone(),
+            own_severity: f.own_severity,
+            folded_into: f.folded_into.clone(),
         },
     }
 }

@@ -854,7 +854,8 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [RPT-25 Markdown report](features/rpt/RPT-25-markdown-report.md): Markdown report for a pull request comment.
 - ✅ [RPT-26 Passive calculators](features/rpt/RPT-26-passive-calculators.md): Passive calculators: leakage, electrolytic life, resistor drift, NTC self-heating, pulse energy; shared by the PAS and RATE checks.
 - ✅ [RPT-27 Short finding ids](features/rpt/RPT-27-short-finding-ids.md): Short finding ids (`BOM-14 #2s5`), unique in a run and stable while the finding stays.
-- ✅ [RPT-28 Merged repeats](features/rpt/RPT-28-merged-repeats.md): Repeats merged in text and Markdown: three findings per check and severity, the rest on one line.
+- 🚧 [RPT-28 Similar findings as one block](features/rpt/RPT-28-merged-repeats.md): Findings of one check that say the same are one block in text, Markdown and the workspace query, every one named.
+- 🚧 [RPT-29 Consequences under their cause](features/rpt/RPT-29-consequences-under-their-cause.md): A finding that follows from another check's finding is shown under it, and raises its severity.
 
 ## Views (`VIEW`)
 

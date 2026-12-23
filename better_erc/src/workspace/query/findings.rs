@@ -2,7 +2,8 @@
 
 use super::{Named, Selected, Selection};
 use crate::workspace::{ItemRef, ProjectName};
-use erc_checks::{BaselineState, Confidence, Finding, Severity, SubjectRef};
+use erc_checks::report::alike::{self, Statement};
+use erc_checks::{BaselineState, Confidence, Finding, FindingRef, Severity, SubjectRef};
 use erc_model::{Subject, natural_cmp};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
@@ -67,7 +68,13 @@ pub struct FindingRow {
     pub check: String,
     /// The check's title in the catalogue
     pub title: String,
+    /// The highest of its own and of what is folded under it
     pub severity: Severity,
+    /// What its own check gave it, where something folded under it raised [`FindingRow::severity`]
+    pub own_severity: Option<Severity>,
+    /// The finding that names its cause ([`erc_checks::cause`]): a list that has both shows it under that one, and
+    /// counts leave it out
+    pub cause: Option<FindingRef>,
     pub confidence: Confidence,
     pub message: String,
     pub fix: Option<String>,
@@ -86,9 +93,85 @@ pub struct FindingRow {
     pub baseline: Option<BaselineState>,
 }
 
+/// Findings of one check and severity that say the same, or one alone: what a list shows as one entry
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct FindingBlock {
+    /// The message, with a `…` ([`alike::GAP`]) where the findings differ
+    pub message: String,
+    /// Never empty
+    pub members: Vec<BlockMember>,
+}
+
+/// A finding of a [`FindingBlock`]
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct BlockMember {
+    /// Its place among the rows
+    pub row: usize,
+    /// What its message has in each gap, in order
+    pub values: Vec<String>,
+    /// The places of the rows folded under it: what it leads to
+    pub consequences: Vec<usize>,
+}
+
+/// Arranges the rows a list shows as the reports of `berc check` do: similar ones in one block, consequences under
+/// their cause, blocks worst first and else in the order of the rows. Every row is in it once: one whose cause is not
+/// among the rows is a member of its own.
+pub fn arrange(rows: &[&FindingRow]) -> Vec<FindingBlock> {
+    let key = |row: &FindingRow, fingerprint: &str| {
+        (
+            row.project.clone(),
+            row.board.clone(),
+            row.power_state.clone(),
+            fingerprint.to_owned(),
+        )
+    };
+    let mut causes = BTreeMap::new();
+    for (at, row) in rows.iter().enumerate().filter(|(_, r)| r.cause.is_none()) {
+        causes.entry(key(row, &row.fingerprint)).or_insert(at);
+    }
+    let mut under: BTreeMap<usize, Vec<usize>> = BTreeMap::new();
+    let mut shown = Vec::new();
+    for (at, row) in rows.iter().enumerate() {
+        let cause = row.cause.as_ref();
+        match cause.and_then(|c| causes.get(&key(row, &c.fingerprint))) {
+            Some(cause) => under.entry(*cause).or_default().push(at),
+            None => shown.push(at),
+        }
+    }
+    let statements: Vec<Statement> = shown
+        .iter()
+        .map(|at| {
+            let row = rows[*at];
+            let names = row.subjects.iter().chain(&row.related);
+            Statement {
+                check: &row.check,
+                severity: row.severity,
+                message: &row.message,
+                names: names.map(|n| n.name.as_str()).collect(),
+            }
+        })
+        .collect();
+    alike::blocks(&statements)
+        .into_iter()
+        .map(|b| FindingBlock {
+            message: b.message,
+            members: b
+                .members
+                .into_iter()
+                .map(|m| BlockMember {
+                    row: shown[m.at],
+                    values: m.values,
+                    consequences: under.remove(&shown[m.at]).unwrap_or_default(),
+                })
+                .collect(),
+        })
+        .collect()
+}
+
 impl Selection {
     /// The findings on the selected boards that pass `filter`, in groups. Groups by severity come worst first,
-    /// others in the order of their names.
+    /// others in the order of their names. A finding folded under its cause is among them and names it
+    /// ([`FindingRow::cause`]); [`arrange`] puts the rows of a list as they are to be shown.
     pub fn findings(&self, filter: &FindingFilter, by: GroupBy) -> Vec<FindingGroup> {
         let mut rows: Vec<FindingRow> = Vec::new();
         for selected in &self.projects {
@@ -213,6 +296,8 @@ impl Selected {
             check: f.check.clone(),
             title: title.to_owned(),
             severity: f.severity,
+            own_severity: f.own_severity,
+            cause: f.folded_into.clone(),
             confidence: f.confidence,
             message: f.message.clone(),
             fix: f.fix.clone(),

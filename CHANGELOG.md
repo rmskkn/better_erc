@@ -42,6 +42,12 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `RPT-12`: Calculation: the resistance between two nets with every parallel way.
 - `RPT-26`: Calculation: life, leakage, drift, self-heating and pulses of passive parts.
 - `RPT-14`: Calculation: truth tables and formulas of logic gates across several ICs.
+- `RPT-29`: A finding that follows from another is shown under it, and the cause takes the highest severity.
+- `RPT-29`: JSON and SARIF mark a consequence with `folded_into` and a raised finding with `own_severity`.
+
+### Changed
+
+- `RPT-28`: Text and Markdown show similar findings as one block that names every one of them.
 
 ## [0.19.0] - 2026-12-23
 
