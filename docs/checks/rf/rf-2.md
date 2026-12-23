@@ -18,7 +18,7 @@
 
 **Example.** A 2450AT18A100 chip antenna fed straight from a 50 Ω trace. Johanson's own evaluation board needs a 1.0 pF / 2.7 nH / 3.9 nH network to match it, and the datasheet notes that the values and topology on a client's PCB will be different. TI says the same for its inverted-F PCB antenna: add a π network close to the feed point.
 
-**How to check.** From each antenna and coaxial connector, follow the signal back to an RF pin and look for a shunt part, a series part and another shunt part, or a series, a shunt and a series part (capacitors, inductors, 0 Ω; shunts may be unfitted). Report the antenna when no path has either. Not reported: a radio chip with no matching part at all (`RF-1`), a receive-only radio on a cable, because an active antenna drives the line itself, and a connector with two signals, which is a test connector in line. A feed that comes from a filter or balun is not judged.
+**How to check.** From each antenna and coaxial connector, follow the signal back to an RF pin and look for a shunt part, a series part and another shunt part, or a series, a shunt and a series part (capacitors, inductors, 0 Ω; shunts may be unfitted; a capacitor and an inductor in series to ground, a harmonic trap, are one shunt). Report the antenna when no path has either. Not reported: a radio chip with no matching part at all (`RF-1`), a receive-only radio on a cable, because an active antenna drives the line itself, and a connector with two signals, which is a test connector in line. A feed that comes from a filter, a balun or a test connector in line is not judged.
 
 **Fix.** Three footprints right at the feed point: shunt, series, shunt. Fit the series one with 0 Ω or a DC-block capacitor and leave the shunts DNP until the board is measured.
 

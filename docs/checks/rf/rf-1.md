@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** The RF pins of radio chips, by the pin name (ANT, RF_P, LNA_IN, RFIO) on a part whose description or library makes it a radio; antennas (an `AE` designator, an antenna symbol) and coaxial connectors; the capacitors, inductors and resistors on the path, also those not fitted.
+**Looks at.** The RF pins of radio chips, by the pin name (ANT, RF_P, LNA_IN, RFIO, and TX, RXp and RXn together on a sub-GHz chip) on a part whose description or library makes it a radio; antennas (an `AE` designator, an antenna symbol) and coaxial connectors; the capacitors, inductors and resistors on the path, also those not fitted.
 
 **What it catches.** The RF pin of a radio chip wired straight to an antenna or a coaxial connector, with no footprint of a matching network anywhere on the path: no series inductor, capacitor or 0 Ω, and no shunt footprint.
 
@@ -18,7 +18,7 @@
 
 **Example.** An ESP32-C3 chip-down design routes LNA_IN over a 50 Ω trace straight to a 2450AT18A100 chip antenna. Espressif asks for a CLC network close to the chip (C11 1.2-1.8 pF, L2 2.0-3.0 nH, C12 in 0201) tuned until S11 sits near the chip's conjugate point 35+j0 and S21 is below −35 dB at the second and third harmonics (4.8 and 7.2 GHz). Without it there is nothing to tune and nothing that suppresses the harmonics.
 
-**How to check.** From each RF pin of a radio chip, follow the RF signal through capacitors, inductors, ferrites and resistors up to `series_max`. Report an antenna or coaxial connector reached with no capacitor, inductor or 0 Ω in series and no such footprint to ground. A path with a few of these parts is `RF-2`'s. A path that ends at a balun, filter, switch or front-end part is not judged, and neither is a radio that is a module or whose symbol does not say which it is.
+**How to check.** From each RF pin of a radio chip, follow the RF signal through capacitors, inductors, ferrites and resistors up to `series_max`. Report an antenna or coaxial connector reached with no capacitor, inductor or 0 Ω in series and no such footprint to ground. A path with a few of these parts is `RF-2`'s. A path that ends at a balun, filter, switch or front-end part is not judged, and neither is a radio that is a module or whose symbol does not say which it is. `RF1` next to `RF0` or `RF2` on a microcontroller is a port pin. The defaults of `series_max` and `parts_max`, here and in the other RF checks, are chosen values.
 
 **Fix.** Copy the vendor's matching topology with its footprints next to the pin, even if some start as 0 Ω or DNP, and tune it on the real board with a network analyser.
 

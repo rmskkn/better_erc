@@ -111,7 +111,7 @@ mod tests {
     fn feeds_without_a_pi_network() {
         // AE1 straight from a module, J2 behind a capacitor alone, AE3 behind an inductor and one shunt. Right or not
         // judged: AE2 (0 Ω and two empty shunts), J3 (a GNSS receiver's cable), J4 (T network), AE4 (nothing at all
-        // on a chip's path: RF-1)
+        // on a chip's path: RF-1), AE5 (π whose shunts are traps of two parts), D1 (a diode for antenna lines)
         let found = crate::testing::fingerprints(&super::Rf2, "rf-2_pi_network");
         assert_eq!(
             found,
