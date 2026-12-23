@@ -46,15 +46,13 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `RPT-14`: Calculation: truth tables and formulas of logic gates across several ICs.
 - `RPT-29`: A finding that follows from another is shown under it, and the cause takes the highest severity.
 - `RPT-29`: JSON and SARIF mark a consequence with `folded_into` and a raised finding with `own_severity`.
+- `SER-25`: A termination on the open contact of a non-latching relay is absent without power.
 
 ### Changed
 
 - `VIEW-6`: A signal trace shows at once and uses the project's own part data.
 - `RPT-28`: Text and Markdown show similar findings as one block that names every one of them.
 - `RPT-28`, `RPT-29`: The Findings page shows similar findings as one entry and consequences under their cause.
-
-### Changed
-
 - `DRAW-13`: One finding per sheet lists all its symbols and pins. Waivers of the old findings must be renewed.
 - `DBG-19`: A series resistor of up to 100 Ω in VTref is accepted (`series_resistor_min`).
 - `RAIL-9`, `RAIL-12`, `RAIL-25`: The lowest VBUS is 4.75 V for Type-C and 4.40 V for older connectors.
@@ -65,7 +63,6 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `SER-3`: The fix is 120 Ω behind a switch, a mechanical relay or a solder jumper, with reasons from data sheets.
 - `SER-3`: It covers RS-485 too, and says when the termination is absent until the board has power.
 - `SER-9`: On RS-485, a single 60 Ω and a fixed 120 Ω with no stated `bus_end` are suggestions.
-- `SER-25`: New hint: a termination on the open contact of a non-latching relay is absent without power.
 
 ## [0.19.0] - 2026-12-23
 
