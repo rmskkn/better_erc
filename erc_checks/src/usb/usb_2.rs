@@ -5,7 +5,7 @@ use super::{connected, type_c, vbus_nets};
 use crate::meta::*;
 use crate::text::{designators, pin_list};
 use crate::{Ctx, Finding};
-use erc_analysis::conduction::{Limits, Mode};
+use erc_analysis::conduction::{Element, Limits, Mode, Path};
 use erc_analysis::connector::{TypeCPin, type_c_pins};
 use erc_analysis::graph::net_pins;
 use erc_analysis::value::format_si;
@@ -60,6 +60,19 @@ struct Exposed {
     source: Provenance,
 }
 
+/// Whether a clamp holds a net of `path`, its end included, behind at least `series` ohms from `start`
+fn held_on_the_way(cx: &Ctx, start: NetId, path: &Path, series: f64) -> bool {
+    let (mut net, mut ohms) = (start, 0.0);
+    path.edges.iter().any(|i| {
+        let edge = &cx.conduction().edges[*i];
+        if let Element::Resistor(Some(value)) = edge.element {
+            ohms += value;
+        }
+        net = edge.far(net);
+        ohms >= series && clamped(cx, net)
+    })
+}
+
 /// The IC pins that `contact` reaches over resistors, ferrites and other parts that pass a direct current, rated
 /// below `volts`. A series resistor in front of a clamp, or a large one alone, protects what is behind it.
 fn exposed(cx: &Ctx, contact: PinId, volts: f64) -> Vec<Exposed> {
@@ -81,7 +94,7 @@ fn exposed(cx: &Ctx, contact: PinId, volts: f64) -> Vec<Exposed> {
     {
         // A resistor whose value does not read may be large enough
         let Some(ohms) = path.ohms else { continue };
-        let held = ohms >= series || (ohms >= clamp_series && clamped(cx, path.end));
+        let held = ohms >= series || held_on_the_way(cx, start, &path, clamp_series);
         if !held && !power.is_power_net(path.end) {
             nets.push(path.end);
         }
@@ -224,7 +237,8 @@ mod tests {
     #[test]
     fn unprotected_side_contacts() {
         // J1 (20 V by the project file) and J2 (U21 has a UCPD on CC) lead SBU straight to a switch rated for 7 V;
-        // J3 (behind a port protector), J4 (5 V only) and J5 (resistors and Zeners) quiet
+        // J3 (behind a port protector), J4 (5 V only), J5 (resistors and Zeners) and J6 (the same with 22 Ω behind
+        // the Zeners) quiet
         let found = crate::testing::fingerprints(&super::Usb2, "usb-2_side_contacts");
         assert_eq!(
             found,
