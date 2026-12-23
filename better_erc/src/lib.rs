@@ -17,6 +17,8 @@
 //! - [`probe`]: where a probe reaches each net of a board, by side, the library side of `berc probe-access`.
 //! - [`place`]: symbol fields moved clear of what they overlap (`DRAW-9`, `DRAW-34`), the library side of
 //!   `berc place-fields`.
+//! - [`workspace`]: a session with several open projects, loaded on threads and again when their files change, with
+//!   the queries the GUI's views ask.
 //!
 //! The run entry is re-exported at the top: [`Project::open`] reads a design from a path (a directory with one
 //! design, or a design file) through the registry, [`Project::check`] runs the checks into a [`CheckRun`] with its
@@ -51,6 +53,7 @@ pub mod parts;
 pub mod place;
 pub mod probe;
 pub mod usage;
+pub mod workspace;
 
 pub use erc_checks::{
     Availability, BaselineState, CheckError, CheckInfo, CheckOptions, CheckRun, CheckState,
