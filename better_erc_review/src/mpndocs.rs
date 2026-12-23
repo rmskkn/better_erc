@@ -372,12 +372,12 @@ impl FootprintReview {
         };
         let (tx, rx) = std::sync::mpsc::channel();
         let wakes = self.threads_wake();
-        let wake = wakes.then(|| ctx.clone());
+        let wake = self.wake(ctx);
         let asked = want.clone();
         std::thread::spawn(move || {
             let _ = tx.send(lookup(&asked));
-            if let Some(ctx) = wake {
-                ctx.request_repaint();
+            if let Some(wake) = wake {
+                wake.wake();
             }
         });
         self.rt.mpn_docs.asking = Some((want, rx));
@@ -397,12 +397,12 @@ impl FootprintReview {
             // The next frame takes the answer in
             ctx.request_repaint();
         }
-        let wake = wakes.then(|| ctx.clone());
+        let wake = self.wake(ctx);
         let m = mpn.to_string();
         std::thread::spawn(move || {
             let _ = tx.send(fetch(&m));
-            if let Some(ctx) = wake {
-                ctx.request_repaint();
+            if let Some(wake) = wake {
+                wake.wake();
             }
         });
         self.rt.mpn_docs.fetching = Some((mpn.to_string(), rx));

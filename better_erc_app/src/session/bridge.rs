@@ -1,13 +1,12 @@
 //! The workspace's events as the bottom bar's jobs and messages, and as repaints: a thread waits for them, so a
 //! change shows without the UI thread asking.
 
-use super::Session;
+use super::{Session, lock};
 use crate::task;
 use better_erc::Stage;
 use better_erc::workspace::{Event, Events, LoadState, ProjectName};
 use std::collections::BTreeMap;
 use std::fmt;
-use ve_app::Repainter;
 use ve_dash::{Job, Jobs, Message, Messages};
 use ve_theme::Tone;
 
@@ -15,11 +14,9 @@ use ve_theme::Tone;
 const RELOAD: &str = "reload:";
 
 /// Where the events show
-#[derive(Clone)]
 pub(crate) struct Bar {
     pub(crate) jobs: Jobs,
     pub(crate) messages: Messages,
-    pub(crate) repainter: Repainter,
 }
 
 /// The project whose reload the message action `id` asks for
@@ -27,44 +24,59 @@ pub(crate) fn reload_asked(id: &str) -> Option<ProjectName> {
     id.strip_prefix(RELOAD).and_then(ProjectName::new)
 }
 
-impl fmt::Debug for Bar {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        f.debug_struct("Bar").finish_non_exhaustive()
-    }
-}
-
 impl Session {
-    /// Shows the workspace's events in `bar` until the session ends
-    pub(crate) fn show_events(&self, events: Events, bar: Bar) {
-        let session = self.downgrade();
-        self.0.bar.get_or_init(|| bar.clone());
-        let mut bridge = Bridge {
+    /// Shows the workspace's events in `bar` and wakes `ctx`, until [`Session::end`]
+    pub(crate) fn show_events(&self, events: Events, bar: Bar, ctx: &egui::Context) {
+        let wake = self.0.waker.wake(ctx);
+        let shared = self.0.bridge.clone();
+        *lock(&shared) = Some(Bridge {
             bar,
             running: BTreeMap::new(),
-        };
+        });
+        let session = self.downgrade();
+        // Between two events the thread has nothing of the window or the session. It borrows them under the lock
+        // that `Session::end` waits for, so it never frees them.
         let started = task::spawn("berc-events", move || {
             while let Some(event) = events.next_blocking() {
+                let mut shown = lock(&shared);
+                let Some(bridge) = shown.as_mut() else {
+                    return;
+                };
                 let Some(session) = session.upgrade() else {
                     return;
                 };
                 bridge.show(&session, event);
-                bridge.bar.repainter.repaint();
+                wake.wake();
             }
         });
-        if let Err(e) = started {
-            let text = format!("Loads do not show their progress: {e}");
-            self.say(Message::new(Tone::Crit, text));
+        match started {
+            Ok(reader) => *lock(&self.0.reader) = Some(reader),
+            Err(e) => {
+                let text = format!("Loads do not show their progress: {e}");
+                self.say(Message::new(Tone::Crit, text));
+            }
         }
     }
 }
 
-struct Bridge {
+/// Shows events in the bottom bar
+pub(super) struct Bridge {
     bar: Bar,
     /// The job of each load under way
     running: BTreeMap<ProjectName, Job>,
 }
 
+impl fmt::Debug for Bridge {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.debug_struct("Bridge").finish_non_exhaustive()
+    }
+}
+
 impl Bridge {
+    pub(super) fn say(&self, message: Message) {
+        self.bar.messages.push(message);
+    }
+
     fn show(&mut self, session: &Session, event: Event) {
         match event {
             Event::Started { project } => self.start(project, "Read"),

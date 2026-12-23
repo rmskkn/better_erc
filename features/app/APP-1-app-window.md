@@ -10,4 +10,5 @@ code:
 `better_erc PATH...` opens designs. The open projects, with their names and power states, open again at the next
 start. *File* opens files, a folder, or one design from several netlist files, reloads and closes. The state of a start
 that died before its first frame is moved aside. The app draws without vsync on Wayland, so a window on a hidden
-workspace never blocks.
+workspace never blocks. Closing takes the window back from
+every thread first, so a load or a query under way frees nothing of it.

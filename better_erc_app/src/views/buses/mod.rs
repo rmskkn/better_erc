@@ -8,9 +8,9 @@ mod query;
 mod table;
 mod words;
 
-pub use query::{Buses, BusesQuery};
+pub use query::BusesQuery;
 
-use query::BusTree;
+use query::{BusTree, Buses};
 
 use crate::draw;
 use crate::session::{Focus, Request, Session, ViewScope};
