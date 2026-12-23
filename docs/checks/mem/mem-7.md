@@ -25,7 +25,7 @@
 speed = "100 MHz"
 ```
 
-Then compare with the supply of the host's SD bank: a fixed 3.3 V rail keeps the card at High Speed. Without a stated speed the check does not run.
+Then compare with the supply of the host's SD bank: a fixed 3.3 V rail keeps the card at High Speed. Without a stated speed the check does not run. The 1.95 V of `low_signal_max` is a chosen value: 1.8 V with some 8 % of tolerance.
 
 **Fix.** A voltage switch transceiver between host and card, a host bank on a regulator that the controller switches to 1.8 V, or accept High Speed and write that down.
 
