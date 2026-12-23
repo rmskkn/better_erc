@@ -29,6 +29,7 @@ use ve_theme::{EmptyAction, EmptyState, Tone, UiExt};
 
 const CLEAR: &str = "clear";
 const OTHER: &str = "other";
+const CHANGED: &str = "changed";
 const FILTER_WIDTH: f32 = 220.0;
 /// Narrower than this, the open item goes below the list
 const SIDE_BY_SIDE_WIDTH: f32 = 720.0;
@@ -69,6 +70,11 @@ struct Kept {
     /// The texts that are typed and not given yet
     drafts: BTreeMap<ItemRef, Draft>,
     given: Option<Given>,
+    /// The load each project had on screen when a change of its review file was asked for: until a later one, another
+    /// change could overtake it
+    written: BTreeMap<ProjectName, u64>,
+    /// An item that the view opened by itself: the list scrolls to it
+    scroll_to: Option<ItemRef>,
 }
 
 /// A verdict that was asked for and is not in the rows yet
@@ -85,7 +91,7 @@ struct Given {
 enum Act {
     Give(Verdict),
     TakeBack,
-    /// Opens the row at this place in the list
+    /// Opens the row at this place in the list and scrolls to it
     Open(usize),
 }
 
@@ -137,6 +143,7 @@ impl Widget for ReviewView {
                 |ui, rows, out| self.show(ui, all, rows, out),
             );
         });
+        self.kept.follow.own(&out);
         session.apply(out);
     }
 
@@ -221,6 +228,8 @@ impl ReviewView {
             None => Draft::of(&opened.standing),
         };
         let before = draft.clone();
+        let sent = self.kept.written.get(&opened.item.item.project);
+        let is_writing = sent.is_some_and(|sent| opened.generation <= *sent);
         let detail = all
             .session
             .ask(all.scope, &ItemQuery(opened.item.item.clone()));
@@ -250,20 +259,46 @@ impl ReviewView {
                         what,
                         place,
                         shown: shown.len(),
+                        is_writing,
                     };
                     act = detail::show(ui, all.focus, (form, &detail), &mut draft, &mut asked);
                 },
             );
+        // A net named in the open item opens when it is reviewed too
+        let named = asked.iter().find_map(|request| match request {
+            Request::Select(items) => rows.iter().find(|r| r.members == *items),
+            _ => None,
+        });
+        if let Some(row) = named {
+            self.kept.open = Some(row.item.item.clone());
+            self.kept.scroll_to = self.kept.open.clone();
+        }
         out.append(&mut asked);
 
         let next = next_to_review(rows, shown, place);
         let item = opened.item.item.clone();
         if draft != before {
-            self.kept.drafts.insert(item.clone(), draft.clone());
+            // A text like the one in the file is not typed: it goes with the file
+            match draft == Draft::of(&opened.standing) {
+                true => self.kept.drafts.remove(&item),
+                false => self.kept.drafts.insert(item.clone(), draft.clone()),
+            };
         }
-        match clicked.map(Act::Open).or(act) {
+        if matches!(act, Some(Act::Give(_) | Act::TakeBack)) {
+            let now = all.session.workspace().snapshot(&item.project);
+            let now = now.map_or(opened.generation, |s| s.generation);
+            self.kept.written.insert(item.project.clone(), now);
+        }
+        if let Some(at) = clicked {
+            // The row is in sight already: no scroll
+            let row = &rows[shown[at]];
+            self.kept.open = Some(row.item.item.clone());
+            out.push(Request::Select(row.members.clone()));
+        }
+        match act {
             Some(Act::Open(at)) => {
                 let row = &rows[shown[at]];
+                self.kept.scroll_to = Some(row.item.item.clone());
                 self.kept.open = Some(row.item.item.clone());
                 out.push(Request::Select(row.members.clone()));
             }
@@ -311,17 +346,22 @@ impl ReviewView {
             && is_known;
         let help = format!("Show all {many} again");
         let clear = EmptyAction::new(CLEAR, "Clear the filters", help);
-        let mut state = match is_all_open {
-            true => EmptyState::new(format!("Every {} has a verdict", what.one())),
-            false => EmptyState::new(format!("No {} matches the filters", what.one())),
+        let changed = rows.iter().filter(|r| ReviewFilter::Changed.shows(r));
+        let changed = changed.count();
+        // A changed item has lost its verdict
+        let title = match (is_all_open, changed) {
+            (false, _) => format!("No {} matches the filters", what.one()),
+            (true, 0) => format!("Every {} has a verdict", what.one()),
+            (true, 1) => format!("1 {} changed since its verdict", what.one()),
+            (true, n) => format!("{n} {many} changed since their verdicts"),
         };
+        let mut state = EmptyState::new(title);
         if is_all_open {
             let mut texts = Vec::new();
-            let changed = rows.iter().filter(|r| ReviewFilter::Changed.shows(r));
-            match changed.count() {
-                0 => {}
-                1 => texts.push("1 changed since and is to review again.".to_owned()),
-                n => texts.push(format!("{n} changed since and are to review again.")),
+            if changed > 0 {
+                texts.push(format!("Every other {} has a verdict.", what.one()));
+                let help = format!("Show the {many} that are to review again");
+                state = state.action(EmptyAction::new(CHANGED, "Review what changed", help));
             }
             let other = what.other();
             let others = all.session.ask(all.scope, &ReviewQuery { what: other });
@@ -343,6 +383,10 @@ impl ReviewView {
         let shown = state.action(clear).show(ui);
         match shown.clicked.as_deref() {
             Some(OTHER) => self.choice.what = what.other(),
+            Some(CHANGED) => {
+                let filter = ReviewFilter::Changed.into();
+                out.push(Request::Filter(all.scope.clone(), filter));
+            }
             Some(_) => {
                 self.choice.text.clear();
                 all.page.clear(out);
@@ -374,6 +418,7 @@ impl Kept {
         let next = given.next.as_ref();
         if let Some(next) = next.and_then(|n| rows.iter().find(|r| r.item.item == *n)) {
             self.open = Some(next.item.item.clone());
+            self.scroll_to = self.open.clone();
             out.push(Request::Select(next.members.clone()));
         }
     }
@@ -395,6 +440,9 @@ impl Kept {
             self.open = Some(rows[shown[at]].item.item.clone());
             return Some(at);
         }
+        let opened = self.scroll_to.take();
+        let scroll_to =
+            opened.and_then(|item| shown.iter().position(|i| rows[*i].item.item == item));
         let is_there = self.open.as_ref().is_some_and(|open| match is_new_key {
             true => shown.iter().any(|i| rows[*i].item.item == *open),
             false => rows.iter().any(|r| r.item.item == *open),
@@ -402,7 +450,7 @@ impl Kept {
         if !is_there {
             self.open = shown.first().map(|i| rows[*i].item.item.clone());
         }
-        None
+        scroll_to
     }
 }
 
@@ -480,6 +528,7 @@ mod tests {
     fn row(name: &str, standing: Standing) -> ReviewRow {
         let item: ItemRef = format!("p:b/{name}").parse().unwrap();
         ReviewRow {
+            generation: 1,
             members: vec![item.clone()],
             item: Named {
                 item,

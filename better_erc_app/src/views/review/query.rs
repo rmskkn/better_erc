@@ -31,6 +31,8 @@ pub enum Reviewed {
 /// A net or a part to review
 #[derive(Clone, Debug, PartialEq)]
 pub struct ReviewRow {
+    /// Which load of the project it is of
+    pub generation: u64,
     /// The item to give a verdict on, with the name to show
     pub item: Named,
     /// What a click selects: a net on every board it runs over
@@ -80,6 +82,7 @@ impl Query for ReviewQuery {
                 let own_parts = on.parts().into_iter().filter_map(|part| {
                     let snapshot = own(on, &part.part.item)?;
                     Some(ReviewRow {
+                        generation: snapshot.generation,
                         members: vec![part.part.item.clone()],
                         standing: snapshot.standing(&part.part.item),
                         interfaces: marks.on(snapshot, &part.part.item),
@@ -98,6 +101,7 @@ fn nets(on: &Selection, marks: &Marks) -> Vec<ReviewRow> {
     let own_nets = on.nets().into_iter().filter_map(|net| {
         let (snapshot, item) = own_member(on, &net)?;
         Some(ReviewRow {
+            generation: snapshot.generation,
             standing: snapshot.standing(&item),
             interfaces: marks.on(snapshot, &item),
             findings: findings.about(&net.members, &item.project),

@@ -11,6 +11,7 @@ use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT, Queryable};
 use std::fmt::Write;
 use std::path::{Path, PathBuf};
+use std::time::{Duration, Instant};
 use ve_app::Layout;
 
 const DESIGN: &str = "i2c-11_device_off_on_live_bus";
@@ -267,6 +268,188 @@ fn a_verdict_goes_on_to_the_next_item() {
 }
 
 #[test]
+fn a_double_click_gives_one_verdict() {
+    let options = options(vec![copy(DESIGN, "review-double", "")], layout);
+    // So short a step that both clicks are one double click, however long the write takes
+    let mut h: App = Harness::builder()
+        .with_size(egui::vec2(1300.0, 800.0))
+        .with_step_dt(1e-6)
+        .wgpu()
+        .build_eframe(|cc| BetterErcApp::new(cc, options));
+    let session = h.state().session().clone();
+    let is_given = |r: &ReviewRow| ReviewFilter::Approved.shows(r);
+    let wait = |h: &mut App, is_done: &dyn Fn(&App) -> bool| {
+        let start = Instant::now();
+        while !is_done(h) {
+            assert!(start.elapsed() < Duration::from_secs(60));
+            std::thread::sleep(Duration::from_millis(5));
+            assert!(session.workspace().wait_idle(Duration::from_secs(60)));
+            h.run_steps(2);
+            assert!(session.wait_answers(Duration::from_secs(60)));
+            h.run_steps(2);
+        }
+    };
+    wait(&mut h, &|h| h.query_by_label("Approve").is_some());
+    let nets = rows(&h, Reviewed::Nets);
+    h.get_by_label("Approve").click();
+    h.run_steps(2);
+    wait(&mut h, &|h| is_selected(h, &nets[1]));
+    h.get_by_label("Approve").click();
+    h.run_steps(2);
+    // A verdict by another way after it shows that the click had its time
+    let part = row(&h, Reviewed::Parts, "U2").item.item;
+    let give = ReviewEdit::Give {
+        item: part.clone(),
+        verdict: Verdict::Approved,
+        comment: None,
+        audience: None,
+    };
+    session.apply([Request::Review(part.project, vec![give])]);
+    wait(&mut h, &|h| is_given(&row(h, Reviewed::Parts, "U2")));
+    let given = rows(&h, Reviewed::Nets);
+    assert_eq!(given.iter().filter(|r| is_given(r)).count(), 1);
+}
+
+/// Two writes at once would leave either verdict
+#[test]
+fn a_reject_right_after_an_approve_does_not_race_it() {
+    let mut h = open("review-writing");
+    for (turn, name) in ["/A_SCL", "/A_SDA", "/B_SCL", "/B_SDA", "GND", "+3V3"]
+        .into_iter()
+        .enumerate()
+    {
+        open_item(&mut h, name);
+        h.get_by_label("Approve").click();
+        h.run_steps(2);
+        // Off until the write ends; by then the next item is open, and this rejects that one
+        h.get_by_label("Reject").click();
+        h.run_steps(2);
+        settle_until(&mut h, "the verdict", |h| {
+            row(h, Reviewed::Nets, name).standing != Standing::Open
+        });
+        // A verdict on a part shows that what was asked for before it is written
+        let parts = rows(&h, Reviewed::Parts);
+        let part = parts[turn].item.item.clone();
+        let give = ReviewEdit::Give {
+            item: part.clone(),
+            verdict: Verdict::Approved,
+            comment: None,
+            audience: None,
+        };
+        let session = h.state().session().clone();
+        session.apply([Request::Review(part.project, vec![give])]);
+        settle_until(&mut h, "the part's verdict", |h| {
+            ReviewFilter::Approved.shows(&rows(h, Reviewed::Parts)[turn])
+        });
+        let net = row(&h, Reviewed::Nets, name);
+        assert!(ReviewFilter::Approved.shows(&net), "{name}: {net:?}");
+    }
+}
+
+/// The names of the list that are in sight and how high they are
+fn names_in_list(h: &App) -> Vec<(i32, String)> {
+    let names: Vec<String> = rows(h, Reviewed::Nets)
+        .into_iter()
+        .map(|r| r.item.name)
+        .collect();
+    let labels = h.get_all_by_role(Role::Label);
+    let mut found: Vec<(i32, String)> = labels
+        .filter(|l| l.rect().left() < 200.0)
+        .filter_map(|l| Some((l.rect().top().round() as i32, l.value()?)))
+        .filter(|(_, text)| names.contains(text))
+        .collect();
+    found.sort();
+    found
+}
+
+/// The app with room for a few rows only
+fn open_low(scratch: &str) -> App {
+    let mut h = open(scratch);
+    h.set_size(egui::vec2(1300.0, 300.0));
+    settle(&mut h);
+    let all = rows(&h, Reviewed::Nets).len();
+    assert!(names_in_list(&h).len() < all, "every row is in sight");
+    h
+}
+
+/// Opens the first net and scrolls the list to its end, so that the first two are out of sight
+fn scroll_away(h: &mut App) {
+    let nets = rows(h, Reviewed::Nets);
+    open_item(h, &nets[0].item.name);
+    let (top, _) = names_in_list(h)[1];
+    h.hover_at(egui::pos2(100.0, top as f32));
+    h.event(egui::Event::MouseWheel {
+        unit: egui::MouseWheelUnit::Point,
+        delta: egui::vec2(0.0, -900.0),
+        phase: egui::TouchPhase::Move,
+        modifiers: egui::Modifiers::NONE,
+    });
+    // A tooltip would be among the labels
+    h.remove_cursor();
+    settle(h);
+    assert!(!is_in_sight(h, &nets[0]) && !is_in_sight(h, &nets[1]));
+}
+
+fn is_in_sight(h: &App, net: &ReviewRow) -> bool {
+    names_in_list(h).iter().any(|(_, n)| *n == net.item.name)
+}
+
+/// The first selected net is out of sight above: the list would scroll up to it
+#[test]
+fn a_click_in_the_list_leaves_it_in_place() {
+    let mut h = open_low("review-click");
+    scroll_away(&mut h);
+    let before = names_in_list(&h);
+    let (_, name) = before[before.len() / 2].clone();
+    let label = h.get_all_by_label(&name).next().unwrap();
+    label.click_modifiers(egui::Modifiers::COMMAND);
+    h.remove_cursor();
+    settle(&mut h);
+    assert!(is_selected(&h, &row(&h, Reviewed::Nets, &name)));
+    assert_eq!(names_in_list(&h), before);
+}
+
+#[test]
+fn the_list_scrolls_to_what_the_page_opens_by_itself() {
+    for button in ["Next", "Approve"] {
+        let mut h = open_low(&format!("review-scroll-{button}"));
+        let nets = rows(&h, Reviewed::Nets);
+        scroll_away(&mut h);
+        h.get_by_label(button).click();
+        settle_until(&mut h, "the next item", |h| is_selected(h, &nets[1]));
+        settle(&mut h);
+        assert!(is_in_sight(&h, &nets[1]), "{button}");
+    }
+}
+
+#[test]
+fn a_ctrl_click_on_a_name_opens_nothing() {
+    let mut h = open("review-ctrl");
+    open_item(&mut h, "/B_SCL");
+    type_comment(&mut h, "Of /B_SCL");
+    let name = h.get_all_by_label("/A_SCL").next().unwrap();
+    name.click_modifiers(egui::Modifiers::COMMAND);
+    settle(&mut h);
+    let [a, b] = ["/A_SCL", "/B_SCL"].map(|name| row(&h, Reviewed::Nets, name));
+    assert!(is_selected(&h, &a) && is_selected(&h, &b));
+    assert_eq!(comment(&h), "Of /B_SCL", "/B_SCL stays open");
+}
+
+#[test]
+fn a_text_that_was_deleted_again_hides_no_comment_of_the_file() {
+    let path = copy(DESIGN, "review-emptied", "");
+    let mut h = open_path(path.clone());
+    open_item(&mut h, "/A_SCL");
+    type_comment(&mut h, "x");
+    h.key_press(egui::Key::Backspace);
+    settle(&mut h);
+    assert_eq!(comment(&h), "");
+    write_some(&mut h, &path);
+    settle(&mut h);
+    assert_eq!(comment(&h), "Keep it away from the converter");
+}
+
+#[test]
 fn a_comment_needs_a_text_and_stays_on_the_item() {
     let mut h = open("review-comment");
     open_item(&mut h, "/B_SCL");
@@ -300,6 +483,29 @@ fn a_refused_verdict_says_why_and_keeps_the_text() {
         std::fs::read_to_string(review_file(&path)).unwrap(),
         "review = 3"
     );
+}
+
+/// The files stay as they are after the refusal: only the reload tells the page that the write is over
+#[cfg(unix)]
+#[test]
+fn the_buttons_come_back_after_a_refused_write() {
+    use std::os::unix::fs::PermissionsExt;
+    let path = copy(DESIGN, "review-read-only", "");
+    let mut h = open_path(path.clone());
+    open_item(&mut h, "/A_SDA");
+    let dir = path.parent().unwrap();
+    let set_mode = |mode| {
+        std::fs::set_permissions(dir, std::fs::Permissions::from_mode(mode)).unwrap();
+    };
+    set_mode(0o555);
+    h.get_by_label("Approve").click();
+    h.run_steps(2);
+    assert!(is_off(&h, "Approve") && is_off(&h, "Reject"));
+    settle_until(&mut h, "the buttons", |h| !is_off(h, "Approve"));
+    set_mode(0o755);
+    assert!(!review_file(&path).exists());
+    let net = row(&h, Reviewed::Nets, "/A_SDA");
+    assert_eq!(net.standing, Standing::Open);
 }
 
 #[test]
@@ -336,6 +542,29 @@ fn a_reviewed_kind_leads_to_the_other() {
     h.get_by_label("Review the parts").click();
     settle(&mut h);
     h.get_by_label("12 of 12");
+}
+
+#[test]
+fn a_changed_net_is_not_said_to_have_a_verdict() {
+    let path = copy(DESIGN, "review-changed", "");
+    let mut h = open_path(path.clone());
+    let entries = rows(&h, Reviewed::Nets).into_iter().map(|row| Entry {
+        is_changed: row.item.name == "/A_SCL",
+        row,
+        verdict: "approved",
+        text: "",
+    });
+    let entries: Vec<Entry> = entries.collect();
+    write(&mut h, &path, &entries);
+    let session = h.state().session().clone();
+    let scope = session.focus().scope;
+    session.apply([Request::Filter(scope, ReviewFilter::Open.into())]);
+    settle(&mut h);
+    h.get_by_label("1 net changed since its verdict");
+    assert!(h.query_by_label("Every net has a verdict").is_none());
+    h.get_by_label("Review what changed").click();
+    settle(&mut h);
+    h.get_by_label("1 of 16");
 }
 
 #[test]

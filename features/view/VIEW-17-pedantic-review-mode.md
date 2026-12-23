@@ -18,9 +18,9 @@ Only the project's own boards have verdicts: a linked board has a review file of
 
 The page has the list of the nets or the parts and, beside it, the open one: its verdict, the text and whom it is for,
 its interfaces with their pull-ups or termination, its findings and its pins. Approve and reject go on to the next item
-to review once the file is written; a verdict that the file refuses leaves the item open with its text. The page's
-panel has four groups of nets and parts together: to review, changed since, approved, rejected. An item with a comment
-only is still to review. When a review file cannot be used, the verdicts and the counts are not known, and the page says
-why.
+to review once the file is written; a verdict that the file refuses leaves the item open with its text. No other verdict
+can be given until the file is written or refuses it. The page's panel has four groups of nets and parts together: to
+review, changed since, approved, rejected. An item with a comment only is still to review. When a review file cannot be
+used, the verdicts and the counts are not known, and the page says why.
 
 Missing: verdicts from `berc`.
