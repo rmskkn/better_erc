@@ -5,6 +5,7 @@ use super::item::{Item, ItemRef};
 use super::names::Names;
 use super::{OpenSpec, ProjectName};
 use erc_analysis::class::PartClasses;
+use erc_analysis::Interfaces;
 use erc_analysis::i2c::I2cBuses;
 use erc_analysis::i2c_address::{AddressInputs, I2cDevice};
 use erc_analysis::power::Power;
@@ -73,6 +74,8 @@ pub struct Analyses {
     pub power_tree: PowerTree,
     pub power_states: PowerStates,
     pub i2c: I2cBuses,
+    /// The interfaces besides I2C
+    pub interfaces: Interfaces,
     /// The parts whose I2C addresses the part data gives
     pub i2c_devices: Vec<I2cDevice>,
 }
@@ -298,6 +301,7 @@ impl Analyses {
             power_tree: cx.power_tree().clone(),
             power_states: cx.power_states().clone(),
             i2c: cx.i2c().clone(),
+            interfaces: cx.interfaces().clone(),
             i2c_devices,
         }
     }
