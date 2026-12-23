@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** Fault outputs of ICs (`FAULT`, `FLT`, `FLG`, by the pin model and the name) and the status outputs of battery chargers (`CHG`, `STAT`, `PG`), with everything on their nets and behind resistors and jumpers on them. ICs on an I2C or SPI bus are left out: a controller can read their state there.
+**Looks at.** Fault outputs of ICs (`FAULT`, `FLT`, `FLG`, `OC`, `ERR`, by the pin model and the name) and the status outputs of battery chargers (`CHG`, `STAT`, `PG`), with everything on their nets and behind resistors and jumpers on them. ICs on an I2C or SPI bus are left out: a controller can read their state there.
 
 **What it catches.** A part whose fault or status outputs are all left open, or go to nothing but a pull-up. The power-good output of a regulator is not reported: its rail shows the same. An interrupt or alert output is not a fault flag.
 
@@ -18,7 +18,7 @@
 
 **Example.** A TI BQ24075 charger whose open-drain CHG and PGOOD outputs, meant to drive LEDs, are left unconnected: a battery that never charges cannot be told from a charger that was never powered.
 
-**How to check.** For each such output, look for a GPIO, an LED, a connector or a test point on its net or one or more resistors away. None on any flag of the part is one finding for the part. A flag tied to a rail or ground counts as decided, and so does one wired to any other part.
+**How to check.** For each such output, look for a GPIO, an LED, a connector or a test point on its net or one or more resistors away. None on any flag of the part is one finding for the part. A flag tied to a rail or ground counts as decided, and so does one wired to any other part. An LED or test point that is not fitted counts too: it can be fitted when the fault is looked for.
 
 **Fix.** Route the flag to a GPIO; when pins are short, put an LED (open-drain flags can sink it directly) or at least a test point.
 
