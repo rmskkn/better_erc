@@ -62,6 +62,39 @@ label / local CAN6_L at 182.88,83.82 net /CAN6_L
 label / local CAN6_L at 444.5,143.51 net /CAN6_L
 label / local CAN6_RX at 132.08,88.9 net /CAN6_RX
 label / local CAN6_TX at 132.08,81.28 net /CAN6_TX
+label / local RS11_A at 43.18,210.82 net /RS11_A
+label / local RS11_A at 76.18,198.12 net /RS11_A
+label / local RS11_A at 110.8,201.93 net /RS11_A
+label / local RS11_B at 43.18,213.36 net /RS11_B
+label / local RS11_B at 76.18,200.66 net /RS11_B
+label / local RS11_B at 138.18,200.66 net /RS11_B
+label / local RS11_T at 110.8,209.55 net /RS11_T
+label / local RS11_T at 138.18,203.2 net /RS11_T
+label / local RS12_A at 309.88,210.82 net /RS12_A
+label / local RS12_A at 342.88,198.12 net /RS12_A
+label / local RS12_A at 377.5,201.93 net /RS12_A
+label / local RS12_B at 309.88,213.36 net /RS12_B
+label / local RS12_B at 342.88,200.66 net /RS12_B
+label / local RS12_B at 404.88,205.74 net /RS12_B
+label / local RS12_T at 377.5,209.55 net /RS12_T
+label / local RS12_T at 404.88,203.2 net /RS12_T
+label / local RS13_A at 43.18,271.78 net /RS13_A
+label / local RS13_A at 76.18,259.08 net /RS13_A
+label / local RS13_A at 110.8,262.89 net /RS13_A
+label / local RS13_B at 43.18,274.32 net /RS13_B
+label / local RS13_B at 76.18,261.62 net /RS13_B
+label / local RS13_B at 138.18,266.7 net /RS13_B
+label / local RS13_T at 110.8,270.51 net /RS13_T
+label / local RS13_T at 138.18,264.16 net /RS13_T
+label / local RS14_A at 309.88,287.02 net /RS14_A
+label / local RS14_A at 342.88,259.08 net /RS14_A
+label / local RS14_B at 309.88,284.48 net /RS14_B
+label / local RS14_B at 342.88,261.62 net /RS14_B
+label / local RX11 at 43.18,198.12 net /RX11
+label / local RX12 at 309.88,198.12 net /RX12
+label / local RX13 at 43.18,259.08 net /RX13
+label / local RX14 at 309.88,259.08 net /RX14
+label / local TERM1 at 138.18,198.12 net /TERM1
 label / local TERM1 at 284.48,81.28 net /TERM1
 label / local TERM1 at 487.68,137.16 net /TERM1
 label / local TERM2 at 335.28,81.28 net /TERM2
@@ -70,12 +103,24 @@ label / local TERM2 at 487.68,139.7 net /TERM2
 label / local TERM3 at 190.5,135.89 net /TERM3
 label / local TERM3 at 487.68,142.24 net /TERM3
 label / local TERM3_LED at 132.08,132.08 net /TERM3_LED
+label / local TERM3_LED at 138.18,259.08 net /TERM3_LED
 label / local TERM3_LED at 190.5,143.51 net /TERM3_LED
+label / local TERM3_LED at 404.88,198.12 net /TERM3_LED
+label / local TERM14 at 309.88,274.32 net /TERM14
+label / local TX11 at 43.18,205.74 net /TX11
+label / local TX12 at 309.88,205.74 net /TX12
+label / local TX13 at 43.18,266.7 net /TX13
+label / local TX14 at 309.88,266.7 net /TX14
 label / power +3V3 at 30.48,91.44 net +3V3
+label / power +3V3 at 43.18,215.9 net +3V3
+label / power +3V3 at 43.18,276.86 net +3V3
 label / power +3V3 at 88.9,34.29 net +3V3
 label / power +3V3 at 132.08,40.64 net +3V3
 label / power +3V3 at 132.08,91.44 net +3V3
 label / power +3V3 at 233.68,40.64 net +3V3
+label / power +3V3 at 309.88,215.9 net +3V3
+label / power +3V3 at 309.88,289.56 net +3V3
+label / power +3V3 at 309.88,292.1 net +3V3
 label / power +3V3 at 335.28,40.64 net +3V3
 label / power +3V3 at 436.88,40.64 net +3V3
 label / power +3V3 at 487.68,132.08 net +3V3
@@ -91,6 +136,14 @@ label / power GND at 30.48,83.82 net GND
 label / power GND at 30.48,99.06 net GND
 label / power GND at 38.1,41.91 net GND
 label / power GND at 38.1,143.51 net GND
+label / power GND at 43.18,200.66 net GND
+label / power GND at 43.18,203.2 net GND
+label / power GND at 43.18,208.28 net GND
+label / power GND at 43.18,261.62 net GND
+label / power GND at 43.18,264.16 net GND
+label / power GND at 43.18,269.24 net GND
+label / power GND at 76.18,203.2 net GND
+label / power GND at 76.18,264.16 net GND
 label / power GND at 81.28,86.36 net GND
 label / power GND at 88.9,41.91 net GND
 label / power GND at 132.08,33.02 net GND
@@ -98,20 +151,35 @@ label / power GND at 132.08,48.26 net GND
 label / power GND at 132.08,83.82 net GND
 label / power GND at 132.08,99.06 net GND
 label / power GND at 132.08,134.62 net GND
+label / power GND at 138.18,261.62 net GND
 label / power GND at 182.88,35.56 net GND
 label / power GND at 182.88,86.36 net GND
 label / power GND at 233.68,33.02 net GND
 label / power GND at 233.68,48.26 net GND
 label / power GND at 233.68,134.62 net GND
 label / power GND at 284.48,35.56 net GND
+label / power GND at 309.88,200.66 net GND
+label / power GND at 309.88,203.2 net GND
+label / power GND at 309.88,208.28 net GND
+label / power GND at 309.88,261.62 net GND
+label / power GND at 309.88,264.16 net GND
+label / power GND at 309.88,271.78 net GND
+label / power GND at 309.88,276.86 net GND
+label / power GND at 309.88,294.64 net GND
 label / power GND at 335.28,33.02 net GND
 label / power GND at 335.28,48.26 net GND
+label / power GND at 342.88,203.2 net GND
+label / power GND at 342.88,264.16 net GND
 label / power GND at 386.08,35.56 net GND
+label / power GND at 404.88,200.66 net GND
 label / power GND at 436.88,33.02 net GND
 label / power GND at 436.88,48.26 net GND
 label / power GND at 487.68,35.56 net GND
 label / power GND at 487.68,134.62 net GND
 nc / at 233.68,142.24 pin K4 5
+nc / at 309.88,269.24 pin U14 5
+nc / at 309.88,279.4 pin U14 9
+nc / at 309.88,281.94 pin U14 10
 nc / at 487.68,144.78 pin U10 6
 nc / at 487.68,147.32 pin U10 7
 net +3V3 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
@@ -180,6 +248,36 @@ net /CAN6_RX class = Default @ sch ser-3_can_termination_switch.kicad_sch note "
 net /CAN6_RX kind named
 net /CAN6_TX class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
 net /CAN6_TX kind named
+net /RS11_A class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS11_A kind named
+net /RS11_B class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS11_B kind named
+net /RS11_T class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS11_T kind named
+net /RS12_A class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS12_A kind named
+net /RS12_B class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS12_B kind named
+net /RS12_T class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS12_T kind named
+net /RS13_A class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS13_A kind named
+net /RS13_B class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS13_B kind named
+net /RS13_T class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS13_T kind named
+net /RS14_A class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS14_A kind named
+net /RS14_B class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RS14_B kind named
+net /RX11 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RX11 kind named
+net /RX12 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RX12 kind named
+net /RX13 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RX13 kind named
+net /RX14 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /RX14 kind named
 net /TERM1 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
 net /TERM1 kind named
 net /TERM2 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
@@ -188,6 +286,16 @@ net /TERM3 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "ef
 net /TERM3 kind named
 net /TERM3_LED class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
 net /TERM3_LED kind named
+net /TERM14 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /TERM14 kind named
+net /TX11 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /TX11 kind named
+net /TX12 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /TX12 kind named
+net /TX13 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /TX13 kind named
+net /TX14 class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net /TX14 kind named
 net GND class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(K4-Pad5) class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
@@ -196,13 +304,19 @@ net unconnected-(U10-PA3-Pad6) class = Default @ sch ser-3_can_termination_switc
 net unconnected-(U10-PA3-Pad6) kind unconnected
 net unconnected-(U10-PA4-Pad7) class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
 net unconnected-(U10-PA4-Pad7) kind unconnected
+net unconnected-(U14-TERM_TX-Pad5) class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net unconnected-(U14-TERM_TX-Pad5) kind unconnected
+net unconnected-(U14-Y-Pad9) class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net unconnected-(U14-Y-Pad9) kind unconnected
+net unconnected-(U14-Z-Pad10) class = Default @ sch ser-3_can_termination_switch.kicad_sch note "effective net class"
+net unconnected-(U14-Z-Pad10) kind unconnected
 part C2 field Value = 4n7 @ sch ser-3_can_termination_switch.kicad_sch
 part C2 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
 part C2 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part C2 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part C2 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part C2 lib Device:C sheet / symbol Device:C
-part C2 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000225 line 647 at 38.1,139.7 rot 0
+part C2 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000225 line 701 at 38.1,139.7 rot 0
 part C2 value = text 4n7 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part C90 field Value = 100n @ sch ser-3_can_termination_switch.kicad_sch
 part C90 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -210,7 +324,7 @@ part C90 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part C90 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part C90 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part C90 lib Device:C sheet / symbol Device:C
-part C90 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000001 line 153 at 38.1,38.1 rot 0
+part C90 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000001 line 207 at 38.1,38.1 rot 0
 part C90 value = text 100n @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part C91 field Value = 100n @ sch ser-3_can_termination_switch.kicad_sch
 part C91 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -218,7 +332,7 @@ part C91 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part C91 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part C91 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part C91 lib Device:C sheet / symbol Device:C
-part C91 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000008 line 175 at 88.9,38.1 rot 0
+part C91 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000008 line 229 at 88.9,38.1 rot 0
 part C91 value = text 100n @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part J1 field Value = Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch
 part J1 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -226,7 +340,7 @@ part J1 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part J1 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J1 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J1 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J1 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000036 line 243 at 190.5,38.1 rot 0
+part J1 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000036 line 297 at 190.5,38.1 rot 0
 part J1 value = text Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part J2 field Value = Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch
 part J2 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -234,7 +348,7 @@ part J2 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part J2 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J2 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J2 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J2 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000065 line 307 at 292.1,38.1 rot 0
+part J2 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000065 line 361 at 292.1,38.1 rot 0
 part J2 value = text Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part J3 field Value = Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch
 part J3 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -242,7 +356,7 @@ part J3 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part J3 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J3 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J3 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J3 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000094 line 371 at 393.7,38.1 rot 0
+part J3 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000094 line 425 at 393.7,38.1 rot 0
 part J3 value = text Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part J4 field Value = Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch
 part J4 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -250,7 +364,7 @@ part J4 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part J4 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J4 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J4 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J4 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000123 line 435 at 495.3,38.1 rot 0
+part J4 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000123 line 489 at 495.3,38.1 rot 0
 part J4 value = text Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part J5 field Value = Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch
 part J5 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -258,7 +372,7 @@ part J5 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part J5 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J5 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J5 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J5 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000152 line 499 at 88.9,88.9 rot 0
+part J5 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000152 line 553 at 88.9,88.9 rot 0
 part J5 value = text Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part J6 field Value = Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch
 part J6 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -266,15 +380,51 @@ part J6 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part J6 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J6 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part J6 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
-part J6 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000181 line 563 at 190.5,88.9 rot 0
+part J6 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000181 line 617 at 190.5,88.9 rot 0
 part J6 value = text Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part J11 field Description = "Generic screw terminal, single row" @ sch ser-3_can_termination_switch.kicad_sch
+part J11 field Value = Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch
+part J11 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part J11 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part J11 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part J11 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part J11 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J11 unit 1 sheet / uuid 5e030001-0000-4000-8000-000000000017 line 914 at 83.8,205.74 rot 0
+part J11 value = text Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part J12 field Description = "Generic screw terminal, single row" @ sch ser-3_can_termination_switch.kicad_sch
+part J12 field Value = Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch
+part J12 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part J12 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part J12 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part J12 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part J12 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J12 unit 1 sheet / uuid 5e030001-0000-4000-8000-000000000041 line 1019 at 350.5,205.74 rot 0
+part J12 value = text Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part J13 field Description = "Generic screw terminal, single row" @ sch ser-3_can_termination_switch.kicad_sch
+part J13 field Value = Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch
+part J13 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part J13 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part J13 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part J13 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part J13 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J13 unit 1 sheet / uuid 5e030001-0000-4000-8000-00000000006e line 1134 at 83.8,266.7 rot 0
+part J13 value = text Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part J14 field Description = "Generic screw terminal, single row" @ sch ser-3_can_termination_switch.kicad_sch
+part J14 field Value = Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch
+part J14 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part J14 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part J14 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part J14 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part J14 lib Connector:Screw_Terminal_01x03 sheet / symbol Connector:Screw_Terminal_01x03
+part J14 unit 1 sheet / uuid 5e030001-0000-4000-8000-0000000000ac line 1287 at 350.5,266.7 rot 0
+part J14 value = text Screw_Terminal_01x03 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part JP5 field Value = TERM @ sch ser-3_can_termination_switch.kicad_sch
 part JP5 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
 part JP5 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part JP5 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part JP5 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part JP5 lib Jumper:SolderJumper_2_Open sheet / symbol Jumper:SolderJumper_2_Open
-part JP5 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000274 line 751 at 393.7,139.7 rot 0
+part JP5 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000274 line 805 at 393.7,139.7 rot 0
 part JP5 value = text TERM @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part K3 field Value = PhotoMOS_1A @ sch ser-3_can_termination_switch.kicad_sch
 part K3 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -282,7 +432,7 @@ part K3 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part K3 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part K3 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part K3 lib Relay_SolidState:PhotoMOS_1A sheet / symbol Relay_SolidState:PhotoMOS_1A
-part K3 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000236 line 673 at 139.7,139.7 rot 0
+part K3 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000236 line 727 at 139.7,139.7 rot 0
 part K3 value = text PhotoMOS_1A @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part K4 field Value = G5V-1 @ sch ser-3_can_termination_switch.kicad_sch
 part K4 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -290,15 +440,33 @@ part K4 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part K4 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part K4 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part K4 lib Relay:G5V-1 sheet / symbol Relay:G5V-1
-part K4 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000251 line 703 at 241.3,139.7 rot 0
+part K4 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000251 line 757 at 241.3,139.7 rot 0
 part K4 value = text G5V-1 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part K12 field Description = "Solid state relay, photo-MOS output, 1 Form A" @ sch ser-3_can_termination_switch.kicad_sch
+part K12 field Value = PhotoMOS_1A @ sch ser-3_can_termination_switch.kicad_sch
+part K12 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part K12 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part K12 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part K12 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part K12 lib Relay_SolidState:PhotoMOS_1A sheet / symbol Relay_SolidState:PhotoMOS_1A
+part K12 unit 1 sheet / uuid 5e030001-0000-4000-8000-00000000004e line 1053 at 412.5,205.74 rot 0
+part K12 value = text PhotoMOS_1A @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part K13 field Description = "Solid state relay, photo-MOS output, 1 Form B" @ sch ser-3_can_termination_switch.kicad_sch
+part K13 field Value = PhotoMOS_1B @ sch ser-3_can_termination_switch.kicad_sch
+part K13 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part K13 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part K13 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part K13 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part K13 lib Relay_SolidState:PhotoMOS_1B sheet / symbol Relay_SolidState:PhotoMOS_1B
+part K13 unit 1 sheet / uuid 5e030001-0000-4000-8000-00000000007b line 1168 at 145.8,266.7 rot 0
+part K13 value = text PhotoMOS_1B @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part Q1 field Value = 2N7002 @ sch ser-3_can_termination_switch.kicad_sch
 part Q1 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
 part Q1 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part Q1 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part Q1 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part Q1 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
-part Q1 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000194 line 591 at 292.1,88.9 rot 0
+part Q1 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000194 line 645 at 292.1,88.9 rot 0
 part Q1 value = text 2N7002 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part Q2 field Value = 2N7002 @ sch ser-3_can_termination_switch.kicad_sch
 part Q2 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -306,7 +474,7 @@ part Q2 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part Q2 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part Q2 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part Q2 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
-part Q2 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000201 line 603 at 342.9,88.9 rot 0
+part Q2 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000201 line 657 at 342.9,88.9 rot 0
 part Q2 value = text 2N7002 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part Q3 field Value = 2N7002 @ sch ser-3_can_termination_switch.kicad_sch
 part Q3 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -314,15 +482,24 @@ part Q3 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part Q3 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part Q3 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part Q3 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
-part Q3 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000218 line 635 at 495.3,88.9 rot 0
+part Q3 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000218 line 689 at 495.3,88.9 rot 0
 part Q3 value = text 2N7002 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part Q11 field Description = "N-Channel MOSFET" @ sch ser-3_can_termination_switch.kicad_sch
+part Q11 field Value = 2N7002 @ sch ser-3_can_termination_switch.kicad_sch
+part Q11 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part Q11 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part Q11 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part Q11 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part Q11 lib Transistor_FET:2N7002 sheet / symbol Transistor_FET:2N7002
+part Q11 unit 1 sheet / uuid 5e030001-0000-4000-8000-000000000024 line 948 at 145.8,205.74 rot 0
+part Q11 value = text 2N7002 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part R1 field Value = 120 @ sch ser-3_can_termination_switch.kicad_sch
 part R1 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
 part R1 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part R1 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R1 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000189 line 581 at 241.3,88.9 rot 0
+part R1 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000189 line 635 at 241.3,88.9 rot 0
 part R1 value = text 120 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part R2 field Value = 60.4 @ sch ser-3_can_termination_switch.kicad_sch
 part R2 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -330,7 +507,7 @@ part R2 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part R2 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R2 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000208 line 615 at 393.7,88.9 rot 0
+part R2 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000208 line 669 at 393.7,88.9 rot 0
 part R2 value = text 60.4 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part R3 field Value = 60.4 @ sch ser-3_can_termination_switch.kicad_sch
 part R3 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -338,7 +515,7 @@ part R3 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part R3 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R3 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000213 line 625 at 444.5,88.9 rot 0
+part R3 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000213 line 679 at 444.5,88.9 rot 0
 part R3 value = text 60.4 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part R4 field Value = 120 @ sch ser-3_can_termination_switch.kicad_sch
 part R4 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -346,7 +523,7 @@ part R4 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part R4 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R4 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000231 line 663 at 88.9,139.7 rot 0
+part R4 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000231 line 717 at 88.9,139.7 rot 0
 part R4 value = text 120 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part R5 field Value = 330 @ sch ser-3_can_termination_switch.kicad_sch
 part R5 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -354,7 +531,7 @@ part R5 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part R5 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R5 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000246 line 693 at 190.5,139.7 rot 0
+part R5 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000246 line 747 at 190.5,139.7 rot 0
 part R5 value = text 330 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part R6 field Value = 120 @ sch ser-3_can_termination_switch.kicad_sch
 part R6 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -362,7 +539,7 @@ part R6 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part R6 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R6 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000264 line 731 at 292.1,139.7 rot 0
+part R6 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000264 line 785 at 292.1,139.7 rot 0
 part R6 value = text 120 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part R7 field Value = 120 @ sch ser-3_can_termination_switch.kicad_sch
 part R7 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -370,7 +547,7 @@ part R7 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part R7 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R7 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000269 line 741 at 342.9,139.7 rot 0
+part R7 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000269 line 795 at 342.9,139.7 rot 0
 part R7 value = text 120 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part R8 field Value = 120 @ sch ser-3_can_termination_switch.kicad_sch
 part R8 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -378,15 +555,42 @@ part R8 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part R8 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R8 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000279 line 761 at 444.5,139.7 rot 0
+part R8 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000279 line 815 at 444.5,139.7 rot 0
 part R8 value = text 120 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part R11 field Description = Resistor @ sch ser-3_can_termination_switch.kicad_sch
+part R11 field Value = 120 @ sch ser-3_can_termination_switch.kicad_sch
+part R11 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part R11 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part R11 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part R11 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 5e030001-0000-4000-8000-00000000001f line 936 at 110.8,205.74 rot 0
+part R11 value = text 120 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part R12 field Description = Resistor @ sch ser-3_can_termination_switch.kicad_sch
+part R12 field Value = 120 @ sch ser-3_can_termination_switch.kicad_sch
+part R12 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part R12 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part R12 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part R12 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 5e030001-0000-4000-8000-000000000049 line 1041 at 377.5,205.74 rot 0
+part R12 value = text 120 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part R13 field Description = Resistor @ sch ser-3_can_termination_switch.kicad_sch
+part R13 field Value = 120 @ sch ser-3_can_termination_switch.kicad_sch
+part R13 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part R13 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part R13 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part R13 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 5e030001-0000-4000-8000-000000000076 line 1156 at 110.8,266.7 rot 0
+part R13 value = text 120 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part U1 field Value = TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch
 part U1 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
 part U1 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part U1 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U1 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U1 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
-part U1 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000015 line 197 at 139.7,38.1 rot 0
+part U1 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000015 line 251 at 139.7,38.1 rot 0
 part U1 value = text TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part U2 field Value = TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch
 part U2 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -394,7 +598,7 @@ part U2 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part U2 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U2 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U2 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
-part U2 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000044 line 261 at 241.3,38.1 rot 0
+part U2 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000044 line 315 at 241.3,38.1 rot 0
 part U2 value = text TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part U3 field Value = TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch
 part U3 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -402,7 +606,7 @@ part U3 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part U3 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U3 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U3 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
-part U3 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000073 line 325 at 342.9,38.1 rot 0
+part U3 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000073 line 379 at 342.9,38.1 rot 0
 part U3 value = text TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part U4 field Value = TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch
 part U4 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -410,7 +614,7 @@ part U4 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part U4 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U4 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U4 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
-part U4 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000102 line 389 at 444.5,38.1 rot 0
+part U4 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000102 line 443 at 444.5,38.1 rot 0
 part U4 value = text TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part U5 field Value = TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch
 part U5 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -418,7 +622,7 @@ part U5 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part U5 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U5 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U5 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
-part U5 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000131 line 453 at 38.1,88.9 rot 0
+part U5 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000131 line 507 at 38.1,88.9 rot 0
 part U5 value = text TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part U6 field Value = TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch
 part U6 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -426,7 +630,7 @@ part U6 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part U6 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U6 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U6 lib Interface_CAN_LIN:TCAN1044V sheet / symbol Interface_CAN_LIN:TCAN1044V
-part U6 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000160 line 517 at 139.7,88.9 rot 0
+part U6 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000160 line 571 at 139.7,88.9 rot 0
 part U6 value = text TCAN1044VDR @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 part U10 field Value = MCU @ sch ser-3_can_termination_switch.kicad_sch
 part U10 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
@@ -434,8 +638,44 @@ part U10 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
 part U10 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U10 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
 part U10 lib MCU_Fixture:MCU_IO sheet / symbol MCU_Fixture:MCU_IO
-part U10 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000284 line 771 at 495.3,139.7 rot 0
+part U10 unit 1 sheet / uuid 5e030000-0000-4000-8000-000000000284 line 825 at 495.3,139.7 rot 0
 part U10 value = text MCU @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part U11 field Description = "RS-485 transceiver, half duplex, 50 Mbps, SOIC-8" @ sch ser-3_can_termination_switch.kicad_sch
+part U11 field Value = THVD1450D @ sch ser-3_can_termination_switch.kicad_sch
+part U11 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part U11 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part U11 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part U11 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part U11 lib Interface_UART:THVD1450D sheet / symbol Interface_UART:THVD1450D
+part U11 unit 1 sheet / uuid 5e030001-0000-4000-8000-000000000002 line 858 at 50.8,205.74 rot 0
+part U11 value = text THVD1450D @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part U12 field Description = "RS-485 transceiver, half duplex, 50 Mbps, SOIC-8" @ sch ser-3_can_termination_switch.kicad_sch
+part U12 field Value = THVD1450D @ sch ser-3_can_termination_switch.kicad_sch
+part U12 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part U12 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part U12 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part U12 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part U12 lib Interface_UART:THVD1450D sheet / symbol Interface_UART:THVD1450D
+part U12 unit 1 sheet / uuid 5e030001-0000-4000-8000-00000000002c line 963 at 317.5,205.74 rot 0
+part U12 value = text THVD1450D @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part U13 field Description = "RS-485 transceiver, half duplex, 50 Mbps, SOIC-8" @ sch ser-3_can_termination_switch.kicad_sch
+part U13 field Value = THVD1450D @ sch ser-3_can_termination_switch.kicad_sch
+part U13 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part U13 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part U13 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part U13 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part U13 lib Interface_UART:THVD1450D sheet / symbol Interface_UART:THVD1450D
+part U13 unit 1 sheet / uuid 5e030001-0000-4000-8000-000000000059 line 1078 at 50.8,266.7 rot 0
+part U13 value = text THVD1450D @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
+part U14 field Description = "RS-485 transceiver with switchable 120 Ω termination" @ sch ser-3_can_termination_switch.kicad_sch
+part U14 field Value = THVD1424 @ sch ser-3_can_termination_switch.kicad_sch
+part U14 flag dnp = no @ sch ser-3_can_termination_switch.kicad_sch
+part U14 flag exclude_from_sim = no @ sch ser-3_can_termination_switch.kicad_sch
+part U14 flag in_bom = yes @ sch ser-3_can_termination_switch.kicad_sch
+part U14 flag on_board = yes @ sch ser-3_can_termination_switch.kicad_sch
+part U14 lib Interface_UART:THVD1424 sheet / symbol Interface_UART:THVD1424
+part U14 unit 1 sheet / uuid 5e030001-0000-4000-8000-000000000086 line 1193 at 317.5,266.7 rot 0
+part U14 value = text THVD1424 @ sch ser-3_can_termination_switch.kicad_sch note "from the Value field"
 pin C2 1 name "" unit 1 net /CAN2_MID
 pin C2 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin C2 2 name "" unit 1 net GND
@@ -484,6 +724,30 @@ pin J6 2 name Pin_2 unit 1 net /CAN6_L
 pin J6 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin J6 3 name Pin_3 unit 1 net GND
 pin J6 3 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J11 1 name Pin_1 unit 1 net /RS11_A
+pin J11 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J11 2 name Pin_2 unit 1 net /RS11_B
+pin J11 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J11 3 name Pin_3 unit 1 net GND
+pin J11 3 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J12 1 name Pin_1 unit 1 net /RS12_A
+pin J12 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J12 2 name Pin_2 unit 1 net /RS12_B
+pin J12 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J12 3 name Pin_3 unit 1 net GND
+pin J12 3 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J13 1 name Pin_1 unit 1 net /RS13_A
+pin J13 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J13 2 name Pin_2 unit 1 net /RS13_B
+pin J13 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J13 3 name Pin_3 unit 1 net GND
+pin J13 3 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J14 1 name Pin_1 unit 1 net /RS14_A
+pin J14 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J14 2 name Pin_2 unit 1 net /RS14_B
+pin J14 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin J14 3 name Pin_3 unit 1 net GND
+pin J14 3 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin JP5 1 name A unit 1 net /CAN5_T
 pin JP5 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin JP5 2 name B unit 1 net /CAN5_L
@@ -506,6 +770,22 @@ pin K4 4 name "" unit 1 net /CAN4_T
 pin K4 4 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin K4 5 name "" unit 1 nc net unconnected-(K4-Pad5)
 pin K4 5 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin K12 1 name "" unit 1 net /TERM3_LED
+pin K12 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin K12 2 name "" unit 1 net GND
+pin K12 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin K12 3 name "" unit 1 net /RS12_T
+pin K12 3 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin K12 4 name "" unit 1 net /RS12_B
+pin K12 4 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin K13 1 name "" unit 1 net /TERM3_LED
+pin K13 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin K13 2 name "" unit 1 net GND
+pin K13 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin K13 3 name "" unit 1 net /RS13_T
+pin K13 3 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin K13 4 name "" unit 1 net /RS13_B
+pin K13 4 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin Q1 1 name G unit 1 net /TERM1
 pin Q1 1 type = input @ sch ser-3_can_termination_switch.kicad_sch
 pin Q1 2 name S unit 1 net /CAN1_L
@@ -524,6 +804,12 @@ pin Q3 2 name S unit 1 net /CAN2_L
 pin Q3 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin Q3 3 name D unit 1 net /CAN2_TL
 pin Q3 3 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin Q11 1 name G unit 1 net /TERM1
+pin Q11 1 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin Q11 2 name S unit 1 net /RS11_B
+pin Q11 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin Q11 3 name D unit 1 net /RS11_T
+pin Q11 3 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin R1 1 name "" unit 1 net /CAN1_H
 pin R1 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin R1 2 name "" unit 1 net /CAN1_T
@@ -556,6 +842,18 @@ pin R8 1 name "" unit 1 net /CAN6_H
 pin R8 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin R8 2 name "" unit 1 net /CAN6_L
 pin R8 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin R11 1 name "" unit 1 net /RS11_A
+pin R11 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin R11 2 name "" unit 1 net /RS11_T
+pin R11 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin R12 1 name "" unit 1 net /RS12_A
+pin R12 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin R12 2 name "" unit 1 net /RS12_T
+pin R12 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin R13 1 name "" unit 1 net /RS13_A
+pin R13 1 type = passive @ sch ser-3_can_termination_switch.kicad_sch
+pin R13 2 name "" unit 1 net /RS13_T
+pin R13 2 type = passive @ sch ser-3_can_termination_switch.kicad_sch
 pin U1 1 name TXD unit 1 net /CAN1_TX
 pin U1 1 type = input @ sch ser-3_can_termination_switch.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -666,6 +964,84 @@ pin U10 6 name PA3 unit 1 nc net unconnected-(U10-PA3-Pad6)
 pin U10 6 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
 pin U10 7 name PA4 unit 1 nc net unconnected-(U10-PA4-Pad7)
 pin U10 7 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U11 1 name R unit 1 net /RX11
+pin U11 1 type = output @ sch ser-3_can_termination_switch.kicad_sch
+pin U11 2 name ~{RE} unit 1 net GND
+pin U11 2 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U11 3 name DE unit 1 net GND
+pin U11 3 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U11 4 name D unit 1 net /TX11
+pin U11 4 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U11 5 name GND unit 1 net GND
+pin U11 5 type = power_in @ sch ser-3_can_termination_switch.kicad_sch
+pin U11 6 name A unit 1 net /RS11_A
+pin U11 6 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U11 7 name B unit 1 net /RS11_B
+pin U11 7 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U11 8 name VCC unit 1 net +3V3
+pin U11 8 type = power_in @ sch ser-3_can_termination_switch.kicad_sch
+pin U12 1 name R unit 1 net /RX12
+pin U12 1 type = output @ sch ser-3_can_termination_switch.kicad_sch
+pin U12 2 name ~{RE} unit 1 net GND
+pin U12 2 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U12 3 name DE unit 1 net GND
+pin U12 3 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U12 4 name D unit 1 net /TX12
+pin U12 4 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U12 5 name GND unit 1 net GND
+pin U12 5 type = power_in @ sch ser-3_can_termination_switch.kicad_sch
+pin U12 6 name A unit 1 net /RS12_A
+pin U12 6 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U12 7 name B unit 1 net /RS12_B
+pin U12 7 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U12 8 name VCC unit 1 net +3V3
+pin U12 8 type = power_in @ sch ser-3_can_termination_switch.kicad_sch
+pin U13 1 name R unit 1 net /RX13
+pin U13 1 type = output @ sch ser-3_can_termination_switch.kicad_sch
+pin U13 2 name ~{RE} unit 1 net GND
+pin U13 2 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U13 3 name DE unit 1 net GND
+pin U13 3 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U13 4 name D unit 1 net /TX13
+pin U13 4 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U13 5 name GND unit 1 net GND
+pin U13 5 type = power_in @ sch ser-3_can_termination_switch.kicad_sch
+pin U13 6 name A unit 1 net /RS13_A
+pin U13 6 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U13 7 name B unit 1 net /RS13_B
+pin U13 7 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U13 8 name VCC unit 1 net +3V3
+pin U13 8 type = power_in @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 1 name R unit 1 net /RX14
+pin U14 1 type = output @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 2 name ~{RE} unit 1 net GND
+pin U14 2 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 3 name DE unit 1 net GND
+pin U14 3 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 4 name D unit 1 net /TX14
+pin U14 4 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 5 name TERM_TX unit 1 nc net unconnected-(U14-TERM_TX-Pad5)
+pin U14 5 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 6 name GND unit 1 net GND
+pin U14 6 type = power_in @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 7 name TERM_RX unit 1 net /TERM14
+pin U14 7 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 8 name SLR unit 1 net GND
+pin U14 8 type = input @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 9 name Y unit 1 nc net unconnected-(U14-Y-Pad9)
+pin U14 9 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 10 name Z unit 1 nc net unconnected-(U14-Z-Pad10)
+pin U14 10 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 11 name B unit 1 net /RS14_B
+pin U14 11 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 12 name A unit 1 net /RS14_A
+pin U14 12 type = bidirectional @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 13 name VIO unit 1 net +3V3
+pin U14 13 type = power_in @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 14 name VCC unit 1 net +3V3
+pin U14 14 type = power_in @ sch ser-3_can_termination_switch.kicad_sch
+pin U14 15 name H/~{F} unit 1 net GND
+pin U14 15 type = input @ sch ser-3_can_termination_switch.kicad_sch
 sheet / name "" file ser-3_can_termination_switch.kicad_sch uuid /
 source file ser-3_can_termination_switch.kicad_sch
 source tool kicad
@@ -709,6 +1085,41 @@ symbol Interface_CAN_LIN:TCAN1044V pin 6 unit 1 body 1 name CANL type bidirectio
 symbol Interface_CAN_LIN:TCAN1044V pin 7 unit 1 body 1 name CANH type bidirectional style line
 symbol Interface_CAN_LIN:TCAN1044V pin 8 unit 1 body 1 name STB type input style line
 symbol Interface_CAN_LIN:TCAN1044V units 1
+symbol Interface_UART:THVD1424 description "RS-485 transceiver with switchable 120 Ω termination"
+symbol Interface_UART:THVD1424 field Description "RS-485 transceiver with switchable 120 Ω termination"
+symbol Interface_UART:THVD1424 field Reference U
+symbol Interface_UART:THVD1424 field Value THVD1424
+symbol Interface_UART:THVD1424 hash 53110f388dbc0a8c
+symbol Interface_UART:THVD1424 pin 1 unit 1 body 1 name R type output style line
+symbol Interface_UART:THVD1424 pin 2 unit 1 body 1 name ~{RE} type input style line
+symbol Interface_UART:THVD1424 pin 3 unit 1 body 1 name DE type input style line
+symbol Interface_UART:THVD1424 pin 4 unit 1 body 1 name D type input style line
+symbol Interface_UART:THVD1424 pin 5 unit 1 body 1 name TERM_TX type input style line
+symbol Interface_UART:THVD1424 pin 6 unit 1 body 1 name GND type power_in style line
+symbol Interface_UART:THVD1424 pin 7 unit 1 body 1 name TERM_RX type input style line
+symbol Interface_UART:THVD1424 pin 8 unit 1 body 1 name SLR type input style line
+symbol Interface_UART:THVD1424 pin 9 unit 1 body 1 name Y type bidirectional style line
+symbol Interface_UART:THVD1424 pin 10 unit 1 body 1 name Z type bidirectional style line
+symbol Interface_UART:THVD1424 pin 11 unit 1 body 1 name B type bidirectional style line
+symbol Interface_UART:THVD1424 pin 12 unit 1 body 1 name A type bidirectional style line
+symbol Interface_UART:THVD1424 pin 13 unit 1 body 1 name VIO type power_in style line
+symbol Interface_UART:THVD1424 pin 14 unit 1 body 1 name VCC type power_in style line
+symbol Interface_UART:THVD1424 pin 15 unit 1 body 1 name H/~{F} type input style line
+symbol Interface_UART:THVD1424 units 1
+symbol Interface_UART:THVD1450D description "RS-485 transceiver, half duplex, 50 Mbps, SOIC-8"
+symbol Interface_UART:THVD1450D field Description "RS-485 transceiver, half duplex, 50 Mbps, SOIC-8"
+symbol Interface_UART:THVD1450D field Reference U
+symbol Interface_UART:THVD1450D field Value THVD1450D
+symbol Interface_UART:THVD1450D hash a798f1949fcad6e8
+symbol Interface_UART:THVD1450D pin 1 unit 1 body 1 name R type output style line
+symbol Interface_UART:THVD1450D pin 2 unit 1 body 1 name ~{RE} type input style line
+symbol Interface_UART:THVD1450D pin 3 unit 1 body 1 name DE type input style line
+symbol Interface_UART:THVD1450D pin 4 unit 1 body 1 name D type input style line
+symbol Interface_UART:THVD1450D pin 5 unit 1 body 1 name GND type power_in style line
+symbol Interface_UART:THVD1450D pin 6 unit 1 body 1 name A type bidirectional style line
+symbol Interface_UART:THVD1450D pin 7 unit 1 body 1 name B type bidirectional style line
+symbol Interface_UART:THVD1450D pin 8 unit 1 body 1 name VCC type power_in style line
+symbol Interface_UART:THVD1450D units 1
 symbol Jumper:SolderJumper_2_Open description "Solder jumper, 2-pole, open"
 symbol Jumper:SolderJumper_2_Open field Description "Solder jumper, 2-pole, open"
 symbol Jumper:SolderJumper_2_Open field Reference JP
@@ -751,6 +1162,16 @@ symbol Relay_SolidState:PhotoMOS_1A pin 2 unit 1 body 1 name "" type passive sty
 symbol Relay_SolidState:PhotoMOS_1A pin 3 unit 1 body 1 name "" type passive style line
 symbol Relay_SolidState:PhotoMOS_1A pin 4 unit 1 body 1 name "" type passive style line
 symbol Relay_SolidState:PhotoMOS_1A units 1
+symbol Relay_SolidState:PhotoMOS_1B description "Solid state relay, photo-MOS output, 1 Form B"
+symbol Relay_SolidState:PhotoMOS_1B field Description "Solid state relay, photo-MOS output, 1 Form B"
+symbol Relay_SolidState:PhotoMOS_1B field Reference K
+symbol Relay_SolidState:PhotoMOS_1B field Value PhotoMOS_1B
+symbol Relay_SolidState:PhotoMOS_1B hash ab84e0693c6a707a
+symbol Relay_SolidState:PhotoMOS_1B pin 1 unit 1 body 1 name "" type passive style line
+symbol Relay_SolidState:PhotoMOS_1B pin 2 unit 1 body 1 name "" type passive style line
+symbol Relay_SolidState:PhotoMOS_1B pin 3 unit 1 body 1 name "" type passive style line
+symbol Relay_SolidState:PhotoMOS_1B pin 4 unit 1 body 1 name "" type passive style line
+symbol Relay_SolidState:PhotoMOS_1B units 1
 symbol Transistor_FET:2N7002 description "N-Channel MOSFET"
 symbol Transistor_FET:2N7002 field Description "N-Channel MOSFET"
 symbol Transistor_FET:2N7002 field Reference Q

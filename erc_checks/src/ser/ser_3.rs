@@ -1,7 +1,8 @@
-//! `SER-3` CAN terminator based on MOSFETs or SSRs
+//! `SER-3` CAN or RS-485 terminator based on MOSFETs or SSRs
 
-use super::bus_termination::{Bus, CAN_SWITCHED, Ohms, Way, buses, is_connector, unread, ways};
-use super::bus_transceiver::{can_lines, can_transceivers};
+use super::bus_termination::{Bus, Ohms, SWITCHED, Way, buses, is_connector, unread, ways};
+use super::bus_transceiver::{can_lines, can_transceivers, rs485_lines, rs485_transceivers};
+use super::termination_contact::{Contact, contact_text, says};
 use crate::meta::*;
 use crate::text::designators;
 use crate::{Ctx, Finding};
@@ -29,14 +30,14 @@ static META: CheckMeta = CheckMeta {
             name: "min_termination",
             default: 100.0,
             unit: "ohm",
-            doc: "the least resistance between CANH and CANL that counts as a termination",
+            doc: "the least resistance between the two lines that counts as a termination",
             choices: &[],
         },
         Param {
             name: "max_termination",
             default: 130.0,
             unit: "ohm",
-            doc: "the largest resistance between CANH and CANL that counts as a termination",
+            doc: "the largest resistance between the two lines that counts as a termination",
             choices: &[],
         },
         Param {
@@ -54,7 +55,7 @@ impl Check for Ser3 {
         &META
     }
 
-    /// The ways from CANH to CANL over a termination resistance that lead through a transistor, an analog switch or a
+    /// The ways from CANH to CANL, or from A to B, over a termination resistance that lead through a transistor, an analog switch or a
     /// solid-state relay. A way over a connector or an IC of unknown function is left alone: it may be another bus.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let ohms = Ohms {
@@ -62,16 +63,27 @@ impl Check for Ser3 {
             max: cx.param(&META, "max_termination"),
             series_max: cx.param(&META, "max_series"),
         };
-        buses(cx, can_transceivers(cx), can_lines, ohms)
+        let can = buses(cx, can_transceivers(cx), can_lines, ohms);
+        let rs485 = buses(cx, rs485_transceivers(cx), rs485_lines, ohms);
+        let can = can
             .iter()
-            .filter_map(|bus| judge(cx, bus, ohms))
-            .collect()
+            .filter_map(|bus| judge(cx, bus, "CAN", "must block the bus fault voltage", ohms));
+        let rs485 = rs485.iter().filter_map(|bus| {
+            judge(
+                cx,
+                bus,
+                "RS-485",
+                "must block the −7 V to +12 V of the bus",
+                ohms,
+            )
+        });
+        can.chain(rs485).collect()
     }
 }
 
 /// How a part of a termination opens it
 #[derive(Clone, Copy, PartialEq, Eq)]
-enum Opens {
+pub(super) enum Opens {
     /// A semiconductor channel
     Semiconductor,
     /// A contact, or not at all
@@ -80,7 +92,7 @@ enum Opens {
     Unclear,
 }
 
-fn opens(cx: &Ctx, part: PartId) -> Opens {
+pub(super) fn opens(cx: &Ctx, part: PartId) -> Opens {
     match cx.classes().get(part) {
         PartClass::Mosfet { .. }
         | PartClass::Bjt { .. }
@@ -95,7 +107,13 @@ fn opens(cx: &Ctx, part: PartId) -> Opens {
     }
 }
 
-fn judge(cx: &Ctx, bus: &Bus, ohms: Ohms) -> Option<Finding> {
+/// Whether a semiconductor opens a termination while the board has no power. A photorelay with a break contact and a
+/// depletion-mode transistor conduct then.
+fn off_without_power(cx: &Ctx, part: PartId) -> bool {
+    contact_text(cx, part) != Some(Contact::Closed) && !says(cx, part, "depletion")
+}
+
+fn judge(cx: &Ctx, bus: &Bus, bus_name: &str, blocks: &str, ohms: Ohms) -> Option<Finding> {
     let switched = |way: &Way| {
         let kinds: Vec<Opens> = way.parts.iter().map(|p| opens(cx, *p)).collect();
         way.ohms >= ohms.min
@@ -123,6 +141,12 @@ fn judge(cx: &Ctx, bus: &Bus, ohms: Ohms) -> Option<Finding> {
     } else {
         "switch"
     };
+    let unpowered =
+        if !bus.connectors.is_empty() && switches.iter().any(|p| off_without_power(cx, *p)) {
+            "; the termination is absent until the board has power"
+        } else {
+            ""
+        };
     Some(
         cx.finding(&META)
             .parts(switches.iter().copied())
@@ -130,12 +154,12 @@ fn judge(cx: &Ctx, bus: &Bus, ohms: Ohms) -> Option<Finding> {
             .related_parts(bus.transceivers.iter().copied())
             .related_nets(bus.lines.iter().flatten().copied())
             .message(format!(
-                "CAN bus of {}: {} {verb} the termination {}: a semiconductor there must block the bus fault voltage in both directions, and its on-resistance adds to the termination",
+                "{bus_name} bus of {}: {} {verb} the termination {}: a semiconductor there {blocks} in both directions, and its on-resistance adds to the termination{unpowered}",
                 designators(cx, bus.transceivers.iter().copied()),
                 designators(cx, switches.iter().copied()),
                 designators(cx, resistors.iter().copied()),
             ))
-            .fix(CAN_SWITCHED)
+            .fix(SWITCHED)
             .build(),
     )
 }
@@ -146,13 +170,39 @@ inventory::submit!(Registered(&Ser3));
 mod tests {
     #[test]
     fn switched_terminations() {
-        // One MOSFET, one in each half of a split termination, a solid-state relay. Right: the relay on U4, the jumper
-        // on U5 and the fixed resistor on U6
+        // CAN: one MOSFET, one in each half of a split termination, a solid-state relay. RS-485: a MOSFET, a
+        // solid-state relay and one with a break contact. Right: the relay on U4, the jumper on U5, the fixed
+        // resistor on U6 and the termination inside U14
         let found = crate::testing::fingerprints(&super::Ser3, "ser-3_can_termination_switch");
         assert_eq!(
             found,
-            ["SER-3:part K3", "SER-3:part Q1", "SER-3:part Q2|part Q3"],
+            [
+                "SER-3:part K12",
+                "SER-3:part K13",
+                "SER-3:part K3",
+                "SER-3:part Q1",
+                "SER-3:part Q11",
+                "SER-3:part Q2|part Q3",
+            ],
             "{found:?}"
         );
+    }
+
+    #[test]
+    fn without_power() {
+        // Only the break contact of K13 stays closed
+        let found = crate::testing::report_with(
+            &super::Ser3,
+            "ser-3_can_termination_switch",
+            &crate::testing::with_project("ser-3_can_termination_switch"),
+        )
+        .findings;
+        let closed: Vec<&str> = found
+            .iter()
+            .filter(|f| !f.message.contains("absent until the board has power"))
+            .map(|f| f.message.as_str())
+            .collect();
+        assert_eq!(closed.len(), 1, "{closed:?}");
+        assert!(closed[0].contains("K13 switches"), "{closed:?}");
     }
 }

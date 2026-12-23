@@ -1,7 +1,7 @@
 //! `SER-13` CAN termination wrong for the node's place
 
 use super::bus_termination::{
-    Bus, CAN_SWITCHED, Ohms, Place, Termination, buses, missing, stated, ways,
+    Bus, Ohms, Place, Termination, buses, doubled, missing, resistors, stated, unstated,
 };
 use super::bus_transceiver::{can_lines, can_transceivers};
 use super::line_resistance::Between;
@@ -9,8 +9,7 @@ use crate::meta::*;
 use crate::text::designators;
 use crate::{Ctx, Finding};
 use erc_analysis::value::format_si;
-use erc_model::{PartId, Unit};
-use std::collections::BTreeSet;
+use erc_model::Unit;
 
 pub struct Ser13;
 
@@ -85,8 +84,13 @@ impl Check for Ser13 {
                     (Termination::Fixed(fixed), Some(place)) if !place.end => {
                         Some(extra(cx, bus, place, &fixed))
                     }
-                    (Termination::Fixed(fixed), place) => doubled(cx, bus, place, ohms)
-                        .or_else(|| place.is_none().then(|| unstated(cx, bus, &fixed))?),
+                    (Termination::Fixed(fixed), place) => {
+                        doubled(cx, &META, bus, place, "CAN", ohms).or_else(|| {
+                            place
+                                .is_none()
+                                .then(|| unstated(cx, &META, bus, "CAN", &fixed))?
+                        })
+                    }
                     _ => None,
                 }
             })
@@ -118,79 +122,6 @@ fn extra(cx: &Ctx, bus: &Bus, place: Place, fixed: &Between) -> Finding {
         .fact(name, value, source)
         .fix("leave the termination to the two ends of the bus, or put it behind a switch, a mechanical relay or a solder jumper")
         .build()
-}
-
-fn resistors<'a>(cx: &Ctx, parts: impl IntoIterator<Item = &'a PartId>) -> BTreeSet<PartId> {
-    parts
-        .into_iter()
-        .copied()
-        .filter(|p| cx.classes().get(*p).is_resistor())
-        .collect()
-}
-
-/// The suggestion on a fixed termination of a bus that leaves the board, where the project states no place
-fn unstated(cx: &Ctx, bus: &Bus, fixed: &Between) -> Option<Finding> {
-    let connector = *bus.connectors.first()?;
-    let resistors = resistors(cx, &fixed.parts);
-    let reference = &cx.board().part(connector).designator;
-    let terminate = if resistors.len() == 1 {
-        "terminates"
-    } else {
-        "terminate"
-    };
-    Some(
-        cx.finding(&META)
-            .severity(Severity::Suggestion)
-            .parts(bus.transceivers.iter().copied())
-            .part(connector)
-            .parts(resistors.iter().copied())
-            .related_nets(bus.lines.iter().flatten().copied())
-            .message(format!(
-                "CAN bus of {} leaves the board on {reference}, and {} always {terminate} it with {}: that is right only at an end of the bus",
-                designators(cx, bus.transceivers.iter().copied()),
-                designators(cx, resistors.iter().copied()),
-                format_si(fixed.ohms, Unit::Ohm),
-            ))
-            .fix(format!(
-                "{CAN_SWITCHED}; on a board that always ends the bus, set `connectors.{reference}.bus_end = true`"
-            ))
-            .build(),
-    )
-}
-
-/// The suggestion on one fixed resistance that stands for both terminations, about 60 Ω, where the bus leaves the
-/// board. Two resistors of 120 Ω side by side are no such one.
-fn doubled(cx: &Ctx, bus: &Bus, place: Option<Place>, ohms: Ohms) -> Option<Finding> {
-    let connector = place
-        .map(|p| p.connector)
-        .or(bus.connectors.first().copied())?;
-    let way = ways(cx, &bus.lines, ohms)
-        .into_iter()
-        .find(|way| way.fixed && way.ohms < ohms.min)?;
-    let resistors = resistors(cx, &way.parts);
-    let finding = cx
-        .finding(&META)
-        .severity(Severity::Suggestion)
-        .parts(bus.transceivers.iter().copied())
-        .part(connector)
-        .parts(resistors.iter().copied())
-        .related_nets(bus.lines.iter().flatten().copied())
-        .message(format!(
-            "CAN bus of {} leaves the board on {}, but {} puts both of its terminations here ({}): the far end of the cable reflects, and a termination there would be a third",
-            designators(cx, bus.transceivers.iter().copied()),
-            cx.board().part(connector).designator,
-            designators(cx, resistors.iter().copied()),
-            format_si(way.ohms, Unit::Ohm),
-        ))
-        .fix(CAN_SWITCHED);
-    let finding = match place {
-        Some(place) => {
-            let (name, value, source) = stated(cx, place);
-            finding.fact(name, value, source)
-        }
-        None => finding,
-    };
-    Some(finding.build())
 }
 
 inventory::submit!(Registered(&Ser13));

@@ -106,9 +106,9 @@ pub(super) fn rs485_lines(cx: &Ctx, part: PartId) -> Option<[NetId; 2]> {
     Some([net("A")?, net("B")?])
 }
 
-/// Whether a transceiver has a pin that switches a termination inside it (`TE`, `TERM`)
+/// Whether a transceiver has a pin that switches a termination inside it (`TE`, `TERM`, `TERM_RX`)
 pub(super) fn terminates_itself(cx: &Ctx, part: PartId) -> bool {
-    ["TE", "TERM", "TERMEN"]
+    ["TE", "TERM", "TERMEN", "TERMRX", "TERMTX"]
         .iter()
         .any(|name| !pins_named(cx, part, name).is_empty())
 }

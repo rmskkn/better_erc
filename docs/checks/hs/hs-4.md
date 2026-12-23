@@ -49,6 +49,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: mirror the part on the other line, or a two-channel part (array, dual resistor) that treats both lines alike; test points as a pair or off the pair
 ```
 
-HS-4 also fires on the test schematics of other checks: `conn-9_two_way_on_logic`, `hs-15_mipi_lane_parts`, `hs-6_usb_pull_up`, `io-8_fet_switched_pull`, `lvl-3_dead_weight_translators`, `name-1_inverted_signal_styles`, `pas-15_capacitors_that_reverse`, `rf-3_dc_blocks`, `ser-3_can_termination_switch`, `short-12_pair_halves_tied`, `test-3_harness_pins`.
+HS-4 also fires on the test schematics of other checks: `conn-9_two_way_on_logic`, `hs-15_mipi_lane_parts`, `hs-6_usb_pull_up`, `io-8_fet_switched_pull`, `lvl-3_dead_weight_translators`, `name-1_inverted_signal_styles`, `pas-15_capacitors_that_reverse`, `rf-3_dc_blocks`, `ser-25_termination_without_power`, `ser-3_can_termination_switch`, `short-12_pair_halves_tied`, `test-3_harness_pins`.
 
 <!-- berc:generated-end -->

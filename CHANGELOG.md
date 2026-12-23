@@ -25,6 +25,9 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `SER-13`: A single 60 Ω on a CAN bus is a suggestion where the bus leaves the board, else fine.
 - `SER-13`: A fixed 120 Ω is a suggestion while the project does not state `bus_end`. The check needs no project file.
 - `SER-3`: The fix is 120 Ω behind a switch, a mechanical relay or a solder jumper, with reasons from data sheets.
+- `SER-3`: It covers RS-485 too, and says when the termination is absent until the board has power.
+- `SER-9`: On RS-485, a single 60 Ω and a fixed 120 Ω with no stated `bus_end` are suggestions.
+- `SER-25`: New hint: a termination on the open contact of a non-latching relay is absent without power.
 
 ## [0.19.0] - 2026-12-23
 

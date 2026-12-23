@@ -430,7 +430,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - ✅ [SER-1 USART TX connected to TX](features/ser/SER-1-usart-tx-connected-to-tx.md): USART TX connected to TX.
 - ✅ [SER-2 SPI CS line grounded](features/ser/SER-2-spi-cs-line-grounded.md): SPI CS line grounded.
-- ✅ [SER-3 CAN terminator based on MOSFETs or SSRs](features/ser/SER-3-can-terminator-based-on-mosfets.md): CAN terminator based on MOSFETs or SSRs.
+- ✅ [SER-3 CAN or RS-485 terminator based on MOSFETs or SSRs](features/ser/SER-3-can-terminator-based-on-mosfets.md): CAN or RS-485 terminator based on MOSFETs or SSRs.
 - 🚧 [SER-4 LVDS without terminators](features/ser/SER-4-lvds-without-terminators.md): LVDS without terminators.
 - ✅ [SER-5 Not the whole bus is present](features/ser/SER-5-not-the-whole-bus-is.md): Not the whole bus is present, maybe nets shorted out.
 - ✅ [SER-6 Not the whole bus is connected to a device](features/ser/SER-6-not-the-whole-bus-is.md): Not the whole bus is connected to a device.
@@ -452,6 +452,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [SER-22 1-Wire with parasitic power and only a weak pull-up](features/ser/SER-22-1-wire-with-parasitic-power.md): 1-Wire with parasitically powered devices and only a weak pull-up.
 - 🚧 [SER-23 RS-485 or CAN node without a proper ground reference](features/ser/SER-23-rs-485-or-can-node.md): RS-485 or CAN node with no ground reference to the bus.
 - ✅ [SER-24 RS-485 unit-load budget exceeded](features/ser/SER-24-rs-485-unit-load-budget.md): RS-485 unit-load budget exceeded.
+- ✅ [SER-25 CAN or RS-485 termination absent without power](features/ser/SER-25-termination-without-power.md): A termination on the open contact of a non-latching relay is absent until the board has power.
 
 ## Checks: Errata (`ERR`)
 

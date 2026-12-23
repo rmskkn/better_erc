@@ -36,13 +36,13 @@ References used throughout:
 |---|---|---|
 | [`SER-1` USART TX connected to TX (not crossed) ≈ MUX-1](ser-1.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-2` SPI CS line grounded: some ICs need it to work](ser-2.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`SER-3` CAN terminator based on MOSFETs or SSRs](ser-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`SER-3` CAN or RS-485 terminator based on MOSFETs or SSRs](ser-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`SER-4` LVDS without terminators](ser-4.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`SER-5` Not the whole bus is present, maybe nets shorted out ≈ SER-6](ser-5.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-6` Not the whole bus is connected to a device](ser-6.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-7` CAN TX and RX crossed between MCU and transceiver (they are not crossed, unlike UART)](ser-7.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-8` UART flow control mis-paired: CTS to CTS, or RTS of one side not to CTS of the other](ser-8.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`SER-9` RS-485 bus without termination at both ends (120 Ω) where this board is an end node](ser-9.md) | error | <span class="berc-dot berc-done">●</span> done |
+| [`SER-9` RS-485 bus without termination at both ends (120 Ω) where this board is an end node; on a bus that leaves the board a single 60 Ω, or a fixed 120 Ω with no stated place](ser-9.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-10` RS-485 without fail-safe biasing (A pulled up, B pulled down) on a transceiver without built-in fail-safe: idle bus reads noise](ser-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`SER-11` RS-485 DE / ~RE without a pull to the receive state: the transceiver may drive the bus while the MCU is in reset](ser-11.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-12` RS-485 A/B or CAN H/L swapped against the connector's documented pinout](ser-12.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
@@ -58,5 +58,6 @@ References used throughout:
 | [`SER-22` 1-Wire with parasitically powered devices and only a weak pull-up: suggest a strong pull-up switch](ser-22.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`SER-23` RS-485 or CAN node with no ground reference to the bus (no ground wire, no isolation), or its ground tied straight to the remote ground (loop): the standards want a resistor-separated ground or an isolated node ≈ CONN-4](ser-23.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`SER-24` RS-485 unit-load budget exceeded: nodes plus the bias network over 32 UL (256 with 1/8-UL transceivers)](ser-24.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`SER-25` CAN or RS-485 termination on the open contact of a relay that does not latch: it is absent until the board has power](ser-25.md) | info | <span class="berc-dot berc-done">●</span> done |
 
 <!-- berc:checks-end -->
