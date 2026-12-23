@@ -22,6 +22,8 @@
 
 An MCU without these figures is not judged, since it may trim its internal clock by the USB frames. A 32 kHz crystal counts as a clock source, because some parts trim an internal clock by it. USB through an external ULPI PHY is not judged: the PHY brings the clock.
 
+The default of `usb_tolerance` is the full-speed limit of USB 2.0. That of `can_tolerance`, 0.5 %, is a chosen value: what CAN tolerates follows from the bit rate and the bit timing.
+
 **Fix.** A crystal or oscillator; for USB device only on parts with CRS-style trimming, document the choice.
 
 **References.** USB 2.0 §7.1.11; RM0008 §7.2.2-7.2.3; AN5096 §2.2-2.3; RP2350 HW §4 (USB needs the external crystal).
