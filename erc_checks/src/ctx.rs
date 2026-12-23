@@ -10,6 +10,7 @@ use crate::project_file::derating::Derating;
 use crate::project_file::intent::{ConnectorFacts, Intent};
 use crate::project_file::nets::{NetFacts, ProjectNets};
 use crate::project_file::part_files;
+use crate::project_file::power_states::PowerStateDef;
 use crate::units::Units;
 use erc_analysis::buses::Inputs as InterfaceInputs;
 use erc_analysis::conduction::Conduction;
@@ -49,6 +50,9 @@ pub struct Config {
     /// What the project states about nets, by net name
     #[serde(default)]
     pub nets: BTreeMap<String, NetFacts>,
+    /// The power states the project names (NET-8)
+    #[serde(default)]
+    pub power_states: BTreeMap<String, PowerStateDef>,
     /// Derating factors per part class and technology
     #[serde(default)]
     pub derating: Derating,

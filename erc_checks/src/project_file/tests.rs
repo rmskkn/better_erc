@@ -208,7 +208,7 @@ fn waiver_entry_reads_back() {
         reason: "derated by the\nsupplier".into(),
         expires: Time::parse("2027-01-31"),
     };
-    let text = waiver::entry_text(&w);
+    let text = edit::apply("b.berc.toml", "", &[edit::Edit::AddWaiver(w.clone())]).unwrap();
     let p = ProjectFile::parse("b.berc.toml", &text).unwrap();
     assert_eq!(p.waivers, vec![w]);
 }

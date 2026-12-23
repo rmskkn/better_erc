@@ -1091,6 +1091,8 @@ fn fields_sync(args: &FieldsSyncArgs) -> ExitCode {
 }
 
 fn waive(args: &WaiveArgs) -> ExitCode {
+    use better_erc::checks::project_file::waiver::{self, Accepted};
+
     let expires = match args
         .expires
         .as_deref()
@@ -1103,7 +1105,11 @@ fn waive(args: &WaiveArgs) -> ExitCode {
         }
         None => None,
     };
-    let who = match args.who.clone().or_else(git_user) {
+    let who = match args
+        .who
+        .clone()
+        .or_else(|| waiver::git_user(Path::new(".")))
+    {
         Some(w) => w,
         None => {
             error("no --who and no `git config user.name`: say who accepts the finding");
@@ -1159,32 +1165,28 @@ fn waive(args: &WaiveArgs) -> ExitCode {
             return ExitCode::FAILURE;
         }
     }
-    for f in picked {
-        match project.waive(f, &who, &args.reason, expires, today) {
-            Ok((w, path)) => {
+    let accepted = Accepted {
+        who,
+        reason: args.reason.clone(),
+        date: today,
+        expires,
+    };
+    match project.waive(&picked, &accepted) {
+        Ok((waivers, path)) => {
+            for w in waivers {
                 let pinned = w
                     .input_hash
                     .as_deref()
                     .map_or(String::new(), |h| format!(", input {h}"));
                 println!("waived {}{pinned} in {}", w.fingerprint, path.display());
             }
-            Err(e) => {
-                error(&format!("can't write the project file: {e}"));
-                return ExitCode::from(CheckError::EXIT_CODE);
-            }
+            ExitCode::SUCCESS
+        }
+        Err(e) => {
+            error(&format!("the project file is unchanged: {e}"));
+            ExitCode::from(CheckError::EXIT_CODE)
         }
     }
-    ExitCode::SUCCESS
-}
-
-/// `git config user.name`, when git is there and it is set
-fn git_user() -> Option<String> {
-    let out = std::process::Command::new("git")
-        .args(["config", "user.name"])
-        .output()
-        .ok()?;
-    let name = String::from_utf8(out.stdout).ok()?.trim().to_owned();
-    (out.status.success() && !name.is_empty()).then_some(name)
 }
 
 /// The settings of `--set` and the colour themes of `--theme`
