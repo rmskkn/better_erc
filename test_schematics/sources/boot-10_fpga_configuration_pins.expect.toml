@@ -2,7 +2,7 @@
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part R1", "part R10", "part R12", "part R13", "part R2", "part R3", "part R4", "part R6", "part R7", "part R8", "part R9"]
+subjects = ["part R1", "part R10", "part R12", "part R13", "part R14", "part R2", "part R3", "part R4", "part R6", "part R7", "part R8", "part R9"]
 
 [[finding]]
 check = "BOM-14"
@@ -21,12 +21,16 @@ check = "BOOT-10"
 subjects = ["part U5"]
 
 [[finding]]
+check = "BOOT-10"
+subjects = ["part U9"]
+
+[[finding]]
 check = "DBG-10"
 subjects = ["net +3V3"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6", "part U7", "part U8"]
+subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6", "part U7", "part U8", "part U9"]
 
 [[finding]]
 check = "DBG-4"
@@ -35,6 +39,10 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "DEC-1"
 subjects = ["net +3V3"]
+
+[[finding]]
+check = "IO-8"
+subjects = ["net /RESET_KEY", "part SW1"]
 
 [[finding]]
 check = "NAME-10"
@@ -71,6 +79,10 @@ subjects = ["net GND"]
 
 [[finding]]
 check = "TEST-6"
+subjects = ["net /RESET_KEY"]
+
+[[finding]]
+check = "TEST-6"
 subjects = ["net /RST_A"]
 
 [[finding]]
@@ -84,3 +96,7 @@ subjects = ["net /RST_F"]
 [[finding]]
 check = "TEST-6"
 subjects = ["net /RST_G"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /DONE9", "pin U9.7"]

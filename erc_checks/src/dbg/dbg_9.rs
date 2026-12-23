@@ -248,10 +248,12 @@ fn at(cx: &Ctx, pin: PinId, net: NetId, high: bool) -> Option<At> {
     if class.is_transistor() {
         return transistor(cx, pin, high);
     }
-    if class.is_programmable() {
-        if cx.pins().what(pin) != Some(PinUse::Gpio) {
-            return None;
-        }
+    let port = cx.pins().what(pin) == Some(PinUse::Gpio);
+    if class.is_programmable() && !port {
+        return None;
+    }
+    // Of a controller, or of an I/O expander that firmware sets up
+    if port {
         let reset = cx.pins().get(pin)?.reset.as_ref().map(|r| r.value);
         let on = match reset {
             Some(ResetState::High | ResetState::PullUp) => high,
@@ -322,6 +324,10 @@ mod tests {
     #[test]
     fn switches_without_bypass() {
         let found = crate::testing::fingerprints(&super::Dbg9, "dbg-9_switch_bypass");
-        assert_eq!(found, ["DBG-9:part Q1", "DBG-9:part U2"], "{found:?}");
+        assert_eq!(
+            found,
+            ["DBG-9:part Q1", "DBG-9:part U14", "DBG-9:part U2"],
+            "{found:?}"
+        );
     }
 }

@@ -18,7 +18,7 @@
 
 **Example.** A radio runs from a 3.3 V rail behind a load switch, and a GPIO of the MCU drives the enable, with a pull-down. Until the firmware sets that GPIO, the radio has no supply and its rail cannot be tested. An unfitted 0 Ω resistor from the 3.3 V rail to the switched one gives it power with a soldering iron.
 
-**How to check.** Follow the enable or gate back through resistors, driver transistors and buffers. If it ends at GPIOs alone, look for a resistor, jumper, fuse or header that connects the same two rails, unfitted ones included.
+**How to check.** Follow the enable or gate back through resistors, driver transistors and buffers. If it ends at GPIOs of a controller or an I/O expander alone, look for a resistor, jumper, fuse or header that connects the same two rails, unfitted ones included.
 
 **Fix.** A DNM 0 Ω (sized for the current, 0805 or larger) or a solder jumper across the switch. A test point on the enable line also lets the rail be turned on by hand, but does not help when the switch itself is at fault.
 

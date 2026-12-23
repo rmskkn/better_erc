@@ -61,7 +61,7 @@ struct Path {
 }
 
 /// What says that the contact is closed at rest: its pin names, or the text of a part with one contact
-fn closed_at_rest(cx: &Ctx, contact: &Edge) -> Option<Provenance> {
+pub(crate) fn closed_at_rest(cx: &Ctx, contact: &Edge) -> Option<Provenance> {
     let b = cx.board();
     let names = [contact.pins.0, contact.pins.1].map(|p| b.pin(p).name.to_uppercase());
     let named = |word: &str| names.iter().any(|n| n.starts_with(word));
