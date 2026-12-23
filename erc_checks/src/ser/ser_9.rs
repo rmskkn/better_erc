@@ -86,6 +86,7 @@ inventory::submit!(Registered(&Ser9));
 mod tests {
     #[test]
     fn bus_ends() {
+        // Right: J9 has two 240 Ω in parallel
         let found = crate::testing::fingerprints(&super::Ser9, "ser-9_rs485_termination");
         assert_eq!(
             found,
