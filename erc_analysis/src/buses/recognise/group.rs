@@ -103,9 +103,7 @@ fn settle_kind(group: &mut Vec<Found>) -> Option<InterfaceKind> {
         (InterfaceKind::Qspi, [("MOSI", "IO0"), ("MISO", "IO1")])
     } else {
         // `HOLD` or `WP` that a controller has is no data line
-        group.retain(|f| {
-            f.told == Told::NetName || !matches!(&*f.word.signal, "IO2" | "IO3")
-        });
+        group.retain(|f| f.told == Told::NetName || !matches!(&*f.word.signal, "IO2" | "IO3"));
         (InterfaceKind::Spi, [("IO0", "MOSI"), ("IO1", "MISO")])
     };
     for f in group {
