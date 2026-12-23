@@ -24,7 +24,7 @@ Add the module and the widget type to `views/mod.rs`. A view that belongs in a f
 
 ## Around the views
 
-`better_erc_app/src/panels/` holds the workspace panel on the left, the inspector on the right and the power state picker in the top bar. They are built like views: a query, a drawing, requests. The panel and the picker set what `Session::ask` answers for, so a view does nothing for them. The inspector shows the selection of any view.
+`better_erc_app/src/panels/` holds the workspace panel on the left, the inspector on the right and the power state picker in the top bar. They are built like views: a query, a drawing, requests. The panel and the picker set what `Session::ask` answers for, so a view does nothing for them. The inspector shows the selection of any view: the details of one item, or a list to pick from when there are several.
 
 ## The parts to draw with
 
