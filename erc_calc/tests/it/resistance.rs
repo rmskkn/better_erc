@@ -17,6 +17,19 @@ rds_on = { max = 0.05, doc = "TEST p. 1" }
 rds_on_vgs = { min = 4.5, doc = "TEST p. 1" }
 "#;
 
+/// An inductor with a winding of 200 mΩ, made up
+const COIL: &str = r#"
+[docs]
+TEST = "Made up for this test"
+
+[[part]]
+name = "BENCH-COIL"
+match = ["BENCH-COIL"]
+
+[part.passive]
+dcr = { is = 0.2, doc = "TEST p. 1" }
+"#;
+
 /// Adds an exact resistor
 fn exact(bench: Bench, name: &str, value: &str, nets: [&str; 2]) -> Bench {
     bench
@@ -156,8 +169,9 @@ fn a_load_with_its_low_side_switch() {
     let entry = between(&bench, "+12V", "GND");
     // 10 Ω, then 50 mΩ parallel to 1 kΩ
     let on = 10.0 + 0.05 * 1e3 / 1000.05;
-    close(found(&entry, "Resistance"), [on; 3]);
-    close(found(&entry, "Lowest way"), [10.05; 3]);
+    // The datasheet gives no lowest on-resistance
+    close(found(&entry, "Resistance"), [10.0, on, on]);
+    close(found(&entry, "Lowest way"), [10.0, 10.05, 10.05]);
     close(found(&entry, "With every switch off"), [1010.0; 3]);
     assert!(has_note(&entry, "Taken as on: Q1,"));
     assert!(has_note(&entry, "4.5 V from gate to source"));
@@ -241,7 +255,7 @@ fn the_low_side_of_a_half_bridge_stays_off() {
     let bench = bench.part_file("bench.toml", FET).build();
     // With Q2 on, R1 and Q2 would be a second way of 0.1 Ω
     let entry = between(&bench, "+12V", "/SW");
-    close(found(&entry, "Resistance"), [0.05; 3]);
+    close(found(&entry, "Resistance"), [0.0, 0.05, 0.05]);
     assert!(has_note(&entry, "Taken as on: Q1,"));
 }
 
@@ -261,7 +275,7 @@ fn parallel_mosfets_share_and_those_on_one_gate_go_together() {
     let bench = fet(bench, "Q3", NMOS, ["/G1", "GND", "/X"]);
     let bench = bench.part_file("bench.toml", FET).build();
     let entry = between(&bench, "/IN", "/OUT");
-    close(found(&entry, "Resistance"), [0.025; 3]);
+    close(found(&entry, "Resistance"), [0.0, 0.025, 0.025]);
     assert!(has_note(&entry, "Taken as on: Q1, Q2, Q3,"));
 }
 
@@ -321,6 +335,142 @@ fn a_high_side_switch_of_a_real_schematic() {
     let bench = Bench::schematic("rate-5_mosfet_heat").build();
     let entry = between(&bench, "+5V", "+5V_A");
     // The AO3401A has 85 mΩ at most with 2.5 V at the gate
-    close(found(&entry, "Lowest way"), [0.085; 3]);
+    close(found(&entry, "Lowest way"), [0.0, 0.085, 0.085]);
     assert!(has_note(&entry, "Taken as on: Q1,"));
+}
+
+#[test]
+fn a_highest_or_typical_value_is_no_lower_limit() {
+    let typical = FET.replace("{ max = 0.05", "{ typ = 0.03, max = 0.05");
+    for (file, nominal) in [(FET, 0.05), (typical.as_str(), 0.03)] {
+        let ends = [Pin::passive("1", "~", "/A"), Pin::passive("2", "~", "/M")];
+        let bench = Bench::new().part("F1", "Device:Fuse", "1A", &ends);
+        let bench = fet(bench, "Q1", NMOS, ["/EN", "/B", "/M"]);
+        let bench = bench.part_file("bench.toml", file).build();
+        let entry = between(&bench, "/A", "/B");
+        assert!(entry.figures.iter().all(|f| f.name != "At least"));
+        let entry = between(&bench, "/M", "/B");
+        close(found(&entry, "Resistance"), [0.0, nominal, 0.05]);
+    }
+}
+
+#[test]
+fn parallel_elements_of_one_part_are_not_taken_for_one() {
+    let names = ["R1.1", "R1.2", "R2.1", "R2.2"];
+    let array = |nets: [&str; 4]| {
+        let numbers = ["1", "2", "3", "4"];
+        let pins: Vec<Pin> = (0..4)
+            .map(|i| Pin::passive(numbers[i], names[i], nets[i]))
+            .collect();
+        Bench::new()
+            .part("RN1", "Device:R_Pack02", "1k", &pins)
+            .field("RN1", "Tolerance", "0%")
+            .build()
+    };
+    let entry = between(&array(["/A", "/B", "/A", "/B"]), "/A", "/B");
+    let why = reason(&figure(&entry, "Resistance").value);
+    assert!(why.contains("Several elements of RN1"), "{why}");
+    let entry = between(&array(["/A", "/M", "/M", "/B"]), "/A", "/B");
+    close(found(&entry, "Resistance"), [2e3; 3]);
+
+    let pins = [
+        Pin::passive("1", "S1", "/B"),
+        Pin::input("2", "G1", "/EN"),
+        Pin::passive("3", "S2", "/B"),
+        Pin::input("4", "G2", "/EN"),
+        Pin::passive("5", "D2", "/A"),
+        Pin::passive("6", "D1", "/A"),
+    ];
+    let bench = Bench::new()
+        .part("Q1", "Device:Q_Dual_NMOS_S1G1S2G2D2D1", "FET", &pins)
+        .field("Q1", "MPN", "BENCH-FET")
+        .part_file("bench.toml", FET)
+        .build();
+    let entry = between(&bench, "/A", "/B");
+    let why = reason(&figure(&entry, "Resistance").value);
+    assert!(why.contains("Several elements of Q1"), "{why}");
+}
+
+#[test]
+fn a_mosfet_with_several_pins_per_net_is_one_element() {
+    let pins = [
+        Pin::passive("1", "S", "/B"),
+        Pin::passive("2", "S", "/B"),
+        Pin::passive("3", "S", "/B"),
+        Pin::input("4", "G", "/EN"),
+        Pin::passive("5", "D", "/A"),
+        Pin::passive("6", "D", "/A"),
+    ];
+    let bench = Bench::new()
+        .part("Q1", "Transistor_FET:BENCH_NMOS", "NMOS", &pins)
+        .field("Q1", "MPN", "BENCH-FET")
+        .part_file("bench.toml", FET)
+        .build();
+    let entry = between(&bench, "/A", "/B");
+    close(found(&entry, "Resistance"), [0.0, 0.05, 0.05]);
+}
+
+#[test]
+fn a_transistor_of_no_stated_kind_with_a_base_is_bipolar() {
+    let pins = [
+        Pin::input("1", "B", "/EN"),
+        Pin::passive("2", "E", "/B"),
+        Pin::passive("3", "C", "/A"),
+    ];
+    let bench = Bench::new().part("Q1", "Vendor:Q_X", "X", &pins).build();
+    assert!(none_between(&bench, "/A", "/B").contains("Q1 (a bipolar transistor)"));
+}
+
+#[test]
+fn a_shunt_with_four_terminals_counts_between_its_current_pins() {
+    let pins = [
+        Pin::passive("1", "1", "/A"),
+        Pin::passive("2", "2", "/SA"),
+        Pin::passive("3", "3", "/SB"),
+        Pin::passive("4", "4", "/B"),
+    ];
+    let bench = Bench::new()
+        .part("R1", "Device:R_Shunt", "10m", &pins)
+        .field("R1", "Tolerance", "0%")
+        .build();
+    for (from, to) in [("/A", "/B"), ("/SA", "/SB"), ("/SA", "/B")] {
+        let entry = between(&bench, from, to);
+        close(found(&entry, "Resistance"), [0.01; 3]);
+    }
+    close(found(&between(&bench, "/A", "/SA"), "Resistance"), [0.0; 3]);
+}
+
+#[test]
+fn a_winding_counts_with_its_stated_resistance_as_the_highest() {
+    let bench = Bench::new()
+        .inductor("L1", "10u", ["/A", "/B"])
+        .field("L1", "MPN", "BENCH-COIL")
+        .part_file("bench.toml", COIL)
+        .build();
+    let entry = between(&bench, "/A", "/B");
+    close(found(&entry, "Resistance"), [0.0, 0.2, 0.2]);
+    assert!(has_note(&entry, "L1 counts as the highest"));
+}
+
+#[test]
+fn a_bussed_array_with_two_elements_on_one_net_is_unknown() {
+    let array = |last: &str| {
+        let pins = [
+            Pin::passive("1", "common", "/A"),
+            Pin::passive("2", "R1", "/B"),
+            Pin::passive("3", "R2", last),
+            Pin::passive("4", "R3", "/D"),
+        ];
+        Bench::new()
+            .part("RN1", "Device:R_Network03", "1k", &pins)
+            .field("RN1", "Tolerance", "0%")
+            .build()
+    };
+    close(
+        found(&between(&array("/C"), "/A", "/B"), "Resistance"),
+        [1e3; 3],
+    );
+    let entry = between(&array("/B"), "/A", "/B");
+    let why = reason(&figure(&entry, "Resistance").value);
+    assert!(why.contains("Several elements of RN1"), "{why}");
 }
