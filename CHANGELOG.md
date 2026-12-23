@@ -11,6 +11,8 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+## [0.15.0] - 2026-12-23
+
 ### Added
 
 - `ANA-2`: High-impedance analog inputs beside a clock pin or ball.
