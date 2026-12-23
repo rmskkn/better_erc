@@ -1,7 +1,9 @@
 //! The Findings view on the test schematics.
 
 use crate::support::{app, no_views, options, schematic, settle};
+use better_erc::workspace::Scope;
 use better_erc_app::BetterErcApp;
+use better_erc_app::session::Request;
 use better_erc_app::views::FindingsView;
 use egui::OutputCommand;
 use egui::accesskit::Role;
@@ -112,7 +114,10 @@ fn a_waived_finding_shows_who_waived_it() {
 fn a_project_not_checked_says_why() {
     let project_file = "[drawing]\nnotes = \"no_such.toml\"\n";
     let broken = copy(ESTIMATES, "not_checked", project_file);
-    let h = app(options(vec![schematic(DESIGN), broken.clone()], view));
+    let mut h = app(options(vec![schematic(DESIGN), broken.clone()], view));
+    let all = Request::Scope(Scope::Workspace);
+    h.state().session().apply([all]);
+    settle(&mut h);
     let notice = h.get_by_label_contains("bkf-2_lines_across_domains was not checked");
     let text = notice.accesskit_node().value().unwrap_or_default();
     assert!(text.contains("drawing.notes"), "{text}");

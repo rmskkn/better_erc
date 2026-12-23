@@ -1,13 +1,17 @@
 ---
 id: APP-2
-title: Workspace panel and status bar
+title: Pages, project tabs and status bar
 status: done
-summary: "The open projects with their boards, links and findings in the left panel. Load and check progress as jobs, failures as messages in the status bar."
+summary: "The views as pages in the left panel, the open projects as tabs in the top bar. Load and check progress as jobs, failures as messages in the status bar."
 code:
-  - better_erc_app/src/panels/workspace.rs
+  - better_erc_app/src/pages.rs
+  - better_erc_app/src/panels/projects.rs
   - better_erc_app/src/session/bridge.rs
 ---
 
-A project's light has a word beside it: loading, checking, did not load, not checked, or its findings by severity. A
-click on *All projects*, a project or a board sets the scope of every view that has none of its own. The menu of a
-project reloads and closes it.
+Each page starts with its view and keeps tiles of its own, so other views can stand beside it. The View menu and
+*Ctrl+1* to *Ctrl+8* show the pages. The light at *Findings* is that of the worst finding.
+
+The views show the project of the tab in front with the boards linked to it. A tab says when its project is loading,
+being checked or did not load; its menu reloads the project. A view's scope picker shows all projects or one board
+instead.

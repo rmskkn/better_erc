@@ -1,9 +1,9 @@
 //! The window: `ve_app`'s shell with the app's menus and the session behind the views.
 
 use crate::open_dialog::Picker;
-use crate::panels::{Inspector, PICKER, PICKER_WIDTH, PowerStates, WorkspacePanel};
+use crate::pages::{self, Page};
+use crate::panels::{Inspector, PICKER, PICKER_WIDTH, PowerStates, ProjectTabs};
 use crate::session::{self, Session, SessionOptions};
-use crate::views;
 use std::path::PathBuf;
 use ve_app::{Shell, ShellOptions, Slots};
 use ve_basics::StartupGuard;
@@ -21,7 +21,7 @@ const CLOSE: &str = "file.close";
 const NOTHING_OPEN: &str = "No project is open";
 
 /// Bumped when the saved layout of an older version no longer fits
-const LAYOUT_VERSION: u32 = 1;
+const LAYOUT_VERSION: u32 = 2;
 
 /// What the app starts with
 pub struct AppOptions {
@@ -47,12 +47,12 @@ impl Default for AppOptions {
 
 /// The shell's options: the name, the menus, the views of a fresh layout
 pub fn shell_options() -> ShellOptions {
-    ShellOptions::new(crate::TITLE, ve_basics::build_info!())
-        .description("Shows electronics designs with their findings, nets and parts, and reviews footprints.")
-        .actions(actions())
+    let options = ShellOptions::new(crate::TITLE, ve_basics::build_info!())
+        .description("Shows electronics designs with their findings, parts, nets, power and buses.")
+        .actions(actions().into_iter().chain(pages::actions()))
         .layout_version(LAYOUT_VERSION)
-        .slot_panels(true, true)
-        .default_widgets(views::fresh)
+        .slot_panels(true, true);
+    pages::layouts(options)
 }
 
 fn actions() -> [Action; 4] {
@@ -60,7 +60,7 @@ fn actions() -> [Action; 4] {
         Action::new(OPEN, "Open…")
             .group("File")
             .keys(&["Ctrl+O"])
-            .help("Open design files, each as a project beside those that are open"),
+            .help("Open KiCad projects, schematics or boards, or a netlist of another tool, each in a tab of its own"),
         Action::new(OPEN_FOLDER, "Open folder…")
             .group("File")
             .keys(&["Ctrl+Shift+O"])
@@ -82,7 +82,6 @@ pub struct BetterErcApp {
     picker: Picker,
     /// Whether the left and the right panel are there
     panels: [bool; 2],
-    workspace: WorkspacePanel,
     inspector: Inspector,
     power_states: PowerStates,
     guard: Option<StartupGuard>,
@@ -91,11 +90,6 @@ pub struct BetterErcApp {
 impl BetterErcApp {
     /// Sets up the window and opens the projects of the last session, then those of the options
     pub fn new(cc: &eframe::CreationContext<'_>, options: AppOptions) -> BetterErcApp {
-        // The shell's style goes on top of the icon fonts
-        better_erc_review::add_icon_fonts(&cc.egui_ctx);
-        if let Some(render_state) = &cc.wgpu_render_state {
-            better_erc_review::register_gpu(&cc.egui_ctx, render_state);
-        }
         let mut shell_options = options.shell;
         let panels = shell_options.shell.slot_panels;
         if let Some(icon) = ve_basics::load_icon(&cc.egui_ctx, "app-icon", crate::ICON_PNG) {
@@ -135,7 +129,6 @@ impl BetterErcApp {
             session,
             picker,
             panels,
-            workspace: WorkspacePanel,
             inspector: Inspector::default(),
             power_states: PowerStates::default(),
             guard: options.guard,
@@ -188,6 +181,9 @@ impl BetterErcApp {
                     self.session.close(&p.name);
                 }
             }
+            (id, _) if let Some(page) = Page::of_action(id) => {
+                self.shell.chrome_mut().pick_place(page.key());
+            }
             (id, _) => log::error!("the action {id} does nothing"),
         }
     }
@@ -207,16 +203,28 @@ impl eframe::App for BetterErcApp {
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
         self.set_menus();
         let session = &self.session;
-        let mut slots = Slots::new().top_right(PICKER, PICKER_WIDTH, |ui| {
-            self.power_states.show(ui, session);
-        });
+        let tabs = ProjectTabs::of(session);
+        let mut closed = None;
+        let mut slots =
+            Slots::new()
+                .documents(tabs.strip())
+                .top_right(PICKER, PICKER_WIDTH, |ui| {
+                    self.power_states.show(ui, session);
+                });
         if self.panels[0] {
-            slots = slots.left("Workspace", |ui| self.workspace.show(ui, session));
+            let places = pages::places(session, |page| self.shell.is_page_empty(page));
+            slots = slots.nav(pages::TITLE, places, |ui, page| {
+                closed = pages::empty(ui, page)
+            });
         }
         if self.panels[1] {
             slots = slots.right("Inspector", |ui| self.inspector.show(ui, session));
         }
         let out = self.shell.show(ui, slots);
+        session.apply(tabs.requests(&out.documents));
+        if let Some(page) = closed {
+            self.shell.open_widget(page.view());
+        }
         for fired in &out.fired {
             self.run(fired);
         }

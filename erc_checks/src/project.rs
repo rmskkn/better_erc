@@ -217,6 +217,12 @@ pub enum Stage {
     Checking,
 }
 
+/// The files a design opens from, for the messages that refuse another one
+const DESIGN_FILES: &str = "berc opens a .kicad_pro, .kicad_sch, .kicad_pcb, KiCad netlist, Altium EDIF, OrCAD pstxnet or PnP file";
+
+/// The files beside a design that carry its name: its settings and rules
+const COMPANIONS: [&str; 3] = [".berc.toml", ".kicad_prl", ".kicad_dru"];
+
 /// Why a check run could not start: a usage or import error, exit code 2
 #[derive(Debug)]
 pub enum CheckError {
@@ -254,11 +260,9 @@ impl fmt::Display for CheckError {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         match self {
             CheckError::NotFound(p) => write!(f, "{}: no such file or directory", p.display()),
-            CheckError::NoDesign(p) => write!(
-                f,
-                "{}: no design here (a .kicad_pro, .kicad_sch, KiCad netlist, Altium EDIF, OrCAD pstxnet or PnP file)",
-                p.display()
-            ),
+            CheckError::NoDesign(p) => {
+                write!(f, "{}: no design here ({DESIGN_FILES})", p.display())
+            }
             CheckError::Ambiguous { dir, candidates } => write!(
                 f,
                 "{}: several files could be the design, name one: {}",
@@ -270,7 +274,10 @@ impl fmt::Display for CheckError {
                 ImportError::Missing(p) => {
                     write!(f, "{}: no such file", file.with_file_name(p).display())
                 }
-                _ => write!(f, "{} ({})", error, file.display()),
+                ImportError::Unsupported(_) => {
+                    write!(f, "{}: not a design file ({DESIGN_FILES})", file.display())
+                }
+                ImportError::Invalid { .. } => write!(f, "{} ({})", error, file.display()),
             },
             CheckError::Run(e) => e.fmt(f),
             CheckError::Baseline { file, message } => {
@@ -312,7 +319,8 @@ impl From<RunError> for CheckError {
 
 impl Project {
     /// Opens a design: a file (any file an importer reads), or a directory with one design in it (its
-    /// `.kicad_pro` when there is exactly one, else the one file an importer is surest about)
+    /// `.kicad_pro` when there is exactly one, else the one file an importer is surest about). A design's settings
+    /// file opens the design ([`design_of`]).
     /// Texts are measured in the font the project file names, else in KiCad's stroke font.
     pub fn open(path: &Path) -> Result<Project, CheckError> {
         Project::open_with(path, &OpenOptions::default(), &mut |_| {})
@@ -338,6 +346,8 @@ impl Project {
         parts: Parts,
         progress: &mut dyn FnMut(Stage),
     ) -> Result<Project, CheckError> {
+        let design = design_of(path);
+        let path = design.as_path();
         let registry = Registry::default();
         let meta = std::fs::metadata(path).map_err(|_| CheckError::NotFound(path.to_path_buf()))?;
         let (dir, main) = if meta.is_dir() {
@@ -879,6 +889,34 @@ pub fn today() -> Time {
         .map_or(0, |d| d.as_secs());
     let secs = i64::try_from(secs).expect("the clock is within i64 seconds");
     Time(secs - secs.rem_euclid(86_400))
+}
+
+/// The design a file belongs to: `board.kicad_pro` for its `board.berc.toml`, `board.kicad_prl` or
+/// `board.kicad_dru`, the directory for its `berc.toml`; `path` itself for every other file
+pub fn design_of(path: &Path) -> PathBuf {
+    let Some(name) = path.file_name().and_then(|n| n.to_str()) else {
+        return path.to_path_buf();
+    };
+    let dir = match path.parent() {
+        Some(p) if !p.as_os_str().is_empty() => p.to_path_buf(),
+        _ => PathBuf::from("."),
+    };
+    if name == project_file::FALLBACK_NAME {
+        return dir;
+    }
+    let Some(stem) = COMPANIONS.iter().find_map(|end| name.strip_suffix(end)) else {
+        return path.to_path_buf();
+    };
+    let project = dir.join(format!("{stem}.kicad_pro"));
+    if project.is_file() {
+        return project;
+    }
+    let designs = Registry::default().scan(&DirFiles(dir.clone()));
+    let named = designs
+        .iter()
+        .find(|d| d.main.rsplit_once('.').is_some_and(|(s, _)| s == stem));
+    // Without a design of the name the refusal names the file that was asked for
+    named.map_or_else(|| path.to_path_buf(), |d| dir.join(&d.main))
 }
 
 /// The design file of a directory

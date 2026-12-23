@@ -38,6 +38,22 @@ fn a_project_that_is_open_opens_once() {
 }
 
 #[test]
+fn a_settings_file_opens_its_design_once() {
+    let dir = std::env::temp_dir().join(format!("berc-app-settings-{}", std::process::id()));
+    std::fs::create_dir_all(&dir).unwrap();
+    let design = dir.join("board.kicad_sch");
+    std::fs::copy(schematic(FIRST), &design).unwrap();
+    let settings = dir.join("board.berc.toml");
+    std::fs::write(&settings, "").unwrap();
+    let h = app(options(vec![settings, design.clone()], no_views));
+    let projects = h.state().session().workspace().projects();
+    assert_eq!(projects.len(), 1);
+    assert_eq!(projects[0].path, design);
+    assert_eq!(projects[0].state, LoadState::Ready);
+    std::fs::remove_dir_all(dir).unwrap();
+}
+
+#[test]
 fn a_missing_file_stays_in_the_list() {
     let h = app(options(vec![schematic("no_such_design")], no_views));
     let session = h.state().session();

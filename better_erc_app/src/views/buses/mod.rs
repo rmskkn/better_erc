@@ -230,7 +230,7 @@ impl Widget for BusesView {
         let mut out = Vec::new();
         ui.push_id(id, |ui| {
             self.toolbar(ui, buses.value.as_deref(), |ui, own| {
-                draw::scope_picker(ui, own, &focus.scope, &projects);
+                draw::scope_picker(ui, own, &session);
             });
             draw::content(
                 ui,

@@ -11,6 +11,20 @@ use ve_theme::{ActionButton, Dialog, DialogOutcome, Tone, UiExt};
 /// Picks that wait for the next frame
 const PICKS_MAX: usize = 8;
 
+/// The kinds of files the open dialog offers, the first one shown at first: a name and the ends of its files
+const FILTERS: [(&str, &[&str]); 4] = [
+    ("KiCad projects (.kicad_pro)", &["kicad_pro"]),
+    (
+        "KiCad schematics and boards (.kicad_sch, .kicad_pcb)",
+        &["kicad_sch", "kicad_pcb"],
+    ),
+    (
+        "Netlists (KiCad, Altium EDIF, OrCAD)",
+        &["net", "xml", "edf", "edif", "edn", "dat"],
+    ),
+    ("All files", &["*"]),
+];
+
 /// Asks the system's dialogs and hands the answers on
 pub(crate) struct Picker {
     session: Session,
@@ -56,13 +70,19 @@ impl Picker {
 
     /// Asks for design files; each one opens as a project
     pub(crate) fn open_files(&self) {
-        let asked = dialog("Open designs").pick_files();
+        let asked = FILTERS
+            .iter()
+            .fold(
+                dialog("Open KiCad projects or other designs"),
+                |d, (name, ends)| d.add_filter(*name, ends),
+            )
+            .pick_files();
         self.answer(asked, |files| Pick::Open(paths(&files)));
     }
 
     /// Asks for a directory with one design in it
     pub(crate) fn open_folder(&self) {
-        let asked = dialog("Open the design in a folder").pick_folder();
+        let asked = dialog("Open the KiCad project in a folder").pick_folder();
         self.answer(asked, |folder| Pick::Open(paths(&[folder])));
     }
 

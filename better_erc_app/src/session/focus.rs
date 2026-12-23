@@ -1,7 +1,7 @@
 //! What the views share beside the projects: the selected items, the items under the pointer and the scope.
 
 use super::{Session, lock};
-use better_erc::workspace::{ItemRef, Scope};
+use better_erc::workspace::{ItemRef, ProjectName, Scope};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeSet;
 use std::sync::Arc;
@@ -9,7 +9,7 @@ use std::sync::Arc;
 /// The items selected and hovered in any view, as they are in this frame; cheap to clone
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct Focus {
-    /// The scope of the views that follow the workspace panel
+    /// The scope of the views that have none of their own: the project of the tab in front
     pub scope: Scope,
     /// What the inspector shows
     pub selection: Arc<BTreeSet<ItemRef>>,
@@ -29,7 +29,7 @@ impl Focus {
     }
 }
 
-/// The scope a view keeps with its layout: one of its own, or that of the workspace panel
+/// The scope a view keeps with its layout: one of its own, or that of the project tab in front
 #[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(transparent)]
 pub struct ViewScope(pub Option<Scope>);
@@ -69,6 +69,10 @@ impl State {
         self.next_hover.extend(items);
     }
 
+    pub(super) fn scope(&self) -> &Scope {
+        &self.now.scope
+    }
+
     pub(super) fn set_scope(&mut self, scope: Scope) {
         self.now.scope = scope;
     }
@@ -83,11 +87,11 @@ impl State {
         changed
     }
 
-    /// Forgets the items and the scope of a closed project
-    pub(super) fn forget(&mut self, project: &better_erc::workspace::ProjectName) {
+    /// Forgets the items of a closed project; the views go on to `next`
+    pub(super) fn forget(&mut self, project: &ProjectName, next: Option<ProjectName>) {
         Arc::make_mut(&mut self.now.selection).retain(|i| i.project != *project);
         if self.now.scope.project() == Some(project) {
-            self.now.scope = Scope::default();
+            self.now.scope = next.map_or_else(Scope::default, Scope::System);
         }
     }
 }
@@ -144,7 +148,11 @@ mod tests {
         let project = items(&["U1"])[0].project.clone();
         state.select(items(&["U1"]));
         state.set_scope(Scope::Project(project.clone()));
-        state.forget(&project);
+        let next = ProjectName::new("next").unwrap();
+        state.forget(&project, Some(next.clone()));
+        assert!(state.now.selection.is_empty());
+        assert_eq!(state.now.scope, Scope::System(next.clone()));
+        state.forget(&next, None);
         assert_eq!(state.now, Focus::default());
     }
 }

@@ -2,7 +2,7 @@
 
 A footprint that was checked once against its datasheet should not need checking again on the next board, unless it changed. `berc fp` keeps that record: a footprint review says that one footprint, identified by its review hash, fits the parts of one datasheet. Use it before a board goes to layout or to the assembler, to see which footprints nobody has compared with a datasheet yet.
 
-This page covers the `berc fp` commands. The comparison itself, the footprint drawn over the datasheet's land pattern, happens in the app: see [Reviewing footprints in the app](footprint-review-app.md).
+This page covers the `berc fp` commands. The comparison itself, the footprint drawn over the datasheet's land pattern, happens in the app: see [Reviewing footprints in berc-footprints](footprint-review-app.md).
 
 ## A first review, step by step
 
@@ -31,7 +31,7 @@ Each footprint line names the library footprint and its review hash. Each line u
 
 ### 2. Compare the footprint with the datasheet
 
-Open the board in the app's Footprint review tab, lay the footprint over the datasheet's land pattern and check that the pads match. The app can record the review itself with its Accept button. The rest of this walkthrough records it from the command line instead.
+Open the board in `berc-footprints`, lay the footprint over the datasheet's land pattern and check that the pads match. The app can record the review itself with its Accept button. The rest of this walkthrough records it from the command line instead.
 
 ### 3. Record the review
 

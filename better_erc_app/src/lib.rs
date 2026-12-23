@@ -6,8 +6,10 @@
 mod app;
 pub mod draw;
 mod open_dialog;
+pub mod pages;
 mod panels;
 pub mod session;
+mod summary;
 mod task;
 pub mod views;
 

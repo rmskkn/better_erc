@@ -29,7 +29,7 @@ The recipes, by what they are for:
 | `book` | writes the check pages and the checks' nav of the book from the catalogue and a run of every test schematic |
 | `docs`, `docs-build` | serves the book at `http://localhost:8000`, or builds it strict into `site/` |
 | `kicad-fixtures`, `netlist-fixtures` | exports the KiCad test fixtures again with kicad-cli 8, 9 and 10 from KiCad's container images (podman) |
-| `install`, `deploy` | builds and installs `berc` and the app on this PC; `deploy` first pulls main |
+| `install`, `deploy` | builds and installs `berc` and the two apps on this PC; `deploy` first pulls main |
 
 `just` alone lists every recipe with its description.
 
@@ -50,7 +50,7 @@ The core is a chain of crates, each building on the one before: the model, the r
 | `better_erc` | the library: all of the above, plus diff, footprint review, probe access and field placement |
 | `berc` | the command line tool |
 | `better_erc_app` | the egui desktop app, binary `better_erc` |
-| `better_erc_review` | the app's footprint review: a footprint drawn over its datasheet, with its 3D model |
+| `better_erc_review` | the footprint review app, binary `berc-footprints`: a footprint drawn over its datasheet, with its 3D model |
 | `better_erc_cxx` | the C++ bridge that the KiCad fork's schematic editor calls |
 | `erc_book` | writes the book's check pages |
 | `erc_fake_mx3` | a fake mx3 backend for the tests of the mx3 part source |

@@ -138,14 +138,15 @@ A fork of KiCad links better_erc into the schematic editor. Its Electrical Rules
 
 ## Install from a clone
 
-From a clone of the repository, `just install` builds and installs both binaries: `berc` and the desktop app `better_erc`. Without [just](https://github.com/casey/just), install them with cargo:
+From a clone of the repository, `just install` builds and installs the three binaries: `berc`, the desktop app `better_erc` and the footprint review `berc-footprints`. Without [just](https://github.com/casey/just), install them with cargo:
 
 ```sh
 cargo install --locked --path berc             # the command line tool
 cargo install --locked --path better_erc_app   # the desktop app, binary better_erc
+cargo install --locked --path better_erc_review   # the footprint review, binary berc-footprints
 ```
 
-The desktop app opens the designs that the importers read and has the [footprint review](footprint-review-app.md). Start it with `better_erc`, with the designs to open as arguments, or with `just run` from the clone.
+The desktop app opens the designs that the importers read: a `.kicad_pro`, or the folder it is in, is the usual choice. The [footprint review](footprint-review-app.md) is an app of its own, `berc-footprints`. Start it with `better_erc`, with the designs to open as arguments, or with `just run` from the clone.
 
 The default build has no network code. The cargo feature `mx3` adds the mx3 part store as a part source for `berc parts refresh` and `berc fp accept`, through an HTTP client (reqwest with rustls):
 

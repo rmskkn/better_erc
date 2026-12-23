@@ -7,6 +7,7 @@ use super::load::{Loaded, load};
 use super::snapshot::Snapshot;
 use super::{LoadError, LoadState, OpenSpec, ProjectInfo, ProjectName, WorkspaceOptions};
 #[cfg(not(target_arch = "wasm32"))]
+use erc_checks::project::design_of;
 use std::collections::BTreeSet;
 use std::collections::VecDeque;
 use std::path::{Path, PathBuf};
@@ -186,7 +187,9 @@ impl Shared {
         }
     }
 
-    pub(super) fn open(&self, spec: OpenSpec) -> ProjectName {
+    pub(super) fn open(&self, mut spec: OpenSpec) -> ProjectName {
+        // So a design is one project whichever of its files opens it
+        spec.path = design_of(&spec.path);
         let place = |spec: &OpenSpec| {
             let others: Vec<PathBuf> = spec.others.iter().map(|p| plain(p)).collect();
             (plain(&spec.path), others)

@@ -20,6 +20,9 @@ pub struct SavedProject {
     /// The power state chosen; `None`: everything on
     #[serde(default)]
     pub power_state: Option<String>,
+    /// Its tab was in front
+    #[serde(default)]
+    pub in_front: bool,
 }
 
 /// The projects saved in `storage`; none when nothing is saved or it does not read (logged)

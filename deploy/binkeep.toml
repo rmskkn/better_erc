@@ -10,6 +10,12 @@ name = "better_erc"
 kind = "gui"
 desktop = "deploy/better_erc.desktop"
 
+# The footprint review, a desktop app of its own; it shows the app's icon.
+[[set.berc-footprints.bin]]
+name = "berc-footprints"
+kind = "gui"
+desktop = "deploy/berc-footprints.desktop"
+
 # The command line tool.
 [[set.berc.bin]]
 name = "berc"

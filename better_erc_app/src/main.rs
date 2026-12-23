@@ -23,11 +23,11 @@ Shell completion: add `source <(COMPLETE=bash better_erc)` to ~/.bashrc, \
 `source <(COMPLETE=zsh better_erc)` to ~/.zshrc, or `COMPLETE=fish better_erc | source` to \
 ~/.config/fish/config.fish.";
 
-/// Shows electronics designs with their findings, nets and parts, and reviews footprints
+/// Shows electronics designs with their findings, parts, nets, power and buses
 #[derive(Parser)]
 #[command(name = "better_erc", version = VERSION, after_help = AFTER_HELP)]
 struct Cli {
-    /// Designs to open: a file the importers read, or a directory with one design in it
+    /// Designs to open: a .kicad_pro, .kicad_sch, .kicad_pcb or netlist, or a directory with one design in it
     #[arg(value_name = "PATH", value_hint = ValueHint::AnyPath)]
     paths: Vec<PathBuf>,
 }

@@ -211,3 +211,26 @@ fn a_board_source_gives_every_import() {
     assert!(linked(&own)["sensor"].board.is_some());
     assert!(linked(&own) == linked(&given));
 }
+
+#[test]
+fn a_design_opens_from_the_files_beside_it() {
+    let dir = std::env::temp_dir().join(format!("berc-design-of-{}", std::process::id()));
+    std::fs::create_dir_all(&dir).unwrap();
+    let design = dir.join("board.kicad_sch");
+    let from = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("../test_schematics/sources/rail-1_unpowered_pins.kicad_sch");
+    std::fs::copy(from, &design).unwrap();
+    for name in ["board.berc.toml", "board.kicad_prl", "berc.toml"] {
+        let settings = dir.join(name);
+        std::fs::write(&settings, "").unwrap();
+        let project = erc_checks::project::Project::open(&settings);
+        let project = project.unwrap_or_else(|e| panic!("{name}: {e}"));
+        assert_eq!(project.main, "board.kicad_sch", "{name}");
+        std::fs::remove_file(settings).unwrap();
+    }
+    let notes = dir.join("notes.txt");
+    std::fs::write(&notes, "none").unwrap();
+    let error = erc_checks::project::Project::open(&notes).err().unwrap();
+    assert!(error.to_string().contains(".kicad_pro"), "{error}");
+    std::fs::remove_dir_all(dir).unwrap();
+}

@@ -39,7 +39,7 @@ Loop:
 
 ```sh
 berc fp todo                                   # what to review, in order: changed, other version, uncovered; then what to fix first
-# compare footprint and datasheet: the app's Footprint review tab (better_erc), see docs/footprint-review-app.md
+# compare footprint and datasheet: `berc-footprints BOARD.kicad_pro`, see docs/footprint-review-app.md
 berc fp accept . U4 --from parts.toml --doc RC_Series@rev12 --page 4 --by "Jane Doe" --dry-run
 berc fp accept . U4 --from parts.toml --doc RC_Series@rev12 --page 4 --by "Jane Doe"
 berc fp check                                  # exit 0 only when every footprint passes: gate CI with it
