@@ -73,6 +73,9 @@ pub struct Summary {
     /// Findings a waiver applies to, out of the counts above
     #[serde(default)]
     pub waived: usize,
+    /// Findings folded under the one that names their cause ([`crate::cause`]), out of the counts above
+    #[serde(default)]
+    pub folded: usize,
     pub candidates: usize,
     pub ran: usize,
     pub not_run: usize,
