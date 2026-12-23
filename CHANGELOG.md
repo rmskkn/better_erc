@@ -23,6 +23,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `VIEW-49`: The MCU pins panel lists the controllers with their conflicts.
 - `VIEW-50`: The Compare page lists the nets, parts and BOM lines changed since a commit, file or folder.
 - `VIEW-17`: The Review page: approve, reject or comment nets and parts one by one.
+- `VIEW-6`: The Signal trace page finds nets and pins by search; a double click starts the trace there.
 - `VIEW-52`: Calculations page with figures, tables, curves and inputs.
 - `TOOL-29`: `berc calc` shows the figures of a design's circuits as text, JSON or Markdown.
 - `APP-10`: The app writes net voltages, power states and links between open projects into the project file.

@@ -861,7 +861,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 - 🚧 [VIEW-1 Nets view](features/view/VIEW-1-nets-tab.md): Nets view: every net with its voltage, supply, pins and class, filtered by text or to the power nets.
 - ✅ [VIEW-5 One-pin and unnamed nets](features/view/VIEW-5-one-pin-and-unnamed.md): Panel of the Nets page: the nets by class, the rails, the one-pin nets and the unnamed ones, click to see where they go.
-- 🚧 [VIEW-6 Signal tracing](features/view/VIEW-6-signal-tracing.md): Signal trace: the selected net or pin followed through series parts, switches, translators and connectors to its ends, across linked boards.
+- 🚧 [VIEW-6 Signal tracing](features/view/VIEW-6-signal-tracing.md): Signal trace: a net or pin, found by name or selected, followed through series parts, switches, translators and connectors to its ends, across linked boards.
 - 🚧 [VIEW-7 Power diagram](features/view/VIEW-7-power-diagram.md): Power diagram: sources, converters, switches, rails and loads across linked boards, with backfeed paths and SVG export.
 - 🚧 [VIEW-8 I2C device map](features/view/VIEW-8-i2c-device-map.md): Buses view, I2C page: a diagram of one bus tree and a table of all buses, with addresses, pull-ups, multiplexers and linked boards.
 - 📋 [VIEW-9 Block diagram](features/view/VIEW-9-block-diagram.md): Block diagram: collapse sections into black boxes, virtual harnesses.

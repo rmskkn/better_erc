@@ -80,6 +80,20 @@ Signals are named from the side of the controller, so the `TXD` pin of a GPS mod
 
 A group of nets with too few lines for an interface, such as a lone reference clock, becomes a note instead.
 
+## Follow a signal
+
+The Signal trace page shows the way of a signal from a net or a pin through resistors, switches, level translators, and connectors to the pins at its ends, also on linked boards.
+
+The field "Find a net or a pin" starts a trace. It searches every open design as you type:
+
+- A net by its name, such as `scl`
+- A part, such as `U3`, for all its pins
+- A pin by its number or its name, such as `U3.14` or `sda`; several words narrow the list, as in `u3 sda`
+
+Signals come first. Supplies and unconnected pins are at the end and cannot be chosen, and their hover text says why. A net or pin that you select on another page starts a trace too.
+
+In the diagram, a click selects a net or a pin, and a double click starts the trace there. "Back" returns to the trace before.
+
 ## Compare with an older revision
 
 The Compare page shows what changed in the design since another revision: the nets, the parts, and the lines of the bill of materials (BOM). Use it before you order boards again, to see that only the intended changes are in.
