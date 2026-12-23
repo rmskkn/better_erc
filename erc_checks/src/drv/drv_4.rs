@@ -42,7 +42,7 @@ static META: CheckMeta = CheckMeta {
             name: "load_share_max",
             default: 0.5,
             unit: "",
-            doc: "the largest share of the driver's current that the resistors at the gates may take",
+            doc: "the largest share of the driver's lowest current that the resistors at the gates may take",
             choices: &[],
         },
         Param {
@@ -59,15 +59,19 @@ static META: CheckMeta = CheckMeta {
 struct Known {
     part: PartId,
     value: f64,
+    /// The lowest value the datasheet states
+    least: f64,
     doc: String,
 }
 
 impl Known {
     fn of(cx: &Ctx, part: PartId, key: &str) -> Option<Known> {
         let figure = cx.part_data().get(part)?.data.figures.get(key)?;
+        let value = nominal(figure)?;
         Some(Known {
             part,
-            value: nominal(figure)?,
+            value,
+            least: figure.min.unwrap_or(value),
             doc: figure.doc.clone(),
         })
     }
@@ -187,7 +191,8 @@ fn judge(cx: &Ctx, gates: &Gates, pump: &Known) -> Option<Finding> {
     let load: f64 = pulls.iter().map(|p| p.amps).sum();
     let seconds = charge / pump.value;
     let slow = seconds > cx.param(&META, "turn_on_max");
-    let loaded = load > cx.param(&META, "load_share_max") * pump.value;
+    // The resistors take their current for good, so the weakest pump has to supply it
+    let loaded = load > cx.param(&META, "load_share_max") * pump.least;
     (slow || loaded).then(|| {
         let slow = slow.then_some((seconds, charges.as_slice()));
         let loaded = drive.filter(|_| loaded).map(|d| (d, pulls.as_slice()));
@@ -271,9 +276,11 @@ fn finding(
         let parts: BTreeSet<PartId> = pulls.iter().map(|p| p.part).collect();
         let amps: f64 = pulls.iter().map(|p| p.amps).sum();
         reasons.push(format!(
-            "{} take {} of it at full gate voltage",
+            "{} take{} {} at full gate voltage, of {} that the driver gives at least",
             designators(cx, parts.iter().copied()),
-            format_si(amps, Unit::Ampere)
+            if parts.len() == 1 { "s" } else { "" },
+            format_si(amps, Unit::Ampere),
+            format_si(pump.least, Unit::Ampere)
         ));
         f = f
             .related_parts(parts)
@@ -282,6 +289,7 @@ fn finding(
                 format_si(drive.value, Unit::Volt),
                 drive.source(),
             )
+            .input("lowest gate current", pump.least)
             .input("gate drive", drive.value);
         for pull in pulls {
             f = f.input(name(pull.part), pull.ohms);
@@ -306,14 +314,16 @@ inventory::submit!(Registered(&Drv4));
 mod tests {
     #[test]
     fn gates_on_a_charge_pump() {
-        // U1 charges two large gates with 32 µA, U2 has 100 kΩ from each of two small gates to the source. Right: U3
-        // (one MOSFET), U4 (two small gates)
+        // U1 charges two large gates with 32 µA, U2 has 100 kΩ from each of two small gates to the source, U5
+        // a 1 MΩ that takes 12 µA of the 20 µA it gives at least. Right: U3 (one MOSFET), U4 (two small gates), U6
+        // (2.2 MΩ)
         let found = crate::testing::fingerprints(&super::Drv4, "drv-4_charge_pump_gates");
         assert_eq!(
             found,
             [
                 "DRV-4:part Q1|part Q2|pin U1.5",
-                "DRV-4:part Q3|part Q4|pin U2.5"
+                "DRV-4:part Q3|part Q4|pin U2.5",
+                "DRV-4:part Q8|part Q9|pin U5.5"
             ],
             "{found:?}"
         );

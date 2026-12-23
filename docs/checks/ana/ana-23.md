@@ -22,6 +22,8 @@
 
 **How to check.** Shunts of a regulator or load switch are left out: they only limit a current. In the netlist, a ferrite, fuse, inductor or resistor below 1 Ω between the shunt and the input is reported when a load or supply is behind it too. On the board, the copper of each end is followed from the pad of the shunt to the connectors, supply pins and other parts that carry the current, and to the place where the sense line starts. A line that starts at copper the current flows through is reported when that copper adds more than `share` to the shunt: the squares of the tracks at the thickness in the stackup (else `copper`), and for a pour the least that the current meets as it spreads out from the pad. Below `inner_edge_max`, a line of its own that leaves a pad on the side away from the other pad is a suggestion. An end with a zone that was never filled is not judged. Shunts with four terminals, and copper used as the shunt itself, need a look by eye.
 
+The defaults of `share`, `inner_edge_max`, and `copper` are chosen values, not datasheet figures.
+
 **Fix.** Sense from the shunt's Kelvin pads or the inner edge of its pads with dedicated tracks, use four-terminal shunts at low values, keep jumpers and ferrites out of the sense path, and avoid copper shunts where accuracy matters.
 
 **References.** INA181 §8.4.1 (Kelvin connection); Wikipedia, Four-terminal sensing; Wikipedia, Electrical resistivity and conductivity (temperature coefficient of annealed copper 3.93 × 10⁻³ /K); `ANA-4`.

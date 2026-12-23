@@ -26,6 +26,8 @@
 
 An input over the ADC's full scale but inside its rating is `ANA-13`'s, whose page has the table of which check reports what. The inputs of op-amps and comparators are `ANA-8`'s, and logic inputs are `LVL-10`'s.
 
+The defaults of `own_clamp_current` and `clamp_resistor` are chosen values, not datasheet figures.
+
 **Fix.** Scale or clamp the signal into the analog range (`ANA-13`), with a series resistor to limit injection.
 
 **References.** DS13560 Table 21 (voltage characteristics, note 3); RP2350 §12.4 (maximum ADC input voltage set by IOVDD), §14.8.2.1 (pin types: fault tolerant digital), §14.8.2.2 Table 1674 (ADC GPIOs are not of the FT type); AN2834 §3.2.9 (injection current effect).

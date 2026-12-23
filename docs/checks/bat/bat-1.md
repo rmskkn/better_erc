@@ -14,13 +14,15 @@
 
 **What it catches.** A rechargeable lithium cell (Li-ion, LiPo, LiFePO4) on the board or on a battery connector with no protection against overcharge, over-discharge and overcurrent: no protector IC with its FETs on the board, and no statement that the pack carries one.
 
-**What it leaves out.** A battery that names no type, or a primary type (`BAT-4`). A cell whose text says that it is protected (`Protected 18650`, `with PCM`). A pack that plugs into a connector, unless the project says `pack = "bare"`: nothing on the board shows whether the pack protects itself, so the report has a note instead of a finding. The thresholds of the protector and the wiring of its FETs are not checked.
+**What it leaves out.** A battery that names no type, or a primary type (`BAT-4`). A cell whose text says that it is protected (`Protected 18650`, `with PCM`; not `non-protected` or `without PCM`). A pack that plugs into a connector, unless the project says `pack = "bare"`: nothing on the board shows whether the pack protects itself, so the report has a note instead of a finding. The thresholds of the protector and the wiring of its FETs are not checked.
 
 **Why it matters.** A charger limits the charge voltage only while it works and only while it is the source. A shorted load, a charger fault or a load that drains the cell to zero is not stopped by anything: a shorted lithium cell delivers tens of amperes and can go into thermal runaway, and a cell discharged far below its cut-off is damaged and unsafe to charge again.
 
 **Example.** A raw 18650 cell (bare, no protection board) on a board with an MCP73831 charger: the charger stops at 4.2 V, but nothing opens the circuit when a downstream regulator fails short, and nothing stops the system from draining the cell to 0 V in storage. A BQ2970 with a dual NMOS in the cell's negative lead covers all three.
 
-**How to check.** Find the lithium cells and join those that share a terminal into one pack. Follow each terminal through resistors up to `protector_feed`, fuses, switches and transistors, and look for a protector: an IC whose description names the protection of a battery or lithium cell, or one with the two gate outputs of a protector (`OD` and `OC`, `DOUT` and `COUT`, `DSG` and `CHG`). A charger is not a protector. A pack with a protection circuit of its own is stated with `pack = "protected"`.
+**How to check.** Find the lithium cells and join those that share a terminal into one pack. Follow each terminal through resistors up to `protector_feed`, fuses, switches and transistors, and look for a protector: an IC whose description names the protection of a battery or lithium cell, or one with the two gate outputs of a protector (`OD` and `OC`, `DOUT` and `COUT`, `DSG` and `CHG`). A regulator or charger is not a protector, whatever its text says of its own protection. A pack with a protection circuit of its own is stated with `pack = "protected"`.
+
+The default of `protector_feed` is a chosen value, not a datasheet figure.
 
 **Fix.** Use protected packs and state it with `pack = "protected"` under `[checks."BAT-1"]` in the project file, or put a protector (BQ297xx class: overcharge, over-discharge, charge and discharge overcurrent, short circuit) with its two FETs on the board.
 

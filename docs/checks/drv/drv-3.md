@@ -22,6 +22,8 @@
 
 Nearly every MCU pin has a timer channel, so the check needs a sign that the pin carries a PWM: a timer function chosen on the symbol, a net name such as `FAN_PWM` or `TIM3_CH1`, or a `speed` in the project file. It reports nothing for a MOSFET without a gate charge in the part data, for an MCU without pin data, for a gate net that another IC also drives, or for a bipolar transistor.
 
+The defaults of `edge_share_max`, `pwm_frequency`, and `pin_current` are chosen values, not datasheet figures.
+
 **Fix.** A gate driver, or a series resistor plus a gate-source pull-down for slow PWM; keep the pin off the gate directly.
 
 **References.** SLUA618 §3.1 "PWM Direct Drive", §3.1.2 "Driver Protection", §2.3 "MOSFET Critical Parameters" (Miller effect); AN11158 §2.6.2.1 "Gate charge".

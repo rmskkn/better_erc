@@ -6,6 +6,10 @@ subjects = ["pin U1.5"]
 
 [[finding]]
 check = "BAT-2"
+subjects = ["pin U10.5"]
+
+[[finding]]
+check = "BAT-2"
 subjects = ["pin U2.5"]
 
 [[finding]]
@@ -34,6 +38,10 @@ subjects = ["net /CELL1"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net /CELL10"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net /CELL2"]
 
 [[finding]]
@@ -62,7 +70,15 @@ subjects = ["net /CELL8"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net /CELL9"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net /SYS1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SYS10"]
 
 [[finding]]
 check = "DBG-4"
@@ -93,6 +109,10 @@ check = "DBG-4"
 subjects = ["net /SYS8"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net /SYS9"]
+
+[[finding]]
 check = "DEC-1"
 subjects = ["net +5V"]
 
@@ -104,10 +124,6 @@ subjects = ["net /TS6", "pin U6.5"]
 check = "IO-10"
 subjects = ["net /TS7", "pin U7.5"]
 also = ["IO-6"]
-
-[[finding]]
-check = "NAME-5"
-subjects = ["part J10", "part J8"]
 
 [[finding]]
 check = "NAME-7"
@@ -135,6 +151,10 @@ subjects = ["net /CELL1"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net /CELL10"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net /CELL2"]
 
 [[finding]]
@@ -163,7 +183,15 @@ subjects = ["net /CELL8"]
 
 [[finding]]
 check = "TEST-4"
+subjects = ["net /CELL9"]
+
+[[finding]]
+check = "TEST-4"
 subjects = ["net /SYS1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SYS10"]
 
 [[finding]]
 check = "TEST-4"
@@ -192,6 +220,10 @@ subjects = ["net /SYS7"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net /SYS8"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SYS9"]
 
 [[finding]]
 check = "TEST-4"

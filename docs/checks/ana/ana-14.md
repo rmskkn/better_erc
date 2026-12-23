@@ -20,6 +20,8 @@
 
 **How to check.** Compare the highest voltage of the bus with the common-mode range and the absolute maximum in the datasheet. Give the project file the highest voltage of a rail that varies, such as a battery or a negotiated USB PD supply (`voltage` under `[nets]`). Inputs that also reach ground through a shunt or a divider are not checked. A bus without a known voltage, or an amplifier without part data, is not checked. Transients above the stated voltage are not known to the check. Regulators, chargers and load switches with sense pins are not checked.
 
+The default of `max_series` is a chosen value, not a datasheet figure.
+
 **Fix.** A part of the right class, or a sense topology that keeps the amplifier at low common mode (low-side shunt, a level-shifting high-voltage sense part); transient protection where the bus rings.
 
 **References.** INA181 §7.3.3 (wide input common-mode range), §8.3.1 (common-mode transients greater than 26 V); MT-068 (high common-mode current sensing).

@@ -20,6 +20,8 @@
 
 **How to check.** Put the grounds that parts join into one domain. A domain with two or more named grounds is a finding, with the parts that join them. Not counted: a chassis or earth net, a ground with fewer than `min_parts` parts of its own (a sense line), and two grounds that an optocoupler, transformer or isolated gate driver may keep apart. Grounds that nothing joins are [GND-3](gnd-3.md)'s.
 
+The default of `min_parts` is a chosen value, not a datasheet figure.
+
 **Fix.** One ground plane, partitioned by placement (analog parts over the analog area, digital over the digital area), and no trace of one area routed through the other; split only across real isolation. A split joined at one point under a single converter, with no trace across it, also works: waive the finding there.
 
 **References.** H. W. Ott, *Electromagnetic Compatibility Engineering*, Wiley 2009: 17.1 "Split ground planes" (pages 660 to 662, the loop of a trace that crosses the split), 17.2 (page 663, one partitioned plane), 17.3 (page 666, the split under a single converter), 17.4 "When should split ground planes be used?" (pages 668 and 669). TI SLYT512 "Grounding in mixed-signal systems demystified, Part 2", pages 1 and 2: a single partitioned plane is preferable. Analog Devices MT-031 "Grounding Data Converters and Solving the Mystery of AGND and DGND" takes the other side: page 12, a split joined at the converter works in a system with one board and one converter; page 15, start with split planes and jumpers when in doubt.

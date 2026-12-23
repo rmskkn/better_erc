@@ -6,7 +6,6 @@ use erc_analysis::feed::{Link, LinkKind, MAX_FEED_OHMS};
 use erc_analysis::graph::{net_parts, part_nets};
 use erc_analysis::pins::named_pins;
 use erc_analysis::power_tree::ConverterKind;
-use erc_model::class::RegulatorKind;
 use erc_model::{NetId, NetKind, PartClass, PartId, Provenance};
 use erc_parts::mpn::mpns;
 use std::collections::BTreeSet;
@@ -32,7 +31,6 @@ enum Chemistry {
 fn chemistry(text: &str) -> Option<Chemistry> {
     let upper = text.to_uppercase();
     let words: Vec<&str> = words(&upper).collect();
-    let squeezed = words.concat();
     let coded = |code: &str| {
         words.iter().any(|w| {
             w.strip_prefix(code)
@@ -40,20 +38,16 @@ fn chemistry(text: &str) -> Option<Chemistry> {
                 .is_some_and(|size| size.chars().all(|c| c.is_ascii_digit()))
         })
     };
-    let says = |any_of: &[&str]| any_of.iter().any(|s| squeezed.contains(s));
+    let says = |any_of: &[&str]| names_any(&words, any_of);
+    let sized = |code: &str| words.iter().any(|w| w.contains(code));
     if coded("CR") || says(&["PRIMARY", "NONRECHARGEABLE"]) {
         Some(Chemistry::Primary)
     } else if says(&["LIFEPO", "IRONPHOSPHATE"]) || words.contains(&"LFP") {
         Some(Chemistry::IronPhosphate)
     } else if coded("LIR")
-        || says(&[
-            "LIION",
-            "LITHIUMION",
-            "LIPO",
-            "LITHIUMPOLYMER",
-            "18650",
-            "21700",
-        ])
+        || says(&["LIION", "LITHIUMION", "LIPO", "LITHIUMPOLYMER"])
+        || sized("18650")
+        || sized("21700")
     {
         Some(Chemistry::LithiumIon)
     } else {
@@ -64,11 +58,40 @@ fn chemistry(text: &str) -> Option<Chemistry> {
 /// Whether a cell's text says that it has a protection circuit of its own: `protected`, `with PCM`
 fn states_protection(text: &str) -> bool {
     let upper = text.to_uppercase();
-    let other = upper.contains("WITHOUT") || upper.contains("POLARITY");
-    words(&upper).any(|w| matches!(w, "PROTECTED" | "PCM" | "BMS") || (w == "PROTECTION" && !other))
+    let words: Vec<&str> = words(&upper).collect();
+    let polarity = words.contains(&"POLARITY");
+    words.iter().enumerate().any(|(i, word)| {
+        let before = &words[..i];
+        // `without a PCM`, `no battery protection`
+        let absent = || {
+            before
+                .iter()
+                .rev()
+                .take(3)
+                .any(|w| matches!(*w, "WITHOUT" | "NO"))
+        };
+        match *word {
+            "PROTECTED" => !matches!(before.last(), Some(&("NON" | "NOT"))),
+            "PCM" | "BMS" => !absent(),
+            "PROTECTION" => !polarity && !absent(),
+            _ => false,
+        }
+    })
 }
 
-fn words(text: &str) -> impl Iterator<Item = &str> {
+/// Whether the words of a text spell one of `phrases`, written without spaces: `LI-ION` spells `LIION`, `CLIP-ON`
+/// spells no `LIPO`. In a word with a digit (`3V7LIPO`) the phrase may start anywhere.
+pub(super) fn names_any(words: &[&str], phrases: &[&str]) -> bool {
+    (0..words.len()).any(|i| {
+        let rest = words[i..].concat();
+        let coded = words[i].contains(|c: char| c.is_ascii_digit());
+        phrases
+            .iter()
+            .any(|p| rest.starts_with(p) || (coded && words[i].contains(p)))
+    })
+}
+
+pub(super) fn words(text: &str) -> impl Iterator<Item = &str> {
     text.split(|c: char| !c.is_ascii_alphanumeric())
         .filter(|w| !w.is_empty())
 }
@@ -194,8 +217,8 @@ impl Pack {
     }
 }
 
-/// Whether an IC protects lithium cells: its text says so, or it has the two gate outputs of a protector. A
-/// charger's own protection does not guard the cell against the load.
+/// Whether an IC protects lithium cells: its text says so, or it has the two gate outputs of a protector. The
+/// protection of a charger or another regulator does not guard the cell against the load.
 fn is_protector(cx: &Ctx, part: PartId) -> bool {
     let class = cx.classes().get(part);
     if !class.is_ic() && class != PartClass::Unknown {
@@ -206,13 +229,9 @@ fn is_protector(cx: &Ctx, part: PartId) -> bool {
         .map(|(t, _)| t.to_uppercase() + " ")
         .collect();
     let says = |any_of: &[&str]| any_of.iter().any(|w| text.contains(w));
-    let charger = class
-        == PartClass::Regulator {
-            kind: Some(RegulatorKind::Charger),
-        };
     let guards = says(&["PROTECT"])
         && says(&["BATTER", "LI-ION", "LI-PO", "LIPO", "LITHIUM", "CELL"])
-        && !charger;
+        && !class.is_regulator();
     let has = |name: &str| !named_pins(cx.view(), part, &[name.to_owned()]).is_empty();
     guards
         || says(&["OVERDISCHARGE", "OVER-DISCHARGE"])
@@ -340,6 +359,7 @@ mod tests {
             "Li-Polymer pack",
             "Lithium-ion cell",
             "LIR2032",
+            "Battery 3V7LiPo",
         ] {
             assert_eq!(chemistry(t), Some(Chemistry::LithiumIon), "{t}");
         }
@@ -352,6 +372,7 @@ mod tests {
         for t in [
             "Battery_Cell",
             "Single-cell battery",
+            "Clip-on battery holder",
             "NiMH AA",
             "CR",
             "3 V",
@@ -366,12 +387,17 @@ mod tests {
             "LiPo with PCM",
             "Protected 18650",
             "Li-Ion, protection circuit",
+            "Protected cell without tabs",
         ] {
             assert!(states_protection(t), "{t}");
         }
         for t in [
             "Unprotected 18650",
+            "Non-protected 18650",
+            "18650, not protected",
             "18650 without protection",
+            "Li-Ion without a PCM",
+            "LiPo, no BMS",
             "Holder with polarity protection",
             "LiPo 500mAh",
         ] {

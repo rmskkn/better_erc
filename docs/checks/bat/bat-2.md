@@ -12,7 +12,7 @@
 
 **Looks at.** The thermistor pins of battery chargers (`TS`, `NTC`, `THERM`), what is wired to them, and the resistor that the datasheet gives for a design without a thermistor: `ts_resistor` in the [part data](../../part-database.md).
 
-**What it catches.** A charger's temperature-sense input (TS, NTC, THERM) that is left unconnected, tied to ground or to a rail, or held by a fixed resistor of the wrong value, instead of going to a thermistor in the pack or to the fixed resistor the datasheet gives for "no thermistor".
+**What it catches.** A charger's temperature-sense input (TS, NTC, THERM) that is left unconnected, tied to ground or to a rail, or held by a fixed resistor outside the charger's temperature window, instead of going to a thermistor in the pack or to the fixed resistor the datasheet gives for "no thermistor".
 
 **What it leaves out.** A charger without `ts_resistor` in its part data: some parts turn the function off with a pin tied to ground, so without the datasheet no wiring is wrong. A pin with a thermistor, a connector, an IC or a resistor to a rail on it.
 
@@ -20,11 +20,11 @@
 
 **Example.** A BQ24075 with TS tied to ground "because there is no thermistor": TS reads below the hot threshold and charging stays suspended, while CHG keeps showing "charging". The datasheet asks for a 10 kΩ resistor from TS to VSS, or a 103AT-2 type 10 kΩ NTC in the pack.
 
-**How to check.** Follow the thermistor pin through direct connections and 0 Ω resistors. Flag it when nothing but capacitors and test points is there, when it ends on a ground or a rail, and when the resistors to ground together differ from the datasheet's value by more than `resistor_tolerance`.
+**How to check.** Follow the thermistor pin through direct connections and 0 Ω resistors. Flag it when nothing but capacitors and test points is there, when it ends on a ground or a rail, and when the resistors to ground together read as too hot or too cold. The limits come from the `min` and `max` of `ts_resistor`: for the BQ2407x 4.6 kΩ (330 mV at 72 µA) and 25.6 kΩ (2.0 V at 78 µA). Without them the resistance may differ from the datasheet's value by `resistor_tolerance`, a chosen value.
 
 **Fix.** Wire the pack's thermistor, or the fixed resistor (or divider) the datasheet documents for "TS not used".
 
-**References.** BQ2407x §9.3.6 (battery pack temperature monitoring, 10 kΩ from TS to VSS when not used), §10.2.2.3 (TS function), §7 (pin functions, TS).
+**References.** BQ2407x §9.3.6 (battery pack temperature monitoring, 10 kΩ from TS to VSS when not used), §10.2.2.3 (TS function), §7 (pin functions, TS), §8.5 (INTC, VHOT, VCOLD).
 
 <!-- berc:generated (written by `just book`) -->
 
