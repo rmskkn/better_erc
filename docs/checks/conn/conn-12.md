@@ -18,7 +18,7 @@
 
 **Example.** A 48 V PoE supply (a PSE output reaches 57 V) routed to a daughterboard over a 0.5 mm FPC connector rated 50 V AC/DC.
 
-**How to check.** The voltage of a net comes from the project file, the net's name or the regulator that makes it. The highest one on the connector, positive or negative, must not exceed the rated voltage times `supply_tolerance`. The default of 1.05 accepts a 24 V connector on a 24 V supply that may reach 25.2 V.
+**How to check.** The voltage of a net comes from the project file, the net's name or the regulator that makes it. The highest one on the connector, positive or negative, must not exceed the rated voltage times `supply_tolerance`. The default of 1.05 accepts a 24 V connector on a 24 V supply that may reach 25.2 V; it is a chosen value.
 
 A connector without a rating and a net without a known voltage are not judged. The voltage between two nets of opposite polarity is not added up.
 
