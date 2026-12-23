@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** GPIO pins (`NET-7`) of MCUs, SoCs and FPGAs whose footprint is a leadless package (QFN, DFN, BGA, LGA, CSP), and the test points and headers on their nets.
+**Looks at.** GPIO pins (`NET-7`) of MCUs, SoCs and FPGAs whose footprint is a leadless package (QFN, DFN, SON, MLF, BGA, LGA, CSP), and the test points and headers on their nets.
 
 **What it catches.** A controller with free GPIOs under a leadless package, and no GPIO of it on a pad for spare use. One finding for the controller, however many pins are free. In a package with leads a wire can be soldered to the pin itself, so nothing is reported there.
 
