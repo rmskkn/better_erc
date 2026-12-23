@@ -106,26 +106,25 @@ fn report_buttons(ui: &mut Ui, session: &Session, shown: Option<&Controller>) {
     if ui.add(save.disabled_because(why_off)).clicked()
         && let Some(controller) = shown
     {
-        save_report(ui.ctx(), session, controller);
+        save_report(session, controller);
     }
 }
 
 /// Asks for the file on a thread: the system's dialog blocks until the person is done
-fn save_report(ctx: &egui::Context, session: &Session, controller: &Controller) {
+fn save_report(session: &Session, controller: &Controller) {
     let asked = rfd::AsyncFileDialog::new()
         .set_title("Save the report")
         .set_file_name(report::file_name(controller))
         .add_filter("Markdown", &["md"])
         .save_file();
     let text = report::markdown(controller);
-    let (ctx, says) = (ctx.clone(), session.clone());
+    let speaker = session.speaker();
     let started = task::spawn("berc-report", move || {
         if let Some(file) = pollster::block_on(asked) {
-            says.say(match report::write(file.path(), &text) {
+            speaker.say(match report::write(file.path(), &text) {
                 Ok(()) => Message::new(Tone::Good, format!("Saved {}", file.path().display())),
                 Err(e) => Message::new(Tone::Crit, e),
             });
-            ctx.request_repaint();
         }
     });
     if let Err(e) = started {

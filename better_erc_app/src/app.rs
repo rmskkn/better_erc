@@ -113,8 +113,8 @@ impl BetterErcApp {
             session::Bar {
                 jobs: shell.jobs().clone(),
                 messages: shell.messages().clone(),
-                repainter: shell.repainter(),
             },
+            &cc.egui_ctx,
         );
         for project in cc.storage.map(session::load).unwrap_or_default() {
             session.reopen(project);
@@ -129,7 +129,7 @@ impl BetterErcApp {
             );
             shell.messages().push(Message::new(Tone::Warn, text));
         }
-        let picker = Picker::new(session.clone(), shell.messages().clone(), shell.repainter());
+        let picker = Picker::new(session.clone());
         BetterErcApp {
             shell,
             session,
@@ -190,6 +190,12 @@ impl BetterErcApp {
             }
             (id, _) => log::error!("the action {id} does nothing"),
         }
+    }
+}
+
+impl Drop for BetterErcApp {
+    fn drop(&mut self) {
+        self.session.end();
     }
 }
 
