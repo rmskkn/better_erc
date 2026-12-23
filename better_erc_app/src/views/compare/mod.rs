@@ -144,6 +144,7 @@ impl Widget for CompareView {
                 },
             );
         });
+        self.table.own(&out);
         session.apply(out);
     }
 

@@ -1,6 +1,6 @@
 //! What a list keeps between frames.
 
-use crate::session::Focus;
+use crate::session::{Focus, Request};
 use better_erc::workspace::ItemRef;
 use std::collections::BTreeSet;
 use std::sync::Arc;
@@ -48,20 +48,30 @@ impl<T, K: Clone + PartialEq> Shown<T, K> {
     }
 }
 
-/// Scrolls a list to what was selected in another view
+/// Scrolls a list to what was selected in another view.
+///
+/// Several rows can have a selected item, such as every one with a pin on ground. A list whose rows share items calls
+/// [`Follow::own`] with what it asks for, or a click would scroll it to the first of them.
 #[derive(Debug, Default)]
 pub struct Follow {
     seen: Arc<BTreeSet<ItemRef>>,
+    is_own: bool,
 }
 
 impl Follow {
     /// The row to scroll to in this frame: `place`'s after the selection changed, else none
     pub fn row(&mut self, focus: &Focus, place: impl FnOnce() -> Option<usize>) -> Option<usize> {
+        let is_own = std::mem::take(&mut self.is_own);
         if self.seen == focus.selection {
             return None;
         }
         self.seen = focus.selection.clone();
-        place()
+        if is_own { None } else { place() }
+    }
+
+    /// Takes a selection among the view's own requests of this frame as seen: the list stays where it is
+    pub fn own(&mut self, requests: &[Request]) {
+        self.is_own |= requests.iter().any(Request::selects);
     }
 }
 
@@ -94,5 +104,21 @@ mod tests {
         assert_eq!(follow.row(&Focus::default(), || Some(1)), None);
         assert_eq!(follow.row(&focus, || Some(4)), Some(4));
         assert_eq!(follow.row(&focus, || Some(4)), None);
+    }
+
+    #[test]
+    fn a_list_stays_after_a_click_of_its_own() {
+        let mut follow = Follow::default();
+        let focus = |item: &str| Focus {
+            selection: Arc::new([item.parse().unwrap()].into()),
+            ..Focus::default()
+        };
+        follow.own(&[Request::Select(vec!["p:b/U1".parse().unwrap()])]);
+        assert_eq!(follow.row(&focus("p:b/U1"), || Some(0)), None);
+        assert_eq!(follow.row(&focus("p:b/U2"), || Some(2)), Some(2));
+        // The same items again change nothing: the next change is another view's
+        follow.own(&[Request::Select(vec!["p:b/U2".parse().unwrap()])]);
+        assert_eq!(follow.row(&focus("p:b/U2"), || Some(0)), None);
+        assert_eq!(follow.row(&focus("p:b/U1"), || Some(1)), Some(1));
     }
 }

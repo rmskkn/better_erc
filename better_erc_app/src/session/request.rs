@@ -47,6 +47,13 @@ pub enum Request {
     Close(ProjectName),
 }
 
+impl Request {
+    /// Whether it changes the selection
+    pub(crate) fn selects(&self) -> bool {
+        matches!(self, Request::Select(_) | Request::Toggle(_))
+    }
+}
+
 impl Session {
     /// Does what a view's drawing asked for
     pub fn apply(&self, requests: impl IntoIterator<Item = Request>) {

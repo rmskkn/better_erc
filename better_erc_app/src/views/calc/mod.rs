@@ -112,6 +112,7 @@ impl Widget for CalcView {
                 |ui, sections, out| self.show(ui, (&session, &scope, &focus), sections, out),
             );
         });
+        self.kept.follow.own(&out);
         session.apply(out);
     }
 
