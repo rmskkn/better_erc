@@ -2,6 +2,7 @@
 
 use crate::component::{self, SAME_REL};
 use crate::meta::*;
+use crate::package_pins::PackagePins;
 use crate::package_pins::from_entry;
 use crate::text::{and_list, designators};
 use crate::{Ctx, Finding};
@@ -102,7 +103,7 @@ fn nominal(figure: &Figure) -> Option<f64> {
 }
 
 /// The number of leads a distributor's package name gives (`SOT-23-6`, `16-VFQFN Exposed Pad`,
-/// `5-TSSOP, SC-70-5, SOT-353`); `None` where it gives none or two
+/// `5-TSSOP, SC-70-5, SOT-353`, `SOIC-8`); `None` where it gives none or two
 fn leads(case: &str) -> Option<u32> {
     let counts: BTreeSet<u32> = case.split(", ").filter_map(leads_of_name).collect();
     counts.first().copied().filter(|_| counts.len() == 1)
@@ -119,6 +120,12 @@ fn leads_of_name(name: &str) -> Option<u32> {
         if let Some(rest) = name.strip_prefix(family) {
             return digits(rest);
         }
+    }
+    // `SOIC-8`, `QFN-32-EP(5x5)`
+    let plain = name.split_once('(').map_or(name, |(plain, _)| plain).trim();
+    let plain = plain.strip_suffix("-EP").unwrap_or(plain);
+    if let Some(package) = PackagePins::of_footprint(plain) {
+        return Some(package.leads);
     }
     // `16-VFQFN`, not the case size `0402 (1005 Metric)` or a millimetre
     let (count, family) = name.split_once('-')?;
@@ -285,6 +292,10 @@ mod tests {
             ("3-SMD, SOT-23-3 Variant", Some(3)),
             ("TO-236-3, SC-59, SOT-23-3", Some(3)),
             ("16-VFQFN Exposed Pad", Some(16)),
+            ("SOIC-8", Some(8)),
+            ("TSSOP-16", Some(16)),
+            ("QFN-32-EP(5x5)", Some(32)),
+            ("8-SOIC (0.154\", 3.90mm Width)", Some(8)),
             ("0402 (1005 Metric)", None),
             ("SC-74A, SOT-753", None),
             ("4-SMD, 6-SMD", None),
@@ -294,7 +305,7 @@ mod tests {
     }
 
     // U1: a 3.3 V and a 1.8 V regulator. U2: gains of 20 and 50. D1, D2: zeners of 5.6 V and 3.6 V. D3: TVS diodes for
-    // 58 V and 36 V. U5: five and six leads. Right: U3 (two order codes of one 3.3 V output), D4 (5.6 V by two codes),
+    // 58 V and 36 V. U5: five and six leads. U7: `SOIC-8` and `10-MSOP`. Right: U3 (two order codes of one 3.3 V output), D4 (5.6 V by two codes),
     // U4 (one order code), U6 (one code the data does not know).
     #[test]
     fn codes_of_different_parts() {
@@ -307,6 +318,7 @@ mod tests {
                 "BOM-23:part U1",
                 "BOM-23:part U2",
                 "BOM-23:part U5",
+                "BOM-23:part U7",
             ],
             "{found:?}"
         );
