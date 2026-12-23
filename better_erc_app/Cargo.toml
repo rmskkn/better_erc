@@ -41,6 +41,8 @@ better_erc_review = { path = "../better_erc_review" }
 ve_app = { git = "https://github.com/vhrdtech/vhrd_egui" }
 ve_basics = { git = "https://github.com/vhrdtech/vhrd_egui" }
 ve_dash = { git = "https://github.com/vhrdtech/vhrd_egui" }
+# Boxes, ports and routed edges, for the views that draw a diagram
+ve_diagram = { git = "https://github.com/vhrdtech/vhrd_egui" }
 # The parts of a device panel: values with units, and one look per state
 ve_device = { git = "https://github.com/vhrdtech/vhrd_egui" }
 # The window options: no vsync on Wayland, where a hidden window would block the event loop

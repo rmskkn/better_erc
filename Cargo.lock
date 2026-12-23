@@ -610,6 +610,7 @@ dependencies = [
  "ve_basics",
  "ve_dash",
  "ve_device",
+ "ve_diagram",
  "ve_native",
  "ve_os",
  "ve_theme",
@@ -6242,6 +6243,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "ve_diagram"
+version = "0.80.0"
+source = "git+https://github.com/vhrdtech/vhrd_egui#ae99761a52bfebf6277f70ac1a3f9a6cc68ae17d"
+dependencies = [
+ "egui",
+ "ve_device",
+ "ve_graph",
+ "ve_i18n",
+ "ve_theme",
+]
+
+[[package]]
 name = "ve_frame"
 version = "0.80.0"
 source = "git+https://github.com/vhrdtech/vhrd_egui#ae99761a52bfebf6277f70ac1a3f9a6cc68ae17d"
@@ -6263,6 +6276,16 @@ dependencies = [
  "egui-wgpu",
  "pollster 1.0.1",
  "ve_basics",
+]
+
+[[package]]
+name = "ve_graph"
+version = "0.80.0"
+source = "git+https://github.com/vhrdtech/vhrd_egui#ae99761a52bfebf6277f70ac1a3f9a6cc68ae17d"
+dependencies = [
+ "egui",
+ "ve_basics",
+ "ve_theme",
 ]
 
 [[package]]
