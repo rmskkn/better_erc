@@ -7,7 +7,6 @@
 use super::{Session, lock};
 use crate::task;
 use better_erc::workspace::{Scope, Selection, SelectionKey};
-use better_erc_review::Wake;
 use std::any::{Any, TypeId};
 use std::collections::HashMap;
 use std::fmt::Debug;
@@ -16,6 +15,7 @@ use std::panic::{AssertUnwindSafe, catch_unwind};
 use std::sync::mpsc::{Receiver, SyncSender, TrySendError, sync_channel};
 use std::sync::{Arc, Condvar, Mutex, OnceLock, PoisonError};
 use std::time::{Duration, Instant};
+use ve_basics::Repainter;
 
 /// A question to the selected boards, with everything its answer depends on: a filter, an item
 pub trait Query: Clone + Eq + Hash + Debug + Send + Sync + 'static {
@@ -194,7 +194,7 @@ impl Answers {
         }
     }
 
-    fn ask<Q: Query>(&self, on: Selection, query: &Q, wake: Wake) -> Reply<Q::Answer> {
+    fn ask<Q: Query>(&self, on: Selection, query: &Q, wake: Option<Repainter>) -> Reply<Q::Answer> {
         let kept = self.options.kept;
         if on.projects.is_empty() {
             // Nothing is loaded: no query has rows to give, and an empty answer would look like a result
@@ -237,7 +237,12 @@ impl Answers {
         reply
     }
 
-    fn start<Q: Query>(&self, on: Selection, query: Q, wake: Wake) -> Result<(), Refused> {
+    fn start<Q: Query>(
+        &self,
+        on: Selection,
+        query: Q,
+        wake: Option<Repainter>,
+    ) -> Result<(), Refused> {
         let jobs = self.jobs.get_or_init(|| workers(self.options));
         let jobs = jobs.as_ref().map_err(|e| Refused::NoThread(e.clone()))?;
         let shared = self.shared.clone();
@@ -245,7 +250,9 @@ impl Answers {
         let job: Job = Box::new(move || {
             shared.answer(query, &on);
             shared.count(|n| *n -= 1);
-            wake.wake();
+            if let Some(wake) = wake {
+                wake.repaint();
+            }
         });
         jobs.try_send(job).map_err(|e| {
             self.shared.count(|n| *n -= 1);
@@ -308,7 +315,7 @@ impl Session {
     /// repaints the window.
     pub fn ask<Q: Query>(&self, scope: &Scope, query: &Q) -> Reply<Q::Answer> {
         let on = self.workspace().select(scope);
-        self.0.answers.ask(on, query, self.wake())
+        self.0.answers.ask(on, query, self.repainter())
     }
 
     /// Waits until no query runs, for tests and tools; false after `timeout`
@@ -359,9 +366,9 @@ mod tests {
 
     fn settled(answers: &Answers, workspace: &Workspace, query: &Ask) -> Reply<usize> {
         let on = || workspace.select(&Scope::Workspace);
-        assert!(answers.ask(on(), query, Wake::default()).pending);
+        assert!(answers.ask(on(), query, None).pending);
         assert!(answers.wait(PATIENCE));
-        answers.ask(on(), query, Wake::default())
+        answers.ask(on(), query, None)
     }
 
     #[test]
@@ -377,14 +384,14 @@ mod tests {
         workspace.reload(&project);
         assert!(workspace.wait_idle(PATIENCE));
         let on = workspace.select(&Scope::Workspace);
-        let old = answers.ask(on.clone(), &Ask::Parts, Wake::default());
+        let old = answers.ask(on.clone(), &Ask::Parts, None);
         assert!(old.pending, "a reload asks again");
         assert!(
             Arc::ptr_eq(&old.value.unwrap(), &first),
             "the old one stays"
         );
         assert!(answers.wait(PATIENCE));
-        assert!(!answers.ask(on, &Ask::Parts, Wake::default()).pending);
+        assert!(!answers.ask(on, &Ask::Parts, None).pending);
     }
 
     #[test]
@@ -404,31 +411,19 @@ mod tests {
             ..AnswerOptions::default()
         });
         for n in [1, 2, 1, 3] {
-            answers.ask(
-                workspace.select(&Scope::Workspace),
-                &Ask::Number(n),
-                Wake::default(),
-            );
+            answers.ask(workspace.select(&Scope::Workspace), &Ask::Number(n), None);
             assert!(answers.wait(PATIENCE));
         }
         let on = workspace.select(&Scope::Workspace);
-        assert!(
-            !answers
-                .ask(on.clone(), &Ask::Number(1), Wake::default())
-                .pending
-        );
-        assert!(answers.ask(on, &Ask::Number(2), Wake::default()).pending);
+        assert!(!answers.ask(on.clone(), &Ask::Number(1), None).pending);
+        assert!(answers.ask(on, &Ask::Number(2), None).pending);
     }
 
     #[test]
     fn nothing_open_asks_nothing() {
         let (workspace, _events) = Workspace::new(WorkspaceOptions::default());
         let answers = Answers::new(AnswerOptions::default());
-        let reply = answers.ask(
-            workspace.select(&Scope::Workspace),
-            &Ask::Parts,
-            Wake::default(),
-        );
+        let reply = answers.ask(workspace.select(&Scope::Workspace), &Ask::Parts, None);
         assert!(reply.value.is_none() && !reply.pending);
     }
 

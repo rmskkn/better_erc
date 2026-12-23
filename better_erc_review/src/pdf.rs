@@ -5,7 +5,6 @@
 
 use super::geometry::{PageGeometry, Seg, Word};
 use super::prims::Prim;
-use super::wake::{Wake, Waker};
 use hayro::hayro_interpret::font::{FontData, FontQuery, StandardFont};
 use hayro::hayro_interpret::hayro_cmap::BfString;
 use hayro::hayro_interpret::util::TransformExt;
@@ -22,6 +21,7 @@ use hayro::{PixmapSettings, RenderCache, RenderSettings};
 use std::path::{Path, PathBuf};
 use std::sync::Arc;
 use std::sync::mpsc::{Receiver, Sender, TryRecvError, channel};
+use ve_basics::Repainter;
 
 /// What the reader thread sends back
 enum Reply {
@@ -87,8 +87,6 @@ pub struct PdfDoc {
     /// The reader thread wakes the UI with each reply; else the UI asks for the next frame itself when it takes
     /// one in ([`PdfDoc::open_synced`])
     wakes: bool,
-    /// Has the context for the reader thread, until the document is closed
-    _waker: Waker,
 }
 
 /// Where hayro finds the PDF standard fonts (Helvetica, Times, Courier) that a datasheet uses without embedding
@@ -146,8 +144,7 @@ impl PdfDoc {
         let (rep_tx, rep_rx) = channel();
         let file = path.to_path_buf();
         let settings = font_settings(font_dirs);
-        let waker = Waker::default();
-        let wake = wakes.then(|| waker.wake(ctx));
+        let wake = wakes.then(|| Repainter::new(ctx.clone()));
         std::thread::Builder::new()
             .name("pdf reader".into())
             .spawn(move || reader(file, settings, req_rx, &Waking { tx: rep_tx, wake }))
@@ -165,7 +162,6 @@ impl PdfDoc {
             replies: rep_rx,
             idle: false,
             wakes,
-            _waker: waker,
         }
     }
 
@@ -186,7 +182,6 @@ impl PdfDoc {
             replies: channel().1,
             idle: false,
             wakes: false,
-            _waker: Waker::default(),
         }
     }
 
@@ -382,14 +377,14 @@ fn normalize(s: &str) -> String {
 /// The reply channel, waking the UI with each reply (none: the UI takes them in by itself)
 struct Waking {
     tx: Sender<Reply>,
-    wake: Option<Wake>,
+    wake: Option<Repainter>,
 }
 
 impl Waking {
     fn send(&self, r: Reply) -> Result<(), ()> {
         self.tx.send(r).map_err(|_| ())?;
         if let Some(wake) = &self.wake {
-            wake.wake();
+            wake.repaint();
         }
         Ok(())
     }

@@ -7,6 +7,7 @@ use better_erc::Stage;
 use better_erc::workspace::{Event, Events, LoadState, ProjectName};
 use std::collections::BTreeMap;
 use std::fmt;
+use ve_basics::Repainter;
 use ve_dash::{Job, Jobs, Message, Messages};
 use ve_theme::Tone;
 
@@ -27,7 +28,11 @@ pub(crate) fn reload_asked(id: &str) -> Option<ProjectName> {
 impl Session {
     /// Shows the workspace's events in `bar` and wakes `ctx`, until [`Session::end`]
     pub(crate) fn show_events(&self, events: Events, bar: Bar, ctx: &egui::Context) {
-        let wake = self.0.waker.wake(ctx);
+        let repainter = self
+            .0
+            .repainter
+            .get_or_init(|| Repainter::new(ctx.clone()))
+            .clone();
         let shared = self.0.bridge.clone();
         *lock(&shared) = Some(Bridge {
             bar,
@@ -46,7 +51,7 @@ impl Session {
                     return;
                 };
                 bridge.show(&session, event);
-                wake.wake();
+                repainter.repaint();
             }
         });
         match started {

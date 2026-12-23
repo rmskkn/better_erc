@@ -106,7 +106,7 @@ pub(super) struct Watch {
 
 impl Watch {
     /// Starts the watcher; its events wake `wake`'s UI when given (not in tests, which ask for each frame)
-    pub(super) fn start(&mut self, wake: Option<super::Wake>) {
+    pub(super) fn start(&mut self, wake: Option<ve_basics::Repainter>) {
         if self.watcher.is_some() {
             return;
         }
@@ -117,7 +117,7 @@ impl Watch {
                 && tx.send(ev.paths).is_ok()
                 && let Some(wake) = &wake
             {
-                wake.wake();
+                wake.repaint();
             }
         };
         match notify::recommended_watcher(handler) {

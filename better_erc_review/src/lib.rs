@@ -43,7 +43,7 @@ use serde::{Deserialize, Serialize};
 use std::path::{Path, PathBuf};
 use std::sync::Arc;
 use std::sync::mpsc::Receiver;
-pub use wake::{Wake, Waker};
+use ve_basics::Repainter;
 
 mod blend;
 mod centre;
@@ -79,7 +79,6 @@ pub mod settings;
 mod testpdf;
 #[cfg(test)]
 mod tests;
-mod wake;
 mod watch;
 
 /// Sets up the review's GPU passes for the window's renderer (no multisampling, no depth buffer); call once
@@ -476,7 +475,6 @@ pub struct LibraryHit {
 struct Runtime {
     started: bool,
     /// Has the context for the worker threads
-    waker: Waker,
     settings: FootprintReviewSettings,
     settings_note: Option<String>,
     usage: Usage,
@@ -656,7 +654,6 @@ impl Default for Runtime {
     fn default() -> Self {
         Runtime {
             started: false,
-            waker: Waker::default(),
             settings: FootprintReviewSettings::default(),
             settings_note: None,
             usage: record_usage(),
@@ -983,8 +980,8 @@ impl FootprintReview {
     }
 
     /// What a worker thread wakes the window with; `None` when the UI takes the replies in by itself
-    fn wake(&self, ctx: &egui::Context) -> Option<Wake> {
-        self.threads_wake().then(|| self.rt.waker.wake(ctx))
+    fn wake(&self, ctx: &egui::Context) -> Option<Repainter> {
+        self.threads_wake().then(|| Repainter::new(ctx.clone()))
     }
 
     fn usage(&self, signal: &str) {
@@ -1794,7 +1791,7 @@ impl FootprintReview {
             }
             let _ = tx.send(r);
             if let Some(wake) = wake {
-                wake.wake();
+                wake.repaint();
             }
         });
         self.rt.searching = Some(rx);

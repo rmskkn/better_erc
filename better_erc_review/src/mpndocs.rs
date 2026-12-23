@@ -377,7 +377,7 @@ impl FootprintReview {
         std::thread::spawn(move || {
             let _ = tx.send(lookup(&asked));
             if let Some(wake) = wake {
-                wake.wake();
+                wake.repaint();
             }
         });
         self.rt.mpn_docs.asking = Some((want, rx));
@@ -402,7 +402,7 @@ impl FootprintReview {
         std::thread::spawn(move || {
             let _ = tx.send(fetch(&m));
             if let Some(wake) = wake {
-                wake.wake();
+                wake.repaint();
             }
         });
         self.rt.mpn_docs.fetching = Some((mpn.to_string(), rx));

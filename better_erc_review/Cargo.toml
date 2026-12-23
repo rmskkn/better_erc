@@ -33,6 +33,7 @@ erc_step = { path = "../erc_step" }
 mx3_api_lab = { git = "https://github.com/vhrdtech/mx3_api", default-features = false, features = ["client"] }
 
 # The SpaceMouse: spacenavd's socket, the mapping and its calibrate step, pie menus
+ve_basics = { git = "https://github.com/vhrdtech/vhrd_egui" }
 ve_spacemouse = { git = "https://github.com/vhrdtech/vhrd_egui" }
 # The vhrd look: IBM Plex, the brand's dark and light styles, the property-panel widgets of the side panel
 ve_theme = { git = "https://github.com/vhrdtech/vhrd_egui", features = ["serde"] }

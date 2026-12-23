@@ -79,12 +79,13 @@ impl Picker {
         pick: impl FnOnce(T) -> Pick + Send + 'static,
     ) {
         let picks = self.picks.0.clone();
-        let wake = self.session.wake();
+        let wake = self.session.repainter();
         let started = task::spawn("berc-pick", move || {
             if let Some(picked) = pollster::block_on(asked)
                 && picks.send(pick(picked)).is_ok()
+                && let Some(wake) = wake
             {
-                wake.wake();
+                wake.repaint();
             }
         });
         if let Err(e) = started {

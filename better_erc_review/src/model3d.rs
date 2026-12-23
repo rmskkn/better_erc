@@ -803,7 +803,7 @@ impl FootprintReview {
                 let vm = fpm::for_view(&sourced, &opts);
                 let _ = tx.send(build(key, vm, &pads));
                 if let Some(wake) = wake {
-                    wake.wake();
+                    wake.repaint();
                 }
             })
             .ok();

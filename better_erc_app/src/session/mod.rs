@@ -24,12 +24,12 @@ pub(crate) use saved::{load, save};
 
 use better_erc::OpenOptions;
 use better_erc::workspace::{Events, OpenSpec, ProjectName, Workspace, WorkspaceOptions};
-use better_erc_review::{Wake, Waker};
 use std::collections::BTreeMap;
 use std::path::PathBuf;
-use std::sync::{Arc, Mutex, MutexGuard, PoisonError, Weak};
+use std::sync::{Arc, Mutex, MutexGuard, OnceLock, PoisonError, Weak};
 use std::thread::JoinHandle;
 use ve_app::prelude::Context;
+use ve_basics::Repainter;
 use ve_dash::Message;
 
 /// How the session works; the defaults are the app's, tests give their own
@@ -70,8 +70,8 @@ struct Inner {
     answers: answers::Answers,
     /// A view asked for the dialog that opens files
     open_files: Mutex<bool>,
-    /// Has the window's context for the threads, until [`Session::end`]
-    waker: Waker,
+    /// Wakes the window, once there is one; the shell keeps its context
+    repainter: OnceLock<Repainter>,
     /// What shows the workspace's events, once there is a window and until [`Session::end`]
     bridge: Arc<Mutex<Option<Bridge>>>,
     /// The thread that reads the events
@@ -102,7 +102,7 @@ impl Session {
             focus: Mutex::default(),
             answers: answers::Answers::new(options.answers),
             open_files: Mutex::default(),
-            waker: Waker::default(),
+            repainter: OnceLock::new(),
             bridge: Arc::default(),
             reader: Mutex::default(),
         }));
@@ -177,24 +177,23 @@ impl Session {
         }
     }
 
-    /// What a thread asks for a frame with
-    pub(crate) fn wake(&self) -> Wake {
-        self.0.waker.handle()
+    /// What a thread asks for a frame with; `None` without a window
+    pub(crate) fn repainter(&self) -> Option<Repainter> {
+        self.0.repainter.get().cloned()
     }
 
     /// What a thread shows its result with
     pub(crate) fn speaker(&self) -> Speaker {
         Speaker {
             bridge: self.0.bridge.clone(),
-            wake: self.wake(),
+            repainter: self.repainter(),
         }
     }
 
-    /// Takes the window's context, jobs and messages back from the threads, closes the projects and waits for the
+    /// Takes the window's jobs and messages back from the threads, closes the projects and waits for the
     /// thread of the events. The app calls it on the UI thread when it closes. A load or a query under way still ends
     /// by itself, but has nothing of the window left to free.
     pub(crate) fn end(&self) {
-        self.0.waker.end();
         let bridge = lock(&self.0.bridge).take();
         drop(bridge);
         // The event of a closed project wakes the reader, which ends without a bridge. With no project open it may
@@ -250,7 +249,7 @@ impl Session {
 /// borrows the bar.
 pub(crate) struct Speaker {
     bridge: Arc<Mutex<Option<Bridge>>>,
-    wake: Wake,
+    repainter: Option<Repainter>,
 }
 
 impl Speaker {
@@ -259,7 +258,9 @@ impl Speaker {
         if let Some(bridge) = lock(&self.bridge).as_ref() {
             bridge.say(message);
         }
-        self.wake.wake();
+        if let Some(repainter) = &self.repainter {
+            repainter.repaint();
+        }
     }
 }
 
