@@ -13,9 +13,7 @@ use erc_model::{NetId, PartId, PinId, View};
 use serde::{Deserialize, Serialize};
 
 /// The kinds of interface, in the order the views list them
-#[derive(
-    Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize,
-)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum InterfaceKind {
     Spi,

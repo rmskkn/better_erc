@@ -1,12 +1,14 @@
 //! Every net with its voltage, supply, class and pins. This is the pattern of a view (`docs/app-views.md`): this
-//! file has the widget and what it keeps, `query.rs` what it asks, `table.rs` how the answer is drawn.
+//! file has the widget and what it keeps, `panel.rs` the page's panel and its filter, `query.rs` what it asks, `table.rs` how the answer is drawn.
 
+pub(crate) mod panel;
 mod query;
 mod table;
 
+pub use panel::NetsFilter;
 pub use query::NetsQuery;
 
-use crate::draw;
+use crate::draw::{self, Filtered};
 use crate::session::{Session, ViewScope};
 use query::NetFilter;
 use table::Table;
@@ -40,10 +42,17 @@ impl Widget for NetsView {
         let scope = self.scope.of(&focus);
         let nets = session.ask(&scope, &NetsQuery);
 
+        let filter = session.filters(&scope).nets;
+        let page = Filtered {
+            scope: &scope,
+            current: filter.as_ref(),
+        };
+
         let mut out = Vec::new();
         ui.push_id(id, |ui| {
             let total = nets.value.as_ref().map(|n| n.len());
             self.table.toolbar(ui, &mut self.filter, total, |ui| {
+                page.chip(ui, &mut out);
                 draw::scope_picker(ui, &mut self.scope, &session);
             });
             draw::content(
@@ -51,7 +60,10 @@ impl Widget for NetsView {
                 (&projects, &scope),
                 (WHAT, &nets),
                 &mut out,
-                |ui, nets, out| self.table.show(ui, &focus, nets, &mut self.filter, out),
+                |ui, nets, out| {
+                    self.table
+                        .show(ui, (&focus, page), nets, &mut self.filter, out);
+                },
             );
         });
         session.apply(out);

@@ -47,6 +47,25 @@ fn a_page_shows_its_view() {
 }
 
 #[test]
+fn the_names_of_the_pages_show_in_place_of_the_panel() {
+    let mut h = with_panels();
+    let session = h.state().session().clone();
+    let named = |h: &Harness<'static, BetterErcApp>| h.query_by_label("Page names").is_none();
+    assert!(!named(&h));
+    h.get_by_label("Page names").click();
+    settle(&mut h);
+    assert!(named(&h) && !session.shows_page_panel());
+    h.snapshot("page_names");
+    h.key_press_modifiers(Modifiers::COMMAND, Key::B);
+    settle(&mut h);
+    assert!(!named(&h) && session.shows_page_panel());
+    // A page without a panel has nothing to stand beside the rail
+    h.key_press_modifiers(Modifiers::COMMAND, Key::Num7);
+    settle(&mut h);
+    assert!(named(&h) && session.shows_page_panel());
+}
+
+#[test]
 fn the_views_show_the_project_in_front() {
     let mut h = with_projects(vec![schematic(DESIGN), schematic(OTHER)]);
     assert_eq!(in_front(&h), OTHER, "the one opened last");

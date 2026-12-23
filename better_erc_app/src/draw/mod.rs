@@ -9,10 +9,13 @@
 //! | A voltage, or a dash with what is missing | [`volts`], [`net_volts`] |
 //! | A text that may be missing | [`text_or_dash`] |
 //! | Which boards a view shows | [`scope_picker`] |
+//! | A group of a page's panel | [`Filtered::row`] |
+//! | The page's filter in a view's toolbar | [`Filtered::chip`] |
 //! | The rows a filter leaves, without filtering in every frame | [`Shown`] |
 //! | To scroll to what another view selected | [`Follow`] |
 
 mod content;
+mod group;
 mod list;
 mod name;
 mod part_icon;
@@ -20,6 +23,7 @@ mod scope;
 mod supply;
 
 pub use content::content;
+pub use group::{Filtered, Group, GroupCount};
 pub use list::{Follow, Shown};
 pub use name::{name, net_name};
 pub use part_icon::{part_icon, part_type};

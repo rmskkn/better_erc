@@ -1,12 +1,12 @@
 //! What a drawing function asks for: it changes nothing itself, its view hands the requests to [`Session::apply`].
 
-use super::{Session, lock};
+use super::{FilteredPage, PageFilter, Session, lock};
 use better_erc::workspace::{ItemRef, ProjectName, Scope};
 use ve_dash::Message;
 use ve_theme::Tone;
 
 /// Something the person asked for in a view
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, Debug, PartialEq)]
 pub enum Request {
     /// Select these items and nothing else; a net with all its members, no items to clear the selection
     Select(Vec<ItemRef>),
@@ -21,6 +21,12 @@ pub enum Request {
         project: ProjectName,
         state: Option<String>,
     },
+    /// Filter a page for the project this scope is about
+    Filter(Scope, PageFilter),
+    /// Show everything on a page again
+    ClearFilter(Scope, FilteredPage),
+    /// Show the panel of a page beside the rail, or the list of the pages with their names
+    ShowPagePanel(bool),
     /// Show the dialog that opens design files
     OpenFiles,
     /// Read a project again
@@ -41,6 +47,9 @@ impl Session {
                 Request::PowerState { project, state } => {
                     self.set_power_state(&project, state.as_deref());
                 }
+                Request::Filter(scope, filter) => self.set_filter(&scope, filter),
+                Request::ClearFilter(scope, page) => self.clear_filter(&scope, page),
+                Request::ShowPagePanel(show) => self.show_page_panel(show),
                 Request::OpenFiles => *lock(&self.0.open_files) = true,
                 Request::Reload(project) => {
                     self.workspace().reload(&project);

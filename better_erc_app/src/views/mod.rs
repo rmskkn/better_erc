@@ -1,20 +1,20 @@
 //! The views, one module each. A view registers itself with the shell's menus.
 
-mod boards;
-mod buses;
-mod findings;
-mod mcu;
-mod nets;
-mod parts;
-mod power;
+pub(crate) mod boards;
+pub(crate) mod buses;
+pub(crate) mod findings;
+pub(crate) mod mcu;
+pub(crate) mod nets;
+pub(crate) mod parts;
+pub(crate) mod power;
 mod trace;
 
-pub use boards::{BoardsQuery, BoardsView};
-pub use buses::{BusesQuery, BusesView};
-pub use findings::{FindingsQuery, FindingsView};
-pub use mcu::{McuQuery, McuView};
-pub use nets::{NetsQuery, NetsView};
+pub use boards::{BoardsFilter, BoardsQuery, BoardsView};
+pub use buses::{BusesFilter, BusesQuery, BusesView};
+pub use findings::{FindingsFilter, FindingsQuery, FindingsView};
+pub use mcu::{McuFilter, McuQuery, McuView};
+pub use nets::{NetsFilter, NetsQuery, NetsView};
 pub(crate) use parts::sheet;
-pub use parts::{PartsQuery, PartsView};
-pub use power::PowerView;
+pub use parts::{PartsFilter, PartsQuery, PartsView};
+pub use power::{PowerFilter, PowerView};
 pub use trace::{TraceQuery, TraceView};

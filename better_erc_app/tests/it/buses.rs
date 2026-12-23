@@ -110,10 +110,10 @@ fn the_filter_leaves_the_buses_it_names() {
     assert!(h.query_all_by_label("TCA9535").count() > 0);
     assert!(h.query_by_label("0x41").is_none());
     type_filter(&mut h, "nothing has this");
-    h.get_by_label("Nothing matches the filter");
-    h.get_by_label("Clear the filter").click();
+    h.get_by_label("Nothing matches the filters");
+    h.get_by_label("Clear the filters").click();
     settle(&mut h);
-    assert!(h.query_by_label("Nothing matches the filter").is_none());
+    assert!(h.query_by_label("Nothing matches the filters").is_none());
 }
 
 fn type_filter(h: &mut Harness<'static, BetterErcApp>, text: &str) {

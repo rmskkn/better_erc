@@ -3,7 +3,7 @@
 use crate::open_dialog::Picker;
 use crate::pages::{self, Page};
 use crate::panels::{Inspector, PICKER, PICKER_WIDTH, PowerStates, ProjectTabs};
-use crate::session::{self, Session, SessionOptions};
+use crate::session::{self, Request, Session, SessionOptions};
 use std::path::PathBuf;
 use ve_app::{Shell, ShellOptions, Slots};
 use ve_basics::StartupGuard;
@@ -123,6 +123,9 @@ impl BetterErcApp {
             );
             shell.messages().push(Message::new(Tone::Warn, text));
         }
+        if let Some(storage) = cc.storage {
+            session.show_page_panel(session::load_page_panel(storage));
+        }
         let picker = Picker::new(session.clone());
         BetterErcApp {
             shell,
@@ -154,6 +157,7 @@ impl BetterErcApp {
             false => Ok(()),
         };
         actions.set_enabled(RELOAD, open);
+        actions.set_checked(pages::PANEL, self.session.shows_page_panel());
         let entries = projects.iter().map(|p| {
             DynamicEntry::new(p.name.to_string(), p.name.to_string())
                 .tooltip(format!("Close {}", p.path.display()))
@@ -181,6 +185,10 @@ impl BetterErcApp {
                     self.session.close(&p.name);
                 }
             }
+            (pages::PANEL, _) => {
+                let shows = self.session.shows_page_panel();
+                self.session.apply([Request::ShowPagePanel(!shows)]);
+            }
             (id, _) if let Some(page) = Page::of_action(id) => {
                 self.shell.chrome_mut().pick_place(page.key());
             }
@@ -205,6 +213,7 @@ impl eframe::App for BetterErcApp {
         let session = &self.session;
         let tabs = ProjectTabs::of(session);
         let mut closed = None;
+        let mut asked = Vec::new();
         let mut slots =
             Slots::new()
                 .documents(tabs.strip())
@@ -212,16 +221,21 @@ impl eframe::App for BetterErcApp {
                     self.power_states.show(ui, session);
                 });
         if self.panels[0] {
-            let places = pages::places(session, |page| self.shell.is_page_empty(page));
-            slots = slots.nav(pages::TITLE, places, |ui, page| {
-                closed = pages::empty(ui, page)
+            let places = pages::places(session, self.shell.page(), |page| {
+                self.shell.is_page_empty(page)
             });
+            slots = slots
+                .nav(pages::TITLE, places, |ui, page| {
+                    closed = pages::empty(ui, page)
+                })
+                .place_panel(|ui, page| pages::panel(ui, session, page, &mut asked));
         }
         if self.panels[1] {
             slots = slots.right("Inspector", |ui| self.inspector.show(ui, session));
         }
         let out = self.shell.show(ui, slots);
         session.apply(tabs.requests(&out.documents));
+        session.apply(asked);
         if let Some(page) = closed {
             self.shell.open_widget(page.view());
         }
@@ -250,6 +264,7 @@ impl eframe::App for BetterErcApp {
     fn save(&mut self, storage: &mut dyn eframe::Storage) {
         eframe::App::save(&mut self.shell, storage);
         session::save(storage, &self.session.saved());
+        session::save_page_panel(storage, self.session.shows_page_panel());
     }
 
     fn persist_egui_memory(&self) -> bool {

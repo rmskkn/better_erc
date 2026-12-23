@@ -114,7 +114,7 @@ pub(super) fn show(
     });
 }
 
-fn plural(severity: Severity) -> &'static str {
+pub(super) fn plural(severity: Severity) -> &'static str {
     match severity {
         Severity::Error => "Errors",
         Severity::Warning => "Warnings",

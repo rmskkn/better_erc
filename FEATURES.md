@@ -64,6 +64,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [NET-25 Chains](features/net/NET-25-chains.md): Chains: the stages a quantity passes through, for the grade checks (`ANA-24`, `ANA-25`).
 - ✅ [NET-26 Drawing geometry](features/net/NET-26-drawing-geometry.md): Drawing geometry: sheets, wires, fields, text, symbol bodies and pin sides; read by the `DRAW` checks.
 - ✅ [NET-27 Signal-level database](features/net/NET-27-signal-level-database.md): Signal-level database: logic families, buses and differential standards, each value with its source.
+- 📋 [NET-28 Interface recogniser](features/net/NET-28-interface-recogniser.md): Interfaces such as SPI, UART, CAN and USB recognised from pin functions and the circuit, not only from the names of nets.
 
 ## Checks and diagnostics (`DIAG`)
 
@@ -857,7 +858,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 ## Views (`VIEW`)
 
 - 🚧 [VIEW-1 Nets view](features/view/VIEW-1-nets-tab.md): Nets view: every net with its voltage, supply, pins and class, filtered by text or to the power nets.
-- 📋 [VIEW-5 One-pin and unnamed nets](features/view/VIEW-5-one-pin-and-unnamed.md): One-pin nets and unnamed nets, click to see where they go.
+- 📋 [VIEW-5 One-pin and unnamed nets](features/view/VIEW-5-one-pin-and-unnamed.md): Panel of the Nets page: the nets by class, the rails, the one-pin nets and the unnamed ones, click to see where they go.
 - 🚧 [VIEW-6 Signal tracing](features/view/VIEW-6-signal-tracing.md): Signal trace: the selected net or pin followed through series parts, switches, translators and connectors to its ends, across linked boards.
 - 🚧 [VIEW-7 Power diagram](features/view/VIEW-7-power-diagram.md): Power diagram: sources, converters, switches, rails and loads across linked boards, with backfeed paths and SVG export.
 - 🚧 [VIEW-8 I2C device map](features/view/VIEW-8-i2c-device-map.md): Buses view, I2C page: a diagram of one bus tree and a table of all buses, with addresses, pull-ups, multiplexers and linked boards.
@@ -895,6 +896,12 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [VIEW-41 Findings view](features/view/VIEW-41-findings-view.md): Findings view: grouped, filtered findings; the open one shows its fix, items, figures with sources and the check's page.
 - 🚧 [VIEW-42 MCU pins view](features/view/VIEW-42-mcu-pins.md): MCU pins view: each controller's pins with function, levels before firmware, pulls and far ends, conflicts first.
 - ✅ [VIEW-43 Parts view](features/view/VIEW-43-parts-view.md): Parts view: every part with its findings, class, value, order code, footprint, sheet, supply and whether it is fitted, filtered and in any order.
+- ✅ [VIEW-44 Page panels and filters](features/view/VIEW-44-page-panels.md): The left panel is a rail of page icons with the groups of the page beside it; a click on a group filters every view of the page.
+- 📋 [VIEW-45 Findings panel](features/view/VIEW-45-findings-panel.md): Panel of the Findings page: the findings by severity, check and sheet.
+- 📋 [VIEW-46 Power panel](features/view/VIEW-46-power-panel.md): Panel of the Power page: the rails with voltage and state; a click selects one and scrolls to it.
+- 📋 [VIEW-47 Boards panel](features/view/VIEW-47-boards-panel.md): Panel of the Boards page: the boards with the number of their links; a click shows the links of one.
+- 📋 [VIEW-48 Buses panel](features/view/VIEW-48-buses-panel.md): Panel of the Buses page: the I2C buses by name and the other interfaces by kind.
+- 📋 [VIEW-49 MCU pins panel](features/view/VIEW-49-mcu-panel.md): Panel of the MCU pins page: the controllers with the number of their conflicts.
 
 ## App (`APP`)
 

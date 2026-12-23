@@ -479,6 +479,23 @@ impl Link {
 }
 
 impl Boards {
+    /// The links of `board` with the boards at both ends
+    pub fn around(&self, board: &ItemRef) -> Boards {
+        let is_of = |l: &&Link| l.host.board == *board || l.far.board == *board;
+        let links: Vec<Link> = self.links.iter().filter(is_of).cloned().collect();
+        let ends = |b: &&BoardBox| {
+            let item = &b.board.item;
+            item == board
+                || links
+                    .iter()
+                    .any(|l| [&l.host.board, &l.far.board].contains(&item))
+        };
+        Boards {
+            boards: self.boards.iter().filter(ends).cloned().collect(),
+            links,
+        }
+    }
+
     /// The link to show before the person picks one: the first that clashes, else the first
     pub fn first(&self) -> Option<&Link> {
         let clash = self.links.iter().find(|l| l.clashes_max() > 0);

@@ -5,10 +5,13 @@ mod backfeed;
 mod diagram;
 mod export;
 mod list;
+pub(crate) mod panel;
 mod query;
 mod switch;
 
-use crate::draw;
+pub use panel::PowerFilter;
+
+use crate::draw::{self, Filtered};
 use crate::session::{Focus, Request, Session, ViewScope};
 use diagram::Picture;
 use egui::Vec2;
@@ -47,6 +50,8 @@ struct Canvas {
     menu: Menu,
     /// The selection the canvas shows
     selection: Arc<BTreeSet<better_erc::workspace::ItemRef>>,
+    /// The rail of the page's filter the view went to last
+    rail: Option<PowerFilter>,
 }
 
 /// The picture of an answer, made again only when that or a fold changes
@@ -71,10 +76,17 @@ impl Widget for PowerView {
         let scope = self.scope.of(&focus);
         let power = session.ask(&scope, &PowerQuery);
 
+        let filter = session.filters(&scope).power;
+        let page = Filtered {
+            scope: &scope,
+            current: filter.as_ref(),
+        };
+
         let mut out = Vec::new();
         ui.push_id(id, |ui| {
             ui.horizontal_wrapped(|ui| {
                 draw::scope_picker(ui, &mut self.scope, &session);
+                page.chip(ui, &mut out);
                 if let Some(maps) = &power.value {
                     states_shown(ui, maps, &mut out);
                     backfeeds_shown(ui, maps);
@@ -86,7 +98,7 @@ impl Widget for PowerView {
                 (&projects, &scope),
                 (WHAT, &power),
                 &mut out,
-                |ui, maps, out| self.show(ui, &session, &focus, maps, out),
+                |ui, maps, out| self.show(ui, &session, (&focus, page), maps, out),
             );
         });
         session.apply(out);
@@ -107,7 +119,7 @@ impl PowerView {
         &mut self,
         ui: &mut Ui,
         session: &Session,
-        focus: &Focus,
+        (focus, page): (&Focus, Filtered<'_, PowerFilter>),
         maps: &Arc<Vec<PowerMap>>,
         out: &mut Vec<Request>,
     ) {
@@ -129,6 +141,7 @@ impl PowerView {
         if let Some(item) = picked {
             self.canvas.go_to(&item);
         }
+        self.canvas.follow(page.current, maps, out);
         self.canvas.menu.show(ui, maps, out);
     }
 }
@@ -193,6 +206,21 @@ impl Canvas {
             if let Some(refusal) = self.menu.ask(asked, at, out) {
                 session.say(Message::new(Tone::Warn, refusal));
             }
+        }
+    }
+
+    /// Selects the rail of the page's filter and brings it into sight, once for each new filter
+    fn follow(&mut self, wanted: Option<&PowerFilter>, maps: &[PowerMap], out: &mut Vec<Request>) {
+        let is_laid_out = self.view.as_ref().is_some_and(|v| v.layout().is_some());
+        if self.rail.as_ref() == wanted || !is_laid_out {
+            return;
+        }
+        self.rail = wanted.cloned();
+        let mut rails = maps.iter().flat_map(|m| &m.rails);
+        let rail = wanted.and_then(|w| rails.find(|r| r.members.contains(&w.0.item)));
+        if let Some(rail) = rail {
+            out.push(Request::Select(rail.members.clone()));
+            self.go_to(&Picture::rail_node(rail));
         }
     }
 

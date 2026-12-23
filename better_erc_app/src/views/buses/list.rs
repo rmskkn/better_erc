@@ -1,6 +1,7 @@
 //! The other interfaces in a list: a line for each, and under it one for each of its nets.
 
 use super::interfaces::{InterfaceRow, Line, Source};
+use super::panel::BusesFilter;
 use super::query::Buses;
 use crate::draw::{self, Shown};
 use crate::session::{Focus, Request};
@@ -31,29 +32,29 @@ const COLUMNS: [(&str, &str); 4] = [
 /// What the list keeps between frames, none of it saved
 #[derive(Default)]
 pub(super) struct List {
-    shown: Shown<Buses, String>,
+    shown: Shown<Buses, (String, Option<BusesFilter>)>,
     follow: draw::Follow,
 }
 
 impl List {
-    /// The lines that show under `filter`; `false` when none is left
+    /// The lines that show under the text and the page's filter; `false` when none is left
     pub(super) fn show(
         &mut self,
         ui: &mut Ui,
         focus: &Focus,
         buses: &Arc<Buses>,
-        filter: &str,
+        (text, on_page): (&str, Option<&BusesFilter>),
         out: &mut Vec<Request>,
     ) -> bool {
         let rows = &buses.interfaces;
-        let shown = self
-            .shown
-            .rows(buses, &filter.trim().to_lowercase(), |buses, text| {
-                let rows = buses.interfaces.iter().enumerate();
-                rows.filter(|(_, r)| matches(r, text))
-                    .map(|(i, _)| i)
-                    .collect()
-            });
+        let key = (text.trim().to_lowercase(), on_page.cloned());
+        let shown = self.shown.rows(buses, &key, |buses, (text, on_page)| {
+            let rows = buses.interfaces.iter().enumerate();
+            rows.filter(|(_, r)| on_page.as_ref().is_none_or(|f| f.shows_interface(r)))
+                .filter(|(_, r)| matches(r, text))
+                .map(|(i, _)| i)
+                .collect()
+        });
         if shown.is_empty() {
             return false;
         }

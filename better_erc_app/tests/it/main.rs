@@ -9,6 +9,7 @@ mod inspector;
 mod launcher;
 mod mcu;
 mod nets;
+mod page_filters;
 mod panels;
 mod parts;
 mod power;
