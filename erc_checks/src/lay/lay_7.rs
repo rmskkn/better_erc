@@ -3,9 +3,9 @@
 use super::{NM_PER_MM, SIDES, distance, on_layer, prefix};
 use crate::meta::*;
 use crate::{Ctx, Finding};
-use erc_model::layout::{BoardText, Footprint, Layout, Pad};
+use erc_model::layout::{BoardText, Footprint, Layout, Pad, Pt};
 use erc_model::system::primary_name;
-use erc_model::{NetKind, PartClass};
+use erc_model::{NetId, NetKind, PartClass, PartId};
 
 pub struct Lay7;
 
@@ -97,8 +97,15 @@ fn net_variable(text: &str) -> bool {
 }
 
 /// Whether a silk text on a side the test point's copper is on names the net: any text of its footprint, or a board
-/// text within `reach` nm of one of its pads
-fn labelled(layout: &Layout, f: &Footprint, net: &[String], reach: f64) -> bool {
+/// text within `reach` nm of one of its pads. A board text that is the whole name of another test point's net (`others`:
+/// the place and the net of each) belongs to that one when it stands nearer to it.
+fn labelled(
+    layout: &Layout,
+    f: &Footprint,
+    net: &[String],
+    reach: f64,
+    others: &[(Pt, Vec<String>)],
+) -> bool {
     let pads: Vec<&Pad> = f.pads.iter().map(|id| layout.pad(*id)).collect();
     let on_silk = |t: &BoardText| {
         !t.hidden
@@ -116,9 +123,20 @@ fn labelled(layout: &Layout, f: &Footprint, net: &[String], reach: f64) -> bool 
                 || holds_name(&text, net)
                 || (!designator && short_label(&text, net)))
     });
+    let taken = |t: &BoardText, gap: f64| {
+        let said = words(&t.text).concat();
+        others.iter().any(|(at, name)| {
+            name.as_slice() != net && name.concat() == said && distance(*at, t.at) < gap
+        })
+    };
     let beside = layout.texts.iter().any(|t| {
+        let gap = pads
+            .iter()
+            .map(|p| distance(p.at, t.at))
+            .fold(f64::INFINITY, f64::min);
         on_silk(t)
-            && pads.iter().any(|p| distance(p.at, t.at) <= reach)
+            && gap <= reach
+            && !taken(t, gap)
             && (net_variable(&t.text) || holds_name(&t.text, net) || short_label(&t.text, net))
     });
     own || beside
@@ -137,24 +155,31 @@ impl Check for Lay7 {
             return Vec::new();
         };
         let reach = cx.param(&META, "reach") * NM_PER_MM;
+        let points: Vec<(&Footprint, PartId, NetId, &str)> = layout
+            .footprints
+            .iter()
+            .filter_map(|f| {
+                let part = f.part.filter(|p| {
+                    b.is_component(*p) && cx.classes().get(*p) == PartClass::TestPoint
+                })?;
+                let net = b.part(part).pins.iter().find_map(|p| b.pin(*p).net)?;
+                let full = primary_name(&b.net(net).name);
+                let name = full.rsplit('/').next().unwrap_or(full);
+                matches!(b.net(net).kind, NetKind::Named | NetKind::Power)
+                    .then_some((f, part, net, name))
+            })
+            .collect();
+        let names: Vec<(Pt, Vec<String>)> = points
+            .iter()
+            .map(|(f, _, _, name)| (f.at, words(name)))
+            .collect();
         let mut out = Vec::new();
-        for f in &layout.footprints {
-            let Some(part) = f
-                .part
-                .filter(|p| b.is_component(*p) && cx.classes().get(*p) == PartClass::TestPoint)
-            else {
-                continue;
-            };
-            let Some(net) = b.part(part).pins.iter().find_map(|p| b.pin(*p).net) else {
-                continue;
-            };
-            if !matches!(b.net(net).kind, NetKind::Named | NetKind::Power) {
-                continue;
-            }
-            let full = primary_name(&b.net(net).name);
-            let name = full.rsplit('/').next().unwrap_or(full);
+        for (f, part, net, name) in points {
             let net_words = words(name);
-            if f.pads.is_empty() || net_words.is_empty() || labelled(layout, f, &net_words, reach) {
+            if f.pads.is_empty()
+                || net_words.is_empty()
+                || labelled(layout, f, &net_words, reach, &names)
+            {
                 continue;
             }
             out.push(
@@ -185,13 +210,18 @@ mod tests {
     // TP1: only its designator on the silk. TP2: its name as a board text beside it (right). TP3: the net name
     // variable (right). TP4: its name on the fab layer and as a silk text 20 mm away. TP5: `TX` for UART_TX
     // (right). TP6: `3.3V` for +3V3 (right). TP7: on the bottom, its name on the top silk. TP8: on a net nobody
-    // named (right).
+    // named (right). TP10: `CTRL` beside it is the label of TP9.
     #[test]
     fn test_points_without_names() {
         let found = crate::testing::fingerprints(&super::Lay7, "lay-7_test_point_names");
         assert_eq!(
             found,
-            ["LAY-7:part TP1", "LAY-7:part TP4", "LAY-7:part TP7"],
+            [
+                "LAY-7:part TP1",
+                "LAY-7:part TP10",
+                "LAY-7:part TP4",
+                "LAY-7:part TP7"
+            ],
             "{found:?}"
         );
     }

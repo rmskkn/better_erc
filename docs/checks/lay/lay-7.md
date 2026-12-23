@@ -18,7 +18,7 @@
 
 **Example.** The SWD test points of an MCU board carry no names, so the person with the probe has to look up which one is `SWCLK`. Silk text beside each point fixes it.
 
-**How to check.** For each test point placed on the board, look for a silk text on a side its copper is on that names the net: any shown text of its footprint, or a board text within `reach` of its pad. The net name counts without its sheet path, wherever it stands in the text; so does a short label, which is how the name starts or ends or one of its words (`TX` for `UART_TX`), a voltage written either way (`3.3V` for `+3V3`) and KiCad's text variable `${NET_NAME(1)}`. The test point's designator is no short label. Test points on nets nobody named (`Net-(R1-Pad1)`) are left out: there is no name to print.
+**How to check.** For each test point placed on the board, look for a silk text on a side its copper is on that names the net: any shown text of its footprint, or a board text within `reach` of its pad. The net name counts without its sheet path, wherever it stands in the text; so does a short label, which is how the name starts or ends or one of its words (`TX` for `UART_TX`), a voltage written either way (`3.3V` for `+3V3`) and KiCad's text variable `${NET_NAME(1)}`. The test point's designator is no short label. Test points on nets nobody named (`Net-(R1-Pad1)`) are left out: there is no name to print. A board text that is the whole name of another, nearer test point's net is the label of that one. The 5 mm of `reach` is a chosen value.
 
 **Fix.** Show the net name as silk text next to each test point (a text variable such as `${NET_NAME(1)}` in the footprint keeps it in sync).
 
