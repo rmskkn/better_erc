@@ -362,6 +362,15 @@ fn amplifiers_switches_and_logic() {
             ("OE#", T::Input, oe(true)),
         ],
     );
+    check(
+        PartClass::Translator { class: None },
+        "SN74AVC4T245",
+        &[
+            ("1DIR", T::Input, Some(U::Direction)),
+            ("2~{OE}", T::Input, oe(true)),
+            ("~{1OE}", T::Input, oe(true)),
+        ],
+    );
     // One unnamed input of a tri-state gate is its output enable, which one stays open
     check(
         LOGIC,
