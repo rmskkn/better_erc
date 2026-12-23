@@ -110,7 +110,10 @@ fn step_up() -> Bench {
             "D1",
             "Device:D_Schottky",
             "BENCH-DIODE",
-            &[Pin::passive("1", "K", "+10V"), Pin::passive("2", "A", "/SW")],
+            &[
+                Pin::passive("1", "K", "+10V"),
+                Pin::passive("2", "A", "/SW"),
+            ],
         )
         .field("D1", "MPN", "BENCH-DIODE")
         .capacitor("C1", "10uF", ["+10V", "GND"])
@@ -183,26 +186,45 @@ fn a_step_down_converter() {
     close(found(&entry, "Ripple current"), [0.5 / 1.2, 0.5, 0.625]);
     close(found(&entry, "Ripple share"), [25.0 / 1.2, 25.0, 31.25]);
     // 2 A and half the ripple
-    close(found(&entry, "Peak inductor current"), [2.0 + 0.25 / 1.2, 2.25, 2.3125]);
+    close(
+        found(&entry, "Peak inductor current"),
+        [2.0 + 0.25 / 1.2, 2.25, 2.3125],
+    );
     // 2.3 A of saturation current against the peak
     let margin = |peak: f64| 100.0 * (2.3 / peak - 1.0);
     close(
         found(&entry, "Saturation margin"),
         [margin(2.3125), margin(2.25), margin(2.0 + 0.25 / 1.2)],
     );
-    assert!(has_note(&entry.notes, "saturation current of L1"), "{:?}", entry.notes);
+    assert!(
+        has_note(&entry.notes, "saturation current of L1"),
+        "{:?}",
+        entry.notes
+    );
     // sqrt(2² + 0.5² / 12), and its square through 20 mΩ
-    close(nominal(&entry, "Inductor RMS current"), [(4.0 + 0.25 / 12.0_f64).sqrt()]);
-    close(nominal(&entry, "Inductor copper loss"), [(4.0 + 0.25 / 12.0) * 0.02]);
+    close(
+        nominal(&entry, "Inductor RMS current"),
+        [(4.0 + 0.25 / 12.0_f64).sqrt()],
+    );
+    close(
+        nominal(&entry, "Inductor copper loss"),
+        [(4.0 + 0.25 / 12.0) * 0.02],
+    );
     // 0.5 A / (8 · 500 kHz · 10 µF) = 12.5 mV; L and C both 20 % up or down
     close(
         found(&entry, "Output ripple"),
         [12.5e-3 / 1.44, 12.5e-3, 12.5e-3 / 0.64],
     );
     // 2 A · 0.5 · 0.5 / (500 kHz · 20 µF) = 50 mV, whatever the inductor
-    close(found(&entry, "Input ripple"), [0.05 / 1.2, 0.05, 0.05 / 0.8]);
+    close(
+        found(&entry, "Input ripple"),
+        [0.05 / 1.2, 0.05, 0.05 / 0.8],
+    );
     // 0.5 A / sqrt(12); sqrt(2² · 0.5 · 0.5 + 0.5 · 0.5² / 12)
-    close(nominal(&entry, "Output capacitor current"), [0.5 / 12.0_f64.sqrt()]);
+    close(
+        nominal(&entry, "Output capacitor current"),
+        [0.5 / 12.0_f64.sqrt()],
+    );
     close(
         nominal(&entry, "Input capacitor current"),
         [(1.0 + 0.125 / 12.0_f64).sqrt()],
@@ -217,7 +239,11 @@ fn a_step_down_converter() {
     assert!(has_note(&entry.notes, "from C1, C2"), "{:?}", entry.notes);
     // Nothing is outside: no table of MOSFETs, and a note
     assert!(entry.table("MOSFETs").is_none());
-    assert!(has_note(&entry.notes, "no MOSFET losses"), "{:?}", entry.notes);
+    assert!(
+        has_note(&entry.notes, "no MOSFET losses"),
+        "{:?}",
+        entry.notes
+    );
 
     let circuit = board.circuit();
     for part in ["U1", "L1", "C1", "C2"] {
@@ -227,7 +253,11 @@ fn a_step_down_converter() {
     assert_eq!(entry.curves.len(), 2);
     for curve in &entry.curves {
         assert_eq!(curve.marks.len(), 1, "{}", curve.name);
-        assert!(curve.lines.iter().all(|l| l.points.len() >= 100), "{}", curve.name);
+        assert!(
+            curve.lines.iter().all(|l| l.points.len() >= 100),
+            "{}",
+            curve.name
+        );
     }
 }
 
@@ -244,14 +274,21 @@ fn a_step_up_converter() {
     // 0.5 V · 2 A for half of the time
     close(found(&entry, "Diode loss"), [0.5; 3]);
     assert!(unknown(&entry, "Input capacitance").contains("No capacitor"));
-    assert!(has_note(&entry.notes, "without losses"), "{:?}", entry.notes);
+    assert!(
+        has_note(&entry.notes, "without losses"),
+        "{:?}",
+        entry.notes
+    );
 }
 
 #[test]
 fn a_controller_with_two_mosfets() {
     let entry = controller().build().entry("dcdc", &TIMES);
     // D = 0.25, ripple 15 V · 0.25 / (500 kHz · 10 µH) = 0.75 A, I² + ΔI² / 12 = 25.046875 A²
-    assert_eq!(field(&entry, "MOSFETs", 0, "Role"), &Value::text("main switch"));
+    assert_eq!(
+        field(&entry, "MOSFETs", 0, "Role"),
+        &Value::text("main switch")
+    );
     let at = |row: usize, column: &str| [numbers(field(&entry, "MOSFETs", row, column))[1]];
     close(at(0, "Conduction"), [25.046875 * 0.25 * 0.01]);
     // 20 V · 5 A · 20 ns · 500 kHz
@@ -261,13 +298,22 @@ fn a_controller_with_two_mosfets() {
     close(at(0, "Total"), [0.0626171875 + 1.025]);
     // 25 °C and 50 °C/W
     close(at(0, "Junction"), [25.0 + 50.0 * 1.0876171875]);
-    assert_eq!(field(&entry, "MOSFETs", 1, "Role"), &Value::text("rectifier"));
+    assert_eq!(
+        field(&entry, "MOSFETs", 1, "Role"),
+        &Value::text("rectifier")
+    );
     close(at(1, "Conduction"), [25.046875 * 0.75 * 0.01]);
     // 2 · 1 V · 5 A · 20 ns · 500 kHz
     close(at(1, "Dead time"), [0.1]);
-    assert_eq!(field(&entry, "MOSFETs", 1, "Switching"), &Value::text("none"));
+    assert_eq!(
+        field(&entry, "MOSFETs", 1, "Switching"),
+        &Value::text("none")
+    );
     close(at(1, "Total"), [0.1878515625 + 0.125]);
-    close(nominal(&entry, "MOSFET losses"), [1.0876171875 + 0.3128515625]);
+    close(
+        nominal(&entry, "MOSFET losses"),
+        [1.0876171875 + 0.3128515625],
+    );
 }
 
 #[test]
@@ -296,7 +342,10 @@ fn parallel_mosfets_share_the_current() {
     // Half the current through each: a quarter of the heat
     let conduction = numbers(field(&entry, "MOSFETs", 0, "Conduction"))[1];
     close([conduction], [25.046875 / 4.0 * 0.25 * 0.01]);
-    assert!(has_note(&entry.notes, "Q3 has another transistor in parallel"));
+    assert!(has_note(
+        &entry.notes,
+        "Q3 has another transistor in parallel"
+    ));
 }
 
 #[test]
@@ -329,7 +378,10 @@ fn a_controller_without_a_pin_on_the_switching_node() {
         .entry("dcdc", &TIMES);
     assert_eq!(entry.title, "+10V from +5V by U1");
     // 2 A of mean inductor current against the output voltage: 10 V · 2 A · 20 ns · 500 kHz
-    close([numbers(field(&entry, "MOSFETs", 0, "Switching"))[1]], [0.2]);
+    close(
+        [numbers(field(&entry, "MOSFETs", 0, "Switching"))[1]],
+        [0.2],
+    );
 }
 
 #[test]
@@ -337,7 +389,11 @@ fn a_part_rating_stands_in_for_the_current() {
     let board = step_down("BENCH-RATED").build();
     let entry = board.entry("dcdc", &[]);
     close(found(&entry, "Output current"), [4.0; 3]);
-    assert!(has_note(&entry.notes, "states no current of +5V"), "{:?}", entry.notes);
+    assert!(
+        has_note(&entry.notes, "states no current of +5V"),
+        "{:?}",
+        entry.notes
+    );
     // No resistor at a timing pin
     assert!(unknown(&entry, "Switching frequency").contains("`frequency`"));
     assert!(unknown(&entry, "Ripple current").contains("`frequency`"));
@@ -348,7 +404,11 @@ fn a_part_rating_stands_in_for_the_current() {
         [2.5 / 800e3, 2.5 / 600e3, 2.5 / 400e3],
     );
     let entry = board.entry("dcdc", &[("frequency", "500k"), ("current", "5")]);
-    assert!(has_note(&entry.notes, "above the current limit of U1"), "{:?}", entry.notes);
+    assert!(
+        has_note(&entry.notes, "above the current limit of U1"),
+        "{:?}",
+        entry.notes
+    );
 }
 
 #[test]
@@ -402,7 +462,9 @@ fn the_inputs_of_a_person() {
     close(nominal(&entry, "Ripple current"), [0.25]);
     // The inputs of the MOSFETs
     let conduction = |hot: &str| {
-        let entry = controller().build().entry("dcdc", &[("gate", "5"), ("hot", hot)]);
+        let entry = controller()
+            .build()
+            .entry("dcdc", &[("gate", "5"), ("hot", hot)]);
         numbers(field(&entry, "MOSFETs", 0, "Conduction"))[1]
     };
     close([conduction("2")], [2.0 * conduction("1")]);
@@ -499,7 +561,11 @@ fn what_is_no_such_converter() {
         .volts("+10V", 10.0);
     let answer = inverting.build().run("dcdc", &[]);
     assert!(answer.entries.is_empty(), "{answer:#?}");
-    assert!(has_note(&answer.notes, "U1 is left out"), "{:?}", answer.notes);
+    assert!(
+        has_note(&answer.notes, "U1 is left out"),
+        "{:?}",
+        answer.notes
+    );
 
     // A SEPIC: a capacitor couples the switching node to a second inductor
     let bench = Bench::new().part_file("bench.toml", PARTS);
@@ -517,7 +583,11 @@ fn what_is_no_such_converter() {
         .volts("+3V3", 3.3);
     let answer = sepic.build().run("dcdc", &[]);
     assert!(answer.entries.is_empty(), "{answer:#?}");
-    assert!(has_note(&answer.notes, "U1 is left out"), "{:?}", answer.notes);
+    assert!(
+        has_note(&answer.notes, "U1 is left out"),
+        "{:?}",
+        answer.notes
+    );
 }
 
 #[test]

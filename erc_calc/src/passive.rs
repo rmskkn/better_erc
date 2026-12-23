@@ -306,9 +306,7 @@ impl Work<'_> {
 
     /// The voltage that a person gives, or that of the board
     fn volts_or(&self, board: impl FnOnce() -> Reading) -> Reading {
-        self.inputs
-            .known("volts", "Voltage")
-            .map_or_else(board, Ok)
+        self.inputs.known("volts", "Voltage").map_or_else(board, Ok)
     }
 
     fn has_role(&self, part: PartId, roles: &[PassiveRole]) -> bool {
@@ -341,7 +339,9 @@ fn order_code<'a>(cx: &Circuit<'a>, part: PartId, passive: &Passive, at: usize) 
 
 /// The note for a figure that is of one order code of several
 fn worst_code(code: Option<&str>) -> Option<String> {
-    code.map(|code| format!("The part has several order codes. The figures are for {code}, the worst of them."))
+    code.map(|code| {
+        format!("The part has several order codes. The figures are for {code}, the worst of them.")
+    })
 }
 
 /// The only channel through a part; `None` for an array, and for a part that joins no two nets
@@ -494,7 +494,9 @@ struct Life {
 impl Life {
     fn of(work: &Work, part: PartId, rated: Rated) -> Life {
         let heat = core_heat(work, part, rated.wear);
-        let core = compute(Unit::Celsius, &[&Ok(work.hottest()), &heat], |v| v[0] + v[1]);
+        let core = compute(Unit::Celsius, &[&Ok(work.hottest()), &heat], |v| {
+            v[0] + v[1]
+        });
         let hours = compute(Unit::Hour, &[&rated.hours, &rated.celsius, &core], |v| {
             rated.wear.hours(v[0], v[1], v[2])
         });
@@ -577,7 +579,9 @@ fn life(work: &Work, part: PartId) -> Option<Entry> {
             &life.rated.celsius,
         ),
     ];
-    entry.notes.extend(worst_code(order_code(cx, part, passive, life.rated.at)));
+    entry
+        .notes
+        .extend(worst_code(order_code(cx, part, passive, life.rated.at)));
     if let Some(wanted) = wanted {
         if let Ok(years) = &years
             && years.spread.low < wanted.spread.nominal
@@ -599,9 +603,14 @@ fn life(work: &Work, part: PartId) -> Option<Entry> {
 }
 
 fn life_curve(life: &Life, on: &Reading, years: &Reading) -> Option<Curve> {
-    let [hours, celsius, core, on, years] =
-        [&life.rated.hours, &life.rated.celsius, &life.core, on, years]
-            .map(|r| r.as_ref().ok().map(|known| known.spread.nominal));
+    let [hours, celsius, core, on, years] = [
+        &life.rated.hours,
+        &life.rated.celsius,
+        &life.core,
+        on,
+        years,
+    ]
+    .map(|r| r.as_ref().ok().map(|known| known.spread.nominal));
     let (hours, celsius, core, on) = (hours?, celsius?, core?, on?);
     let over = (ROOM.min(core), celsius.max(core), 101);
     let x = Axis::linear("Core temperature", Unit::Celsius);
@@ -644,7 +653,11 @@ fn pin_data(
 ) -> Option<Known> {
     net_pins(cx.board(), net).find_map(|pin| {
         let part = cx.board().pin(pin).part;
-        let entry = cx.data.entries.get(&part).filter(|_| cx.view.fitted(part))?;
+        let entry = cx
+            .data
+            .entries
+            .get(&part)
+            .filter(|_| cx.view.fitted(part))?;
         let described = entry.data.pins.iter();
         let mut described =
             described.filter(|d| named_pins(cx.view, part, &d.names).contains(&pin));
@@ -729,11 +742,7 @@ fn leakage_entry(work: &Work, part: PartId) -> Option<Entry> {
             "The most that the maker allows to flow through the capacitor at this voltage and the highest ambient temperature.",
             &amps,
         ),
-        Figure::new(
-            "Voltage",
-            "The voltage across the capacitor.",
-            &volts,
-        ),
+        Figure::new("Voltage", "The voltage across the capacitor.", &volts),
         Figure::new(
             "Resistance",
             "The resistor that would take the same current from this voltage.",
@@ -788,8 +797,7 @@ fn temperature_coefficient(cx: &Circuit, part: PartId, passive: &Passive) -> Rea
     let mut widest: Option<Known> = None;
     for (stated, made_of) in passive.each(PassiveParam::Tcr).into_iter().zip(made_of) {
         let band = stated.and_then(|s| Some((s.value().band()?.widest(), &s.fact.source)));
-        let is_thick_film =
-            made_of.and_then(Stated::technology) == Some(Technology::ThickFilm);
+        let is_thick_film = made_of.and_then(Stated::technology) == Some(Technology::ThickFilm);
         let known = match band {
             Some((ppm, source)) => {
                 Known::input(&name, Spread::exact(ppm), Unit::Ppm, source.clone())
@@ -964,7 +972,12 @@ impl Biased {
 /// The lowest dissipation constant of the order codes, W for each kelvin; a small chip gets an assumed one
 fn dissipation(cx: &Circuit, part: PartId) -> Reading {
     const WHAT: &str = "dissipation constant";
-    let stated = cx.param(part, PassiveParam::DissipationConstant, Unit::Watt, f64::min);
+    let stated = cx.param(
+        part,
+        PassiveParam::DissipationConstant,
+        Unit::Watt,
+        f64::min,
+    );
     let size = Package::of(cx.board(), part).and_then(|p| CaseSize::parse(p.size?));
     let is_small = size.is_some_and(|size| CaseSize::parse(CHIP_CASE_MAX) >= Some(size));
     if stated.is_ok() || !is_small {

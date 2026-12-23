@@ -409,12 +409,7 @@ fn names(cx: &Circuit, parts: impl IntoIterator<Item = PartId>) -> String {
 }
 
 impl<'a> Found<'a> {
-    fn of(
-        cx: &'a Circuit<'a>,
-        curves: &Curves,
-        rail: &'a Rail,
-        inputs: &Inputs,
-    ) -> Found<'a> {
+    fn of(cx: &'a Circuit<'a>, curves: &Curves, rail: &'a Rail, inputs: &Inputs) -> Found<'a> {
         let own = rail.grounds(cx);
         let is_own = |ground: NetId| match own.is_empty() {
             true => !is_chassis(cx, ground),
@@ -715,7 +710,12 @@ mod tests {
         let curve = Bias::Curves(vec![to(0.8), to(0.4)]);
         let line = Bias::Proportional { rated: 10.0 };
         // At 5 V: 10 µF × 0.7 + 4 µF × 0.75 + 1 µF
-        let left = farads_left(&[10e-6, 4e-6, 1e-6], &[&curve, &line, &Bias::Keeps], 5.0, 50.0);
+        let left = farads_left(
+            &[10e-6, 4e-6, 1e-6],
+            &[&curve, &line, &Bias::Keeps],
+            5.0,
+            50.0,
+        );
         close(left, 11e-6);
     }
 }

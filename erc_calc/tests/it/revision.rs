@@ -135,7 +135,10 @@ fn the_table_follows_its_inputs() {
     close([ohms[0], ohms[1]], [3300.0, 30e3]);
 
     let ends = run(&[("revisions", "2"), ("tolerance", "5")]);
-    close(numbers(column(&ends, "Resistor")[0]), [3154.0, 3320.0, 3486.0]);
+    close(
+        numbers(column(&ends, "Resistor")[0]),
+        [3154.0, 3320.0, 3486.0],
+    );
 
     // 0.440403 · 1024 is 450.97; the fourth of eight windows of 128 codes
     let bits = run(&[("bits", "10")]);
@@ -201,7 +204,12 @@ fn open_values_on_a_switched_net_give_the_table() {
         ]
     );
     let entry = bench.entry("revision", &[("net", "RID_REV")]);
-    for name in ["Revision", "Voltage", "Share of the top voltage", "ADC code"] {
+    for name in [
+        "Revision",
+        "Voltage",
+        "Share of the top voltage",
+        "ADC code",
+    ] {
         let why = reason(&figure(&entry, name).value);
         assert!(why.contains("R4"), "{name}: {why}");
     }
@@ -244,7 +252,12 @@ fn bench_with_loose_top() -> erc_calc::test_support::Built {
         .resistor("R1", "10k", ["+3V3", "/HW_REV"])
         .resistor("R2", "3.32k", ["/HW_REV", "GND"])
         .field("R1", "Tolerance", "5%")
-        .part("U1", "Test:MCU", "MCU", &[Pin::input("1", "PA0", "/HW_REV")])
+        .part(
+            "U1",
+            "Test:MCU",
+            "MCU",
+            &[Pin::input("1", "PA0", "/HW_REV")],
+        )
         .volts("+3V3", 3.3)
         .build()
 }

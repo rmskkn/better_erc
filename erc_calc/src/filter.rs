@@ -791,9 +791,9 @@ impl<'a> Search<'a> {
                 }
             }
         }
-        let lumps = groups.into_iter().map(|((a, b, element), parts)| {
-            lump(self.cx, element, [a, b], parts)
-        });
+        let lumps = groups
+            .into_iter()
+            .map(|((a, b, element), parts)| lump(self.cx, element, [a, b], parts));
         Some(Region {
             lumps: lumps.collect(),
             inner,
@@ -842,11 +842,14 @@ impl<'a> Search<'a> {
     fn is_loop(&self, source: NetId, readers: &[PinId]) -> bool {
         let drivers = self.pins(source);
         readers.iter().any(|reader| {
-            let mut same = drivers.iter().filter(|d| self.part_of(**d) == self.part_of(*reader));
+            let mut same = drivers
+                .iter()
+                .filter(|d| self.part_of(**d) == self.part_of(*reader));
             match self.class_at(*reader) {
                 PartClass::Logic { .. } => same.next().is_some(),
                 PartClass::Opamp | PartClass::Comparator => {
-                    let stage = |pin: PinId| self.amplifier(pin).map(|(_, name, unit)| (name, unit));
+                    let stage =
+                        |pin: PinId| self.amplifier(pin).map(|(_, name, unit)| (name, unit));
                     same.any(|d| stage(*d).is_none() || stage(*d) == stage(*reader))
                 }
                 _ => false,
@@ -871,8 +874,7 @@ impl<'a> Search<'a> {
         if readers.iter().any(is_inverting) {
             return None;
         }
-        let is_reset =
-            |pin: &PinId| matches!(self.cx.pins.what(*pin), Some(PinUse::Reset { .. }));
+        let is_reset = |pin: &PinId| matches!(self.cx.pins.what(*pin), Some(PinUse::Reset { .. }));
         let signals: Vec<NetId> = region.at(Place::Signal).collect();
         let rails: Vec<NetId> = region.at(Place::Rail).collect();
         let source = match (signals.as_slice(), rails.as_slice()) {
@@ -965,8 +967,7 @@ impl<'a> Search<'a> {
                 || cx.power.switching_nodes.contains(n)
                 || !cx.feeds.shunts_on(*n).is_empty()
         };
-        if joined.iter().any(is_unfit) || !(is_rail || pins.iter().any(is_supply))
-        {
+        if joined.iter().any(is_unfit) || !(is_rail || pins.iter().any(is_supply)) {
             return None;
         }
         let edges = joined.iter().flat_map(|n| cx.conduction.edges_at(*n));
@@ -998,9 +999,11 @@ impl<'a> Search<'a> {
                 lumps.push(lump(cx, Element::Capacitor, [far, ground], capacitors));
             }
         }
-        lumps.extend(groups.into_iter().map(|((far, element), parts)| {
-            lump(cx, element, [far, output], parts)
-        }));
+        lumps.extend(
+            groups
+                .into_iter()
+                .map(|((far, element), parts)| lump(cx, element, [far, output], parts)),
+        );
         let holds = |l: &Lump| l.element == Element::Capacitor && !l.ends.contains(&source);
         lumps.iter().any(holds).then(|| Filter {
             region: Region {
@@ -1105,7 +1108,10 @@ impl<'a> Search<'a> {
 /// Whether resistors lead from the net that is read to a rail and to a ground
 fn divides(region: &Region, rail: NetId) -> bool {
     let ends = |net: NetId| {
-        let mut resistors = region.lumps.iter().filter(|l| l.element == Element::Resistor);
+        let mut resistors = region
+            .lumps
+            .iter()
+            .filter(|l| l.element == Element::Resistor);
         resistors.any(|l| l.ends.contains(&net))
     };
     ends(rail) && region.at(Place::Ground).any(ends)
@@ -1137,9 +1143,9 @@ fn together(element: Element, values: &[Reading]) -> Reading {
     let values: Vec<&Reading> = values.iter().collect();
     match element {
         Element::Capacitor => compute(unit, &values, |v| v.iter().sum()),
-        Element::Resistor | Element::Inductor => {
-            compute(unit, &values, |v| 1.0 / v.iter().map(|x| 1.0 / x).sum::<f64>())
-        }
+        Element::Resistor | Element::Inductor => compute(unit, &values, |v| {
+            1.0 / v.iter().map(|x| 1.0 / x).sum::<f64>()
+        }),
     }
 }
 
@@ -1166,7 +1172,12 @@ fn value(cx: &Circuit, part: PartId, element: Element) -> Reading {
         }
         let mut henries = compute(Unit::Henry, &[&Ok(main)], |z| z[0] / (TAU * IMPEDANCE_AT))?;
         let rule = format!("the impedance of {name} at 100 MHz is that of an inductance alone");
-        let assumed = Known::assumed(format!("{name} inductance"), henries.spread, Unit::Henry, rule);
+        let assumed = Known::assumed(
+            format!("{name} inductance"),
+            henries.spread,
+            Unit::Henry,
+            rule,
+        );
         henries.inputs.extend(assumed.inputs);
         return Ok(henries);
     }
@@ -1313,7 +1324,9 @@ impl<'a> Found<'a> {
 
     fn branches(&self, element: Element) -> Vec<&Reading> {
         let all = self.network.branches.iter().zip(&self.values);
-        all.filter(|(b, _)| b.element == element).map(|(_, v)| v).collect()
+        all.filter(|(b, _)| b.element == element)
+            .map(|(_, v)| v)
+            .collect()
     }
 
     fn part_names(&self, parts: &[PartId]) -> String {
@@ -1337,7 +1350,9 @@ impl<'a> Found<'a> {
     fn entry(&self) -> Entry {
         let filter = self.filter;
         let ends = [Some(filter.output), Some(filter.source)];
-        let pair = filter.negative.map_or([None; 2], |(a, b)| [Some(a), Some(b)]);
+        let pair = filter
+            .negative
+            .map_or([None; 2], |(a, b)| [Some(a), Some(b)]);
         let nets = ends.into_iter().chain(pair).flatten();
         let nets = nets.chain(filter.region.inner.iter().copied());
         let parts = filter.region.lumps.iter().flat_map(|l| &l.parts).copied();
@@ -1356,12 +1371,8 @@ impl<'a> Found<'a> {
     /// The corner below and the one above the pass band, as far as the kind of filter has them
     fn corners(&self) -> (Option<Reading>, Option<Reading>) {
         let (network, response) = (&self.network, self.response);
-        let lower = || {
-            Some(self.by_values(Unit::Hertz, |v| network.lower_corner(v, response)))
-        };
-        let upper = || {
-            Some(self.by_values(Unit::Hertz, |v| network.upper_corner(v, response)))
-        };
+        let lower = || Some(self.by_values(Unit::Hertz, |v| network.lower_corner(v, response)));
+        let upper = || Some(self.by_values(Unit::Hertz, |v| network.upper_corner(v, response)));
         match response {
             Response::LowPass => (None, upper()),
             Response::HighPass => (lower(), None),
@@ -1376,7 +1387,11 @@ impl<'a> Found<'a> {
                     let none = "The gain changes by less than 3 dB over all frequencies, so it has no corner.";
                     return (None, Some(Err(Missing::new(none))));
                 }
-                if low > high { (None, upper()) } else { (lower(), None) }
+                if low > high {
+                    (None, upper())
+                } else {
+                    (lower(), None)
+                }
             }
         }
     }
@@ -1510,25 +1525,31 @@ impl<'a> Found<'a> {
             .flatten()
             .filter_map(|corner| Some(corner.as_ref().ok()?.spread.nominal))
             .collect();
-        let (Ok(values), Some(first), Some(last)) = (values, corners.first(), corners.last()) else {
+        let (Ok(values), Some(first), Some(last)) = (values, corners.first(), corners.last())
+        else {
             return Vec::new();
         };
         let over = (first / CURVE_PAST, last * CURVE_PAST, CURVE_POINTS);
         let x = || Axis::logarithmic("Frequency", Unit::Hertz);
         let gain = |hertz: f64| decibels(network.gain(&values, hertz));
-        let mut gains = Curve::new("Gain", x(), Axis::linear("Gain", Unit::Decibel)).line(
-            "Nominal", over, gain,
-        );
+        let mut gains = Curve::new("Gain", x(), Axis::linear("Gain", Unit::Decibel))
+            .line("Nominal", over, gain);
         // At a resonance the ends of the tolerances are not the ends of the gain
-        let loose = self.values.iter().flatten().filter(|v| !v.spread.is_exact()).count();
+        let loose = self
+            .values
+            .iter()
+            .flatten()
+            .filter(|v| !v.spread.is_exact())
+            .count();
         if self.branches(Element::Inductor).is_empty() && (1..=CURVE_ENDS_MAX).contains(&loose) {
             let ends = |hertz: f64| {
                 let gain = self.by_values(Unit::Decibel, |v| decibels(network.gain(v, hertz)));
                 gain.map_or((f64::NAN, f64::NAN), |g| (g.spread.low, g.spread.high))
             };
-            gains = gains
-                .line("Lowest", over, |hertz| ends(hertz).0)
-                .line("Highest", over, |hertz| ends(hertz).1);
+            gains =
+                gains
+                    .line("Lowest", over, |hertz| ends(hertz).0)
+                    .line("Highest", over, |hertz| ends(hertz).1);
         }
         for corner in &corners {
             gains = gains.mark("Corner", *corner, gain(*corner));
@@ -1553,7 +1574,9 @@ impl<'a> Found<'a> {
             ));
         }
         if self.load.is_none() {
-            notes.push("The load of the filter counts as none. It can be given as an input.".to_owned());
+            notes.push(
+                "The load of the filter counts as none. It can be given as an input.".to_owned(),
+            );
         }
         if !self.lossless.is_empty() && !self.branches(Element::Resistor).is_empty() {
             notes.push(format!(
@@ -1712,7 +1735,10 @@ mod tests {
         close(resonance(10e-6, 10e-6), 15915.49431);
         // |H|² = 1/2: y² - 1.75 y - 1 = 0 with y = (f / f0)², y = (1.75 + √7.0625) / 2 = 2.2037682
         let corner = lc.upper_corner(&values, Response::LowPass);
-        close(corner, 15915.49431 * ((1.75 + 7.0625f64.sqrt()) / 2.0).sqrt());
+        close(
+            corner,
+            15915.49431 * ((1.75 + 7.0625f64.sqrt()) / 2.0).sqrt(),
+        );
     }
 
     #[test]

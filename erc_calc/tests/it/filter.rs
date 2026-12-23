@@ -9,7 +9,12 @@ const CORNER: f64 = 1591.549431;
 /// A sensor's output through 1 kΩ, with 100 nF at the pin of a converter
 fn low_pass() -> Bench {
     Bench::new()
-        .part("U1", "Test:SENSOR", "SENSOR", &[Pin::output("1", "OUT", "/SENSE")])
+        .part(
+            "U1",
+            "Test:SENSOR",
+            "SENSOR",
+            &[Pin::output("1", "OUT", "/SENSE")],
+        )
         .resistor("R1", "1k", ["/SENSE", "/ADC"])
         .capacitor("C1", "100n", ["/ADC", "GND"])
         .part("U2", "Test:ADC", "ADC", &[Pin::input("1", "AIN0", "/ADC")])
@@ -141,7 +146,12 @@ fn a_divider_with_a_capacitor() {
 #[test]
 fn two_stages_are_one_filter() {
     let bench = Bench::new()
-        .part("U1", "Test:SENSOR", "SENSOR", &[Pin::output("1", "OUT", "/SENSE")])
+        .part(
+            "U1",
+            "Test:SENSOR",
+            "SENSOR",
+            &[Pin::output("1", "OUT", "/SENSE")],
+        )
         .resistor("R1", "1k", ["/SENSE", "/MID"])
         .capacitor("C1", "100n", ["/MID", "GND"])
         .resistor("R2", "1k", ["/MID", "/ADC"])
@@ -160,7 +170,12 @@ fn two_stages_are_one_filter() {
 #[test]
 fn a_value_that_does_not_read_is_unknown_with_the_reason() {
     let bench = Bench::new()
-        .part("U1", "Test:SENSOR", "SENSOR", &[Pin::output("1", "OUT", "/SENSE")])
+        .part(
+            "U1",
+            "Test:SENSOR",
+            "SENSOR",
+            &[Pin::output("1", "OUT", "/SENSE")],
+        )
         .resistor("R1", "TBD", ["/SENSE", "/ADC"])
         .capacitor("C1", "100n", ["/ADC", "GND"])
         .part("U2", "Test:ADC", "ADC", &[Pin::input("1", "AIN0", "/ADC")]);
@@ -173,7 +188,12 @@ fn a_value_that_does_not_read_is_unknown_with_the_reason() {
 /// 10 µH and 10 µF in front of an analog supply
 fn supply_filter() -> Bench {
     Bench::new()
-        .part("U1", "Test:LDO", "LDO", &[Pin::power_out("1", "VOUT", "+5V")])
+        .part(
+            "U1",
+            "Test:LDO",
+            "LDO",
+            &[Pin::power_out("1", "VOUT", "+5V")],
+        )
         .inductor("L1", "10uH", ["+5V", "+5V_A"])
         .capacitor("C1", "10u", ["+5V_A", "GND"])
         .part("U2", "Test:ADC", "ADC", &[Pin::power("1", "VDD", "+5V_A")])
@@ -229,7 +249,12 @@ fn a_pull_up_with_a_capacitor_is_no_filter() {
 fn the_capacitor_at_a_gate_is_no_filter() {
     none(
         Bench::new()
-            .part("U1", "Test:MCU", "MCU", &[Pin::output("1", "PA0", "/DRIVE")])
+            .part(
+                "U1",
+                "Test:MCU",
+                "MCU",
+                &[Pin::output("1", "PA0", "/DRIVE")],
+            )
             .resistor("R1", "100", ["/DRIVE", "/GATE"])
             .capacitor("C1", "1n", ["/GATE", "GND"])
             .part(
@@ -249,7 +274,12 @@ fn the_capacitor_at_a_gate_is_no_filter() {
 fn the_feedback_of_an_amplifier_is_no_filter() {
     none(
         Bench::new()
-            .part("J1", "Connector:Conn_01x01", "IN", &[Pin::passive("1", "Pin_1", "/IN")])
+            .part(
+                "J1",
+                "Connector:Conn_01x01",
+                "IN",
+                &[Pin::passive("1", "Pin_1", "/IN")],
+            )
             .resistor("R1", "1k", ["/IN", "/INN"])
             .resistor("R2", "10k", ["/INN", "/OUT"])
             .capacitor("C1", "1n", ["/INN", "/OUT"])
@@ -282,14 +312,24 @@ fn a_net_with_two_drivers_is_no_filter() {
 fn resistors_and_links_without_a_reactive_part_are_no_filter() {
     none(
         Bench::new()
-            .part("U1", "Test:SENSOR", "SENSOR", &[Pin::output("1", "OUT", "/SENSE")])
+            .part(
+                "U1",
+                "Test:SENSOR",
+                "SENSOR",
+                &[Pin::output("1", "OUT", "/SENSE")],
+            )
             .resistor("R1", "1k", ["/SENSE", "/ADC"])
             .part("U2", "Test:ADC", "ADC", &[Pin::input("1", "AIN0", "/ADC")]),
     );
     // The capacitor is right at the output: nothing is in series
     none(
         Bench::new()
-            .part("U1", "Test:SENSOR", "SENSOR", &[Pin::output("1", "OUT", "/SENSE")])
+            .part(
+                "U1",
+                "Test:SENSOR",
+                "SENSOR",
+                &[Pin::output("1", "OUT", "/SENSE")],
+            )
             .resistor("R1", "0R", ["/SENSE", "/ADC"])
             .capacitor("C1", "100n", ["/ADC", "GND"])
             .part("U2", "Test:ADC", "ADC", &[Pin::input("1", "AIN0", "/ADC")]),
@@ -298,7 +338,9 @@ fn resistors_and_links_without_a_reactive_part_are_no_filter() {
 
 #[test]
 fn the_filters_behind_current_shunts() {
-    let answer = Bench::schematic("ana-3_shunt_filters").build().run("filter", &[]);
+    let answer = Bench::schematic("ana-3_shunt_filters")
+        .build()
+        .run("filter", &[]);
     assert_eq!(answer.entries.len(), 2, "{:?}", titles(&answer));
     let single = titled(&answer, "/ADC3 from /ISENSE3");
     assert!((nominal(single, "Corner") / CORNER - 1.0).abs() < 1e-6);
@@ -310,7 +352,9 @@ fn the_filters_behind_current_shunts() {
 
 #[test]
 fn signals_coupled_into_a_bias_divider() {
-    let answer = Bench::schematic("ana-22_bias_divider_caps").build().run("filter", &[]);
+    let answer = Bench::schematic("ana-22_bias_divider_caps")
+        .build()
+        .run("filter", &[]);
     // 1 µF into 100 kΩ and 100 kΩ in parallel: 1 / (2π · 50 kΩ · 1 µF) = 3.183 Hz
     let open = titled(&answer, "/BIAS from /IN1");
     assert_eq!(figure(open, "Type").value, Value::text("high-pass"));
@@ -332,9 +376,14 @@ fn the_filters_of_analog_supplies() {
     assert!((nominal(resistor, "Corner") / want - 1.0).abs() < 1e-6);
     // 600 Ω at 100 MHz are 0.955 µH, with 1 µF: 1 / (2π √(L C))
     let bead = titled(&answer, "+3V3_A from +3V3");
-    let want = 1.0 / (std::f64::consts::TAU * (600.0 / (std::f64::consts::TAU * 1e8) * 1e-6).sqrt());
+    let want =
+        1.0 / (std::f64::consts::TAU * (600.0 / (std::f64::consts::TAU * 1e8) * 1e-6).sqrt());
     assert!((nominal(bead, "Resonance") / want - 1.0).abs() < 1e-6);
-    assert!(bead.notes.iter().any(|n| n.contains("FB1") && n.contains("estimate")));
+    assert!(
+        bead.notes
+            .iter()
+            .any(|n| n.contains("FB1") && n.contains("estimate"))
+    );
     // A 0 Ω link is no filter
     assert!(!titles(&answer).iter().any(|t| t.starts_with("+3V3_VDDA")));
 }

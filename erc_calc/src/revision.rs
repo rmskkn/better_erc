@@ -235,19 +235,26 @@ fn parallel(ohms: &[f64]) -> f64 {
 pub fn is_revision_name(name: &str) -> bool {
     /// Says it alone
     const ALONE: &[&str] = &[
-        "REV", "REVISION", "HWREV", "BOARDREV", "BRDREV", "PCBREV", "HWVER", "PCBVER", "HWID", "BOARDID", "BRDID",
-        "PCBID", "RID", "REVID",
+        "REV", "REVISION", "HWREV", "BOARDREV", "BRDREV", "PCBREV", "HWVER", "PCBVER", "HWID",
+        "BOARDID", "BRDID", "PCBID", "RID", "REVID",
     ];
     /// Says it together with a word of [`KIND`]
-    const BOARD: &[&str] = &["HW", "HARDWARE", "BOARD", "BRD", "PCB", "PCBA", "CARD", "MODULE"];
+    const BOARD: &[&str] = &[
+        "HW", "HARDWARE", "BOARD", "BRD", "PCB", "PCBA", "CARD", "MODULE",
+    ];
     const KIND: &[&str] = &["ID", "VER", "VERSION", "VARIANT"];
     /// Says nothing against it
     const BESIDE: &[&str] = &[
-        "ADC", "AIN", "AN", "SENSE", "SNS", "DET", "DETECT", "STRAP", "SEL", "RES", "BOM", "PRODUCT", "MCU", "",
+        "ADC", "AIN", "AN", "SENSE", "SNS", "DET", "DETECT", "STRAP", "SEL", "RES", "BOM",
+        "PRODUCT", "MCU", "",
     ];
     let words = words(name);
     let has = |list: &[&str]| words.iter().any(|w| list.contains(&w.as_str()));
-    let fits = |w: &String| [ALONE, BOARD, KIND, BESIDE].iter().any(|list| list.contains(&w.as_str()));
+    let fits = |w: &String| {
+        [ALONE, BOARD, KIND, BESIDE]
+            .iter()
+            .any(|list| list.contains(&w.as_str()))
+    };
     (has(ALONE) || (has(BOARD) && has(KIND))) && words.iter().all(fits)
 }
 
@@ -482,9 +489,14 @@ impl<'a> Found<'a> {
         let row = |at: u32| {
             let wanted = self.leg.varying_ohms(self.windows.middle(at), fixed);
             let ohms = self.series.nearest(wanted).ok_or_else(|| {
-                Missing::new("The resistor that stays the same has 0 Ω, so no other one sets the voltage.")
+                Missing::new(
+                    "The resistor that stays the same has 0 Ω, so no other one sets the voltage.",
+                )
             })?;
-            let rule = format!("the {} value nearest to the middle of the window", self.series.name());
+            let rule = format!(
+                "the {} value nearest to the middle of the window",
+                self.series.name()
+            );
             let ohms = Known::input(
                 format!("Resistor of revision {}", self.revision(at)),
                 Spread::tolerance(ohms, self.tolerance),
@@ -500,7 +512,10 @@ impl<'a> Found<'a> {
     /// The lowest margin of a share to the ends of its window, percent of the range
     fn margin(&self, at: u32, share: &Known) -> f64 {
         let Spread { low, high, .. } = share.spread;
-        self.windows.margin(at, low).min(self.windows.margin(at, high)) * 100.0
+        self.windows
+            .margin(at, low)
+            .min(self.windows.margin(at, high))
+            * 100.0
     }
 
     fn entry(&self) -> Entry {
@@ -519,7 +534,10 @@ impl<'a> Found<'a> {
             .about(upper.iter().chain(lower).copied())
             .about(readers.iter().map(|pin| cx.board().pin(*pin).part));
         let share = self.share(&self.varying);
-        let own = share.as_ref().ok().map(|known| self.windows.of(known.spread.nominal));
+        let own = share
+            .as_ref()
+            .ok()
+            .map(|known| self.windows.of(known.spread.nominal));
         let rows = self.rows();
         entry.figures = self.figures(&share, own, &rows);
         entry.notes = self.notes(&share, own, &rows);
@@ -542,7 +560,9 @@ impl<'a> Found<'a> {
             (Ok(_), None) => (Value::unknown("The voltage is in no window."), Vec::new()),
         };
         let codes = f64::from(self.bits).exp2();
-        let code = compute(Unit::One, &[share], |v| (v[0] * codes).floor().min(codes - 1.0));
+        let code = compute(Unit::One, &[share], |v| {
+            (v[0] * codes).floor().min(codes - 1.0)
+        });
         let source = compute(Unit::Ohm, &[&self.varying, &self.fixed], parallel);
         vec![
             Figure::of(
@@ -661,8 +681,11 @@ impl<'a> Found<'a> {
         let high = all.fold(0.0, f64::max);
         let volts = |ohms: f64| top * self.leg.share(ohms, fixed);
         let x = Axis::logarithmic("Resistor", Unit::Ohm);
-        let mut curve =
-            Curve::new("Voltage by resistor", x, y).line("Nominal", (low, high, CURVE_POINTS), volts);
+        let mut curve = Curve::new("Voltage by resistor", x, y).line(
+            "Nominal",
+            (low, high, CURVE_POINTS),
+            volts,
+        );
         if let Some(own) = own {
             curve = curve.mark("On this board", own, volts(own));
         }
@@ -693,7 +716,10 @@ impl<'a> Found<'a> {
                 self.revision(at)
             ));
         }
-        if self.smallest_margin(rows).is_ok_and(|m| m.spread.nominal < 0.0) {
+        if self
+            .smallest_margin(rows)
+            .is_ok_and(|m| m.spread.nominal < 0.0)
+        {
             notes.push(
                 "Voltages of the table leave their windows at the worst tolerances: take fewer revisions, a finer series or closer tolerances.".to_owned(),
             );
@@ -758,27 +784,51 @@ mod tests {
         let windows = Windows { count: 8 };
         assert_eq!(windows.ends(3), (0.375, 0.5));
         close(windows.middle(3), 0.4375);
-        assert_eq!([0.0, 0.374, 0.375, 1.0].map(|s| windows.of(s)), [0, 2, 3, 7]);
+        assert_eq!(
+            [0.0, 0.374, 0.375, 1.0].map(|s| windows.of(s)),
+            [0, 2, 3, 7]
+        );
         close(windows.margin(3, 0.4), 0.025);
         close(windows.margin(3, 0.52), -0.02);
         assert_eq!(windows.codes(0, 12), (0, 511));
         assert_eq!(windows.codes(7, 12), (3584, 4095));
         // 4096 / 3 is 1365.33: code 1365 starts below the edge, 1366 above it
         let thirds = Windows { count: 3 };
-        assert_eq!([0, 1, 2].map(|at| thirds.codes(at, 12)), [(0, 1365), (1366, 2730), (2731, 4095)]);
+        assert_eq!(
+            [0, 1, 2].map(|at| thirds.codes(at, 12)),
+            [(0, 1365), (1366, 2730), (2731, 4095)]
+        );
     }
 
     #[test]
     fn names_that_tell_the_revision() {
         for name in [
-            "BOARD_ID", "/MCU/HW_REV", "RID_REV", "RID_PRODUCT", "PCB_VER1", "BoardId", "HWID", "ADC_REV", "Rev",
+            "BOARD_ID",
+            "/MCU/HW_REV",
+            "RID_REV",
+            "RID_PRODUCT",
+            "PCB_VER1",
+            "BoardId",
+            "HWID",
+            "ADC_REV",
+            "Rev",
             "/HW_ID0",
         ] {
             assert!(is_revision_name(name), "{name}");
         }
         for name in [
-            "VIN_REV", "MOTOR_REV", "USB_ID", "ID", "REVERSE", "PREV", "GRID", "HW_RESET", "BOARD_TEMP", "VERSION_V",
-            "Net-(U1-REV)", "",
+            "VIN_REV",
+            "MOTOR_REV",
+            "USB_ID",
+            "ID",
+            "REVERSE",
+            "PREV",
+            "GRID",
+            "HW_RESET",
+            "BOARD_TEMP",
+            "VERSION_V",
+            "Net-(U1-REV)",
+            "",
         ] {
             assert!(!is_revision_name(name), "{name}");
         }

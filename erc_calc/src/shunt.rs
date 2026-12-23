@@ -668,14 +668,15 @@ fn output_floor(cx: &Circuit, part: PartId) -> Amounted {
     let (_, negative) = amp_supplies(cx.board(), part);
     let below = negative.into_iter().find(|net| !cx.power.is_ground(*net));
     let supply = below.map_or_else(|| Ok(Amount::exact(0.0)), |net| amount(volts_near(cx, net)));
-    let footroom = stated(cx, part, "out_footroom", Unit::Volt, worst_margin).unwrap_or_else(|| {
-        Known::assumed(
-            format!("{} out footroom", cx.part_name(part)),
-            Spread::exact(0.0),
-            Unit::Volt,
-            "0 V, no source states how near the output gets to its negative supply",
-        )
-    });
+    let footroom =
+        stated(cx, part, "out_footroom", Unit::Volt, worst_margin).unwrap_or_else(|| {
+            Known::assumed(
+                format!("{} out footroom", cx.part_name(part)),
+                Spread::exact(0.0),
+                Unit::Volt,
+                "0 V, no source states how near the output gets to its negative supply",
+            )
+        });
     combine(&[&supply, &Ok(Amount::of(footroom))], |v| v[0] + v[1])
 }
 
@@ -736,7 +737,9 @@ fn output(cx: &Circuit, part: PartId, out: PinId, given: &Stated) -> Output {
     let ceiling = match (full_scale, &lowest) {
         (Some(full_scale), _) => Ok(full_scale),
         (None, Ok(None)) => output_top(cx, part, out),
-        (None, _) => combine(&[&output_top(cx, part, out), &adc_volts], |v| v[0].min(v[1])),
+        (None, _) => combine(&[&output_top(cx, part, out), &adc_volts], |v| {
+            v[0].min(v[1])
+        }),
     };
     let floor = output_floor(cx, part);
     Output {
@@ -845,11 +848,7 @@ fn sense_reader(
     let of_part = || {
         stated(cx, part, "gain", Unit::One, |f| {
             let typ = f.typ?;
-            Some(Spread::new(
-                f.min.unwrap_or(typ),
-                typ,
-                f.max.unwrap_or(typ),
-            ))
+            Some(Spread::new(f.min.unwrap_or(typ), typ, f.max.unwrap_or(typ)))
         })
     };
     let gain = given.gain.clone().or_else(of_part).ok_or_else(|| {
@@ -959,9 +958,10 @@ impl Stage<'_> {
                 return None;
             }
             let here = edge.pins;
-            let mut others = cx.conduction.edges_at(net).filter(move |e| {
-                e.pins != here && !matches!(e.element, Element::Capacitor(_))
-            });
+            let mut others = cx
+                .conduction
+                .edges_at(net)
+                .filter(move |e| e.pins != here && !matches!(e.element, Element::Capacitor(_)));
             let Some(next) = others.next() else {
                 return Some(None);
             };
@@ -1376,9 +1376,8 @@ impl Found<'_> {
         );
         for (at, part) in self.shunt.parts.iter().enumerate() {
             let amps = self.by_ohms_and(&self.current, move |i, r| i * parallel(r) / r[at]);
-            let watts = self.by_ohms_and(&self.current, move |i, r| {
-                (i * parallel(r)).powi(2) / r[at]
-            });
+            let watts =
+                self.by_ohms_and(&self.current, move |i, r| (i * parallel(r)).powi(2) / r[at]);
             table.row(vec![
                 Cell::item(*part),
                 reading(&self.ohms[at], Unit::Ohm).into(),
@@ -1524,8 +1523,9 @@ impl Found<'_> {
             Axis::linear("Current", Unit::Ampere),
             Axis::linear("Output", Unit::Volt),
         );
-        let mut curve = Curve::new("Output over current", axes.0, axes.1)
-            .line("Nominal", over, |i| zero.nominal + i * slope.nominal);
+        let mut curve =
+            Curve::new("Output over current", axes.0, axes.1)
+                .line("Nominal", over, |i| zero.nominal + i * slope.nominal);
         if !(slope.is_exact() && zero.is_exact()) {
             curve = curve
                 .line("Lowest", over, |i| {
@@ -1566,9 +1566,12 @@ fn measured_range(range: &Range) -> Figure {
             }
             Figure::of("Measured range", HELP, value, inputs)
         }
-        Err(missing) => {
-            Figure::of("Measured range", HELP, Value::unknown(missing.0), Vec::new())
-        }
+        Err(missing) => Figure::of(
+            "Measured range",
+            HELP,
+            Value::unknown(missing.0),
+            Vec::new(),
+        ),
     }
 }
 

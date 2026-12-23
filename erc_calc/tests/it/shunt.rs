@@ -34,7 +34,9 @@ fn titled<'a>(entries: &'a [Entry], title: &str) -> &'a Entry {
 }
 
 fn cell<'a>(entry: &'a Entry, row: usize, column: usize) -> &'a Value {
-    let table = entry.table("Resistors").expect("the table of the resistors");
+    let table = entry
+        .table("Resistors")
+        .expect("the table of the resistors");
     match &table.rows[row][column] {
         Cell::Value { value } => value,
         other @ Cell::Item { .. } => panic!("no value but {other:?}"),
@@ -92,18 +94,16 @@ fn mcu(bench: Bench, name: &str, net: &str) -> Bench {
         Pin::io("7", "PA0", net),
     ];
     bench
-        .part(
-            name,
-            "MCU_ST_STM32G0:STM32G071KBTx",
-            "STM32G071KBT6",
-            &pins,
-        )
+        .part(name, "MCU_ST_STM32G0:STM32G071KBTx", "STM32G071KBT6", &pins)
         .capacitor("C9", "100n", ["+3V3", "GND"])
 }
 
 /// A terminal block for the source and the load, so that the current has a way
 fn load(bench: Bench, from: &str, to: &str) -> Bench {
-    let pins = [Pin::passive("1", "Pin_1", from), Pin::passive("2", "Pin_2", to)];
+    let pins = [
+        Pin::passive("1", "Pin_1", from),
+        Pin::passive("2", "Pin_2", to),
+    ];
     bench.part("J1", "Connector:Conn_01x02_Pin", "Load", &pins)
 }
 
@@ -200,7 +200,10 @@ fn each_input_counts() {
     // 5 A in 10 mΩ, times 50
     let entry = bench.entry("shunt", &[("gain", "50")]);
     close([nominal(&entry, "Output at the current")], [2.5]);
-    close([nominal(&entry, "Highest measured current")], [INA_TOP / 0.5]);
+    close(
+        [nominal(&entry, "Highest measured current")],
+        [INA_TOP / 0.5],
+    );
     // 2 V over 20 times 10 mΩ
     let entry = bench.entry("shunt", &[("full_scale", "2")]);
     close([nominal(&entry, "Highest measured current")], [10.0]);
@@ -219,7 +222,10 @@ fn what_no_source_states_is_unknown_with_the_reason() {
     let reason = |name: &str| reason(&figure(&entry, name).value).to_owned();
     for name in ["Current", "Shunt voltage", "Power", "Output at the current"] {
         let reason = reason(name);
-        assert!(reason.contains("R1") && reason.contains("/LOAD"), "{reason}");
+        assert!(
+            reason.contains("R1") && reason.contains("/LOAD"),
+            "{reason}"
+        );
     }
     assert!(reason("Highest current, resistors").contains("power of R1"));
     assert!(reason("Gain").contains("U1"));
@@ -257,7 +263,11 @@ fn too_much_current_is_noted() {
     // 20 A: 4 W in a 1 W resistor, and 4 V at the output of 3.27 V
     let entry = sensed().build().entry("shunt", &[("current", "20")]);
     assert!(has_note(&entry, "rated power"), "{:?}", entry.notes);
-    assert!(has_note(&entry, "the reading stops at"), "{:?}", entry.notes);
+    assert!(
+        has_note(&entry, "the reading stops at"),
+        "{:?}",
+        entry.notes
+    );
     close([nominal(&entry, "Output at the current")], [4.0]);
     // Between 3.27 V / 0.202 and 3.27 V / 0.2: only the worst parts clip
     let entry = sensed().build().entry("shunt", &[("current", "16.3")]);
@@ -293,7 +303,10 @@ fn parallel_resistors_are_one_shunt() {
     close(numbers(cell(&entry, 1, 2)), [2.5; 3]);
     close(numbers(cell(&entry, 1, 3)), [0.1875; 3]);
     // R1 is first at its 1 W: 10 A of its own, three quarters of the whole
-    close(found(&entry, "Highest current, resistors"), [10.0 / 0.75; 3]);
+    close(
+        found(&entry, "Highest current, resistors"),
+        [10.0 / 0.75; 3],
+    );
 }
 
 #[test]
@@ -332,7 +345,11 @@ fn non_inverting(tolerance: &str) -> Bench {
         .field("R2", "Tolerance", tolerance)
         .resistor("R3", "1k", ["/FB", "GND"])
         .field("R3", "Tolerance", tolerance);
-    load(op_amp(bench, "U1", ["/SENSE", "/FB", "/OUT"]), "+12V", "/SENSE")
+    load(
+        op_amp(bench, "U1", ["/SENSE", "/FB", "/OUT"]),
+        "+12V",
+        "/SENSE",
+    )
 }
 
 #[test]
@@ -349,7 +366,9 @@ fn a_non_inverting_op_amp() {
     // The output goes from 0.02 V to 3.28 V, 0.2 V for each ampere
     close(range(&entry), [0.1, 16.4]);
     // No ADC reads it
-    let entry = non_inverting("0%").build().entry("shunt", &[("bits", "12")]);
+    let entry = non_inverting("0%")
+        .build()
+        .entry("shunt", &[("bits", "12")]);
     let step = &figure(&entry, "Current per ADC step").value;
     assert!(reason(step).contains("full_scale"));
 }
@@ -399,8 +418,12 @@ fn a_monitor_without_an_output_needs_its_full_scale() {
         Pin::input("5", "SCL", "/SCL"),
         Pin::io("4", "SDA", "/SDA"),
     ];
-    let bench = exact(Bench::new(), "R1", "10m", ["+12V", "/LOAD"])
-        .part("U1", "Sensor_Energy:INA226", "INA226", &pins);
+    let bench = exact(Bench::new(), "R1", "10m", ["+12V", "/LOAD"]).part(
+        "U1",
+        "Sensor_Energy:INA226",
+        "INA226",
+        &pins,
+    );
     let bench = load(bench, "/LOAD", "GND").build();
     let entry = bench.entry("shunt", &[]);
     assert_eq!(entry.title, "R1 with U1");
@@ -461,8 +484,12 @@ fn a_current_sink_has_no_measured_range() {
         Pin::passive("2", "S", "/SENSE"),
         Pin::passive("3", "D", "/LOAD"),
     ];
-    let bench = exact(Bench::new(), "R1", "0.5", ["/SENSE", "GND"])
-        .part("Q1", "Device:Q_NMOS_GSD", "NMOS", &pins);
+    let bench = exact(Bench::new(), "R1", "0.5", ["/SENSE", "GND"]).part(
+        "Q1",
+        "Device:Q_NMOS_GSD",
+        "NMOS",
+        &pins,
+    );
     let bench = op_amp(bench, "U1", ["/SET", "/SENSE", "/GATE"]);
     let answer = load(bench, "/LOAD", "/SET").build().run("shunt", &[]);
     for entry in &answer.entries {
@@ -485,14 +512,15 @@ fn what_only_looks_like_a_shunt() {
         ("1", ["+12V", "/LOAD"]),
         ("10m", ["GND", "AGND"]),
     ] {
-        no_entry(load(Bench::new().resistor("R1", value, nets), nets[1], nets[0]));
+        no_entry(load(
+            Bench::new().resistor("R1", value, nets),
+            nets[1],
+            nets[0],
+        ));
     }
     // A link across it takes the current
-    let bridged = exact(Bench::new(), "R1", "10m", ["+12V", "/LOAD"]).resistor(
-        "R2",
-        "0",
-        ["+12V", "/LOAD"],
-    );
+    let bridged =
+        exact(Bench::new(), "R1", "10m", ["+12V", "/LOAD"]).resistor("R2", "0", ["+12V", "/LOAD"]);
     let bridged = ina(bridged, "U1", "INA181A1", ["+12V", "/LOAD", "GND", "/OUT"]);
     no_entry(load(bridged, "/LOAD", "GND"));
 }

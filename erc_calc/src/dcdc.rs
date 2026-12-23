@@ -288,8 +288,11 @@ pub fn share_of_first(capacitors: &[(f64, f64)], hertz: f64) -> f64 {
         (ohms / square, reactance / square)
     };
     let each: Vec<(f64, f64)> = capacitors.iter().copied().map(admittance).collect();
-    let all = each.iter().fold((0.0, 0.0), |sum, y| (sum.0 + y.0, sum.1 + y.1));
-    each.first().map_or(f64::NAN, |y| y.0.hypot(y.1) / all.0.hypot(all.1))
+    let all = each
+        .iter()
+        .fold((0.0, 0.0), |sum, y| (sum.0 + y.0, sum.1 + y.1));
+    each.first()
+        .map_or(f64::NAN, |y| y.0.hypot(y.1) / all.0.hypot(all.1))
 }
 
 fn run(cx: &Circuit, inputs: &Inputs) -> Answer {
@@ -451,12 +454,14 @@ impl Layout {
         };
         let stage = match converter.switch_node {
             None => outside(cx, converter.part),
-            Some(node) => topology.zip(converter.output).map(|(topology, output)| PowerStage {
-                topology,
-                nodes: phases(cx, converter, node),
-                input: converter.power_input,
-                output,
-            }),
+            Some(node) => topology
+                .zip(converter.output)
+                .map(|(topology, output)| PowerStage {
+                    topology,
+                    nodes: phases(cx, converter, node),
+                    input: converter.power_input,
+                    output,
+                }),
         };
         let stage = stage.ok_or_else(|| {
             Some(match converter.switch_node {
@@ -548,9 +553,11 @@ fn phases(cx: &Circuit, converter: &Converter, node: NetId) -> Vec<NetId> {
         let Some(net) = cx.board().pin(pin).net else {
             continue;
         };
-        let of_other = cx.tree.converters.iter().any(|c| {
-            c != converter && c.part == converter.part && c.switch_node == Some(net)
-        });
+        let of_other = cx
+            .tree
+            .converters
+            .iter()
+            .any(|c| c != converter && c.part == converter.part && c.switch_node == Some(net));
         if !of_other
             && !nodes.contains(&net)
             && coils(cx, net).iter().any(|c| ends.contains(&c.far))
@@ -744,7 +751,9 @@ impl Bank {
             return Err(self.none());
         }
         let each: Vec<&Reading> = self.ohms.iter().collect();
-        compute(Unit::Ohm, &each, |r| 1.0 / r.iter().map(|r| 1.0 / r).sum::<f64>())
+        compute(Unit::Ohm, &each, |r| {
+            1.0 / r.iter().map(|r| 1.0 / r).sum::<f64>()
+        })
     }
 
     fn none(&self) -> Missing {
@@ -854,7 +863,14 @@ fn stated(cx: &Circuit, part: PartId, key: &str, what: &str, unit: Unit, or: &st
 /// The switching frequency: of the part data, else by the resistor at the timing pin
 fn frequency(cx: &Circuit, part: PartId) -> Reading {
     const OR: &str = " or the input `frequency`";
-    let fixed = stated(cx, part, "frequency", "switching frequency", Unit::Hertz, OR);
+    let fixed = stated(
+        cx,
+        part,
+        "frequency",
+        "switching frequency",
+        Unit::Hertz,
+        OR,
+    );
     if fixed.is_ok() || part_figure(cx, part, "frequency_resistor").is_none() {
         return fixed;
     }
@@ -893,9 +909,10 @@ fn frequency(cx: &Circuit, part: PartId) -> Reading {
 fn output_current(cx: &Circuit, layout: &Layout) -> (Reading, LoadSource) {
     let rail = rail(cx, layout.output);
     let name = cx.net_name(layout.output);
-    let other = cx.tree.converters.iter().find(|c| {
-        c.part != layout.part && c.output.is_some_and(|output| rail.contains(&output))
-    });
+    let other =
+        cx.tree.converters.iter().find(|c| {
+            c.part != layout.part && c.output.is_some_and(|output| rail.contains(&output))
+        });
     if let Some(other) = other {
         let missing = Missing::new(format!(
             "{} feeds {name} too, and no source states how they share the current: the input `current` gives that of one.",
@@ -903,7 +920,9 @@ fn output_current(cx: &Circuit, layout: &Layout) -> (Reading, LoadSource) {
         ));
         return (Err(missing), LoadSource::Stated);
     }
-    let currents = rail.iter().filter_map(|net| Some((net, cx.project.currents.get(net)?)));
+    let currents = rail
+        .iter()
+        .filter_map(|net| Some((net, cx.project.currents.get(net)?)));
     if let Some((net, fact)) = currents.max_by(|a, b| a.1.value.total_cmp(&b.1.value)) {
         let name = format!("{} current", cx.net_name(*net));
         let spread = Spread::exact(fact.value);
@@ -925,7 +944,14 @@ fn output_current(cx: &Circuit, layout: &Layout) -> (Reading, LoadSource) {
 
 /// The most output current that the part data of a converter allow
 fn rated_current(cx: &Circuit, part: PartId) -> Reading {
-    stated(cx, part, "iout_max", "largest output current", Unit::Ampere, "")
+    stated(
+        cx,
+        part,
+        "iout_max",
+        "largest output current",
+        Unit::Ampere,
+        "",
+    )
 }
 
 /// The resistance of a MOSFET that is on at a gate voltage, at 25 °C: the one that its data state for the highest gate
@@ -1009,8 +1035,7 @@ impl<'a> Found<'a> {
                 "{name} has several supplies, and no source tells which one it converts: the input `input` gives the voltage."
             ))),
         });
-        let output =
-            given("output", "Output voltage").unwrap_or_else(|| cx.volts(layout.output));
+        let output = given("output", "Output voltage").unwrap_or_else(|| cx.volts(layout.output));
         let (load, load_source) = match given("current", "Output current") {
             Some(load) => (load, LoadSource::Stated),
             None => output_current(cx, &layout),
@@ -1023,18 +1048,22 @@ impl<'a> Found<'a> {
                 )))
             })
         };
-        let hot = inputs.known("hot", "On-resistance when hot").unwrap_or_else(|| {
-            Known::assumed(
-                "On-resistance when hot",
-                Spread::exact(HOT_FACTOR_ASSUMED),
-                Unit::One,
-                "1.5 times that at 25 °C, as silicon MOSFETs have near 125 °C",
-            )
-        });
+        let hot = inputs
+            .known("hot", "On-resistance when hot")
+            .unwrap_or_else(|| {
+                Known::assumed(
+                    "On-resistance when hot",
+                    Spread::exact(HOT_FACTOR_ASSUMED),
+                    Unit::One,
+                    "1.5 times that at 25 °C, as silicon MOSFETs have near 125 °C",
+                )
+            });
         // The nets beside the converter itself: behind a current-sense resistor or before the inductor's bead
         let ends = |is_main: bool| {
             let switches = layout.switches.iter().filter(move |s| s.is_main == is_main);
-            switches.map(|s| s.far).filter(move |n| !is_grounded(cx, *n))
+            switches
+                .map(|s| s.far)
+                .filter(move |n| !is_grounded(cx, *n))
         };
         let coil_ends = layout.coils.iter().map(|c| c.far);
         let mut in_nets: BTreeSet<NetId> = layout.input.into_iter().collect();
@@ -1053,7 +1082,14 @@ impl<'a> Found<'a> {
             hertz: given("frequency", "Switching frequency").unwrap_or_else(|| frequency(cx, part)),
             henries: inductance(cx, &layout),
             drive: given("gate", "Gate drive voltage").unwrap_or_else(|| {
-                stated(cx, part, "gate_drive", "gate drive voltage", Unit::Volt, " or the input `gate`")
+                stated(
+                    cx,
+                    part,
+                    "gate_drive",
+                    "gate drive voltage",
+                    Unit::Volt,
+                    " or the input `gate`",
+                )
             }),
             edge: time("edge", "Switching time"),
             dead: time("dead", "Dead time"),
@@ -1121,7 +1157,10 @@ impl<'a> Found<'a> {
             point.map_or(f64::NAN, |p| formula(&p, &v[5..]))
         };
         let found = compute(unit, &from, &at)?;
-        let (input, output) = (self.input.clone()?, self.output.as_ref().map_err(Clone::clone)?);
+        let (input, output) = (
+            self.input.clone()?,
+            self.output.as_ref().map_err(Clone::clone)?,
+        );
         let half = match topology {
             Topology::Buck => output.spread.nominal * 2.0,
             Topology::Boost => output.spread.nominal / 2.0,
@@ -1183,7 +1222,14 @@ impl<'a> Found<'a> {
             let point = Point::of(self.layout.topology, [v[0], v[1]], load, v[2], 1.0);
             point.map_or(f64::NAN, |p| p.ripple / wanted(&p))
         };
-        let usual = stated(self.cx, part, "ripple_ratio", "recommended ripple", Unit::One, "");
+        let usual = stated(
+            self.cx,
+            part,
+            "ripple_ratio",
+            "recommended ripple",
+            Unit::One,
+            "",
+        );
         // The part data give the ripple as a share of the current that the part is made for
         if let (Ok(usual), Ok(rated)) = (usual, rated_current(self.cx, part)) {
             let (usual, rated) = (Ok(usual), Ok(rated));
@@ -1224,7 +1270,9 @@ impl<'a> Found<'a> {
     fn entry(&self) -> Entry {
         let cx = self.cx;
         let layout = &self.layout;
-        let from = layout.input.map_or_else(String::new, |net| format!(" from {}", cx.net_name(net)));
+        let from = layout
+            .input
+            .map_or_else(String::new, |net| format!(" from {}", cx.net_name(net)));
         let title = format!(
             "{}{from} by {}",
             cx.net_name(layout.output),
@@ -1355,7 +1403,9 @@ impl<'a> Found<'a> {
             Figure::new(
                 "Inductor copper loss",
                 "The heat in the winding of the inductor from its DC resistance.",
-                &self.at(Unit::Watt, &[&copper], |p, v| p.inductor_rms().powi(2) * v[0]),
+                &self.at(Unit::Watt, &[&copper], |p, v| {
+                    p.inductor_rms().powi(2) * v[0]
+                }),
             ),
             Figure::new(
                 "Inductor core loss",
@@ -1373,7 +1423,14 @@ impl<'a> Found<'a> {
     fn current_limit(&self) -> Reading {
         let part = self.layout.part;
         if !self.layout.switches.iter().any(|s| s.is_main) {
-            return stated(self.cx, part, "switch_limit", "current limit", Unit::Ampere, "");
+            return stated(
+                self.cx,
+                part,
+                "switch_limit",
+                "current limit",
+                Unit::Ampere,
+                "",
+            );
         }
         Err(Missing::new(format!(
             "{} switches transistors outside it, so its current-sense circuit sets the limit: this calculation does not read that.",
@@ -1384,9 +1441,21 @@ impl<'a> Found<'a> {
     fn core_loss(&self, coil: PartId) -> Reading {
         let [watts, hertz, flux, swing] = [
             ("core_loss", "core loss at 1 MHz and 0.1 T", Unit::Watt),
-            ("core_loss_f_exp", "core loss exponent of the frequency", Unit::One),
-            ("core_loss_b_exp", "core loss exponent of the flux", Unit::One),
-            ("core_flux_per_amp", "flux swing in T for 1 A of ripple", Unit::One),
+            (
+                "core_loss_f_exp",
+                "core loss exponent of the frequency",
+                Unit::One,
+            ),
+            (
+                "core_loss_b_exp",
+                "core loss exponent of the flux",
+                Unit::One,
+            ),
+            (
+                "core_flux_per_amp",
+                "flux swing in T for 1 A of ripple",
+                Unit::One,
+            ),
         ]
         .map(|(key, what, unit)| stated(self.cx, coil, key, what, unit, ""));
         self.at_load(
@@ -1467,13 +1536,19 @@ impl<'a> Found<'a> {
                     "Under voltage",
                     "The capacitance that is left with the DC voltage across it",
                 ),
-                ("Rated voltage", "The highest DC voltage that it is made for"),
+                (
+                    "Rated voltage",
+                    "The highest DC voltage that it is made for",
+                ),
                 ("Resistance", "Its equivalent series resistance (ESR)"),
                 (
                     "Ripple current",
                     "The RMS current that it carries. Unlike capacitors share it by their impedance.",
                 ),
-                ("Rated ripple current", "The RMS current that it is made for"),
+                (
+                    "Rated ripple current",
+                    "The RMS current that it is made for",
+                ),
             ],
         );
         for (bank, total) in [
@@ -1493,10 +1568,12 @@ impl<'a> Found<'a> {
                     Cell::text(bank.side()),
                     cx.main_value(*part).into(),
                     bank.farads[at].clone().into(),
-                    cx.param(*part, PassiveParam::RatedVoltage, Unit::Volt, f64::min).into(),
+                    cx.param(*part, PassiveParam::RatedVoltage, Unit::Volt, f64::min)
+                        .into(),
                     bank.ohms[at].clone().into(),
                     amps.into(),
-                    cx.param(*part, PassiveParam::RippleCurrent, Unit::Ampere, f64::min).into(),
+                    cx.param(*part, PassiveParam::RippleCurrent, Unit::Ampere, f64::min)
+                        .into(),
                 ]);
             }
         }
@@ -1545,7 +1622,14 @@ impl<'a> Found<'a> {
         let ohms = on_ohms(cx, part, &self.drive);
         let hot: Reading = Ok(self.hot.clone());
         let charge = stated(cx, part, "gate_charge", "gate charge", Unit::Coulomb, "");
-        let drop = stated(cx, part, "forward_voltage", "body diode voltage", Unit::Volt, "");
+        let drop = stated(
+            cx,
+            part,
+            "forward_voltage",
+            "body diode voltage",
+            Unit::Volt,
+            "",
+        );
         let drop: Reading = Ok(drop.unwrap_or_else(|_| {
             Known::assumed(
                 format!("{} body diode voltage", cx.part_name(part)),
@@ -1601,7 +1685,12 @@ impl<'a> Found<'a> {
     /// The temperature of the chip: the ambient and what the loss adds over the thermal resistance
     fn junction(&self, part: PartId, watts: &Reading) -> Reading {
         let cx = self.cx;
-        let in_package = self.layout.switches.iter().filter(|s| s.part == part).count();
+        let in_package = self
+            .layout
+            .switches
+            .iter()
+            .filter(|s| s.part == part)
+            .count();
         if in_package > 1 {
             return Err(Missing::new(format!(
                 "{} has several transistors in one package, which heat each other.",
@@ -1617,7 +1706,9 @@ impl<'a> Found<'a> {
             Unit::One,
             "",
         );
-        compute(Unit::Celsius, &[&ambient, watts, &thermal], |v| v[0] + v[1] * v[2])
+        compute(Unit::Celsius, &[&ambient, watts, &thermal], |v| {
+            v[0] + v[1] * v[2]
+        })
     }
 
     fn loss_figures(&self, losses: &[Losses]) -> Vec<Figure> {
@@ -1634,7 +1725,14 @@ impl<'a> Found<'a> {
         if let Some(diode) = self.layout.diodes.first()
             && !has_rectifier
         {
-            let drop = stated(self.cx, *diode, "forward_voltage", "forward voltage", Unit::Volt, "");
+            let drop = stated(
+                self.cx,
+                *diode,
+                "forward_voltage",
+                "forward voltage",
+                Unit::Volt,
+                "",
+            );
             let watts = self.at(Unit::Watt, &[&drop], |p, v| {
                 // Each phase has a diode, and the phases share the current
                 v[0] * p.stage.inductor_mean() * (1.0 - p.stage.duty()) * self.phases()
@@ -1661,7 +1759,10 @@ impl<'a> Found<'a> {
                     "On-resistance",
                     "The resistance while it is on, at 25 °C and this gate drive",
                 ),
-                ("Conduction", "The heat in the on-resistance, which is higher when hot"),
+                (
+                    "Conduction",
+                    "The heat in the on-resistance, which is higher when hot",
+                ),
                 (
                     "Switching",
                     "The heat while voltage and current overlap at each turn-on and turn-off",
@@ -1675,7 +1776,10 @@ impl<'a> Found<'a> {
                     "The heat in its body diode while both transistors are off",
                 ),
                 ("Total", "The sum of its losses"),
-                ("Junction", "The temperature of its chip at the ambient temperature"),
+                (
+                    "Junction",
+                    "The temperature of its chip at the ambient temperature",
+                ),
             ],
         );
         let or_none = |reading: &Option<Reading>| match reading {
@@ -1705,13 +1809,24 @@ impl<'a> Found<'a> {
     fn nominal(&self) -> Option<[f64; 4]> {
         self.reaches().ok()?;
         let of = |r: &Reading| r.as_ref().ok().map(|k| k.spread.nominal);
-        Some([of(&self.input)?, of(&self.output)?, of(&self.hertz)?, of(&self.henries)?])
+        Some([
+            of(&self.input)?,
+            of(&self.output)?,
+            of(&self.hertz)?,
+            of(&self.henries)?,
+        ])
     }
 
     /// One phase at the nominal values with a load of the whole converter
     fn point(&self, input: f64, load: f64) -> Option<Point> {
         let [_, output, hertz, henries] = self.nominal()?;
-        Point::of(self.layout.topology, [input, output], load / self.phases(), hertz, henries)
+        Point::of(
+            self.layout.topology,
+            [input, output],
+            load / self.phases(),
+            hertz,
+            henries,
+        )
     }
 
     /// The current in the inductor over the output current, with the saturation current
@@ -1719,15 +1834,22 @@ impl<'a> Found<'a> {
         let [input, ..] = self.nominal()?;
         let load = self.load.as_ref().ok()?.spread.nominal;
         let over = (load / CURVE_POINTS as f64, load * CURVE_PAST, CURVE_POINTS);
-        let peak = |amps: f64| self.point(input, amps).map_or(f64::NAN, |p| p.inductor_peak());
+        let peak = |amps: f64| {
+            self.point(input, amps)
+                .map_or(f64::NAN, |p| p.inductor_peak())
+        };
         let mean = |amps: f64| {
             let point = self.point(input, amps);
             point.map_or(f64::NAN, |p| p.stage.inductor_mean())
         };
         let x = Axis::linear("Output current", Unit::Ampere);
-        let mut curve = Curve::new("Inductor current", x, Axis::linear("Inductor current", Unit::Ampere))
-            .line("Peak", over, peak)
-            .line("Mean", over, mean);
+        let mut curve = Curve::new(
+            "Inductor current",
+            x,
+            Axis::linear("Inductor current", Unit::Ampere),
+        )
+        .line("Peak", over, peak)
+        .line("Mean", over, mean);
         if let Ok(saturation) = self.rating(PassiveParam::Isat) {
             curve = curve.line("Saturation current", over, |_| saturation.spread.nominal);
         }
@@ -1744,9 +1866,13 @@ impl<'a> Found<'a> {
         };
         let ripple = |volts: f64| self.point(volts, 1.0).map_or(f64::NAN, |p| p.ripple);
         let x = Axis::linear("Input voltage", Unit::Volt);
-        let curve = Curve::new("Ripple current", x, Axis::linear("Ripple current", Unit::Ampere))
-            .line("Ripple", (from, to, CURVE_POINTS), ripple)
-            .mark("On this board", input, ripple(input));
+        let curve = Curve::new(
+            "Ripple current",
+            x,
+            Axis::linear("Ripple current", Unit::Ampere),
+        )
+        .line("Ripple", (from, to, CURVE_POINTS), ripple)
+        .mark("On this board", input, ripple(input));
         Some(curve)
     }
 
@@ -1776,7 +1902,9 @@ impl<'a> Found<'a> {
             ),
             (
                 self.current_limit(),
-                format!("The peak inductor current can be above the current limit of {name}: it may not give this output current."),
+                format!(
+                    "The peak inductor current can be above the current limit of {name}: it may not give this output current."
+                ),
             ),
         ];
         for (limit, note) in limits {
@@ -1816,7 +1944,11 @@ impl<'a> Found<'a> {
         let cx = self.cx;
         let layout = &self.layout;
         let mut notes = Vec::new();
-        let unsure = self.outputs_bank.unsure.iter().chain(&self.inputs_bank.unsure);
+        let unsure = self
+            .outputs_bank
+            .unsure
+            .iter()
+            .chain(&self.inputs_bank.unsure);
         let mut unsure: Vec<&str> = unsure.map(|p| cx.part_name(*p)).collect();
         unsure.dedup();
         if !unsure.is_empty() {
@@ -1862,7 +1994,14 @@ impl<'a> Found<'a> {
         ];
         for l in losses {
             let name = cx.part_name(l.switch.part);
-            let limit = stated(cx, l.switch.part, "junction_max", "junction", Unit::Celsius, "");
+            let limit = stated(
+                cx,
+                l.switch.part,
+                "junction_max",
+                "junction",
+                Unit::Celsius,
+                "",
+            );
             if let (Ok(junction), Ok(limit)) = (&l.junction, limit)
                 && junction.spread.high > limit.spread.high
             {
@@ -1928,7 +2067,10 @@ mod tests {
         close(p.output_ripple(10e-6), 0.1);
         close(p.input_ripple(10e-6), 12.5e-3);
         close(p.output_step(), 2.25);
-        assert_eq!(Point::of(Topology::Boost, [10.0, 5.0], 1.0, 500e3, 10e-6), None);
+        assert_eq!(
+            Point::of(Topology::Boost, [10.0, 5.0], 1.0, 500e3, 10e-6),
+            None
+        );
     }
 
     #[test]

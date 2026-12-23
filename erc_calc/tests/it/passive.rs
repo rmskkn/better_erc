@@ -69,10 +69,7 @@ fn thermistor() -> Bench {
             "TH1",
             "Device:Thermistor_NTC",
             "10k",
-            &[
-                Pin::passive("1", "", "/TEMP"),
-                Pin::passive("2", "", "GND"),
-            ],
+            &[Pin::passive("1", "", "/TEMP"), Pin::passive("2", "", "GND")],
         )
         .field("TH1", "Tolerance", "1%")
         .field("TH1", "MPN", "BENCH-NTC")
@@ -215,9 +212,7 @@ fn the_leakage_of_an_electrolytic() {
 
 #[test]
 fn a_decoupling_ceramic_only_when_asked_for() {
-    let board = Bench::new()
-        .capacitor("C1", "100n", ["+5V", "GND"])
-        .build();
+    let board = Bench::new().capacitor("C1", "100n", ["+5V", "GND"]).build();
     assert!(board.run("passive", &[]).entries.is_empty());
     let entry = board.entry("passive", &[("part", "C1")]);
     assert_eq!(entry.title, "C1 leakage");
@@ -242,7 +237,10 @@ fn the_drift_of_a_resistor() {
     close(found(&entry, "Drift by temperature"), [0.15; 3]);
     close(found(&entry, "Drift"), [0.65; 3]);
     let [low, _, high] = found(&entry, "Resistance over life");
-    close([low, low, high], [9900.0 * 0.9935, 9900.0 * 0.9935, 10100.0 * 1.0065]);
+    close(
+        [low, low, high],
+        [9900.0 * 0.9935, 9900.0 * 0.9935, 10100.0 * 1.0065],
+    );
 }
 
 #[test]
@@ -361,7 +359,12 @@ fn a_bleeder_and_a_pull_up_take_no_pulse() {
     assert!(titles(&answer).iter().all(|t| !t.starts_with("R1")));
     // The same as a discharge, with a pin that reads the node
     let pull_up = discharge()
-        .part("U1", "Test:MCU", "MCU", &[Pin::input("1", "PA0", "/DISCHARGE")])
+        .part(
+            "U1",
+            "Test:MCU",
+            "MCU",
+            &[Pin::input("1", "PA0", "/DISCHARGE")],
+        )
         .build();
     let answer = pull_up.run("passive", &[]);
     assert!(answer.entries.is_empty(), "{answer:#?}");

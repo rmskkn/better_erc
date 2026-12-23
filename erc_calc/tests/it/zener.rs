@@ -224,10 +224,7 @@ fn a_tvs_leaks_up_to_its_standoff_voltage() {
         [10.0; 3],
     );
     // 1 µA at 5 V is 0.2 µA/V: 4 V · 10 / (20 + 10 · 10 · 0.2e-3)
-    close(
-        found(&entry, "Voltage with the diode"),
-        [40.0 / 20.02; 3],
-    );
+    close(found(&entry, "Voltage with the diode"), [40.0 / 20.02; 3]);
 }
 
 #[test]
@@ -277,7 +274,10 @@ fn two_diodes_are_two_entries_that_name_each_other() {
 fn circuits_that_look_alike_give_no_entry() {
     let clean = || divider("10k", "1%");
     let alike = [
-        ("across the top", zener(clean(), "D1", "5V1", ["/IN", "GND"])),
+        (
+            "across the top",
+            zener(clean(), "D1", "5V1", ["/IN", "GND"]),
+        ),
         ("to a rail", zener(clean(), "D1", "5V1", ["+3V3", "/ADC"])),
         ("reversed", zener(clean(), "D1", "5V1", ["GND", "/ADC"])),
         (
@@ -295,9 +295,12 @@ fn circuits_that_look_alike_give_no_entry() {
         (
             "a series resistor and no divider",
             zener(
-                Bench::new()
-                    .resistor("R1", "1k", ["/IN", "/ADC"])
-                    .part("U1", "Test:MCU", "MCU", &[Pin::input("1", "PA0", "/ADC")]),
+                Bench::new().resistor("R1", "1k", ["/IN", "/ADC"]).part(
+                    "U1",
+                    "Test:MCU",
+                    "MCU",
+                    &[Pin::input("1", "PA0", "/ADC")],
+                ),
                 "D1",
                 "5V1",
                 ["/ADC", "GND"],
