@@ -23,6 +23,15 @@ pub(super) enum Reason {
     Asked,
 }
 
+/// What changed of a project since its last load
+enum Changed {
+    Nothing,
+    /// The review file alone, which no check reads: the last load with the verdicts of now
+    Reviews(Box<Loaded>),
+    /// Any other file, or it is not known what
+    Design,
+}
+
 /// An open project
 #[derive(Debug)]
 pub(super) struct Entry {
@@ -344,16 +353,48 @@ impl Shared {
     }
 
     fn run(&self, job: &Job) {
-        let same = job.reason == Reason::Changed
-            && job.inputs.as_ref().is_some_and(|i| i.read_again() == **i);
-        if !same {
-            self.load(job);
+        match self.changed_since(job) {
+            Changed::Nothing => {}
+            Changed::Reviews(loaded) => self.finish(job, *loaded),
+            Changed::Design => self.load(job),
         }
         // Idle only once its events are out
         if let Some(entry) = self.lock().by_id(job.id) {
             entry.running = false;
         }
         self.changed.notify_all();
+    }
+
+    /// What a job has to read again
+    fn changed_since(&self, job: &Job) -> Changed {
+        let Some(was) = job
+            .inputs
+            .as_ref()
+            .filter(|_| job.reason == Reason::Changed)
+        else {
+            return Changed::Design;
+        };
+        let now = was.read_again();
+        if now == **was {
+            return Changed::Nothing;
+        }
+        let snapshot = {
+            let mut state = self.lock();
+            let entry = state.by_id(job.id).filter(|e| e.error.is_none());
+            entry.and_then(|e| e.snapshot.clone())
+        };
+        let Some(snapshot) = snapshot.filter(|s| was.differ_only_in(&now, &s.review_path())) else {
+            return Changed::Design;
+        };
+        let result = Ok(snapshot.with_reviews_of_now());
+        // Else a file changed while the verdicts were read
+        match was.read_again() == now {
+            true => Changed::Reviews(Box::new(Loaded {
+                result,
+                inputs: now,
+            })),
+            false => Changed::Design,
+        }
     }
 
     fn load(&self, job: &Job) {
