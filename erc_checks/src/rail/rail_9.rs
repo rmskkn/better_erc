@@ -1,6 +1,6 @@
 //! `RAIL-9` LDO headroom below its dropout at load
 
-use super::rail_input::{USB_VBUS_MIN, low_end};
+use super::rail_input::{USB_PARAMS, low_end};
 use crate::meta::*;
 use crate::project_file::nets::toml_key;
 use crate::{Ctx, Finding};
@@ -26,7 +26,7 @@ static META: CheckMeta = CheckMeta {
         Need::PartDb,
     ],
     overlaps: &[],
-    params: &[USB_VBUS_MIN],
+    params: USB_PARAMS,
 };
 
 /// Differences below this are rounding, volts
@@ -182,6 +182,17 @@ mod tests {
                 "RAIL-9:net +3V3_B|net +3V5|part U2",
                 "RAIL-9:net +3V3_C|net VIN_C|part U3"
             ],
+            "{found:?}"
+        );
+    }
+
+    /// U2 on a Micro-B port. Right: U1 on a Type-C port, at least 1.2 V of headroom
+    #[test]
+    fn usb_minimum_by_the_connector() {
+        let found = crate::testing::fingerprints(&super::Rail9, "rail-9_usb_ports");
+        assert_eq!(
+            found,
+            ["RAIL-9:net +3V3_B|net /VBUS_B|part U2"],
             "{found:?}"
         );
     }

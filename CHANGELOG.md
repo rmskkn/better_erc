@@ -19,6 +19,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 - `DRAW-13`: One finding per sheet lists all its symbols and pins. Waivers of the old findings must be renewed.
 - `DBG-19`: A series resistor of up to 100 Ω in VTref is accepted (`series_resistor_min`).
+- `RAIL-9`, `RAIL-12`, `RAIL-25`: The lowest VBUS is 4.75 V for Type-C and 4.40 V for older connectors.
 
 ## [0.19.0] - 2026-12-23
 

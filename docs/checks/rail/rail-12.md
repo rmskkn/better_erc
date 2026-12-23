@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** The input range, output voltage and switching frequency of each step-down converter, and the minimum on-time and highest duty cycle in the [part data](../../part-database.md). The frequency is the part's own, or follows from the resistor at its timing pin. The input range comes from the project file, the regulator in front or the name of the net. A VBUS net without a voltage counts as `usb_vbus_min` at its lowest.
+**Looks at.** The input range, output voltage and switching frequency of each step-down converter, and the minimum on-time and highest duty cycle in the [part data](../../part-database.md). The frequency is the part's own, or follows from the resistor at its timing pin. The input range comes from the project file, the regulator in front or the name of the net. A VBUS net without a voltage counts as `usb_c_vbus_min` at its lowest when only Type-C connectors feed it, and as `usb_vbus_min` otherwise.
 
 **What it catches.** A buck converter whose on-time, D / fSW with D = Vout / Vin, is below the part's minimum at the highest input. Also one whose lowest input, times the highest duty cycle, is less than its output.
 
@@ -20,11 +20,11 @@
 
 **Example.** An AP64060 runs at 2 MHz with a 60 ns minimum on-time; 3.3 V out needs D = 0.165 at 20 V (82 ns, fine) but only 41 ns at 40 V: above about 27 V input the part cannot hold its frequency. A board whose input stops at 20 V (USB PD) is safe; one with an input up to the part's 40 V maximum is not. A 24 V to 1 V buck at 2 MHz needs 21 ns, below almost every part.
 
-**How to check.** Compute the on-time at the highest input and the duty cycle at the lowest input, and compare them with the minimum on-time and the maximum duty cycle in the datasheet. State the input range in the project file with `[nets."NAME"] voltage`. `usb_vbus_min` is what a high-power USB port supplies at its connector; the cable takes up to 125 mV more, and a low-power port or a bus-powered hub may supply 4.40 V.
+**How to check.** Compute the on-time at the highest input and the duty cycle at the lowest input, and compare them with the minimum on-time and the maximum duty cycle in the datasheet. State the input range in the project file with `[nets."NAME"] voltage`. A USB Type-C port supplies at least 4.75 V at its connector (`usb_c_vbus_min`). A port with an older connector may be low-power or on a bus-powered hub, which supply down to 4.40 V (`usb_vbus_min`). A USB connector of unknown kind counts as an older one, and so does a VBUS net on which no connector is found. The cable takes up to 125 mV more, which is not taken off.
 
 **Fix.** A lower-frequency sibling (AP64062, 1.2 MHz), two stages, or a part with a smaller minimum on-time; on the low end a part with 100 % duty cycle (the RT5760 has it).
 
-**References.** SLVA477 §2 (Equation 1, duty cycle); AP64060 Electrical Characteristics (tON_MIN, fSW); RT5760 "Maximum Duty Cycle Operation"; Wikipedia, Buck converter; USB 2.0 §7.2.2 (voltage drop budget), table 7-7 (VBUS of a high-power port).
+**References.** SLVA477 §2 (Equation 1, duty cycle); AP64060 Electrical Characteristics (tON_MIN, fSW); RT5760 "Maximum Duty Cycle Operation"; Wikipedia, Buck converter; USB 2.0 §7.2.2 (voltage drop budget), table 7-7 (VBUS of a high-power and of a low-power port); USB Power Delivery R3.2 V1.1, table 7.25 (vSafe5V, 4.75 to 5.5 V).
 
 <!-- berc:generated (written by `just book`) -->
 
@@ -34,7 +34,8 @@ Set them in the project file under `[checks."RAIL-12"]`, or for one run with `--
 
 | Setting | Default | Meaning |
 |---|---|---|
-| `RAIL-12.usb_vbus_min` | 4.75 V | the lowest VBUS of a USB port, for a VBUS net the project file gives no voltage |
+| `RAIL-12.usb_vbus_min` | 4.4 V | the lowest VBUS of a USB port with a Type-A, Type-B, Mini or Micro connector, or one of unknown kind, for a VBUS net the project file gives no voltage |
+| `RAIL-12.usb_c_vbus_min` | 4.75 V | the lowest VBUS of a USB Type-C port, for a VBUS net the project file gives no voltage |
 
 ## Test schematics
 
@@ -72,6 +73,23 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             U3 highest duty cycle = 95 % (datasheet SNVSB70F table 8.3 p. 5, output range)
                             fix: a higher input voltage, a converter that reaches 100 % duty cycle, or a buck-boost
                             input in1:f6e858f2304b2a77
+```
+
+### `rail-12_usb_ports`
+
+<div class="berc-sheet" markdown>
+![The test schematic rail-12_usb_ports](../../assets/schematics/rail-12_usb_ports.svg#only-light){ width="1651" }
+![The test schematic rail-12_usb_ports](../../assets/schematics/rail-12_usb_ports-dark.svg#only-dark){ width="1651" }
+</div>
+
+```text
+  warning    RAIL-12 #hny   U2 makes 4.23 V from /VBUS_B, which goes down to 4.4 V: at its highest duty cycle of 90 % the output is at most 3.96 V (estimate)
+                            net +4V2_B, net /VBUS_B, part U2
+                            /VBUS_B lowest voltage = 4.4 V (assumed RAIL-12.usb_vbus_min)
+                            +4V2_B voltage = 4.23 V (derived the reference of U2 (partdb builtin:ti/lv14360.toml LV14360) through its divider R5, R6)
+                            U2 highest duty cycle = 90 % (datasheet SNVSAZ1A table 7.6 p. 6, at 200 kHz)
+                            fix: a higher input voltage, a converter that reaches 100 % duty cycle, or a buck-boost
+                            input in1:acacc0f926768d93
 ```
 
 <!-- berc:generated-end -->

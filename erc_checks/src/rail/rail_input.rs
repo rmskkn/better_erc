@@ -4,17 +4,32 @@
 use crate::Ctx;
 use crate::finding::FindingBuilder;
 use crate::meta::{CheckMeta, Param};
+use crate::usb::usb_vbus_ports::usb_kind;
 use erc_analysis::RailKind;
 use erc_analysis::feed::{Link, LinkKind};
+use erc_analysis::graph::net_parts;
+use erc_analysis::power_tree::ConverterKind;
 use erc_analysis::value::format_si;
+use erc_model::class::ConnectorKind;
 use erc_model::{NetId, PartId, Provenance, Unit};
+use std::collections::BTreeSet;
 
-/// The threshold of what a USB port's VBUS falls to
-pub(super) const USB_VBUS_MIN: Param = Param {
+/// What the VBUS of a USB port falls to, by its connector
+pub(super) const USB_PARAMS: &[Param] = &[USB_VBUS_MIN, USB_C_VBUS_MIN];
+
+const USB_VBUS_MIN: Param = Param {
     name: "usb_vbus_min",
+    default: 4.40,
+    unit: "V",
+    doc: "the lowest VBUS of a USB port with a Type-A, Type-B, Mini or Micro connector, or one of unknown kind, for a VBUS net the project file gives no voltage",
+    choices: &[],
+};
+
+const USB_C_VBUS_MIN: Param = Param {
+    name: "usb_c_vbus_min",
     default: 4.75,
     unit: "V",
-    doc: "the lowest VBUS of a USB port, for a VBUS net the project file gives no voltage",
+    doc: "the lowest VBUS of a USB Type-C port, for a VBUS net the project file gives no voltage",
     choices: &[],
 };
 
@@ -105,17 +120,51 @@ fn stated(cx: &Ctx, meta: &CheckMeta, net: NetId) -> Option<Stated> {
     if rail.kind != RailKind::Usb {
         return None;
     }
-    let source = match cx.param_source(meta, USB_VBUS_MIN.name) {
+    let least = if from_type_c(cx, net) {
+        &USB_C_VBUS_MIN
+    } else {
+        &USB_VBUS_MIN
+    };
+    let source = match cx.param_source(meta, least.name) {
         set @ Provenance::ProjectFile { .. } => set,
         _ => Provenance::Assumed {
-            rule: format!("{}.{}", meta.id, USB_VBUS_MIN.name),
+            rule: format!("{}.{}", meta.id, least.name),
         },
     };
     Some(Stated {
-        volts: cx.param(meta, USB_VBUS_MIN.name),
+        volts: cx.param(meta, least.name),
         moves: true,
         source,
     })
+}
+
+/// Whether Type-C connectors, and no others, bring in a VBUS net: on it, or in front of its fuses, ferrites, switches
+/// and load switches. No connector there says nothing of the port, so it counts as an older one.
+fn from_type_c(cx: &Ctx, net: NetId) -> bool {
+    let b = cx.board();
+    let pass = |link: &Link| !matches!(link.kind, LinkKind::Diode | LinkKind::Resistor);
+    let mut nets = BTreeSet::from([net]);
+    loop {
+        let joined: BTreeSet<NetId> = cx.feeds().region(nets.clone(), &pass).into_keys().collect();
+        let in_front = cx
+            .power_tree()
+            .converters
+            .iter()
+            .filter(|c| c.kind == ConverterKind::LoadSwitch)
+            .filter(|c| c.output.is_some_and(|o| joined.contains(&o)))
+            .filter_map(|c| c.power_input);
+        let grown: BTreeSet<NetId> = joined.iter().copied().chain(in_front).collect();
+        if grown == nets {
+            break;
+        }
+        nets = grown;
+    }
+    let nets: Vec<NetId> = nets.into_iter().collect();
+    let mut connectors = net_parts(b, &nets)
+        .into_iter()
+        .filter(|p| cx.fitted(*p) && cx.classes().get(*p).is_connector())
+        .peekable();
+    connectors.peek().is_some() && connectors.all(|p| usb_kind(cx, p) == Some(ConnectorKind::UsbC))
 }
 
 impl LowEnd {
