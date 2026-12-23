@@ -13,7 +13,105 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ### Fixed
 
+- `BAT-1`: Cells and their protection are recognised by whole words.
+- `BAT-2`: A resistor at the thermistor pin is judged by the charger's temperature window.
+- `BAT-4`: Primary cells are recognised by whole words.
+- `BKF-2`: Reports pull-ups on push-pull outputs of parts without supply.
+- `BKF-11`: Judges OTG and PD ports by their role.
+- `BOM-2`: Takes no working voltage for a capacitor between isolated grounds.
+- `BOM-13`: Reads DNF, DNM, DNI, NF and NP as not fitted.
+- `BOM-15`: Reads "life buy" and the long wording of NRND.
+- `BOM-16`: Reads tolerance letters (F, J) and `+/-1%` in a Tolerance field.
+- `BOM-19`: Leaves out a tolerance that was chosen for a reference or feedback job.
+- `BOM-23`: Reads the lead count of names such as SOIC-8 and QFN-32-EP.
+- `BOOT-3`: Resistors in parallel and dividers behind a series resistor give the right level on a boot pin.
+- `BOOT-3`: A boot pin that a pull-up holds high and a push button grounds is reported.
+- `BOOT-10`: A push button no longer counts as the driver of an FPGA configuration input.
+- `CLK-9`, `CLK-10`, `CLK-11`: Pins named XTAL32M or XOSC32M are a 32 MHz oscillator's.
+- `CLK-12`: A capacitive divider into a crystal pin is no longer reported; clock outputs of other chips are judged too.
+- `CLK-16`: A backup battery on a VBAT that a diode also joins to a rail is judged.
+- `CONN-1`: A diode that only leads to another signal no longer counts as protection.
+- `CONN-3`: RS-232 pins named TX1OUT and RX1IN count as bus pins.
+- `CONN-15`: A 20-pin JTAG header with RTCK, DBGRQ or VTREF nets is recognised, and CONN-18 accepts its 5 V pin.
+- `DBG-5`: Overcurrent and error outputs, and names such as `nFLTB`, count as fault outputs.
+- `DBG-9`: A load switch that an I/O expander enables needs a bypass too.
+- `DBG-13`: A signal's pull-up to the input rail no longer counts as a warning of power loss.
+- `DBG-23`: SON and MLF packages count as leadless.
+- `DEC-3`: VCAP pins tied to VDD through 0 Ω are reported.
+- `DEC-5`: A pin supplied from outside through 0 Ω needs only the datasheet's minimum.
+- `DEC-6`: Rated minimums are compared with rated capacitance, effective minimums with derated capacitance.
+- `DRAW-10`: A label whose wire bends or meets a pin before the column is no longer reported.
+- `DRAW-14`: Parts reached only through another connector no longer count as the connector's circuit.
+- `DRAW-23`: DNP, DNF and DNM in a Value are found after any sign, such as `10k-DNP`.
+- `DRAW-26`: Notes with dB, giga units, `ohms` or `Vpp` count as a calculation.
+- `DRV-4`: Gate resistors are compared with the lowest charge pump current of the datasheet.
+- `DRV-16`: Bootstrap pins BST/SW, BOOT/OUT, VBOOT/OUT, and VBOOT/BRIDGE are recognised.
+- `ETH-5`: Report Bob Smith resistors that lead to no ground through a capacitor.
+- `ETH-14`: Report a DP83867 divider for a strap mode the pin does not have.
 - `HS-5`: The STM32F103 needs no series resistors on USB, as ST AN4879 says.
+- `HS-16`: Report HCSL lines whose resistor to ground is above `max_termination`.
+- `I2C-12`: Timeouts behind a translator or multiplexer are found.
+- `I2C-15`: Equal addresses behind nested or sibling multiplexers are found.
+- `IO-9`: A series resistor behind the pull-down no longer hides a bootloader output that turns a gate on.
+- `LAY-7`: A silk label counts for its nearest test point only.
+- `LAY-9`, `LAY-21`, `LAY-22`: See a board outline that is drawn in a footprint.
+- `LAY-10`: Quiet on the equal large contacts of connectors and switches.
+- `LAY-21`: A voltage such as `VIN24V` is no revision, `10/100/1000` no date.
+- `LAY-22`: Quiet on pads beside a cutout of their own footprint.
+- `LEAK-4`: Reads more names of contacts that are closed at rest.
+- `LEAK-5`: Follows a battery through its reverse protection.
+- `LIB-11`: Reads upright and axial diode outlines, without false alarms on them.
+- `LIB-18`: Judges mirrored LFCSP, SOT-143, SOT-563, WLP, LGA and more packages.
+- `LOGIC-6`: Ports in parallel on one load share its current.
+- `LVL-1`, `LVL-10`: A clamp counts only behind its resistor and only when it conducts below the limit.
+- `LVL-1`: A pull-up above the supply of a translator's pull-up inside is reported.
+- `LVL-12`, `LVL-13`: Pins with the bank digit first (1DIR, 2OE) are recognised.
+- `LVL-12`: A direction pin is judged only for the channels it governs.
+- `LVL-15`: Both transistors of a dual MOSFET with joined gates are judged.
+- `MEM-2`: Controller pins named DDR_D0, DDR_DQSN0, SDQ0 and SA0 are read.
+- `MEM-6`: An eMMC reset with only a capacitor, clamp or unfitted pull-up, or tied to ground, is reported.
+- `MEM-9`: Resistors to a shared VTT net count as termination.
+- `PAS-6`: A bias divider with a bypass capacitor at an op-amp is no filter.
+- `PAS-17`: A shunt up to 0.1 Ω does not count as limiting the current.
+- `PAS-19`: A capacitor of at least 10 nF on the connector side takes the strike.
+- `PAS-23`: Negative buses are judged.
+- `PAS-27`: Only array ends that lie side by side are compared.
+- `PAS-28`: Several bias resistors are followed, also one across the thermistor.
+- `PAS-29`: Diodes, op-amps and measuring ICs do not count as a bypass.
+- `PAS-35`: The damping capacitor must be at least as large as the others; DEC-4 there is merged.
+- `PAS-36`: The cut-off of a choke's leakage inductance is doubled to its right value.
+- `PAS-38`: A capacitor behind one resistor from the output is found.
+- `PAS-40`: Without a known budget, a lower grade that matters no more than the precise parts is accepted.
+- `PIN-1`: Finds unprotected inputs whose return runs through a shunt or a fuse.
+- `PIN-5`: A varistor, an overvoltage controller or a TVS to the connector's own return counts as protection.
+- `PIN-8`: Reads TVS part numbers with HE3 and HM3 suffixes, and the breakdown of PESD5V0S1UB.
+- `PIN-10`: Derates polyfuses past 85 °C.
+- `PIN-14`: A varistor or overvoltage controller counts as a clamp, a series diode does not.
+- `RAIL-3`: Reads the output voltage of R-78 modules and no longer takes the current of OKI-78SR for it.
+- `RAIL-8`: A small capacitor behind a ferrite no longer counts as series resistance.
+- `RAIL-11`: Judges converter outputs without a rail's name.
+- `RAIL-24`: Reports enables that are only pulled low and have no pull-up.
+- `RAIL-26`: Reports slow rectifiers drawn with a Schottky symbol when part data gives the recovery time.
+- `RATE-4`: Low-side MOSFETs of a half-bridge are judged at the rail the high side switches to them.
+- `RATE-5`: MOSFETs in parallel to ground are no longer charged with the whole load current each.
+- `RATE-10`: An LED over its maximum current is no longer reported by RATE-7 too.
+- `RATE-16`: Correct wording for a single capacitor.
+- `RF-1`, `RF-2`, `RF-4`, `RF-9`: Si446x, CC13xx and STM32WBA are recognised as radios.
+- `RF-1`, `RF-2`, `RF-4`: A diode, capacitor or filter described as for an antenna is no antenna.
+- `RF-2`: A capacitor and inductor in series to ground count as a shunt of the network.
+- `RF-5`: Control pins named CONTROL1, A and B are judged.
+- `RF-8`: A short behind a series resistor of the RF line is found.
+- `RF-9`: Port F pins of a PIC are no RF ports.
+- `SEQ-3`: Reports card supplies without a switch or limiter.
+- `SER-4`, `SER-9`, `SER-10`, `SER-13`: Termination resistors in parallel count together.
+- `SER-10`: A termination behind a capacitor does not load the bias.
+- `SER-11`: A weak external pull on an enable pin is reported.
+- `USB-1`: Accept a UCPD, and a CC controller behind a series resistor or a port protector.
+- `USB-2`: Accept a clamp behind a series resistor when more resistors follow it.
+- `USB-5`: Count capacitance behind a transistor whose body diode conducts from VBUS.
+- `USB-7`: Follow CC through a TCPP01-M12, whose connector side is named CC1c and CC2c.
+- `WIRE-5`: Stacked pins such as `[1,2]` are found.
+- `WIRE-8`: Open inputs are listed when IO-1 is disabled.
 
 ## [0.16.0] - 2026-12-23
 
