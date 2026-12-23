@@ -1,0 +1,335 @@
+//! What the view asks: every finding of the scope, waived or not. Which of them show, and in which groups, is the
+//! view's own matter ([`super::order`]), so a letter typed in the filter asks nothing again.
+
+use better_erc::model::{Provenance, Subject};
+use better_erc::workspace::query::Selected;
+use better_erc::workspace::query::{FindingFilter, FindingRow, GroupBy, Named, Waived};
+use better_erc::workspace::{ItemRef, ProjectName, Selection, Snapshot};
+use better_erc::{BaselineState, Confidence, Finding, SubjectRef};
+use std::collections::{BTreeMap, VecDeque};
+
+use crate::session::Query;
+
+/// Asks for the findings and for what was checked
+#[derive(Clone, Debug, PartialEq, Eq, Hash)]
+pub struct FindingsQuery;
+
+/// The findings of a scope
+#[derive(Clone, Debug, Default)]
+pub struct Findings {
+    /// Worst first
+    pub rows: Vec<Row>,
+    pub not_checked: Vec<NotChecked>,
+    pub checked: Vec<Checked>,
+}
+
+/// A project whose checks could not run
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct NotChecked {
+    pub project: ProjectName,
+    pub reason: String,
+}
+
+/// How much of the catalogue a project was checked with
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Checked {
+    pub project: ProjectName,
+    pub ran: usize,
+    /// Checks that lack data on this design
+    pub not_run: usize,
+}
+
+/// A finding and what it rests on
+#[derive(Clone, Debug)]
+pub struct Row {
+    pub found: FindingRow,
+    /// What it is about, a net with its members on every board
+    pub subjects: Vec<Item>,
+    pub related: Vec<Item>,
+    /// Every item of `subjects`: what a click on the finding selects
+    pub members: Vec<ItemRef>,
+    pub facts: Vec<Figure>,
+    /// Checks whose findings this one stands for too
+    pub also: Vec<String>,
+    pub variant: Option<String>,
+    /// `power.kicad_sch:120, symbol R1`
+    pub places: Vec<String>,
+    pub waiver: Option<Waiver>,
+}
+
+/// An item a finding names
+#[derive(Clone, Debug)]
+pub struct Item {
+    /// `net`, `part`, …
+    pub kind: String,
+    pub named: Named,
+    pub members: Vec<ItemRef>,
+}
+
+/// A figure the verdict rests on
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Figure {
+    pub name: String,
+    pub value: String,
+    /// Where it comes from, in words
+    pub source: String,
+    /// It was assumed, or read from how a drawing looks
+    pub is_estimate: bool,
+}
+
+/// The project file's waiver of a finding
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Waiver {
+    pub state: WaiverState,
+    pub who: String,
+    pub date: String,
+    pub reason: String,
+    pub expires: Option<String>,
+}
+
+/// What a waiver does to its finding
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum WaiverState {
+    Applied,
+    /// What the check judged has changed since
+    Stale,
+    Expired,
+}
+
+/// Tells a finding from the others, also after a reload
+#[derive(Clone, Debug, PartialEq, Eq, Hash, PartialOrd, Ord)]
+pub struct Key {
+    project: ProjectName,
+    board: String,
+    fingerprint: String,
+    power_state: Option<String>,
+}
+
+impl Row {
+    /// What the view remembers the open finding by
+    pub fn key(&self) -> Key {
+        Key {
+            project: self.found.project.clone(),
+            board: self.found.board.clone(),
+            fingerprint: self.found.fingerprint.clone(),
+            power_state: self.found.power_state.clone(),
+        }
+    }
+
+    /// Words that set it apart from a plain finding, each with what it means
+    pub fn marks(&self) -> Vec<(&'static str, &'static str)> {
+        let confidence = match self.found.confidence {
+            Confidence::Certain => None,
+            Confidence::Estimate => Some((
+                "estimate",
+                "It rests on an assumed figure: the open finding says which",
+            )),
+            Confidence::Candidate => Some((
+                "to judge",
+                "Not a rule: the check lists what a person should look at",
+            )),
+        };
+        let waiver = self.waiver.as_ref().map(|w| match w.state {
+            WaiverState::Applied => ("waived", "Accepted in the project file"),
+            WaiverState::Stale => (
+                "waiver out of date",
+                "Its waiver no longer applies: what the check judged has changed",
+            ),
+            WaiverState::Expired => ("waiver expired", "Its waiver is past its last day"),
+        });
+        let baseline = (self.found.baseline == Some(BaselineState::New))
+            .then_some(("new", "Not in the baseline report"));
+        [confidence, waiver, baseline]
+            .into_iter()
+            .flatten()
+            .collect()
+    }
+}
+
+impl Query for FindingsQuery {
+    type Answer = Findings;
+
+    fn run(&self, on: &Selection) -> Findings {
+        let every = FindingFilter {
+            waived: Waived::Show,
+            ..FindingFilter::default()
+        };
+        let mut sources: BTreeMap<Key, VecDeque<(&Selected, &Finding)>> = BTreeMap::new();
+        let mut checked = Vec::new();
+        for selected in &on.projects {
+            let project = &selected.snapshot.project;
+            let Ok(run) = &selected.snapshot.run else {
+                continue;
+            };
+            checked.push(Checked {
+                project: project.clone(),
+                ran: run.report.summary.ran,
+                not_run: run.report.summary.not_run,
+            });
+            for f in run.report.findings.iter().chain(&run.report.candidates) {
+                let key = Key {
+                    project: project.clone(),
+                    board: f.board.clone(),
+                    fingerprint: f.fingerprint.clone(),
+                    power_state: f.state.clone(),
+                };
+                sources.entry(key).or_default().push_back((selected, f));
+            }
+        }
+        let groups = on.findings(&every, GroupBy::Severity);
+        let rows = groups.into_iter().flat_map(|g| g.findings);
+        Findings {
+            rows: rows
+                .filter_map(|found| {
+                    let mut row = Row::bare(found);
+                    let (selected, f) = sources.get_mut(&row.key())?.pop_front()?;
+                    row.fill(&selected.snapshot, f);
+                    Some(row)
+                })
+                .collect(),
+            not_checked: on
+                .not_checked()
+                .into_iter()
+                .map(|(project, error)| NotChecked {
+                    project,
+                    reason: error.to_string(),
+                })
+                .collect(),
+            checked,
+        }
+    }
+}
+
+impl Row {
+    fn bare(found: FindingRow) -> Row {
+        Row {
+            found,
+            subjects: Vec::new(),
+            related: Vec::new(),
+            members: Vec::new(),
+            facts: Vec::new(),
+            also: Vec::new(),
+            variant: None,
+            places: Vec::new(),
+            waiver: None,
+        }
+    }
+
+    /// Adds what the row of the workspace query leaves out
+    fn fill(&mut self, snapshot: &Snapshot, f: &Finding) {
+        let items = |of: &[SubjectRef]| of.iter().filter_map(|s| Item::of(snapshot, s)).collect();
+        self.subjects = items(&f.subjects);
+        self.related = items(&f.related);
+        let members = self.subjects.iter().flat_map(|s| s.members.iter().cloned());
+        self.members = members.collect();
+        let figure = |fact: &better_erc::checks::FindingFact| Figure {
+            name: fact.name.clone(),
+            value: fact.value.clone(),
+            source: source(&fact.source),
+            is_estimate: fact.source.is_estimate(),
+        };
+        self.facts = f.facts.iter().map(figure).collect();
+        self.also = f.also.clone();
+        self.variant = f.variant.clone();
+        for place in &f.locations {
+            let line = place.line.map(|l| format!(":{l}")).unwrap_or_default();
+            let text = format!("{}{line}, {}", place.file, place.what);
+            if !self.places.contains(&text) {
+                self.places.push(text);
+            }
+        }
+        self.waiver = f.waiver.as_ref().map(Waiver::of);
+    }
+}
+
+impl Waiver {
+    fn of(w: &better_erc::checks::project_file::waiver::FindingWaiver) -> Waiver {
+        use better_erc::checks::project_file::waiver::WaiverStatus;
+        Waiver {
+            state: match w.status {
+                WaiverStatus::Applied => WaiverState::Applied,
+                WaiverStatus::Stale { .. } => WaiverState::Stale,
+                WaiverStatus::Expired => WaiverState::Expired,
+            },
+            who: w.who.clone(),
+            date: day(&w.date.to_string()),
+            reason: w.reason.clone(),
+            expires: w.expires.as_ref().map(|e| day(&e.to_string())),
+        }
+    }
+}
+
+/// The day of a time: waivers are dated by the day
+fn day(time: &str) -> String {
+    time.split('T').next().unwrap_or(time).to_owned()
+}
+
+impl Item {
+    /// The name as the view shows it: a sheet's and a board's say what they are, a bare `/` tells nobody
+    pub fn shown(&self) -> Named {
+        let name = match self.kind.as_str() {
+            "sheet" | "board" => format!("{} {}", self.kind, self.named.name),
+            _ => self.named.name.clone(),
+        };
+        Named {
+            item: self.named.item.clone(),
+            name,
+        }
+    }
+
+    fn of(snapshot: &Snapshot, s: &SubjectRef) -> Option<Item> {
+        let item = snapshot.item(s.subject)?;
+        Some(Item {
+            kind: s.kind.clone(),
+            members: members(snapshot, s.subject).unwrap_or_else(|| vec![item.clone()]),
+            named: Named {
+                item,
+                name: s.name.clone(),
+            },
+        })
+    }
+}
+
+/// The nets a net is joined to over the links, itself among them; `None` for what is no net
+fn members(snapshot: &Snapshot, subject: Subject) -> Option<Vec<ItemRef>> {
+    let Subject::Net(board, net) = subject else {
+        return None;
+    };
+    let circuit = snapshot.circuit(board)?;
+    let whole = circuit.net(board, net)?;
+    let nets = circuit.members(whole).iter();
+    Some(
+        nets.filter_map(|(b, n)| snapshot.item(Subject::Net(*b, *n)))
+            .collect(),
+    )
+}
+
+/// Where a fact comes from, in words
+fn source(from: &Provenance) -> String {
+    match from {
+        Provenance::Schematic { file } => format!("from the schematic {file}"),
+        Provenance::Netlist { file } => format!("from the netlist {file}"),
+        Provenance::Board { file } => format!("from the board file {file}"),
+        Provenance::Placement { file } => format!("from the placement file {file}"),
+        Provenance::Pdf { file, .. } if from.is_estimate() => {
+            format!("read from how {file} is drawn")
+        }
+        Provenance::Pdf { file, .. } => format!("from {file}"),
+        Provenance::KicadProject { file } => format!("from the KiCad project {file}"),
+        Provenance::ProjectFile { file, key } => format!("set in {file}, {key}"),
+        Provenance::Internals { name, pin } => {
+            format!("from what is inside the part: {name}, pin {pin}")
+        }
+        Provenance::PartDb { file, entry } => format!("from the part data {file}, {entry}"),
+        Provenance::Store { part } => format!("from the part store, part {part}"),
+        Provenance::Vendor { name } => format!("from the vendor {name}"),
+        Provenance::Datasheet { doc } => format!("from the datasheet {doc}"),
+        Provenance::Distributor { name } => format!("from the distributor {name}"),
+        Provenance::Llm { model } => {
+            format!("read from a datasheet by {model}, not reviewed yet")
+        }
+        Provenance::Manual { who } => format!("entered by {who}"),
+        Provenance::Derived { rule } => format!("worked out: {rule}"),
+        Provenance::Assumed { rule } => format!("assumed: {rule}"),
+    }
+}
