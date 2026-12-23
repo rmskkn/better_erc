@@ -19,7 +19,7 @@ References used throughout:
 
 | Check | Severity | Status |
 |---|---|---|
-| [`GND-1` Split grounds without an isolated circuit: warn, point to books and pages](gnd-1.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`GND-1` Split grounds without an isolated circuit, except the local ground of a single regulator: warn, point to books and pages](gnd-1.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`GND-2` Suggest a Y cap between isolated grounds](gnd-2.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`GND-3` Analog and digital grounds joined at more than one point, or not joined at all](gnd-3.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`GND-4` Net crossing an isolation barrier: a label or power symbol of one side used on the other (`GND` on the isolated side)](gnd-4.md) | error | <span class="berc-dot berc-done">●</span> done |

@@ -176,7 +176,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 
 ## Checks: Grounds and isolation (`GND`)
 
-- ✅ [GND-1 Split grounds without an isolated circuit](features/gnd/GND-1-split-grounds-without-an-isolated.md): Split grounds without an isolated circuit.
+- ✅ [GND-1 Split grounds without an isolated circuit](features/gnd/GND-1-split-grounds-without-an-isolated.md): Split grounds without an isolated circuit, except a single regulator's local ground.
 - 🚧 [GND-2 Suggest a Y cap between isolated grounds](features/gnd/GND-2-suggest-a-y-cap-between.md): Suggest a Y cap between isolated grounds.
 - ✅ [GND-3 Analog ground joints](features/gnd/GND-3-analog-ground-joints.md): Analog ground joined to other grounds by zero or several parts.
 - ✅ [GND-4 Net crossing an isolation barrier](features/gnd/GND-4-net-crossing-an-isolation-barrier.md): Net crossing an isolation barrier.
@@ -634,7 +634,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [DBG-16 No LED on an MCU](features/dbg/DBG-16-no-led-on-an.md): LEDs on the board, none driven by an MCU.
 - ✅ [DBG-17 SWD without reset or SWO](features/dbg/DBG-17-swd-without-reset-or.md): SWD header without reset or SWO.
 - ✅ [DBG-18 Unprobed bus lines](features/dbg/DBG-18-unprobed-bus-lines.md): I2C or SPI bus lines without a test point or header.
-- ✅ [DBG-19 Debug header VTref not wired straight to the target rail; a header VCC pin that back-powers the board](features/dbg/DBG-19-debug-header-vtref-not-wired.md): Debug header VTref not wired straight to the target rail, or a header supply pin that back-powers the board.
+- ✅ [DBG-19 Debug header VTref not wired straight to the target rail; a header VCC pin that back-powers the board](features/dbg/DBG-19-debug-header-vtref-not-wired.md): Debug header VTref not wired to the target rail, or a header supply pin that back-powers the board.
 - 🚧 [DBG-20 No hardware way to reset or power-cycle bus peripherals after an MCU-only reset](features/dbg/DBG-20-no-hardware-way-to-reset.md): No hardware way to reset or power-cycle bus peripherals after an MCU-only reset.
 - 🚧 [DBG-21 JTAG pulls: TCK without a pull-down, TMS and TDI without pull-ups, nTRST floating](features/dbg/DBG-21-jtag-pulls-tck-without-a.md): JTAG pulls: TCK without a pull-down, TMS and TDI without pull-ups, nTRST floating.
 - ✅ [DBG-22 SWDIO without a pull-up or SWCLK without a pull-down (10k-100k)](features/dbg/DBG-22-swdio-without-a-pull-up.md): SWDIO without a pull-up or SWCLK without a pull-down (10k-100k).
@@ -704,7 +704,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [DRAW-10 Unaligned labels](features/draw/DRAW-10-unaligned-labels.md): Stacked labels not aligned.
 - ✅ [DRAW-11 Vertical label](features/draw/DRAW-11-vertical-label.md): Net label written vertically where it fits horizontally: on its wire, or on a stub of one bend.
 - ✅ [DRAW-12 Turned symbol](features/draw/DRAW-12-turned-symbol.md): Mirrored or turned symbol with its inputs facing right and outputs left.
-- ✅ [DRAW-13 Sheet pin sides](features/draw/DRAW-13-sheet-pin-sides.md): Sheet symbol with inputs on the right or outputs on the left.
+- ✅ [DRAW-13 Sheet pin sides](features/draw/DRAW-13-sheet-pin-sides.md): Sheet symbols with inputs on the right or outputs on the left.
 - 🚧 [DRAW-14 Connector inside the sheet](features/draw/DRAW-14-connector-inside-the-sheet.md): Connector not at the sheet's edge.
 - ✅ [DRAW-15 Distant decoupling capacitor](features/draw/DRAW-15-distant-decoupling-capacitor.md): Decoupling capacitor drawn far from its pin.
 - ✅ [DRAW-16 Sheet fill](features/draw/DRAW-16-sheet-fill.md): Drawing fills too little of the sheet, or runs into the frame or title block.
