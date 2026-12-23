@@ -50,6 +50,7 @@ The core is a chain of crates, each building on the one before: the model, the r
 | `better_erc` | the library: all of the above, plus diff, footprint review, probe access and field placement |
 | `berc` | the command line tool |
 | `better_erc_app` | the egui desktop app, binary `better_erc` |
+| `better_erc_review` | the app's footprint review: a footprint drawn over its datasheet, with its 3D model |
 | `better_erc_cxx` | the C++ bridge that the KiCad fork's schematic editor calls |
 | `erc_book` | writes the book's check pages |
 | `erc_fake_mx3` | a fake mx3 backend for the tests of the mx3 part source |

@@ -4,5 +4,5 @@ title: Review location
 status: done
 summary: Where a footprint review was made (document, page, scale, placement) kept with the review.
 code:
-  - better_erc_app/src/tabs/footprint_review/recorded.rs
+  - better_erc_review/src/recorded.rs
 ---

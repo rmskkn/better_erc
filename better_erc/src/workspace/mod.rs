@@ -5,7 +5,7 @@
 //! it was read from changes, the project is loaded again and the new snapshot takes the old one's place; a load that
 //! fails leaves the old one. What happens comes as [`Event`]s.
 //!
-//! - An [`ItemRef`] names any item of an open project by its names, with a text form (`fixture:b153b/U501.3`).
+//! - An [`ItemRef`] names any item of an open project by its names, with a text form (`fixture:sensor/U501.3`).
 //! - [`Workspace::select`] gives the boards of a [`Scope`] as a [`Selection`], whose queries answer the views with
 //!   plain data: findings, nets, parts, links, power and I2C buses.
 //! - One power state per project is chosen for every query ([`Workspace::set_power_state`]).
