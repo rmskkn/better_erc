@@ -20,9 +20,12 @@
 
 **How to check.** For every signal, solve the network of its resistors, ferrites and fuses with each rail at its voltage (`NET-5`). Three results are findings:
 
-- The level is above the absolute maximum of an input or two-way pin, and at least `current_min` (10 µA) can flow into it. A clamp diode on the board behind `clamp_resistor` (100 Ω) or more is accepted.
+- The level is above the absolute maximum of an input or two-way pin, and at least `current_min` (10 µA) can flow into it. A clamp on the board behind `clamp_resistor` (100 Ω) or more is accepted, as in `LVL-10`.
 - The level is more than `above_supply` (0.3 V) above the supply of a push-pull output, and at least `current_min` flows back: a warning.
+- The level is more than `above_supply` above the supply of a translator's pin with a pull-up inside, which carries at least `current_min` back into that supply: a warning.
 - The level is below the high threshold of an input that nothing else drives. A line with a resistor to ground is not judged this way.
+
+The 10 µA, 0.3 V and 100 Ω are chosen values.
 
 The supply of a pin on a part with several comes from part data (`NET-7`). Not judged: lines of open-drain outputs and I2C (`LVL-2`, `LVL-10`), a driver that is itself too high for the input (`LVL-10`), enables of converters (`RAIL-15`), dividers into an ADC (`ANA-13`, `ANA-20`), and LEDs or other parts that are not resistors.
 
