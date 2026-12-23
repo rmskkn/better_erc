@@ -226,7 +226,7 @@ impl Canvas {
         {
             let name = self.drawn.as_ref().and_then(|d| d.of.first());
             let name = name.map_or("power", |m| m.name.as_str());
-            export::save(session.clone(), format!("{name} power.svg"), svg);
+            export::save(session, format!("{name} power.svg"), svg);
         }
     }
 }
