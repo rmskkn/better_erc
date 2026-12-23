@@ -10,6 +10,7 @@ use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
+mod calc;
 mod compare;
 mod complete;
 mod guidance;
@@ -203,6 +204,13 @@ enum Command {
     /// --findings.
     #[command(after_help = lookup::PART_AFTER_HELP)]
     Part(lookup::PartArgs),
+    /// What the circuits do in figures: divider voltages and the like, with tolerances and where each number is from
+    ///
+    /// Each calculation finds its circuits itself. A figure shows its value with the lowest and highest it takes over
+    /// the tolerances, or says why it is unknown. Linked boards are one circuit. --list names the calculations with
+    /// their inputs. No check runs.
+    #[command(after_help = calc::AFTER_HELP)]
+    Calc(calc::CalcArgs),
     /// Compare two designs: their placements (--pnp) or their nets (--nets)
     ///
     /// --pnp: A and B are PnP files (KiCad, Altium, Allegro CSV), board files (.kicad_pcb) or KiCad projects with
@@ -850,6 +858,7 @@ fn main() -> ExitCode {
         Command::ProbeAccess(args) => probe_access(&args),
         Command::Net(args) => lookup::net(&args),
         Command::Part(args) => lookup::part(&args),
+        Command::Calc(args) => calc::calc(args),
         Command::Checks {
             command:
                 ChecksCommand::List {

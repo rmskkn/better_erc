@@ -830,7 +830,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [RPT-3 DC-DC report](features/rpt/RPT-3-dc-dc-report.md): DC-DC: input and output caps, inductor value, saturation current.
 - 📋 [RPT-4 MOSFET losses](features/rpt/RPT-4-mosfet-losses.md): DC-DC power MOSFET losses.
 - 📋 [RPT-5 Rail sensitivity](features/rpt/RPT-5-rail-sensitivity.md): Rail sensitivity, such as a battery on 3V3 going down to 3 V or lower.
-- 🚧 [RPT-6 Voltage dividers](features/rpt/RPT-6-voltage-dividers.md): Voltage dividers: ratios, coefficients, multi-resistor HV dividers with max voltage.
+- ✅ [RPT-6 Voltage dividers](features/rpt/RPT-6-voltage-dividers.md): Voltage dividers: ratio, coefficient, tap voltage, and the highest voltage a chain of resistors takes.
 - 📋 [RPT-7 Divider bandwidth](features/rpt/RPT-7-divider-bandwidth.md): Divider with a cap: bandwidth.
 - 📋 [RPT-8 Zener across a divider](features/rpt/RPT-8-zener-across-a-divider.md): Zener in parallel with a voltage divider: offset graph.
 - 📋 [RPT-9 Filter characteristics](features/rpt/RPT-9-filter-characteristics.md): Filter characteristics.
@@ -895,6 +895,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [VIEW-41 Findings view](features/view/VIEW-41-findings-view.md): Findings view: grouped, filtered findings; the open one shows its fix, items, figures with sources and the check's page.
 - 🚧 [VIEW-42 MCU pins view](features/view/VIEW-42-mcu-pins.md): MCU pins view: each controller's pins with function, levels before firmware, pulls and far ends, conflicts first.
 - ✅ [VIEW-43 Parts view](features/view/VIEW-43-parts-view.md): Parts view: every part with its findings, class, value, order code, footprint, sheet, supply and whether it is fitted, filtered and in any order.
+- ✅ [VIEW-52 Calculations view](features/view/VIEW-52-calculations.md): Calculations page: the circuits that each calculation finds, with their figures, tables, curves, notes and inputs ([docs/calculations.md](docs/calculations.md)).
 
 ## App (`APP`)
 
@@ -935,6 +936,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [TOOL-26 Net and part lookup](features/tool/TOOL-26-net-and-part-lookup.md): `berc net` and `berc part`: a net's names, pins, passives as a tree with roles, divider and rails, `--sch` the net drawn top to bottom in the terminal; a part's pins and nets ([docs/net-lookup.md](docs/net-lookup.md)).
 - ✅ [TOOL-27 Parts list](features/tool/TOOL-27-parts-list.md): `berc parts list`: every part of one or more designs with symbol, class, MPNs and footprint, as JSON with each pin's net, type, use and no-connect flag ([docs/net-lookup.md](docs/net-lookup.md)).
 - ✅ [TOOL-28 Compare two berc versions](features/tool/TOOL-28-compare-two-berc-versions.md): `berc checks compare --against BERC`: findings gone and added per design and check between two berc versions ([docs/development.md](docs/development.md)).
+- ✅ [TOOL-29 Calculations on the command line](features/tool/TOOL-29-berc-calc.md): `berc calc`: what the circuits of a design do in figures with tolerances and sources, as text, JSON or Markdown ([docs/calculations.md](docs/calculations.md)).
 
 ## Code generation (`GEN`)
 

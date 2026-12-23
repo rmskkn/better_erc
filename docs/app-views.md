@@ -35,6 +35,8 @@ Add the module and the widget type to `views/mod.rs`. A view that belongs in a f
 | Need | Part |
 |---|---|
 | a part, pin, net or board | `name`, `net_name`: a click selects it, and the pointer on it lights it in every view |
+| several of them over as many lines as they take | `names` |
+| where a value comes from, in words | `source` |
 | whether a net has its supply | `supply` |
 | a voltage | `volts`, `net_volts` |
 | a text that may be missing | `text_or_dash` |

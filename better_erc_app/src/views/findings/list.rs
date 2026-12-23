@@ -6,7 +6,7 @@ use super::query::{Findings, Item, Key, Row};
 use super::sign::{self, sign};
 use crate::draw;
 use crate::session::{Focus, Request};
-use egui::{Align, Label, Layout, RichText, Sense, TextStyle, TextWrapMode, Ui, WidgetText};
+use egui::{Align, Label, Layout, RichText, Sense, Ui};
 use egui_extras::{Column, TableBuilder, TableRow};
 use ve_theme::{Tone, UiExt};
 
@@ -197,7 +197,7 @@ fn items_in_a_line(ui: &mut Ui, focus: &Focus, items: &[Item], out: &mut Vec<Req
     for (at, item) in left.by_ref() {
         let is_last = at + 1 == items.len();
         let room = ui.available_width() - if is_last { 0.0 } else { REST_WIDTH };
-        if at > 0 && width(ui, &item.shown().name) > room {
+        if at > 0 && draw::name_width(ui, &item.shown().name) > room {
             rest = Some(at);
             break;
         }
@@ -219,29 +219,11 @@ fn items_in_a_line(ui: &mut Ui, focus: &Focus, items: &[Item], out: &mut Vec<Req
 
 /// The names of items over as many lines as they take
 pub(super) fn items_wrapped(ui: &mut Ui, focus: &Focus, items: &[Item], out: &mut Vec<Request>) {
-    ui.horizontal_wrapped(|ui| {
-        ui.spacing_mut().item_spacing.x = ui.tokens().space.m;
-        for (at, item) in items.iter().enumerate() {
-            // A name that does not fit starts a line: the label would be cut instead
-            if at > 0 && width(ui, &item.shown().name) > ui.available_size_before_wrap().x {
-                ui.end_row();
-            }
-            name(ui, focus, item, out);
-        }
-    });
+    let shown: Vec<_> = items.iter().map(Item::shown).collect();
+    let members = items.iter().map(|i| i.members.as_slice());
+    draw::names(ui, focus, shown.iter().zip(members), out);
 }
 
 fn name(ui: &mut Ui, focus: &Focus, item: &Item, out: &mut Vec<Request>) {
     draw::name(ui, focus, &item.shown(), &item.members, out);
-}
-
-fn width(ui: &Ui, text: &str) -> f32 {
-    let text = WidgetText::from(text);
-    let galley = text.into_galley(
-        ui,
-        Some(TextWrapMode::Extend),
-        f32::INFINITY,
-        TextStyle::Body,
-    );
-    galley.size().x
 }

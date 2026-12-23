@@ -2,6 +2,7 @@
 
 mod boards;
 mod buses;
+mod calc;
 mod findings;
 mod mcu;
 mod nets;
@@ -11,6 +12,7 @@ mod trace;
 
 pub use boards::{BoardsQuery, BoardsView};
 pub use buses::{BusesQuery, BusesView};
+pub use calc::{CalcQuery, CalcView};
 pub use findings::{FindingsQuery, FindingsView};
 pub use mcu::{McuQuery, McuView};
 pub use nets::{NetsQuery, NetsView};

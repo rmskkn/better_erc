@@ -5,15 +5,24 @@ use super::item::{Item, ItemRef};
 use super::names::Names;
 use super::{OpenSpec, ProjectName};
 use erc_analysis::class::PartClasses;
+use erc_analysis::conduction::Conduction;
+use erc_analysis::feed::Feeds;
 use erc_analysis::i2c::I2cBuses;
 use erc_analysis::i2c_address::{AddressInputs, I2cDevice};
+use erc_analysis::passive_role::PassiveRoles;
+use erc_analysis::passive_tech::PassiveTech;
+use erc_analysis::pins::Pins;
 use erc_analysis::power::Power;
 use erc_analysis::power_states::{PowerState, PowerStates};
 use erc_analysis::power_tree::PowerTree;
+use erc_analysis::value::Values;
+use erc_calc::ProjectFacts;
 use erc_checks::{CheckError, CheckRun, Config, Ctx, Project};
+use erc_model::part_data::McuPins;
 use erc_model::system::SystemMap;
 use erc_model::{Board, BoardId, Design, NetId, PartId, PinId, Subject, VariantId, View};
 use erc_parts::PartsLock;
+use erc_parts::db::{BoardParts, ProjectParts};
 use std::collections::{BTreeMap, BTreeSet};
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -69,7 +78,22 @@ pub struct Circuit {
 #[derive(Clone, Debug)]
 pub struct Analyses {
     pub classes: PartClasses,
+    pub values: Values,
     pub power: Power,
+    pub feeds: Feeds,
+    /// The part files' entries for the board's parts
+    pub part_data: BoardParts,
+    /// The project's own part files
+    pub part_files: ProjectParts,
+    pub mcu: McuPins,
+    pub pins: Pins,
+    pub conduction: Conduction,
+    pub passive_roles: PassiveRoles,
+    pub passive_tech: PassiveTech,
+    /// The parts snapshot of the project
+    pub lock: Option<PartsLock>,
+    /// What the project states for the calculations
+    pub facts: ProjectFacts,
     pub power_tree: PowerTree,
     pub power_states: PowerStates,
     pub i2c: I2cBuses,
@@ -278,6 +302,30 @@ impl Circuit {
         name.and_then(|name| states.iter().find(|s| s.name == name))
             .or_else(|| states.first())
     }
+
+    /// What a calculation reads, in the state [`Circuit::state`] gives for `state`
+    pub fn calc(&self, state: Option<&str>) -> erc_calc::Circuit<'_> {
+        let of = &*self.analyses;
+        erc_calc::Circuit {
+            view: self.view(),
+            classes: &of.classes,
+            values: &of.values,
+            power: &of.power,
+            feeds: &of.feeds,
+            data: &of.part_data,
+            part_files: &of.part_files,
+            mcu: &of.mcu,
+            pins: &of.pins,
+            tree: &of.power_tree,
+            conduction: &of.conduction,
+            states: &of.power_states,
+            state: self.state(state),
+            roles: &of.passive_roles,
+            tech: &of.passive_tech,
+            lock: of.lock.as_ref(),
+            project: &of.facts,
+        }
+    }
 }
 
 impl Analyses {
@@ -294,13 +342,34 @@ impl Analyses {
         .devices();
         Analyses {
             classes: cx.classes().clone(),
+            values: cx.values().clone(),
             power: cx.power().clone(),
+            feeds: cx.feeds().clone(),
+            part_data: cx.part_data().clone(),
+            part_files: cx.config().part_files.clone(),
+            mcu: cx.mcu_pins().clone(),
+            pins: cx.pins().clone(),
+            conduction: cx.conduction().clone(),
+            passive_roles: cx.passive_roles().clone(),
+            passive_tech: cx.passive_tech().clone(),
+            lock: cx.parts().cloned(),
+            facts: crate::calc::project_facts(cx),
             power_tree: cx.power_tree().clone(),
             power_states: cx.power_states().clone(),
             i2c: cx.i2c().clone(),
             i2c_devices,
         }
     }
+}
+
+/// The circuits of an opened project without a run of the checks, for a command that shows only them
+pub(crate) fn circuits_of(
+    project: &Project,
+    variant: Option<&str>,
+    config: &Config,
+) -> Vec<Circuit> {
+    let design = applied(&project.imported.design, config);
+    circuits(&design, variant, config, project.parts.as_deref())
 }
 
 /// The design with its linked boards, needles and internals, as the engine checks it

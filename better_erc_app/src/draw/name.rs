@@ -3,7 +3,10 @@
 use crate::session::{Focus, Request};
 use better_erc::workspace::query::{Named, NetRow};
 use better_erc::workspace::{Item, ItemRef};
-use egui::{CursorIcon, Label, Response, RichText, Sense, Stroke, StrokeKind, Ui};
+use egui::{
+    CursorIcon, Label, Response, RichText, Sense, Stroke, StrokeKind, TextStyle, TextWrapMode, Ui,
+    WidgetText,
+};
 use ve_theme::UiExt;
 
 /// A part, pin, net or board by its name, cut to the room it has.
@@ -68,6 +71,37 @@ pub fn name(
         ui.muted_label(about(named, items));
         ui.muted_label("Click: select. Ctrl+click: add to the selection or take out.");
     })
+}
+
+/// The names of items over as many lines as they take, each with its members
+pub fn names<'a>(
+    ui: &mut Ui,
+    focus: &Focus,
+    items: impl IntoIterator<Item = (&'a Named, &'a [ItemRef])>,
+    out: &mut Vec<Request>,
+) {
+    ui.horizontal_wrapped(|ui| {
+        ui.spacing_mut().item_spacing.x = ui.tokens().space.m;
+        for (at, (named, members)) in items.into_iter().enumerate() {
+            // A name that does not fit starts a line: the label would be cut instead
+            if at > 0 && name_width(ui, &named.name) > ui.available_size_before_wrap().x {
+                ui.end_row();
+            }
+            name(ui, focus, named, members, out);
+        }
+    });
+}
+
+/// The width of a name that is not cut
+pub fn name_width(ui: &Ui, text: &str) -> f32 {
+    let text = WidgetText::from(text);
+    let galley = text.into_galley(
+        ui,
+        Some(TextWrapMode::Extend),
+        f32::INFINITY,
+        TextStyle::Body,
+    );
+    galley.size().x
 }
 
 /// A net by its name, for all its members

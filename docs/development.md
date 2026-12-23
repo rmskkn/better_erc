@@ -44,6 +44,7 @@ The core is a chain of crates, each building on the one before: the model, the r
 | `erc_import` | the [importer registry](importers.md) with Altium, OrCAD, pick-and-place and Smart PDF importers |
 | `erc_analysis` | analyses over the model: part classes, values, rails and grounds, I2C buses, pin names, pulls |
 | `erc_checks` | the [check engine](engine.md), one file per check, the embedded catalogue, the reports |
+| `erc_calc` | the [calculations](calculations.md): one file per calculation, each gives the figures of the circuits it finds |
 | `erc_parts` | the [parts snapshot](parts.md) the checks read, and the part sources a refresh asks; the [part database](part-database.md) |
 | `erc_step` | the STEP reader behind the 3D model checks of [footprint review](footprint-review.md) |
 | `erc_levels` | the [signal-level database](signal-levels.md) |
