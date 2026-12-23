@@ -1,6 +1,7 @@
 //! The termination of a bus between its two lines, and what the project states of the node's place on the bus.
 
 use super::bus_transceiver::{terminates_itself, wired};
+use super::line_resistance::{Between, Current, between};
 use crate::{Ctx, Finding};
 use erc_analysis::conduction::Element;
 use erc_analysis::graph::net_pins;
@@ -11,6 +12,9 @@ use std::collections::{BTreeMap, BTreeSet};
 const PARTS_MAX: usize = 6;
 /// The most steps of the search, so a part with hundreds of pins on a line cannot stall it
 const STEPS_MAX: usize = 20_000;
+
+/// The most resistors in parallel that make up a termination behind a switch
+const PARALLEL_MAX: f64 = 4.0;
 
 /// A bus as this board carries it
 pub(super) struct Bus {
@@ -30,11 +34,8 @@ pub(super) struct Place {
 
 /// What joins the lines of a bus
 pub(super) enum Termination {
-    /// Always: the parts and their resistance
-    Fixed {
-        parts: Vec<PartId>,
-        ohms: f64,
-    },
+    /// Always, up to the largest resistance that counts; one under the least terminates the bus more than once
+    Fixed(Between),
     /// Through a switch, a jumper, a relay, a header or the transceiver itself, or by a value that does not read
     Selectable,
     None,
@@ -126,18 +127,19 @@ impl Bus {
         if self.transceivers.iter().any(|t| terminates_itself(cx, *t)) {
             return Termination::Selectable;
         }
-        let ways = ways(cx, &self.lines, ohms);
-        let fixed = ways
-            .iter()
-            .filter(|w| w.fixed && w.ohms >= ohms.min)
-            .min_by_key(|w| w.parts.len());
-        match fixed {
-            Some(way) => Termination::Fixed {
-                parts: way.parts.clone(),
-                ohms: way.ohms,
-            },
-            None if ways.is_empty() => Termination::None,
-            None => Termination::Selectable,
+        if let Some(fixed) = between(cx, &self.lines, Current::Edge)
+            && fixed.ohms <= ohms.max
+        {
+            return Termination::Fixed(fixed);
+        }
+        let wide = Ohms {
+            max: ohms.max * PARALLEL_MAX,
+            ..ohms
+        };
+        if ways(cx, &self.lines, wide).iter().any(|way| !way.fixed) {
+            Termination::Selectable
+        } else {
+            Termination::None
         }
     }
 

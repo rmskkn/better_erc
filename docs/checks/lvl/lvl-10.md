@@ -23,7 +23,9 @@
 A resistor in series with an output excuses the level in two cases:
 
 - The limit is relative to the supply, so the input has a clamp diode of its own, and the resistor keeps its current to 1 mA (`own_clamp_current`).
-- A diode to a rail or a Zener diode holds the input, with at least 100 Ω before it (`clamp_resistor`).
+- A diode to a rail or a Zener diode holds the line, with at least 100 Ω between the output and it (`clamp_resistor`). More resistance may follow. A Zener diode that is known to break down only above the limit does not count.
+
+The 1 mA and 100 Ω are chosen values.
 
 A pull-up to the higher rail is no such resistor: its current flows into the lower rail all the time the line is high.
 

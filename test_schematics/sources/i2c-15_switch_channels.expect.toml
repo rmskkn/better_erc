@@ -41,6 +41,42 @@ check = "DBG-18"
 subjects = ["net /SCL_E0", "net /SDA_E0"]
 
 [[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_F", "net /SDA_F"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_F0", "net /SDA_F0"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_F00", "net /SDA_F00"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_G", "net /SDA_G"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_G0", "net /SDA_G0"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_G1", "net /SDA_G1"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_H", "net /SDA_H"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_H0", "net /SDA_H0"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_H1", "net /SDA_H1"]
+
+[[finding]]
 check = "DBG-3"
 subjects = ["part U9"]
 
@@ -60,6 +96,14 @@ confidence = "estimate"
 [[finding]]
 check = "I2C-15"
 subjects = ["part U1", "part U2", "part U3"]
+
+[[finding]]
+check = "I2C-15"
+subjects = ["part U11", "part U12", "part U13", "part U14"]
+
+[[finding]]
+check = "I2C-15"
+subjects = ["part U15", "part U16", "part U17", "part U18"]
 
 [[finding]]
 check = "I2C-15"
@@ -112,6 +156,42 @@ subjects = ["net /SCL_E0"]
 
 [[finding]]
 check = "TEST-5"
+subjects = ["net /SCL_F"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_F0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_F00"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_G"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_G0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_G1"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_H"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_H0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_H1"]
+
+[[finding]]
+check = "TEST-5"
 subjects = ["net /SDA_A"]
 
 [[finding]]
@@ -141,3 +221,64 @@ subjects = ["net /SDA_E"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA_E0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_F"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_F0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_F00"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_G"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_G0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_G1"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_H"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_H0"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_H1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U11", "pin U11.6", "pin U11.7", "pin U11.8", "pin U11.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U12", "pin U12.6", "pin U12.7", "pin U12.8", "pin U12.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U15", "pin U15.6", "pin U15.7", "pin U15.8", "pin U15.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U16", "pin U16.6", "pin U16.7", "pin U16.8", "pin U16.9"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U19", "pin U19.8", "pin U19.9"]
+also = ["TEST-1"]

@@ -2,11 +2,19 @@
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part R1", "part R2", "part R3", "part R4", "part R7", "part R8"]
+subjects = ["part R1", "part R10", "part R11", "part R12", "part R13", "part R14", "part R15", "part R16", "part R2", "part R3", "part R4", "part R7", "part R8", "part R9"]
 
 [[finding]]
 check = "BOM-14"
 subjects = ["board i2c-12_smbus_devices"]
+
+[[finding]]
+check = "DBG-10"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_CH0", "net /SDA_CH0"]
 
 [[finding]]
 check = "DBG-18"
@@ -22,11 +30,23 @@ subjects = ["net /SCL_HARD", "net /SDA_HARD"]
 
 [[finding]]
 check = "DBG-18"
+subjects = ["net /SCL_HIGH", "net /SDA_HIGH"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_LOW", "net /SDA_LOW"]
+
+[[finding]]
+check = "DBG-18"
 subjects = ["net /SCL_SOFT", "net /SDA_SOFT"]
 
 [[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_UP", "net /SDA_UP"]
+
+[[finding]]
 check = "DBG-3"
-subjects = ["part U1"]
+subjects = ["part U1", "part U6", "part U8"]
 
 [[finding]]
 check = "DBG-4"
@@ -51,7 +71,15 @@ confidence = "estimate"
 
 [[finding]]
 check = "I2C-12"
+subjects = ["net /SCL_LOW", "net /SDA_LOW", "part U6"]
+
+[[finding]]
+check = "I2C-12"
 subjects = ["net /SCL_SOFT", "net /SDA_SOFT", "part U1"]
+
+[[finding]]
+check = "I2C-12"
+subjects = ["net /SCL_UP", "net /SDA_UP", "part U8"]
 
 [[finding]]
 check = "RAIL-19"
@@ -81,6 +109,10 @@ subjects = ["net GND"]
 
 [[finding]]
 check = "TEST-5"
+subjects = ["net /SCL_CH0"]
+
+[[finding]]
+check = "TEST-5"
 subjects = ["net /SCL_CONV"]
 
 [[finding]]
@@ -93,7 +125,23 @@ subjects = ["net /SCL_HARD"]
 
 [[finding]]
 check = "TEST-5"
+subjects = ["net /SCL_HIGH"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_LOW"]
+
+[[finding]]
+check = "TEST-5"
 subjects = ["net /SCL_SOFT"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_UP"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_CH0"]
 
 [[finding]]
 check = "TEST-5"
@@ -109,4 +157,21 @@ subjects = ["net /SDA_HARD"]
 
 [[finding]]
 check = "TEST-5"
+subjects = ["net /SDA_HIGH"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_LOW"]
+
+[[finding]]
+check = "TEST-5"
 subjects = ["net /SDA_SOFT"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_UP"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U9", "pin U9.6", "pin U9.7", "pin U9.8", "pin U9.9"]
+also = ["TEST-1"]

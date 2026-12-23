@@ -362,6 +362,15 @@ fn amplifiers_switches_and_logic() {
             ("OE#", T::Input, oe(true)),
         ],
     );
+    check(
+        PartClass::Translator { class: None },
+        "SN74AVC4T245",
+        &[
+            ("1DIR", T::Input, Some(U::Direction)),
+            ("2~{OE}", T::Input, oe(true)),
+            ("~{1OE}", T::Input, oe(true)),
+        ],
+    );
     // One unnamed input of a tri-state gate is its output enable, which one stays open
     check(
         LOGIC,
@@ -663,17 +672,17 @@ fn a_port_with_a_crystal_is_an_oscillator_pin() {
 
 #[test]
 fn the_gates_of_a_dual_mosfet() {
-    let dual = |units: [u32; 2], names: [&'static str; 6]| {
+    let on = |gates: [&'static str; 2], units: [u32; 2], names: [&'static str; 6]| {
         let mut b = Board::default();
         let q1 = add(
             &mut b,
             "Q1",
             "Transistor_FET:Q_Dual_NMOS",
             &[
-                (names[0], T::Input, units[0], "GA"),
+                (names[0], T::Input, units[0], gates[0]),
                 (names[1], T::Passive, units[0], "SA"),
                 (names[2], T::Passive, units[0], "DA"),
-                (names[3], T::Input, units[1], "GB"),
+                (names[3], T::Input, units[1], gates[1]),
                 (names[4], T::Passive, units[1], "SB"),
                 (names[5], T::Passive, units[1], "DB"),
             ],
@@ -682,6 +691,8 @@ fn the_gates_of_a_dual_mosfet() {
         let ids = b.part(q1).pins.clone();
         (pins.transistors(b.view(None), q1), ids)
     };
+    let dual = |units, names| on(["GA", "GB"], units, names);
+    let one_net = |names| on(["RAIL", "RAIL"], [1, 1], names);
     let two = |ids: &[PinId]| {
         vec![
             TransistorPins {
@@ -700,6 +711,11 @@ fn the_gates_of_a_dual_mosfet() {
     assert_eq!(by_unit, two(&ids));
     let (by_number, ids) = dual([1, 1], ["G1", "S1", "D1", "G2", "S2", "D2"]);
     assert_eq!(by_number, two(&ids));
+    let (pads, ids) = one_net(["G", "S", "D", "G", "S", "D"]);
+    assert_eq!(pads.len(), 1);
+    assert_eq!(pads[0].source, [ids[1], ids[4]]);
+    let (shifter, ids) = one_net(["G1", "S1", "D1", "G2", "S2", "D2"]);
+    assert_eq!(shifter, two(&ids));
     let (open, _) = dual([1, 1], ["G", "S", "D", "G", "S", "D"]);
     assert_eq!(open, []);
 }
