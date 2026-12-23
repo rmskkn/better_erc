@@ -44,6 +44,7 @@ Everything else comes from `ve_theme` and `ve_device`. Colours come from `ui.tok
 ## Rules for the drawing
 
 - The UI thread never reads a file, runs a check or waits for a lock that a long job holds. That work goes into a query.
+- A thread owns nothing of the window: no `egui::Context`, `Session`, `Repainter`, `Jobs` or `Messages`. The last owner frees the window's textures, and a thread that does so while the process exits crashes. A query needs none of them. A thread that has something to say takes `Session::speaker`.
 - Only the rows on screen are drawn: use `TableBuilder` with `body.rows`, or `ScrollArea::show_rows`.
 - Every control and every column header says on hover what it does or means. A control that is off says why.
 - Nothing jumps: columns have fixed or dragged widths, and values keep the room of their widest text.
