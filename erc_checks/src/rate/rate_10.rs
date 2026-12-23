@@ -30,7 +30,7 @@ static META: CheckMeta = CheckMeta {
         Need::Conduction,
         Need::PartDb,
     ],
-    overlaps: &[],
+    overlaps: &["RATE-7"],
     params: &[],
 };
 

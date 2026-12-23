@@ -18,7 +18,7 @@
 
 **Example.** Two lines go to a level translator's 3.3 V side, whose pins stand 4.6 V at most, and each has a 5.6 V Zener diode to ground. The Zener diode conducts from 5.2 V at the earliest, so the translator's own structures take the whole overload. A 3.6 V type conducts in time.
 
-**How to check.** For each TVS and Zener diode from a signal to ground, take the lowest absolute maximum of the IC pins on the line, over ferrites, windings and 0 Ω links. Report the diode if it still is off at that voltage: a TVS by its standoff voltage, a Zener diode by its lowest Zener voltage. Report it too if its clamping voltage is above the limit at a pulse of 100 µs or longer (`pulse_min`), such as 10/1000 µs. A shorter pulse (8/20 µs) is not compared, because the pin's own ESD structure takes part of it. A line with a resistor in front of the pin, or with another diode that conducts lower, is left out.
+**How to check.** For each TVS and Zener diode from a signal to ground, take the lowest absolute maximum of the IC pins on the line, over ferrites, windings and 0 Ω links. Report the diode if it still is off at that voltage: a TVS by its standoff voltage, a Zener diode by its lowest Zener voltage. Report it too if its clamping voltage is above the limit at a pulse of 100 µs or longer (`pulse_min`, a chosen value between the usual 8/20 µs and 10/1000 µs pulses). A shorter pulse (8/20 µs) is not compared, because the pin's own ESD structure takes part of it. A line with a resistor in front of the pin, or with another diode that conducts lower, is left out.
 
 **Fix.** A TVS with a lower clamping voltage (a standoff just above the rail's maximum), series resistance between the TVS and the pin to share the surge, or a protected IC with a higher rating.
 

@@ -34,6 +34,8 @@ Where the project file states the voltage, only capacitors are judged here: the 
 
 For a port whose firmware never asks for more than 5 V, state 5 V for its VBUS net in the project file.
 
+The `margin` of 1.1 is a chosen value for tolerance and transients on top of 20 V.
+
 **Fix.** Parts rated 25 V or more (capacitors often 35-50 V for margin against bias and transients), or a switch that disconnects the 5 V-only parts above 5.5 V.
 
 **References.** Wikipedia, USB hardware "USB Power Delivery" (fixed supply voltages up to 20 V).

@@ -582,7 +582,7 @@ Of the 649 checks in the catalogue, better_erc runs 620. By status: 407 done, 21
 - <a id="rate-7" class="berc-in-progress"></a>⚠️ `RATE-7` LED brightness estimate: warn if too bright · impl: mid (NET-5, CFG-5) · [📖](checks/rate/rate-7.md) <!-- CHK-185; split 21 Oct 2026: RATE-10 -->
 - <a id="rate-8" class="berc-in-progress"></a>⚠️ `RATE-8` Temperature ranges that make no sense, e.g. X7R caps but 85 °C ICs · impl: mid (CFG-5, CFG-2) · [📖](checks/rate/rate-8.md) <!-- CHK-47 -->
 - <a id="rate-9" class="berc-done"></a>⚠️ `RATE-9` Resistor voltage rating (high voltage dividers, a single 0402 across 100 V) · impl: mid (NET-5, CFG-2, CFG-9) · [📖](checks/rate/rate-9.md) <!-- from RATE-2 -->
-- <a id="rate-10" class="berc-done"></a>⚠️ `RATE-10` LED current above its maximum forward current · impl: mid (NET-5, CFG-5) · [📖](checks/rate/rate-10.md) <!-- from RATE-7 -->
+- <a id="rate-10" class="berc-done"></a>⚠️ `RATE-10` LED current above its maximum forward current ≈ RATE-7 · impl: mid (NET-5, CFG-5) · [📖](checks/rate/rate-10.md) <!-- from RATE-7 -->
 - <a id="rate-11" class="berc-done"></a>🛑 `RATE-11` Supply pin voltage outside the part's operating range or above its absolute maximum (a 3.3 V rail into a 1.8 V-only part) · impl: mid (NET-5, NET-7, CFG-5) · [📖](checks/rate/rate-11.md) <!-- 21 Oct 2026 -->
 - <a id="rate-12" class="berc-done"></a>🛑 `RATE-12` Regulator input above its maximum Vin (24 V into a 6 V LDO) · impl: mid (NET-5, CFG-2, CFG-5) · [📖](checks/rate/rate-12.md) <!-- 21 Oct 2026 -->
 - <a id="rate-13" class="berc-done"></a>⚠️ `RATE-13` Diode forward current or reverse voltage vs the circuit (a 20 V Schottky on a 24 V rail, a 200 mA diode in a 1 A path) · impl: mid (NET-5, CFG-2, CFG-5) · [📖](checks/rate/rate-13.md) <!-- 21 Oct 2026 -->

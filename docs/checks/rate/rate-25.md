@@ -20,15 +20,15 @@
 
 **Example.** A step-down converter makes 5 V at 2.5 A from 12 V. Its input capacitors carry 1.2 A RMS together. A lone 100 µF electrolytic of 8 mm diameter, rated for 300 mA, gets four times what it may carry. With 20 µF of ceramic beside it, its share falls to about 220 mA.
 
-**How to check.** State the load as `current` of the output net under `[nets]` in the project file. The check computes the RMS current of the capacitors for a converter without losses. The input of a step-down converter and the output of a step-up converter carry pulses of the load current; the other side carries the ripple of the inductor. Capacitors in parallel share the current by their impedance, harmonic by harmonic. A neighbour whose ESR is not stated counts as having none, and the capacitors behind a ferrite bead count too, so that the share of the judged capacitor is never too high.
+**How to check.** State the load as `current` of the output net under `[nets]` in the project file. The check computes the RMS current of the capacitors for a converter without losses, at the nominal input voltage. Where the input has a range that takes in twice the output voltage, a step-down converter's input current is highest there, up to half the load current: compare that by hand. The input of a step-down converter and the output of a step-up converter carry pulses of the load current; the other side carries the ripple of the inductor. Capacitors in parallel share the current by their impedance, harmonic by harmonic. A neighbour whose ESR is not stated counts as having none, and the capacitors behind a ferrite bead count too, so that the share of the judged capacitor is never too high.
 
-The share of each order code is compared with its `ripple_current` in the part data. `load_max` is the largest part of the rating to use, 1 by default. A lower value, such as 0.8, gives a wet electrolytic a longer life. One finding covers the input of a converter, and one its output.
+The share of each order code is compared with its `ripple_current` in the part data. `load_max` is the largest part of the rating to use, 1 by default, which is the rating itself. A lower value, such as 0.8, gives a wet electrolytic a longer life. One finding covers the input of a converter, and one its output.
 
 The rating is the one at 100 kHz and the highest temperature of the capacitor; the factors of the data sheet for other frequencies and temperatures are not applied. A capacitor without a stated rating is not judged, nor is a converter whose frequency, inductor or load is not known, or whose inductor current stops within each period.
 
 **Fix.** More capacitors in parallel, a part with a higher ripple rating (polymer, a larger case), or a lower ripple design.
 
-**References.** Texas Instruments: SLYT670, *How to select input capacitors for a buck converter* (input capacitors); SLVA477C, *Basic Calculation of a Buck Converter's Power Stage*; SLVA372D, *Basic Calculation of a Boost Converter's Power Stage*; SLVA061, *Understanding Boost Power Stages in Switchmode Power Supplies* (output capacitors). Keys of the [PAS page](../pas/pas-1.md) reference list: NIC-AL (ripple heating `Δt = I²R / (βA)`); CDE-AL; VIS-FILM.
+**References.** Texas Instruments: SLYT670, *How to select input capacitors for a buck converter* (input capacitors); SLVA477C, *Basic Calculation of a Buck Converter's Power Stage*; SLVA372D, *Basic Calculation of a Boost Converter's Power Stage*; SLVA061, *Understanding Boost Power Stages in Switchmode Power Supplies* (output capacitors). Keys of the [PAS page](../pas/index.md) reference list: NIC-AL (ripple heating `Δt = I²R / (βA)`); CDE-AL; VIS-FILM.
 
 <!-- berc:generated (written by `just book`) -->
 

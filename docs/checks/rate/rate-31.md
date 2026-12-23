@@ -26,7 +26,7 @@ The value of the resistors is not checked: compare their current with 50 times t
 
 **Fix.** Balancing resistors across each part, an active balancer, or parts rated for the full voltage.
 
-**References.** Keys of the [PAS page](../pas/pas-1.md) reference list: EAT-SC.
+**References.** Keys of the [PAS page](../pas/index.md) reference list: EAT-SC.
 
 <!-- berc:generated (written by `just book`) -->
 

@@ -22,11 +22,13 @@
 
 The project file has to state a current: `[nets."NAME"] current`. Without one the check does not run. It goes through the bead when the bead is the only way into the net's rail: no regulator on that side and no path around it. A current stated for the net in front counts when nothing else takes any of it. When the direction is not clear, nothing is reported. Two beads in parallel share the current in an unknown ratio and are not judged.
 
+At half the rated current, AN-1368 shows beads that lose up to 90 % of their inductance. The 3 % of the voltage (`max_drop`) is a chosen value.
+
 The limit is `max_share` of the rated current, or 1 / `derating.ferrite_bead_i` if that is lower. An MPN without a rated current or a DCR in the snapshot is not judged on it.
 
 **Fix.** A bead with a much higher current rating, an LC filter with a power inductor, or no filter on that rail.
 
-**References.** Ferrite Beads Demystified ("DC bias current considerations"); Wikipedia, Ferrite bead.
+**References.** Analog Devices AN-1368, *Ferrite Bead Demystified* ("DC bias current considerations"); Wikipedia, Ferrite bead.
 
 <!-- berc:generated (written by `just book`) -->
 
