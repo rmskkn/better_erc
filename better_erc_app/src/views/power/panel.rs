@@ -53,12 +53,7 @@ pub(crate) fn panel(ui: &mut Ui, session: &Session, out: &mut Vec<Request>) {
     );
 }
 
-fn show(
-    ui: &mut Ui,
-    page: Filtered<'_, PowerFilter>,
-    maps: &[PowerMap],
-    out: &mut Vec<Request>,
-) {
+fn show(ui: &mut Ui, page: Filtered<'_, PowerFilter>, maps: &[PowerMap], out: &mut Vec<Request>) {
     let is_rail = |f: &&PowerFilter| maps.iter().any(|m| m.find_rail(&f.0.item).is_some());
     if let Some(gone) = page.current.filter(|f| !is_rail(f)) {
         let row = Row::gone(&gone.0.name);
@@ -68,7 +63,9 @@ fn show(
     }
     if maps.iter().all(|m| m.rails.is_empty()) {
         let _nothing_to_click = EmptyState::new("No rails")
-            .text("No connector, battery, converter or named rail was found on the boards in scope.")
+            .text(
+                "No connector, battery, converter or named rail was found on the boards in scope.",
+            )
             .show(ui);
         return;
     }

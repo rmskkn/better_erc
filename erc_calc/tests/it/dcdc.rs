@@ -314,6 +314,12 @@ fn a_controller_with_two_mosfets() {
         nominal(&entry, "MOSFET losses"),
         [1.0876171875 + 0.3128515625],
     );
+    // The part data have the charge at one gate voltage only
+    assert!(
+        has_note(&entry.notes, "gate loss is higher"),
+        "{:?}",
+        entry.notes
+    );
 }
 
 #[test]
@@ -502,6 +508,54 @@ fn capacitors_share_the_ripple_current() {
         .entry("dcdc", &[]);
     let why = reason(field(&entry, "Capacitors", 0, "Ripple current"));
     assert!(why.contains("esr") && why.contains("C1"), "{why}");
+}
+
+fn bead(bench: Bench, designator: &str, [from, to]: [&str; 2]) -> Bench {
+    let pins = [Pin::passive("1", "~", from), Pin::passive("2", "~", to)];
+    bench.part(designator, "Device:FerriteBead", "600R", &pins)
+}
+
+#[test]
+fn the_current_of_a_branch_is_not_the_output_current() {
+    let load = |bench: Bench| {
+        let pins = [
+            Pin::passive("1", "Pin_1", "+5V"),
+            Pin::passive("2", "Pin_2", "GND"),
+        ];
+        bench.part("J1", "Connector:Conn_01x02_Pin", "Load", &pins)
+    };
+    let branch = |mpn| bead(load(step_down(mpn)), "FB1", ["+5V", "+5V_A"]).current("+5V_A", 0.1);
+    let entry = branch("BENCH-CONV").build().entry("dcdc", &[]);
+    assert!(unknown(&entry, "Output current").contains("+5V:"));
+    // The rating counts where the part has one
+    let entry = branch("BENCH-RATED").build().entry("dcdc", &[]);
+    close(found(&entry, "Output current"), [4.0; 3]);
+    let entry = branch("BENCH-CONV")
+        .current("+5V", 2.0)
+        .build()
+        .entry("dcdc", &[]);
+    close(found(&entry, "Output current"), [2.0; 3]);
+    // With nothing else at the output, all of it goes through the current-sense resistor
+    let entry = step_down("BENCH-CONV")
+        .capacitor("C1", "10uF", ["+5V", "GND"])
+        .resistor("R1", "0.01", ["+5V", "+5V_OUT"])
+        .current("+5V_OUT", 3.0)
+        .build()
+        .entry("dcdc", &[]);
+    close(found(&entry, "Output current"), [3.0; 3]);
+}
+
+#[test]
+fn a_capacitor_without_a_value_leaves_the_sum_unknown() {
+    let entry = step_down("BENCH-CONV")
+        .capacitor("C1", "10uF", ["+5V", "GND"])
+        .capacitor("C2", "TBD", ["+5V", "GND"])
+        .current("+5V", 2.0)
+        .build()
+        .entry("dcdc", &[]);
+    assert!(unknown(&entry, "Output capacitance").contains("C2"));
+    assert!(unknown(&entry, "Output ripple").contains("C2"));
+    assert_eq!(entry.table("Capacitors").expect("the table").rows.len(), 2);
 }
 
 #[test]

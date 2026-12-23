@@ -10,7 +10,7 @@ use crate::project_file::derating::Derating;
 use crate::project_file::intent::{ConnectorFacts, Intent};
 use crate::project_file::nets::{NetFacts, ProjectNets};
 use crate::project_file::part_files;
-use crate::project_file::power_states::PowerStateDef;
+use crate::project_file::power_states::{self, PowerStateDef};
 use crate::units::Units;
 use erc_analysis::buses::Inputs as InterfaceInputs;
 use erc_analysis::conduction::Conduction;
@@ -837,7 +837,7 @@ impl<'a> Ctx<'a> {
     /// Which rails can be off while others are on, and why (Need::PowerStates)
     pub fn power_states(&self) -> &PowerStates {
         self.power_states.get_or_init(|| {
-            PowerStates::of(
+            let mut states = PowerStates::of(
                 self.view(),
                 self.classes(),
                 self.power(),
@@ -845,7 +845,11 @@ impl<'a> Ctx<'a> {
                 self.pins(),
                 self.power_tree(),
                 self.conduction(),
-            )
+            );
+            let board = self.board();
+            let given = power_states::given(self.config(), board);
+            states.give(given, self.power_tree(), board);
+            states
         })
     }
 

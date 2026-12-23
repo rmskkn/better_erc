@@ -62,6 +62,8 @@ fn leakage_shifts_a_divider_by_hand() {
     );
     close([found(&entry, "Shift")[1]], [-0.4]);
     close([found(&entry, "Shift in percent")[1]], [-20.0]);
+    // A datasheet states the most that the diode leaks
+    assert!(entry.notes.iter().any(|n| n.contains("worst diode")));
     // 0.4 V across 500 kΩ
     close([found(&entry, "Diode current")[1]], [0.8e-6]);
     close([found(&entry, "Source impedance")[1]], [500e3]);
@@ -270,6 +272,20 @@ fn two_diodes_are_two_entries_that_name_each_other() {
     assert_eq!(only.title, "D2 across /ADC");
 }
 
+/// A zener on the divider of [`divider`], with the feedback pin of a regulator on a net
+fn regulated(feedback: &str) -> Bench {
+    let bench = Bench::new()
+        .resistor("R1", "100k", ["+5V", "/ADC"])
+        .resistor("R2", "100k", ["/ADC", "GND"])
+        .part(
+            "U1",
+            "Regulator_Switching:Buck",
+            "BUCK",
+            &[Pin::input("1", "FB", feedback)],
+        );
+    zener(bench, "D1", "5V1", ["/ADC", "GND"])
+}
+
 #[test]
 fn circuits_that_look_alike_give_no_entry() {
     let clean = || divider("10k", "1%");
@@ -280,6 +296,11 @@ fn circuits_that_look_alike_give_no_entry() {
         ),
         ("to a rail", zener(clean(), "D1", "5V1", ["+3V3", "/ADC"])),
         ("reversed", zener(clean(), "D1", "5V1", ["GND", "/ADC"])),
+        ("the output divider of a regulator", regulated("/ADC")),
+        (
+            "a feedback pin behind a series resistor",
+            regulated("/FB").resistor("R3", "1k", ["/ADC", "/FB"]),
+        ),
         (
             "a plain diode",
             clean().part(

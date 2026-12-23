@@ -31,6 +31,16 @@ lifetime = { is = 1000.0, doc = "TEST p. 2" }
 temperature_max = { is = 105.0, doc = "TEST p. 2" }
 
 [[part]]
+name = "BENCH-HYBRID"
+match = ["BENCH-HYBRID"]
+
+[part.passive]
+technology = { is = "al_hybrid", doc = "TEST p. 5" }
+lifetime = { is = 1000.0, doc = "TEST p. 5" }
+temperature_max = { is = 105.0, doc = "TEST p. 5" }
+ripple_current = { is = 1.0, doc = "TEST p. 5" }
+
+[[part]]
 name = "BENCH-RES"
 match = ["BENCH-RES"]
 
@@ -172,6 +182,22 @@ fn a_polymer_lasts_longer_up_to_the_limit() {
 }
 
 #[test]
+fn a_hybrid_wears_out_as_a_wet_one() {
+    let board = electrolytic("BENCH-HYBRID").build();
+    // Twice the rated ripple current makes 85 °C to 105 °C, the temperature of the rated 1000 h
+    let hot = titled(&board, "C1 life", &[("ambient", "85"), ("ripple", "2")]);
+    close(found(&hot, "Heat by ripple"), [20.0; 3]);
+    close(found(&hot, "Hours of operation"), [1000.0; 3]);
+    let calm = titled(&board, "C1 life", &[("ambient", "85")]);
+    close(found(&calm, "Hours of operation"), [4000.0; 3]);
+    let notes = calm.notes.join(" ");
+    assert!(
+        notes.contains("1.7") && notes.contains("`ripple`"),
+        "{notes}"
+    );
+}
+
+#[test]
 fn an_electrolytic_without_data_says_what_is_missing() {
     let board = Bench::schematic("rate-26_electrolytic_life")
         .ambient(-10.0, 45.0)
@@ -208,6 +234,12 @@ fn the_leakage_of_an_electrolytic() {
     let low = titled(&board, "C1 leakage", &inputs);
     close(found(&low, "Leakage current"), [3e-6; 3]);
     assert_eq!(hot.curves.len(), 1);
+    // The maker states no more than 85 °C
+    let is_beyond = |entry: &Entry| entry.notes.iter().any(|n| n.contains("above 85 °C"));
+    assert!(!is_beyond(&hot), "{:?}", hot.notes);
+    let beyond = titled(&board, "C1 leakage", &[("ambient", "125")]);
+    close(found(&beyond, "Leakage current"), [500e-6; 3]);
+    assert!(is_beyond(&beyond), "{:?}", beyond.notes);
 }
 
 #[test]
@@ -401,4 +433,28 @@ fn the_heat_in_a_snubber() {
     // Twice the frequency, twice the heat
     let fast = titled(&board, "R5 snubber", &[("frequency", "300k")]);
     near(&fast, "Power", 172.8e-3);
+}
+
+#[test]
+fn the_node_of_an_inverting_converter_swings_over_both_voltages() {
+    let pins = [
+        Pin::power("1", "VIN", "+12V"),
+        Pin::output("2", "SW", "/SW"),
+        Pin::power("3", "GND", "-12V"),
+        Pin::input("4", "FB", "/FB"),
+    ];
+    let board = Bench::new()
+        .part("U1", "Regulator_Switching:Buck", "BUCK", &pins)
+        .resistor("R2", "110k", ["GND", "/FB"])
+        .resistor("R3", "10k", ["/FB", "-12V"])
+        .inductor("L1", "33u", ["/SW", "GND"])
+        .capacitor("C1", "1n", ["/SW", "/SNUB"])
+        .resistor("R1", "10", ["/SNUB", "-12V"])
+        .volts("+12V", 12.0)
+        .volts("-12V", -12.0)
+        .build();
+    let entry = titled(&board, "R1 snubber", &[("frequency", "150k")]);
+    close(found(&entry, "Voltage"), [24.0; 3]);
+    // 1 nF at 24 V and 150 kHz
+    near(&entry, "Power", 86.4e-3);
 }

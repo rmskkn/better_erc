@@ -168,8 +168,10 @@ const INPUTS: &[InputSpec] = &[
 pub enum Wear {
     /// The liquid electrolyte dries out
     Wet,
-    /// The conductive polymer, alone or with a liquid, degrades
+    /// The conductive polymer degrades
     Polymer,
+    /// A liquid electrolyte beside the conductive polymer dries out
+    Hybrid,
 }
 
 impl Wear {
@@ -177,19 +179,21 @@ impl Wear {
     fn of(technology: Technology) -> Option<Wear> {
         match technology {
             Technology::AlWet => Some(Wear::Wet),
-            Technology::AlPolymer | Technology::AlHybrid => Some(Wear::Polymer),
+            Technology::AlPolymer => Some(Wear::Polymer),
+            Technology::AlHybrid => Some(Wear::Hybrid),
             _ => None,
         }
     }
 
     /// The life at a core temperature of `core`, h, for a rated life of `hours` at `celsius`: twice as long for each
     /// 10 K less in a wet capacitor, ten times as long for each 20 K less in a polymer one (Würth SN008a, equations 1
-    /// and 2)
+    /// and 2). A hybrid one is as a wet one (Nippon Chemi-Con CAT. No. E1001A, lifetime of hybrid capacitors, equation
+    /// 1 for cases of 8 mm and more); its credit for a rated life with ripple is left out, which makes the life shorter.
     pub fn hours(self, hours: f64, celsius: f64, core: f64) -> f64 {
         let cooler = celsius - core;
         hours
             * match self {
-                Wear::Wet => 2f64.powf(cooler / 10.0),
+                Wear::Wet | Wear::Hybrid => 2f64.powf(cooler / 10.0),
                 Wear::Polymer => 10f64.powf(cooler / 20.0),
             }
     }
@@ -472,11 +476,17 @@ fn core_heat(work: &Work, part: PartId, wear: Wear) -> Reading {
     let rated = work
         .cx
         .param(part, PassiveParam::RippleCurrent, Unit::Ampere, f64::min);
+    let rule = match wear {
+        Wear::Hybrid => {
+            "5 K at the rated ripple current; by the series it is 5 K to 20 K (Nippon Chemi-Con CAT. No. E1001A)"
+        }
+        _ => "5 K at the rated ripple current (Nichicon CAT.8101C, section 2-9-5)",
+    };
     let rise = Ok(Known::assumed(
         "Heat at the rated ripple current",
         Spread::exact(RIPPLE_RISE),
         Unit::Kelvin,
-        "5 K at the rated ripple current (Nichicon CAT.8101C, section 2-9-5)",
+        rule,
     ));
     compute(Unit::Kelvin, &[&rise, &Ok(amps), &rated], |v| {
         ripple_heat(v[0], v[1], v[2])
@@ -594,7 +604,11 @@ fn life(work: &Work, part: PartId) -> Option<Entry> {
             .figures
             .push(Figure::new("Product life", help, &Ok(wanted)));
     }
-    if life.rated.wear == Wear::Wet && work.inputs.known("ripple", "Ripple current").is_none() {
+    if life.rated.wear == Wear::Hybrid {
+        let note = "Hybrid capacitors in cases of 6.3 mm and less gain less life from a lower temperature: a factor of 1.7 for each 10 K instead of 2.";
+        entry.notes.push(note.to_owned());
+    }
+    if life.rated.wear != Wear::Polymer && work.inputs.known("ripple", "Ripple current").is_none() {
         let note = "The ripple current is not known, so its heat is left out: the true life is shorter. The input `ripple` states it.";
         entry.notes.push(note.to_owned());
     }
@@ -693,6 +707,18 @@ fn volts_across(cx: &Circuit, edge: &Edge) -> Reading {
     compute(Unit::Volt, &[&a, &b], |v| v[0] - v[1])
 }
 
+/// The highest temperature for which the maker of one order code states the leakage, °C
+fn last_stated(passive: &Passive, code: usize) -> f64 {
+    let hot = [
+        (125.0, PassiveParam::LeakageX125),
+        (105.0, PassiveParam::LeakageX105),
+        (85.0, PassiveParam::LeakageX85),
+    ];
+    let is_stated = |param| passive.each(param).get(code).is_some_and(Option::is_some);
+    let last = hot.into_iter().find(|(_, param)| is_stated(*param));
+    last.map_or(ROOM, |(celsius, _)| celsius)
+}
+
 /// The most a capacitor leaks at the highest ambient temperature
 fn leakage_entry(work: &Work, part: PartId) -> Option<Entry> {
     let cx = work.cx;
@@ -766,11 +792,10 @@ fn leakage_entry(work: &Work, part: PartId) -> Option<Entry> {
     {
         let volts = volts.spread.nominal;
         let at = |celsius: f64| most(volts, celsius).map_or(f64::NAN, |l| l.amps);
-        if let Some(code) = most(volts, celsius).and_then(|l| l.mpn) {
-            let at = passive.mpns.iter().position(|field| *field == code);
-            let code = at.and_then(|at| order_code(cx, part, passive, at));
-            entry.notes.extend(worst_code(code));
-        }
+        let worst = most(volts, celsius).and_then(|l| l.mpn);
+        let worst = worst.and_then(|code| passive.mpns.iter().position(|field| *field == code));
+        let code = worst.and_then(|at| order_code(cx, part, passive, at));
+        entry.notes.extend(worst_code(code));
         let end = LEAKAGE_CURVE_END.max(celsius);
         if at(end) > at(ROOM) {
             let x = Axis::linear("Temperature", Unit::Celsius);
@@ -779,9 +804,12 @@ fn leakage_entry(work: &Work, part: PartId) -> Option<Entry> {
                 .line("Leakage current", (ROOM.min(celsius), end, 101), at)
                 .mark("Highest ambient temperature", celsius, at(celsius));
             entry.curves.push(curve);
-        } else if celsius > ROOM {
-            let note = "The maker gives no figure for a hot part, so that of 25 °C stands. A hot capacitor leaks more.";
-            entry.notes.push(note.to_owned());
+        }
+        let last = last_stated(passive, worst.unwrap_or(0));
+        if celsius > last {
+            entry.notes.push(format!(
+                "The maker gives no leakage above {last} °C, so the figure is that of {last} °C. A hotter capacitor leaks more."
+            ));
         }
     }
     Some(entry)
@@ -1440,7 +1468,7 @@ fn snubber(work: &Work, part: PartId) -> Option<Entry> {
             &hertz,
         ),
     ];
-    let note = "The figures assume that the node swings between ground and the higher voltage of the converter. A transformer or ringing adds to it.";
+    let note = "The figures assume that the node swings from the lowest to the highest of ground, the input and the output. A transformer, a SEPIC or ringing adds to it.";
     entry.notes.push(note.to_owned());
     Some(entry)
 }
@@ -1471,7 +1499,8 @@ fn damped<'a>(
     Some((capacitor, converter))
 }
 
-/// The voltage that a switching node swings over: the higher one of the converter's input and output
+/// The voltage that a switching node swings over: from the lowest to the highest of ground, the input and the output of
+/// the converter. A buck swings over its input, a boost over its output, an inverting converter over both together.
 fn node_volts(cx: &Circuit, converter: &Converter) -> Reading {
     let name = cx.part_name(converter.part);
     let (Some(input), Some(output)) = (converter.power_input, converter.output) else {
@@ -1479,11 +1508,8 @@ fn node_volts(cx: &Circuit, converter: &Converter) -> Reading {
             "The input or the output of {name} is not known: the input `volts` can state the voltage."
         )));
     };
-    // Without one of the two it is not known which is higher
-    let (input, output) = (cx.volts(input)?, cx.volts(output)?);
-    Ok(match input.spread.peak() >= output.spread.peak() {
-        true => input,
-        false => output,
+    compute(Unit::Volt, &[&cx.volts(input), &cx.volts(output)], |v| {
+        v[0].max(v[1]).max(0.0) - v[0].min(v[1]).min(0.0)
     })
 }
 
@@ -1527,6 +1553,7 @@ mod tests {
         // 1000 h at 105 °C: 60 K less doubles it six times, and multiplies a polymer's by 10³
         close(Wear::Wet.hours(1000.0, 105.0, 45.0), 64_000.0);
         close(Wear::Polymer.hours(1000.0, 105.0, 45.0), 1e6);
+        close(Wear::Hybrid.hours(1000.0, 105.0, 45.0), 64_000.0);
         close(Wear::Wet.hours(1000.0, 105.0, 115.0), 500.0);
         close(ripple_heat(5.0, 2.0, 1.0), 20.0);
     }

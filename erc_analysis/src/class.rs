@@ -16,7 +16,9 @@
 //! A class found by name with its kind left open (a `Transistor_FET` symbol) takes the kind from the description
 //! when that names it (`P-Channel`); a kind no source names stays `None`.
 
+use crate::value::value_text;
 use erc_model::class::*;
+use erc_model::value::{Unit, Value};
 use erc_model::{Board, Fact, PartId, Provenance};
 use erc_parts::db::BoardParts;
 use serde::{Deserialize, Serialize};
@@ -126,6 +128,7 @@ impl PartClasses {
 
 const BY_LIBRARY: &str = "class from the library symbol";
 const BY_DESCRIPTION: &str = "class from the symbol's description and keywords";
+const BY_BEAD_VALUE: &str = "a bead's impedance as the value of an inductor";
 const BY_TIES: &str = "class from the net-tie or jumper pad groups";
 const MOTOR_PINS_MAX: usize = 12;
 const BY_PREFIX: &str = "class from the designator prefix";
@@ -133,6 +136,37 @@ const BY_PREFIX: &str = "class from the designator prefix";
 /// The class of one part from the schematic: library symbol, description and keywords, pad groups, then the
 /// designator prefix (assumed)
 pub fn classify(board: &Board, part: PartId) -> Fact<PartClass> {
+    let class = by_symbol(board, part);
+    match class.value == PartClass::Inductor && has_bead_value(board, part) {
+        true => Fact::new(
+            PartClass::FerriteBead,
+            Provenance::Derived {
+                rule: BY_BEAD_VALUE.into(),
+            },
+        ),
+        false => class,
+    }
+}
+
+/// Whether a part drawn as an inductor has the value of a ferrite bead, its impedance: `1K5`, `600Ω`. In henries
+/// a value of thousands is no part; `600` and `4R7` stay inductors, since people leave out the µH.
+fn has_bead_value(board: &Board, part: PartId) -> bool {
+    let Some(text) = value_text(board.view(None), part) else {
+        return false;
+    };
+    let read = Value::read(&text.fact.value, Some(Unit::Henry));
+    let names_henry = text.fact.value.contains(['H', 'h']);
+    // The R of `4R7` is the decimal point
+    let names_ohm = text.fact.value.contains('Ω') || text.fact.value.to_lowercase().contains("ohm");
+    read.value.quantity().is_some_and(|q| match q.unit {
+        Unit::Ohm => names_ohm || q.value >= 1e3,
+        Unit::Henry => q.value >= 1e3 && !names_henry,
+        _ => false,
+    })
+}
+
+/// The class from the symbol, the fields and the designator
+fn by_symbol(board: &Board, part: PartId) -> Fact<PartClass> {
     let p = board.part(part);
     let derived = |class, rule: &str| Fact::new(class, Provenance::Derived { rule: rule.into() });
     let (lib, name) = p.lib_id.split_once(':').unwrap_or(("", &p.lib_id));

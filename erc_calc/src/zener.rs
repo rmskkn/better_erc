@@ -5,7 +5,8 @@
 //! the leakage times the source impedance. Above it the diode holds the voltage.
 //!
 //! Not of this kind: a diode across the net on top or across a rail (it does not load the tap), a diode from the tap
-//! to a rail, a plain or reversed diode, an adjustable shunt regulator, and a diode on a net without a divider.
+//! to a rail, a plain or reversed diode, an adjustable shunt regulator, a diode on a net without a divider, and one on
+//! the divider of a feedback pin: there the regulator holds the tap, and the leakage raises its output instead.
 //!
 //! [`Diode`] and [`held`] have the formulas, on plain numbers.
 
@@ -17,7 +18,7 @@ use crate::reading::{Known, Missing, Reading, Spread, compute};
 use crate::registry::{Answer, Calculation};
 use crate::unit::Unit;
 use erc_analysis::conduction;
-use erc_analysis::divider::{Divider, Element, Leg, dividers};
+use erc_analysis::divider::{Divider, Element, Leg, dividers, is_feedback_pin};
 use erc_analysis::graph::net_pins;
 use erc_model::class::DiodeKind;
 use erc_model::part_data;
@@ -87,7 +88,7 @@ const INPUTS: &[InputSpec] = &[
     InputSpec {
         key: "leakage",
         title: "Leakage",
-        help: "The reverse leakage current of the diode from its datasheet. No part data states it: without it, the shift is unknown.",
+        help: "The highest reverse leakage current of the diode from its datasheet. No part data states it: without it, the shift is unknown.",
         kind: InputKind::Number {
             unit: Unit::Ampere,
             default: None,
@@ -164,7 +165,7 @@ fn run(cx: &Circuit, inputs: &Inputs) -> Answer {
     let only = inputs.part("part");
     let dividers = dividers(cx.view, cx.classes, cx.values, cx.power);
     let mut entries = Vec::new();
-    for divider in &dividers {
+    for divider in dividers.iter().filter(|d| !is_regulated(cx, d)) {
         let ends = divider.branches.iter().map(|leg| (leg.end, Some(leg)));
         for (net, series) in std::iter::once((divider.tap, None)).chain(ends) {
             let across = diodes(cx, net);
@@ -178,8 +179,21 @@ fn run(cx: &Circuit, inputs: &Inputs) -> Answer {
     }
     Answer::of(
         entries,
-        "The board has no zener or TVS from the tap of a voltage divider to the ground.",
+        "The board has no zener or TVS from the tap of a voltage divider that measures to the ground.",
     )
+}
+
+/// Whether a regulator holds the tap of a divider at its reference: a feedback pin is on it or behind a series resistor
+fn is_regulated(cx: &Circuit, divider: &Divider) -> bool {
+    std::iter::once(divider.tap)
+        .chain(divider.branches.iter().map(|leg| leg.end))
+        .flat_map(|net| net_pins(cx.board(), net))
+        .map(|pin| cx.board().pin(pin))
+        .any(|pin| {
+            cx.view.fitted(pin.part)
+                && cx.classes.get(pin.part).is_ic()
+                && is_feedback_pin(&pin.name)
+        })
 }
 
 /// The zeners and TVSs that hold a net against a ground, each once
@@ -393,7 +407,7 @@ impl<'a> Found<'a> {
         vec![
             Figure::new(
                 "Shift",
-                "How far the diode moves the voltage that the pin reads; a negative shift is a reading that is too low.",
+                "How far a diode with the stated leakage moves the voltage that the pin reads; a negative shift is a reading that is too low. A diode that leaks less shifts it less.",
                 &self.by_shift(Unit::Volt, |open, held, _| held - open),
             ),
             Figure::new(
@@ -512,6 +526,9 @@ impl<'a> Found<'a> {
             ));
         }
         if self.leak().is_some() {
+            notes.push(
+                "The stated leakage counts in full. Datasheets give its limit, so the shift, the voltage and the current are those of the worst diode: most shift the reading less.".to_owned(),
+            );
             notes.push(
                 "Between the leakage and the zener voltage the current is taken as a straight line on a logarithmic axis: the datasheet states only the two ends.".to_owned(),
             );
