@@ -28,8 +28,16 @@ fp TP7 text B.SilkS TP7 at 130,127.5 size 1 mirrored
 fp TP8 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 145,130 rot 0 exclude_from_pos_files exclude_from_bom
 fp TP8 text F.Fab TestPoint at 145,132.5 size 1
 fp TP8 text F.SilkS TP8 at 145,127.5 size 1
+fp TP9 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 100,145 rot 0 exclude_from_pos_files
+fp TP9 text F.Fab TestPoint at 100,147.5 size 1
+fp TP9 text F.SilkS TP9 at 100,142.5 size 1
+fp TP10 lib TestPoint:TestPoint_Pad_D1.0mm value TestPoint side front at 104,145 rot 0 exclude_from_pos_files
+fp TP10 text F.Fab TestPoint at 104,147.5 size 1
+fp TP10 text F.SilkS TP10 at 104,142.5 size 1
 label / local +3V3 at 50.8,101.6 net /+3V3
 label / local BOOT0 at 76.2,101.6 net /BOOT0
+label / local CTRL at 25.4,154.94 net /CTRL
+label / local MOTOR_CTRL at 76.2,154.94 net /MOTOR_CTRL
 label / local NRST at 76.2,50.8 net /NRST
 label / local SWCLK at 25.4,50.8 net /SWCLK
 label / local SWCLK at 127,109.22 net /SWCLK
@@ -41,6 +49,10 @@ net /+3V3 class = Default @ sch lay-7_test_point_names.kicad_sch note "effective
 net /+3V3 kind named
 net /BOOT0 class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
 net /BOOT0 kind named
+net /CTRL class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
+net /CTRL kind named
+net /MOTOR_CTRL class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
+net /MOTOR_CTRL kind named
 net /NRST class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
 net /NRST kind named
 net /SWCLK class = Default @ sch lay-7_test_point_names.kicad_sch note "effective net class"
@@ -63,6 +75,8 @@ pad TP5 1 kind smd shape circle at 100,130 rot 0 size 1,1 layers F.Cu,F.Mask net
 pad TP6 1 kind smd shape circle at 115,130 rot 0 size 1,1 layers F.Cu,F.Mask net /+3V3
 pad TP7 1 kind smd shape circle at 130,130 rot 0 size 1,1 layers B.Cu,B.Mask net /BOOT0
 pad TP8 1 kind smd shape circle at 145,130 rot 0 size 1,1 layers F.Cu,F.Mask net Net-(R1-Pad1)
+pad TP9 1 kind smd shape circle at 100,145 rot 0 size 1,1 layers F.Cu,F.Mask net /CTRL
+pad TP10 1 kind smd shape circle at 104,145 rot 0 size 1,1 layers F.Cu,F.Mask net /MOTOR_CTRL
 part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch lay-7_test_point_names.kicad_sch
 part R1 field Value = 10k @ sch lay-7_test_point_names.kicad_sch
 part R1 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
@@ -144,8 +158,26 @@ part TP8 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
 part TP8 lib Connector:TestPoint sheet / symbol Connector:TestPoint
 part TP8 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000053 line 76 at 101.6,101.6 rot 0
 part TP8 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+part TP9 field Value = TestPoint @ sch lay-7_test_point_names.kicad_sch
+part TP9 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part TP9 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part TP9 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part TP9 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part TP9 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP9 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000064 line 91 at 25.4,152.4 rot 0
+part TP9 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
+part TP10 field Value = TestPoint @ sch lay-7_test_point_names.kicad_sch
+part TP10 flag dnp = no @ sch lay-7_test_point_names.kicad_sch
+part TP10 flag exclude_from_sim = no @ sch lay-7_test_point_names.kicad_sch
+part TP10 flag in_bom = yes @ sch lay-7_test_point_names.kicad_sch
+part TP10 flag on_board = yes @ sch lay-7_test_point_names.kicad_sch
+part TP10 lib Connector:TestPoint sheet / symbol Connector:TestPoint
+part TP10 unit 1 sheet / uuid 1a070000-0000-4000-8000-000000000068 line 100 at 76.2,152.4 rot 0
+part TP10 value = text TestPoint @ sch lay-7_test_point_names.kicad_sch note "from the Value field"
 pcbnet /+3V3
 pcbnet /BOOT0
+pcbnet /CTRL
+pcbnet /MOTOR_CTRL
 pcbnet /NRST
 pcbnet /SWCLK
 pcbnet /SWDIO
@@ -172,6 +204,10 @@ pin TP7 1 name 1 unit 1 net /BOOT0
 pin TP7 1 type = passive @ sch lay-7_test_point_names.kicad_sch
 pin TP8 1 name 1 unit 1 net Net-(R1-Pad1)
 pin TP8 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin TP9 1 name 1 unit 1 net /CTRL
+pin TP9 1 type = passive @ sch lay-7_test_point_names.kicad_sch
+pin TP10 1 name 1 unit 1 net /MOTOR_CTRL
+pin TP10 1 type = passive @ sch lay-7_test_point_names.kicad_sch
 sheet / name "" file lay-7_test_point_names.kicad_sch uuid /
 source file lay-7_test_point_names.kicad_pcb
 source file lay-7_test_point_names.kicad_sch
@@ -194,6 +230,7 @@ symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:R units 1
 text F.SilkS 3.3V at 115,132 size 1
 text F.SilkS BOOT0 at 130,132 size 1
+text F.SilkS CTRL at 100,147 size 1
 text F.SilkS SWDIO at 115,102 size 1
 text F.SilkS TX at 100,132 size 1
 text F.SilkS VBUS at 165,100 size 1

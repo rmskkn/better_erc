@@ -46,13 +46,21 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  warning    SEQ-3 #x28     J1.4 (VDD) is on +3V3 with U2 and nothing limits the current: an inserted card charges its capacitors from the rail, which dips
-                            net +3V3, part J1
-                            related: part U2, pin J1.4
+  warning    SEQ-3 #d1k     J21.4 (VDD) is on +3V0 with U21 and nothing limits the current: an inserted card charges its capacitors from the rail, which dips
+                            net +3V0, part J21
+                            related: part U21, pin J21.4
                             fix: a load switch with a slow turn-on that a GPIO controls, or a series resistor of a few ohms, with the card's capacitors behind it
-  warning    SEQ-3 #h7w     J2.4 (VDD) is on /VDD_SD2 with U2 and nothing limits the current: an inserted card charges its capacitors from the rail, which dips
+  warning    SEQ-3 #x28     J1.4 (VDD) is on +3V3 with U2 and U22 and nothing limits the current: an inserted card charges its capacitors from the rail, which dips
+                            net +3V3, part J1
+                            related: part U2, part U22, pin J1.4
+                            fix: a load switch with a slow turn-on that a GPIO controls, or a series resistor of a few ohms, with the card's capacitors behind it
+  warning    SEQ-3 #9kz     J22.4 (VDD) is on /VDD_SD22 with U2 and U22 and nothing limits the current: an inserted card charges its capacitors from the rail, which dips
+                            net /VDD_SD22, part J22
+                            related: part U2, part U22, pin J22.4
+                            fix: a load switch with a slow turn-on that a GPIO controls, or a series resistor of a few ohms, with the card's capacitors behind it
+  warning    SEQ-3 #h7w     J2.4 (VDD) is on /VDD_SD2 with U2 and U22 and nothing limits the current: an inserted card charges its capacitors from the rail, which dips
                             net /VDD_SD2, part J2
-                            related: part U2, pin J2.4
+                            related: part U2, part U22, pin J2.4
                             fix: a load switch with a slow turn-on that a GPIO controls, or a series resistor of a few ohms, with the card's capacitors behind it
   warning    SEQ-3 #f0w     J3.4 (VDD) is fed through Q1, and no capacitor is on /VDD_SD3: the card has no decoupling on its side
                             net /VDD_SD3, part J3

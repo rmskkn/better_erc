@@ -50,11 +50,20 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 ```text
   warning    ETH-14 #maw    C1 on the multi-level strap U2.38 (RX_CTRL): the pin may still be charging when the PHY reads it at reset
                             part C1, pin U2.38
-                            strap = read at reset (datasheet SNLS484J table 7-5 p. 42, table 7-6 p. 43)
+                            strap = read at reset (datasheet SNLS484J table 7-5 p. 42, table 7-6 p. 43 and note 1: modes 3 and 4 only)
                             largest capacitor = 100 pF (derived ETH-14 default)
                             C1 = 100n (sch eth-14_strap_dividers.kicad_sch)
                             fix: no capacitor on the strap pin
                             input in1:fa7ac7625e20798d
+  warning    ETH-14 #h8c    strap U4.38 (RX_CTRL): R12 and R13 and the internal pull give 0.163 of +3V3, 0.154 to 0.169 over the tolerances, not inside one window of the strap
+                            part R12, part R13, pin U4.38
+                            related: net +3V3
+                            strap windows = 0.225 to 0.284, 0.694 to 0.888 (datasheet SNLS484J table 7-5 p. 42, table 7-6 p. 43 and note 1: modes 3 and 4 only)
+                            internal pull = 6.75 kΩ to 11.25 kΩ (datasheet SNLS484J section 7.5.1 p. 42)
+                            R12 = 10k (sch eth-14_strap_dividers.kicad_sch)
+                            R13 = 2.49k (sch eth-14_strap_dividers.kicad_sch)
+                            fix: the resistor pair that the datasheet's strap table gives for the mode wanted, with 1 % tolerance
+                            input in1:602983e606eb95e3
   warning    ETH-14 #v2a    strap U2.35 (RX_D2): R6 and R7 and the internal pull give 0.194 of +3V3, 0.179 to 0.206 over the tolerances, not inside one window of the strap; the resistors alone would give 0.248, inside a window
                             part R6, part R7, pin U2.35
                             related: net +3V3

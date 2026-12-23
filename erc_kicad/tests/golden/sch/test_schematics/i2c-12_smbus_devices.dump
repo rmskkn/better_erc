@@ -1,4 +1,7 @@
 board i2c-12_smbus_devices
+label / local SCL_CH0 at 90.17,171.45 net /SCL_CH0
+label / local SCL_CH0 at 113.03,190.5 net /SCL_CH0
+label / local SCL_CH0 at 129.54,177.8 net /SCL_CH0
 label / local SCL_CONV at 22.86,43.18 net /SCL_CONV
 label / local SCL_CONV at 78.74,80.01 net /SCL_CONV
 label / local SCL_CONV_R at 78.74,87.63 net /SCL_CONV_R
@@ -8,9 +11,21 @@ label / local SCL_HARD at 22.86,38.1 net /SCL_HARD
 label / local SCL_HARD at 22.86,81.28 net /SCL_HARD
 label / local SCL_HARD at 215.9,27.94 net /SCL_HARD
 label / local SCL_HARD at 271.78,34.29 net /SCL_HARD
+label / local SCL_HIGH at 90.17,125.73 net /SCL_HIGH
+label / local SCL_HIGH at 125.73,124.46 net /SCL_HIGH
+label / local SCL_HIGH at 214.63,132.08 net /SCL_HIGH
+label / local SCL_LOW at 30.48,132.08 net /SCL_LOW
+label / local SCL_LOW at 57.15,125.73 net /SCL_LOW
+label / local SCL_LOW at 125.73,139.7 net /SCL_LOW
 label / local SCL_SOFT at 22.86,33.02 net /SCL_SOFT
 label / local SCL_SOFT at 71.12,27.94 net /SCL_SOFT
 label / local SCL_SOFT at 127,34.29 net /SCL_SOFT
+label / local SCL_UP at 30.48,177.8 net /SCL_UP
+label / local SCL_UP at 57.15,171.45 net /SCL_UP
+label / local SCL_UP at 113.03,177.8 net /SCL_UP
+label / local SDA_CH0 at 106.68,171.45 net /SDA_CH0
+label / local SDA_CH0 at 113.03,193.04 net /SDA_CH0
+label / local SDA_CH0 at 129.54,180.34 net /SDA_CH0
 label / local SDA_CONV at 22.86,45.72 net /SDA_CONV
 label / local SDA_CONV at 127,80.01 net /SDA_CONV
 label / local SDA_CONV_R at 127,87.63 net /SDA_CONV_R
@@ -20,14 +35,35 @@ label / local SDA_HARD at 22.86,40.64 net /SDA_HARD
 label / local SDA_HARD at 22.86,83.82 net /SDA_HARD
 label / local SDA_HARD at 215.9,30.48 net /SDA_HARD
 label / local SDA_HARD at 320.04,34.29 net /SDA_HARD
+label / local SDA_HIGH at 106.68,125.73 net /SDA_HIGH
+label / local SDA_HIGH at 176.53,124.46 net /SDA_HIGH
+label / local SDA_HIGH at 214.63,134.62 net /SDA_HIGH
+label / local SDA_LOW at 30.48,134.62 net /SDA_LOW
+label / local SDA_LOW at 73.66,125.73 net /SDA_LOW
+label / local SDA_LOW at 176.53,139.7 net /SDA_LOW
 label / local SDA_SOFT at 22.86,35.56 net /SDA_SOFT
 label / local SDA_SOFT at 71.12,30.48 net /SDA_SOFT
 label / local SDA_SOFT at 175.26,34.29 net /SDA_SOFT
+label / local SDA_UP at 30.48,180.34 net /SDA_UP
+label / local SDA_UP at 73.66,171.45 net /SDA_UP
+label / local SDA_UP at 113.03,180.34 net /SDA_UP
 label / power +3V3 at 22.86,22.86 net +3V3
 label / power +3V3 at 22.86,25.4 net +3V3
 label / power +3V3 at 22.86,27.94 net +3V3
+label / power +3V3 at 27.94,127 net +3V3
+label / power +3V3 at 27.94,172.72 net +3V3
+label / power +3V3 at 57.15,138.43 net +3V3
+label / power +3V3 at 57.15,184.15 net +3V3
 label / power +3V3 at 71.12,22.86 net +3V3
+label / power +3V3 at 73.66,138.43 net +3V3
+label / power +3V3 at 73.66,184.15 net +3V3
+label / power +3V3 at 90.17,184.15 net +3V3
+label / power +3V3 at 106.68,184.15 net +3V3
+label / power +3V3 at 110.49,172.72 net +3V3
+label / power +3V3 at 113.03,132.08 net +3V3
 label / power +3V3 at 127,26.67 net +3V3
+label / power +3V3 at 127,172.72 net +3V3
+label / power +3V3 at 163.83,132.08 net +3V3
 label / power +3V3 at 175.26,26.67 net +3V3
 label / power +3V3 at 175.26,80.01 net +3V3
 label / power +3V3 at 215.9,22.86 net +3V3
@@ -35,12 +71,27 @@ label / power +3V3 at 223.52,80.01 net +3V3
 label / power +3V3 at 271.78,26.67 net +3V3
 label / power +3V3 at 320.04,26.67 net +3V3
 label / power +5V at 22.86,76.2 net +5V
+label / power +5V at 90.17,138.43 net +5V
+label / power +5V at 106.68,138.43 net +5V
+label / power +5V at 212.09,127 net +5V
 label / power +5V at 264.16,76.2 net +5V
 label / power GND at 22.86,30.48 net GND
 label / power GND at 22.86,78.74 net GND
+label / power GND at 22.86,129.54 net GND
+label / power GND at 22.86,175.26 net GND
 label / power GND at 71.12,25.4 net GND
 label / power GND at 71.12,33.02 net GND
 label / power GND at 71.12,35.56 net GND
+label / power GND at 100.33,182.88 net GND
+label / power GND at 105.41,175.26 net GND
+label / power GND at 105.41,187.96 net GND
+label / power GND at 110.49,185.42 net GND
+label / power GND at 116.84,182.88 net GND
+label / power GND at 121.92,175.26 net GND
+label / power GND at 127,185.42 net GND
+label / power GND at 201.93,137.16 net GND
+label / power GND at 207.01,129.54 net GND
+label / power GND at 212.09,139.7 net GND
 label / power GND at 215.9,25.4 net GND
 label / power GND at 215.9,33.02 net GND
 label / power GND at 215.9,35.56 net GND
@@ -49,31 +100,71 @@ net +3V3 class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective ne
 net +3V3 kind power
 net +5V class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
 net +5V kind power
+net /SCL_CH0 class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net /SCL_CH0 kind named
 net /SCL_CONV class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
 net /SCL_CONV kind named
 net /SCL_CONV_R class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
 net /SCL_CONV_R kind named
 net /SCL_HARD class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
 net /SCL_HARD kind named
+net /SCL_HIGH class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net /SCL_HIGH kind named
+net /SCL_LOW class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net /SCL_LOW kind named
 net /SCL_SOFT class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
 net /SCL_SOFT kind named
+net /SCL_UP class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net /SCL_UP kind named
+net /SDA_CH0 class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net /SDA_CH0 kind named
 net /SDA_CONV class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
 net /SDA_CONV kind named
 net /SDA_CONV_R class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
 net /SDA_CONV_R kind named
 net /SDA_HARD class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
 net /SDA_HARD kind named
+net /SDA_HIGH class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net /SDA_HIGH kind named
+net /SDA_LOW class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net /SDA_LOW kind named
 net /SDA_SOFT class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
 net /SDA_SOFT kind named
+net /SDA_UP class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net /SDA_UP kind named
 net GND class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
 net GND kind power
+net unconnected-(U9-SC1-Pad7) class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net unconnected-(U9-SC1-Pad7) kind unconnected
+net unconnected-(U9-SC2-Pad9) class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net unconnected-(U9-SC2-Pad9) kind unconnected
+net unconnected-(U9-SD1-Pad6) class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net unconnected-(U9-SD1-Pad6) kind unconnected
+net unconnected-(U9-SD2-Pad8) class = Default @ sch i2c-12_smbus_devices.kicad_sch note "effective net class"
+net unconnected-(U9-SD2-Pad8) kind unconnected
+part Q1 field Value = BSS138 @ sch i2c-12_smbus_devices.kicad_sch
+part Q1 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part Q1 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part Q1 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part Q1 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q1 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000176 line 548 at 123.19,132.08 rot 0
+part Q1 value = text BSS138 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part Q2 field Value = BSS138 @ sch i2c-12_smbus_devices.kicad_sch
+part Q2 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part Q2 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part Q2 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part Q2 lib Transistor_FET:BSS138 sheet / symbol Transistor_FET:BSS138
+part Q2 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000187 line 569 at 173.99,132.08 rot 0
+part Q2 value = text BSS138 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part R1 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
 part R1 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
 part R1 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part R1 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R1 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000043 line 186 at 127,30.48 rot 0
+part R1 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000043 line 235 at 127,30.48 rot 0
 part R1 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part R2 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
 part R2 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -81,7 +172,7 @@ part R2 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part R2 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R2 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000049 line 202 at 175.26,30.48 rot 0
+part R2 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000049 line 251 at 175.26,30.48 rot 0
 part R2 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part R3 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
 part R3 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -89,7 +180,7 @@ part R3 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part R3 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R3 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000072 line 260 at 271.78,30.48 rot 0
+part R3 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000072 line 309 at 271.78,30.48 rot 0
 part R3 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part R4 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
 part R4 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -97,7 +188,7 @@ part R4 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part R4 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R4 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000078 line 276 at 320.04,30.48 rot 0
+part R4 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000078 line 325 at 320.04,30.48 rot 0
 part R4 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part R5 field Value = 100 @ sch i2c-12_smbus_devices.kicad_sch
 part R5 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -105,7 +196,7 @@ part R5 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part R5 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R5 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000095 line 318 at 78.74,83.82 rot 0
+part R5 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000095 line 367 at 78.74,83.82 rot 0
 part R5 value = text 100 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part R6 field Value = 100 @ sch i2c-12_smbus_devices.kicad_sch
 part R6 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -113,7 +204,7 @@ part R6 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part R6 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R6 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000100 line 328 at 127,83.82 rot 0
+part R6 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000100 line 377 at 127,83.82 rot 0
 part R6 value = text 100 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part R7 field Value = 2.2k @ sch i2c-12_smbus_devices.kicad_sch
 part R7 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -121,7 +212,7 @@ part R7 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part R7 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R7 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000105 line 338 at 175.26,83.82 rot 0
+part R7 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000105 line 387 at 175.26,83.82 rot 0
 part R7 value = text 2.2k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part R8 field Value = 2.2k @ sch i2c-12_smbus_devices.kicad_sch
 part R8 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -129,15 +220,79 @@ part R8 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part R8 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R8 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000111 line 354 at 223.52,83.82 rot 0
+part R8 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000111 line 403 at 223.52,83.82 rot 0
 part R8 value = text 2.2k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part R9 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
+part R9 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part R9 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part R9 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R9 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000144 line 476 at 57.15,132.08 rot 0
+part R9 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part R10 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
+part R10 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part R10 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part R10 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R10 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000152 line 494 at 73.66,132.08 rot 0
+part R10 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part R11 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
+part R11 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part R11 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part R11 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R11 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000160 line 512 at 90.17,132.08 rot 0
+part R11 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part R12 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
+part R12 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part R12 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part R12 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R12 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000168 line 530 at 106.68,132.08 rot 0
+part R12 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part R13 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
+part R13 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part R13 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part R13 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R13 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000237 line 669 at 57.15,177.8 rot 0
+part R13 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part R14 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
+part R14 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part R14 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part R14 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R14 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000245 line 687 at 73.66,177.8 rot 0
+part R14 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part R15 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
+part R15 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part R15 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part R15 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R15 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R15 lib Device:R sheet / symbol Device:R
+part R15 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000253 line 705 at 90.17,177.8 rot 0
+part R15 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part R16 field Value = 4.7k @ sch i2c-12_smbus_devices.kicad_sch
+part R16 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part R16 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part R16 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R16 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part R16 lib Device:R sheet / symbol Device:R
+part R16 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000261 line 723 at 106.68,177.8 rot 0
+part R16 value = text 4.7k @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part U1 field Value = STM32G0B1CETx @ sch i2c-12_smbus_devices.kicad_sch
 part U1 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
 part U1 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part U1 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part U1 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part U1 lib MCU_ST_STM32G0:STM32G0B1CETx sheet / symbol MCU_ST_STM32G0:STM32G0B1CETx
-part U1 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000001 line 94 at 30.48,30.48 rot 0
+part U1 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000001 line 143 at 30.48,30.48 rot 0
 part U1 value = text STM32G0B1CETx @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part U2 field Value = INA226 @ sch i2c-12_smbus_devices.kicad_sch
 part U2 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -145,7 +300,7 @@ part U2 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part U2 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part U2 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part U2 lib Sensor_Energy:INA226 sheet / symbol Sensor_Energy:INA226
-part U2 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000026 line 144 at 78.74,30.48 rot 0
+part U2 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000026 line 193 at 78.74,30.48 rot 0
 part U2 value = text INA226 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part U3 field Value = INA226 @ sch i2c-12_smbus_devices.kicad_sch
 part U3 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -153,7 +308,7 @@ part U3 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part U3 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part U3 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part U3 lib Sensor_Energy:INA226 sheet / symbol Sensor_Energy:INA226
-part U3 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000055 line 218 at 223.52,30.48 rot 0
+part U3 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000055 line 267 at 223.52,30.48 rot 0
 part U3 value = text INA226 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part U4 field Value = TPS55288 @ sch i2c-12_smbus_devices.kicad_sch
 part U4 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -161,7 +316,7 @@ part U4 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part U4 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part U4 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part U4 lib Power_Fixture:TPS55288 sheet / symbol Power_Fixture:TPS55288
-part U4 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000117 line 370 at 271.78,83.82 rot 0
+part U4 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000117 line 419 at 271.78,83.82 rot 0
 part U4 value = text TPS55288 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
 part U5 field Value = TPS55288 @ sch i2c-12_smbus_devices.kicad_sch
 part U5 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
@@ -169,8 +324,60 @@ part U5 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
 part U5 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
 part U5 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
 part U5 lib Power_Fixture:TPS55288 sheet / symbol Power_Fixture:TPS55288
-part U5 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000084 line 292 at 30.48,83.82 rot 0
+part U5 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000084 line 341 at 30.48,83.82 rot 0
 part U5 value = text TPS55288 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part U6 field Value = STM32G0B1 @ sch i2c-12_smbus_devices.kicad_sch
+part U6 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part U6 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part U6 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part U6 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part U6 lib MCU_Fixture:MCU_Bus sheet / symbol MCU_Fixture:MCU_Bus
+part U6 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000129 line 446 at 40.64,134.62 rot 0
+part U6 value = text STM32G0B1 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part U7 field Value = INA226 @ sch i2c-12_smbus_devices.kicad_sch
+part U7 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part U7 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part U7 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part U7 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part U7 lib Sensor_Energy:INA226 sheet / symbol Sensor_Energy:INA226
+part U7 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000198 line 590 at 224.79,134.62 rot 0
+part U7 value = text INA226 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part U8 field Value = STM32G0B1 @ sch i2c-12_smbus_devices.kicad_sch
+part U8 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part U8 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part U8 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part U8 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part U8 lib MCU_Fixture:MCU_Bus sheet / symbol MCU_Fixture:MCU_Bus
+part U8 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000222 line 639 at 40.64,180.34 rot 0
+part U8 value = text STM32G0B1 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part U9 field Value = TCA9548A @ sch i2c-12_smbus_devices.kicad_sch
+part U9 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part U9 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part U9 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part U9 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part U9 lib Interface_Expansion:TCA9548A sheet / symbol Interface_Expansion:TCA9548A
+part U9 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000269 line 741 at 123.19,180.34 rot 0
+part U9 value = text TCA9548A @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+part U10 field Value = INA226 @ sch i2c-12_smbus_devices.kicad_sch
+part U10 flag dnp = no @ sch i2c-12_smbus_devices.kicad_sch
+part U10 flag exclude_from_sim = no @ sch i2c-12_smbus_devices.kicad_sch
+part U10 flag in_bom = yes @ sch i2c-12_smbus_devices.kicad_sch
+part U10 flag on_board = yes @ sch i2c-12_smbus_devices.kicad_sch
+part U10 lib Sensor_Energy:INA226 sheet / symbol Sensor_Energy:INA226
+part U10 unit 1 sheet / uuid 9f011579-0000-4000-8000-000000000306 line 808 at 139.7,180.34 rot 0
+part U10 value = text INA226 @ sch i2c-12_smbus_devices.kicad_sch note "from the Value field"
+pin Q1 1 name G unit 1 net +3V3
+pin Q1 1 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin Q1 2 name S unit 1 net /SCL_LOW
+pin Q1 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin Q1 3 name D unit 1 net /SCL_HIGH
+pin Q1 3 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin Q2 1 name G unit 1 net +3V3
+pin Q2 1 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin Q2 2 name S unit 1 net /SDA_LOW
+pin Q2 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin Q2 3 name D unit 1 net /SDA_HIGH
+pin Q2 3 type = passive @ sch i2c-12_smbus_devices.kicad_sch
 pin R1 1 name "" unit 1 net +3V3
 pin R1 1 type = passive @ sch i2c-12_smbus_devices.kicad_sch
 pin R1 2 name "" unit 1 net /SCL_SOFT
@@ -203,6 +410,38 @@ pin R8 1 name "" unit 1 net +3V3
 pin R8 1 type = passive @ sch i2c-12_smbus_devices.kicad_sch
 pin R8 2 name "" unit 1 net /SDA_CONV_R
 pin R8 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R9 1 name "" unit 1 net /SCL_LOW
+pin R9 1 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R9 2 name "" unit 1 net +3V3
+pin R9 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R10 1 name "" unit 1 net /SDA_LOW
+pin R10 1 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R10 2 name "" unit 1 net +3V3
+pin R10 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R11 1 name "" unit 1 net /SCL_HIGH
+pin R11 1 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R11 2 name "" unit 1 net +5V
+pin R11 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R12 1 name "" unit 1 net /SDA_HIGH
+pin R12 1 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R12 2 name "" unit 1 net +5V
+pin R12 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R13 1 name "" unit 1 net /SCL_UP
+pin R13 1 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R13 2 name "" unit 1 net +3V3
+pin R13 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R14 1 name "" unit 1 net /SDA_UP
+pin R14 1 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R14 2 name "" unit 1 net +3V3
+pin R14 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R15 1 name "" unit 1 net /SCL_CH0
+pin R15 1 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R15 2 name "" unit 1 net +3V3
+pin R15 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R16 1 name "" unit 1 net /SDA_CH0
+pin R16 1 type = passive @ sch i2c-12_smbus_devices.kicad_sch
+pin R16 2 name "" unit 1 net +3V3
+pin R16 2 type = passive @ sch i2c-12_smbus_devices.kicad_sch
 pin U1 2 name PC14 unit 1 net /SCL_SOFT
 pin U1 2 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
 pin U1 3 name PC15 unit 1 net /SDA_SOFT
@@ -263,6 +502,72 @@ pin U5 6 name SDA unit 1 net /SDA_HARD
 pin U5 6 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
 pin U5 20 name AGND unit 1 net GND
 pin U5 20 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
+pin U6 1 name VDD unit 1 net +3V3
+pin U6 1 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
+pin U6 2 name VSS unit 1 net GND
+pin U6 2 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
+pin U6 3 name PA0 unit 1 net /SCL_LOW
+pin U6 3 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U6 4 name PA1 unit 1 net /SDA_LOW
+pin U6 4 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U7 1 name A1 unit 1 net GND
+pin U7 1 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin U7 2 name A0 unit 1 net GND
+pin U7 2 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin U7 4 name SDA unit 1 net /SDA_HIGH
+pin U7 4 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U7 5 name SCL unit 1 net /SCL_HIGH
+pin U7 5 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin U7 6 name VS unit 1 net +5V
+pin U7 6 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
+pin U7 7 name GND unit 1 net GND
+pin U7 7 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
+pin U8 1 name VDD unit 1 net +3V3
+pin U8 1 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
+pin U8 2 name VSS unit 1 net GND
+pin U8 2 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
+pin U8 3 name PA0 unit 1 net /SCL_UP
+pin U8 3 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U8 4 name PA1 unit 1 net /SDA_UP
+pin U8 4 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 1 name A0 unit 1 net GND
+pin U9 1 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 2 name A1 unit 1 net GND
+pin U9 2 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 4 name SD0 unit 1 net /SDA_CH0
+pin U9 4 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 5 name SC0 unit 1 net /SCL_CH0
+pin U9 5 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 6 name SD1 unit 1 net unconnected-(U9-SD1-Pad6)
+pin U9 6 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 7 name SC1 unit 1 net unconnected-(U9-SC1-Pad7)
+pin U9 7 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 8 name SD2 unit 1 net unconnected-(U9-SD2-Pad8)
+pin U9 8 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 9 name SC2 unit 1 net unconnected-(U9-SC2-Pad9)
+pin U9 9 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 12 name GND unit 1 net GND
+pin U9 12 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 21 name A2 unit 1 net GND
+pin U9 21 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 22 name SCL unit 1 net /SCL_UP
+pin U9 22 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 23 name SDA unit 1 net /SDA_UP
+pin U9 23 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U9 24 name VCC unit 1 net +3V3
+pin U9 24 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
+pin U10 1 name A1 unit 1 net GND
+pin U10 1 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin U10 2 name A0 unit 1 net GND
+pin U10 2 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin U10 4 name SDA unit 1 net /SDA_CH0
+pin U10 4 type = bidirectional @ sch i2c-12_smbus_devices.kicad_sch
+pin U10 5 name SCL unit 1 net /SCL_CH0
+pin U10 5 type = input @ sch i2c-12_smbus_devices.kicad_sch
+pin U10 6 name VS unit 1 net +3V3
+pin U10 6 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
+pin U10 7 name GND unit 1 net GND
+pin U10 7 type = power_in @ sch i2c-12_smbus_devices.kicad_sch
 sheet / name "" file i2c-12_smbus_devices.kicad_sch uuid /
 source file i2c-12_smbus_devices.kicad_sch
 source tool kicad
@@ -275,6 +580,35 @@ symbol Device:R hash 8d4237cb2cb756ad
 symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:R units 1
+symbol Interface_Expansion:TCA9548A description "8-channel I2C switch, three of its channels"
+symbol Interface_Expansion:TCA9548A field Description "8-channel I2C switch, three of its channels"
+symbol Interface_Expansion:TCA9548A field Reference U
+symbol Interface_Expansion:TCA9548A field Value TCA9548A
+symbol Interface_Expansion:TCA9548A hash a533e8d22b7a7729
+symbol Interface_Expansion:TCA9548A pin 1 unit 1 body 1 name A0 type input style line
+symbol Interface_Expansion:TCA9548A pin 2 unit 1 body 1 name A1 type input style line
+symbol Interface_Expansion:TCA9548A pin 4 unit 1 body 1 name SD0 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 5 unit 1 body 1 name SC0 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 6 unit 1 body 1 name SD1 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 7 unit 1 body 1 name SC1 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 8 unit 1 body 1 name SD2 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 9 unit 1 body 1 name SC2 type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 12 unit 1 body 1 name GND type power_in style line
+symbol Interface_Expansion:TCA9548A pin 21 unit 1 body 1 name A2 type input style line
+symbol Interface_Expansion:TCA9548A pin 22 unit 1 body 1 name SCL type input style line
+symbol Interface_Expansion:TCA9548A pin 23 unit 1 body 1 name SDA type bidirectional style line
+symbol Interface_Expansion:TCA9548A pin 24 unit 1 body 1 name VCC type power_in style line
+symbol Interface_Expansion:TCA9548A units 1
+symbol MCU_Fixture:MCU_Bus description MCU
+symbol MCU_Fixture:MCU_Bus field Description MCU
+symbol MCU_Fixture:MCU_Bus field Reference U
+symbol MCU_Fixture:MCU_Bus field Value MCU_Bus
+symbol MCU_Fixture:MCU_Bus hash 50cf57b527e88567
+symbol MCU_Fixture:MCU_Bus pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_Bus pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_Bus pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_Bus pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_Bus units 1
 symbol MCU_ST_STM32G0:STM32G0B1CETx description "STMicroelectronics Arm Cortex-M0+ microcontroller, some of its pins"
 symbol MCU_ST_STM32G0:STM32G0B1CETx field Description "STMicroelectronics Arm Cortex-M0+ microcontroller, some of its pins"
 symbol MCU_ST_STM32G0:STM32G0B1CETx field Reference U
@@ -313,6 +647,15 @@ symbol Sensor_Energy:INA226 pin 5 unit 1 body 1 name SCL type input style line
 symbol Sensor_Energy:INA226 pin 6 unit 1 body 1 name VS type power_in style line
 symbol Sensor_Energy:INA226 pin 7 unit 1 body 1 name GND type power_in style line
 symbol Sensor_Energy:INA226 units 1
+symbol Transistor_FET:BSS138 description "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+symbol Transistor_FET:BSS138 field Description "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+symbol Transistor_FET:BSS138 field Reference Q
+symbol Transistor_FET:BSS138 field Value BSS138
+symbol Transistor_FET:BSS138 hash 91b4527adfbbf6ad
+symbol Transistor_FET:BSS138 pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:BSS138 pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:BSS138 pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:BSS138 units 1
 symbol power:+3V3 description "Power symbol +3V3"
 symbol power:+3V3 field Description "Power symbol +3V3"
 symbol power:+3V3 field Reference "#PWR"

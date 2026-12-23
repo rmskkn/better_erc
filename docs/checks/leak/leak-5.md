@@ -52,6 +52,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             rail voltage = 3.7 V (project leak-5_battery_leds.berc.toml nets."+BATT".voltage)
                             current, at most = 3.7 mA (derived rail voltage / series resistance, the LED's forward voltage left out)
                             fix: drive it from an IO pin, put it after the power switch, or fit it on bench units only (a jumper, DNP)
+  suggestion LEAK-5 #faj    D10 between /VPROT and GND with no switch or IO pin in the path: on as long as the battery is
+                            net /VPROT, part D10
+                            related: net GND, part Q10, part R20
+                            fix: drive it from an IO pin, put it after the power switch, or fit it on bench units only (a jumper, DNP)
   suggestion LEAK-5 #w2k    D2 between /VSYS and GND with no switch or IO pin in the path: on as long as the battery is
                             net /VSYS, part D2
                             related: net GND, part F1, part R2

@@ -88,6 +88,16 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             U16.14 absolute maximum = 2.3 V (partdb builtin:ti/sn74ac595.toml SN74AC595)
                             fix: a level translator, a divider, an input that takes the voltage, or both parts on one I/O voltage
                             input in1:a6f486ff59167a73
+  error      LVL-10 #996    U25 on +5V puts 5 V on U26.14 (SER), above the absolute maximum of 3.8 V
+                            net /LO_3, part U25, part U26
+                            related: net +3V3, net +5V, pin U26.14
+                            +3V3 voltage = 3.3 V (derived voltage from the net name)
+                            +5V voltage = 5 V (derived voltage from the net name)
+                            U25.4 supply = +5V (derived the part's only supply)
+                            U26.14 supply = +3V3 (partdb builtin:ti/sn74ac595.toml SN74AC595)
+                            U26.14 absolute maximum = 3.8 V (partdb builtin:ti/sn74ac595.toml SN74AC595)
+                            fix: a level translator, a divider, an input that takes the voltage, or both parts on one I/O voltage
+                            input in1:003cdc3e591fea85
   error      LVL-10 #8kr    the pull-up to +5V puts 5 V on U12.14 (SER), above the absolute maximum of 3.8 V
                             net /OD_HIGH, part U12
                             related: net +3V3, net +5V, pin U12.14
@@ -95,6 +105,16 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             +5V voltage = 5 V (derived voltage from the net name)
                             U12.14 supply = +3V3 (partdb builtin:ti/sn74ac595.toml SN74AC595)
                             U12.14 absolute maximum = 3.8 V (partdb builtin:ti/sn74ac595.toml SN74AC595)
+                            fix: a level translator, a divider, an input that takes the voltage, or both parts on one I/O voltage
+                            input in1:003cdc3e591fea85
+  error      LVL-10 #5yg    U23 on +5V puts 5 V on U24.14 (SER), above the absolute maximum of 3.8 V
+                            net /ZH_2, part U23, part U24
+                            related: net +3V3, net +5V, pin U24.14
+                            +3V3 voltage = 3.3 V (derived voltage from the net name)
+                            +5V voltage = 5 V (derived voltage from the net name)
+                            U23.4 supply = +5V (derived the part's only supply)
+                            U24.14 supply = +3V3 (partdb builtin:ti/sn74ac595.toml SN74AC595)
+                            U24.14 absolute maximum = 3.8 V (partdb builtin:ti/sn74ac595.toml SN74AC595)
                             fix: a level translator, a divider, an input that takes the voltage, or both parts on one I/O voltage
                             input in1:003cdc3e591fea85
 ```

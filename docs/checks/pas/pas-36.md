@@ -53,20 +53,20 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  warning    PAS-36 #x76    common-mode choke L1 puts 150 nH of leakage inductance in a pair for 480 Mbit/s: it cuts the signal off from 106.103 MHz, and half the bit rate has to pass
+  warning    PAS-36 #x76    common-mode choke L1 puts 150 nH of leakage inductance in a pair for 480 Mbit/s: it cuts the signal off from 212.207 MHz, and half the bit rate has to pass
                             part L1
                             related: net /A_CN, net /A_CP, net /A_N, net /A_P, part U1
                             leakage inductance = 150 nH (datasheet ACT45B p. 1, 51 µH type at 100 kHz)
                             bit rate = 480 Mbit/s (datasheet USB3315-2.1 p. 1, high speed)
                             fix: a common-mode choke that its datasheet specifies for this interface
                             input in1:98380b91796444e4
-  warning    PAS-36 #v65    common-mode choke L4 puts 80 nH of leakage inductance in a pair for 480 Mbit/s: it cuts the signal off from 198.944 MHz, and half the bit rate has to pass
+  warning    PAS-36 #v65    common-mode choke L4 puts 200 nH of leakage inductance in a pair for 480 Mbit/s: it cuts the signal off from 159.155 MHz, and half the bit rate has to pass
                             part L4
                             related: net /D_CN, net /D_CP, net /D_N, net /D_P
-                            leakage inductance = 80 nH (datasheet ACT45B p. 1, 22 µH type at 100 kHz)
+                            leakage inductance = 200 nH (datasheet ACT45B p. 1, 100 µH type at 100 kHz)
                             bit rate = 480 Mbit/s (derived the speed the project file states for the line)
                             fix: a common-mode choke that its datasheet specifies for this interface
-                            input in1:e5c8fd8dc6d06c82
+                            input in1:ca5096f5fe708ad1
 ```
 
 <!-- berc:generated-end -->

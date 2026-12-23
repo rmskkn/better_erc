@@ -54,6 +54,17 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  warning    PAS-23 #njj    R10, R11, R12 and R13 are thick film resistors with up to 99.8 V across in the divider from /HV_NEG (-400 V) to U2: at about 25 ppm/V the reading moves by 0.25 % with the voltage, more than 0.2 % (estimate)
+                            part R10, part R11, part R12, part R13
+                            related: net /HV_NEG, part U2
+                            /HV_NEG voltage = -400 V (project pas-23_high_voltage_divider.berc.toml nets."/HV_NEG".voltage)
+                            error_max = 0.2 % (derived PAS-23 default)
+                            R10 voltage coefficient = 25 ppm/V (assumed PAS-23.thick_film_vcr)
+                            R11 voltage coefficient = 25 ppm/V (assumed PAS-23.thick_film_vcr)
+                            R12 voltage coefficient = 25 ppm/V (assumed PAS-23.thick_film_vcr)
+                            R13 voltage coefficient = 25 ppm/V (assumed PAS-23.thick_film_vcr)
+                            fix: thin film or high-voltage resistors with a stated voltage coefficient, or more resistors in series
+                            input in1:dadba3da8f344929
   warning    PAS-23 #s9q    R1, R2, R3 and R4 are thick film resistors with up to 99.8 V across in the divider from /HV_BUS (400 V) to U1: at about 25 ppm/V the reading moves by 0.25 % with the voltage, more than 0.2 % (estimate)
                             part R1, part R2, part R3, part R4
                             related: net /HV_BUS, part U1

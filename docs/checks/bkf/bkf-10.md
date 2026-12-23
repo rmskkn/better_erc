@@ -62,6 +62,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:75f28327f0ee1fcd
 ```
 
-BKF-10 also fires on the test schematics of other checks: `lvl-11_loaded_shifters`, `lvl-13_output_enables`.
+BKF-10 also fires on the test schematics of other checks: `lvl-11_loaded_shifters`, `lvl-13_output_enables`, `lvl-1_foreign_pull_ups`.
 
 <!-- berc:generated-end -->

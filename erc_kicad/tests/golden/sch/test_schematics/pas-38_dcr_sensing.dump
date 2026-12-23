@@ -9,6 +9,12 @@ label / local CS2 at 233.68,85.09 net /CS2
 label / local CS3 at 88.9,134.62 net /CS3
 label / local CS3 at 142.24,130.81 net /CS3
 label / local CS3 at 187.96,123.19 net /CS3
+label / local CS5 at 38.1,198.12 net /CS5
+label / local CS5 at 142.24,198.12 net /CS5
+label / local CS5 at 187.96,185.42 net /CS5
+label / local CSN5 at 38.1,200.66 net /CSN5
+label / local CSN5 at 187.96,198.12 net /CSN5
+label / local CSN5 at 233.68,185.42 net /CSN5
 label / local FB1 at 88.9,55.88 net /FB1
 label / local FB1 at 279.4,54.61 net /FB1
 label / local FB1 at 325.12,46.99 net /FB1
@@ -22,6 +28,9 @@ label / local FB4 at 187.96,168.91 net /FB4
 label / local FB4 at 233.68,168.91 net /FB4
 label / local FB4 at 279.4,161.29 net /FB4
 label / local FB4 at 363.22,132.08 net /FB4
+label / local FB5 at 38.1,195.58 net /FB5
+label / local FB5 at 279.4,198.12 net /FB5
+label / local FB5 at 325.12,185.42 net /FB5
 label / local NTC2 at 233.68,92.71 net /NTC2
 label / local NTC2 at 279.4,85.09 net /NTC2
 label / local RIPPLE4 at 96.52,168.91 net /RIPPLE4
@@ -38,6 +47,9 @@ label / local SW3 at 142.24,123.19 net /SW3
 label / local SW4 at 50.8,161.29 net /SW4
 label / local SW4 at 96.52,161.29 net /SW4
 label / local SW4 at 363.22,129.54 net /SW4
+label / local SW5 at 38.1,193.04 net /SW5
+label / local SW5 at 96.52,185.42 net /SW5
+label / local SW5 at 142.24,185.42 net /SW5
 label / power +3V3_A at 88.9,60.96 net +3V3_A
 label / power +3V3_A at 142.24,54.61 net +3V3_A
 label / power +3V3_A at 233.68,54.61 net +3V3_A
@@ -57,11 +69,17 @@ label / power +3V3_D at 50.8,168.91 net +3V3_D
 label / power +3V3_D at 142.24,168.91 net +3V3_D
 label / power +3V3_D at 233.68,161.29 net +3V3_D
 label / power +3V3_D at 325.12,161.29 net +3V3_D
+label / power +3V3_E at 96.52,198.12 net +3V3_E
+label / power +3V3_E at 233.68,198.12 net +3V3_E
+label / power +3V3_E at 279.4,185.42 net +3V3_E
+label / power +3V3_E at 370.84,185.42 net +3V3_E
+label / power +12V at 38.1,187.96 net +12V
 label / power +12V at 43.18,86.36 net +12V
 label / power +12V at 50.8,46.99 net +12V
 label / power +12V at 88.9,48.26 net +12V
 label / power +12V at 88.9,124.46 net +12V
 label / power +12V at 363.22,124.46 net +12V
+label / power GND at 38.1,190.5 net GND
 label / power GND at 43.18,88.9 net GND
 label / power GND at 50.8,54.61 net GND
 label / power GND at 50.8,130.81 net GND
@@ -72,11 +90,13 @@ label / power GND at 279.4,168.91 net GND
 label / power GND at 325.12,54.61 net GND
 label / power GND at 325.12,130.81 net GND
 label / power GND at 325.12,168.91 net GND
+label / power GND at 325.12,198.12 net GND
 label / power GND at 363.22,127 net GND
 label / power GND at 363.22,134.62 net GND
 label / power GND at 363.22,137.16 net GND
 label / power GND at 370.84,54.61 net GND
 label / power GND at 370.84,92.71 net GND
+label / power GND at 370.84,198.12 net GND
 net +3V3_A class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
 net +3V3_A kind power
 net +3V3_B class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
@@ -85,6 +105,8 @@ net +3V3_C class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective ne
 net +3V3_C kind power
 net +3V3_D class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
 net +3V3_D kind power
+net +3V3_E class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
+net +3V3_E kind power
 net +12V class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
 net +12V kind power
 net /CS1 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
@@ -93,6 +115,10 @@ net /CS2 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net 
 net /CS2 kind named
 net /CS3 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
 net /CS3 kind named
+net /CS5 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
+net /CS5 kind named
+net /CSN5 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
+net /CSN5 kind named
 net /FB1 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
 net /FB1 kind named
 net /FB2 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
@@ -101,6 +127,8 @@ net /FB3 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net 
 net /FB3 kind named
 net /FB4 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
 net /FB4 kind named
+net /FB5 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
+net /FB5 kind named
 net /NTC2 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
 net /NTC2 kind named
 net /RIPPLE4 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
@@ -113,6 +141,8 @@ net /SW3 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net 
 net /SW3 kind named
 net /SW4 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
 net /SW4 kind named
+net /SW5 class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
+net /SW5 kind named
 net GND class = Default @ sch pas-38_dcr_sensing.kicad_sch note "effective net class"
 net GND kind power
 part C11 field Value = 47uF @ sch pas-38_dcr_sensing.kicad_sch
@@ -121,7 +151,7 @@ part C11 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part C11 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C11 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C11 lib Device:C sheet / symbol Device:C
-part C11 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000053 line 268 at 370.84,50.8 rot 0
+part C11 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000053 line 278 at 370.84,50.8 rot 0
 part C11 value = qty 0.000047 F @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part C13 field Value = 220nF @ sch pas-38_dcr_sensing.kicad_sch
 part C13 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -129,7 +159,7 @@ part C13 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part C13 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C13 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C13 lib Device:C sheet / symbol Device:C
-part C13 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000035 line 220 at 233.68,50.8 rot 0
+part C13 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000035 line 230 at 233.68,50.8 rot 0
 part C13 value = qty 0.00000022 F @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part C21 field Value = 47uF @ sch pas-38_dcr_sensing.kicad_sch
 part C21 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -137,7 +167,7 @@ part C21 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part C21 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C21 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C21 lib Device:C sheet / symbol Device:C
-part C21 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000116 line 426 at 50.8,127 rot 0
+part C21 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000116 line 436 at 50.8,127 rot 0
 part C21 value = qty 0.000047 F @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part C23 field Value = 220nF @ sch pas-38_dcr_sensing.kicad_sch
 part C23 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -145,7 +175,7 @@ part C23 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part C23 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C23 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C23 lib Device:C sheet / symbol Device:C
-part C23 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000087 line 352 at 187.96,88.9 rot 0
+part C23 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000087 line 362 at 187.96,88.9 rot 0
 part C23 value = qty 0.00000022 F @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part C31 field Value = 47uF @ sch pas-38_dcr_sensing.kicad_sch
 part C31 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -153,7 +183,7 @@ part C31 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part C31 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C31 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C31 lib Device:C sheet / symbol Device:C
-part C31 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000162 line 542 at 325.12,127 rot 0
+part C31 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000162 line 552 at 325.12,127 rot 0
 part C31 value = qty 0.000047 F @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part C41 field Value = 47uF @ sch pas-38_dcr_sensing.kicad_sch
 part C41 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -161,7 +191,7 @@ part C41 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part C41 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C41 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C41 lib Device:C sheet / symbol Device:C
-part C41 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000220 line 690 at 325.12,165.1 rot 0
+part C41 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000220 line 700 at 325.12,165.1 rot 0
 part C41 value = qty 0.000047 F @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part C43 field Value = 220nF @ sch pas-38_dcr_sensing.kicad_sch
 part C43 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -169,7 +199,7 @@ part C43 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part C43 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C43 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C43 lib Device:C sheet / symbol Device:C
-part C43 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000197 line 632 at 142.24,165.1 rot 0
+part C43 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000197 line 642 at 142.24,165.1 rot 0
 part C43 value = qty 0.00000022 F @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part C44 field Value = 1nF @ sch pas-38_dcr_sensing.kicad_sch
 part C44 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -177,15 +207,31 @@ part C44 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part C44 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C44 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part C44 lib Device:C sheet / symbol Device:C
-part C44 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000203 line 648 at 187.96,165.1 rot 0
+part C44 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000203 line 658 at 187.96,165.1 rot 0
 part C44 value = qty 0.000000001 F @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
+part C51 field Value = 47uF @ sch pas-38_dcr_sensing.kicad_sch
+part C51 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
+part C51 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
+part C51 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
+part C51 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
+part C51 lib Device:C sheet / symbol Device:C
+part C51 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000294 line 854 at 370.84,191.77 rot 0
+part C51 value = qty 0.000047 F @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
+part C53 field Value = 220nF @ sch pas-38_dcr_sensing.kicad_sch
+part C53 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
+part C53 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
+part C53 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
+part C53 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
+part C53 lib Device:C sheet / symbol Device:C
+part C53 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000263 line 788 at 187.96,191.77 rot 0
+part C53 value = qty 0.00000022 F @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part J1 field Value = PWR @ sch pas-38_dcr_sensing.kicad_sch
 part J1 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
 part J1 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part J1 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part J1 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000001 line 136 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000001 line 146 at 50.8,50.8 rot 0
 part J1 value = text PWR @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part L1 field Value = 1uH @ sch pas-38_dcr_sensing.kicad_sch
 part L1 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -193,7 +239,7 @@ part L1 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part L1 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part L1 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part L1 lib Device:L sheet / symbol Device:L
-part L1 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000024 line 194 at 142.24,50.8 rot 0
+part L1 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000024 line 204 at 142.24,50.8 rot 0
 part L1 value = qty 0.000001 H @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part L2 field Value = 1uH @ sch pas-38_dcr_sensing.kicad_sch
 part L2 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -201,7 +247,7 @@ part L2 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part L2 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part L2 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part L2 lib Device:L sheet / symbol Device:L
-part L2 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000076 line 326 at 96.52,88.9 rot 0
+part L2 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000076 line 336 at 96.52,88.9 rot 0
 part L2 value = qty 0.000001 H @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part L3 field Value = 1uH @ sch pas-38_dcr_sensing.kicad_sch
 part L3 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -209,7 +255,7 @@ part L3 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part L3 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part L3 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part L3 lib Device:L sheet / symbol Device:L
-part L3 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000139 line 484 at 142.24,127 rot 0
+part L3 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000139 line 494 at 142.24,127 rot 0
 part L3 value = qty 0.000001 H @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part L4 field Value = 1uH @ sch pas-38_dcr_sensing.kicad_sch
 part L4 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -217,15 +263,23 @@ part L4 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part L4 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part L4 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part L4 lib Device:L sheet / symbol Device:L
-part L4 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000186 line 606 at 50.8,165.1 rot 0
+part L4 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000186 line 616 at 50.8,165.1 rot 0
 part L4 value = qty 0.000001 H @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
+part L5 field Value = 1uH @ sch pas-38_dcr_sensing.kicad_sch
+part L5 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
+part L5 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
+part L5 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
+part L5 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
+part L5 lib Device:L sheet / symbol Device:L
+part L5 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000248 line 758 at 96.52,191.77 rot 0
+part L5 value = qty 0.000001 H @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R11 field Value = 31.2k @ sch pas-38_dcr_sensing.kicad_sch
 part R11 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
 part R11 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R11 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R11 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000041 line 236 at 279.4,50.8 rot 0
+part R11 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000041 line 246 at 279.4,50.8 rot 0
 part R11 value = text 31.2k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R12 field Value = 10k @ sch pas-38_dcr_sensing.kicad_sch
 part R12 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -233,7 +287,7 @@ part R12 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R12 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R12 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000047 line 252 at 325.12,50.8 rot 0
+part R12 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000047 line 262 at 325.12,50.8 rot 0
 part R12 value = text 10k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R13 field Value = 2.2k @ sch pas-38_dcr_sensing.kicad_sch
 part R13 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -241,7 +295,7 @@ part R13 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R13 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R13 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R13 lib Device:R sheet / symbol Device:R
-part R13 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000030 line 210 at 187.96,50.8 rot 0
+part R13 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000030 line 220 at 187.96,50.8 rot 0
 part R13 value = text 2.2k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R21 field Value = 31.2k @ sch pas-38_dcr_sensing.kicad_sch
 part R21 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -249,7 +303,7 @@ part R21 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R21 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R21 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R21 lib Device:R sheet / symbol Device:R
-part R21 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000104 line 394 at 325.12,88.9 rot 0
+part R21 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000104 line 404 at 325.12,88.9 rot 0
 part R21 value = text 31.2k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R22 field Value = 10k @ sch pas-38_dcr_sensing.kicad_sch
 part R22 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -257,7 +311,7 @@ part R22 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R22 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R22 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R22 lib Device:R sheet / symbol Device:R
-part R22 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000110 line 410 at 370.84,88.9 rot 0
+part R22 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000110 line 420 at 370.84,88.9 rot 0
 part R22 value = text 10k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R23 field Value = 2.2k @ sch pas-38_dcr_sensing.kicad_sch
 part R23 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -265,7 +319,7 @@ part R23 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R23 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R23 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R23 lib Device:R sheet / symbol Device:R
-part R23 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000082 line 342 at 142.24,88.9 rot 0
+part R23 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000082 line 352 at 142.24,88.9 rot 0
 part R23 value = text 2.2k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R24 field Value = 3.3k @ sch pas-38_dcr_sensing.kicad_sch
 part R24 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -273,7 +327,7 @@ part R24 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R24 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R24 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R24 lib Device:R sheet / symbol Device:R
-part R24 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000093 line 368 at 233.68,88.9 rot 0
+part R24 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000093 line 378 at 233.68,88.9 rot 0
 part R24 value = text 3.3k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R31 field Value = 31.2k @ sch pas-38_dcr_sensing.kicad_sch
 part R31 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -281,7 +335,7 @@ part R31 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R31 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R31 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R31 lib Device:R sheet / symbol Device:R
-part R31 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000150 line 510 at 233.68,127 rot 0
+part R31 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000150 line 520 at 233.68,127 rot 0
 part R31 value = text 31.2k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R32 field Value = 10k @ sch pas-38_dcr_sensing.kicad_sch
 part R32 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -289,7 +343,7 @@ part R32 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R32 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R32 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R32 lib Device:R sheet / symbol Device:R
-part R32 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000156 line 526 at 279.4,127 rot 0
+part R32 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000156 line 536 at 279.4,127 rot 0
 part R32 value = text 10k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R33 field Value = 5m @ sch pas-38_dcr_sensing.kicad_sch
 part R33 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -297,7 +351,7 @@ part R33 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R33 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R33 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R33 lib Device:R sheet / symbol Device:R
-part R33 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000144 line 494 at 187.96,127 rot 0
+part R33 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000144 line 504 at 187.96,127 rot 0
 part R33 value = text 5m @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R41 field Value = 31.2k @ sch pas-38_dcr_sensing.kicad_sch
 part R41 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -305,7 +359,7 @@ part R41 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R41 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R41 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R41 lib Device:R sheet / symbol Device:R
-part R41 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000208 line 658 at 233.68,165.1 rot 0
+part R41 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000208 line 668 at 233.68,165.1 rot 0
 part R41 value = text 31.2k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R42 field Value = 10k @ sch pas-38_dcr_sensing.kicad_sch
 part R42 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -313,7 +367,7 @@ part R42 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R42 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R42 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R42 lib Device:R sheet / symbol Device:R
-part R42 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000214 line 674 at 279.4,165.1 rot 0
+part R42 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000214 line 684 at 279.4,165.1 rot 0
 part R42 value = text 10k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part R43 field Value = 2.2k @ sch pas-38_dcr_sensing.kicad_sch
 part R43 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -321,15 +375,47 @@ part R43 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part R43 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R43 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part R43 lib Device:R sheet / symbol Device:R
-part R43 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000192 line 622 at 96.52,165.1 rot 0
+part R43 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000192 line 632 at 96.52,165.1 rot 0
 part R43 value = text 2.2k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
+part R51 field Value = 31.2k @ sch pas-38_dcr_sensing.kicad_sch
+part R51 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
+part R51 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
+part R51 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
+part R51 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
+part R51 lib Device:R sheet / symbol Device:R
+part R51 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000278 line 818 at 279.4,191.77 rot 0
+part R51 value = text 31.2k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
+part R52 field Value = 10k @ sch pas-38_dcr_sensing.kicad_sch
+part R52 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
+part R52 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
+part R52 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
+part R52 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
+part R52 lib Device:R sheet / symbol Device:R
+part R52 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000286 line 836 at 325.12,191.77 rot 0
+part R52 value = text 10k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
+part R53 field Value = 2.2k @ sch pas-38_dcr_sensing.kicad_sch
+part R53 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
+part R53 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
+part R53 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
+part R53 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
+part R53 lib Device:R sheet / symbol Device:R
+part R53 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000256 line 776 at 142.24,191.77 rot 0
+part R53 value = text 2.2k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
+part R54 field Value = 10 @ sch pas-38_dcr_sensing.kicad_sch
+part R54 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
+part R54 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
+part R54 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
+part R54 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
+part R54 lib Device:R sheet / symbol Device:R
+part R54 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000270 line 800 at 233.68,191.77 rot 0
+part R54 value = text 10 @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part TH2 field Value = 10k @ sch pas-38_dcr_sensing.kicad_sch
 part TH2 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
 part TH2 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part TH2 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part TH2 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part TH2 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
-part TH2 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000098 line 378 at 279.4,88.9 rot 0
+part TH2 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000098 line 388 at 279.4,88.9 rot 0
 part TH2 value = text 10k @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part U1 field Value = Buck_DCR_Test @ sch pas-38_dcr_sensing.kicad_sch
 part U1 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -337,7 +423,7 @@ part U1 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part U1 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part U1 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part U1 lib Regulator_Switching:Buck_DCR_Test sheet / symbol Regulator_Switching:Buck_DCR_Test
-part U1 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000008 line 158 at 96.52,50.8 rot 0
+part U1 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000008 line 168 at 96.52,50.8 rot 0
 part U1 value = text Buck_DCR_Test @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part U2 field Value = Buck_DCR_Test @ sch pas-38_dcr_sensing.kicad_sch
 part U2 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -345,7 +431,7 @@ part U2 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part U2 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part U2 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part U2 lib Regulator_Switching:Buck_DCR_Test sheet / symbol Regulator_Switching:Buck_DCR_Test
-part U2 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000060 line 290 at 50.8,88.9 rot 0
+part U2 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000060 line 300 at 50.8,88.9 rot 0
 part U2 value = text Buck_DCR_Test @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part U3 field Value = Buck_DCR_Test @ sch pas-38_dcr_sensing.kicad_sch
 part U3 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -353,7 +439,7 @@ part U3 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part U3 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part U3 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part U3 lib Regulator_Switching:Buck_DCR_Test sheet / symbol Regulator_Switching:Buck_DCR_Test
-part U3 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000123 line 448 at 96.52,127 rot 0
+part U3 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000123 line 458 at 96.52,127 rot 0
 part U3 value = text Buck_DCR_Test @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 part U4 field Value = Buck_DCR_Test @ sch pas-38_dcr_sensing.kicad_sch
 part U4 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
@@ -361,8 +447,16 @@ part U4 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
 part U4 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
 part U4 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
 part U4 lib Regulator_Switching:Buck_DCR_Test sheet / symbol Regulator_Switching:Buck_DCR_Test
-part U4 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000169 line 564 at 370.84,127 rot 0
+part U4 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000169 line 574 at 370.84,127 rot 0
 part U4 value = text Buck_DCR_Test @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
+part U5 field Value = Buck_DCR_Test @ sch pas-38_dcr_sensing.kicad_sch
+part U5 flag dnp = no @ sch pas-38_dcr_sensing.kicad_sch
+part U5 flag exclude_from_sim = no @ sch pas-38_dcr_sensing.kicad_sch
+part U5 flag in_bom = yes @ sch pas-38_dcr_sensing.kicad_sch
+part U5 flag on_board = yes @ sch pas-38_dcr_sensing.kicad_sch
+part U5 lib Regulator_Switching:Buck_DCR_Test sheet / symbol Regulator_Switching:Buck_DCR_Test
+part U5 unit 1 sheet / uuid 5a380000-0000-4000-8000-000000000227 line 722 at 50.8,190.5 rot 0
+part U5 value = text Buck_DCR_Test @ sch pas-38_dcr_sensing.kicad_sch note "from the Value field"
 pin C11 1 name "" unit 1 net +3V3_A
 pin C11 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
 pin C11 2 name "" unit 1 net GND
@@ -395,6 +489,14 @@ pin C44 1 name "" unit 1 net /RIPPLE4
 pin C44 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
 pin C44 2 name "" unit 1 net /FB4
 pin C44 2 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin C51 1 name "" unit 1 net +3V3_E
+pin C51 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin C51 2 name "" unit 1 net GND
+pin C51 2 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin C53 1 name "" unit 1 net /CS5
+pin C53 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin C53 2 name "" unit 1 net /CSN5
+pin C53 2 type = passive @ sch pas-38_dcr_sensing.kicad_sch
 pin J1 1 name Pin_1 unit 1 net +12V
 pin J1 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -415,6 +517,10 @@ pin L4 1 name "" unit 1 net /SW4
 pin L4 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
 pin L4 2 name "" unit 1 net +3V3_D
 pin L4 2 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin L5 1 name "" unit 1 net /SW5
+pin L5 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin L5 2 name "" unit 1 net +3V3_E
+pin L5 2 type = passive @ sch pas-38_dcr_sensing.kicad_sch
 pin R11 1 name "" unit 1 net +3V3_A
 pin R11 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
 pin R11 2 name "" unit 1 net /FB1
@@ -467,6 +573,22 @@ pin R43 1 name "" unit 1 net /SW4
 pin R43 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
 pin R43 2 name "" unit 1 net /RIPPLE4
 pin R43 2 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin R51 1 name "" unit 1 net +3V3_E
+pin R51 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin R51 2 name "" unit 1 net /FB5
+pin R51 2 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin R52 1 name "" unit 1 net /FB5
+pin R52 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin R52 2 name "" unit 1 net GND
+pin R52 2 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin R53 1 name "" unit 1 net /SW5
+pin R53 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin R53 2 name "" unit 1 net /CS5
+pin R53 2 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin R54 1 name "" unit 1 net /CSN5
+pin R54 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
+pin R54 2 name "" unit 1 net +3V3_E
+pin R54 2 type = passive @ sch pas-38_dcr_sensing.kicad_sch
 pin TH2 1 name "" unit 1 net /NTC2
 pin TH2 1 type = passive @ sch pas-38_dcr_sensing.kicad_sch
 pin TH2 2 name "" unit 1 net +3V3_B
@@ -519,6 +641,18 @@ pin U4 5 name CSP unit 1 net GND
 pin U4 5 type = input @ sch pas-38_dcr_sensing.kicad_sch
 pin U4 6 name CSN unit 1 net GND
 pin U4 6 type = input @ sch pas-38_dcr_sensing.kicad_sch
+pin U5 1 name VIN unit 1 net +12V
+pin U5 1 type = power_in @ sch pas-38_dcr_sensing.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch pas-38_dcr_sensing.kicad_sch
+pin U5 3 name SW unit 1 net /SW5
+pin U5 3 type = output @ sch pas-38_dcr_sensing.kicad_sch
+pin U5 4 name FB unit 1 net /FB5
+pin U5 4 type = input @ sch pas-38_dcr_sensing.kicad_sch
+pin U5 5 name CSP unit 1 net /CS5
+pin U5 5 type = input @ sch pas-38_dcr_sensing.kicad_sch
+pin U5 6 name CSN unit 1 net /CSN5
+pin U5 6 type = input @ sch pas-38_dcr_sensing.kicad_sch
 sheet / name "" file pas-38_dcr_sensing.kicad_sch uuid /
 source file pas-38_dcr_sensing.kicad_sch
 source tool kicad
@@ -603,6 +737,13 @@ symbol power:+3V3_D field Value +3V3_D
 symbol power:+3V3_D hash 62ff7dfd206abec2
 symbol power:+3V3_D pin 1 unit 1 body 1 name +3V3_D type power_in style line
 symbol power:+3V3_D units 1 power global
+symbol power:+3V3_E description "Power symbol +3V3_E"
+symbol power:+3V3_E field Description "Power symbol +3V3_E"
+symbol power:+3V3_E field Reference "#PWR"
+symbol power:+3V3_E field Value +3V3_E
+symbol power:+3V3_E hash 65d2fc438b0eb5a3
+symbol power:+3V3_E pin 1 unit 1 body 1 name +3V3_E type power_in style line
+symbol power:+3V3_E units 1 power global
 symbol power:+12V description "Power symbol +12V"
 symbol power:+12V field Description "Power symbol +12V"
 symbol power:+12V field Reference "#PWR"

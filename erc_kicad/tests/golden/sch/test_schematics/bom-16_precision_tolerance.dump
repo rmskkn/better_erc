@@ -125,7 +125,7 @@ part J1 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part J1 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part J1 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000cc line 636 at 350.52,96.52 rot 0
+part J1 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000cc line 638 at 350.52,96.52 rot 0
 part J1 value = text Supply @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part J2 field Value = Supply @ sch bom-16_precision_tolerance.kicad_sch
 part J2 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -133,7 +133,7 @@ part J2 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part J2 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part J2 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000d3 line 658 at 350.52,109.22 rot 0
+part J2 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000d3 line 660 at 350.52,109.22 rot 0
 part J2 value = text Supply @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part J3 field Value = Load @ sch bom-16_precision_tolerance.kicad_sch
 part J3 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -141,7 +141,7 @@ part J3 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part J3 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part J3 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J3 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000d9 line 674 at 381,96.52 rot 0
+part J3 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000d9 line 676 at 381,96.52 rot 0
 part J3 value = text Load @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part L4 field Value = 4.7u @ sch bom-16_precision_tolerance.kicad_sch
 part L4 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -149,7 +149,7 @@ part L4 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part L4 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part L4 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part L4 lib Device:L sheet / symbol Device:L
-part L4 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000009b line 510 at 142.24,147.32 rot 0
+part L4 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000009b line 512 at 142.24,147.32 rot 0
 part L4 value = text 4.7u @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part L5 field Value = 4.7u @ sch bom-16_precision_tolerance.kicad_sch
 part L5 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -157,7 +157,7 @@ part L5 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part L5 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part L5 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part L5 lib Device:L sheet / symbol Device:L
-part L5 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000b9 line 585 at 294.64,147.32 rot 0
+part L5 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000b9 line 587 at 294.64,147.32 rot 0
 part L5 value = text 4.7u @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R1 field Value = 100k @ sch bom-16_precision_tolerance.kicad_sch
 part R1 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -175,29 +175,31 @@ part R2 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
 part R2 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000026 line 231 at 121.92,53.34 rot 0
 part R2 value = text 22k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
-part R3 field Value = "100k 1%" @ sch bom-16_precision_tolerance.kicad_sch
+part R3 field Tolerance = F @ sch bom-16_precision_tolerance.kicad_sch
+part R3 field Value = 100k @ sch bom-16_precision_tolerance.kicad_sch
 part R3 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
 part R3 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R3 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R3 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
 part R3 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000002d line 248 at 198.12,38.1 rot 0
-part R3 value = text "100k 1%" @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
-part R4 field Value = "22k 1%" @ sch bom-16_precision_tolerance.kicad_sch
+part R3 value = text 100k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
+part R4 field Tolerance = +/-1% @ sch bom-16_precision_tolerance.kicad_sch
+part R4 field Value = 22k @ sch bom-16_precision_tolerance.kicad_sch
 part R4 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
 part R4 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R4 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R4 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000033 line 264 at 198.12,53.34 rot 0
-part R4 value = text "22k 1%" @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
+part R4 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000033 line 265 at 198.12,53.34 rot 0
+part R4 value = text 22k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R5 field Value = "10k 5%" @ sch bom-16_precision_tolerance.kicad_sch
 part R5 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
 part R5 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R5 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R5 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000003a line 281 at 274.32,38.1 rot 0
+part R5 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000003a line 283 at 274.32,38.1 rot 0
 part R5 value = text "10k 5%" @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R6 field Value = "10k 1%" @ sch bom-16_precision_tolerance.kicad_sch
 part R6 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -205,7 +207,7 @@ part R6 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R6 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R6 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000040 line 297 at 274.32,53.34 rot 0
+part R6 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000040 line 299 at 274.32,53.34 rot 0
 part R6 value = text "10k 1%" @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R7 field Value = 10k @ sch bom-16_precision_tolerance.kicad_sch
 part R7 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -213,7 +215,7 @@ part R7 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R7 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R7 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000047 line 314 at 350.52,38.1 rot 0
+part R7 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000047 line 316 at 350.52,38.1 rot 0
 part R7 value = text 10k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R8 field Value = 10k @ sch bom-16_precision_tolerance.kicad_sch
 part R8 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -221,7 +223,7 @@ part R8 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R8 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R8 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000004d line 330 at 350.52,53.34 rot 0
+part R8 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000004d line 332 at 350.52,53.34 rot 0
 part R8 value = text 10k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R9 field Mpn1 = EXR0402-100K @ sch bom-16_precision_tolerance.kicad_sch
 part R9 field Value = 100k @ sch bom-16_precision_tolerance.kicad_sch
@@ -230,7 +232,7 @@ part R9 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R9 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R9 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R9 lib Device:R sheet / symbol Device:R
-part R9 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000054 line 347 at 121.92,88.9 rot 0
+part R9 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000054 line 349 at 121.92,88.9 rot 0
 part R9 value = text 100k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R10 field Mpn1 = EXR0402-22K @ sch bom-16_precision_tolerance.kicad_sch
 part R10 field Value = 22k @ sch bom-16_precision_tolerance.kicad_sch
@@ -239,7 +241,7 @@ part R10 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R10 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R10 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R10 lib Device:R sheet / symbol Device:R
-part R10 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000005a line 364 at 121.92,104.14 rot 0
+part R10 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000005a line 366 at 121.92,104.14 rot 0
 part R10 value = text 22k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R11 field Value = 10k @ sch bom-16_precision_tolerance.kicad_sch
 part R11 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -247,7 +249,7 @@ part R11 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R11 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R11 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000006e line 410 at 223.52,88.9 rot 0
+part R11 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000006e line 412 at 223.52,88.9 rot 0
 part R11 value = text 10k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R12 field Value = 1k @ sch bom-16_precision_tolerance.kicad_sch
 part R12 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -255,7 +257,7 @@ part R12 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R12 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R12 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000073 line 420 at 223.52,104.14 rot 0
+part R12 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000073 line 422 at 223.52,104.14 rot 0
 part R12 value = text 1k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R13 field Value = 52.3k @ sch bom-16_precision_tolerance.kicad_sch
 part R13 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -263,7 +265,7 @@ part R13 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R13 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R13 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R13 lib Device:R sheet / symbol Device:R
-part R13 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000a1 line 526 at 162.56,139.7 rot 0
+part R13 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000a1 line 528 at 162.56,139.7 rot 0
 part R13 value = text 52.3k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R14 field Value = 10k @ sch bom-16_precision_tolerance.kicad_sch
 part R14 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -271,7 +273,7 @@ part R14 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R14 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R14 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R14 lib Device:R sheet / symbol Device:R
-part R14 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000a7 line 542 at 162.56,154.94 rot 0
+part R14 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000a7 line 544 at 162.56,154.94 rot 0
 part R14 value = text 10k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R15 field Value = 10m @ sch bom-16_precision_tolerance.kicad_sch
 part R15 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -279,7 +281,7 @@ part R15 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R15 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R15 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R15 lib Device:R sheet / symbol Device:R
-part R15 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000008a line 473 at 299.72,96.52 rot 0
+part R15 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000008a line 475 at 299.72,96.52 rot 0
 part R15 value = text 10m @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R16 field Tolerance = 1% @ sch bom-16_precision_tolerance.kicad_sch
 part R16 field Value = 45.3k @ sch bom-16_precision_tolerance.kicad_sch
@@ -288,7 +290,7 @@ part R16 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R16 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R16 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R16 lib Device:R sheet / symbol Device:R
-part R16 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000bf line 601 at 314.96,139.7 rot 0
+part R16 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000bf line 603 at 314.96,139.7 rot 0
 part R16 value = text 45.3k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part R17 field Tolerance = "±5 %" @ sch bom-16_precision_tolerance.kicad_sch
 part R17 field Value = 10k @ sch bom-16_precision_tolerance.kicad_sch
@@ -297,7 +299,7 @@ part R17 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part R17 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R17 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part R17 lib Device:R sheet / symbol Device:R
-part R17 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000c5 line 618 at 314.96,154.94 rot 0
+part R17 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000c5 line 620 at 314.96,154.94 rot 0
 part R17 value = text 10k @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part U1 field Value = STM32G0C1CCT6 @ sch bom-16_precision_tolerance.kicad_sch
 part U1 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -313,7 +315,7 @@ part U2 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part U2 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part U2 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part U2 lib Amplifier_Operational:LMV321 sheet / symbol Amplifier_Operational:LMV321
-part U2 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000061 line 382 at 198.12,96.52 rot 0
+part U2 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000061 line 384 at 198.12,96.52 rot 0
 part U2 value = text LMV321 @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part U3 field Value = INA181A1 @ sch bom-16_precision_tolerance.kicad_sch
 part U3 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -321,7 +323,7 @@ part U3 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part U3 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part U3 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part U3 lib Amplifier_Current:INA181 sheet / symbol Amplifier_Current:INA181
-part U3 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000007a line 437 at 274.32,96.52 rot 0
+part U3 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-00000000007a line 439 at 274.32,96.52 rot 0
 part U3 value = text INA181A1 @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part U4 field Value = AP64060WU-7 @ sch bom-16_precision_tolerance.kicad_sch
 part U4 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -329,7 +331,7 @@ part U4 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part U4 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part U4 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part U4 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U4 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000090 line 484 at 121.92,147.32 rot 0
+part U4 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-000000000090 line 486 at 121.92,147.32 rot 0
 part U4 value = text AP64060WU-7 @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 part U5 field Value = RT5760A @ sch bom-16_precision_tolerance.kicad_sch
 part U5 flag dnp = no @ sch bom-16_precision_tolerance.kicad_sch
@@ -337,7 +339,7 @@ part U5 flag exclude_from_sim = no @ sch bom-16_precision_tolerance.kicad_sch
 part U5 flag in_bom = yes @ sch bom-16_precision_tolerance.kicad_sch
 part U5 flag on_board = yes @ sch bom-16_precision_tolerance.kicad_sch
 part U5 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
-part U5 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000ae line 559 at 274.32,147.32 rot 0
+part U5 unit 1 sheet / uuid 5b1e5a16-0000-4000-8000-0000000000ae line 561 at 274.32,147.32 rot 0
 part U5 value = text RT5760A @ sch bom-16_precision_tolerance.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +12V
 pin J1 1 type = passive @ sch bom-16_precision_tolerance.kicad_sch

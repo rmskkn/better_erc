@@ -59,6 +59,28 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             U2.94 BOOT0 at reset = BOOT0, read with the option bytes as delivered (vendor MCU pin data)
                             fix: a pull-down on the pin, and a signal that idles high on another pin
                             input in1:6fa69df07173d5db
+  error      BOOT-3 #yg0    U12.94 BOOT0 is pulled to /+3V3 by R16: BOOT0 is high at reset and the chip starts its ROM bootloader or SRAM instead of the flash
+                            net /KEY, pin U12.94
+                            related: net /+3V3, part R16
+                            U12.94 BOOT0 at reset = BOOT0, read with the option bytes as delivered (vendor MCU pin data)
+                            R16 = 10 kΩ (sch boot-3_wrong_boot_level.kicad_sch)
+                            fix: a pull-down on the pin, and a signal that idles high on another pin
+                            input in1:ab1097f58a18771c
+  error      BOOT-3 #c93    U10.94 BOOT0 is pulled to /+3V3 by R10 and R11: BOOT0 is high at reset and the chip starts its ROM bootloader or SRAM instead of the flash
+                            net /LONG, pin U10.94
+                            related: net /+3V3, part R10, part R11
+                            U10.94 BOOT0 at reset = BOOT0, read with the option bytes as delivered (vendor MCU pin data)
+                            R10 = 10 kΩ (sch boot-3_wrong_boot_level.kicad_sch)
+                            R11 = 1 kΩ (sch boot-3_wrong_boot_level.kicad_sch)
+                            fix: a pull-down on the pin, and a signal that idles high on another pin
+                            input in1:8918d31bb876465b
+  error      BOOT-3 #3c3    U11.94 BOOT0 is pulled to /+3V3 by R13: BOOT0 is high at reset and the chip starts its ROM bootloader or SRAM instead of the flash
+                            net /PAIR, pin U11.94
+                            related: net /+3V3, part R13
+                            U11.94 BOOT0 at reset = BOOT0, read with the option bytes as delivered (vendor MCU pin data)
+                            R13 = 8.2 kΩ (sch boot-3_wrong_boot_level.kicad_sch)
+                            fix: a pull-down on the pin, and a signal that idles high on another pin
+                            input in1:324027a37c025be9
   error      BOOT-3 #h8f    U4.60 ~{QSPI_SS} is pulled to /GND by R5: it is low at reset and the chip starts its USB bootloader instead of the flash
                             net /QSPI_SS1, pin U4.60
                             related: net /GND, part R5

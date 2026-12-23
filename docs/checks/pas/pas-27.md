@@ -66,6 +66,22 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             use of RN2.1 (R1.1) and RN2.8 (R1.2) = feedback divider (assumed passive role: feedback divider)
                             fix: a resistor of its own for the element at the high voltage or with the power
                             input in1:4fd51edee2e81340
+  warning    PAS-27 #3hw    in the resistor array RN6, two neighbouring elements have 60 V between +60V and GND, above the taken as 50 V that the insulation between them takes (estimate)
+                            part RN6
+                            related: net +60V, net GND
+                            +60V voltage = 60 V (derived voltage from the net name)
+                            GND voltage = 0 V (derived a ground is 0 V)
+                            voltage between elements = at most 50 V (assumed PAS-27.element_voltage)
+                            fix: a resistor of its own for the element at the high voltage or with the power
+                            input in1:3d865fad2f4eb790
+  warning    PAS-27 #s38    in the resistor array RN8, two neighbouring elements have 60 V between GND and +60V_B, above the taken as 50 V that the insulation between them takes (estimate)
+                            part RN8
+                            related: net +60V_B, net GND
+                            GND voltage = 0 V (derived a ground is 0 V)
+                            +60V_B voltage = 60 V (derived voltage from the net name)
+                            voltage between elements = at most 50 V (assumed PAS-27.element_voltage)
+                            fix: a resistor of its own for the element at the high voltage or with the power
+                            input in1:3d865fad2f4eb790
 ```
 
 <!-- berc:generated-end -->

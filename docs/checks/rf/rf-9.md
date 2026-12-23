@@ -55,6 +55,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             pin U1.4
                             RF port = U1.4 (RF_IO) (derived RF port by the pin's name on a radio)
                             fix: an antenna, a connector or a 50 Ω load; a no-connect flag on an MCU whose radio is never turned on
+  warning    RF-9 #gv9      U11.4 (RF_IO) reaches only D1: no antenna, connector or load, and transmitting into an open can damage the power amplifier
+                            pin U11.4
+                            related: part D1
+                            RF port = U11.4 (RF_IO) (derived RF port by the pin's name on a radio)
+                            fix: the antenna as a part in the schematic, also one drawn in copper only, or a connector or a 50 Ω load
   warning    RF-9 #qgh      U2.4 (RF_IO) reaches only C1 and L1: no antenna, connector or load, and transmitting into an open can damage the power amplifier
                             pin U2.4
                             related: part C1, part L1
@@ -71,6 +76,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: an antenna, a connector or a 50 Ω load; a no-connect flag on an MCU whose radio is never turned on
 ```
 
-RF-9 also fires on the test schematics of other checks: `rf-5_front_end_controls`, `rf-6_radio_crystal_tolerance`.
+RF-9 also fires on the test schematics of other checks: `rf-2_pi_network`, `rf-5_front_end_controls`, `rf-6_radio_crystal_tolerance`.
 
 <!-- berc:generated-end -->

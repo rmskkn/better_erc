@@ -52,6 +52,16 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             IC-LTB status = Last Time Buy, 2026-12-23 (partdb parts.lock.toml IC-LTB lifecycle (manual))
                             fix: choose a part in production, or add one as another MPN of the part
                             input in1:6ac83dd23ba3cd48
+  suggestion BOM-15 #03c    MPN RES-LIFEBUY on R6 is on its last orders: R6 names no other MPN known to be in production
+                            part R6, item RES-LIFEBUY
+                            RES-LIFEBUY status = LIFEBUY, 2026-12-23 (partdb parts.lock.toml RES-LIFEBUY lifecycle (manual))
+                            fix: choose a part in production, or add one as another MPN of the part
+                            input in1:dc1aeb276d8251f1
+  suggestion BOM-15 #jrk    MPN RES-NRND on R7 is not recommended for new designs: R7 names no other MPN known to be in production
+                            part R7, item RES-NRND
+                            RES-NRND status = Not Recommended for New Design, 2026-12-23 (partdb parts.lock.toml RES-NRND lifecycle (manual))
+                            fix: choose a part in production, or add one as another MPN of the part
+                            input in1:06a7b3cfc77534be
   suggestion BOM-15 #mgk    MPN RES-OBS on R1 is obsolete: R1 names no other MPN known to be in production
                             part R1, item RES-OBS
                             RES-OBS status = Obsolete, 2026-12-23 (partdb parts.lock.toml RES-OBS lifecycle (manual))

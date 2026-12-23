@@ -8,7 +8,7 @@
 
 **Missing:** hosts whose IO supply is unknown; an RST_n driven by a host pin without a pull.
 
-**Data it needs:** graph, part classes, values, rail voltages, pin roles.
+**Data it needs:** graph, part classes, values, rail voltages, pin roles, signal following.
 
 <!-- berc:facts-end -->
 
@@ -34,7 +34,7 @@ Set them in the project file under `[checks."MEM-6"]`, or for one run with `--se
 
 | Setting | Default | Meaning |
 |---|---|---|
-| `MEM-6.supply_tolerance` | 0.2 | how far VCCQ and the supply of the host's pins may be apart, as a fraction of the higher one |
+| `MEM-6.supply_tolerance` | 0.2 | how far VCCQ and the supply of the host's pins may be apart, as a fraction of the higher one (chosen) |
 
 ## Test schematics
 
@@ -56,8 +56,23 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             +3V3 voltage = 3.3 V (derived voltage from the net name)
                             fix: VCCQ and the supply of the host's SD/MMC pins on one rail
                             input in1:73fa5f7cc095b266
+  error      MEM-6 #273     nothing pulls or drives U10.14 (RST_n): the eMMC has no pull of its own there, and once the host enables the reset function for good, noise resets the memory
+                            net /RST10, part U10, pin U10.14
+                            fix: 10 kΩ from RST_n to VCCQ, or a reset output of the host
+  error      MEM-6 #9xq     nothing pulls or drives U12.14 (RST_n): the eMMC has no pull of its own there, and once the host enables the reset function for good, noise resets the memory
+                            net /RST12, part U12, pin U12.14
+                            fix: 10 kΩ from RST_n to VCCQ, or a reset output of the host
+  error      MEM-6 #3k5     U14.14 (RST_n) is tied to ground: the eMMC has no pull of its own there, and once the host enables the reset function for good, the memory stays in reset
+                            net /RST14, part U14, pin U14.14
+                            fix: 10 kΩ from RST_n to VCCQ, or a reset output of the host
+  error      MEM-6 #6vk     nothing pulls or drives U18.14 (RST_n): the eMMC has no pull of its own there, and once the host enables the reset function for good, noise resets the memory
+                            net /RST18, part U18, pin U18.14
+                            fix: 10 kΩ from RST_n to VCCQ, or a reset output of the host
   error      MEM-6 #xan     nothing pulls or drives U8.14 (RST_n): the eMMC has no pull of its own there, and once the host enables the reset function for good, noise resets the memory
                             net /RST8, part U8, pin U8.14
+                            fix: 10 kΩ from RST_n to VCCQ, or a reset output of the host
+  error      MEM-6 #jsa     U16.14 (RST_n) is tied to ground: the eMMC has no pull of its own there, and once the host enables the reset function for good, the memory stays in reset
+                            part U16, pin U16.14
                             fix: 10 kΩ from RST_n to VCCQ, or a reset output of the host
   error      MEM-6 #q1p     nothing pulls or drives U4.14 (RST_n): the eMMC has no pull of its own there, and once the host enables the reset function for good, noise resets the memory
                             part U4, pin U4.14

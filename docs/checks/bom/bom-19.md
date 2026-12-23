@@ -8,7 +8,7 @@
 
 **Missing:** series and maker; blocks other than the same value and job, dividers and gain networks.
 
-**Data it needs:** graph, part classes, values, rails, pin roles, signal following. **Folds in:** [`BOM-3`](bom-3.md).
+**Data it needs:** graph, part classes, values, rails, pin roles, signal following, passive roles. **Folds in:** [`BOM-3`](bom-3.md).
 
 <!-- berc:facts-end -->
 

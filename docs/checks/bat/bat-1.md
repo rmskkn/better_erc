@@ -57,6 +57,18 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             pack = unstated (derived BAT-1 default)
                             fix: a protector IC with its two FETs at the cell, or a protected pack, stated with `pack = "protected"` under `[checks."BAT-1"]` in the project file
                             input in1:6d828248d531526f
+  error      BAT-1 #s3m     BT10 (Li-Ion 18650) is a rechargeable lithium cell with no protection circuit: nothing stops an overcharge, a deep discharge or a short circuit
+                            part BT10
+                            BT10 type = Li-Ion 18650 (sch bat-1_bare_cells.kicad_sch)
+                            pack = unstated (derived BAT-1 default)
+                            fix: a protector IC with its two FETs at the cell, or a protected pack, stated with `pack = "protected"` under `[checks."BAT-1"]` in the project file
+                            input in1:d945e93e0b7c626a
+  error      BAT-1 #wyr     BT11 (Li-Ion 18650 without PCM) is a rechargeable lithium cell with no protection circuit: nothing stops an overcharge, a deep discharge or a short circuit
+                            part BT11
+                            BT11 type = Li-Ion 18650 without PCM (sch bat-1_bare_cells.kicad_sch)
+                            pack = unstated (derived BAT-1 default)
+                            fix: a protector IC with its two FETs at the cell, or a protected pack, stated with `pack = "protected"` under `[checks."BAT-1"]` in the project file
+                            input in1:89b797a58ea19ba6
   error      BAT-1 #qt2     BT2 and BT3 are rechargeable lithium cells with no protection circuit: nothing stops an overcharge, a deep discharge or a short circuit
                             part BT2, part BT3
                             BT2 type = LiPo 500mAh (sch bat-1_bare_cells.kicad_sch)
@@ -64,6 +76,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             pack = unstated (derived BAT-1 default)
                             fix: a protector IC with its two FETs at the cell, or a protected pack, stated with `pack = "protected"` under `[checks."BAT-1"]` in the project file
                             input in1:a84b2e52dccd1283
+  error      BAT-1 #8pb     BT8 (Non-protected 18650) is a rechargeable lithium cell with no protection circuit: nothing stops an overcharge, a deep discharge or a short circuit
+                            part BT8
+                            BT8 type = Non-protected 18650 (sch bat-1_bare_cells.kicad_sch)
+                            pack = unstated (derived BAT-1 default)
+                            fix: a protector IC with its two FETs at the cell, or a protected pack, stated with `pack = "protected"` under `[checks."BAT-1"]` in the project file
+                            input in1:3d5b5b4ad44b9690
 ```
 
 BAT-1 also fires on the test schematics of other checks: `bat-4_primary_cells`, `bat-6_low_lockout`, `leak-5_battery_leds`, `leak-7_battery_dividers`, `pas-17_stiff_capacitors`, `pin-12_joined_sources`, `pin-1_reversed_inputs`, `pin-4_unfused_inputs`, `pin-5_unclamped_inputs`, `short-8_ahead_of_the_fuse`.

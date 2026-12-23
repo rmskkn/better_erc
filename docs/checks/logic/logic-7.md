@@ -92,6 +92,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a pull-up to the receiver's rail, sized per IO-17
 ```
 
-LOGIC-7 also fires on the test schematics of other checks: `conn-15_debug_pinouts`, `conn-19_high_voltage_next_to_logic`, `dbg-8_open_drain_pull_ups`, `drv-9_relay_flyback`, `io-13_pulled_into_reset`, `io-15_no_connect_flag`, `io-15_open_drain_flags`, `io-8_fet_switched_pull`, `io-8_internal_pulls`, `io-8_switched_pull`, `rail-14_power_good_pull_ups`, `rate-18_load_current`.
+LOGIC-7 also fires on the test schematics of other checks: `conn-15_debug_pinouts`, `conn-19_high_voltage_next_to_logic`, `dbg-5_silent_flags`, `dbg-8_open_drain_pull_ups`, `drv-9_relay_flyback`, `io-13_pulled_into_reset`, `io-15_no_connect_flag`, `io-15_open_drain_flags`, `io-8_fet_switched_pull`, `io-8_internal_pulls`, `io-8_switched_pull`, `rail-14_power_good_pull_ups`, `rate-18_load_current`.
 
 <!-- berc:generated-end -->

@@ -28,7 +28,7 @@ References used throughout:
 | [`RATE-7` LED brightness estimate: warn if too bright](rate-7.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-8` Temperature ranges that make no sense, e.g. X7R caps but 85 °C ICs](rate-8.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`RATE-9` Resistor voltage rating (high voltage dividers, a single 0402 across 100 V)](rate-9.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`RATE-10` LED current above its maximum forward current](rate-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`RATE-10` LED current above its maximum forward current ≈ RATE-7](rate-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-11` Supply pin voltage outside the part's operating range or above its absolute maximum (a 3.3 V rail into a 1.8 V-only part)](rate-11.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-12` Regulator input above its maximum Vin (24 V into a 6 V LDO)](rate-12.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`RATE-13` Diode forward current or reverse voltage vs the circuit (a 20 V Schottky on a 24 V rail, a 200 mA diode in a 1 A path)](rate-13.md) | warning | <span class="berc-dot berc-done">●</span> done |

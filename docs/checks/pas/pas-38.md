@@ -47,6 +47,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: part C13, part R13, pin U1.5
                             current sensing = C13 and R13 across L1, into U1.5 (CSP) (derived a resistor and a capacitor in series across the inductor, and a sense pin between them)
                             fix: the thermistor network that the controller's datasheet gives for DCR sensing, or a sense resistor in series with the inductor
+  warning    PAS-38 #8c3    U5.5 (CSP) reads the current of L5 across its winding, through C53 and R53, and U5 has no thermistor to correct it: copper gains about 0.4 % of resistance per kelvin, and the current limit falls as much when L5 warms up
+                            part L5, part U5
+                            related: part C53, part R53, pin U5.5
+                            current sensing = C53 and R53 across L5, into U5.5 (CSP) (derived a resistor and a capacitor in series across the inductor, and a sense pin between them)
+                            fix: the thermistor network that the controller's datasheet gives for DCR sensing, or a sense resistor in series with the inductor
 ```
 
 <!-- berc:generated-end -->

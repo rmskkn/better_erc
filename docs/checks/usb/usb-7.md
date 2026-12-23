@@ -71,6 +71,14 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             R33 = 56 kΩ (sch usb-7_two_terminations.kicad_sch)
                             rp_max = 100 kΩ (derived USB-7 default)
                             fix: one Rp on each CC pin, for the current the port can give
+  error      USB-7 #e7t     /CC1_9 of Type-C J9 has the fixed Rd R91 beside U9.28 (PA8), which switches on an Rd of its own: two in parallel are about half of 5.1 kΩ, and a source may take the port for a powered cable
+                            net /CC1_9, part R91, part U9
+                            related: part J9, pin J9.A5, pin U9.28
+                            U9.28 termination = Rd (derived a UCPD switches its own Rd onto its CC pins)
+                            R91 = 5.1 kΩ (sch usb-7_two_terminations.kicad_sch)
+                            rd = 5.1 kΩ (derived USB-7 default)
+                            tolerance = 0.2 (derived USB-7 default)
+                            fix: no fixed Rd where a controller terminates CC; its dead-battery Rd covers the unpowered board
   error      USB-7 #b0t     /CC2_1 of Type-C J1 has the fixed Rd R12 beside U1.27 (PB15), which switches on an Rd of its own: two in parallel are about half of 5.1 kΩ, and a source may take the port for a powered cable
                             net /CC2_1, part R12, part U1
                             related: part J1, pin J1.B5, pin U1.27

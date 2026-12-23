@@ -57,6 +57,14 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             derating.mosfet_vds = 1.25 (derived default derating.mosfet_vds)
                             fix: a MOSFET with a higher drain-source rating; an inductive load needs a clamp as well
                             input in1:ca8406f4dbc43f78
+  warning    RATE-4 #9qs    Q8 (SSM3K16FV) blocks up to 24 V at /SW7 when it is off, above its drain-source rating of 20 V
+                            net /SW7, part Q8
+                            related: net +24V
+                            +24V voltage = 24 V (derived voltage from the net name)
+                            drain-source rating = 20 V (SSM3K16FV p. 1) (partdb builtin:toshiba/ssm3k16fv.toml SSM3K16FV)
+                            derating.mosfet_vds = 1.25 (derived default derating.mosfet_vds)
+                            fix: a MOSFET with a higher drain-source rating; an inductive load needs a clamp as well
+                            input in1:43f7775af59047b0
 ```
 
 <!-- berc:generated-end -->

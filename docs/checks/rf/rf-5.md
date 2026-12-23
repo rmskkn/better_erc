@@ -38,6 +38,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  error      RF-5 #z64      U10.7 (B): nothing drives or pulls it, so the path, gain or mode of U10 is undefined (estimate)
+                            pin U10.7
+                            related: part U10
+                            U10.7 left open = no defined level (assumed no pull inside the part is known)
+                            fix: a pull to the safe state, usually receive or power down, or a tie to a fixed level for an input that never changes
   error      RF-5 #1w3      U2.3 (CTRL): nothing drives or pulls it, so the path, gain or mode of U2 is undefined (estimate)
                             pin U2.3
                             related: part U2
@@ -47,6 +52,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             pin U4.5
                             related: part U4
                             U4.5 left open = no defined level (assumed no pull inside the part is known)
+                            fix: a pull to the safe state, usually receive or power down, or a tie to a fixed level for an input that never changes
+  error      RF-5 #ggv      U9.6 (CONTROL1): nothing drives or pulls it, so the path, gain or mode of U9 is undefined (estimate)
+                            pin U9.6
+                            related: part U9
+                            U9.6 left open = no defined level (assumed no pull inside the part is known)
                             fix: a pull to the safe state, usually receive or power down, or a tie to a fixed level for an input that never changes
   warning    RF-5 #246      U3.3 (V1) and U3.4 (V2): only U1.3 (PA9) and U1.4 (PA10) drives it and nothing pulls it, so the path, gain or mode of U3 is undefined from power-up and through every reset of U1 until its firmware sets the pin (estimate)
                             pin U3.3, pin U3.4

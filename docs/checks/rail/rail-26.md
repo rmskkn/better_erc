@@ -71,6 +71,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             D7 description = general purpose rectifier (derived the symbol's or the part's description)
                             fix: a Schottky diode rated for the output current and the voltage of the switching node, or an ultrafast one
                             input in1:4f99ac6c8c8f8f1b
+  warning    RAIL-26 #eh3   D9 (S1M-E3/61T) rectifies for U9 on /SW9 and takes 1800 ns to recover: it still conducts backwards when the switch turns on
+                            net /SW9, part D9, part U9
+                            D9 reverse recovery time = 1800 ns (datasheet 88711 electrical characteristics p. 2, 0.5 A to 1 A reverse)
+                            fix: a Schottky diode rated for the output current and the voltage of the switching node, or an ultrafast one
+                            input in1:2aaab3df5b847733
 ```
 
 RAIL-26 also fires on the test schematics of other checks: `rail-3_wrong_voltage_names`, `rate-25_ripple_current`, `rate-27_resistor_pulses`.

@@ -44,6 +44,16 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             U1 type = gate driver (partdb builtin:ti/lm5109b.toml LM5109B)
                             fix: a capacitor from the bootstrap pin to the switch pin, close to the driver
                             input in1:10e20c490890f945
+  error      DRV-16 #0j7    bootstrap pin U10.8 (VBOOT) has no capacitor to U10.6 (BRIDGE): the high side has no supply to turn its transistor on with
+                            pin U10.8
+                            related: pin U10.6
+                            U10 type = gate driver (derived gate driver from the symbol's description)
+                            fix: a capacitor from the bootstrap pin to the switch pin, close to the driver
+  error      DRV-16 #t6q    bootstrap pin U12.8 (VBOOT) has no capacitor to U12.6 (OUT): the high side has no supply to turn its transistor on with
+                            pin U12.8
+                            related: pin U12.6
+                            U12 type = gate driver (derived gate driver from the symbol's description)
+                            fix: a capacitor from the bootstrap pin to the switch pin, close to the driver
   error      DRV-16 #vjj    bootstrap pin U2.8 (HB) has no diode from the driver's supply: the high side has no supply to turn its transistor on with
                             pin U2.8
                             related: pin U2.6
@@ -66,6 +76,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             pin U7.8
                             related: pin U7.6
                             U7 type = gate driver (derived gate driver from the symbol's description)
+                            fix: a capacitor from the bootstrap pin to the switch pin, close to the driver
+  error      DRV-16 #zht    bootstrap pin U9.8 (BST) has no capacitor to U9.6 (SW): the high side has no supply to turn its transistor on with
+                            pin U9.8
+                            related: pin U9.6
+                            U9 type = gate driver (derived gate driver from the symbol's description)
                             fix: a capacitor from the bootstrap pin to the switch pin, close to the driver
 ```
 

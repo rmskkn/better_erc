@@ -69,6 +69,14 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             error_max = 0.5 K (derived PAS-28 default)
                             fix: a thermistor and partner of higher resistance, a lower bias voltage, or bias only while measuring
                             input in1:4dba38dfed964ccb
+  warning    PAS-28 #vhk    TH6 (1 kΩ) divides 5 V of +5V with R6 and R7 (500 Ω together): at 25 °C it turns 2.78 mW into heat, which at 1 mW/K makes it 2.8 K warmer than what it measures, more than 0.5 K (estimate)
+                            part TH6
+                            related: net +5V, part R6, part R7
+                            +5V voltage = 5 V (derived voltage from the net name)
+                            dissipation constant = 1 mW/K (assumed PAS-28.chip_dissipation)
+                            error_max = 0.5 K (derived PAS-28 default)
+                            fix: a thermistor and partner of higher resistance, a lower bias voltage, or bias only while measuring
+                            input in1:b153396be9981591
 ```
 
 <!-- berc:generated-end -->

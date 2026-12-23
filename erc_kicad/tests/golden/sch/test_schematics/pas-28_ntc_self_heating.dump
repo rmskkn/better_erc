@@ -16,21 +16,38 @@ label / local NTC4 at 215.9,72.39 net /NTC4
 label / local NTC5 at 154.94,40.64 net /NTC5
 label / local NTC5 at 243.84,59.69 net /NTC5
 label / local NTC5 at 271.78,72.39 net /NTC5
+label / local NTC6 at 33.02,99.06 net /NTC6
+label / local NTC6 at 96.52,91.44 net /NTC6
+label / local NTC6 at 142.24,104.14 net /NTC6
+label / local NTC6 at 187.96,91.44 net /NTC6
+label / local NTC7 at 33.02,101.6 net /NTC7
+label / local NTC7 at 233.68,91.44 net /NTC7
+label / local NTC7 at 279.4,104.14 net /NTC7
+label / local NTC7 at 325.12,91.44 net /NTC7
+label / power +3V3 at 33.02,93.98 net +3V3
 label / power +3V3 at 93.98,25.4 net +3V3
 label / power +3V3 at 154.94,25.4 net +3V3
 label / power +3V3 at 160.02,59.69 net +3V3
+label / power +3V3 at 279.4,91.44 net +3V3
 label / power +5V at 33.02,25.4 net +5V
 label / power +5V at 48.26,59.69 net +5V
 label / power +5V at 76.2,59.69 net +5V
+label / power +5V at 142.24,91.44 net +5V
 label / power +5V at 215.9,59.69 net +5V
 label / power GND at 20.32,72.39 net GND
 label / power GND at 33.02,27.94 net GND
+label / power GND at 33.02,96.52 net GND
 label / power GND at 93.98,27.94 net GND
+label / power GND at 96.52,104.14 net GND
 label / power GND at 104.14,72.39 net GND
 label / power GND at 132.08,72.39 net GND
 label / power GND at 154.94,27.94 net GND
 label / power GND at 187.96,72.39 net GND
+label / power GND at 187.96,104.14 net GND
+label / power GND at 233.68,104.14 net GND
 label / power GND at 243.84,72.39 net GND
+label / power GND at 325.12,104.14 net GND
+nc / at 38.1,104.14 pin U2 5
 net +3V3 class = Default @ sch pas-28_ntc_self_heating.kicad_sch note "effective net class"
 net +3V3 kind power
 net +5V class = Default @ sch pas-28_ntc_self_heating.kicad_sch note "effective net class"
@@ -47,15 +64,21 @@ net /NTC4 class = Default @ sch pas-28_ntc_self_heating.kicad_sch note "effectiv
 net /NTC4 kind named
 net /NTC5 class = Default @ sch pas-28_ntc_self_heating.kicad_sch note "effective net class"
 net /NTC5 kind named
+net /NTC6 class = Default @ sch pas-28_ntc_self_heating.kicad_sch note "effective net class"
+net /NTC6 kind named
+net /NTC7 class = Default @ sch pas-28_ntc_self_heating.kicad_sch note "effective net class"
+net /NTC7 kind named
 net GND class = Default @ sch pas-28_ntc_self_heating.kicad_sch note "effective net class"
 net GND kind power
+net unconnected-(U2-ADC_IN3-Pad5) class = Default @ sch pas-28_ntc_self_heating.kicad_sch note "effective net class"
+net unconnected-(U2-ADC_IN3-Pad5) kind unconnected
 part J1 field Value = Conn_01x02 @ sch pas-28_ntc_self_heating.kicad_sch
 part J1 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
 part J1 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part J1 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part J1 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000001 line 87 at 50.8,25.4 rot 0
+part J1 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000001 line 101 at 50.8,25.4 rot 0
 part J1 value = text Conn_01x02 @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part J2 field Value = Conn_01x02 @ sch pas-28_ntc_self_heating.kicad_sch
 part J2 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
@@ -63,7 +86,7 @@ part J2 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part J2 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part J2 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000010 line 111 at 111.76,25.4 rot 0
+part J2 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000010 line 125 at 111.76,25.4 rot 0
 part J2 value = text Conn_01x02 @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part R1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
 part R1 field Value = "1k 1%" @ sch pas-28_ntc_self_heating.kicad_sch
@@ -72,7 +95,7 @@ part R1 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part R1 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part R1 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000054 line 195 at 48.26,66.04 rot 0
+part R1 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000054 line 209 at 48.26,66.04 rot 0
 part R1 value = text "1k 1%" @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part R2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
 part R2 field Value = "2.2k 1%" @ sch pas-28_ntc_self_heating.kicad_sch
@@ -81,7 +104,7 @@ part R2 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part R2 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part R2 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000070 line 231 at 104.14,66.04 rot 0
+part R2 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000070 line 245 at 104.14,66.04 rot 0
 part R2 value = text "2.2k 1%" @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part R3 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
 part R3 field Value = "10k 1%" @ sch pas-28_ntc_self_heating.kicad_sch
@@ -90,7 +113,7 @@ part R3 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part R3 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part R3 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000086 line 267 at 160.02,66.04 rot 0
+part R3 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000086 line 281 at 160.02,66.04 rot 0
 part R3 value = text "10k 1%" @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part R4 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
 part R4 field Value = "2.2k 1%" @ sch pas-28_ntc_self_heating.kicad_sch
@@ -99,7 +122,7 @@ part R4 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part R4 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part R4 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000102 line 303 at 215.9,66.04 rot 0
+part R4 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000102 line 317 at 215.9,66.04 rot 0
 part R4 value = text "2.2k 1%" @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part R5 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
 part R5 field Value = "1k 1%" @ sch pas-28_ntc_self_heating.kicad_sch
@@ -108,8 +131,40 @@ part R5 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part R5 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part R5 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000118 line 339 at 271.78,66.04 rot 0
+part R5 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000118 line 353 at 271.78,66.04 rot 0
 part R5 value = text "1k 1%" @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
+part R6 field Value = 1k @ sch pas-28_ntc_self_heating.kicad_sch
+part R6 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
+part R6 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
+part R6 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part R6 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000150 line 415 at 142.24,97.79 rot 0
+part R6 value = text 1k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
+part R7 field Value = 1k @ sch pas-28_ntc_self_heating.kicad_sch
+part R7 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
+part R7 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
+part R7 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part R7 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000158 line 433 at 187.96,97.79 rot 0
+part R7 value = text 1k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
+part R8 field Value = 10k @ sch pas-28_ntc_self_heating.kicad_sch
+part R8 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
+part R8 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
+part R8 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part R8 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000174 line 469 at 279.4,97.79 rot 0
+part R8 value = text 10k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
+part R9 field Value = 10k @ sch pas-28_ntc_self_heating.kicad_sch
+part R9 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
+part R9 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
+part R9 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part R9 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000182 line 487 at 325.12,97.79 rot 0
+part R9 value = text 10k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part TH1 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
 part TH1 field Value = 1k @ sch pas-28_ntc_self_heating.kicad_sch
 part TH1 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
@@ -117,7 +172,7 @@ part TH1 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part TH1 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part TH1 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part TH1 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
-part TH1 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000046 line 177 at 20.32,66.04 rot 0
+part TH1 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000046 line 191 at 20.32,66.04 rot 0
 part TH1 value = text 1k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part TH2 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
 part TH2 field Value = 2.2k @ sch pas-28_ntc_self_heating.kicad_sch
@@ -126,7 +181,7 @@ part TH2 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part TH2 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part TH2 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part TH2 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
-part TH2 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000062 line 213 at 76.2,66.04 rot 0
+part TH2 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000062 line 227 at 76.2,66.04 rot 0
 part TH2 value = text 2.2k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part TH3 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
 part TH3 field Value = 10k @ sch pas-28_ntc_self_heating.kicad_sch
@@ -135,7 +190,7 @@ part TH3 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part TH3 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part TH3 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part TH3 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
-part TH3 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000078 line 249 at 132.08,66.04 rot 0
+part TH3 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000078 line 263 at 132.08,66.04 rot 0
 part TH3 value = text 10k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part TH4 field Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal @ sch pas-28_ntc_self_heating.kicad_sch
 part TH4 field Value = 2.2k @ sch pas-28_ntc_self_heating.kicad_sch
@@ -144,7 +199,7 @@ part TH4 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part TH4 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part TH4 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part TH4 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
-part TH4 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000094 line 285 at 187.96,66.04 rot 0
+part TH4 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000094 line 299 at 187.96,66.04 rot 0
 part TH4 value = text 2.2k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part TH5 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
 part TH5 field Value = 1k @ sch pas-28_ntc_self_heating.kicad_sch
@@ -153,16 +208,42 @@ part TH5 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part TH5 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part TH5 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part TH5 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
-part TH5 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000110 line 321 at 243.84,66.04 rot 0
+part TH5 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000110 line 335 at 243.84,66.04 rot 0
 part TH5 value = text 1k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
+part TH6 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
+part TH6 field Value = 1k @ sch pas-28_ntc_self_heating.kicad_sch
+part TH6 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
+part TH6 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
+part TH6 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part TH6 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part TH6 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
+part TH6 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000142 line 397 at 96.52,97.79 rot 0
+part TH6 value = text 1k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
+part TH7 field Footprint = Resistor_SMD:R_0603_1608Metric @ sch pas-28_ntc_self_heating.kicad_sch
+part TH7 field Value = 10k @ sch pas-28_ntc_self_heating.kicad_sch
+part TH7 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
+part TH7 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
+part TH7 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part TH7 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part TH7 lib Device:Thermistor_NTC sheet / symbol Device:Thermistor_NTC
+part TH7 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000166 line 451 at 233.68,97.79 rot 0
+part TH7 value = text 10k @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 part U1 field Value = MCU_Test @ sch pas-28_ntc_self_heating.kicad_sch
 part U1 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
 part U1 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
 part U1 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part U1 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
 part U1 lib MCU_Fixture:MCU_Test6 sheet / symbol MCU_Fixture:MCU_Test6
-part U1 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000019 line 135 at 172.72,25.4 rot 0
+part U1 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000019 line 149 at 172.72,25.4 rot 0
 part U1 value = text MCU_Test @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
+part U2 field Value = MCU_Test @ sch pas-28_ntc_self_heating.kicad_sch
+part U2 flag dnp = no @ sch pas-28_ntc_self_heating.kicad_sch
+part U2 flag exclude_from_sim = no @ sch pas-28_ntc_self_heating.kicad_sch
+part U2 flag in_bom = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part U2 flag on_board = yes @ sch pas-28_ntc_self_heating.kicad_sch
+part U2 lib MCU_Fixture:MCU_Test3 sheet / symbol MCU_Fixture:MCU_Test3
+part U2 unit 1 sheet / uuid 5a280000-0000-4000-8000-000000000125 line 365 at 50.8,93.98 rot 0
+part U2 value = text MCU_Test @ sch pas-28_ntc_self_heating.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +5V
 pin J1 1 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -191,6 +272,22 @@ pin R5 1 name "" unit 1 net /BIAS
 pin R5 1 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
 pin R5 2 name "" unit 1 net /NTC5
 pin R5 2 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin R6 1 name "" unit 1 net +5V
+pin R6 1 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin R6 2 name "" unit 1 net /NTC6
+pin R6 2 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin R7 1 name "" unit 1 net /NTC6
+pin R7 1 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin R8 1 name "" unit 1 net +3V3
+pin R8 1 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin R8 2 name "" unit 1 net /NTC7
+pin R8 2 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin R9 1 name "" unit 1 net /NTC7
+pin R9 1 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin R9 2 name "" unit 1 net GND
+pin R9 2 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
 pin TH1 1 name "" unit 1 net /NTC1
 pin TH1 1 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
 pin TH1 2 name "" unit 1 net GND
@@ -211,6 +308,14 @@ pin TH5 1 name "" unit 1 net /NTC5
 pin TH5 1 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
 pin TH5 2 name "" unit 1 net GND
 pin TH5 2 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin TH6 1 name "" unit 1 net /NTC6
+pin TH6 1 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin TH6 2 name "" unit 1 net GND
+pin TH6 2 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin TH7 1 name "" unit 1 net /NTC7
+pin TH7 1 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
+pin TH7 2 name "" unit 1 net GND
+pin TH7 2 type = passive @ sch pas-28_ntc_self_heating.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
 pin U1 1 type = power_in @ sch pas-28_ntc_self_heating.kicad_sch
 pin U1 2 name VSS unit 1 net GND
@@ -227,6 +332,16 @@ pin U1 7 name ADC_IN5 unit 1 net /NTC5
 pin U1 7 type = input @ sch pas-28_ntc_self_heating.kicad_sch
 pin U1 8 name PA0 unit 1 net /BIAS
 pin U1 8 type = bidirectional @ sch pas-28_ntc_self_heating.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch pas-28_ntc_self_heating.kicad_sch
+pin U2 2 name VSS unit 1 net GND
+pin U2 2 type = power_in @ sch pas-28_ntc_self_heating.kicad_sch
+pin U2 3 name ADC_IN1 unit 1 net /NTC6
+pin U2 3 type = input @ sch pas-28_ntc_self_heating.kicad_sch
+pin U2 4 name ADC_IN2 unit 1 net /NTC7
+pin U2 4 type = input @ sch pas-28_ntc_self_heating.kicad_sch
+pin U2 5 name ADC_IN3 unit 1 nc net unconnected-(U2-ADC_IN3-Pad5)
+pin U2 5 type = input @ sch pas-28_ntc_self_heating.kicad_sch
 sheet / name "" file pas-28_ntc_self_heating.kicad_sch uuid /
 source file pas-28_ntc_self_heating.kicad_sch
 source tool kicad
@@ -255,6 +370,17 @@ symbol Device:Thermistor_NTC hash 03eb615b6ea6d9fb
 symbol Device:Thermistor_NTC pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:Thermistor_NTC pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:Thermistor_NTC units 1
+symbol MCU_Fixture:MCU_Test3 description "ARM Cortex-M4 MCU, test symbol"
+symbol MCU_Fixture:MCU_Test3 field Description "ARM Cortex-M4 MCU, test symbol"
+symbol MCU_Fixture:MCU_Test3 field Reference U
+symbol MCU_Fixture:MCU_Test3 field Value MCU_Test3
+symbol MCU_Fixture:MCU_Test3 hash 63bcee644f2bc5a4
+symbol MCU_Fixture:MCU_Test3 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_Test3 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_Test3 pin 3 unit 1 body 1 name ADC_IN1 type input style line
+symbol MCU_Fixture:MCU_Test3 pin 4 unit 1 body 1 name ADC_IN2 type input style line
+symbol MCU_Fixture:MCU_Test3 pin 5 unit 1 body 1 name ADC_IN3 type input style line
+symbol MCU_Fixture:MCU_Test3 units 1
 symbol MCU_Fixture:MCU_Test6 description "ARM Cortex-M4 MCU, test symbol"
 symbol MCU_Fixture:MCU_Test6 field Description "ARM Cortex-M4 MCU, test symbol"
 symbol MCU_Fixture:MCU_Test6 field Reference U

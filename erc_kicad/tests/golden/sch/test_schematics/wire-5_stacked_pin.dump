@@ -1,0 +1,72 @@
+board wire-5_stacked_pin
+label / local VIO at 119.38,101.6 net VIO
+label / power +3V3 at 93.98,101.6 net +3V3
+label / power GND at 50.8,55.88 net GND
+label / power GND at 93.98,104.14 net GND
+label / power VIO at 50.8,45.72 net VIO
+net +3V3 class = Default @ sch wire-5_stacked_pin.kicad_sch note "effective net class"
+net +3V3 kind power
+net GND class = Default @ sch wire-5_stacked_pin.kicad_sch note "effective net class"
+net GND kind power
+net VIO class = Default @ sch wire-5_stacked_pin.kicad_sch note "effective net class"
+net VIO kind power
+part R1 field Value = 10k @ sch wire-5_stacked_pin.kicad_sch
+part R1 flag dnp = no @ sch wire-5_stacked_pin.kicad_sch
+part R1 flag exclude_from_sim = no @ sch wire-5_stacked_pin.kicad_sch
+part R1 flag in_bom = yes @ sch wire-5_stacked_pin.kicad_sch
+part R1 flag on_board = yes @ sch wire-5_stacked_pin.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 3e510000-0000-4000-8000-000000000008 line 8 at 50.8,50.8 rot 0
+part R1 value = text 10k @ sch wire-5_stacked_pin.kicad_sch note "from the Value field"
+part U1 field Value = STM32G071 @ sch wire-5_stacked_pin.kicad_sch
+part U1 flag dnp = no @ sch wire-5_stacked_pin.kicad_sch
+part U1 flag exclude_from_sim = no @ sch wire-5_stacked_pin.kicad_sch
+part U1 flag in_bom = yes @ sch wire-5_stacked_pin.kicad_sch
+part U1 flag on_board = yes @ sch wire-5_stacked_pin.kicad_sch
+part U1 lib MCU_ST:STM32G071 sheet / symbol MCU_ST:STM32G071
+part U1 unit 1 sheet / uuid 3e510000-0000-4000-8000-000000000002 line 2 at 101.6,101.6 rot 0
+part U1 value = text STM32G071 @ sch wire-5_stacked_pin.kicad_sch note "from the Value field"
+pin R1 1 name "" unit 1 net VIO
+pin R1 1 type = passive @ sch wire-5_stacked_pin.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch wire-5_stacked_pin.kicad_sch
+pin U1 1 name PA3 unit 1 net VIO
+pin U1 1 type = bidirectional @ sch wire-5_stacked_pin.kicad_sch
+pin U1 2 name PA3 unit 1 net VIO
+pin U1 2 type = bidirectional @ sch wire-5_stacked_pin.kicad_sch
+pin U1 3 name VDD unit 1 net +3V3
+pin U1 3 type = power_in @ sch wire-5_stacked_pin.kicad_sch
+pin U1 4 name GND unit 1 net GND
+pin U1 4 type = power_in @ sch wire-5_stacked_pin.kicad_sch
+sheet / name "" file wire-5_stacked_pin.kicad_sch uuid /
+source file wire-5_stacked_pin.kicad_sch
+source tool kicad
+source version 9.0
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 3e34c61bed684ede
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST:STM32G071 field Reference U
+symbol MCU_ST:STM32G071 field Value STM32G071
+symbol MCU_ST:STM32G071 hash e8e2c536e44d438c
+symbol MCU_ST:STM32G071 pin 3 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST:STM32G071 pin 4 unit 1 body 1 name GND type power_in style line
+symbol MCU_ST:STM32G071 pin [1,2] unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST:STM32G071 units 1
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 126fe1a06e88d83b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 62ac23a24984b272
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global
+symbol power:VIO field Reference "#PWR"
+symbol power:VIO field Value VIO
+symbol power:VIO hash c11c3377c0c1f500
+symbol power:VIO pin 1 unit 1 body 1 name VIO type power_in style line
+symbol power:VIO units 1 power global

@@ -4,6 +4,13 @@ label / local CLAMPED_IN at 63.5,163.83 net /CLAMPED_IN
 label / local CLAMPED_IN at 81.28,144.78 net /CLAMPED_IN
 label / local CLAMPED_OUT at 30.48,149.86 net /CLAMPED_OUT
 label / local CLAMPED_OUT at 63.5,140.97 net /CLAMPED_OUT
+label / local CL_1 at 27.94,205.74 net /CL_1
+label / local CL_1 at 57.15,201.93 net /CL_1
+label / local CL_2 at 57.15,214.63 net /CL_2
+label / local CL_2 at 73.66,214.63 net /CL_2
+label / local CL_2 at 90.17,201.93 net /CL_2
+label / local CL_3 at 90.17,214.63 net /CL_3
+label / local CL_3 at 93.98,203.2 net /CL_3
 label / local DAMPED_IN at 63.5,102.87 net /DAMPED_IN
 label / local DAMPED_IN at 81.28,91.44 net /DAMPED_IN
 label / local DAMPED_OUT at 30.48,96.52 net /DAMPED_OUT
@@ -21,6 +28,13 @@ label / local LIMITED_OUT at 320.04,43.18 net /LIMITED_OUT
 label / local LIMITED_OUT at 353.06,41.91 net /LIMITED_OUT
 label / local LOWEST at 320.04,96.52 net /LOWEST
 label / local LOWEST at 370.84,91.44 net /LOWEST
+label / local LO_1 at 27.94,350.52 net /LO_1
+label / local LO_1 at 57.15,344.17 net /LO_1
+label / local LO_2 at 57.15,356.87 net /LO_2
+label / local LO_2 at 73.66,356.87 net /LO_2
+label / local LO_2 at 90.17,344.17 net /LO_2
+label / local LO_3 at 90.17,356.87 net /LO_3
+label / local LO_3 at 93.98,347.98 net /LO_3
 label / local OD_HIGH at 127,96.52 net /OD_HIGH
 label / local OD_HIGH at 160.02,102.87 net /OD_HIGH
 label / local OD_HIGH at 177.8,91.44 net /OD_HIGH
@@ -29,15 +43,35 @@ label / local OD_RIGHT at 256.54,102.87 net /OD_RIGHT
 label / local OD_RIGHT at 274.32,91.44 net /OD_RIGHT
 label / local TOLERANT at 127,43.18 net /TOLERANT
 label / local TOLERANT at 177.8,40.64 net /TOLERANT
+label / local ZH_1 at 27.94,302.26 net /ZH_1
+label / local ZH_1 at 57.15,298.45 net /ZH_1
+label / local ZH_2 at 57.15,311.15 net /ZH_2
+label / local ZH_2 at 63.5,299.72 net /ZH_2
+label / local ZH_2 at 77.47,299.72 net /ZH_2
+label / local ZL_1 at 27.94,254 net /ZL_1
+label / local ZL_1 at 57.15,250.19 net /ZL_1
+label / local ZL_2 at 57.15,262.89 net /ZL_2
+label / local ZL_2 at 63.5,251.46 net /ZL_2
+label / local ZL_2 at 77.47,251.46 net /ZL_2
 label / power +1V8 at 370.84,99.06 net +1V8
 label / power +1V8 at 370.84,104.14 net +1V8
 label / power +3V3 at 63.5,156.21 net +3V3
+label / power +3V3 at 64.77,259.08 net +3V3
+label / power +3V3 at 64.77,307.34 net +3V3
+label / power +3V3 at 69.85,264.16 net +3V3
+label / power +3V3 at 69.85,312.42 net +3V3
+label / power +3V3 at 73.66,201.93 net +3V3
+label / power +3V3 at 73.66,344.17 net +3V3
 label / power +3V3 at 81.28,45.72 net +3V3
 label / power +3V3 at 81.28,50.8 net +3V3
 label / power +3V3 at 81.28,99.06 net +3V3
 label / power +3V3 at 81.28,104.14 net +3V3
 label / power +3V3 at 81.28,152.4 net +3V3
 label / power +3V3 at 81.28,157.48 net +3V3
+label / power +3V3 at 81.28,210.82 net +3V3
+label / power +3V3 at 81.28,355.6 net +3V3
+label / power +3V3 at 86.36,215.9 net +3V3
+label / power +3V3 at 86.36,360.68 net +3V3
 label / power +3V3 at 127,99.06 net +3V3
 label / power +3V3 at 177.8,45.72 net +3V3
 label / power +3V3 at 177.8,99.06 net +3V3
@@ -50,6 +84,10 @@ label / power +3V3 at 274.32,104.14 net +3V3
 label / power +3V3 at 320.04,99.06 net +3V3
 label / power +3V3 at 370.84,45.72 net +3V3
 label / power +3V3 at 370.84,50.8 net +3V3
+label / power +5V at 20.32,208.28 net +5V
+label / power +5V at 20.32,256.54 net +5V
+label / power +5V at 20.32,304.8 net +5V
+label / power +5V at 20.32,353.06 net +5V
 label / power +5V at 30.48,45.72 net +5V
 label / power +5V at 30.48,99.06 net +5V
 label / power +5V at 30.48,152.4 net +5V
@@ -58,12 +96,30 @@ label / power +5V at 160.02,95.25 net +5V
 label / power +5V at 223.52,45.72 net +5V
 label / power +5V at 223.52,99.06 net +5V
 label / power +5V at 320.04,45.72 net +5V
+label / power GND at 15.24,210.82 net GND
+label / power GND at 15.24,259.08 net GND
+label / power GND at 15.24,307.34 net GND
+label / power GND at 15.24,355.6 net GND
+label / power GND at 25.4,203.2 net GND
+label / power GND at 25.4,251.46 net GND
+label / power GND at 25.4,299.72 net GND
+label / power GND at 25.4,347.98 net GND
 label / power GND at 30.48,40.64 net GND
 label / power GND at 30.48,48.26 net GND
 label / power GND at 30.48,93.98 net GND
 label / power GND at 30.48,101.6 net GND
 label / power GND at 30.48,147.32 net GND
 label / power GND at 30.48,154.94 net GND
+label / power GND at 60.96,254 net GND
+label / power GND at 60.96,302.26 net GND
+label / power GND at 64.77,266.7 net GND
+label / power GND at 64.77,314.96 net GND
+label / power GND at 69.85,256.54 net GND
+label / power GND at 69.85,304.8 net GND
+label / power GND at 74.93,254 net GND
+label / power GND at 74.93,261.62 net GND
+label / power GND at 74.93,302.26 net GND
+label / power GND at 74.93,309.88 net GND
 label / power GND at 81.28,40.64 net GND
 label / power GND at 81.28,43.18 net GND
 label / power GND at 81.28,48.26 net GND
@@ -76,6 +132,14 @@ label / power GND at 81.28,147.32 net GND
 label / power GND at 81.28,149.86 net GND
 label / power GND at 81.28,154.94 net GND
 label / power GND at 81.28,160.02 net GND
+label / power GND at 81.28,218.44 net GND
+label / power GND at 81.28,363.22 net GND
+label / power GND at 86.36,208.28 net GND
+label / power GND at 86.36,353.06 net GND
+label / power GND at 91.44,205.74 net GND
+label / power GND at 91.44,213.36 net GND
+label / power GND at 91.44,350.52 net GND
+label / power GND at 91.44,358.14 net GND
 label / power GND at 127,40.64 net GND
 label / power GND at 127,48.26 net GND
 label / power GND at 127,93.98 net GND
@@ -121,6 +185,12 @@ net /CLAMPED_IN class = Default @ sch lvl-10_high_output_levels.kicad_sch note "
 net /CLAMPED_IN kind named
 net /CLAMPED_OUT class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
 net /CLAMPED_OUT kind named
+net /CL_1 class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
+net /CL_1 kind named
+net /CL_2 class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
+net /CL_2 kind named
+net /CL_3 class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
+net /CL_3 kind named
 net /DAMPED_IN class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
 net /DAMPED_IN kind named
 net /DAMPED_OUT class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
@@ -137,12 +207,26 @@ net /LIMITED_OUT class = Default @ sch lvl-10_high_output_levels.kicad_sch note 
 net /LIMITED_OUT kind named
 net /LOWEST class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
 net /LOWEST kind named
+net /LO_1 class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
+net /LO_1 kind named
+net /LO_2 class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
+net /LO_2 kind named
+net /LO_3 class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
+net /LO_3 kind named
 net /OD_HIGH class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
 net /OD_HIGH kind named
 net /OD_RIGHT class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
 net /OD_RIGHT kind named
 net /TOLERANT class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
 net /TOLERANT kind named
+net /ZH_1 class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
+net /ZH_1 kind named
+net /ZH_2 class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
+net /ZH_2 kind named
+net /ZL_1 class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
+net /ZL_1 kind named
+net /ZL_2 class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
+net /ZL_2 kind named
 net GND class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(U4-Y-Pad4) class = Default @ sch lvl-10_high_output_levels.kicad_sch note "effective net class"
@@ -153,15 +237,47 @@ part D1 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part D1 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part D1 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part D1 lib Device:D_Schottky sheet / symbol Device:D_Schottky
-part D1 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000013a line 928 at 63.5,160.02 rot 0
+part D1 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000013a line 952 at 63.5,160.02 rot 0
 part D1 value = text BAT54 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part D2 field Value = BAT54 @ sch lvl-10_high_output_levels.kicad_sch
+part D2 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part D2 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part D2 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part D2 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part D2 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D2 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000179 line 1073 at 73.66,208.28 rot 0
+part D2 value = text BAT54 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part D3 field Value = BZX84C3V3 @ sch lvl-10_high_output_levels.kicad_sch
+part D3 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part D3 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part D3 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part D3 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part D3 lib Diode:BZX84C3V3 sheet / symbol Diode:BZX84C3V3
+part D3 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000246 line 1215 at 73.66,259.08 rot 0
+part D3 value = text BZX84C3V3 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part D4 field Value = BZX84C5V1 @ sch lvl-10_high_output_levels.kicad_sch
+part D4 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part D4 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part D4 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part D4 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part D4 lib Diode:BZX84C5V1 sheet / symbol Diode:BZX84C5V1
+part D4 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000306 line 1345 at 73.66,307.34 rot 0
+part D4 value = text BZX84C5V1 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part D5 field Value = BAT54 @ sch lvl-10_high_output_levels.kicad_sch
+part D5 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part D5 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part D5 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part D5 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part D5 lib Device:D_Schottky sheet / symbol Device:D_Schottky
+part D5 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000366 line 1475 at 73.66,350.52 rot 0
+part D5 value = text BAT54 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part R1 field Value = 10k @ sch lvl-10_high_output_levels.kicad_sch
 part R1 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
 part R1 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part R1 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R1 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000004e line 312 at 256.54,38.1 rot 0
+part R1 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000004e line 336 at 256.54,38.1 rot 0
 part R1 value = text 10k @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part R2 field Value = 20k @ sch lvl-10_high_output_levels.kicad_sch
 part R2 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -169,7 +285,7 @@ part R2 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part R2 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R2 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000053 line 322 at 256.54,53.34 rot 0
+part R2 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000053 line 346 at 256.54,53.34 rot 0
 part R2 value = text 20k @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part R3 field Value = 22k @ sch lvl-10_high_output_levels.kicad_sch
 part R3 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -177,7 +293,7 @@ part R3 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part R3 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R3 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000007a line 426 at 353.06,45.72 rot 0
+part R3 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000007a line 450 at 353.06,45.72 rot 0
 part R3 value = text 22k @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part R4 field Value = 33 @ sch lvl-10_high_output_levels.kicad_sch
 part R4 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -185,7 +301,7 @@ part R4 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part R4 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R4 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000a0 line 524 at 63.5,99.06 rot 0
+part R4 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000a0 line 548 at 63.5,99.06 rot 0
 part R4 value = text 33 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part R5 field Value = 4.7k @ sch lvl-10_high_output_levels.kicad_sch
 part R5 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -193,7 +309,7 @@ part R5 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part R5 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R5 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000c6 line 622 at 160.02,99.06 rot 0
+part R5 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000c6 line 646 at 160.02,99.06 rot 0
 part R5 value = text 4.7k @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part R6 field Value = 4.7k @ sch lvl-10_high_output_levels.kicad_sch
 part R6 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -201,7 +317,7 @@ part R6 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part R6 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R6 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000ed line 726 at 256.54,99.06 rot 0
+part R6 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000ed line 750 at 256.54,99.06 rot 0
 part R6 value = text 4.7k @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part R7 field Value = 1k @ sch lvl-10_high_output_levels.kicad_sch
 part R7 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -209,15 +325,63 @@ part R7 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part R7 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R7 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000135 line 918 at 63.5,144.78 rot 0
+part R7 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000135 line 942 at 63.5,144.78 rot 0
 part R7 value = text 1k @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part R8 field Value = 1k @ sch lvl-10_high_output_levels.kicad_sch
+part R8 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part R8 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part R8 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R8 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000172 line 1061 at 57.15,208.28 rot 0
+part R8 value = text 1k @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part R9 field Value = 100 @ sch lvl-10_high_output_levels.kicad_sch
+part R9 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part R9 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part R9 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R9 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R9 lib Device:R sheet / symbol Device:R
+part R9 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000187 line 1091 at 90.17,208.28 rot 0
+part R9 value = text 100 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part R10 field Value = 1k @ sch lvl-10_high_output_levels.kicad_sch
+part R10 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part R10 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part R10 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R10 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R10 lib Device:R sheet / symbol Device:R
+part R10 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000239 line 1203 at 57.15,256.54 rot 0
+part R10 value = text 1k @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part R11 field Value = 1k @ sch lvl-10_high_output_levels.kicad_sch
+part R11 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part R11 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part R11 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R11 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000299 line 1333 at 57.15,304.8 rot 0
+part R11 value = text 1k @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part R12 field Value = 10 @ sch lvl-10_high_output_levels.kicad_sch
+part R12 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part R12 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part R12 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R12 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000359 line 1463 at 57.15,350.52 rot 0
+part R12 value = text 10 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part R13 field Value = 1k @ sch lvl-10_high_output_levels.kicad_sch
+part R13 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part R13 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part R13 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R13 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000374 line 1493 at 90.17,350.52 rot 0
+part R13 value = text 1k @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U1 field Value = SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch
 part U1 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
 part U1 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U1 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U1 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U1 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U1 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000000a line 134 at 40.64,45.72 rot 0
+part U1 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000000a line 158 at 40.64,45.72 rot 0
 part U1 value = text SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U2 field Value = SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch
 part U2 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -225,7 +389,7 @@ part U2 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U2 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U2 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U2 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U2 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000016 line 166 at 91.44,45.72 rot 0
+part U2 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000016 line 190 at 91.44,45.72 rot 0
 part U2 value = text SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U3 field Value = SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch
 part U3 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -233,7 +397,7 @@ part U3 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U3 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U3 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U3 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U3 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000002b line 222 at 137.16,45.72 rot 0
+part U3 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000002b line 246 at 137.16,45.72 rot 0
 part U3 value = text SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U4 field Value = SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch
 part U4 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -241,7 +405,7 @@ part U4 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U4 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U4 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U4 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U4 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000037 line 254 at 187.96,45.72 rot 0
+part U4 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000037 line 278 at 187.96,45.72 rot 0
 part U4 value = text SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U5 field Value = SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch
 part U5 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -249,7 +413,7 @@ part U5 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U5 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U5 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U5 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U5 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000042 line 280 at 233.68,45.72 rot 0
+part U5 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000042 line 304 at 233.68,45.72 rot 0
 part U5 value = text SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U6 field Value = SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch
 part U6 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -257,7 +421,7 @@ part U6 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U6 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U6 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U6 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U6 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000059 line 338 at 284.48,45.72 rot 0
+part U6 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000059 line 362 at 284.48,45.72 rot 0
 part U6 value = text SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U7 field Value = SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch
 part U7 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -265,7 +429,7 @@ part U7 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U7 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U7 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U7 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U7 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000006e line 394 at 330.2,45.72 rot 0
+part U7 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000006e line 418 at 330.2,45.72 rot 0
 part U7 value = text SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U8 field Value = SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch
 part U8 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -273,7 +437,7 @@ part U8 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U8 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U8 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U8 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U8 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000007f line 436 at 381,45.72 rot 0
+part U8 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-00000000007f line 460 at 381,45.72 rot 0
 part U8 value = text SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U9 field Value = SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch
 part U9 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -281,7 +445,7 @@ part U9 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U9 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U9 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U9 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U9 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000094 line 492 at 40.64,99.06 rot 0
+part U9 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000094 line 516 at 40.64,99.06 rot 0
 part U9 value = text SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U10 field Value = SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch
 part U10 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -289,7 +453,7 @@ part U10 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U10 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U10 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U10 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U10 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000a5 line 534 at 91.44,99.06 rot 0
+part U10 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000a5 line 558 at 91.44,99.06 rot 0
 part U10 value = text SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U11 field Value = SN74LVC1G07DCKR @ sch lvl-10_high_output_levels.kicad_sch
 part U11 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -297,7 +461,7 @@ part U11 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U11 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U11 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U11 lib 74xGxx:74LVC1G07 sheet / symbol 74xGxx:74LVC1G07
-part U11 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000ba line 590 at 137.16,99.06 rot 0
+part U11 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000ba line 614 at 137.16,99.06 rot 0
 part U11 value = text SN74LVC1G07DCKR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U12 field Value = SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch
 part U12 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -305,7 +469,7 @@ part U12 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U12 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U12 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U12 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U12 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000cc line 638 at 187.96,99.06 rot 0
+part U12 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000cc line 662 at 187.96,99.06 rot 0
 part U12 value = text SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U13 field Value = SN74LVC1G07DCKR @ sch lvl-10_high_output_levels.kicad_sch
 part U13 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -313,7 +477,7 @@ part U13 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U13 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U13 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U13 lib 74xGxx:74LVC1G07 sheet / symbol 74xGxx:74LVC1G07
-part U13 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000e1 line 694 at 233.68,99.06 rot 0
+part U13 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000e1 line 718 at 233.68,99.06 rot 0
 part U13 value = text SN74LVC1G07DCKR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U14 field Value = SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch
 part U14 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -321,7 +485,7 @@ part U14 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U14 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U14 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U14 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U14 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000f3 line 742 at 284.48,99.06 rot 0
+part U14 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-0000000000f3 line 766 at 284.48,99.06 rot 0
 part U14 value = text SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U15 field Value = SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch
 part U15 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -329,7 +493,7 @@ part U15 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U15 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U15 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U15 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U15 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000108 line 798 at 330.2,99.06 rot 0
+part U15 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000108 line 822 at 330.2,99.06 rot 0
 part U15 value = text SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U16 field Value = SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch
 part U16 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -337,7 +501,7 @@ part U16 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U16 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U16 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U16 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U16 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000114 line 830 at 381,99.06 rot 0
+part U16 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000114 line 854 at 381,99.06 rot 0
 part U16 value = text SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U17 field Value = SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch
 part U17 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -345,7 +509,7 @@ part U17 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U17 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U17 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U17 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U17 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000129 line 886 at 40.64,152.4 rot 0
+part U17 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000129 line 910 at 40.64,152.4 rot 0
 part U17 value = text SN74LVC1G17DCKR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 part U18 field Value = SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch
 part U18 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
@@ -353,12 +517,92 @@ part U18 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
 part U18 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U18 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
 part U18 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U18 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000140 line 944 at 91.44,152.4 rot 0
+part U18 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000140 line 968 at 91.44,152.4 rot 0
 part U18 value = text SN74AC595PWR @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part U19 field Value = 74LVC1G17 @ sch lvl-10_high_output_levels.kicad_sch
+part U19 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part U19 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part U19 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U19 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U19 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
+part U19 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000156 line 1025 at 40.64,208.28 rot 0
+part U19 value = text 74LVC1G17 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part U20 field Value = SN74AC595 @ sch lvl-10_high_output_levels.kicad_sch
+part U20 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part U20 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part U20 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U20 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U20 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
+part U20 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000194 line 1103 at 106.68,210.82 rot 0
+part U20 value = text SN74AC595 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part U21 field Value = 74LVC1G17 @ sch lvl-10_high_output_levels.kicad_sch
+part U21 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part U21 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part U21 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U21 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U21 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
+part U21 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000223 line 1167 at 40.64,256.54 rot 0
+part U21 value = text 74LVC1G17 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part U22 field Value = SN74AC595 @ sch lvl-10_high_output_levels.kicad_sch
+part U22 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part U22 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part U22 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U22 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U22 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
+part U22 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000254 line 1233 at 90.17,259.08 rot 0
+part U22 value = text SN74AC595 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part U23 field Value = 74LVC1G17 @ sch lvl-10_high_output_levels.kicad_sch
+part U23 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part U23 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part U23 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U23 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U23 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
+part U23 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000283 line 1297 at 40.64,304.8 rot 0
+part U23 value = text 74LVC1G17 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part U24 field Value = SN74AC595 @ sch lvl-10_high_output_levels.kicad_sch
+part U24 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part U24 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part U24 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U24 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U24 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
+part U24 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000314 line 1363 at 90.17,307.34 rot 0
+part U24 value = text SN74AC595 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part U25 field Value = 74LVC1G17 @ sch lvl-10_high_output_levels.kicad_sch
+part U25 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part U25 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part U25 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U25 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U25 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
+part U25 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000343 line 1427 at 40.64,353.06 rot 0
+part U25 value = text 74LVC1G17 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
+part U26 field Value = SN74AC595 @ sch lvl-10_high_output_levels.kicad_sch
+part U26 flag dnp = no @ sch lvl-10_high_output_levels.kicad_sch
+part U26 flag exclude_from_sim = no @ sch lvl-10_high_output_levels.kicad_sch
+part U26 flag in_bom = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U26 flag on_board = yes @ sch lvl-10_high_output_levels.kicad_sch
+part U26 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
+part U26 unit 1 sheet / uuid 5b1e2a10-0000-4000-8000-000000000381 line 1505 at 106.68,355.6 rot 0
+part U26 value = text SN74AC595 @ sch lvl-10_high_output_levels.kicad_sch note "from the Value field"
 pin D1 1 name K unit 1 net +3V3
 pin D1 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
 pin D1 2 name A unit 1 net /CLAMPED_IN
 pin D1 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin D2 1 name K unit 1 net +3V3
+pin D2 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin D2 2 name A unit 1 net /CL_2
+pin D2 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin D3 1 name K unit 1 net /ZL_2
+pin D3 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin D3 2 name A unit 1 net GND
+pin D3 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin D4 1 name K unit 1 net /ZH_2
+pin D4 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin D4 2 name A unit 1 net GND
+pin D4 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin D5 1 name K unit 1 net +3V3
+pin D5 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin D5 2 name A unit 1 net /LO_2
+pin D5 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
 pin R1 1 name "" unit 1 net /FULL
 pin R1 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
 pin R1 2 name "" unit 1 net /DIVIDED
@@ -387,6 +631,30 @@ pin R7 1 name "" unit 1 net /CLAMPED_OUT
 pin R7 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
 pin R7 2 name "" unit 1 net /CLAMPED_IN
 pin R7 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R8 1 name "" unit 1 net /CL_1
+pin R8 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R8 2 name "" unit 1 net /CL_2
+pin R8 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R9 1 name "" unit 1 net /CL_2
+pin R9 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R9 2 name "" unit 1 net /CL_3
+pin R9 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R10 1 name "" unit 1 net /ZL_1
+pin R10 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R10 2 name "" unit 1 net /ZL_2
+pin R10 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R11 1 name "" unit 1 net /ZH_1
+pin R11 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R11 2 name "" unit 1 net /ZH_2
+pin R11 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R12 1 name "" unit 1 net /LO_1
+pin R12 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R12 2 name "" unit 1 net /LO_2
+pin R12 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R13 1 name "" unit 1 net /LO_2
+pin R13 1 type = passive @ sch lvl-10_high_output_levels.kicad_sch
+pin R13 2 name "" unit 1 net /LO_3
+pin R13 2 type = passive @ sch lvl-10_high_output_levels.kicad_sch
 pin U1 2 name A unit 1 net GND
 pin U1 2 type = input @ sch lvl-10_high_output_levels.kicad_sch
 pin U1 3 name GND unit 1 net GND
@@ -579,6 +847,94 @@ pin U18 14 name SER unit 1 net /CLAMPED_IN
 pin U18 14 type = input @ sch lvl-10_high_output_levels.kicad_sch
 pin U18 16 name VCC unit 1 net +3V3
 pin U18 16 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U19 2 name A unit 1 net GND
+pin U19 2 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U19 3 name GND unit 1 net GND
+pin U19 3 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U19 4 name Y unit 1 net /CL_1
+pin U19 4 type = output @ sch lvl-10_high_output_levels.kicad_sch
+pin U19 5 name VCC unit 1 net +5V
+pin U19 5 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U20 8 name GND unit 1 net GND
+pin U20 8 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U20 10 name ~{SRCLR} unit 1 net +3V3
+pin U20 10 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U20 11 name SRCLK unit 1 net GND
+pin U20 11 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U20 12 name RCLK unit 1 net GND
+pin U20 12 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U20 13 name ~{OE} unit 1 net GND
+pin U20 13 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U20 14 name SER unit 1 net /CL_3
+pin U20 14 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U20 16 name VCC unit 1 net +3V3
+pin U20 16 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U21 2 name A unit 1 net GND
+pin U21 2 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U21 3 name GND unit 1 net GND
+pin U21 3 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U21 4 name Y unit 1 net /ZL_1
+pin U21 4 type = output @ sch lvl-10_high_output_levels.kicad_sch
+pin U21 5 name VCC unit 1 net +5V
+pin U21 5 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U22 8 name GND unit 1 net GND
+pin U22 8 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U22 10 name ~{SRCLR} unit 1 net +3V3
+pin U22 10 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U22 11 name SRCLK unit 1 net GND
+pin U22 11 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U22 12 name RCLK unit 1 net GND
+pin U22 12 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U22 13 name ~{OE} unit 1 net GND
+pin U22 13 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U22 14 name SER unit 1 net /ZL_2
+pin U22 14 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U22 16 name VCC unit 1 net +3V3
+pin U22 16 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U23 2 name A unit 1 net GND
+pin U23 2 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U23 3 name GND unit 1 net GND
+pin U23 3 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U23 4 name Y unit 1 net /ZH_1
+pin U23 4 type = output @ sch lvl-10_high_output_levels.kicad_sch
+pin U23 5 name VCC unit 1 net +5V
+pin U23 5 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U24 8 name GND unit 1 net GND
+pin U24 8 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U24 10 name ~{SRCLR} unit 1 net +3V3
+pin U24 10 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U24 11 name SRCLK unit 1 net GND
+pin U24 11 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U24 12 name RCLK unit 1 net GND
+pin U24 12 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U24 13 name ~{OE} unit 1 net GND
+pin U24 13 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U24 14 name SER unit 1 net /ZH_2
+pin U24 14 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U24 16 name VCC unit 1 net +3V3
+pin U24 16 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U25 2 name A unit 1 net GND
+pin U25 2 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U25 3 name GND unit 1 net GND
+pin U25 3 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U25 4 name Y unit 1 net /LO_1
+pin U25 4 type = output @ sch lvl-10_high_output_levels.kicad_sch
+pin U25 5 name VCC unit 1 net +5V
+pin U25 5 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U26 8 name GND unit 1 net GND
+pin U26 8 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
+pin U26 10 name ~{SRCLR} unit 1 net +3V3
+pin U26 10 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U26 11 name SRCLK unit 1 net GND
+pin U26 11 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U26 12 name RCLK unit 1 net GND
+pin U26 12 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U26 13 name ~{OE} unit 1 net GND
+pin U26 13 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U26 14 name SER unit 1 net /LO_3
+pin U26 14 type = input @ sch lvl-10_high_output_levels.kicad_sch
+pin U26 16 name VCC unit 1 net +3V3
+pin U26 16 type = power_in @ sch lvl-10_high_output_levels.kicad_sch
 sheet / name "" file lvl-10_high_output_levels.kicad_sch uuid /
 source file lvl-10_high_output_levels.kicad_sch
 source tool kicad
@@ -632,6 +988,22 @@ symbol Device:R hash 465e43fc073de719
 symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:R units 1
+symbol Diode:BZX84C3V3 description "Zener diode"
+symbol Diode:BZX84C3V3 field Description "Zener diode"
+symbol Diode:BZX84C3V3 field Reference D
+symbol Diode:BZX84C3V3 field Value BZX84C3V3
+symbol Diode:BZX84C3V3 hash db55bd4e94db20dd
+symbol Diode:BZX84C3V3 pin 1 unit 1 body 1 name K type passive style line
+symbol Diode:BZX84C3V3 pin 2 unit 1 body 1 name A type passive style line
+symbol Diode:BZX84C3V3 units 1
+symbol Diode:BZX84C5V1 description "Zener diode"
+symbol Diode:BZX84C5V1 field Description "Zener diode"
+symbol Diode:BZX84C5V1 field Reference D
+symbol Diode:BZX84C5V1 field Value BZX84C5V1
+symbol Diode:BZX84C5V1 hash 573c35790f867fa1
+symbol Diode:BZX84C5V1 pin 1 unit 1 body 1 name K type passive style line
+symbol Diode:BZX84C5V1 pin 2 unit 1 body 1 name A type passive style line
+symbol Diode:BZX84C5V1 units 1
 symbol power:+1V8 description "Power symbol +1V8"
 symbol power:+1V8 field Description "Power symbol +1V8"
 symbol power:+1V8 field Reference "#PWR"

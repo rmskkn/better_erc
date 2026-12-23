@@ -67,6 +67,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:f393c8c0061290cf
 ```
 
-USB-2 also fires on the test schematics of other checks: `rate-19_pd_vbus_ratings`, `usb-13_vbus_sense`, `usb-20_dead_battery`, `usb-7_two_terminations`.
+USB-2 also fires on the test schematics of other checks: `rate-19_pd_vbus_ratings`, `usb-13_vbus_sense`, `usb-1_no_rd`, `usb-20_dead_battery`, `usb-7_two_terminations`.
 
 <!-- berc:generated-end -->

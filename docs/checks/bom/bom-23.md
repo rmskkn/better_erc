@@ -81,6 +81,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             EXAMPLE-5L number of leads = 5 (partdb parts.lock.toml EXAMPLE-5L case (manual))
                             fix: keep the MPNs that fit the circuit and take the others off the part; a difference that a variant wants belongs in the variant's own fields
                             input in1:fb016460dc5c126d
+  warning    BOM-23 #0tj    the MPNs of U7 are not the same part: number of leads 8 (EXAMPLE-S8) and 10 (EXAMPLE-M10)
+                            part U7
+                            EXAMPLE-S8 number of leads = 8 (partdb parts.lock.toml EXAMPLE-S8 case (manual))
+                            EXAMPLE-M10 number of leads = 10 (partdb parts.lock.toml EXAMPLE-M10 case (manual))
+                            fix: keep the MPNs that fit the circuit and take the others off the part; a difference that a variant wants belongs in the variant's own fields
+                            input in1:e78e2b8fb587234a
 ```
 
 BOM-23 also fires on the test schematics of other checks: `rail-23_sibling_voltages`.

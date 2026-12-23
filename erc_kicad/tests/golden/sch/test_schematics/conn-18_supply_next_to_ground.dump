@@ -1,6 +1,30 @@
 board conn-18_supply_next_to_ground
+label / local DBGRQ at 43.18,236.22 net /DBGRQ
+label / local DBGRQ at 43.18,337.82 net /DBGRQ
 label / local NRST at 22.86,43.18 net /NRST
 label / local NRST at 124.46,111.76 net /NRST
+label / local NRST at 276.86,111.76 net /NRST
+label / local P_NRST at 43.18,231.14 net /P_NRST
+label / local P_NRST at 43.18,332.74 net /P_NRST
+label / local P_NRST at 93.98,320.04 net /P_NRST
+label / local P_TCK at 43.18,215.9 net /P_TCK
+label / local P_TCK at 43.18,317.5 net /P_TCK
+label / local P_TCK at 93.98,304.8 net /P_TCK
+label / local P_TDI at 43.18,205.74 net /P_TDI
+label / local P_TDI at 43.18,307.34 net /P_TDI
+label / local P_TDI at 93.98,314.96 net /P_TDI
+label / local P_TDO at 43.18,226.06 net /P_TDO
+label / local P_TDO at 43.18,327.66 net /P_TDO
+label / local P_TDO at 93.98,309.88 net /P_TDO
+label / local P_TMS at 43.18,210.82 net /P_TMS
+label / local P_TMS at 43.18,312.42 net /P_TMS
+label / local P_TMS at 93.98,299.72 net /P_TMS
+label / local P_TRST at 43.18,200.66 net /P_TRST
+label / local P_TRST at 43.18,302.26 net /P_TRST
+label / local P_TRST at 93.98,312.42 net /P_TRST
+label / local RTCK at 43.18,220.98 net /RTCK
+label / local RTCK at 43.18,322.58 net /RTCK
+label / local RTCK at 93.98,317.5 net /RTCK
 label / local SCL at 22.86,48.26 net /SCL
 label / local SCL at 22.86,96.52 net /SCL
 label / local SCL at 73.66,40.64 net /SCL
@@ -17,12 +41,18 @@ label / local SDA at 175.26,35.56 net /SDA
 label / local SDA at 226.06,33.02 net /SDA
 label / local SWCLK at 22.86,40.64 net /SWCLK
 label / local SWCLK at 124.46,96.52 net /SWCLK
+label / local SWCLK at 276.86,96.52 net /SWCLK
 label / local SWDIO at 22.86,38.1 net /SWDIO
 label / local SWDIO at 124.46,91.44 net /SWDIO
+label / local SWDIO at 276.86,91.44 net /SWDIO
 label / local SWO at 22.86,45.72 net /SWO
 label / local SWO at 124.46,101.6 net /SWO
+label / local SWO at 276.86,101.6 net /SWO
+label / local VTREF at 43.18,297.18 net /VTREF
+label / local VTREF at 93.98,297.18 net /VTREF
 label / power +3V3 at 22.86,33.02 net +3V3
 label / power +3V3 at 22.86,88.9 net +3V3
+label / power +3V3 at 43.18,195.58 net +3V3
 label / power +3V3 at 73.66,33.02 net +3V3
 label / power +3V3 at 73.66,96.52 net +3V3
 label / power +3V3 at 124.46,33.02 net +3V3
@@ -30,11 +60,35 @@ label / power +3V3 at 124.46,88.9 net +3V3
 label / power +3V3 at 175.26,33.02 net +3V3
 label / power +3V3 at 226.06,38.1 net +3V3
 label / power +3V3 at 276.86,33.02 net +3V3
+label / power +3V3 at 276.86,88.9 net +3V3
+label / power +5V at 43.18,241.3 net +5V
+label / power +5V at 43.18,342.9 net +5V
+label / power +5V at 276.86,104.14 net +5V
 label / power GND at 22.86,35.56 net GND
 label / power GND at 22.86,91.44 net GND
+label / power GND at 43.18,203.2 net GND
+label / power GND at 43.18,208.28 net GND
+label / power GND at 43.18,213.36 net GND
+label / power GND at 43.18,218.44 net GND
+label / power GND at 43.18,223.52 net GND
+label / power GND at 43.18,228.6 net GND
+label / power GND at 43.18,233.68 net GND
+label / power GND at 43.18,238.76 net GND
+label / power GND at 43.18,243.84 net GND
+label / power GND at 43.18,304.8 net GND
+label / power GND at 43.18,309.88 net GND
+label / power GND at 43.18,314.96 net GND
+label / power GND at 43.18,320.04 net GND
+label / power GND at 43.18,325.12 net GND
+label / power GND at 43.18,330.2 net GND
+label / power GND at 43.18,335.28 net GND
+label / power GND at 43.18,340.36 net GND
+label / power GND at 43.18,345.44 net GND
 label / power GND at 73.66,35.56 net GND
 label / power GND at 73.66,93.98 net GND
 label / power GND at 73.66,101.6 net GND
+label / power GND at 93.98,302.26 net GND
+label / power GND at 93.98,307.34 net GND
 label / power GND at 124.46,40.64 net GND
 label / power GND at 124.46,93.98 net GND
 label / power GND at 124.46,99.06 net GND
@@ -42,6 +96,11 @@ label / power GND at 124.46,109.22 net GND
 label / power GND at 175.26,40.64 net GND
 label / power GND at 226.06,40.64 net GND
 label / power GND at 276.86,35.56 net GND
+label / power GND at 276.86,93.98 net GND
+label / power GND at 276.86,99.06 net GND
+label / power GND at 276.86,109.22 net GND
+nc / at 43.18,198.12 pin J9 2
+nc / at 43.18,299.72 pin J10 2
 nc / at 73.66,88.9 pin J7 1
 nc / at 73.66,104.14 pin J7 7
 nc / at 73.66,106.68 pin J7 8
@@ -52,10 +111,29 @@ nc / at 175.26,43.18 pin J3 5
 nc / at 175.26,45.72 pin J3 6
 nc / at 226.06,43.18 pin J4 5
 nc / at 226.06,45.72 pin J4 6
+nc / at 276.86,106.68 pin J12 8
 net +3V3 class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
 net +3V3 kind power
+net +5V class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net +5V kind power
+net /DBGRQ class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net /DBGRQ kind named
 net /NRST class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
 net /NRST kind named
+net /P_NRST class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net /P_NRST kind named
+net /P_TCK class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net /P_TCK kind named
+net /P_TDI class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net /P_TDI kind named
+net /P_TDO class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net /P_TDO kind named
+net /P_TMS class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net /P_TMS kind named
+net /P_TRST class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net /P_TRST kind named
+net /RTCK class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net /RTCK kind named
 net /SCL class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
 net /SCL kind named
 net /SDA class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
@@ -66,6 +144,8 @@ net /SWDIO class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "e
 net /SWDIO kind named
 net /SWO class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
 net /SWO kind named
+net /VTREF class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net /VTREF kind named
 net GND class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(J3-Pin_5-Pad5) class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
@@ -88,6 +168,12 @@ net unconnected-(J8-Pin_7-Pad7) class = Default @ sch conn-18_supply_next_to_gro
 net unconnected-(J8-Pin_7-Pad7) kind unconnected
 net unconnected-(J8-Pin_8-Pad8) class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
 net unconnected-(J8-Pin_8-Pad8) kind unconnected
+net unconnected-(J9-Pin_2-Pad2) class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net unconnected-(J9-Pin_2-Pad2) kind unconnected
+net unconnected-(J10-Pin_2-Pad2) class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net unconnected-(J10-Pin_2-Pad2) kind unconnected
+net unconnected-(J12-Pin_8-Pad8) class = Default @ sch conn-18_supply_next_to_ground.kicad_sch note "effective net class"
+net unconnected-(J12-Pin_8-Pad8) kind unconnected
 part J1 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical @ sch conn-18_supply_next_to_ground.kicad_sch
 part J1 field Value = "Supply next to ground" @ sch conn-18_supply_next_to_ground.kicad_sch
 part J1 flag dnp = no @ sch conn-18_supply_next_to_ground.kicad_sch
@@ -95,7 +181,7 @@ part J1 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
 part J1 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J1 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J1 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
-part J1 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000020 line 171 at 81.28,40.64 rot 0
+part J1 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000020 line 213 at 81.28,40.64 rot 0
 part J1 value = text "Supply next to ground" @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
 part J2 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical @ sch conn-18_supply_next_to_ground.kicad_sch
 part J2 field Value = "Signals between" @ sch conn-18_supply_next_to_ground.kicad_sch
@@ -104,7 +190,7 @@ part J2 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
 part J2 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J2 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
-part J2 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000031 line 197 at 132.08,40.64 rot 0
+part J2 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000031 line 239 at 132.08,40.64 rot 0
 part J2 value = text "Signals between" @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
 part J3 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical @ sch conn-18_supply_next_to_ground.kicad_sch
 part J3 field Value = "Signals between, 2 rows" @ sch conn-18_supply_next_to_ground.kicad_sch
@@ -113,7 +199,7 @@ part J3 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
 part J3 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J3 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J3 lib Connector_Generic:Conn_02x03_Odd_Even sheet / symbol Connector_Generic:Conn_02x03_Odd_Even
-part J3 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000042 line 223 at 182.88,40.64 rot 0
+part J3 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000042 line 265 at 182.88,40.64 rot 0
 part J3 value = text "Signals between, 2 rows" @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
 part J4 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical @ sch conn-18_supply_next_to_ground.kicad_sch
 part J4 field Value = "Across the rows" @ sch conn-18_supply_next_to_ground.kicad_sch
@@ -122,7 +208,7 @@ part J4 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
 part J4 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J4 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J4 lib Connector_Generic:Conn_02x03_Odd_Even sheet / symbol Connector_Generic:Conn_02x03_Odd_Even
-part J4 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000057 line 253 at 233.68,40.64 rot 0
+part J4 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000057 line 295 at 233.68,40.64 rot 0
 part J4 value = text "Across the rows" @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
 part J5 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical @ sch conn-18_supply_next_to_ground.kicad_sch
 part J5 field Value = "Power only" @ sch conn-18_supply_next_to_ground.kicad_sch
@@ -131,7 +217,7 @@ part J5 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
 part J5 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J5 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J5 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000072 line 283 at 284.48,40.64 rot 0
+part J5 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000072 line 325 at 284.48,40.64 rot 0
 part J5 value = text "Power only" @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
 part J6 field Footprint = Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical @ sch conn-18_supply_next_to_ground.kicad_sch
 part J6 field Value = Keyed @ sch conn-18_supply_next_to_ground.kicad_sch
@@ -140,7 +226,7 @@ part J6 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
 part J6 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J6 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J6 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
-part J6 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000079 line 305 at 30.48,96.52 rot 0
+part J6 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000079 line 347 at 30.48,96.52 rot 0
 part J6 value = text Keyed @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
 part J7 field Footprint = Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical @ sch conn-18_supply_next_to_ground.kicad_sch
 part J7 field Value = "SD card module" @ sch conn-18_supply_next_to_ground.kicad_sch
@@ -149,7 +235,7 @@ part J7 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
 part J7 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J7 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J7 lib Connector:SD_Card sheet / symbol Connector:SD_Card
-part J7 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000090 line 331 at 81.28,96.52 rot 0
+part J7 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000090 line 373 at 81.28,96.52 rot 0
 part J7 value = text "SD card module" @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
 part J8 field Footprint = Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD @ sch conn-18_supply_next_to_ground.kicad_sch
 part J8 field Value = SWD @ sch conn-18_supply_next_to_ground.kicad_sch
@@ -158,15 +244,50 @@ part J8 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
 part J8 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J8 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part J8 lib Connector_Generic:Conn_02x05_Odd_Even sheet / symbol Connector_Generic:Conn_02x05_Odd_Even
-part J8 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000112 line 373 at 132.08,96.52 rot 0
+part J8 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000112 line 415 at 132.08,96.52 rot 0
 part J8 value = text SWD @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
+part J9 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical @ sch conn-18_supply_next_to_ground.kicad_sch
+part J9 field Value = JTAG @ sch conn-18_supply_next_to_ground.kicad_sch
+part J9 flag dnp = no @ sch conn-18_supply_next_to_ground.kicad_sch
+part J9 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
+part J9 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
+part J9 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
+part J9 lib Connector_Generic:Conn_02x10_Odd_Even sheet / symbol Connector_Generic:Conn_02x10_Odd_Even
+part J9 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000137 line 465 at 50.8,203.2 rot 0
+part J9 value = text JTAG @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
+part J10 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical @ sch conn-18_supply_next_to_ground.kicad_sch
+part J10 field Value = "PROBE SIDE" @ sch conn-18_supply_next_to_ground.kicad_sch
+part J10 flag dnp = no @ sch conn-18_supply_next_to_ground.kicad_sch
+part J10 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
+part J10 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
+part J10 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
+part J10 lib Connector_Generic:Conn_02x10_Odd_Even sheet / symbol Connector_Generic:Conn_02x10_Odd_Even
+part J10 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000189 line 577 at 50.8,304.8 rot 0
+part J10 value = text "PROBE SIDE" @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
+part J11 field Value = TARGET @ sch conn-18_supply_next_to_ground.kicad_sch
+part J11 flag dnp = no @ sch conn-18_supply_next_to_ground.kicad_sch
+part J11 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
+part J11 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
+part J11 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
+part J11 lib Connector_Generic:Conn_02x05_Odd_Even sheet / symbol Connector_Generic:Conn_02x05_Odd_Even
+part J11 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000240 line 683 at 101.6,304.8 rot 0
+part J11 value = text TARGET @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
+part J12 field Footprint = Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD @ sch conn-18_supply_next_to_ground.kicad_sch
+part J12 field Value = SWD @ sch conn-18_supply_next_to_ground.kicad_sch
+part J12 flag dnp = no @ sch conn-18_supply_next_to_ground.kicad_sch
+part J12 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
+part J12 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
+part J12 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
+part J12 lib Connector_Generic:Conn_02x05_Odd_Even sheet / symbol Connector_Generic:Conn_02x05_Odd_Even
+part J12 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000263 line 721 at 284.48,96.52 rot 0
+part J12 value = text SWD @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
 part U1 field Value = MCU_DEBUG @ sch conn-18_supply_next_to_ground.kicad_sch
 part U1 flag dnp = no @ sch conn-18_supply_next_to_ground.kicad_sch
 part U1 flag exclude_from_sim = no @ sch conn-18_supply_next_to_ground.kicad_sch
 part U1 flag in_bom = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part U1 flag on_board = yes @ sch conn-18_supply_next_to_ground.kicad_sch
 part U1 lib MCU_Fixture:MCU_DEBUG sheet / symbol MCU_Fixture:MCU_DEBUG
-part U1 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000001 line 137 at 30.48,40.64 rot 0
+part U1 unit 1 sheet / uuid c0a00018-0000-4000-8000-000000000001 line 179 at 30.48,40.64 rot 0
 part U1 value = text MCU_DEBUG @ sch conn-18_supply_next_to_ground.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +3V3
 pin J1 1 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
@@ -258,6 +379,126 @@ pin J8 9 name Pin_9 unit 1 net GND
 pin J8 9 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
 pin J8 10 name Pin_10 unit 1 net /NRST
 pin J8 10 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 1 name Pin_1 unit 1 net +3V3
+pin J9 1 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 2 name Pin_2 unit 1 nc net unconnected-(J9-Pin_2-Pad2)
+pin J9 2 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 3 name Pin_3 unit 1 net /P_TRST
+pin J9 3 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 4 name Pin_4 unit 1 net GND
+pin J9 4 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 5 name Pin_5 unit 1 net /P_TDI
+pin J9 5 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 6 name Pin_6 unit 1 net GND
+pin J9 6 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 7 name Pin_7 unit 1 net /P_TMS
+pin J9 7 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 8 name Pin_8 unit 1 net GND
+pin J9 8 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 9 name Pin_9 unit 1 net /P_TCK
+pin J9 9 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 10 name Pin_10 unit 1 net GND
+pin J9 10 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 11 name Pin_11 unit 1 net /RTCK
+pin J9 11 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 12 name Pin_12 unit 1 net GND
+pin J9 12 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 13 name Pin_13 unit 1 net /P_TDO
+pin J9 13 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 14 name Pin_14 unit 1 net GND
+pin J9 14 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 15 name Pin_15 unit 1 net /P_NRST
+pin J9 15 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 16 name Pin_16 unit 1 net GND
+pin J9 16 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 17 name Pin_17 unit 1 net /DBGRQ
+pin J9 17 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 18 name Pin_18 unit 1 net GND
+pin J9 18 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 19 name Pin_19 unit 1 net +5V
+pin J9 19 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J9 20 name Pin_20 unit 1 net GND
+pin J9 20 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 1 name Pin_1 unit 1 net /VTREF
+pin J10 1 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 2 name Pin_2 unit 1 nc net unconnected-(J10-Pin_2-Pad2)
+pin J10 2 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 3 name Pin_3 unit 1 net /P_TRST
+pin J10 3 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 4 name Pin_4 unit 1 net GND
+pin J10 4 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 5 name Pin_5 unit 1 net /P_TDI
+pin J10 5 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 6 name Pin_6 unit 1 net GND
+pin J10 6 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 7 name Pin_7 unit 1 net /P_TMS
+pin J10 7 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 8 name Pin_8 unit 1 net GND
+pin J10 8 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 9 name Pin_9 unit 1 net /P_TCK
+pin J10 9 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 10 name Pin_10 unit 1 net GND
+pin J10 10 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 11 name Pin_11 unit 1 net /RTCK
+pin J10 11 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 12 name Pin_12 unit 1 net GND
+pin J10 12 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 13 name Pin_13 unit 1 net /P_TDO
+pin J10 13 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 14 name Pin_14 unit 1 net GND
+pin J10 14 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 15 name Pin_15 unit 1 net /P_NRST
+pin J10 15 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 16 name Pin_16 unit 1 net GND
+pin J10 16 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 17 name Pin_17 unit 1 net /DBGRQ
+pin J10 17 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 18 name Pin_18 unit 1 net GND
+pin J10 18 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 19 name Pin_19 unit 1 net +5V
+pin J10 19 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J10 20 name Pin_20 unit 1 net GND
+pin J10 20 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J11 1 name Pin_1 unit 1 net /VTREF
+pin J11 1 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J11 2 name Pin_2 unit 1 net /P_TMS
+pin J11 2 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J11 3 name Pin_3 unit 1 net GND
+pin J11 3 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J11 4 name Pin_4 unit 1 net /P_TCK
+pin J11 4 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J11 5 name Pin_5 unit 1 net GND
+pin J11 5 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J11 6 name Pin_6 unit 1 net /P_TDO
+pin J11 6 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J11 7 name Pin_7 unit 1 net /P_TRST
+pin J11 7 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J11 8 name Pin_8 unit 1 net /P_TDI
+pin J11 8 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J11 9 name Pin_9 unit 1 net /RTCK
+pin J11 9 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J11 10 name Pin_10 unit 1 net /P_NRST
+pin J11 10 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J12 1 name Pin_1 unit 1 net +3V3
+pin J12 1 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J12 2 name Pin_2 unit 1 net /SWDIO
+pin J12 2 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J12 3 name Pin_3 unit 1 net GND
+pin J12 3 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J12 4 name Pin_4 unit 1 net /SWCLK
+pin J12 4 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J12 5 name Pin_5 unit 1 net GND
+pin J12 5 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J12 6 name Pin_6 unit 1 net /SWO
+pin J12 6 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J12 7 name Pin_7 unit 1 net +5V
+pin J12 7 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J12 8 name Pin_8 unit 1 nc net unconnected-(J12-Pin_8-Pad8)
+pin J12 8 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J12 9 name Pin_9 unit 1 net GND
+pin J12 9 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
+pin J12 10 name Pin_10 unit 1 net /NRST
+pin J12 10 type = passive @ sch conn-18_supply_next_to_ground.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
 pin U1 1 type = power_in @ sch conn-18_supply_next_to_ground.kicad_sch
 pin U1 2 name VSS unit 1 net GND
@@ -339,6 +580,32 @@ symbol Connector_Generic:Conn_02x05_Odd_Even pin 8 unit 1 body 1 name Pin_8 type
 symbol Connector_Generic:Conn_02x05_Odd_Even pin 9 unit 1 body 1 name Pin_9 type passive style line
 symbol Connector_Generic:Conn_02x05_Odd_Even pin 10 unit 1 body 1 name Pin_10 type passive style line
 symbol Connector_Generic:Conn_02x05_Odd_Even units 1
+symbol Connector_Generic:Conn_02x10_Odd_Even description "Generic connector"
+symbol Connector_Generic:Conn_02x10_Odd_Even field Description "Generic connector"
+symbol Connector_Generic:Conn_02x10_Odd_Even field Reference J
+symbol Connector_Generic:Conn_02x10_Odd_Even field Value Conn_02x10_Odd_Even
+symbol Connector_Generic:Conn_02x10_Odd_Even hash 5e74c5268eec7d86
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 7 unit 1 body 1 name Pin_7 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 8 unit 1 body 1 name Pin_8 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 9 unit 1 body 1 name Pin_9 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 10 unit 1 body 1 name Pin_10 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 11 unit 1 body 1 name Pin_11 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 12 unit 1 body 1 name Pin_12 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 13 unit 1 body 1 name Pin_13 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 14 unit 1 body 1 name Pin_14 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 15 unit 1 body 1 name Pin_15 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 16 unit 1 body 1 name Pin_16 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 17 unit 1 body 1 name Pin_17 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 18 unit 1 body 1 name Pin_18 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 19 unit 1 body 1 name Pin_19 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even pin 20 unit 1 body 1 name Pin_20 type passive style line
+symbol Connector_Generic:Conn_02x10_Odd_Even units 1
 symbol MCU_Fixture:MCU_DEBUG description "Fixture microcontroller"
 symbol MCU_Fixture:MCU_DEBUG field Description "Fixture microcontroller"
 symbol MCU_Fixture:MCU_DEBUG field Reference U
@@ -360,6 +627,13 @@ symbol power:+3V3 field Value +3V3
 symbol power:+3V3 hash 592d8a6e92bbae8b
 symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
 symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
 symbol power:GND description "Power symbol GND"
 symbol power:GND field Description "Power symbol GND"
 symbol power:GND field Reference "#PWR"

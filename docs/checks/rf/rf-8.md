@@ -63,6 +63,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  error      RF-8 #e28      L12 feeds +3V3 to an RF line that L13 connects to ground, with no resistance in between
+                            part L12, part L13
+                            related: net +3V3
+                            DC resistance = 0 Ω (derived the sum of the resistors between the rail and ground, inductors taken as 0 Ω)
+                            fix: a series capacitor between the DC feed and the part to ground
+                            input in1:2987f316bf7a56b2
   error      RF-8 #qd4      L4 feeds +3V3 to an RF line that L5 connects to ground, with no resistance in between
                             part L4, part L5
                             related: net +3V3

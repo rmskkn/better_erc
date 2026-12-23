@@ -50,6 +50,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             part TP1
                             related: net /SWCLK
                             fix: print the net name beside the test point; the text variable ${NET_NAME(1)} on the footprint's silk keeps it in step with the schematic
+  suggestion LAY-7 #cyk     test point TP10 is on MOTOR_CTRL, but no silk text at it says so
+                            part TP10
+                            related: net /MOTOR_CTRL
+                            fix: print the net name beside the test point; the text variable ${NET_NAME(1)} on the footprint's silk keeps it in step with the schematic
   suggestion LAY-7 #2s9     test point TP4 is on VBUS, but no silk text at it says so
                             part TP4
                             related: net /VBUS

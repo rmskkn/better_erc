@@ -59,6 +59,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             C1 termination = standard (datasheet Samsung Electro-Mechanics, Multilayer Ceramic Capacitors catalog (Dec 2025), p. 8)
                             fix: a capacitor with soft (flexible) terminations or a fail-open design, two in series, smaller cases in parallel, or a fuse at the source; and none of them near a board edge, a screw or a connector
                             input in1:d5ab695af86952f2
+  warning    PAS-17 #65k    C12 (CL32B106KBJNNNE) is a large ceramic capacitor with stiff terminations on +12V_S, with no fuse to the input J3: a bent board cracks it, the crack is a short, and the current of the input heats it until it burns
+                            part C12
+                            related: net +12V_S, part J3
+                            C12 termination = standard (datasheet Samsung Electro-Mechanics, Multilayer Ceramic Capacitors catalog (Dec 2025), p. 8)
+                            fix: a capacitor with soft (flexible) terminations or a fail-open design, two in series, smaller cases in parallel, or a fuse at the source; and none of them near a board edge, a screw or a connector
+                            input in1:33f5c543cb54d3d2
   warning    PAS-17 #zde    C5 (CL32B106KBJNNNE) and C6 (GRM32ER71H106KA12L) are large ceramic capacitors with stiff terminations on +24V and +24V_D, with no fuse to the input J1: a bent board cracks one, the crack is a short, and the current of the input heats it until it burns
                             part C5, part C6
                             related: net +24V, net +24V_D, part J1

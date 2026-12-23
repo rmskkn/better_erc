@@ -67,6 +67,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: leave the probe's supply pin open; a board powered from the probe takes it through a diode or a load switch
 ```
 
-DBG-19 also fires on the test schematics of other checks: `bkf-9_driven_while_off`, `i2c-7_segments`.
+DBG-19 also fires on the test schematics of other checks: `bkf-9_driven_while_off`, `conn-18_supply_next_to_ground`, `i2c-7_segments`.
 
 <!-- berc:generated-end -->

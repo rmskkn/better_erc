@@ -53,4 +53,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: name the signal for what it is (`VBAT_SENSE`) and keep the rail's name for power symbols
 ```
 
+### `wire-5_stacked_pin`
+
+```text
+  error      WIRE-5 #k3r    the label `VIO` at U1.1 (PA3) and U1.2 (PA3) has the name of a power symbol: the signal is on the rail VIO
+                            net VIO, pin U1.1, pin U1.2, label VIO
+                            fix: name the signal for what it is (`VIO_SENSE`) and keep the rail's name for power symbols
+```
+
 <!-- berc:generated-end -->

@@ -78,6 +78,15 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             +12V_C voltage = 12 V (derived voltage from the net name)
                             fix: an electrolytic or polymer capacitor of several times the ceramic capacitance across the input, a small resistor in series with a capacitor, or a TVS (PIN-5)
                             input in1:700a97aa5d367b94
+  warning    PIN-14 #1qr    the supply at J11.1 (Pin_1) (+12V_K) is plugged in live and meets only ceramic capacitors, C111: it can ring up to 24 V, above the 20 V that U111.1 (VIN) stands
+                            net +12V_K, pin J11.1
+                            related: part C111, pin U111.1
+                            hot plug = yes (project pin-14_ringing_inputs.berc.toml connectors.J11.hot_plug)
+                            U111.1 (VIN) absolute maximum = 20 V (datasheet SLVSAG7F table 7.1 p. 4)
+                            overshoot = 2 (derived PIN-14 default)
+                            +12V_K voltage = 12 V (derived voltage from the net name)
+                            fix: an electrolytic or polymer capacitor of several times the ceramic capacitance across the input, a small resistor in series with a capacitor, or a TVS (PIN-5)
+                            input in1:700a97aa5d367b94
 ```
 
 PIN-14 also fires on the test schematics of other checks: `pas-16_ceramic_bulk`, `pin-16_sagging_inputs`.

@@ -1,14 +1,30 @@
 board conn-15_debug_pinouts
+label / local DBGRQ at 43.18,236.22 net /DBGRQ
+label / local DBGRQ at 93.98,236.22 net /DBGRQ
+label / local JTCK at 43.18,215.9 net /JTCK
+label / local JTCK at 93.98,210.82 net /JTCK
+label / local JTDI at 43.18,205.74 net /JTDI
+label / local JTDI at 93.98,205.74 net /JTDI
+label / local JTDO at 43.18,226.06 net /JTDO
+label / local JTDO at 93.98,226.06 net /JTDO
+label / local JTMS at 43.18,210.82 net /JTMS
+label / local JTMS at 93.98,215.9 net /JTMS
+label / local JTRST at 43.18,200.66 net /JTRST
+label / local JTRST at 93.98,200.66 net /JTRST
 label / local NRST at 22.86,43.18 net /NRST
 label / local NRST at 22.86,109.22 net /NRST
+label / local NRST at 43.18,231.14 net /NRST
 label / local NRST at 73.66,55.88 net /NRST
 label / local NRST at 73.66,109.22 net /NRST
+label / local NRST at 93.98,231.14 net /NRST
 label / local NRST at 124.46,53.34 net /NRST
 label / local NRST at 124.46,127 net /NRST
 label / local NRST at 175.26,45.72 net /NRST
 label / local NRST at 175.26,124.46 net /NRST
 label / local NRST at 226.06,43.18 net /NRST
 label / local NRST at 276.86,38.1 net /NRST
+label / local RTCK at 43.18,220.98 net /RTCK
+label / local RTCK at 93.98,220.98 net /RTCK
 label / local SWCLK at 22.86,40.64 net /SWCLK
 label / local SWCLK at 22.86,93.98 net /SWCLK
 label / local SWCLK at 73.66,40.64 net /SWCLK
@@ -41,24 +57,46 @@ label / local SWO at 226.06,45.72 net /SWO
 label / local SWO at 276.86,45.72 net /SWO
 label / power +3V3 at 22.86,33.02 net +3V3
 label / power +3V3 at 22.86,91.44 net +3V3
+label / power +3V3 at 43.18,195.58 net +3V3
 label / power +3V3 at 73.66,33.02 net +3V3
 label / power +3V3 at 73.66,91.44 net +3V3
+label / power +3V3 at 93.98,195.58 net +3V3
 label / power +3V3 at 124.46,35.56 net +3V3
 label / power +3V3 at 124.46,91.44 net +3V3
 label / power +3V3 at 175.26,33.02 net +3V3
 label / power +3V3 at 175.26,88.9 net +3V3
 label / power +3V3 at 226.06,35.56 net +3V3
 label / power +3V3 at 276.86,33.02 net +3V3
+label / power +5V at 43.18,241.3 net +5V
+label / power +5V at 93.98,241.3 net +5V
 label / power GND at 22.86,35.56 net GND
 label / power GND at 22.86,96.52 net GND
 label / power GND at 22.86,101.6 net GND
 label / power GND at 22.86,111.76 net GND
+label / power GND at 43.18,203.2 net GND
+label / power GND at 43.18,208.28 net GND
+label / power GND at 43.18,213.36 net GND
+label / power GND at 43.18,218.44 net GND
+label / power GND at 43.18,223.52 net GND
+label / power GND at 43.18,228.6 net GND
+label / power GND at 43.18,233.68 net GND
+label / power GND at 43.18,238.76 net GND
+label / power GND at 43.18,243.84 net GND
 label / power GND at 73.66,38.1 net GND
 label / power GND at 73.66,43.18 net GND
 label / power GND at 73.66,53.34 net GND
 label / power GND at 73.66,96.52 net GND
 label / power GND at 73.66,101.6 net GND
 label / power GND at 73.66,111.76 net GND
+label / power GND at 93.98,203.2 net GND
+label / power GND at 93.98,208.28 net GND
+label / power GND at 93.98,213.36 net GND
+label / power GND at 93.98,218.44 net GND
+label / power GND at 93.98,223.52 net GND
+label / power GND at 93.98,228.6 net GND
+label / power GND at 93.98,233.68 net GND
+label / power GND at 93.98,238.76 net GND
+label / power GND at 93.98,243.84 net GND
 label / power GND at 124.46,40.64 net GND
 label / power GND at 124.46,45.72 net GND
 label / power GND at 124.46,55.88 net GND
@@ -89,10 +127,12 @@ nc / at 22.86,48.26 pin U1 7
 nc / at 22.86,50.8 pin U1 8
 nc / at 22.86,104.14 pin J6 7
 nc / at 22.86,106.68 pin J6 8
+nc / at 43.18,198.12 pin J10 2
 nc / at 73.66,48.26 pin J1 7
 nc / at 73.66,50.8 pin J1 8
 nc / at 73.66,104.14 pin J7 7
 nc / at 73.66,106.68 pin J7 8
+nc / at 93.98,198.12 pin J11 2
 nc / at 124.46,48.26 pin J2 7
 nc / at 124.46,50.8 pin J2 8
 nc / at 124.46,88.9 pin J8 1
@@ -111,8 +151,24 @@ nc / at 175.26,129.54 pin J9 17
 nc / at 175.26,134.62 pin J9 19
 net +3V3 class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
 net +3V3 kind power
+net +5V class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
+net +5V kind power
+net /DBGRQ class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
+net /DBGRQ kind named
+net /JTCK class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
+net /JTCK kind named
+net /JTDI class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
+net /JTDI kind named
+net /JTDO class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
+net /JTDO kind named
+net /JTMS class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
+net /JTMS kind named
+net /JTRST class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
+net /JTRST kind named
 net /NRST class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
 net /NRST kind named
+net /RTCK class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
+net /RTCK kind named
 net /SWCLK class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
 net /SWCLK kind named
 net /SWDIO class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
@@ -165,6 +221,10 @@ net unconnected-(J9-Pin_17-Pad17) class = Default @ sch conn-15_debug_pinouts.ki
 net unconnected-(J9-Pin_17-Pad17) kind unconnected
 net unconnected-(J9-Pin_19-Pad19) class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
 net unconnected-(J9-Pin_19-Pad19) kind unconnected
+net unconnected-(J10-Pin_2-Pad2) class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
+net unconnected-(J10-Pin_2-Pad2) kind unconnected
+net unconnected-(J11-Pin_2-Pad2) class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
+net unconnected-(J11-Pin_2-Pad2) kind unconnected
 net unconnected-(U1-PB6-Pad7) class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
 net unconnected-(U1-PB6-Pad7) kind unconnected
 net unconnected-(U1-PB7-Pad8) class = Default @ sch conn-15_debug_pinouts.kicad_sch note "effective net class"
@@ -176,7 +236,7 @@ part J1 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
 part J1 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J1 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J1 lib Connector_Generic:Conn_02x05_Odd_Even sheet / symbol Connector_Generic:Conn_02x05_Odd_Even
-part J1 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000020 line 174 at 81.28,40.64 rot 0
+part J1 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000020 line 184 at 81.28,40.64 rot 0
 part J1 value = text SWD @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
 part J2 field Footprint = Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD @ sch conn-15_debug_pinouts.kicad_sch
 part J2 field Value = "SWD rows swapped" @ sch conn-15_debug_pinouts.kicad_sch
@@ -185,7 +245,7 @@ part J2 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
 part J2 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J2 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J2 lib Connector_Generic:Conn_02x05_Odd_Even sheet / symbol Connector_Generic:Conn_02x05_Odd_Even
-part J2 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000045 line 224 at 132.08,40.64 rot 0
+part J2 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000045 line 234 at 132.08,40.64 rot 0
 part J2 value = text "SWD rows swapped" @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
 part J3 field Value = "SWO and RESET swapped" @ sch conn-15_debug_pinouts.kicad_sch
 part J3 flag dnp = no @ sch conn-15_debug_pinouts.kicad_sch
@@ -193,7 +253,7 @@ part J3 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
 part J3 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J3 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J3 lib Connector:Conn_ARM_JTAG_SWD_10 sheet / symbol Connector:Conn_ARM_JTAG_SWD_10
-part J3 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000070 line 274 at 182.88,40.64 rot 0
+part J3 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000070 line 284 at 182.88,40.64 rot 0
 part J3 value = text "SWO and RESET swapped" @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
 part J4 field Footprint = Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical @ sch conn-15_debug_pinouts.kicad_sch
 part J4 field Value = "TC2030 own pinout" @ sch conn-15_debug_pinouts.kicad_sch
@@ -202,7 +262,7 @@ part J4 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
 part J4 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J4 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J4 lib Connector_Generic:Conn_02x03_Odd_Even sheet / symbol Connector_Generic:Conn_02x03_Odd_Even
-part J4 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000095 line 324 at 233.68,40.64 rot 0
+part J4 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000095 line 334 at 233.68,40.64 rot 0
 part J4 value = text "TC2030 own pinout" @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
 part J5 field Footprint = Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical @ sch conn-15_debug_pinouts.kicad_sch
 part J5 field Value = TC2030 @ sch conn-15_debug_pinouts.kicad_sch
@@ -211,7 +271,7 @@ part J5 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
 part J5 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J5 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J5 lib Connector_Generic:Conn_02x03_Odd_Even sheet / symbol Connector_Generic:Conn_02x03_Odd_Even
-part J5 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000110 line 354 at 284.48,40.64 rot 0
+part J5 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000110 line 364 at 284.48,40.64 rot 0
 part J5 value = text TC2030 @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
 part J6 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical @ sch conn-15_debug_pinouts.kicad_sch
 part J6 field Value = "Own pinout, 2.54 mm" @ sch conn-15_debug_pinouts.kicad_sch
@@ -220,7 +280,7 @@ part J6 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
 part J6 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J6 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J6 lib Connector_Generic:Conn_02x05_Odd_Even sheet / symbol Connector_Generic:Conn_02x05_Odd_Even
-part J6 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000125 line 384 at 30.48,96.52 rot 0
+part J6 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000125 line 394 at 30.48,96.52 rot 0
 part J6 value = text "Own pinout, 2.54 mm" @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
 part J7 field Footprint = Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD @ sch conn-15_debug_pinouts.kicad_sch
 part J7 field Value = "Own pinout, declared" @ sch conn-15_debug_pinouts.kicad_sch
@@ -229,7 +289,7 @@ part J7 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
 part J7 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J7 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J7 lib Connector_Generic:Conn_02x05_Odd_Even sheet / symbol Connector_Generic:Conn_02x05_Odd_Even
-part J7 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000150 line 434 at 81.28,96.52 rot 0
+part J7 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000150 line 444 at 81.28,96.52 rot 0
 part J7 value = text "Own pinout, declared" @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
 part J8 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical @ sch conn-15_debug_pinouts.kicad_sch
 part J8 field Value = "JTAG rows swapped" @ sch conn-15_debug_pinouts.kicad_sch
@@ -238,7 +298,7 @@ part J8 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
 part J8 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J8 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J8 lib Connector_Generic:Conn_02x10_Odd_Even sheet / symbol Connector_Generic:Conn_02x10_Odd_Even
-part J8 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000175 line 484 at 132.08,96.52 rot 0
+part J8 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000175 line 494 at 132.08,96.52 rot 0
 part J8 value = text "JTAG rows swapped" @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
 part J9 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical @ sch conn-15_debug_pinouts.kicad_sch
 part J9 field Value = JTAG @ sch conn-15_debug_pinouts.kicad_sch
@@ -247,15 +307,33 @@ part J9 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
 part J9 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J9 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
 part J9 lib Connector_Generic:Conn_02x10_Odd_Even sheet / symbol Connector_Generic:Conn_02x10_Odd_Even
-part J9 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000226 line 590 at 182.88,96.52 rot 0
+part J9 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000226 line 600 at 182.88,96.52 rot 0
 part J9 value = text JTAG @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
+part J10 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical @ sch conn-15_debug_pinouts.kicad_sch
+part J10 field Value = "JTAG with RTCK" @ sch conn-15_debug_pinouts.kicad_sch
+part J10 flag dnp = no @ sch conn-15_debug_pinouts.kicad_sch
+part J10 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
+part J10 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
+part J10 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
+part J10 lib Connector_Generic:Conn_02x10_Odd_Even sheet / symbol Connector_Generic:Conn_02x10_Odd_Even
+part J10 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000277 line 706 at 50.8,203.2 rot 0
+part J10 value = text "JTAG with RTCK" @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
+part J11 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical @ sch conn-15_debug_pinouts.kicad_sch
+part J11 field Value = "JTAG data and clock swapped" @ sch conn-15_debug_pinouts.kicad_sch
+part J11 flag dnp = no @ sch conn-15_debug_pinouts.kicad_sch
+part J11 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
+part J11 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
+part J11 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
+part J11 lib Connector_Generic:Conn_02x10_Odd_Even sheet / symbol Connector_Generic:Conn_02x10_Odd_Even
+part J11 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000329 line 818 at 101.6,203.2 rot 0
+part J11 value = text "JTAG data and clock swapped" @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
 part U1 field Value = MCU_DEBUG @ sch conn-15_debug_pinouts.kicad_sch
 part U1 flag dnp = no @ sch conn-15_debug_pinouts.kicad_sch
 part U1 flag exclude_from_sim = no @ sch conn-15_debug_pinouts.kicad_sch
 part U1 flag in_bom = yes @ sch conn-15_debug_pinouts.kicad_sch
 part U1 flag on_board = yes @ sch conn-15_debug_pinouts.kicad_sch
 part U1 lib MCU_Fixture:MCU_DEBUG sheet / symbol MCU_Fixture:MCU_DEBUG
-part U1 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000001 line 140 at 30.48,40.64 rot 0
+part U1 unit 1 sheet / uuid c0a00015-0000-4000-8000-000000000001 line 150 at 30.48,40.64 rot 0
 part U1 value = text MCU_DEBUG @ sch conn-15_debug_pinouts.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +3V3
 pin J1 1 type = passive @ sch conn-15_debug_pinouts.kicad_sch
@@ -461,6 +539,86 @@ pin J9 19 name Pin_19 unit 1 nc net unconnected-(J9-Pin_19-Pad19)
 pin J9 19 type = passive @ sch conn-15_debug_pinouts.kicad_sch
 pin J9 20 name Pin_20 unit 1 net GND
 pin J9 20 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 1 name Pin_1 unit 1 net +3V3
+pin J10 1 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 2 name Pin_2 unit 1 nc net unconnected-(J10-Pin_2-Pad2)
+pin J10 2 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 3 name Pin_3 unit 1 net /JTRST
+pin J10 3 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 4 name Pin_4 unit 1 net GND
+pin J10 4 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 5 name Pin_5 unit 1 net /JTDI
+pin J10 5 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 6 name Pin_6 unit 1 net GND
+pin J10 6 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 7 name Pin_7 unit 1 net /JTMS
+pin J10 7 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 8 name Pin_8 unit 1 net GND
+pin J10 8 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 9 name Pin_9 unit 1 net /JTCK
+pin J10 9 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 10 name Pin_10 unit 1 net GND
+pin J10 10 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 11 name Pin_11 unit 1 net /RTCK
+pin J10 11 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 12 name Pin_12 unit 1 net GND
+pin J10 12 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 13 name Pin_13 unit 1 net /JTDO
+pin J10 13 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 14 name Pin_14 unit 1 net GND
+pin J10 14 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 15 name Pin_15 unit 1 net /NRST
+pin J10 15 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 16 name Pin_16 unit 1 net GND
+pin J10 16 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 17 name Pin_17 unit 1 net /DBGRQ
+pin J10 17 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 18 name Pin_18 unit 1 net GND
+pin J10 18 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 19 name Pin_19 unit 1 net +5V
+pin J10 19 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J10 20 name Pin_20 unit 1 net GND
+pin J10 20 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 1 name Pin_1 unit 1 net +3V3
+pin J11 1 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 2 name Pin_2 unit 1 nc net unconnected-(J11-Pin_2-Pad2)
+pin J11 2 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 3 name Pin_3 unit 1 net /JTRST
+pin J11 3 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 4 name Pin_4 unit 1 net GND
+pin J11 4 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 5 name Pin_5 unit 1 net /JTDI
+pin J11 5 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 6 name Pin_6 unit 1 net GND
+pin J11 6 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 7 name Pin_7 unit 1 net /JTCK
+pin J11 7 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 8 name Pin_8 unit 1 net GND
+pin J11 8 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 9 name Pin_9 unit 1 net /JTMS
+pin J11 9 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 10 name Pin_10 unit 1 net GND
+pin J11 10 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 11 name Pin_11 unit 1 net /RTCK
+pin J11 11 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 12 name Pin_12 unit 1 net GND
+pin J11 12 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 13 name Pin_13 unit 1 net /JTDO
+pin J11 13 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 14 name Pin_14 unit 1 net GND
+pin J11 14 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 15 name Pin_15 unit 1 net /NRST
+pin J11 15 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 16 name Pin_16 unit 1 net GND
+pin J11 16 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 17 name Pin_17 unit 1 net /DBGRQ
+pin J11 17 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 18 name Pin_18 unit 1 net GND
+pin J11 18 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 19 name Pin_19 unit 1 net +5V
+pin J11 19 type = passive @ sch conn-15_debug_pinouts.kicad_sch
+pin J11 20 name Pin_20 unit 1 net GND
+pin J11 20 type = passive @ sch conn-15_debug_pinouts.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
 pin U1 1 type = power_in @ sch conn-15_debug_pinouts.kicad_sch
 pin U1 2 name VSS unit 1 net GND
@@ -572,6 +730,13 @@ symbol power:+3V3 field Value +3V3
 symbol power:+3V3 hash 592d8a6e92bbae8b
 symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
 symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
 symbol power:GND description "Power symbol GND"
 symbol power:GND field Description "Power symbol GND"
 symbol power:GND field Reference "#PWR"

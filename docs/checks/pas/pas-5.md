@@ -64,6 +64,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:3dc70fd39a3487f7
 ```
 
-PAS-5 also fires on the test schematics of other checks: `rail-7_feedback_dividers`.
+PAS-5 also fires on the test schematics of other checks: `pas-40_mixed_grades`, `rail-7_feedback_dividers`.
 
 <!-- berc:generated-end -->

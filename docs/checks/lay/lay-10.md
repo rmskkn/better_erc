@@ -57,6 +57,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             paste = 100 % of pad 1 (28.3 mm²) (pcb lay-10_large_pad_paste.kicad_pcb)
                             coverage = at most 80 % (derived LAY-10 default)
                             fix: split the opening into window panes over 50 to 70 % of the pad, or as the part's datasheet says
+  suggestion LAY-10 #npr    Fixture:Conn_1x02_OnePlate (J4): one paste opening covers 100 % of pad 1 (9.0 mm²)
+                            part J4
+                            paste = 100 % of pad 1 (9.0 mm²) (pcb lay-10_large_pad_paste.kicad_pcb)
+                            coverage = at most 80 % (derived LAY-10 default)
+                            fix: split the opening into window panes over 50 to 70 % of the pad, or as the part's datasheet says
   suggestion LAY-10 #a34    Fixture:QFN-2-1EP_Full (U1 and U5): one paste opening covers 100 % of pad 3 (7.3 mm²)
                             part U1, part U5
                             paste = 100 % of pad 3 (7.3 mm²) (pcb lay-10_large_pad_paste.kicad_pcb)
@@ -69,6 +74,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: split the opening into window panes over 50 to 70 % of the pad, or as the part's datasheet says
 ```
 
-LAY-10 also fires on the test schematics of other checks: `lib-28_no_model_shown`, `lib-8_chip_pads`.
+LAY-10 also fires on the test schematics of other checks: `lib-11_diode_polarity`, `lib-28_no_model_shown`, `lib-8_chip_pads`.
 
 <!-- berc:generated-end -->

@@ -50,6 +50,18 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             net +12V_C, pin J3.1
                             related: part Q1, part U3
                             fix: a series Schottky diode for small currents, a P-channel MOSFET or an ideal-diode controller for larger ones, or an eFuse with reverse blocking
+  warning    PIN-1 #q9e     power comes in on J20.1 (Pin_1) (+12V_K) and reaches U21 with nothing that blocks a reversed supply
+                            net +12V_K, pin J20.1
+                            related: part U21
+                            fix: a series Schottky diode for small currents, a P-channel MOSFET or an ideal-diode controller for larger ones, or an eFuse with reverse blocking
+  warning    PIN-1 #stn     power comes in on J21.1 (Pin_1) (+12V_M) and reaches U22 with nothing that blocks a reversed supply
+                            net +12V_M, pin J21.1
+                            related: part U22
+                            fix: a series Schottky diode for small currents, a P-channel MOSFET or an ideal-diode controller for larger ones, or an eFuse with reverse blocking
+  warning    PIN-1 #k9w     power comes in on J22.1 (Pin_1) (+12V_N) and reaches U23 with nothing that blocks a reversed supply
+                            net +12V_N, pin J22.1
+                            related: part U23
+                            fix: a series Schottky diode for small currents, a P-channel MOSFET or an ideal-diode controller for larger ones, or an eFuse with reverse blocking
   warning    PIN-1 #p0k     power comes in on BT1.1 (+) (+VBAT) and reaches U9 with nothing that blocks a reversed supply
                             net +VBAT, pin BT1.1
                             related: part U9

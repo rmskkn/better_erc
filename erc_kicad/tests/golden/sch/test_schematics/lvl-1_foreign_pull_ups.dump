@@ -20,6 +20,16 @@ label / local DIVIDED_HIGH at 182.88,55.88 net /DIVIDED_HIGH
 label / local DIVIDED_OWN at 205.74,81.28 net /DIVIDED_OWN
 label / local DIVIDED_OWN at 241.3,86.36 net /DIVIDED_OWN
 label / local DIVIDED_OWN at 241.3,96.52 net /DIVIDED_OWN
+label / local OD_A at 30.48,223.52 net /OD_A
+label / local OD_A at 57.15,212.09 net /OD_A
+label / local OD_A at 73.66,212.09 net /OD_A
+label / local OD_B at 30.48,226.06 net /OD_B
+label / local OD_B at 90.17,212.09 net /OD_B
+label / local OD_C at 30.48,271.78 net /OD_C
+label / local OD_C at 73.66,262.89 net /OD_C
+label / local OD_D at 30.48,274.32 net /OD_D
+label / local OD_D at 57.15,262.89 net /OD_D
+label / local OD_D at 90.17,262.89 net /OD_D
 label / local OD_HIGH at 50.8,165.1 net /OD_HIGH
 label / local OD_HIGH at 66.04,167.64 net /OD_HIGH
 label / local OD_HIGH at 96.52,162.56 net /OD_HIGH
@@ -29,13 +39,19 @@ label / local SENSE_HIGH at 124.46,137.16 net /SENSE_HIGH
 label / local STATUS at 50.8,83.82 net /STATUS
 label / local STATUS at 66.04,86.36 net /STATUS
 label / local STATUS at 96.52,81.28 net /STATUS
+label / power +1V8 at 27.94,215.9 net +1V8
+label / power +1V8 at 27.94,264.16 net +1V8
 label / power +1V8 at 182.88,78.74 net +1V8
 label / power +1V8 at 314.96,41.91 net +1V8
+label / power +3V3 at 22.86,218.44 net +3V3
+label / power +3V3 at 22.86,266.7 net +3V3
 label / power +3V3 at 30.48,48.26 net +3V3
 label / power +3V3 at 50.8,40.64 net +3V3
 label / power +3V3 at 50.8,81.28 net +3V3
 label / power +3V3 at 50.8,121.92 net +3V3
 label / power +3V3 at 50.8,162.56 net +3V3
+label / power +3V3 at 57.15,224.79 net +3V3
+label / power +3V3 at 57.15,275.59 net +3V3
 label / power +3V3 at 88.9,48.26 net +3V3
 label / power +3V3 at 88.9,129.54 net +3V3
 label / power +3V3 at 96.52,170.18 net +3V3
@@ -63,6 +79,8 @@ label / power +5V at 182.88,38.1 net +5V
 label / power +5V at 182.88,119.38 net +5V
 label / power +5V at 241.3,78.74 net +5V
 label / power +5V at 274.32,41.91 net +5V
+label / power GND at 17.78,220.98 net GND
+label / power GND at 17.78,269.24 net GND
 label / power GND at 30.48,43.18 net GND
 label / power GND at 30.48,45.72 net GND
 label / power GND at 30.48,50.8 net GND
@@ -74,12 +92,16 @@ label / power GND at 30.48,165.1 net GND
 label / power GND at 50.8,43.18 net GND
 label / power GND at 66.04,63.5 net GND
 label / power GND at 66.04,144.78 net GND
+label / power GND at 73.66,224.79 net GND
+label / power GND at 73.66,275.59 net GND
 label / power GND at 88.9,43.18 net GND
 label / power GND at 88.9,45.72 net GND
 label / power GND at 88.9,50.8 net GND
 label / power GND at 88.9,124.46 net GND
 label / power GND at 88.9,127 net GND
 label / power GND at 88.9,132.08 net GND
+label / power GND at 90.17,224.79 net GND
+label / power GND at 90.17,275.59 net GND
 label / power GND at 96.52,83.82 net GND
 label / power GND at 96.52,165.1 net GND
 label / power GND at 96.52,167.64 net GND
@@ -131,6 +153,14 @@ net /DIVIDED_HIGH class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "e
 net /DIVIDED_HIGH kind named
 net /DIVIDED_OWN class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
 net /DIVIDED_OWN kind named
+net /OD_A class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
+net /OD_A kind named
+net /OD_B class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
+net /OD_B kind named
+net /OD_C class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
+net /OD_C kind named
+net /OD_D class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
+net /OD_D kind named
 net /OD_HIGH class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
 net /OD_HIGH kind named
 net /SENSE_HIGH class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
@@ -143,13 +173,21 @@ net unconnected-(U5-Y-Pad4) class = Default @ sch lvl-1_foreign_pull_ups.kicad_s
 net unconnected-(U5-Y-Pad4) kind unconnected
 net unconnected-(U8-Y-Pad4) class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
 net unconnected-(U8-Y-Pad4) kind unconnected
+net unconnected-(U13-A2-Pad6) class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
+net unconnected-(U13-A2-Pad6) kind unconnected
+net unconnected-(U13-B2-Pad7) class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
+net unconnected-(U13-B2-Pad7) kind unconnected
+net unconnected-(U14-A2-Pad6) class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
+net unconnected-(U14-A2-Pad6) kind unconnected
+net unconnected-(U14-B2-Pad7) class = Default @ sch lvl-1_foreign_pull_ups.kicad_sch note "effective net class"
+net unconnected-(U14-B2-Pad7) kind unconnected
 part D1 field Value = BAT54 @ sch lvl-1_foreign_pull_ups.kicad_sch
 part D1 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part D1 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part D1 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part D1 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part D1 lib Device:D_Schottky sheet / symbol Device:D_Schottky
-part D1 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000285 line 997 at 182.88,140.97 rot 0
+part D1 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000285 line 1013 at 182.88,140.97 rot 0
 part D1 value = text BAT54 @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part J90 field Value = "+5V in" @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J90 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -157,7 +195,7 @@ part J90 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J90 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J90 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J90 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J90 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000331 line 1118 at 274.32,45.72 rot 0
+part J90 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000331 line 1134 at 274.32,45.72 rot 0
 part J90 value = qty 5 V @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part J91 field Value = "+3V3 in" @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J91 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -165,7 +203,7 @@ part J91 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J91 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J91 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J91 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J91 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000338 line 1140 at 294.64,45.72 rot 0
+part J91 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000338 line 1156 at 294.64,45.72 rot 0
 part J91 value = qty 3.3 V @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part J92 field Value = "+1V8 in" @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J92 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -173,15 +211,47 @@ part J92 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J92 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J92 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part J92 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J92 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000345 line 1162 at 314.96,45.72 rot 0
+part J92 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000345 line 1178 at 314.96,45.72 rot 0
 part J92 value = qty 1.8 V @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
+part J93 field Value = A @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J93 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J93 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J93 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J93 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J93 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J93 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000382 line 1260 at 73.66,218.44 rot 0
+part J93 value = text A @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
+part J94 field Value = B @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J94 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J94 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J94 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J94 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J94 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J94 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000390 line 1278 at 90.17,218.44 rot 0
+part J94 value = text B @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
+part J95 field Value = C @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J95 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J95 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J95 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J95 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J95 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J95 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000428 line 1356 at 73.66,269.24 rot 0
+part J95 value = text C @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
+part J96 field Value = D @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J96 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J96 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J96 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J96 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part J96 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J96 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000436 line 1374 at 90.17,269.24 rot 0
+part J96 value = text D @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R1 field Value = 10k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R1 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R1 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R1 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R1 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000023 line 315 at 66.04,41.91 rot 0
+part R1 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000023 line 331 at 66.04,41.91 rot 0
 part R1 value = text 10k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R2 field Value = 10k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R2 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -189,7 +259,7 @@ part R2 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R2 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R2 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000057 line 404 at 124.46,41.91 rot 0
+part R2 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000057 line 420 at 124.46,41.91 rot 0
 part R2 value = text 10k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R3 field Value = 1.6k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R3 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -197,7 +267,7 @@ part R3 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R3 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R3 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000091 line 493 at 182.88,41.91 rot 0
+part R3 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000091 line 509 at 182.88,41.91 rot 0
 part R3 value = text 1.6k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R4 field Value = 10k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R4 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -205,7 +275,7 @@ part R4 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R4 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R4 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000097 line 509 at 182.88,59.69 rot 0
+part R4 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000097 line 525 at 182.88,59.69 rot 0
 part R4 value = text 10k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R5 field Value = 4.7k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R5 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -213,7 +283,7 @@ part R5 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R5 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R5 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000116 line 558 at 66.04,82.55 rot 0
+part R5 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000116 line 574 at 66.04,82.55 rot 0
 part R5 value = text 4.7k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R6 field Value = 10k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R6 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -221,7 +291,7 @@ part R6 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R6 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R6 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000154 line 656 at 182.88,82.55 rot 0
+part R6 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000154 line 672 at 182.88,82.55 rot 0
 part R6 value = text 10k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R7 field Value = 20k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R7 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -229,7 +299,7 @@ part R7 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R7 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R7 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000188 line 745 at 241.3,82.55 rot 0
+part R7 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000188 line 761 at 241.3,82.55 rot 0
 part R7 value = text 20k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R8 field Value = 30k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R8 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -237,7 +307,7 @@ part R8 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R8 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R8 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000194 line 761 at 241.3,100.33 rot 0
+part R8 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000194 line 777 at 241.3,100.33 rot 0
 part R8 value = text 30k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R9 field Value = 10k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R9 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -245,7 +315,7 @@ part R9 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R9 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R9 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R9 lib Device:R sheet / symbol Device:R
-part R9 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000211 line 803 at 66.04,123.19 rot 0
+part R9 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000211 line 819 at 66.04,123.19 rot 0
 part R9 value = text 10k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R10 field Value = 1M @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R10 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -253,7 +323,7 @@ part R10 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R10 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R10 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R10 lib Device:R sheet / symbol Device:R
-part R10 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000245 line 892 at 124.46,123.19 rot 0
+part R10 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000245 line 908 at 124.46,123.19 rot 0
 part R10 value = text 1M @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R11 field Value = 1k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R11 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -261,7 +331,7 @@ part R11 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R11 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R11 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000279 line 981 at 182.88,123.19 rot 0
+part R11 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000279 line 997 at 182.88,123.19 rot 0
 part R11 value = text 1k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part R12 field Value = 4.7k @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R12 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -269,15 +339,31 @@ part R12 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R12 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R12 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000304 line 1046 at 66.04,163.83 rot 0
+part R12 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000304 line 1062 at 66.04,163.83 rot 0
 part R12 value = text 4.7k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
+part R13 field Value = 4.7k @ sch lvl-1_foreign_pull_ups.kicad_sch
+part R13 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part R13 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part R13 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part R13 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000374 line 1242 at 57.15,218.44 rot 0
+part R13 value = text 4.7k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
+part R14 field Value = 4.7k @ sch lvl-1_foreign_pull_ups.kicad_sch
+part R14 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part R14 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part R14 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part R14 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000420 line 1338 at 57.15,269.24 rot 0
+part R14 value = text 4.7k @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part SW1 field Value = SW_Push @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW1 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW1 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW1 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW1 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
-part SW1 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000029 line 331 at 66.04,59.69 rot 0
+part SW1 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000029 line 347 at 66.04,59.69 rot 0
 part SW1 value = text SW_Push @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part SW2 field Value = SW_Push @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW2 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -285,7 +371,7 @@ part SW2 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW2 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW2 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW2 lib Switch:SW_Push sheet / symbol Switch:SW_Push
-part SW2 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000063 line 420 at 124.46,59.69 rot 0
+part SW2 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000063 line 436 at 124.46,59.69 rot 0
 part SW2 value = text SW_Push @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part SW3 field Value = SW_Push @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW3 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -293,7 +379,7 @@ part SW3 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW3 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW3 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW3 lib Switch:SW_Push sheet / symbol Switch:SW_Push
-part SW3 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000160 line 672 at 182.88,100.33 rot 0
+part SW3 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000160 line 688 at 182.88,100.33 rot 0
 part SW3 value = text SW_Push @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part SW4 field Value = SW_Push @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW4 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -301,7 +387,7 @@ part SW4 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW4 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW4 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW4 lib Switch:SW_Push sheet / symbol Switch:SW_Push
-part SW4 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000217 line 819 at 66.04,140.97 rot 0
+part SW4 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000217 line 835 at 66.04,140.97 rot 0
 part SW4 value = text SW_Push @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part SW5 field Value = SW_Push @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW5 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -309,7 +395,7 @@ part SW5 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW5 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW5 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part SW5 lib Switch:SW_Push sheet / symbol Switch:SW_Push
-part SW5 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000251 line 908 at 124.46,140.97 rot 0
+part SW5 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000251 line 924 at 124.46,140.97 rot 0
 part SW5 value = text SW_Push @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U1 field Value = SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U1 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -317,7 +403,7 @@ part U1 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U1 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U1 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U1 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U1 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000002 line 259 at 40.64,45.72 rot 0
+part U1 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000002 line 275 at 40.64,45.72 rot 0
 part U1 value = text SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U2 field Value = SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U2 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -325,7 +411,7 @@ part U2 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U2 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U2 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U2 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U2 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000036 line 348 at 99.06,45.72 rot 0
+part U2 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000036 line 364 at 99.06,45.72 rot 0
 part U2 value = text SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U3 field Value = SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U3 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -333,7 +419,7 @@ part U3 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U3 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U3 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U3 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U3 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000070 line 437 at 157.48,45.72 rot 0
+part U3 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000070 line 453 at 157.48,45.72 rot 0
 part U3 value = text SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U4 field Value = SN74LVC1G17DCKR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U4 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -341,7 +427,7 @@ part U4 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U4 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U4 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U4 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U4 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000104 line 526 at 40.64,86.36 rot 0
+part U4 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000104 line 542 at 40.64,86.36 rot 0
 part U4 value = text SN74LVC1G17DCKR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U5 field Value = SN74LVC1G17DCKR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U5 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -349,7 +435,7 @@ part U5 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U5 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U5 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U5 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U5 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000122 line 574 at 106.68,86.36 rot 0
+part U5 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000122 line 590 at 106.68,86.36 rot 0
 part U5 value = text SN74LVC1G17DCKR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U6 field Value = SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U6 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -357,7 +443,7 @@ part U6 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U6 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U6 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U6 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U6 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000133 line 600 at 157.48,86.36 rot 0
+part U6 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000133 line 616 at 157.48,86.36 rot 0
 part U6 value = text SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U7 field Value = SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U7 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -365,7 +451,7 @@ part U7 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U7 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U7 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U7 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U7 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000167 line 689 at 215.9,86.36 rot 0
+part U7 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000167 line 705 at 215.9,86.36 rot 0
 part U7 value = text SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U8 field Value = SN74LVC1G17DCKR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U8 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -373,7 +459,7 @@ part U8 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U8 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U8 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U8 lib 74xGxx:74LVC1G17 sheet / symbol 74xGxx:74LVC1G17
-part U8 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000201 line 778 at 40.64,127 rot 0
+part U8 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000201 line 794 at 40.64,127 rot 0
 part U8 value = text SN74LVC1G17DCKR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U9 field Value = SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U9 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -381,7 +467,7 @@ part U9 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U9 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U9 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U9 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U9 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000224 line 836 at 99.06,127 rot 0
+part U9 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000224 line 852 at 99.06,127 rot 0
 part U9 value = text SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U10 field Value = SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U10 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -389,7 +475,7 @@ part U10 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U10 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U10 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U10 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U10 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000258 line 925 at 157.48,127 rot 0
+part U10 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000258 line 941 at 157.48,127 rot 0
 part U10 value = text SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U11 field Value = SN74LVC1G07DCKR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U11 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -397,7 +483,7 @@ part U11 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U11 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U11 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U11 lib 74xGxx:74LVC1G07 sheet / symbol 74xGxx:74LVC1G07
-part U11 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000292 line 1014 at 40.64,167.64 rot 0
+part U11 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000292 line 1030 at 40.64,167.64 rot 0
 part U11 value = text SN74LVC1G07DCKR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 part U12 field Value = SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U12 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
@@ -405,8 +491,24 @@ part U12 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U12 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U12 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
 part U12 lib 74xx:SN74AC595 sheet / symbol 74xx:SN74AC595
-part U12 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000310 line 1062 at 106.68,167.64 rot 0
+part U12 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000310 line 1078 at 106.68,167.64 rot 0
 part U12 value = text SN74AC595PWR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
+part U13 field Value = TXS0102DCUR @ sch lvl-1_foreign_pull_ups.kicad_sch
+part U13 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part U13 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part U13 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part U13 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part U13 lib Logic_LevelTranslator:TXS0102_Dual_Test sheet / symbol Logic_LevelTranslator:TXS0102_Dual_Test
+part U13 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000353 line 1201 at 40.64,220.98 rot 0
+part U13 value = text TXS0102DCUR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
+part U14 field Value = TXS0102DCUR @ sch lvl-1_foreign_pull_ups.kicad_sch
+part U14 flag dnp = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part U14 flag exclude_from_sim = no @ sch lvl-1_foreign_pull_ups.kicad_sch
+part U14 flag in_bom = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part U14 flag on_board = yes @ sch lvl-1_foreign_pull_ups.kicad_sch
+part U14 lib Logic_LevelTranslator:TXS0102_Dual_Test sheet / symbol Logic_LevelTranslator:TXS0102_Dual_Test
+part U14 unit 1 sheet / uuid 1a5e0001-0000-4000-8000-000000000399 line 1297 at 40.64,269.24 rot 0
+part U14 value = text TXS0102DCUR @ sch lvl-1_foreign_pull_ups.kicad_sch note "from the Value field"
 pin D1 1 name K unit 1 net +3V3
 pin D1 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
 pin D1 2 name A unit 1 net /CLAMPED
@@ -423,6 +525,22 @@ pin J92 1 name Pin_1 unit 1 net +1V8
 pin J92 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
 pin J92 2 name Pin_2 unit 1 net GND
 pin J92 2 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin J93 1 name Pin_1 unit 1 net /OD_A
+pin J93 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin J93 2 name Pin_2 unit 1 net GND
+pin J93 2 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin J94 1 name Pin_1 unit 1 net /OD_B
+pin J94 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin J94 2 name Pin_2 unit 1 net GND
+pin J94 2 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin J95 1 name Pin_1 unit 1 net /OD_C
+pin J95 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin J95 2 name Pin_2 unit 1 net GND
+pin J95 2 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin J96 1 name Pin_1 unit 1 net /OD_D
+pin J96 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin J96 2 name Pin_2 unit 1 net GND
+pin J96 2 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
 pin R1 1 name "" unit 1 net +5V
 pin R1 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
 pin R1 2 name "" unit 1 net /BUTTON_HIGH
@@ -471,6 +589,14 @@ pin R12 1 name "" unit 1 net +5V
 pin R12 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
 pin R12 2 name "" unit 1 net /OD_HIGH
 pin R12 2 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin R13 1 name "" unit 1 net /OD_A
+pin R13 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin R13 2 name "" unit 1 net +3V3
+pin R13 2 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin R14 1 name "" unit 1 net /OD_D
+pin R14 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin R14 2 name "" unit 1 net +3V3
+pin R14 2 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
 pin SW1 1 name "" unit 1 net /BUTTON_HIGH
 pin SW1 1 type = passive @ sch lvl-1_foreign_pull_ups.kicad_sch
 pin SW1 2 name "" unit 1 net GND
@@ -635,6 +761,34 @@ pin U12 14 name SER unit 1 net /OD_HIGH
 pin U12 14 type = input @ sch lvl-1_foreign_pull_ups.kicad_sch
 pin U12 16 name VCC unit 1 net +3V3
 pin U12 16 type = power_in @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U13 1 name VCCA unit 1 net +1V8
+pin U13 1 type = power_in @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U13 2 name VCCB unit 1 net +3V3
+pin U13 2 type = power_in @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U13 3 name GND unit 1 net GND
+pin U13 3 type = power_in @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U13 4 name A1 unit 1 net /OD_A
+pin U13 4 type = bidirectional @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U13 5 name B1 unit 1 net /OD_B
+pin U13 5 type = bidirectional @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U13 6 name A2 unit 1 net unconnected-(U13-A2-Pad6)
+pin U13 6 type = bidirectional @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U13 7 name B2 unit 1 net unconnected-(U13-B2-Pad7)
+pin U13 7 type = bidirectional @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U14 1 name VCCA unit 1 net +1V8
+pin U14 1 type = power_in @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U14 2 name VCCB unit 1 net +3V3
+pin U14 2 type = power_in @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U14 3 name GND unit 1 net GND
+pin U14 3 type = power_in @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U14 4 name A1 unit 1 net /OD_C
+pin U14 4 type = bidirectional @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U14 5 name B1 unit 1 net /OD_D
+pin U14 5 type = bidirectional @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U14 6 name A2 unit 1 net unconnected-(U14-A2-Pad6)
+pin U14 6 type = bidirectional @ sch lvl-1_foreign_pull_ups.kicad_sch
+pin U14 7 name B2 unit 1 net unconnected-(U14-B2-Pad7)
+pin U14 7 type = bidirectional @ sch lvl-1_foreign_pull_ups.kicad_sch
 sheet / name "" file lvl-1_foreign_pull_ups.kicad_sch uuid /
 source file lvl-1_foreign_pull_ups.kicad_sch
 source tool kicad
@@ -758,6 +912,19 @@ symbol Logic_LevelTranslator:Fixed_OE_Test pin 6 unit 1 body 1 name OE type inpu
 symbol Logic_LevelTranslator:Fixed_OE_Test pin 7 unit 1 body 1 name B1Y type output style line
 symbol Logic_LevelTranslator:Fixed_OE_Test pin 8 unit 1 body 1 name B2Y type output style line
 symbol Logic_LevelTranslator:Fixed_OE_Test units 1
+symbol Logic_LevelTranslator:TXS0102_Dual_Test description "2-bit bidirectional voltage-level translator, open-drain, test symbol"
+symbol Logic_LevelTranslator:TXS0102_Dual_Test field Description "2-bit bidirectional voltage-level translator, open-drain, test symbol"
+symbol Logic_LevelTranslator:TXS0102_Dual_Test field Reference U
+symbol Logic_LevelTranslator:TXS0102_Dual_Test field Value TXS0102_Dual_Test
+symbol Logic_LevelTranslator:TXS0102_Dual_Test hash 56ab419983f01d7c
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 2 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 3 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 4 unit 1 body 1 name A1 type bidirectional style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 5 unit 1 body 1 name B1 type bidirectional style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 6 unit 1 body 1 name A2 type bidirectional style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test pin 7 unit 1 body 1 name B2 type bidirectional style line
+symbol Logic_LevelTranslator:TXS0102_Dual_Test units 1
 symbol MCU_Fixture:MCU_Pins description "Microcontroller, test symbol"
 symbol MCU_Fixture:MCU_Pins field Description "Microcontroller, test symbol"
 symbol MCU_Fixture:MCU_Pins field Reference U

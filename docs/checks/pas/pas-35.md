@@ -54,13 +54,23 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  warning    PAS-35 #h9s    FB1 resonates with the ceramic C11 on +3V3_A between 1.63 MHz and 2.97 MHz, by its DC current, and nothing damps it: the ripple of U1 at 2.2 MHz gets larger on +3V3_A than on +3V3 (estimate)
+  warning    PAS-35 #h9s    FB1 resonates with the ceramic C11 on +3V3_A between 1.63 MHz and 2.97 MHz, by its DC current, and nothing damps it: the ripple of U1 at 2.2 MHz gets larger on +3V3_A than on +3V3 (estimate) (also DEC-4)
                             net +3V3_A, part FB1
                             related: net +3V3, part C11, part U1
                             FB1 impedance at 100 MHz = 60 Ω (sch pas-35_undamped_beads.kicad_sch)
                             FB1 inductance = 95.5 nH (assumed the impedance at 100 MHz is all inductive)
                             inductance left with a DC current = 0.3× (assumed PAS-35.inductance_left)
                             capacitance on +3V3_A = 100 nF (derived C11 together)
+                            U1 switching frequency = 2.2 MHz (datasheet DS5760-04 p. 10)
+                            fix: a capacitor with some series resistance beside the ceramic ones (or a small resistor in series with one of several times their value), or so much more capacitance that the resonance is far below the converter's frequency
+                            input in1:582c12ccf9c6b78d
+  warning    PAS-35 #wc8    FB7 resonates with the ceramic C71 on +3V3_G between 1.63 MHz and 2.97 MHz, by its DC current, and nothing damps it: the ripple of U1 at 2.2 MHz gets larger on +3V3_G than on +3V3 (estimate) (also DEC-4)
+                            net +3V3_G, part FB7
+                            related: net +3V3, part C71, part U1
+                            FB7 impedance at 100 MHz = 60 Ω (sch pas-35_undamped_beads.kicad_sch)
+                            FB7 inductance = 95.5 nH (assumed the impedance at 100 MHz is all inductive)
+                            inductance left with a DC current = 0.3× (assumed PAS-35.inductance_left)
+                            capacitance on +3V3_G = 100 nF (derived C71 together)
                             U1 switching frequency = 2.2 MHz (datasheet DS5760-04 p. 10)
                             fix: a capacitor with some series resistance beside the ceramic ones (or a small resistor in series with one of several times their value), or so much more capacitance that the resonance is far below the converter's frequency
                             input in1:582c12ccf9c6b78d

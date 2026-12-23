@@ -38,6 +38,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
+  warning    CONN-15 #29p   debug header J11 looks like the ARM JTAG 20-pin connector but is wired differently: pin 7 is /JTCK, not TMS/SWDIO, pin 9 is /JTMS, not TCK/SWCLK; a standard probe cable connects the wrong lines
+                            part J11
+                            related: net /JTCK, net /JTMS, pin J11.7, pin J11.9
+                            standard = ARM JTAG 20-pin (derived footprint Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical)
+                            fix: the standard pinout; for a custom one, a connector no standard probe cable fits, and its pin roles under [parts.REF.pins] in the project file
   warning    CONN-15 #2bh   debug header J2 looks like the ARM Cortex Debug 10-pin connector but is wired differently: pin 1 is /SWDIO, not VTref, pin 2 is +3V3, not SWDIO/TMS, pin 3 is /SWCLK, not GND, pin 4 is GND, not SWCLK/TCK, pin 5 is /SWO, not GND, pin 6 is GND, not SWO/TDO, pin 10 is GND, not nRESET; a standard probe cable connects the wrong lines
                             part J2
                             related: net +3V3, net /SWCLK, net /SWDIO, net /SWO, net GND, pin J2.1, pin J2.2, pin J2.3, pin J2.4, pin J2.5, pin J2.6, pin J2.10

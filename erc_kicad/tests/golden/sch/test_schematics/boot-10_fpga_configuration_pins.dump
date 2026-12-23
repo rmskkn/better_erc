@@ -1,4 +1,6 @@
 board boot-10_fpga_configuration_pins
+label / local +3V3 at 22.86,147.32 net +3V3
+label / local +3V3 at 127,151.13 net +3V3
 label / local CFG0_C at 167.64,68.58 net /CFG0_C
 label / local CFG0_C at 223.52,67.31 net /CFG0_C
 label / local CFG0_D at 22.86,109.22 net /CFG0_D
@@ -13,10 +15,16 @@ label / local CSI_A at 22.86,35.56 net /CSI_A
 label / local CSI_A at 175.26,34.29 net /CSI_A
 label / local CSI_B at 127,74.93 net /CSI_B
 label / local CSI_B at 264.16,35.56 net /CSI_B
+label / local DONE9 at 22.86,154.94 net /DONE9
+label / local DONE9 at 127,158.75 net /DONE9
 label / local DONE_A at 22.86,27.94 net /DONE_A
 label / local DONE_A at 215.9,27.94 net /DONE_A
 label / local DONE_B at 264.16,27.94 net /DONE_B
 label / local DONE_B at 320.04,34.29 net /DONE_B
+label / local GND at 22.86,149.86 net GND
+label / local GND at 90.17,158.75 net GND
+label / local RESET_KEY at 22.86,152.4 net /RESET_KEY
+label / local RESET_KEY at 90.17,151.13 net /RESET_KEY
 label / local RST_A at 22.86,30.48 net /RST_A
 label / local RST_A at 78.74,34.29 net /RST_A
 label / local RST_B at 30.48,74.93 net /RST_B
@@ -79,10 +87,14 @@ net /CSI_A class = Default @ sch boot-10_fpga_configuration_pins.kicad_sch note 
 net /CSI_A kind named
 net /CSI_B class = Default @ sch boot-10_fpga_configuration_pins.kicad_sch note "effective net class"
 net /CSI_B kind named
+net /DONE9 class = Default @ sch boot-10_fpga_configuration_pins.kicad_sch note "effective net class"
+net /DONE9 kind named
 net /DONE_A class = Default @ sch boot-10_fpga_configuration_pins.kicad_sch note "effective net class"
 net /DONE_A kind named
 net /DONE_B class = Default @ sch boot-10_fpga_configuration_pins.kicad_sch note "effective net class"
 net /DONE_B kind named
+net /RESET_KEY class = Default @ sch boot-10_fpga_configuration_pins.kicad_sch note "effective net class"
+net /RESET_KEY kind named
 net /RST_A class = Default @ sch boot-10_fpga_configuration_pins.kicad_sch note "effective net class"
 net /RST_A kind named
 net /RST_B class = Default @ sch boot-10_fpga_configuration_pins.kicad_sch note "effective net class"
@@ -111,7 +123,7 @@ part R1 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part R1 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R1 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000016 line 122 at 78.74,30.48 rot 0
+part R1 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000016 line 141 at 78.74,30.48 rot 0
 part R1 value = text 10k @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R2 field Value = 10k @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R2 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -119,7 +131,7 @@ part R2 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part R2 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R2 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000022 line 138 at 127,30.48 rot 0
+part R2 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000022 line 157 at 127,30.48 rot 0
 part R2 value = text 10k @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R3 field Value = 10k @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R3 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -127,7 +139,7 @@ part R3 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part R3 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R3 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000028 line 154 at 175.26,30.48 rot 0
+part R3 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000028 line 173 at 175.26,30.48 rot 0
 part R3 value = text 10k @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R4 field Value = 10k @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R4 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -135,7 +147,7 @@ part R4 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part R4 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R4 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000060 line 226 at 320.04,30.48 rot 0
+part R4 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000060 line 245 at 320.04,30.48 rot 0
 part R4 value = text 10k @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R5 field Value = 100k @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R5 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -143,7 +155,7 @@ part R5 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part R5 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R5 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000066 line 242 at 30.48,71.12 rot 0
+part R5 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000066 line 261 at 30.48,71.12 rot 0
 part R5 value = text 100k @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R6 field Value = 4k7 @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R6 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -151,7 +163,7 @@ part R6 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part R6 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R6 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000072 line 258 at 78.74,71.12 rot 0
+part R6 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000072 line 277 at 78.74,71.12 rot 0
 part R6 value = text 4k7 @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R7 field Value = 10k @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R7 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -159,7 +171,7 @@ part R7 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part R7 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R7 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000078 line 274 at 127,71.12 rot 0
+part R7 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000078 line 293 at 127,71.12 rot 0
 part R7 value = text 10k @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R8 field Value = 10k @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R8 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -167,7 +179,7 @@ part R8 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part R8 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R8 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000097 line 318 at 223.52,71.12 rot 0
+part R8 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000097 line 337 at 223.52,71.12 rot 0
 part R8 value = text 10k @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R9 field Value = 4k7 @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R9 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -175,7 +187,7 @@ part R9 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part R9 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R9 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R9 lib Device:R sheet / symbol Device:R
-part R9 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000103 line 334 at 271.78,71.12 rot 0
+part R9 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000103 line 353 at 271.78,71.12 rot 0
 part R9 value = text 4k7 @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R10 field Value = 10k @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R10 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -183,7 +195,7 @@ part R10 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_
 part R10 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R10 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R10 lib Device:R sheet / symbol Device:R
-part R10 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000109 line 350 at 320.04,71.12 rot 0
+part R10 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000109 line 369 at 320.04,71.12 rot 0
 part R10 value = text 10k @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R11 field Value = 470R @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R11 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -191,7 +203,7 @@ part R11 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_
 part R11 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R11 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000129 line 400 at 78.74,111.76 rot 0
+part R11 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000129 line 419 at 78.74,111.76 rot 0
 part R11 value = qty 470 ohm @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R12 field Value = 4k7 @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R12 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -199,7 +211,7 @@ part R12 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_
 part R12 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R12 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000135 line 416 at 127,111.76 rot 0
+part R12 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000135 line 435 at 127,111.76 rot 0
 part R12 value = text 4k7 @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part R13 field Value = 10k @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R13 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -207,15 +219,33 @@ part R13 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_
 part R13 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R13 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part R13 lib Device:R sheet / symbol Device:R
-part R13 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000163 line 484 at 271.78,111.76 rot 0
+part R13 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000163 line 503 at 271.78,111.76 rot 0
 part R13 value = text 10k @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
+part R14 field Description = Resistor @ sch boot-10_fpga_configuration_pins.kicad_sch
+part R14 field Value = 10k @ sch boot-10_fpga_configuration_pins.kicad_sch
+part R14 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
+part R14 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_sch
+part R14 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
+part R14 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 77ed4d97-0000-4000-8000-000000000000 line 567 at 127,154.94 rot 0
+part R14 value = text 10k @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
+part SW1 field Description = "Push button switch" @ sch boot-10_fpga_configuration_pins.kicad_sch
+part SW1 field Value = SW_Push @ sch boot-10_fpga_configuration_pins.kicad_sch
+part SW1 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_sch
+part SW1 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
+part SW1 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid 77ed4d92-0000-4000-8000-000000000000 line 557 at 90.17,154.94 rot 0
+part SW1 value = text SW_Push @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part U1 field Value = T8Q144C4 @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U1 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U1 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U1 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U1 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U1 lib FPGA_Fixture:T8Q144_CFG sheet / symbol FPGA_Fixture:T8Q144_CFG
-part U1 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000001 line 92 at 30.48,30.48 rot 0
+part U1 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000001 line 111 at 30.48,30.48 rot 0
 part U1 value = text T8Q144C4 @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part U2 field Value = T8Q144C4 @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U2 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -223,7 +253,7 @@ part U2 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part U2 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U2 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U2 lib FPGA_Fixture:T8Q144_CFG sheet / symbol FPGA_Fixture:T8Q144_CFG
-part U2 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000045 line 196 at 271.78,30.48 rot 0
+part U2 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000045 line 215 at 271.78,30.48 rot 0
 part U2 value = text T8Q144C4 @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part U3 field Value = LFE5U-25F-6BG256C @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U3 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -231,7 +261,7 @@ part U3 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part U3 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U3 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U3 lib FPGA_Lattice:LFE5U_CFG sheet / symbol FPGA_Lattice:LFE5U_CFG
-part U3 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000084 line 290 at 175.26,71.12 rot 0
+part U3 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000084 line 309 at 175.26,71.12 rot 0
 part U3 value = text LFE5U-25F-6BG256C @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part U4 field Value = LFE5U-25F-6BG256C @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U4 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -239,7 +269,7 @@ part U4 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part U4 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U4 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U4 lib FPGA_Lattice:LFE5U_CFG sheet / symbol FPGA_Lattice:LFE5U_CFG
-part U4 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000115 line 366 at 30.48,111.76 rot 0
+part U4 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000115 line 385 at 30.48,111.76 rot 0
 part U4 value = text LFE5U-25F-6BG256C @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part U5 field Value = ICE40UP5K-SG48I @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U5 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -247,7 +277,7 @@ part U5 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part U5 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U5 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U5 lib FPGA_Lattice:ICE40UP_CFG sheet / symbol FPGA_Lattice:ICE40UP_CFG
-part U5 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000141 line 432 at 175.26,111.76 rot 0
+part U5 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000141 line 451 at 175.26,111.76 rot 0
 part U5 value = text ICE40UP5K-SG48I @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part U6 field Value = ICE40UP5K-SG48I @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U6 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -255,7 +285,7 @@ part U6 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part U6 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U6 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U6 lib FPGA_Lattice:ICE40UP_CFG sheet / symbol FPGA_Lattice:ICE40UP_CFG
-part U6 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000152 line 458 at 223.52,111.76 rot 0
+part U6 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000152 line 477 at 223.52,111.76 rot 0
 part U6 value = text ICE40UP5K-SG48I @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part U7 field Value = ICE40UP5K-SG48I @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U7 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -263,7 +293,7 @@ part U7 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part U7 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U7 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U7 lib FPGA_Lattice:ICE40UP_CFG sheet / symbol FPGA_Lattice:ICE40UP_CFG
-part U7 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000169 line 500 at 320.04,111.76 rot 0
+part U7 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000169 line 519 at 320.04,111.76 rot 0
 part U7 value = text ICE40UP5K-SG48I @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 part U8 field Value = STM32F103RCT6 @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U8 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
@@ -271,8 +301,17 @@ part U8 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_s
 part U8 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U8 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
 part U8 lib MCU_Fixture:STM32F103_IO sheet / symbol MCU_Fixture:STM32F103_IO
-part U8 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000034 line 170 at 223.52,30.48 rot 0
+part U8 unit 1 sheet / uuid 77ed4d86-0000-4000-8000-000000000034 line 189 at 223.52,30.48 rot 0
 part U8 value = text STM32F103RCT6 @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
+part U9 field Description = "FPGA, its reset and done pins" @ sch boot-10_fpga_configuration_pins.kicad_sch
+part U9 field Value = iCE40UP5K-SG48 @ sch boot-10_fpga_configuration_pins.kicad_sch
+part U9 flag dnp = no @ sch boot-10_fpga_configuration_pins.kicad_sch
+part U9 flag exclude_from_sim = no @ sch boot-10_fpga_configuration_pins.kicad_sch
+part U9 flag in_bom = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
+part U9 flag on_board = yes @ sch boot-10_fpga_configuration_pins.kicad_sch
+part U9 lib FPGA_Lattice:ICE40UP_CFG sheet / symbol FPGA_Lattice:ICE40UP_CFG
+part U9 unit 1 sheet / uuid 77ed4d8b-0000-4000-8000-000000000000 line 545 at 30.48,154.94 rot 0
+part U9 value = text iCE40UP5K-SG48 @ sch boot-10_fpga_configuration_pins.kicad_sch note "from the Value field"
 pin R1 1 name "" unit 1 net +3V3
 pin R1 1 type = passive @ sch boot-10_fpga_configuration_pins.kicad_sch
 pin R1 2 name "" unit 1 net /RST_A
@@ -325,6 +364,14 @@ pin R13 1 name "" unit 1 net +3V3
 pin R13 1 type = passive @ sch boot-10_fpga_configuration_pins.kicad_sch
 pin R13 2 name "" unit 1 net /RST_F
 pin R13 2 type = passive @ sch boot-10_fpga_configuration_pins.kicad_sch
+pin R14 1 name "" unit 1 net +3V3
+pin R14 1 type = passive @ sch boot-10_fpga_configuration_pins.kicad_sch
+pin R14 2 name "" unit 1 net /DONE9
+pin R14 2 type = passive @ sch boot-10_fpga_configuration_pins.kicad_sch
+pin SW1 1 name "" unit 1 net /RESET_KEY
+pin SW1 1 type = passive @ sch boot-10_fpga_configuration_pins.kicad_sch
+pin SW1 2 name "" unit 1 net GND
+pin SW1 2 type = passive @ sch boot-10_fpga_configuration_pins.kicad_sch
 pin U1 23 name VCCIO1A unit 1 net +3V3
 pin U1 23 type = power_in @ sch boot-10_fpga_configuration_pins.kicad_sch
 pin U1 32 name GPIOL_04_CSI unit 1 net /CSI_A
@@ -401,6 +448,14 @@ pin U8 63 name VSS unit 1 net GND
 pin U8 63 type = power_in @ sch boot-10_fpga_configuration_pins.kicad_sch
 pin U8 64 name VDD unit 1 net +3V3
 pin U8 64 type = power_in @ sch boot-10_fpga_configuration_pins.kicad_sch
+pin U9 7 name CDONE unit 1 net /DONE9
+pin U9 7 type = open_collector @ sch boot-10_fpga_configuration_pins.kicad_sch
+pin U9 8 name CRESET_B unit 1 net /RESET_KEY
+pin U9 8 type = input @ sch boot-10_fpga_configuration_pins.kicad_sch
+pin U9 22 name VCCIO_1 unit 1 net +3V3
+pin U9 22 type = power_in @ sch boot-10_fpga_configuration_pins.kicad_sch
+pin U9 49 name GND unit 1 net GND
+pin U9 49 type = power_in @ sch boot-10_fpga_configuration_pins.kicad_sch
 sheet / name "" file boot-10_fpga_configuration_pins.kicad_sch uuid /
 source file boot-10_fpga_configuration_pins.kicad_sch
 source tool kicad
@@ -456,6 +511,14 @@ symbol MCU_Fixture:STM32F103_IO pin 27 unit 1 body 1 name PB1 type bidirectional
 symbol MCU_Fixture:STM32F103_IO pin 63 unit 1 body 1 name VSS type power_in style line
 symbol MCU_Fixture:STM32F103_IO pin 64 unit 1 body 1 name VDD type power_in style line
 symbol MCU_Fixture:STM32F103_IO units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 3694b3651a7123e3
+symbol Switch:SW_Push pin 1 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name "" type passive style line
+symbol Switch:SW_Push units 1
 symbol power:+3V3 description "Power symbol +3V3"
 symbol power:+3V3 field Description "Power symbol +3V3"
 symbol power:+3V3 field Reference "#PWR"
