@@ -5,7 +5,7 @@ use crate::meta::*;
 use crate::mux::mux_pins::{functions, reached, shown};
 use crate::text::designators;
 use crate::{Ctx, Finding};
-use erc_analysis::conduction::{Element, Mode};
+use erc_analysis::conduction::{Edge, Element, Mode};
 use erc_analysis::feed::SourceKind;
 use erc_analysis::graph::net_pins;
 use erc_analysis::pins::PinUse;
@@ -124,6 +124,12 @@ fn rtcs(cx: &Ctx) -> Vec<Rtc> {
 
 /// The nets joined to `net` by resistors, diodes, ferrites and closed jumpers, up to the rails that converters make
 fn supplied_through(cx: &Ctx, net: NetId) -> Vec<NetId> {
+    joined(cx, net, |_, _| true)
+}
+
+/// The nets joined to `net` as in [`supplied_through`], through the diodes that `passes` accepts from the net on
+/// their one side
+fn joined(cx: &Ctx, net: NetId, passes: impl Fn(NetId, &Edge) -> bool) -> Vec<NetId> {
     let mut nets = vec![(net, 0)];
     let mut next = 0;
     while let Some(&(net, parts)) = nets.get(next) {
@@ -133,15 +139,15 @@ fn supplied_through(cx: &Ctx, net: NetId) -> Vec<NetId> {
         }
         for edge in cx.conduction().edges_at(net) {
             let far = edge.far(net);
-            let joins = matches!(
-                edge.element,
+            let joins = match edge.element {
                 Element::Resistor(_)
-                    | Element::Inductor
-                    | Element::Ferrite
-                    | Element::Short
-                    | Element::Fuse
-                    | Element::Diode
-            );
+                | Element::Inductor
+                | Element::Ferrite
+                | Element::Short
+                | Element::Fuse => true,
+                Element::Diode => passes(net, edge),
+                _ => false,
+            };
             if joins && !cx.power().is_ground(far) && nets.iter().all(|(n, _)| *n != far) {
                 nets.push((far, parts + 1));
             }
@@ -164,10 +170,14 @@ impl Rtc {
         self.nets.iter().find_map(|net| battery_on(cx, *net))
     }
 
-    /// Whether VBAT is all that its battery supplies: no converter and no other part takes power on the way
+    /// Whether VBAT is all that its battery supplies: no converter and no other part takes power on the way. A rail
+    /// that a diode keeps the battery's current out of is not on the way.
     fn is_only_load(&self, cx: &Ctx) -> bool {
         let tree = cx.power_tree();
-        self.nets
+        let Some(cell) = self.nets.iter().find(|n| battery_on(cx, **n).is_some()) else {
+            return false;
+        };
+        joined(cx, *cell, |net, diode| diode.a == net)
             .iter()
             .filter(|net| tree.made_by(**net).is_none())
             .all(|net| {
@@ -343,9 +353,10 @@ mod tests {
     #[test]
     fn backed_up_without_a_crystal() {
         // BT1 keeps U1's RTC, whose oscillator pins are open. Right: U2 with a crystal, U3 whose cell also runs a
-        // regulator, U4 with VBAT on +3V3
+        // regulator, U4 with VBAT on +3V3. BT4 keeps U6's RTC through D1, and D2 brings the +3V6 of J1 to it, which
+        // the cell cannot supply
         let found = crate::testing::fingerprints(&super::Clk16, "clk-16_rtc_without_crystal");
-        assert_eq!(found, ["CLK-16:pin U1.3"], "{found:?}");
+        assert_eq!(found, ["CLK-16:pin U1.3", "CLK-16:pin U6.3"], "{found:?}");
     }
 
     #[test]
