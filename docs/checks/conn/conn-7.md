@@ -20,7 +20,7 @@
 
 **Example.** An unkeyed 1×12 header has VBUS (5 V, up to 20 V after PD) on pin 10 and +3V3 on pin 5. Reversed, pin n lands on pin 13 − n: VBUS reaches a GPIO line on pin 3 and 3.3 V reaches the USB D+ of pin 8. If the GPIO line is protected by 255 Ω and a 5V6 Zener, the resistor then dissipates about 0.8 W at 20 V ((20 − 5.6)² / 255) and the Zener about 0.3 W, more than a small chip resistor survives. Two grounds on pins 6 and 7 map onto each other, which is the right idea for the rest of the pinout too.
 
-**How to check.** On a header of one or two rows with N pins, a plug turned round puts pin n on pin N + 1 - n. better_erc compares the nets of each such pair. It leaves out headers with fewer than `pins_min` pins, with supplies and grounds alone, or with a pin left out, which may be a key. A supply without a known voltage is only compared with ground. Not covered: a plug shifted by one pin or tilted (`CONN-18`), other connectors that a plug fits both ways, and a flat cable turned over.
+**How to check.** On a header of one or two rows with N pins, a plug turned round puts pin n on pin N + 1 - n. better_erc compares the nets of each such pair. It leaves out headers with fewer than `pins_min` pins, with supplies and grounds alone, or with a pin left out, which may be a key. A supply without a known voltage is only compared with ground. Not covered: a plug shifted by one pin or tilted (`CONN-18`), other connectors that a plug fits both ways, and a flat cable turned over. The three settings are chosen values.
 
 **Fix.** A keyed connector or a shrouded header; otherwise a pinout that is symmetric under reversal (ground in the middle or at both ends, supply mirrored onto supply or onto a pin that tolerates it).
 

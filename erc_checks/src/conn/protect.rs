@@ -172,8 +172,8 @@ pub(crate) fn says(cx: &Ctx, part: PartId, words: &[&str]) -> bool {
     })
 }
 
-/// Whether something on `net` may take a surge: a diode other than an LED, a two-terminal part of no known class to a
-/// ground (a varistor, a spark gap), or an IC that is a protector
+/// Whether something on `net` may take a surge: a TVS or zener, another diode that is no LED and leads it away, a
+/// two-terminal part of no known class to a ground (a varistor, a spark gap), or an IC that is a protector
 pub(crate) fn guarded(cx: &Ctx, net: NetId) -> bool {
     let b = cx.board();
     net_pins(b, net)
@@ -183,13 +183,25 @@ pub(crate) fn guarded(cx: &Ctx, net: NetId) -> bool {
             let class = cx.classes().get(part);
             let nets = || part_nets(b, part);
             match class {
-                PartClass::Diode { .. } => !class.is_led(),
+                PartClass::Diode {
+                    kind: Some(DiodeKind::Tvs { .. } | DiodeKind::Zener),
+                } => true,
+                PartClass::Diode { .. } => !class.is_led() && leads_away(cx, part, net),
                 PartClass::Unknown => {
                     nets().len() == 2 && nets().into_iter().any(|n| cx.power().is_ground(n))
                 }
                 _ => class.is_ic() && is_protector(cx, pin),
             }
         })
+}
+
+/// Whether a diode on `net` takes a surge to a rail, a ground or a clamped net. One in series with the line, or to
+/// another signal, passes it on.
+fn leads_away(cx: &Ctx, diode: PartId, net: NetId) -> bool {
+    part_nets(cx.board(), diode)
+        .into_iter()
+        .filter(|far| *far != net)
+        .any(|far| cx.power().is_power_net(far) || !clamps_on(cx, far).is_empty())
 }
 
 /// Whether the IC of `pin` protects the line on it: a port protector, or a part whose description says ESD or
@@ -308,7 +320,11 @@ pub(crate) fn bus_of(cx: &Ctx, pin: PinId) -> Option<Bus> {
         } => matches!(letters.as_str(), "A" | "B" | "Y" | "Z").then_some(Bus::Rs485),
         PartClass::Transceiver {
             kind: Some(TransceiverKind::Rs232),
-        } => matches!(letters.as_str(), "TOUT" | "RIN" | "DOUT").then_some(Bus::Rs232),
+        } => matches!(
+            letters.as_str(),
+            "TOUT" | "TXOUT" | "TROUT" | "DOUT" | "RIN" | "RXIN"
+        )
+        .then_some(Bus::Rs232),
         _ => None,
     }
 }

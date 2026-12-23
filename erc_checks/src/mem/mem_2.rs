@@ -252,11 +252,19 @@ inventory::submit!(Registered(&Mem2));
 mod tests {
     #[test]
     fn lanes_and_addresses() {
-        // Right: U2 with bits exchanged inside a byte and its two bytes exchanged, and A3 with A4 as on a mirrored rank
+        // Right: U2 with bits exchanged inside a byte and its two bytes exchanged, and A3 with A4 as on a mirrored rank, U14
+        // with bits exchanged inside a byte. U10 and U12 have all three faults, on controllers whose pins are named
+        // DDR_D0 and DDR_DQSN0, and SDQ0, SA0 and SBA0
         let found = crate::testing::fingerprints(&super::Mem2, "mem-2_byte_lanes");
         assert_eq!(
             found,
             [
+                "MEM-2:part U10|pin U10.12|pin U10.4",
+                "MEM-2:part U10|pin U10.17|pin U10.18",
+                "MEM-2:part U10|pin U10.24|pin U10.25",
+                "MEM-2:part U12|pin U12.12|pin U12.4",
+                "MEM-2:part U12|pin U12.17|pin U12.18",
+                "MEM-2:part U12|pin U12.24|pin U12.25",
                 "MEM-2:part U4|pin U4.12|pin U4.4",
                 "MEM-2:part U6|pin U6.17|pin U6.18",
                 "MEM-2:part U8|pin U8.23|pin U8.24",

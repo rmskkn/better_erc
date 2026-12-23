@@ -107,6 +107,8 @@ inventory::submit!(Registered(&Conn18));
 mod tests {
     #[test]
     fn supply_next_to_ground() {
+        // J9 and J10 are the standard 20-pin JTAG connector, whose pinout has the 5 V supply next to a ground; the
+        // VTref of J10 is on no rail
         let found = crate::testing::fingerprints(&super::Conn18, "conn-18_supply_next_to_ground");
         assert_eq!(found, ["CONN-18:part J1", "CONN-18:part J4"], "{found:?}");
     }

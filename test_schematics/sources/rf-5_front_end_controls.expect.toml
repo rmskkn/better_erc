@@ -34,11 +34,24 @@ subjects = ["net /GAIN", "pin U4.5"]
 
 [[finding]]
 check = "IO-1"
+subjects = ["net unconnected-(U10-B-Pad7)", "pin U10.7"]
+
+[[finding]]
+check = "IO-1"
 subjects = ["net unconnected-(U2-CTRL-Pad3)", "pin U2.3"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U9-CONTROL1-Pad6)", "pin U9.6"]
 
 [[finding]]
 check = "PIN-4"
 subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "RF-5"
+subjects = ["pin U10.7"]
+confidence = "estimate"
 
 [[finding]]
 check = "RF-5"
@@ -56,8 +69,17 @@ subjects = ["pin U4.5"]
 confidence = "estimate"
 
 [[finding]]
+check = "RF-5"
+subjects = ["pin U9.6"]
+confidence = "estimate"
+
+[[finding]]
 check = "RF-9"
 subjects = ["pin U8.4"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U10", "pin U10.7"]
 
 [[finding]]
 check = "TEST-1"
@@ -66,6 +88,10 @@ subjects = ["part U2", "pin U2.3"]
 [[finding]]
 check = "TEST-1"
 subjects = ["part U4", "pin U4.5"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U9", "pin U9.6"]
 
 [[finding]]
 check = "TEST-4"

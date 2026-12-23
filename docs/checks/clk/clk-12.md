@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** Oscillator parts, the crystal input pins they drive, and what else is fitted on those pins' nets.
+**Looks at.** Oscillator parts and the clock outputs of other chips, the crystal input pins they drive, and what else is fitted on those pins' nets.
 
 **What it catches.** A clock oscillator (or another chip's clock output) driving an MCU's crystal input while the crystal network is still there, the firmware does not select bypass mode, or the level is not what the input takes.
 
@@ -18,9 +18,11 @@
 
 **Example.** A 25 MHz oscillator into an STM32's OSC_IN with the old 18 pF load capacitors still fitted and the firmware configuring HSE as a crystal: the clock works at room temperature with a distorted edge and jitter.
 
-**How to check.** better_erc (`erc_checks/src/clk/clk_12.rs`) follows each oscillator's output, directly or through up to three series parts, to the crystal input pins of other parts (`NET-7`). Such a pin is a finding if its net still has a fitted crystal, or fitted capacitors to ground that add up to `load_capacitance` or more. A capacitor at the oscillator's end of a series resistor is left out, and so are parts that are not fitted.
+**How to check.** better_erc (`erc_checks/src/clk/clk_12.rs`) follows each oscillator's output and each chip's clock output, directly or through up to three series parts, to the crystal input pins of other parts (`NET-7`). Such a pin is a finding if its net still has a fitted crystal, or fitted capacitors to ground that add up to `load_capacitance` or more. A capacitor at the oscillator's end of a series resistor is left out, and so are parts that are not fitted. Behind a series capacitor of up to ten times their value, the capacitors to ground are the divider that some inputs need, and are left out too.
 
 The schematic does not show whether the firmware selects bypass mode, and the input's level is not compared: check both by hand.
+
+The default of `load_capacitance` and the ten times are chosen values, not a datasheet's: 10 pF is more than the stray capacitance and the input together, and less than most load capacitors.
 
 **Fix.** Bypass mode in firmware, remove the load capacitors, OSC_OUT free or used as allowed, level per the datasheet.
 

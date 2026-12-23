@@ -9,6 +9,10 @@ check = "BOM-1"
 subjects = ["part C1", "part C2", "part C3", "part C4", "part C5", "part C6"]
 
 [[finding]]
+check = "BOM-10"
+subjects = ["part R1"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board rf-8_dc_feeds"]
 
@@ -62,6 +66,10 @@ subjects = ["net +3V3", "pin J1.1"]
 
 [[finding]]
 check = "RF-2"
+subjects = ["part AE1"]
+
+[[finding]]
+check = "RF-2"
 subjects = ["part AE2"]
 
 [[finding]]
@@ -73,8 +81,16 @@ check = "RF-2"
 subjects = ["part J4"]
 
 [[finding]]
+check = "RF-2"
+subjects = ["part J5"]
+
+[[finding]]
 check = "RF-4"
 subjects = ["part AE3"]
+
+[[finding]]
+check = "RF-8"
+subjects = ["part L12", "part L13"]
 
 [[finding]]
 check = "RF-8"

@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** The control inputs of RF switches, amplifiers and front-end modules, by the pin name (CTRL, V1, PA_EN, LNA_EN, HGM, TXEN); what drives or pulls their nets; the part data of the drivers for their level in reset.
+**Looks at.** The control inputs of RF switches, amplifiers and front-end modules, by the pin name (CTRL, CONTROL1, V1, A and B, PA_EN, LNA_EN, HGM, TXEN); what drives or pulls their nets; the part data of the drivers for their level in reset.
 
 **What it catches.** The control inputs of an RF switch, front-end module, LNA or PA left without a driver and a pull (error), or driven only by ports of an MCU or FPGA with no pull resistor (warning).
 

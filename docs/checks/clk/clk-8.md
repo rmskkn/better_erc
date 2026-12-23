@@ -20,6 +20,8 @@
 
 **How to check.** The two sides in series plus the stray capacitance, against CL. The check reports a load that is off by more than 25 % of CL (`load_tolerance`) and by more than 2 pF (`load_difference`). While the stray capacitance is the default, the finding is an estimate. Nothing is reported for a crystal that states no CL, or with no capacitor on one of its nets: the oscillator may have its own.
 
+The default stray capacitance is what the RP2350 HW §4 assumes; AN2867 §3.3 counts with 5 pF in its example. `load_tolerance` and `load_difference` are chosen values that leave room for that spread.
+
 **Fix.** Recompute the capacitors; confirm on the board by measuring the frequency (AN2867 §4.2 step 2).
 
 **References.** AN2867 §3.3, §4.2; RP2350 HW §4; Wikipedia, Pierce oscillator.
