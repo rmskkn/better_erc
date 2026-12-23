@@ -8,7 +8,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** PHY delay straps (library), MAC delay setting (project), clock trace delay.
+**Looks at.** The straps of Ethernet PHYs that select the RGMII delays, the delays that the part data gives for them, and the side that the project file names for the delay.
 
 **What it catches.** An RGMII link where nobody adds the ~2 ns clock-to-data skew (no PHY internal delay, no MAC delay, no long clock trace), or where two of them do.
 
@@ -16,7 +16,19 @@
 
 **Example.** A DP83867 strapped for RX and TX clock shift (Table 7-9) on an SoC whose devicetree says `phy-mode = "rgmii-id"`: Linux asks the PHY driver for internal delay too, or the MAC adds its own, and the delays add. The Linux binding says outright that these modes "are frequently used wrongly".
 
-**How to check.** Decode the PHY's delay straps (pins, levels, `NET-7`); take the MAC side and any PCB clock delay from the project (`CFG-2`); exactly one of them must provide the skew in each direction.
+**How to check.** State which side delays the clocks in the project file. The value is `phy`, `mac`, or `trace`, for both directions or for each. `tx` is the direction from the MAC to the PHY:
+
+```toml
+[parts.U1]
+rgmii_delay = "phy"
+
+[parts.U2]
+rgmii_delay = { tx = "mac", rx = "phy" }
+```
+
+The check computes the voltage at each strap pin from its resistors and the pull inside the PHY, reads the mode from the datasheet's table, and gets the delay that the PHY has after reset. For `phy`, that delay must be within 1.0 to 2.6 ns, the limits of RGMII 2.0. For `mac` and `trace`, the other side adds at least 1.5 ns, so that the delay of the PHY must keep the sum below 2.6 ns.
+
+A PHY with such data and no `rgmii_delay` gets a note that names the missing key. A strap with an LED, with a resistor of unknown value, or with another part that drives it is not judged. The check does not measure the length of a clock trace. It also does not know the registers of the PHY: if your firmware sets the delay there, waive the finding.
 
 **Fix.** Decide once per direction who adds the delay, write it on the schematic next to the PHY, and make the straps, the MAC setting and the devicetree `phy-mode` agree.
 

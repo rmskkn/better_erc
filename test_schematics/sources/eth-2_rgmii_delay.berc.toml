@@ -1,0 +1,12 @@
+[parts.U1]
+rgmii_delay = "mac"
+[parts.U2]
+rgmii_delay = "phy"
+[parts.U3]
+rgmii_delay = "phy"
+[parts.U4]
+rgmii_delay = "mac"
+[parts.U5]
+rgmii_delay = { tx = "mac", rx = "phy" }
+[parts.U7]
+rgmii_delay = { tx = "mac", rx = "phy" }

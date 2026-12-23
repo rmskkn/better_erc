@@ -1,0 +1,102 @@
+# What better_erc finds on i2c-20_clock_stretching.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board i2c-20_clock_stretching"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_A", "net /SDA_A"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_B", "net /SDA_B"]
+
+[[finding]]
+check = "DBG-18"
+subjects = ["net /SCL_C", "net /SDA_C"]
+
+[[finding]]
+check = "DBG-20"
+subjects = ["net /SCL_A", "net /SDA_A", "part U2"]
+
+[[finding]]
+check = "DBG-20"
+subjects = ["net /SCL_C", "net /SDA_C", "part U5"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1", "part U4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "I2C-20"
+subjects = ["part U2"]
+confidence = "candidate"
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R12", "part R21", "part R22", "part R31"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SCL_C"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_A"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_B"]
+
+[[finding]]
+check = "TEST-5"
+subjects = ["net /SDA_C"]
+
+[[not_run]]
+check = "BAT-5"
+need = "project file: connectors.positive_pin"
+
+[[not_run]]
+check = "ETH-2"
+need = "project file: parts.rgmii_delay"
+
+[[not_run]]
+check = "IO-18"
+need = "project file: intent.debounce"
+
+[[not_run]]
+check = "LEAK-6"
+need = "project file: nets.sleep"
+
+[[not_run]]
+check = "TEST-3"
+need = "project file: connectors.self_test"

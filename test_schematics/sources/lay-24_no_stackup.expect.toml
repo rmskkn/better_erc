@@ -1,0 +1,30 @@
+# What better_erc finds on lay-24_no_stackup.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lay-24_no_stackup"]
+
+[[finding]]
+check = "LAY-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LAY-21"
+subjects = ["board lay-24_no_stackup"]
+
+[[finding]]
+check = "LAY-24"
+subjects = ["board lay-24_no_stackup"]
+confidence = "candidate"
+
+[[finding]]
+check = "LIB-12"
+subjects = ["part R1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part R1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

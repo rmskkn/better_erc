@@ -8,7 +8,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** The inductor's core material, its operating temperature (ambient plus losses) and the product life.
+**Looks at.** The core material of each inductor, the current and the core loss that heat it, and the ambient temperature and product life that the project file states.
 
 **What it catches.** Inductors with iron-powder cores bound by an organic binder (and moulded composite parts of that construction) whose core runs hot (ambient plus core and copper losses) for long, especially with high core loss.
 
@@ -16,7 +16,13 @@
 
 **Example.** An iron-powder inductor in a 105 °C ambient converter with core loss comparable to copper loss: after two years in the field its losses have tripled.
 
-**How to check.** For power inductors whose series or core material is iron powder with organic binder, estimate the core temperature (`RPT-3` losses, the board's `ambient` and `life_years` intents; not run without them) and report above a threshold (default 100 °C) over the product's life; a series datasheet that states no thermal ageing clears it.
+**How to check.** State `ambient` and `life_years` under `[intent]` in the project file. The check does not run without them.
+
+The check takes the inductors whose part data gives `core = "powder_iron"`. The core temperature starts from the highest ambient temperature. The winding adds its rated temperature rise, `irms_rise`, times the square of the current over the rated current `irms`. The core adds its own loss where the maker gives figures for it, as in `PAS-31`. The current comes from the load that you state as `current` of the output net under `[nets]`.
+
+A core above `max_temperature`, 100 °C by default, is reported. Heat that is not known is left out, so the true temperature may be higher than the one in the message. The limit is the same for every product life; the finding states the life so that you can judge the ageing with the maker's curves.
+
+An inductor whose maker states that its core does not age is cleared with `thermal_ageing = false` in its part data. With `thermal_ageing = true`, the check also judges a core of another material.
 
 **Fix.** A core material without thermal ageing, a larger part with lower loss, or a lower core temperature.
 

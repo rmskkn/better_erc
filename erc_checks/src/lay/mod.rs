@@ -17,6 +17,7 @@ mod lay_20;
 mod lay_21;
 mod lay_22;
 mod lay_23;
+mod lay_24;
 mod lay_25;
 mod lay_4;
 mod lay_5;

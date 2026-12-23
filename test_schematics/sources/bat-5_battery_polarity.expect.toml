@@ -1,0 +1,79 @@
+# What better_erc finds on bat-5_battery_polarity.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BAT-5"
+subjects = ["pin J1.1"]
+confidence = "candidate"
+
+[[finding]]
+check = "BAT-5"
+subjects = ["pin J3.2"]
+confidence = "candidate"
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board bat-5_battery_polarity"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /NTC", "pin J3.2", "pin U2.3"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +BATT"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J4", "part J8"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +5V", "pin J9.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J8.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J9.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +5V", "pin J9.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +BATT"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

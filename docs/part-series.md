@@ -102,9 +102,11 @@ Write a fact into the scheme file if the scheme language can state it. The table
 | `termination` | `standard`, `soft`, `fail_open` or `series_stack` |
 | `safety_class` | The IEC 60384-14 class, `X1` to `X3` or `Y1` to `Y4`, or `none` for a series whose maker does not certify it |
 | `core`, `shielding`, `construction` | Inductors and beads |
+| `thermal_ageing` | Inductors: `true` if heat makes the core lose more for good, `false` if the maker states that it does not. A `powder_iron` core without it counts as one that ages |
 | `isat`, `isat_drop` | The saturation current of an inductor in A, and the loss of inductance in percent that the data sheet gives it at. State both from one document |
 | `irms`, `irms_rise` | The current of an inductor in A that heats it by `irms_rise`, in K. State both from one document |
-| `temperature_max` | °C: the highest temperature that an inductor may have, with its own heating included |
+| `temperature_max` | °C: the highest temperature that an inductor may have, with its own heating included. For an electrolytic capacitor, the temperature that `lifetime` holds for |
+| `lifetime` | h: the rated life of an electrolytic capacitor at `temperature_max` |
 | `temperature_min` | °C, may be negative: the lowest ambient temperature that a capacitor is specified for |
 | `cold_ratio_25`, `cold_ratio_40` | The largest impedance of an electrolytic capacitor at −25 °C and at −40 °C over that at 20 °C |
 | `aec_q200`, `anti_sulfur`, `polarized` | `true` or `false` |

@@ -56,19 +56,19 @@ impl Check for Rate28 {
 }
 
 /// The direct current through an inductor. Its ripple comes on top, so the RMS current is at least this.
-struct Load {
-    amperes: f64,
-    stated: Stated,
+pub(crate) struct Load {
+    pub amperes: f64,
+    pub stated: Stated,
     /// The converter it belongs to with the voltages that turn an output current into this one
     boost: Option<Boost>,
 }
 
-struct Boost {
+pub(crate) struct Boost {
     part: PartId,
     volts: [(erc_model::NetId, f64, Provenance); 2],
 }
 
-fn load(cx: &Ctx, inductor: PartId) -> Option<Load> {
+pub(crate) fn load(cx: &Ctx, inductor: PartId) -> Option<Load> {
     let edge = cx
         .conduction()
         .edges

@@ -136,7 +136,7 @@ pub(super) fn held(cx: &Ctx, strap: &StrapPin) -> Held {
 }
 
 /// Whether another part's push-pull output is on the pin's line
-fn driven(cx: &Ctx, pin: PinId, net: NetId) -> bool {
+pub(super) fn driven(cx: &Ctx, pin: PinId, net: NetId) -> bool {
     others(cx, pin, net).any(|p| cx.pins().drive(p) == Some(Drive::PushPull))
 }
 

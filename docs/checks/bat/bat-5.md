@@ -8,7 +8,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** Battery connector family, which pin carries the positive terminal.
+**Looks at.** The battery connectors whose positive pin the project file states, and the nets of their pins.
 
 **What it catches.** A battery connector whose pin assignment differs from the convention most packs for that connector use: the positive pin of a JST PH battery socket, the centre of a barrel jack.
 
@@ -16,7 +16,14 @@
 
 **Example.** A board whose 2-pin JST PH socket has pin 1 as positive, to match a hobby pack bought online; the LiPo packs from Adafruit, SparkFun and Particle use the other assignment (looking at the pack's plug with the key up and the holes towards you, positive is on the right). The first customer with an Adafruit pack sees smoke.
 
-**How to check.** A connector with a battery role and a known family (library class); compare its positive pin with the project's chosen convention. better_erc can list battery connectors and their polarity for review; there is no rule to decide it.
+**How to check.** Look at the packs that you will ship with, and state the pin that their positive terminal meets in the project file:
+
+```toml
+[connectors.J1]
+positive_pin = "1"
+```
+
+The check reports the connector when that pin is on a ground, and when it is on no battery rail while another pin of the connector is. The convention itself is yours to choose. The check does not run on a project that states no `positive_pin`, and it does not judge a connector without the key.
 
 **Fix.** Choose the convention of the packs you will ship with and write it on the silkscreen next to the connector, and add reverse protection in any case (`PIN-1`).
 

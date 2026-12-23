@@ -1,0 +1,8 @@
+[docs]
+ADVAMATION-I2C = "Advamation, Raspberry Pi I2C clock-stretching bug, www.advamation.com/knowhow/raspberrypi/rpi-i2c-bug.html"
+
+[[part]]
+name = "BCM2835"
+match = ["BCM2835*"]
+class = "SoC"
+i2c_stretch_unsupported = { is = true, doc = "ADVAMATION-I2C section on the bug, the next clock pulse after a stretch can be too short" }

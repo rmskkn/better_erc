@@ -14,7 +14,7 @@ const BIT_RATES: &[&str] = &["bit/s", "bps"];
 /// The units a length is written in, with how many make a metre; `mm` and `cm` before the `m` they end in
 const LENGTHS: &[(&str, f64)] = &[("mm", 1000.0), ("cm", 100.0), ("m", 1.0)];
 
-/// A quantity above 0 in volts or amperes
+/// A quantity above 0 in volts, amperes or ohms
 pub(super) fn positive(
     r: &Reader,
     path: &str,
@@ -23,6 +23,7 @@ pub(super) fn positive(
 ) -> Result<f64, ProjectFileError> {
     let takes = match unit {
         Unit::Ampere => "amperes above 0, a number or a text like \"1.5 A\"",
+        Unit::Ohm => "ohms above 0, a number or a text like \"50 Ω\"",
         Unit::Volt => "volts above 0, a number or a text like \"60 V\"",
         _ => "a quantity above 0",
     };

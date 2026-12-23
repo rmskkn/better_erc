@@ -101,6 +101,19 @@ pub struct PartSettings {
     /// The flat cable to a linked board's header, which gives the pin order (CONN-14)
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub cable: Option<crate::link::cable::Cable>,
+    /// Which side delays the clocks of the RGMII link of this Ethernet PHY (ETH-2)
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub rgmii_delay: Option<crate::project_file::rgmii::RgmiiDelay>,
+}
+
+impl PartSettings {
+    /// The facts of a `[parts.REF]` table that a check needs by name
+    pub const KEYS: &'static [&'static str] = &["rgmii_delay"];
+
+    /// Whether the project states the fact `key`, one of [`PartSettings::KEYS`]
+    pub fn sets(&self, key: &str) -> bool {
+        key == "rgmii_delay" && self.rgmii_delay.is_some()
+    }
 }
 
 /// The internals a part names and where the name came from (`project file parts.J5.internals`, `J5 field

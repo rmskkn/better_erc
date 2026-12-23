@@ -8,7 +8,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** The series' rated life and temperature, its ripple current, the board's `ambient` and `life_years` intents.
+**Looks at.** The rated life and temperature of each aluminium electrolytic capacitor, its ripple current, and the ambient temperature and product life that the project file states.
 
 **What it catches.** Wet aluminium, polymer and hybrid electrolytic capacitors whose expected life at their core temperature (the board's ambient plus ripple self-heating) is shorter than the life the board's intent states.
 
@@ -16,11 +16,23 @@
 
 **Example.** A 24/7 industrial controller rated for 10 years at 60 °C ambient with 85 °C 1000 h electrolytics on its 24 V input.
 
-**How to check.** For each electrolytic, take the core temperature (project ambient plus the ripple self-heating from `RATE-25`'s current and the series' ripple rating), compute the life (`L0 × 2^((T0 − T)/10)` for wet, `L0 × 10^((T0 − T)/20)` for polymer and hybrid, capped as the vendor caps it), and compare with the board's `life_years` and duty (not run on a board whose intent states no ambient or life).
+**How to check.** State both in the project file:
+
+```toml
+[intent]
+ambient = { min = -20, max = 60 }
+life_years = 10
+```
+
+The check starts from the rated life `L0` at the rated temperature `T0`, which are `lifetime` and `temperature_max` in the part data. The life at the core temperature `T` is `L0 × 2^((T0 − T)/10)` for a wet capacitor and `L0 × 10^((T0 − T)/20)` for a polymer or hybrid one. No life counts as more than `max_years`, 15 by default, as the makers ask.
+
+The core is at the highest ambient temperature, plus the heat of the ripple current for a wet capacitor. That heat is `ripple_rise`, 5 K by default, at the rated ripple current, and it grows with the square of the current. `RATE-25` describes how the ripple current is found; it needs the load of the converter as `current` under `[nets]`. Where the ripple current is not known, only the ambient temperature counts, and the true life is shorter than the computed one.
+
+The product counts as powered all the time at its highest ambient temperature. For one that is on for part of the day, set `hours_per_year`: 2920 for eight hours a day. A capacitor without a rated life in the part data is not judged.
 
 **Fix.** A higher temperature or long-life series, a polymer or hybrid capacitor, ceramics, or less ripple and heat.
 
-**References.** Keys of the [PAS page](../pas/pas-1.md) reference list: NIC-AL; CDE-AL; VIS-OSCON; WE-SN008 (Würth Elektronik SN008, *Expected Lifetime of Aluminum Electrolytic and Aluminum Polymer Capacitor*, [we-online.com](https://www.we-online.com/components/media/o173043v410%20SN008a%20EN.pdf)); EAT-SC for supercapacitors.
+**References.** Keys of the [PAS page](../pas/index.md) reference list: NIC-AL; CDE-AL; VIS-OSCON; WE-SN008 (Würth Elektronik SN008, *Expected Lifetime of Aluminum Electrolytic and Aluminum Polymer Capacitor*, [we-online.com](https://www.we-online.com/components/media/o173043v410%20SN008a%20EN.pdf)); EAT-SC for supercapacitors.
 
 <!-- berc:generated (written by `just book`) -->
 <!-- berc:generated-end -->

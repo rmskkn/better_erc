@@ -19,14 +19,14 @@ With this, the checks that compare ratings or levels against a rail voltage can 
 
 | Table | What it holds |
 |---|---|
-| `[nets]` | the voltage, current, kind, and speed of a net |
-| `[intent]` | what the design is for: its ambient temperature, environment, isolation voltage, field updates, timekeeping, and sound |
-| `[connectors]` | what a connector meets: its cable, hot plugging, and ratings |
+| `[nets]` | the voltage, current, kind, speed, sleep level, and impedance of a net |
+| `[intent]` | what the design is for: its ambient temperature, environment, isolation voltage, field updates, timekeeping, sound, debouncing, and life |
+| `[connectors]` | what a connector meets: its cable, hot plugging, ratings, self-test, and battery polarity |
 | `[derating]` | how far below its rating a part must work |
 | `[checks]` | checks to skip, severities and thresholds |
 | `[drawing]`, `[grounds]`, `[i2c]`, `[libraries]` | settings shared by several checks and tools |
 | `[report]` | the units messages are written in |
-| `[parts]` | where the parts snapshot lives; pin roles of a part, see [Part internals](part-internals.md) |
+| `[parts]` | where the parts snapshot lives; pin roles of a part, see [Part internals](part-internals.md); the [RGMII delay](#say-who-delays-the-rgmii-clocks) of an Ethernet PHY |
 | `[internals]` | connector pinouts and modules of your own, and boards linked to this one, see [Part internals](part-internals.md) |
 | `[[waiver]]` | findings accepted on this design, see [Waivers](waivers.md) |
 
@@ -62,6 +62,12 @@ kind = "external"
 
 [nets."/SPI/SCK"]
 speed = "5M"
+
+[nets.SENSOR_INT]
+sleep = "low"
+
+[nets.USB_DP]
+impedance = "90 Ω"
 ```
 
 | Key | Value |
@@ -69,8 +75,10 @@ speed = "5M"
 | `current` | the largest current the net carries: a number in amperes, or a text with its unit, such as `"500 mA"` |
 | `kind` | `battery`, `usb`, `external` (power from outside the board), or `analog` (a signal that noise and leakage matter on) |
 | `speed` | the clock or bit rate of the signal: a number in hertz, or a text such as `"400k"`, `"5 MHz"`, or `"2 Mbit/s"` |
+| `sleep` | `low` or `high`: the level the net is held at while the design sleeps |
+| `impedance` | the controlled impedance of the trace: a number in ohms, or a text such as `"50 Ω"`. For a line of a differential pair, the impedance of the pair |
 
-A net of the kind `battery`, `usb`, or `external` counts as a rail even without a voltage, unless its name reads as a ground. A current, a speed, or the kind `analog` does not make a net a rail.
+A net of the kind `battery`, `usb`, or `external` counts as a rail even without a voltage, unless its name reads as a ground. A current, a speed, a sleep level, an impedance, or the kind `analog` does not make a net a rail.
 
 In a text, `M` is mega and `m` is milli. A speed below 1 Hz is refused, so `"5m"` written for `"5M"` does not pass unnoticed.
 
@@ -85,6 +93,8 @@ isolation_voltage = "1500 V"
 field_updatable = true
 keeps_time = true
 environment = ["industrial", "sulfur"]
+debounce = "software"
+life_years = 10
 ```
 
 | Key | Value |
@@ -95,6 +105,8 @@ environment = ["industrial", "sulfur"]
 | `keeps_time` | `true` when the product must know the time of day, also after its power was off |
 | `environment` | where the product works, as a list: `automotive` (in a road vehicle), `industrial` (in a plant, a machine or outdoors), `sulfur` (sulfur compounds in the air, as near rubber, engines, sewage or livestock), or `vibration`. An empty list, `[]`, states that none of them applies |
 | `audio` | `true` when the product records or plays sound, or stands where a noise of its own is heard |
+| `debounce` | `hardware` when the firmware counts on a filter at each button, `software` when it filters the contacts itself |
+| `life_years` | how many years the product must work, powered all the time: a number above 0 |
 
 No key has a default. A check that needs one you have not set is listed as not run, with the key it needs.
 
@@ -122,6 +134,22 @@ bus_nodes = 32
 | `usb_uses` | what a Type-C port carries, as a list: `usb2`, `usb3`, `alternate_mode` (DisplayPort, Thunderbolt, USB4), or `sideband` (a protocol of your own on SBU) |
 | `bus_end` | `true` when this board is an end of the bus the connector carries, such as CAN or RS-485 |
 | `bus_nodes` | how many nodes the bus the connector carries has at most, this board among them: a whole number from 1 |
+| `self_test` | `true` when a production test or the firmware tests every pin with a loopback plug, as on a harness connector |
+| `positive_pin` | the pin of a battery connector that the positive terminal of your packs meets, as text: `"1"` |
+
+## Say who delays the RGMII clocks
+
+An RGMII link needs a delay of about 2 ns between each clock and its data. The MAC, the PHY, or a longer clock trace provides it, and only one of them. Write which one in the table of the PHY under `[parts]`:
+
+```toml
+[parts.U4]
+rgmii_delay = "phy"
+
+[parts.U5]
+rgmii_delay = { tx = "mac", rx = "phy" }
+```
+
+`tx` is the direction from the MAC to the PHY (`GTX_CLK`), `rx` the one from the PHY to the MAC (`RX_CLK`). Each is `mac`, `phy`, or `trace`; one word alone stands for both directions. On Linux, `phy-mode = "rgmii-id"` in the devicetree asks the PHY for both delays, `"rgmii-txid"` and `"rgmii-rxid"` for one. [ETH-2](checks/eth/eth-2.md) compares the answer with the straps of the PHY.
 
 ## Set the rating margins
 
