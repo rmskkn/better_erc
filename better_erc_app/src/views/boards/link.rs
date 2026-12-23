@@ -363,7 +363,7 @@ pub(super) fn show(
     if ui.add(button).clicked()
         && let Ok(link) = link
     {
-        out.push(Request::Edit(host.clone(), Edit::Link(link)));
+        out.push(Request::Edit(host.clone(), vec![Edit::Link(link)]));
     }
 }
 

@@ -154,7 +154,7 @@ fn in_file(ui: &mut Ui, net: &NetDetail, more: &NetMore, out: &mut Vec<Request>)
         net: name.to_owned(),
         voltage,
     };
-    out.push(Request::Edit(net.row.net.item.project.clone(), edit));
+    out.push(Request::Edit(net.row.net.item.project.clone(), vec![edit]));
 }
 
 fn net_pin(ui: &mut Ui, focus: &Focus, pin: &NetPin, out: &mut Vec<Request>) {

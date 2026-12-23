@@ -67,6 +67,8 @@ pub struct Row {
     pub to_accept: waiver::Waiver,
     /// Takes its waiver out of the project file; `None` without one
     pub take_back: Option<Edit>,
+    /// Takes its waiver out when a new one replaces it: it is out of date, and no other finding rests on it
+    pub outdated: Option<Edit>,
 }
 
 /// An item a finding names
@@ -260,6 +262,16 @@ impl Row {
             date: today(),
             expires: None,
         };
+        let take_back = take_back(snapshot, f);
+        let is_in_use = take_back.is_some()
+            && snapshot.run.as_ref().is_ok_and(|run| {
+                let report = &run.report;
+                let mut all = report.findings.iter().chain(&report.candidates);
+                all.any(|other| {
+                    other.fingerprint == f.fingerprint
+                        && other.waiver.as_ref().is_some_and(FindingWaiver::applied)
+                })
+            });
         Row {
             members: members.collect(),
             subjects,
@@ -272,7 +284,8 @@ impl Row {
             waiver: f.waiver.as_ref().map(Waiver::of),
             // A linked board's finding can have the fingerprint of one on the project's own
             to_accept: waiver::Waiver::of(f, snapshot.design.boards.len(), &accepted),
-            take_back: take_back(snapshot, f),
+            outdated: take_back.clone().filter(|_| !is_in_use),
+            take_back,
             found,
         }
     }

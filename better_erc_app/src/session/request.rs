@@ -32,9 +32,9 @@ pub enum Request {
     CompareWith(ProjectName, Option<Revision>),
     /// Show the panel of a page beside the rail, or the list of the pages with their names
     ShowPagePanel(bool),
-    /// Change the project file of a project. What is on screen changes when the file is written and read again; a
-    /// refusal is a message with its reason.
-    Edit(ProjectName, Edit),
+    /// Change the project file of a project, all the edits or none. What is on screen changes when the file is written
+    /// and read again; a refusal is a message with its reason.
+    Edit(ProjectName, Vec<Edit>),
     /// Give verdicts on nets and parts of a project, or take them back, as one change of its review file
     Review(ProjectName, Vec<ReviewEdit>),
     /// Tell the person why what they typed was not taken
@@ -63,7 +63,7 @@ impl Session {
                 Request::ClearFilter(scope, page) => self.clear_filter(&scope, page),
                 Request::CompareWith(project, older) => self.compare_with(&project, older),
                 Request::ShowPagePanel(show) => self.show_page_panel(show),
-                Request::Edit(project, edit) => self.edit(&project, edit),
+                Request::Edit(project, edits) => self.edit(&project, edits),
                 Request::Review(project, edits) => self.review(&project, edits),
                 Request::Refuse(why) => self.say(Message::new(Tone::Warn, why)),
                 Request::OpenFiles => *lock(&self.0.open_files) = true,

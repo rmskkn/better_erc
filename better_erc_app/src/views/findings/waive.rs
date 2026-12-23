@@ -63,7 +63,7 @@ pub(super) fn buttons(ui: &mut Ui, id: Id, row: &Row, out: &mut Vec<Request>) {
         if ui.add(remove).clicked()
             && let Some(edit) = &row.take_back
         {
-            out.push(Request::Edit(row.found.project.clone(), edit.clone()));
+            out.push(Request::Edit(row.found.project.clone(), vec![edit.clone()]));
         }
     }
 }
@@ -94,10 +94,9 @@ pub(super) fn form(ui: &mut Ui, id: Id, row: &Row, out: &mut Vec<Request>) {
             if ui.add(waive.disabled_because(why_not)).clicked()
                 && let Ok(waiver) = accepted
             {
-                out.push(Request::Edit(
-                    row.found.project.clone(),
-                    Edit::AddWaiver(waiver),
-                ));
+                let mut edits: Vec<Edit> = row.outdated.iter().cloned().collect();
+                edits.push(Edit::AddWaiver(waiver));
+                out.push(Request::Edit(row.found.project.clone(), edits));
             }
             let cancel = ActionButton::new("Cancel", "Closes the form and drops what was typed");
             ui.add(cancel).clicked()

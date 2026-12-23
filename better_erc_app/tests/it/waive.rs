@@ -191,8 +191,12 @@ fn an_expired_waiver_is_given_again() {
     assert_eq!(reason.as_deref(), Some("Only on the first samples"));
     fill(&mut h, WHO, "Jane Doe");
     click(&mut h, "Waive");
-    settle_until(&mut h, "the reload", |h| waivers(h).len() == 2);
-    assert!(applies(&h, &waivers(&h)[1]));
+    settle_until(&mut h, "the reload", |h| {
+        waivers(h).first().is_some_and(|w| w.expires.is_none())
+    });
+    let written = waivers(&h);
+    assert_eq!(written.len(), 1, "the expired one is gone: {written:?}");
+    assert!(applies(&h, &written[0]));
 }
 
 #[test]

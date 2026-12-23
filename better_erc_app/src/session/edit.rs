@@ -18,10 +18,10 @@ struct Refused {
 }
 
 impl Session {
-    /// Changes the project file as it was when the project on screen was read
-    pub(super) fn edit(&self, project: &ProjectName, edit: Edit) {
+    /// Changes the project file as it was when the project on screen was read, by all of `edits` or none
+    pub(super) fn edit(&self, project: &ProjectName, edits: Vec<Edit>) {
         self.write(project, "project file", move |snapshot| {
-            let path = snapshot.edit(&[edit]).map_err(|e| Refused {
+            let path = snapshot.edit(&edits).map_err(|e| Refused {
                 why: e.to_string(),
                 is_old: matches!(e, EditError::Changed { .. }),
             })?;
