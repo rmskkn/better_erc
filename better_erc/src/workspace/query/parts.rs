@@ -5,7 +5,7 @@ use crate::lookup::NetPower;
 use crate::workspace::ItemRef;
 use erc_analysis::supply::part_rails;
 use erc_checks::{Confidence, Severity};
-use erc_model::{EcadPinType, PartId, PinId, Subject, natural_cmp};
+use erc_model::{EcadPinType, PartClass, PartId, PinId, Subject, natural_cmp};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 
@@ -17,6 +17,8 @@ pub struct PartRow {
     pub value: Option<String>,
     /// The class with its kind (`MCU`, `ferrite bead`)
     pub class: Option<String>,
+    /// The class as the checks know it
+    pub kind: PartClass,
     /// The first part number it names
     pub mpn: Option<String>,
     pub footprint: Option<String>,
@@ -192,6 +194,7 @@ impl On<'_> {
             part: self.part(id),
             value: view.value_text(id).and_then(stated),
             class: self.class(id),
+            kind: analyses.classes.get(id),
             mpn: mpns.first().map(|(_, mpn)| (*mpn).to_owned()),
             footprint: board
                 .part(id)

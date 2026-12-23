@@ -15,12 +15,14 @@
 mod content;
 mod list;
 mod name;
+mod part_icon;
 mod scope;
 mod supply;
 
 pub use content::content;
 pub use list::{Follow, Shown};
 pub use name::{name, net_name};
+pub use part_icon::{part_icon, part_type};
 pub use scope::{scope_name, scope_picker};
 pub use supply::{net_volts, supply, volts};
 
