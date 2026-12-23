@@ -4,13 +4,11 @@ use super::query::Statement;
 use super::source::Source;
 use crate::draw;
 use crate::session::{Focus, Request};
-use crate::summary::{count, counts_in_words};
 use better_erc::analysis::power_tree::Span;
-use better_erc::checks::{Confidence, Severity};
-use better_erc::workspace::query::{FindingRow, Named, Supply};
+use better_erc::workspace::query::{Named, Supply};
 use egui::{Align, Label, Layout, Rect, Response, RichText, Sense, Ui, UiBuilder, pos2, vec2};
-use ve_theme::props::{Facts, FactsUi, SubPane, notice};
-use ve_theme::{Tone, UiExt};
+use ve_theme::UiExt;
+use ve_theme::props::{Facts, FactsUi, SubPane};
 
 pub(super) const NOT_WRITTEN: &str = "The design does not say";
 pub(super) const NO_NAME: &str = "The symbol gives the pin no name";
@@ -155,63 +153,6 @@ pub(super) fn row(
     let mut child = ui.new_child(UiBuilder::new().max_rect(at_left));
     child.spacing_mut().item_spacing.y = 0.0;
     left(&mut child);
-}
-
-/// The findings about the item, worst first
-pub(super) fn findings(
-    ui: &mut Ui,
-    focus: &Focus,
-    found: &Result<Vec<FindingRow>, String>,
-    out: &mut Vec<Request>,
-) {
-    let rows = match found {
-        Ok(rows) => rows,
-        Err(error) => {
-            notice(ui, Tone::Warn, format!("The checks could not run: {error}"));
-            return;
-        }
-    };
-    let help = "What the checks found about it, without what is waived";
-    let mut pane = list("Findings", rows.len(), help);
-    if !rows.is_empty() {
-        pane = pane.summary(counts_in_words(&count(rows)));
-    }
-    pane.show(ui, |ui| {
-        if rows.is_empty() {
-            ui.muted_label("The checks found nothing about it.");
-        }
-        for (i, row) in rows.iter().enumerate() {
-            if i > 0 {
-                ui.separator();
-            }
-            finding(ui, focus, row, out);
-        }
-    });
-}
-
-fn finding(ui: &mut Ui, focus: &Focus, row: &FindingRow, out: &mut Vec<Request>) {
-    let tone = match row.severity {
-        Severity::Error => Tone::Crit,
-        Severity::Warning => Tone::Warn,
-        Severity::Suggestion | Severity::Info => Tone::Neutral,
-    };
-    ui.horizontal_wrapped(|ui| {
-        ui.badge(row.severity.name(), tone, row.title.as_str());
-        ui.monospace(&row.check).on_hover_text(&row.title);
-        if row.confidence == Confidence::Candidate {
-            let help = "The check cannot decide it: a person has to look";
-            ui.badge("to judge", Tone::Neutral, help);
-        }
-    });
-    ui.add(Label::new(&row.message).wrap());
-    if let Some(fix) = &row.fix {
-        ui.muted_label(fix).on_hover_text("What would fix it");
-    }
-    ui.horizontal_wrapped(|ui| {
-        for named in &row.subjects {
-            draw::name(ui, focus, named, &[], out);
-        }
-    });
 }
 
 /// A muted text, cut to the room it has

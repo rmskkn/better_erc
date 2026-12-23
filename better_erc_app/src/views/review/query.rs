@@ -1,9 +1,9 @@
 //! What the view asks: the nets or parts with their verdicts, and one of them in full.
 
 use super::interface::{self, InterfaceDetail, Marks, OnInterface};
+use crate::item_findings::{ItemFindings, whole};
 use crate::session::Query;
 use crate::summary::count;
-use better_erc::checks::Confidence;
 use better_erc::review::Standing;
 use better_erc::workspace::query::{
     FindingCounts, FindingRow, Named, NetDetail, NetRow, PartDetail,
@@ -76,17 +76,19 @@ impl Query for ReviewQuery {
     /// of its own.
     fn run(&self, on: &Selection) -> Vec<ReviewRow> {
         let marks = Marks::of(on);
+        let findings = Findings::of(on);
         match self.what {
-            Reviewed::Nets => nets(on, &marks),
+            Reviewed::Nets => nets(on, &marks, &findings),
             Reviewed::Parts => {
                 let own_parts = on.parts().into_iter().filter_map(|part| {
                     let snapshot = own(on, &part.part.item)?;
+                    let members = vec![part.part.item.clone()];
                     Some(ReviewRow {
                         generation: snapshot.generation,
-                        members: vec![part.part.item.clone()],
+                        findings: findings.about(&members, &part.part.item.project),
+                        members,
                         standing: snapshot.standing(&part.part.item),
                         interfaces: marks.on(snapshot, &part.part.item),
-                        findings: part.findings,
                         item: part.part,
                     })
                 });
@@ -96,8 +98,7 @@ impl Query for ReviewQuery {
     }
 }
 
-fn nets(on: &Selection, marks: &Marks) -> Vec<ReviewRow> {
-    let findings = NetFindings::of(on);
+fn nets(on: &Selection, marks: &Marks, findings: &Findings) -> Vec<ReviewRow> {
     let own_nets = on.nets().into_iter().filter_map(|net| {
         let (snapshot, item) = own_member(on, &net)?;
         Some(ReviewRow {
@@ -144,40 +145,38 @@ fn own_member<'a>(on: &'a Selection, net: &NetRow) -> Option<(&'a Snapshot, Item
     members.find_map(|m| Some((own(on, m)?, m.clone())))
 }
 
-/// The findings about nets
-struct NetFindings {
+/// The findings about nets and parts
+struct Findings {
     rows: Vec<FindingRow>,
-    /// Into `rows`, by the net each is about
-    by_net: BTreeMap<ItemRef, Vec<usize>>,
+    /// Into `rows`, by the net or part each is about, a pin's by its part
+    by_item: BTreeMap<ItemRef, Vec<usize>>,
     not_checked: BTreeSet<ProjectName>,
 }
 
-impl NetFindings {
-    fn of(on: &Selection) -> NetFindings {
+impl Findings {
+    fn of(on: &Selection) -> Findings {
         let groups = on.findings(&FindingFilter::default(), GroupBy::Severity);
         let rows: Vec<FindingRow> = groups.into_iter().flat_map(|g| g.findings).collect();
-        let mut by_net: BTreeMap<ItemRef, Vec<usize>> = BTreeMap::new();
+        let mut by_item: BTreeMap<ItemRef, Vec<usize>> = BTreeMap::new();
         for (at, row) in rows.iter().enumerate() {
             for subject in &row.subjects {
-                if matches!(subject.item.item, Item::Net(_)) {
-                    by_net.entry(subject.item.clone()).or_default().push(at);
-                }
+                by_item.entry(whole(&subject.item)).or_default().push(at);
             }
         }
         let not_checked = on.not_checked().into_iter().map(|(project, _)| project);
-        NetFindings {
+        Findings {
             rows,
-            by_net,
+            by_item,
             not_checked: not_checked.collect(),
         }
     }
 
-    /// The findings about a net with these members, each once
+    /// The findings about a net with these members, or a part, each once
     fn about(&self, members: &[ItemRef], project: &ProjectName) -> Option<FindingCounts> {
         if self.not_checked.contains(project) {
             return None;
         }
-        let about = members.iter().filter_map(|m| self.by_net.get(m)).flatten();
+        let about = members.iter().filter_map(|m| self.by_item.get(m)).flatten();
         let once: BTreeSet<usize> = about.copied().collect();
         Some(count(once.into_iter().map(|at| &self.rows[at])))
     }
@@ -192,8 +191,8 @@ pub(super) struct ItemQuery(pub(super) ItemRef);
 pub(super) struct ItemDetail {
     pub(super) what: What,
     pub(super) interfaces: Vec<InterfaceDetail>,
-    /// What the checks found about it, also what only names it, the worst first; else why they could not run
-    pub(super) findings: Result<Vec<Finding>, String>,
+    /// What the checks found; else why they could not run
+    pub(super) findings: Result<ItemFindings, String>,
 }
 
 #[derive(Clone, Debug, PartialEq)]
@@ -202,13 +201,6 @@ pub(super) enum What {
     Part(Box<PartDetail>),
     /// The design has the item no more
     Gone,
-}
-
-/// A finding, and whether it is left to a person
-#[derive(Clone, Debug, PartialEq)]
-pub(super) struct Finding {
-    pub(super) row: FindingRow,
-    pub(super) is_to_judge: bool,
 }
 
 impl Query for ItemQuery {
@@ -221,11 +213,11 @@ impl Query for ItemQuery {
             Item::Part(_) => on.part(item).map(|part| What::Part(Box::new(part))),
             _ => None,
         };
-        let mut not_checked = on.not_checked().into_iter();
-        let findings = match not_checked.find(|(project, _)| *project == item.project) {
-            Some((_, error)) => Err(error.to_string()),
-            None => Ok(findings(on, item)),
+        let members = match &what {
+            Some(What::Net(net)) => net.row.members.as_slice(),
+            _ => &[],
         };
+        let findings = ItemFindings::of(on, item, members);
         ItemDetail {
             what: what.unwrap_or(What::Gone),
             interfaces: own(on, item)
@@ -234,18 +226,4 @@ impl Query for ItemQuery {
             findings,
         }
     }
-}
-
-fn findings(on: &Selection, item: &ItemRef) -> Vec<Finding> {
-    let about = FindingFilter {
-        item: Some(item.clone()),
-        ..FindingFilter::default()
-    };
-    let groups = on.findings(&about, GroupBy::Severity);
-    let rows = groups.into_iter().flat_map(|g| g.findings);
-    let judged = rows.map(|row| Finding {
-        is_to_judge: row.confidence == Confidence::Candidate,
-        row,
-    });
-    judged.collect()
 }

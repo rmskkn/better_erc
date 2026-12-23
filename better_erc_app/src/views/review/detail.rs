@@ -3,11 +3,10 @@
 use super::Act;
 use super::form::{Draft, Form};
 use super::interface::InterfaceDetail;
-use super::query::{Finding, ItemDetail, What};
+use super::query::{ItemDetail, What};
 use crate::draw;
+use crate::item_findings;
 use crate::session::{Focus, Reply, Request};
-use crate::summary::{count, counts_in_words};
-use better_erc::checks::Severity;
 use better_erc::workspace::query::{NetDetail, NetPin, PartDetail, PartPin};
 use egui::{Align, Label, Layout, Rect, Sense, Ui, UiBuilder, pos2, vec2};
 use ve_theme::loading::SkeletonRows;
@@ -70,7 +69,7 @@ fn about(ui: &mut Ui, focus: &Focus, detail: &ItemDetail, out: &mut Vec<Request>
         }
     }
     interfaces(ui, focus, &detail.interfaces, out);
-    findings(ui, focus, &detail.findings, out);
+    item_findings::show(ui, focus, &detail.findings, out);
     match &detail.what {
         What::Net(net) => {
             let help = "The pins on the net, on every board it runs over";
@@ -179,60 +178,6 @@ fn interface(ui: &mut Ui, focus: &Focus, one: &InterfaceDetail, out: &mut Vec<Re
     ui.add(Label::new(&ends.words).wrap());
     let parts = ends.parts.iter();
     draw::names(ui, focus, parts.map(|p| (p, &[][..])), out);
-}
-
-fn findings(
-    ui: &mut Ui,
-    focus: &Focus,
-    found: &Result<Vec<Finding>, String>,
-    out: &mut Vec<Request>,
-) {
-    let all = match found {
-        Ok(all) => all,
-        Err(why) => {
-            notice(ui, Tone::Warn, format!("The checks could not run: {why}"));
-            return;
-        }
-    };
-    let help = "What the checks found that names it, without what is waived";
-    let mut pane = list("Findings", all.len(), help);
-    if !all.is_empty() {
-        pane = pane.summary(counts_in_words(&count(all.iter().map(|f| &f.row))));
-    }
-    pane.show(ui, |ui| {
-        if all.is_empty() {
-            ui.muted_label("The checks that ran found nothing about it.");
-        }
-        for (at, one) in all.iter().enumerate() {
-            if at > 0 {
-                ui.separator();
-            }
-            finding(ui, focus, one, out);
-        }
-    });
-}
-
-fn finding(ui: &mut Ui, focus: &Focus, one: &Finding, out: &mut Vec<Request>) {
-    let row = &one.row;
-    let tone = match row.severity {
-        Severity::Error => Tone::Crit,
-        Severity::Warning => Tone::Warn,
-        Severity::Suggestion | Severity::Info => Tone::Neutral,
-    };
-    ui.horizontal_wrapped(|ui| {
-        ui.badge(row.severity.name(), tone, row.title.as_str());
-        ui.monospace(&row.check).on_hover_text(&row.title);
-        if one.is_to_judge {
-            let help = "The check cannot decide it: a person has to look";
-            ui.badge("to judge", Tone::Neutral, help);
-        }
-    });
-    ui.add(Label::new(&row.message).wrap());
-    if let Some(fix) = &row.fix {
-        ui.muted_label(fix).on_hover_text("What would fix it");
-    }
-    let subjects = row.subjects.iter();
-    draw::names(ui, focus, subjects.map(|s| (s, &[][..])), out);
 }
 
 fn pins<P>(ui: &mut Ui, all: &[P], help: &str, mut draw_pin: impl FnMut(&mut [Ui; 3], &P)) {

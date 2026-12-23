@@ -611,3 +611,30 @@ fn a_verdict_shows_when_the_file_is_written_and_read_again() {
     });
     settle(&mut h);
 }
+
+#[test]
+fn the_open_item_counts_what_the_list_counts() {
+    let mut h = open("review-counts");
+    for (what, tab) in [(Reviewed::Nets, "Nets"), (Reviewed::Parts, "Parts")] {
+        for row in rows(&h, what) {
+            let count = row.findings.unwrap();
+            let all = [count.errors, count.warnings, count.suggestions, count.infos];
+            let counted: usize = all.iter().sum();
+            if counted == 0 {
+                continue;
+            }
+            pick(&mut h, tab);
+            open_item(&mut h, &row.item.name);
+            let title = format!("Findings ({counted})");
+            assert!(
+                h.query_by_label_contains(&title).is_some(),
+                "{}: {title}",
+                row.item.name
+            );
+        }
+    }
+    pick(&mut h, "Nets");
+    open_item(&mut h, "/A_SCL");
+    h.get_by_label("leads to");
+    h.get_by_label_contains("Also named in (1)");
+}
