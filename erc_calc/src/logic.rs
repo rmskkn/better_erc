@@ -1,5 +1,5 @@
-//! Logic truth tables (RPT-14). The truth tables of gates, buffers and inverters, across several ICs where the output of
-//! one drives an input of another.
+//! Logic truth tables (RPT-14). The truth tables of gates, buffers and inverters, across several ICs where the output
+//! of one drives an input of another.
 //!
 //! The file has three steps: what a gate does with levels, which gates the board has, and how their nets connect them.
 //!
@@ -264,7 +264,7 @@ impl Function {
 
 /// The level of a net by what its outputs give, each with whether it is open drain; `rest` with all of them open
 fn wired(drives: &[(Level, bool)], rest: Level) -> Level {
-    let has = |wanted| drives.iter().any(|(level, _)| *level == wanted);
+    let has = |wanted: Level| drives.iter().any(|(level, _)| *level == wanted);
     let (low, high) = (has(Level::Low), has(Level::High));
     // An open-drain output of unknown level is low or open: it changes nothing on a net that is held low
     let is_unsure = drives
@@ -487,39 +487,26 @@ fn by_number(text: &str, is_logic: bool) -> Option<Function> {
 }
 
 /// Words of a description that make the part something else than plain gates
-const NO_GATE: &[&str] = &[
-    "comparator",
-    "configurable",
-    "counter",
-    "crystal",
-    "decoder",
-    "demultiplexer",
-    "flip-flop",
-    "flip-flops",
-    "latch",
-    "latches",
-    "monostable",
-    "multiplexer",
-    "multivibrator",
-    "mux",
-    "oscillator",
-    "register",
-    "selector",
-    "switch",
-    "transceiver",
-    "translator",
-];
+const NO_GATE: &str = "comparator configurable counter crystal decoder demultiplexer flip-flop flip-flops latch latches \
+    monostable multiplexer multivibrator mux oscillator register selector switch transceiver translator";
 
 /// The function by the words of a description: `Quad 2-input NAND gate`, `Hex Schmitt-trigger inverter`. A plain
 /// buffer or inverter counts only for a part that is known to be logic, because other parts have those words too.
 fn by_words(text: &str, is_logic: bool) -> Option<Function> {
-    let text = text.to_lowercase();
+    let text = text
+        .to_lowercase()
+        .replace("exclusive or", "exclusive-or")
+        .replace("exclusive nor", "exclusive-nor");
+    // `AND/OR gate` stays one word, which is no gate
     let words: Vec<&str> = text
-        .split(|c: char| !(c.is_ascii_alphanumeric() || c == '-'))
+        .split(|c: char| !(c.is_ascii_alphanumeric() || "-/".contains(c)))
         .filter(|w| !w.is_empty())
         .collect();
     let has = |wanted: &[&str]| words.iter().any(|w| wanted.contains(w));
-    if has(NO_GATE) {
+    // Of a part that is not known to be logic, `drain and gate protection` is no gate; `2-input AND gate` is
+    let inputs = stated_inputs(&words);
+    let is_other = NO_GATE.split_whitespace().any(|word| has(&[word]));
+    if is_other || !(is_logic || inputs.is_some()) {
         return None;
     }
     let mut joins: Vec<(Join, bool)> = Vec::new();
@@ -541,8 +528,8 @@ fn by_words(text: &str, is_logic: bool) -> Option<Function> {
     let function = match joins.as_slice() {
         // `with one inverted input` is another function
         [_] if words.iter().any(|w| w.starts_with("invert")) => return None,
-        [(join, inverted)] => Function::new(Op::Join(*join), *inverted, stated_inputs(&words)),
-        [] if has(&["not"]) && has(&["gate", "gates"]) => Function::pass(true),
+        [(join, inverted)] => Function::new(Op::Join(*join), *inverted, inputs),
+        [] if is_logic && has(&["not"]) && has(&["gate", "gates"]) => Function::pass(true),
         [] if is_logic && is_inverting && !has(&["non-inverting"]) => Function::pass(true),
         [] if is_logic && is_buffer && !is_inverting => Function::pass(false),
         _ => return None,
@@ -714,9 +701,9 @@ fn role(cx: &Circuit, pin: PinId) -> Option<Role> {
         Some(T::Bidirectional | T::Passive | T::Unspecified) | None => {}
     }
     match label(&pin.name).0.as_str() {
-        "A" | "B" | "C" | "D" | "I" | "IN" | "OE" => Some(Role::Input),
+        "A" | "B" | "C" | "D" | "I" | "IN" | "OE" | "EN" => Some(Role::Input),
         "Y" | "Q" | "O" | "OUT" => Some(Role::Output),
-        "NC" | "DNC" => Some(Role::Aside),
+        "VCC" | "VDD" | "GND" | "VSS" | "NC" | "DNC" => Some(Role::Aside),
         _ => None,
     }
 }
@@ -730,7 +717,7 @@ struct Channel {
 impl Channel {
     /// `None` without exactly one output
     fn of(pins: &[(PinId, Role)]) -> Option<Channel> {
-        let with = |role| {
+        let with = |role: Role| {
             let of_role = pins.iter().filter(move |(_, r)| *r == role);
             of_role.map(|(pin, _)| *pin).collect::<Vec<PinId>>()
         };
@@ -1176,33 +1163,24 @@ impl<'a> Wiring<'a> {
     fn by_power(&self, tied: &Tied, is_driven: bool) -> Option<Source> {
         let cx = self.cx;
         let name = cx.net_name(tied.root());
-        let is_ground = |net: &NetId| cx.power.is_ground(*net);
         let first = *tied.power.first()?;
-        let grounds = tied.power.iter().filter(|n| is_ground(n)).count();
-        if grounds > 0 && grounds < tied.power.len() {
-            let why = format!("{name} is tied to a rail and to a ground.");
-            return Some(Source::Fixed(Level::Unknown, why));
-        }
-        if grounds > 0 {
-            let why = format!("{name} is always 0: it is on the ground.");
-            return Some(Source::Fixed(Level::Low, why));
-        }
-        // A gate may feed what counts as a rail
-        if is_driven {
-            return None;
-        }
         let rail = cx.net_name(first);
-        let off = cx.state.filter(|state| state.is_off(first));
-        Some(match off {
-            Some(state) => Source::Fixed(
-                Level::Unknown,
-                format!("{rail} has no supply in the power state `{}`.", state.name),
-            ),
-            None => Source::Fixed(
-                Level::High,
-                format!("{name} is always 1: it is on the rail {rail}."),
-            ),
-        })
+        let grounds = tied.power.iter().filter(|n| cx.power.is_ground(**n)).count();
+        let (level, why) = if grounds > 0 && grounds < tied.power.len() {
+            let why = format!("{name} is tied to a rail and to a ground.");
+            (Level::Unknown, why)
+        } else if grounds > 0 {
+            (Level::Low, format!("{name} is always 0: it is on the ground {rail}."))
+        } else if is_driven {
+            // A gate may feed what counts as a rail
+            return None;
+        } else if let Some(state) = cx.state.filter(|state| state.is_off(first)) {
+            let state = &state.name;
+            (Level::Unknown, format!("{rail} has no supply in the power state `{state}`."))
+        } else {
+            (Level::High, format!("{name} is always 1: it is on the rail {rail}."))
+        };
+        Some(Source::Fixed(level, why))
     }
 
     /// The source of a net that no gate drives itself: a resistor from another net, a pull with nothing against it, or
@@ -1301,7 +1279,9 @@ impl<'a> Wiring<'a> {
         match far.as_slice() {
             [] => Feeder::None,
             [(_, part, net)] => Feeder::One(*part, *net),
-            [(least, part, net), (next, ..), ..] if least * DOMINANT_RATIO <= *next => {
+            [(least, part, net), (next, ..), ..]
+                if least.is_finite() && least * DOMINANT_RATIO <= *next =>
+            {
                 Feeder::One(*part, *net)
             }
             several => Feeder::Mixed(several.iter().map(|(_, p, _)| cx.part_name(*p)).collect()),
@@ -1314,9 +1294,7 @@ impl<'a> Wiring<'a> {
         let (mut is_up, mut is_down, mut is_switched) = (false, false, false);
         let mut parts = BTreeSet::new();
         for net in &tied.nets {
-            let found = pulls(
-                cx.view, cx.classes, cx.values, cx.power, cx.feeds, *net,
-            );
+            let found = pulls(cx.view, cx.classes, cx.values, cx.power, cx.feeds, *net);
             is_up |= !found.up.is_empty();
             is_down |= !found.down.is_empty();
             is_switched |= !found.switched.is_empty();
@@ -1363,7 +1341,7 @@ impl<'a> Wiring<'a> {
     }
 
     fn gate_pins(&self) -> impl Iterator<Item = PinId> + '_ {
-        let pins = |gate: &'_ Gate| [gate.inputs.clone(), vec![gate.output]].concat();
+        let pins = |gate: &Gate| [gate.inputs.clone(), vec![gate.output]].concat();
         self.gates.iter().flat_map(pins)
     }
 
@@ -1525,7 +1503,7 @@ impl<'a> Group<'a> {
             gates.push(gate);
         }
         // What is left is in a loop or behind one
-        gates.extend(members.iter().filter(|gate| !depths.contains_key(gate)));
+        gates.extend(members.iter().filter(|gate| !depths.contains_key(*gate)));
 
         let mut inputs = Vec::new();
         let mut read = BTreeSet::new();
@@ -1754,10 +1732,16 @@ impl<'a> Group<'a> {
                 text: Ok("always Z".to_owned()),
                 logic: Err(floats()),
             },
-            (on, _) => Formula {
-                text: Ok(format!("{} when {}, else Z", expr.show(), on.show())),
-                logic: Err(floats()),
-            },
+            (on, _) => {
+                let level = match &expr {
+                    Expr::Const(bit) => u8::from(*bit).to_string(),
+                    expr => expr.show(),
+                };
+                Formula {
+                    text: Ok(format!("{level} when {}, else Z", on.show())),
+                    logic: Err(floats()),
+                }
+            }
         })
     }
 
@@ -1913,7 +1897,7 @@ impl<'a> Group<'a> {
         for row in 0..1_usize << count {
             // The first input changes the slowest, as in a datasheet
             let given: Vec<Level> = (0..count)
-                .map(|at| Level::of(Some(row >> (count - 1 - at) & 1 == 1)))
+                .map(|at| Level::of(Some((row >> (count - 1 - at)) & 1 == 1)))
                 .collect();
             let levels = self.settle(&given);
             let nets = self.inputs.iter().chain(&self.driven);
@@ -1923,17 +1907,15 @@ impl<'a> Group<'a> {
     }
 
     fn cell(&self, net: NetId, level: Level) -> Cell {
-        match level {
-            Level::Low => Cell::text("0"),
-            Level::High => Cell::text("1"),
-            Level::Open => Cell::text("Z"),
-            Level::Clash => Value::unknown(format!(
-                "Two outputs on {} drive against each other.",
-                self.name(net)
-            ))
-            .into(),
-            Level::Unknown => Value::unknown(self.why(net).0).into(),
-        }
+        let name = self.name(net);
+        let reason = match level {
+            Level::Low => return Cell::text("0"),
+            Level::High => return Cell::text("1"),
+            Level::Open => return Cell::text("Z"),
+            Level::Clash => format!("Two outputs on {name} drive against each other."),
+            Level::Unknown => self.why(net).0,
+        };
+        Value::unknown(reason).into()
     }
 
     fn gate_table(&self) -> Table {
@@ -1994,9 +1976,11 @@ fn run(cx: &Circuit, _inputs: &Inputs) -> Answer {
     let (gates, notes) = gates(cx);
     let wiring = Wiring::of(cx, gates);
     let groups = wiring.groups();
-    let entries = groups.iter().map(|g| Group::of(&wiring, g).entry());
+    let groups = groups.iter().map(|gates| Group::of(&wiring, gates));
+    // A gate whose output is on a ground drives nothing
+    let circuits = groups.filter(|group| !group.driven.is_empty());
     let mut answer = Answer::of(
-        entries.collect(),
+        circuits.map(|group| group.entry()).collect(),
         "The board has no gate, buffer or inverter whose output goes somewhere.",
     );
     answer.notes.extend(notes);
