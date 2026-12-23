@@ -20,15 +20,15 @@
 
 **Example.** An SOT-23 load switch with 50 mΩ at 4.5 V gate drive carrying 2 A: 0.2 W, and with Rds(on) rising about 1.5× at a hot junction, 0.3 W; at a junction-to-ambient resistance around 200 °C/W (typical for SOT-23 on modest copper, compare SPRA953) that is 60 °C above ambient.
 
-**How to check.** The current is `current` under `[nets.NET]` in the project file: of the rail behind a high-side switch, or of the drain net of a low-side one. The gate voltage comes from the pins and resistors that drive the gate. The on-resistance is the datasheet's maximum at the highest gate voltage it is specified for that the drive reaches, times `hot_ohms` (1.5) for a hot junction.
+**How to check.** The current is `current` under `[nets.NET]` in the project file: of the rail behind a high-side switch, or of the drain net of a low-side one. The gate voltage comes from the pins and resistors that drive the gate. The on-resistance is the datasheet's maximum at the highest gate voltage it is specified for that the drive reaches, times `hot_ohms` (1.5) for a hot junction. The AO3400A, for one, goes from 26.5 mΩ at 25 °C to 38 mΩ at 125 °C, a factor of 1.43 at the maximum and 1.56 at the typical value.
 
-I²·R times the thermal resistance from junction to ambient, on top of the hottest `ambient` of the project (25 °C when none is stated), must not exceed the highest junction temperature. The thermal resistance holds for the datasheet's board, often a square inch of copper, so a small footprint gets hotter than this says.
+I²·R times the thermal resistance from junction to ambient, on top of the hottest `ambient` of the project (25 °C when none is stated, a chosen value), must not exceed the highest junction temperature. The thermal resistance holds for the datasheet's board, often a square inch of copper, so a small footprint gets hotter than this says.
 
-Switching losses are not counted, so a converter's MOSFETs are left out. The check says nothing about a gate whose level is not fully known, about a package with two MOSFETs, or about a MOSFET without these figures in the part database.
+Switching losses are not counted, so a converter's MOSFETs are left out. The check says nothing about a gate whose level is not fully known, about a package with two MOSFETs, about MOSFETs in parallel from one net to ground, whose share of the current is not known, or about a MOSFET without these figures in the part database.
 
 **Fix.** A FET with lower Rds(on) at the actual gate drive, more gate drive, a larger package or more copper.
 
-**References.** SPRA953 §1 (RθJA depends strongly on the PCB); SLVA477 §2 (peak switch current in a buck converter); AoE3 chapter 3 (FET switches) and chapter 9.
+**References.** SPRA953 §1 (RθJA depends strongly on the PCB); SLVA477 §2 (peak switch current in a buck converter); AO3400A datasheet, electrical characteristics (RDS(ON) at TJ = 125 °C); AoE3 chapter 3 (FET switches) and chapter 9.
 
 <!-- berc:generated (written by `just book`) -->
 

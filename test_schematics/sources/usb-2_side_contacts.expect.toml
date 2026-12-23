@@ -49,6 +49,10 @@ check = "DBG-4"
 subjects = ["net /VBUS_5"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net /VBUS_6"]
+
+[[finding]]
 check = "DEC-1"
 subjects = ["net +3V3"]
 
@@ -93,6 +97,14 @@ check = "IO-1"
 subjects = ["net unconnected-(U5-~{OE}-Pad6)", "pin U5.6"]
 
 [[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U6-S-Pad9)", "pin U6.9"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(U6-~{OE}-Pad6)", "pin U6.6"]
+
+[[finding]]
 check = "IO-12"
 subjects = ["net unconnected-(U1-~{OE}-Pad6)", "pin U1.6"]
 
@@ -113,16 +125,24 @@ check = "IO-12"
 subjects = ["net unconnected-(U5-~{OE}-Pad6)", "pin U5.6"]
 
 [[finding]]
+check = "IO-12"
+subjects = ["net unconnected-(U6-~{OE}-Pad6)", "pin U6.6"]
+
+[[finding]]
 check = "NAME-3"
 subjects = ["net /VBUS_4", "part J4"]
 
 [[finding]]
 check = "NAME-5"
-subjects = ["part R12", "part R31", "part R32", "part R41", "part R42", "part R51"]
+subjects = ["part D52", "part D61"]
 
 [[finding]]
 check = "NAME-5"
-subjects = ["part U21", "part U22", "part U31", "part U5"]
+subjects = ["part R12", "part R31", "part R32", "part R41", "part R42", "part R51", "part R54", "part R61"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U21", "part U22", "part U31", "part U6"]
 
 [[finding]]
 check = "RAIL-19"
@@ -154,6 +174,10 @@ check = "TEST-1"
 subjects = ["part U5", "pin U5.6", "pin U5.9"]
 
 [[finding]]
+check = "TEST-1"
+subjects = ["part U6", "pin U6.6", "pin U6.9"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 
@@ -176,6 +200,10 @@ subjects = ["net /VBUS_4"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net /VBUS_5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /VBUS_6"]
 
 [[finding]]
 check = "TEST-4"
@@ -212,6 +240,10 @@ subjects = ["part J5", "pin J5.A6", "pin J5.A7", "pin J5.B6", "pin J5.B7"]
 
 [[finding]]
 check = "WIRE-8"
+subjects = ["part J6", "pin J6.A6", "pin J6.A7", "pin J6.B6", "pin J6.B7"]
+
+[[finding]]
+check = "WIRE-8"
 subjects = ["part U1", "pin U1.3", "pin U1.4", "pin U1.7", "pin U1.8"]
 also = ["TEST-1"]
 
@@ -243,4 +275,9 @@ also = ["TEST-1"]
 [[finding]]
 check = "WIRE-8"
 subjects = ["part U5", "pin U5.3", "pin U5.4", "pin U5.7", "pin U5.8"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U6", "pin U6.3", "pin U6.4", "pin U6.7", "pin U6.8"]
 also = ["TEST-1"]

@@ -203,7 +203,8 @@ fn watched(cx: &Ctx, hosts: &BTreeSet<PartId>, rails: &Supply) -> bool {
 }
 
 /// Whether a part reads the level of a net a rail leads to: a GPIO or comparator on it, another IC on a divider, or
-/// a low-side transistor with nothing else on its gate
+/// a low-side transistor with nothing else on its gate. A resistor to the rail alone is the pull-up of a signal when a
+/// connector, a switch or a second active part is on the net.
 fn watches(cx: &Ctx, net: NetId) -> bool {
     let b = cx.board();
     let divided = cx
@@ -212,6 +213,8 @@ fn watches(cx: &Ctx, net: NetId) -> bool {
         .any(|e| cx.classes().get(e.part).is_resistor() && cx.power().is_ground(e.far(net)));
     let mut gates = 0;
     let mut active = 0;
+    let mut readers = 0;
+    let mut outside = false;
     for pin in net_pins(b, net) {
         let part = b.pin(pin).part;
         let class = cx.classes().get(part);
@@ -225,6 +228,7 @@ fn watches(cx: &Ctx, net: NetId) -> bool {
             continue;
         }
         if !class.is_ic() && class != PartClass::Unknown {
+            outside |= class.is_connector() || matches!(class, PartClass::Switch { .. });
             continue;
         }
         active += 1;
@@ -232,11 +236,10 @@ fn watches(cx: &Ctx, net: NetId) -> bool {
         let reads = class.is_programmable()
             || matches!(class, PartClass::Comparator | PartClass::Opamp)
             || (divided && !makes_supply);
-        if reads {
-            return true;
-        }
+        readers += usize::from(reads);
     }
-    gates == 1 && active == 1
+    let senses = divided || cx.power().is_rail(net) || (active == 1 && !outside);
+    (readers > 0 && senses) || (gates == 1 && active == 1)
 }
 
 /// Whether a pin is the gate or base of a transistor with its source or emitter on a ground
@@ -306,6 +309,7 @@ inventory::submit!(Registered(&Dbg13));
 mod tests {
     #[test]
     fn card_without_warning() {
+        // The fan's speed line has its pull-up on the input: U20 reads the fan there, not the input
         let found = crate::testing::fingerprints(&super::Dbg13, "dbg-13_card_without_warning");
         assert_eq!(found, ["DBG-13:part J2"], "{found:?}");
     }

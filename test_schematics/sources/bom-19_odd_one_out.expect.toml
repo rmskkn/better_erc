@@ -6,6 +6,18 @@ subjects = ["part R13", "part R14"]
 
 [[finding]]
 check = "BOM-1"
+subjects = ["part R13", "part R20"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R14", "part R19"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R14", "part R20"]
+
+[[finding]]
+check = "BOM-1"
 subjects = ["part R4", "part R5", "part R6", "part R7"]
 
 [[finding]]
@@ -66,6 +78,10 @@ check = "BOM-3"
 subjects = ["part R8"]
 
 [[finding]]
+check = "BOM-4"
+subjects = ["net GND", "part R16", "part R17", "part R18", "part R20"]
+
+[[finding]]
 check = "DBG-3"
 subjects = ["part U1", "part U2"]
 
@@ -114,3 +130,19 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-7"
+subjects = ["pin U2.14"]
+
+[[finding]]
+check = "WIRE-7"
+subjects = ["pin U2.15"]
+
+[[finding]]
+check = "WIRE-7"
+subjects = ["pin U2.16"]
+
+[[finding]]
+check = "WIRE-7"
+subjects = ["pin U2.17"]

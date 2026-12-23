@@ -260,7 +260,8 @@ inventory::submit!(Registered(&Usb7));
 mod tests {
     #[test]
     fn doubled_terminations() {
-        // J1 has a fixed Rd beside U1's UCPD, J2 two Rd on CC1, J3 two Rp on CC1; J4 (one Rd), J5 (UCPD alone), J6
+        // J1 has a fixed Rd beside U1's UCPD, J2 two Rd on CC1, J3 two Rp on CC1, J9 a fixed Rd beside U9's
+        // UCPD behind the port protector U10; J4 (one Rd), J5 (UCPD alone), J6
         // (one Rp) and J7 with J8 (one line with an Rp and an Rd) quiet
         let found = crate::testing::fingerprints(&super::Usb7, "usb-7_two_terminations");
         assert_eq!(
@@ -269,6 +270,7 @@ mod tests {
                 "USB-7:net /CC1_1|part R11|part U1",
                 "USB-7:net /CC1_2|part R21|part R23",
                 "USB-7:net /CC1_3|part R31|part R33",
+                "USB-7:net /CC1_9|part R91|part U9",
                 "USB-7:net /CC2_1|part R12|part U1"
             ],
             "{found:?}"

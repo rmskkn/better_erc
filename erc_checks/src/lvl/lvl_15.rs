@@ -377,12 +377,15 @@ inventory::submit!(Registered(&Lvl15));
 mod tests {
     #[test]
     fn mosfets_on_fast_lines() {
-        // Q1 on the clock of an SPI flash and Q2 on LED data, each with 10 kΩ. Right: Q3 (1 kΩ on SPI), Q4 (a reset
+        // Q1 on the clock of an SPI flash and Q2 on LED data, each with 10 kΩ, and both halves
+        // of Q8, whose gates are on one rail. Right: Q3 (1 kΩ on SPI), Q4 (a reset
         // line), Q5 and Q6 (I2C), Q7 (a switch whose gate a GPIO drives)
         let found = crate::testing::fingerprints(&super::Lvl15, "lvl-15_mosfet_on_fast_lines");
         assert_eq!(
             found,
             [
+                "LVL-15:net /DUAL_CLK_5V|part Q8",
+                "LVL-15:net /DUAL_MOSI_5V|part Q8",
                 "LVL-15:net /FLASH_CLK|part Q1",
                 "LVL-15:net /LED_DATA|part Q2"
             ],

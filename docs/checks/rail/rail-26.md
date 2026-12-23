@@ -24,7 +24,7 @@
 
 **How to check.** Find the diode on the switching node: from ground, or from the negative output, into the node of a buck or inverting converter, and from the node to the output of a boost converter. Its reverse recovery time must be short against the switching period. The LM2596 datasheet calls 50 ns or less ultrafast, and says that a 1N5400 is much too slow.
 
-A diode is reported when its `reverse_recovery` is above `max_recovery`. Without that figure, it is reported when its symbol or its Description field calls it a general purpose or standard recovery rectifier. The check says nothing about a Schottky diode, a diode of unknown speed, a fast silicon diode such as a 1N4148 (whose only cost is its forward drop), or the diode of a transformer winding.
+A diode is reported when its `reverse_recovery` is above `max_recovery`. Without that figure, it is reported when its symbol or its Description field calls it a general purpose or standard recovery rectifier. The check says nothing about a Schottky diode without that figure, a diode of unknown speed, a fast silicon diode such as a 1N4148 (whose only cost is its forward drop), or the diode of a transformer winding. The limit is a chosen value, twice the 50 ns of an ultrafast diode.
 
 A missing diode is reported only if the part data says that the converter needs one, and only inductors, capacitors and resistors are on the switching node.
 

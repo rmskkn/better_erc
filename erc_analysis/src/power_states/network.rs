@@ -3,7 +3,7 @@
 
 use super::{Control, Feed, PowerSource, PowerStates, Sources};
 use crate::conduction::Element;
-use crate::feed::{MAX_FEED_OHMS, SourceKind};
+use crate::feed::{MAX_FEED_OHMS, SourceKind, negative_terminal};
 use crate::graph::part_nets;
 use crate::pins::PinUse;
 use crate::power::RailKind;
@@ -472,7 +472,11 @@ impl Sources<'_> {
                     }
                 );
                 let port = matches!(source.kind, SourceKind::Connector | SourceKind::Battery);
-                if port && !outlet && self.power.is_rail(*net) {
+                // The net of a battery's terminal carries its supply, also when no name calls it a rail
+                let terminal = source.kind == SourceKind::Battery
+                    && self.carries(*net)
+                    && !negative_terminal(&self.view.board.pin(source.pin).name);
+                if port && !outlet && (terminal || self.power.is_rail(*net)) {
                     let (_, nets) = ports
                         .entry(source.part)
                         .or_insert((source.kind, BTreeSet::new()));

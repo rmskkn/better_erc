@@ -2,6 +2,7 @@
 AN2867 = "STMicroelectronics Oscillator design guide for STM8AF/AL/S, STM32 MCUs and MPUs, AN2867 Rev. 24, February 2026"
 DS5319 = "STMicroelectronics STM32F103x8 and STM32F103xB, DS5319 Rev 20, July 2025"
 DocID13587 = "STMicroelectronics STM32F103x8 and STM32F103xB, DocID13587 Rev 17, August 2015"
+AN4879 = "STMicroelectronics Introduction to USB hardware and PCB guidelines using STM32 MCUs, AN4879 Rev. 6, April 2023"
 RM0008 = "STMicroelectronics STM32F101xx, F102xx, F103xx, F105xx and F107xx reference manual, RM0008 Rev 17, August 2017"
 
 [[part]]
@@ -11,6 +12,7 @@ match = ["STM32F103?[8B]*"]
 [part.figures]
 clock_error_can = { max = 0.025, doc = "DocID13587 table 24 p. 56, factory-calibrated HSI, -40 to 105 °C" }
 clock_error_usb = { max = 0.025, doc = "DocID13587 table 24 p. 56, factory-calibrated HSI, -40 to 105 °C" }
+usb_series_resistor = { typ = 0.0, doc = "AN4879 section 4 p. 19, matching impedance embedded" }
 low_speed_cap_load = { max = 7e-12, doc = "DocID13587 table 23 p. 55" }
 low_speed_gm_crit = { max = 1.0e-6, doc = "AN2867 table 5 p. 25" }
 osc_gm = { min = 25e-3, doc = "DS5319 table 22 p. 52, at startup" }

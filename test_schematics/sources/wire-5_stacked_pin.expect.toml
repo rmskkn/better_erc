@@ -1,0 +1,53 @@
+# What better_erc finds on wire-5_stacked_pin.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board wire-5_stacked_pin"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net VIO"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net +3V3", "part U1"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net VIO", "part U1", "pin U1.1"]
+
+[[finding]]
+check = "SHORT-6"
+subjects = ["net VIO", "part U1", "pin U1.2"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U1", "pin U1.3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net VIO"]
+
+[[finding]]
+check = "WIRE-5"
+subjects = ["label VIO", "net VIO", "pin U1.1", "pin U1.2"]

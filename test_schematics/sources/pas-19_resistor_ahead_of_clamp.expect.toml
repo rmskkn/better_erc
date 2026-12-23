@@ -2,7 +2,15 @@
 
 [[finding]]
 check = "BOM-11"
-subjects = ["part R1", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7", "part R8"]
+subjects = ["part R1", "part R10", "part R2", "part R3", "part R4", "part R5", "part R6", "part R7", "part R8", "part R9"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C2"]
 
 [[finding]]
 check = "BOM-14"
@@ -34,6 +42,14 @@ subjects = ["part D7"]
 
 [[finding]]
 check = "BOM-14"
+subjects = ["part D8"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D9"]
+
+[[finding]]
+check = "BOM-14"
 subjects = ["part J1"]
 
 [[finding]]
@@ -46,11 +62,23 @@ subjects = ["part J3"]
 
 [[finding]]
 check = "BOM-14"
+subjects = ["part J4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J5"]
+
+[[finding]]
+check = "BOM-14"
 subjects = ["part R6"]
 
 [[finding]]
 check = "BOM-14"
 subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
 
 [[finding]]
 check = "BOM-3"
@@ -75,6 +103,11 @@ subjects = ["net +3V3"]
 [[finding]]
 check = "IO-10"
 subjects = ["net /S1", "pin U1.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /S10", "pin U2.2"]
 also = ["IO-6"]
 
 [[finding]]
@@ -113,16 +146,22 @@ subjects = ["net /S8", "pin U1.8"]
 also = ["IO-6"]
 
 [[finding]]
+check = "IO-10"
+subjects = ["net /S9", "pin U2.1"]
+also = ["IO-6"]
+
+[[finding]]
 check = "PAS-19"
 subjects = ["part R1", "part R2"]
 
 [[finding]]
-check = "RAIL-1"
-subjects = ["net +3V3", "part U1"]
+check = "PAS-19"
+subjects = ["part R10"]
 
 [[finding]]
-check = "TEST-1"
-subjects = ["part U1", "pin U1.9"]
+check = "RAIL-5"
+subjects = ["net +3V3"]
+also = ["RAIL-1"]
 
 [[finding]]
 check = "TEST-4"

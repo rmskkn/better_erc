@@ -2,6 +2,7 @@
 
 use super::bus_termination::{Bus, Ohms, Place, Termination, buses, missing, stated};
 use super::bus_transceiver::{can_lines, can_transceivers};
+use super::line_resistance::Between;
 use crate::meta::*;
 use crate::text::designators;
 use crate::{Ctx, Finding};
@@ -78,8 +79,8 @@ impl Check for Ser13 {
                         "CAN",
                         "120 Ω from CANH to CANL (or 2 × 60 Ω with 4.7 nF to ground), switchable if the node can sit anywhere on the bus",
                     )),
-                    Termination::Fixed { parts, ohms } if !place.end => {
-                        Some(extra(cx, bus, place, &parts, ohms))
+                    Termination::Fixed(fixed) if !place.end => {
+                        Some(extra(cx, bus, place, &fixed))
                     }
                     _ => None,
                 }
@@ -89,13 +90,19 @@ impl Check for Ser13 {
 }
 
 /// The finding of a fixed termination on a node in the middle of the bus
-fn extra(cx: &Ctx, bus: &Bus, place: Place, parts: &[PartId], ohms: f64) -> Finding {
-    let resistors: BTreeSet<PartId> = parts
+fn extra(cx: &Ctx, bus: &Bus, place: Place, fixed: &Between) -> Finding {
+    let resistors: BTreeSet<PartId> = fixed
+        .parts
         .iter()
         .copied()
         .filter(|p| cx.classes().get(*p).is_resistor())
         .collect();
     let names = designators(cx, resistors.iter().copied());
+    let terminate = if resistors.len() == 1 {
+        "terminates"
+    } else {
+        "terminate"
+    };
     let (name, value, source) = stated(cx, place);
     cx.finding(&META)
         .parts(bus.transceivers.iter().copied())
@@ -103,10 +110,10 @@ fn extra(cx: &Ctx, bus: &Bus, place: Place, parts: &[PartId], ohms: f64) -> Find
         .parts(resistors)
         .related_nets(bus.lines.iter().flatten().copied())
         .message(format!(
-            "CAN bus of {} on {}: this board sits in the middle of the bus, but {names} always terminates it with {}: a third termination lowers the dominant level at every node",
+            "CAN bus of {} on {}: this board sits in the middle of the bus, but {names} always {terminate} it with {}: a third termination lowers the dominant level at every node",
             designators(cx, bus.transceivers.iter().copied()),
             cx.board().part(place.connector).designator,
-            format_si(ohms, Unit::Ohm),
+            format_si(fixed.ohms, Unit::Ohm),
         ))
         .fact(name, value, source)
         .fix("leave the termination to the two ends of the bus, or put it behind a jumper, a switch or a relay")
@@ -119,6 +126,7 @@ inventory::submit!(Registered(&Ser13));
 mod tests {
     #[test]
     fn termination_by_place() {
+        // Right: J8 ends the bus with two 240 Ω in parallel, J10 has 1.3 kΩ in the middle. Wrong: J9 has 60 Ω there
         let found = crate::testing::fingerprints(&super::Ser13, "ser-13_can_termination_place");
         assert_eq!(
             found,
@@ -126,6 +134,7 @@ mod tests {
                 "SER-13:part J1|part U1",
                 "SER-13:part J4|part R4|part U4",
                 "SER-13:part J5|part R5|part R6|part U5",
+                "SER-13:part J9|part R11|part U9",
             ],
             "{found:?}"
         );

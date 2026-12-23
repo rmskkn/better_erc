@@ -165,11 +165,19 @@ fn carries(cx: &Ctx, net: NetId) -> Carries {
         Carries::Supply
     } else if let Some(line) = net_line(cx, net) {
         Carries::Line(line)
-    } else if cx.board().net(net).kind == NetKind::Named {
+    } else if cx.board().net(net).kind == NetKind::Named && !is_unjudged(&cx.board().net(net).name)
+    {
         Carries::Other
     } else {
         Carries::Unknown
     }
+}
+
+/// Whether a net is named as a line of a debug connector that the standard's check does not judge: those no target
+/// needs, and a VTref that is on no rail
+fn is_unjudged(net: &str) -> bool {
+    let name = primary_name(net).rsplit('/').next().unwrap_or("");
+    ["RTCK", "DBGRQ", "DBGACK", "VTREF"].contains(&name.to_uppercase().as_str())
 }
 
 /// What the target must have on a pin, `None` for a pin that is not judged (the key, RTCK, DBGRQ)
@@ -334,10 +342,13 @@ mod tests {
 
     #[test]
     fn debug_pinouts() {
+        // J10 is the standard 20-pin connector with RTCK, DBGRQ and the 5 V supply of pin 19 wired; J11 has the same
+        // nets with the data and clock lines swapped
         let found = crate::testing::fingerprints(&super::Conn15, "conn-15_debug_pinouts");
         assert_eq!(
             found,
             [
+                "CONN-15:part J11",
                 "CONN-15:part J2",
                 "CONN-15:part J3",
                 "CONN-15:part J4",

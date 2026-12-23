@@ -22,6 +22,8 @@
 
 **How to check.** For each rail with a source whose output is fixed (a fixed-output regulator by MPN, a feedback divider with known reference, USB VBUS of a non-PD port), check whether the name carries the voltage.
 
+The default of `digits_tolerance` (5 %) is a chosen value, not taken from a standard.
+
 **Fix.** Put the voltage in the name in the project's style (`+3V3`, `+3V3_MCU`, `VBUS_5V0`).
 
 **References.** better_erc `erc_analysis/src/power.rs` (voltage parsed from the name); catalogue `RAIL-2`, `RAIL-3`, `RAIL-4`.

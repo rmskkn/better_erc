@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** The VBAT pin of each microcontroller, what supplies it, and what is on the input of its 32 kHz oscillator. A battery that supplies nothing but VBAT shows that the RTC is in use. So does `keeps_time = true` under `[intent]` in the [project file](../../project-file.md).
+**Looks at.** The VBAT pin of each microcontroller, what supplies it, and what is on the input of its 32 kHz oscillator. A battery that supplies nothing but VBAT shows that the RTC is in use, also where a diode brings a rail to VBAT beside it. So does `keeps_time = true` under `[intent]` in the [project file](../../project-file.md).
 
 **What it catches.** A design that uses the RTC (timestamps, wake-up, calendar) while VBAT is unconnected, tied to nothing that holds it across power loss, or the RTC has no 32.768 kHz crystal.
 
@@ -21,6 +21,8 @@
 **How to check.** with the RTC in use, a 32 kHz oscillator input without a crystal or another clock source is a finding (`NET-12`).
 
 If the project file says that the product keeps the time, a VBAT that only a converter's rail supplies is a finding too. It is not one with a battery or a supercapacitor behind the rail or on VBAT. A board with an RTC part of its own keeps the time there. An unconnected VBAT is reported by `RAIL-1`.
+
+`supercap_min` is a chosen value: far more than a bypass capacitor has, and less than the smallest usual supercapacitor.
 
 **Fix.** A coin cell, a supercap or VDD on VBAT, and a 32.768 kHz crystal (`CLK-11`).
 

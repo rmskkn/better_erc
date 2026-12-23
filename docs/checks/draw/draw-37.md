@@ -20,6 +20,8 @@
 
 **How to check.** A note is about a part when its text starts with the part's reference, after its kind if it names one (`Critical: Q1 ...`), and names no other part of the sheet. The distance runs from the box to the nearest thing drawn of the part. A leader is a dotted or dashed line of any colour that starts on the box's border and ends away from any note box. A note that frames the part, or is grouped with it, needs none.
 
+The default of `beside` (10 mm) is a chosen value, not taken from a standard.
+
 **Fix.** Draw a dotted leader from the note box to the part, or move the note beside it.
 
 **Scope.** Notes that only mention a part, name several, or start as a list are left out, and so are free texts and notes about a block. Where the leader ends is not checked here.

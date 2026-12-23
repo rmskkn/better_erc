@@ -18,7 +18,7 @@
 
 **Example.** A green APT1608SGC (DC forward current 25 mA maximum, forward voltage about 2.2 V) on 5 V with a 68 Ω resistor: (5 − 2.2) / 68 ≈ 41 mA, well above the rating.
 
-**How to check.** The current is the voltage between the two rails, less the forward voltages of the LEDs in the path, over the series resistance. It uses the highest voltage of the upper rail, the typical forward voltage and every transistor in the path switched on, and must not exceed the maximum continuous forward current.
+**How to check.** The current is the voltage between the two rails, less the forward voltages of the LEDs in the path, over the series resistance. It uses the highest voltage of the upper rail, the typical forward voltage and every transistor in the path switched on, and must not exceed the maximum continuous forward current. Such an LED is usually too bright as well, so the finding takes in the one of [RATE-7](rate-7.md) on the same LED.
 
 The check says nothing about an LED at an IC pin, because the pin limits the current too, about LEDs that share one resistor in parallel, about an LED without any resistor ([DRV-17](../drv/drv-17.md)), or about an LED without both figures in the part database. A transistor with a resistor to ground may be a current source, so its path is left out. The maximum is the one at 25 °C, so a hot board needs more margin.
 

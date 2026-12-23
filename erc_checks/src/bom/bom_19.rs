@@ -7,6 +7,7 @@ use crate::meta::*;
 use crate::{Ctx, Finding};
 use erc_analysis::graph::net_pins;
 use erc_analysis::package::{CaseSize, Package};
+use erc_analysis::passive_role::PassiveRole;
 use erc_analysis::value::format_si;
 use erc_model::{NetId, PartId, SheetId};
 use std::collections::{BTreeMap, BTreeSet};
@@ -26,6 +27,7 @@ static META: CheckMeta = CheckMeta {
         Need::Rails,
         Need::PinRoles,
         Need::Conduction,
+        Need::PassiveRoles,
     ],
     overlaps: &["BOM-3"],
     params: &[
@@ -65,6 +67,41 @@ struct Job {
     sheet: SheetId,
     value: String,
     ends: [End; 2],
+    /// The roles in which a part is chosen for its accuracy, its dielectric or its rating
+    chosen_for: BTreeSet<PassiveRole>,
+}
+
+/// Whether a part of this role is chosen for what `BOM-19` compares: the 1 % leg of a divider says nothing about the
+/// 5 % pull-downs beside it, nor a C0G timing capacitor about the X7R ones at the supply pins
+fn sets_grade(role: PassiveRole) -> bool {
+    use PassiveRole as R;
+    matches!(
+        role,
+        R::RefDecoupling
+            | R::Timing
+            | R::CrystalLoad
+            | R::Compensation
+            | R::LoopFilter
+            | R::FeedForward
+            | R::FeedbackCap
+            | R::Integrator
+            | R::Coupling
+            | R::Snubber
+            | R::Hold
+            | R::PeakDetector
+            | R::FilterCorner
+            | R::MainsX
+            | R::BarrierY
+            | R::Shunt
+            | R::FeedbackDivider
+            | R::AdcDivider
+            | R::RefDivider
+            | R::Divider
+            | R::SetResistor
+            | R::Gain
+            | R::Hysteresis
+            | R::TemperatureSense
+    )
 }
 
 /// One way in which a part differs from its siblings
@@ -129,6 +166,13 @@ fn jobs(cx: &Ctx) -> BTreeMap<Job, Vec<PartId>> {
             sheet: b.part(part).sheet,
             value: format_si(amount, unit),
             ends: [one.min(two), one.max(two)],
+            chosen_for: cx
+                .passive_roles()
+                .get(part)
+                .iter()
+                .map(|r| r.value.role)
+                .filter(|r| sets_grade(*r))
+                .collect(),
         };
         out.entry(job).or_default().push(part);
     }
@@ -358,7 +402,7 @@ mod tests {
     fn odd_ones() {
         // C4 is smaller and X5R among the 10 µF on 3.3 V, C13 through-hole; R4 is the only 0402 pull-up, R11 the only
         // 0.1 % one, R13 the 1 % resistor below a 0.1 % one. Right: C5 to C7 alike, C8 alone on 12 V, C9 and C10 only
-        // two, R8 larger than its siblings, R14 and R15 of one grade
+        // two, R8 larger than its siblings, R14 and R15 of one grade, R20 (the 1 % leg of a divider beside 5 % pull-downs)
         let found = crate::testing::fingerprints(&super::Bom19, "bom-19_odd_one_out");
         assert_eq!(
             found,

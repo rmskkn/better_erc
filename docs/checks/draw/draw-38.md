@@ -20,6 +20,8 @@
 
 **How to check.** A leader is a dotted or dashed line of any colour that starts on a note box's border and ends away from any note box; pieces that share an end are one leader. Each of its pieces is held against the items on the sheet. Its note box, and what is grouped with or inside that box, do not count. Neither does its target: the symbol, label or text within `target_reach` of its tip, or the wire within `wire_reach`. A text counts as crossed when the line runs more than `text_inset` into its box.
 
+The defaults of `target_reach`, `wire_reach` and `text_inset` are chosen values: one grid step, two grid steps and a fifth of a grid step.
+
 **Fix.** Bend the leader around them in orthogonal or 45 degree pieces, or move the note.
 
 **Scope.** Leaders from a free text or a table are not recognized.

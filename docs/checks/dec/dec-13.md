@@ -20,7 +20,7 @@
 
 **Example.** The DP83848 asks for 4.87 kΩ 1 % from RBIAS to ground. A 4.87 kΩ 5 % resistor has the right value and is flagged for its tolerance; 10 kΩ there is flagged for its value.
 
-**How to check.** The required value from the part data against the resistor at the pin. The tolerance asked is the spread of the entry's limits around its typical value; the fitted one comes from the parts snapshot, else the `Tolerance` field, else the value text. An unknown tolerance is not reported.
+**How to check.** The required value from the part data against the resistor at the pin. The tolerance asked is the spread of the entry's limits around its typical value; the fitted one comes from the parts snapshot, else the `Tolerance` field, else the value text. An unknown tolerance is not reported. Without a range in the datasheet, `value_deviation_max` (1 %) applies: a chosen value, the tolerance of a common precision resistor.
 
 **Fix.** The exact value and tolerance (1 % or better), placed next to the pin with nothing else on the net.
 

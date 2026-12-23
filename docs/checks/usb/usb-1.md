@@ -18,7 +18,7 @@
 
 **Example.** A USB 2.0 sink with default power and no PD needs one 5.1 kΩ resistor to GND on CC1 and another on CC2. Leave them out and the board is dead on every C-to-C host.
 
-**How to check.** Find Type-C receptacles by symbol or pin names (CC1/CC2, A5/B5), follow each CC net: a resistor of 5.1 kΩ (±20 %, or ±10 % if the sink reads the advertised current) to a ground net, or a pin of a part that terminates CC itself, must be there.
+**How to check.** Find Type-C receptacles by symbol or pin names (CC1/CC2, A5/B5), follow each CC net: a resistor of 5.1 kΩ (±20 %, or ±10 % if the sink reads the advertised current) to a ground net, or a pin of a part that terminates CC itself (a PD controller, the UCPD of an STM32, a port protector), also behind a series resistor of up to 1 kΩ, must be there. Whether a UCPD shows its Rd while the MCU is unpowered is [`USB-20`](usb-20.md).
 
 **Fix.** One 5.1 kΩ to GND per CC pin (never one shared, see `USB-9`), or a PD controller or port protector with dead-battery Rd.
 

@@ -20,7 +20,7 @@
 
 **Example.** An RT5760's PG goes only to a test point: fine as long as nothing uses it. If the BOM also allows the RT5760C/D, those have no PG pin at all (pin 6 is NC). Using PG later means both a pull-up and pinning the BOM to the A/B variants.
 
-**How to check.** Look for a resistor from each PG or PGOOD line to a rail. The check follows the line through resistors, diodes, transistors and switches. It reports a line without a way to a rail if a controller's port, a logic input, a transistor's gate or base, or an input that must not be left open according to the part database reads it.
+**How to check.** Look for a resistor from each PG or PGOOD line to a rail. The check follows the line through resistors, diodes, transistors and switches. It reports a line without a way to a rail if a controller's port, a logic input, a transistor's gate or base, or an input that must not be left open according to the part database reads it. `max_feed` (100 Ω) is a chosen value.
 
 If the line enables a converter, the check follows the pull-up's rail back to its source. It reports the line if every such rail depends on that converter.
 

@@ -94,7 +94,7 @@ pub(crate) fn cc_controllers(cx: &Ctx, line: &BTreeSet<NetId>) -> Vec<CcControll
 
 /// Whether an MCU's pin is a CC pin of its UCPD, by the vendor's pin data, else by the symbol's pin names. A pin whose
 /// chosen alternate is another function is not.
-fn is_ucpd_cc(cx: &Ctx, pin: PinId) -> bool {
+pub(super) fn is_ucpd_cc(cx: &Ctx, pin: PinId) -> bool {
     let b = cx.board();
     let by_name = |name: &str| {
         name.to_uppercase()
@@ -112,13 +112,14 @@ fn is_ucpd_cc(cx: &Ctx, pin: PinId) -> bool {
     }
 }
 
-/// A port protector: it has a connector side (`C_CC1`) beside its system side (`CC1`)
+/// A port protector: it has a connector side (`C_CC1`, `CC1c`) beside its system side (`CC1`)
 fn is_port_protector(cx: &Ctx, part: PartId) -> bool {
     let b = cx.board();
     b.part(part)
         .pins
         .iter()
-        .any(|p| b.pin(*p).name.to_uppercase().starts_with("C_CC"))
+        .map(|p| b.pin(*p).name.to_uppercase())
+        .any(|name| name.starts_with("C_CC") || matches!(name.as_str(), "CC1C" | "CC2C"))
 }
 
 /// Whether a CC controller negotiates USB Power Delivery: a UCPD, or a part whose symbol or description says so

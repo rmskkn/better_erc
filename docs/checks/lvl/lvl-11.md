@@ -18,7 +18,7 @@
 
 **Example.** A debug adapter drives a target's SWD lines through a TXS0102. Into a 10 kΩ SWCLK pull-down and 200 Ω + 5V6 zener protection on the target, SWCLK highs reach only 2.3-2.5 V at 1 MHz and about 2.0 V at 4 MHz, and SWDIO highs ramp over microseconds. A direction-controlled 2T45-class translator per line avoids this.
 
-**How to check.** For every translator with internal pull-ups at both ends of a channel (`NET-7`), follow the side it drives to its loads (`NET-10`); without a known direction, both sides. A pull-down is reported when the pull-ups, internal and external, leave a high below `high_level_min` (0.7) of the supply. A connector (a cable) and capacitors to a rail or ground above `capacitance_max` (70 pF) are reported only where a pin or a net's name shows the signal to be push-pull. Open-drain lines such as I2C are left out. The capacitance of traces and pins is not counted.
+**How to check.** For every translator with internal pull-ups at both ends of a channel (`NET-7`), follow the side it drives to its loads (`NET-10`); without a known direction, both sides. A pull-down is reported when the pull-ups, internal and external, leave a high below `high_level_min` (0.7) of the supply. A connector (a cable) and capacitors to a rail or ground above `capacitance_max` (70 pF) are reported only where a pin or a net's name shows the signal to be push-pull. Open-drain lines such as I2C are left out. The capacitance of traces and pins is not counted. The 0.7 is a chosen value, the high threshold of a CMOS input.
 
 **Fix.** A direction-controlled translator (SN74AXC2T45, SN74LVC2T45, 1T45 per line) for push-pull signals; keep auto-direction parts for open-drain lines without heavy loads.
 

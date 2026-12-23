@@ -20,7 +20,7 @@
 
 **Example.** A regulator lists `TLV70233DBVR` and, as an alternative, `TLV70218DBVR`. The first makes 3.3 V and the second 1.8 V.
 
-**How to check.** better_erc (`erc_checks/src/bom/bom_23.rs`) looks up each order code on its own in the [part database](../../part-database.md) and compares the typical values. Two of them may differ by `difference` (5 %), two stand-off voltages by `standoff_difference` (25 %), because makers grade TVS diodes in different steps. The number of leads is read from the distributor's package name (`SOT-23-6`, `16-VFQFN Exposed Pad`). Ratings such as voltage, current, and on-resistance are not compared here: they differ between good second sources. There is one finding for all parts with the same codes. A code that the data does not know is not compared.
+**How to check.** better_erc (`erc_checks/src/bom/bom_23.rs`) looks up each order code on its own in the [part database](../../part-database.md) and compares the typical values. Two of them may differ by `difference` (5 %), two stand-off voltages by `standoff_difference` (25 %), because makers grade TVS diodes in different steps. Both limits are chosen values. The number of leads is read from the distributor's package name (`SOT-23-6`, `16-VFQFN Exposed Pad`, `SOIC-8`). Ratings such as voltage, current, and on-resistance are not compared here: they differ between good second sources. There is one finding for all parts with the same codes. A code that the data does not know is not compared.
 
 The pinout is not compared, because the part data names pins without their numbers, nor are two packages with the same number of leads. Test case `bom-23_order_codes_differ`.
 

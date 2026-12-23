@@ -18,7 +18,7 @@
 
 **Example.** STM32F4 with a LAN8720A and a 25 MHz crystal on the PHY. The design intends REF_CLK Out mode (the PHY makes 50 MHz from the crystal), which needs nINTSEL strapped low; the strap is left to its internal pull-up, so the PHY is in REF_CLK In mode and waits for a 50 MHz clock that nobody drives. Its pin is nINT, an interrupt output, wired to the MCU's ETH_RMII_REF_CLK.
 
-**How to check.** The straps say whether the PHY is in RMII mode and whether it gives the clock or takes it. The line is followed through series parts of up to 1 kΩ (`max_series`). Two sources on it (a PHY that gives the clock, an oscillator) are reported. An input is reported when every pin on its line is known and none gives 50 MHz; a 25 MHz crystal or oscillator on the input of a PHY that expects 50 MHz is such a case. A connector, a clock buffer or an MCU pin with a clock output on the line may be the source, so the line is not reported. A strap without a clear level leaves the PHY out.
+**How to check.** The straps say whether the PHY is in RMII mode and whether it gives the clock or takes it. The line is followed through series parts of up to 1 kΩ (`max_series`). Two sources on it (a PHY that gives the clock, an oscillator) are reported. An input is reported when every pin on its line is known and none gives 50 MHz; a 25 MHz crystal or oscillator on the input of a PHY that expects 50 MHz is such a case. A connector, a clock buffer or an MCU pin with a clock output on the line may be the source, so the line is not reported. A strap without a clear level leaves the PHY out. The 1 kΩ is a chosen value, not a figure of a standard.
 
 **Fix.** Pick one source, strap the PHY accordingly (LAN8720A: nINTSEL low for REF_CLK Out), and write the direction on the schematic.
 

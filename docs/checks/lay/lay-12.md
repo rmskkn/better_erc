@@ -20,7 +20,7 @@
 
 **Example.** The ground pins of a DB-9 connector connect solidly to the plane: soldering them by hand is hard, and thermal relief on those pins fixes it.
 
-**How to check.** Each plated hole of at least `drill` on a fitted part: on every copper layer, take the zone of the highest priority over the pad's centre. It counts when it is on the pad's net, its outline has an area of at least `plane`, and the connection in effect is solid: the pad's own setting, else the footprint's, else the zone's. One finding for each part lists the pads, the net and the number of layers. Teardrops, press-fit pins, castellated edges, mounting holes and test points are left out, and so are thinner holes (thin leads, shell tabs, thermal vias).
+**How to check.** Each plated hole of at least `drill` on a fitted part: on every copper layer, take the zone of the highest priority over the pad's centre. It counts when it is on the pad's net, its outline has an area of at least `plane`, and the connection in effect is solid: the pad's own setting, else the footprint's, else the zone's. One finding for each part lists the pads, the net and the number of layers. Teardrops, press-fit pins, castellated edges, mounting holes and test points are left out, and so are thinner holes (thin leads, shell tabs, thermal vias). The 0.8 mm of `drill` and the 200 mm² of `plane` are chosen values.
 
 **Fix.** Thermal relief on through-hole pads: `Reliefs for PTH` as the zone's pad connection keeps SMD pads solid. Solid connection only for high-current or RF pads where it is needed, with the extra soldering effort planned.
 

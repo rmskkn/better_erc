@@ -1,6 +1,26 @@
 # What better_erc finds on lvl-1_foreign_pull_ups.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BKF-10"
+subjects = ["part J93", "part U13"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-10"
+subjects = ["part J94", "part U13"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-10"
+subjects = ["part J95", "part U14"]
+confidence = "estimate"
+
+[[finding]]
+check = "BKF-10"
+subjects = ["part J96", "part U14"]
+confidence = "estimate"
+
+[[finding]]
 check = "BKF-12"
 subjects = ["net +5V", "net /OD_HIGH"]
 
@@ -14,7 +34,7 @@ subjects = ["net +3V3", "net +5V"]
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part R1", "part R12", "part R2", "part R4", "part R5", "part R6", "part R9"]
+subjects = ["part R1", "part R12", "part R13", "part R14", "part R2", "part R4", "part R5", "part R6", "part R9"]
 
 [[finding]]
 check = "BOM-14"
@@ -38,6 +58,10 @@ subjects = ["net +5V"]
 
 [[finding]]
 check = "DEC-1"
+subjects = ["net +1V8"]
+
+[[finding]]
+check = "DEC-1"
 subjects = ["net +3V3"]
 
 [[finding]]
@@ -58,11 +82,19 @@ subjects = ["net /DIVIDED_HIGH", "part U3"]
 
 [[finding]]
 check = "LVL-1"
+subjects = ["net /OD_A", "part U13"]
+
+[[finding]]
+check = "LVL-1"
 subjects = ["net /STATUS", "part U4"]
 
 [[finding]]
 check = "LVL-10"
 subjects = ["net /OD_HIGH", "part U12"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +1V8", "pin J92.1"]
 
 [[finding]]
 check = "PIN-4"
@@ -83,6 +115,16 @@ subjects = ["net +5V"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U13", "pin U13.6", "pin U13.7"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U14", "pin U14.6", "pin U14.7"]
+also = ["TEST-1"]
 
 [[finding]]
 check = "WIRE-8"

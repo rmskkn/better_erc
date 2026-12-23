@@ -4,6 +4,8 @@ label / local 3V3_2 at 195.58,111.76 net /3V3_2
 label / local 3V3_3 at 195.58,175.26 net /3V3_3
 label / local 3V3_4 at 195.58,238.76 net /3V3_4
 label / local 3V3_6 at 195.58,365.76 net /3V3_6
+label / local 3V3_8 at 347.98,497.84 net /3V3_8
+label / local 3V3_9 at 774.7,497.84 net /3V3_9
 label / local CC1_1 at 43.18,43.18 net /CC1_1
 label / local CC1_1 at 88.9,41.91 net /CC1_1
 label / local CC1_3 at 43.18,170.18 net /CC1_3
@@ -16,6 +18,10 @@ label / local CC1_6 at 43.18,360.68 net /CC1_6
 label / local CC1_6 at 88.9,359.41 net /CC1_6
 label / local CC1_7 at 43.18,424.18 net /CC1_7
 label / local CC1_7 at 88.9,430.53 net /CC1_7
+label / local CC1_8 at 43.18,497.84 net /CC1_8
+label / local CC1_8 at 111.76,494.03 net /CC1_8
+label / local CC1_9 at 408.94,497.84 net /CC1_9
+label / local CC1_9 at 477.52,494.03 net /CC1_9
 label / local CC2_1 at 43.18,63.5 net /CC2_1
 label / local CC2_1 at 101.6,41.91 net /CC2_1
 label / local CC2_3 at 43.18,190.5 net /CC2_3
@@ -28,6 +34,12 @@ label / local CC2_6 at 43.18,381 net /CC2_6
 label / local CC2_6 at 101.6,359.41 net /CC2_6
 label / local CC2_7 at 43.18,444.5 net /CC2_7
 label / local CC2_7 at 101.6,430.53 net /CC2_7
+label / local CC2_8 at 43.18,518.16 net /CC2_8
+label / local CC2_8 at 172.72,494.03 net /CC2_8
+label / local CC2_9 at 408.94,518.16 net /CC2_9
+label / local CC2_9 at 538.48,494.03 net /CC2_9
+label / local GATE_9 at 599.44,501.65 net /GATE_9
+label / local GATE_9 at 647.7,492.76 net /GATE_9
 label / local VBUS_1 at 43.18,40.64 net /VBUS_1
 label / local VBUS_1 at 43.18,53.34 net /VBUS_1
 label / local VBUS_1 at 43.18,60.96 net /VBUS_1
@@ -67,6 +79,17 @@ label / local VBUS_7 at 43.18,441.96 net /VBUS_7
 label / local VBUS_7 at 43.18,454.66 net /VBUS_7
 label / local VBUS_7 at 127,422.91 net /VBUS_7
 label / local VBUS_7 at 213.36,421.64 net /VBUS_7
+label / local VBUS_8 at 43.18,495.3 net /VBUS_8
+label / local VBUS_8 at 43.18,508 net /VBUS_8
+label / local VBUS_8 at 43.18,515.62 net /VBUS_8
+label / local VBUS_8 at 43.18,528.32 net /VBUS_8
+label / local VBUS_8 at 220.98,497.84 net /VBUS_8
+label / local VBUS_9 at 408.94,495.3 net /VBUS_9
+label / local VBUS_9 at 408.94,508 net /VBUS_9
+label / local VBUS_9 at 408.94,515.62 net /VBUS_9
+label / local VBUS_9 at 408.94,528.32 net /VBUS_9
+label / local VBUS_9 at 599.44,494.03 net /VBUS_9
+label / local VBUS_9 at 647.7,495.3 net /VBUS_9
 label / local VIN_2 at 88.9,113.03 net /VIN_2
 label / local VIN_2 at 114.3,105.41 net /VIN_2
 label / local VIN_2 at 195.58,106.68 net /VIN_2
@@ -76,6 +99,12 @@ label / local VIN_3 at 195.58,170.18 net /VIN_3
 label / local VIN_6 at 114.3,367.03 net /VIN_6
 label / local VIN_6 at 127,359.41 net /VIN_6
 label / local VIN_6 at 195.58,360.68 net /VIN_6
+label / local VIN_8 at 220.98,495.3 net /VIN_8
+label / local VIN_8 at 294.64,494.03 net /VIN_8
+label / local VIN_8 at 347.98,492.76 net /VIN_8
+label / local VIN_9 at 647.7,497.84 net /VIN_9
+label / local VIN_9 at 721.36,494.03 net /VIN_9
+label / local VIN_9 at 774.7,492.76 net /VIN_9
 label / local VSYS_5 at 139.7,295.91 net /VSYS_5
 label / local VSYS_5 at 213.36,294.64 net /VSYS_5
 label / power +5V at 88.9,422.91 net +5V
@@ -114,6 +143,11 @@ label / power GND at 43.18,436.88 net GND
 label / power GND at 43.18,439.42 net GND
 label / power GND at 43.18,457.2 net GND
 label / power GND at 43.18,459.74 net GND
+label / power GND at 43.18,492.76 net GND
+label / power GND at 43.18,510.54 net GND
+label / power GND at 43.18,513.08 net GND
+label / power GND at 43.18,530.86 net GND
+label / power GND at 43.18,533.4 net GND
 label / power GND at 88.9,49.53 net GND
 label / power GND at 88.9,176.53 net GND
 label / power GND at 88.9,240.03 net GND
@@ -124,6 +158,7 @@ label / power GND at 101.6,176.53 net GND
 label / power GND at 101.6,240.03 net GND
 label / power GND at 101.6,303.53 net GND
 label / power GND at 101.6,367.03 net GND
+label / power GND at 111.76,501.65 net GND
 label / power GND at 114.3,49.53 net GND
 label / power GND at 114.3,113.03 net GND
 label / power GND at 114.3,240.03 net GND
@@ -134,6 +169,7 @@ label / power GND at 127,367.03 net GND
 label / power GND at 127,430.53 net GND
 label / power GND at 139.7,303.53 net GND
 label / power GND at 152.4,176.53 net GND
+label / power GND at 172.72,501.65 net GND
 label / power GND at 193.04,297.18 net GND
 label / power GND at 193.04,424.18 net GND
 label / power GND at 195.58,45.72 net GND
@@ -141,6 +177,18 @@ label / power GND at 195.58,109.22 net GND
 label / power GND at 195.58,172.72 net GND
 label / power GND at 195.58,236.22 net GND
 label / power GND at 195.58,363.22 net GND
+label / power GND at 220.98,492.76 net GND
+label / power GND at 294.64,501.65 net GND
+label / power GND at 347.98,495.3 net GND
+label / power GND at 408.94,492.76 net GND
+label / power GND at 408.94,510.54 net GND
+label / power GND at 408.94,513.08 net GND
+label / power GND at 408.94,530.86 net GND
+label / power GND at 408.94,533.4 net GND
+label / power GND at 477.52,501.65 net GND
+label / power GND at 538.48,501.65 net GND
+label / power GND at 721.36,501.65 net GND
+label / power GND at 774.7,495.3 net GND
 net +5V class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net +5V kind power
 net /3V3_1 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
@@ -153,6 +201,10 @@ net /3V3_4 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net
 net /3V3_4 kind named
 net /3V3_6 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /3V3_6 kind named
+net /3V3_8 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /3V3_8 kind named
+net /3V3_9 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /3V3_9 kind named
 net /CC1_1 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /CC1_1 kind named
 net /CC1_3 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
@@ -165,6 +217,10 @@ net /CC1_6 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net
 net /CC1_6 kind named
 net /CC1_7 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /CC1_7 kind named
+net /CC1_8 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /CC1_8 kind named
+net /CC1_9 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /CC1_9 kind named
 net /CC2_1 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /CC2_1 kind named
 net /CC2_3 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
@@ -177,6 +233,12 @@ net /CC2_6 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net
 net /CC2_6 kind named
 net /CC2_7 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /CC2_7 kind named
+net /CC2_8 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /CC2_8 kind named
+net /CC2_9 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /CC2_9 kind named
+net /GATE_9 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /GATE_9 kind named
 net /VBUS_1 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /VBUS_1 kind named
 net /VBUS_2 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
@@ -191,12 +253,20 @@ net /VBUS_6 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective ne
 net /VBUS_6 kind named
 net /VBUS_7 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /VBUS_7 kind named
+net /VBUS_8 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /VBUS_8 kind named
+net /VBUS_9 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /VBUS_9 kind named
 net /VIN_2 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /VIN_2 kind named
 net /VIN_3 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /VIN_3 kind named
 net /VIN_6 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /VIN_6 kind named
+net /VIN_8 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /VIN_8 kind named
+net /VIN_9 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net /VIN_9 kind named
 net /VSYS_5 class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net /VSYS_5 kind named
 net GND class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
@@ -279,13 +349,37 @@ net unconnected-(J7-SBU1-PadA8) class = Default @ sch usb-5_device_bulk.kicad_sc
 net unconnected-(J7-SBU1-PadA8) kind unconnected
 net unconnected-(J7-SBU2-PadB8) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
 net unconnected-(J7-SBU2-PadB8) kind unconnected
+net unconnected-(J8-D+-PadA6) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J8-D+-PadA6) kind unconnected
+net unconnected-(J8-D+-PadB6) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J8-D+-PadB6) kind unconnected
+net unconnected-(J8-D--PadA7) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J8-D--PadA7) kind unconnected
+net unconnected-(J8-D--PadB7) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J8-D--PadB7) kind unconnected
+net unconnected-(J8-SBU1-PadA8) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J8-SBU1-PadA8) kind unconnected
+net unconnected-(J8-SBU2-PadB8) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J8-SBU2-PadB8) kind unconnected
+net unconnected-(J9-D+-PadA6) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J9-D+-PadA6) kind unconnected
+net unconnected-(J9-D+-PadB6) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J9-D+-PadB6) kind unconnected
+net unconnected-(J9-D--PadA7) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J9-D--PadA7) kind unconnected
+net unconnected-(J9-D--PadB7) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J9-D--PadB7) kind unconnected
+net unconnected-(J9-SBU1-PadA8) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J9-SBU1-PadA8) kind unconnected
+net unconnected-(J9-SBU2-PadB8) class = Default @ sch usb-5_device_bulk.kicad_sch note "effective net class"
+net unconnected-(J9-SBU2-PadB8) kind unconnected
 part C11 field Value = 47u @ sch usb-5_device_bulk.kicad_sch
 part C11 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
 part C11 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part C11 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part C11 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part C11 lib Device:C sheet / symbol Device:C
-part C11 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000048 line 235 at 114.3,45.72 rot 0
+part C11 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000048 line 250 at 114.3,45.72 rot 0
 part C11 value = text 47u @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part C12 field Value = 10u @ sch usb-5_device_bulk.kicad_sch
 part C12 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -293,7 +387,7 @@ part C12 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part C12 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part C12 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part C12 lib Device:C sheet / symbol Device:C
-part C12 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000054 line 251 at 127,45.72 rot 0
+part C12 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000054 line 266 at 127,45.72 rot 0
 part C12 value = text 10u @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part C21 field Value = 22u @ sch usb-5_device_bulk.kicad_sch
 part C21 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -301,7 +395,7 @@ part C21 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part C21 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part C21 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part C21 lib Device:C sheet / symbol Device:C
-part C21 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000086 line 323 at 114.3,109.22 rot 0
+part C21 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000086 line 338 at 114.3,109.22 rot 0
 part C21 value = text 22u @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part C31 field Value = 47u @ sch usb-5_device_bulk.kicad_sch
 part C31 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -309,7 +403,7 @@ part C31 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part C31 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part C31 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part C31 lib Device:C sheet / symbol Device:C
-part C31 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000152 line 464 at 152.4,172.72 rot 0
+part C31 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000152 line 479 at 152.4,172.72 rot 0
 part C31 value = text 47u @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part C41 field Value = 10u @ sch usb-5_device_bulk.kicad_sch
 part C41 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -317,7 +411,7 @@ part C41 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part C41 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part C41 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part C41 lib Device:C sheet / symbol Device:C
-part C41 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000213 line 595 at 114.3,236.22 rot 0
+part C41 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000213 line 610 at 114.3,236.22 rot 0
 part C41 value = text 10u @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part C42 field Value = 100n @ sch usb-5_device_bulk.kicad_sch
 part C42 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -325,7 +419,7 @@ part C42 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part C42 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part C42 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part C42 lib Device:C sheet / symbol Device:C
-part C42 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000219 line 611 at 127,236.22 rot 0
+part C42 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000219 line 626 at 127,236.22 rot 0
 part C42 value = text 100n @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part C51 field Value = 4u7 @ sch usb-5_device_bulk.kicad_sch
 part C51 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -333,7 +427,7 @@ part C51 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part C51 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part C51 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part C51 lib Device:C sheet / symbol Device:C
-part C51 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000280 line 742 at 114.3,299.72 rot 0
+part C51 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000280 line 757 at 114.3,299.72 rot 0
 part C51 value = text 4u7 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part C52 field Value = 47u @ sch usb-5_device_bulk.kicad_sch
 part C52 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -341,7 +435,7 @@ part C52 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part C52 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part C52 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part C52 lib Device:C sheet / symbol Device:C
-part C52 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000296 line 778 at 139.7,299.72 rot 0
+part C52 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000296 line 793 at 139.7,299.72 rot 0
 part C52 value = text 47u @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part C61 field Value = 47u @ sch usb-5_device_bulk.kicad_sch
 part C61 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -349,7 +443,7 @@ part C61 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part C61 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part C61 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part C61 lib Device:C sheet / symbol Device:C
-part C61 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000354 line 901 at 127,363.22 rot 0
+part C61 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000354 line 916 at 127,363.22 rot 0
 part C61 value = text 47u @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part C71 field Value = 150u @ sch usb-5_device_bulk.kicad_sch
 part C71 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -357,15 +451,31 @@ part C71 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part C71 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part C71 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part C71 lib Device:C sheet / symbol Device:C
-part C71 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000427 line 1064 at 127,426.72 rot 0
+part C71 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000427 line 1079 at 127,426.72 rot 0
 part C71 value = text 150u @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part C81 field Value = 47u @ sch usb-5_device_bulk.kicad_sch
+part C81 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part C81 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part C81 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part C81 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part C81 lib Device:C sheet / symbol Device:C
+part C81 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000488 line 1210 at 294.64,497.84 rot 0
+part C81 value = text 47u @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part C91 field Value = 47u @ sch usb-5_device_bulk.kicad_sch
+part C91 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part C91 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part C91 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part C91 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part C91 lib Device:C sheet / symbol Device:C
+part C91 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000560 line 1362 at 721.36,497.84 rot 0
+part C91 value = text 47u @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part D3 field Value = SS14 @ sch usb-5_device_bulk.kicad_sch
 part D3 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
 part D3 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part D3 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part D3 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part D3 lib Device:D_Schottky sheet / symbol Device:D_Schottky
-part D3 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000147 line 454 at 127,172.72 rot 0
+part D3 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000147 line 469 at 127,172.72 rot 0
 part D3 value = text SS14 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part FB2 field Value = 600R @ sch usb-5_device_bulk.kicad_sch
 part FB2 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -373,7 +483,7 @@ part FB2 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part FB2 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part FB2 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part FB2 lib Device:FerriteBead sheet / symbol Device:FerriteBead
-part FB2 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000081 line 313 at 88.9,109.22 rot 0
+part FB2 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000081 line 328 at 88.9,109.22 rot 0
 part FB2 value = qty 600 ohm @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part J1 field Value = USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch
 part J1 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -381,7 +491,7 @@ part J1 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part J1 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part J1 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part J1 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J1 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000002 line 139 at 50.8,45.72 rot 0
+part J1 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000002 line 154 at 50.8,45.72 rot 0
 part J1 value = text USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part J2 field Value = USB_B_Micro @ sch usb-5_device_bulk.kicad_sch
 part J2 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -389,7 +499,7 @@ part J2 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part J2 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part J2 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part J2 lib Connector:USB_B_Micro sheet / symbol Connector:USB_B_Micro
-part J2 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000069 line 286 at 50.8,109.22 rot 0
+part J2 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000069 line 301 at 50.8,109.22 rot 0
 part J2 value = text USB_B_Micro @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part J3 field Value = USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch
 part J3 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -397,7 +507,7 @@ part J3 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part J3 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part J3 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part J3 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J3 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000101 line 358 at 50.8,172.72 rot 0
+part J3 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000101 line 373 at 50.8,172.72 rot 0
 part J3 value = text USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part J4 field Value = USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch
 part J4 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -405,7 +515,7 @@ part J4 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part J4 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part J4 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part J4 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J4 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000167 line 499 at 50.8,236.22 rot 0
+part J4 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000167 line 514 at 50.8,236.22 rot 0
 part J4 value = text USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part J5 field Value = USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch
 part J5 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -413,7 +523,7 @@ part J5 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part J5 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part J5 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part J5 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J5 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000234 line 646 at 50.8,299.72 rot 0
+part J5 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000234 line 661 at 50.8,299.72 rot 0
 part J5 value = text USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part J6 field Value = USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch
 part J6 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -421,7 +531,7 @@ part J6 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part J6 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part J6 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part J6 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J6 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000303 line 795 at 50.8,363.22 rot 0
+part J6 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000303 line 810 at 50.8,363.22 rot 0
 part J6 value = text USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part J7 field Value = USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch
 part J7 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -429,15 +539,47 @@ part J7 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part J7 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part J7 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part J7 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J7 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000369 line 936 at 50.8,426.72 rot 0
+part J7 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000369 line 951 at 50.8,426.72 rot 0
 part J7 value = text USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part J8 field Value = USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch
+part J8 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part J8 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part J8 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part J8 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part J8 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
+part J8 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000434 line 1096 at 50.8,500.38 rot 0
+part J8 value = text USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part J9 field Value = USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch
+part J9 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part J9 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part J9 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part J9 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part J9 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
+part J9 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000502 line 1244 at 416.56,500.38 rot 0
+part J9 value = text USB_C_Receptacle @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part Q8 field Value = AO3401A @ sch usb-5_device_bulk.kicad_sch
+part Q8 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part Q8 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part Q8 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part Q8 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part Q8 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
+part Q8 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000480 line 1192 at 233.68,492.76 rot 0
+part Q8 value = text AO3401A @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part Q9 field Value = AO3401A @ sch usb-5_device_bulk.kicad_sch
+part Q9 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part Q9 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part Q9 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part Q9 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part Q9 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
+part Q9 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000553 line 1350 at 660.4,492.76 rot 0
+part Q9 value = text AO3401A @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R11 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
 part R11 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
 part R11 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R11 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R11 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000036 line 203 at 88.9,45.72 rot 0
+part R11 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000036 line 218 at 88.9,45.72 rot 0
 part R11 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R12 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
 part R12 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -445,7 +587,7 @@ part R12 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R12 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R12 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000042 line 219 at 101.6,45.72 rot 0
+part R12 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000042 line 234 at 101.6,45.72 rot 0
 part R12 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R31 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
 part R31 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -453,7 +595,7 @@ part R31 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R31 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R31 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R31 lib Device:R sheet / symbol Device:R
-part R31 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000135 line 422 at 88.9,172.72 rot 0
+part R31 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000135 line 437 at 88.9,172.72 rot 0
 part R31 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R32 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
 part R32 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -461,7 +603,7 @@ part R32 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R32 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R32 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R32 lib Device:R sheet / symbol Device:R
-part R32 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000141 line 438 at 101.6,172.72 rot 0
+part R32 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000141 line 453 at 101.6,172.72 rot 0
 part R32 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R41 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
 part R41 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -469,7 +611,7 @@ part R41 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R41 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R41 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R41 lib Device:R sheet / symbol Device:R
-part R41 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000201 line 563 at 88.9,236.22 rot 0
+part R41 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000201 line 578 at 88.9,236.22 rot 0
 part R41 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R42 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
 part R42 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -477,7 +619,7 @@ part R42 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R42 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R42 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R42 lib Device:R sheet / symbol Device:R
-part R42 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000207 line 579 at 101.6,236.22 rot 0
+part R42 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000207 line 594 at 101.6,236.22 rot 0
 part R42 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R51 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
 part R51 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -485,7 +627,7 @@ part R51 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R51 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R51 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R51 lib Device:R sheet / symbol Device:R
-part R51 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000268 line 710 at 88.9,299.72 rot 0
+part R51 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000268 line 725 at 88.9,299.72 rot 0
 part R51 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R52 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
 part R52 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -493,7 +635,7 @@ part R52 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R52 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R52 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R52 lib Device:R sheet / symbol Device:R
-part R52 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000274 line 726 at 101.6,299.72 rot 0
+part R52 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000274 line 741 at 101.6,299.72 rot 0
 part R52 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R61 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
 part R61 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -501,7 +643,7 @@ part R61 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R61 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R61 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R61 lib Device:R sheet / symbol Device:R
-part R61 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000337 line 859 at 88.9,363.22 rot 0
+part R61 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000337 line 874 at 88.9,363.22 rot 0
 part R61 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R62 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
 part R62 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -509,7 +651,7 @@ part R62 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R62 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R62 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R62 lib Device:R sheet / symbol Device:R
-part R62 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000343 line 875 at 101.6,363.22 rot 0
+part R62 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000343 line 890 at 101.6,363.22 rot 0
 part R62 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R63 field Value = 10 @ sch usb-5_device_bulk.kicad_sch
 part R63 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -517,7 +659,7 @@ part R63 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R63 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R63 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R63 lib Device:R sheet / symbol Device:R
-part R63 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000349 line 891 at 114.3,363.22 rot 0
+part R63 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000349 line 906 at 114.3,363.22 rot 0
 part R63 value = text 10 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R71 field Value = 56k @ sch usb-5_device_bulk.kicad_sch
 part R71 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -525,7 +667,7 @@ part R71 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R71 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R71 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R71 lib Device:R sheet / symbol Device:R
-part R71 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000403 line 1000 at 88.9,426.72 rot 0
+part R71 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000403 line 1015 at 88.9,426.72 rot 0
 part R71 value = text 56k @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part R72 field Value = 56k @ sch usb-5_device_bulk.kicad_sch
 part R72 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -533,15 +675,55 @@ part R72 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part R72 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part R72 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part R72 lib Device:R sheet / symbol Device:R
-part R72 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000409 line 1016 at 101.6,426.72 rot 0
+part R72 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000409 line 1031 at 101.6,426.72 rot 0
 part R72 value = text 56k @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part R82 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
+part R82 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part R82 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part R82 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part R82 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part R82 lib Device:R sheet / symbol Device:R
+part R82 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000468 line 1160 at 111.76,497.84 rot 0
+part R82 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part R83 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
+part R83 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part R83 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part R83 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part R83 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part R83 lib Device:R sheet / symbol Device:R
+part R83 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000474 line 1176 at 172.72,497.84 rot 0
+part R83 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part R92 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
+part R92 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part R92 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part R92 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part R92 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part R92 lib Device:R sheet / symbol Device:R
+part R92 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000536 line 1308 at 477.52,497.84 rot 0
+part R92 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part R93 field Value = 5k1 @ sch usb-5_device_bulk.kicad_sch
+part R93 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part R93 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part R93 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part R93 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part R93 lib Device:R sheet / symbol Device:R
+part R93 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000542 line 1324 at 538.48,497.84 rot 0
+part R93 value = text 5k1 @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part R94 field Value = 100k @ sch usb-5_device_bulk.kicad_sch
+part R94 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part R94 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part R94 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part R94 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part R94 lib Device:R sheet / symbol Device:R
+part R94 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000548 line 1340 at 599.44,497.84 rot 0
+part R94 value = text 100k @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part U1 field Value = LDO_Test @ sch usb-5_device_bulk.kicad_sch
 part U1 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
 part U1 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part U1 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part U1 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part U1 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U1 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000060 line 267 at 203.2,45.72 rot 0
+part U1 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000060 line 282 at 203.2,45.72 rot 0
 part U1 value = text LDO_Test @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part U2 field Value = LDO_Test @ sch usb-5_device_bulk.kicad_sch
 part U2 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -549,7 +731,7 @@ part U2 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part U2 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part U2 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part U2 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U2 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000092 line 339 at 203.2,109.22 rot 0
+part U2 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000092 line 354 at 203.2,109.22 rot 0
 part U2 value = text LDO_Test @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part U3 field Value = LDO_Test @ sch usb-5_device_bulk.kicad_sch
 part U3 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -557,7 +739,7 @@ part U3 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part U3 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part U3 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part U3 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U3 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000158 line 480 at 203.2,172.72 rot 0
+part U3 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000158 line 495 at 203.2,172.72 rot 0
 part U3 value = text LDO_Test @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part U4 field Value = LDO_Test @ sch usb-5_device_bulk.kicad_sch
 part U4 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -565,7 +747,7 @@ part U4 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part U4 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part U4 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part U4 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U4 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000225 line 627 at 203.2,236.22 rot 0
+part U4 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000225 line 642 at 203.2,236.22 rot 0
 part U4 value = text LDO_Test @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part U5 field Value = LoadSwitch_Out @ sch usb-5_device_bulk.kicad_sch
 part U5 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -573,7 +755,7 @@ part U5 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part U5 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part U5 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part U5 lib Power_Fixture:LoadSwitch_Out sheet / symbol Power_Fixture:LoadSwitch_Out
-part U5 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000286 line 758 at 203.2,299.72 rot 0
+part U5 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000286 line 773 at 203.2,299.72 rot 0
 part U5 value = text LoadSwitch_Out @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part U6 field Value = LDO_Test @ sch usb-5_device_bulk.kicad_sch
 part U6 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -581,7 +763,7 @@ part U6 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part U6 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part U6 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part U6 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U6 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000360 line 917 at 203.2,363.22 rot 0
+part U6 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000360 line 932 at 203.2,363.22 rot 0
 part U6 value = text LDO_Test @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 part U7 field Value = LoadSwitch_Out @ sch usb-5_device_bulk.kicad_sch
 part U7 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
@@ -589,8 +771,24 @@ part U7 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
 part U7 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
 part U7 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
 part U7 lib Power_Fixture:LoadSwitch_Out sheet / symbol Power_Fixture:LoadSwitch_Out
-part U7 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000415 line 1032 at 203.2,426.72 rot 0
+part U7 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000415 line 1047 at 203.2,426.72 rot 0
 part U7 value = text LoadSwitch_Out @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part U8 field Value = LDO_Test @ sch usb-5_device_bulk.kicad_sch
+part U8 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part U8 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part U8 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part U8 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part U8 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U8 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000494 line 1226 at 355.6,495.3 rot 0
+part U8 value = text LDO_Test @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
+part U9 field Value = LDO_Test @ sch usb-5_device_bulk.kicad_sch
+part U9 flag dnp = no @ sch usb-5_device_bulk.kicad_sch
+part U9 flag exclude_from_sim = no @ sch usb-5_device_bulk.kicad_sch
+part U9 flag in_bom = yes @ sch usb-5_device_bulk.kicad_sch
+part U9 flag on_board = yes @ sch usb-5_device_bulk.kicad_sch
+part U9 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U9 unit 1 sheet / uuid 2b050000-0000-4000-8000-000000000566 line 1378 at 782.32,495.3 rot 0
+part U9 value = text LDO_Test @ sch usb-5_device_bulk.kicad_sch note "from the Value field"
 pin C11 1 name "" unit 1 net /VBUS_1
 pin C11 1 type = passive @ sch usb-5_device_bulk.kicad_sch
 pin C11 2 name "" unit 1 net GND
@@ -631,6 +829,14 @@ pin C71 1 name "" unit 1 net /VBUS_7
 pin C71 1 type = passive @ sch usb-5_device_bulk.kicad_sch
 pin C71 2 name "" unit 1 net GND
 pin C71 2 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin C81 1 name "" unit 1 net /VIN_8
+pin C81 1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin C81 2 name "" unit 1 net GND
+pin C81 2 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin C91 1 name "" unit 1 net /VIN_9
+pin C91 1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin C91 2 name "" unit 1 net GND
+pin C91 2 type = passive @ sch usb-5_device_bulk.kicad_sch
 pin D3 1 name K unit 1 net /VIN_3
 pin D3 1 type = passive @ sch usb-5_device_bulk.kicad_sch
 pin D3 2 name A unit 1 net /VBUS_3
@@ -855,6 +1061,86 @@ pin J7 B12 name GND unit 1 net GND
 pin J7 B12 type = passive @ sch usb-5_device_bulk.kicad_sch
 pin J7 S1 name SHIELD unit 1 net GND
 pin J7 S1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J8 A1 name GND unit 1 net GND
+pin J8 A1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J8 A4 name VBUS unit 1 net /VBUS_8
+pin J8 A4 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J8 A5 name CC1 unit 1 net /CC1_8
+pin J8 A5 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J8 A6 name D+ unit 1 net unconnected-(J8-D+-PadA6)
+pin J8 A6 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J8 A7 name D- unit 1 net unconnected-(J8-D--PadA7)
+pin J8 A7 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J8 A8 name SBU1 unit 1 net unconnected-(J8-SBU1-PadA8)
+pin J8 A8 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J8 A9 name VBUS unit 1 net /VBUS_8
+pin J8 A9 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J8 A12 name GND unit 1 net GND
+pin J8 A12 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J8 B1 name GND unit 1 net GND
+pin J8 B1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J8 B4 name VBUS unit 1 net /VBUS_8
+pin J8 B4 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J8 B5 name CC2 unit 1 net /CC2_8
+pin J8 B5 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J8 B6 name D+ unit 1 net unconnected-(J8-D+-PadB6)
+pin J8 B6 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J8 B7 name D- unit 1 net unconnected-(J8-D--PadB7)
+pin J8 B7 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J8 B8 name SBU2 unit 1 net unconnected-(J8-SBU2-PadB8)
+pin J8 B8 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J8 B9 name VBUS unit 1 net /VBUS_8
+pin J8 B9 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J8 B12 name GND unit 1 net GND
+pin J8 B12 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J8 S1 name SHIELD unit 1 net GND
+pin J8 S1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J9 A1 name GND unit 1 net GND
+pin J9 A1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J9 A4 name VBUS unit 1 net /VBUS_9
+pin J9 A4 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J9 A5 name CC1 unit 1 net /CC1_9
+pin J9 A5 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J9 A6 name D+ unit 1 net unconnected-(J9-D+-PadA6)
+pin J9 A6 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J9 A7 name D- unit 1 net unconnected-(J9-D--PadA7)
+pin J9 A7 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J9 A8 name SBU1 unit 1 net unconnected-(J9-SBU1-PadA8)
+pin J9 A8 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J9 A9 name VBUS unit 1 net /VBUS_9
+pin J9 A9 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J9 A12 name GND unit 1 net GND
+pin J9 A12 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J9 B1 name GND unit 1 net GND
+pin J9 B1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J9 B4 name VBUS unit 1 net /VBUS_9
+pin J9 B4 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J9 B5 name CC2 unit 1 net /CC2_9
+pin J9 B5 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J9 B6 name D+ unit 1 net unconnected-(J9-D+-PadB6)
+pin J9 B6 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J9 B7 name D- unit 1 net unconnected-(J9-D--PadB7)
+pin J9 B7 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J9 B8 name SBU2 unit 1 net unconnected-(J9-SBU2-PadB8)
+pin J9 B8 type = bidirectional @ sch usb-5_device_bulk.kicad_sch
+pin J9 B9 name VBUS unit 1 net /VBUS_9
+pin J9 B9 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J9 B12 name GND unit 1 net GND
+pin J9 B12 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin J9 S1 name SHIELD unit 1 net GND
+pin J9 S1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin Q8 1 name G unit 1 net GND
+pin Q8 1 type = input @ sch usb-5_device_bulk.kicad_sch
+pin Q8 2 name S unit 1 net /VIN_8
+pin Q8 2 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin Q8 3 name D unit 1 net /VBUS_8
+pin Q8 3 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin Q9 1 name G unit 1 net /GATE_9
+pin Q9 1 type = input @ sch usb-5_device_bulk.kicad_sch
+pin Q9 2 name S unit 1 net /VBUS_9
+pin Q9 2 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin Q9 3 name D unit 1 net /VIN_9
+pin Q9 3 type = passive @ sch usb-5_device_bulk.kicad_sch
 pin R11 1 name "" unit 1 net /CC1_1
 pin R11 1 type = passive @ sch usb-5_device_bulk.kicad_sch
 pin R11 2 name "" unit 1 net GND
@@ -907,6 +1193,26 @@ pin R72 1 name "" unit 1 net +5V
 pin R72 1 type = passive @ sch usb-5_device_bulk.kicad_sch
 pin R72 2 name "" unit 1 net /CC2_7
 pin R72 2 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin R82 1 name "" unit 1 net /CC1_8
+pin R82 1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin R82 2 name "" unit 1 net GND
+pin R82 2 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin R83 1 name "" unit 1 net /CC2_8
+pin R83 1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin R83 2 name "" unit 1 net GND
+pin R83 2 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin R92 1 name "" unit 1 net /CC1_9
+pin R92 1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin R92 2 name "" unit 1 net GND
+pin R92 2 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin R93 1 name "" unit 1 net /CC2_9
+pin R93 1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin R93 2 name "" unit 1 net GND
+pin R93 2 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin R94 1 name "" unit 1 net /VBUS_9
+pin R94 1 type = passive @ sch usb-5_device_bulk.kicad_sch
+pin R94 2 name "" unit 1 net /GATE_9
+pin R94 2 type = passive @ sch usb-5_device_bulk.kicad_sch
 pin U1 1 name VIN unit 1 net /VBUS_1
 pin U1 1 type = power_in @ sch usb-5_device_bulk.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -953,6 +1259,18 @@ pin U7 3 name EN unit 1 net +5V
 pin U7 3 type = input @ sch usb-5_device_bulk.kicad_sch
 pin U7 4 name VOUT unit 1 net /VBUS_7
 pin U7 4 type = power_out @ sch usb-5_device_bulk.kicad_sch
+pin U8 1 name VIN unit 1 net /VIN_8
+pin U8 1 type = power_in @ sch usb-5_device_bulk.kicad_sch
+pin U8 2 name GND unit 1 net GND
+pin U8 2 type = power_in @ sch usb-5_device_bulk.kicad_sch
+pin U8 3 name VOUT unit 1 net /3V3_8
+pin U8 3 type = power_out @ sch usb-5_device_bulk.kicad_sch
+pin U9 1 name VIN unit 1 net /VIN_9
+pin U9 1 type = power_in @ sch usb-5_device_bulk.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch usb-5_device_bulk.kicad_sch
+pin U9 3 name VOUT unit 1 net /3V3_9
+pin U9 3 type = power_out @ sch usb-5_device_bulk.kicad_sch
 sheet / name "" file usb-5_device_bulk.kicad_sch uuid /
 source file usb-5_device_bulk.kicad_sch
 source tool kicad
@@ -1017,6 +1335,15 @@ symbol Device:FerriteBead hash 80acd11562c9b610
 symbol Device:FerriteBead pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:FerriteBead pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:FerriteBead units 1
+symbol Device:Q_PMOS_GSD description "P-MOSFET transistor, gate/source/drain"
+symbol Device:Q_PMOS_GSD field Description "P-MOSFET transistor, gate/source/drain"
+symbol Device:Q_PMOS_GSD field Reference Q
+symbol Device:Q_PMOS_GSD field Value Q_PMOS_GSD
+symbol Device:Q_PMOS_GSD hash 7e89f5297de9d469
+symbol Device:Q_PMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Device:Q_PMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Device:Q_PMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Device:Q_PMOS_GSD units 1
 symbol Device:R description Resistor
 symbol Device:R field Description Resistor
 symbol Device:R field Reference R

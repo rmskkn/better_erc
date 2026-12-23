@@ -22,7 +22,7 @@
 
 **How to check.** For NTCs in the role `InrushLimiter`, report when no switch element (relay contact, FET) is in parallel; the energy check against its rating is `RATE-27`.
 
-better_erc (`erc_checks/src/pas/pas_29.rs`) takes the NTC thermistors in series between two rails and reports one when no transistor, relay, switch or IC has a pin on both of its nets. Any such part counts as the bypass; whether it is switched on in time is not judged. A limiter with a bypass on a supply that restarts within the cooling time is not found.
+better_erc (`erc_checks/src/pas/pas_29.rs`) takes the NTC thermistors in series between two rails and reports one when no transistor, relay, switch or IC has a pin on both of its nets. Any such part counts as the bypass, except an IC that only measures there (a current monitor); a diode, a TVS or an LED across the thermistor is no bypass. Whether it is switched on in time is not judged. A limiter with a bypass on a supply that restarts within the cooling time is not found.
 
 **Fix.** A bypass relay or FET that shorts the NTC after start-up, or an active inrush limiter.
 

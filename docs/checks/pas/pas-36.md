@@ -16,13 +16,15 @@
 
 **What it catches.** A common-mode choke on a differential interface whose differential-mode cut-off is below the signal's bandwidth (a CAN or power-line choke on USB 2 high speed), or whose leakage inductance distorts the signal. USB 3 and PCIe chokes in general are `HS-9`'s.
 
-**Why it matters.** A good signal choke passes the differential signal untouched (flux cancels) and only impedes what is common to both lines. Chokes made for CAN have tens of microhenries common-mode and a leakage (stray) inductance around 0.1 µH (TDK ACT45B) that is fine at 1 Mbit/s and destroys a 480 Mbit/s eye. Chokes for high-speed data list a differential cut-off of GHz.
+**Why it matters.** A good signal choke passes the differential signal untouched (flux cancels) and only impedes what is common to both lines. Chokes made for CAN have tens of microhenries common-mode and a leakage (stray) inductance around 0.1 µH (TDK ACT45B) that is fine at 1 Mbit/s and closes a 480 Mbit/s eye from about 0.13 µH up. Chokes for high-speed data list a differential cut-off of GHz.
 
 **Example.** A 51 µH CAN choke reused on a USB 2 port to save a part number: enumeration fails at high speed, full speed works.
 
 **How to check.** For chokes on a recognised bus, work out the cut-off frequency from the leakage inductance and the impedance of the pair, and compare it with half the bit rate.
 
-better_erc (`erc_checks/src/pas/pas_36.rs`) takes the bit rate from `speed` under `[nets]` in the project file, else for USB 2.0 from the part data of the transceivers on the pair. The stray inductance and the impedance of the pair (`pair_impedance`, 100 Ω) give a cut-off frequency, and a choke is reported when that is below half the bit rate, the fundamental of alternating bits. A choke without data, a pair of unknown rate and the current through the choke are not judged. Chokes on multi-gigabit lanes are reported by `HS-9`.
+better_erc (`erc_checks/src/pas/pas_36.rs`) takes the bit rate from `speed` under `[nets]` in the project file, else for USB 2.0 from the part data of the transceivers on the pair. The stray inductance and the impedance of the pair (`pair_impedance`, 100 Ω) give the cut-off frequency `2 Z / (2 π L)`: the inductance lies between a driver and a load that both have the impedance of the pair. A choke is reported when that is below half the bit rate, the fundamental of alternating bits. A choke without data, a pair of unknown rate and the current through the choke are not judged. Chokes on multi-gigabit lanes are reported by `HS-9`.
+
+The defaults of `pair_impedance` and `series_max` are chosen values: no source states them.
 
 **Fix.** A choke specified for the interface.
 

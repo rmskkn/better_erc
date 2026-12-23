@@ -29,7 +29,7 @@
 
 **Example.** An ECP5 board has CFGMDN0 and CFGMDN2 at ground through 10 kΩ. Against the internal pull-ups the pins can read high, and the FPGA does not start from its SPI flash.
 
-**How to check.** Read the configuration guide's pin table, and compare each pull with it: present, in the right direction and within the stated value. An open-drain output needs its resistor even if an MCU reads it, because the pull-up inside the MCU depends on firmware. For an input, another IC, a connector, a transistor or a switch on the net counts as a driver, and better_erc then stays quiet. It knows only the families above: other FPGAs, such as AMD 7 series and Intel, need a `[[part.config_pins]]` table first, see [The part database](../../part-database.md#fpga-configuration-pins). Whether the mode pins together select the mode the board needs is left to the reader.
+**How to check.** Read the configuration guide's pin table, and compare each pull with it: present, in the right direction and within the stated value. An open-drain output needs its resistor even if an MCU reads it, because the pull-up inside the MCU depends on firmware. For an input, another IC, a connector, a transistor or a latching switch on the net counts as a driver, and better_erc then stays quiet. A push button does not: it leaves the pin open at power-up. It knows only the families above: other FPGAs, such as AMD 7 series and Intel, need a `[[part.config_pins]]` table first, see [The part database](../../part-database.md#fpga-configuration-pins). Whether the mode pins together select the mode the board needs is left to the reader.
 
 **Fix.** The pulls from the configuration guide's reference schematic, with values as stated there.
 

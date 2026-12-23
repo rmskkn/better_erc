@@ -26,6 +26,10 @@ subjects = ["part J7"]
 
 [[finding]]
 check = "CONN-17"
+subjects = ["part J10", "part J9"]
+
+[[finding]]
+check = "CONN-17"
 subjects = ["part J3", "part J4"]
 
 [[finding]]
@@ -79,6 +83,10 @@ subjects = ["part U1"]
 [[finding]]
 check = "DBG-4"
 subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
 
 [[finding]]
 check = "DEC-1"
@@ -170,12 +178,20 @@ check = "PIN-4"
 subjects = ["net +3V3", "pin J8.1"]
 
 [[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J9.1"]
+
+[[finding]]
 check = "SEQ-3"
 subjects = ["net +3V3", "part J7"]
 
 [[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
 
 [[finding]]
 check = "TEST-4"

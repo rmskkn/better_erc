@@ -18,7 +18,7 @@
 
 **Example.** A lid interlock (NC reed switch, closed while the lid is shut) to GND with a 10 kΩ pull-up to 3.3 V: 330 µA for as long as the lid is closed, about 8 mAh a day, in a product meant to sleep for a year on a 2000 mAh cell (it lasts eight months instead).
 
-**How to check.** For each contact that is closed at rest, find the rail or ground at each side, directly or through a pull, and divide the voltage between them by the resistors in series. The check reports more than `max_current` (100 µA). A changeover switch is judged on its `NC` throw. A part with one contact is normally closed when its value, description or keywords say `normally closed` or `push-to-open`, as KiCad's `SW_Push_Open` does. A switch that says nothing is taken as normally open and is not reported, and so is a pull that a transistor switches.
+**How to check.** For each contact that is closed at rest, find the rail or ground at each side, directly or through a pull, and divide the voltage between them by the resistors in series. The check reports more than `max_current`: 100 µA, a chosen value for a battery product; set the current the project can spare. A changeover switch is judged on its `NC` throw. A part with one contact is normally closed when its value, description or keywords say `normally closed`, `push-to-open` (KiCad's `SW_Push_Open`), `opener`, `break contact` or `NC` as a word. A switch that says nothing is taken as normally open and is not reported, and so is a pull that a transistor switches.
 
 **Fix.** Use the normally open contact and invert the logic, raise the pull-up to the 1 MΩ class, or switch the pull-up on only to read the contact.
 

@@ -87,8 +87,8 @@ const BY_STANDOFF_V: &[(&str, &[&str])] = &[
     ("PESD", &["S1UB", "S1BA", "L1BA", "S2UT"]),
 ];
 
-/// The minimum breakdown voltage of the 5 V type of every series in [`BY_STANDOFF`] that has one, and of `PTVS5V0`:
-/// well above the usual ratio
+/// The minimum breakdown voltage of the 5 V type of every series in [`BY_STANDOFF`] that has one, of `PTVS5V0` and of
+/// `PESD5V0S1UB`: well above the usual ratio
 const BREAKDOWN_MIN_5V: f64 = 6.4;
 
 /// The minimum breakdown voltage of the 3.3 V types of `PTVS` and `PESD`
@@ -140,8 +140,8 @@ fn volts_at(s: &str) -> Option<(f64, bool, &str)> {
     (volts > 0.0 && volts <= SERIES_VOLTS_MAX).then_some((volts, marked, rest))
 }
 
-/// Whether `rest` ends a TVS number: `A` or `CA`, then nothing, a separator or a reel code. The data sheets list no
-/// type without the `A`.
+/// Whether `rest` ends a TVS number: `A` or `CA`, then nothing, a separator, a reel code or Vishay's code of an
+/// automotive type (`SMBJ24AHE3_B/H`, `SMBJ24CAHM3_B/I`). The data sheets list no type without the `A`.
 fn ends_tvs(rest: &str) -> bool {
     let Some(rest) = rest.strip_prefix("CA").or_else(|| rest.strip_prefix('A')) else {
         return false;
@@ -151,6 +151,8 @@ fn ends_tvs(rest: &str) -> bool {
         .is_none_or(|c| !c.is_ascii_alphanumeric())
         || rest == "T1G"
         || rest == "T3G"
+        || rest.starts_with("HE3")
+        || rest.starts_with("HM3")
 }
 
 /// The voltage of a [`ZENER_BZ`] number: after its tolerance letter A, B or C, which follows the series digits or a
@@ -213,7 +215,7 @@ fn decode(text: &str) -> Option<Decoded> {
         if types.iter().any(|x| rest.starts_with(x)) {
             let min = if v == 3.3 {
                 Some(BREAKDOWN_MIN_3V3)
-            } else if v == 5.0 && *series == "PTVS" {
+            } else if v == 5.0 && (*series == "PTVS" || rest.starts_with("S1UB")) {
                 Some(BREAKDOWN_MIN_5V)
             } else {
                 None
@@ -505,6 +507,8 @@ mod tests {
             ("1SMB24AT3G", 24.0),
             ("PTVS12VS1UR", 12.0),
             ("PESD5V0S1BA", 5.0),
+            ("SMBJ24AHE3_B/H", 24.0),
+            ("SMBJ24CAHM3_B/I", 24.0),
             ("PESD5V2S2UT", 5.2),
         ] {
             assert_eq!(volts(text, ClampKind::Tvs), Some(want), "{text}");
@@ -519,6 +523,7 @@ mod tests {
             ("PTVS3V3S1UR", Some(5.2)),
             ("PESD3V3S2UT", Some(5.2)),
             ("PESD5V0S1BA", None),
+            ("PESD5V0S1UB", Some(6.4)),
         ] {
             assert_eq!(decode(text).unwrap().breakdown_min, want, "{text}");
         }

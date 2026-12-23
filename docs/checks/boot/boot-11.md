@@ -23,7 +23,7 @@
 **How to check.** The rails are taken to rise at once. The capacitors on the net divide the supply and give the starting voltage, the resistors give the voltage it settles at and the time constant.
 
 - The end of the reset is the shortest delay the datasheet gives. A capacitor to ground at the reset pin adds the time that the pull-up inside the chip, at its highest value, and an external one need to charge it to the pin's high level. Where a supervisor or a transistor may hold the reset, nothing is reported. The 100 nF that ST recommends at NRST add several milliseconds, which most straps settle in.
-- A strap reads high from `high_share` (70 %) of its supply and low up to `low_share` (30 %). A finding needs one level at the end of the reset and the other after it.
+- A strap reads high from `high_share` (70 %) of its supply and low up to `low_share` (30 %). These are the input levels of the STM32 (DS12110, Table 50). A finding needs one level at the end of the reset and the other after it.
 - A MOSFET counts as on above the highest VGS(th) of the part data and as off below the lowest. Between the two nothing is reported.
 - Buttons are taken as open and connectors as unplugged. A network with a diode, a driving output or a part with no value is not judged.
 - BOOT0 of a chip that ignores the pin as delivered (STM32G0) is judged only when a MOSFET sets it. The finding then holds once the option bytes let the chip read the pin.

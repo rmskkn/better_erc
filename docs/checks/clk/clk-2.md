@@ -20,6 +20,8 @@
 
 **How to check.** For each capacitor from a crystal's net to ground, take the dielectric and the tolerance from its MPNs, its `Dielectric` and `Tolerance` fields, or its value. Report a class 2 or 3 ceramic, and a tolerance above `tolerance` (5 %) that is also more than `tolerance_farads` (0.5 pF), because a small capacitor is off by little in farads. One finding covers the capacitors of a crystal.
 
+Both limits are chosen values: ±5 % is the usual grade of a C0G capacitor, and AN2867 §3.7 counts with it.
+
 **Fix.** C0G/NP0, ±5 % or better; AN2867's example and Raspberry Pi's reference design both use C0G.
 
 **References.** AN2867 §3.7; RP2350 HW appendix A (C0G load capacitors); Wikipedia, Ceramic capacitor (class 1) [en.wikipedia.org/wiki/Ceramic_capacitor](https://en.wikipedia.org/wiki/Ceramic_capacitor).

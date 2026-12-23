@@ -1,0 +1,73 @@
+# What better_erc finds on draw-14_two_connectors.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board draw-14_two_connectors"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J3"]
+
+[[finding]]
+check = "DRAW-14"
+subjects = ["item J3 body", "part J3", "sheet /"]
+
+[[finding]]
+check = "DRAW-16"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-17"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-19"
+subjects = ["sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Resistor of J2 behind J1...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-32"
+subjects = ["item text \"Resistor of J3 behind J3...\"", "sheet /"]
+
+[[finding]]
+check = "DRAW-40"
+subjects = ["item wire of J2.2 (J2.2)", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item J1 Reference", "item J1 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item J1 Value", "item J1 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item J2 Reference", "item J2 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item J2 Value", "item J2 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item J3 Reference", "item J3 body", "sheet /"]
+
+[[finding]]
+check = "DRAW-9"
+subjects = ["item J3 Value", "item J3 body", "sheet /"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

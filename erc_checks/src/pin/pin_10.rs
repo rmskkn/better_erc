@@ -77,33 +77,37 @@ struct Hold {
     source: Provenance,
 }
 
-/// The hold current at the hottest ambient: on a straight line between the two temperatures the datasheet's figures
+/// The hold current at `celsius` on the straight line through the ones at [`ROOM`] and [`HOT`], and on past that
+fn rerated(room: f64, hot: f64, celsius: f64) -> f64 {
+    (room + (hot - room) * (celsius - ROOM) / (HOT - ROOM)).max(0.0)
+}
+
+/// The hold current at the hottest ambient: on a straight line through the two temperatures the datasheet's figures
 /// are for, and the one at room temperature without an ambient or a second figure
 fn hold(cx: &Ctx, entry: &PartEntry) -> Option<Hold> {
     let room: &Figure = entry.data.figures.get("hold_current")?;
     let cold = room.max?;
     let hot = entry.data.figures.get("hold_current_85");
     let ambient = hottest_ambient(cx).map(|(celsius, _)| celsius);
-    let rerated = ambient
+    let above_room = ambient
         .filter(|celsius| *celsius > ROOM)
         .zip(hot.and_then(|f| Some((f.max?, f))));
-    let Some((celsius, (warm, figure))) = rerated else {
+    let Some((celsius, (warm, figure))) = above_room else {
         return Some(Hold {
             amperes: cold,
             at: String::new(),
             source: datasheet(room),
         });
     };
-    let share = ((celsius - ROOM) / (HOT - ROOM)).min(1.0);
-    let source = if share < 1.0 {
-        Provenance::Assumed {
-            rule: format!("on a line between {} and {}", room.doc, figure.doc),
-        }
-    } else {
+    let source = if (celsius - HOT).abs() < f64::EPSILON {
         datasheet(figure)
+    } else {
+        Provenance::Assumed {
+            rule: format!("on a line through {} and {}", room.doc, figure.doc),
+        }
     };
     Some(Hold {
-        amperes: cold + (warm - cold) * share,
+        amperes: rerated(cold, warm, celsius),
         at: format!(" at {celsius} °C"),
         source,
     })
@@ -200,7 +204,7 @@ inventory::submit!(Registered(&Pin10));
 
 #[cfg(test)]
 mod tests {
-    use super::Pin10;
+    use super::{Pin10, rerated};
     use crate::testing::{fingerprints_with, with_project};
 
     const SCH: &str = "pin-10_polyfuse_hold";
@@ -220,6 +224,14 @@ mod tests {
             ],
             "{found:?}"
         );
+    }
+
+    #[test]
+    fn hold_current_falls_past_the_last_figure() {
+        for (celsius, amperes) in [(25.0, 1.1), (55.0, 0.86), (85.0, 0.62), (105.0, 0.46)] {
+            assert!((rerated(1.1, 0.62, celsius) - amperes).abs() < 1e-9);
+        }
+        assert!(rerated(0.1, 0.03, 125.0).abs() < 1e-9);
     }
 
     #[test]

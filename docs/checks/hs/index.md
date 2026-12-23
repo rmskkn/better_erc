@@ -26,7 +26,7 @@ References used throughout:
 | [`HS-2` Lane swaps, bit swaps: warn to check actual support](hs-2.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`HS-3` Clocked buses where some signals go through dividers or buffers and others don't: delay, setup/hold problems](hs-3.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`HS-4` Differential asymmetry](hs-4.md) | warning | <span class="berc-dot berc-done">●</span> done |
-| [`HS-5` Series resistors on USB D+/D−; skip only for known parts that need them, e.g. F103](hs-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
+| [`HS-5` Series resistors on USB D+/D− that the transceiver does not ask for, or none where it asks for them](hs-5.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`HS-6` External D+ pull-up on a USB device that has it built in (or none on one that has not)](hs-6.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`HS-7` USB D+ and D− swapped (by pin name on the part vs the connector)](hs-7.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`HS-8` Protection device capacitance too high for the data rate (over ~4 pF on USB 2.0 HS, ~1.2 pF on HDMI, ~0.5 pF on USB 3 and PCIe)](hs-8.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |

@@ -20,7 +20,7 @@
 
 **Example.** An AP64060 with 100 nF from BST (pin 1) to SW (pin 6) is wired as the datasheet asks. A copy of the symbol with BST to GND would give a buck that never starts.
 
-**How to check.** For each required bootstrap capacitor of the part data, add up the capacitors from the pin's net to the net of the pin the entry names; compare the sum with the entry's range or typical value.
+**How to check.** For each required bootstrap capacitor of the part data, add up the capacitors from the pin's net to the net of the pin the entry names; compare the sum with the entry's range or typical value. The factor of 3 (`value_factor_max`) is a chosen value.
 
 **Fix.** A ceramic of the datasheet value (typically 100 nF) between BST and SW, close to the pins.
 

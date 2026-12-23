@@ -20,7 +20,7 @@
 
 **Example.** A button on a line that goes both to the application MCU's wake-up pin and, via a forgotten net tie, to the supervisor's `NRST`: pressing it to wake the board resets the supervisor.
 
-**How to check.** Nets joined by ferrites, 0 Ω links and resistors under `series_min` count as one line. A line with a button or an interrupt output, a port of one controller and the reset input of another is one finding, unless the net is named as a reset or an enable. The lines that two or more controllers can drive and only inputs of other ICs hang on are one finding for each set of controllers. It also stands for the `SHORT-7` findings on those lines. A line between the controllers alone is a link and stays quiet; so do I2C lines, which have `I2C-22`. A button on ports of two controllers is not reported, nor is backfeed between controllers on different rails.
+**How to check.** Nets joined by ferrites, 0 Ω links and resistors under `series_min` (a chosen value) count as one line. A line with a button or an interrupt output, a port of one controller and the reset input of another is one finding, unless the net is named as a reset or an enable. The lines that two or more controllers can drive and only inputs of other ICs hang on are one finding for each set of controllers. It also stands for the `SHORT-7` findings on those lines. A line between the controllers alone is a link and stays quiet; so do I2C lines, which have `I2C-22`. A button on ports of two controllers is not reported, nor is backfeed between controllers on different rails.
 
 **Fix.** A series resistor (limits the fight and the backfeed), an open-drain arrangement with a pull-up, or a buffer owned by one side; document which controller owns the line.
 

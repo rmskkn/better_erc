@@ -447,9 +447,12 @@ impl Layout {
         &self.pads[id.index()]
     }
 
-    /// Board outline shapes (`Edge.Cuts`)
+    /// Board outline shapes and cutouts (`Edge.Cuts`), those that footprints bring included
     pub fn outline(&self) -> impl Iterator<Item = &Shape> {
-        self.graphics.iter().filter(|s| s.layer == "Edge.Cuts")
+        self.graphics
+            .iter()
+            .chain(self.footprints.iter().flat_map(|f| &f.graphics))
+            .filter(|s| s.layer == "Edge.Cuts")
     }
 }
 

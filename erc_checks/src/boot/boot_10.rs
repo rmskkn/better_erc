@@ -192,6 +192,7 @@ fn too_weak(cx: &Ctx, part: PartId, entry: &PartEntry, weak: &[Weak]) -> Finding
     let pins: Vec<PinId> = weak.iter().map(|w| w.pin).collect();
     let parts: BTreeSet<PartId> = weak.iter().flat_map(|w| w.parts.iter().copied()).collect();
     let ohms_max = weak.iter().map(|w| w.ohms_max).fold(f64::MAX, f64::min);
+    let is = if parts.len() == 1 { "is" } else { "are" };
     let mut finding = cx
         .finding(&META)
         .part(part)
@@ -199,7 +200,7 @@ fn too_weak(cx: &Ctx, part: PartId, entry: &PartEntry, weak: &[Weak]) -> Finding
         .related_pins(pins.iter().copied())
         .related_parts(parts.iter().copied())
         .message(format!(
-            "{} at {} is above the {} pull-down that {name} is sure to read low with: against the pull-up inside, a \
+            "{} at {} {is} above {}, the largest pull-down that {name} is sure to read low: against the pull-up inside, a \
              mode pin can read high and select another configuration mode",
             designators(cx, parts.iter().copied()),
             pin_list(cx, &pins),
@@ -225,12 +226,18 @@ inventory::submit!(Registered(&Boot10));
 mod tests {
     #[test]
     fn fpga_configuration_pins() {
-        // U1: CDONE only goes to the MCU, TEST_N is pulled down. U3: 10 kΩ at two mode pins. U5: CRESET_B open.
+        // U1: CDONE only goes to the MCU, TEST_N is pulled down. U3: 10 kΩ at two mode pins. U5: CRESET_B open. U9: only a
+        // button on it.
         // Right: U2 has its pull-ups, U4 has 470 Ω, U6 a pull-up, U7 is driven by the MCU U8
         let found = crate::testing::fingerprints(&super::Boot10, "boot-10_fpga_configuration_pins");
         assert_eq!(
             found,
-            ["BOOT-10:part U1", "BOOT-10:part U3", "BOOT-10:part U5"],
+            [
+                "BOOT-10:part U1",
+                "BOOT-10:part U3",
+                "BOOT-10:part U5",
+                "BOOT-10:part U9"
+            ],
             "{found:?}"
         );
     }

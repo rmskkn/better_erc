@@ -12,9 +12,9 @@
 
 **Looks at.** The enable and shutdown pins of regulators and load switches whose part data says that the pin must not be left open and gives no internal pull: whether a rail, a ground, a resistor, a driving pin or a connector sets the level, and whether the only drivers are high-impedance from power-up until firmware sets them.
 
-**What it catches.** A regulator or load switch EN pin on a single-pin net, or driven only by a GPIO that is high-impedance at reset with no external pull, on a part without a documented internal pull.
+**What it catches.** A regulator or load switch EN pin on a single-pin net, driven only by a GPIO that is high-impedance at reset with no external pull, or only pulled low by a transistor or an open-drain output, on a part without a documented internal pull.
 
-**What it leaves out.** A part without data on its open enable: many regulators have an internal pull, so an open pin alone proves nothing. A driver whose state at reset is not in the part data is taken to hold the pin.
+**What it leaves out.** A part without data on its open enable: many regulators have an internal pull, so an open pin alone proves nothing. A driver whose state at reset is not in the part data is taken to hold the pin. A button that pulls the pin low is `IO-8`'s, a power-good output `RAIL-14`'s and an interrupt output `IO-15`'s.
 
 **Why it matters.** A floating CMOS EN picks up whatever couples into it: the regulator starts on some boards, not on others, or turns on when a finger comes near. Driven by a GPIO that is an input at reset, the rail's state during boot is undefined.
 

@@ -20,7 +20,7 @@
 
 **Example.** The AP64060 (VFB 800 mV, 2 MHz) and AP64062 (810 mV, 1.2 MHz) share a datasheet. The RT5760A/B have PG on pin 6, the RT5760C/D have it NC, so a BOM line that allows A, C and D mixes two pinouts. A 3.3 V LDO on a 1.8 V net (`RAIL-4`) is the same story with fixed outputs.
 
-**How to check.** For each part number of the BOM line, find its reference or fixed output, compute the output with the divider on the board, and compare the results with each other and with the rail. Compare the pinouts and switching frequencies in the ordering information by hand.
+**How to check.** For each part number of the BOM line, find its reference or fixed output, compute the output with the divider on the board, and compare the results with each other and with the rail. Compare the pinouts and switching frequencies in the ordering information by hand. The limits of 2 % (`options_apart_max`) and 5 % (`voltage_tolerance`) are chosen values.
 
 **Fix.** Pin the BOM to the options that match, and put the deciding letter in the symbol's value.
 

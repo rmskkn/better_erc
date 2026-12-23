@@ -1,11 +1,14 @@
 //! What sets the level of an MCU's boot or reset pin while no firmware runs
 
 use crate::Ctx;
-use erc_analysis::conduction::Element;
+use crate::drv::drv_21_rest::Network;
+use crate::leak::leak_4::closed_at_rest;
+use erc_analysis::conduction::{Edge, Element};
 use erc_analysis::graph::net_pins;
 use erc_analysis::pins::Drive;
+use erc_model::class::SwitchKind;
 use erc_model::part_data::ResetRole;
-use erc_model::{NetId, PartId, PinId, Provenance};
+use erc_model::{NetId, PartClass, PartId, PinId, Provenance};
 use std::collections::{BTreeSet, VecDeque};
 
 /// Most resistors, ferrites or closed jumpers between a pin and the rail or ground that sets its level
@@ -32,6 +35,8 @@ pub(crate) struct Level {
     pub down: Vec<Tie>,
     /// The nets joined to the pin through resistors, its own included, rails and grounds not
     pub nets: BTreeSet<NetId>,
+    /// The share of the rail the net stands at, with ties to rails and to grounds whose values all read
+    divided: Option<f64>,
 }
 
 /// The MCU pins with a role at reset, in pin order
@@ -87,6 +92,9 @@ pub(crate) fn level(cx: &Ctx, net: NetId) -> Level {
             });
         }
     }
+    if !out.up.is_empty() && !out.down.is_empty() {
+        out.divided = Network::of_resistors(cx, net, &out.nets).and_then(|n| n.share(cx));
+    }
     out
 }
 
@@ -100,16 +108,11 @@ impl Level {
     /// The share of the rail the net stands at: 1 with ties to rails only, 0 with ties to grounds only. `None`
     /// without a tie, or with both and a value that does not read.
     pub fn share(&self) -> Option<f64> {
-        let up = Level::strongest(&self.up);
-        let down = Level::strongest(&self.down);
-        match (up, down) {
-            (None, None) => None,
-            (Some(_), None) => Some(1.0),
-            (None, Some(_)) => Some(0.0),
-            (Some(up), Some(down)) => {
-                let (up, down) = (up.ohms?, down.ohms?);
-                (up + down > 0.0).then(|| down / (up + down))
-            }
+        match (self.up.is_empty(), self.down.is_empty()) {
+            (true, true) => None,
+            (false, true) => Some(1.0),
+            (true, false) => Some(0.0),
+            (false, false) => self.divided,
         }
     }
 
@@ -124,31 +127,32 @@ impl Level {
     }
 
     /// Whether anything but a resistor on the nets of `pin` might hold its level: a pin of an IC, firmware included, a
-    /// connector, a transistor, a switch or a diode
+    /// connector, a transistor, a switch or a diode. A push button does not: nobody presses it at power-up.
     pub fn may_be_held(&self, cx: &Ctx, pin: PinId) -> bool {
         self.others(cx, pin).any(|p| {
-            let class = cx.classes().get(cx.board().pin(p).part);
+            let part = cx.board().pin(p).part;
+            let class = cx.classes().get(part);
             class.is_ic()
                 || class.is_connector()
                 || class.is_transistor()
-                || class.is_switch()
+                || (class.is_switch() && !is_button(cx, part))
                 || class.is_diode()
         })
     }
 
     /// Whether another part may set the level itself: a push-pull output, a transistor or switch to ground or a
-    /// rail, a three-pin header for a jumper cap. An open-drain output only pulls low when it is told to, and the
-    /// firmware of another MCU does not run yet.
+    /// rail, a three-pin header for a jumper cap. A push button to one of them leaves the level to the resistors
+    /// until it is pressed. An open-drain output only pulls low when it is told to, and the firmware of another MCU
+    /// does not run yet.
     pub fn set_by_part(&self, cx: &Ctx, pin: PinId) -> bool {
-        self.driven(cx, pin)
-            || self.channelled(cx)
-            || !self.through(cx, |e| e == Element::Switch).is_empty()
+        let latched = |e: &Edge| e.element == Element::Switch && !is_button(cx, e.part);
+        self.always_set_by_part(cx, pin) || !self.through(cx, latched).is_empty()
     }
 
-    /// [`Level::set_by_part`] at every moment: a button to one rail leaves the net open until it is pressed, a
+    /// [`Level::set_by_part`] at every moment: a switch to one rail leaves the net open in its other position, a
     /// switch between a rail and a ground does not
     pub fn always_set_by_part(&self, cx: &Ctx, pin: PinId) -> bool {
-        let thrown = self.through(cx, |e| e == Element::Switch);
+        let thrown = self.through(cx, |e| e.element == Element::Switch);
         self.driven(cx, pin)
             || self.channelled(cx)
             || (thrown.iter().any(|net| cx.power().is_rail(*net))
@@ -159,18 +163,18 @@ impl Level {
     fn channelled(&self, cx: &Ctx) -> bool {
         !self
             .through(cx, |e| {
-                matches!(e, Element::PassGate | Element::Transistor { .. })
+                matches!(e.element, Element::PassGate | Element::Transistor { .. })
             })
             .is_empty()
     }
 
-    /// The rails and grounds behind one element of a kind
-    fn through(&self, cx: &Ctx, kind: impl Fn(Element) -> bool) -> Vec<NetId> {
+    /// The rails and grounds behind one element of a wanted kind
+    fn through(&self, cx: &Ctx, wanted: impl Fn(&Edge) -> bool) -> Vec<NetId> {
         let mut out = Vec::new();
         for net in &self.nets {
             for edge in cx.conduction().edges_at(*net) {
                 let far = edge.far(*net);
-                if kind(edge.element) && cx.power().is_power_net(far) {
+                if wanted(edge) && cx.power().is_power_net(far) {
                     out.push(far);
                 }
             }
@@ -206,4 +210,15 @@ fn selects(cx: &Ctx, header: PartId) -> bool {
     pins.len() <= SELECT_PINS_MAX
         && on(&|net| cx.power().is_rail(net))
         && on(&|net| cx.power().is_ground(net))
+}
+
+/// Whether a part is a push button that is open until somebody presses it
+fn is_button(cx: &Ctx, part: PartId) -> bool {
+    let momentary = PartClass::Switch {
+        kind: Some(SwitchKind::Momentary),
+    };
+    cx.classes().get(part) == momentary
+        && !cx.conduction().edges.iter().any(|e| {
+            e.part == part && e.element == Element::Switch && closed_at_rest(cx, e).is_some()
+        })
 }

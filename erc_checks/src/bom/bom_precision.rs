@@ -33,8 +33,14 @@ pub(super) enum Tolerance {
 /// The tolerance of a part: its `Tolerance` field, its value (`10k 1%`), or the widest of its part numbers in the
 /// parts snapshot
 pub(super) fn tolerance(cx: &Ctx, part: PartId) -> Tolerance {
+    // `B` and `D` are percent on a resistor only: on a small capacitor they are picofarads
+    let letter = |text: &str| match text.trim() {
+        "B" if cx.classes().get(part).is_resistor() => Some(0.1),
+        "D" if cx.classes().get(part).is_resistor() => Some(0.5),
+        other => percent(other),
+    };
     let field = component::field(cx, part, "Tolerance")
-        .and_then(|s| Some(Tolerance::Percent(percent(&s.text)?, s.source)));
+        .and_then(|s| Some(Tolerance::Percent(letter(&s.text)?, s.source)));
     if let Some(stated) = field {
         return stated;
     }

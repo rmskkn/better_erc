@@ -22,6 +22,8 @@
 
 **How to check.** Find the highest supply in the same cable and the short-circuit current in the transceiver's datasheet. A supply that comes in through the connector often has no known voltage: state it in the project file. If the supply runs in the cable but not through this connector, compare by hand.
 
+A termination counts from `min_termination` (100 Ω) to `max_termination` (130 Ω), which takes in 120 Ω and two 60 Ω resistors with their tolerances. These limits, `max_series` (47 Ω) and `can_dominant_share` (0.5) are chosen values.
+
 **Fix.** A termination in a package rated for the fault (often a 2010 or 2512 part), split termination with two larger resistors, or a bus-fault-protected transceiver with a fused or switched termination.
 
 **References.** TI SLLA270, *Controller Area Network Physical Layer Requirements*, §4.5 "Line Terminations" ([ti.com/lit/an/slla270](https://www.ti.com/lit/an/slla270/slla270.pdf)); TI SLLA272, *The RS-485 Design Guide*, Rev. D, §6 "Bus Termination and Stub Length" ([ti.com/lit/an/slla272](https://www.ti.com/lit/an/slla272/slla272.pdf)).

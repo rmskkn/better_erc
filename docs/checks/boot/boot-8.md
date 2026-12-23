@@ -20,7 +20,7 @@
 
 **Example.** A USB2514B hub is strapped CFG_SEL[1:0] = 01 (SMBus). It powers up with every register at zero, so firmware cannot use the hub's PID to detect the board variant, and the MCU's ROM bootloader behind the hub cannot reach the host.
 
-**How to check.** Read every strap of the mode; when all of them are at its level, the part waits. A strap between two resistors reads high from `high_min` of the rail and low up to `low_max`. The finding names the MCU, SoC or FPGA on the bus, or says that there is none.
+**How to check.** Read every strap of the mode; when all of them are at its level, the part waits. A strap between two resistors reads high from `high_min` of the rail and low up to `low_max`. The 70 % and 30 % are chosen: the usual limits of a CMOS input. The finding names the MCU, SoC or FPGA on the bus, or says that there is none.
 
 **Fix.** A standalone default mode with straps or an EEPROM, if the part must work without the controller; otherwise document the dependency.
 

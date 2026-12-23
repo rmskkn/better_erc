@@ -26,6 +26,8 @@ The capacitors of the pin together may leak `passive_share` (25 %) of the error 
 
 The check is quiet if the part data gives no current for the pin, if an output or a connector drives the pin, and on a capacitor without a leakage figure. It also passes a capacitor of the technology that the datasheet names for the pin: the least insulation resistance of a large ceramic capacitor is far below what the part has.
 
+The default of `passive_share` is a chosen value: no source states it.
+
 **Fix.** A low-leakage ceramic (class 1 where the value allows, else X7R) or a film capacitor; where vibration rules out ceramics, film, or a tantalum whose specified leakage fits the budget. Guard ring and clean board as the datasheet describes.
 
 **References.** LT3045 p. 15 to 16 (leakage paths, guard ring, 100 nA = 0.1 %), p. 18 (piezo, tantalum/electrolytic/film allowed), p. 19 (bypass capacitor leakage, low-leakage ceramic); LT3042 and LT3094, the same sections; LT3080, "Ten nanoamperes of leakage into or out of the SET pin ... creates a 0.1% error"; KEM-POLY (DCL ≤ 0.1·C·V); KEM-X7R (insulation resistance).

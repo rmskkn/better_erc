@@ -22,7 +22,7 @@
 
 **How to check.** For nets at 5 V (`NET-5`) on controller pins, look up the pin's absolute maximum. If the level is above it and an unused pin takes the level, the finding names up to three such pins. It then stands in for the finding of `LVL-10` on the same line. If an alternate function is chosen for the pin, the other pin must have it too. Pins with a reset, boot or debug function are not offered.
 
-A resistor or a clamp diode that limits the current counts as in `LVL-10`. Where no unused pin takes the level, this check says nothing. A part without pin limits in the part database is not checked.
+A resistor or a clamp diode that limits the current counts as in `LVL-10`; `own_clamp_current` and `clamp_resistor` are chosen values. Where no unused pin takes the level, this check says nothing. A part without pin limits in the part database is not checked.
 
 **Fix.** Move to an FT pin, keep it in input mode, and never let the 5 V appear while the MCU is unpowered; otherwise a translator or divider.
 

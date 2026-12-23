@@ -85,11 +85,18 @@ mod tests {
     #[test]
     fn ports_without_a_network() {
         // U1 straight to an antenna, U2 straight to a coaxial connector. Right or not judged: U3 (π network), U4
-        // (0 Ω and two empty shunt footprints), U5 (a module), U6 (into a balun)
+        // (0 Ω and two empty shunt footprints), U5 (a module), U6 (into a balun), U11 (into a filter whose text names
+        // the antenna). U8 has a split input and output, U9 and U10 are radio MCUs known by the text and the pin.
         let found = crate::testing::fingerprints(&super::Rf1, "rf-1_tuning_network");
         assert_eq!(
             found,
-            ["RF-1:part AE1|pin U1.4", "RF-1:part J2|pin U2.4"],
+            [
+                "RF-1:part AE1|pin U1.4",
+                "RF-1:part AE6|pin U8.3|pin U8.4",
+                "RF-1:part AE7|pin U9.3",
+                "RF-1:part AE8|pin U10.3",
+                "RF-1:part J2|pin U2.4"
+            ],
             "{found:?}"
         );
     }

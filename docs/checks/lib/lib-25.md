@@ -18,7 +18,7 @@
 
 **Example.** A model of a 4 mm inductor scaled by 1.25 to stand in for the 5 mm one.
 
-**How to check.** The entry's `scale` in the footprint's 3D model settings. `berc fp model` measures the scaled model against the footprint.
+**How to check.** The entry's `scale` in the footprint's 3D model settings. `unit_tolerance` (1 %) is a chosen value, for scales written with few digits. `berc fp model` measures the scaled model against the footprint.
 
 **Fix.** Use a model of the actual package at scale 1.
 

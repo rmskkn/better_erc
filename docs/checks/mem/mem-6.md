@@ -14,13 +14,13 @@
 
 **Looks at.** The rail on the eMMC's VCCQ pin, the supply of the MCU, SoC or FPGA pins on its CMD, CLK and DAT lines, and what is connected to its RST_n pin.
 
-**What it catches.** An eMMC whose VCCQ (I/O supply) has another voltage than the supply of the host pins it is wired to: 1.8 V VCCQ against a 3.3 V host bank, or the reverse. Also an eMMC RST_n pin that is open, or has only capacitors and test points on its net. A host behind a level translator is not compared, and neither is one with several supplies of different voltages when nothing says which of them the pins refer to.
+**What it catches.** An eMMC whose VCCQ (I/O supply) has another voltage than the supply of the host pins it is wired to: 1.8 V VCCQ against a 3.3 V host bank, or the reverse. Also an eMMC RST_n pin that is open, that has nothing on its line that sets a level (capacitors, test points, a clamp diode, a pull-up that is not fitted), or that is tied to ground with nothing to take it high. A host behind a level translator is not compared, and neither is one with several supplies of different voltages when nothing says which of them the pins refer to.
 
 **Why it matters.** The eMMC's IO cells run from VCCQ. A 3.3 V host driving a 1.8 V VCCQ part pushes current through its input clamp diodes into VCCQ and stresses the inputs; a 1.8 V host reading a 3.3 V part sees highs far above its own rail. Neither works reliably. RST_n is ignored while the `RST_n_FUNCTION` field is 0 (the default), but that field is write-once: once a bootloader enables it (`mmc rst-function`), a floating RST_n becomes a live reset input forever, and a board that worked for years starts resetting its storage at random.
 
 **Example.** An STM32H743 with an 8 GB eMMC on SDMMC1: the eMMC's VCCQ comes from the board's +1V8 rail for HS200, while the MCU's VDDMMC pin (the separate supply of the SDMMC pads) is left tied to VDD = 3.3 V. The host drives 3.3 V into 1.8 V IOs.
 
-**How to check.** Find the eMMC by its pins (VCCQ, VCC, CMD, DAT, RST_n) and take the voltage of the VCCQ rail. Find the host pins on CMD, CLK and DAT and the supply of their I/O bank, and compare the two. RST_n must reach a pull-up to VCCQ or an output of the host.
+**How to check.** Find the eMMC by its pins (VCCQ, VCC, CMD, DAT, RST_n) and take the voltage of the VCCQ rail. Find the host pins on CMD, CLK and DAT and the supply of their I/O bank, and compare the two. RST_n must reach a pull-up to VCCQ or an output of the host. The default of `supply_tolerance` is a chosen value: it lets 3.0 V and 3.3 V pass and tells 1.8 V from both.
 
 **Fix.** Feed the host's SD/MMC bank from the eMMC's VCCQ rail (or VCCQ from the host bank's rail); 10 kΩ pull-up from RST_n to VCCQ, or drive it from a host reset output.
 

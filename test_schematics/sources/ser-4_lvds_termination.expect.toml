@@ -21,6 +21,11 @@ subjects = ["part J5"]
 confidence = "estimate"
 
 [[finding]]
+check = "BKF-9"
+subjects = ["part J6"]
+confidence = "estimate"
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board ser-4_lvds_termination"]
 
@@ -39,6 +44,10 @@ subjects = ["part J4"]
 [[finding]]
 check = "CONN-1"
 subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J6"]
 
 [[finding]]
 check = "DBG-10"
@@ -79,6 +88,10 @@ subjects = ["net +3V3", "part U7"]
 [[finding]]
 check = "DEC-7"
 subjects = ["net +3V3", "part U8"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U9"]
 
 [[finding]]
 check = "IO-10"
@@ -141,8 +154,18 @@ subjects = ["net /LV7_P", "pin U7.2"]
 also = ["IO-6"]
 
 [[finding]]
+check = "IO-10"
+subjects = ["net /LV9_N", "pin U9.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /LV9_P", "pin U9.2"]
+also = ["IO-6"]
+
+[[finding]]
 check = "NAME-5"
-subjects = ["part R2", "part R4"]
+subjects = ["part R2", "part R4", "part R91"]
 
 [[finding]]
 check = "RAIL-5"
@@ -194,6 +217,10 @@ check = "TEST-1"
 subjects = ["part U8", "pin U8.7"]
 
 [[finding]]
+check = "TEST-1"
+subjects = ["part U9", "pin U9.7"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 
@@ -232,3 +259,7 @@ subjects = ["net /RX7", "pin U7.7"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /RX8", "pin U8.7"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RX9", "pin U9.7"]

@@ -37,6 +37,14 @@ pub enum SourceKind {
     Battery,
 }
 
+/// Whether a battery's pin of this name is its negative terminal
+pub fn negative_terminal(name: &str) -> bool {
+    matches!(
+        name.to_uppercase().as_str(),
+        "-" | "B-" | "BAT-" | "BATT-" | "VBAT-" | "V-" | "N" | "NEG"
+    )
+}
+
 /// A pin that brings power onto a net
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Source {

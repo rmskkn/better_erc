@@ -18,11 +18,13 @@
 
 **Why it matters.** Thick film conducts through a matrix of particles in glass; the more voltage across it, the more paths open, so its resistance falls with voltage (the voltage coefficient is always negative). High resistivity inks, small parts and more than a few volts make it significant: high-voltage thick-film series still specify 10 to 25 ppm/V, and general-purpose parts are not specified at all. At several hundred volts across the top resistor that is a percent-level error that depends on the voltage, so calibration at one point does not remove it. Thin film specifies under 1 ppm/V.
 
-**Example.** A 400 V bus measured through 4 × 1 MΩ 0805 thick film into a 10 kΩ bottom resistor: the reading is low by an amount that grows with the bus voltage.
+**Example.** A 400 V bus measured through 4 × 1 MΩ 0805 thick film into a 10 kΩ bottom resistor: the reading is high by an amount that grows with the bus voltage.
 
 **How to check.** For dividers found by `RPT-6` whose top end sits on a net above a threshold (default 50 V), compute the voltage per resistor and, with the series' voltage coefficient (or a thick-film default as an estimate), the ratio error; report above the role's budget.
 
-better_erc (`erc_checks/src/pas/pas_23.rs`) takes the dividers in front of an ADC whose upper end is at 50 V or more (`volts_min`), from the rail voltages or the project file. For each thick film resistor of the upper leg it multiplies the voltage across it, its voltage coefficient and its share in the ratio, and reports a sum above 0.2 % (`error_max`). A thick film part without a stated coefficient is taken at 25 ppm/V (`thick_film_vcr`), the upper end of what high-voltage series specify, and the finding is an estimate: a general-purpose part can be worse. In the example above each resistor has 100 V across it, and the reading moves by about 0.25 %.
+better_erc (`erc_checks/src/pas/pas_23.rs`) takes the dividers in front of an ADC whose upper end is 50 V or more (`volts_min`) from ground, above or below it, from the rail voltages or the project file. For each thick film resistor of the upper leg it multiplies the voltage across it, its voltage coefficient and its share in the ratio, and reports a sum above 0.2 % (`error_max`). A thick film part without a stated coefficient is taken at 25 ppm/V (`thick_film_vcr`), the upper end of what high-voltage series specify, and the finding is an estimate: a general-purpose part can be worse. In the example above each resistor has 100 V across it, and the reading moves by about 0.25 %.
+
+The defaults of `volts_min` and `error_max` are chosen values: no source states them.
 
 **Fix.** Thin-film high-voltage chips (Vishay TNPV), dedicated high-voltage series with a specified coefficient (Vishay CRHV, Yageo RV), more resistors in series, or a lower voltage per part.
 

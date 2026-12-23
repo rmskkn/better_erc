@@ -10,6 +10,10 @@ subjects = ["part R1", "part R7"]
 
 [[finding]]
 check = "BOM-1"
+subjects = ["part R20", "part R7"]
+
+[[finding]]
+check = "BOM-1"
 subjects = ["part R3", "part R4", "part R5", "part R6"]
 
 [[finding]]
@@ -49,6 +53,10 @@ check = "LIB-1"
 subjects = ["part U1"]
 
 [[finding]]
+check = "LIB-1"
+subjects = ["part U20"]
+
+[[finding]]
 check = "LOGIC-6"
 subjects = ["part D1", "part R1", "pin U1.2"]
 confidence = "estimate"
@@ -63,6 +71,18 @@ check = "LOGIC-6"
 subjects = ["part R3", "pin U1.4"]
 
 [[finding]]
+check = "NAME-5"
+subjects = ["part D20", "part D5"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R20", "part R8"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U20", "part U4"]
+
+[[finding]]
 check = "PIN-1"
 subjects = ["net +5V", "pin J1.1"]
 
@@ -75,6 +95,10 @@ check = "PIN-5"
 subjects = ["net +5V", "pin J1.1"]
 
 [[finding]]
+check = "SHORT-7"
+subjects = ["net /PAIR", "pin U20.2", "pin U20.3"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 
@@ -85,3 +109,8 @@ subjects = ["net +5V"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U20", "pin U20.4", "pin U20.5", "pin U20.6", "pin U20.7"]
+also = ["TEST-1"]

@@ -26,6 +26,8 @@ The limit is the part's own, `clock_error_max` for the total or `clock_tolerance
 
 One crystal gives one finding, for the tightest limit it misses. The clock of an Ethernet PHY is reported by `ETH-9`, that of a radio by `RF-6`. The limits for USB high speed and for CAN FD at high bit rates are not known to the check: set the two settings lower where they apply.
 
+The default of `usb_tolerance` is the full-speed limit of USB 2.0. That of `can_tolerance`, 0.5 %, is a chosen value: what CAN tolerates follows from the bit rate and the bit timing.
+
 **Fix.** A tighter crystal, or a TCXO for radios and wide temperature.
 
 **References.** USB 2.0 §7.1.11; LAN8720A §5.6, Table 5-13; ESP32 checklist (Clock Source); ISO 11898-1, *Road vehicles — Controller area network (CAN) — Part 1: Data link layer and physical signalling* (by title).

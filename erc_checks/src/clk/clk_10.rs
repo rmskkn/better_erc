@@ -118,27 +118,50 @@ fn judge(cx: &Ctx, crystal: &Crystal) -> Vec<Finding> {
     out
 }
 
+/// Whether a name has the mark of a 32 kHz oscillator. `XTAL32M` and `XOSC32M` are 32 MHz ones.
+fn is_low_speed_name(name: &str) -> bool {
+    let name = name.to_uppercase();
+    LOW_SPEED.iter().any(|mark| {
+        name.match_indices(mark)
+            .any(|(at, _)| !name[at + mark.len()..].starts_with('M'))
+    })
+}
+
 /// Whether a pin is a second, 32 kHz oscillator's, by its name or the vendor's names of its signals
 pub(super) fn low_speed(cx: &Ctx, pin: PinId) -> bool {
-    let marked = |name: &str| {
-        let name = name.to_uppercase();
-        LOW_SPEED.iter().any(|m| name.contains(m))
-    };
-    marked(&cx.board().pin(pin).name)
+    is_low_speed_name(&cx.board().pin(pin).name)
         || cx
             .mcu_pins()
             .pins
             .get(&pin)
-            .is_some_and(|m| m.signals.iter().any(|s| marked(&s.signal)))
+            .is_some_and(|m| m.signals.iter().any(|s| is_low_speed_name(&s.signal)))
 }
 
 inventory::submit!(Registered(&Clk10));
 
 #[cfg(test)]
 mod tests {
+    use super::is_low_speed_name;
+
+    #[test]
+    fn low_speed_names() {
+        for name in [
+            "PC14-OSC32_IN",
+            "XTAL_32K_P",
+            "XTAL32K_N",
+            "XIN32",
+            "LFXTAL_P",
+        ] {
+            assert!(is_low_speed_name(name), "{name}");
+        }
+        for name in ["XTAL32M_P", "XOSC32M_Q1", "XIN", "OSC_IN"] {
+            assert!(!is_low_speed_name(name), "{name}");
+        }
+    }
+
     #[test]
     fn frequencies_out_of_range() {
-        // Y1 54 MHz and Y3 32.768 kHz on an oscillator for 1 to 50 MHz. Right or not judged: Y2 (12 MHz), Y4 (on the
+        // Y1 54 MHz and Y3 32.768 kHz on an oscillator for 1 to 15 MHz. Right or not judged: Y2 (12 MHz), Y4 (on the
         // 32 kHz oscillator), Y5 (no data for its MCU)
         let found = crate::testing::fingerprints(&super::Clk10, "clk-10_crystal_frequency");
         assert_eq!(

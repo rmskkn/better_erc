@@ -18,7 +18,7 @@
 
 **Example.** A red LED with 22 Ω from an STM32F030 port to ground. At 3.3 V about 50 mA flow, and the pin is rated for 25 mA.
 
-**How to check.** For each pin with a `current_max`, follow resistors, ferrites, fuses and forward-biased LEDs to a rail or ground. The current of a branch is the voltage across it, less the forward voltages, divided by its resistance. The branches that conduct at one level of the pin add up, and the higher of the two levels counts. Without part data an LED has the highest usual voltage of its colour, so the current is a low estimate. A resistor straight to a rail counts only for a pin that surely drives: an output, or a port with an input of another part on its net. An LED without any resistor is `DRV-17`. Loads whose resistance is not known (relay coils, buzzers, motors) are not judged.
+**How to check.** For each pin with a `current_max`, follow resistors, ferrites, fuses and forward-biased LEDs to a rail or ground. The current of a branch is the voltage across it, less the forward voltages, divided by its resistance. The branches that conduct at one level of the pin add up, and the higher of the two levels counts. Pins of one part tied to one net are taken to drive together, and each carries an equal share. Without part data an LED has the highest usual voltage of its colour, so the current is a low estimate. The voltages by colour are chosen values. A resistor straight to a rail counts only for a pin that surely drives: an output, or a port with an input of another part on its net. An LED without any resistor is `DRV-17`. Loads whose resistance is not known (relay coils, buzzers, motors) are not judged.
 
 **Fix.** A larger series resistor, or a transistor or driver IC between the pin and the load.
 

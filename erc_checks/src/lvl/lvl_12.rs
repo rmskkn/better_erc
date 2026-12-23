@@ -7,7 +7,7 @@ use super::signal_direction::{Wrong, against};
 use crate::meta::*;
 use crate::text::pin_list;
 use crate::{Ctx, Finding};
-use erc_analysis::conduction::Element;
+use erc_analysis::conduction::{Edge, Element};
 use erc_analysis::pins::PinUse;
 use erc_model::{PartId, PinId, Provenance};
 
@@ -111,16 +111,17 @@ fn side(name: &str) -> Option<(String, char, String)> {
         .then(|| (name[..name.len() - rest.len()].into(), letter, after.into()))
 }
 
-/// Whether a direction pin sets the channel: the only one of the part, or the one with the channel's number
-/// (`1DIR` for `1A2`, `DIR2` for `A2`)
-fn governs(dir: &str, only: bool, before: &str, after: &str) -> bool {
-    if only {
+/// Whether a direction pin sets the channel: the only one of the part, the one of the channel's bank (`1DIR` for
+/// `1A2`), or the one with the channel's number (`DIR2` for `A2`) where each channel has its own. With fewer `DIR`
+/// pins than channels, which of them a pin sets, and with what level, differs from part to part.
+fn governs(dir: &str, dirs: usize, channels: usize, before: &str, after: &str) -> bool {
+    if dirs == 1 {
         return true;
     }
     let dir = dir.to_uppercase();
     match dir.split_once("DIR") {
         Some((bank, "")) => !bank.is_empty() && bank == before,
-        Some(("", channel)) => before.is_empty() && channel == after,
+        Some(("", channel)) => dirs == channels && before.is_empty() && channel == after,
         _ => false,
     }
 }
@@ -135,10 +136,13 @@ fn reversed(cx: &Ctx, part: PartId, pin: PinId, all: &[PinId]) -> Option<Finding
     let series_max = cx.param(&META, "series_max");
     let dir = &b.pin(pin).name;
     let mut wrong: Vec<Wrong> = Vec::new();
-    for edge in &cx.conduction().edges {
-        if edge.part != part || edge.element != Element::Buffered {
-            continue;
-        }
+    let channels: Vec<&Edge> = cx
+        .conduction()
+        .edges
+        .iter()
+        .filter(|edge| edge.part == part && edge.element == Element::Buffered)
+        .collect();
+    for edge in &channels {
         let ends = [edge.pins.0, edge.pins.1].map(|p| (p, side(&b.pin(p).name)));
         let [
             (first, Some((before, letter, after))),
@@ -147,7 +151,7 @@ fn reversed(cx: &Ctx, part: PartId, pin: PinId, all: &[PinId]) -> Option<Finding
         else {
             continue;
         };
-        if letter == other || !governs(dir, all.len() == 1, &before, &after) {
+        if letter == other || !governs(dir, all.len(), channels.len(), &before, &after) {
             continue;
         }
         // High drives A to B
@@ -220,22 +224,25 @@ mod tests {
         assert_eq!(named("B1Y").as_deref(), Some("|B|1"));
         assert_eq!(named("DIR"), None);
         assert_eq!(named("AGND"), None);
-        assert!(governs("DIR", true, "", "2"));
-        assert!(governs("1DIR", false, "1", "2") && !governs("1DIR", false, "2", "1"));
-        assert!(governs("DIR2", false, "", "2") && !governs("DIR2", false, "", "1"));
+        assert!(governs("DIR", 1, 2, "", "2"));
+        assert!(governs("1DIR", 2, 4, "1", "2") && !governs("1DIR", 2, 4, "2", "1"));
+        assert!(governs("DIR2", 4, 4, "", "2") && !governs("DIR2", 4, 4, "", "1"));
+        assert!(!governs("DIR2", 2, 8, "", "2"));
     }
 
     #[test]
     fn direction_pins() {
         // U2 open, U3 on a GPIO alone, U4 tied so that B drives the MCU's TX, U5 pulled so that the MCU's RX faces an
         // input and the module's TXD an output. Right: U6 (tied with the signal), U7 (a GPIO with a pull), U8 (its MCU
-        // pin can be TX or RX), U9 (pulled inside the part)
+        // pin can be TX or RX), U9 (pulled inside the part), U13 (two DIR pins for eight
+        // channels). The bank digit first: U14 with 1DIR open
         let found = crate::testing::fingerprints(&super::Lvl12, "lvl-12_direction_pins");
         assert_eq!(
             found,
             [
                 "LVL-12:net /GNSS_TXD|net /USART1_RX|pin U5.5",
                 "LVL-12:net /USART1_TX|pin U4.5",
+                "LVL-12:pin U14.2",
                 "LVL-12:pin U2.5",
                 "LVL-12:pin U3.5"
             ],

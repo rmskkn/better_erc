@@ -7,4 +7,4 @@ code:
   - erc_checks/src/lay/lay_22.rs
 ---
 
-Missing: zone fill, cut-outs drawn in footprints, parts near a routed edge.
+Missing: zone fill, parts near a routed edge.

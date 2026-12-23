@@ -1,7 +1,7 @@
 //! `DRAW-14` Connector with its own circuit drawn behind it, or its protection drawn far from it
 
 use super::drawn_nets::drawn_pins;
-use super::links::{Placed, groups, placed, symbol_item};
+use super::links::{Placed, placed, symbol_item};
 use super::{location, nm, sheet_subject};
 use crate::conn::protect::clamps_on;
 use crate::meta::*;
@@ -62,8 +62,31 @@ fn is_behind(connector: Rect, other: Rect, back: Dir) -> bool {
     level && past
 }
 
-/// The parts of the connector's own circuit (joined to it by wires, straight or over other parts) that stand behind it
-fn behind(cx: &Ctx, scene: &Scene, group: &[&Placed], me: &Placed) -> Option<(Dir, Vec<PartId>)> {
+/// The connector's own circuit: the symbols joined to it by wires, straight or over other parts. What hangs on another
+/// connector is that connector's circuit, so the way does not lead through one.
+fn circuit_of<'p>(cx: &Ctx, parts: &'p [Placed], me: &Placed) -> Vec<&'p Placed> {
+    let passes = |p: &Placed| p.part == me.part || !cx.classes().get(p.part).is_connector();
+    let mut ties: BTreeSet<usize> = me.pins.iter().map(|(tie, _)| *tie).collect();
+    let mut reached: BTreeSet<PartId> = BTreeSet::from([me.part]);
+    let mut grown = true;
+    while grown {
+        grown = false;
+        for p in parts {
+            let joined = reached.contains(&p.part) || p.pins.iter().any(|(t, _)| ties.contains(t));
+            if joined && passes(p) {
+                let before = (reached.len(), ties.len());
+                reached.insert(p.part);
+                ties.extend(p.pins.iter().map(|(tie, _)| *tie));
+                grown |= before != (reached.len(), ties.len());
+            }
+        }
+    }
+    let own = |p: &&Placed| p.part != me.part && reached.contains(&p.part);
+    parts.iter().filter(own).collect()
+}
+
+/// The parts of the connector's own circuit that stand behind it
+fn behind(cx: &Ctx, scene: &Scene, parts: &[Placed], me: &Placed) -> Option<(Dir, Vec<PartId>)> {
     let g = scene.geometry;
     let connector = &g.symbols[me.symbol];
     let side = back(connector)?;
@@ -78,9 +101,9 @@ fn behind(cx: &Ctx, scene: &Scene, group: &[&Placed], me: &Placed) -> Option<(Di
                     | PartClass::MountingHole
             )
     };
-    let parts: BTreeSet<PartId> = group
-        .iter()
-        .filter(|p| p.part != me.part && circuit(p))
+    let parts: BTreeSet<PartId> = circuit_of(cx, parts, me)
+        .into_iter()
+        .filter(|p| circuit(p))
         .filter(|p| is_behind(mine, g.symbols[p.symbol].outline(), side))
         .map(|p| p.part)
         .collect();
@@ -212,18 +235,15 @@ impl Check for Draw14 {
         let mut out = Vec::new();
         for scene in cx.scenes() {
             let parts = placed(cx, scene);
-            for group in groups(&parts) {
-                let group: Vec<&Placed> = group.iter().map(|i| &parts[*i]).collect();
-                for me in &group {
-                    if !cx.classes().get(me.part).is_connector() {
-                        continue;
-                    }
-                    if let Some((side, parts)) = behind(cx, scene, &group, me) {
-                        out.extend(behind_finding(cx, scene, me, side, parts));
-                    }
-                    for (clamp, far) in far_protection(cx, scene, &parts, me, max) {
-                        out.push(far_finding(cx, scene, me, clamp, far, max));
-                    }
+            for me in &parts {
+                if !cx.classes().get(me.part).is_connector() {
+                    continue;
+                }
+                if let Some((side, parts)) = behind(cx, scene, &parts, me) {
+                    out.extend(behind_finding(cx, scene, me, side, parts));
+                }
+                for (clamp, far) in far_protection(cx, scene, &parts, me, max) {
+                    out.push(far_finding(cx, scene, me, clamp, far, max));
                 }
             }
         }
@@ -245,6 +265,15 @@ mod tests {
                 "DRAW-14:item J1 body|part J1|sheet /",
                 "DRAW-14:part D1|part J4|sheet /"
             ]
+        );
+    }
+
+    #[test]
+    fn circuit_of_another_connector() {
+        // J1 shares a supply wire with J2, whose own resistor stands behind J1; J3 has a resistor of its own behind it
+        assert_eq!(
+            fingerprints(&super::Draw14, "draw-14_two_connectors"),
+            ["DRAW-14:item J3 body|part J3|sheet /"]
         );
     }
 

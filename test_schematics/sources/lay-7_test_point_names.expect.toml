@@ -22,6 +22,10 @@ subjects = ["part TP1"]
 
 [[finding]]
 check = "LAY-7"
+subjects = ["part TP10"]
+
+[[finding]]
+check = "LAY-7"
 subjects = ["part TP4"]
 
 [[finding]]
@@ -43,6 +47,14 @@ subjects = ["net /+3V3", "pin TP6.1"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /BOOT0", "pin TP7.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /CTRL", "pin TP9.1"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /MOTOR_CTRL", "pin TP10.1"]
 
 [[finding]]
 check = "WIRE-1"

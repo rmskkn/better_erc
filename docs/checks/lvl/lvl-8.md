@@ -22,7 +22,7 @@
 
 **Example.** A buck regulator wired as an inverting buck-boost to make −5 V: its GND pin on `-5V`, EN from an MCU GPIO. With the GPIO low, EN sees +5 V against the IC's ground and the rail stays on; with it high, EN sees 8.3 V.
 
-**How to check.** For each part whose ground pin is not on the board's ground, subtract the voltage of its ground from the levels at each input. Compare the results with the input's thresholds and absolute maximum. Do the same the other way round for its outputs, such as power-good.
+**How to check.** For each part whose ground pin is not on the board's ground, subtract the voltage of its ground from the levels at each input. Compare the results with the input's thresholds and absolute maximum. Do the same the other way round for its outputs, such as power-good. The allowed 0.3 V below ground, the 0.5 V between the grounds and the 10 kΩ of `clamp_resistor` are chosen values.
 
 **Fix.** A level shift referenced to the IC's ground (a PNP or a small FET pair, an optocoupler), or a part with an enable referenced to board ground.
 

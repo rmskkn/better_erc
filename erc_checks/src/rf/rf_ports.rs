@@ -46,6 +46,9 @@ const SYSTEMS: &[&str] = &[
     "2.4ghz",
     "2.4 ghz",
     "sub-ghz",
+    "sub-1ghz",
+    "sub-1 ghz",
+    "wireless mcu",
     "uwb",
     "ultra wideband",
     "ultra wide band",
@@ -64,6 +67,18 @@ const RECEIVERS: &[&str] = &["receiver", "gnss", "gps"];
 
 /// Magnetic coupling: the "antenna" is a coil, with rules of its own
 const NEAR_FIELD: &[&str] = &["nfc", "rfid"];
+
+/// Parts on the way to an antenna, whose description often names it
+const ON_THE_WAY: &[&str] = &[
+    "filter",
+    "balun",
+    "diplexer",
+    "duplexer",
+    "splitter",
+    "coupler",
+    "attenuator",
+    "limiter",
+];
 
 const FRONT_ENDS: &[&str] = &[
     "rf switch",
@@ -98,6 +113,9 @@ const PORTS: &[&str] = &[
     "ANTP1",
     "ANTENNA",
     "ANTMAIN",
+    "MAINANT",
+    "AUXANT",
+    "GNSSANT",
     "ANTGNSS",
     "ANTTRX",
     "ANTDRX",
@@ -122,6 +140,10 @@ const PORTS: &[&str] = &[
     "LNAN",
 ];
 
+/// The ports of a sub-GHz transceiver without any of the names above (Si446x); other parts have pins of these names for
+/// a serial line, so they count only together and on a part that names a radio system
+const SPLIT_PORTS: &[&str] = &["TX", "RXP", "RXN"];
+
 /// The pins of the reference crystal of a radio chip, letters and digits only
 const CRYSTAL_PINS: &[&str] = &[
     "XTA", "XC1", "XOSCQ1", "XTAL1", "XTALP", "XTALN", "XIN", "OSC1", "OSCIN",
@@ -129,8 +151,8 @@ const CRYSTAL_PINS: &[&str] = &[
 
 /// Control inputs of front-end parts, letters and digits only and without a number at the end
 const CONTROLS: &[&str] = &[
-    "CTRL", "CTL", "CTRLA", "CTRLB", "CTLA", "CTLB", "VCTL", "VCTRL", "PAEN", "LNAEN", "HGM",
-    "CTX", "CRX", "CPS", "CSD", "CHL", "TXEN", "RXEN", "TXRX", "RXTX", "TR", "EN",
+    "CTRL", "CONTROL", "CTL", "CTRLA", "CTRLB", "CTLA", "CTLB", "VCTL", "VCTRL", "PAEN", "LNAEN",
+    "HGM", "CTX", "CRX", "CPS", "CSD", "CHL", "TXEN", "RXEN", "TXRX", "RXTX", "TR", "EN",
 ];
 
 /// Whether a radio is a chip or a module, which has the matching network inside
@@ -242,6 +264,27 @@ fn pins_named(cx: &Ctx, part: PartId, wanted: impl Fn(&str) -> bool) -> Vec<PinI
         .collect()
 }
 
+/// The pins of a part with the name of an RF port. Pins named `RF0`, `RF1`, `RF2` are those of a microcontroller's port
+/// F, and none of them is.
+fn ports_named(cx: &Ctx, part: PartId, wanted: impl Fn(&str) -> bool) -> Vec<PinId> {
+    let is_bit = |n: &str| {
+        n.strip_prefix("RF")
+            .is_some_and(|bit| bit.parse::<u8>().is_ok())
+    };
+    let port_f = cx.classes().get(part).is_programmable() && pins_named(cx, part, is_bit).len() > 1;
+    pins_named(cx, part, |n| wanted(n) && !(port_f && is_bit(n)))
+}
+
+/// The ports of a radio with an input pair and an output of its own, all named as a serial line's
+fn split_ports(cx: &Ctx, part: PartId, text: &str) -> Vec<PinId> {
+    let ports = pins_named(cx, part, |n| SPLIT_PORTS.contains(&n));
+    if says(text, SYSTEMS) && ports.len() == SPLIT_PORTS.len() {
+        ports
+    } else {
+        Vec::new()
+    }
+}
+
 /// The fitted radios with an RF pin
 pub(super) fn radios<'c>(cx: &'c Ctx) -> Vec<Radio<'c>> {
     cx.view()
@@ -267,13 +310,18 @@ fn radio<'c>(cx: &'c Ctx, part: PartId) -> Option<Radio<'c>> {
             let described = [SYSTEMS, TRANSMITTERS, RECEIVERS]
                 .iter()
                 .any(|words| says(&text, words));
-            let own_ports = pins_named(cx, part, |n| {
-                RADIO_PORTS.contains(&n) || (n == "RF1" && class.is_programmable())
+            let own_ports = ports_named(cx, part, |n| {
+                RADIO_PORTS.contains(&n) || (matches!(n, "RF" | "RF1") && class.is_programmable())
             });
             if near_field || !(described || !own_ports.is_empty()) {
                 return None;
             }
-            pins_named(cx, part, is_port_name)
+            let ports = ports_named(cx, part, is_port_name);
+            if ports.is_empty() {
+                split_ports(cx, part, &text)
+            } else {
+                ports
+            }
         }
     };
     if ports.is_empty() {
@@ -312,15 +360,30 @@ fn build(cx: &Ctx, part: PartId, text: &str) -> Build {
     }
 }
 
+/// Whether the library of a part holds only RF switches or amplifiers
+fn in_front_end_library(text: &str) -> bool {
+    let library = text.split(':').next().unwrap_or("");
+    library.contains("rf_switch") || library.contains("rf_amplifier")
+}
+
 fn is_front_end(cx: &Ctx, part: PartId, text: &str) -> bool {
     let class = cx.classes().get(part);
-    let library = text.split(':').next().unwrap_or("");
-    let own_library = library.contains("rf_switch") || library.contains("rf_amplifier");
+    let own_library = in_front_end_library(text);
     (class.is_ic() || class.is_switch() || class == PartClass::Unknown)
         && !class.is_programmable()
         && !says(text, TRANSMITTERS)
-        && (own_library
-            || says(text, FRONT_ENDS) && !pins_named(cx, part, is_front_end_port).is_empty())
+        && (own_library || says(text, FRONT_ENDS) && !front_end_ports(cx, part, text).is_empty())
+}
+
+/// The RF pins of a switch, amplifier or front-end module. `J1`, `INPUT` and `OUTPUT2` are RF pins only on a part that
+/// is for RF by its own text: an audio amplifier has an input too.
+fn front_end_ports(cx: &Ctx, part: PartId, text: &str) -> Vec<PinId> {
+    let for_rf = in_front_end_library(text) || says(text, &["rf", "gaas"]);
+    pins_named(cx, part, |name| {
+        let stem = name.trim_end_matches(|c: char| c.is_ascii_digit());
+        let plain = matches!(stem, "INPUT" | "OUTPUT") || (stem == "J" && name.len() == 2);
+        is_front_end_port(name) || (for_rf && plain)
+    })
 }
 
 /// `RFC`, `RF3`, `RF_IN`, `RF_OUT1`, `ANT`
@@ -338,10 +401,11 @@ fn is_front_end_port(name: &str) -> bool {
 pub(super) fn front_ends(cx: &Ctx) -> Vec<FrontEnd> {
     cx.view()
         .fitted_components()
-        .filter(|part| is_front_end(cx, *part, &text(cx, *part)))
-        .map(|part| FrontEnd {
+        .map(|part| (part, text(cx, part)))
+        .filter(|(part, text)| is_front_end(cx, *part, text))
+        .map(|(part, text)| FrontEnd {
             part,
-            ports: pins_named(cx, part, is_front_end_port),
+            ports: front_end_ports(cx, part, &text),
             controls: controls(cx, part),
         })
         .collect()
@@ -351,7 +415,9 @@ fn controls(cx: &Ctx, part: PartId) -> Vec<PinId> {
     let named = pins_named(cx, part, |name| {
         let stem = name.trim_end_matches(|c: char| c.is_ascii_digit());
         let numbered = stem.len() < name.len();
-        CONTROLS.contains(&stem) || (numbered && matches!(stem, "V" | "VC"))
+        CONTROLS.contains(&stem)
+            || (numbered && matches!(stem, "V" | "VC"))
+            || matches!(name, "A" | "B")
     });
     named
         .into_iter()
@@ -370,9 +436,15 @@ fn controls(cx: &Ctx, part: PartId) -> Vec<PinId> {
 /// pins
 pub(crate) fn is_antenna(cx: &Ctx, part: PartId) -> bool {
     let p = cx.board().part(part);
-    if cx.classes().get(part).is_connector() {
+    let class = cx.classes().get(part);
+    if class.is_connector() {
         return false;
     }
+    // A part to protect or tune an antenna line names the antenna too
+    let beside = class.is_diode()
+        || class.is_resistor()
+        || class.is_capacitor()
+        || class == PartClass::FerriteBead;
     let symbol = p
         .lib_id
         .split_once(':')
@@ -383,7 +455,11 @@ pub(crate) fn is_antenna(cx: &Ctx, part: PartId) -> bool {
     let text = text(cx, part);
     symbol.to_lowercase().starts_with("antenna")
         || matches!(prefix, "AE" | "ANT")
-        || p.pins.len() <= 4 && says(&text, &["antenna"]) && !is_front_end(cx, part, &text)
+        || p.pins.len() <= 4
+            && !beside
+            && says(&text, &["antenna"])
+            && !says(&text, ON_THE_WAY)
+            && !is_front_end(cx, part, &text)
 }
 
 /// Whether a part is a coaxial connector at the end of a path: one with two signals is a test connector in line
@@ -548,11 +624,18 @@ fn is_passed(cx: &Ctx, net: NetId, part: PartId, series_max: f64) -> bool {
 /// resistor that is not fitted
 fn shunts(cx: &Ctx, net: NetId) -> Vec<PartId> {
     let b = cx.board();
-    let fitted = cx
-        .conduction()
-        .edges_at(net)
-        .filter(|e| matches!(e.element, Element::Capacitor(_) | Element::Inductor))
-        .filter(|e| cx.power().is_ground(e.far(net)))
+    let tuning = |net: NetId| {
+        cx.conduction()
+            .edges_at(net)
+            .filter(|e| matches!(e.element, Element::Capacitor(_) | Element::Inductor))
+    };
+    // A capacitor and an inductor in series to ground, a trap for a harmonic, shunt the line as one part does
+    let is_trap = |first: PartId, middle: NetId| {
+        net_pins(b, middle).count() == 2
+            && tuning(middle).any(|e| e.part != first && cx.power().is_ground(e.far(middle)))
+    };
+    let fitted = tuning(net)
+        .filter(|e| cx.power().is_ground(e.far(net)) || is_trap(e.part, e.far(net)))
         .map(|e| e.part);
     let empty = net_pins(b, net).map(|p| b.pin(p).part).filter(|part| {
         let class = cx.classes().get(*part);

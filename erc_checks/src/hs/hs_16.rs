@@ -65,7 +65,7 @@ impl Check for Hs16 {
         &META
     }
 
-    /// The differential clock outputs of the part data, in use: an HCSL line needs a resistor to ground, an LVPECL
+    /// The differential clock outputs of the part data, in use: an HCSL line needs a small resistor to ground, an LVPECL
     /// line one to ground or to a rail, and a low-power HCSL line must have none to ground. A line that reaches a
     /// connector or an FPGA may be terminated there: only the resistor too many is reported.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
@@ -161,7 +161,11 @@ fn is_wrong(cx: &Ctx, standard: ClockStandard, line: &Line) -> bool {
         class.is_connector() || matches!(class, PartClass::Fpga | PartClass::Mated)
     });
     match standard {
-        ClockStandard::Hcsl => !ends_elsewhere && line.to_ground.is_empty(),
+        ClockStandard::Hcsl => {
+            // A resistor whose value does not read may be the right one
+            let unread = line.to_ground.iter().any(|(_, ohms)| ohms.is_none());
+            !ends_elsewhere && !unread && small_to_ground(cx, line).is_empty()
+        }
         ClockStandard::LowPowerHcsl => !small_to_ground(cx, line).is_empty(),
         ClockStandard::Lvpecl => !ends_elsewhere && line.to_ground.is_empty() && !line.to_rail,
     }
@@ -185,10 +189,22 @@ fn finding(cx: &Ctx, part: PartId, clock: &ClockOutputs, lines: &[&Line]) -> Fin
         .iter()
         .flat_map(|line| small_to_ground(cx, line))
         .collect();
+    let large: BTreeSet<PartId> = lines
+        .iter()
+        .flat_map(|line| line.to_ground.iter().map(|(part, _)| *part))
+        .collect();
+    let hcsl = clock.standard == ClockStandard::Hcsl;
     let (standard, what, fix) = match clock.standard {
         ClockStandard::Hcsl => (
             "HCSL",
-            "without a resistor to ground on the lines the outputs, which are current sources, have no swing".to_string(),
+            if large.is_empty() {
+                "without a resistor to ground on the lines the outputs, which are current sources, have no swing".to_string()
+            } else {
+                format!(
+                    "{} to ground are too large to terminate the lines, and the outputs are current sources that need about 50 Ω for their swing",
+                    designators(cx, large.iter().copied())
+                )
+            },
             "a resistor of about 50 Ω to ground on each line, with the series resistors of the clock part's datasheet",
         ),
         ClockStandard::LowPowerHcsl => (
@@ -226,12 +242,17 @@ fn finding(cx: &Ctx, part: PartId, clock: &ClockOutputs, lines: &[&Line]) -> Fin
     if clock.standard == ClockStandard::LowPowerHcsl {
         f = f
             .severity(Severity::Warning)
-            .related_parts(loads.iter().copied())
-            .fact(
-                "max_termination",
-                format_si(cx.param(&META, "max_termination"), Unit::Ohm),
-                cx.param_source(&META, "max_termination"),
-            );
+            .related_parts(loads.iter().copied());
+    }
+    if hcsl {
+        f = f.related_parts(large.iter().copied());
+    }
+    if clock.standard == ClockStandard::LowPowerHcsl || (hcsl && !large.is_empty()) {
+        f = f.fact(
+            "max_termination",
+            format_si(cx.param(&META, "max_termination"), Unit::Ohm),
+            cx.param_source(&META, "max_termination"),
+        );
     }
     f.fix(fix).build()
 }
@@ -243,11 +264,12 @@ mod tests {
     #[test]
     fn output_standards() {
         // Right: U1 (HCSL) with 33 Ω and 49.9 Ω on each line, U4 (low-power HCSL) straight, U7 (LVPECL) with 150 Ω to
-        // ground before its capacitors
+        // ground before its capacitors. U13 (HCSL) has only 10 kΩ to ground
         let found = crate::testing::fingerprints(&super::Hs16, "hs-16_clock_outputs");
         assert_eq!(
             found,
             [
+                "HS-16:part U13|pin U13.1|pin U13.2",
                 "HS-16:part U3|pin U3.1|pin U3.2",
                 "HS-16:part U5|pin U5.1|pin U5.2",
                 "HS-16:part U8|pin U8.4|pin U8.5",

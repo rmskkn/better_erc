@@ -62,7 +62,8 @@ impl Check for Eth5 {
         &META
     }
 
-    /// RJ45 jacks with a discrete transformer: contacts on no winding and cable-side centre taps that are open, and
+    /// RJ45 jacks with a discrete transformer: contacts on no winding and cable-side centre taps that are open or on
+    /// resistors that lead to no ground through a capacitor, and
     /// the networks from them to a ground: one that is not the chassis where the board has a chassis ground, a
     /// capacitor below the rating, a network on the PHY's side. A jack with a contact or tap that goes anywhere
     /// else (power over Ethernet) is left out.
@@ -163,8 +164,10 @@ pub(crate) fn tap_of(name: &str) -> Option<String> {
 /// What a pin of the cable side goes to
 enum End {
     Open,
-    /// Networks to grounds; none for one that is not of resistors and capacitors to a ground
+    /// Networks of resistors and at least one capacitor to grounds
     Terminated(Vec<Network>),
+    /// Resistors and capacitors that lead to no ground, or to one without a capacitor on the way
+    Unfinished,
     /// Parts that are no termination: the pair is in use
     Used,
 }
@@ -189,10 +192,39 @@ fn end(cx: &Ctx, port: &Port, pin: PinId) -> End {
     if others.iter().all(test_point) {
         End::Open
     } else if others.iter().all(|p| test_point(p) || passive(p)) {
-        End::Terminated(networks(cx, net))
+        let networks = networks(cx, net);
+        if !networks.is_empty() {
+            End::Terminated(networks)
+        } else if leads_on(cx, port, net) {
+            End::Used
+        } else {
+            End::Unfinished
+        }
     } else {
         End::Used
     }
+}
+
+/// Whether resistors, ties and capacitors lead from a net to a rail or to a part other than these: the pair is in use
+fn leads_on(cx: &Ctx, port: &Port, net: NetId) -> bool {
+    let b = cx.board();
+    let ends = cx
+        .conduction()
+        .reach(cx.power(), net, Mode::Ac, Limits::default());
+    ends.iter().map(|path| path.end).any(|end| {
+        if cx.power().is_ground(end) {
+            return false;
+        }
+        cx.power().is_rail(end)
+            || net_pins(b, end).map(|p| b.pin(p).part).any(|part| {
+                let class = cx.classes().get(part);
+                let ends_here = class.is_resistor()
+                    || class.is_capacitor()
+                    || class.is_dc_tie()
+                    || class == PartClass::TestPoint;
+                ![port.jack, port.magnetics].contains(&part) && cx.fitted(part) && !ends_here
+            })
+    })
 }
 
 /// The ways from a net to a ground through resistors, ties and at least one capacitor
@@ -229,6 +261,7 @@ fn is_chassis(cx: &Ctx, net: NetId) -> bool {
 
 fn judged(cx: &Ctx, port: &Port) -> Vec<Finding> {
     let mut open: Vec<PinId> = Vec::new();
+    let mut unfinished: Vec<PinId> = Vec::new();
     // The capacitors to each ground, with the pins they terminate
     let mut to_ground: BTreeMap<NetId, (BTreeSet<PartId>, Vec<PinId>)> = BTreeMap::new();
     let mut capacitors: BTreeSet<PartId> = BTreeSet::new();
@@ -237,6 +270,10 @@ fn judged(cx: &Ctx, port: &Port) -> Vec<Finding> {
             End::Used => return Vec::new(),
             End::Open => {
                 open.push(pin);
+                continue;
+            }
+            End::Unfinished => {
+                unfinished.push(pin);
                 continue;
             }
             End::Terminated(networks) => networks,
@@ -253,7 +290,20 @@ fn judged(cx: &Ctx, port: &Port) -> Vec<Finding> {
     }
     let mut out = Vec::new();
     if !open.is_empty() {
-        out.push(open_ends(cx, port, &open));
+        out.push(ends_finding(
+            cx,
+            port,
+            &open,
+            "left open, without a Bob Smith termination",
+        ));
+    }
+    if !unfinished.is_empty() {
+        out.push(ends_finding(
+            cx,
+            port,
+            &unfinished,
+            "on resistors that lead to no ground through a capacitor, so the Bob Smith termination is not complete",
+        ));
     }
     if cx.power().grounds.keys().any(|n| is_chassis(cx, *n)) {
         for (ground, (parts, pins)) in to_ground {
@@ -265,16 +315,17 @@ fn judged(cx: &Ctx, port: &Port) -> Vec<Finding> {
     out
 }
 
-fn open_ends(cx: &Ctx, port: &Port, open: &[PinId]) -> Finding {
+/// The finding on contacts and taps without a whole termination
+fn ends_finding(cx: &Ctx, port: &Port, ends: &[PinId], what: &str) -> Finding {
     cx.finding(&META)
         .part(port.jack)
-        .pins(open.iter().copied())
+        .pins(ends.iter().copied())
         .related_parts([port.magnetics])
         .message(format!(
-            "Ethernet jack {} with magnetics {}: {} left open, without a Bob Smith termination",
+            "Ethernet jack {} with magnetics {}: {} {what}",
             designators(cx, [port.jack]),
             designators(cx, [port.magnetics]),
-            pin_list(cx, open)
+            pin_list(cx, ends)
         ))
         .fix("75 Ω from each cable-side centre tap and each unused pair to one 1 nF 2 kV capacitor to the chassis ground")
         .build()
@@ -371,7 +422,8 @@ mod tests {
 
     #[test]
     fn cable_side_terminations() {
-        // Right: J1 with T1, terminated to the chassis at 2 kV; J5 with T5, whose spare pairs carry power
+        // Right: J1 with T1, terminated to the chassis at 2 kV; J5 with T5, whose spare pairs carry power, and J8
+        // with T7, where they do so over beads. J7 with T6 lacks the capacitor of its star
         let found = crate::testing::fingerprints(&super::Eth5, "eth-5_bob_smith");
         assert_eq!(
             found,
@@ -380,6 +432,7 @@ mod tests {
                 "ETH-5:part C4",
                 "ETH-5:part C5|pin T4.7",
                 "ETH-5:part J2|pin J2.4|pin J2.5|pin J2.7|pin J2.8|pin T2.12|pin T2.9",
+                "ETH-5:part J7|pin J7.4|pin J7.5|pin J7.7|pin J7.8|pin T6.12|pin T6.9",
             ],
             "{found:?}"
         );

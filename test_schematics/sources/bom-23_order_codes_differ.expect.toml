@@ -21,6 +21,10 @@ check = "BOM-23"
 subjects = ["part U5"]
 
 [[finding]]
+check = "BOM-23"
+subjects = ["part U7"]
+
+[[finding]]
 check = "DBG-4"
 subjects = ["net unconnected-(U1-IN-Pad1)"]
 
@@ -61,6 +65,10 @@ check = "DBG-4"
 subjects = ["net unconnected-(U6-OUT-Pad5)"]
 
 [[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U7-VDD-Pad1)"]
+
+[[finding]]
 check = "DBG-7"
 subjects = ["net unconnected-(U1-EN-Pad3)", "pin U1.3"]
 
@@ -101,6 +109,10 @@ check = "DEC-1"
 subjects = ["net unconnected-(U6-IN-Pad1)"]
 
 [[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U7-VDD-Pad1)"]
+
+[[finding]]
 check = "IO-1"
 subjects = ["net unconnected-(U1-EN-Pad3)", "pin U1.3"]
 
@@ -129,6 +141,10 @@ check = "IO-1"
 subjects = ["net unconnected-(U6-EN-Pad3)", "pin U6.3"]
 
 [[finding]]
+check = "LIB-5"
+subjects = ["part U7"]
+
+[[finding]]
 check = "NAME-7"
 subjects = ["board bom-23_order_codes_differ"]
 
@@ -155,6 +171,10 @@ subjects = ["net unconnected-(U5-VDD-Pad1)", "part U5"]
 [[finding]]
 check = "RAIL-1"
 subjects = ["net unconnected-(U6-IN-Pad1)", "part U6"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U7-VDD-Pad1)", "part U7"]
 
 [[finding]]
 check = "RAIL-23"
@@ -221,6 +241,10 @@ check = "TEST-4"
 subjects = ["net unconnected-(U6-OUT-Pad5)"]
 
 [[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U7-VDD-Pad1)"]
+
+[[finding]]
 check = "WIRE-8"
 subjects = ["part D1", "pin D1.1", "pin D1.2"]
 
@@ -264,4 +288,9 @@ also = ["TEST-1"]
 [[finding]]
 check = "WIRE-8"
 subjects = ["part U6", "pin U6.1", "pin U6.2", "pin U6.5"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U7", "pin U7.1", "pin U7.2", "pin U7.3", "pin U7.4", "pin U7.5", "pin U7.6"]
 also = ["TEST-1"]

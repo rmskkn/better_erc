@@ -20,11 +20,11 @@
 
 **Example.** An AP64060 runs at 2 MHz with a 60 ns minimum on-time; 3.3 V out needs D = 0.165 at 20 V (82 ns, fine) but only 41 ns at 40 V: above about 27 V input the part cannot hold its frequency. A board whose input stops at 20 V (USB PD) is safe; one with an input up to the part's 40 V maximum is not. A 24 V to 1 V buck at 2 MHz needs 21 ns, below almost every part.
 
-**How to check.** Compute the on-time at the highest input and the duty cycle at the lowest input, and compare them with the minimum on-time and the maximum duty cycle in the datasheet. State the input range in the project file with `[nets."NAME"] voltage`.
+**How to check.** Compute the on-time at the highest input and the duty cycle at the lowest input, and compare them with the minimum on-time and the maximum duty cycle in the datasheet. State the input range in the project file with `[nets."NAME"] voltage`. `usb_vbus_min` is what a high-power USB port supplies at its connector; the cable takes up to 125 mV more, and a low-power port or a bus-powered hub may supply 4.40 V.
 
 **Fix.** A lower-frequency sibling (AP64062, 1.2 MHz), two stages, or a part with a smaller minimum on-time; on the low end a part with 100 % duty cycle (the RT5760 has it).
 
-**References.** SLVA477 §2 (Equation 1, duty cycle); AP64060 Electrical Characteristics (tON_MIN, fSW); RT5760 "Maximum Duty Cycle Operation"; Wikipedia, Buck converter.
+**References.** SLVA477 §2 (Equation 1, duty cycle); AP64060 Electrical Characteristics (tON_MIN, fSW); RT5760 "Maximum Duty Cycle Operation"; Wikipedia, Buck converter; USB 2.0 §7.2.2 (voltage drop budget), table 7-7 (VBUS of a high-power port).
 
 <!-- berc:generated (written by `just book`) -->
 

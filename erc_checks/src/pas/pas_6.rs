@@ -242,7 +242,8 @@ fn loop_filter(cx: &Ctx, edge: &Edge) -> Option<(Sets, PinId)> {
 
 /// The capacitors of the active filter around an op-amp: a net that a resistor or capacitor joins to an input and
 /// another to the output (the middle of a Sallen-Key or multiple feedback filter), with at least two capacitors there
-/// and at the input
+/// and at the input. The signal comes in at the middle through a third part: with two alone it lies in the compensation
+/// of an error amplifier, whose corners need not hold.
 fn active_filter<'c>(cx: &'c Ctx, unit: &AmpUnit) -> Vec<&'c Edge> {
     let b = cx.board();
     let net = |pin: Option<PinId>| pin.and_then(|p| b.pin(p).net);
@@ -263,7 +264,8 @@ fn active_filter<'c>(cx: &'c Ctx, unit: &AmpUnit) -> Vec<&'c Edge> {
             let feeds_back = graph
                 .edges_at(middle)
                 .any(|e| e.far(middle) == output && part_of_filter(e));
-            if middle == output || cx.power().is_power_net(middle) || !feeds_back {
+            let parts = graph.edges_at(middle).filter(|e| part_of_filter(e)).count();
+            if middle == output || cx.power().is_power_net(middle) || !feeds_back || parts < 3 {
                 continue;
             }
             let at_input = graph.edges_at(input).filter(|e| {
@@ -292,7 +294,8 @@ mod tests {
     fn timing_capacitors() {
         // C1: RT/CT of an oscillator; C3: a 555; C6 and C7: a PLL loop filter; C9 and C10: a Sallen-Key filter.
         // Right: C2, C11 and C12 (C0G). Not judged: C4 (control voltage), C5 (reset delay), C8 (supply bypass of a
-        // PLL), C13 and C14 (they keep an amplifier with a capacitive load stable)
+        // PLL), C13 and C14 (they keep an amplifier with a capacitive load stable), C15 and C16 (the compensation of
+        // the error amplifier U10)
         let found = crate::testing::fingerprints(&super::Pas6, "pas-6_timing_capacitors");
         assert_eq!(
             found,
