@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** CC nets of each Type-C connector, through series resistors and port protectors: the resistors to ground and to a rail, and the IC pins that terminate CC internally (UCPD pins by the MCU's pin data, a controller's `CC` pins by name).
+**Looks at.** CC nets of each Type-C connector, through series resistors and port protectors (connector side `C_CC1`, `CC1C` or `CC1c`, system side `CC1` or `CC1S`): the resistors to ground and to a rail, and the IC pins that terminate CC internally (UCPD pins by the MCU's pin data, a controller's `CC` pins by name).
 
 **What it catches.** Two terminations on one CC pin: a fixed 5.1 kΩ next to a PD controller or MCU (STM32 UCPD) that switches its own Rd on, several pull-downs that together make less than an Rd, or two Rp. An Rp and an Rd on one line are left to `IO-16`; on a line that joins two connectors, one at each end is the normal state.
 
@@ -18,7 +18,7 @@
 
 **Example.** A receptacle has a fixed 5.1 kΩ Rd on both CC lines, so the board powers up from a C-to-C host with an unprogrammed MCU. The CC lines also reach the UCPD of an STM32, which switches its own Rd on together with its receivers, so enabling PD makes 5.1 kΩ ∥ 5.1 kΩ. Against a 56 kΩ default Rp that is ~0.22 V on CC, at the 0.2 V Ra threshold.
 
-**How to check.** On each CC net count the resistors to ground and to a rail, plus the IC pins whose function includes CC termination (UCPD CCx, TCPC CC). More than one Rd or more than one Rp that can be present together is a finding. A port protector's dead-battery Rd beside a fixed Rd is not checked: look at it by hand.
+**How to check.** On each CC net count the resistors to ground and to a rail, plus the IC pins whose function includes CC termination (UCPD CCx, TCPC CC). More than one Rd or more than one Rp that can be present together is a finding. A port protector's dead-battery Rd beside a fixed Rd is not checked: look at it by hand. `rp_max` (100 kΩ) is a chosen value, not a figure of a standard: the largest Rp of the standard is 56 kΩ.
 
 **Fix.** One termination per pin: either the fixed resistor (and no PD) or the controller's own Rd, with the dead-battery Rd of the controller or the port protector covering the unpowered case (STM32: DBCCx tied to CCx).
 

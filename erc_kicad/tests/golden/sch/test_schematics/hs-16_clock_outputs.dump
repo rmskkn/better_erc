@@ -45,13 +45,21 @@ label / local H_P at 332.74,60.96 net /H_P
 label / local H_P at 335.28,85.09 net /H_P
 label / local H_PC at 335.28,97.79 net /H_PC
 label / local H_PC at 454.66,53.34 net /H_PC
+label / local J_N at 38.1,160.02 net /J_N
+label / local J_N at 99.06,160.02 net /J_N
+label / local J_N at 233.68,158.75 net /J_N
+label / local J_P at 38.1,157.48 net /J_P
+label / local J_P at 99.06,157.48 net /J_P
+label / local J_P at 172.72,158.75 net /J_P
 label / power +3V3 at 27.94,40.64 net +3V3
 label / power +3V3 at 30.48,110.49 net +3V3
+label / power +3V3 at 38.1,167.64 net +3V3
 label / power +3V3 at 55.88,110.49 net +3V3
 label / power +3V3 at 81.28,110.49 net +3V3
 label / power +3V3 at 88.9,35.56 net +3V3
 label / power +3V3 at 88.9,53.34 net +3V3
 label / power +3V3 at 88.9,66.04 net +3V3
+label / power +3V3 at 99.06,162.56 net +3V3
 label / power +3V3 at 106.68,110.49 net +3V3
 label / power +3V3 at 132.08,110.49 net +3V3
 label / power +3V3 at 149.86,40.64 net +3V3
@@ -73,22 +81,26 @@ label / power +3V3 at 462.28,85.09 net +3V3
 label / power +3V3 at 487.68,85.09 net +3V3
 label / power GND at 27.94,43.18 net GND
 label / power GND at 30.48,123.19 net GND
+label / power GND at 38.1,170.18 net GND
 label / power GND at 55.88,123.19 net GND
 label / power GND at 81.28,97.79 net GND
 label / power GND at 81.28,123.19 net GND
 label / power GND at 88.9,38.1 net GND
 label / power GND at 88.9,58.42 net GND
+label / power GND at 99.06,165.1 net GND
 label / power GND at 106.68,97.79 net GND
 label / power GND at 106.68,123.19 net GND
 label / power GND at 132.08,123.19 net GND
 label / power GND at 149.86,43.18 net GND
 label / power GND at 157.48,123.19 net GND
+label / power GND at 172.72,166.37 net GND
 label / power GND at 182.88,97.79 net GND
 label / power GND at 182.88,123.19 net GND
 label / power GND at 208.28,97.79 net GND
 label / power GND at 210.82,38.1 net GND
 label / power GND at 210.82,60.96 net GND
 label / power GND at 233.68,97.79 net GND
+label / power GND at 233.68,166.37 net GND
 label / power GND at 259.08,97.79 net GND
 label / power GND at 271.78,43.18 net GND
 label / power GND at 332.74,38.1 net GND
@@ -153,6 +165,10 @@ net /H_P class = Default @ sch hs-16_clock_outputs.kicad_sch note "effective net
 net /H_P kind named
 net /H_PC class = Default @ sch hs-16_clock_outputs.kicad_sch note "effective net class"
 net /H_PC kind named
+net /J_N class = Default @ sch hs-16_clock_outputs.kicad_sch note "effective net class"
+net /J_N kind named
+net /J_P class = Default @ sch hs-16_clock_outputs.kicad_sch note "effective net class"
+net /J_P kind named
 net GND class = Default @ sch hs-16_clock_outputs.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(U1-CLK1-Pad3) class = Default @ sch hs-16_clock_outputs.kicad_sch note "effective net class"
@@ -175,6 +191,10 @@ net unconnected-(U7-NC-Pad2) class = Default @ sch hs-16_clock_outputs.kicad_sch
 net unconnected-(U7-NC-Pad2) kind unconnected
 net unconnected-(U8-NC-Pad2) class = Default @ sch hs-16_clock_outputs.kicad_sch note "effective net class"
 net unconnected-(U8-NC-Pad2) kind unconnected
+net unconnected-(U13-CLK1-Pad3) class = Default @ sch hs-16_clock_outputs.kicad_sch note "effective net class"
+net unconnected-(U13-CLK1-Pad3) kind unconnected
+net unconnected-(U13-~{CLK1}-Pad4) class = Default @ sch hs-16_clock_outputs.kicad_sch note "effective net class"
+net unconnected-(U13-~{CLK1}-Pad4) kind unconnected
 part C1 field Value = 100nF @ sch hs-16_clock_outputs.kicad_sch
 part C1 flag dnp = no @ sch hs-16_clock_outputs.kicad_sch
 part C1 flag exclude_from_sim = no @ sch hs-16_clock_outputs.kicad_sch
@@ -383,6 +403,22 @@ part R10 flag on_board = yes @ sch hs-16_clock_outputs.kicad_sch
 part R10 lib Device:R sheet / symbol Device:R
 part R10 unit 1 sheet / uuid e7160000-0000-4000-8000-000000000277 line 643 at 259.08,91.44 rot 0
 part R10 value = text 150 @ sch hs-16_clock_outputs.kicad_sch note "from the Value field"
+part R11 field Value = 10k @ sch hs-16_clock_outputs.kicad_sch
+part R11 flag dnp = no @ sch hs-16_clock_outputs.kicad_sch
+part R11 flag exclude_from_sim = no @ sch hs-16_clock_outputs.kicad_sch
+part R11 flag in_bom = yes @ sch hs-16_clock_outputs.kicad_sch
+part R11 flag on_board = yes @ sch hs-16_clock_outputs.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid e7160000-0000-4000-8000-000000000446 line 1052 at 172.72,162.56 rot 0
+part R11 value = text 10k @ sch hs-16_clock_outputs.kicad_sch note "from the Value field"
+part R12 field Value = 10k @ sch hs-16_clock_outputs.kicad_sch
+part R12 flag dnp = no @ sch hs-16_clock_outputs.kicad_sch
+part R12 flag exclude_from_sim = no @ sch hs-16_clock_outputs.kicad_sch
+part R12 flag in_bom = yes @ sch hs-16_clock_outputs.kicad_sch
+part R12 flag on_board = yes @ sch hs-16_clock_outputs.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid e7160000-0000-4000-8000-000000000452 line 1068 at 233.68,162.56 rot 0
+part R12 value = text 10k @ sch hs-16_clock_outputs.kicad_sch note "from the Value field"
 part U1 field Value = PI6C557-03BLE @ sch hs-16_clock_outputs.kicad_sch
 part U1 flag dnp = no @ sch hs-16_clock_outputs.kicad_sch
 part U1 flag exclude_from_sim = no @ sch hs-16_clock_outputs.kicad_sch
@@ -479,6 +515,22 @@ part U12 flag on_board = yes @ sch hs-16_clock_outputs.kicad_sch
 part U12 lib Interface_Fixture:PCIE_SWITCH sheet / symbol Interface_Fixture:PCIE_SWITCH
 part U12 unit 1 sheet / uuid e7160000-0000-4000-8000-000000000194 line 475 at 477.52,53.34 rot 0
 part U12 value = text PCIE_SWITCH @ sch hs-16_clock_outputs.kicad_sch note "from the Value field"
+part U13 field Value = PI6C557-03BLE @ sch hs-16_clock_outputs.kicad_sch
+part U13 flag dnp = no @ sch hs-16_clock_outputs.kicad_sch
+part U13 flag exclude_from_sim = no @ sch hs-16_clock_outputs.kicad_sch
+part U13 flag in_bom = yes @ sch hs-16_clock_outputs.kicad_sch
+part U13 flag on_board = yes @ sch hs-16_clock_outputs.kicad_sch
+part U13 lib Timer_PLL:PI6C557-03B sheet / symbol Timer_PLL:PI6C557-03B
+part U13 unit 1 sheet / uuid e7160000-0000-4000-8000-000000000422 line 998 at 50.8,157.48 rot 0
+part U13 value = text PI6C557-03BLE @ sch hs-16_clock_outputs.kicad_sch note "from the Value field"
+part U14 field Value = PCIE_SWITCH @ sch hs-16_clock_outputs.kicad_sch
+part U14 flag dnp = no @ sch hs-16_clock_outputs.kicad_sch
+part U14 flag exclude_from_sim = no @ sch hs-16_clock_outputs.kicad_sch
+part U14 flag in_bom = yes @ sch hs-16_clock_outputs.kicad_sch
+part U14 flag on_board = yes @ sch hs-16_clock_outputs.kicad_sch
+part U14 lib Interface_Fixture:PCIE_SWITCH sheet / symbol Interface_Fixture:PCIE_SWITCH
+part U14 unit 1 sheet / uuid e7160000-0000-4000-8000-000000000435 line 1026 at 111.76,157.48 rot 0
+part U14 value = text PCIE_SWITCH @ sch hs-16_clock_outputs.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net /F_P
 pin C1 1 type = passive @ sch hs-16_clock_outputs.kicad_sch
 pin C1 2 name "" unit 1 net /F_PC
@@ -583,6 +635,14 @@ pin R10 1 name "" unit 1 net /F_N
 pin R10 1 type = passive @ sch hs-16_clock_outputs.kicad_sch
 pin R10 2 name "" unit 1 net GND
 pin R10 2 type = passive @ sch hs-16_clock_outputs.kicad_sch
+pin R11 1 name "" unit 1 net /J_P
+pin R11 1 type = passive @ sch hs-16_clock_outputs.kicad_sch
+pin R11 2 name "" unit 1 net GND
+pin R11 2 type = passive @ sch hs-16_clock_outputs.kicad_sch
+pin R12 1 name "" unit 1 net /J_N
+pin R12 1 type = passive @ sch hs-16_clock_outputs.kicad_sch
+pin R12 2 name "" unit 1 net GND
+pin R12 2 type = passive @ sch hs-16_clock_outputs.kicad_sch
 pin U1 1 name CLK0 unit 1 net /A_P
 pin U1 1 type = output @ sch hs-16_clock_outputs.kicad_sch
 pin U1 2 name ~{CLK0} unit 1 net /A_N
@@ -703,6 +763,26 @@ pin U12 3 name VDD unit 1 net +3V3
 pin U12 3 type = power_in @ sch hs-16_clock_outputs.kicad_sch
 pin U12 4 name VSS unit 1 net GND
 pin U12 4 type = power_in @ sch hs-16_clock_outputs.kicad_sch
+pin U13 1 name CLK0 unit 1 net /J_P
+pin U13 1 type = output @ sch hs-16_clock_outputs.kicad_sch
+pin U13 2 name ~{CLK0} unit 1 net /J_N
+pin U13 2 type = output @ sch hs-16_clock_outputs.kicad_sch
+pin U13 3 name CLK1 unit 1 net unconnected-(U13-CLK1-Pad3)
+pin U13 3 type = output @ sch hs-16_clock_outputs.kicad_sch
+pin U13 4 name ~{CLK1} unit 1 net unconnected-(U13-~{CLK1}-Pad4)
+pin U13 4 type = output @ sch hs-16_clock_outputs.kicad_sch
+pin U13 5 name VDDXD unit 1 net +3V3
+pin U13 5 type = power_in @ sch hs-16_clock_outputs.kicad_sch
+pin U13 6 name GNDXD unit 1 net GND
+pin U13 6 type = power_in @ sch hs-16_clock_outputs.kicad_sch
+pin U14 1 name REFCLKP unit 1 net /J_P
+pin U14 1 type = input @ sch hs-16_clock_outputs.kicad_sch
+pin U14 2 name REFCLKN unit 1 net /J_N
+pin U14 2 type = input @ sch hs-16_clock_outputs.kicad_sch
+pin U14 3 name VDD unit 1 net +3V3
+pin U14 3 type = power_in @ sch hs-16_clock_outputs.kicad_sch
+pin U14 4 name VSS unit 1 net GND
+pin U14 4 type = power_in @ sch hs-16_clock_outputs.kicad_sch
 sheet / name "" file hs-16_clock_outputs.kicad_sch uuid /
 source file hs-16_clock_outputs.kicad_sch
 source tool kicad

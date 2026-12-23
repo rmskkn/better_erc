@@ -14,7 +14,7 @@
 
 **Looks at.** RJ45 jacks wired to a discrete transformer: the jack contacts that are on no winding, the centre taps of the transformer (a tap named after its winding, such as `TXCT` beside `TX+` and `TX-`), and the resistors and capacitors from them to a ground.
 
-**What it catches.** Cable-side centre taps and unused pairs (4/5 and 7/8 on 10/100) left open, or terminated wrongly: returned to signal ground on a board that has a chassis ground, placed on the PHY side of the transformer, or through a capacitor rated below 2 kV (`min_capacitor_voltage`).
+**What it catches.** Cable-side centre taps and unused pairs (4/5 and 7/8 on 10/100) left open, on resistors that lead to no ground through a capacitor (the capacitor missing or not fitted), or terminated wrongly: returned to signal ground on a board that has a chassis ground, placed on the PHY side of the transformer, or through a capacitor rated below 2 kV (`min_capacitor_voltage`).
 
 **Why it matters.** The Bob Smith network (75 Ω per tap or pair into one 1 nF capacitor to chassis) gives the cable's common-mode currents a defined path to the shield and damps the resonance of unused pairs; without it they radiate and pick up noise (Ott, common-mode cable radiation). Returned to signal ground it carries that noise into the logic and defeats the transformer's isolation; a capacitor below 2 kV fails the 1500 V isolation test. TI notes it does not apply to PoE designs, where the pairs carry power.
 

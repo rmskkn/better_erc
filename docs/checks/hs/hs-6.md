@@ -23,7 +23,7 @@
 - 0, the pull-up is built in: any external pull-up is a finding.
 - A value: no pull-up at all is a finding, and so is one on D+ outside `tolerance` of the value.
 
-A pull-up on D- makes a low-speed device, so D+ is then not expected to have one. Not judged: a transceiver without part data, and a missing pull-up where a transistor, another IC or a resistor without a readable value is on the line.
+A pull-up on D- makes a low-speed device, so D+ is then not expected to have one. Not judged: a transceiver without part data, and a missing pull-up where a transistor, another IC or a resistor without a readable value is on the line. `series_max` (100 Ω), `pull_max` (10 kΩ) and `tolerance` (20 %) are chosen values, not figures of a standard.
 
 **Fix.** Remove the external pull-up on PHYs that have one; add 1.5 kΩ ± 1% to 3.0-3.6 V on those that do not, switched by a GPIO or by VBUS detection so it is only on while VBUS is present (AN4879 §3.1).
 

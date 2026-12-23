@@ -18,7 +18,7 @@
 
 **Example.** A USB dongle with more than 110 µF directly on its VBUS is plugged into a hub port: the port's VBUS droops and the hub resets. The same dongle droops a laptop's port in the same way. A 10 Ω resistor in series limits the inrush current; a load switch with soft start is the better fix.
 
-**How to check.** Decide the port role (Rd on CC, a Type-B or Micro-B receptacle). Add up the capacitance on the VBUS net and on the nets reached through ferrites, 0 Ω ties and diodes, up to the first load switch or limiter, and compare with 10 µF. Look by hand at regulators that have no soft start: their output capacitors charge from VBUS too.
+**How to check.** Decide the port role (Rd on CC, a Type-B or Micro-B receptacle). Add up the capacitance on the VBUS net and on the nets reached through ferrites, 0 Ω ties and diodes, up to the first load switch or limiter, and compare with 10 µF. Look by hand at regulators that have no soft start: their output capacitors charge from VBUS too. A transistor passes when its body diode conducts from VBUS to the load, as with a P-MOSFET against reverse polarity: the capacitors behind it charge at attach whatever its gate does. Two transistors back to back, or one whose body diode blocks, count as a switch. `tolerance` (20 %) and `limiter_min` (1 Ω) are chosen values, not figures of a standard.
 
 **Fix.** Keep ≤ 10 µF on VBUS and put the rest behind a load switch with controlled rise time (AN5225 suggests a gate-drain capacitor of 100 pF per 10 µF of load); or a dedicated inrush limiter.
 
