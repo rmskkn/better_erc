@@ -20,7 +20,7 @@
 
 **Example.** A Li-ion pack with a 10 µF 0805 MLCC straight across the cell terminals and no protection IC in front: a flex crack in that capacitor shorts the cell, the board chars before the cell's own protection reacts.
 
-**How to check.** From each terminal of the source, follow the net through diodes, ferrites, inductors and resistors of up to 1 Ω (`min_limit_resistance`). A fuse, a transistor, a switch or a jumper ends the way. Every capacitor, TVS or zener between two terminals reached like this is reported, one finding for each source. Two capacitors in series are not. Cells or packs with a protector, or stated as protected (`pack` of `BAT-1`), are left out. ICs without a fuse are left to `PIN-4`.
+**How to check.** From each terminal of the source, follow the net through diodes, ferrites, inductors and resistors of up to 1 Ω (`min_limit_resistance`, a chosen value). A fuse, a transistor, a switch or a jumper ends the way. Every capacitor, TVS or zener between two terminals reached like this is reported, one finding for each source. Two capacitors in series are not. Cells or packs with a protector, or stated as protected (`pack` of `BAT-1`), are left out. ICs without a fuse are left to `PIN-4`.
 
 **Fix.** A fuse or protection IC right at the source, and everything else after it. A capacitor that has to stay ahead of the fuse can be two in series, so that one shorted part does not short the source.
 

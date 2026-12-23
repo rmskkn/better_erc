@@ -20,7 +20,7 @@
 
 **Example.** A connector model offset by its own origin's distance from the first pin: the body hangs 2 mm out of one side of the courtyard.
 
-**How to check.** Every vertex of the placed model's mesh, projected down, tested against the courtyard's outline (every courtyard shape, even-odd), and its distance to the outline when outside. A finding when that is more than `overhang_max`, 0.1 mm by default: curves are meshed to 0.02 mm, and a model drawn at the package's largest size takes a little of the courtyard's margin. There is one finding for each library footprint, over all its parts.
+**How to check.** Every vertex of the placed model's mesh, projected down, tested against the courtyard's outline (every courtyard shape, even-odd), and its distance to the outline when outside. A finding when that is more than `overhang_max`, 0.1 mm by default, a chosen value: curves are meshed to 0.02 mm, and a model drawn at the package's largest size takes a little of the courtyard's margin. There is one finding for each library footprint, over all its parts.
 
 The check reads files of the PC it runs on, so it runs only with `libraries.read` set to `yes` ([shared settings](../../project-file.md#shared-settings)), and otherwise reports itself as not run. `berc fp model` also gives the point furthest out.
 
