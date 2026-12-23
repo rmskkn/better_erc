@@ -6,6 +6,7 @@ mod parts;
 
 pub use footprint_review::FootprintReviewView;
 pub use nets::{NetsQuery, NetsView};
+pub(crate) use parts::sheet;
 pub use parts::{PartsQuery, PartsView};
 
 use ve_app::prelude::Widget;

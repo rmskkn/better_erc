@@ -5,6 +5,7 @@ mod query;
 mod table;
 
 pub use query::PartsQuery;
+pub(crate) use table::sheet;
 
 use crate::draw;
 use crate::session::{Session, ViewScope};
