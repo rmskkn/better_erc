@@ -14,6 +14,8 @@
 //!   of `berc fields sync`.
 //! - [`lookup`]: where a net goes, through passives, with pin types and rails, and a part's pins with their nets,
 //!   the library side of `berc net` and `berc part`.
+//! - [`calc`]: what the circuits of a design do, in figures with tolerances and sources ([`erc_calc`]), the library
+//!   side of `berc calc`.
 //! - [`probe`]: where a probe reaches each net of a board, by side, the library side of `berc probe-access`.
 //! - [`place`]: symbol fields moved clear of what they overlap (`DRAW-9`, `DRAW-34`), the library side of
 //!   `berc place-fields`.
@@ -45,6 +47,7 @@ pub use erc_model as model;
 pub use erc_step as step;
 
 pub mod arrange;
+pub mod calc;
 pub mod diff;
 pub mod fields;
 pub mod fp;

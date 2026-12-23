@@ -3,12 +3,13 @@
 use crate::circuit::Circuit;
 use crate::entry::Entry;
 use crate::input::{Given, InputError, InputSpec, Inputs};
+use serde::Serialize;
 
 /// What a stub answers until it is written
 const NOT_WRITTEN: &str = "This calculation is not written yet.";
 
 /// One calculation, as a `static` of its module
-#[derive(Clone, Copy, Debug)]
+#[derive(Clone, Copy, Debug, Serialize)]
 pub struct Calculation {
     /// The word on the command line, that of its module: `divider`
     pub name: &'static str,
@@ -21,6 +22,7 @@ pub struct Calculation {
     /// What a person can give it; empty for most
     pub inputs: &'static [InputSpec],
     /// Finds the circuits and works them out
+    #[serde(skip)]
     pub run: fn(&Circuit, &Inputs) -> Answer,
 }
 

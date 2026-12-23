@@ -2,6 +2,8 @@
 
 use std::process::Command;
 
+#[path = "cli/calc.rs"]
+mod calc;
 #[path = "cli/compare.rs"]
 mod compare;
 #[path = "cli/lookup.rs"]

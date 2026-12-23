@@ -8,12 +8,14 @@
 //! | Links | [`Selection::links`] |
 //! | Power | [`Selection::power`] |
 //! | I2C | [`Selection::i2c`] |
+//! | Calculations | [`Selection::calculate`] |
 //!
 //! Linked boards are asked as one circuit: a net that runs over a connector is one row with its members, and a level
 //! is that of the project's chosen power state. Every item comes as a [`Named`] or an [`ItemRef`] of its own board.
 //!
 //! What berc cannot tell is `None` or [`Supply::Unknown`], never a zero, an empty text or off.
 
+mod calc;
 mod findings;
 mod i2c;
 mod links;
@@ -22,6 +24,7 @@ mod parts;
 mod power;
 mod supply;
 
+pub use calc::CalcItem;
 pub use findings::{FindingFilter, FindingGroup, FindingRow, GroupBy, Waived};
 pub use i2c::{I2cBusRow, I2cDeviceRow, I2cNode, I2cNodeKind, I2cPullUp};
 pub use links::{LinkEnd, LinkOrientation, LinkPin, LinkRow, LinkTable};

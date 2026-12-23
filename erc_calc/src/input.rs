@@ -5,6 +5,7 @@ use crate::circuit::{Circuit, FindError};
 use crate::reading::{Known, Spread};
 use crate::unit::Unit;
 use erc_model::{NetId, PartId, Provenance};
+use serde::Serialize;
 use std::collections::BTreeMap;
 use std::fmt;
 
@@ -12,7 +13,7 @@ use std::fmt;
 const GIVEN_BY: &str = "an input of the calculation";
 
 /// An input of a calculation
-#[derive(Clone, Copy, Debug)]
+#[derive(Clone, Copy, Debug, Serialize)]
 pub struct InputSpec {
     /// The word on the command line: `from`
     pub key: &'static str,
@@ -24,7 +25,8 @@ pub struct InputSpec {
 }
 
 /// What an input takes, with its default
-#[derive(Clone, Copy, Debug)]
+#[derive(Clone, Copy, Debug, Serialize)]
+#[serde(rename_all = "snake_case")]
 pub enum InputKind {
     /// A net by its name; none by default
     Net,
@@ -47,7 +49,7 @@ pub enum InputKind {
 }
 
 /// One option of an [`InputKind::Choice`]
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
 pub struct Choice {
     pub key: &'static str,
     pub title: &'static str,
