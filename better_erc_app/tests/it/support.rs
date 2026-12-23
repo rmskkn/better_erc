@@ -137,8 +137,10 @@ pub fn settle_until(
     while !is_done(h) {
         assert!(start.elapsed() < PATIENCE, "{what} does not happen");
         std::thread::sleep(Duration::from_millis(5));
-        settle(h);
+        // Not `settle`: the thread asks for frames when it ends, so the drawing need not come to rest yet
+        h.run_steps(2);
     }
+    settle(h);
 }
 
 /// A layout without views
