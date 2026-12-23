@@ -21,6 +21,7 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 - `DBG-19`: A series resistor of up to 100 Ω in VTref is accepted (`series_resistor_min`).
 - `RAIL-9`, `RAIL-12`, `RAIL-25`: The lowest VBUS is 4.75 V for Type-C and 4.40 V for older connectors.
 - `TEST-6`: The fix names a solder mask opening on fast and RF lines. A reset button is no test point.
+- `GND-1`: The local ground of a single regulator is not reported. No text advises to split a ground without isolation.
 
 ## [0.19.0] - 2026-12-23
 

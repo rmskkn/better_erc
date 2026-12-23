@@ -182,7 +182,7 @@ Of the 649 checks in the catalogue, better_erc runs 629. By status: 409 done, 22
 - <a id="seq-9" class="berc-in-progress"></a>💡 `SEQ-9` Output capacitors not discharged at power-off for a part that needs a full power-on reset: a quick off-on leaves it half powered · impl: judgement (NET-8) · [📖](checks/seq/seq-9.md) <!-- 21 Oct 2026 -->
 
 ### 🌐 GND - Grounds and isolation
-- <a id="gnd-1" class="berc-done"></a>⚠️ `GND-1` Split grounds without an isolated circuit: warn, point to books and pages · impl: mid (NET-5, NET-7) · [📖](checks/gnd/gnd-1.md) <!-- CHK-60 -->
+- <a id="gnd-1" class="berc-done"></a>⚠️ `GND-1` Split grounds without an isolated circuit, except the local ground of a single regulator: warn, point to books and pages · impl: mid (NET-5, NET-7) · [📖](checks/gnd/gnd-1.md) <!-- CHK-60 -->
 - <a id="gnd-2" class="berc-in-progress"></a>💡 `GND-2` Suggest a Y cap between isolated grounds · impl: mid (NET-5, NET-7) · [📖](checks/gnd/gnd-2.md) <!-- CHK-92 -->
 - <a id="gnd-3" class="berc-done"></a>⚠️ `GND-3` Analog and digital grounds joined at more than one point, or not joined at all · impl: easy (NET-5) · [📖](checks/gnd/gnd-3.md) <!-- 21 Oct 2026 -->
 - <a id="gnd-4" class="berc-done"></a>🛑 `GND-4` Net crossing an isolation barrier: a label or power symbol of one side used on the other (`GND` on the isolated side) · impl: mid (NET-7, NET-5) · [📖](checks/gnd/gnd-4.md) <!-- 21 Oct 2026 -->

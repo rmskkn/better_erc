@@ -178,7 +178,7 @@ fn bare(cx: &Ctx, net: NetId, reference: &Reference) -> Finding {
             },
         );
     }
-    f.fix("the capacitors the datasheet gives for the reference, from the pin to the analog ground")
+    f.fix("the capacitors the datasheet gives for the reference, from the pin to the ground pin beside it")
         .build()
 }
 
