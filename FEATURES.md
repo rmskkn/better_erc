@@ -917,7 +917,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [APP-7 Brand strip](features/app/APP-7-brand-strip.md): Brand strip at the start of the top bar, with the app menu.
 - 🚧 [APP-8 Shared selection and hover](features/app/APP-8-shared-selection.md): One selection and one hover for all views: a name lights the same item everywhere, and a click selects it.
 - ✅ [APP-9 Power state picker](features/app/APP-9-power-state-picker.md): The power state of each project, picked in the top bar, applies to every view.
-- 🚧 [APP-10 Edits from the app](features/app/APP-10-edits-from-the-app.md): The project file changed from the app: the voltage of a net in the inspector.
+- ✅ [APP-10 Edits from the app](features/app/APP-10-edits-from-the-app.md): The project file changed from the app: net voltages, waivers, power states and links between open projects.
 
 ## Tools (`TOOL`)
 
