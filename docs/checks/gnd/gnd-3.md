@@ -6,7 +6,7 @@
 |---|---|---|
 | warning | <span class="berc-dot berc-done">●</span> done | easy, depends on NET-5 |
 
-**Data it needs:** graph, part classes, values, rails.
+**Data it needs:** graph, part classes, values, rails, pin roles, signal following.
 
 <!-- berc:facts-end -->
 
@@ -48,6 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: one plane and no split (GND-1); a local ground of a single regulator keeps one joint, to its power ground
 ```
 
-GND-3 also fires on the test schematics of other checks: `draw-1_ground_direction`, `gnd-1_regulator_grounds`, `gnd-7_two_bonds`, `lay-5_ground_stitching`.
+GND-3 also fires on the test schematics of other checks: `gnd-1_regulator_grounds`, `gnd-7_two_bonds`.
 
 <!-- berc:generated-end -->

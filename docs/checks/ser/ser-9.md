@@ -62,6 +62,11 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: net /RS5_A, net /RS5_B, part R5
                             J5 ends the bus = true (project ser-9_rs485_termination.berc.toml connectors.J5.bus_end)
                             fix: 120 Ω from A to B at the connector, behind a switch, a mechanical relay or a solder jumper if the board can sit anywhere on the bus
+  warning    SER-9 #d9c     RS-485 bus of U14 on J14: this board sits in the middle of the bus, but R141 always terminates it with 120 Ω: a third termination lowers the differential voltage of every driver
+                            part J14, part R141, part U14
+                            related: net /RS14_A, net /RS14_B
+                            J14 ends the bus = false (project ser-9_rs485_termination.berc.toml connectors.J14.bus_end)
+                            fix: leave the termination to the two ends of the bus, or put it behind a switch, a mechanical relay or a solder jumper
   suggestion SER-9 #xnj     RS-485 bus of U10 leaves the board on J10, and R101 always terminates it with 120 Ω: that is right only at an end of the bus
                             part J10, part R101, part U10
                             related: net /RS10_A, net /RS10_B

@@ -42,7 +42,7 @@ References used throughout:
 | [`SER-6` Not the whole bus is connected to a device](ser-6.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-7` CAN TX and RX crossed between MCU and transceiver (they are not crossed, unlike UART)](ser-7.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-8` UART flow control mis-paired: CTS to CTS, or RTS of one side not to CTS of the other](ser-8.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`SER-9` RS-485 bus without termination at both ends (120 Ω) where this board is an end node; on a bus that leaves the board a single 60 Ω, or a fixed 120 Ω with no stated place](ser-9.md) | error | <span class="berc-dot berc-done">●</span> done |
+| [`SER-9` RS-485 bus without termination at both ends (120 Ω) where this board is an end node, or a 120 Ω on a node in the middle; on a bus that leaves the board a single 60 Ω, or a fixed 120 Ω with no stated place](ser-9.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-10` RS-485 without fail-safe biasing (A pulled up, B pulled down) on a transceiver without built-in fail-safe: idle bus reads noise](ser-10.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`SER-11` RS-485 DE / ~RE without a pull to the receive state: the transceiver may drive the bus while the MCU is in reset](ser-11.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`SER-12` RS-485 A/B or CAN H/L swapped against the connector's documented pinout](ser-12.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |

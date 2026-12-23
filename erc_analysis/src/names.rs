@@ -485,6 +485,33 @@ pub fn normalised(name: &str) -> String {
     if low { format!("!{out}") } else { out }
 }
 
+/// One function a pin name states: `DE/~{RE}` has two
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Function {
+    /// Upper case, without marks and separators
+    pub name: String,
+    pub active_low: bool,
+}
+
+/// The functions of a pin name, one per part between `/` and brackets
+pub fn functions(name: &str) -> Vec<Function> {
+    name.split(['/', '(', ')'])
+        .filter_map(|part| {
+            let marked = active_low(part);
+            let base = marked.as_ref().map_or(part, |m| m.base.as_str());
+            let name: String = base
+                .to_uppercase()
+                .chars()
+                .filter(char::is_ascii_alphanumeric)
+                .collect();
+            (!name.is_empty()).then_some(Function {
+                name,
+                active_low: marked.is_some(),
+            })
+        })
+        .collect()
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

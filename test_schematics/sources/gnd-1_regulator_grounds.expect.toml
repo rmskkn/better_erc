@@ -67,6 +67,7 @@ subjects = ["net /SCL", "net /SDA"]
 [[finding]]
 check = "IO-1"
 subjects = ["net /SCL", "pin U4.3"]
+cause = "WIRE-1"
 
 [[finding]]
 check = "NAME-13"
@@ -139,10 +140,12 @@ subjects = ["net GND"]
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SCL"]
+cause = "DBG-18"
 
 [[finding]]
 check = "TEST-5"
 subjects = ["net /SDA"]
+cause = "DBG-18"
 
 [[finding]]
 check = "WIRE-1"

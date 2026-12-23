@@ -198,9 +198,38 @@ fn an_rs485_bus_ends_in_one_resistor_or_in_several() {
         ("RS8", "missing"),
         // Two of 240 Ω in parallel
         ("RS9", "R91 R92 120.0"),
+        ("RS10", "R101 120.0"),
+        // One resistor for both ends of the bus
+        ("RS11", "R111 60.0"),
+        ("RS12", "R121 can be switched on and off by JP12"),
+        (
+            "RS13",
+            "U13 has a termination inside, switched by its pins TERM_TX and TERM_RX",
+        ),
+        ("RS14", "R141 120.0"),
     ]);
     let board = board("ser-9_rs485_termination");
     assert_eq!(terminations(&board, InterfaceKind::Rs485), expected);
+}
+
+#[test]
+fn a_can_transceiver_with_a_termination_inside_is_not_known() {
+    let mut board = board(DESIGN);
+    let transceiver = board.part_by_designator("U4").unwrap();
+    let resistor = board.part_by_designator("R7").unwrap();
+    for pin in board.part(resistor).pins.clone() {
+        board.pins[pin.index()].net = None;
+        for net in &mut board.nets {
+            net.pins.retain(|p| *p != pin);
+        }
+    }
+    assert_eq!(terminations(&board, InterfaceKind::Can)["CAN4"], "missing");
+    let pins = board.part(transceiver).pins.clone();
+    let is_line = |p: &PinId| board.pin(*p).name.contains("CAN");
+    let spare = pins.iter().copied().rfind(|p| !is_line(p)).unwrap();
+    board.pins[spare.index()].name = "TERM".to_owned();
+    let expected = "U4 has a termination inside, switched by its pin TERM";
+    assert_eq!(terminations(&board, InterfaceKind::Can)["CAN4"], expected);
 }
 
 #[test]
