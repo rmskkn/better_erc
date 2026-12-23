@@ -295,10 +295,10 @@ fn a_sheet_of_the_panel_leaves_its_findings() {
         panic!("the page is filtered by the sheet");
     };
     assert_eq!(sheet.name, "/Sensors/");
-    // The order code of a resistor on the first sheet
-    assert!(has_group(&h, "BOM-14"));
+    // About a connector on the first sheet
+    assert!(has_group(&h, "PIN-4"));
     let about = |h: &App, text: &str| h.query_all_by_label_contains(text).count() > 0;
-    assert!(about(&h, "I2C-11 ") && !about(&h, "BOM-14 "));
+    assert!(about(&h, "I2C-11 ") && !about(&h, "PIN-4 "));
 }
 
 #[test]
@@ -313,11 +313,7 @@ fn the_panel_leaves_out_waived_findings() {
 fn the_panel_says_that_a_project_was_not_checked() {
     let project_file = "[drawing]\nnotes = \"no_such.toml\"\n";
     let broken = copy(ESTIMATES, "panel_not_checked", project_file);
-    let mut h = with_panel(vec![schematic(DESIGN), broken], view);
-    h.state()
-        .session()
-        .apply([Request::Scope(Scope::Workspace)]);
-    settle(&mut h);
+    let mut h = with_panel(vec![broken], view);
     h.get_by_label_contains("so its findings are not known");
     // A count that is not known is no 0: the group takes a click
     click_group(&mut h, "Infos");
