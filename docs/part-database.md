@@ -163,7 +163,7 @@ A value that the datasheet does not state is left out. A check that needs it the
 | `switch_limit` | A | | The current at which a converter turns its own switch off in each cycle, at 25 °C or over temperature as the datasheet gives it. Leave it out for a controller, whose sense resistor sets the limit |
 | `theta_ja` | °C/W | `max` | The thermal resistance from junction to ambient of a regulator or MOSFET in its package, usually a figure of a variant. `doc` names the package and the board it was measured on |
 | `tripped_ohms` | Ω | `max` | The highest resistance of a resettable fuse after it has tripped once and cooled down (R1max) |
-| `ts_resistor` | Ω | | The fixed resistor to ground that replaces the thermistor on a charger's temperature input (TS), as `typ` |
+| `ts_resistor` | Ω | | The fixed resistor to ground that replaces the thermistor on a charger's temperature input (TS), as `typ`. `min` and `max`: the resistances that the charger still reads as a battery in its temperature range |
 | `unit_load` | | `max` | The load that an RS-485 transceiver puts on the bus, in unit loads: 0.125 for a 1/8 UL part |
 | `usb_pull_up` | Ω | | The external D+ pull-up that a USB 2.0 device needs, as `typ`: 0 if the part has one built in |
 | `usb_rate` | bit/s | `max` | The highest bit rate that a USB 2.0 transceiver signals at: 480e6 for one with high speed, 12e6 for one with full speed only |
