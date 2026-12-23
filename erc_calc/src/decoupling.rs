@@ -246,7 +246,7 @@ impl Loss {
             inputs.push(Input::new(name.clone(), doc, source.clone()));
             found.push(curve.clone());
         }
-        (!found.is_empty()).then(|| Loss {
+        (!found.is_empty()).then_some(Loss {
             bias: Bias::Curves(found),
             basis: "bias curve",
             inputs,

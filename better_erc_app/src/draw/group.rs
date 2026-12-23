@@ -14,10 +14,13 @@ const ROW_HEIGHT: f32 = 24.0;
 /// The side of a group's icon, points
 const ICON: f32 = 16.0;
 
-/// How many rows of the page a group has
+/// The number at the right of a group's row
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum GroupCount {
+    /// How many rows of the page the group has: with 0 it takes no click
     Known(usize),
+    /// How many of something the row's item holds, such as a controller's conflicts: with 0 the row still takes a click
+    Inside(usize),
     /// Why it is not known
     Unknown(String),
 }
@@ -55,7 +58,7 @@ impl<F: GroupFilter> Filtered<'_, F> {
         let is_on = is_current || group.count != GroupCount::Known(0);
         let label = group.filter.label();
         let count = match &group.count {
-            GroupCount::Known(count) => count.to_string(),
+            GroupCount::Known(count) | GroupCount::Inside(count) => count.to_string(),
             GroupCount::Unknown(_) => "—".to_owned(),
         };
         let response = paint(ui, group.icon, (&label, &count), (is_on, is_current));

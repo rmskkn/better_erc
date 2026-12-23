@@ -1156,7 +1156,7 @@ impl<'a> Found<'a> {
             let point = Point::of(topology, [v[0], v[1]], v[4] / phases, v[2], v[3]);
             point.map_or(f64::NAN, |p| formula(&p, &v[5..]))
         };
-        let found = compute(unit, &from, &at)?;
+        let found = compute(unit, &from, at)?;
         let (input, output) = (
             self.input.clone()?,
             self.output.as_ref().map_err(Clone::clone)?,
@@ -1173,7 +1173,7 @@ impl<'a> Found<'a> {
             ..input
         });
         from[0] = &turn;
-        let turn = compute(unit, &from, &at)?.spread;
+        let turn = compute(unit, &from, at)?.spread;
         Ok(Known {
             spread: Spread {
                 low: found.spread.low.min(turn.low),

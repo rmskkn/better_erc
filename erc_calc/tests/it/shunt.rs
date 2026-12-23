@@ -33,7 +33,7 @@ fn titled<'a>(entries: &'a [Entry], title: &str) -> &'a Entry {
     entry.unwrap_or_else(|| panic!("no entry {title} among {titles:?}"))
 }
 
-fn cell<'a>(entry: &'a Entry, row: usize, column: usize) -> &'a Value {
+fn cell(entry: &Entry, row: usize, column: usize) -> &Value {
     let table = entry
         .table("Resistors")
         .expect("the table of the resistors");

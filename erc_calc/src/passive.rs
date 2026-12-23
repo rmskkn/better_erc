@@ -1107,11 +1107,10 @@ fn bank(cx: &Circuit, net: NetId) -> Vec<PartId> {
             let is_ground = cx.power.is_ground(far);
             match edge.element {
                 Element::Capacitor(_) if is_ground => found.push(edge.part),
-                Element::Short | Element::Resistor(Some(0.0)) if !is_ground => {
-                    if nets.insert(far) {
+                Element::Short | Element::Resistor(Some(0.0)) if !is_ground
+                    && nets.insert(far) => {
                         todo.push(far);
                     }
-                }
                 _ => {}
             }
         }
