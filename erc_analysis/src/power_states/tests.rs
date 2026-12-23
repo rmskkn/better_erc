@@ -107,6 +107,33 @@ impl Bench {
         })
     }
 
+    /// Adds a state as the project gives it: the nets that are off, and those with a voltage
+    fn give(&mut self, name: &str, off: &[&str], volts: &[(&str, f64)]) {
+        let exact = |v: f64| Span {
+            min: v,
+            nominal: v,
+            max: v,
+        };
+        let state = GivenState {
+            name: name.to_owned(),
+            off: off.iter().map(|n| self.net(n)).collect(),
+            volts: volts.iter().map(|(n, v)| (self.net(n), exact(*v))).collect(),
+            source: Provenance::ProjectFile {
+                file: "t.berc.toml".to_owned(),
+                key: format!("power_states.{name}"),
+            },
+        };
+        self.states.give(vec![state], &self.tree, &self.board);
+    }
+
+    fn state(&self, name: &str) -> &PowerState {
+        self.states.states.iter().find(|s| s.name == name).unwrap()
+    }
+
+    fn level(&self, state: &str, net: &str) -> Option<Level> {
+        self.state(state).level(self.net(net))
+    }
+
     fn sources(&self) -> Vec<&str> {
         let sources = self.states.sources.iter();
         sources
@@ -429,4 +456,156 @@ fn a_battery_on_a_net_without_a_rail_name() {
         ldo!("U1", "+VSYS", "+VSYS", "+3V3"),
     ]);
     assert!(b.states.has_origin(b.net("+3V3")));
+}
+
+/// A battery with a regulator that is always on, an MCU on it, and a regulator the MCU switches
+fn sleeper() -> Bench {
+    Bench::of(&[
+        battery!("BT1", "+VBAT"),
+        ldo!("U1", "+VBAT", "+VBAT", "+3V3"),
+        two!("R1", "Device:R", "0", "+3V3", "+3V3A"),
+        mcu!("U2", "+3V3", "/RUN"),
+        mcu!("U4", "+3V3A", "/OTHER"),
+        ldo!("U3", "+3V3", "/RUN", "+1V8"),
+    ])
+}
+
+#[test]
+fn a_state_of_the_project_says_what_is_off_and_at_which_voltage() {
+    let mut b = sleeper();
+    b.give("sleep", &["+1V8"], &[("+3V3", 1.8)]);
+    assert_eq!(b.level("sleep", "+1V8"), Some(Level::Off));
+    assert_eq!(b.level("sleep", "+3V3"), Some(Level::On));
+    assert_eq!(b.level("sleep", "+3V3A"), Some(Level::On), "through 0 Ohm");
+    assert_eq!(b.level("sleep", "+VBAT"), Some(Level::Unknown), "not named");
+    let volts = |state: &str, net: &str| b.state(state).voltage(b.net(net)).map(|s| s.nominal);
+    assert_eq!(volts("sleep", "+3V3"), Some(1.8));
+    assert_eq!(volts("sleep", "+3V3A"), Some(1.8));
+    assert_eq!(volts("sleep", "+VBAT"), None);
+    assert_eq!(volts("everything on", "+3V3"), None);
+}
+
+#[test]
+fn a_rail_fed_only_from_one_that_is_off_is_off() {
+    let mut b = sleeper();
+    b.give("shelf", &["+3V3"], &[("+VBAT", 3.7)]);
+    assert_eq!(b.level("shelf", "+1V8"), Some(Level::Off));
+    assert_eq!(b.level("shelf", "+3V3A"), Some(Level::Off));
+    // The schematic has no way to it: the enable of U1 is on its own input
+    let why = b.why("+3V3", "+VBAT");
+    assert_eq!(
+        why.as_deref(),
+        Some("the product is in the state `shelf` of the project file")
+    );
+}
+
+#[test]
+fn a_rail_the_project_puts_at_zero_volts_is_off() {
+    let mut b = sleeper();
+    b.give("flat", &[], &[("+VBAT", 0.0)]);
+    for net in ["+VBAT", "+3V3", "+1V8"] {
+        assert_eq!(b.level("flat", net), Some(Level::Off), "{net}");
+    }
+    assert_eq!(b.state("flat").voltage(b.net("+VBAT")), None);
+}
+
+#[test]
+fn a_regulator_is_not_known_to_run_in_a_state_of_the_project() {
+    let mut b = sleeper();
+    b.give("low", &[], &[("+VBAT", 3.0)]);
+    assert_eq!(b.level("low", "+3V3"), Some(Level::Unknown));
+    assert_eq!(b.level("low", "+1V8"), Some(Level::Unknown));
+}
+
+#[test]
+fn a_state_of_the_project_takes_the_place_of_one_with_its_name() {
+    let mut b = sleeper();
+    let before = b.states.states.len();
+    b.give("BT1 absent", &["+VBAT"], &[]);
+    b.give("everything on", &["+VBAT"], &[]);
+    b.give("sleep", &["+1V8"], &[]);
+    assert_eq!(b.states.states.len(), before + 1);
+    assert!(b.state("BT1 absent").source.is_some());
+    assert!(b.state("everything on").source.is_none());
+    assert_eq!(b.states.states.last().unwrap().name, "sleep");
+}
+
+#[test]
+fn a_board_without_a_supply_takes_a_state_of_the_project() {
+    let mut b = Bench::of(&[two!("R1", "Device:R", "10k", "/A", "/B")]);
+    assert_eq!(b.state_names(), BTreeSet::from(["everything on"]));
+    b.give("sleep", &[], &[]);
+    assert_eq!(b.level("sleep", "/A"), None);
+}
+
+#[test]
+fn a_regulator_without_its_bias_supply_is_off() {
+    let b = Bench::of(&[
+        usb!("J1", "+5V_USB"),
+        battery!("BT1", "+VBAT"),
+        (
+            "U1",
+            "Regulator_Linear:LDO_BIAS_Test",
+            "LDO",
+            "Linear regulator",
+            &[
+                ("IN", "power_in", "+VBAT"),
+                ("BIAS", "power_in", "+5V_USB"),
+                ("GND", "power_in", "GND"),
+                ("OUT", "power_out", "+1V0"),
+            ],
+        ),
+    ]);
+    assert_eq!(b.level("everything on", "+1V0"), Some(Level::On));
+    assert_eq!(b.level("J1 absent", "+VBAT"), Some(Level::On));
+    assert_eq!(b.why("+1V0", "+VBAT").as_deref(), Some("J1 is absent"));
+    assert!(b.states.needs(b.net("+1V0"), b.net("+5V_USB")));
+}
+
+/// A regulator on the battery that an MCU on the USB supply switches, with a resistor from the enable to `pull`
+fn switched_from_usb(pull: Option<&str>) -> Bench {
+    let mut parts: Vec<Row> = vec![
+        usb!("J1", "+5V_USB"),
+        battery!("BT1", "+VBAT"),
+        ldo!("U1", "+5V_USB", "+5V_USB", "+3V3"),
+        mcu!("U2", "+3V3", "/RUN"),
+        ldo!("U3", "+VBAT", "/RUN", "+1V8"),
+    ];
+    let pins;
+    if let Some(net) = pull {
+        pins = [("~", P, "/RUN"), ("~", P, net)];
+        parts.push(("R1", "Device:R", "100k", "", &pins));
+    }
+    Bench::of(&parts)
+}
+
+#[test]
+fn the_pull_decides_when_the_switching_mcu_has_no_supply() {
+    let cases = [
+        (None, Level::Unknown),
+        (Some("GND"), Level::Off),
+        (Some("+VBAT"), Level::On),
+        (Some("+3V3"), Level::Off),
+    ];
+    for (pull, expected) in cases {
+        let b = switched_from_usb(pull);
+        assert_eq!(b.level("everything on", "+1V8"), Some(Level::On), "{pull:?}");
+        assert_eq!(b.level("J1 absent", "+3V3"), Some(Level::Off), "{pull:?}");
+        assert_eq!(b.level("J1 absent", "+1V8"), Some(expected), "{pull:?}");
+        assert_eq!(b.level("+1V8 off", "+1V8"), Some(Level::Off), "{pull:?}");
+    }
+}
+
+#[test]
+fn an_mcu_that_holds_its_own_supply_can_let_it_go() {
+    let b = Bench::of(&[
+        battery!("BT1", "+VBAT"),
+        ldo!("U1", "+VBAT", "/KEEP", "+3V3"),
+        mcu!("U2", "+3V3", "/KEEP"),
+        two!("R1", "Device:R", "100k", "/KEEP", "GND"),
+    ]);
+    assert_eq!(b.level("everything on", "+3V3"), Some(Level::On));
+    assert_eq!(b.level("+3V3 off", "+3V3"), Some(Level::Off));
+    let why = b.why("+3V3", "+VBAT");
+    assert_eq!(why.as_deref(), Some("U2.3 (PA0) switches off U1.3 (EN)"));
 }

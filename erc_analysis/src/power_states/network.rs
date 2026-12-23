@@ -1,7 +1,7 @@
 //! The sources and feeds of a board: what may bring each net up, and which way power goes through the parts that
 //! could pass it either way.
 
-use super::{Control, Feed, PowerSource, PowerStates, Sources};
+use super::{Bias, Control, Feed, PowerSource, PowerStates, Sources};
 use crate::conduction::Element;
 use crate::feed::{MAX_FEED_OHMS, SourceKind, negative_terminal};
 use crate::graph::part_nets;
@@ -18,6 +18,7 @@ struct Passage {
     a: NetId,
     b: NetId,
     enable: Option<PinId>,
+    bias: Option<Bias>,
     control: Fact<Control>,
     way: Way,
 }
@@ -60,6 +61,7 @@ impl Passage {
             from,
             to,
             enable: self.enable,
+            bias: self.bias.clone(),
             control,
         }
     }
@@ -103,12 +105,25 @@ pub(super) fn build(src: Sources) -> PowerStates {
     let live = reached(&feeds, roots);
     let rails = src.power.rails.keys().copied();
     unclear.extend(rails.filter(|net| !live.contains(net)));
+    for feed in &mut feeds {
+        feed.bias = feed.bias.take().and_then(|b| b.followed(&live));
+    }
+    let supplies = src.driver_supplies(&feeds, &live);
 
     PowerStates {
         sources,
         feeds,
         unclear,
+        supplies,
         ..PowerStates::default()
+    }
+}
+
+impl Bias {
+    /// The bias rails power is known to reach: no state can tell that another one is off
+    fn followed(mut self, live: &BTreeSet<NetId>) -> Option<Bias> {
+        self.rails.retain(|net| live.contains(net));
+        (!self.rails.is_empty()).then_some(self)
     }
 }
 
@@ -219,6 +234,49 @@ impl Sources<'_> {
         }
     }
 
+    /// The supplies a converter needs beside the input its output current comes from
+    fn bias(self, c: &Converter) -> Option<Bias> {
+        let input = c.power_input?;
+        let others = c.inputs.iter().copied();
+        let rails: BTreeSet<NetId> = others
+            .filter(|net| *net != input && self.carries(*net))
+            .collect();
+        (!rails.is_empty()).then_some(Bias {
+            rails,
+            // The bias of a switching converter is often a second supply it can do without
+            is_required: matches!(c.kind, ConverterKind::Linear | ConverterKind::LoadSwitch),
+        })
+    }
+
+    /// The supplies of the parts whose pins drive the feeds, by the pin. A connector and a switch have none, and a part
+    /// with a supply that is not followed back to a source is left out: nothing tells when it is off.
+    fn driver_supplies(
+        self,
+        feeds: &[Feed],
+        live: &BTreeSet<NetId>,
+    ) -> BTreeMap<PinId, BTreeSet<NetId>> {
+        let b = self.view.board;
+        let mut of_part: BTreeMap<PartId, BTreeSet<NetId>> = BTreeMap::new();
+        for (net, pins) in &self.tree.loads {
+            for pin in pins {
+                of_part.entry(b.pin(*pin).part).or_default().insert(*net);
+            }
+        }
+        let drivers = feeds.iter().filter_map(|f| match &f.control.value {
+            Control::Driven { driver, others, .. } => Some(others.iter().chain([driver])),
+            _ => None,
+        });
+        drivers
+            .flatten()
+            .filter_map(|pin| {
+                let part = b.pin(*pin).part;
+                let nets = of_part.get(&part)?;
+                let is_known = !self.classes.get(part).is_connector() && nets.is_subset(live);
+                is_known.then(|| (*pin, nets.clone()))
+            })
+            .collect()
+    }
+
     /// The converters from each input that can carry the output current, and between the outputs of a charger with its
     /// battery and system rail. Load switches are passages: some are used from their output to their input.
     fn converters(self) -> Vec<Feed> {
@@ -238,6 +296,7 @@ impl Sources<'_> {
                 from,
                 to,
                 enable: c.enable,
+                bias: self.bias(c),
                 control: follows_itself(control.clone(), from),
             }));
         }
@@ -248,6 +307,7 @@ impl Sources<'_> {
                     from: *from,
                     to: *to,
                     enable: None,
+                    bias: None,
                     control: Fact::new(
                         Control::Always,
                         Provenance::Assumed {
@@ -297,6 +357,7 @@ impl Sources<'_> {
                     from: *from,
                     to: *to,
                     enable: None,
+                    bias: None,
                     control: control.clone(),
                 }));
             }
@@ -320,6 +381,7 @@ impl Sources<'_> {
                 a: edge.a,
                 b: edge.b,
                 enable,
+                bias: None,
                 control,
                 way,
             };
@@ -328,6 +390,7 @@ impl Sources<'_> {
                 from,
                 to,
                 enable: None,
+                bias: None,
                 control: Self::always("no switch on the way"),
             };
             match edge.element {
@@ -371,6 +434,7 @@ impl Sources<'_> {
                             driver,
                             high: true,
                             others: BTreeSet::new(),
+                            idle: None,
                         },
                         Provenance::Derived {
                             rule: format!("the switch {name}"),
@@ -401,6 +465,7 @@ impl Sources<'_> {
                 a: from,
                 b: to,
                 enable: c.enable,
+                bias: self.bias(c),
                 control: follows_itself(control.clone(), from),
                 way: Way::Pins,
             }));
@@ -452,6 +517,7 @@ impl Sources<'_> {
                     from,
                     to: *to,
                     enable: c.enable,
+                    bias: self.bias(c),
                     control: follows_itself(control.clone(), from),
                 }));
             }

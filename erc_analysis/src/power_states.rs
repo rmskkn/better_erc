@@ -11,9 +11,13 @@
 //!
 //! What no source states stays [`Level::Unknown`]: a rail without a known origin, an enable nothing is known to set, a
 //! supply selected by an analog switch. An answer that rests on one is assumed.
+//!
+//! The project can add states the schematic does not tell, such as sleep ([`GivenState`]), with the voltages the rails
+//! have in them.
 
 mod control;
 mod evaluate;
+mod given;
 mod network;
 #[cfg(test)]
 mod tests;
@@ -23,10 +27,15 @@ use crate::conduction::Conduction;
 use crate::feed::{Feeds, SourceKind};
 use crate::pins::Pins;
 use crate::power::Power;
-use crate::power_tree::PowerTree;
+use crate::power_tree::{PowerTree, Span};
 use erc_model::{Board, Fact, NetId, PartId, PinId, Provenance, View};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet, VecDeque};
+
+pub use given::GivenState;
+
+/// The name of the state with every source present and every switch on
+pub const EVERYTHING_ON: &str = "everything on";
 
 /// Whether a net has its supply, the least certain in the middle
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord, Serialize, Deserialize)]
@@ -64,9 +73,20 @@ pub enum Control {
         high: bool,
         /// The other pins that drive the same line
         others: BTreeSet<PinId>,
+        /// What the pulls on the line make of it while no driver has a supply; `None` when that is not known. Never
+        /// `Driven` nor `Unknown`.
+        idle: Option<Box<Control>>,
     },
     /// The rule of the fact says what is not known
     Unknown,
+}
+
+/// The supplies a part needs beside the one it passes on, such as the `VBIAS` of a load switch
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Bias {
+    pub rails: BTreeSet<NetId>,
+    /// Without them the part passes nothing; else it is not known what it does
+    pub is_required: bool,
 }
 
 /// A part that brings a net up from another one
@@ -77,6 +97,7 @@ pub struct Feed {
     pub to: NetId,
     /// The pin that switches it: an enable, a gate or a base
     pub enable: Option<PinId>,
+    pub bias: Option<Bias>,
     pub control: Fact<Control>,
 }
 
@@ -92,13 +113,18 @@ pub enum Cause {
 }
 
 /// One combination of sources and switches
-#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
 pub struct PowerState {
-    /// `everything on`, `+3V3_GPS off`, `J1 absent`, `only BT1`
+    /// `everything on`, `+3V3_GPS off`, `J1 absent`, `only BT1`, or the project's own name for it
     pub name: String,
+    /// Empty for everything on and for a state the project gives
     pub causes: BTreeSet<Cause>,
+    /// Where the project gives the state; `None` for one read from the schematic
+    pub source: Option<Provenance>,
     /// Of every net power reaches in some state, and of every rail
     levels: BTreeMap<NetId, Level>,
+    /// The voltages the project gives for this state, and those of the rails they are passed on to
+    volts: BTreeMap<NetId, Span>,
 }
 
 impl PowerState {
@@ -113,6 +139,12 @@ impl PowerState {
 
     pub fn is_off(&self, net: NetId) -> bool {
         self.level(net) == Some(Level::Off)
+    }
+
+    /// The voltage of a net where this state gives one; `None` where nothing says that it differs from the one with
+    /// everything on
+    pub fn voltage(&self, net: NetId) -> Option<Span> {
+        self.volts.get(&net).copied()
     }
 }
 
@@ -144,6 +176,9 @@ pub struct Switched {
 impl OffWhile {
     /// The reason as a phrase that follows "off when": `U1.12 (PA3) switches off U5.3 (EN)`, `J1 is absent`
     pub fn reason(&self, board: &Board) -> String {
+        if self.causes.is_empty() && self.state != EVERYTHING_ON {
+            return format!("the product is in the state `{}` of the project file", self.state);
+        }
         // On only while another supply is absent
         if self.causes.is_empty() {
             return "every supply is present".to_owned();
@@ -210,7 +245,7 @@ pub struct PowerStates {
     pub sources: Vec<PowerSource>,
     pub feeds: Vec<Feed>,
     /// Everything on first, then each switched supply off, each source absent, and each source alone. A state that
-    /// takes no rail off is left out.
+    /// takes no rail off is left out. The states the project gives come last.
     pub states: Vec<PowerState>,
     /// The states that change no rail, only nets behind a transistor or switch such as the supply of pull-ups
     minor: Vec<PowerState>,
@@ -220,6 +255,8 @@ pub struct PowerStates {
     unclear: BTreeSet<NetId>,
     /// The level each driver has with everything on
     usual: BTreeMap<PinId, bool>,
+    /// The supplies of the part of each driver, where all of them are followed back to a source
+    supplies: BTreeMap<PinId, BTreeSet<NetId>>,
 }
 
 /// The analyses the states are read from
@@ -266,16 +303,35 @@ impl PowerStates {
 
     /// The shortest reason for `off` to be off while `on` is on. `None` when that cannot happen, as far as the
     /// schematic says, and when the supply of either is not followed back to a source ([`PowerStates::has_origin`]).
+    /// A state the project gives needs no such source, and answers where the schematic has no certain reason.
     ///
     /// The fact is assumed when the answer rests on a control nothing states: a check that needs certainty skips it by
     /// [`Provenance::is_estimate`], another one hands the fact's source to its finding.
     pub fn off_while(&self, off: NetId, on: NetId) -> Option<Fact<OffWhile>> {
-        if off == on || !self.has_origin(off) || !self.has_origin(on) {
+        if off == on {
             return None;
         }
+        let is_followed = self.has_origin(off) && self.has_origin(on);
         let holds = |s: &&PowerState| s.is_on(on) && s.is_off(off);
-        if let Some(state) = self.states.iter().chain(&self.minor).find(holds) {
+        let mut derived = self.states.iter().filter(|s| s.source.is_none());
+        let derived = derived.find(holds).or_else(|| self.minor.iter().find(holds));
+        if let Some(state) = derived.filter(|_| is_followed) {
             return Some(self.explained(state, off, on, false));
+        }
+        for state in self.states.iter().filter(holds) {
+            if let Some(source) = &state.source {
+                let value = OffWhile {
+                    on,
+                    off,
+                    state: state.name.clone(),
+                    causes: Vec::new(),
+                    switches: Vec::new(),
+                };
+                return Some(Fact::new(value, source.clone()));
+            }
+        }
+        if !is_followed {
+            return None;
         }
         let state = self.possible.iter().find(holds)?;
         Some(self.explained(state, off, on, true))
@@ -334,6 +390,24 @@ impl PowerStates {
             .collect()
     }
 
+    /// The nets a feed needs: what it passes on, its bias, and what sets its control
+    pub fn rests_on(&self, feed: &Feed) -> BTreeSet<NetId> {
+        let mut nets = BTreeSet::from([feed.from]);
+        nets.extend(feed.bias.iter().flat_map(|b| &b.rails));
+        let mut control = Some(&feed.control.value);
+        while let Some(now) = control.take() {
+            match now {
+                Control::Rails { rails, .. } => nets.extend(rails),
+                Control::Driven { driver, idle, .. } => {
+                    nets.extend(self.supplies.get(driver).into_iter().flatten());
+                    control = idle.as_deref();
+                }
+                Control::Always | Control::Never | Control::Unknown => {}
+            }
+        }
+        nets
+    }
+
     /// The feeds a net's supply may come through, by index
     fn behind(&self, net: NetId) -> BTreeSet<usize> {
         let mut nets = BTreeSet::from([net]);
@@ -342,11 +416,7 @@ impl PowerStates {
         while let Some(net) = open.pop() {
             for (i, feed) in self.feeds.iter().enumerate().filter(|(_, f)| f.to == net) {
                 out.insert(i);
-                let rails = match &feed.control.value {
-                    Control::Rails { rails, .. } => rails.iter().copied().collect(),
-                    _ => Vec::new(),
-                };
-                for next in std::iter::once(feed.from).chain(rails) {
+                for next in self.rests_on(feed) {
                     if nets.insert(next) {
                         open.push(next);
                     }
