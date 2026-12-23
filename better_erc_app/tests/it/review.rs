@@ -346,6 +346,82 @@ fn a_reject_right_after_an_approve_does_not_race_it() {
     }
 }
 
+/// The names of the list that are in sight and how high they are
+fn names_in_list(h: &App) -> Vec<(i32, String)> {
+    let names: Vec<String> = rows(h, Reviewed::Nets)
+        .into_iter()
+        .map(|r| r.item.name)
+        .collect();
+    let labels = h.get_all_by_role(Role::Label);
+    let mut found: Vec<(i32, String)> = labels
+        .filter(|l| l.rect().left() < 200.0)
+        .filter_map(|l| Some((l.rect().top().round() as i32, l.value()?)))
+        .filter(|(_, text)| names.contains(text))
+        .collect();
+    found.sort();
+    found
+}
+
+/// The app with room for a few rows only
+fn open_low(scratch: &str) -> App {
+    let mut h = open(scratch);
+    h.set_size(egui::vec2(1300.0, 300.0));
+    settle(&mut h);
+    let all = rows(&h, Reviewed::Nets).len();
+    assert!(names_in_list(&h).len() < all, "every row is in sight");
+    h
+}
+
+/// Opens the first net and scrolls the list to its end, so that the first two are out of sight
+fn scroll_away(h: &mut App) {
+    let nets = rows(h, Reviewed::Nets);
+    open_item(h, &nets[0].item.name);
+    let (top, _) = names_in_list(h)[1];
+    h.hover_at(egui::pos2(100.0, top as f32));
+    h.event(egui::Event::MouseWheel {
+        unit: egui::MouseWheelUnit::Point,
+        delta: egui::vec2(0.0, -900.0),
+        phase: egui::TouchPhase::Move,
+        modifiers: egui::Modifiers::NONE,
+    });
+    // A tooltip would be among the labels
+    h.remove_cursor();
+    settle(h);
+    assert!(!is_in_sight(h, &nets[0]) && !is_in_sight(h, &nets[1]));
+}
+
+fn is_in_sight(h: &App, net: &ReviewRow) -> bool {
+    names_in_list(h).iter().any(|(_, n)| *n == net.item.name)
+}
+
+/// The first selected net is out of sight above: the list would scroll up to it
+#[test]
+fn a_click_in_the_list_leaves_it_in_place() {
+    let mut h = open_low("review-click");
+    scroll_away(&mut h);
+    let before = names_in_list(&h);
+    let (_, name) = before[before.len() / 2].clone();
+    let label = h.get_all_by_label(&name).next().unwrap();
+    label.click_modifiers(egui::Modifiers::COMMAND);
+    h.remove_cursor();
+    settle(&mut h);
+    assert!(is_selected(&h, &row(&h, Reviewed::Nets, &name)));
+    assert_eq!(names_in_list(&h), before);
+}
+
+#[test]
+fn the_list_scrolls_to_what_the_page_opens_by_itself() {
+    for button in ["Next", "Approve"] {
+        let mut h = open_low(&format!("review-scroll-{button}"));
+        let nets = rows(&h, Reviewed::Nets);
+        scroll_away(&mut h);
+        h.get_by_label(button).click();
+        settle_until(&mut h, "the next item", |h| is_selected(h, &nets[1]));
+        settle(&mut h);
+        assert!(is_in_sight(&h, &nets[1]), "{button}");
+    }
+}
+
 #[test]
 fn a_ctrl_click_on_a_name_opens_nothing() {
     let mut h = open("review-ctrl");
@@ -407,6 +483,29 @@ fn a_refused_verdict_says_why_and_keeps_the_text() {
         std::fs::read_to_string(review_file(&path)).unwrap(),
         "review = 3"
     );
+}
+
+/// The files stay as they are after the refusal: only the reload tells the page that the write is over
+#[cfg(unix)]
+#[test]
+fn the_buttons_come_back_after_a_refused_write() {
+    use std::os::unix::fs::PermissionsExt;
+    let path = copy(DESIGN, "review-read-only", "");
+    let mut h = open_path(path.clone());
+    open_item(&mut h, "/A_SDA");
+    let dir = path.parent().unwrap();
+    let set_mode = |mode| {
+        std::fs::set_permissions(dir, std::fs::Permissions::from_mode(mode)).unwrap();
+    };
+    set_mode(0o555);
+    h.get_by_label("Approve").click();
+    h.run_steps(2);
+    assert!(is_off(&h, "Approve") && is_off(&h, "Reject"));
+    settle_until(&mut h, "the buttons", |h| !is_off(h, "Approve"));
+    set_mode(0o755);
+    assert!(!review_file(&path).exists());
+    let net = row(&h, Reviewed::Nets, "/A_SDA");
+    assert_eq!(net.standing, Standing::Open);
 }
 
 #[test]

@@ -143,6 +143,7 @@ impl Widget for ReviewView {
                 |ui, rows, out| self.show(ui, all, rows, out),
             );
         });
+        self.kept.follow.own(&out);
         session.apply(out);
     }
 
@@ -263,6 +264,15 @@ impl ReviewView {
                     act = detail::show(ui, all.focus, (form, &detail), &mut draft, &mut asked);
                 },
             );
+        // A net named in the open item opens when it is reviewed too
+        let named = asked.iter().find_map(|request| match request {
+            Request::Select(items) => rows.iter().find(|r| r.members == *items),
+            _ => None,
+        });
+        if let Some(row) = named {
+            self.kept.open = Some(row.item.item.clone());
+            self.kept.scroll_to = self.kept.open.clone();
+        }
         out.append(&mut asked);
 
         let next = next_to_review(rows, shown, place);
