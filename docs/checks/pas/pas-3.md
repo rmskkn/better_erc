@@ -24,6 +24,8 @@
 
 The leakage is the most that the maker allows. For an electrolytic capacitor this limit has a floor of about a microamp, and the maker gives no lower limit for a lower voltage. The check is quiet if the part data gives no charge current or no end voltage, if an output or a connector drives the pin, and on a capacitor without a leakage figure.
 
+The defaults of `stall_share` and `slow_share` are chosen values: no source states them.
+
 **Fix.** A ceramic (X7R or C0G) soft-start capacitor; for very long ramps a different soft-start method (a slower reference, an RC on the enable, or a sequencer).
 
 **References.** ADP7118 Rev. H, specification table (soft-start source current 1.15 µA) and "Soft Start" (`SSTIME` equation); KEM-POLY; PAN-FR; NIC-POLY (leakage of electrolytics and polymers).

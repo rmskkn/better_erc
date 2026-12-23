@@ -24,6 +24,8 @@
 
 Resonant capacitors, class-D output filters and capacitive droppers are not recognized.
 
+The default of `swing` is a chosen value: no source states it.
+
 **Fix.** C0G/NP0 ceramics (high-voltage C0G series exist) or polypropylene film.
 
 **References.** VIS-FILM; KEM-X7R and KEM-C0G (dissipation factor).

@@ -24,6 +24,8 @@
 
 The check is quiet if the part data gives no backup current, or the capacitor has no leakage figure. For a part whose order code says nothing, state it in a [part file](../../part-series.md). Hold capacitors of sample-and-hold circuits and peak detectors are not judged: the droop they may have is not stated anywhere.
 
+The defaults of `load_share` and `farads_min` are chosen values: no source states them.
+
 **Fix.** A lower-leakage part (a lithium cell, a low-leakage supercapacitor series, a film or C0G capacitor for sample-and-hold), or a hold time computed with the leakage included.
 
 **References.** EAT-SC (supercapacitor leakage and self-discharge); ADI-BLD (sample-and-hold capacitor choice).
