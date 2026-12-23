@@ -4,9 +4,10 @@
 //! | Need | Part |
 //! |---|---|
 //! | A view's rows, or why there are none | [`content`] |
-//! | A part, pin, net or board to click and to find in the other views | [`name`], [`net_name`] |
+//! | A part, pin, net or board to click and to find in the other views | [`name`], [`net_name`], [`names`] |
 //! | Whether a net has its supply | [`supply`] |
 //! | A voltage, or a dash with what is missing | [`volts`], [`net_volts`] |
+//! | Where a value comes from, in words | [`source`] |
 //! | A text that may be missing | [`text_or_dash`] |
 //! | Which boards a view shows | [`scope_picker`] |
 //! | The rows a filter leaves, without filtering in every frame | [`Shown`] |
@@ -17,13 +18,15 @@ mod list;
 mod name;
 mod part_icon;
 mod scope;
+mod source;
 mod supply;
 
 pub use content::content;
 pub use list::{Follow, Shown};
-pub use name::{name, net_name};
+pub use name::{name, name_width, names, net_name};
 pub use part_icon::{part_icon, part_type};
 pub use scope::{scope_name, scope_picker};
+pub use source::source;
 pub use supply::{net_volts, supply, volts};
 
 use egui::{Response, RichText, Ui};

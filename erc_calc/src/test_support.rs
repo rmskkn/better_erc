@@ -250,7 +250,32 @@ impl Bench {
     }
 
     /// Adds a part file of the project (`parts/NAME.toml`) with its TOML text: the data of parts by their MPN, as
-    /// `docs/part-database.md` describes it
+    /// `docs/part-database.md` describes it. Every document a value names needs a line in `[docs]`:
+    ///
+    /// ```
+    /// use erc_calc::test_support::Bench;
+    ///
+    /// let data = r#"
+    /// [docs]
+    /// TEST = "Made up for this test"
+    ///
+    /// [[part]]
+    /// name = "BENCH-HV"
+    /// match = ["BENCH-HV"]
+    ///
+    /// [part.passive]
+    /// working_voltage = { is = 200.0, doc = "TEST p. 1" }
+    /// "#;
+    /// Bench::new()
+    ///     .resistor("R1", "1M", ["/HV", "GND"])
+    ///     .field("R1", "MPN", "BENCH-HV")
+    ///     .part_file("bench.toml", data)
+    ///     .build();
+    /// ```
+    ///
+    /// # Panics
+    ///
+    /// [`Bench::build`] panics with the reason when the file does not read.
     pub fn part_file(mut self, name: &str, text: &str) -> Bench {
         self.part_files.insert(name.to_owned(), text.to_owned());
         self

@@ -3,7 +3,8 @@
 use crate::session::{Query, Session};
 use crate::summary::{count, counts_in_words, worst};
 use crate::views::{
-    BoardsView, BusesView, FindingsView, McuView, NetsView, PartsView, PowerView, TraceView,
+    BoardsView, BusesView, CalcView, FindingsView, McuView, NetsView, PartsView, PowerView,
+    TraceView,
 };
 use better_erc::workspace::query::FindingCounts;
 use better_erc::workspace::{FindingFilter, GroupBy, Selection};
@@ -32,6 +33,7 @@ pub enum Page {
     Buses,
     Trace,
     Mcu,
+    Calc,
 }
 
 /// What the app shows of a page
@@ -48,7 +50,7 @@ struct About {
 
 impl Page {
     /// Every page in the panel's order; the first shows in a fresh layout
-    pub const ALL: [Page; 8] = [
+    pub const ALL: [Page; 9] = [
         Page::Findings,
         Page::Parts,
         Page::Nets,
@@ -57,6 +59,7 @@ impl Page {
         Page::Buses,
         Page::Trace,
         Page::Mcu,
+        Page::Calc,
     ];
 
     const fn about(self) -> About {
@@ -125,6 +128,14 @@ impl Page {
                 action: "page.mcu",
                 keys: &["Ctrl+8"],
             },
+            Page::Calc => About {
+                key: "calc",
+                title: "Calculations",
+                icon: ph::CALCULATOR,
+                summary: "What the circuits do in figures: divider voltages and more, with tolerances",
+                action: "page.calc",
+                keys: &["Ctrl+9"],
+            },
         }
     }
 
@@ -154,6 +165,7 @@ impl Page {
             Page::Buses => Box::<BusesView>::default(),
             Page::Trace => Box::<TraceView>::default(),
             Page::Mcu => Box::<McuView>::default(),
+            Page::Calc => Box::<CalcView>::default(),
         }
     }
 }

@@ -9,8 +9,8 @@ mod text;
 
 pub use erc_calc::{
     Axis, Calculation, Cell, Choice, Column, Curve, Entry, Figure, Given, Input, InputError,
-    InputKind, InputSpec, Item, Line, Mark, ProjectFacts, Scale, Table, Unit, Value, calculation,
-    calculations,
+    InputKind, InputSpec, Item, Line, Mark, ProjectFacts, Scale, Spread, Table, Unit, Value,
+    calculation, calculations,
 };
 pub use markdown::markdown_list;
 pub use text::render_list;
@@ -147,13 +147,16 @@ impl std::error::Error for CalcError {
     }
 }
 
+/// Whether an entry with these subjects shows
+type Keep<'a> = Box<dyn Fn(&[Item]) -> bool + 'a>;
+
 /// A circuit to calculate on, with what its caller makes of the entries
 pub(crate) struct Place<'a, S> {
     pub(crate) cx: erc_calc::Circuit<'a>,
     /// See [`Placed::on`]
     pub(crate) on: Option<String>,
     /// Whether an entry with these subjects shows
-    pub(crate) keep: Box<dyn Fn(&[Item]) -> bool + 'a>,
+    pub(crate) keep: Keep<'a>,
     /// The caller's form of a part or net
     pub(crate) name: Box<dyn Fn(Item) -> S + 'a>,
 }

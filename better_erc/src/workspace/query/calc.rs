@@ -49,6 +49,22 @@ impl On<'_> {
 }
 
 impl Selection {
+    /// The name of a part or net in its circuit, as an input of a calculation takes it: a linked board's part has the
+    /// board in front. `None` for another kind of item, and for one that is not selected.
+    pub fn name_in_circuit(&self, item: &ItemRef) -> Option<String> {
+        let (selected, subject) = self.find(item)?;
+        let circuit = selected.snapshot.circuit(subject.board())?;
+        let board = circuit.on();
+        match subject {
+            Subject::Part(on, part) => {
+                let part = circuit.part(on, part)?;
+                Some(board.part(part).designator.clone())
+            }
+            Subject::Net(on, net) => Some(board.net(circuit.net(on, net)?).name.clone()),
+            _ => None,
+        }
+    }
+
     /// Every calculation with its entries on the selected boards, in the chosen power state of each project.
     /// `given` has the inputs by the name of the calculation; [`Section::error`] tells which do not read.
     pub fn calculate(&self, given: &BTreeMap<String, Given>) -> Vec<Section<CalcItem>> {

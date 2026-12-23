@@ -2,6 +2,7 @@
 
 mod boards;
 mod buses;
+mod calc;
 mod closing;
 mod draw;
 mod findings;
