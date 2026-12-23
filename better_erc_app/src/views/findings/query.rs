@@ -49,6 +49,8 @@ pub struct Row {
     pub related: Vec<Item>,
     /// Every item of `subjects`: what a click on the finding selects
     pub members: Vec<ItemRef>,
+    /// The sheets its subjects are on; a net's only when it names nothing else
+    pub sheets: Vec<ItemRef>,
     pub facts: Vec<Figure>,
     /// Checks whose findings this one stands for too
     pub also: Vec<String>,
@@ -208,6 +210,7 @@ impl Row {
             subjects: Vec::new(),
             related: Vec::new(),
             members: Vec::new(),
+            sheets: Vec::new(),
             facts: Vec::new(),
             also: Vec::new(),
             variant: None,
@@ -223,6 +226,7 @@ impl Row {
         self.related = items(&f.related);
         let members = self.subjects.iter().flat_map(|s| s.members.iter().cloned());
         self.members = members.collect();
+        self.sheets = sheets(snapshot, &f.subjects);
         let figure = |fact: &better_erc::checks::FindingFact| Figure {
             name: fact.name.clone(),
             value: fact.value.clone(),
@@ -303,4 +307,34 @@ fn members(snapshot: &Snapshot, subject: Subject) -> Option<Vec<ItemRef>> {
         nets.filter_map(|(b, n)| snapshot.item(Subject::Net(*b, *n)))
             .collect(),
     )
+}
+
+/// The sheets of what a finding is about, each once
+fn sheets(snapshot: &Snapshot, subjects: &[SubjectRef]) -> Vec<ItemRef> {
+    let on = |subject: Subject| {
+        let board = snapshot.design.board(subject.board());
+        let of_part = |part| board.part(part).sheet;
+        match subject {
+            Subject::Part(_, part) => vec![of_part(part)],
+            Subject::Pin(_, pin) => vec![of_part(board.pin(pin).part)],
+            Subject::Sheet(_, sheet) => vec![sheet],
+            Subject::Label(_, label) => vec![board.label(label).sheet],
+            Subject::Net(_, net) => {
+                let pins = board.net(net).pins.iter();
+                pins.map(|p| of_part(board.pin(*p).part)).collect()
+            }
+            Subject::Board(_) | Subject::Pad(..) => Vec::new(),
+        }
+    };
+    let is_net = |s: &&SubjectRef| matches!(s.subject, Subject::Net(..));
+    let only_nets = subjects.iter().all(|s| is_net(&s));
+    let mut sheets: Vec<ItemRef> = subjects
+        .iter()
+        .filter(|s| only_nets || !is_net(s))
+        .flat_map(|s| on(s.subject).into_iter().map(|id| (s.subject.board(), id)))
+        .filter_map(|(board, id)| snapshot.item(Subject::Sheet(board, id)))
+        .collect();
+    sheets.sort();
+    sheets.dedup();
+    sheets
 }

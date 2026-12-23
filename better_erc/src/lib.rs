@@ -19,6 +19,7 @@
 //! - [`probe`]: where a probe reaches each net of a board, by side, the library side of `berc probe-access`.
 //! - [`place`]: symbol fields moved clear of what they overlap (`DRAW-9`, `DRAW-34`), the library side of
 //!   `berc place-fields`.
+//! - [`review`]: the verdicts on the nets and parts of a design, in a file beside its project file.
 //! - [`workspace`]: a session with several open projects, loaded on threads and again when their files change, with
 //!   the queries the GUI's views ask.
 //!
@@ -55,6 +56,7 @@ pub mod lookup;
 pub mod parts;
 pub mod place;
 pub mod probe;
+pub mod review;
 pub mod usage;
 pub mod workspace;
 

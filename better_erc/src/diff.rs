@@ -5,6 +5,7 @@
 //! two git refs come with RPT-16 and RPT-17.
 
 pub mod findings;
+pub mod revision;
 
 use crate::{CheckError, Project};
 use erc_model::Board;

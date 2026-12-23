@@ -1,5 +1,6 @@
 //! What the view asks, and which rows of the answer it shows.
 
+use super::panel::NetsFilter;
 use crate::session::Query;
 use better_erc::lookup::NetPower;
 use better_erc::workspace::Selection;
@@ -29,13 +30,14 @@ pub(super) struct NetFilter {
 }
 
 impl NetFilter {
-    /// The places in `nets` of those that show
-    pub(super) fn rows(&self, nets: &[NetRow]) -> Vec<usize> {
+    /// The places in `nets` of those that show under the page's filter `on_page`
+    pub(super) fn rows(&self, nets: &[NetRow], on_page: Option<&NetsFilter>) -> Vec<usize> {
         let text = self.text.trim().to_lowercase();
         let has_text = |t: &str| t.to_lowercase().contains(&text);
         let shows = |n: &NetRow| {
             let is_power = !matches!(n.power, NetPower::Signal);
-            (is_power || !self.power_only)
+            on_page.is_none_or(|f| f.shows(n))
+                && (is_power || !self.power_only)
                 && (has_text(&n.net.name) || n.class.as_deref().is_some_and(has_text))
         };
         (0..nets.len()).filter(|i| shows(&nets[*i])).collect()

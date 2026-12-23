@@ -138,9 +138,6 @@ pub enum BaselineState {
 /// The version prefix of [`input_hash`]
 pub const INPUT_HASH_VERSION: &str = "in1";
 
-/// The hash of what a verdict rests on: `in1:` and 16 hex digits, the first 8 bytes of the SHA-256 of the
-/// `name=value` lines sorted by name and joined by `\n`. The same inputs in any order give the same hash; any
-/// changed name or value gives another.
 /// 8 hex digits of the SHA-256 of `keys` joined by newlines: a fingerprint's tail for [`FindingBuilder::key`]
 fn key_hash(keys: &[String]) -> String {
     use sha2::{Digest, Sha256};
@@ -148,6 +145,9 @@ fn key_hash(keys: &[String]) -> String {
     digest[..4].iter().map(|b| format!("{b:02x}")).collect()
 }
 
+/// The hash of what a verdict rests on: `in1:` and 16 hex digits, the first 8 bytes of the SHA-256 of the
+/// `name=value` lines sorted by name and joined by `\n`. The same inputs in any order give the same hash; any
+/// changed name or value gives another.
 pub fn input_hash<N: AsRef<str>, V: AsRef<str>>(inputs: &[(N, V)]) -> String {
     use sha2::{Digest, Sha256};
     let mut lines: Vec<String> = inputs

@@ -1,13 +1,15 @@
 //! Every part with its class, value, order code, footprint, sheet, supply and findings. This file has the widget and
-//! what it keeps, `query.rs` what it asks and which rows show in which order, `table.rs` how they are drawn.
+//! what it keeps, `panel.rs` the page's panel and its filter, `query.rs` what the view asks and which rows show in which order, `table.rs` how they are drawn.
 
+pub(crate) mod panel;
 mod query;
 mod table;
 
+pub use panel::PartsFilter;
 pub use query::PartsQuery;
 pub(crate) use table::sheet;
 
-use crate::draw;
+use crate::draw::{self, Filtered};
 use crate::session::{Session, ViewScope};
 use query::PartChoice;
 use table::Table;
@@ -41,10 +43,17 @@ impl Widget for PartsView {
         let scope = self.scope.of(&focus);
         let parts = session.ask(&scope, &PartsQuery);
 
+        let filter = session.filters(&scope).parts;
+        let page = Filtered {
+            scope: &scope,
+            current: filter.as_ref(),
+        };
+
         let mut out = Vec::new();
         ui.push_id(id, |ui| {
             let total = parts.value.as_ref().map(|p| p.len());
             self.table.toolbar(ui, &mut self.choice, total, |ui| {
+                page.chip(ui, &mut out);
                 draw::scope_picker(ui, &mut self.scope, &session);
             });
             draw::content(
@@ -52,7 +61,10 @@ impl Widget for PartsView {
                 (&projects, &scope),
                 (WHAT, &parts),
                 &mut out,
-                |ui, parts, out| self.table.show(ui, &focus, parts, &mut self.choice, out),
+                |ui, parts, out| {
+                    self.table
+                        .show(ui, (&focus, page), parts, &mut self.choice, out)
+                },
             );
         });
         session.apply(out);

@@ -3,22 +3,26 @@
 use super::parts::{
     NO_NAME, NOT_WRITTEN, facts, gap, list, muted_cut, row, span_words, stated_by, supply, title,
 };
-use super::query::Statement;
+use super::query::{NetMore, Statement};
 use crate::draw;
 use crate::session::{Focus, Request};
+use better_erc::checks::project_file::edit::Edit;
+use better_erc::checks::project_file::nets::NetVoltage;
 use better_erc::lookup::NetPower;
 use better_erc::workspace::query::{Named, NetDetail, NetPin};
 use better_erc::workspace::{Item, ItemRef};
 use egui::Ui;
+use ve_theme::props::TextField;
 use ve_theme::{Tone, UiExt};
 
 pub(super) fn show(
     ui: &mut Ui,
     focus: &Focus,
     net: &NetDetail,
-    stated: &[Statement],
+    more: &NetMore,
     out: &mut Vec<Request>,
 ) {
+    let stated = more.stated.as_slice();
     let row = &net.row;
     let role = match row.power {
         NetPower::Ground => "ground",
@@ -28,6 +32,7 @@ pub(super) fn show(
     title(ui, &row.net.name, "net", role);
     facts(ui, |f| {
         f.row("Voltage", |ui| voltage(ui, focus, net, stated, out));
+        f.row("Project file", |ui| in_file(ui, net, more, out));
         f.row("Supply", |ui| {
             let why = match row.power {
                 NetPower::Ground => "Ground needs no supply",
@@ -111,6 +116,45 @@ fn voltage(
             .on_hover_text("Nominal voltage, with the lowest and highest it can be");
         stated_by(ui, focus, used, out);
     });
+}
+
+/// The voltage the project file states for the net, to change it there
+fn in_file(ui: &mut Ui, net: &NetDetail, more: &NetMore, out: &mut Vec<Request>) {
+    let (name, now, why_off) = match &more.in_file {
+        Ok(file) => (file.net.as_str(), file.voltage, None),
+        Err(why) => (net.row.net.name.as_str(), None, Some(why.as_str())),
+    };
+    let text = now.map(|v| v.to_string()).unwrap_or_default();
+    let field = TextField::new(&text)
+        .id_salt(&net.row.net.item)
+        .label(format!("Voltage of {name} in the project file"))
+        .hint("not stated")
+        .tooltip(
+            "The voltage the project file states, which goes before every other: 3.3, 3 to 4.2, or 3.7 (3 to 4.2). \
+             An empty text takes it back.",
+        )
+        .disabled_because(why_off)
+        .trim()
+        .show(ui);
+    let Some(typed) = &field.committed else {
+        return;
+    };
+    let voltage = match typed.as_str() {
+        "" => None,
+        typed => match typed.parse::<NetVoltage>() {
+            Ok(v) => Some(v),
+            Err(e) => {
+                field.refuse(ui.ctx());
+                out.push(Request::Refuse(format!("Voltage of {name}: {e}")));
+                return;
+            }
+        },
+    };
+    let edit = Edit::NetVoltage {
+        net: name.to_owned(),
+        voltage,
+    };
+    out.push(Request::Edit(net.row.net.item.project.clone(), edit));
 }
 
 fn net_pin(ui: &mut Ui, focus: &Focus, pin: &NetPin, out: &mut Vec<Request>) {

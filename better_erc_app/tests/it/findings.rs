@@ -1,6 +1,6 @@
 //! The Findings view on the test schematics.
 
-use crate::support::{app, no_views, options, schematic, settle};
+use crate::support::{app, copy, no_views, options, schematic, settle};
 use better_erc::workspace::Scope;
 use better_erc_app::BetterErcApp;
 use better_erc_app::session::Request;
@@ -9,7 +9,6 @@ use egui::OutputCommand;
 use egui::accesskit::Role;
 use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT, Queryable};
-use std::path::{Path, PathBuf};
 use ve_app::Layout;
 
 const DESIGN: &str = "i2c-11_device_off_on_live_bus";
@@ -33,18 +32,6 @@ fn view() -> Layout {
 
 fn findings(name: &str) -> App {
     app(options(vec![schematic(name)], view))
-}
-
-/// A copy of a test schematic with a project file of its own
-fn copy(name: &str, scratch: &str, project_file: &str) -> PathBuf {
-    let dir = Path::new(env!("CARGO_TARGET_TMPDIR"))
-        .join("findings")
-        .join(scratch);
-    std::fs::create_dir_all(&dir).unwrap();
-    let to = dir.join(name).with_extension("kicad_sch");
-    std::fs::copy(schematic(name), &to).unwrap();
-    std::fs::write(to.with_extension("berc.toml"), project_file).unwrap();
-    to
 }
 
 /// Types into the filter field
@@ -232,16 +219,6 @@ fn a_finding_copies_as_text() {
         copied.contains("SCPS192E table 8-3 p. 25"),
         "a figure's source: {copied}"
     );
-}
-
-#[test]
-fn waive_is_off_and_says_why() {
-    let mut h = findings(DESIGN);
-    let waive = h.get_by_label("Waive…");
-    assert!(waive.accesskit_node().is_disabled());
-    waive.hover();
-    h.run();
-    h.get_by_label_contains("The app does not change the project file yet");
 }
 
 #[test]

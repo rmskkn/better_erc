@@ -20,6 +20,7 @@ With this, the checks that compare ratings or levels against a rail voltage can 
 | Table | What it holds |
 |---|---|
 | `[nets]` | the voltage, current, kind, speed, sleep level, and impedance of a net |
+| `[power_states]` | states of the product that the schematic does not tell, such as sleep: the rails that are off and the voltages that differ |
 | `[intent]` | what the design is for: its ambient temperature, environment, isolation voltage, field updates, timekeeping, sound, debouncing, and life |
 | `[connectors]` | what a connector meets: its cable, hot plugging, ratings, self-test, and battery polarity |
 | `[derating]` | how far below its rating a part must work |
@@ -239,6 +240,18 @@ The settings you are most likely to set:
 | `libraries.read` | `no` (default) or `yes`: read the KiCad libraries and 3D model files installed on the PC, for [LIB-17](checks/lib/lib-17.md), [LIB-22](checks/lib/lib-22.md), [LIB-23](checks/lib/lib-23.md), [LIB-24](checks/lib/lib-24.md) and [LIB-26](checks/lib/lib-26.md). What they find depends on what is installed, and the models of a large board take up to a minute to read |
 
 The [DRAW checks overview](checks/draw/index.md) lists every `drawing.*` setting with its default, the [I2C checks overview](checks/i2c/index.md#shared-settings) every `i2c.*` one. `--set NAME=VALUE` on the command line wins over the file here too.
+
+## Power states of the product
+
+The schematic does not tell every state the product can be in. Firmware can put a regulator into a sleep mode, and a person can remove a battery. Each `[power_states.NAME]` table describes one such state. `off` lists the nets without power, and `voltages` gives the nets whose voltage differs from normal operation, in the same form as `[nets]`:
+
+```toml
+[power_states.sleep]
+off = ["+3V3_SENS"]
+voltages = { "+3V3" = 1.8 }
+```
+
+A net that the state does not name is unknown in it. No analysis uses these states yet, so a file that has them gets a note under the report.
 
 ## Report units and the parts snapshot
 

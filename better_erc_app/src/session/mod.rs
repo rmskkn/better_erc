@@ -5,12 +5,15 @@
 //! |---|---|
 //! | The rows of a query | [`Session::ask`] with a [`Query`] |
 //! | What is selected or hovered, the shared scope | [`Session::focus`] |
+//! | What a page is filtered by | [`Session::filters`] |
 //! | To change something | [`Session::apply`] with [`Request`]s |
 //! | The projects and their state | [`Session::workspace`] |
 
 mod answers;
 mod bridge;
+mod edit;
 mod focus;
+mod page_filters;
 mod request;
 mod saved;
 
@@ -18,9 +21,10 @@ pub use answers::{AnswerOptions, Query, Reply};
 use bridge::Bridge;
 pub(crate) use bridge::{Bar, reload_asked};
 pub use focus::{Focus, ViewScope};
+pub use page_filters::{FilteredPage, GroupFilter, PageFilter, PageFilters};
 pub use request::Request;
 pub use saved::SavedProject;
-pub(crate) use saved::{load, save};
+pub(crate) use saved::{load, load_page_panel, save, save_page_panel};
 
 use better_erc::OpenOptions;
 use better_erc::workspace::{Events, OpenSpec, ProjectName, Scope, Workspace, WorkspaceOptions};
@@ -70,6 +74,8 @@ struct Inner {
     answers: answers::Answers,
     /// A view asked for the dialog that opens files
     open_files: Mutex<bool>,
+    /// A page with a panel shows it, not the list of pages
+    page_panel: Mutex<bool>,
     /// Wakes the window, once there is one; the shell keeps its context
     repainter: OnceLock<Repainter>,
     /// What shows the workspace's events, once there is a window and until [`Session::end`]
@@ -84,6 +90,8 @@ struct Opened {
     others: Vec<PathBuf>,
     /// The power state of the last session, until the project is loaded and can take it
     power_state: Option<String>,
+    /// What its pages are filtered by
+    filters: PageFilters,
 }
 
 /// The lock, also after a panic in another holder: every change under these locks is a single step
@@ -102,6 +110,7 @@ impl Session {
             focus: Mutex::default(),
             answers: answers::Answers::new(options.answers),
             open_files: Mutex::default(),
+            page_panel: Mutex::new(true),
             repainter: OnceLock::new(),
             bridge: Arc::default(),
             reader: Mutex::default(),
@@ -139,6 +148,7 @@ impl Session {
             others,
             name: None,
             power_state: None,
+            filters: PageFilters::default(),
             in_front: true,
         })
     }
@@ -160,6 +170,7 @@ impl Session {
         opened.entry(name.clone()).or_insert(Opened {
             others,
             power_state: saved.power_state,
+            filters: saved.filters,
         });
         let mut focus = lock(&self.0.focus);
         if saved.in_front || focus.scope().project().is_none() {
@@ -238,6 +249,7 @@ impl Session {
                     others: known.others,
                     name: Some(p.name),
                     power_state: p.power_state.or(known.power_state),
+                    filters: known.filters,
                 }
             })
             .collect()

@@ -25,6 +25,7 @@ erc_step = { path = "../erc_step" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1"
 sha2 = { version = "0.10", default-features = false }
+toml = { version = "1", default-features = false, features = ["std", "parse", "display", "serde"] }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 # The workspace's file watching

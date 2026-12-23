@@ -1,5 +1,6 @@
 //! Which findings show and in which groups, worked out only when the answer or the choice changes.
 
+use super::panel::FindingsFilter;
 use super::query::{Findings, Row};
 use better_erc::model::natural_cmp;
 use better_erc::workspace::query::{GroupBy, Waived};
@@ -87,7 +88,7 @@ pub(super) enum Line {
 /// The list as it shows
 #[derive(Default)]
 pub(super) struct Order {
-    of: Option<(Arc<Findings>, Choice)>,
+    of: Option<(Arc<Findings>, Choice, Option<FindingsFilter>)>,
     pub groups: Vec<Group>,
     /// By [`SEVERITIES`]: what shows, or would were its severity not hidden
     pub counts: [usize; 4],
@@ -95,9 +96,16 @@ pub(super) struct Order {
 }
 
 impl Order {
-    /// Brings the groups up to `findings` and `choice`
-    pub(super) fn update(&mut self, findings: &Arc<Findings>, choice: &Choice) {
-        let is_same = |(f, c): &(Arc<Findings>, Choice)| Arc::ptr_eq(f, findings) && c == choice;
+    /// Brings the groups up to `findings`, `choice` and the page's filter
+    pub(super) fn update(
+        &mut self,
+        findings: &Arc<Findings>,
+        choice: &Choice,
+        on_page: Option<&FindingsFilter>,
+    ) {
+        let is_same = |(f, c, p): &(Arc<Findings>, Choice, Option<FindingsFilter>)| {
+            Arc::ptr_eq(f, findings) && c == choice && p.as_ref() == on_page
+        };
         if self.of.as_ref().is_some_and(is_same) {
             return;
         }
@@ -106,7 +114,7 @@ impl Order {
         let mut places: BTreeMap<GroupKey, usize> = BTreeMap::new();
         self.groups.clear();
         for (at, row) in findings.rows.iter().enumerate() {
-            if !choice.passes_but_severity(row, &text) {
+            if !on_page.is_none_or(|f| f.shows(row)) || !choice.passes_but_severity(row, &text) {
                 continue;
             }
             let severity = place(row.found.severity);
@@ -133,7 +141,7 @@ impl Order {
             let by_name = || natural_cmp(&a.name, &b.name).then_with(|| a.key.cmp(&b.key));
             worst(a).cmp(&worst(b)).then_with(by_name)
         });
-        self.of = Some((findings.clone(), choice.clone()));
+        self.of = Some((findings.clone(), choice.clone(), on_page.cloned()));
     }
 
     /// How many findings show, those in folded groups among them

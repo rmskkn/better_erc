@@ -1,9 +1,12 @@
 //! The Parts view on test schematics.
 
 use crate::support::{app, options, schematic, settle};
+use better_erc::model::PartClass;
 use better_erc_app::BetterErcApp;
-use better_erc_app::views::PartsView;
+use better_erc_app::session::Request;
+use better_erc_app::views::{PartsFilter, PartsView};
 use egui::accesskit::Role;
+use egui::{Key, Modifiers};
 use egui_kittest::Harness;
 use egui_kittest::kittest::Queryable;
 use ve_app::Layout;
@@ -46,6 +49,16 @@ fn a_click_selects_the_part() {
     assert!(selected[0].ends_with("/R2"), "{selected:?}");
 }
 
+/// The Parts page with its panel, the pages' panels shown
+fn with_panel(design: &str) -> Harness<'static, BetterErcApp> {
+    let mut options = options(vec![schematic(design)], parts_view);
+    options.shell = options.shell.slot_panels(true, false);
+    let mut h = app(options);
+    h.key_press_modifiers(Modifiers::COMMAND, Key::Num2);
+    settle(&mut h);
+    h
+}
+
 /// The designators that show, from the top
 fn shown(h: &Harness<'static, BetterErcApp>) -> Vec<String> {
     let mut rows: Vec<(f32, String)> = Vec::new();
@@ -78,8 +91,8 @@ fn a_column_title_orders_the_rows() {
 
 #[test]
 fn with_findings_hides_the_parts_without() {
-    let mut h = parts(DESIGN);
-    h.get_by_label("With findings").click();
+    let mut h = with_panel(DESIGN);
+    h.get_by_label_contains("With findings").click();
     settle(&mut h);
     let rows = shown(&h);
     assert!(rows.contains(&"U5".to_owned()), "{rows:?}");
@@ -88,10 +101,41 @@ fn with_findings_hides_the_parts_without() {
 
 #[test]
 fn not_fitted_shows_what_is_left_out() {
-    let mut h = parts(DESIGN);
-    h.get_by_label("Not fitted").click();
+    let mut h = with_panel(DESIGN);
+    h.get_by_label_contains("Not fitted").click();
     settle(&mut h);
     assert_eq!(shown(&h), ["U6"]);
+    h.snapshot("parts_panel");
+}
+
+#[test]
+fn a_second_click_on_a_group_shows_everything() {
+    let mut h = with_panel(DESIGN);
+    for left in [vec!["U6"], ALL.to_vec()] {
+        h.get_all_by_label_contains("Not fitted")
+            .next()
+            .unwrap()
+            .click();
+        settle(&mut h);
+        assert_eq!(shown(&h), left);
+    }
+}
+
+#[test]
+fn the_chip_of_the_view_clears_the_filter_of_the_page() {
+    let mut h = with_panel(DESIGN);
+    let session = h.state().session().clone();
+    let scope = session.focus().scope;
+    session.apply([Request::Filter(
+        scope.clone(),
+        PartsFilter::Type(PartClass::Resistor).into(),
+    )]);
+    settle(&mut h);
+    assert_eq!(shown(&h), ["R1", "R2", "R3", "R4"]);
+    h.get_by_label_contains("Clear the page's filter").click();
+    settle(&mut h);
+    assert_eq!(shown(&h), ALL);
+    assert_eq!(session.filters(&scope).parts, None);
 }
 
 #[test]
@@ -104,7 +148,7 @@ fn a_filter_that_leaves_nothing_can_be_cleared() {
     assert_eq!(shown(&h), ["U7"]);
     h.get_by_role(Role::TextInput).type_text("?");
     settle(&mut h);
-    h.get_by_label("Clear the filter").click();
+    h.get_by_label("Clear the filters").click();
     settle(&mut h);
     assert_eq!(shown(&h), ALL);
 }
