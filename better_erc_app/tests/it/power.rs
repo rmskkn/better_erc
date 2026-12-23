@@ -1,6 +1,6 @@
 //! The Power view on test schematics.
 
-use crate::support::{app, options, schematic, settle};
+use crate::support::{app, copy, options, schematic, settle};
 use better_erc_app::BetterErcApp;
 use better_erc_app::session::Request;
 use better_erc_app::views::PowerView;
@@ -246,6 +246,19 @@ fn a_rail_of_the_panel_is_selected_and_let_go() {
     h.snapshot("power_panel_rail");
     click(&mut h, &["+3V3_C: 3.300 V, on"]);
     assert_eq!(filtered(&h), None);
+    assert!(selected(&h).is_empty(), "{:?}", selected(&h));
+}
+
+#[test]
+fn a_rail_that_is_let_go_leaves_a_later_selection() {
+    let mut h = page("bkf-1_switched_domain");
+    click(&mut h, &["+3V3_C: 3.300 V, on"]);
+    click(&mut h, &["U1 linear regulator"]);
+    let part = selected(&h);
+    assert!(part[0].ends_with("/U1"), "{part:?}");
+    click(&mut h, &["+3V3_C: 3.300 V, on"]);
+    assert_eq!(filtered(&h), None);
+    assert_eq!(selected(&h), part);
 }
 
 #[test]
@@ -279,4 +292,19 @@ fn a_filter_whose_rail_is_gone_can_be_let_go() {
 fn the_panel_of_a_board_without_supplies_says_so() {
     let h = page("bom-10_values");
     h.get_by_label("No rails");
+}
+
+#[test]
+fn a_state_of_the_project_file_leaves_switches_unknown() {
+    let shelf = "[power_states.shelf]\noff = [\"+3V3_A\"]\n";
+    let path = copy("bkf-1_switched_domain", "power-given", shelf);
+    let mut h = app(options(vec![path], power_view));
+    let switches = |h: &Harness<'static, BetterErcApp>| -> Vec<Option<String>> {
+        let nodes = h.get_all_by_label_contains("Switch in ");
+        nodes.map(|n| n.accesskit_node().value()).collect()
+    };
+    assert_eq!(switches(&h), vec![Some("closed".to_owned()); 3]);
+    // The file does not say whether the plug is in, nor what the rails in front of the regulators carry
+    show_state(&mut h, "shelf");
+    assert_eq!(switches(&h), vec![Some("not known".to_owned()); 3]);
 }
