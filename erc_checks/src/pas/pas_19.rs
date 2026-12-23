@@ -7,6 +7,7 @@ use crate::meta::*;
 use crate::text::and_list;
 use crate::usb::connected;
 use crate::{Ctx, Finding};
+use erc_analysis::conduction::Element;
 use erc_analysis::package::CaseSize;
 use erc_analysis::passive_role::{Assignment, PassiveRole};
 use erc_analysis::passive_tech::Stated;
@@ -43,6 +44,10 @@ static META: CheckMeta = CheckMeta {
 const ANTI_SURGE: &str = "anti_surge";
 /// The word of `pulse` for a resistor of a general-purpose series
 const STANDARD: &str = "standard";
+
+/// A capacitor to ground at the connector from which it takes a strike: the 150 pF of the IEC 61000-4-2 generator at
+/// 8 kV leave 120 V on it
+const TAKES_STRIKE: f64 = 10e-9;
 
 /// The weak resistors of one connector: the order codes that are, and the pins they stand in series with
 #[derive(Default)]
@@ -108,7 +113,23 @@ fn ahead_of_protection(cx: &Ctx, role: &Assignment) -> Option<NetId> {
             .into_keys()
             .any(|net| guarded(cx, net))
     };
-    (!cx.power().is_power_net(outer) && !is_guarded(outer) && is_guarded(inner)).then_some(outer)
+    let takes_strike = || line.keys().any(|net| held_by_capacitor(cx, *net));
+    (!cx.power().is_power_net(outer) && !is_guarded(outer) && is_guarded(inner) && !takes_strike())
+        .then_some(outer)
+}
+
+/// Whether the capacitors from a net to ground swallow the charge of a strike
+fn held_by_capacitor(cx: &Ctx, net: NetId) -> bool {
+    let farads: f64 = cx
+        .conduction()
+        .edges_at(net)
+        .filter(|e| cx.power().is_ground(e.far(net)))
+        .filter_map(|e| match e.element {
+            Element::Capacitor(farads) => farads,
+            _ => None,
+        })
+        .sum();
+    farads >= TAKES_STRIKE
 }
 
 /// The order codes of a resistor that are weak against a strike, each with the statement of its technology
@@ -184,9 +205,14 @@ inventory::submit!(Registered(&Pas19));
 mod tests {
     #[test]
     fn small_resistors_ahead_of_the_clamp() {
-        // R1 (thick film) and R2 (thin film) of J1, one finding. Right: R3 (the clamp on the connector side), R4 (case
-        // 1206), R5 (anti-surge), R6 (no order code), R7 (a header), R8 (no protection behind it)
+        // R1 (thick film) and R2 (thin film) of J1, one finding, and R10 with 1 nF at the connector. Right: R3 (the clamp on the connector side), R4 (case
+        // 1206), R5 (anti-surge), R6 (no order code), R7 (a header), R8 (no protection behind it), R9
+        // (100 nF at the connector)
         let found = crate::testing::fingerprints(&super::Pas19, "pas-19_resistor_ahead_of_clamp");
-        assert_eq!(found, ["PAS-19:part R1|part R2"], "{found:?}");
+        assert_eq!(
+            found,
+            ["PAS-19:part R10", "PAS-19:part R1|part R2"],
+            "{found:?}"
+        );
     }
 }

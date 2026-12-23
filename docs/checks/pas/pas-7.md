@@ -24,6 +24,8 @@
 
 The coupling capacitors of an audio codec are not judged, because the input resistance inside the chip is not known.
 
+The defaults of `lowest_signal` and `coupling_margin` are chosen values: no source states them.
+
 **Fix.** C0G/NP0 for small values, PPS, PP or PET film for larger ones; for coupling capacitors, enough capacitance that the signal across it is small.
 
 **References.** ADI-BLD (high-K ceramics as distortion producers, "unsuitable for signal path filtering"); ADI-CER; MUR-VOLT.

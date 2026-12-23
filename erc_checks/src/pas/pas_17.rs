@@ -54,6 +54,9 @@ static META: CheckMeta = CheckMeta {
 /// The word of `termination` for a capacitor that gives a bent board nothing to bend
 const STIFF: &str = "standard";
 
+/// A resistor up to this is a current shunt: 9 V through it is 90 A, which limits nothing
+const SHUNT_OHMS: f64 = 0.1;
+
 /// Capacitors by part: the net at the live end, and the order codes with stiff terminations
 type Stiff<'c> = BTreeMap<PartId, (NetId, Vec<&'c Stated>)>;
 
@@ -140,9 +143,10 @@ fn limited(cx: &Ctx, part: PartId) -> bool {
     )
 }
 
-/// A fuse opens, and a transistor may be the switch of a current limit
+/// A fuse opens, and a transistor may be the switch of a current limit. A current shunt limits nothing.
 fn unlimited(link: &Link) -> bool {
-    power_path(link) && !matches!(link.kind, LinkKind::Fuse | LinkKind::Transistor)
+    let shunt = link.kind == LinkKind::Resistor && link.ohms.is_some_and(|r| r <= SHUNT_OHMS);
+    (power_path(link) || shunt) && !matches!(link.kind, LinkKind::Fuse | LinkKind::Transistor)
 }
 
 /// The stiff capacitors across a source
@@ -231,12 +235,17 @@ inventory::submit!(Registered(&Pas17));
 mod tests {
     #[test]
     fn stiff_capacitors_without_a_fuse() {
-        // C1 on the cell BT1, C5 and C6 on the 24 V input J1, C6 behind a diode. Right: C2 (soft terminations), C3
-        // (case 0603), C4 (behind the fuse F1), C7 and C8 (two in series), C9 (no order code), C10 (on USB)
+        // C1 on the cell BT1, C5 and C6 on the 24 V input J1, C6 behind a diode, C12 behind the shunt R1 of
+        // the 12 V input J3. Right: C2 (soft terminations), C3 (case 0603), C4 (behind the fuse F1), C7 and C8 (two in
+        // series), C9 (no order code), C10 (on USB), C13 (behind 100 Ω)
         let found = crate::testing::fingerprints(&super::Pas17, "pas-17_stiff_capacitors");
         assert_eq!(
             found,
-            ["PAS-17:part C1", "PAS-17:part C5|part C6"],
+            [
+                "PAS-17:part C1",
+                "PAS-17:part C12",
+                "PAS-17:part C5|part C6"
+            ],
             "{found:?}"
         );
     }

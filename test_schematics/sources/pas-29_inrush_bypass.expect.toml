@@ -1,12 +1,28 @@
 # What better_erc finds on pas-29_inrush_bypass.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "ANA-14"
+subjects = ["net +48V", "part U5"]
+
+[[finding]]
+check = "ANA-14"
+subjects = ["net +48V_E", "part U5"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board pas-29_inrush_bypass"]
 
 [[finding]]
+check = "BOM-8"
+subjects = ["net +48V_F", "part D6"]
+
+[[finding]]
 check = "CONN-4"
 subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-4"
+subjects = ["part J7"]
 
 [[finding]]
 check = "DBG-4"
@@ -26,7 +42,27 @@ subjects = ["net +48V_C"]
 
 [[finding]]
 check = "DBG-4"
+subjects = ["net +48V_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +48V_E"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +48V_F"]
+
+[[finding]]
+check = "DBG-4"
 subjects = ["net +5V"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DRV-17"
+subjects = ["part D6"]
 
 [[finding]]
 check = "IO-10"
@@ -42,6 +78,10 @@ check = "NAME-13"
 subjects = ["net +48V"]
 
 [[finding]]
+check = "NAME-5"
+subjects = ["part D4", "part D6"]
+
+[[finding]]
 check = "NAME-7"
 subjects = ["board pas-29_inrush_bypass"]
 
@@ -49,6 +89,25 @@ subjects = ["board pas-29_inrush_bypass"]
 check = "PAS-29"
 subjects = ["part TH1"]
 confidence = "estimate"
+
+[[finding]]
+check = "PAS-29"
+subjects = ["part TH4"]
+confidence = "estimate"
+
+[[finding]]
+check = "PAS-29"
+subjects = ["part TH5"]
+confidence = "estimate"
+
+[[finding]]
+check = "PAS-29"
+subjects = ["part TH6"]
+confidence = "estimate"
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J2.1"]
 
 [[finding]]
 check = "TEST-4"
@@ -65,6 +124,18 @@ subjects = ["net +48V_B"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net +48V_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +48V_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +48V_E"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +48V_F"]
 
 [[finding]]
 check = "TEST-4"

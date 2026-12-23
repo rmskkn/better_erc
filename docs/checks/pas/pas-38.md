@@ -22,7 +22,7 @@
 
 **How to check.** For regulators with an RC across the inductor into current-sense pins, report when no NTC is in the sense network.
 
-better_erc (`erc_checks/src/pas/pas_38.rs`) starts at each switching node: an inductor to the output, and a resistor to a net from which a capacitor goes to the same output. The finding comes when a pin whose function is a current or voltage sense (`CSP`, `ISENSE`, `SNS`) reads that net, directly or through one more resistor. A thermistor on any signal net of the controller keeps the check quiet, and so does a thermistor pin of the controller that is connected. A network that feeds a ripple into the feedback pin is no current sensing. A controller that corrects for the temperature by itself, without a thermistor, is reported too: accept that finding with a waiver.
+better_erc (`erc_checks/src/pas/pas_38.rs`) starts at each switching node: an inductor to the output, and a resistor to a net from which a capacitor goes to the same output, directly or through one resistor. The finding comes when a pin whose function is a current or voltage sense (`CSP`, `ISENSE`, `SNS`) reads that net, directly or through one more resistor. A thermistor on any signal net of the controller keeps the check quiet, and so does a thermistor pin of the controller that is connected. A network that feeds a ripple into the feedback pin is no current sensing. A controller that corrects for the temperature by itself, without a thermistor, is reported too: accept that finding with a waiver.
 
 **Fix.** The NTC network from the controller's datasheet, or a sense resistor.
 

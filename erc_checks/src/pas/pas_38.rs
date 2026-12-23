@@ -77,7 +77,8 @@ impl Sensing {
                             return None;
                         }
                         let capacitor = cx.conduction().edges_at(tap).find(|e| {
-                            matches!(e.element, Element::Capacitor(_)) && e.far(tap) == output
+                            matches!(e.element, Element::Capacitor(_))
+                                && ends_at(cx, e.far(tap), output)
                         })?;
                         let taps = behind_resistors(cx, tap, node);
                         let pin = taps.iter().find_map(|net| sense_pin(cx, *net))?;
@@ -91,6 +92,16 @@ impl Sensing {
                     })
             })
     }
+}
+
+/// Whether a net is the output, or a signal net behind one resistor from it: the filter of the negative sense pin
+fn ends_at(cx: &Ctx, net: NetId, output: NetId) -> bool {
+    net == output
+        || !cx.power().is_power_net(net)
+            && cx
+                .conduction()
+                .edges_at(net)
+                .any(|e| matches!(e.element, Element::Resistor(_)) && e.far(net) == output)
 }
 
 /// `tap` and the signal nets one resistor away from it, the switching node left out
@@ -169,9 +180,13 @@ inventory::submit!(Registered(&Pas38));
 mod tests {
     #[test]
     fn sensing_across_the_winding() {
-        // U1 senses across the winding of L1. Right: U2 (a thermistor in the network), U3 (a sense resistor), U4
+        // U1 senses across the winding of L1, U5 across that of L5 with a resistor in the negative line too. Right: U2 (a thermistor in the network), U3 (a sense resistor), U4
         // (the network across L4 feeds a ripple into the feedback pin)
         let found = crate::testing::fingerprints(&super::Pas38, "pas-38_dcr_sensing");
-        assert_eq!(found, ["PAS-38:part L1|part U1"], "{found:?}");
+        assert_eq!(
+            found,
+            ["PAS-38:part L1|part U1", "PAS-38:part L5|part U5"],
+            "{found:?}"
+        );
     }
 }
