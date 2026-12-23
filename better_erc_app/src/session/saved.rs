@@ -1,6 +1,7 @@
 //! The list of open projects as the app keeps it between two runs.
 
 use super::PageFilters;
+use better_erc::diff::revision::Revision;
 use better_erc::workspace::ProjectName;
 use serde::{Deserialize, Serialize};
 use std::path::PathBuf;
@@ -29,6 +30,9 @@ pub struct SavedProject {
     /// What its pages are filtered by; a filter of another version of the app is dropped
     #[serde(default, deserialize_with = "readable")]
     pub filters: PageFilters,
+    /// What the Compare page compares it with
+    #[serde(default)]
+    pub older: Option<Revision>,
 }
 
 /// The filters, or none when they do not read: the project opens all the same

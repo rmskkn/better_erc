@@ -1,6 +1,7 @@
 //! The recogniser of the interfaces besides I2C on the test schematics.
 
 use erc_analysis::buses::Inputs;
+use erc_analysis::conduction::Conduction;
 use erc_analysis::pins::Pins;
 use erc_analysis::{Interfaces, PartClasses, Power, Values};
 use erc_model::part_data::McuPins;
@@ -27,19 +28,19 @@ fn the_pins_of_a_line_are_on_its_net() {
     let board = board(DESIGN);
     let view = board.view(None);
     let classes = PartClasses::of(&board);
-    let power = Power::of(view, &classes, &Values::of(view, &classes));
-    let pins = Pins::of(
-        view,
-        &classes,
-        &power,
-        &BTreeMap::new(),
-        &McuPins::default(),
-    );
+    let values = Values::of(view, &classes);
+    let power = Power::of(view, &classes, &values);
+    let mcu = McuPins::default();
+    let pins = Pins::of(view, &classes, &power, &BTreeMap::new(), &mcu);
+    let conduction = Conduction::of(view, &classes, &values, &power, &pins);
     let found = Interfaces::of(Inputs {
         view,
         classes: &classes,
+        values: &values,
         power: &power,
         pins: &pins,
+        mcu: &mcu,
+        conduction: &conduction,
     });
     for line in found.interfaces.iter().flat_map(|i| &i.lines) {
         for pin in &line.pins {

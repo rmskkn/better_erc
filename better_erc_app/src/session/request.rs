@@ -2,6 +2,7 @@
 
 use super::{FilteredPage, PageFilter, Session, lock};
 use better_erc::checks::project_file::edit::Edit;
+use better_erc::diff::revision::Revision;
 use better_erc::review::ReviewEdit;
 use better_erc::workspace::{ItemRef, ProjectName, Scope};
 use ve_dash::Message;
@@ -27,6 +28,8 @@ pub enum Request {
     Filter(Scope, PageFilter),
     /// Show everything on a page again
     ClearFilter(Scope, FilteredPage),
+    /// Compare a project with an older revision of it, or with none; it is kept with the project's tab
+    CompareWith(ProjectName, Option<Revision>),
     /// Show the panel of a page beside the rail, or the list of the pages with their names
     ShowPagePanel(bool),
     /// Change the project file of a project. What is on screen changes when the file is written and read again; a
@@ -58,6 +61,7 @@ impl Session {
                 }
                 Request::Filter(scope, filter) => self.set_filter(&scope, filter),
                 Request::ClearFilter(scope, page) => self.clear_filter(&scope, page),
+                Request::CompareWith(project, older) => self.compare_with(&project, older),
                 Request::ShowPagePanel(show) => self.show_page_panel(show),
                 Request::Edit(project, edit) => self.edit(&project, edit),
                 Request::Review(project, edits) => self.review(&project, edits),
