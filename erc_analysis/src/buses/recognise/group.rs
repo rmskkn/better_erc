@@ -10,6 +10,9 @@ use erc_model::system::primary_name;
 use erc_model::{NetKind, PartClass, PartId, PinId, natural_cmp};
 use std::collections::{BTreeMap, BTreeSet};
 
+/// What stands between the words of a net's name
+const SEPARATORS: [char; 4] = ['_', '-', '.', ' '];
+
 /// The lines by interface: those that share a tie, over others too
 pub(super) fn together(found: Vec<Found>) -> Vec<Vec<Found>> {
     fn root(group: &[usize], mut i: usize) -> usize {
@@ -115,20 +118,22 @@ fn settle_kind(group: &mut Vec<Found>) -> Option<InterfaceKind> {
 
 /// What the lines lack to be an interface of the kind
 fn lack(kind: InterfaceKind, lines: &[Line]) -> Option<&'static str> {
-    let has = |signal: &str| lines.iter().any(|l| l.signal == signal);
-    let starts = |start: &str| lines.iter().any(|l| l.signal.starts_with(start));
+    let signals: BTreeSet<&str> = lines.iter().map(|l| l.signal.as_str()).collect();
+    let has = |signal: &str| signals.contains(signal);
+    let starts = |start: &str| signals.iter().any(|s| s.starts_with(start));
     let (is_whole, lack) = match kind {
-        InterfaceKind::Spi | InterfaceKind::Qspi => {
-            (has("SCK") && lines.len() > 1, "without its clock or its data")
-        }
-        InterfaceKind::I2s => (
-            has("BCLK") || has("LRCLK") && has("SD"),
-            "without its bit clock",
+        InterfaceKind::Spi | InterfaceKind::Qspi => (
+            has("SCK") && signals.len() > 1,
+            "the clock and another line are not both there",
         ),
-        InterfaceKind::Uart => (has("TX") || has("RX"), "without TX and RX"),
-        InterfaceKind::Rmii => (starts("TXD") || starts("RXD"), "without data lines"),
-        InterfaceKind::Sd => (has("CLK") || has("CMD"), "without CLK and CMD"),
-        InterfaceKind::Ddr => (lines.len() > 1, "it is the only line"),
+        InterfaceKind::I2s => (
+            signals.len() > 1 && (has("BCLK") || has("LRCLK")),
+            "a clock and another line are not both there",
+        ),
+        InterfaceKind::Uart => (has("TX") || has("RX"), "TX and RX are missing"),
+        InterfaceKind::Rmii => (starts("TXD") || starts("RXD"), "the data lines are missing"),
+        InterfaceKind::Sd => (has("CLK") || has("CMD"), "CLK and CMD are missing"),
+        InterfaceKind::Ddr => (signals.len() > 1, "no other line goes with it"),
         _ => (true, ""),
     };
     (!is_whole).then_some(lack)
@@ -152,8 +157,8 @@ fn roles(
     parts: &BTreeSet<PartId>,
     lines: &[Line],
 ) -> Vec<Member> {
-    let programmable = |p: &PartId| reader.inputs.classes.get(*p).is_programmable();
-    let controllers = parts.iter().filter(|p| programmable(p)).count();
+    let classes = parts.iter().map(|p| reader.inputs.classes.get(*p));
+    let controllers = classes.filter(|c| c.is_programmable()).count();
     let member = |part: &PartId| Member {
         part: *part,
         role: role(reader, kind, *part, controllers, lines),
@@ -200,8 +205,11 @@ fn role(
         };
     }
     let is_controller = match kind {
-        // A CAN controller without a transceiver
-        InterfaceKind::Can => class.is_ic() && lines.iter().any(|l| told_by(reader, l, part)),
+        // A CAN controller of its own, not a protection on the bus
+        InterfaceKind::Can => {
+            let mut logic = lines.iter().filter(|l| matches!(&*l.signal, "TX" | "RX"));
+            class == PartClass::Ic && logic.any(|l| is_on(reader, l, part))
+        }
         InterfaceKind::OneWire => {
             uses.contains(&Use::OneWire) && is_one_wire_controller(reader.inputs.view, part)
         }
@@ -215,6 +223,12 @@ fn role(
         _ if lines.iter().any(|l| told_by(reader, l, part)) => MemberRole::Device,
         _ => MemberRole::Unknown,
     }
+}
+
+/// Whether the part has a pin on the line
+fn is_on(reader: &Reader<'_>, line: &Line, part: PartId) -> bool {
+    let board = reader.inputs.view.board;
+    line.pins.iter().any(|p| board.pin(*p).part == part)
 }
 
 /// Whether a pin of the part told what the line is
@@ -248,10 +262,14 @@ fn common_name(reader: &Reader<'_>, group: &[Found]) -> Option<String> {
     if rest.is_empty() {
         return None;
     }
-    let ends = first.char_indices().filter(|(_, c)| "_-. ".contains(*c));
+    let ends = first.char_indices().filter(|(_, c)| SEPARATORS.contains(c));
     let begins = ends.map(|(i, _)| &first[..i]);
-    let shared = begins.filter(|begin| rest.iter().all(|n| n.starts_with(begin)));
-    let longest = shared.last().map(spoken).filter(|n| !n.is_empty());
+    let is_in = |name: &str, begin: &str| {
+        let left = name.strip_prefix(begin);
+        left.is_some_and(|left| left.starts_with(SEPARATORS))
+    };
+    let mut shared = begins.filter(|begin| rest.iter().all(|n| is_in(n, begin)));
+    let longest = shared.next_back().map(spoken).filter(|n| !n.is_empty());
     longest.map(str::to_owned)
 }
 

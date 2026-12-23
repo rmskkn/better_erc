@@ -45,8 +45,7 @@ pub(super) fn termination(
         InterfaceKind::Rs485 => &[["A", "B"], ["Y", "Z"]],
         InterfaceKind::Ddr => {
             return Termination::Unknown(
-                "The address and command lines end in the memory or at resistors to the termination \
-                 rail, which are not read yet"
+                "Neither resistors to the termination rail nor terminations in the memory are read"
                     .to_owned(),
             );
         }
@@ -102,7 +101,7 @@ pub(super) fn termination(
     let own: BTreeSet<PartId> = own.collect();
     if !own.is_empty() {
         let parts = designators(reader, &own);
-        return Termination::Unknown(format!("{parts} has a termination inside that a pin switches"));
+        return Termination::Unknown(format!("A pin of {parts} switches a termination inside"));
     }
     Termination::Missing
 }

@@ -113,7 +113,7 @@ impl<'a> Reader<'a> {
         while let Some(net) = open.pop() {
             for edge in self.inputs.conduction.edges_at(net) {
                 let far = edge.far(net);
-                if series_ohms(edge.element, InterfaceKind::Spi).is_some()
+                if passes(edge.element, SERIES_OHMS_MAX).is_some()
                     && !self.inputs.power.is_power_net(far)
                     && nets.insert(far)
                 {
@@ -150,6 +150,8 @@ impl<'a> Reader<'a> {
 
     /// What a net's name or its pins say it is
     fn line(&self, net: NetId) -> Option<Found> {
+        // The variant may fit none of its parts
+        self.pins(net).next()?;
         let mut readings: Vec<Reading> = self.pins(net).filter_map(|p| self.pin(net, p)).collect();
         // A part with one use for its pin says more than a controller's
         readings.sort_by_key(|r| (self.class(r.part).is_programmable(), r.part, r.pin));
@@ -260,7 +262,7 @@ impl<'a> Reader<'a> {
         if class.is_programmable() && self.ends(net).iter().all(|p| *p == part) {
             return None;
         }
-        let word = self.from_controller(net, part, word);
+        let word = self.named_by_controller(net, part, word);
         Some(reading(word, Told::PinName(pin), false))
     }
 
@@ -271,7 +273,7 @@ impl<'a> Reader<'a> {
     }
 
     /// A UART line of a device as the controller on it names it: what a GPS sends is `RX`
-    fn from_controller(&self, net: NetId, part: PartId, word: Word) -> Word {
+    fn named_by_controller(&self, net: NetId, part: PartId, word: Word) -> Word {
         let class = self.class(part);
         if word.kind != InterfaceKind::Uart || !class.is_ic() || class.is_programmable() {
             return word;
@@ -298,8 +300,8 @@ impl<'a> Reader<'a> {
     fn at_reset(&self, net: NetId, pin: PinId) -> Option<Word> {
         let board = self.inputs.view.board;
         let role = |pin: PinId| {
-            let roles = self.inputs.mcu.at_reset(pin).iter().copied();
-            roles.into_iter().find(|r| r.is_debug())
+            let mut roles = self.inputs.mcu.at_reset(pin).iter().copied();
+            roles.find(|r| r.is_debug())
         };
         let part = board.pin(pin).part;
         let found = role(pin)?;
@@ -312,7 +314,7 @@ impl<'a> Reader<'a> {
         if others.is_empty() || !others.iter().all(leads_off) {
             return None;
         }
-        let is_main = |role| matches!(role, ResetRole::Swdio | ResetRole::Swclk);
+        let is_main = |role: ResetRole| matches!(role, ResetRole::Swdio | ResetRole::Swclk);
         if !is_main(found) {
             let main = board.part(part).pins.iter().copied();
             let mut main = main.filter(|p| role(*p).is_some_and(is_main));
@@ -342,9 +344,16 @@ impl<'a> Reader<'a> {
         let mut next = 0;
         while next < found.len() {
             let from = found[next].clone();
+            let ohms_max = series_ohms_max(&from.word);
+            // The coupling capacitor of a lane
+            let is_coupled = from.word.kind == InterfaceKind::HighSpeed;
             for edge in self.inputs.conduction.edges_at(from.net) {
                 let far = edge.far(from.net);
-                let Some(ohms) = series_ohms(edge.element, from.word.kind) else {
+                let ohms = match edge.element {
+                    Element::Capacitor(_) if is_coupled => Some(0.0),
+                    element => passes(element, ohms_max),
+                };
+                let Some(ohms) = ohms else {
                     continue;
                 };
                 if self.inputs.power.is_power_net(far) {
@@ -352,20 +361,23 @@ impl<'a> Reader<'a> {
                 }
                 if let Some(&other) = at.get(&far) {
                     if family(found[other].word.kind) == family(from.word.kind) {
-                        found[next].ties.insert(Tie::Net(far));
+                        // All of them, as the net between two series parts goes below
+                        found[other].ties.extend(from.ties.iter().cloned());
                     }
                     continue;
                 }
                 let series_ohms = from.series_ohms + ohms;
-                if series_ohms > series_ohms_max(from.word.kind) {
+                if series_ohms > ohms_max {
                     continue;
                 }
                 at.insert(far, found.len());
+                let mut ties = from.ties.clone();
+                ties.insert(Tie::Net(far));
                 found.push(Found {
                     net: far,
                     word: from.word.clone(),
                     told: Told::Series(edge.part),
-                    ties: BTreeSet::from([Tie::Net(from.net), Tie::Net(far)]),
+                    ties,
                     series_ohms,
                 });
             }
@@ -376,8 +388,11 @@ impl<'a> Reader<'a> {
     }
 }
 
-fn series_ohms_max(kind: InterfaceKind) -> f64 {
-    match kind {
+/// The most resistance in series with a line, ohms. The logic side of a CAN transceiver is no bus.
+fn series_ohms_max(word: &Word) -> f64 {
+    let is_logic = matches!(&*word.signal, "TX" | "RX");
+    match word.kind {
+        InterfaceKind::Can if is_logic => SERIES_OHMS_MAX,
         InterfaceKind::Can
         | InterfaceKind::Rs485
         | InterfaceKind::Lin
@@ -388,13 +403,11 @@ fn series_ohms_max(kind: InterfaceKind) -> f64 {
     }
 }
 
-/// The resistance a line of `kind` passes an element with, ohms; `None` when it does not pass
-fn series_ohms(element: Element, kind: InterfaceKind) -> Option<f64> {
+/// The resistance a line passes an element with, ohms; `None` when it does not pass, or over a value that does not read
+fn passes(element: Element, ohms_max: f64) -> Option<f64> {
     match element {
-        Element::Resistor(Some(ohms)) => (ohms <= series_ohms_max(kind)).then_some(ohms),
+        Element::Resistor(ohms) => ohms.filter(|ohms| *ohms <= ohms_max),
         Element::Inductor | Element::Ferrite | Element::Short | Element::Fuse => Some(0.0),
-        // The coupling capacitor of a lane
-        Element::Capacitor(_) if kind == InterfaceKind::HighSpeed => Some(0.0),
         _ => None,
     }
 }

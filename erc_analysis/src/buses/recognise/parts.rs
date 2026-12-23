@@ -1,8 +1,8 @@
 //! What the pins of a part mean because of what the part is: `D` of a CAN transceiver, `DQ` of a thermometer
 
 use super::words::{
-    AUDIO, AUDIO_CLOCK, DATA, Word, can_signal, data_line, is_dram_word, is_i2c, look_up, mii_signal,
-    split, stem,
+    AUDIO, AUDIO_CLOCK, DATA, Word, can_signal, data_line, is_dram_word, is_i2c, look_up,
+    mii_signal, split, stem,
 };
 use crate::buses::InterfaceKind;
 use crate::class::PartClasses;
@@ -189,8 +189,8 @@ fn function(use_: Use, name: &str) -> Option<Word> {
         Use::Dram => dram(name, &words),
         Use::OneWire => {
             let line = ["DQ", "OW", "OWIO", "IO", "DATA", "ONEWIRE", "1WIRE"];
-            let is_line = words.concat() == "1WIRE" || words.iter().any(|w| line.contains(&stem(w).0));
-            is_line.then(|| Word::of(InterfaceKind::OneWire, "DQ"))
+            let has_line = words.iter().any(|w| line.contains(&stem(w).0));
+            (has_line || words.concat() == "1WIRE").then(|| Word::of(InterfaceKind::OneWire, "DQ"))
         }
         Use::Audio { sck } => {
             let clock = |w: &String| look_up(w, AUDIO_CLOCK).filter(|_| sck);
