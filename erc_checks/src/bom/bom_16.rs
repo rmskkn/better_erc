@@ -180,7 +180,8 @@ mod tests {
     #[test]
     fn precision_roles() {
         // No tolerance: the ADC divider R1 and R2, the gain network R11 and R12, the feedback divider R13 and R14, the
-        // shunt R15. Loose: R5 at the ADC, R17 in a feedback divider. Right or not judged: R3 and R4 at 1 %, the
+        // shunt R15. Loose: R5 at the ADC, R17 in a feedback divider. Right or not judged: R3 and R4 at 1 %
+        // by a Tolerance field of `F` and `+/-1%`, the
         // strap R7 and R8 from the ADC's supply, R9 and R10 with part numbers
         let found = crate::testing::fingerprints(&super::Bom16, "bom-16_precision_tolerance");
         assert_eq!(
