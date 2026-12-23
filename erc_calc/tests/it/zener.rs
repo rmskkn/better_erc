@@ -82,6 +82,8 @@ fn above_the_knee_the_diode_holds_the_tap() {
     close(found(&entry, "Shift"), [-10.0; 3]);
     close(found(&entry, "Diode current"), [1e-3; 3]);
     close(found(&entry, "Top voltage at the zener voltage"), [30.0; 3]);
+
+    let entry = bench.entry("zener", &with(&[("top", "40")]));
     assert!(entry.notes.iter().any(|n| n.contains("no longer follows")));
 
     // 3 V takes 10 µA, 0.1 V across 10 kΩ: 3.1 V at the tap without it
@@ -231,11 +233,11 @@ fn a_tvs_leaks_up_to_its_standoff_voltage() {
 #[test]
 fn a_series_resistor_to_the_pin_adds_to_the_source() {
     let bench = Bench::new()
-        .resistor("R1", "20k", ["+30V", "/TAP"])
+        .resistor("R1", "20k", ["+40V", "/TAP"])
         .resistor("R2", "20k", ["/TAP", "GND"])
         .resistor("R3", "5k", ["/TAP", "/ADC"])
         .part("U1", "Test:MCU", "MCU", &[Pin::input("1", "PA0", "/ADC")])
-        .volts("+30V", 40.0);
+        .volts("+40V", 40.0);
     let mut bench = zener(bench, "D1", "BENCH", ["/ADC", "GND"]);
     for part in ["R1", "R2", "R3"] {
         bench = bench.field(part, "Tolerance", "0%");
@@ -252,7 +254,7 @@ fn a_series_resistor_to_the_pin_adds_to_the_source() {
         let part = Item::Part(cx.find_part(part).unwrap());
         assert!(entry.subjects.contains(&part), "{part:?}");
     }
-    for net in ["/ADC", "/TAP", "+30V", "GND"] {
+    for net in ["/ADC", "/TAP", "+40V", "GND"] {
         let net = Item::Net(cx.find_net(net).unwrap());
         assert!(entry.subjects.contains(&net), "{net:?}");
     }
