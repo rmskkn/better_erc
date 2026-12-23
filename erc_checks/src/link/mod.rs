@@ -10,6 +10,7 @@
 
 use crate::ctx::Config;
 use crate::internals::{self, Spec};
+use crate::project::{BoardSource, ImportRequest};
 use erc_import::Registry;
 use erc_model::{
     Board, BoardId, BoardLink, Design, DirFiles, ImportOptions, LinkMap, PartId, Provenance, Source,
@@ -58,8 +59,13 @@ pub struct LinkedDef {
     pub board: Option<Arc<Board>>,
 }
 
-/// Reads the board `def` names, `dir` the host's project directory
-pub fn read(dir: &Path, def: &LinkedDef, opts: &ImportOptions) -> Result<Board, String> {
+/// Reads the board `def` names, `dir` the host's project directory; its import comes from `boards` when given
+pub fn read(
+    dir: &Path,
+    def: &LinkedDef,
+    opts: &ImportOptions,
+    boards: Option<&dyn BoardSource>,
+) -> Result<Board, String> {
     let registry = Registry::default();
     let path = Path::new(&def.path);
     let (base, main, prefix) = match def.kind {
@@ -78,12 +84,19 @@ pub fn read(dir: &Path, def: &LinkedDef, opts: &ImportOptions) -> Result<Board, 
             (dir.join(parent), main.to_owned(), prefix)
         }
     };
-    let files = DirFiles(base);
+    let files = DirFiles(base.clone());
     let src = Source::new(main.clone(), &files);
     let (importer, _) = registry
         .pick(&src)
         .ok_or_else(|| format!("no importer reads {main}"))?;
-    let imported = importer.import(&src, opts).map_err(|e| e.to_string())?;
+    let request = ImportRequest {
+        dir: &base,
+        main: &main,
+        files: &files,
+        importer,
+        options: opts,
+    };
+    let imported = request.from(boards).map_err(|e| e.to_string())?;
     let mut board = imported
         .design
         .boards

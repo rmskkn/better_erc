@@ -35,6 +35,7 @@ fn overlaps(dir: &Path, config: Config, kicad_font: Option<&str>) -> usize {
         font_dirs: vec![
             Path::new(env!("CARGO_MANIFEST_DIR")).join("../erc_kicad/tests/fixtures/fonts"),
         ],
+        boards: None,
     };
     let project = Project::open_with(&dir.join("t.kicad_sch"), &open, &mut |_| {}).unwrap();
     let mut opts = CheckOptions::default();

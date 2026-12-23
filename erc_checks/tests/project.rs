@@ -168,3 +168,46 @@ fn open_files_from_two_directories() {
     let missing = Project::open_files(&edif, &[elsewhere.join("nothing.net")]);
     assert!(matches!(missing, Err(CheckError::NotFound(_))));
 }
+
+/// Imports as asked and writes down what
+#[derive(Debug, Default)]
+struct Listing(std::sync::Mutex<Vec<String>>);
+
+impl erc_checks::BoardSource for Listing {
+    fn import(
+        &self,
+        request: &erc_checks::ImportRequest,
+    ) -> Result<std::sync::Arc<erc_model::Imported>, erc_model::ImportError> {
+        let mut asked = self.0.lock().unwrap();
+        asked.push(request.main.to_owned());
+        request.run().map(std::sync::Arc::new)
+    }
+}
+
+#[test]
+fn a_board_source_gives_every_import() {
+    let dir = sources().join("i2c-1_pull_ups_on_linked_board");
+    let listing = std::sync::Arc::new(Listing::default());
+    let opts = erc_checks::OpenOptions {
+        boards: Some(listing.clone()),
+        ..Default::default()
+    };
+    let given = Project::open_with(&dir, &opts, &mut |_| {}).unwrap();
+    let mut asked = listing.0.lock().unwrap().clone();
+    asked.sort();
+    assert_eq!(
+        asked,
+        [
+            "i2c-1_pull_ups_on_linked_board.kicad_sch",
+            "sensor.kicad_sch"
+        ]
+    );
+
+    // Without a source the open imports the same design and linked board
+    let own = Project::open(&dir).unwrap();
+    assert!(own.imported.design == given.imported.design);
+    assert_eq!(own.imported.notes, given.imported.notes);
+    let linked = |p: &Project| p.file.as_ref().unwrap().config.linked.clone();
+    assert!(linked(&own)["sensor"].board.is_some());
+    assert!(linked(&own) == linked(&given));
+}

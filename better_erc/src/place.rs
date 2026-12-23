@@ -90,6 +90,7 @@ pub fn place(path: &Path, opts: &PlaceOptions) -> Result<Placed, PlaceFieldsErro
         config: opts.config.clone(),
         kicad_font: opts.kicad_font.clone(),
         font_dirs: Vec::new(),
+        boards: None,
     };
     let project = Project::open_with(path, &open, &mut |_| {}).map_err(PlaceFieldsError::Open)?;
     let design = &project.imported.design;

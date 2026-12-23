@@ -113,12 +113,23 @@ impl ProjectFile {
         dir: &std::path::Path,
         opts: &erc_model::ImportOptions,
     ) -> Result<(), ProjectFileError> {
+        self.read_linked_from(dir, opts, None)
+    }
+
+    /// [`ProjectFile::read_linked`] with the imports from `boards` when given
+    pub fn read_linked_from(
+        &mut self,
+        dir: &std::path::Path,
+        opts: &erc_model::ImportOptions,
+        boards: Option<&dyn crate::project::BoardSource>,
+    ) -> Result<(), ProjectFileError> {
         for (name, def) in &mut self.config.linked {
-            let board = crate::link::read(dir, def, opts).map_err(|e| ProjectFileError::Key {
-                file: self.file.clone(),
-                key: format!("internals.{}.{}", toml_key(name), def.kind.key()),
-                message: format!("{}: {e}", def.path),
-            })?;
+            let board =
+                crate::link::read(dir, def, opts, boards).map_err(|e| ProjectFileError::Key {
+                    file: self.file.clone(),
+                    key: format!("internals.{}.{}", toml_key(name), def.kind.key()),
+                    message: format!("{}: {e}", def.path),
+                })?;
             def.board = Some(std::sync::Arc::new(board));
         }
         Ok(())
