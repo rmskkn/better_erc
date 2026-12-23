@@ -18,7 +18,7 @@
 
 **Example.** A TXS0102 connects an MCU to the SWD lines of a device under test. With OE high, its internal pull-ups hold the target's lines high and feed an unpowered target (and they load any ADC input on the same lines). Push-pull translators with a DIR per line have no such pull-ups.
 
-**How to check.** Take the translators with internal pull-ups (`NET-7`, part database) whose outputs are on from power-up: no output enable, or one tied or pulled to its active level. Follow their lines through at most two series parts to a connector. A connector with no contact on a rail, also not through a ferrite, a fuse, a switch or a resistor up to `supply_ohms_max` (10 Ω), brings the device behind it no supply. That device has one of its own and may be off, so the finding is an estimate. A target on the same board whose rail is switched off is not judged.
+**How to check.** Take the translators with internal pull-ups (`NET-7`, part database) whose outputs are on from power-up: no output enable, or one tied or pulled to its active level. Follow their lines through at most two series parts to a connector. A connector with no contact on a rail, also not through a ferrite, a fuse, a switch or a resistor up to `supply_ohms_max` (10 Ω), brings the device behind it no supply. That device has one of its own and may be off, so the finding is an estimate. A target on the same board whose rail is switched off is not judged. `supply_ohms_max` (10 Ω) is a chosen value.
 
 **Fix.** Keep OE low while the target is off (the TXS0102 disables its pull-ups with OE low), or use a translator without internal pull-ups and with Ioff.
 
@@ -62,6 +62,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:75f28327f0ee1fcd
 ```
 
-BKF-10 also fires on the test schematics of other checks: `lvl-11_loaded_shifters`, `lvl-13_output_enables`.
+BKF-10 also fires on the test schematics of other checks: `lvl-11_loaded_shifters`, `lvl-13_output_enables`, `lvl-1_foreign_pull_ups`.
 
 <!-- berc:generated-end -->

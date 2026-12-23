@@ -91,6 +91,44 @@ impl Network {
         Some(out)
     }
 
+    /// The resistors, ferrites, fuses and closed joints between `nets` and from them to rails and grounds, whatever
+    /// else is on the nets. `None` for a resistor without a value.
+    pub fn of_resistors(cx: &Ctx, net: NetId, nets: &BTreeSet<NetId>) -> Option<Self> {
+        let mut out = Self {
+            nets: vec![net],
+            branches: Vec::new(),
+        };
+        for at in nets {
+            for edge in cx.conduction().edges_at(*at) {
+                let far = edge.far(*at);
+                if !nets.contains(&far) && !cx.power().is_power_net(far) {
+                    continue;
+                }
+                match edge.element {
+                    Element::Resistor(ohms) => out.join(cx, *at, edge, ohms?),
+                    Element::Short | Element::Fuse | Element::Ferrite | Element::Inductor => {
+                        out.join(cx, *at, edge, 0.0);
+                    }
+                    _ => {}
+                }
+            }
+            if !out.nets.contains(at) {
+                out.nets.push(*at);
+            }
+        }
+        Some(out)
+    }
+
+    /// The share of the rails' voltage the net stands at, with every rail at the same one
+    pub fn share(&self, cx: &Ctx) -> Option<f64> {
+        let held: BTreeMap<NetId, f64> = self
+            .power_nets(cx)
+            .into_iter()
+            .map(|net| (net, if cx.power().is_rail(net) { 1.0 } else { 0.0 }))
+            .collect();
+        self.solve(&held, 0.0)
+    }
+
     fn join(&mut self, cx: &Ctx, at: NetId, edge: &Edge, ohms: f64) {
         if self.branches.iter().any(|b| b.edge == *edge) {
             return;

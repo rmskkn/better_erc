@@ -1,12 +1,28 @@
 # What better_erc finds on rf-1_tuning_network.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C2", "part C5", "part C6"]
+
+[[finding]]
+check = "BOM-10"
+subjects = ["part R2"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board rf-1_tuning_network"]
 
 [[finding]]
 check = "DBG-10"
 subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-11"
+subjects = ["net /RF_G", "pin AE6.1", "pin U8.3", "pin U8.4"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U10", "part U9"]
 
 [[finding]]
 check = "DBG-4"
@@ -17,12 +33,32 @@ check = "DEC-1"
 subjects = ["net +3V3"]
 
 [[finding]]
+check = "IO-1"
+subjects = ["net /RX_G", "pin U8.5"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /RX_G", "pin U8.5"]
+
+[[finding]]
 check = "PIN-4"
 subjects = ["net +3V3", "pin J1.1"]
 
 [[finding]]
 check = "RF-1"
 subjects = ["part AE1", "pin U1.4"]
+
+[[finding]]
+check = "RF-1"
+subjects = ["part AE6", "pin U8.3", "pin U8.4"]
+
+[[finding]]
+check = "RF-1"
+subjects = ["part AE7", "pin U9.3"]
+
+[[finding]]
+check = "RF-1"
+subjects = ["part AE8", "pin U10.3"]
 
 [[finding]]
 check = "RF-1"
@@ -49,9 +85,25 @@ check = "RF-4"
 subjects = ["part AE4"]
 
 [[finding]]
+check = "RF-4"
+subjects = ["part AE6"]
+
+[[finding]]
+check = "RF-4"
+subjects = ["part AE7"]
+
+[[finding]]
+check = "RF-4"
+subjects = ["part AE8"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-13"
+subjects = ["net /SAW_J", "pin FL1.3"]

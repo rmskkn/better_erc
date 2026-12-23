@@ -20,7 +20,7 @@
 
 **Example.** The PoE and non-PoE versions of a magjack have incompatible pinouts: a footprint shared by the two MPNs only works for one of them.
 
-**How to check.** Follow each pair of the PHY through the transformer to the contacts of the jack and compare with 1/2, 3/6, 4/5 and 7/8. An exchange of the first two pairs, or of the last two, is allowed: Auto-MDIX undoes it. It is not checked whether a strap switches Auto-MDIX off. A line that reaches no magnetics, or several, is not judged. For a jack known only by its pin names, the check compares the split and the polarity, because the names do not give the contacts.
+**How to check.** Follow each pair of the PHY through the transformer to the contacts of the jack and compare with 1/2, 3/6, 4/5 and 7/8. An exchange of the first two pairs, or of the last two, is allowed: Auto-MDIX undoes it. It is not checked whether a strap switches Auto-MDIX off. A line that reaches no magnetics, or several, is not judged. For a jack known only by its pin names, the check compares the split and the polarity, because the names do not give the contacts. The 22 Ω (`max_series`) is a chosen value, not a figure of a standard.
 
 **Fix.** Route each pair to its standard contacts, with the positive line on the lower number. Check every alternate jack against the footprint pin by pin.
 

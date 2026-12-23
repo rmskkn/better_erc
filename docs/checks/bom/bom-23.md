@@ -20,7 +20,7 @@
 
 **Example.** A regulator lists `TLV70233DBVR` and, as an alternative, `TLV70218DBVR`. The first makes 3.3 V and the second 1.8 V.
 
-**How to check.** better_erc (`erc_checks/src/bom/bom_23.rs`) looks up each order code on its own in the [part database](../../part-database.md) and compares the typical values. Two of them may differ by `difference` (5 %), two stand-off voltages by `standoff_difference` (25 %), because makers grade TVS diodes in different steps. The number of leads is read from the distributor's package name (`SOT-23-6`, `16-VFQFN Exposed Pad`). Ratings such as voltage, current, and on-resistance are not compared here: they differ between good second sources. There is one finding for all parts with the same codes. A code that the data does not know is not compared.
+**How to check.** better_erc (`erc_checks/src/bom/bom_23.rs`) looks up each order code on its own in the [part database](../../part-database.md) and compares the typical values. Two of them may differ by `difference` (5 %), two stand-off voltages by `standoff_difference` (25 %), because makers grade TVS diodes in different steps. Both limits are chosen values. The number of leads is read from the distributor's package name (`SOT-23-6`, `16-VFQFN Exposed Pad`, `SOIC-8`). Ratings such as voltage, current, and on-resistance are not compared here: they differ between good second sources. There is one finding for all parts with the same codes. A code that the data does not know is not compared.
 
 The pinout is not compared, because the part data names pins without their numbers, nor are two packages with the same number of leads. Test case `bom-23_order_codes_differ`.
 
@@ -81,6 +81,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             EXAMPLE-5L number of leads = 5 (partdb parts.lock.toml EXAMPLE-5L case (manual))
                             fix: keep the MPNs that fit the circuit and take the others off the part; a difference that a variant wants belongs in the variant's own fields
                             input in1:fb016460dc5c126d
+  warning    BOM-23 #0tj    the MPNs of U7 are not the same part: number of leads 8 (EXAMPLE-S8) and 10 (EXAMPLE-M10)
+                            part U7
+                            EXAMPLE-S8 number of leads = 8 (partdb parts.lock.toml EXAMPLE-S8 case (manual))
+                            EXAMPLE-M10 number of leads = 10 (partdb parts.lock.toml EXAMPLE-M10 case (manual))
+                            fix: keep the MPNs that fit the circuit and take the others off the part; a difference that a variant wants belongs in the variant's own fields
+                            input in1:e78e2b8fb587234a
 ```
 
 BOM-23 also fires on the test schematics of other checks: `rail-23_sibling_voltages`.

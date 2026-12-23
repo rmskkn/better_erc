@@ -61,6 +61,10 @@ pub struct Intent {
     pub environment: Option<BTreeSet<Environment>>,
     /// The product records or plays sound, or stands where a noise of its own is heard
     pub audio: Option<bool>,
+    /// What keeps the bounce of buttons from the firmware
+    pub debounce: Option<Debounce>,
+    /// How long the product must work, years of operation
+    pub life_years: Option<f64>,
 }
 
 impl Intent {
@@ -73,6 +77,8 @@ impl Intent {
             "keeps_time" => self.keeps_time.is_some(),
             "environment" => self.environment.is_some(),
             "audio" => self.audio.is_some(),
+            "debounce" => self.debounce.is_some(),
+            "life_years" => self.life_years.is_some(),
             _ => false,
         }
     }
@@ -91,9 +97,31 @@ impl Intent {
         self.field_updatable = other.field_updatable.or(self.field_updatable);
         self.keeps_time = other.keeps_time.or(self.keeps_time);
         self.audio = other.audio.or(self.audio);
+        self.debounce = other.debounce.or(self.debounce);
+        self.life_years = other.life_years.or(self.life_years);
         if other.environment.is_some() {
             self.environment.clone_from(&other.environment);
         }
+    }
+}
+
+/// What keeps the bounce of buttons from the firmware, as `debounce` states it
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Debounce {
+    /// A capacitor at each button
+    Hardware,
+    Software,
+}
+
+impl Debounce {
+    /// The way a name in the project file means
+    pub fn from_name(name: &str) -> Option<Debounce> {
+        Some(match name {
+            "hardware" => Debounce::Hardware,
+            "software" => Debounce::Software,
+            _ => return None,
+        })
     }
 }
 
@@ -172,6 +200,10 @@ pub struct ConnectorFacts {
     pub bus_end: Option<bool>,
     /// How many nodes the bus the connector carries has, this board among them
     pub bus_nodes: Option<u32>,
+    /// The board tests what is plugged in here by itself
+    pub self_test: Option<bool>,
+    /// The number of the pin the positive pole of the battery pack comes in on
+    pub positive_pin: Option<String>,
 }
 
 impl ConnectorFacts {
@@ -185,6 +217,8 @@ impl ConnectorFacts {
         "usb_uses",
         "bus_end",
         "bus_nodes",
+        "self_test",
+        "positive_pin",
     ];
 
     /// Whether the project states the fact `key`, one of [`ConnectorFacts::KEYS`]
@@ -198,6 +232,8 @@ impl ConnectorFacts {
             "usb_uses" => self.usb_uses.is_some(),
             "bus_end" => self.bus_end.is_some(),
             "bus_nodes" => self.bus_nodes.is_some(),
+            "self_test" => self.self_test.is_some(),
+            "positive_pin" => self.positive_pin.is_some(),
             _ => false,
         }
     }
@@ -214,6 +250,10 @@ impl ConnectorFacts {
             self.usb_uses.clone_from(&other.usb_uses);
         }
         self.bus_nodes = other.bus_nodes.or(self.bus_nodes);
+        self.self_test = other.self_test.or(self.self_test);
+        if other.positive_pin.is_some() {
+            self.positive_pin.clone_from(&other.positive_pin);
+        }
     }
 }
 
@@ -230,6 +270,8 @@ pub(super) fn read(r: &mut Reader, v: &Value, intent: &mut Intent) -> Result<(),
             "keeps_time" => intent.keeps_time = Some(r.boolean(&p, v)?),
             "environment" => intent.environment = Some(environment(r, &p, v)?),
             "audio" => intent.audio = Some(r.boolean(&p, v)?),
+            "debounce" => intent.debounce = Some(debounce(r, &p, v)?),
+            "life_years" => intent.life_years = Some(years(r, &p, v)?),
             _ => r.unknown(&p),
         }
     }
@@ -310,12 +352,44 @@ pub(super) fn read_connectors(
                 "usb_role" => facts.usb_role = Some(usb_role(r, &p, v)?),
                 "usb_uses" => facts.usb_uses = Some(usb_uses(r, &p, v)?),
                 "bus_nodes" => facts.bus_nodes = Some(nodes(r, &p, v)?),
+                "self_test" => facts.self_test = Some(r.boolean(&p, v)?),
+                "positive_pin" => facts.positive_pin = Some(pin_number(r, &p, v)?),
                 _ => r.unknown(&p),
             }
         }
         config.connectors.insert(reference.clone(), facts);
     }
     Ok(())
+}
+
+/// `"hardware"`: a word of [`Debounce::from_name`]
+fn debounce(r: &Reader, path: &str, v: &Value) -> Result<Debounce, ProjectFileError> {
+    v.as_str()
+        .and_then(Debounce::from_name)
+        .ok_or_else(|| r.err(path, format!("hardware or software, not {}", show(v))))
+}
+
+/// A time in years above 0
+fn years(r: &Reader, path: &str, v: &Value) -> Result<f64, ProjectFileError> {
+    v.as_float()
+        .or_else(|| v.as_integer().map(|n| n as f64))
+        .filter(|n| n.is_finite() && *n > 0.0)
+        .ok_or_else(|| {
+            let takes = "a number of years above 0";
+            r.err(path, format!("{takes}, not {}", show(v)))
+        })
+}
+
+/// A pin number as the symbol writes it: `"1"`, `"A4"`
+fn pin_number(r: &Reader, path: &str, v: &Value) -> Result<String, ProjectFileError> {
+    v.as_str()
+        .map(str::trim)
+        .filter(|n| !n.is_empty())
+        .map(str::to_owned)
+        .ok_or_else(|| {
+            let takes = "a pin number as text, like \"1\"";
+            r.err(path, format!("{takes}, not {}", show(v)))
+        })
 }
 
 /// A count of bus nodes: a whole number, this board among them

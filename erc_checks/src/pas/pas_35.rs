@@ -1,6 +1,7 @@
 //! `PAS-35` Ferrite bead feeding a low-ESR ceramic-only load: undamped resonance
 
 use super::paspower_circuit::{joined, switches};
+use crate::component::SAME_REL;
 use crate::losses::{about, assumed};
 use crate::meta::*;
 use crate::rail::rail_switching::Frequency;
@@ -11,7 +12,7 @@ use erc_analysis::conduction::{Edge, Element};
 use erc_analysis::passive_role::PassiveRole;
 use erc_analysis::value::format_si;
 use erc_model::passive::{PassiveParam, Technology};
-use erc_model::{NetId, PartId, Provenance, Unit};
+use erc_model::{NetId, PartId, Provenance, Subject, Unit};
 use std::collections::BTreeSet;
 use std::f64::consts::TAU;
 
@@ -123,7 +124,7 @@ impl Filter {
             return None;
         }
         let nets = joined(cx, load, 0.0, false);
-        if nets.contains(&source) || damped(cx, edge, &nets) {
+        if nets.contains(&source) {
             return None;
         }
         let caps = grounded(cx, &nets);
@@ -133,6 +134,9 @@ impl Filter {
                 return None;
             }
             farads += cx.values().get(*cap).value?;
+        }
+        if damped(cx, edge, &nets, farads) {
+            return None;
         }
         let passive = cx.passive_tech().get(bead)?;
         let (stated, henries, impedance) = match passive.best(PassiveParam::Inductance) {
@@ -171,8 +175,9 @@ fn grounded(cx: &Ctx, nets: &BTreeSet<NetId>) -> BTreeSet<PartId> {
     out
 }
 
-/// Whether a resistor across the bead, or a small one in series with a capacitor on the load side, damps the filter
-fn damped(cx: &Ctx, bead: &Edge, load: &BTreeSet<NetId>) -> bool {
+/// Whether a resistor across the bead, or a small one in series with a capacitor on the load side, damps the filter. The
+/// capacitor needs at least the `farads` of the others: through a smaller one the resistor sees little of the ringing.
+fn damped(cx: &Ctx, bead: &Edge, load: &BTreeSet<NetId>, farads: f64) -> bool {
     let damping_max = cx.param(&META, "damping_max");
     load.iter().any(|net| {
         cx.conduction().edges_at(*net).any(|e| {
@@ -183,10 +188,16 @@ fn damped(cx: &Ctx, bead: &Edge, load: &BTreeSet<NetId>) -> bool {
             let across = far == bead.a || far == bead.b;
             let in_series = ohms.is_none_or(|r| r > 0.0 && r <= damping_max)
                 && !cx.power().is_ground(far)
-                && !grounded(cx, &BTreeSet::from([far])).is_empty();
+                && is_as_large(cx, &grounded(cx, &BTreeSet::from([far])), farads);
             across || in_series
         })
     })
+}
+
+/// Whether there are capacitors and they add up to `farads`; one of unknown value may
+fn is_as_large(cx: &Ctx, caps: &BTreeSet<PartId>, farads: f64) -> bool {
+    let sum: Option<f64> = caps.iter().map(|c| cx.values().get(*c).value).sum();
+    !caps.is_empty() && sum.is_none_or(|sum| sum >= farads * (1.0 - SAME_REL))
 }
 
 /// Where the bead and the capacitors resonate: from its full inductance to what a DC current leaves of it
@@ -232,6 +243,12 @@ fn finding(cx: &Ctx, filter: &Filter, resonance: &Resonance, frequency: &Frequen
         .related_parts(filter.caps.iter().copied())
         .related_parts([filter.converter])
         .related_nets([filter.source])
+        // DEC-4 names both rails
+        .covers([
+            Subject::Part(cx.board_id, filter.bead),
+            Subject::Net(cx.board_id, filter.source),
+            Subject::Net(cx.board_id, filter.load),
+        ])
         .message(format!(
             "{name} resonates with the ceramic {caps} on {load} between {} and {}, by its DC current, and nothing damps it: the ripple of {who} at {} gets larger on {load} than on {}",
             hertz(resonance.low),
@@ -287,10 +304,34 @@ inventory::submit!(Registered(&Pas35));
 mod tests {
     #[test]
     fn undamped_beads() {
-        // FB1 resonates with 100 nF at the converter's 2.2 MHz. Right: FB2 (10 µF beside it: far below), FB3 (a
+        // FB1 resonates with 100 nF at the converter's 2.2 MHz, FB7 too: 1 Ω in series with 1 nF damps nothing. Right: FB2 (10 µF beside it: far below), FB3 (a
         // tantalum), FB4 (1 Ω in series with 10 µF), FB5 (a resistor across the bead), FB6 (nothing says what the
         // capacitor is)
         let found = crate::testing::fingerprints(&super::Pas35, "pas-35_undamped_beads");
-        assert_eq!(found, ["PAS-35:net +3V3_A|part FB1"], "{found:?}");
+        assert_eq!(
+            found,
+            ["PAS-35:net +3V3_A|part FB1", "PAS-35:net +3V3_G|part FB7"],
+            "{found:?}"
+        );
+    }
+
+    /// One bead, one finding: DEC-4's caution about FB1 and FB7 goes into this check's
+    #[test]
+    fn folds_in_dec_4() {
+        let schematic = "pas-35_undamped_beads";
+        let opts = crate::RunOptions {
+            only: vec!["PAS-35".to_owned(), "DEC-4".to_owned()],
+            ..crate::testing::with_project(schematic)
+        };
+        let report = crate::run(&crate::testing::design(schematic), &opts).unwrap();
+        for bead in ["FB1", "FB7"] {
+            let on: Vec<_> = report
+                .findings
+                .iter()
+                .filter(|f| f.subjects.iter().any(|s| s.name == bead))
+                .map(|f| (f.check.as_str(), &f.also[..]))
+                .collect();
+            assert_eq!(on, [("PAS-35", &["DEC-4".to_owned()][..])], "{bead}");
+        }
     }
 }

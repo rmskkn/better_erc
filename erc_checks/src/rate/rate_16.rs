@@ -168,8 +168,9 @@ fn report<'l>(
         }
     }
     let sum: f64 = bank.values().sum();
+    let have = if bank.len() == 1 { "has" } else { "have" };
     f.message(format!(
-        "{who} needs {} of effective capacitance at its input {rail}, where {} have at most {} at {volts:.1} V and {} without bias: {}",
+        "{who} needs {} of effective capacitance at its input {rail}, where {} {have} at most {} at {volts:.1} V and {} without bias: {}",
         farads(demand.farads),
         designators(cx, bank.keys().copied()),
         farads(most),

@@ -49,6 +49,10 @@ check = "DEC-7"
 subjects = ["net +3V3", "part U8"]
 
 [[finding]]
+check = "DEC-7"
+subjects = ["net +3V3", "part U9"]
+
+[[finding]]
 check = "DRV-9"
 subjects = ["net /RS7_A", "part K7"]
 
@@ -90,7 +94,7 @@ subjects = ["part C4", "part C90"]
 
 [[finding]]
 check = "NAME-5"
-subjects = ["part R3", "part R41", "part R5", "part R7"]
+subjects = ["part R3", "part R41", "part R44", "part R5", "part R7", "part R91"]
 
 [[finding]]
 check = "RAIL-5"
@@ -138,6 +142,10 @@ check = "TEST-1"
 subjects = ["part U8", "pin U8.1", "pin U8.4"]
 
 [[finding]]
+check = "TEST-1"
+subjects = ["part U9", "pin U9.1"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 
@@ -148,6 +156,10 @@ subjects = ["net +5V"]
 [[finding]]
 check = "TEST-4"
 subjects = ["net GND"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /RO9", "pin U9.1"]
 
 [[finding]]
 check = "WIRE-1"

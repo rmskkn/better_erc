@@ -1,6 +1,10 @@
 # What better_erc finds on io-9_bootloader_outputs.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
 
 [[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R200", "part R201", "part R202", "part R210", "part R211", "part R212", "part R4", "part R5", "part R6", "part R8"]
+
+[[finding]]
 check = "BOM-14"
 subjects = ["board io-9_bootloader_outputs"]
 
@@ -10,7 +14,7 @@ subjects = ["net +3V3"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1", "part U8"]
+subjects = ["part U1", "part U20", "part U8"]
 
 [[finding]]
 check = "DBG-4"
@@ -70,11 +74,23 @@ subjects = ["net /GATE_DRV", "pin U1.39"]
 
 [[finding]]
 check = "IO-9"
+subjects = ["net /LOAD_ON", "pin U20.29"]
+
+[[finding]]
+check = "IO-9"
 subjects = ["net /USB_SEL", "pin U1.29"]
 
 [[finding]]
 check = "NAME-5"
-subjects = ["part U6", "part U8"]
+subjects = ["part Q1", "part Q20"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R200", "part R202", "part R210", "part R9"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U20", "part U6", "part U8", "part U9"]
 
 [[finding]]
 check = "RAIL-5"
@@ -192,3 +208,8 @@ subjects = ["net /OUT9", "pin U9.4"]
 [[finding]]
 check = "WIRE-1"
 subjects = ["net /Y6", "pin U6.4"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U20", "pin U20.1", "pin U20.13", "pin U20.14", "pin U20.15", "pin U20.16", "pin U20.17", "pin U20.18", "pin U20.24", "pin U20.25", "pin U20.26", "pin U20.27", "pin U20.32", "pin U20.33", "pin U20.34", "pin U20.38"]
+also = ["TEST-1"]

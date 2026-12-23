@@ -22,6 +22,14 @@ subjects = ["pin U1.8"]
 
 [[finding]]
 check = "DRV-16"
+subjects = ["pin U10.8"]
+
+[[finding]]
+check = "DRV-16"
+subjects = ["pin U12.8"]
+
+[[finding]]
+check = "DRV-16"
 subjects = ["pin U2.8"]
 
 [[finding]]
@@ -37,8 +45,56 @@ check = "DRV-16"
 subjects = ["pin U7.8"]
 
 [[finding]]
+check = "DRV-16"
+subjects = ["pin U9.8"]
+
+[[finding]]
+check = "DRV-19"
+subjects = ["part Q17", "pin U9.7"]
+
+[[finding]]
+check = "DRV-19"
+subjects = ["part Q18", "pin U9.5"]
+
+[[finding]]
+check = "DRV-19"
+subjects = ["part Q19", "pin U10.7"]
+
+[[finding]]
+check = "DRV-19"
+subjects = ["part Q20", "pin U10.5"]
+
+[[finding]]
+check = "DRV-19"
+subjects = ["part Q21", "pin U11.7"]
+
+[[finding]]
+check = "DRV-19"
+subjects = ["part Q22", "pin U11.5"]
+
+[[finding]]
+check = "DRV-19"
+subjects = ["part Q23", "pin U12.7"]
+
+[[finding]]
+check = "DRV-19"
+subjects = ["part Q24", "pin U12.5"]
+
+[[finding]]
 check = "DRV-7"
 subjects = ["net /PHASE_1", "part Q1", "part Q2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_10", "part Q19", "part Q20"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_11", "part Q21", "part Q22"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_12", "part Q23", "part Q24"]
 
 [[finding]]
 check = "DRV-7"
@@ -63,6 +119,10 @@ subjects = ["net /PHASE_6", "part Q11", "part Q12"]
 [[finding]]
 check = "DRV-7"
 subjects = ["net /PHASE_7", "part Q13", "part Q14"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /PHASE_9", "part Q17", "part Q18"]
 
 [[finding]]
 check = "IO-1"
@@ -90,7 +150,23 @@ subjects = ["net /HI_6", "pin U6.5"]
 
 [[finding]]
 check = "IO-1"
+subjects = ["net /IN_10", "pin U10.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /IN_11", "pin U11.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /IN_12", "pin U12.2"]
+
+[[finding]]
+check = "IO-1"
 subjects = ["net /IN_7", "pin U7.2"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net /IN_9", "pin U9.2"]
 
 [[finding]]
 check = "IO-1"
@@ -143,6 +219,18 @@ subjects = ["part U1", "pin U1.2", "pin U1.3"]
 
 [[finding]]
 check = "TEST-1"
+subjects = ["part U10", "pin U10.2", "pin U10.8"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U11", "pin U11.2"]
+
+[[finding]]
+check = "TEST-1"
+subjects = ["part U12", "pin U12.2", "pin U12.8"]
+
+[[finding]]
+check = "TEST-1"
 subjects = ["part U2", "pin U2.2", "pin U2.3"]
 
 [[finding]]
@@ -170,6 +258,10 @@ check = "TEST-1"
 subjects = ["part U8", "pin U8.3"]
 
 [[finding]]
+check = "TEST-1"
+subjects = ["part U9", "pin U9.2", "pin U9.8"]
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net /+12V"]
 
@@ -179,7 +271,19 @@ subjects = ["net /GND"]
 
 [[finding]]
 check = "WIRE-1"
+subjects = ["net /BOOT_10", "pin U10.8"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /BOOT_12", "pin U12.8"]
+
+[[finding]]
+check = "WIRE-1"
 subjects = ["net /BOOT_4", "pin U4.8"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /BOOT_9", "pin U9.8"]
 
 [[finding]]
 check = "WIRE-1"
@@ -207,7 +311,23 @@ subjects = ["net /HI_6", "pin U6.5"]
 
 [[finding]]
 check = "WIRE-1"
+subjects = ["net /IN_10", "pin U10.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN_11", "pin U11.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN_12", "pin U12.2"]
+
+[[finding]]
+check = "WIRE-1"
 subjects = ["net /IN_7", "pin U7.2"]
+
+[[finding]]
+check = "WIRE-1"
+subjects = ["net /IN_9", "pin U9.2"]
 
 [[finding]]
 check = "WIRE-1"

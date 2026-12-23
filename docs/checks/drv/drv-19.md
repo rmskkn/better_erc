@@ -50,6 +50,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a gate resistor of a few ohms close to each gate, or a 0 Ω footprint to tune it later
 ```
 
-DRV-19 also fires on the test schematics of other checks: `io-11_gate_pulls`.
+DRV-19 also fires on the test schematics of other checks: `drv-16_bootstrap`, `io-11_gate_pulls`.
 
 <!-- berc:generated-end -->

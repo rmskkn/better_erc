@@ -20,6 +20,8 @@
 
 **How to check.** Compare the highest voltage of the bus with the common-mode range and the absolute maximum in the datasheet. Give the project file the highest voltage of a rail that varies, such as a battery or a negotiated USB PD supply (`voltage` under `[nets]`). Inputs that also reach ground through a shunt or a divider are not checked. A bus without a known voltage, or an amplifier without part data, is not checked. Transients above the stated voltage are not known to the check. Regulators, chargers and load switches with sense pins are not checked.
 
+The default of `max_series` is a chosen value, not a datasheet figure.
+
 **Fix.** A part of the right class, or a sense topology that keeps the amplifier at low common mode (low-side shunt, a level-shifting high-voltage sense part); transient protection where the bus rings.
 
 **References.** INA181 §7.3.3 (wide input common-mode range), §8.3.1 (common-mode transients greater than 26 V); MT-068 (high common-mode current sensing).
@@ -46,14 +48,14 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 </div>
 
 ```text
-  error      ANA-14 #dap    U1 senses the current of +48V, up to 48 V, with a absolute maximum of 26 V at U1.3 (IN+) and U1.4 (IN-): the inputs are damaged
+  error      ANA-14 #dap    U1 senses the current of +48V, up to 48 V, with an absolute maximum of 26 V at U1.3 (IN+) and U1.4 (IN-): the inputs are damaged
                             net +48V, part U1
                             related: pin U1.3, pin U1.4
                             +48V highest voltage = 48 V (derived voltage from the net name)
                             U1 absolute maximum = 26 V (datasheet SBOS793H tables 6.1 and 6.3 p. 7)
                             fix: a sense amplifier of a higher voltage class, or a shunt on the low side
                             input in1:b91ef3b79dc0135a
-  error      ANA-14 #tsd    U2 senses the current of +48V, up to 48 V, with a absolute maximum of 26 V at U2.3 (IN+) and U2.4 (IN-): the inputs are damaged
+  error      ANA-14 #tsd    U2 senses the current of +48V, up to 48 V, with an absolute maximum of 26 V at U2.3 (IN+) and U2.4 (IN-): the inputs are damaged
                             net +48V, part U2
                             related: pin U2.3, pin U2.4
                             +48V highest voltage = 48 V (derived voltage from the net name)
@@ -68,5 +70,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a sense amplifier of a higher voltage class, or a shunt on the low side
                             input in1:3624845e899f5f7d
 ```
+
+ANA-14 also fires on the test schematics of other checks: `pas-29_inrush_bypass`.
 
 <!-- berc:generated-end -->

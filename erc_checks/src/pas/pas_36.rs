@@ -60,8 +60,8 @@ impl Check for Pas36 {
     }
 
     /// Each common-mode choke whose data gives the leakage inductance, on a pair of known bit rate: the cut-off
-    /// frequency of the inductance with the impedance of the pair is below half the bit rate, the fundamental of
-    /// alternating bits
+    /// frequency of the inductance between the driver and the load, both of the pair's impedance, is below half the bit
+    /// rate, the fundamental of alternating bits
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let impedance = cx.param(&META, "pair_impedance");
         cx.view()
@@ -76,7 +76,7 @@ impl Check for Pas36 {
                     .get("stray_inductance")?;
                 let henries = figure.typ.or(figure.max).filter(|l| *l > 0.0)?;
                 let rate = rate(cx, part)?;
-                let cut_off = impedance / (2.0 * PI * henries);
+                let cut_off = 2.0 * impedance / (2.0 * PI * henries);
                 (cut_off < rate.bits_per_second / 2.0)
                     .then(|| finding(cx, part, (figure, henries), &rate, cut_off))
             })
@@ -181,8 +181,9 @@ inventory::submit!(Registered(&Pas36));
 mod tests {
     #[test]
     fn choke_for_a_slow_bus() {
-        // L1 (51 µH type) on the port of the high-speed transceiver U1, L4 by the speed the project states. Right: L2
-        // (on CAN at 5 Mbit/s), L3 (no data), L5 (11 µH type at 480 Mbit/s: it passes 318 MHz)
+        // L1 (51 µH type) on the port of the high-speed transceiver U1, L4 (100 µH type) by the speed the project states.
+        // Right: L2 (on CAN at 5 Mbit/s), L3 (no data), L5 (11 µH type at 480 Mbit/s: it passes 637 MHz), L6 (22 µH type:
+        // 398 MHz)
         let found = crate::testing::fingerprints(&super::Pas36, "pas-36_choke_for_a_slow_bus");
         assert_eq!(found, ["PAS-36:part L1", "PAS-36:part L4"], "{found:?}");
     }

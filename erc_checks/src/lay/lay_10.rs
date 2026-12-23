@@ -7,7 +7,7 @@ use crate::{Ctx, Finding};
 use erc_analysis::package::{inside, peg_name};
 use erc_model::layout::{Footprint, Layout, Pad, PadId, Side};
 use erc_model::paste::{PasteDefaults, paste_margin};
-use erc_model::{PartId, Provenance, Subject};
+use erc_model::{PartClass, PartId, Provenance, Subject};
 use std::collections::{BTreeMap, BTreeSet};
 use std::f64::consts::FRAC_PI_4;
 
@@ -94,6 +94,18 @@ fn two_equal_terminals(layout: &Layout, f: &Footprint) -> bool {
     matches!(copper.as_slice(), [a, b] if a.number != b.number && a.size == b.size)
 }
 
+/// Whether another pad of the footprint has the same size and a different number: the long contacts of an SMD connector
+/// or button, which leads press into the solder
+fn has_twin(layout: &Layout, f: &Footprint, pad: &Pad) -> bool {
+    !pad.number.is_empty()
+        && f.pads.iter().map(|id| layout.pad(*id)).any(|p| {
+            !p.number.is_empty()
+                && p.number != pad.number
+                && p.shape == pad.shape
+                && p.size == pad.size
+        })
+}
+
 /// The footprints of one library name with the same large pads
 #[derive(Default)]
 struct Group {
@@ -109,7 +121,7 @@ impl Check for Lay10 {
 
     /// Each library footprint with a copper pad of at least `area` whose one paste opening covers more than
     /// `coverage` of it, over all its placements. Two-terminal parts with equal pads and connectors' mounting and
-    /// shield tabs (`MP`, `MP1`, `SH1`) are left out.
+    /// shield tabs (`MP`, `MP1`, `SH1`) are left out, and so are the equal contacts of a connector or a switch.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let b = cx.board();
         let Some(layout) = b.layout.as_ref() else {
@@ -121,13 +133,16 @@ impl Check for Lay10 {
             if f.part.is_some_and(|p| !cx.fitted(p)) || two_equal_terminals(layout, f) {
                 continue;
             }
-            let connector = f.part.is_some_and(|p| cx.classes().get(p).is_connector());
+            let class = f.part.map(|p| cx.classes().get(p));
+            let connector = class.is_some_and(PartClass::is_connector);
+            let contacts = connector || matches!(class, Some(PartClass::Switch { .. }));
             let mut found = BTreeSet::new();
             let mut first = None;
             for id in &f.pads {
                 let pad = layout.pad(*id);
                 let size = area(&pad.shape, mm(pad.size.x), mm(pad.size.y));
-                if size < large || (connector && peg_name(&pad.number)) {
+                if size < large || (contacts && (peg_name(&pad.number) || has_twin(layout, f, pad)))
+                {
                     continue;
                 }
                 let share = SIDES
@@ -208,7 +223,8 @@ mod tests {
     // U1, U5: QFN with full paste on the exposed pad. U2: four panes (right). U3: the pad's paste ratio takes it to
     // half (right). U4: one paste-only opening over most of the pad. H1: a screw pad with full paste; H9: another,
     // on the board only. D1: a diode with two equal large pads (right). J1: a connector's mounting tabs `MP`
-    // (right); J2: numbered tabs `MP1`, `MP2` and `SH1` (right).
+    // (right); J2: numbered tabs `MP1`, `MP2` and `SH1` (right). J3, SW1: long equal contacts (right); J4: one large
+    // contact plate on its own.
     #[test]
     fn full_paste_openings() {
         let found = crate::testing::fingerprints(&super::Lay10, "lay-10_large_pad_paste");
@@ -217,6 +233,7 @@ mod tests {
             [
                 "LAY-10:pad H9.1",
                 "LAY-10:part H1",
+                "LAY-10:part J4",
                 "LAY-10:part U1|part U5",
                 "LAY-10:part U4"
             ],

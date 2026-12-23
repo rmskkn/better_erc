@@ -24,7 +24,7 @@
 
 Two things are checked:
 
-- **Rating.** The rated voltage must be at least the working voltage times the derating factor of the technology: `derating.tantalum_capacitor_v` (2), `tantalum_polymer_capacitor_v`, `polymer_capacitor_v` and `electrolytic_capacitor_v` (1.25 each). The rating comes from the `Voltage` field or the value. Where the parts snapshot has the rating and the technology, [`RATE-1`](rate-1.md) judges it, and a capacitor that `RATE-1` reports is left out here.
+- **Rating.** The rated voltage must be at least the working voltage times the derating factor of the technology: `derating.tantalum_capacitor_v` (2), `tantalum_polymer_capacitor_v`, `polymer_capacitor_v` and `electrolytic_capacitor_v` (1.25 each). The factor 2 is the 50 % rule; 1.25 is a chosen margin. The rating comes from the `Voltage` field or the value. Where the parts snapshot has the rating and the technology, [`RATE-1`](rate-1.md) judges it, and a capacitor that `RATE-1` reports is left out here.
 - **Surge.** A solid tantalum capacitor to ground is reported when only batteries or connectors supply its rail and nothing but fuses, ferrites, net ties and 0 Ω resistors is in between, whatever its rating. A polymer tantalum is not.
 
 The check does not know the source's impedance. Behind a regulator or a load switch on the board, the surge is taken as limited.

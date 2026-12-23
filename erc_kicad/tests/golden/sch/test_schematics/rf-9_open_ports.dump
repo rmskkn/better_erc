@@ -6,6 +6,10 @@ label / local FEED_C at 100.33,100.33 net /FEED_C
 label / local FEED_D at 105.41,138.43 net /FEED_D
 label / local FEED_D at 129.54,130.81 net /FEED_D
 label / local FEED_D at 154.94,139.7 net /FEED_D
+label / local LED_A at 101.6,308.61 net /LED_A
+label / local LED_A at 152.4,300.99 net /LED_A
+label / local LED_K at 43.18,304.8 net /LED_K
+label / local LED_K at 101.6,300.99 net /LED_K
 label / local RF_B at 49.53,59.69 net /RF_B
 label / local RF_B at 80.01,60.96 net /RF_B
 label / local RF_C at 49.53,95.25 net /RF_C
@@ -15,12 +19,17 @@ label / local RF_D at 80.01,130.81 net /RF_D
 label / local RF_D at 105.41,130.81 net /RF_D
 label / local RF_E at 49.53,165.1 net /RF_E
 label / local RF_E at 80.01,166.37 net /RF_E
+label / local RF_K at 213.36,299.72 net /RF_K
+label / local RF_K at 246.38,297.18 net /RF_K
 label / power +3V3 at 29.21,25.4 net +3V3
 label / power +3V3 at 29.21,59.69 net +3V3
 label / power +3V3 at 29.21,95.25 net +3V3
 label / power +3V3 at 29.21,129.54 net +3V3
 label / power +3V3 at 29.21,165.1 net +3V3
 label / power +3V3 at 29.21,199.39 net +3V3
+label / power +3V3 at 43.18,297.18 net +3V3
+label / power +3V3 at 152.4,308.61 net +3V3
+label / power +3V3 at 193.04,299.72 net +3V3
 label / power +3V3 at 194.31,95.25 net +3V3
 label / power +3V3 at 194.31,129.54 net +3V3
 label / power +3V3 at 194.31,165.1 net +3V3
@@ -31,20 +40,25 @@ label / power GND at 29.21,97.79 net GND
 label / power GND at 29.21,132.08 net GND
 label / power GND at 29.21,167.64 net GND
 label / power GND at 29.21,201.93 net GND
+label / power GND at 43.18,299.72 net GND
 label / power GND at 80.01,138.43 net GND
 label / power GND at 80.01,173.99 net GND
 label / power GND at 105.41,68.58 net GND
 label / power GND at 105.41,105.41 net GND
 label / power GND at 129.54,138.43 net GND
+label / power GND at 193.04,302.26 net GND
 label / power GND at 194.31,97.79 net GND
 label / power GND at 194.31,132.08 net GND
 label / power GND at 194.31,167.64 net GND
+label / power GND at 246.38,299.72 net GND
 label / power GND at 330.2,43.18 net GND
 nc / at 29.21,30.48 pin U1 3
 nc / at 29.21,64.77 pin U2 3
 nc / at 29.21,100.33 pin U3 3
 nc / at 29.21,134.62 pin U4 3
 nc / at 29.21,170.18 pin U5 3
+nc / at 43.18,302.26 pin U10 3
+nc / at 43.18,307.34 pin U10 5
 nc / at 49.53,25.4 pin U1 4
 nc / at 49.53,27.94 pin U1 5
 nc / at 49.53,62.23 pin U2 5
@@ -52,6 +66,8 @@ nc / at 49.53,97.79 pin U3 5
 nc / at 49.53,132.08 pin U4 5
 nc / at 49.53,167.64 pin U5 5
 nc / at 49.53,199.39 pin U6 3
+nc / at 193.04,304.8 pin U11 3
+nc / at 213.36,302.26 pin U11 5
 nc / at 214.63,95.25 pin U7 3
 nc / at 214.63,129.54 pin U8 3
 nc / at 214.63,165.1 pin U9 3
@@ -63,6 +79,10 @@ net /FEED_C class = Default @ sch rf-9_open_ports.kicad_sch note "effective net 
 net /FEED_C kind named
 net /FEED_D class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
 net /FEED_D kind named
+net /LED_A class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
+net /LED_A kind named
+net /LED_K class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
+net /LED_K kind named
 net /RF_B class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
 net /RF_B kind named
 net /RF_C class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
@@ -71,6 +91,8 @@ net /RF_D class = Default @ sch rf-9_open_ports.kicad_sch note "effective net cl
 net /RF_D kind named
 net /RF_E class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
 net /RF_E kind named
+net /RF_K class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
+net /RF_K kind named
 net GND class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(U1-DIO2-Pad5) class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
@@ -103,13 +125,21 @@ net unconnected-(U8-ANT-Pad3) class = Default @ sch rf-9_open_ports.kicad_sch no
 net unconnected-(U8-ANT-Pad3) kind unconnected
 net unconnected-(U9-ANT-Pad3) class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
 net unconnected-(U9-ANT-Pad3) kind unconnected
+net unconnected-(U10-RF0-Pad3) class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
+net unconnected-(U10-RF0-Pad3) kind unconnected
+net unconnected-(U10-RF2-Pad5) class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
+net unconnected-(U10-RF2-Pad5) kind unconnected
+net unconnected-(U11-DIO2-Pad5) class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
+net unconnected-(U11-DIO2-Pad5) kind unconnected
+net unconnected-(U11-XTA-Pad3) class = Default @ sch rf-9_open_ports.kicad_sch note "effective net class"
+net unconnected-(U11-XTA-Pad3) kind unconnected
 part AE1 field Value = Antenna @ sch rf-9_open_ports.kicad_sch
 part AE1 flag dnp = no @ sch rf-9_open_ports.kicad_sch
 part AE1 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part AE1 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part AE1 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part AE1 lib Device:Antenna sheet / symbol Device:Antenna
-part AE1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000099 line 361 at 154.94,134.62 rot 0
+part AE1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000099 line 386 at 154.94,134.62 rot 0
 part AE1 value = text Antenna @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part C1 field Value = 1.5pF @ sch rf-9_open_ports.kicad_sch
 part C1 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -117,7 +147,7 @@ part C1 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part C1 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part C1 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000039 line 221 at 105.41,64.77 rot 0
+part C1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000039 line 246 at 105.41,64.77 rot 0
 part C1 value = qty 0.0000000000015 F @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part C2 field Value = 100pF @ sch rf-9_open_ports.kicad_sch
 part C2 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -125,7 +155,7 @@ part C2 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part C2 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part C2 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part C2 lib Device:C sheet / symbol Device:C
-part C2 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000058 line 265 at 80.01,100.33 rot 0
+part C2 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000058 line 290 at 80.01,100.33 rot 0
 part C2 value = qty 0.0000000001 F @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part C3 field Value = DNP @ sch rf-9_open_ports.kicad_sch
 part C3 flag dnp = yes @ sch rf-9_open_ports.kicad_sch
@@ -133,7 +163,7 @@ part C3 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part C3 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part C3 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part C3 lib Device:C sheet / symbol Device:C
-part C3 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000082 line 319 at 80.01,134.62 rot 0
+part C3 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000082 line 344 at 80.01,134.62 rot 0
 part C3 value = text DNP @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part C4 field Value = DNP @ sch rf-9_open_ports.kicad_sch
 part C4 flag dnp = yes @ sch rf-9_open_ports.kicad_sch
@@ -141,15 +171,23 @@ part C4 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part C4 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part C4 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part C4 lib Device:C sheet / symbol Device:C
-part C4 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000093 line 345 at 129.54,134.62 rot 0
+part C4 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000093 line 370 at 129.54,134.62 rot 0
 part C4 value = text DNP @ sch rf-9_open_ports.kicad_sch note "from the Value field"
+part D1 field Value = TVS @ sch rf-9_open_ports.kicad_sch
+part D1 flag dnp = no @ sch rf-9_open_ports.kicad_sch
+part D1 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
+part D1 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
+part D1 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
+part D1 lib RF_Fixture:TVS_Antenna sheet / symbol RF_Fixture:TVS_Antenna
+part D1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000194 line 616 at 254,304.8 rot 0
+part D1 value = text TVS @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part J1 field Value = "+3V3 in" @ sch rf-9_open_ports.kicad_sch
 part J1 flag dnp = no @ sch rf-9_open_ports.kicad_sch
 part J1 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part J1 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part J1 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000001 line 133 at 330.2,39.37 rot 0
+part J1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000001 line 158 at 330.2,39.37 rot 0
 part J1 value = qty 3.3 V @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part J2 field Value = Coaxial @ sch rf-9_open_ports.kicad_sch
 part J2 flag dnp = yes @ sch rf-9_open_ports.kicad_sch
@@ -157,7 +195,7 @@ part J2 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part J2 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part J2 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part J2 lib Connector:Conn_Coaxial sheet / symbol Connector:Conn_Coaxial
-part J2 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000063 line 275 at 105.41,100.33 rot 0
+part J2 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000063 line 300 at 105.41,100.33 rot 0
 part J2 value = text Coaxial @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part L1 field Value = 2.7nH @ sch rf-9_open_ports.kicad_sch
 part L1 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -165,7 +203,7 @@ part L1 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part L1 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part L1 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part L1 lib Device:L sheet / symbol Device:L
-part L1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000034 line 211 at 80.01,64.77 rot 0
+part L1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000034 line 236 at 80.01,64.77 rot 0
 part L1 value = qty 0.0000000027 H @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part R1 field Value = 0 @ sch rf-9_open_ports.kicad_sch
 part R1 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -173,7 +211,7 @@ part R1 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part R1 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part R1 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000088 line 335 at 105.41,134.62 rot 0
+part R1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000088 line 360 at 105.41,134.62 rot 0
 part R1 value = text 0 @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part R2 field Value = 49.9 @ sch rf-9_open_ports.kicad_sch
 part R2 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -181,15 +219,31 @@ part R2 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part R2 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part R2 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000115 line 397 at 80.01,170.18 rot 0
+part R2 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000115 line 422 at 80.01,170.18 rot 0
 part R2 value = text 49.9 @ sch rf-9_open_ports.kicad_sch note "from the Value field"
+part R3 field Value = 1k @ sch rf-9_open_ports.kicad_sch
+part R3 flag dnp = no @ sch rf-9_open_ports.kicad_sch
+part R3 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
+part R3 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
+part R3 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000170 line 562 at 101.6,304.8 rot 0
+part R3 value = text 1k @ sch rf-9_open_ports.kicad_sch note "from the Value field"
+part R4 field Value = 1k @ sch rf-9_open_ports.kicad_sch
+part R4 flag dnp = no @ sch rf-9_open_ports.kicad_sch
+part R4 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
+part R4 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
+part R4 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000175 line 572 at 152.4,304.8 rot 0
+part R4 value = text 1k @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part U1 field Value = Radio_Chip @ sch rf-9_open_ports.kicad_sch
 part U1 flag dnp = no @ sch rf-9_open_ports.kicad_sch
 part U1 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part U1 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part U1 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part U1 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
-part U1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000008 line 155 at 39.37,30.48 rot 0
+part U1 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000008 line 180 at 39.37,30.48 rot 0
 part U1 value = text Radio_Chip @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part U2 field Value = Radio_Chip @ sch rf-9_open_ports.kicad_sch
 part U2 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -197,7 +251,7 @@ part U2 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part U2 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part U2 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part U2 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
-part U2 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000021 line 183 at 39.37,64.77 rot 0
+part U2 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000021 line 208 at 39.37,64.77 rot 0
 part U2 value = text Radio_Chip @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part U3 field Value = Radio_Chip @ sch rf-9_open_ports.kicad_sch
 part U3 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -205,7 +259,7 @@ part U3 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part U3 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part U3 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part U3 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
-part U3 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000045 line 237 at 39.37,100.33 rot 0
+part U3 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000045 line 262 at 39.37,100.33 rot 0
 part U3 value = text Radio_Chip @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part U4 field Value = Radio_Chip @ sch rf-9_open_ports.kicad_sch
 part U4 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -213,7 +267,7 @@ part U4 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part U4 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part U4 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part U4 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
-part U4 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000069 line 291 at 39.37,134.62 rot 0
+part U4 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000069 line 316 at 39.37,134.62 rot 0
 part U4 value = text Radio_Chip @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part U5 field Value = Radio_Chip @ sch rf-9_open_ports.kicad_sch
 part U5 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -221,7 +275,7 @@ part U5 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part U5 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part U5 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part U5 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
-part U5 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000102 line 369 at 39.37,170.18 rot 0
+part U5 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000102 line 394 at 39.37,170.18 rot 0
 part U5 value = text Radio_Chip @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part U6 field Value = NINA-W101 @ sch rf-9_open_ports.kicad_sch
 part U6 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -229,7 +283,7 @@ part U6 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part U6 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part U6 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part U6 lib RF_Fixture:Radio_Module sheet / symbol RF_Fixture:Radio_Module
-part U6 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000121 line 413 at 39.37,204.47 rot 0
+part U6 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000121 line 438 at 39.37,204.47 rot 0
 part U6 value = text NINA-W101 @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part U7 field Value = NINA-W102 @ sch rf-9_open_ports.kicad_sch
 part U7 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -237,7 +291,7 @@ part U7 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part U7 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part U7 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part U7 lib RF_Fixture:Radio_Module sheet / symbol RF_Fixture:Radio_Module
-part U7 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000130 line 437 at 204.47,100.33 rot 0
+part U7 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000130 line 462 at 204.47,100.33 rot 0
 part U7 value = text NINA-W102 @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part U8 field Value = Radio_MCU @ sch rf-9_open_ports.kicad_sch
 part U8 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -245,7 +299,7 @@ part U8 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part U8 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part U8 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part U8 lib MCU_Fixture:Radio_MCU sheet / symbol MCU_Fixture:Radio_MCU
-part U8 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000139 line 461 at 204.47,134.62 rot 0
+part U8 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000139 line 486 at 204.47,134.62 rot 0
 part U8 value = text Radio_MCU @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 part U9 field Value = Radio_Module @ sch rf-9_open_ports.kicad_sch
 part U9 flag dnp = no @ sch rf-9_open_ports.kicad_sch
@@ -253,8 +307,24 @@ part U9 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
 part U9 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
 part U9 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
 part U9 lib RF_Fixture:Radio_Module sheet / symbol RF_Fixture:Radio_Module
-part U9 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000148 line 485 at 204.47,170.18 rot 0
+part U9 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000148 line 510 at 204.47,170.18 rot 0
 part U9 value = text Radio_Module @ sch rf-9_open_ports.kicad_sch note "from the Value field"
+part U10 field Value = MCU_Port_F @ sch rf-9_open_ports.kicad_sch
+part U10 flag dnp = no @ sch rf-9_open_ports.kicad_sch
+part U10 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
+part U10 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
+part U10 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
+part U10 lib MCU_Fixture:MCU_Port_F sheet / symbol MCU_Fixture:MCU_Port_F
+part U10 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000157 line 534 at 50.8,304.8 rot 0
+part U10 value = text MCU_Port_F @ sch rf-9_open_ports.kicad_sch note "from the Value field"
+part U11 field Value = Radio_Chip @ sch rf-9_open_ports.kicad_sch
+part U11 flag dnp = no @ sch rf-9_open_ports.kicad_sch
+part U11 flag exclude_from_sim = no @ sch rf-9_open_ports.kicad_sch
+part U11 flag in_bom = yes @ sch rf-9_open_ports.kicad_sch
+part U11 flag on_board = yes @ sch rf-9_open_ports.kicad_sch
+part U11 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
+part U11 unit 1 sheet / uuid 4f100009-0000-4000-8000-000000000181 line 588 at 203.2,304.8 rot 0
+part U11 value = text Radio_Chip @ sch rf-9_open_ports.kicad_sch note "from the Value field"
 pin AE1 1 name A unit 1 net /FEED_D
 pin AE1 1 type = input @ sch rf-9_open_ports.kicad_sch
 pin C1 1 name "" unit 1 net /FEED_B
@@ -273,6 +343,10 @@ pin C4 1 name "" unit 1 net /FEED_D
 pin C4 1 type = passive @ sch rf-9_open_ports.kicad_sch
 pin C4 2 name "" unit 1 net GND
 pin C4 2 type = passive @ sch rf-9_open_ports.kicad_sch
+pin D1 1 name K unit 1 net /RF_K
+pin D1 1 type = passive @ sch rf-9_open_ports.kicad_sch
+pin D1 2 name A unit 1 net GND
+pin D1 2 type = passive @ sch rf-9_open_ports.kicad_sch
 pin J1 1 name Pin_1 unit 1 net +3V3
 pin J1 1 type = passive @ sch rf-9_open_ports.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -293,6 +367,14 @@ pin R2 1 name "" unit 1 net /RF_E
 pin R2 1 type = passive @ sch rf-9_open_ports.kicad_sch
 pin R2 2 name "" unit 1 net GND
 pin R2 2 type = passive @ sch rf-9_open_ports.kicad_sch
+pin R3 1 name "" unit 1 net /LED_K
+pin R3 1 type = passive @ sch rf-9_open_ports.kicad_sch
+pin R3 2 name "" unit 1 net /LED_A
+pin R3 2 type = passive @ sch rf-9_open_ports.kicad_sch
+pin R4 1 name "" unit 1 net /LED_A
+pin R4 1 type = passive @ sch rf-9_open_ports.kicad_sch
+pin R4 2 name "" unit 1 net +3V3
+pin R4 2 type = passive @ sch rf-9_open_ports.kicad_sch
 pin U1 1 name VDD unit 1 net +3V3
 pin U1 1 type = power_in @ sch rf-9_open_ports.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -367,6 +449,26 @@ pin U9 2 name GND unit 1 net GND
 pin U9 2 type = power_in @ sch rf-9_open_ports.kicad_sch
 pin U9 3 name ANT unit 1 nc net unconnected-(U9-ANT-Pad3)
 pin U9 3 type = bidirectional @ sch rf-9_open_ports.kicad_sch
+pin U10 1 name VDD unit 1 net +3V3
+pin U10 1 type = power_in @ sch rf-9_open_ports.kicad_sch
+pin U10 2 name GND unit 1 net GND
+pin U10 2 type = power_in @ sch rf-9_open_ports.kicad_sch
+pin U10 3 name RF0 unit 1 nc net unconnected-(U10-RF0-Pad3)
+pin U10 3 type = bidirectional @ sch rf-9_open_ports.kicad_sch
+pin U10 4 name RF1 unit 1 net /LED_K
+pin U10 4 type = bidirectional @ sch rf-9_open_ports.kicad_sch
+pin U10 5 name RF2 unit 1 nc net unconnected-(U10-RF2-Pad5)
+pin U10 5 type = bidirectional @ sch rf-9_open_ports.kicad_sch
+pin U11 1 name VDD unit 1 net +3V3
+pin U11 1 type = power_in @ sch rf-9_open_ports.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch rf-9_open_ports.kicad_sch
+pin U11 3 name XTA unit 1 nc net unconnected-(U11-XTA-Pad3)
+pin U11 3 type = input @ sch rf-9_open_ports.kicad_sch
+pin U11 4 name RF_IO unit 1 net /RF_K
+pin U11 4 type = bidirectional @ sch rf-9_open_ports.kicad_sch
+pin U11 5 name DIO2 unit 1 nc net unconnected-(U11-DIO2-Pad5)
+pin U11 5 type = bidirectional @ sch rf-9_open_ports.kicad_sch
 sheet / name "" file rf-9_open_ports.kicad_sch uuid /
 source file rf-9_open_ports.kicad_sch
 source tool kicad
@@ -418,6 +520,17 @@ symbol Device:R hash 8d4237cb2cb756ad
 symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:R units 1
+symbol MCU_Fixture:MCU_Port_F description "8-bit microcontroller"
+symbol MCU_Fixture:MCU_Port_F field Description "8-bit microcontroller"
+symbol MCU_Fixture:MCU_Port_F field Reference U
+symbol MCU_Fixture:MCU_Port_F field Value MCU_Port_F
+symbol MCU_Fixture:MCU_Port_F hash d1061fea3979fae3
+symbol MCU_Fixture:MCU_Port_F pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_Port_F pin 2 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:MCU_Port_F pin 3 unit 1 body 1 name RF0 type bidirectional style line
+symbol MCU_Fixture:MCU_Port_F pin 4 unit 1 body 1 name RF1 type bidirectional style line
+symbol MCU_Fixture:MCU_Port_F pin 5 unit 1 body 1 name RF2 type bidirectional style line
+symbol MCU_Fixture:MCU_Port_F units 1
 symbol MCU_Fixture:Radio_MCU description "Microcontroller with Bluetooth LE, test symbol"
 symbol MCU_Fixture:Radio_MCU field Description "Microcontroller with Bluetooth LE, test symbol"
 symbol MCU_Fixture:Radio_MCU field Reference U
@@ -447,6 +560,14 @@ symbol RF_Fixture:Radio_Module pin 1 unit 1 body 1 name VCC type power_in style 
 symbol RF_Fixture:Radio_Module pin 2 unit 1 body 1 name GND type power_in style line
 symbol RF_Fixture:Radio_Module pin 3 unit 1 body 1 name ANT type bidirectional style line
 symbol RF_Fixture:Radio_Module units 1
+symbol RF_Fixture:TVS_Antenna description "ESD protection diode for antenna and RF lines"
+symbol RF_Fixture:TVS_Antenna field Description "ESD protection diode for antenna and RF lines"
+symbol RF_Fixture:TVS_Antenna field Reference D
+symbol RF_Fixture:TVS_Antenna field Value TVS_Antenna
+symbol RF_Fixture:TVS_Antenna hash 8c3c5eb445428206
+symbol RF_Fixture:TVS_Antenna pin 1 unit 1 body 1 name K type passive style line
+symbol RF_Fixture:TVS_Antenna pin 2 unit 1 body 1 name A type passive style line
+symbol RF_Fixture:TVS_Antenna units 1
 symbol power:+3V3 description "Power symbol +3V3"
 symbol power:+3V3 field Description "Power symbol +3V3"
 symbol power:+3V3 field Reference "#PWR"

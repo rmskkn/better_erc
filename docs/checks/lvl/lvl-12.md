@@ -18,7 +18,7 @@
 
 **Example.** A board's IO channels use one SN74LVC1T45 each with DIR pulled down by 10 kΩ, so every channel starts as an input (the safe state). On four channels DIR comes from a 595 chain instead, whose outputs are undefined while its `~OE` floats low at power-up (`IO-12`): until the firmware loads the chain, those four channels may drive the user's connector.
 
-**How to check.** A direction pin needs a pull or a driver that is defined at reset. For a fixed one, the check takes high as A to B, as usual on these parts, and says so in the finding. A pin counts as a driver only when that is certain: a push-pull output of a part that is always enabled, or a controller's pin whose net name says `TX`, `RX`, `MOSI` or `MISO` and whose alternate functions in the vendor's pin data include that one and not the opposite. Signals are followed through series resistors up to `series_max`. Where both ends could be either, and on a translator that is not enabled all the time, nothing is reported.
+**How to check.** A direction pin needs a pull or a driver that is defined at reset. For a fixed one, the check takes high as A to B, as usual on these parts, and says so in the finding. A pin counts as a driver only when that is certain: a push-pull output of a part that is always enabled, or a controller's pin whose net name says `TX`, `RX`, `MOSI` or `MISO` and whose alternate functions in the vendor's pin data include that one and not the opposite. Signals are followed through series resistors up to `series_max`. Where both ends could be either, and on a translator that is not enabled all the time, nothing is reported. A part with fewer direction pins than channels and no bank digit in their names, such as the SN74AXC8T245 with `DIR1` and `DIR2`, is only checked for open direction pins.
 
 **Fix.** A pull on DIR to the "input" direction (B → A towards the controller), driven by a pin that is valid at reset; tie DIR only when the direction never changes.
 
@@ -59,6 +59,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             direction = B to A (assumed a high direction pin drives A to B, as usual on translators)
                             U1.3 (PA9) = drives (derived the function in the net's name, one the vendor's pin data gives the pin)
                             fix: the direction pin at the other level, or the two sides swapped
+  error      LVL-12 #2gs    direction pin U14.2 (1DIR) floats: nothing drives or pulls it (estimate)
+                            pin U14.2
+                            open direction pin = not allowed (assumed no pull inside the part is known)
+                            fix: a pull to the level at which the translator drives no other output, or a tie where the direction never changes
   error      LVL-12 #rtw    direction pin U2.5 (DIR) floats: nothing drives or pulls it
                             pin U2.5
                             open direction pin = not allowed (partdb builtin:ti/sn74lvc1t45.toml SN74LVC1T45)

@@ -20,6 +20,8 @@
 
 **How to check.** The lowest VGS at which the part data specifies RDS(on) against the gate drive, with `drive_tolerance` (10 %) allowed. Only a FET that switches a load is reported: its drain is a rail, or is on a relay, motor, solenoid, inductor, ferrite, fuse or supply pin, or on a resistor below `load_ohms` (100 Ω) to a rail or ground. In front of a pull-up or a gate, a few ohms do not matter. A FET that does not clear its threshold is reported by `DRV-1` instead. The check reports nothing when something on the gate net has a level that is not known, such as a connector or an analog output, when the source is on no rail or ground with a known voltage, or when the part database has no figure for the transistor. A P-channel MOSFET whose gate only resistors hold is left to `PIN-17`.
 
+The defaults of `drive_tolerance` and `load_ohms` are chosen values, not datasheet figures.
+
 **Fix.** A logic-level part specified at the drive voltage (RDS(on) at 2.5 V or 4.5 V), or more gate drive.
 
 **References.** AN11158 §2.6.1 (Fig. 8, RDS(on) as a function of VGS); SLVA716 §2.3; catalogue `DRV-1`.

@@ -18,7 +18,7 @@
 
 **Example.** A green LED with 1 kΩ on a Li-ion `VBAT` (3.7 V, Vf 2.1 V): 1.6 mA, 38 mAh a day, a 1000 mAh cell empty in under four weeks with the device "off".
 
-**How to check.** Start from the battery rails: the net of a battery's positive terminal, a rail whose name says battery (`NET-5`), and the rails these reach through a fuse, ferrite, inductor, net tie, forward diode or a resistor up to 100 Ω. A rail behind a switch, transistor, jumper or regulator does not count, nor does one named as switched (`VBAT_SW`, `VBAT_OUT`). From each, follow fitted LEDs and resistors in series, at most `max_chain`, to a ground. The path counts when its LEDs point forward and nothing on the nets between could switch it: an IC pin, a transistor or a resistor to another signal keeps the check quiet. The current is stated as an upper limit when the rail's voltage is known, from its name or the project file (`CFG-2`).
+**How to check.** Start from the battery rails: the net of a battery's positive terminal, a rail whose name says battery (`NET-5`), and the rails these reach through a fuse, ferrite, inductor, net tie, forward diode or a resistor up to 100 Ω. A MOSFET that nothing can turn off, such as one against reverse polarity, passes the battery on too. A rail behind a switched transistor, a switch, a jumper or a regulator does not count, nor does one named as switched (`VBAT_SW`, `VBAT_OUT`). From each, follow fitted LEDs and resistors in series, at most `max_chain` (4, a chosen value), to a ground. The path counts when its LEDs point forward and nothing on the nets between could switch it: an IC pin, a transistor or a resistor to another signal keeps the check quiet. The current is stated as an upper limit when the rail's voltage is known, from its name or the project file (`CFG-2`).
 
 **Fix.** Drive it from a GPIO, put it after the power switch, or use a jumper or DNP so only bench units have it.
 
@@ -51,6 +51,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: net GND, part R1
                             rail voltage = 3.7 V (project leak-5_battery_leds.berc.toml nets."+BATT".voltage)
                             current, at most = 3.7 mA (derived rail voltage / series resistance, the LED's forward voltage left out)
+                            fix: drive it from an IO pin, put it after the power switch, or fit it on bench units only (a jumper, DNP)
+  suggestion LEAK-5 #faj    D10 between /VPROT and GND with no switch or IO pin in the path: on as long as the battery is
+                            net /VPROT, part D10
+                            related: net GND, part Q10, part R20
                             fix: drive it from an IO pin, put it after the power switch, or fit it on bench units only (a jumper, DNP)
   suggestion LEAK-5 #w2k    D2 between /VSYS and GND with no switch or IO pin in the path: on as long as the battery is
                             net /VSYS, part D2

@@ -24,13 +24,24 @@ static META: CheckMeta = CheckMeta {
         name: "bar_offset",
         default: 0.5,
         unit: "mm",
-        doc: "how much further the silkscreen of a diode's footprint reaches past one pad than past the other to count as its cathode bar",
+        doc: "how much further the silkscreen of a diode's footprint reaches past one pad than past the other to count as its cathode bar, or a bar across the body lies from its middle",
         choices: &[],
     }],
 };
 
 /// Packages with two leads on one side and lead 3 alone on the other, as footprint names start
-const THREE_LEADS: &[&str] = &["SOT-23", "SOT-323", "SOT-346", "SC-59", "SC-70", "TO-236AB"];
+const THREE_LEADS: &[&str] = &[
+    "SOT-23",
+    "SOT-23-3",
+    "TSOT-23",
+    "TSOT-23-3",
+    "SOT-323",
+    "SOT-346",
+    "SC-59",
+    "SC-70",
+    "SC-70-3",
+    "TO-236AB",
+];
 
 /// A diode drawn with one anode and one cathode and no other pin
 struct Diode {
@@ -93,8 +104,71 @@ fn points(geom: &Geom) -> Vec<Pt> {
     }
 }
 
-/// The number of the pad at the cathode bar of a two-pad footprint: the pad whose side the silkscreen reaches at
-/// least `offset` mm further out on. `None` when both sides are alike, and for any other number of pads.
+/// The centre and radius of the circle through three points; `None` when they are on one line
+fn circle_through(a: Pt, b: Pt, c: Pt) -> Option<((f64, f64), f64)> {
+    let (bx, by) = ((b.x - a.x) as f64, (b.y - a.y) as f64);
+    let (cx, cy) = ((c.x - a.x) as f64, (c.y - a.y) as f64);
+    let d = 2.0 * (bx * cy - by * cx);
+    if d == 0.0 {
+        return None;
+    }
+    let (b2, c2) = (bx * bx + by * by, cx * cx + cy * cy);
+    let (x, y) = ((cy * b2 - by * c2) / d, (bx * c2 - cx * b2) / d);
+    Some(((a.x as f64 + x, a.y as f64 + y), x.hypot(y)))
+}
+
+/// Whether a shape is a circle, or an arc of one, round one of the pads: the body of a diode that stands on that pad,
+/// with either end up
+fn upright_body(geom: &Geom, pads: [Pt; 2]) -> bool {
+    let circle = match geom {
+        Geom::Circle { center, radius } => {
+            Some(((center.x as f64, center.y as f64), *radius as f64))
+        }
+        Geom::Arc { start, mid, end } => circle_through(*start, *mid, *end),
+        _ => None,
+    };
+    circle.is_some_and(|((x, y), radius)| {
+        pads.iter()
+            .any(|p| (p.x as f64 - x).hypot(p.y as f64 - y) < radius)
+    })
+}
+
+/// How far a line may be off square to the pads, or off the place of its mirror image, nm
+const ALIKE_MAX: f64 = 50_000.0;
+
+/// The straight edges of a shape
+fn edges(geom: &Geom) -> Vec<(Pt, Pt)> {
+    let around = |p: &[Pt]| {
+        p.iter()
+            .copied()
+            .zip(p.iter().copied().cycle().skip(1))
+            .collect()
+    };
+    match geom {
+        Geom::Line(a, b) => vec![(*a, *b)],
+        Geom::Rect(a, b) => around(&[*a, Pt { x: b.x, y: a.y }, *b, Pt { x: a.x, y: b.y }]),
+        Geom::Poly(points) => around(points),
+        Geom::Circle { .. } | Geom::Arc { .. } | Geom::Bezier(_) => Vec::new(),
+    }
+}
+
+/// The places of the lines across a body that have no mirror image at its other end, as an axial diode's bar has none:
+/// `place` gives a point along and across the line from pad to pad
+fn lone_lines(shapes: &[&Geom], place: impl Fn(Pt) -> (f64, f64)) -> Vec<f64> {
+    let across: Vec<f64> = shapes
+        .iter()
+        .flat_map(|g| edges(g))
+        .map(|(a, b)| (place(a), place(b)))
+        .filter(|(a, b)| (a.0 - b.0).abs() < ALIKE_MAX && a.1 * b.1 < 0.0)
+        .map(|(a, _)| a.0)
+        .collect();
+    let alone = |t: &f64| !across.iter().any(|other| (t + other).abs() < ALIKE_MAX);
+    across.iter().copied().filter(alone).collect()
+}
+
+/// The number of the pad at the cathode bar of a two-pad footprint: the pad the silkscreen reaches past, at least
+/// `offset` mm further out than on the other side; or, where both ends are alike, the pad whose half of the body has
+/// lines across it. `None` when both sides are alike, and for any other number of pads.
 fn barred_pad(f: &LocalFootprint, offset: f64) -> Option<String> {
     let mut pads: BTreeMap<&str, Pt> = BTreeMap::new();
     for pad in f.pads.iter().filter(|p| !p.number.is_empty()) {
@@ -109,18 +183,26 @@ fn barred_pad(f: &LocalFootprint, offset: f64) -> Option<String> {
     if length == 0.0 {
         return None;
     }
-    // Along the line from pad to pad, in nm from the middle between them
-    let along = |p: Pt| {
+    // Along the line from pad to pad and across it, in nm from the middle between them
+    let place = |p: Pt| {
         let (x, y) = (p.x as f64 - a.x as f64, p.y as f64 - a.y as f64);
-        (x * dx + y * dy) / length - length / 2.0
+        (
+            (x * dx + y * dy) / length - length / 2.0,
+            (y * dx - x * dy) / length,
+        )
     };
-    let (low, high) = f
+    let silk: Vec<&Geom> = f
         .footprint
         .graphics
         .iter()
         .filter(|s| s.layer == "F.SilkS")
-        .flat_map(|s| points(&s.geom))
-        .map(along)
+        .map(|s| &s.geom)
+        .filter(|g| !upright_body(g, [a, b]))
+        .collect();
+    let (low, high) = silk
+        .iter()
+        .flat_map(|g| points(g))
+        .map(|p| place(p).0)
         .fold((f64::INFINITY, f64::NEG_INFINITY), |(low, high), t| {
             (low.min(t), high.max(t))
         });
@@ -128,9 +210,22 @@ fn barred_pad(f: &LocalFootprint, offset: f64) -> Option<String> {
         return None;
     }
     let further = (-low - high) / 1e6;
-    if further >= offset {
+    if further.abs() < ALIKE_MAX / 1e6 {
+        let lines = lone_lines(&silk, place);
+        let nearest = offset * 1e6;
+        return if lines.is_empty() {
+            None
+        } else if lines.iter().all(|t| *t <= -nearest) {
+            Some(one.to_owned())
+        } else if lines.iter().all(|t| *t >= nearest) {
+            Some(other.to_owned())
+        } else {
+            None
+        };
+    }
+    if further >= offset && -low > length / 2.0 {
         Some(one.to_owned())
-    } else if -further >= offset {
+    } else if -further >= offset && high > length / 2.0 {
         Some(other.to_owned())
     } else {
         None
@@ -262,12 +357,20 @@ inventory::submit!(Registered(&Lib11));
 mod tests {
     // On a footprint with the bar at pad 1: D1 cathode 1 (right), D2 and D3 (turned by 90 degrees) anode 1, D5 an
     // LED with anode 1 (not judged). D4: anode 1, the bar at pad 2 (right). D6: anode 1, no bar. In SOT-23: D7
-    // cathode 1 and anode 2, D8 anode 1 and cathode 3 (right).
+    // cathode 1 and anode 2, D9 the same in SOT-23-3, D8 anode 1 and cathode 3 (right). D10 stands upright on its
+    // anode, whose outline is a circle; D11 has silk lines only between its pads: both right. D12:
+    // cathode 1 on an axial body with its bar in the half of pad 2. D13: upright, its body an arc
+    // round pad 2 (right).
     #[test]
     fn diode_polarity() {
         assert_eq!(
             crate::testing::fingerprints(&super::Lib11, "lib-11_diode_polarity"),
-            ["LIB-11:part D2|part D3", "LIB-11:part D7"]
+            [
+                "LIB-11:part D12",
+                "LIB-11:part D2|part D3",
+                "LIB-11:part D7",
+                "LIB-11:part D9"
+            ]
         );
     }
 }

@@ -20,6 +20,8 @@
 
 **How to check.** Add up the capacitors and the cable capacitance on the output and compare the sum with the datasheet's capacitive load drive. Any resistor above 0 Ω in series ends the net. A polarized capacitor is left out, because its series resistance isolates it. An output that a regulator also drives is left out. ADC inputs and MOSFET gates on the output are not counted: check those by hand. An amplifier without the figure in the part data is not checked.
 
+The default of `cable_capacitance` is a chosen value, not a datasheet figure.
+
 **Fix.** An isolation resistor (RISO, 10-100 Ω) between the output and the capacitance, with the feedback taken before it (or a second feedback path after it for DC accuracy); a part made for capacitive loads.
 
 **References.** SBOA418 §3 (calculating the optimal isolation resistance), §4 (RO, RISO and capacitive load drive); SLOA020 §5 (capacitively loaded op amp, Figure 13); TLV9004 Figures 7-24, 7-25 (overshoot vs capacitive load).

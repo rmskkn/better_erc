@@ -23,7 +23,7 @@
 - The standoff voltage is at or above the absolute maximum. The TVS does not conduct before the part is damaged, whatever the pulse. This holds for every TVS.
 - The clamping voltage at the stated pulse current is above the absolute maximum. The TVS still protects the part against smaller pulses, so the finding names the current. A TVS whose clamping voltage is stated only for a pulse shorter than `pulse_min`, such as the 8/20 µs pulse of an ESD diode, is not compared this way: the rail's capacitors take up much of so short a pulse.
 
-A TVS or a part without figures in the part database is not judged.
+A TVS or a part without figures in the part database is not judged. No source gives the 100 µs of `pulse_min` or the 1 V of `diode_drop`: they are chosen values.
 
 **Fix.** A TVS with a lower VC (often the lower VR is impossible because of `PIN-8`, which leaves a higher-power TVS with a flatter clamp), a series resistor that limits the pulse current, a regulator with a higher input rating, or an active OVP switch.
 

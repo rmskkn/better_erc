@@ -1,5 +1,7 @@
 //! `I2C-12` SMBus device on an I2C bus
 
+use super::i2c_15::muxes;
+use super::i2c_address::Addressed;
 use super::i2c_controllers::{bit_banged, controllers};
 use super::{lines, names};
 use crate::lvl::level_links::Network;
@@ -91,10 +93,9 @@ impl Check for I2c12 {
     /// bus hardly reach: one finding per part and bus.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let i2c = cx.i2c();
-        let mut out: Vec<Finding> = i2c
-            .direct_segments
+        let mut out: Vec<Finding> = one_clock(cx)
             .iter()
-            .filter_map(|segment| timeouts(cx, segment))
+            .filter_map(|buses| timeouts(cx, buses))
             .collect();
         for bus in &i2c.buses {
             for node in &bus.nodes {
@@ -109,19 +110,39 @@ impl Check for I2c12 {
     }
 }
 
-/// The parts on a segment that time out, when firmware moves its lines
-fn timeouts(cx: &Ctx, segment: &BTreeSet<BusIdx>) -> Option<Finding> {
+/// The sets of buses that see the same clock: those that ties, translators and buffers join, with the channels of the
+/// multiplexers on them
+fn one_clock(cx: &Ctx) -> Vec<BTreeSet<BusIdx>> {
+    let addressed = Addressed::of(cx);
+    let mut sets = cx.i2c().same_bus_segments.clone();
+    for mux in muxes(cx, &addressed) {
+        let ends: BTreeSet<BusIdx> = mux
+            .channels
+            .iter()
+            .chain([&mux.upstream])
+            .flat_map(|set| addressed.joined[*set].iter().copied())
+            .collect();
+        let (touched, mut rest): (Vec<_>, Vec<_>) =
+            sets.into_iter().partition(|set| !set.is_disjoint(&ends));
+        rest.push(touched.into_iter().flatten().collect());
+        sets = rest;
+    }
+    sets
+}
+
+/// The parts that time out on the buses of one clock, when firmware moves the lines at every controller
+fn timeouts(cx: &Ctx, clocked: &BTreeSet<BusIdx>) -> Option<Finding> {
     let i2c = cx.i2c();
-    let controllers = controllers(cx, segment);
+    let controllers = controllers(cx, clocked);
     let mut pins: Vec<PinId> = Vec::new();
     for part in &controllers {
         // A controller is on one of the buses that ties join
-        let by_firmware = segment
+        let by_firmware = clocked
             .iter()
             .find_map(|i| bit_banged(cx, *part, &i2c.buses[*i]))?;
         pins.extend(by_firmware);
     }
-    let devices: BTreeSet<PartId> = segment
+    let devices: BTreeSet<PartId> = clocked
         .iter()
         .flat_map(|i| &i2c.buses[*i].nodes)
         .filter_map(|node| match node {
@@ -147,6 +168,14 @@ fn timeouts(cx: &Ctx, segment: &BTreeSet<BusIdx>) -> Option<Finding> {
     if pins.is_empty() {
         return None;
     }
+    let segment: BTreeSet<BusIdx> = i2c
+        .direct_segments
+        .iter()
+        .filter(|segment| !self::controllers(cx, segment).is_empty())
+        .filter(|segment| !segment.is_disjoint(clocked))
+        .flatten()
+        .copied()
+        .collect();
     let mut f = cx
         .finding(&META)
         .nets(segment.iter().flat_map(|i| lines(&i2c.buses[*i])))
@@ -158,7 +187,7 @@ fn timeouts(cx: &Ctx, segment: &BTreeSet<BusIdx>) -> Option<Finding> {
             milliseconds(shortest),
             designators(cx, timed.iter().map(|(part, ..)| *part)),
             pin_list(cx, &pins),
-            names(cx, segment),
+            names(cx, &segment),
         ))
         .fact(
             "I2C function",
@@ -338,13 +367,16 @@ mod tests {
     #[test]
     fn timeouts_and_fixed_thresholds() {
         // U2 times out on the bus that U1 has to move in firmware, and U4 has a fixed low threshold behind 100 Ω, on
-        // the side of the pull-ups. Right: U3 on pins with an I2C peripheral, U5 without a series resistor
+        // the side of the pull-ups. Right: U3 on pins with an I2C peripheral, U5 without a series resistor.
+        // The timeout of U7 is behind a level shifter and that of U10 behind a multiplexer
         let found = crate::testing::fingerprints(&super::I2c12, "i2c-12_smbus_devices");
         assert_eq!(
             found,
             [
                 "I2C-12:net /SCL_CONV_R|net /SDA_CONV_R|part U4",
-                "I2C-12:net /SCL_SOFT|net /SDA_SOFT|part U1"
+                "I2C-12:net /SCL_LOW|net /SDA_LOW|part U6",
+                "I2C-12:net /SCL_SOFT|net /SDA_SOFT|part U1",
+                "I2C-12:net /SCL_UP|net /SDA_UP|part U8"
             ],
             "{found:?}"
         );

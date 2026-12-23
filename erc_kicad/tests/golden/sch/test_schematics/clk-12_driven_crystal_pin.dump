@@ -10,11 +10,24 @@ label / local CLK4 at 332.74,88.9 net /CLK4
 label / local CLK5 at 22.86,139.7 net /CLK5
 label / local CLK5 at 81.28,138.43 net /CLK5
 label / local CLK5 at 154.94,139.7 net /CLK5
+label / local CLK_DC at 246.38,200.66 net /CLK_DC
+label / local CLK_DC at 304.8,199.39 net /CLK_DC
+label / local COUPLED at 50.8,250.19 net /COUPLED
+label / local COUPLED at 93.98,251.46 net /COUPLED
+label / local COUPLED at 304.8,207.01 net /COUPLED
+label / local DIVIDED at 101.6,207.01 net /DIVIDED
+label / local DIVIDED at 152.4,199.39 net /DIVIDED
+label / local DIVIDED at 195.58,200.66 net /DIVIDED
 label / local OSC2 at 200.66,38.1 net /OSC2
 label / local OSC2 at 238.76,36.83 net /OSC2
 label / local OSC4 at 200.66,88.9 net /OSC4
 label / local OSC4 at 238.76,87.63 net /OSC4
 label / local OSC4 at 259.08,87.63 net /OSC4
+label / local PHY_CLK at 144.78,251.46 net /PHY_CLK
+label / local PHY_CLK at 203.2,250.19 net /PHY_CLK
+label / local PHY_CLK at 246.38,251.46 net /PHY_CLK
+label / local TCXO at 43.18,200.66 net /TCXO
+label / local TCXO at 101.6,199.39 net /TCXO
 label / local XIN2 at 238.76,44.45 net /XIN2
 label / local XIN2 at 259.08,36.83 net /XIN2
 label / local XIN2 at 281.94,33.02 net /XIN2
@@ -33,28 +46,45 @@ label / power +3V3 at 22.86,83.82 net +3V3
 label / power +3V3 at 22.86,91.44 net +3V3
 label / power +3V3 at 22.86,134.62 net +3V3
 label / power +3V3 at 22.86,142.24 net +3V3
+label / power +3V3 at 43.18,195.58 net +3V3
+label / power +3V3 at 43.18,203.2 net +3V3
+label / power +3V3 at 93.98,246.38 net +3V3
+label / power +3V3 at 144.78,246.38 net +3V3
 label / power +3V3 at 154.94,33.02 net +3V3
 label / power +3V3 at 154.94,83.82 net +3V3
 label / power +3V3 at 154.94,134.62 net +3V3
+label / power +3V3 at 195.58,195.58 net +3V3
 label / power +3V3 at 200.66,33.02 net +3V3
 label / power +3V3 at 200.66,40.64 net +3V3
 label / power +3V3 at 200.66,83.82 net +3V3
 label / power +3V3 at 200.66,91.44 net +3V3
+label / power +3V3 at 246.38,195.58 net +3V3
+label / power +3V3 at 246.38,203.2 net +3V3
+label / power +3V3 at 246.38,246.38 net +3V3
 label / power +3V3 at 332.74,33.02 net +3V3
 label / power +3V3 at 332.74,83.82 net +3V3
 label / power +3V3 at 332.74,134.62 net +3V3
 label / power GND at 22.86,35.56 net GND
 label / power GND at 22.86,86.36 net GND
 label / power GND at 22.86,137.16 net GND
+label / power GND at 43.18,198.12 net GND
+label / power GND at 50.8,257.81 net GND
 label / power GND at 81.28,44.45 net GND
 label / power GND at 81.28,95.25 net GND
 label / power GND at 81.28,146.05 net GND
+label / power GND at 93.98,248.92 net GND
+label / power GND at 144.78,248.92 net GND
+label / power GND at 152.4,207.01 net GND
 label / power GND at 154.94,35.56 net GND
 label / power GND at 154.94,86.36 net GND
 label / power GND at 154.94,137.16 net GND
+label / power GND at 195.58,198.12 net GND
 label / power GND at 200.66,35.56 net GND
 label / power GND at 200.66,86.36 net GND
+label / power GND at 203.2,257.81 net GND
 label / power GND at 238.76,146.05 net GND
+label / power GND at 246.38,198.12 net GND
+label / power GND at 246.38,248.92 net GND
 label / power GND at 259.08,44.45 net GND
 label / power GND at 259.08,95.25 net GND
 label / power GND at 259.08,146.05 net GND
@@ -65,9 +95,12 @@ label / power GND at 281.94,142.24 net GND
 label / power GND at 332.74,35.56 net GND
 label / power GND at 332.74,86.36 net GND
 label / power GND at 332.74,137.16 net GND
+nc / at 93.98,254 pin U8 4
 nc / at 154.94,40.64 pin U1 4
 nc / at 154.94,91.44 pin U3 4
 nc / at 154.94,142.24 pin U5 4
+nc / at 195.58,203.2 pin U7 4
+nc / at 246.38,254 pin U10 4
 nc / at 332.74,91.44 pin U4 4
 net +3V3 class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
 net +3V3 kind power
@@ -79,10 +112,20 @@ net /CLK4 class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effect
 net /CLK4 kind named
 net /CLK5 class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
 net /CLK5 kind named
+net /CLK_DC class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
+net /CLK_DC kind named
+net /COUPLED class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
+net /COUPLED kind named
+net /DIVIDED class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
+net /DIVIDED kind named
 net /OSC2 class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
 net /OSC2 kind named
 net /OSC4 class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
 net /OSC4 kind named
+net /PHY_CLK class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
+net /PHY_CLK kind named
+net /TCXO class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
+net /TCXO kind named
 net /XIN2 class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
 net /XIN2 kind named
 net /XIN6 class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
@@ -101,13 +144,19 @@ net unconnected-(U4-XOUT-Pad4) class = Default @ sch clk-12_driven_crystal_pin.k
 net unconnected-(U4-XOUT-Pad4) kind unconnected
 net unconnected-(U5-XOUT-Pad4) class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
 net unconnected-(U5-XOUT-Pad4) kind unconnected
+net unconnected-(U7-XOUT-Pad4) class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
+net unconnected-(U7-XOUT-Pad4) kind unconnected
+net unconnected-(U8-XOUT-Pad4) class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
+net unconnected-(U8-XOUT-Pad4) kind unconnected
+net unconnected-(U10-XOUT-Pad4) class = Default @ sch clk-12_driven_crystal_pin.kicad_sch note "effective net class"
+net unconnected-(U10-XOUT-Pad4) kind unconnected
 part C1 field Value = 18p @ sch clk-12_driven_crystal_pin.kicad_sch
 part C1 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part C1 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part C1 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C1 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000013 line 122 at 81.28,40.64 rot 0
+part C1 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000013 line 134 at 81.28,40.64 rot 0
 part C1 value = text 18p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part C2 field Value = 18p @ sch clk-12_driven_crystal_pin.kicad_sch
 part C2 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -115,7 +164,7 @@ part C2 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part C2 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C2 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C2 lib Device:C sheet / symbol Device:C
-part C2 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000047 line 206 at 259.08,40.64 rot 0
+part C2 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000047 line 218 at 259.08,40.64 rot 0
 part C2 value = text 18p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part C3 field Value = 18p @ sch clk-12_driven_crystal_pin.kicad_sch
 part C3 flag dnp = yes @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -123,7 +172,7 @@ part C3 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part C3 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C3 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C3 lib Device:C sheet / symbol Device:C
-part C3 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000087 line 306 at 81.28,91.44 rot 0
+part C3 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000087 line 318 at 81.28,91.44 rot 0
 part C3 value = text 18p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part C4 field Value = 18p @ sch clk-12_driven_crystal_pin.kicad_sch
 part C4 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -131,7 +180,7 @@ part C4 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part C4 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C4 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C4 lib Device:C sheet / symbol Device:C
-part C4 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000116 line 380 at 259.08,91.44 rot 0
+part C4 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000116 line 392 at 259.08,91.44 rot 0
 part C4 value = text 18p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part C5 field Value = 2.2p @ sch clk-12_driven_crystal_pin.kicad_sch
 part C5 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -139,7 +188,7 @@ part C5 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part C5 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C5 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C5 lib Device:C sheet / symbol Device:C
-part C5 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000150 line 464 at 81.28,142.24 rot 0
+part C5 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000150 line 476 at 81.28,142.24 rot 0
 part C5 value = text 2.2p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part C6 field Value = 18p @ sch clk-12_driven_crystal_pin.kicad_sch
 part C6 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -147,7 +196,7 @@ part C6 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part C6 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C6 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C6 lib Device:C sheet / symbol Device:C
-part C6 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000178 line 532 at 238.76,142.24 rot 0
+part C6 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000178 line 544 at 238.76,142.24 rot 0
 part C6 value = text 18p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part C7 field Value = 18p @ sch clk-12_driven_crystal_pin.kicad_sch
 part C7 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -155,15 +204,55 @@ part C7 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part C7 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C7 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part C7 lib Device:C sheet / symbol Device:C
-part C7 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000184 line 548 at 259.08,142.24 rot 0
+part C7 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000184 line 560 at 259.08,142.24 rot 0
 part C7 value = text 18p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part C8 field Value = 10p @ sch clk-12_driven_crystal_pin.kicad_sch
+part C8 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part C8 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part C8 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part C8 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part C8 lib Device:C sheet / symbol Device:C
+part C8 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000213 line 634 at 101.6,203.2 rot 0
+part C8 value = text 10p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part C9 field Value = 10p @ sch clk-12_driven_crystal_pin.kicad_sch
+part C9 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part C9 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part C9 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part C9 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000218 line 644 at 152.4,203.2 rot 0
+part C9 value = text 10p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part C10 field Value = 100n @ sch clk-12_driven_crystal_pin.kicad_sch
+part C10 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part C10 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part C10 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part C10 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000247 line 718 at 304.8,203.2 rot 0
+part C10 value = text 100n @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part C11 field Value = 18p @ sch clk-12_driven_crystal_pin.kicad_sch
+part C11 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part C11 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part C11 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part C11 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000252 line 728 at 50.8,254 rot 0
+part C11 value = text 18p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part C12 field Value = 18p @ sch clk-12_driven_crystal_pin.kicad_sch
+part C12 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part C12 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part C12 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part C12 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000278 line 794 at 203.2,254 rot 0
+part C12 value = text 18p @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part R1 field Value = 33 @ sch clk-12_driven_crystal_pin.kicad_sch
 part R1 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part R1 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part R1 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part R1 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000042 line 196 at 238.76,40.64 rot 0
+part R1 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000042 line 208 at 238.76,40.64 rot 0
 part R1 value = text 33 @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part R2 field Value = 33 @ sch clk-12_driven_crystal_pin.kicad_sch
 part R2 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -171,7 +260,7 @@ part R2 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part R2 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part R2 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000122 line 396 at 238.76,91.44 rot 0
+part R2 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000122 line 408 at 238.76,91.44 rot 0
 part R2 value = text 33 @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part U1 field Value = MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch
 part U1 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -179,7 +268,7 @@ part U1 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part U1 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U1 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U1 lib MCU_Fixture:MCU_XOSC sheet / symbol MCU_Fixture:MCU_XOSC
-part U1 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000019 line 138 at 162.56,40.64 rot 0
+part U1 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000019 line 150 at 162.56,40.64 rot 0
 part U1 value = text MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part U2 field Value = MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch
 part U2 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -187,7 +276,7 @@ part U2 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part U2 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U2 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U2 lib MCU_Fixture:MCU_XOSC sheet / symbol MCU_Fixture:MCU_XOSC
-part U2 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000064 line 248 at 340.36,40.64 rot 0
+part U2 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000064 line 260 at 340.36,40.64 rot 0
 part U2 value = text MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part U3 field Value = MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch
 part U3 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -195,7 +284,7 @@ part U3 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part U3 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U3 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U3 lib MCU_Fixture:MCU_XOSC sheet / symbol MCU_Fixture:MCU_XOSC
-part U3 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000093 line 322 at 162.56,91.44 rot 0
+part U3 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000093 line 334 at 162.56,91.44 rot 0
 part U3 value = text MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part U4 field Value = MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch
 part U4 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -203,7 +292,7 @@ part U4 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part U4 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U4 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U4 lib MCU_Fixture:MCU_XOSC sheet / symbol MCU_Fixture:MCU_XOSC
-part U4 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000127 line 406 at 340.36,91.44 rot 0
+part U4 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000127 line 418 at 340.36,91.44 rot 0
 part U4 value = text MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part U5 field Value = MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch
 part U5 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -211,7 +300,7 @@ part U5 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part U5 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U5 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U5 lib MCU_Fixture:MCU_XOSC sheet / symbol MCU_Fixture:MCU_XOSC
-part U5 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000156 line 480 at 162.56,142.24 rot 0
+part U5 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000156 line 492 at 162.56,142.24 rot 0
 part U5 value = text MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part U6 field Value = MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch
 part U6 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -219,15 +308,47 @@ part U6 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part U6 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U6 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part U6 lib MCU_Fixture:MCU_XOSC sheet / symbol MCU_Fixture:MCU_XOSC
-part U6 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000190 line 564 at 340.36,142.24 rot 0
+part U6 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000190 line 576 at 340.36,142.24 rot 0
 part U6 value = text MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part U7 field Value = MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch
+part U7 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part U7 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part U7 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part U7 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part U7 lib MCU_Fixture:MCU_XOSC sheet / symbol MCU_Fixture:MCU_XOSC
+part U7 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000224 line 660 at 203.2,203.2 rot 0
+part U7 value = text MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part U8 field Value = MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch
+part U8 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part U8 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part U8 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part U8 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part U8 lib MCU_Fixture:MCU_XOSC sheet / symbol MCU_Fixture:MCU_XOSC
+part U8 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000258 line 744 at 101.6,254 rot 0
+part U8 value = text MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part U9 field Value = PHY @ sch clk-12_driven_crystal_pin.kicad_sch
+part U9 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part U9 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part U9 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part U9 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part U9 lib Ethernet_Fixture:PHY_CLKOUT sheet / symbol Ethernet_Fixture:PHY_CLKOUT
+part U9 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000269 line 770 at 152.4,254 rot 0
+part U9 value = text PHY @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part U10 field Value = MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch
+part U10 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part U10 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part U10 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part U10 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part U10 lib MCU_Fixture:MCU_XOSC sheet / symbol MCU_Fixture:MCU_XOSC
+part U10 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000284 line 810 at 254,254 rot 0
+part U10 value = text MCU_XOSC @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part X1 field Value = 25MHz @ sch clk-12_driven_crystal_pin.kicad_sch
 part X1 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part X1 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part X1 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part X1 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part X1 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
-part X1 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000001 line 90 at 30.48,40.64 rot 0
+part X1 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000001 line 102 at 30.48,40.64 rot 0
 part X1 value = qty 25000000 Hz @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part X2 field Value = 25MHz @ sch clk-12_driven_crystal_pin.kicad_sch
 part X2 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -235,7 +356,7 @@ part X2 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part X2 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part X2 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part X2 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
-part X2 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000030 line 164 at 208.28,40.64 rot 0
+part X2 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000030 line 176 at 208.28,40.64 rot 0
 part X2 value = qty 25000000 Hz @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part X3 field Value = 25MHz @ sch clk-12_driven_crystal_pin.kicad_sch
 part X3 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -243,7 +364,7 @@ part X3 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part X3 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part X3 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part X3 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
-part X3 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000075 line 274 at 30.48,91.44 rot 0
+part X3 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000075 line 286 at 30.48,91.44 rot 0
 part X3 value = qty 25000000 Hz @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part X4 field Value = 25MHz @ sch clk-12_driven_crystal_pin.kicad_sch
 part X4 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -251,7 +372,7 @@ part X4 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part X4 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part X4 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part X4 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
-part X4 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000104 line 348 at 208.28,91.44 rot 0
+part X4 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000104 line 360 at 208.28,91.44 rot 0
 part X4 value = qty 25000000 Hz @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part X5 field Value = 25MHz @ sch clk-12_driven_crystal_pin.kicad_sch
 part X5 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -259,15 +380,31 @@ part X5 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part X5 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part X5 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part X5 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
-part X5 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000138 line 432 at 30.48,142.24 rot 0
+part X5 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000138 line 444 at 30.48,142.24 rot 0
 part X5 value = qty 25000000 Hz @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part X6 field Value = 25MHz @ sch clk-12_driven_crystal_pin.kicad_sch
+part X6 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part X6 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part X6 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part X6 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part X6 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
+part X6 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000201 line 602 at 50.8,203.2 rot 0
+part X6 value = qty 25000000 Hz @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
+part X7 field Value = 25MHz @ sch clk-12_driven_crystal_pin.kicad_sch
+part X7 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part X7 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
+part X7 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part X7 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
+part X7 lib Oscillator:ASE_Fixture sheet / symbol Oscillator:ASE_Fixture
+part X7 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000235 line 686 at 254,203.2 rot 0
+part X7 value = qty 25000000 Hz @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part Y1 field Value = 25MHz @ sch clk-12_driven_crystal_pin.kicad_sch
 part Y1 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part Y1 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part Y1 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part Y1 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part Y1 lib Device:Crystal_GND24 sheet / symbol Device:Crystal_GND24
-part Y1 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000053 line 222 at 289.56,40.64 rot 0
+part Y1 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000053 line 234 at 289.56,40.64 rot 0
 part Y1 value = qty 25000000 Hz @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 part Y2 field Value = 25MHz @ sch clk-12_driven_crystal_pin.kicad_sch
 part Y2 flag dnp = no @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -275,7 +412,7 @@ part Y2 flag exclude_from_sim = no @ sch clk-12_driven_crystal_pin.kicad_sch
 part Y2 flag in_bom = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part Y2 flag on_board = yes @ sch clk-12_driven_crystal_pin.kicad_sch
 part Y2 lib Device:Crystal_GND24 sheet / symbol Device:Crystal_GND24
-part Y2 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000167 line 506 at 289.56,142.24 rot 0
+part Y2 unit 1 sheet / uuid c1120001-0000-4000-8000-000000000167 line 518 at 289.56,142.24 rot 0
 part Y2 value = qty 25000000 Hz @ sch clk-12_driven_crystal_pin.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net /CLK1
 pin C1 1 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
@@ -305,6 +442,26 @@ pin C7 1 name "" unit 1 net /XOUT6
 pin C7 1 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
 pin C7 2 name "" unit 1 net GND
 pin C7 2 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
+pin C8 1 name "" unit 1 net /TCXO
+pin C8 1 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
+pin C8 2 name "" unit 1 net /DIVIDED
+pin C8 2 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
+pin C9 1 name "" unit 1 net /DIVIDED
+pin C9 1 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
+pin C9 2 name "" unit 1 net GND
+pin C9 2 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
+pin C10 1 name "" unit 1 net /CLK_DC
+pin C10 1 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
+pin C10 2 name "" unit 1 net /COUPLED
+pin C10 2 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
+pin C11 1 name "" unit 1 net /COUPLED
+pin C11 1 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
+pin C11 2 name "" unit 1 net GND
+pin C11 2 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
+pin C12 1 name "" unit 1 net /PHY_CLK
+pin C12 1 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
+pin C12 2 name "" unit 1 net GND
+pin C12 2 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
 pin R1 1 name "" unit 1 net /OSC2
 pin R1 1 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
 pin R1 2 name "" unit 1 net /XIN2
@@ -361,6 +518,36 @@ pin U6 3 name XIN unit 1 net /XIN6
 pin U6 3 type = input @ sch clk-12_driven_crystal_pin.kicad_sch
 pin U6 4 name XOUT unit 1 net /XOUT6
 pin U6 4 type = output @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U7 1 name VDD unit 1 net +3V3
+pin U7 1 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U7 2 name VSS unit 1 net GND
+pin U7 2 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U7 3 name XIN unit 1 net /DIVIDED
+pin U7 3 type = input @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U7 4 name XOUT unit 1 nc net unconnected-(U7-XOUT-Pad4)
+pin U7 4 type = output @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U8 1 name VDD unit 1 net +3V3
+pin U8 1 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U8 2 name VSS unit 1 net GND
+pin U8 2 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U8 3 name XIN unit 1 net /COUPLED
+pin U8 3 type = input @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U8 4 name XOUT unit 1 nc net unconnected-(U8-XOUT-Pad4)
+pin U8 4 type = output @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U9 2 name GND unit 1 net GND
+pin U9 2 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U9 3 name CLKOUT unit 1 net /PHY_CLK
+pin U9 3 type = output @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U10 1 name VDD unit 1 net +3V3
+pin U10 1 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U10 2 name VSS unit 1 net GND
+pin U10 2 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U10 3 name XIN unit 1 net /PHY_CLK
+pin U10 3 type = input @ sch clk-12_driven_crystal_pin.kicad_sch
+pin U10 4 name XOUT unit 1 nc net unconnected-(U10-XOUT-Pad4)
+pin U10 4 type = output @ sch clk-12_driven_crystal_pin.kicad_sch
 pin X1 1 name EN unit 1 net +3V3
 pin X1 1 type = input @ sch clk-12_driven_crystal_pin.kicad_sch
 pin X1 2 name GND unit 1 net GND
@@ -401,6 +588,22 @@ pin X5 3 name OUT unit 1 net /CLK5
 pin X5 3 type = output @ sch clk-12_driven_crystal_pin.kicad_sch
 pin X5 4 name VDD unit 1 net +3V3
 pin X5 4 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin X6 1 name EN unit 1 net +3V3
+pin X6 1 type = input @ sch clk-12_driven_crystal_pin.kicad_sch
+pin X6 2 name GND unit 1 net GND
+pin X6 2 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin X6 3 name OUT unit 1 net /TCXO
+pin X6 3 type = output @ sch clk-12_driven_crystal_pin.kicad_sch
+pin X6 4 name VDD unit 1 net +3V3
+pin X6 4 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin X7 1 name EN unit 1 net +3V3
+pin X7 1 type = input @ sch clk-12_driven_crystal_pin.kicad_sch
+pin X7 2 name GND unit 1 net GND
+pin X7 2 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
+pin X7 3 name OUT unit 1 net /CLK_DC
+pin X7 3 type = output @ sch clk-12_driven_crystal_pin.kicad_sch
+pin X7 4 name VDD unit 1 net +3V3
+pin X7 4 type = power_in @ sch clk-12_driven_crystal_pin.kicad_sch
 pin Y1 1 name 1 unit 1 net /XIN2
 pin Y1 1 type = passive @ sch clk-12_driven_crystal_pin.kicad_sch
 pin Y1 2 name 2 unit 1 net GND
@@ -447,6 +650,15 @@ symbol Device:R hash 7be2b59127b371a9
 symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:R units 1
+symbol Ethernet_Fixture:PHY_CLKOUT description "Ethernet PHY with a clock output"
+symbol Ethernet_Fixture:PHY_CLKOUT field Description "Ethernet PHY with a clock output"
+symbol Ethernet_Fixture:PHY_CLKOUT field Reference U
+symbol Ethernet_Fixture:PHY_CLKOUT field Value PHY_CLKOUT
+symbol Ethernet_Fixture:PHY_CLKOUT hash 96a6776af6a17717
+symbol Ethernet_Fixture:PHY_CLKOUT pin 1 unit 1 body 1 name VDD type power_in style line
+symbol Ethernet_Fixture:PHY_CLKOUT pin 2 unit 1 body 1 name GND type power_in style line
+symbol Ethernet_Fixture:PHY_CLKOUT pin 3 unit 1 body 1 name CLKOUT type output style line
+symbol Ethernet_Fixture:PHY_CLKOUT units 1
 symbol MCU_Fixture:MCU_XOSC description "Fixture microcontroller"
 symbol MCU_Fixture:MCU_XOSC field Description "Fixture microcontroller"
 symbol MCU_Fixture:MCU_XOSC field Reference U

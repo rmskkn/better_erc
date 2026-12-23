@@ -20,7 +20,9 @@
 
 **How to check.** For parts classed as arrays, take the nets of each element's two pins, report a voltage difference between adjacent elements above the array's isolation rating (default 50 V as an estimate), and elements in roles with dissipation above a fraction of the rating next to precision roles.
 
-better_erc (`erc_checks/src/pas/pas_27.rs`) takes parts with two or more separate resistors, in the order of their lowest pin numbers. It reports the highest known voltage between the nets of two neighbouring elements when it is above the rating of the order code, or above 50 V (`element_voltage`, an estimate) without one. It also reports an element between two nets of known voltage that takes more than 25 % of its rated power (`power_share`) while another element is part of a feedback, reference or ADC input divider or a gain network. Nets of unknown voltage are left out, so a signal that swings to a high voltage is not seen.
+better_erc (`erc_checks/src/pas/pas_27.rs`) takes parts with two or more separate resistors, in the order of their lowest pin numbers. It reports the highest known voltage between two neighbouring elements, at the ends that lie side by side, when it is above the rating of the order code, or above 50 V (`element_voltage`, an estimate) without one. It also reports an element between two nets of known voltage that takes more than 25 % of its rated power (`power_share`) while another element is part of a feedback, reference or ADC input divider or a gain network. The ends on the same side of the package are compared, or for an array with the pins of each element in a row (1 and 2, 3 and 4) the last pin of the one and the first of the next: elements that all go from 60 V to ground are at the same potential along their whole length. Nets of unknown voltage are left out, so a signal that swings to a high voltage is not seen.
+
+The defaults of `element_voltage` and `power_share` are chosen values: no source states them.
 
 **Fix.** Separate resistors for the high-voltage or power element; keep arrays for like signals and for matched ratios.
 
@@ -64,6 +66,22 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             use of RN2.1 (R1.1) and RN2.8 (R1.2) = feedback divider (assumed passive role: feedback divider)
                             fix: a resistor of its own for the element at the high voltage or with the power
                             input in1:4fd51edee2e81340
+  warning    PAS-27 #3hw    in the resistor array RN6, two neighbouring elements have 60 V between +60V and GND, above the taken as 50 V that the insulation between them takes (estimate)
+                            part RN6
+                            related: net +60V, net GND
+                            +60V voltage = 60 V (derived voltage from the net name)
+                            GND voltage = 0 V (derived a ground is 0 V)
+                            voltage between elements = at most 50 V (assumed PAS-27.element_voltage)
+                            fix: a resistor of its own for the element at the high voltage or with the power
+                            input in1:3d865fad2f4eb790
+  warning    PAS-27 #s38    in the resistor array RN8, two neighbouring elements have 60 V between GND and +60V_B, above the taken as 50 V that the insulation between them takes (estimate)
+                            part RN8
+                            related: net +60V_B, net GND
+                            GND voltage = 0 V (derived a ground is 0 V)
+                            +60V_B voltage = 60 V (derived voltage from the net name)
+                            voltage between elements = at most 50 V (assumed PAS-27.element_voltage)
+                            fix: a resistor of its own for the element at the high voltage or with the power
+                            input in1:3d865fad2f4eb790
 ```
 
 <!-- berc:generated-end -->

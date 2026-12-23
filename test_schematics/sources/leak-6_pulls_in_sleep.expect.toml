@@ -1,0 +1,57 @@
+# What better_erc finds on leak-6_pulls_in_sleep.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board leak-6_pulls_in_sleep"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /EN_B", "pin J2.5", "pin U1.7"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /INT_A", "pin J2.1", "pin U1.3"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /INT_B", "pin J2.2", "pin U1.4"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /INT_C", "pin J2.3", "pin U1.5"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /INT_D", "pin J2.4", "pin U1.6"]
+
+[[finding]]
+check = "DBG-3"
+subjects = ["part U1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "LEAK-6"
+subjects = ["net /EN_B", "part R5"]
+
+[[finding]]
+check = "LEAK-6"
+subjects = ["net /INT_A", "part R1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

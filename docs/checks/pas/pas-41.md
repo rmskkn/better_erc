@@ -24,6 +24,8 @@
 
 better_erc (`erc_checks/src/pas/pas_41.rs`) takes the resistors whose order codes are all of ±0.1 % or tighter (`precision_tolerance`). It reports those in series with an LED or a gate and the pulls of digital pins (reset, chip select, interrupt, address and the like), where no accuracy exists. In a regulator's feedback divider and at a setting pin with a known current it computes what resistors of ±1 % and ±100 ppm/K would add over the board's temperatures (`general_tolerance`, `general_tcr`), and reports the precise ones when that stays within `passive_share` of the part's own error and the datasheet asks for no kind of resistor there. An order code that a circuit elsewhere on the board needs is left out: using it twice saves a line in the BOM. A part whose accuracy no data states is not judged. Capacitors and matched networks are not judged.
 
+The defaults of `precision_tolerance`, `general_tolerance`, `general_tcr`, `passive_share` and `temperature_swing` are chosen values: no source states them.
+
 **Fix.** Use the general grade, or write down why the precision is needed (a constraint in the part database, or a project figure).
 
 **References.** V-BASICS (grades and their cost); catalogue `PAS-40`, `BOM-19`; `ANA-25`, the chain-wide counterpart, is a separate check.

@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** CC nets of each Type-C connector, through series resistors and port protectors: the resistors to ground and to a rail, and the IC pins that terminate CC internally (UCPD pins by the MCU's pin data, a controller's `CC` pins by name).
+**Looks at.** CC nets of each Type-C connector, through series resistors and port protectors (connector side `C_CC1`, `CC1C` or `CC1c`, system side `CC1` or `CC1S`): the resistors to ground and to a rail, and the IC pins that terminate CC internally (UCPD pins by the MCU's pin data, a controller's `CC` pins by name).
 
 **What it catches.** Two terminations on one CC pin: a fixed 5.1 kΩ next to a PD controller or MCU (STM32 UCPD) that switches its own Rd on, several pull-downs that together make less than an Rd, or two Rp. An Rp and an Rd on one line are left to `IO-16`; on a line that joins two connectors, one at each end is the normal state.
 
@@ -18,7 +18,7 @@
 
 **Example.** A receptacle has a fixed 5.1 kΩ Rd on both CC lines, so the board powers up from a C-to-C host with an unprogrammed MCU. The CC lines also reach the UCPD of an STM32, which switches its own Rd on together with its receivers, so enabling PD makes 5.1 kΩ ∥ 5.1 kΩ. Against a 56 kΩ default Rp that is ~0.22 V on CC, at the 0.2 V Ra threshold.
 
-**How to check.** On each CC net count the resistors to ground and to a rail, plus the IC pins whose function includes CC termination (UCPD CCx, TCPC CC). More than one Rd or more than one Rp that can be present together is a finding. A port protector's dead-battery Rd beside a fixed Rd is not checked: look at it by hand.
+**How to check.** On each CC net count the resistors to ground and to a rail, plus the IC pins whose function includes CC termination (UCPD CCx, TCPC CC). More than one Rd or more than one Rp that can be present together is a finding. A port protector's dead-battery Rd beside a fixed Rd is not checked: look at it by hand. `rp_max` (100 kΩ) is a chosen value, not a figure of a standard: the largest Rp of the standard is 56 kΩ.
 
 **Fix.** One termination per pin: either the fixed resistor (and no PD) or the controller's own Rd, with the dead-battery Rd of the controller or the port protector covering the unpowered case (STM32: DBCCx tied to CCx).
 
@@ -71,6 +71,14 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             R33 = 56 kΩ (sch usb-7_two_terminations.kicad_sch)
                             rp_max = 100 kΩ (derived USB-7 default)
                             fix: one Rp on each CC pin, for the current the port can give
+  error      USB-7 #e7t     /CC1_9 of Type-C J9 has the fixed Rd R91 beside U9.28 (PA8), which switches on an Rd of its own: two in parallel are about half of 5.1 kΩ, and a source may take the port for a powered cable
+                            net /CC1_9, part R91, part U9
+                            related: part J9, pin J9.A5, pin U9.28
+                            U9.28 termination = Rd (derived a UCPD switches its own Rd onto its CC pins)
+                            R91 = 5.1 kΩ (sch usb-7_two_terminations.kicad_sch)
+                            rd = 5.1 kΩ (derived USB-7 default)
+                            tolerance = 0.2 (derived USB-7 default)
+                            fix: no fixed Rd where a controller terminates CC; its dead-battery Rd covers the unpowered board
   error      USB-7 #b0t     /CC2_1 of Type-C J1 has the fixed Rd R12 beside U1.27 (PB15), which switches on an Rd of its own: two in parallel are about half of 5.1 kΩ, and a source may take the port for a powered cable
                             net /CC2_1, part R12, part U1
                             related: part J1, pin J1.B5, pin U1.27

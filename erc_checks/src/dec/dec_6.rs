@@ -5,6 +5,7 @@ use crate::losses::{Stated, about, assumed, datasheet, output_current, rail_of};
 use crate::meta::*;
 use crate::text::designators;
 use crate::{Ctx, Finding};
+use erc_analysis::calc::bias::Bias;
 use erc_analysis::conduction::Element;
 use erc_analysis::power_tree::{Converter, ConverterKind};
 use erc_analysis::value::format_si;
@@ -71,10 +72,11 @@ impl Check for Dec6 {
         &META
     }
 
-    /// The switching converters: the capacitance on the output's rail, less what a DC voltage takes off ceramic
-    /// capacitors, against the least in the part data and against what a load step takes. The capacitors of linear
+    /// The switching converters: the capacitance on the output's rail against the least in the part data and, less
+    /// what a DC voltage takes off ceramic capacitors, against what a load step takes. The capacitors of linear
     /// regulators are `RAIL-8`'s.
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
+        let bias = Bias::of(cx.view(), cx.passive_tech(), &cx.config().part_files);
         cx.power_tree()
             .converters
             .iter()
@@ -88,7 +90,7 @@ impl Check for Dec6 {
                 )
             })
             .filter_map(|c| {
-                let bank = Bank::of(cx, c)?;
+                let bank = Bank::of(cx, &bias, c)?;
                 bank.below_least(cx).or_else(|| bank.below_step(cx))
             })
             .collect()
@@ -104,13 +106,15 @@ struct Bank<'c> {
     parts: Vec<PartId>,
     /// Their values together, farads
     rated: f64,
-    /// What is left of it at the output voltage
+    /// What is left of it at the output voltage, by the bias curve of a capacitor that has one, else estimated
     left: f64,
+    /// The most that can be left of it: a capacitor without a curve counts in full
+    at_most: f64,
 }
 
 impl<'c> Bank<'c> {
     /// `None` when the output voltage or the value of a capacitor is not known
-    fn of(cx: &Ctx, converter: &'c Converter) -> Option<Bank<'c>> {
+    fn of(cx: &Ctx, bias: &Bias, converter: &'c Converter) -> Option<Bank<'c>> {
         let output = converter.output?;
         let volts = cx.power_tree().volts(output)?;
         let mut farads: BTreeMap<PartId, f64> = BTreeMap::new();
@@ -132,16 +136,20 @@ impl<'c> Bank<'c> {
         if farads.is_empty() {
             return None;
         }
-        let left: f64 = farads
-            .iter()
-            .map(|(part, value)| value * kept(cx, *part, *value, volts.abs()))
-            .sum();
+        let (mut left, mut at_most) = (0.0, 0.0);
+        for (part, value) in &farads {
+            let by_curve = bias.left(*part, volts).filter(|l| l.curve.is_some());
+            let estimate = value * kept(cx, *part, *value, volts.abs());
+            left += by_curve.as_ref().map_or(estimate, |l| l.farads);
+            at_most += by_curve.as_ref().map_or(*value, |l| l.farads);
+        }
         Some(Bank {
             converter,
             output,
             volts,
             rated: farads.values().sum(),
             left,
+            at_most,
             parts: farads.into_keys().collect(),
         })
     }
@@ -204,12 +212,21 @@ impl<'c> Bank<'c> {
         f
     }
 
+    /// The finding on less capacitance than the datasheet asks for: a minimum for the rated value already allows for
+    /// the bias. Where no more than what is left can meet an effective minimum, `RAIL-21` has the finding.
     fn below_least(&self, cx: &Ctx) -> Option<Finding> {
-        let figure = self.figure(cx, "output_cap")?;
-        let least = figure.min?;
-        if self.left >= least * (1.0 - SAME_REL) {
-            return None;
-        }
+        let below = |farads: f64, least: f64| farads < least * (1.0 - SAME_REL);
+        let effective = self.figure(cx, "output_cap_effective");
+        let (figure, least) = match effective.and_then(|f| Some((f, f.min?))) {
+            Some((figure, least)) if below(self.left, least) && !below(self.at_most, least) => {
+                (figure, least)
+            }
+            Some(_) => return None,
+            None => {
+                let figure = self.figure(cx, "output_cap")?;
+                (figure, figure.min.filter(|min| below(self.rated, *min))?)
+            }
+        };
         Some(
             self.finding(cx, least, "by its datasheet")
                 .fact(
@@ -340,26 +357,39 @@ mod tests {
         );
     }
 
-    #[test]
-    fn below_the_least_in_the_part_data() {
-        let entry = r#"
+    /// The findings on RT5760 converters whose part data has only `figure`, U3 apart
+    fn with_figure(figure: &str) -> Vec<String> {
+        let entry = format!(
+            r#"
 [docs]
 EX = "Example converter"
 [[part]]
 name = "RT5760"
 match = ["RT5760*"]
 [part.figures]
-output_cap = { min = 2e-6, doc = "EX table 1" }
-"#;
+{figure}
+"#
+        );
         let mut opts = with_project(SCH);
         opts.config
             .part_files
-            .insert("example.toml".to_owned(), entry.to_owned());
-        let found = fingerprints_with(&Dec6, SCH, &opts);
-        assert_eq!(
-            found,
-            ["DEC-6:net +3V3_F|part U6", "DEC-6:net +5V_C|part U3"],
-            "{found:?}"
-        );
+            .insert("example.toml".to_owned(), entry);
+        let mut found = fingerprints_with(&Dec6, SCH, &opts);
+        found.retain(|f| f != "DEC-6:net +5V_C|part U3");
+        found
+    }
+
+    #[test]
+    fn below_the_least_in_the_part_data() {
+        // U6 has 1 µF of 10 V, about 0.83 µF of it at 3.3 V
+        let u6 = ["DEC-6:net +3V3_F|part U6"];
+        let found = with_figure(r#"output_cap = { min = 2e-6, doc = "EX table 1" }"#);
+        assert_eq!(found, u6, "rated value below the least: {found:?}");
+        let found = with_figure(r#"output_cap = { min = 1e-6, doc = "EX table 1" }"#);
+        assert!(found.is_empty(), "rated value at the least: {found:?}");
+        let found = with_figure(r#"output_cap_effective = { min = 0.9e-6, doc = "EX table 1" }"#);
+        assert_eq!(found, u6, "effective value below the least: {found:?}");
+        let found = with_figure(r#"output_cap_effective = { min = 2e-6, doc = "EX table 1" }"#);
+        assert!(found.is_empty(), "RAIL-21 has U6: {found:?}");
     }
 }

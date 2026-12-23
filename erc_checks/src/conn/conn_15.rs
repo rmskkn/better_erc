@@ -165,11 +165,19 @@ fn carries(cx: &Ctx, net: NetId) -> Carries {
         Carries::Supply
     } else if let Some(line) = net_line(cx, net) {
         Carries::Line(line)
-    } else if cx.board().net(net).kind == NetKind::Named {
+    } else if cx.board().net(net).kind == NetKind::Named && !is_unjudged(&cx.board().net(net).name)
+    {
         Carries::Other
     } else {
         Carries::Unknown
     }
+}
+
+/// Whether a net is named as a line of a debug connector that the standard's check does not judge: those no target
+/// needs, and a VTref that is on no rail
+fn is_unjudged(net: &str) -> bool {
+    let name = primary_name(net).rsplit('/').next().unwrap_or("");
+    ["RTCK", "DBGRQ", "DBGACK", "VTREF"].contains(&name.to_uppercase().as_str())
 }
 
 /// What the target must have on a pin, `None` for a pin that is not judged (the key, RTCK, DBGRQ)
@@ -199,7 +207,7 @@ fn clashes(expected: Expected, carries: Carries) -> bool {
 }
 
 /// The standard a connector claims, and what says so
-pub(super) struct Claim {
+struct Claim {
     standard: &'static Standard,
     by: String,
 }
@@ -207,7 +215,7 @@ pub(super) struct Claim {
 /// The debug standard a connector claims: by its `Internals`, its symbol, or a footprint of the standard's size that
 /// carries SWDIO/TMS and SWCLK/TCK and nothing but debug lines and power. A connector whose internals or pin roles
 /// say another pinout claims none.
-pub(super) fn claimed(cx: &Ctx, part: PartId) -> Option<Claim> {
+fn claimed(cx: &Ctx, part: PartId) -> Option<Claim> {
     let b = cx.board();
     let p = b.part(part);
     let host = cx.board_id.index() == 0;
@@ -257,6 +265,21 @@ pub(super) fn claimed(cx: &Ctx, part: PartId) -> Option<Claim> {
     debug.then(|| Claim {
         standard,
         by: format!("footprint {footprint}"),
+    })
+}
+
+/// Whether a connector is wired as the debug standard it claims, as far as its key goes: a supply on the position the
+/// standard leaves without a pin (5 V on pin 7 of the 10-pin connector) is the designer's own pinout
+pub(super) fn is_standard(cx: &Ctx, part: PartId) -> bool {
+    let Some(pinout) = claimed(cx, part).and_then(|c| builtin::get(c.standard.entry)) else {
+        return false;
+    };
+    !contacts(cx, part).into_iter().any(|(pin, net)| {
+        cx.power().is_rail(net)
+            && pinout
+                .pins
+                .get(&cx.board().pin(pin).number)
+                .is_some_and(|p| p.role.signal == "KEY")
     })
 }
 
@@ -334,10 +357,13 @@ mod tests {
 
     #[test]
     fn debug_pinouts() {
+        // J10 is the standard 20-pin connector with RTCK, DBGRQ and the 5 V supply of pin 19 wired; J11 has the same
+        // nets with the data and clock lines swapped
         let found = crate::testing::fingerprints(&super::Conn15, "conn-15_debug_pinouts");
         assert_eq!(
             found,
             [
+                "CONN-15:part J11",
                 "CONN-15:part J2",
                 "CONN-15:part J3",
                 "CONN-15:part J4",

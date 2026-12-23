@@ -14,6 +14,10 @@ subjects = ["part J2"]
 
 [[finding]]
 check = "CONN-2"
+subjects = ["net /FAN_TACH", "pin J20.1", "pin U20.3"]
+
+[[finding]]
+check = "CONN-2"
 subjects = ["net /SD_CLK", "pin J2.5", "pin U1.3"]
 
 [[finding]]
@@ -42,7 +46,7 @@ subjects = ["part J2"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1"]
+subjects = ["part U1", "part U20"]
 
 [[finding]]
 check = "DBG-4"
@@ -75,6 +79,18 @@ subjects = ["pin J2.4"]
 [[finding]]
 check = "NAME-13"
 subjects = ["net +5V"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part J20", "part J3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R20", "part R7"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U2", "part U20"]
 
 [[finding]]
 check = "PIN-3"

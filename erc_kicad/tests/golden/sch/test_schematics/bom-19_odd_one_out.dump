@@ -7,12 +7,21 @@ label / local DOWN_3 at 40.64,109.22 net /DOWN_3
 label / local DOWN_3 at 162.56,158.75 net /DOWN_3
 label / local DOWN_4 at 40.64,111.76 net /DOWN_4
 label / local DOWN_4 at 187.96,158.75 net /DOWN_4
+label / local DOWN_5 at 40.64,193.04 net /DOWN_5
+label / local DOWN_5 at 264.16,36.83 net /DOWN_5
+label / local DOWN_6 at 40.64,195.58 net /DOWN_6
+label / local DOWN_6 at 289.56,36.83 net /DOWN_6
+label / local DOWN_7 at 40.64,198.12 net /DOWN_7
+label / local DOWN_7 at 314.96,36.83 net /DOWN_7
 label / local MEAS_1 at 40.64,114.3 net /MEAS_1
 label / local MEAS_1 at 111.76,227.33 net /MEAS_1
 label / local MEAS_1 at 137.16,219.71 net /MEAS_1
 label / local MEAS_2 at 40.64,116.84 net /MEAS_2
 label / local MEAS_2 at 162.56,227.33 net /MEAS_2
 label / local MEAS_2 at 187.96,219.71 net /MEAS_2
+label / local MEAS_3 at 40.64,200.66 net /MEAS_3
+label / local MEAS_3 at 340.36,44.45 net /MEAS_3
+label / local MEAS_3 at 365.76,36.83 net /MEAS_3
 label / local PULL_1 at 40.64,93.98 net /PULL_1
 label / local PULL_1 at 111.76,135.89 net /PULL_1
 label / local PULL_2 at 40.64,96.52 net /PULL_2
@@ -55,6 +64,7 @@ label / power +12V at 111.76,219.71 net +12V
 label / power +12V at 132.08,254 net +12V
 label / power +12V at 162.56,219.71 net +12V
 label / power +12V at 213.36,36.83 net +12V
+label / power +12V at 340.36,36.83 net +12V
 label / power GND at 40.64,91.44 net GND
 label / power GND at 40.64,182.88 net GND
 label / power GND at 101.6,256.54 net GND
@@ -78,6 +88,10 @@ label / power GND at 187.96,166.37 net GND
 label / power GND at 187.96,227.33 net GND
 label / power GND at 213.36,44.45 net GND
 label / power GND at 213.36,74.93 net GND
+label / power GND at 264.16,44.45 net GND
+label / power GND at 289.56,44.45 net GND
+label / power GND at 314.96,44.45 net GND
+label / power GND at 365.76,44.45 net GND
 nc / at 40.64,193.04 pin U2 14
 nc / at 40.64,195.58 pin U2 15
 nc / at 40.64,198.12 pin U2 16
@@ -97,10 +111,18 @@ net /DOWN_3 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective n
 net /DOWN_3 kind named
 net /DOWN_4 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
 net /DOWN_4 kind named
+net /DOWN_5 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /DOWN_5 kind named
+net /DOWN_6 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /DOWN_6 kind named
+net /DOWN_7 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /DOWN_7 kind named
 net /MEAS_1 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
 net /MEAS_1 kind named
 net /MEAS_2 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
 net /MEAS_2 kind named
+net /MEAS_3 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
+net /MEAS_3 kind named
 net /PULL_1 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
 net /PULL_1 kind named
 net /PULL_2 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
@@ -117,14 +139,6 @@ net /UP_3 class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net
 net /UP_3 kind named
 net GND class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
 net GND kind power
-net unconnected-(U2-PA3-Pad14) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
-net unconnected-(U2-PA3-Pad14) kind unconnected
-net unconnected-(U2-PA4-Pad15) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
-net unconnected-(U2-PA4-Pad15) kind unconnected
-net unconnected-(U2-PA5-Pad16) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
-net unconnected-(U2-PA5-Pad16) kind unconnected
-net unconnected-(U2-PA6-Pad17) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
-net unconnected-(U2-PA6-Pad17) kind unconnected
 net unconnected-(U2-PA7-Pad18) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
 net unconnected-(U2-PA7-Pad18) kind unconnected
 net unconnected-(U2-PB0-Pad19) class = Default @ sch bom-19_odd_one_out.kicad_sch note "effective net class"
@@ -409,6 +423,51 @@ part R15 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
 part R15 lib Device:R sheet / symbol Device:R
 part R15 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-0000000000f3 line 730 at 187.96,223.52 rot 0
 part R15 value = text "12k 1%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R16 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R16 field Value = "33k 5%" @ sch bom-19_odd_one_out.kicad_sch
+part R16 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R16 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R16 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R16 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R16 lib Device:R sheet / symbol Device:R
+part R16 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000107 line 790 at 264.16,40.64 rot 0
+part R16 value = text "33k 5%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R17 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R17 field Value = "33k 5%" @ sch bom-19_odd_one_out.kicad_sch
+part R17 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R17 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R17 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R17 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R17 lib Device:R sheet / symbol Device:R
+part R17 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-00000000010d line 806 at 289.56,40.64 rot 0
+part R17 value = text "33k 5%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R18 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R18 field Value = "33k 5%" @ sch bom-19_odd_one_out.kicad_sch
+part R18 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R18 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R18 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R18 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R18 lib Device:R sheet / symbol Device:R
+part R18 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000113 line 822 at 314.96,40.64 rot 0
+part R18 value = text "33k 5%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R19 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R19 field Value = "100k 1%" @ sch bom-19_odd_one_out.kicad_sch
+part R19 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R19 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R19 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R19 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R19 lib Device:R sheet / symbol Device:R
+part R19 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-000000000119 line 838 at 340.36,40.64 rot 0
+part R19 value = text "100k 1%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
+part R20 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch bom-19_odd_one_out.kicad_sch
+part R20 field Value = "33k 1%" @ sch bom-19_odd_one_out.kicad_sch
+part R20 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
+part R20 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
+part R20 flag in_bom = yes @ sch bom-19_odd_one_out.kicad_sch
+part R20 flag on_board = yes @ sch bom-19_odd_one_out.kicad_sch
+part R20 lib Device:R sheet / symbol Device:R
+part R20 unit 1 sheet / uuid 5b1e5a19-0000-4000-8000-00000000011f line 854 at 365.76,40.64 rot 0
+part R20 value = text "33k 1%" @ sch bom-19_odd_one_out.kicad_sch note "from the Value field"
 part U1 field Value = STM32G0C1CCT6 @ sch bom-19_odd_one_out.kicad_sch
 part U1 flag dnp = no @ sch bom-19_odd_one_out.kicad_sch
 part U1 flag exclude_from_sim = no @ sch bom-19_odd_one_out.kicad_sch
@@ -545,6 +604,26 @@ pin R15 1 name "" unit 1 net /MEAS_2
 pin R15 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
 pin R15 2 name "" unit 1 net GND
 pin R15 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R16 1 name "" unit 1 nc net /DOWN_5
+pin R16 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R16 2 name "" unit 1 net GND
+pin R16 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R17 1 name "" unit 1 nc net /DOWN_6
+pin R17 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R17 2 name "" unit 1 net GND
+pin R17 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R18 1 name "" unit 1 nc net /DOWN_7
+pin R18 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R18 2 name "" unit 1 net GND
+pin R18 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R19 1 name "" unit 1 net +12V
+pin R19 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R19 2 name "" unit 1 nc net /MEAS_3
+pin R19 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R20 1 name "" unit 1 nc net /MEAS_3
+pin R20 1 type = passive @ sch bom-19_odd_one_out.kicad_sch
+pin R20 2 name "" unit 1 net GND
+pin R20 2 type = passive @ sch bom-19_odd_one_out.kicad_sch
 pin U1 5 name VREF+ unit 1 net +3V3
 pin U1 5 type = input @ sch bom-19_odd_one_out.kicad_sch
 pin U1 6 name VDD unit 1 net +3V3
@@ -583,13 +662,13 @@ pin U2 12 name PA1 unit 1 net /UP_2
 pin U2 12 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
 pin U2 13 name PA2 unit 1 net /UP_3
 pin U2 13 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
-pin U2 14 name PA3 unit 1 nc net unconnected-(U2-PA3-Pad14)
+pin U2 14 name PA3 unit 1 nc net /DOWN_5
 pin U2 14 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
-pin U2 15 name PA4 unit 1 nc net unconnected-(U2-PA4-Pad15)
+pin U2 15 name PA4 unit 1 nc net /DOWN_6
 pin U2 15 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
-pin U2 16 name PA5 unit 1 nc net unconnected-(U2-PA5-Pad16)
+pin U2 16 name PA5 unit 1 nc net /DOWN_7
 pin U2 16 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
-pin U2 17 name PA6 unit 1 nc net unconnected-(U2-PA6-Pad17)
+pin U2 17 name PA6 unit 1 nc net /MEAS_3
 pin U2 17 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch
 pin U2 18 name PA7 unit 1 nc net unconnected-(U2-PA7-Pad18)
 pin U2 18 type = bidirectional @ sch bom-19_odd_one_out.kicad_sch

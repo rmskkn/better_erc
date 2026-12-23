@@ -10,11 +10,19 @@ subjects = ["part R12"]
 
 [[finding]]
 check = "BOM-19"
+subjects = ["part R15"]
+
+[[finding]]
+check = "BOM-19"
+subjects = ["part R18"]
+
+[[finding]]
+check = "BOM-19"
 subjects = ["part R7"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U5"]
+subjects = ["part U5", "part U6"]
 
 [[finding]]
 check = "DBG-4"
@@ -73,6 +81,14 @@ check = "LEAK-1"
 subjects = ["net +12V", "part R11", "part R12"]
 
 [[finding]]
+check = "LEAK-1"
+subjects = ["net +12V", "part R13", "part R14", "part R15"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net +12V", "part R16", "part R17"]
+
+[[finding]]
 check = "PAS-40"
 subjects = ["part R10"]
 confidence = "estimate"
@@ -82,6 +98,10 @@ also = ["BOM-19"]
 check = "PAS-40"
 subjects = ["part R2"]
 also = ["BOM-19"]
+
+[[finding]]
+check = "PAS-5"
+subjects = ["part R18", "pin U6.4"]
 
 [[finding]]
 check = "PIN-1"

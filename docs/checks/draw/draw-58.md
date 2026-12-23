@@ -56,6 +56,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:440026c1b117ec2b
 ```
 
-DRAW-58 also fires on the test schematics of other checks: `draw-39_bundle_as_labels`.
+DRAW-58 also fires on the test schematics of other checks: `draw-10_bent_wire`, `draw-39_bundle_as_labels`.
 
 <!-- berc:generated-end -->

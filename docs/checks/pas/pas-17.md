@@ -22,7 +22,9 @@
 
 **How to check.** For capacitors with role `BatteryDirect` or on an input with no fuse or current limit between it and the source, report case 1206 and up without a soft, flex or fail-open termination (series table, `termination`). Distance to the board edge, V-scores, screws and connectors is a layout check (`LAY`).
 
-better_erc (`erc_checks/src/pas/pas_17.rs`) takes the lithium cells and packs that nothing protects, and the power inputs of at least 9 V (`min_input_voltage`) on a connector other than USB or Ethernet. It follows each through ferrites, inductors, diodes, jumpers and 0 Ω resistors. A fuse ends the way, and so does a transistor, which may be the switch of a current limit. On those nets it reports the capacitors to ground of case 1206 and up (`min_length`, 3.2 mm) with an order code whose series is known to have standard terminations; soft, fail-open and series-stacked parts are right, and an order code of an unknown series says nothing. One finding for a source. Two capacitors in series between the net and ground are not reported. A supply that limits its own current is not known to the check: waive the finding there.
+better_erc (`erc_checks/src/pas/pas_17.rs`) takes the lithium cells and packs that nothing protects, and the power inputs of at least 9 V (`min_input_voltage`) on a connector other than USB or Ethernet. It follows each through ferrites, inductors, diodes, jumpers, 0 Ω resistors and current shunts up to 100 mΩ (a chosen value: they limit nothing). A fuse ends the way, and so does a transistor, which may be the switch of a current limit. On those nets it reports the capacitors to ground of case 1206 and up (`min_length`, 3.2 mm) with an order code whose series is known to have standard terminations; soft, fail-open and series-stacked parts are right, and an order code of an unknown series says nothing. One finding for a source. Two capacitors in series between the net and ground are not reported. A supply that limits its own current is not known to the check: waive the finding there.
+
+The defaults of `min_length` and `min_input_voltage` are chosen values: no source states them.
 
 **Fix.** A soft or flexible termination (KEMET FT-CAP, TDK soft termination) or open-mode part, two capacitors in series, a fuse, smaller cases, and placement away from flex points.
 
@@ -57,6 +59,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             C1 termination = standard (datasheet Samsung Electro-Mechanics, Multilayer Ceramic Capacitors catalog (Dec 2025), p. 8)
                             fix: a capacitor with soft (flexible) terminations or a fail-open design, two in series, smaller cases in parallel, or a fuse at the source; and none of them near a board edge, a screw or a connector
                             input in1:d5ab695af86952f2
+  warning    PAS-17 #65k    C12 (CL32B106KBJNNNE) is a large ceramic capacitor with stiff terminations on +12V_S, with no fuse to the input J3: a bent board cracks it, the crack is a short, and the current of the input heats it until it burns
+                            part C12
+                            related: net +12V_S, part J3
+                            C12 termination = standard (datasheet Samsung Electro-Mechanics, Multilayer Ceramic Capacitors catalog (Dec 2025), p. 8)
+                            fix: a capacitor with soft (flexible) terminations or a fail-open design, two in series, smaller cases in parallel, or a fuse at the source; and none of them near a board edge, a screw or a connector
+                            input in1:33f5c543cb54d3d2
   warning    PAS-17 #zde    C5 (CL32B106KBJNNNE) and C6 (GRM32ER71H106KA12L) are large ceramic capacitors with stiff terminations on +24V and +24V_D, with no fuse to the input J1: a bent board cracks one, the crack is a short, and the current of the input heats it until it burns
                             part C5, part C6
                             related: net +24V, net +24V_D, part J1

@@ -1,0 +1,225 @@
+board leak-6_pulls_in_sleep
+label / local EN_B at 50.8,85.09 net /EN_B
+label / local EN_B at 88.9,58.42 net /EN_B
+label / local EN_B at 88.9,91.44 net /EN_B
+label / local INT_A at 88.9,48.26 net /INT_A
+label / local INT_A at 88.9,81.28 net /INT_A
+label / local INT_A at 142.24,54.61 net /INT_A
+label / local INT_B at 88.9,50.8 net /INT_B
+label / local INT_B at 88.9,83.82 net /INT_B
+label / local INT_B at 187.96,54.61 net /INT_B
+label / local INT_C at 88.9,53.34 net /INT_C
+label / local INT_C at 88.9,86.36 net /INT_C
+label / local INT_C at 233.68,54.61 net /INT_C
+label / local INT_D at 88.9,55.88 net /INT_D
+label / local INT_D at 88.9,88.9 net /INT_D
+label / local INT_D at 279.4,54.61 net /INT_D
+label / power +3V3 at 43.18,43.18 net +3V3
+label / power +3V3 at 88.9,43.18 net +3V3
+label / power +3V3 at 142.24,46.99 net +3V3
+label / power +3V3 at 187.96,46.99 net +3V3
+label / power +3V3 at 233.68,46.99 net +3V3
+label / power +3V3 at 279.4,46.99 net +3V3
+label / power GND at 43.18,45.72 net GND
+label / power GND at 50.8,92.71 net GND
+label / power GND at 88.9,45.72 net GND
+label / power GND at 88.9,93.98 net GND
+nc / at 88.9,96.52 pin J2 7
+nc / at 88.9,99.06 pin J2 8
+net +3V3 class = Default @ sch leak-6_pulls_in_sleep.kicad_sch note "effective net class"
+net +3V3 kind power
+net /EN_B class = Default @ sch leak-6_pulls_in_sleep.kicad_sch note "effective net class"
+net /EN_B kind named
+net /INT_A class = Default @ sch leak-6_pulls_in_sleep.kicad_sch note "effective net class"
+net /INT_A kind named
+net /INT_B class = Default @ sch leak-6_pulls_in_sleep.kicad_sch note "effective net class"
+net /INT_B kind named
+net /INT_C class = Default @ sch leak-6_pulls_in_sleep.kicad_sch note "effective net class"
+net /INT_C kind named
+net /INT_D class = Default @ sch leak-6_pulls_in_sleep.kicad_sch note "effective net class"
+net /INT_D kind named
+net GND class = Default @ sch leak-6_pulls_in_sleep.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J2-Pin_7-Pad7) class = Default @ sch leak-6_pulls_in_sleep.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_7-Pad7) kind unconnected
+net unconnected-(J2-Pin_8-Pad8) class = Default @ sch leak-6_pulls_in_sleep.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_8-Pad8) kind unconnected
+part J1 field Value = PWR @ sch leak-6_pulls_in_sleep.kicad_sch
+part J1 flag dnp = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part J1 flag exclude_from_sim = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part J1 flag in_bom = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part J1 flag on_board = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 1ea60000-0000-4000-8000-000000000001 line 81 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch leak-6_pulls_in_sleep.kicad_sch note "from the Value field"
+part J2 field Value = SENSORS @ sch leak-6_pulls_in_sleep.kicad_sch
+part J2 flag dnp = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part J2 flag exclude_from_sim = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part J2 flag in_bom = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part J2 flag on_board = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part J2 lib Connector_Generic:Conn_01x08 sheet / symbol Connector_Generic:Conn_01x08
+part J2 unit 1 sheet / uuid 1ea60000-0000-4000-8000-000000000037 line 215 at 96.52,88.9 rot 0
+part J2 value = text SENSORS @ sch leak-6_pulls_in_sleep.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch leak-6_pulls_in_sleep.kicad_sch
+part R1 flag dnp = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part R1 flag exclude_from_sim = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part R1 flag in_bom = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part R1 flag on_board = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 1ea60000-0000-4000-8000-000000000019 line 135 at 142.24,50.8 rot 0
+part R1 value = text 10k @ sch leak-6_pulls_in_sleep.kicad_sch note "from the Value field"
+part R2 field Value = 1M @ sch leak-6_pulls_in_sleep.kicad_sch
+part R2 flag dnp = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part R2 flag exclude_from_sim = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part R2 flag in_bom = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part R2 flag on_board = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 1ea60000-0000-4000-8000-00000000001f line 151 at 187.96,50.8 rot 0
+part R2 value = text 1M @ sch leak-6_pulls_in_sleep.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch leak-6_pulls_in_sleep.kicad_sch
+part R3 flag dnp = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part R3 flag exclude_from_sim = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part R3 flag in_bom = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part R3 flag on_board = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 1ea60000-0000-4000-8000-000000000025 line 167 at 233.68,50.8 rot 0
+part R3 value = text 10k @ sch leak-6_pulls_in_sleep.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch leak-6_pulls_in_sleep.kicad_sch
+part R4 flag dnp = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part R4 flag exclude_from_sim = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part R4 flag in_bom = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part R4 flag on_board = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 1ea60000-0000-4000-8000-00000000002b line 183 at 279.4,50.8 rot 0
+part R4 value = text 10k @ sch leak-6_pulls_in_sleep.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch leak-6_pulls_in_sleep.kicad_sch
+part R5 flag dnp = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part R5 flag exclude_from_sim = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part R5 flag in_bom = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part R5 flag on_board = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 1ea60000-0000-4000-8000-000000000031 line 199 at 50.8,88.9 rot 0
+part R5 value = text 10k @ sch leak-6_pulls_in_sleep.kicad_sch note "from the Value field"
+part U1 field Value = MCU_IO4 @ sch leak-6_pulls_in_sleep.kicad_sch
+part U1 flag dnp = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part U1 flag exclude_from_sim = no @ sch leak-6_pulls_in_sleep.kicad_sch
+part U1 flag in_bom = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part U1 flag on_board = yes @ sch leak-6_pulls_in_sleep.kicad_sch
+part U1 lib MCU_Fixture:MCU_IO4 sheet / symbol MCU_Fixture:MCU_IO4
+part U1 unit 1 sheet / uuid 1ea60000-0000-4000-8000-000000000008 line 103 at 96.52,50.8 rot 0
+part U1 value = text MCU_IO4 @ sch leak-6_pulls_in_sleep.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /INT_A
+pin J2 1 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /INT_B
+pin J2 2 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /INT_C
+pin J2 3 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin J2 4 name Pin_4 unit 1 net /INT_D
+pin J2 4 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin J2 5 name Pin_5 unit 1 net /EN_B
+pin J2 5 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin J2 6 name Pin_6 unit 1 net GND
+pin J2 6 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin J2 7 name Pin_7 unit 1 nc net unconnected-(J2-Pin_7-Pad7)
+pin J2 7 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin J2 8 name Pin_8 unit 1 nc net unconnected-(J2-Pin_8-Pad8)
+pin J2 8 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin R1 2 name "" unit 1 net /INT_A
+pin R1 2 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin R2 2 name "" unit 1 net /INT_B
+pin R2 2 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin R3 2 name "" unit 1 net /INT_C
+pin R3 2 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin R4 2 name "" unit 1 net /INT_D
+pin R4 2 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin R5 1 name "" unit 1 net /EN_B
+pin R5 1 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch leak-6_pulls_in_sleep.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch leak-6_pulls_in_sleep.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch leak-6_pulls_in_sleep.kicad_sch
+pin U1 3 name PA0 unit 1 net /INT_A
+pin U1 3 type = bidirectional @ sch leak-6_pulls_in_sleep.kicad_sch
+pin U1 4 name PA1 unit 1 net /INT_B
+pin U1 4 type = bidirectional @ sch leak-6_pulls_in_sleep.kicad_sch
+pin U1 5 name PA2 unit 1 net /INT_C
+pin U1 5 type = bidirectional @ sch leak-6_pulls_in_sleep.kicad_sch
+pin U1 6 name PA3 unit 1 net /INT_D
+pin U1 6 type = bidirectional @ sch leak-6_pulls_in_sleep.kicad_sch
+pin U1 7 name PA4 unit 1 net /EN_B
+pin U1 7 type = bidirectional @ sch leak-6_pulls_in_sleep.kicad_sch
+sheet / name "" file leak-6_pulls_in_sleep.kicad_sch uuid /
+source file leak-6_pulls_in_sleep.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash cca8b46adb5b3331
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x08 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x08 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x08 field Reference J
+symbol Connector_Generic:Conn_01x08 field Value Conn_01x08
+symbol Connector_Generic:Conn_01x08 hash 7f06b1cd78c56d6f
+symbol Connector_Generic:Conn_01x08 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 7 unit 1 body 1 name Pin_7 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 8 unit 1 body 1 name Pin_8 type passive style line
+symbol Connector_Generic:Conn_01x08 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_IO4 description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_IO4 field Reference U
+symbol MCU_Fixture:MCU_IO4 field Value MCU_IO4
+symbol MCU_Fixture:MCU_IO4 hash a51c2cf0c2e5fd40
+symbol MCU_Fixture:MCU_IO4 pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_IO4 pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_IO4 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

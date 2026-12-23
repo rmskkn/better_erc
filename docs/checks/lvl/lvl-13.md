@@ -43,6 +43,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             related: net +1V8, part U9
                             +3V3_SW comes up = when U9 is enabled (derived enable of the converters that feed the rail)
                             fix: a pull to the level that turns the outputs off, and a controller pin or the later rail's power-good to turn them on
+  warning    LVL-13 #411    output enable U11.14 (2~{OE}) floats: nothing drives or pulls it (estimate)
+                            pin U11.14
+                            open output enable = not allowed (assumed no pull inside the part is known)
+                            fix: a pull to the level that turns the outputs off
   warning    LVL-13 #4z9    output enable U2.6 (OE) floats: nothing drives or pulls it
                             pin U2.6
                             open output enable = not allowed (partdb builtin:ti/txs0102.toml TXS0102)

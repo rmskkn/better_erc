@@ -18,6 +18,11 @@ label / local CC1_7 at 43.18,424.18 net /CC1_7
 label / local CC1_7 at 88.9,430.53 net /CC1_7
 label / local CC1_7 at 170.18,424.18 net /CC1_7
 label / local CC1_7 at 190.5,422.91 net /CC1_7
+label / local CC1_9 at 43.18,497.84 net /CC1_9
+label / local CC1_9 at 99.06,508 net /CC1_9
+label / local CC1_9 at 233.68,494.03 net /CC1_9
+label / local CC1_9S at 99.06,497.84 net /CC1_9S
+label / local CC1_9S at 160.02,492.76 net /CC1_9S
 label / local CC2_1 at 43.18,63.5 net /CC2_1
 label / local CC2_1 at 101.6,41.91 net /CC2_1
 label / local CC2_1 at 190.5,43.18 net /CC2_1
@@ -35,6 +40,10 @@ label / local CC2_7 at 43.18,444.5 net /CC2_7
 label / local CC2_7 at 101.6,430.53 net /CC2_7
 label / local CC2_7 at 170.18,444.5 net /CC2_7
 label / local CC2_7 at 203.2,422.91 net /CC2_7
+label / local CC2_9 at 43.18,518.16 net /CC2_9
+label / local CC2_9 at 99.06,513.08 net /CC2_9
+label / local CC2_9S at 99.06,492.76 net /CC2_9S
+label / local CC2_9S at 160.02,495.3 net /CC2_9S
 label / local VBUS_1 at 43.18,40.64 net /VBUS_1
 label / local VBUS_1 at 43.18,53.34 net /VBUS_1
 label / local VBUS_1 at 43.18,60.96 net /VBUS_1
@@ -67,6 +76,14 @@ label / local VBUS_8 at 170.18,421.64 net /VBUS_8
 label / local VBUS_8 at 170.18,434.34 net /VBUS_8
 label / local VBUS_8 at 170.18,441.96 net /VBUS_8
 label / local VBUS_8 at 170.18,454.66 net /VBUS_8
+label / local VBUS_9 at 43.18,495.3 net /VBUS_9
+label / local VBUS_9 at 43.18,508 net /VBUS_9
+label / local VBUS_9 at 43.18,515.62 net /VBUS_9
+label / local VBUS_9 at 43.18,528.32 net /VBUS_9
+label / local VBUS_9 at 99.06,510.54 net /VBUS_9
+label / power +3V3 at 99.06,515.62 net +3V3
+label / power +3V3 at 99.06,520.7 net +3V3
+label / power +3V3 at 185.42,492.76 net +3V3
 label / power +3V3 at 215.9,40.64 net +3V3
 label / power +3V3 at 215.9,294.64 net +3V3
 label / power +5V at 88.9,168.91 net +5V
@@ -111,13 +128,20 @@ label / power GND at 43.18,436.88 net GND
 label / power GND at 43.18,439.42 net GND
 label / power GND at 43.18,457.2 net GND
 label / power GND at 43.18,459.74 net GND
+label / power GND at 43.18,492.76 net GND
+label / power GND at 43.18,510.54 net GND
+label / power GND at 43.18,513.08 net GND
+label / power GND at 43.18,530.86 net GND
+label / power GND at 43.18,533.4 net GND
 label / power GND at 88.9,49.53 net GND
 label / power GND at 88.9,113.03 net GND
 label / power GND at 88.9,240.03 net GND
+label / power GND at 99.06,495.3 net GND
 label / power GND at 101.6,49.53 net GND
 label / power GND at 101.6,113.03 net GND
 label / power GND at 101.6,240.03 net GND
 label / power GND at 114.3,113.03 net GND
+label / power GND at 160.02,497.84 net GND
 label / power GND at 170.18,419.1 net GND
 label / power GND at 170.18,436.88 net GND
 label / power GND at 170.18,439.42 net GND
@@ -127,6 +151,11 @@ label / power GND at 190.5,45.72 net GND
 label / power GND at 190.5,299.72 net GND
 label / power GND at 190.5,430.53 net GND
 label / power GND at 203.2,430.53 net GND
+label / power GND at 233.68,501.65 net GND
+nc / at 99.06,500.38 pin U10 4
+nc / at 99.06,502.92 pin U10 5
+nc / at 99.06,505.46 pin U10 6
+nc / at 99.06,518.16 pin U10 11
 net +3V3 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
 net +3V3 kind power
 net +5V class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
@@ -145,6 +174,10 @@ net /CC1_6 class = Default @ sch usb-7_two_terminations.kicad_sch note "effectiv
 net /CC1_6 kind named
 net /CC1_7 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
 net /CC1_7 kind named
+net /CC1_9 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net /CC1_9 kind named
+net /CC1_9S class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net /CC1_9S kind named
 net /CC2_1 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
 net /CC2_1 kind named
 net /CC2_2 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
@@ -159,6 +192,10 @@ net /CC2_6 class = Default @ sch usb-7_two_terminations.kicad_sch note "effectiv
 net /CC2_6 kind named
 net /CC2_7 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
 net /CC2_7 kind named
+net /CC2_9 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net /CC2_9 kind named
+net /CC2_9S class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net /CC2_9S kind named
 net /VBUS_1 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
 net /VBUS_1 kind named
 net /VBUS_2 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
@@ -175,6 +212,8 @@ net /VBUS_7 class = Default @ sch usb-7_two_terminations.kicad_sch note "effecti
 net /VBUS_7 kind named
 net /VBUS_8 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
 net /VBUS_8 kind named
+net /VBUS_9 class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net /VBUS_9 kind named
 net GND class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(J1-D+-PadA6) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
@@ -273,13 +312,33 @@ net unconnected-(J8-SBU1-PadA8) class = Default @ sch usb-7_two_terminations.kic
 net unconnected-(J8-SBU1-PadA8) kind unconnected
 net unconnected-(J8-SBU2-PadB8) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
 net unconnected-(J8-SBU2-PadB8) kind unconnected
+net unconnected-(J9-D+-PadA6) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net unconnected-(J9-D+-PadA6) kind unconnected
+net unconnected-(J9-D+-PadB6) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net unconnected-(J9-D+-PadB6) kind unconnected
+net unconnected-(J9-D--PadA7) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net unconnected-(J9-D--PadA7) kind unconnected
+net unconnected-(J9-D--PadB7) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net unconnected-(J9-D--PadB7) kind unconnected
+net unconnected-(J9-SBU1-PadA8) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net unconnected-(J9-SBU1-PadA8) kind unconnected
+net unconnected-(J9-SBU2-PadB8) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net unconnected-(J9-SBU2-PadB8) kind unconnected
+net unconnected-(U10-FLT{slash}-Pad11) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net unconnected-(U10-FLT{slash}-Pad11) kind unconnected
+net unconnected-(U10-GATE-Pad5) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net unconnected-(U10-GATE-Pad5) kind unconnected
+net unconnected-(U10-SOURCE-Pad4) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net unconnected-(U10-SOURCE-Pad4) kind unconnected
+net unconnected-(U10-VBUS_CTRL-Pad6) class = Default @ sch usb-7_two_terminations.kicad_sch note "effective net class"
+net unconnected-(U10-VBUS_CTRL-Pad6) kind unconnected
 part J1 field Value = USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch
 part J1 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
 part J1 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part J1 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part J1 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part J1 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J1 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000002 line 89 at 50.8,45.72 rot 0
+part J1 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000002 line 112 at 50.8,45.72 rot 0
 part J1 value = text USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part J2 field Value = USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch
 part J2 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -287,7 +346,7 @@ part J2 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part J2 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part J2 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part J2 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J2 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000060 line 212 at 50.8,109.22 rot 0
+part J2 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000060 line 235 at 50.8,109.22 rot 0
 part J2 value = text USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part J3 field Value = USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch
 part J3 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -295,7 +354,7 @@ part J3 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part J3 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part J3 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part J3 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J3 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000113 line 325 at 50.8,172.72 rot 0
+part J3 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000113 line 348 at 50.8,172.72 rot 0
 part J3 value = text USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part J4 field Value = USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch
 part J4 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -303,7 +362,7 @@ part J4 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part J4 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part J4 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part J4 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J4 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000166 line 438 at 50.8,236.22 rot 0
+part J4 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000166 line 461 at 50.8,236.22 rot 0
 part J4 value = text USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part J5 field Value = USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch
 part J5 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -311,7 +370,7 @@ part J5 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part J5 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part J5 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part J5 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J5 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000213 line 535 at 50.8,299.72 rot 0
+part J5 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000213 line 558 at 50.8,299.72 rot 0
 part J5 value = text USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part J6 field Value = USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch
 part J6 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -319,7 +378,7 @@ part J6 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part J6 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part J6 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part J6 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J6 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000259 line 626 at 50.8,363.22 rot 0
+part J6 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000259 line 649 at 50.8,363.22 rot 0
 part J6 value = text USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part J7 field Value = USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch
 part J7 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -327,7 +386,7 @@ part J7 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part J7 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part J7 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part J7 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J7 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000306 line 723 at 50.8,426.72 rot 0
+part J7 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000306 line 746 at 50.8,426.72 rot 0
 part J7 value = text USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part J8 field Value = USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch
 part J8 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -335,15 +394,23 @@ part J8 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part J8 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part J8 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part J8 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
-part J8 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000340 line 787 at 177.8,426.72 rot 0
+part J8 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000340 line 810 at 177.8,426.72 rot 0
 part J8 value = text USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
+part J9 field Value = USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch
+part J9 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
+part J9 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
+part J9 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
+part J9 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
+part J9 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
+part J9 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000399 line 939 at 50.8,500.38 rot 0
+part J9 value = text USB_C_Receptacle @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R11 field Value = 5k1 @ sch usb-7_two_terminations.kicad_sch
 part R11 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
 part R11 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R11 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R11 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000036 line 153 at 88.9,45.72 rot 0
+part R11 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000036 line 176 at 88.9,45.72 rot 0
 part R11 value = text 5k1 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R12 field Value = 5k1 @ sch usb-7_two_terminations.kicad_sch
 part R12 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -351,7 +418,7 @@ part R12 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R12 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R12 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000042 line 169 at 101.6,45.72 rot 0
+part R12 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000042 line 192 at 101.6,45.72 rot 0
 part R12 value = text 5k1 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R21 field Value = 5k1 @ sch usb-7_two_terminations.kicad_sch
 part R21 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -359,7 +426,7 @@ part R21 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R21 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R21 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R21 lib Device:R sheet / symbol Device:R
-part R21 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000094 line 276 at 88.9,109.22 rot 0
+part R21 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000094 line 299 at 88.9,109.22 rot 0
 part R21 value = text 5k1 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R22 field Value = 5k1 @ sch usb-7_two_terminations.kicad_sch
 part R22 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -367,7 +434,7 @@ part R22 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R22 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R22 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R22 lib Device:R sheet / symbol Device:R
-part R22 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000100 line 292 at 101.6,109.22 rot 0
+part R22 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000100 line 315 at 101.6,109.22 rot 0
 part R22 value = text 5k1 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R23 field Value = 5k1 @ sch usb-7_two_terminations.kicad_sch
 part R23 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -375,7 +442,7 @@ part R23 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R23 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R23 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R23 lib Device:R sheet / symbol Device:R
-part R23 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000106 line 308 at 114.3,109.22 rot 0
+part R23 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000106 line 331 at 114.3,109.22 rot 0
 part R23 value = text 5k1 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R31 field Value = 56k @ sch usb-7_two_terminations.kicad_sch
 part R31 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -383,7 +450,7 @@ part R31 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R31 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R31 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R31 lib Device:R sheet / symbol Device:R
-part R31 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000147 line 389 at 88.9,172.72 rot 0
+part R31 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000147 line 412 at 88.9,172.72 rot 0
 part R31 value = text 56k @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R32 field Value = 56k @ sch usb-7_two_terminations.kicad_sch
 part R32 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -391,7 +458,7 @@ part R32 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R32 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R32 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R32 lib Device:R sheet / symbol Device:R
-part R32 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000153 line 405 at 101.6,172.72 rot 0
+part R32 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000153 line 428 at 101.6,172.72 rot 0
 part R32 value = text 56k @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R33 field Value = 56k @ sch usb-7_two_terminations.kicad_sch
 part R33 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -399,7 +466,7 @@ part R33 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R33 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R33 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R33 lib Device:R sheet / symbol Device:R
-part R33 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000159 line 421 at 114.3,172.72 rot 0
+part R33 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000159 line 444 at 114.3,172.72 rot 0
 part R33 value = text 56k @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R41 field Value = 5k1 @ sch usb-7_two_terminations.kicad_sch
 part R41 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -407,7 +474,7 @@ part R41 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R41 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R41 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R41 lib Device:R sheet / symbol Device:R
-part R41 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000200 line 502 at 88.9,236.22 rot 0
+part R41 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000200 line 525 at 88.9,236.22 rot 0
 part R41 value = text 5k1 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R42 field Value = 5k1 @ sch usb-7_two_terminations.kicad_sch
 part R42 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -415,7 +482,7 @@ part R42 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R42 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R42 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R42 lib Device:R sheet / symbol Device:R
-part R42 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000206 line 518 at 101.6,236.22 rot 0
+part R42 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000206 line 541 at 101.6,236.22 rot 0
 part R42 value = text 5k1 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R61 field Value = 56k @ sch usb-7_two_terminations.kicad_sch
 part R61 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -423,7 +490,7 @@ part R61 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R61 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R61 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R61 lib Device:R sheet / symbol Device:R
-part R61 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000293 line 690 at 88.9,363.22 rot 0
+part R61 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000293 line 713 at 88.9,363.22 rot 0
 part R61 value = text 56k @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R62 field Value = 56k @ sch usb-7_two_terminations.kicad_sch
 part R62 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -431,7 +498,7 @@ part R62 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R62 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R62 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R62 lib Device:R sheet / symbol Device:R
-part R62 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000299 line 706 at 101.6,363.22 rot 0
+part R62 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000299 line 729 at 101.6,363.22 rot 0
 part R62 value = text 56k @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R71 field Value = 56k @ sch usb-7_two_terminations.kicad_sch
 part R71 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -439,7 +506,7 @@ part R71 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R71 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R71 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R71 lib Device:R sheet / symbol Device:R
-part R71 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000374 line 851 at 88.9,426.72 rot 0
+part R71 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000374 line 874 at 88.9,426.72 rot 0
 part R71 value = text 56k @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R72 field Value = 56k @ sch usb-7_two_terminations.kicad_sch
 part R72 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -447,7 +514,7 @@ part R72 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R72 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R72 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R72 lib Device:R sheet / symbol Device:R
-part R72 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000380 line 867 at 101.6,426.72 rot 0
+part R72 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000380 line 890 at 101.6,426.72 rot 0
 part R72 value = text 56k @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R81 field Value = 5k1 @ sch usb-7_two_terminations.kicad_sch
 part R81 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -455,7 +522,7 @@ part R81 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R81 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R81 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R81 lib Device:R sheet / symbol Device:R
-part R81 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000386 line 883 at 190.5,426.72 rot 0
+part R81 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000386 line 906 at 190.5,426.72 rot 0
 part R81 value = text 5k1 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part R82 field Value = 5k1 @ sch usb-7_two_terminations.kicad_sch
 part R82 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -463,15 +530,23 @@ part R82 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part R82 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part R82 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part R82 lib Device:R sheet / symbol Device:R
-part R82 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000392 line 899 at 203.2,426.72 rot 0
+part R82 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000392 line 922 at 203.2,426.72 rot 0
 part R82 value = text 5k1 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
+part R91 field Value = 5k1 @ sch usb-7_two_terminations.kicad_sch
+part R91 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
+part R91 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
+part R91 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
+part R91 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
+part R91 lib Device:R sheet / symbol Device:R
+part R91 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000472 line 1077 at 233.68,497.84 rot 0
+part R91 value = text 5k1 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part U1 field Value = STM32G0B1CETx @ sch usb-7_two_terminations.kicad_sch
 part U1 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
 part U1 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part U1 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part U1 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part U1 lib MCU_ST_STM32G0:STM32G0B1CETx sheet / symbol MCU_ST_STM32G0:STM32G0B1CETx
-part U1 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000048 line 185 at 203.2,45.72 rot 0
+part U1 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000048 line 208 at 203.2,45.72 rot 0
 part U1 value = text STM32G0B1CETx @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 part U5 field Value = STM32G0B1CETx @ sch usb-7_two_terminations.kicad_sch
 part U5 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
@@ -479,8 +554,24 @@ part U5 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
 part U5 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
 part U5 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
 part U5 lib MCU_ST_STM32G0:STM32G0B1CETx sheet / symbol MCU_ST_STM32G0:STM32G0B1CETx
-part U5 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000247 line 599 at 203.2,299.72 rot 0
+part U5 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000247 line 622 at 203.2,299.72 rot 0
 part U5 value = text STM32G0B1CETx @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
+part U9 field Value = STM32G0B1CETx @ sch usb-7_two_terminations.kicad_sch
+part U9 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
+part U9 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
+part U9 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
+part U9 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
+part U9 lib MCU_ST_STM32G0:STM32G0B1CETx sheet / symbol MCU_ST_STM32G0:STM32G0B1CETx
+part U9 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000461 line 1051 at 172.72,497.84 rot 0
+part U9 value = text STM32G0B1CETx @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
+part U10 field Value = TCPP01-M12 @ sch usb-7_two_terminations.kicad_sch
+part U10 flag dnp = no @ sch usb-7_two_terminations.kicad_sch
+part U10 flag exclude_from_sim = no @ sch usb-7_two_terminations.kicad_sch
+part U10 flag in_bom = yes @ sch usb-7_two_terminations.kicad_sch
+part U10 flag on_board = yes @ sch usb-7_two_terminations.kicad_sch
+part U10 lib Power_Protection:TCPP01-M12 sheet / symbol Power_Protection:TCPP01-M12
+part U10 unit 1 sheet / uuid 2b070000-0000-4000-8000-000000000433 line 1003 at 111.76,508 rot 0
+part U10 value = text TCPP01-M12 @ sch usb-7_two_terminations.kicad_sch note "from the Value field"
 pin J1 A1 name GND unit 1 net GND
 pin J1 A1 type = passive @ sch usb-7_two_terminations.kicad_sch
 pin J1 A4 name VBUS unit 1 net /VBUS_1
@@ -753,6 +844,40 @@ pin J8 B12 name GND unit 1 net GND
 pin J8 B12 type = passive @ sch usb-7_two_terminations.kicad_sch
 pin J8 S1 name SHIELD unit 1 net GND
 pin J8 S1 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin J9 A1 name GND unit 1 net GND
+pin J9 A1 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin J9 A4 name VBUS unit 1 net /VBUS_9
+pin J9 A4 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin J9 A5 name CC1 unit 1 net /CC1_9
+pin J9 A5 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin J9 A6 name D+ unit 1 net unconnected-(J9-D+-PadA6)
+pin J9 A6 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin J9 A7 name D- unit 1 net unconnected-(J9-D--PadA7)
+pin J9 A7 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin J9 A8 name SBU1 unit 1 net unconnected-(J9-SBU1-PadA8)
+pin J9 A8 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin J9 A9 name VBUS unit 1 net /VBUS_9
+pin J9 A9 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin J9 A12 name GND unit 1 net GND
+pin J9 A12 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin J9 B1 name GND unit 1 net GND
+pin J9 B1 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin J9 B4 name VBUS unit 1 net /VBUS_9
+pin J9 B4 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin J9 B5 name CC2 unit 1 net /CC2_9
+pin J9 B5 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin J9 B6 name D+ unit 1 net unconnected-(J9-D+-PadB6)
+pin J9 B6 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin J9 B7 name D- unit 1 net unconnected-(J9-D--PadB7)
+pin J9 B7 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin J9 B8 name SBU2 unit 1 net unconnected-(J9-SBU2-PadB8)
+pin J9 B8 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin J9 B9 name VBUS unit 1 net /VBUS_9
+pin J9 B9 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin J9 B12 name GND unit 1 net GND
+pin J9 B12 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin J9 S1 name SHIELD unit 1 net GND
+pin J9 S1 type = passive @ sch usb-7_two_terminations.kicad_sch
 pin R11 1 name "" unit 1 net /CC1_1
 pin R11 1 type = passive @ sch usb-7_two_terminations.kicad_sch
 pin R11 2 name "" unit 1 net GND
@@ -817,6 +942,10 @@ pin R82 1 name "" unit 1 net /CC2_7
 pin R82 1 type = passive @ sch usb-7_two_terminations.kicad_sch
 pin R82 2 name "" unit 1 net GND
 pin R82 2 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin R91 1 name "" unit 1 net /CC1_9
+pin R91 1 type = passive @ sch usb-7_two_terminations.kicad_sch
+pin R91 2 name "" unit 1 net GND
+pin R91 2 type = passive @ sch usb-7_two_terminations.kicad_sch
 pin U1 6 name VDD/VDDA unit 1 net +3V3
 pin U1 6 type = power_in @ sch usb-7_two_terminations.kicad_sch
 pin U1 7 name VSS/VSSA unit 1 net GND
@@ -833,6 +962,38 @@ pin U5 27 name PB15 unit 1 net /CC2_5
 pin U5 27 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
 pin U5 28 name PA8 unit 1 net /CC1_5
 pin U5 28 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin U9 6 name VDD/VDDA unit 1 net +3V3
+pin U9 6 type = power_in @ sch usb-7_two_terminations.kicad_sch
+pin U9 7 name VSS/VSSA unit 1 net GND
+pin U9 7 type = power_in @ sch usb-7_two_terminations.kicad_sch
+pin U9 27 name PB15 unit 1 net /CC2_9S
+pin U9 27 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin U9 28 name PA8 unit 1 net /CC1_9S
+pin U9 28 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin U10 1 name CC2 unit 1 net /CC2_9S
+pin U10 1 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin U10 2 name GND unit 1 net GND
+pin U10 2 type = power_out @ sch usb-7_two_terminations.kicad_sch
+pin U10 3 name CC1 unit 1 net /CC1_9S
+pin U10 3 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin U10 4 name SOURCE unit 1 nc net unconnected-(U10-SOURCE-Pad4)
+pin U10 4 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin U10 5 name GATE unit 1 nc net unconnected-(U10-GATE-Pad5)
+pin U10 5 type = output @ sch usb-7_two_terminations.kicad_sch
+pin U10 6 name VBUS_CTRL unit 1 nc net unconnected-(U10-VBUS_CTRL-Pad6)
+pin U10 6 type = input @ sch usb-7_two_terminations.kicad_sch
+pin U10 7 name CC1c unit 1 net /CC1_9
+pin U10 7 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin U10 8 name IN_GD unit 1 net /VBUS_9
+pin U10 8 type = input @ sch usb-7_two_terminations.kicad_sch
+pin U10 9 name CC2c unit 1 net /CC2_9
+pin U10 9 type = bidirectional @ sch usb-7_two_terminations.kicad_sch
+pin U10 10 name DB/ unit 1 net +3V3
+pin U10 10 type = input @ sch usb-7_two_terminations.kicad_sch
+pin U10 11 name FLT/ unit 1 nc net unconnected-(U10-FLT{slash}-Pad11)
+pin U10 11 type = open_collector @ sch usb-7_two_terminations.kicad_sch
+pin U10 12 name VCC unit 1 net +3V3
+pin U10 12 type = power_out @ sch usb-7_two_terminations.kicad_sch
 sheet / name "" file usb-7_two_terminations.kicad_sch uuid /
 source file usb-7_two_terminations.kicad_sch
 source tool kicad
@@ -879,6 +1040,25 @@ symbol MCU_ST_STM32G0:STM32G0B1CETx pin 7 unit 1 body 1 name VSS/VSSA type power
 symbol MCU_ST_STM32G0:STM32G0B1CETx pin 27 unit 1 body 1 name PB15 type bidirectional style line
 symbol MCU_ST_STM32G0:STM32G0B1CETx pin 28 unit 1 body 1 name PA8 type bidirectional style line
 symbol MCU_ST_STM32G0:STM32G0B1CETx units 1
+symbol Power_Protection:TCPP01-M12 description "USB Type-C port protection for sinks"
+symbol Power_Protection:TCPP01-M12 field Description "USB Type-C port protection for sinks"
+symbol Power_Protection:TCPP01-M12 field Reference U
+symbol Power_Protection:TCPP01-M12 field Value TCPP01-M12
+symbol Power_Protection:TCPP01-M12 hash 007d9e81182bfc07
+symbol Power_Protection:TCPP01-M12 keywords "USB Type-C protection"
+symbol Power_Protection:TCPP01-M12 pin 1 unit 1 body 1 name CC2 type bidirectional style line
+symbol Power_Protection:TCPP01-M12 pin 2 unit 1 body 1 name GND type power_out style line
+symbol Power_Protection:TCPP01-M12 pin 3 unit 1 body 1 name CC1 type bidirectional style line
+symbol Power_Protection:TCPP01-M12 pin 4 unit 1 body 1 name SOURCE type bidirectional style line
+symbol Power_Protection:TCPP01-M12 pin 5 unit 1 body 1 name GATE type output style line
+symbol Power_Protection:TCPP01-M12 pin 6 unit 1 body 1 name VBUS_CTRL type input style line
+symbol Power_Protection:TCPP01-M12 pin 7 unit 1 body 1 name CC1c type bidirectional style line
+symbol Power_Protection:TCPP01-M12 pin 8 unit 1 body 1 name IN_GD type input style line
+symbol Power_Protection:TCPP01-M12 pin 9 unit 1 body 1 name CC2c type bidirectional style line
+symbol Power_Protection:TCPP01-M12 pin 10 unit 1 body 1 name DB/ type input style line
+symbol Power_Protection:TCPP01-M12 pin 11 unit 1 body 1 name FLT/ type open_collector style line
+symbol Power_Protection:TCPP01-M12 pin 12 unit 1 body 1 name VCC type power_out style line
+symbol Power_Protection:TCPP01-M12 units 1
 symbol power:+3V3 description "Power symbol +3V3"
 symbol power:+3V3 field Description "Power symbol +3V3"
 symbol power:+3V3 field Reference "#PWR"

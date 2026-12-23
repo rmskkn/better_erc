@@ -24,6 +24,8 @@
 
 better_erc (`erc_checks/src/pas/pas_25.rs`) takes the resistors below 1 Ω that sense inputs or an ADC measure across. A part with a thick film order code is a warning. A part below 10 mΩ (`two_terminal_min`) with two terminals is a suggestion when that is all: sense lines from the inner edges of its pads make up for most of it. A shunt that only a converter reads sets its current limit, which needs no such accuracy, and is not reported. The temperature coefficient of the part is among the facts of the finding; the error of the whole measurement is not computed.
 
+The default of `two_terminal_min` is a chosen value: no source states it.
+
 **Fix.** A metal-element shunt (Vishay WSL, Rohm PMR, wide-terminal types), a four-terminal part below 10 mΩ, Kelvin pads.
 
 **References.** V-WSL; ADI-SHUNT; R-PMR; R-LTR.

@@ -22,7 +22,7 @@
 
 **Example.** A board on 3 m of thin cable from a 12 V supply: at turn-on the load current drops 1.5 V across the cable, the buck's UVLO hysteresis is only 0.3 V, and the board chatters on and off until the bulk capacitors happen to carry it through. An AP64060 with its EN tied to VIN has only its internal UVLO (about 3.8 V) to define when it starts: enough for a USB supply, a decision to revisit if the board ever runs from a cable or a battery.
 
-**How to check.** Set `cable_length` under `[connectors.REF]` in the project file; without it the check does not run. The stop voltage is the highest falling lockout threshold, or the input voltage at which a divider on the enable reaches the enable's `vih`, whichever is higher. Compare it with the regulator's output voltage.
+**How to check.** Set `cable_length` under `[connectors.REF]` in the project file; without it the check does not run. The stop voltage is the highest falling lockout threshold, or the input voltage at which a divider on the enable reaches the enable's `vih`, whichever is higher. Compare it with the regulator's output voltage. The 1 m of `cable_min` is a chosen value.
 
 **Fix.** An EN-pin divider (with hysteresis resistor) to set the start and stop voltages, a supervisor driving EN, or an eFuse with adjustable UVLO.
 

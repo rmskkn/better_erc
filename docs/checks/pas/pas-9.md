@@ -24,6 +24,8 @@
 
 Without a word on `audio` in the project file it is a suggestion and names only capacitors at least as long as `case_length` (3 mm, so 1206 and larger). With `audio = true` it is a warning and covers every size, because a whine is a product defect there. With `audio = false` nothing is reported. PWM dimming, motor drives, class-D outputs and pulsed loads are not recognized.
 
+The default of `case_length` is a chosen value: no source states it.
+
 **Fix.** Forced PWM above 20 kHz, low-acoustic-noise MLCC series (Murata ZRA, ZRB, or KRM and KR3 with metal terminals), polymer or tantalum capacitors in the worst spot, moulded composite inductors.
 
 **References.** TI-SSZTB09; MUR-NOISE; WE118 and TI946 (inductors, light-load ripple frequencies).

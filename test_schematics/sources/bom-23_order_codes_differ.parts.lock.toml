@@ -29,6 +29,22 @@ facts = [
 ]
 
 [[part]]
+mpn = "EXAMPLE-M10"
+match = "found"
+missing = []
+facts = [
+    { key = "case", text = "10-MSOP", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "EXAMPLE-S8"
+match = "found"
+missing = []
+facts = [
+    { key = "case", text = "SOIC-8", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
 mpn = "INA181A1IDCKR"
 match = "found"
 missing = []

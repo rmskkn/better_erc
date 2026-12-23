@@ -20,7 +20,7 @@
 
 **Example.** A non-isolated RS-485 node has pin 5 of its DE-9 tied to the board's GND, and that GND is tied to protective earth at the other end too: the cable closes a ground loop. An isolated CAN adapter avoids it: an ADM3050E (5.7 kV rms signal isolation) with an isolated DC-DC for the bus side, the DE-9 ground pins (3, 6) on the isolated ground only, the shell joined to that ground through 1 nF or a solder jumper, and a Y-rated capacitor across the barrier for EMC.
 
-**How to check.** For each bus, find the ground on the transceiver's bus side and the connectors that carry both lines. Without isolation, one contact of one of them has to lead to that ground, directly or through a resistor, a bead or a switch. A shield on the chassis does not count. An isolated bus side without any ground wire is allowed. A ground tied straight to the bus is not reported: whether the other side is grounded too, which closes the loop, is outside the netlist.
+**How to check.** For each bus, find the ground on the transceiver's bus side and the connectors that carry both lines. Without isolation, one contact of one of them has to lead to that ground, directly or through a resistor, a bead or a switch. A shield on the chassis does not count. An isolated bus side without any ground wire is allowed. A ground tied straight to the bus is not reported: whether the other side is grounded too, which closes the loop, is outside the netlist. The largest resistance to the ground, 1 kΩ (`max_ground_resistance`), is a chosen value.
 
 **Fix.** An isolated transceiver with an isolated supply (best); otherwise a ground wire through a ~100 Ω resistor, and a shield to chassis at one end.
 

@@ -67,9 +67,9 @@ impl Check for Eth14 {
 
 /// A resistance with its lowest and highest value
 #[derive(Clone, Copy, Debug, PartialEq)]
-struct Ohms {
+pub(super) struct Ohms {
     min: f64,
-    nominal: f64,
+    pub nominal: f64,
     max: f64,
 }
 
@@ -122,7 +122,7 @@ fn tolerance(cx: &Ctx, part: PartId) -> Option<(f64, Provenance)> {
 }
 
 /// The internal pull with the spread the datasheet gives
-fn internal(figure: &Figure) -> Option<Ohms> {
+pub(super) fn internal(figure: &Figure) -> Option<Ohms> {
     let nominal = figure.typ.or(figure.max).or(figure.min)?;
     Some(Ohms {
         min: figure.min.unwrap_or(nominal),
@@ -132,7 +132,7 @@ fn internal(figure: &Figure) -> Option<Ohms> {
 }
 
 /// The net of the supply that the strap's windows refer to
-fn supply(cx: &Ctx, strap: &StrapPin) -> Option<NetId> {
+pub(super) fn supply(cx: &Ctx, strap: &StrapPin) -> Option<NetId> {
     let b = cx.board();
     let name = strap.data.supply.as_ref()?;
     let pins = named_pins(cx.view(), b.pin(strap.pin).part, std::slice::from_ref(name));
@@ -310,12 +310,14 @@ mod tests {
 
     #[test]
     fn strap_dividers() {
-        // Right: the datasheet's pairs on U1.33, U1.35 and U1.38, 10 pF on U1.35; U2.33 open
+        // Right: the datasheet's pairs on U1.33, U1.35 and U1.38, 10 pF on U1.35; U2.33 open. U4.38
+        // has the pair of mode 2, which that pin does not have
         let found = crate::testing::fingerprints(&super::Eth14, "eth-14_strap_dividers");
         assert_eq!(
             found,
             [
                 "ETH-14:part C1|pin U2.38",
+                "ETH-14:part R12|part R13|pin U4.38",
                 "ETH-14:part R6|part R7|pin U2.35",
                 "ETH-14:part R8|part R9|pin U3.35",
             ],

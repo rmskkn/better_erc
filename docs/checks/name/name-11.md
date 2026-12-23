@@ -49,4 +49,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: name negative rails with a leading minus (`-5V0`, `-12V`)
 ```
 
+NAME-11 also fires on the test schematics of other checks: `pas-23_high_voltage_divider`.
+
 <!-- berc:generated-end -->

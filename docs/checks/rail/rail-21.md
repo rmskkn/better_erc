@@ -20,7 +20,7 @@
 
 **Example.** An LT3080 at 5 V with a 16 V 10 µF Y5V as its only output capacitor: 1-2 µF effective, below its 2.2 µF minimum. On the high side, a 1 A buck with 470 µF of downstream bulk and 1 ms soft start needs 1.55 A (470 µF × 3.3 V / 1 ms) on top of the load.
 
-**How to check.** `RPT-1` (capacitance per net derated at working voltage, from MPN or case and rating), compared with the datasheet's minimum and maximum output capacitance; C · Vout / tSS against the current limit.
+**How to check.** `RPT-1` (capacitance per net derated at working voltage, from MPN or case and rating), compared with the datasheet's minimum and maximum output capacitance; C · Vout / tSS against the current limit. `max_series` (10 Ω) is a chosen value.
 
 better_erc (`erc_checks/src/rail/rail_21.rs`) adds up the capacitors from the output to ground, those behind a ferrite bead or a resistor up to 10 Ω (`max_series`) too, at the output's voltage. A ceramic capacitor loses what the curve of its order code says (`[part.bias]` in a [part file](../../part-database.md)); class 1 ceramics and other technologies keep their value. There are three findings:
 

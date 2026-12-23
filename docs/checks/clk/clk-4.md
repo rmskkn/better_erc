@@ -25,6 +25,8 @@
 
 The LED current uses the forward voltage from the part database. Without it, the highest usual one for the LED's colour gives a low estimate of the current. Above the pin's absolute maximum, `LOGIC-6` speaks. Fast signals on these pins are not checked, because the schematic does not show how fast a line toggles.
 
+The forward voltages by colour are chosen values, at the high end of common indicator LEDs.
+
 **Fix.** Use these pins for slow inputs; move LEDs and fast signals elsewhere.
 
 **References.** AN4899 §6.8; AN2867 §7.4.

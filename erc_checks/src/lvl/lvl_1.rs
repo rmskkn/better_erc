@@ -10,6 +10,7 @@ use erc_analysis::conduction::Element;
 use erc_analysis::graph::net_pins;
 use erc_analysis::pins::{Drive, PinUse};
 use erc_analysis::value::format_si;
+use erc_model::part_data::PullSide;
 use erc_model::{NetId, PartClass, PartId, PinId, Provenance, Unit};
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -71,6 +72,8 @@ enum Wrong {
     AboveMaximum,
     /// Above the supply of an output that drives high from it
     AboveOutput,
+    /// Above the supply of a translator's pull-up inside
+    AbovePullUp,
     BelowThreshold,
 }
 
@@ -255,6 +258,8 @@ fn judged(cx: &Ctx, network: &Network, line: &Line, rails: &BTreeSet<NetId>) -> 
         let undriven = line.outputs.is_empty() && line.either.is_empty();
         let found = if let Some(limit) = too_high(cx, &link, relief) {
             flows(&link, limit.volts).then_some((Wrong::AboveMaximum, limit))
+        } else if let Some(limit) = above_inner_pull_up(cx, &link) {
+            flows(&link, limit.volts).then_some((Wrong::AbovePullUp, limit))
         } else if undriven && !grounded {
             too_low(cx, &link, cx.param(&META, "ttl_high"))
                 .map(|limit| (Wrong::BelowThreshold, limit))
@@ -283,6 +288,22 @@ fn judged(cx: &Ctx, network: &Network, line: &Line, rails: &BTreeSet<NetId>) -> 
         }
     }
     out
+}
+
+/// The supply of a translator's pin with a pull-up inside, when the level goes above it: the pull-up carries current
+/// back into that supply as long as the line is high
+fn above_inner_pull_up(cx: &Ctx, link: &Link) -> Option<Limit> {
+    let translator = cx
+        .classes()
+        .get(cx.board().pin(link.receiver).part)
+        .is_translator();
+    let pull = cx.pins().get(link.receiver)?.pull.as_ref()?;
+    let supply = link.receiver_rail.as_ref()?;
+    let highest = supply.volts + cx.param(&META, "above_supply");
+    (translator && pull.value.side == PullSide::Up && link.volts > highest).then(|| Limit {
+        volts: supply.volts,
+        source: pull.source.clone(),
+    })
 }
 
 fn seen(net: NetId, link: Link, limit: Limit) -> Seen {
@@ -321,6 +342,13 @@ fn finding(
             ),
             "the resistor to the rail that supplies the output, an open-drain output, or a translator",
         ),
+        Wrong::AbovePullUp => (
+            "supply of the pull-up inside",
+            format!(
+                "above the {limit} behind the pull-up inside this pin: while the line is high, current flows back into that supply"
+            ),
+            "the resistor to the rail that supplies this side of the translator, or none beside the pull-up inside",
+        ),
         Wrong::BelowThreshold => (
             "high threshold",
             format!("below the {limit} that the pin needs for a high"),
@@ -353,7 +381,7 @@ fn finding(
             format_si(worst.volts, Unit::Volt),
             pin_list(cx, &pins),
         ));
-    if wrong == Wrong::AboveOutput {
+    if matches!(wrong, Wrong::AboveOutput | Wrong::AbovePullUp) {
         f = f.severity(Severity::Warning);
     }
     let mut sources: BTreeSet<NetId> = rails.clone();
@@ -395,7 +423,7 @@ mod tests {
         // On 3.3 V: the input U1 with a button pulled up to 5 V, U3 behind a divider that leaves 4.3 V, and the
         // output U4 pulled up to 5 V; the input U6 on 3.3 V with a button pulled up to 1.8 V. Right: U2 pulled up to
         // its own rail, U7 behind a divider to 3 V, U8 (takes 5 V), 1 MΩ before U9, and U10 behind 1 kΩ and a clamp
-        // diode. U12, pulled up to 5 V by an open drain, is LVL-10's
+        // diode. U12, pulled up to 5 V by an open drain, is LVL-10's. U13 is a 1.8 V translator side with a pull-up inside, pulled up to 3.3 V; right: U14 to its own rail
         let found = crate::testing::fingerprints(&super::Lvl1, "lvl-1_foreign_pull_ups");
         assert_eq!(
             found,
@@ -403,6 +431,7 @@ mod tests {
                 "LVL-1:net /BUTTON_HIGH|part U1",
                 "LVL-1:net /BUTTON_LOW|part U6",
                 "LVL-1:net /DIVIDED_HIGH|part U3",
+                "LVL-1:net /OD_A|part U13",
                 "LVL-1:net /STATUS|part U4"
             ],
             "{found:?}"

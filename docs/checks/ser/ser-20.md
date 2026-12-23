@@ -18,7 +18,7 @@
 
 **Example.** A "debug UART on the DE-9" of an industrial board, wired to the STM32's USART2 with a 1 kΩ in series: it works with a 3.3 V USB-TTL cable and burns PA3 the day someone plugs in a real PC serial port. A MAX3232 (3 to 5.5 V, two drivers and receivers, receiver input resistance specified over ±3 V to ±25 V) is the usual cure.
 
-**How to check.** better_erc (`erc_checks/src/ser/ser_20.rs`) follows each contact of a connector marked RS-232 to MCU pins (`NET-10`). A 9-pin D-sub without that mark may carry CAN or something else. It counts only when its pins 2 and 3 reach pins of one MCU that can be the TX and RX of one UART, and the finding is then an estimate. Not judged: a connector that says TTL or CMOS, a line with a series resistance of 10 kΩ or more, and a line with a series resistor and a diode or Zener clamp to a rail or ground, as in a receiver built without a transceiver.
+**How to check.** better_erc (`erc_checks/src/ser/ser_20.rs`) follows each contact of a connector marked RS-232 to MCU pins (`NET-10`). A 9-pin D-sub without that mark may carry CAN or something else. It counts only when its pins 2 and 3 reach pins of one MCU that can be the TX and RX of one UART, and the finding is then an estimate. Not judged: a connector that says TTL or CMOS, a line with a series resistance of 10 kΩ or more, and a line with a series resistor and a diode or Zener clamp to a rail or ground, as in a receiver built without a transceiver. The 10 kΩ is a chosen value: it keeps the current from 15 V near 1 mA.
 
 **Fix.** An RS-232 transceiver (MAX3232 class) between connector and MCU; or mark the connector as TTL and use a type that a PC serial cable does not fit.
 

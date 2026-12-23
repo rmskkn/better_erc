@@ -94,6 +94,8 @@ mod tests {
         // On 5 V, U1 drives U2 on 3.3 V, U9 does so over 33 Ω, and the open drain U11 is pulled up to 5 V; U15 on
         // 3.3 V drives U16 on 1.8 V. Right: the tolerant input U4, the divider before U6, 22 kΩ before U8, U13
         // pulled up to 3.3 V, and 1 kΩ with a clamp diode before U18.
+        // Clamps: a 5.1 V Zener before U24 and 10 Ω before the clamp of U26 hold nothing. Right: 100 Ω between the clamp
+        // and U20, and a 3.3 V Zener before U22
         let found = crate::testing::fingerprints(&super::Lvl10, "lvl-10_high_output_levels");
         assert_eq!(
             found,
@@ -101,7 +103,9 @@ mod tests {
                 "LVL-10:net /DAMPED_IN|part U10|part U9",
                 "LVL-10:net /DIRECT|part U1|part U2",
                 "LVL-10:net /LOWEST|part U15|part U16",
-                "LVL-10:net /OD_HIGH|part U12"
+                "LVL-10:net /LO_3|part U25|part U26",
+                "LVL-10:net /OD_HIGH|part U12",
+                "LVL-10:net /ZH_2|part U23|part U24"
             ],
             "{found:?}"
         );

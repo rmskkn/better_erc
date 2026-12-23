@@ -68,7 +68,7 @@ impl Check for Rate25 {
 }
 
 /// The working point of a converter with where each value comes from
-struct Power {
+pub(super) struct Power {
     stage: Stage,
     frequency: Frequency,
     coil: Coil,
@@ -87,7 +87,7 @@ struct Volts {
 
 impl Power {
     /// `None` when a value is not known, and when the inductor current stops within each period
-    fn of(cx: &Ctx, c: &Converter) -> Option<Power> {
+    pub fn of(cx: &Ctx, c: &Converter) -> Option<Power> {
         let topology = match c.kind {
             ConverterKind::Buck => Topology::Buck,
             ConverterKind::Boost => Topology::Boost,
@@ -125,7 +125,7 @@ impl Power {
         })
     }
 
-    fn sides(&self) -> [Side; 2] {
+    pub fn sides(&self) -> [Side; 2] {
         [
             Side {
                 what: "input",
@@ -144,16 +144,16 @@ impl Power {
 }
 
 /// The input or the output of a converter
-struct Side {
+pub(super) struct Side {
     what: &'static str,
-    net: NetId,
+    pub net: NetId,
     /// The RMS current in all its capacitors together
     amperes: f64,
     wave: Wave,
 }
 
 /// A capacitor of a bank
-struct Capacitor {
+pub(super) struct Capacitor {
     part: PartId,
     farads: f64,
     /// Ω; 0 where no source states it, so that the capacitor takes the most it can from the others
@@ -169,7 +169,7 @@ fn admittance(farads: f64, ohms: f64, omega: f64) -> [f64; 2] {
 
 /// The capacitors that share the current at a net, those behind a ferrite bead too. `None` when one of them has no
 /// value or is an array.
-fn bank(cx: &Ctx, caps: &OutputCaps) -> Option<Vec<Capacitor>> {
+pub(super) fn bank(cx: &Ctx, caps: &OutputCaps) -> Option<Vec<Capacitor>> {
     caps.all()
         .map(|part| {
             let read = cx.values().get(part);
@@ -197,22 +197,24 @@ fn least_esr(cx: &Ctx, part: PartId) -> f64 {
     })
 }
 
-/// An order code of a capacitor that carries more than it is rated for
-struct Overload {
+/// An order code of a capacitor with the ripple current it carries
+pub(super) struct Overload {
     part: PartId,
     /// `C1`, `C1 EEEFK1E101P`
-    label: String,
-    amperes: f64,
-    rated: f64,
-    source: Provenance,
+    pub label: String,
+    pub amperes: f64,
+    pub rated: f64,
+    pub source: Provenance,
 }
 
-fn overloads(
+/// The order codes of a capacitor that carry more than `most` times their rated ripple current: 0 for all of them
+pub(super) fn overloads(
     cx: &Ctx,
     power: &Power,
     side: &Side,
     bank: &[Capacitor],
     part: PartId,
+    most: f64,
 ) -> Vec<Overload> {
     let (Some(passive), Some(own)) = (
         cx.passive_tech().get(part),
@@ -221,7 +223,6 @@ fn overloads(
         return Vec::new();
     };
     let others: Vec<&Capacitor> = bank.iter().filter(|c| c.part != part).collect();
-    let most = cx.param(&META, "load_max");
     let omega = 2.0 * PI * power.frequency.hertz;
     let name = &cx.board().part(part).designator;
     passive
@@ -261,10 +262,11 @@ fn overloads(
 fn judge(cx: &Ctx, c: &Converter, power: &Power, side: &Side) -> Option<Finding> {
     let caps = OutputCaps::of(cx, side.net, 0.0)?;
     let bank = bank(cx, &caps)?;
+    let most = cx.param(&META, "load_max");
     let over: Vec<Overload> = caps
         .direct
         .iter()
-        .flat_map(|part| overloads(cx, power, side, &bank, *part))
+        .flat_map(|part| overloads(cx, power, side, &bank, *part, most))
         .collect();
     if over.is_empty() {
         return None;

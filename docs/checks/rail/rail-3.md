@@ -20,7 +20,7 @@
 
 **Example.** A `+1V8` net is fed by a 3.3 V LDO that runs in dropout from a 3.32 V rail, so it sits at about 3.2 V. Firmware that trusts the name offers "1.8 V" IO levels that are really 3.2 V.
 
-**How to check.** Parse the voltage from the name (`NET-5` already does), take the source's voltage from the regulator's part number or the divider's resistors, report a difference beyond the tolerance.
+**How to check.** Parse the voltage from the name (`NET-5` already does), take the source's voltage from the regulator's part number or the divider's resistors, report a difference beyond the tolerance. The tolerance of 5 % (`voltage_tolerance`) is a chosen value.
 
 **Fix.** Fix the part (usually) or rename the net; never both without deciding which was meant.
 
@@ -73,6 +73,12 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             +3V3_BUCK voltage by name = 3.3 V (derived voltage from the net name)
                             fix: the part for the voltage in the name, or a net name with the voltage the part makes
                             input in1:c1f09968ed05a919
+  warning    RAIL-3 #xqz    +3V3_M is named for 3.3 V but U9 (R-78E5.0-0.5) makes 5 V
+                            net +3V3_M, part U9
+                            U9 output = 5 V (sch rail-3_wrong_voltage_names.kicad_sch)
+                            +3V3_M voltage by name = 3.3 V (derived voltage from the net name)
+                            fix: the part for the voltage in the name, or a net name with the voltage the part makes
+                            input in1:31fa666d89dea929
 ```
 
 RAIL-3 also fires on the test schematics of other checks: `rail-2_divider_output`, `rail-4_fixed_output`, `rate-11_supply_range`.

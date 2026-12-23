@@ -22,6 +22,8 @@
 
 **How to check.** For each rail with a source whose output is fixed (a fixed-output regulator by MPN, a feedback divider with known reference, USB VBUS of a non-PD port), check whether the name carries the voltage.
 
+The default of `digits_tolerance` (5 %) is a chosen value, not taken from a standard.
+
 **Fix.** Put the voltage in the name in the project's style (`+3V3`, `+3V3_MCU`, `VBUS_5V0`).
 
 **References.** better_erc `erc_analysis/src/power.rs` (voltage parsed from the name); catalogue `RAIL-2`, `RAIL-3`, `RAIL-4`.
@@ -64,6 +66,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: the voltage in the name, as in `+3V3_MCU` or `VBUS_5V0`
 ```
 
-NAME-3 also fires on the test schematics of other checks: `bkf-11_terminal_block`, `bkf-11_vbus_on_rail`, `conn-1_bare_lines`, `conn-2_gpio_protection`, `hs-10_pair_polarity`, `hs-4_pair_asymmetry`, `hs-5_usb_series_resistors`, `hs-6_usb_pull_up`, `hs-7_usb_dp_dm_swapped`, `hs-8_line_capacitance`, `mem-12_card_power`, `rail-15_enable_levels`, `rate-19_pd_vbus_ratings`, `seq-4_soft_start`, `seq-6_hard_turn_on`, `short-12_pair_halves_tied`, `usb-10_plug_rd`, `usb-11_one_orientation`, `usb-12_battery_devices`, `usb-13_vbus_sense`, `usb-14_hub_straps`, `usb-15_one_lane`, `usb-16_vbus_gnd_pins`, `usb-17_id_pin`, `usb-18_cc_protection`, `usb-19_receptacle_variant`, `usb-1_no_rd`, `usb-2_side_contacts`, `usb-3_sbu_pull_downs`, `usb-4_shield`, `usb-5_device_bulk`, `usb-6_host_bulk`, `usb-7_two_terminations`, `usb-8_cc_role`, `usb-9_cc_tied`.
+NAME-3 also fires on the test schematics of other checks: `bkf-11_terminal_block`, `bkf-11_vbus_on_rail`, `conn-1_bare_lines`, `conn-2_gpio_protection`, `hs-10_pair_polarity`, `hs-4_pair_asymmetry`, `hs-5_usb_series_resistors`, `hs-6_usb_pull_up`, `hs-7_usb_dp_dm_swapped`, `hs-8_line_capacitance`, `mem-12_card_power`, `rail-11_feedback_sense_point`, `rail-15_enable_levels`, `rate-19_pd_vbus_ratings`, `seq-4_soft_start`, `seq-6_hard_turn_on`, `short-12_pair_halves_tied`, `usb-10_plug_rd`, `usb-11_one_orientation`, `usb-12_battery_devices`, `usb-13_vbus_sense`, `usb-14_hub_straps`, `usb-15_one_lane`, `usb-16_vbus_gnd_pins`, `usb-17_id_pin`, `usb-18_cc_protection`, `usb-19_receptacle_variant`, `usb-1_no_rd`, `usb-2_side_contacts`, `usb-3_sbu_pull_downs`, `usb-4_shield`, `usb-5_device_bulk`, `usb-6_host_bulk`, `usb-7_two_terminations`, `usb-8_cc_role`, `usb-9_cc_tied`.
 
 <!-- berc:generated-end -->

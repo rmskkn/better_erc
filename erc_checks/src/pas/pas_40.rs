@@ -111,12 +111,19 @@ pub(super) fn judge(cx: &Ctx, network: &Network) -> Option<Mixed> {
     if precise.is_empty() {
         return None;
     }
-    let error = weak
-        .iter()
-        .map(|g| network.effect(g.part) * g.tolerance / 100.0)
-        .sum();
+    let moved_by = |list: &[Graded]| -> f64 {
+        list.iter()
+            .map(|g| network.effect(g.part) * g.tolerance / 100.0)
+            .sum()
+    };
+    let error = moved_by(&weak);
     let budget = budget(cx, network, cx.param(&META, "passive_share") / 100.0);
-    if budget.as_ref().is_some_and(|b| error <= b.allowed) {
+    // Without a known error of the part, what the precise resistors leave is the measure: a trim resistor of 1 % in a
+    // leg of 0.1 % costs nothing
+    let allowed = budget
+        .as_ref()
+        .map_or_else(|| moved_by(&precise), |b| b.allowed);
+    if error <= allowed {
         return None;
     }
     Some(Mixed {
@@ -215,7 +222,8 @@ mod tests {
     fn two_grades_in_one_network() {
         // R2 at 1 % below R1 at 0.1 % on a feedback pin whose voltage is within ±2 %, R10 beside R9 in front of an ADC
         // (an estimate). Right: R3 and R4 of one grade, R5 and R6 at 0.5 % and 1 %, R7 at 1 % above R8, which the
-        // low output voltage hides, R11 at 5 % (BOM-16)
+        // low output voltage hides, R11 at 5 % (BOM-16), R15 and R18, which trim a leg and move the reading by less than
+        // the precise resistors do
         let found = crate::testing::fingerprints(&super::Pas40, "pas-40_mixed_grades");
         assert_eq!(found, ["PAS-40:part R10", "PAS-40:part R2"], "{found:?}");
     }

@@ -3,6 +3,7 @@
 //! data a board has, worked out before a run.
 
 use crate::finding::FindingBuilder;
+use crate::internals::PartSettings;
 use crate::libraries::{FootprintModels, Libraries};
 use crate::meta::{COLOUR, CheckMeta, Need, PATHS, Severity, TEXT};
 use crate::project_file::derating::Derating;
@@ -107,6 +108,9 @@ impl Config {
                 ConnectorFacts::sets,
             ),
             Some(("intent", fact)) => self.intent.sets(fact),
+            Some(("parts", rest)) => {
+                entry_sets(&self.parts, rest, PartSettings::KEYS, PartSettings::sets)
+            }
             Some(_) => {
                 self.params.contains_key(key)
                     || self.paths.contains_key(key)

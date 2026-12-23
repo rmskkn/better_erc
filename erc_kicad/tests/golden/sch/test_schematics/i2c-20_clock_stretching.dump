@@ -1,0 +1,297 @@
+board i2c-20_clock_stretching
+label / local SCL_A at 88.9,50.8 net /SCL_A
+label / local SCL_A at 96.52,92.71 net /SCL_A
+label / local SCL_A at 134.62,50.8 net /SCL_A
+label / local SCL_B at 88.9,55.88 net /SCL_B
+label / local SCL_B at 180.34,50.8 net /SCL_B
+label / local SCL_B at 187.96,92.71 net /SCL_B
+label / local SCL_C at 226.06,50.8 net /SCL_C
+label / local SCL_C at 271.78,50.8 net /SCL_C
+label / local SCL_C at 279.4,92.71 net /SCL_C
+label / local SDA_A at 50.8,92.71 net /SDA_A
+label / local SDA_A at 88.9,48.26 net /SDA_A
+label / local SDA_A at 134.62,48.26 net /SDA_A
+label / local SDA_B at 88.9,53.34 net /SDA_B
+label / local SDA_B at 142.24,92.71 net /SDA_B
+label / local SDA_B at 180.34,48.26 net /SDA_B
+label / local SDA_C at 226.06,48.26 net /SDA_C
+label / local SDA_C at 233.68,92.71 net /SDA_C
+label / local SDA_C at 271.78,48.26 net /SDA_C
+label / power +3V3 at 43.18,43.18 net +3V3
+label / power +3V3 at 50.8,85.09 net +3V3
+label / power +3V3 at 88.9,43.18 net +3V3
+label / power +3V3 at 96.52,85.09 net +3V3
+label / power +3V3 at 134.62,43.18 net +3V3
+label / power +3V3 at 142.24,85.09 net +3V3
+label / power +3V3 at 180.34,43.18 net +3V3
+label / power +3V3 at 187.96,85.09 net +3V3
+label / power +3V3 at 226.06,43.18 net +3V3
+label / power +3V3 at 233.68,85.09 net +3V3
+label / power +3V3 at 271.78,43.18 net +3V3
+label / power +3V3 at 279.4,85.09 net +3V3
+label / power GND at 43.18,45.72 net GND
+label / power GND at 88.9,45.72 net GND
+label / power GND at 134.62,45.72 net GND
+label / power GND at 180.34,45.72 net GND
+label / power GND at 226.06,45.72 net GND
+label / power GND at 271.78,45.72 net GND
+net +3V3 class = Default @ sch i2c-20_clock_stretching.kicad_sch note "effective net class"
+net +3V3 kind power
+net /SCL_A class = Default @ sch i2c-20_clock_stretching.kicad_sch note "effective net class"
+net /SCL_A kind named
+net /SCL_B class = Default @ sch i2c-20_clock_stretching.kicad_sch note "effective net class"
+net /SCL_B kind named
+net /SCL_C class = Default @ sch i2c-20_clock_stretching.kicad_sch note "effective net class"
+net /SCL_C kind named
+net /SDA_A class = Default @ sch i2c-20_clock_stretching.kicad_sch note "effective net class"
+net /SDA_A kind named
+net /SDA_B class = Default @ sch i2c-20_clock_stretching.kicad_sch note "effective net class"
+net /SDA_B kind named
+net /SDA_C class = Default @ sch i2c-20_clock_stretching.kicad_sch note "effective net class"
+net /SDA_C kind named
+net GND class = Default @ sch i2c-20_clock_stretching.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Value = PWR @ sch i2c-20_clock_stretching.kicad_sch
+part J1 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part J1 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part J1 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part J1 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J1 unit 1 sheet / uuid 12c20000-0000-4000-8000-000000000001 line 102 at 50.8,50.8 rot 0
+part J1 value = text PWR @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part R11 field Value = 2.2k @ sch i2c-20_clock_stretching.kicad_sch
+part R11 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part R11 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part R11 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R11 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 12c20000-0000-4000-8000-000000000043 line 258 at 50.8,88.9 rot 0
+part R11 value = text 2.2k @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part R12 field Value = 2.2k @ sch i2c-20_clock_stretching.kicad_sch
+part R12 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part R12 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part R12 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R12 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 12c20000-0000-4000-8000-000000000049 line 274 at 96.52,88.9 rot 0
+part R12 value = text 2.2k @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part R21 field Value = 2.2k @ sch i2c-20_clock_stretching.kicad_sch
+part R21 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part R21 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part R21 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R21 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R21 lib Device:R sheet / symbol Device:R
+part R21 unit 1 sheet / uuid 12c20000-0000-4000-8000-00000000004f line 290 at 142.24,88.9 rot 0
+part R21 value = text 2.2k @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part R22 field Value = 2.2k @ sch i2c-20_clock_stretching.kicad_sch
+part R22 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part R22 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part R22 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R22 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R22 lib Device:R sheet / symbol Device:R
+part R22 unit 1 sheet / uuid 12c20000-0000-4000-8000-000000000055 line 306 at 187.96,88.9 rot 0
+part R22 value = text 2.2k @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part R31 field Value = 2.2k @ sch i2c-20_clock_stretching.kicad_sch
+part R31 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part R31 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part R31 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R31 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R31 lib Device:R sheet / symbol Device:R
+part R31 unit 1 sheet / uuid 12c20000-0000-4000-8000-00000000005b line 322 at 233.68,88.9 rot 0
+part R31 value = text 2.2k @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part R32 field Value = 2.2k @ sch i2c-20_clock_stretching.kicad_sch
+part R32 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part R32 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part R32 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R32 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part R32 lib Device:R sheet / symbol Device:R
+part R32 unit 1 sheet / uuid 12c20000-0000-4000-8000-000000000061 line 338 at 279.4,88.9 rot 0
+part R32 value = text 2.2k @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part U1 field Value = BCM2835 @ sch i2c-20_clock_stretching.kicad_sch
+part U1 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part U1 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part U1 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part U1 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part U1 lib CPU:BCM2835_I2C sheet / symbol CPU:BCM2835_I2C
+part U1 unit 1 sheet / uuid 12c20000-0000-4000-8000-000000000008 line 124 at 96.52,50.8 rot 0
+part U1 value = text BCM2835 @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part U2 field Value = BNO055 @ sch i2c-20_clock_stretching.kicad_sch
+part U2 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part U2 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part U2 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part U2 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part U2 lib Sensor_Motion:BNO055_I2C sheet / symbol Sensor_Motion:BNO055_I2C
+part U2 unit 1 sheet / uuid 12c20000-0000-4000-8000-000000000017 line 154 at 142.24,50.8 rot 0
+part U2 value = text BNO055 @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part U3 field Value = TMP102 @ sch i2c-20_clock_stretching.kicad_sch
+part U3 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part U3 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part U3 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part U3 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part U3 lib Sensor_Temperature:TMP102_I2C sheet / symbol Sensor_Temperature:TMP102_I2C
+part U3 unit 1 sheet / uuid 12c20000-0000-4000-8000-000000000022 line 180 at 187.96,50.8 rot 0
+part U3 value = text TMP102 @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part U4 field Value = MCU_I2C @ sch i2c-20_clock_stretching.kicad_sch
+part U4 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part U4 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part U4 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part U4 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part U4 lib MCU_Fixture:MCU_I2C sheet / symbol MCU_Fixture:MCU_I2C
+part U4 unit 1 sheet / uuid 12c20000-0000-4000-8000-00000000002d line 206 at 233.68,50.8 rot 0
+part U4 value = text MCU_I2C @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+part U5 field Value = BNO055 @ sch i2c-20_clock_stretching.kicad_sch
+part U5 flag dnp = no @ sch i2c-20_clock_stretching.kicad_sch
+part U5 flag exclude_from_sim = no @ sch i2c-20_clock_stretching.kicad_sch
+part U5 flag in_bom = yes @ sch i2c-20_clock_stretching.kicad_sch
+part U5 flag on_board = yes @ sch i2c-20_clock_stretching.kicad_sch
+part U5 lib Sensor_Motion:BNO055_I2C sheet / symbol Sensor_Motion:BNO055_I2C
+part U5 unit 1 sheet / uuid 12c20000-0000-4000-8000-000000000038 line 232 at 279.4,50.8 rot 0
+part U5 value = text BNO055 @ sch i2c-20_clock_stretching.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R11 1 name "" unit 1 net +3V3
+pin R11 1 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R11 2 name "" unit 1 net /SDA_A
+pin R11 2 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R12 1 name "" unit 1 net +3V3
+pin R12 1 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R12 2 name "" unit 1 net /SCL_A
+pin R12 2 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R21 1 name "" unit 1 net +3V3
+pin R21 1 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R21 2 name "" unit 1 net /SDA_B
+pin R21 2 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R22 1 name "" unit 1 net +3V3
+pin R22 1 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R22 2 name "" unit 1 net /SCL_B
+pin R22 2 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R31 1 name "" unit 1 net +3V3
+pin R31 1 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R31 2 name "" unit 1 net /SDA_C
+pin R31 2 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R32 1 name "" unit 1 net +3V3
+pin R32 1 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin R32 2 name "" unit 1 net /SCL_C
+pin R32 2 type = passive @ sch i2c-20_clock_stretching.kicad_sch
+pin U1 1 name VDD_IO unit 1 net +3V3
+pin U1 1 type = power_in @ sch i2c-20_clock_stretching.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch i2c-20_clock_stretching.kicad_sch
+pin U1 3 name SDA0 unit 1 net /SDA_A
+pin U1 3 type = bidirectional @ sch i2c-20_clock_stretching.kicad_sch
+pin U1 4 name SCL0 unit 1 net /SCL_A
+pin U1 4 type = bidirectional @ sch i2c-20_clock_stretching.kicad_sch
+pin U1 5 name SDA1 unit 1 net /SDA_B
+pin U1 5 type = bidirectional @ sch i2c-20_clock_stretching.kicad_sch
+pin U1 6 name SCL1 unit 1 net /SCL_B
+pin U1 6 type = bidirectional @ sch i2c-20_clock_stretching.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch i2c-20_clock_stretching.kicad_sch
+pin U2 3 name VDD unit 1 net +3V3
+pin U2 3 type = power_in @ sch i2c-20_clock_stretching.kicad_sch
+pin U2 19 name SCL unit 1 net /SCL_A
+pin U2 19 type = input @ sch i2c-20_clock_stretching.kicad_sch
+pin U2 20 name SDA unit 1 net /SDA_A
+pin U2 20 type = bidirectional @ sch i2c-20_clock_stretching.kicad_sch
+pin U3 1 name SCL unit 1 net /SCL_B
+pin U3 1 type = input @ sch i2c-20_clock_stretching.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch i2c-20_clock_stretching.kicad_sch
+pin U3 5 name V+ unit 1 net +3V3
+pin U3 5 type = power_in @ sch i2c-20_clock_stretching.kicad_sch
+pin U3 6 name SDA unit 1 net /SDA_B
+pin U3 6 type = bidirectional @ sch i2c-20_clock_stretching.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch i2c-20_clock_stretching.kicad_sch
+pin U4 2 name VSS unit 1 net GND
+pin U4 2 type = power_in @ sch i2c-20_clock_stretching.kicad_sch
+pin U4 3 name I2C1_SDA unit 1 net /SDA_C
+pin U4 3 type = bidirectional @ sch i2c-20_clock_stretching.kicad_sch
+pin U4 4 name I2C1_SCL unit 1 net /SCL_C
+pin U4 4 type = bidirectional @ sch i2c-20_clock_stretching.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch i2c-20_clock_stretching.kicad_sch
+pin U5 3 name VDD unit 1 net +3V3
+pin U5 3 type = power_in @ sch i2c-20_clock_stretching.kicad_sch
+pin U5 19 name SCL unit 1 net /SCL_C
+pin U5 19 type = input @ sch i2c-20_clock_stretching.kicad_sch
+pin U5 20 name SDA unit 1 net /SDA_C
+pin U5 20 type = bidirectional @ sch i2c-20_clock_stretching.kicad_sch
+sheet / name "" file i2c-20_clock_stretching.kicad_sch uuid /
+source file i2c-20_clock_stretching.kicad_sch
+source tool kicad
+source version 8.0
+symbol CPU:BCM2835_I2C description "SoC, its two I2C controllers"
+symbol CPU:BCM2835_I2C field Description "SoC, its two I2C controllers"
+symbol CPU:BCM2835_I2C field Reference U
+symbol CPU:BCM2835_I2C field Value BCM2835_I2C
+symbol CPU:BCM2835_I2C hash 393e73cc858ed657
+symbol CPU:BCM2835_I2C pin 1 unit 1 body 1 name VDD_IO type power_in style line
+symbol CPU:BCM2835_I2C pin 2 unit 1 body 1 name VSS type power_in style line
+symbol CPU:BCM2835_I2C pin 3 unit 1 body 1 name SDA0 type bidirectional style line
+symbol CPU:BCM2835_I2C pin 4 unit 1 body 1 name SCL0 type bidirectional style line
+symbol CPU:BCM2835_I2C pin 5 unit 1 body 1 name SDA1 type bidirectional style line
+symbol CPU:BCM2835_I2C pin 6 unit 1 body 1 name SCL1 type bidirectional style line
+symbol CPU:BCM2835_I2C units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash cca8b46adb5b3331
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_I2C description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_I2C field Description "Fixture microcontroller"
+symbol MCU_Fixture:MCU_I2C field Reference U
+symbol MCU_Fixture:MCU_I2C field Value MCU_I2C
+symbol MCU_Fixture:MCU_I2C hash a18a1f1913b3d762
+symbol MCU_Fixture:MCU_I2C pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_I2C pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_I2C pin 3 unit 1 body 1 name I2C1_SDA type bidirectional style line
+symbol MCU_Fixture:MCU_I2C pin 4 unit 1 body 1 name I2C1_SCL type bidirectional style line
+symbol MCU_Fixture:MCU_I2C units 1
+symbol Sensor_Motion:BNO055_I2C description "9-axis orientation sensor"
+symbol Sensor_Motion:BNO055_I2C field Description "9-axis orientation sensor"
+symbol Sensor_Motion:BNO055_I2C field Reference U
+symbol Sensor_Motion:BNO055_I2C field Value BNO055_I2C
+symbol Sensor_Motion:BNO055_I2C hash 20d039d07182ce41
+symbol Sensor_Motion:BNO055_I2C pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Motion:BNO055_I2C pin 3 unit 1 body 1 name VDD type power_in style line
+symbol Sensor_Motion:BNO055_I2C pin 19 unit 1 body 1 name SCL type input style line
+symbol Sensor_Motion:BNO055_I2C pin 20 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor_Motion:BNO055_I2C units 1
+symbol Sensor_Temperature:TMP102_I2C description "Temperature sensor, I2C"
+symbol Sensor_Temperature:TMP102_I2C field Description "Temperature sensor, I2C"
+symbol Sensor_Temperature:TMP102_I2C field Reference U
+symbol Sensor_Temperature:TMP102_I2C field Value TMP102_I2C
+symbol Sensor_Temperature:TMP102_I2C hash 2cd399382b16a325
+symbol Sensor_Temperature:TMP102_I2C pin 1 unit 1 body 1 name SCL type input style line
+symbol Sensor_Temperature:TMP102_I2C pin 2 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Temperature:TMP102_I2C pin 5 unit 1 body 1 name V+ type power_in style line
+symbol Sensor_Temperature:TMP102_I2C pin 6 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor_Temperature:TMP102_I2C units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash fca8419549965c30
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash 0727dc0bf1d78692
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

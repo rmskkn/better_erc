@@ -18,7 +18,7 @@
 
 **Example.** A 1.0 V FPGA core buck sensing before a 0.1 Ω ferrite: at 2 A the core sees 0.8 V, below its 0.95 V minimum.
 
-**How to check.** Follow the top resistor of the divider to its net. The check reports the regulator if one part, or several in parallel, carries all current from that net to supply pins behind it. A series resistor is reported if it drops more than `max_drop` of the rail's voltage at the regulator's rated current, so it needs the rating from the part database.
+**How to check.** Follow the top resistor of the divider to its net. For a buck converter, the net behind its output inductor counts as its output, also without a rail's name. The check reports the regulator if one part, or several in parallel, carries all current from that net to supply pins behind it. A series resistor is reported if it drops more than `max_drop` of the rail's voltage at the regulator's rated current, so it needs the rating from the part database. `max_drop` (1 %) and `max_feed` (100 Ω) are chosen values.
 
 Nothing is reported if a part takes its supply directly from the sensed net: a ferrite to one analog supply beside the main load is normal design. The same applies if the net has a connector or any other part that may draw current, if another regulator is the only load, if the far side has a second source, or if the regulator also senses there. Fuses, diodes and mechanical switches are not judged.
 
@@ -68,6 +68,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   warning    RAIL-11 #8js   U3 regulates +3V3_C, but its whole load U13.1 (VDD) sits behind Q1 on +3V3_C1: its drop is not regulated
                             net +3V3_C, part Q1, pin U3.4
                             related: net +3V3_C1, part R5, part R6, pin U13.1
+                            fix: take the feedback from the load side, with the datasheet's guidance for a filter or a switch inside the loop, or take the part out of the load's path
+  warning    RAIL-11 #e6s   U21 regulates /VOUT_J, but its whole load U31.1 (VDD) sits behind FB21 on +3V3_J: its drop is not regulated
+                            net /VOUT_J, part FB21, pin U21.4
+                            related: net +3V3_J, part R211, part R212, pin U31.1
                             fix: take the feedback from the load side, with the datasheet's guidance for a filter or a switch inside the loop, or take the part out of the load's path
 ```
 

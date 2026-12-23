@@ -75,8 +75,8 @@ impl Check for Pas27 {
         &META
     }
 
-    /// Each array of separate resistors: the highest known voltage between the nets of two neighbouring elements against
-    /// the array's rating, and an element between nets of known voltage that takes more than `power_share` of its
+    /// Each array of separate resistors: the highest known voltage between the ends of two elements that lie side by
+    /// side against the array's rating, and an element between nets of known voltage that takes more than `power_share` of its
     /// rated power while another one is part of a divider or gain network that sets an accuracy
     fn run(&self, cx: &Ctx) -> Vec<Finding> {
         let mut arrays: BTreeMap<PartId, Vec<Edge>> = BTreeMap::new();
@@ -107,11 +107,28 @@ fn in_package_order(cx: &Ctx, elements: &mut [Edge]) {
 
 /// The lower pin number of an element
 fn first_pin<'b>(b: &'b Board, e: &Edge) -> &'b str {
-    let (one, two) = (&b.pin(e.pins.0).number, &b.pin(e.pins.1).number);
-    if natural_cmp(one, two).is_le() {
-        one
+    &b.pin(ends(b, e)[0].0).number
+}
+
+/// The pins of an element with their nets, the lower pin number first
+fn ends(b: &Board, e: &Edge) -> [(PinId, NetId); 2] {
+    let (one, two) = ((e.pins.0, e.a), (e.pins.1, e.b));
+    if natural_cmp(&b.pin(one.0).number, &b.pin(two.0).number).is_le() {
+        [one, two]
     } else {
-        two
+        [two, one]
+    }
+}
+
+/// The nets of two neighbouring elements that lie side by side. With the pins of an element across the package (1 and
+/// 8, 2 and 7) these are the ends on the same side, with its pins in a row (1 and 2, 3 and 4) the last pin of the one
+/// and the first of the other.
+fn side_by_side(b: &Board, one: &Edge, two: &Edge) -> Vec<(NetId, NetId)> {
+    let ([a1, a2], [b1, b2]) = (ends(b, one), ends(b, two));
+    if natural_cmp(&b.pin(a2.0).number, &b.pin(b1.0).number).is_le() {
+        vec![(a2.1, b1.1)]
+    } else {
+        vec![(a1.1, b1.1), (a2.1, b2.1)]
     }
 }
 
@@ -127,24 +144,20 @@ fn apart(cx: &Ctx, part: PartId, elements: &[Edge]) -> Option<Apart> {
                 assumed(cx, &META, "element_voltage"),
             )
         });
-    let known = |e: &Edge| -> Vec<Level> {
-        [e.a, e.b]
-            .into_iter()
-            .filter_map(|net| Some((net, volts(cx, net)?)))
-            .collect()
-    };
+    let level = |net: NetId| -> Option<Level> { Some((net, volts(cx, net)?)) };
     let mut worst: Option<Apart> = None;
     for pair in elements.windows(2) {
-        for one in known(&pair[0]) {
-            for two in known(&pair[1]) {
-                let volts = (one.1.0 - two.1.0).abs();
-                if volts > allowed.0 && worst.as_ref().is_none_or(|w| volts > w.volts) {
-                    worst = Some(Apart {
-                        levels: [one.clone(), two],
-                        volts,
-                        allowed: allowed.clone(),
-                    });
-                }
+        for (one, two) in side_by_side(cx.board(), &pair[0], &pair[1]) {
+            let Some((one, two)) = level(one).zip(level(two)) else {
+                continue;
+            };
+            let volts = (one.1.0 - two.1.0).abs();
+            if volts > allowed.0 && worst.as_ref().is_none_or(|w| volts > w.volts) {
+                worst = Some(Apart {
+                    levels: [one, two],
+                    volts,
+                    allowed: allowed.clone(),
+                });
             }
         }
     }
@@ -283,8 +296,19 @@ mod tests {
     #[test]
     fn elements_that_should_not_be_neighbours() {
         // RN1 has a pull-up to +3V3 beside the top resistor of a divider from +60V, RN2 a bleeder of 25 mW beside a
-        // feedback divider. Right: RN3 with pull-ups to +3V3 and +5V, RN4 with a feedback divider and a pull-up
+        // feedback divider, RN6 two bleeders turned against each other, RN8 the ground end of a bleeder beside +60V_B
+        // with the pins of each element in a row. Right: RN3 with pull-ups to +3V3 and +5V, RN4 with a feedback divider
+        // and a pull-up, RN5 with four like bleeders, RN7 with the ends at 60 V beside each other
         let found = crate::testing::fingerprints(&super::Pas27, "pas-27_array_neighbours");
-        assert_eq!(found, ["PAS-27:part RN1", "PAS-27:part RN2"], "{found:?}");
+        assert_eq!(
+            found,
+            [
+                "PAS-27:part RN1",
+                "PAS-27:part RN2",
+                "PAS-27:part RN6",
+                "PAS-27:part RN8"
+            ],
+            "{found:?}"
+        );
     }
 }

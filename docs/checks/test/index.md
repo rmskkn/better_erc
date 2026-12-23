@@ -17,7 +17,7 @@ References used throughout:
 |---|---|---|
 | [`TEST-1` Unconnected pins without test points (optional report table)](test-1.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`TEST-2` Several test points on one net (incl. through 0R), unless top and bottom](test-2.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`TEST-3` All harness connector pins self-testable](test-3.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`TEST-3` All harness connector pins self-testable](test-3.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`TEST-4` Power rail or ground without a test point](test-4.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`TEST-5` Bring-up bus (UART, I2C, SPI, SWD) without test points](test-5.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`TEST-6` Clock, reset or enable net without a test point](test-6.md) | suggestion | <span class="berc-dot berc-done">●</span> done |

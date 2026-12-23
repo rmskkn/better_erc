@@ -46,6 +46,10 @@ label / local SW_H at 378.46,198.12 net /SW_H
 label / local SW_H at 436.88,186.69 net /SW_H
 label / local SW_I at 137.16,233.68 net /SW_I
 label / local SW_I at 195.58,222.25 net /SW_I
+label / local SW_J at 193.04,284.48 net /SW_J
+label / local SW_J at 254,273.05 net /SW_J
+label / local SW_K at 193.04,317.5 net /SW_K
+label / local SW_K at 254,306.07 net /SW_K
 label / power +3V3_A at 195.58,54.61 net +3V3_A
 label / power +3V3_A at 243.84,46.99 net +3V3_A
 label / power +3V3_A at 340.36,46.99 net +3V3_A
@@ -73,6 +77,12 @@ label / power +3V3_H at 581.66,189.23 net +3V3_H
 label / power +3V3_I at 195.58,232.41 net +3V3_I
 label / power +3V3_I at 243.84,224.79 net +3V3_I
 label / power +3V3_I at 340.36,224.79 net +3V3_I
+label / power +3V3_J at 195.58,287.02 net +3V3_J
+label / power +3V3_J at 254,283.21 net +3V3_J
+label / power +3V3_J at 304.8,275.59 net +3V3_J
+label / power +3V3_K at 195.58,320.04 net +3V3_K
+label / power +3V3_K at 254,316.23 net +3V3_K
+label / power +3V3_K at 304.8,308.61 net +3V3_K
 label / power +5V_I at 50.8,224.79 net +5V_I
 label / power +5V_I at 99.06,224.79 net +5V_I
 label / power +5V_I at 139.7,226.06 net +5V_I
@@ -112,11 +122,25 @@ label / power +12V_H at 292.1,189.23 net +12V_H
 label / power +12V_H at 340.36,189.23 net +12V_H
 label / power +12V_H at 381,190.5 net +12V_H
 label / power +12V_H at 381,195.58 net +12V_H
+label / power +12V_J at 50.8,275.59 net +12V_J
+label / power +12V_J at 93.98,276.86 net +12V_J
+label / power +12V_J at 152.4,275.59 net +12V_J
+label / power +12V_J at 195.58,276.86 net +12V_J
+label / power +12V_J at 195.58,281.94 net +12V_J
+label / power +12V_K at 50.8,308.61 net +12V_K
+label / power +12V_K at 101.6,316.23 net +12V_K
+label / power +12V_K2 at 101.6,308.61 net +12V_K2
+label / power +12V_K2 at 152.4,308.61 net +12V_K2
+label / power +12V_K2 at 195.58,309.88 net +12V_K2
+label / power +12V_K2 at 195.58,314.96 net +12V_K2
 label / power GND at 43.18,193.04 net GND
 label / power GND at 50.8,54.61 net GND
 label / power GND at 50.8,90.17 net GND
 label / power GND at 50.8,161.29 net GND
 label / power GND at 50.8,232.41 net GND
+label / power GND at 50.8,283.21 net GND
+label / power GND at 50.8,316.23 net GND
+label / power GND at 93.98,279.4 net GND
 label / power GND at 99.06,54.61 net GND
 label / power GND at 99.06,90.17 net GND
 label / power GND at 99.06,161.29 net GND
@@ -126,10 +150,14 @@ label / power GND at 139.7,228.6 net GND
 label / power GND at 147.32,90.17 net GND
 label / power GND at 147.32,125.73 net GND
 label / power GND at 147.32,161.29 net GND
+label / power GND at 152.4,283.21 net GND
+label / power GND at 152.4,316.23 net GND
 label / power GND at 187.96,157.48 net GND
 label / power GND at 195.58,90.17 net GND
 label / power GND at 195.58,125.73 net GND
 label / power GND at 195.58,196.85 net GND
+label / power GND at 195.58,279.4 net GND
+label / power GND at 195.58,312.42 net GND
 label / power GND at 236.22,86.36 net GND
 label / power GND at 243.84,125.73 net GND
 label / power GND at 243.84,196.85 net GND
@@ -137,6 +165,8 @@ label / power GND at 292.1,54.61 net GND
 label / power GND at 292.1,125.73 net GND
 label / power GND at 292.1,196.85 net GND
 label / power GND at 292.1,232.41 net GND
+label / power GND at 304.8,283.21 net GND
+label / power GND at 304.8,316.23 net GND
 label / power GND at 340.36,54.61 net GND
 label / power GND at 340.36,125.73 net GND
 label / power GND at 340.36,161.29 net GND
@@ -178,6 +208,10 @@ net +3V3_H class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective
 net +3V3_H kind power
 net +3V3_I class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
 net +3V3_I kind power
+net +3V3_J class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
+net +3V3_J kind power
+net +3V3_K class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
+net +3V3_K kind power
 net +5V_I class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
 net +5V_I kind power
 net +12V_A class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
@@ -196,6 +230,12 @@ net +12V_G class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective
 net +12V_G kind power
 net +12V_H class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
 net +12V_H kind power
+net +12V_J class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
+net +12V_J kind power
+net +12V_K class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
+net +12V_K kind power
+net +12V_K2 class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
+net +12V_K2 kind power
 net /FB_A class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
 net /FB_A kind named
 net /FB_B class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
@@ -234,6 +274,10 @@ net /SW_H class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective 
 net /SW_H kind named
 net /SW_I class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
 net /SW_I kind named
+net /SW_J class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
+net /SW_J kind named
+net /SW_K class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
+net /SW_K kind named
 net GND class = Default @ sch pin-14_ringing_inputs.kicad_sch note "effective net class"
 net GND kind power
 part C11 field Value = 10uF @ sch pin-14_ringing_inputs.kicad_sch
@@ -242,7 +286,7 @@ part C11 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C11 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C11 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C11 lib Device:C sheet / symbol Device:C
-part C11 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000008 line 309 at 99.06,50.8 rot 0
+part C11 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000008 line 381 at 99.06,50.8 rot 0
 part C11 value = qty 0.00001 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C12 field Value = 22uF @ sch pin-14_ringing_inputs.kicad_sch
 part C12 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -250,7 +294,7 @@ part C12 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C12 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C12 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C12 lib Device:C sheet / symbol Device:C
-part C12 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000052 line 418 at 340.36,50.8 rot 0
+part C12 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000052 line 490 at 340.36,50.8 rot 0
 part C12 value = qty 0.000022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C21 field Value = 10uF @ sch pin-14_ringing_inputs.kicad_sch
 part C21 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -258,7 +302,7 @@ part C21 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C21 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C21 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C21 lib Device:C sheet / symbol Device:C
-part C21 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000066 line 462 at 436.88,50.8 rot 0
+part C21 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000066 line 534 at 436.88,50.8 rot 0
 part C21 value = qty 0.00001 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C22 field Value = 22uF @ sch pin-14_ringing_inputs.kicad_sch
 part C22 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -266,7 +310,7 @@ part C22 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C22 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C22 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C22 lib Device:C sheet / symbol Device:C
-part C22 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000110 line 571 at 99.06,86.36 rot 0
+part C22 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000110 line 643 at 99.06,86.36 rot 0
 part C22 value = qty 0.000022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C31 field Value = 10uF @ sch pin-14_ringing_inputs.kicad_sch
 part C31 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -274,7 +318,7 @@ part C31 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C31 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C31 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C31 lib Device:C sheet / symbol Device:C
-part C31 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000124 line 615 at 195.58,86.36 rot 0
+part C31 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000124 line 687 at 195.58,86.36 rot 0
 part C31 value = qty 0.00001 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C32 field Value = 22uF @ sch pin-14_ringing_inputs.kicad_sch
 part C32 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -282,7 +326,7 @@ part C32 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C32 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C32 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C32 lib Device:C sheet / symbol Device:C
-part C32 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000168 line 724 at 436.88,86.36 rot 0
+part C32 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000168 line 796 at 436.88,86.36 rot 0
 part C32 value = qty 0.000022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C41 field Value = 10uF @ sch pin-14_ringing_inputs.kicad_sch
 part C41 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -290,7 +334,7 @@ part C41 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C41 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C41 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C41 lib Device:C sheet / symbol Device:C
-part C41 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000182 line 768 at 533.4,86.36 rot 0
+part C41 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000182 line 840 at 533.4,86.36 rot 0
 part C41 value = qty 0.00001 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C42 field Value = 22uF @ sch pin-14_ringing_inputs.kicad_sch
 part C42 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -298,7 +342,7 @@ part C42 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C42 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C42 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C42 lib Device:C sheet / symbol Device:C
-part C42 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000226 line 877 at 195.58,121.92 rot 0
+part C42 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000226 line 949 at 195.58,121.92 rot 0
 part C42 value = qty 0.000022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C43 field Value = 220uF @ sch pin-14_ringing_inputs.kicad_sch
 part C43 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -306,7 +350,7 @@ part C43 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C43 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C43 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C43 lib Device:C_Polarized sheet / symbol Device:C_Polarized
-part C43 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000233 line 899 at 243.84,121.92 rot 0
+part C43 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000233 line 971 at 243.84,121.92 rot 0
 part C43 value = qty 0.00022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C51 field Value = 10uF @ sch pin-14_ringing_inputs.kicad_sch
 part C51 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -314,7 +358,7 @@ part C51 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C51 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C51 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C51 lib Device:C sheet / symbol Device:C
-part C51 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000247 line 943 at 340.36,121.92 rot 0
+part C51 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000247 line 1015 at 340.36,121.92 rot 0
 part C51 value = qty 0.00001 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C52 field Value = 22uF @ sch pin-14_ringing_inputs.kicad_sch
 part C52 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -322,7 +366,7 @@ part C52 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C52 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C52 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C52 lib Device:C sheet / symbol Device:C
-part C52 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000291 line 1052 at 581.66,121.92 rot 0
+part C52 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000291 line 1124 at 581.66,121.92 rot 0
 part C52 value = qty 0.000022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C61 field Value = 10uF @ sch pin-14_ringing_inputs.kicad_sch
 part C61 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -330,7 +374,7 @@ part C61 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C61 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C61 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C61 lib Device:C sheet / symbol Device:C
-part C61 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000312 line 1118 at 147.32,157.48 rot 0
+part C61 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000312 line 1190 at 147.32,157.48 rot 0
 part C61 value = qty 0.00001 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C62 field Value = 22uF @ sch pin-14_ringing_inputs.kicad_sch
 part C62 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -338,7 +382,7 @@ part C62 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C62 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C62 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C62 lib Device:C sheet / symbol Device:C
-part C62 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000356 line 1227 at 388.62,157.48 rot 0
+part C62 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000356 line 1299 at 388.62,157.48 rot 0
 part C62 value = qty 0.000022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C63 field Value = 22uF @ sch pin-14_ringing_inputs.kicad_sch
 part C63 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -346,7 +390,7 @@ part C63 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C63 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C63 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C63 lib Device:C sheet / symbol Device:C
-part C63 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000370 line 1266 at 485.14,157.48 rot 0
+part C63 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000370 line 1338 at 485.14,157.48 rot 0
 part C63 value = qty 0.000022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C71 field Value = 10uF @ sch pin-14_ringing_inputs.kicad_sch
 part C71 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -354,7 +398,7 @@ part C71 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C71 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C71 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C71 lib Device:C sheet / symbol Device:C
-part C71 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000384 line 1305 at 581.66,157.48 rot 0
+part C71 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000384 line 1377 at 581.66,157.48 rot 0
 part C71 value = qty 0.00001 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C72 field Value = 22uF @ sch pin-14_ringing_inputs.kicad_sch
 part C72 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -362,7 +406,7 @@ part C72 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C72 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C72 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C72 lib Device:C sheet / symbol Device:C
-part C72 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000428 line 1414 at 243.84,193.04 rot 0
+part C72 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000428 line 1486 at 243.84,193.04 rot 0
 part C72 value = qty 0.000022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C81 field Value = 10uF @ sch pin-14_ringing_inputs.kicad_sch
 part C81 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -370,7 +414,7 @@ part C81 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C81 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C81 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C81 lib Device:C sheet / symbol Device:C
-part C81 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000442 line 1458 at 340.36,193.04 rot 0
+part C81 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000442 line 1530 at 340.36,193.04 rot 0
 part C81 value = qty 0.00001 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C82 field Value = 22uF @ sch pin-14_ringing_inputs.kicad_sch
 part C82 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -378,7 +422,7 @@ part C82 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C82 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C82 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C82 lib Device:C sheet / symbol Device:C
-part C82 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000486 line 1567 at 581.66,193.04 rot 0
+part C82 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000486 line 1639 at 581.66,193.04 rot 0
 part C82 value = qty 0.000022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C91 field Value = 10uF @ sch pin-14_ringing_inputs.kicad_sch
 part C91 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -386,7 +430,7 @@ part C91 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C91 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C91 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C91 lib Device:C sheet / symbol Device:C
-part C91 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000500 line 1611 at 99.06,228.6 rot 0
+part C91 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000500 line 1683 at 99.06,228.6 rot 0
 part C91 value = qty 0.00001 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part C92 field Value = 22uF @ sch pin-14_ringing_inputs.kicad_sch
 part C92 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -394,23 +438,63 @@ part C92 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part C92 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C92 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part C92 lib Device:C sheet / symbol Device:C
-part C92 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000544 line 1720 at 340.36,228.6 rot 0
+part C92 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000544 line 1792 at 340.36,228.6 rot 0
 part C92 value = qty 0.000022 F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part C101 field Value = 10u @ sch pin-14_ringing_inputs.kicad_sch
+part C101 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part C101 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part C101 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part C101 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part C101 lib Device:C sheet / symbol Device:C
+part C101 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000565 line 1858 at 152.4,279.4 rot 0
+part C101 value = text 10u @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part C102 field Value = 22u @ sch pin-14_ringing_inputs.kicad_sch
+part C102 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part C102 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part C102 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part C102 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part C102 lib Device:C sheet / symbol Device:C
+part C102 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000595 line 1938 at 304.8,279.4 rot 0
+part C102 value = text 22u @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part C111 field Value = 10u @ sch pin-14_ringing_inputs.kicad_sch
+part C111 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part C111 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part C111 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part C111 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part C111 lib Device:C sheet / symbol Device:C
+part C111 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000616 line 2004 at 152.4,312.42 rot 0
+part C111 value = text 10u @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part C112 field Value = 22u @ sch pin-14_ringing_inputs.kicad_sch
+part C112 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part C112 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part C112 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part C112 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part C112 lib Device:C sheet / symbol Device:C
+part C112 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000646 line 2084 at 304.8,312.42 rot 0
+part C112 value = text 22u @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part D1 field Value = SMAJ15A @ sch pin-14_ringing_inputs.kicad_sch
 part D1 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
 part D1 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part D1 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part D1 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part D1 lib Diode:SMAJ5.0A sheet / symbol Diode:SMAJ5.0A
-part D1 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000298 line 1074 at 50.8,157.48 rot 0
+part D1 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000298 line 1146 at 50.8,157.48 rot 0
 part D1 value = text SMAJ15A @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part D2 field Value = 1N4007 @ sch pin-14_ringing_inputs.kicad_sch
+part D2 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part D2 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part D2 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part D2 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part D2 lib Device:D sheet / symbol Device:D
+part D2 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000609 line 1982 at 101.6,312.42 rot 0
+part D2 value = text 1N4007 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part J1 field Value = PWR_A @ sch pin-14_ringing_inputs.kicad_sch
 part J1 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
 part J1 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part J1 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J1 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000001 line 287 at 50.8,50.8 rot 0
+part J1 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000001 line 359 at 50.8,50.8 rot 0
 part J1 value = text PWR_A @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part J2 field Value = PWR_B @ sch pin-14_ringing_inputs.kicad_sch
 part J2 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -418,7 +502,7 @@ part J2 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part J2 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J2 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J2 lib Connector:Barrel_Jack sheet / symbol Connector:Barrel_Jack
-part J2 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000059 line 440 at 388.62,50.8 rot 0
+part J2 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000059 line 512 at 388.62,50.8 rot 0
 part J2 value = text PWR_B @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part J3 field Value = PWR_C @ sch pin-14_ringing_inputs.kicad_sch
 part J3 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -426,7 +510,7 @@ part J3 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part J3 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J3 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J3 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000117 line 593 at 147.32,86.36 rot 0
+part J3 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000117 line 665 at 147.32,86.36 rot 0
 part J3 value = text PWR_C @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part J4 field Value = PWR_D @ sch pin-14_ringing_inputs.kicad_sch
 part J4 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -434,7 +518,7 @@ part J4 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part J4 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J4 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J4 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000175 line 746 at 485.14,86.36 rot 0
+part J4 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000175 line 818 at 485.14,86.36 rot 0
 part J4 value = text PWR_D @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part J5 field Value = PWR_E @ sch pin-14_ringing_inputs.kicad_sch
 part J5 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -442,7 +526,7 @@ part J5 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part J5 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J5 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J5 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000240 line 921 at 292.1,121.92 rot 0
+part J5 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000240 line 993 at 292.1,121.92 rot 0
 part J5 value = text PWR_E @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part J6 field Value = PWR_F @ sch pin-14_ringing_inputs.kicad_sch
 part J6 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -450,7 +534,7 @@ part J6 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part J6 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J6 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J6 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000305 line 1096 at 99.06,157.48 rot 0
+part J6 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000305 line 1168 at 99.06,157.48 rot 0
 part J6 value = text PWR_F @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part J7 field Value = PWR_G @ sch pin-14_ringing_inputs.kicad_sch
 part J7 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -458,7 +542,7 @@ part J7 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part J7 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J7 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J7 lib Connector:Barrel_Jack sheet / symbol Connector:Barrel_Jack
-part J7 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000377 line 1283 at 533.4,157.48 rot 0
+part J7 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000377 line 1355 at 533.4,157.48 rot 0
 part J7 value = text PWR_G @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part J8 field Value = PWR_H @ sch pin-14_ringing_inputs.kicad_sch
 part J8 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -466,7 +550,7 @@ part J8 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part J8 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J8 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J8 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J8 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000435 line 1436 at 292.1,193.04 rot 0
+part J8 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000435 line 1508 at 292.1,193.04 rot 0
 part J8 value = text PWR_H @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part J9 field Value = PWR_I @ sch pin-14_ringing_inputs.kicad_sch
 part J9 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -474,15 +558,31 @@ part J9 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part J9 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J9 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part J9 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J9 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000493 line 1589 at 50.8,228.6 rot 0
+part J9 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000493 line 1661 at 50.8,228.6 rot 0
 part J9 value = text PWR_I @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part J10 field Value = PWR_J @ sch pin-14_ringing_inputs.kicad_sch
+part J10 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part J10 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part J10 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part J10 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part J10 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J10 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000551 line 1814 at 50.8,279.4 rot 0
+part J10 value = text PWR_J @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part J11 field Value = PWR_K @ sch pin-14_ringing_inputs.kicad_sch
+part J11 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part J11 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part J11 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part J11 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part J11 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J11 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000602 line 1960 at 50.8,312.42 rot 0
+part J11 value = text PWR_K @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part L1 field Value = 2.2uH @ sch pin-14_ringing_inputs.kicad_sch
 part L1 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
 part L1 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part L1 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L1 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L1 lib Device:L sheet / symbol Device:L
-part L1 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000031 line 367 at 195.58,50.8 rot 0
+part L1 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000031 line 439 at 195.58,50.8 rot 0
 part L1 value = qty 0.0000022 H @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part L2 field Value = 2.2uH @ sch pin-14_ringing_inputs.kicad_sch
 part L2 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -490,7 +590,7 @@ part L2 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part L2 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L2 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L2 lib Device:L sheet / symbol Device:L
-part L2 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000089 line 520 at 533.4,50.8 rot 0
+part L2 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000089 line 592 at 533.4,50.8 rot 0
 part L2 value = qty 0.0000022 H @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part L3 field Value = 2.2uH @ sch pin-14_ringing_inputs.kicad_sch
 part L3 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -498,7 +598,7 @@ part L3 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part L3 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L3 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L3 lib Device:L sheet / symbol Device:L
-part L3 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000147 line 673 at 292.1,86.36 rot 0
+part L3 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000147 line 745 at 292.1,86.36 rot 0
 part L3 value = qty 0.0000022 H @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part L4 field Value = 2.2uH @ sch pin-14_ringing_inputs.kicad_sch
 part L4 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -506,7 +606,7 @@ part L4 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part L4 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L4 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L4 lib Device:L sheet / symbol Device:L
-part L4 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000205 line 826 at 50.8,121.92 rot 0
+part L4 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000205 line 898 at 50.8,121.92 rot 0
 part L4 value = qty 0.0000022 H @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part L5 field Value = 2.2uH @ sch pin-14_ringing_inputs.kicad_sch
 part L5 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -514,7 +614,7 @@ part L5 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part L5 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L5 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L5 lib Device:L sheet / symbol Device:L
-part L5 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000270 line 1001 at 436.88,121.92 rot 0
+part L5 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000270 line 1073 at 436.88,121.92 rot 0
 part L5 value = qty 0.0000022 H @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part L6 field Value = 2.2uH @ sch pin-14_ringing_inputs.kicad_sch
 part L6 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -522,7 +622,7 @@ part L6 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part L6 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L6 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L6 lib Device:L sheet / symbol Device:L
-part L6 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000335 line 1176 at 243.84,157.48 rot 0
+part L6 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000335 line 1248 at 243.84,157.48 rot 0
 part L6 value = qty 0.0000022 H @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part L7 field Value = 2.2uH @ sch pin-14_ringing_inputs.kicad_sch
 part L7 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -530,7 +630,7 @@ part L7 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part L7 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L7 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L7 lib Device:L sheet / symbol Device:L
-part L7 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000407 line 1363 at 99.06,193.04 rot 0
+part L7 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000407 line 1435 at 99.06,193.04 rot 0
 part L7 value = qty 0.0000022 H @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part L8 field Value = 2.2uH @ sch pin-14_ringing_inputs.kicad_sch
 part L8 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -538,7 +638,7 @@ part L8 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part L8 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L8 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L8 lib Device:L sheet / symbol Device:L
-part L8 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000465 line 1516 at 436.88,193.04 rot 0
+part L8 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000465 line 1588 at 436.88,193.04 rot 0
 part L8 value = qty 0.0000022 H @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part L9 field Value = 2.2uH @ sch pin-14_ringing_inputs.kicad_sch
 part L9 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -546,15 +646,31 @@ part L9 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part L9 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L9 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part L9 lib Device:L sheet / symbol Device:L
-part L9 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000523 line 1669 at 195.58,228.6 rot 0
+part L9 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000523 line 1741 at 195.58,228.6 rot 0
 part L9 value = qty 0.0000022 H @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part L101 field Value = 2.2u @ sch pin-14_ringing_inputs.kicad_sch
+part L101 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part L101 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part L101 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part L101 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part L101 lib Device:L sheet / symbol Device:L
+part L101 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000588 line 1921 at 254,279.4 rot 0
+part L101 value = text 2.2u @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part L111 field Value = 10u @ sch pin-14_ringing_inputs.kicad_sch
+part L111 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part L111 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part L111 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part L111 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part L111 lib Device:L sheet / symbol Device:L
+part L111 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000639 line 2067 at 254,312.42 rot 0
+part L111 value = text 10u @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R11 field Value = 312k @ sch pin-14_ringing_inputs.kicad_sch
 part R11 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
 part R11 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R11 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R11 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000038 line 384 at 243.84,50.8 rot 0
+part R11 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000038 line 456 at 243.84,50.8 rot 0
 part R11 value = text 312k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R12 field Value = 100k @ sch pin-14_ringing_inputs.kicad_sch
 part R12 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -562,7 +678,7 @@ part R12 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R12 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R12 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000045 line 401 at 292.1,50.8 rot 0
+part R12 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000045 line 473 at 292.1,50.8 rot 0
 part R12 value = text 100k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R21 field Value = 312k @ sch pin-14_ringing_inputs.kicad_sch
 part R21 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -570,7 +686,7 @@ part R21 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R21 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R21 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R21 lib Device:R sheet / symbol Device:R
-part R21 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000096 line 537 at 581.66,50.8 rot 0
+part R21 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000096 line 609 at 581.66,50.8 rot 0
 part R21 value = text 312k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R22 field Value = 100k @ sch pin-14_ringing_inputs.kicad_sch
 part R22 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -578,7 +694,7 @@ part R22 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R22 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R22 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R22 lib Device:R sheet / symbol Device:R
-part R22 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000103 line 554 at 50.8,86.36 rot 0
+part R22 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000103 line 626 at 50.8,86.36 rot 0
 part R22 value = text 100k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R31 field Value = 312k @ sch pin-14_ringing_inputs.kicad_sch
 part R31 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -586,7 +702,7 @@ part R31 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R31 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R31 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R31 lib Device:R sheet / symbol Device:R
-part R31 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000154 line 690 at 340.36,86.36 rot 0
+part R31 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000154 line 762 at 340.36,86.36 rot 0
 part R31 value = text 312k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R32 field Value = 100k @ sch pin-14_ringing_inputs.kicad_sch
 part R32 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -594,7 +710,7 @@ part R32 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R32 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R32 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R32 lib Device:R sheet / symbol Device:R
-part R32 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000161 line 707 at 388.62,86.36 rot 0
+part R32 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000161 line 779 at 388.62,86.36 rot 0
 part R32 value = text 100k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R41 field Value = 312k @ sch pin-14_ringing_inputs.kicad_sch
 part R41 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -602,7 +718,7 @@ part R41 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R41 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R41 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R41 lib Device:R sheet / symbol Device:R
-part R41 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000212 line 843 at 99.06,121.92 rot 0
+part R41 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000212 line 915 at 99.06,121.92 rot 0
 part R41 value = text 312k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R42 field Value = 100k @ sch pin-14_ringing_inputs.kicad_sch
 part R42 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -610,7 +726,7 @@ part R42 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R42 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R42 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R42 lib Device:R sheet / symbol Device:R
-part R42 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000219 line 860 at 147.32,121.92 rot 0
+part R42 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000219 line 932 at 147.32,121.92 rot 0
 part R42 value = text 100k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R51 field Value = 312k @ sch pin-14_ringing_inputs.kicad_sch
 part R51 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -618,7 +734,7 @@ part R51 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R51 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R51 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R51 lib Device:R sheet / symbol Device:R
-part R51 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000277 line 1018 at 485.14,121.92 rot 0
+part R51 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000277 line 1090 at 485.14,121.92 rot 0
 part R51 value = text 312k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R52 field Value = 100k @ sch pin-14_ringing_inputs.kicad_sch
 part R52 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -626,7 +742,7 @@ part R52 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R52 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R52 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R52 lib Device:R sheet / symbol Device:R
-part R52 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000284 line 1035 at 533.4,121.92 rot 0
+part R52 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000284 line 1107 at 533.4,121.92 rot 0
 part R52 value = text 100k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R61 field Value = 312k @ sch pin-14_ringing_inputs.kicad_sch
 part R61 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -634,7 +750,7 @@ part R61 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R61 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R61 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R61 lib Device:R sheet / symbol Device:R
-part R61 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000342 line 1193 at 292.1,157.48 rot 0
+part R61 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000342 line 1265 at 292.1,157.48 rot 0
 part R61 value = text 312k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R62 field Value = 100k @ sch pin-14_ringing_inputs.kicad_sch
 part R62 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -642,7 +758,7 @@ part R62 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R62 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R62 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R62 lib Device:R sheet / symbol Device:R
-part R62 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000349 line 1210 at 340.36,157.48 rot 0
+part R62 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000349 line 1282 at 340.36,157.48 rot 0
 part R62 value = text 100k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R63 field Value = 1 @ sch pin-14_ringing_inputs.kicad_sch
 part R63 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -650,7 +766,7 @@ part R63 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R63 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R63 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R63 lib Device:R sheet / symbol Device:R
-part R63 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000363 line 1249 at 436.88,157.48 rot 0
+part R63 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000363 line 1321 at 436.88,157.48 rot 0
 part R63 value = text 1 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R71 field Value = 312k @ sch pin-14_ringing_inputs.kicad_sch
 part R71 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -658,7 +774,7 @@ part R71 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R71 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R71 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R71 lib Device:R sheet / symbol Device:R
-part R71 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000414 line 1380 at 147.32,193.04 rot 0
+part R71 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000414 line 1452 at 147.32,193.04 rot 0
 part R71 value = text 312k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R72 field Value = 100k @ sch pin-14_ringing_inputs.kicad_sch
 part R72 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -666,7 +782,7 @@ part R72 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R72 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R72 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R72 lib Device:R sheet / symbol Device:R
-part R72 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000421 line 1397 at 195.58,193.04 rot 0
+part R72 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000421 line 1469 at 195.58,193.04 rot 0
 part R72 value = text 100k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R81 field Value = 312k @ sch pin-14_ringing_inputs.kicad_sch
 part R81 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -674,7 +790,7 @@ part R81 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R81 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R81 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R81 lib Device:R sheet / symbol Device:R
-part R81 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000472 line 1533 at 485.14,193.04 rot 0
+part R81 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000472 line 1605 at 485.14,193.04 rot 0
 part R81 value = text 312k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R82 field Value = 100k @ sch pin-14_ringing_inputs.kicad_sch
 part R82 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -682,7 +798,7 @@ part R82 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R82 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R82 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R82 lib Device:R sheet / symbol Device:R
-part R82 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000479 line 1550 at 533.4,193.04 rot 0
+part R82 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000479 line 1622 at 533.4,193.04 rot 0
 part R82 value = text 100k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R91 field Value = 312k @ sch pin-14_ringing_inputs.kicad_sch
 part R91 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -690,7 +806,7 @@ part R91 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R91 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R91 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R91 lib Device:R sheet / symbol Device:R
-part R91 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000530 line 1686 at 243.84,228.6 rot 0
+part R91 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000530 line 1758 at 243.84,228.6 rot 0
 part R91 value = text 312k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part R92 field Value = 100k @ sch pin-14_ringing_inputs.kicad_sch
 part R92 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -698,15 +814,23 @@ part R92 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part R92 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R92 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part R92 lib Device:R sheet / symbol Device:R
-part R92 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000537 line 1703 at 292.1,228.6 rot 0
+part R92 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000537 line 1775 at 292.1,228.6 rot 0
 part R92 value = text 100k @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part RV1 field Value = B72210S0140K101 @ sch pin-14_ringing_inputs.kicad_sch
+part RV1 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part RV1 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part RV1 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part RV1 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part RV1 lib T:Varistor sheet / symbol T:Varistor
+part RV1 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000558 line 1836 at 101.6,279.4 rot 0
+part RV1 value = text B72210S0140K101 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part U1 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
 part U1 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
 part U1 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part U1 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U1 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U1 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
-part U1 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000015 line 331 at 147.32,50.8 rot 0
+part U1 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000015 line 403 at 147.32,50.8 rot 0
 part U1 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part U2 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
 part U2 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -714,7 +838,7 @@ part U2 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part U2 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U2 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U2 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
-part U2 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000073 line 484 at 485.14,50.8 rot 0
+part U2 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000073 line 556 at 485.14,50.8 rot 0
 part U2 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part U3 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
 part U3 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -722,7 +846,7 @@ part U3 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part U3 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U3 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U3 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
-part U3 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000131 line 637 at 243.84,86.36 rot 0
+part U3 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000131 line 709 at 243.84,86.36 rot 0
 part U3 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part U4 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
 part U4 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -730,7 +854,7 @@ part U4 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part U4 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U4 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U4 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
-part U4 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000189 line 790 at 581.66,86.36 rot 0
+part U4 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000189 line 862 at 581.66,86.36 rot 0
 part U4 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part U5 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
 part U5 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -738,7 +862,7 @@ part U5 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part U5 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U5 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U5 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
-part U5 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000254 line 965 at 388.62,121.92 rot 0
+part U5 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000254 line 1037 at 388.62,121.92 rot 0
 part U5 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part U6 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
 part U6 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -746,7 +870,7 @@ part U6 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part U6 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U6 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U6 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
-part U6 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000319 line 1140 at 195.58,157.48 rot 0
+part U6 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000319 line 1212 at 195.58,157.48 rot 0
 part U6 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part U7 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
 part U7 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -754,7 +878,7 @@ part U7 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part U7 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U7 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U7 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
-part U7 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000391 line 1327 at 50.8,193.04 rot 0
+part U7 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000391 line 1399 at 50.8,193.04 rot 0
 part U7 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part U8 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
 part U8 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -762,7 +886,7 @@ part U8 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part U8 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U8 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U8 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
-part U8 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000449 line 1480 at 388.62,193.04 rot 0
+part U8 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000449 line 1552 at 388.62,193.04 rot 0
 part U8 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 part U9 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
 part U9 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
@@ -770,8 +894,24 @@ part U9 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
 part U9 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U9 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
 part U9 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
-part U9 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000507 line 1633 at 147.32,228.6 rot 0
+part U9 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000507 line 1705 at 147.32,228.6 rot 0
 part U9 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part U101 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
+part U101 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part U101 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part U101 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part U101 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part U101 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U101 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000572 line 1880 at 203.2,279.4 rot 0
+part U101 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
+part U111 field Value = TPS62130 @ sch pin-14_ringing_inputs.kicad_sch
+part U111 flag dnp = no @ sch pin-14_ringing_inputs.kicad_sch
+part U111 flag exclude_from_sim = no @ sch pin-14_ringing_inputs.kicad_sch
+part U111 flag in_bom = yes @ sch pin-14_ringing_inputs.kicad_sch
+part U111 flag on_board = yes @ sch pin-14_ringing_inputs.kicad_sch
+part U111 lib Regulator_Switching:Buck_EN_Test sheet / symbol Regulator_Switching:Buck_EN_Test
+part U111 unit 1 sheet / uuid b1140001-0000-4000-8000-000000000623 line 2026 at 203.2,312.42 rot 0
+part U111 value = text TPS62130 @ sch pin-14_ringing_inputs.kicad_sch note "from the Value field"
 pin C11 1 name "" unit 1 net +12V_A
 pin C11 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin C11 2 name "" unit 1 net GND
@@ -852,10 +992,30 @@ pin C92 1 name "" unit 1 net +3V3_I
 pin C92 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin C92 2 name "" unit 1 net GND
 pin C92 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin C101 1 name "" unit 1 net +12V_J
+pin C101 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin C101 2 name "" unit 1 net GND
+pin C101 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin C102 1 name "" unit 1 net +3V3_J
+pin C102 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin C102 2 name "" unit 1 net GND
+pin C102 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin C111 1 name "" unit 1 net +12V_K2
+pin C111 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin C111 2 name "" unit 1 net GND
+pin C111 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin C112 1 name "" unit 1 net +3V3_K
+pin C112 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin C112 2 name "" unit 1 net GND
+pin C112 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin D1 1 name K unit 1 net +12V_E
 pin D1 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin D1 2 name A unit 1 net GND
 pin D1 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin D2 1 name K unit 1 net +12V_K2
+pin D2 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin D2 2 name A unit 1 net +12V_K
+pin D2 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin J1 1 name Pin_1 unit 1 net +12V_A
 pin J1 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -892,6 +1052,14 @@ pin J9 1 name Pin_1 unit 1 net +5V_I
 pin J9 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin J9 2 name Pin_2 unit 1 net GND
 pin J9 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin J10 1 name Pin_1 unit 1 net +12V_J
+pin J10 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin J10 2 name Pin_2 unit 1 net GND
+pin J10 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin J11 1 name Pin_1 unit 1 net +12V_K
+pin J11 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin J11 2 name Pin_2 unit 1 net GND
+pin J11 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin L1 1 name "" unit 1 net /SW_A
 pin L1 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin L1 2 name "" unit 1 net +3V3_A
@@ -928,6 +1096,14 @@ pin L9 1 name "" unit 1 net /SW_I
 pin L9 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin L9 2 name "" unit 1 net +3V3_I
 pin L9 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin L101 1 name "" unit 1 net /SW_J
+pin L101 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin L101 2 name "" unit 1 net +3V3_J
+pin L101 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin L111 1 name "" unit 1 net /SW_K
+pin L111 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin L111 2 name "" unit 1 net +3V3_K
+pin L111 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin R11 1 name "" unit 1 net +3V3_A
 pin R11 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin R11 2 name "" unit 1 net /FB_A
@@ -1004,6 +1180,10 @@ pin R92 1 name "" unit 1 net /FB_I
 pin R92 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin R92 2 name "" unit 1 net GND
 pin R92 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin RV1 1 name 1 unit 1 net +12V_J
+pin RV1 1 type = passive @ sch pin-14_ringing_inputs.kicad_sch
+pin RV1 2 name 2 unit 1 net GND
+pin RV1 2 type = passive @ sch pin-14_ringing_inputs.kicad_sch
 pin U1 1 name VIN unit 1 net +12V_A
 pin U1 1 type = power_in @ sch pin-14_ringing_inputs.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -1094,6 +1274,26 @@ pin U9 4 name SW unit 1 net /SW_I
 pin U9 4 type = output @ sch pin-14_ringing_inputs.kicad_sch
 pin U9 5 name FB unit 1 net /FB_I
 pin U9 5 type = input @ sch pin-14_ringing_inputs.kicad_sch
+pin U101 1 name VIN unit 1 net +12V_J
+pin U101 1 type = power_in @ sch pin-14_ringing_inputs.kicad_sch
+pin U101 2 name GND unit 1 net GND
+pin U101 2 type = power_in @ sch pin-14_ringing_inputs.kicad_sch
+pin U101 3 name EN unit 1 net +12V_J
+pin U101 3 type = input @ sch pin-14_ringing_inputs.kicad_sch
+pin U101 4 name SW unit 1 net /SW_J
+pin U101 4 type = output @ sch pin-14_ringing_inputs.kicad_sch
+pin U101 5 name FB unit 1 net +3V3_J
+pin U101 5 type = input @ sch pin-14_ringing_inputs.kicad_sch
+pin U111 1 name VIN unit 1 net +12V_K2
+pin U111 1 type = power_in @ sch pin-14_ringing_inputs.kicad_sch
+pin U111 2 name GND unit 1 net GND
+pin U111 2 type = power_in @ sch pin-14_ringing_inputs.kicad_sch
+pin U111 3 name EN unit 1 net +12V_K2
+pin U111 3 type = input @ sch pin-14_ringing_inputs.kicad_sch
+pin U111 4 name SW unit 1 net /SW_K
+pin U111 4 type = output @ sch pin-14_ringing_inputs.kicad_sch
+pin U111 5 name FB unit 1 net +3V3_K
+pin U111 5 type = input @ sch pin-14_ringing_inputs.kicad_sch
 sheet / name "" file pin-14_ringing_inputs.kicad_sch uuid /
 source file pin-14_ringing_inputs.kicad_sch
 source tool kicad
@@ -1130,6 +1330,14 @@ symbol Device:C_Polarized hash 4715d104940be009
 symbol Device:C_Polarized pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:C_Polarized pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:C_Polarized units 1
+symbol Device:D description Diode
+symbol Device:D field Description Diode
+symbol Device:D field Reference D
+symbol Device:D field Value D
+symbol Device:D hash bf1f831fcfef1133
+symbol Device:D pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D units 1
 symbol Device:L description Inductor
 symbol Device:L field Description Inductor
 symbol Device:L field Reference L
@@ -1165,6 +1373,14 @@ symbol Regulator_Switching:Buck_EN_Test pin 3 unit 1 body 1 name EN type input s
 symbol Regulator_Switching:Buck_EN_Test pin 4 unit 1 body 1 name SW type output style line
 symbol Regulator_Switching:Buck_EN_Test pin 5 unit 1 body 1 name FB type input style line
 symbol Regulator_Switching:Buck_EN_Test units 1
+symbol T:Varistor description "Voltage dependent resistor"
+symbol T:Varistor field Description "Voltage dependent resistor"
+symbol T:Varistor field Reference RV
+symbol T:Varistor field Value Varistor
+symbol T:Varistor hash ba640e6c27e09b83
+symbol T:Varistor pin 1 unit 1 body 1 name 1 type passive style line
+symbol T:Varistor pin 2 unit 1 body 1 name 2 type passive style line
+symbol T:Varistor units 1
 symbol power:+3V3_A description "Power symbol +3V3_A"
 symbol power:+3V3_A field Description "Power symbol +3V3_A"
 symbol power:+3V3_A field Reference "#PWR"
@@ -1228,6 +1444,20 @@ symbol power:+3V3_I field Value +3V3_I
 symbol power:+3V3_I hash 48bbfd946fd953df
 symbol power:+3V3_I pin 1 unit 1 body 1 name +3V3_I type power_in style line
 symbol power:+3V3_I units 1 power global
+symbol power:+3V3_J description "Power symbol +3V3_J"
+symbol power:+3V3_J field Description "Power symbol +3V3_J"
+symbol power:+3V3_J field Reference "#PWR"
+symbol power:+3V3_J field Value +3V3_J
+symbol power:+3V3_J hash 472e61162e84c664
+symbol power:+3V3_J pin 1 unit 1 body 1 name +3V3_J type power_in style line
+symbol power:+3V3_J units 1 power global
+symbol power:+3V3_K description "Power symbol +3V3_K"
+symbol power:+3V3_K field Description "Power symbol +3V3_K"
+symbol power:+3V3_K field Reference "#PWR"
+symbol power:+3V3_K field Value +3V3_K
+symbol power:+3V3_K hash a40726740db7cdd5
+symbol power:+3V3_K pin 1 unit 1 body 1 name +3V3_K type power_in style line
+symbol power:+3V3_K units 1 power global
 symbol power:+5V_I description "Power symbol +5V_I"
 symbol power:+5V_I field Description "Power symbol +5V_I"
 symbol power:+5V_I field Reference "#PWR"
@@ -1291,6 +1521,27 @@ symbol power:+12V_H field Value +12V_H
 symbol power:+12V_H hash 193134e142dc84f1
 symbol power:+12V_H pin 1 unit 1 body 1 name +12V_H type power_in style line
 symbol power:+12V_H units 1 power global
+symbol power:+12V_J description "Power symbol +12V_J"
+symbol power:+12V_J field Description "Power symbol +12V_J"
+symbol power:+12V_J field Reference "#PWR"
+symbol power:+12V_J field Value +12V_J
+symbol power:+12V_J hash 1197ee9b55e0d663
+symbol power:+12V_J pin 1 unit 1 body 1 name +12V_J type power_in style line
+symbol power:+12V_J units 1 power global
+symbol power:+12V_K description "Power symbol +12V_K"
+symbol power:+12V_K field Description "Power symbol +12V_K"
+symbol power:+12V_K field Reference "#PWR"
+symbol power:+12V_K field Value +12V_K
+symbol power:+12V_K hash 2dcf7cae11131cea
+symbol power:+12V_K pin 1 unit 1 body 1 name +12V_K type power_in style line
+symbol power:+12V_K units 1 power global
+symbol power:+12V_K2 description "Power symbol +12V_K2"
+symbol power:+12V_K2 field Description "Power symbol +12V_K2"
+symbol power:+12V_K2 field Reference "#PWR"
+symbol power:+12V_K2 field Value +12V_K2
+symbol power:+12V_K2 hash 4adfc5ccc2c133ac
+symbol power:+12V_K2 pin 1 unit 1 body 1 name +12V_K2 type power_in style line
+symbol power:+12V_K2 units 1 power global
 symbol power:GND description "Power symbol GND"
 symbol power:GND field Description "Power symbol GND"
 symbol power:GND field Reference "#PWR"

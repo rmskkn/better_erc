@@ -48,6 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a pull (10-100 kΩ) on the board side, and ESD protection where it leaves the enclosure
 ```
 
-IO-6 also fires on the test schematics of other checks: `draw-40_carried_cluster`, `rail-17_open_mode_pins`, `short-12_pair_halves_tied`.
+IO-6 also fires on the test schematics of other checks: `draw-40_carried_cluster`, `mem-6_emmc_supply_and_reset`, `rail-17_open_mode_pins`, `short-12_pair_halves_tied`.
 
 <!-- berc:generated-end -->

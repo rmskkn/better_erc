@@ -12,13 +12,13 @@
 
 **Looks at.** CC and SBU contacts of each Type-C connector, the resistors and clamps on the way to the first IC pin, that pin's absolute maximum (part database), and the highest VBUS of the port: from the project file, else 20 V when a USB Power Delivery controller sits on CC.
 
-**What it catches.** CC1, CC2, SBU1 or SBU2 of a Type-C connector reaching an IC pin rated below the highest VBUS of the port, with nothing in between that takes the short. A port protector passes when its connector side is rated for that VBUS. So does a series resistor of 100 Ω or more in front of a Zener or TVS, or one of 10 kΩ or more alone. A TVS directly on the line does not count: it takes the full current of the short. A port that stays at 5 V is left out, and so is a pin without a rating in the part database.
+**What it catches.** CC1, CC2, SBU1 or SBU2 of a Type-C connector reaching an IC pin rated below the highest VBUS of the port, with nothing in between that takes the short. A port protector passes when its connector side is rated for that VBUS. So does a series resistor of 100 Ω or more in front of a Zener or TVS, also with more resistors behind the clamp, or one of 10 kΩ or more alone. A TVS directly on the line does not count: it takes the full current of the short. A port that stays at 5 V is left out, and so is a pin without a rating in the part database.
 
 **Why it matters.** On a Type-C receptacle CC and SBU sit right next to VBUS (A4/A5 and B8/B9). A tilted plug, a bent contact, debris or a non-compliant cable can short them, and with USB PD VBUS may be 20 V. Ringing on a hot short can reach twice the settled voltage. A CC/PD controller or MCU pin rated 5.5 V dies, and with it the port. At 5 V only, most parts survive; the risk is real once the port negotiates more.
 
 **Example.** A board routes CC and SBU of a PD-capable receptacle straight to MCU pins (UCPD on CC, SWD on SBU), with no port protector fitted. A CC or SBU short to a 20 V PD VBUS then lands on pins rated far below it.
 
-**How to check.** Follow each CC and SBU net from the connector to the first IC pin. A port protector must be on the path, or the IC pin itself must be rated for the highest VBUS the port can see. State that voltage in the project file under `[nets]` when a Power Delivery port never asks for 20 V.
+**How to check.** Follow each CC and SBU net from the connector to the first IC pin. A port protector must be on the path, or the IC pin itself must be rated for the highest VBUS the port can see. State that voltage in the project file under `[nets]` when a Power Delivery port never asks for 20 V. `clamp_series_min` (100 Ω) and `series_min` (10 kΩ) are chosen values, not figures of a standard. The 20 V taken for a Power Delivery port leaves out the extended power range: state the voltage of such a port in the project file.
 
 **Fix.** A Type-C port protector on CC and SBU (TPD6S300A for both, TCPP01-M12 for sinks); for a 5 V-only port a series resistor plus a clamp may do, but say so.
 
@@ -67,6 +67,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:f393c8c0061290cf
 ```
 
-USB-2 also fires on the test schematics of other checks: `rate-19_pd_vbus_ratings`, `usb-13_vbus_sense`, `usb-20_dead_battery`, `usb-7_two_terminations`.
+USB-2 also fires on the test schematics of other checks: `rate-19_pd_vbus_ratings`, `usb-13_vbus_sense`, `usb-1_no_rd`, `usb-20_dead_battery`, `usb-7_two_terminations`.
 
 <!-- berc:generated-end -->

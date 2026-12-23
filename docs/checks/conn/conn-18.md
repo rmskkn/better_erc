@@ -42,6 +42,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             part J1
                             related: net +3V3, net GND, pin J1.1, pin J1.2
                             fix: a signal or a spare pin between supply and ground, or a shrouded, keyed connector
+  suggestion CONN-18 #xk4   header J12 has +3V3 on pin 1 next to GND on pin 3, +5V on pin 7 next to GND on pin 5, +5V on pin 7 next to GND on pin 9: a plug tilted or one pin off, or a probe that slips, shorts the supply
+                            part J12
+                            related: net +3V3, net +5V, net GND, pin J12.1, pin J12.3, pin J12.5, pin J12.7, pin J12.9
+                            fix: a signal or a spare pin between supply and ground, or a shrouded, keyed connector
   suggestion CONN-18 #fem   header J4 has +3V3 on pin 3 next to GND on pin 4: a plug tilted or one pin off, or a probe that slips, shorts the supply
                             part J4
                             related: net +3V3, net GND, pin J4.3, pin J4.4

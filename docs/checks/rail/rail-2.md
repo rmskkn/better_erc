@@ -20,7 +20,7 @@
 
 **Example.** An AP64060 (VFB 0.8 V) with 69.8 kΩ over 22.1 kΩ gives 0.8 × (1 + 69.8 / 22.1) = 3.33 V, right for a `+3V3` rail, and the datasheet's Table 1 gives the same pair for 3.3 V. An RT5760 (VFB 0.6 V) with 45.3 kΩ over 10 kΩ gives 3.32 V. Either pair with the resistors swapped gives 1.05 V (AP64060) or 0.73 V (RT5760).
 
-**How to check.** Find the regulator's FB pin, follow it to the resistors to the output and to ground, compute Vout with VFB from the part data, and compare it with the rail's voltage.
+**How to check.** Find the regulator's FB pin, follow it to the resistors to the output and to ground, compute Vout with VFB from the part data, and compare it with the rail's voltage. The tolerance of 5 % (`voltage_tolerance`) is a chosen value.
 
 **Fix.** Recompute the divider from the datasheet equation; keep the bottom resistor at the datasheet's recommended value and solve for the top one.
 

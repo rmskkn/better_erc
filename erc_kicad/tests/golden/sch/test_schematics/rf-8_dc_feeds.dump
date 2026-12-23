@@ -22,6 +22,9 @@ label / local FEED_G at 185.42,157.48 net /FEED_G
 label / local FEED_H at 387.35,156.21 net /FEED_H
 label / local FEED_H at 407.67,156.21 net /FEED_H
 label / local FEED_H at 427.99,152.4 net /FEED_H
+label / local FEED_I at 50.8,257.81 net /FEED_I
+label / local FEED_I at 101.6,250.19 net /FEED_I
+label / local FEED_I at 152.4,250.19 net /FEED_I
 label / local LINE_E at 48.26,109.22 net /LINE_E
 label / local LINE_E at 81.28,110.49 net /LINE_E
 label / local LINE_G at 48.26,147.32 net /LINE_G
@@ -29,6 +32,8 @@ label / local LINE_G at 81.28,148.59 net /LINE_G
 label / local LINE_H at 334.01,147.32 net /LINE_H
 label / local LINE_H at 367.03,148.59 net /LINE_H
 label / local LINE_H at 387.35,148.59 net /LINE_H
+label / local LINE_I at 50.8,250.19 net /LINE_I
+label / local LINE_I at 203.2,259.08 net /LINE_I
 label / local OUT_G at 111.76,149.86 net /OUT_G
 label / local OUT_G at 144.78,156.21 net /OUT_G
 label / local OUT_G at 165.1,148.59 net /OUT_G
@@ -48,6 +53,7 @@ label / power +3V3 at 27.94,109.22 net +3V3
 label / power +3V3 at 27.94,147.32 net +3V3
 label / power +3V3 at 81.28,34.29 net +3V3
 label / power +3V3 at 91.44,147.32 net +3V3
+label / power +3V3 at 101.6,257.81 net +3V3
 label / power +3V3 at 121.92,110.49 net +3V3
 label / power +3V3 at 144.78,148.59 net +3V3
 label / power +3V3 at 313.69,33.02 net +3V3
@@ -74,6 +80,7 @@ label / power GND at 91.44,152.4 net GND
 label / power GND at 101.6,118.11 net GND
 label / power GND at 106.68,81.28 net GND
 label / power GND at 147.32,119.38 net GND
+label / power GND at 152.4,257.81 net GND
 label / power GND at 313.69,38.1 net GND
 label / power GND at 313.69,40.64 net GND
 label / power GND at 313.69,76.2 net GND
@@ -115,12 +122,16 @@ net /FEED_G class = Default @ sch rf-8_dc_feeds.kicad_sch note "effective net cl
 net /FEED_G kind named
 net /FEED_H class = Default @ sch rf-8_dc_feeds.kicad_sch note "effective net class"
 net /FEED_H kind named
+net /FEED_I class = Default @ sch rf-8_dc_feeds.kicad_sch note "effective net class"
+net /FEED_I kind named
 net /LINE_E class = Default @ sch rf-8_dc_feeds.kicad_sch note "effective net class"
 net /LINE_E kind named
 net /LINE_G class = Default @ sch rf-8_dc_feeds.kicad_sch note "effective net class"
 net /LINE_G kind named
 net /LINE_H class = Default @ sch rf-8_dc_feeds.kicad_sch note "effective net class"
 net /LINE_H kind named
+net /LINE_I class = Default @ sch rf-8_dc_feeds.kicad_sch note "effective net class"
+net /LINE_I kind named
 net /OUT_G class = Default @ sch rf-8_dc_feeds.kicad_sch note "effective net class"
 net /OUT_G kind named
 net /PORT_A class = Default @ sch rf-8_dc_feeds.kicad_sch note "effective net class"
@@ -157,7 +168,7 @@ part AE1 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part AE1 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part AE1 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part AE1 lib Device:Antenna sheet / symbol Device:Antenna
-part AE1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000042 line 273 at 121.92,38.1 rot 0
+part AE1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000042 line 284 at 121.92,38.1 rot 0
 part AE1 value = text Antenna @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part AE2 field Value = Antenna @ sch rf-8_dc_feeds.kicad_sch
 part AE2 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -165,7 +176,7 @@ part AE2 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part AE2 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part AE2 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part AE2 lib Device:Antenna sheet / symbol Device:Antenna
-part AE2 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000073 line 349 at 407.67,38.1 rot 0
+part AE2 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000073 line 360 at 407.67,38.1 rot 0
 part AE2 value = text Antenna @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part AE3 field Value = Antenna @ sch rf-8_dc_feeds.kicad_sch
 part AE3 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -173,15 +184,23 @@ part AE3 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part AE3 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part AE3 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part AE3 lib Device:Antenna sheet / symbol Device:Antenna
-part AE3 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000236 line 747 at 185.42,152.4 rot 0
+part AE3 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000236 line 758 at 185.42,152.4 rot 0
 part AE3 value = text Antenna @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
+part AE4 field Value = Antenna @ sch rf-8_dc_feeds.kicad_sch
+part AE4 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
+part AE4 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
+part AE4 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
+part AE4 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
+part AE4 lib Device:Antenna sheet / symbol Device:Antenna
+part AE4 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000291 line 898 at 203.2,254 rot 0
+part AE4 value = text Antenna @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part C1 field Value = 47pF @ sch rf-8_dc_feeds.kicad_sch
 part C1 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
 part C1 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part C1 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part C1 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000037 line 263 at 101.6,38.1 rot 0
+part C1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000037 line 274 at 101.6,38.1 rot 0
 part C1 value = qty 0.000000000047 F @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part C2 field Value = 47pF @ sch rf-8_dc_feeds.kicad_sch
 part C2 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -189,7 +208,7 @@ part C2 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part C2 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part C2 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part C2 lib Device:C sheet / symbol Device:C
-part C2 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000137 line 513 at 81.28,114.3 rot 0
+part C2 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000137 line 524 at 81.28,114.3 rot 0
 part C2 value = qty 0.000000000047 F @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part C3 field Value = 47pF @ sch rf-8_dc_feeds.kicad_sch
 part C3 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -197,7 +216,7 @@ part C3 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part C3 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part C3 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part C3 lib Device:C sheet / symbol Device:C
-part C3 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000176 line 607 at 367.03,114.3 rot 0
+part C3 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000176 line 618 at 367.03,114.3 rot 0
 part C3 value = qty 0.000000000047 F @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part C4 field Value = 100pF @ sch rf-8_dc_feeds.kicad_sch
 part C4 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -205,7 +224,7 @@ part C4 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part C4 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part C4 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part C4 lib Device:C sheet / symbol Device:C
-part C4 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000206 line 677 at 81.28,152.4 rot 0
+part C4 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000206 line 688 at 81.28,152.4 rot 0
 part C4 value = qty 0.0000000001 F @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part C5 field Value = 100pF @ sch rf-8_dc_feeds.kicad_sch
 part C5 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -213,7 +232,7 @@ part C5 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part C5 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part C5 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part C5 lib Device:C sheet / symbol Device:C
-part C5 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000231 line 737 at 165.1,152.4 rot 0
+part C5 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000231 line 748 at 165.1,152.4 rot 0
 part C5 value = qty 0.0000000001 F @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part C6 field Value = 47pF @ sch rf-8_dc_feeds.kicad_sch
 part C6 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -221,7 +240,7 @@ part C6 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part C6 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part C6 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part C6 lib Device:C sheet / symbol Device:C
-part C6 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000257 line 803 at 387.35,152.4 rot 0
+part C6 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000257 line 814 at 387.35,152.4 rot 0
 part C6 value = qty 0.000000000047 F @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part J1 field Value = "+3V3 in" @ sch rf-8_dc_feeds.kicad_sch
 part J1 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -229,7 +248,7 @@ part J1 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part J1 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part J1 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000001 line 167 at 558.8,25.4 rot 0
+part J1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000001 line 178 at 558.8,25.4 rot 0
 part J1 value = qty 3.3 V @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part J2 field Value = Conn_Coaxial @ sch rf-8_dc_feeds.kicad_sch
 part J2 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -237,7 +256,7 @@ part J2 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part J2 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part J2 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part J2 lib Connector:Conn_Coaxial sheet / symbol Connector:Conn_Coaxial
-part J2 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000094 line 405 at 106.68,76.2 rot 0
+part J2 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000094 line 416 at 106.68,76.2 rot 0
 part J2 value = text Conn_Coaxial @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part J3 field Value = Conn_Coaxial @ sch rf-8_dc_feeds.kicad_sch
 part J3 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -245,7 +264,7 @@ part J3 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part J3 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part J3 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part J3 lib Connector:Conn_Coaxial sheet / symbol Connector:Conn_Coaxial
-part J3 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000118 line 469 at 392.43,76.2 rot 0
+part J3 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000118 line 480 at 392.43,76.2 rot 0
 part J3 value = text Conn_Coaxial @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part J4 field Value = Conn_Coaxial @ sch rf-8_dc_feeds.kicad_sch
 part J4 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -253,7 +272,7 @@ part J4 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part J4 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part J4 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part J4 lib Connector:Conn_Coaxial sheet / symbol Connector:Conn_Coaxial
-part J4 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000154 line 555 at 147.32,114.3 rot 0
+part J4 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000154 line 566 at 147.32,114.3 rot 0
 part J4 value = text Conn_Coaxial @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part J5 field Value = Conn_Coaxial @ sch rf-8_dc_feeds.kicad_sch
 part J5 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -261,7 +280,7 @@ part J5 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part J5 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part J5 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part J5 lib Connector:Conn_Coaxial sheet / symbol Connector:Conn_Coaxial
-part J5 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000187 line 633 at 412.75,114.3 rot 0
+part J5 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000187 line 644 at 412.75,114.3 rot 0
 part J5 value = text Conn_Coaxial @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part J6 field Value = Conn_Coaxial @ sch rf-8_dc_feeds.kicad_sch
 part J6 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -269,7 +288,7 @@ part J6 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part J6 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part J6 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part J6 lib Connector:Conn_Coaxial sheet / symbol Connector:Conn_Coaxial
-part J6 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000268 line 829 at 433.07,152.4 rot 0
+part J6 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000268 line 840 at 433.07,152.4 rot 0
 part J6 value = text Conn_Coaxial @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part J9 field Value = "+12V in" @ sch rf-8_dc_feeds.kicad_sch
 part J9 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -277,7 +296,7 @@ part J9 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part J9 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part J9 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part J9 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J9 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000008 line 189 at 558.8,50.8 rot 0
+part J9 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000008 line 200 at 558.8,50.8 rot 0
 part J9 value = qty 12 V @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L1 field Value = 27nH @ sch rf-8_dc_feeds.kicad_sch
 part L1 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -285,7 +304,7 @@ part L1 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L1 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L1 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L1 lib Device:L sheet / symbol Device:L
-part L1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000031 line 247 at 81.28,38.1 rot 0
+part L1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000031 line 258 at 81.28,38.1 rot 0
 part L1 value = qty 0.000000027 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L2 field Value = 27nH @ sch rf-8_dc_feeds.kicad_sch
 part L2 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -293,7 +312,7 @@ part L2 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L2 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L2 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L2 lib Device:L sheet / symbol Device:L
-part L2 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000067 line 333 at 387.35,38.1 rot 0
+part L2 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000067 line 344 at 387.35,38.1 rot 0
 part L2 value = qty 0.000000027 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L3 field Value = 27nH @ sch rf-8_dc_feeds.kicad_sch
 part L3 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -301,7 +320,7 @@ part L3 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L3 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L3 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L3 lib Device:L sheet / symbol Device:L
-part L3 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000088 line 389 at 81.28,76.2 rot 0
+part L3 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000088 line 400 at 81.28,76.2 rot 0
 part L3 value = qty 0.000000027 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L4 field Value = 27nH @ sch rf-8_dc_feeds.kicad_sch
 part L4 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -309,7 +328,7 @@ part L4 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L4 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L4 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L4 lib Device:L sheet / symbol Device:L
-part L4 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000148 line 539 at 121.92,114.3 rot 0
+part L4 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000148 line 550 at 121.92,114.3 rot 0
 part L4 value = qty 0.000000027 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L5 field Value = 10nH @ sch rf-8_dc_feeds.kicad_sch
 part L5 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -317,7 +336,7 @@ part L5 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L5 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L5 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L5 lib Device:L sheet / symbol Device:L
-part L5 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000142 line 523 at 101.6,114.3 rot 0
+part L5 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000142 line 534 at 101.6,114.3 rot 0
 part L5 value = qty 0.00000001 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L6 field Value = 6.8nH @ sch rf-8_dc_feeds.kicad_sch
 part L6 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -325,7 +344,7 @@ part L6 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L6 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L6 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L6 lib Device:L sheet / symbol Device:L
-part L6 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000062 line 323 at 367.03,38.1 rot 0
+part L6 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000062 line 334 at 367.03,38.1 rot 0
 part L6 value = qty 0.0000000068 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L7 field Value = 27nH @ sch rf-8_dc_feeds.kicad_sch
 part L7 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -333,7 +352,7 @@ part L7 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L7 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L7 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L7 lib Device:L sheet / symbol Device:L
-part L7 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000112 line 453 at 367.03,76.2 rot 0
+part L7 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000112 line 464 at 367.03,76.2 rot 0
 part L7 value = qty 0.000000027 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L8 field Value = 27nH @ sch rf-8_dc_feeds.kicad_sch
 part L8 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -341,7 +360,7 @@ part L8 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L8 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L8 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L8 lib Device:L sheet / symbol Device:L
-part L8 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000181 line 617 at 387.35,114.3 rot 0
+part L8 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000181 line 628 at 387.35,114.3 rot 0
 part L8 value = qty 0.000000027 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L9 field Value = 100nH @ sch rf-8_dc_feeds.kicad_sch
 part L9 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -349,7 +368,7 @@ part L9 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L9 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L9 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L9 lib Device:L sheet / symbol Device:L
-part L9 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000225 line 721 at 144.78,152.4 rot 0
+part L9 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000225 line 732 at 144.78,152.4 rot 0
 part L9 value = qty 0.0000001 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L10 field Value = 27nH @ sch rf-8_dc_feeds.kicad_sch
 part L10 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -357,7 +376,7 @@ part L10 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L10 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L10 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L10 lib Device:L sheet / symbol Device:L
-part L10 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000262 line 813 at 407.67,152.4 rot 0
+part L10 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000262 line 824 at 407.67,152.4 rot 0
 part L10 value = qty 0.000000027 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part L11 field Value = 10nH @ sch rf-8_dc_feeds.kicad_sch
 part L11 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -365,15 +384,39 @@ part L11 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part L11 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part L11 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part L11 lib Device:L sheet / symbol Device:L
-part L11 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000251 line 787 at 367.03,152.4 rot 0
+part L11 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000251 line 798 at 367.03,152.4 rot 0
 part L11 value = qty 0.00000001 H @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
+part L12 field Value = 47n @ sch rf-8_dc_feeds.kicad_sch
+part L12 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
+part L12 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
+part L12 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
+part L12 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
+part L12 lib Device:L sheet / symbol Device:L
+part L12 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000279 line 866 at 101.6,254 rot 0
+part L12 value = text 47n @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
+part L13 field Value = 47n @ sch rf-8_dc_feeds.kicad_sch
+part L13 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
+part L13 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
+part L13 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
+part L13 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
+part L13 lib Device:L sheet / symbol Device:L
+part L13 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000285 line 882 at 152.4,254 rot 0
+part L13 value = text 47n @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
+part R1 field Value = 60 @ sch rf-8_dc_feeds.kicad_sch
+part R1 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
+part R1 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
+part R1 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
+part R1 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000274 line 856 at 50.8,254 rot 0
+part R1 value = text 60 @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part U1 field Value = SKY13351-378LF @ sch rf-8_dc_feeds.kicad_sch
 part U1 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
 part U1 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part U1 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part U1 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part U1 lib RF_Fixture:GaAs_Switch sheet / symbol RF_Fixture:GaAs_Switch
-part U1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000015 line 211 at 38.1,38.1 rot 0
+part U1 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000015 line 222 at 38.1,38.1 rot 0
 part U1 value = text SKY13351-378LF @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part U2 field Value = MAX2659 @ sch rf-8_dc_feeds.kicad_sch
 part U2 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -381,7 +424,7 @@ part U2 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part U2 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part U2 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part U2 lib RF_Fixture:LNA sheet / symbol RF_Fixture:LNA
-part U2 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000045 line 281 at 323.85,38.1 rot 0
+part U2 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000045 line 292 at 323.85,38.1 rot 0
 part U2 value = text MAX2659 @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part U3 field Value = MAX-M10S @ sch rf-8_dc_feeds.kicad_sch
 part U3 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -389,7 +432,7 @@ part U3 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part U3 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part U3 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part U3 lib RF_Fixture:GNSS_Module sheet / symbol RF_Fixture:GNSS_Module
-part U3 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000076 line 357 at 38.1,76.2 rot 0
+part U3 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000076 line 368 at 38.1,76.2 rot 0
 part U3 value = text MAX-M10S @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part U4 field Value = MAX-M10S @ sch rf-8_dc_feeds.kicad_sch
 part U4 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -397,7 +440,7 @@ part U4 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part U4 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part U4 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part U4 lib RF_Fixture:GNSS_Module sheet / symbol RF_Fixture:GNSS_Module
-part U4 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000100 line 421 at 323.85,76.2 rot 0
+part U4 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000100 line 432 at 323.85,76.2 rot 0
 part U4 value = text MAX-M10S @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part U5 field Value = SKY13351-378LF @ sch rf-8_dc_feeds.kicad_sch
 part U5 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -405,7 +448,7 @@ part U5 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part U5 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part U5 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part U5 lib RF_Fixture:GaAs_Switch sheet / symbol RF_Fixture:GaAs_Switch
-part U5 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000160 line 571 at 323.85,114.3 rot 0
+part U5 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000160 line 582 at 323.85,114.3 rot 0
 part U5 value = text SKY13351-378LF @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part U6 field Value = TRF37A73 @ sch rf-8_dc_feeds.kicad_sch
 part U6 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -413,7 +456,7 @@ part U6 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part U6 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part U6 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part U6 lib RF_Fixture:Gain_Block sheet / symbol RF_Fixture:Gain_Block
-part U6 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000211 line 687 at 101.6,152.4 rot 0
+part U6 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000211 line 698 at 101.6,152.4 rot 0
 part U6 value = text TRF37A73 @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part U7 field Value = MAX-M10S @ sch rf-8_dc_feeds.kicad_sch
 part U7 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -421,7 +464,7 @@ part U7 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part U7 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part U7 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part U7 lib RF_Fixture:GNSS_Module sheet / symbol RF_Fixture:GNSS_Module
-part U7 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000239 line 755 at 323.85,152.4 rot 0
+part U7 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000239 line 766 at 323.85,152.4 rot 0
 part U7 value = text MAX-M10S @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part U8 field Value = Radio_Chip @ sch rf-8_dc_feeds.kicad_sch
 part U8 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -429,7 +472,7 @@ part U8 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part U8 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part U8 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part U8 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
-part U8 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000124 line 485 at 38.1,114.3 rot 0
+part U8 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000124 line 496 at 38.1,114.3 rot 0
 part U8 value = text Radio_Chip @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 part U9 field Value = Radio_Chip @ sch rf-8_dc_feeds.kicad_sch
 part U9 flag dnp = no @ sch rf-8_dc_feeds.kicad_sch
@@ -437,7 +480,7 @@ part U9 flag exclude_from_sim = no @ sch rf-8_dc_feeds.kicad_sch
 part U9 flag in_bom = yes @ sch rf-8_dc_feeds.kicad_sch
 part U9 flag on_board = yes @ sch rf-8_dc_feeds.kicad_sch
 part U9 lib RF_Fixture:Radio_Chip sheet / symbol RF_Fixture:Radio_Chip
-part U9 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000193 line 649 at 38.1,152.4 rot 0
+part U9 unit 1 sheet / uuid 4f100508-0000-4000-8000-000000000193 line 660 at 38.1,152.4 rot 0
 part U9 value = text Radio_Chip @ sch rf-8_dc_feeds.kicad_sch note "from the Value field"
 pin AE1 1 name A unit 1 net /FEED_A
 pin AE1 1 type = input @ sch rf-8_dc_feeds.kicad_sch
@@ -445,6 +488,8 @@ pin AE2 1 name A unit 1 net /FEED_B
 pin AE2 1 type = input @ sch rf-8_dc_feeds.kicad_sch
 pin AE3 1 name A unit 1 net /FEED_G
 pin AE3 1 type = input @ sch rf-8_dc_feeds.kicad_sch
+pin AE4 1 name A unit 1 net /LINE_I
+pin AE4 1 type = input @ sch rf-8_dc_feeds.kicad_sch
 pin C1 1 name "" unit 1 net /PORT_A
 pin C1 1 type = passive @ sch rf-8_dc_feeds.kicad_sch
 pin C1 2 name "" unit 1 net /FEED_A
@@ -541,6 +586,18 @@ pin L11 1 name "" unit 1 net /LINE_H
 pin L11 1 type = passive @ sch rf-8_dc_feeds.kicad_sch
 pin L11 2 name "" unit 1 net GND
 pin L11 2 type = passive @ sch rf-8_dc_feeds.kicad_sch
+pin L12 1 name "" unit 1 net /FEED_I
+pin L12 1 type = passive @ sch rf-8_dc_feeds.kicad_sch
+pin L12 2 name "" unit 1 net +3V3
+pin L12 2 type = passive @ sch rf-8_dc_feeds.kicad_sch
+pin L13 1 name "" unit 1 net /FEED_I
+pin L13 1 type = passive @ sch rf-8_dc_feeds.kicad_sch
+pin L13 2 name "" unit 1 net GND
+pin L13 2 type = passive @ sch rf-8_dc_feeds.kicad_sch
+pin R1 1 name "" unit 1 net /LINE_I
+pin R1 1 type = passive @ sch rf-8_dc_feeds.kicad_sch
+pin R1 2 name "" unit 1 net /FEED_I
+pin R1 2 type = passive @ sch rf-8_dc_feeds.kicad_sch
 pin U1 1 name OUTPUT1 unit 1 nc net unconnected-(U1-OUTPUT1-Pad1)
 pin U1 1 type = passive @ sch rf-8_dc_feeds.kicad_sch
 pin U1 2 name GND unit 1 net GND
@@ -674,6 +731,14 @@ symbol Device:L hash c56a8cbe187fa0ce
 symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
 symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
 symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
 symbol RF_Fixture:GNSS_Module description "GNSS receiver module, test symbol"
 symbol RF_Fixture:GNSS_Module field Description "GNSS receiver module, test symbol"
 symbol RF_Fixture:GNSS_Module field Reference U

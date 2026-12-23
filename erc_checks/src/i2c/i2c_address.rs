@@ -75,6 +75,10 @@ impl Clash<'_> {
         self.devices.iter().map(|d| d.part)
     }
 
+    pub fn has(&self, part: PartId) -> bool {
+        self.parts().any(|p| p == part)
+    }
+
     /// Whether at each address at most one of them has its own: the others answer there by an address their type
     /// shares, which firmware can usually turn off
     pub fn is_by_shared_address(&self) -> bool {

@@ -210,8 +210,13 @@ mod tests {
     fn bare_lines() {
         // J1 (USB) straight to U1, J2 (a header with a cable in the project file) over 100 Ω. Quiet: J3 (USB with a
         // TVS per line), J4 (a header), J5 (10 kΩ in series), J6 (a CAN bus), J7 (a terminal block the project file
-        // calls internal)
+        // calls internal). J8's diode only leads to another signal; J9 has diodes to a rail and ground, J10 a diode to
+        // a net with a TVS
         let found = crate::testing::fingerprints(&super::Conn1, "conn-1_bare_lines");
-        assert_eq!(found, ["CONN-1:part J1", "CONN-1:part J2"], "{found:?}");
+        assert_eq!(
+            found,
+            ["CONN-1:part J1", "CONN-1:part J2", "CONN-1:part J8"],
+            "{found:?}"
+        );
     }
 }

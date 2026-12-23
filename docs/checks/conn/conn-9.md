@@ -18,7 +18,7 @@
 
 **Example.** An SMF5V0CA (bidirectional) on a 5 V VBUS input to a buck converter whose VIN pin is rated −0.3 V: a reversed bench supply or a negative transient is clamped only around −6 V and the converter dies; the SMF5V0A (unidirectional) clamps the same event at a diode drop.
 
-**How to check.** Take the bidirectional protectors, by their description and the `CA` at the end of the part number. The line never goes below ground if a signal pin of an MCU, SoC, FPGA, logic IC or memory, or a supply pin of an IC, is on it with less than 100 Ω between (`series_max`). A line with a bus transceiver, a negative rail, or a range below 0 V in the project file is left out. So is a line that a one-way clamp or another diode from ground already holds.
+**How to check.** Take the bidirectional protectors, by their description and the `CA` at the end of the part number. The line never goes below ground if a signal pin of an MCU, SoC, FPGA, logic IC or memory, or a supply pin of an IC, is on it with less than 100 Ω between (`series_max`). A line with a bus transceiver, a negative rail, or a range below 0 V in the project file is left out. So is a line that a one-way clamp or another diode from ground already holds. Both settings are chosen values: the datasheet of the IC gives the exact limit below ground.
 
 **Fix.** The unidirectional variant of the same family, working voltage above the signal's maximum.
 

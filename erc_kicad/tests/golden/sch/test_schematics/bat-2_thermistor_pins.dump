@@ -15,6 +15,10 @@ label / local CELL7 at 50.8,161.29 net /CELL7
 label / local CELL7 at 317.5,132.08 net /CELL7
 label / local CELL8 at 88.9,170.18 net /CELL8
 label / local CELL8 at 187.96,161.29 net /CELL8
+label / local CELL9 at 53.34,200.66 net /CELL9
+label / local CELL9 at 243.84,193.04 net /CELL9
+label / local CELL10 at 121.92,223.52 net /CELL10
+label / local CELL10 at 297.18,200.66 net /CELL10
 label / local SYS1 at 88.9,53.34 net /SYS1
 label / local SYS1 at 142.24,46.99 net /SYS1
 label / local SYS2 at 226.06,53.34 net /SYS2
@@ -31,6 +35,10 @@ label / local SYS7 at 317.5,129.54 net /SYS7
 label / local SYS7 at 370.84,123.19 net /SYS7
 label / local SYS8 at 88.9,167.64 net /SYS8
 label / local SYS8 at 142.24,161.29 net /SYS8
+label / local SYS9 at 53.34,198.12 net /SYS9
+label / local SYS9 at 121.92,193.04 net /SYS9
+label / local SYS10 at 297.18,198.12 net /SYS10
+label / local SYS10 at 365.76,193.04 net /SYS10
 label / local TS4 at 134.62,96.52 net /TS4
 label / local TS4 at 233.68,85.09 net /TS4
 label / local TS5 at 50.8,123.19 net /TS5
@@ -39,12 +47,18 @@ label / local TS6 at 134.62,134.62 net /TS6
 label / local TS6 at 233.68,123.19 net /TS6
 label / local TS7 at 46.99,165.1 net /TS7
 label / local TS7 at 317.5,134.62 net /TS7
+label / local TS9 at 53.34,203.2 net /TS9
+label / local TS9 at 182.88,193.04 net /TS9
+label / local TS10 at 60.96,223.52 net /TS10
+label / local TS10 at 297.18,203.2 net /TS10
 label / power +5V at 50.8,46.99 net +5V
+label / power +5V at 53.34,193.04 net +5V
 label / power +5V at 88.9,48.26 net +5V
 label / power +5V at 88.9,162.56 net +5V
 label / power +5V at 134.62,86.36 net +5V
 label / power +5V at 134.62,124.46 net +5V
 label / power +5V at 226.06,48.26 net +5V
+label / power +5V at 297.18,193.04 net +5V
 label / power +5V at 317.5,86.36 net +5V
 label / power +5V at 317.5,124.46 net +5V
 label / power +5V at 363.22,48.26 net +5V
@@ -53,14 +67,19 @@ label / power GND at 50.8,54.61 net GND
 label / power GND at 50.8,92.71 net GND
 label / power GND at 50.8,130.81 net GND
 label / power GND at 50.8,168.91 net GND
+label / power GND at 53.34,195.58 net GND
+label / power GND at 60.96,231.14 net GND
 label / power GND at 88.9,50.8 net GND
 label / power GND at 88.9,165.1 net GND
 label / power GND at 96.52,92.71 net GND
 label / power GND at 96.52,130.81 net GND
+label / power GND at 121.92,200.66 net GND
+label / power GND at 121.92,231.14 net GND
 label / power GND at 134.62,88.9 net GND
 label / power GND at 134.62,127 net GND
 label / power GND at 142.24,54.61 net GND
 label / power GND at 142.24,168.91 net GND
+label / power GND at 182.88,200.66 net GND
 label / power GND at 187.96,54.61 net GND
 label / power GND at 187.96,92.71 net GND
 label / power GND at 187.96,130.81 net GND
@@ -69,13 +88,16 @@ label / power GND at 226.06,50.8 net GND
 label / power GND at 226.06,58.42 net GND
 label / power GND at 233.68,92.71 net GND
 label / power GND at 233.68,130.81 net GND
+label / power GND at 243.84,200.66 net GND
 label / power GND at 279.4,54.61 net GND
 label / power GND at 279.4,92.71 net GND
 label / power GND at 279.4,130.81 net GND
+label / power GND at 297.18,195.58 net GND
 label / power GND at 317.5,88.9 net GND
 label / power GND at 317.5,127 net GND
 label / power GND at 325.12,54.61 net GND
 label / power GND at 363.22,50.8 net GND
+label / power GND at 365.76,200.66 net GND
 label / power GND at 370.84,92.71 net GND
 label / power GND at 370.84,130.81 net GND
 nc / at 88.9,58.42 pin U1 5
@@ -98,6 +120,10 @@ net /CELL7 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective
 net /CELL7 kind named
 net /CELL8 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
 net /CELL8 kind named
+net /CELL9 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
+net /CELL9 kind named
+net /CELL10 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
+net /CELL10 kind named
 net /SYS1 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
 net /SYS1 kind named
 net /SYS2 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
@@ -114,6 +140,10 @@ net /SYS7 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective 
 net /SYS7 kind named
 net /SYS8 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
 net /SYS8 kind named
+net /SYS9 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
+net /SYS9 kind named
+net /SYS10 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
+net /SYS10 kind named
 net /TS4 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
 net /TS4 kind named
 net /TS5 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
@@ -122,6 +152,10 @@ net /TS6 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective n
 net /TS6 kind named
 net /TS7 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
 net /TS7 kind named
+net /TS9 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
+net /TS9 kind named
+net /TS10 class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
+net /TS10 kind named
 net GND class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(U1-TS-Pad5) class = Default @ sch bat-2_thermistor_pins.kicad_sch note "effective net class"
@@ -192,6 +226,22 @@ part C8 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
 part C8 lib Device:C sheet / symbol Device:C
 part C8 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000218 line 629 at 142.24,165.1 rot 0
 part C8 value = text 10u @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
+part C9 field Value = 10u @ sch bat-2_thermistor_pins.kicad_sch
+part C9 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
+part C9 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
+part C9 flag in_bom = yes @ sch bat-2_thermistor_pins.kicad_sch
+part C9 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
+part C9 lib Device:C sheet / symbol Device:C
+part C9 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000243 line 689 at 121.92,196.85 rot 0
+part C9 value = text 10u @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
+part C10 field Value = 10u @ sch bat-2_thermistor_pins.kicad_sch
+part C10 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
+part C10 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
+part C10 flag in_bom = yes @ sch bat-2_thermistor_pins.kicad_sch
+part C10 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
+part C10 lib Device:C sheet / symbol Device:C
+part C10 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000274 line 765 at 365.76,196.85 rot 0
+part C10 value = text 10u @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
 part J1 field Value = PACK @ sch bat-2_thermistor_pins.kicad_sch
 part J1 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
 part J1 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
@@ -256,6 +306,14 @@ part J8 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
 part J8 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
 part J8 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000224 line 645 at 187.96,165.1 rot 0
 part J8 value = text PACK @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
+part J9 field Value = PACK @ sch bat-2_thermistor_pins.kicad_sch
+part J9 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
+part J9 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
+part J9 flag in_bom = yes @ sch bat-2_thermistor_pins.kicad_sch
+part J9 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
+part J9 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J9 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000255 line 721 at 243.84,196.85 rot 0
+part J9 value = text PACK @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
 part J10 field Value = PWR @ sch bat-2_thermistor_pins.kicad_sch
 part J10 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
 part J10 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
@@ -264,6 +322,14 @@ part J10 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
 part J10 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
 part J10 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000001 line 97 at 50.8,50.8 rot 0
 part J10 value = text PWR @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
+part J11 field Value = PACK @ sch bat-2_thermistor_pins.kicad_sch
+part J11 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
+part J11 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
+part J11 flag in_bom = yes @ sch bat-2_thermistor_pins.kicad_sch
+part J11 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
+part J11 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J11 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000286 line 797 at 121.92,227.33 rot 0
+part J11 value = text PACK @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
 part R1 field Value = 1k @ sch bat-2_thermistor_pins.kicad_sch
 part R1 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
 part R1 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
@@ -280,6 +346,22 @@ part R2 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
 part R2 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000135 line 431 at 50.8,127 rot 0
 part R2 value = text 10k @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
+part R3 field Value = 20k @ sch bat-2_thermistor_pins.kicad_sch
+part R3 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
+part R3 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
+part R3 flag in_bom = yes @ sch bat-2_thermistor_pins.kicad_sch
+part R3 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000249 line 705 at 182.88,196.85 rot 0
+part R3 value = text 20k @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
+part R4 field Value = 47k @ sch bat-2_thermistor_pins.kicad_sch
+part R4 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
+part R4 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
+part R4 flag in_bom = yes @ sch bat-2_thermistor_pins.kicad_sch
+part R4 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000280 line 781 at 60.96,227.33 rot 0
+part R4 value = text 47k @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
 part TH1 field Value = 10k @ sch bat-2_thermistor_pins.kicad_sch
 part TH1 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
 part TH1 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
@@ -352,6 +434,22 @@ part U8 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
 part U8 lib Battery_Management:Charger_TS_Test sheet / symbol Battery_Management:Charger_TS_Test
 part U8 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000205 line 601 at 96.52,165.1 rot 0
 part U8 value = text CHARGER @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
+part U9 field Value = BQ24075 @ sch bat-2_thermistor_pins.kicad_sch
+part U9 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
+part U9 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
+part U9 flag in_bom = yes @ sch bat-2_thermistor_pins.kicad_sch
+part U9 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
+part U9 lib Battery_Management:Charger_TS_Test sheet / symbol Battery_Management:Charger_TS_Test
+part U9 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000230 line 661 at 60.96,195.58 rot 0
+part U9 value = text BQ24075 @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
+part U10 field Value = BQ24075 @ sch bat-2_thermistor_pins.kicad_sch
+part U10 flag dnp = no @ sch bat-2_thermistor_pins.kicad_sch
+part U10 flag exclude_from_sim = no @ sch bat-2_thermistor_pins.kicad_sch
+part U10 flag in_bom = yes @ sch bat-2_thermistor_pins.kicad_sch
+part U10 flag on_board = yes @ sch bat-2_thermistor_pins.kicad_sch
+part U10 lib Battery_Management:Charger_TS_Test sheet / symbol Battery_Management:Charger_TS_Test
+part U10 unit 1 sheet / uuid ba020000-0000-4000-8000-000000000261 line 737 at 304.8,195.58 rot 0
+part U10 value = text BQ24075 @ sch bat-2_thermistor_pins.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net /SYS1
 pin C1 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin C1 2 name "" unit 1 net GND
@@ -384,6 +482,14 @@ pin C8 1 name "" unit 1 net /SYS8
 pin C8 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin C8 2 name "" unit 1 net GND
 pin C8 2 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin C9 1 name "" unit 1 net /SYS9
+pin C9 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin C9 2 name "" unit 1 net GND
+pin C9 2 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin C10 1 name "" unit 1 net /SYS10
+pin C10 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin C10 2 name "" unit 1 net GND
+pin C10 2 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin J1 1 name Pin_1 unit 1 net /CELL1
 pin J1 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -418,10 +524,18 @@ pin J8 1 name Pin_1 unit 1 net /CELL8
 pin J8 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin J8 2 name Pin_2 unit 1 net GND
 pin J8 2 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin J9 1 name Pin_1 unit 1 net /CELL9
+pin J9 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin J9 2 name Pin_2 unit 1 net GND
+pin J9 2 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin J10 1 name Pin_1 unit 1 net +5V
 pin J10 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin J10 2 name Pin_2 unit 1 net GND
 pin J10 2 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin J11 1 name Pin_1 unit 1 net /CELL10
+pin J11 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin J11 2 name Pin_2 unit 1 net GND
+pin J11 2 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin R1 1 name "" unit 1 net /TS4
 pin R1 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin R1 2 name "" unit 1 net GND
@@ -430,6 +544,14 @@ pin R2 1 name "" unit 1 net /TS5
 pin R2 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin R2 2 name "" unit 1 net GND
 pin R2 2 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin R3 1 name "" unit 1 net /TS9
+pin R3 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin R4 1 name "" unit 1 net /TS10
+pin R4 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin TH1 1 name "" unit 1 net /TS6
 pin TH1 1 type = passive @ sch bat-2_thermistor_pins.kicad_sch
 pin TH1 2 name "" unit 1 net GND
@@ -514,6 +636,26 @@ pin U8 4 name BAT unit 1 net /CELL8
 pin U8 4 type = power_out @ sch bat-2_thermistor_pins.kicad_sch
 pin U8 5 name TS unit 1 nc net unconnected-(U8-TS-Pad5)
 pin U8 5 type = input @ sch bat-2_thermistor_pins.kicad_sch
+pin U9 1 name IN unit 1 net +5V
+pin U9 1 type = power_in @ sch bat-2_thermistor_pins.kicad_sch
+pin U9 2 name VSS unit 1 net GND
+pin U9 2 type = power_in @ sch bat-2_thermistor_pins.kicad_sch
+pin U9 3 name OUT unit 1 net /SYS9
+pin U9 3 type = power_out @ sch bat-2_thermistor_pins.kicad_sch
+pin U9 4 name BAT unit 1 net /CELL9
+pin U9 4 type = power_out @ sch bat-2_thermistor_pins.kicad_sch
+pin U9 5 name TS unit 1 net /TS9
+pin U9 5 type = input @ sch bat-2_thermistor_pins.kicad_sch
+pin U10 1 name IN unit 1 net +5V
+pin U10 1 type = power_in @ sch bat-2_thermistor_pins.kicad_sch
+pin U10 2 name VSS unit 1 net GND
+pin U10 2 type = power_in @ sch bat-2_thermistor_pins.kicad_sch
+pin U10 3 name OUT unit 1 net /SYS10
+pin U10 3 type = power_out @ sch bat-2_thermistor_pins.kicad_sch
+pin U10 4 name BAT unit 1 net /CELL10
+pin U10 4 type = power_out @ sch bat-2_thermistor_pins.kicad_sch
+pin U10 5 name TS unit 1 net /TS10
+pin U10 5 type = input @ sch bat-2_thermistor_pins.kicad_sch
 sheet / name "" file bat-2_thermistor_pins.kicad_sch uuid /
 source file bat-2_thermistor_pins.kicad_sch
 source tool kicad

@@ -112,6 +112,13 @@ fn one_word(word: &str, f: &Function, context: &Context) -> Option<Reading> {
     if written == "CSN" && context.stems.contains("CSP") {
         return Some(Reading::sure(PinUse::Sense));
     }
+    // The bank a control pin is for stands before the word on bus drivers (`1DIR`, `2OE`)
+    let banked = written.trim_start_matches(|c: char| c.is_ascii_digit());
+    let written = if matches!(banked, "DIR" | "OE") {
+        banked
+    } else {
+        written
+    };
     let (base, low) = unglued(written, f.low, context);
     select_word(base, low, context)
         .or_else(|| class_word(word, base, low, f, context).map(Reading::sure))

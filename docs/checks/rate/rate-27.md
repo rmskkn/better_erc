@@ -20,7 +20,7 @@
 
 **Example.** A 0603 100 Ω resistor as the pre-charge path of a 470 µF capacitor on a 48 V input: 0.54 J in a few tens of milliseconds, beyond any 0603's pulse curve.
 
-**How to check.** For a resistor that charges or discharges the capacitors of a rail, the pulse starts at `V² / R` and falls exponentially. It heats the resistor as a rectangular pulse of the same power that lasts `R × C / 2`, with the energy `½ C V²`. The check compares that power with the single-pulse curve of the order code, read between the points of its data sheet on logarithmic scales. `pulse_max` is the largest part of the curve to use. A pulse shorter than 10 µs is not judged, and for one longer than 1 s the power at 1 s counts.
+**How to check.** For a resistor that charges or discharges the capacitors of a rail, the pulse starts at `V² / R` and falls exponentially. It heats the resistor as a rectangular pulse of the same power that lasts `R × C / 2`, with the energy `½ C V²`. The check compares that power with the single-pulse curve of the order code, read between the points of its data sheet on logarithmic scales. `pulse_max` is the largest part of the curve to use, 1 by default, which is the curve itself. A pulse shorter than 10 µs is not judged, and for one longer than 1 s the power at 1 s counts.
 
 - **Inrush**: a resistor up to 1 kΩ between two rails, with a transistor or switch beside it that shorts it later. The side that a connector, battery or regulator feeds charges the capacitors of the other side.
 - **Discharge**: a resistor from a rail to ground in series with a transistor or switch, with nothing else on the net between the two.
@@ -30,7 +30,7 @@ A resistor whose data gives no curve is not judged. Gate resistors, and resistor
 
 **Fix.** A pulse-rated part (anti-surge thick film, MELF, wirewound, a ceramic composition resistor for high energy), several in series, or an NTC or active limiter.
 
-**References.** Keys of the [PAS page](../pas/pas-1.md) reference list: V-PULSE12 (also the rectangular pulse equal to an exponential one); V-MELF; P-ERJP; R-ESR; V-ICL (NTC energy ratings).
+**References.** Keys of the [PAS page](../pas/index.md) reference list: V-PULSE12 (also the rectangular pulse equal to an exponential one); V-MELF; P-ERJP; R-ESR; V-ICL (NTC energy ratings).
 
 <!-- berc:generated (written by `just book`) -->
 

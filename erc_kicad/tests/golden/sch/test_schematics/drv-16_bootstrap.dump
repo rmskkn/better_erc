@@ -8,6 +8,18 @@ label / local +12V at 36.83,194.31 net /+12V
 label / local +12V at 36.83,227.33 net /+12V
 label / local +12V at 36.83,232.41 net /+12V
 label / local +12V at 36.83,260.35 net /+12V
+label / local +12V at 40.64,313.69 net /+12V
+label / local +12V at 40.64,318.77 net /+12V
+label / local +12V at 40.64,351.79 net /+12V
+label / local +12V at 40.64,356.87 net /+12V
+label / local +12V at 40.64,389.89 net /+12V
+label / local +12V at 40.64,394.97 net /+12V
+label / local +12V at 40.64,427.99 net /+12V
+label / local +12V at 40.64,433.07 net /+12V
+label / local +12V at 101.6,318.77 net /+12V
+label / local +12V at 101.6,356.87 net /+12V
+label / local +12V at 101.6,394.97 net /+12V
+label / local +12V at 101.6,433.07 net /+12V
 label / local +12V at 144.78,40.64 net /+12V
 label / local +12V at 144.78,73.66 net /+12V
 label / local +12V at 144.78,106.68 net /+12V
@@ -34,6 +46,11 @@ label / local BOOT_6 at 36.83,196.85 net /BOOT_6
 label / local BOOT_6 at 228.6,199.39 net /BOOT_6
 label / local BOOT_7 at 36.83,245.11 net /BOOT_7
 label / local BOOT_7 at 247.65,232.41 net /BOOT_7
+label / local BOOT_9 at 40.64,331.47 net /BOOT_9
+label / local BOOT_10 at 40.64,369.57 net /BOOT_10
+label / local BOOT_11 at 40.64,407.67 net /BOOT_11
+label / local BOOT_11 at 243.84,389.89 net /BOOT_11
+label / local BOOT_12 at 40.64,445.77 net /BOOT_12
 label / local GATE_H1 at 144.78,35.56 net /GATE_H1
 label / local GATE_H1 at 209.55,41.91 net /GATE_H1
 label / local GATE_H2 at 144.78,68.58 net /GATE_H2
@@ -74,6 +91,10 @@ label / local GND at 36.83,234.95 net /GND
 label / local GND at 36.83,262.89 net /GND
 label / local GND at 36.83,267.97 net /GND
 label / local GND at 36.83,273.05 net /GND
+label / local GND at 40.64,321.31 net /GND
+label / local GND at 40.64,359.41 net /GND
+label / local GND at 40.64,397.51 net /GND
+label / local GND at 40.64,435.61 net /GND
 label / local GND at 93.98,38.1 net /GND
 label / local GND at 93.98,71.12 net /GND
 label / local GND at 93.98,104.14 net /GND
@@ -82,6 +103,10 @@ label / local GND at 93.98,170.18 net /GND
 label / local GND at 93.98,203.2 net /GND
 label / local GND at 93.98,236.22 net /GND
 label / local GND at 93.98,269.24 net /GND
+label / local GND at 162.56,316.23 net /GND
+label / local GND at 162.56,354.33 net /GND
+label / local GND at 162.56,392.43 net /GND
+label / local GND at 162.56,430.53 net /GND
 label / local HI_1 at 36.83,31.75 net /HI_1
 label / local HI_2 at 36.83,64.77 net /HI_2
 label / local HI_3 at 36.83,97.79 net /HI_3
@@ -102,7 +127,19 @@ label / local HO_6 at 36.83,199.39 net /HO_6
 label / local HO_6 at 209.55,199.39 net /HO_6
 label / local HO_7 at 36.83,242.57 net /HO_7
 label / local HO_7 at 209.55,232.41 net /HO_7
+label / local HO_9 at 40.64,328.93 net /HO_9
+label / local HO_9 at 101.6,313.69 net /HO_9
+label / local HO_10 at 40.64,367.03 net /HO_10
+label / local HO_10 at 101.6,351.79 net /HO_10
+label / local HO_11 at 40.64,405.13 net /HO_11
+label / local HO_11 at 101.6,389.89 net /HO_11
+label / local HO_12 at 40.64,443.23 net /HO_12
+label / local HO_12 at 101.6,427.99 net /HO_12
 label / local IN_7 at 36.83,229.87 net /IN_7
+label / local IN_9 at 40.64,316.23 net /IN_9
+label / local IN_10 at 40.64,354.33 net /IN_10
+label / local IN_11 at 40.64,392.43 net /IN_11
+label / local IN_12 at 40.64,430.53 net /IN_12
 label / local LI_1 at 36.83,34.29 net /LI_1
 label / local LI_2 at 36.83,67.31 net /LI_2
 label / local LI_3 at 36.83,100.33 net /LI_3
@@ -126,6 +163,14 @@ label / local LO_7 at 36.83,237.49 net /LO_7
 label / local LO_7 at 190.5,232.41 net /LO_7
 label / local LO_8 at 36.83,270.51 net /LO_8
 label / local LO_8 at 190.5,265.43 net /LO_8
+label / local LO_9 at 40.64,323.85 net /LO_9
+label / local LO_9 at 162.56,313.69 net /LO_9
+label / local LO_10 at 40.64,361.95 net /LO_10
+label / local LO_10 at 162.56,351.79 net /LO_10
+label / local LO_11 at 40.64,400.05 net /LO_11
+label / local LO_11 at 162.56,389.89 net /LO_11
+label / local LO_12 at 40.64,438.15 net /LO_12
+label / local LO_12 at 162.56,427.99 net /LO_12
 label / local PHASE_1 at 36.83,41.91 net /PHASE_1
 label / local PHASE_1 at 93.98,40.64 net /PHASE_1
 label / local PHASE_1 at 144.78,38.1 net /PHASE_1
@@ -152,6 +197,19 @@ label / local PHASE_7 at 36.83,240.03 net /PHASE_7
 label / local PHASE_7 at 93.98,238.76 net /PHASE_7
 label / local PHASE_7 at 144.78,236.22 net /PHASE_7
 label / local PHASE_8 at 93.98,271.78 net /PHASE_8
+label / local PHASE_9 at 40.64,326.39 net /PHASE_9
+label / local PHASE_9 at 101.6,316.23 net /PHASE_9
+label / local PHASE_9 at 162.56,318.77 net /PHASE_9
+label / local PHASE_10 at 40.64,364.49 net /PHASE_10
+label / local PHASE_10 at 101.6,354.33 net /PHASE_10
+label / local PHASE_10 at 162.56,356.87 net /PHASE_10
+label / local PHASE_11 at 40.64,402.59 net /PHASE_11
+label / local PHASE_11 at 101.6,392.43 net /PHASE_11
+label / local PHASE_11 at 162.56,394.97 net /PHASE_11
+label / local PHASE_11 at 243.84,397.51 net /PHASE_11
+label / local PHASE_12 at 40.64,440.69 net /PHASE_12
+label / local PHASE_12 at 101.6,430.53 net /PHASE_12
+label / local PHASE_12 at 162.56,433.07 net /PHASE_12
 net /+12V class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
 net /+12V kind named
 net /BOOT_1 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
@@ -168,6 +226,14 @@ net /BOOT_6 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net
 net /BOOT_6 kind named
 net /BOOT_7 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
 net /BOOT_7 kind named
+net /BOOT_9 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /BOOT_9 kind named
+net /BOOT_10 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /BOOT_10 kind named
+net /BOOT_11 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /BOOT_11 kind named
+net /BOOT_12 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /BOOT_12 kind named
 net /GATE_H1 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
 net /GATE_H1 kind named
 net /GATE_H2 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
@@ -226,8 +292,24 @@ net /HO_6 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net c
 net /HO_6 kind named
 net /HO_7 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
 net /HO_7 kind named
+net /HO_9 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /HO_9 kind named
+net /HO_10 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /HO_10 kind named
+net /HO_11 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /HO_11 kind named
+net /HO_12 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /HO_12 kind named
 net /IN_7 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
 net /IN_7 kind named
+net /IN_9 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /IN_9 kind named
+net /IN_10 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /IN_10 kind named
+net /IN_11 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /IN_11 kind named
+net /IN_12 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /IN_12 kind named
 net /LI_1 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
 net /LI_1 kind named
 net /LI_2 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
@@ -258,6 +340,14 @@ net /LO_7 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net c
 net /LO_7 kind named
 net /LO_8 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
 net /LO_8 kind named
+net /LO_9 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /LO_9 kind named
+net /LO_10 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /LO_10 kind named
+net /LO_11 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /LO_11 kind named
+net /LO_12 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /LO_12 kind named
 net /PHASE_1 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
 net /PHASE_1 kind named
 net /PHASE_2 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
@@ -274,6 +364,14 @@ net /PHASE_7 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective ne
 net /PHASE_7 kind named
 net /PHASE_8 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
 net /PHASE_8 kind named
+net /PHASE_9 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /PHASE_9 kind named
+net /PHASE_10 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /PHASE_10 kind named
+net /PHASE_11 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /PHASE_11 kind named
+net /PHASE_12 class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
+net /PHASE_12 kind named
 net unconnected-(U8-HB-Pad8) class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
 net unconnected-(U8-HB-Pad8) kind unconnected
 net unconnected-(U8-HO-Pad7) class = Default @ sch drv-16_bootstrap.kicad_sch note "effective net class"
@@ -285,7 +383,7 @@ part C1 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part C1 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part C1 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part C1 lib Device:C sheet / symbol Device:C
-part C1 unit 1 sheet / uuid d3160059-0000-4000-8000-000000000000 line 393 at 228.6,71.12 rot 0
+part C1 unit 1 sheet / uuid d3160059-0000-4000-8000-000000000000 line 473 at 228.6,71.12 rot 0
 part C1 value = text 100n @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part C2 field Description = Capacitor @ sch drv-16_bootstrap.kicad_sch
 part C2 field Value = 100n @ sch drv-16_bootstrap.kicad_sch
@@ -294,7 +392,7 @@ part C2 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part C2 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part C2 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part C2 lib Device:C sheet / symbol Device:C
-part C2 unit 1 sheet / uuid d3160087-0000-4000-8000-000000000000 line 461 at 228.6,104.14 rot 0
+part C2 unit 1 sheet / uuid d3160087-0000-4000-8000-000000000000 line 541 at 228.6,104.14 rot 0
 part C2 value = text 100n @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part C3 field Description = Capacitor @ sch drv-16_bootstrap.kicad_sch
 part C3 field Value = 100n @ sch drv-16_bootstrap.kicad_sch
@@ -303,7 +401,7 @@ part C3 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part C3 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part C3 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part C3 lib Device:C sheet / symbol Device:C
-part C3 unit 1 sheet / uuid d31600e3-0000-4000-8000-000000000000 line 597 at 228.6,170.18 rot 0
+part C3 unit 1 sheet / uuid d31600e3-0000-4000-8000-000000000000 line 677 at 228.6,170.18 rot 0
 part C3 value = text 100n @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part C4 field Description = Capacitor @ sch drv-16_bootstrap.kicad_sch
 part C4 field Value = 100n @ sch drv-16_bootstrap.kicad_sch
@@ -312,8 +410,17 @@ part C4 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part C4 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part C4 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part C4 lib Device:C sheet / symbol Device:C
-part C4 unit 1 sheet / uuid d3160116-0000-4000-8000-000000000000 line 675 at 228.6,203.2 rot 0
+part C4 unit 1 sheet / uuid d3160116-0000-4000-8000-000000000000 line 755 at 228.6,203.2 rot 0
 part C4 value = text 100n @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part C5 field Description = Capacitor @ sch drv-16_bootstrap.kicad_sch
+part C5 field Value = 100n @ sch drv-16_bootstrap.kicad_sch
+part C5 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part C5 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part C5 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part C5 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000094 line 1017 at 243.84,393.7 rot 0
+part C5 value = text 100n @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part D1 field Description = Diode @ sch drv-16_bootstrap.kicad_sch
 part D1 field Value = D @ sch drv-16_bootstrap.kicad_sch
 part D1 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
@@ -321,7 +428,7 @@ part D1 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part D1 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part D1 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part D1 lib Device:D sheet / symbol Device:D
-part D1 unit 1 sheet / uuid d316002b-0000-4000-8000-000000000000 line 325 at 247.65,38.1 rot 0
+part D1 unit 1 sheet / uuid d316002b-0000-4000-8000-000000000000 line 405 at 247.65,38.1 rot 0
 part D1 value = text D @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part D2 field Description = Diode @ sch drv-16_bootstrap.kicad_sch
 part D2 field Value = D @ sch drv-16_bootstrap.kicad_sch
@@ -330,7 +437,7 @@ part D2 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part D2 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part D2 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part D2 lib Device:D sheet / symbol Device:D
-part D2 unit 1 sheet / uuid d316008c-0000-4000-8000-000000000000 line 471 at 247.65,104.14 rot 0
+part D2 unit 1 sheet / uuid d316008c-0000-4000-8000-000000000000 line 551 at 247.65,104.14 rot 0
 part D2 value = text D @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part D3 field Description = Diode @ sch drv-16_bootstrap.kicad_sch
 part D3 field Value = D @ sch drv-16_bootstrap.kicad_sch
@@ -339,7 +446,7 @@ part D3 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part D3 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part D3 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part D3 lib Device:D sheet / symbol Device:D
-part D3 unit 1 sheet / uuid d31600e8-0000-4000-8000-000000000000 line 607 at 247.65,170.18 rot 0
+part D3 unit 1 sheet / uuid d31600e8-0000-4000-8000-000000000000 line 687 at 247.65,170.18 rot 0
 part D3 value = text D @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part D4 field Description = Diode @ sch drv-16_bootstrap.kicad_sch
 part D4 field Value = D @ sch drv-16_bootstrap.kicad_sch
@@ -348,7 +455,7 @@ part D4 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part D4 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part D4 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part D4 lib Device:D sheet / symbol Device:D
-part D4 unit 1 sheet / uuid d3160144-0000-4000-8000-000000000000 line 743 at 247.65,236.22 rot 0
+part D4 unit 1 sheet / uuid d3160144-0000-4000-8000-000000000000 line 823 at 247.65,236.22 rot 0
 part D4 value = text D @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q1 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q1 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -357,7 +464,7 @@ part Q1 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q1 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q1 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q1 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q1 unit 1 sheet / uuid d316001f-0000-4000-8000-000000000000 line 304 at 165.1,38.1 rot 0
+part Q1 unit 1 sheet / uuid d316001f-0000-4000-8000-000000000000 line 384 at 165.1,38.1 rot 0
 part Q1 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q2 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q2 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -366,7 +473,7 @@ part Q2 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q2 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q2 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q2 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q2 unit 1 sheet / uuid d3160013-0000-4000-8000-000000000000 line 283 at 114.3,38.1 rot 0
+part Q2 unit 1 sheet / uuid d3160013-0000-4000-8000-000000000000 line 363 at 114.3,38.1 rot 0
 part Q2 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q3 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q3 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -375,7 +482,7 @@ part Q3 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q3 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q3 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q3 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q3 unit 1 sheet / uuid d316004d-0000-4000-8000-000000000000 line 372 at 165.1,71.12 rot 0
+part Q3 unit 1 sheet / uuid d316004d-0000-4000-8000-000000000000 line 452 at 165.1,71.12 rot 0
 part Q3 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q4 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q4 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -384,7 +491,7 @@ part Q4 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q4 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q4 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q4 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q4 unit 1 sheet / uuid d3160041-0000-4000-8000-000000000000 line 351 at 114.3,71.12 rot 0
+part Q4 unit 1 sheet / uuid d3160041-0000-4000-8000-000000000000 line 431 at 114.3,71.12 rot 0
 part Q4 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q5 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q5 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -393,7 +500,7 @@ part Q5 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q5 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q5 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q5 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q5 unit 1 sheet / uuid d316007b-0000-4000-8000-000000000000 line 440 at 165.1,104.14 rot 0
+part Q5 unit 1 sheet / uuid d316007b-0000-4000-8000-000000000000 line 520 at 165.1,104.14 rot 0
 part Q5 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q6 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q6 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -402,7 +509,7 @@ part Q6 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q6 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q6 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q6 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q6 unit 1 sheet / uuid d316006f-0000-4000-8000-000000000000 line 419 at 114.3,104.14 rot 0
+part Q6 unit 1 sheet / uuid d316006f-0000-4000-8000-000000000000 line 499 at 114.3,104.14 rot 0
 part Q6 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q7 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q7 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -411,7 +518,7 @@ part Q7 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q7 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q7 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q7 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q7 unit 1 sheet / uuid d31600ae-0000-4000-8000-000000000000 line 518 at 165.1,137.16 rot 0
+part Q7 unit 1 sheet / uuid d31600ae-0000-4000-8000-000000000000 line 598 at 165.1,137.16 rot 0
 part Q7 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q8 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q8 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -420,7 +527,7 @@ part Q8 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q8 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q8 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q8 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q8 unit 1 sheet / uuid d31600a2-0000-4000-8000-000000000000 line 497 at 114.3,137.16 rot 0
+part Q8 unit 1 sheet / uuid d31600a2-0000-4000-8000-000000000000 line 577 at 114.3,137.16 rot 0
 part Q8 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q9 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q9 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -429,7 +536,7 @@ part Q9 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q9 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q9 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q9 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q9 unit 1 sheet / uuid d31600d7-0000-4000-8000-000000000000 line 576 at 165.1,170.18 rot 0
+part Q9 unit 1 sheet / uuid d31600d7-0000-4000-8000-000000000000 line 656 at 165.1,170.18 rot 0
 part Q9 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q10 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q10 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -438,7 +545,7 @@ part Q10 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q10 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q10 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q10 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q10 unit 1 sheet / uuid d31600cb-0000-4000-8000-000000000000 line 555 at 114.3,170.18 rot 0
+part Q10 unit 1 sheet / uuid d31600cb-0000-4000-8000-000000000000 line 635 at 114.3,170.18 rot 0
 part Q10 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q11 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q11 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -447,7 +554,7 @@ part Q11 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q11 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q11 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q11 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q11 unit 1 sheet / uuid d316010a-0000-4000-8000-000000000000 line 654 at 165.1,203.2 rot 0
+part Q11 unit 1 sheet / uuid d316010a-0000-4000-8000-000000000000 line 734 at 165.1,203.2 rot 0
 part Q11 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q12 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q12 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -456,7 +563,7 @@ part Q12 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q12 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q12 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q12 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q12 unit 1 sheet / uuid d31600fe-0000-4000-8000-000000000000 line 633 at 114.3,203.2 rot 0
+part Q12 unit 1 sheet / uuid d31600fe-0000-4000-8000-000000000000 line 713 at 114.3,203.2 rot 0
 part Q12 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q13 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q13 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -465,7 +572,7 @@ part Q13 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q13 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q13 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q13 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q13 unit 1 sheet / uuid d3160138-0000-4000-8000-000000000000 line 722 at 165.1,236.22 rot 0
+part Q13 unit 1 sheet / uuid d3160138-0000-4000-8000-000000000000 line 802 at 165.1,236.22 rot 0
 part Q13 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q14 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q14 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -474,7 +581,7 @@ part Q14 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q14 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q14 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q14 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q14 unit 1 sheet / uuid d316012c-0000-4000-8000-000000000000 line 701 at 114.3,236.22 rot 0
+part Q14 unit 1 sheet / uuid d316012c-0000-4000-8000-000000000000 line 781 at 114.3,236.22 rot 0
 part Q14 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part Q16 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
 part Q16 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
@@ -483,8 +590,80 @@ part Q16 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part Q16 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part Q16 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part Q16 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
-part Q16 unit 1 sheet / uuid d3160158-0000-4000-8000-000000000000 line 769 at 114.3,269.24 rot 0
+part Q16 unit 1 sheet / uuid d3160158-0000-4000-8000-000000000000 line 849 at 114.3,269.24 rot 0
 part Q16 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part Q17 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
+part Q17 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
+part Q17 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part Q17 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part Q17 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part Q17 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part Q17 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q17 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000018 line 893 at 121.92,316.23 rot 0
+part Q17 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part Q18 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
+part Q18 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
+part Q18 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part Q18 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part Q18 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part Q18 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part Q18 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q18 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000025 line 906 at 182.88,316.23 rot 0
+part Q18 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part Q19 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
+part Q19 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
+part Q19 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part Q19 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part Q19 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part Q19 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part Q19 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q19 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000049 line 942 at 121.92,354.33 rot 0
+part Q19 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part Q20 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
+part Q20 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
+part Q20 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part Q20 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part Q20 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part Q20 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part Q20 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q20 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000056 line 955 at 182.88,354.33 rot 0
+part Q20 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part Q21 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
+part Q21 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
+part Q21 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part Q21 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part Q21 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part Q21 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part Q21 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q21 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000080 line 991 at 121.92,392.43 rot 0
+part Q21 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part Q22 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
+part Q22 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
+part Q22 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part Q22 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part Q22 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part Q22 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part Q22 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q22 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000087 line 1004 at 182.88,392.43 rot 0
+part Q22 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part Q23 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
+part Q23 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
+part Q23 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part Q23 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part Q23 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part Q23 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part Q23 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q23 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000116 line 1051 at 121.92,430.53 rot 0
+part Q23 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part Q24 field Description = "N-channel MOSFET" @ sch drv-16_bootstrap.kicad_sch
+part Q24 field Value = NMOS @ sch drv-16_bootstrap.kicad_sch
+part Q24 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part Q24 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part Q24 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part Q24 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part Q24 lib Transistor_FET:NMOS sheet / symbol Transistor_FET:NMOS
+part Q24 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000123 line 1064 at 182.88,430.53 rot 0
+part Q24 value = text NMOS @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R1 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R1 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
 part R1 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
@@ -492,7 +671,7 @@ part R1 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R1 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R1 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid d3160026-0000-4000-8000-000000000000 line 315 at 209.55,38.1 rot 0
+part R1 unit 1 sheet / uuid d3160026-0000-4000-8000-000000000000 line 395 at 209.55,38.1 rot 0
 part R1 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R2 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R2 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -501,7 +680,7 @@ part R2 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R2 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R2 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid d316001a-0000-4000-8000-000000000000 line 294 at 190.5,38.1 rot 0
+part R2 unit 1 sheet / uuid d316001a-0000-4000-8000-000000000000 line 374 at 190.5,38.1 rot 0
 part R2 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R3 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R3 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -510,7 +689,7 @@ part R3 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R3 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R3 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid d3160054-0000-4000-8000-000000000000 line 383 at 209.55,71.12 rot 0
+part R3 unit 1 sheet / uuid d3160054-0000-4000-8000-000000000000 line 463 at 209.55,71.12 rot 0
 part R3 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R4 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R4 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -519,7 +698,7 @@ part R4 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R4 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R4 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R4 lib Device:R sheet / symbol Device:R
-part R4 unit 1 sheet / uuid d3160048-0000-4000-8000-000000000000 line 362 at 190.5,71.12 rot 0
+part R4 unit 1 sheet / uuid d3160048-0000-4000-8000-000000000000 line 442 at 190.5,71.12 rot 0
 part R4 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R5 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R5 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -528,7 +707,7 @@ part R5 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R5 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R5 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R5 lib Device:R sheet / symbol Device:R
-part R5 unit 1 sheet / uuid d3160082-0000-4000-8000-000000000000 line 451 at 209.55,104.14 rot 0
+part R5 unit 1 sheet / uuid d3160082-0000-4000-8000-000000000000 line 531 at 209.55,104.14 rot 0
 part R5 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R6 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R6 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -537,7 +716,7 @@ part R6 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R6 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R6 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R6 lib Device:R sheet / symbol Device:R
-part R6 unit 1 sheet / uuid d3160076-0000-4000-8000-000000000000 line 430 at 190.5,104.14 rot 0
+part R6 unit 1 sheet / uuid d3160076-0000-4000-8000-000000000000 line 510 at 190.5,104.14 rot 0
 part R6 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R7 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R7 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -546,7 +725,7 @@ part R7 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R7 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R7 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R7 lib Device:R sheet / symbol Device:R
-part R7 unit 1 sheet / uuid d31600b5-0000-4000-8000-000000000000 line 529 at 209.55,137.16 rot 0
+part R7 unit 1 sheet / uuid d31600b5-0000-4000-8000-000000000000 line 609 at 209.55,137.16 rot 0
 part R7 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R8 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R8 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -555,7 +734,7 @@ part R8 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R8 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R8 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R8 lib Device:R sheet / symbol Device:R
-part R8 unit 1 sheet / uuid d31600a9-0000-4000-8000-000000000000 line 508 at 190.5,137.16 rot 0
+part R8 unit 1 sheet / uuid d31600a9-0000-4000-8000-000000000000 line 588 at 190.5,137.16 rot 0
 part R8 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R9 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R9 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -564,7 +743,7 @@ part R9 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R9 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R9 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R9 lib Device:R sheet / symbol Device:R
-part R9 unit 1 sheet / uuid d31600de-0000-4000-8000-000000000000 line 587 at 209.55,170.18 rot 0
+part R9 unit 1 sheet / uuid d31600de-0000-4000-8000-000000000000 line 667 at 209.55,170.18 rot 0
 part R9 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R10 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R10 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -573,7 +752,7 @@ part R10 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R10 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R10 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R10 lib Device:R sheet / symbol Device:R
-part R10 unit 1 sheet / uuid d31600d2-0000-4000-8000-000000000000 line 566 at 190.5,170.18 rot 0
+part R10 unit 1 sheet / uuid d31600d2-0000-4000-8000-000000000000 line 646 at 190.5,170.18 rot 0
 part R10 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R11 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R11 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -582,7 +761,7 @@ part R11 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R11 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R11 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R11 lib Device:R sheet / symbol Device:R
-part R11 unit 1 sheet / uuid d3160111-0000-4000-8000-000000000000 line 665 at 209.55,203.2 rot 0
+part R11 unit 1 sheet / uuid d3160111-0000-4000-8000-000000000000 line 745 at 209.55,203.2 rot 0
 part R11 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R12 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R12 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -591,7 +770,7 @@ part R12 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R12 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R12 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R12 lib Device:R sheet / symbol Device:R
-part R12 unit 1 sheet / uuid d3160105-0000-4000-8000-000000000000 line 644 at 190.5,203.2 rot 0
+part R12 unit 1 sheet / uuid d3160105-0000-4000-8000-000000000000 line 724 at 190.5,203.2 rot 0
 part R12 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R13 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R13 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -600,7 +779,7 @@ part R13 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R13 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R13 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R13 lib Device:R sheet / symbol Device:R
-part R13 unit 1 sheet / uuid d316013f-0000-4000-8000-000000000000 line 733 at 209.55,236.22 rot 0
+part R13 unit 1 sheet / uuid d316013f-0000-4000-8000-000000000000 line 813 at 209.55,236.22 rot 0
 part R13 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R14 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R14 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -609,7 +788,7 @@ part R14 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R14 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R14 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R14 lib Device:R sheet / symbol Device:R
-part R14 unit 1 sheet / uuid d3160133-0000-4000-8000-000000000000 line 712 at 190.5,236.22 rot 0
+part R14 unit 1 sheet / uuid d3160133-0000-4000-8000-000000000000 line 792 at 190.5,236.22 rot 0
 part R14 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part R16 field Description = Resistor @ sch drv-16_bootstrap.kicad_sch
 part R16 field Value = 10 @ sch drv-16_bootstrap.kicad_sch
@@ -618,7 +797,7 @@ part R16 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part R16 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part R16 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part R16 lib Device:R sheet / symbol Device:R
-part R16 unit 1 sheet / uuid d316015f-0000-4000-8000-000000000000 line 780 at 190.5,269.24 rot 0
+part R16 unit 1 sheet / uuid d316015f-0000-4000-8000-000000000000 line 860 at 190.5,269.24 rot 0
 part R16 value = text 10 @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part U1 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
 part U1 field Value = LM5109B @ sch drv-16_bootstrap.kicad_sch
@@ -627,7 +806,7 @@ part U1 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part U1 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part U1 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part U1 lib Driver_FET:LM5109B sheet / symbol Driver_FET:LM5109B
-part U1 unit 1 sheet / uuid d3160002-0000-4000-8000-000000000000 line 267 at 57.15,38.1 rot 0
+part U1 unit 1 sheet / uuid d3160002-0000-4000-8000-000000000000 line 347 at 57.15,38.1 rot 0
 part U1 value = text LM5109B @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part U2 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
 part U2 field Value = LM5109B @ sch drv-16_bootstrap.kicad_sch
@@ -636,7 +815,7 @@ part U2 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part U2 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part U2 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part U2 lib Driver_FET:LM5109B sheet / symbol Driver_FET:LM5109B
-part U2 unit 1 sheet / uuid d3160030-0000-4000-8000-000000000000 line 335 at 57.15,71.12 rot 0
+part U2 unit 1 sheet / uuid d3160030-0000-4000-8000-000000000000 line 415 at 57.15,71.12 rot 0
 part U2 value = text LM5109B @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part U3 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
 part U3 field Value = LM5109B @ sch drv-16_bootstrap.kicad_sch
@@ -645,7 +824,7 @@ part U3 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part U3 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part U3 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part U3 lib Driver_FET:LM5109B sheet / symbol Driver_FET:LM5109B
-part U3 unit 1 sheet / uuid d316005e-0000-4000-8000-000000000000 line 403 at 57.15,104.14 rot 0
+part U3 unit 1 sheet / uuid d316005e-0000-4000-8000-000000000000 line 483 at 57.15,104.14 rot 0
 part U3 value = text LM5109B @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part U4 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
 part U4 field Value = LM5109B @ sch drv-16_bootstrap.kicad_sch
@@ -654,7 +833,7 @@ part U4 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part U4 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part U4 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part U4 lib Driver_FET:LM5109B sheet / symbol Driver_FET:LM5109B
-part U4 unit 1 sheet / uuid d3160091-0000-4000-8000-000000000000 line 481 at 57.15,137.16 rot 0
+part U4 unit 1 sheet / uuid d3160091-0000-4000-8000-000000000000 line 561 at 57.15,137.16 rot 0
 part U4 value = text LM5109B @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part U5 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
 part U5 field Value = LM5109B @ sch drv-16_bootstrap.kicad_sch
@@ -663,7 +842,7 @@ part U5 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part U5 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part U5 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part U5 lib Driver_FET:LM5109B sheet / symbol Driver_FET:LM5109B
-part U5 unit 1 sheet / uuid d31600ba-0000-4000-8000-000000000000 line 539 at 57.15,170.18 rot 0
+part U5 unit 1 sheet / uuid d31600ba-0000-4000-8000-000000000000 line 619 at 57.15,170.18 rot 0
 part U5 value = text LM5109B @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part U6 field Description = "Half-bridge gate driver with a bootstrap diode" @ sch drv-16_bootstrap.kicad_sch
 part U6 field Value = UCC27211A @ sch drv-16_bootstrap.kicad_sch
@@ -672,7 +851,7 @@ part U6 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part U6 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part U6 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part U6 lib Driver_FET:UCC27211A sheet / symbol Driver_FET:UCC27211A
-part U6 unit 1 sheet / uuid d31600ed-0000-4000-8000-000000000000 line 617 at 57.15,203.2 rot 0
+part U6 unit 1 sheet / uuid d31600ed-0000-4000-8000-000000000000 line 697 at 57.15,203.2 rot 0
 part U6 value = text UCC27211A @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part U7 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
 part U7 field Value = HALF_BRIDGE @ sch drv-16_bootstrap.kicad_sch
@@ -681,7 +860,7 @@ part U7 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part U7 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part U7 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part U7 lib Driver_FET:HALF_BRIDGE sheet / symbol Driver_FET:HALF_BRIDGE
-part U7 unit 1 sheet / uuid d316011b-0000-4000-8000-000000000000 line 685 at 57.15,236.22 rot 0
+part U7 unit 1 sheet / uuid d316011b-0000-4000-8000-000000000000 line 765 at 57.15,236.22 rot 0
 part U7 value = text HALF_BRIDGE @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 part U8 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
 part U8 field Value = LM5109B @ sch drv-16_bootstrap.kicad_sch
@@ -690,8 +869,44 @@ part U8 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
 part U8 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
 part U8 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
 part U8 lib Driver_FET:LM5109B sheet / symbol Driver_FET:LM5109B
-part U8 unit 1 sheet / uuid d3160149-0000-4000-8000-000000000000 line 753 at 57.15,269.24 rot 0
+part U8 unit 1 sheet / uuid d3160149-0000-4000-8000-000000000000 line 833 at 57.15,269.24 rot 0
 part U8 value = text LM5109B @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part U9 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
+part U9 field Value = HALF_BRIDGE_BST @ sch drv-16_bootstrap.kicad_sch
+part U9 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part U9 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part U9 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part U9 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part U9 lib Driver_FET:HALF_BRIDGE_BST sheet / symbol Driver_FET:HALF_BRIDGE_BST
+part U9 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000001 line 870 at 60.96,322.58 rot 0
+part U9 value = text HALF_BRIDGE_BST @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part U10 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
+part U10 field Value = HALF_BRIDGE_VBOOT @ sch drv-16_bootstrap.kicad_sch
+part U10 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part U10 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part U10 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part U10 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part U10 lib Driver_FET:HALF_BRIDGE_VBOOT sheet / symbol Driver_FET:HALF_BRIDGE_VBOOT
+part U10 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000032 line 919 at 60.96,360.68 rot 0
+part U10 value = text HALF_BRIDGE_VBOOT @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part U11 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
+part U11 field Value = HALF_BRIDGE_BOOT @ sch drv-16_bootstrap.kicad_sch
+part U11 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part U11 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part U11 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part U11 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part U11 lib Driver_FET:HALF_BRIDGE_BOOT sheet / symbol Driver_FET:HALF_BRIDGE_BOOT
+part U11 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000063 line 968 at 60.96,398.78 rot 0
+part U11 value = text HALF_BRIDGE_BOOT @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
+part U12 field Description = "Half-bridge gate driver" @ sch drv-16_bootstrap.kicad_sch
+part U12 field Value = HALF_BRIDGE_VOUT @ sch drv-16_bootstrap.kicad_sch
+part U12 flag dnp = no @ sch drv-16_bootstrap.kicad_sch
+part U12 flag exclude_from_sim = no @ sch drv-16_bootstrap.kicad_sch
+part U12 flag in_bom = yes @ sch drv-16_bootstrap.kicad_sch
+part U12 flag on_board = yes @ sch drv-16_bootstrap.kicad_sch
+part U12 lib Driver_FET:HALF_BRIDGE_VOUT sheet / symbol Driver_FET:HALF_BRIDGE_VOUT
+part U12 unit 1 sheet / uuid d3160001-0000-4000-8000-000000000099 line 1028 at 60.96,436.88 rot 0
+part U12 value = text HALF_BRIDGE_VOUT @ sch drv-16_bootstrap.kicad_sch note "from the Value field"
 pin C1 1 name "" unit 1 net /BOOT_2
 pin C1 1 type = passive @ sch drv-16_bootstrap.kicad_sch
 pin C1 2 name "" unit 1 net /PHASE_2
@@ -708,6 +923,10 @@ pin C4 1 name "" unit 1 net /BOOT_6
 pin C4 1 type = passive @ sch drv-16_bootstrap.kicad_sch
 pin C4 2 name "" unit 1 net /PHASE_6
 pin C4 2 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin C5 1 name "" unit 1 net /BOOT_11
+pin C5 1 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin C5 2 name "" unit 1 net /PHASE_11
+pin C5 2 type = passive @ sch drv-16_bootstrap.kicad_sch
 pin D1 1 name K unit 1 net /BOOT_1
 pin D1 1 type = passive @ sch drv-16_bootstrap.kicad_sch
 pin D1 2 name A unit 1 net /+12V
@@ -814,6 +1033,54 @@ pin Q16 2 name S unit 1 net /GND
 pin Q16 2 type = passive @ sch drv-16_bootstrap.kicad_sch
 pin Q16 3 name D unit 1 net /PHASE_8
 pin Q16 3 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q17 1 name G unit 1 net /HO_9
+pin Q17 1 type = input @ sch drv-16_bootstrap.kicad_sch
+pin Q17 2 name S unit 1 net /PHASE_9
+pin Q17 2 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q17 3 name D unit 1 net /+12V
+pin Q17 3 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q18 1 name G unit 1 net /LO_9
+pin Q18 1 type = input @ sch drv-16_bootstrap.kicad_sch
+pin Q18 2 name S unit 1 net /GND
+pin Q18 2 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q18 3 name D unit 1 net /PHASE_9
+pin Q18 3 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q19 1 name G unit 1 net /HO_10
+pin Q19 1 type = input @ sch drv-16_bootstrap.kicad_sch
+pin Q19 2 name S unit 1 net /PHASE_10
+pin Q19 2 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q19 3 name D unit 1 net /+12V
+pin Q19 3 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q20 1 name G unit 1 net /LO_10
+pin Q20 1 type = input @ sch drv-16_bootstrap.kicad_sch
+pin Q20 2 name S unit 1 net /GND
+pin Q20 2 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q20 3 name D unit 1 net /PHASE_10
+pin Q20 3 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q21 1 name G unit 1 net /HO_11
+pin Q21 1 type = input @ sch drv-16_bootstrap.kicad_sch
+pin Q21 2 name S unit 1 net /PHASE_11
+pin Q21 2 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q21 3 name D unit 1 net /+12V
+pin Q21 3 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q22 1 name G unit 1 net /LO_11
+pin Q22 1 type = input @ sch drv-16_bootstrap.kicad_sch
+pin Q22 2 name S unit 1 net /GND
+pin Q22 2 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q22 3 name D unit 1 net /PHASE_11
+pin Q22 3 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q23 1 name G unit 1 net /HO_12
+pin Q23 1 type = input @ sch drv-16_bootstrap.kicad_sch
+pin Q23 2 name S unit 1 net /PHASE_12
+pin Q23 2 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q23 3 name D unit 1 net /+12V
+pin Q23 3 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q24 1 name G unit 1 net /LO_12
+pin Q24 1 type = input @ sch drv-16_bootstrap.kicad_sch
+pin Q24 2 name S unit 1 net /GND
+pin Q24 2 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin Q24 3 name D unit 1 net /PHASE_12
+pin Q24 3 type = passive @ sch drv-16_bootstrap.kicad_sch
 pin R1 1 name "" unit 1 net /HO_1
 pin R1 1 type = passive @ sch drv-16_bootstrap.kicad_sch
 pin R1 2 name "" unit 1 net /GATE_H1
@@ -1002,6 +1269,70 @@ pin U8 7 name HO unit 1 net unconnected-(U8-HO-Pad7)
 pin U8 7 type = output @ sch drv-16_bootstrap.kicad_sch
 pin U8 8 name HB unit 1 net unconnected-(U8-HB-Pad8)
 pin U8 8 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin U9 1 name VCC unit 1 net /+12V
+pin U9 1 type = power_in @ sch drv-16_bootstrap.kicad_sch
+pin U9 2 name IN unit 1 net /IN_9
+pin U9 2 type = input @ sch drv-16_bootstrap.kicad_sch
+pin U9 3 name ~{SD} unit 1 net /+12V
+pin U9 3 type = input @ sch drv-16_bootstrap.kicad_sch
+pin U9 4 name COM unit 1 net /GND
+pin U9 4 type = power_in @ sch drv-16_bootstrap.kicad_sch
+pin U9 5 name LO unit 1 net /LO_9
+pin U9 5 type = output @ sch drv-16_bootstrap.kicad_sch
+pin U9 6 name SW unit 1 net /PHASE_9
+pin U9 6 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin U9 7 name HO unit 1 net /HO_9
+pin U9 7 type = output @ sch drv-16_bootstrap.kicad_sch
+pin U9 8 name BST unit 1 net /BOOT_9
+pin U9 8 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin U10 1 name VCC unit 1 net /+12V
+pin U10 1 type = power_in @ sch drv-16_bootstrap.kicad_sch
+pin U10 2 name IN unit 1 net /IN_10
+pin U10 2 type = input @ sch drv-16_bootstrap.kicad_sch
+pin U10 3 name ~{SD} unit 1 net /+12V
+pin U10 3 type = input @ sch drv-16_bootstrap.kicad_sch
+pin U10 4 name COM unit 1 net /GND
+pin U10 4 type = power_in @ sch drv-16_bootstrap.kicad_sch
+pin U10 5 name LO unit 1 net /LO_10
+pin U10 5 type = output @ sch drv-16_bootstrap.kicad_sch
+pin U10 6 name BRIDGE unit 1 net /PHASE_10
+pin U10 6 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin U10 7 name HO unit 1 net /HO_10
+pin U10 7 type = output @ sch drv-16_bootstrap.kicad_sch
+pin U10 8 name VBOOT unit 1 net /BOOT_10
+pin U10 8 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin U11 1 name VCC unit 1 net /+12V
+pin U11 1 type = power_in @ sch drv-16_bootstrap.kicad_sch
+pin U11 2 name IN unit 1 net /IN_11
+pin U11 2 type = input @ sch drv-16_bootstrap.kicad_sch
+pin U11 3 name ~{SD} unit 1 net /+12V
+pin U11 3 type = input @ sch drv-16_bootstrap.kicad_sch
+pin U11 4 name COM unit 1 net /GND
+pin U11 4 type = power_in @ sch drv-16_bootstrap.kicad_sch
+pin U11 5 name LO unit 1 net /LO_11
+pin U11 5 type = output @ sch drv-16_bootstrap.kicad_sch
+pin U11 6 name OUT unit 1 net /PHASE_11
+pin U11 6 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin U11 7 name HO unit 1 net /HO_11
+pin U11 7 type = output @ sch drv-16_bootstrap.kicad_sch
+pin U11 8 name BOOT unit 1 net /BOOT_11
+pin U11 8 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin U12 1 name VCC unit 1 net /+12V
+pin U12 1 type = power_in @ sch drv-16_bootstrap.kicad_sch
+pin U12 2 name IN unit 1 net /IN_12
+pin U12 2 type = input @ sch drv-16_bootstrap.kicad_sch
+pin U12 3 name ~{SD} unit 1 net /+12V
+pin U12 3 type = input @ sch drv-16_bootstrap.kicad_sch
+pin U12 4 name COM unit 1 net /GND
+pin U12 4 type = power_in @ sch drv-16_bootstrap.kicad_sch
+pin U12 5 name LO unit 1 net /LO_12
+pin U12 5 type = output @ sch drv-16_bootstrap.kicad_sch
+pin U12 6 name OUT unit 1 net /PHASE_12
+pin U12 6 type = passive @ sch drv-16_bootstrap.kicad_sch
+pin U12 7 name HO unit 1 net /HO_12
+pin U12 7 type = output @ sch drv-16_bootstrap.kicad_sch
+pin U12 8 name VBOOT unit 1 net /BOOT_12
+pin U12 8 type = passive @ sch drv-16_bootstrap.kicad_sch
 sheet / name "" file drv-16_bootstrap.kicad_sch uuid /
 source file drv-16_bootstrap.kicad_sch
 source tool kicad
@@ -1044,6 +1375,62 @@ symbol Driver_FET:HALF_BRIDGE pin 6 unit 1 body 1 name VS type passive style lin
 symbol Driver_FET:HALF_BRIDGE pin 7 unit 1 body 1 name HO type output style line
 symbol Driver_FET:HALF_BRIDGE pin 8 unit 1 body 1 name VB type passive style line
 symbol Driver_FET:HALF_BRIDGE units 1
+symbol Driver_FET:HALF_BRIDGE_BOOT description "Half-bridge gate driver"
+symbol Driver_FET:HALF_BRIDGE_BOOT field Description "Half-bridge gate driver"
+symbol Driver_FET:HALF_BRIDGE_BOOT field Reference U
+symbol Driver_FET:HALF_BRIDGE_BOOT field Value HALF_BRIDGE_BOOT
+symbol Driver_FET:HALF_BRIDGE_BOOT hash 54b965c5f0334791
+symbol Driver_FET:HALF_BRIDGE_BOOT pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Driver_FET:HALF_BRIDGE_BOOT pin 2 unit 1 body 1 name IN type input style line
+symbol Driver_FET:HALF_BRIDGE_BOOT pin 3 unit 1 body 1 name ~{SD} type input style line
+symbol Driver_FET:HALF_BRIDGE_BOOT pin 4 unit 1 body 1 name COM type power_in style line
+symbol Driver_FET:HALF_BRIDGE_BOOT pin 5 unit 1 body 1 name LO type output style line
+symbol Driver_FET:HALF_BRIDGE_BOOT pin 6 unit 1 body 1 name OUT type passive style line
+symbol Driver_FET:HALF_BRIDGE_BOOT pin 7 unit 1 body 1 name HO type output style line
+symbol Driver_FET:HALF_BRIDGE_BOOT pin 8 unit 1 body 1 name BOOT type passive style line
+symbol Driver_FET:HALF_BRIDGE_BOOT units 1
+symbol Driver_FET:HALF_BRIDGE_BST description "Half-bridge gate driver"
+symbol Driver_FET:HALF_BRIDGE_BST field Description "Half-bridge gate driver"
+symbol Driver_FET:HALF_BRIDGE_BST field Reference U
+symbol Driver_FET:HALF_BRIDGE_BST field Value HALF_BRIDGE_BST
+symbol Driver_FET:HALF_BRIDGE_BST hash 8c230178c1b3ace0
+symbol Driver_FET:HALF_BRIDGE_BST pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Driver_FET:HALF_BRIDGE_BST pin 2 unit 1 body 1 name IN type input style line
+symbol Driver_FET:HALF_BRIDGE_BST pin 3 unit 1 body 1 name ~{SD} type input style line
+symbol Driver_FET:HALF_BRIDGE_BST pin 4 unit 1 body 1 name COM type power_in style line
+symbol Driver_FET:HALF_BRIDGE_BST pin 5 unit 1 body 1 name LO type output style line
+symbol Driver_FET:HALF_BRIDGE_BST pin 6 unit 1 body 1 name SW type passive style line
+symbol Driver_FET:HALF_BRIDGE_BST pin 7 unit 1 body 1 name HO type output style line
+symbol Driver_FET:HALF_BRIDGE_BST pin 8 unit 1 body 1 name BST type passive style line
+symbol Driver_FET:HALF_BRIDGE_BST units 1
+symbol Driver_FET:HALF_BRIDGE_VBOOT description "Half-bridge gate driver"
+symbol Driver_FET:HALF_BRIDGE_VBOOT field Description "Half-bridge gate driver"
+symbol Driver_FET:HALF_BRIDGE_VBOOT field Reference U
+symbol Driver_FET:HALF_BRIDGE_VBOOT field Value HALF_BRIDGE_VBOOT
+symbol Driver_FET:HALF_BRIDGE_VBOOT hash 3d05ab60b7b3fcce
+symbol Driver_FET:HALF_BRIDGE_VBOOT pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Driver_FET:HALF_BRIDGE_VBOOT pin 2 unit 1 body 1 name IN type input style line
+symbol Driver_FET:HALF_BRIDGE_VBOOT pin 3 unit 1 body 1 name ~{SD} type input style line
+symbol Driver_FET:HALF_BRIDGE_VBOOT pin 4 unit 1 body 1 name COM type power_in style line
+symbol Driver_FET:HALF_BRIDGE_VBOOT pin 5 unit 1 body 1 name LO type output style line
+symbol Driver_FET:HALF_BRIDGE_VBOOT pin 6 unit 1 body 1 name BRIDGE type passive style line
+symbol Driver_FET:HALF_BRIDGE_VBOOT pin 7 unit 1 body 1 name HO type output style line
+symbol Driver_FET:HALF_BRIDGE_VBOOT pin 8 unit 1 body 1 name VBOOT type passive style line
+symbol Driver_FET:HALF_BRIDGE_VBOOT units 1
+symbol Driver_FET:HALF_BRIDGE_VOUT description "Half-bridge gate driver"
+symbol Driver_FET:HALF_BRIDGE_VOUT field Description "Half-bridge gate driver"
+symbol Driver_FET:HALF_BRIDGE_VOUT field Reference U
+symbol Driver_FET:HALF_BRIDGE_VOUT field Value HALF_BRIDGE_VOUT
+symbol Driver_FET:HALF_BRIDGE_VOUT hash 4bc5a203a1c409ef
+symbol Driver_FET:HALF_BRIDGE_VOUT pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Driver_FET:HALF_BRIDGE_VOUT pin 2 unit 1 body 1 name IN type input style line
+symbol Driver_FET:HALF_BRIDGE_VOUT pin 3 unit 1 body 1 name ~{SD} type input style line
+symbol Driver_FET:HALF_BRIDGE_VOUT pin 4 unit 1 body 1 name COM type power_in style line
+symbol Driver_FET:HALF_BRIDGE_VOUT pin 5 unit 1 body 1 name LO type output style line
+symbol Driver_FET:HALF_BRIDGE_VOUT pin 6 unit 1 body 1 name OUT type passive style line
+symbol Driver_FET:HALF_BRIDGE_VOUT pin 7 unit 1 body 1 name HO type output style line
+symbol Driver_FET:HALF_BRIDGE_VOUT pin 8 unit 1 body 1 name VBOOT type passive style line
+symbol Driver_FET:HALF_BRIDGE_VOUT units 1
 symbol Driver_FET:LM5109B description "Half-bridge gate driver"
 symbol Driver_FET:LM5109B field Description "Half-bridge gate driver"
 symbol Driver_FET:LM5109B field Reference U

@@ -6,6 +6,7 @@ use crate::meta::*;
 use crate::{Ctx, Finding};
 use erc_analysis::conduction::{Element, Mode};
 use erc_analysis::pins::TransistorPins;
+use erc_analysis::power_tree::{Span, VoltageBy};
 use erc_analysis::value::format_si;
 use erc_model::{NetId, PartId, PinId, Provenance, Unit};
 use std::collections::{BTreeMap, BTreeSet};
@@ -127,9 +128,9 @@ fn blocked(cx: &Ctx, part: PartId, t: &TransistorPins) -> Option<Blocked> {
     if source == drain {
         return None;
     }
-    let ends: Vec<End> = [source, drain]
+    let ends: Vec<End> = [(source, drain), (drain, source)]
         .into_iter()
-        .filter_map(|net| end(cx, part, net))
+        .filter_map(|(net, other)| end(cx, part, net, other))
         .collect();
     let high = ends.iter().map(|e| e.max).fold(0.0, f64::max);
     let low = ends.iter().map(|e| e.min).fold(0.0, f64::min);
@@ -150,7 +151,8 @@ fn single_net(cx: &Ctx, pins: &[PinId]) -> Option<NetId> {
     nets.first().copied().filter(|_| nets.len() == 1)
 }
 
-fn end(cx: &Ctx, part: PartId, net: NetId) -> Option<End> {
+/// The voltages of one end of the channel of `part`; `other` is its other end
+fn end(cx: &Ctx, part: PartId, net: NetId, other: NetId) -> Option<End> {
     if cx.power().is_ground(net) {
         return Some(End {
             net,
@@ -159,7 +161,15 @@ fn end(cx: &Ctx, part: PartId, net: NetId) -> Option<End> {
             rail: None,
         });
     }
-    if let Some(voltage) = cx.power_tree().voltage(net) {
+    let switched = switched_to(cx, net, other);
+    // A switching node has the voltage of its rail through the inductor only on average
+    let passes_higher = |voltage: &(Span, VoltageBy)| {
+        matches!(voltage.1, VoltageBy::Passed(_))
+            && switched.is_some_and(|(_, volts)| volts > voltage.0.max)
+    };
+    if let Some(voltage) = cx.power_tree().voltage(net)
+        && !passes_higher(&voltage.value)
+    {
         let span = voltage.value.0;
         return Some(End {
             net,
@@ -171,13 +181,39 @@ fn end(cx: &Ctx, part: PartId, net: NetId) -> Option<End> {
     if cx.power().is_rail(net) {
         return None;
     }
-    let (rail, volts) = pulled_to(cx, part, net)?;
+    let (rail, volts) = [switched, pulled_to(cx, part, net)]
+        .into_iter()
+        .flatten()
+        .max_by(|a, b| a.1.total_cmp(&b.1))?;
     Some(End {
         net,
         min: 0.0,
         max: volts,
         rail: Some(rail),
     })
+}
+
+/// The highest rail that another MOSFET connects `net` to, the high side of a half-bridge for one: the net gets there
+/// whatever else is on it. A source follower, whose gate a zener holds, stays below its rail.
+fn switched_to(cx: &Ctx, net: NetId, other: NetId) -> Option<(NetId, f64)> {
+    let graph = cx.conduction();
+    let power = cx.power();
+    graph
+        .edges_at(net)
+        .filter(|e| cx.classes().get(e.part).is_mosfet())
+        .filter(|e| match e.element {
+            Element::Transistor {
+                control: Some(gate),
+            } => !graph
+                .edges_at(gate)
+                .any(|g| g.element == Element::Zener && power.is_ground(g.far(gate))),
+            _ => false,
+        })
+        .map(|e| e.far(net))
+        .filter(|far| *far != other && !power.is_ground(*far))
+        .filter_map(|far| Some((far, cx.power_tree().volts_max(far)?)))
+        .filter(|(_, volts)| *volts > 0.0)
+        .max_by(|a, b| a.1.total_cmp(&b.1))
 }
 
 /// The highest rail that a load, a pull-up or a diode ties `net` to, which is where the net goes when the transistor
@@ -286,12 +322,17 @@ mod tests {
 
     #[test]
     fn ratings_below_the_blocked_voltage() {
-        // Q1 20 V behind a load on +24V; Q3 30 V on +28V, short of the margin. Right or not judged: Q2 (60 V), Q4
-        // (30 V on +12V), Q5 (a divider sets its drain), Q6 (a zener clamps its drain)
+        // Q1 20 V behind a load on +24V; Q8 20 V under the high side of a 24 V half-bridge; Q3 30 V on +28V, short of
+        // the margin. Right or not judged: Q2 (60 V), Q4 (30 V on +12V), Q5 (a divider sets its drain), Q6 (a zener
+        // clamps its drain), Q7 (60 V), Q9 and Q10 (as Q7 and Q8 on +12V)
         let found = crate::testing::fingerprints(&Rate4, "rate-4_mosfet_vds");
         assert_eq!(
             found,
-            ["RATE-4:net +28V|part Q3", "RATE-4:net /LOAD1|part Q1"],
+            [
+                "RATE-4:net +28V|part Q3",
+                "RATE-4:net /LOAD1|part Q1",
+                "RATE-4:net /SW7|part Q8",
+            ],
             "{found:?}"
         );
     }

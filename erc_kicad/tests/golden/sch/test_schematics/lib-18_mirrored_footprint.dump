@@ -27,6 +27,10 @@ fp U4 gfx F.CrtYd width 0.05 rect 111,111 119,119
 fp U4 lib Fixture:WLCSP-4_0.8x0.8mm_Layout2x2_P0.4mm value IC4 side front at 115,115 rot 0 mount smd
 fp U4 text F.Fab IC4 at 115,115 size 1
 fp U4 text F.SilkS U4 at 115,115 size 1
+fp U5 gfx F.CrtYd width 0.05 rect 141,111 149,119
+fp U5 lib Fixture:LFCSP-8_3x3mm_FromBelow value IC8 side front at 145,115 rot 0 mount smd
+fp U5 text F.Fab IC8 at 145,115 size 1
+fp U5 text F.SilkS U5 at 145,115 size 1
 layout file lib-18_mirrored_footprint.kicad_pcb
 net unconnected-(J1-Pin_1-Pad1) class = Default @ sch lib-18_mirrored_footprint.kicad_sch note "effective net class"
 net unconnected-(J1-Pin_1-Pad1) kind unconnected
@@ -96,6 +100,22 @@ net unconnected-(U4-IO2-PadB1) class = Default @ sch lib-18_mirrored_footprint.k
 net unconnected-(U4-IO2-PadB1) kind unconnected
 net unconnected-(U4-VDD-PadA1) class = Default @ sch lib-18_mirrored_footprint.kicad_sch note "effective net class"
 net unconnected-(U4-VDD-PadA1) kind unconnected
+net unconnected-(U5-GND-Pad8) class = Default @ sch lib-18_mirrored_footprint.kicad_sch note "effective net class"
+net unconnected-(U5-GND-Pad8) kind unconnected
+net unconnected-(U5-IO1-Pad2) class = Default @ sch lib-18_mirrored_footprint.kicad_sch note "effective net class"
+net unconnected-(U5-IO1-Pad2) kind unconnected
+net unconnected-(U5-IO2-Pad3) class = Default @ sch lib-18_mirrored_footprint.kicad_sch note "effective net class"
+net unconnected-(U5-IO2-Pad3) kind unconnected
+net unconnected-(U5-IO3-Pad4) class = Default @ sch lib-18_mirrored_footprint.kicad_sch note "effective net class"
+net unconnected-(U5-IO3-Pad4) kind unconnected
+net unconnected-(U5-IO4-Pad5) class = Default @ sch lib-18_mirrored_footprint.kicad_sch note "effective net class"
+net unconnected-(U5-IO4-Pad5) kind unconnected
+net unconnected-(U5-IO5-Pad6) class = Default @ sch lib-18_mirrored_footprint.kicad_sch note "effective net class"
+net unconnected-(U5-IO5-Pad6) kind unconnected
+net unconnected-(U5-IO6-Pad7) class = Default @ sch lib-18_mirrored_footprint.kicad_sch note "effective net class"
+net unconnected-(U5-IO6-Pad7) kind unconnected
+net unconnected-(U5-VDD-Pad1) class = Default @ sch lib-18_mirrored_footprint.kicad_sch note "effective net class"
+net unconnected-(U5-VDD-Pad1) kind unconnected
 pad J1 1 kind thru_hole shape rect at 130,115 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
 pad J1 2 kind thru_hole shape oval at 132.54,115 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
 pad J1 3 kind thru_hole shape oval at 132.54,117.54 rot 0 size 1.7,1.7 drill 1,1 layers *.Cu,*.Mask
@@ -130,6 +150,14 @@ pad U4 A1 kind smd shape circle at 114.8,114.8 rot 0 size 0.2,0.2 layers F.Cu,F.
 pad U4 A2 kind smd shape circle at 115.2,114.8 rot 0 size 0.2,0.2 layers F.Cu,F.Paste,F.Mask
 pad U4 B1 kind smd shape circle at 114.8,115.2 rot 0 size 0.2,0.2 layers F.Cu,F.Paste,F.Mask
 pad U4 B2 kind smd shape circle at 115.2,115.2 rot 0 size 0.2,0.2 layers F.Cu,F.Paste,F.Mask
+pad U5 1 kind smd shape rect at 147.475,113.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 2 kind smd shape rect at 147.475,114.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 3 kind smd shape rect at 147.475,115.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 4 kind smd shape rect at 147.475,116.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 5 kind smd shape rect at 142.525,116.905 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 6 kind smd shape rect at 142.525,115.635 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 7 kind smd shape rect at 142.525,114.365 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
+pad U5 8 kind smd shape rect at 142.525,113.095 rot 0 size 1.95,0.6 layers F.Cu,F.Paste,F.Mask
 part J1 field Footprint = Fixture:Header_2x02_Clockwise @ sch lib-18_mirrored_footprint.kicad_sch
 part J1 field Value = HDR4 @ sch lib-18_mirrored_footprint.kicad_sch
 part J1 flag dnp = no @ sch lib-18_mirrored_footprint.kicad_sch
@@ -193,6 +221,15 @@ part U4 flag on_board = yes @ sch lib-18_mirrored_footprint.kicad_sch
 part U4 lib Fixture:IC4 sheet / symbol Fixture:IC4
 part U4 unit 1 sheet / uuid 1b180000-0000-4000-8000-000000000033 line 112 at 101.6,101.6 rot 0
 part U4 value = text IC4 @ sch lib-18_mirrored_footprint.kicad_sch note "from the Value field"
+part U5 field Footprint = Fixture:LFCSP-8_3x3mm_FromBelow @ sch lib-18_mirrored_footprint.kicad_sch
+part U5 field Value = IC8 @ sch lib-18_mirrored_footprint.kicad_sch
+part U5 flag dnp = no @ sch lib-18_mirrored_footprint.kicad_sch
+part U5 flag exclude_from_sim = no @ sch lib-18_mirrored_footprint.kicad_sch
+part U5 flag in_bom = yes @ sch lib-18_mirrored_footprint.kicad_sch
+part U5 flag on_board = yes @ sch lib-18_mirrored_footprint.kicad_sch
+part U5 lib Fixture:IC8 sheet / symbol Fixture:IC8
+part U5 unit 1 sheet / uuid 1b180000-0000-4000-8000-000000000043 line 130 at 203.2,101.6 rot 0
+part U5 value = text IC8 @ sch lib-18_mirrored_footprint.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net unconnected-(J1-Pin_1-Pad1)
 pin J1 1 type = passive @ sch lib-18_mirrored_footprint.kicad_sch
 pin J1 2 name Pin_2 unit 1 net unconnected-(J1-Pin_2-Pad2)
@@ -261,6 +298,22 @@ pin U4 B1 name IO2 unit 1 net unconnected-(U4-IO2-PadB1)
 pin U4 B1 type = bidirectional @ sch lib-18_mirrored_footprint.kicad_sch
 pin U4 B2 name GND unit 1 net unconnected-(U4-GND-PadB2)
 pin U4 B2 type = power_in @ sch lib-18_mirrored_footprint.kicad_sch
+pin U5 1 name VDD unit 1 net unconnected-(U5-VDD-Pad1)
+pin U5 1 type = power_in @ sch lib-18_mirrored_footprint.kicad_sch
+pin U5 2 name IO1 unit 1 net unconnected-(U5-IO1-Pad2)
+pin U5 2 type = bidirectional @ sch lib-18_mirrored_footprint.kicad_sch
+pin U5 3 name IO2 unit 1 net unconnected-(U5-IO2-Pad3)
+pin U5 3 type = bidirectional @ sch lib-18_mirrored_footprint.kicad_sch
+pin U5 4 name IO3 unit 1 net unconnected-(U5-IO3-Pad4)
+pin U5 4 type = bidirectional @ sch lib-18_mirrored_footprint.kicad_sch
+pin U5 5 name IO4 unit 1 net unconnected-(U5-IO4-Pad5)
+pin U5 5 type = bidirectional @ sch lib-18_mirrored_footprint.kicad_sch
+pin U5 6 name IO5 unit 1 net unconnected-(U5-IO5-Pad6)
+pin U5 6 type = bidirectional @ sch lib-18_mirrored_footprint.kicad_sch
+pin U5 7 name IO6 unit 1 net unconnected-(U5-IO6-Pad7)
+pin U5 7 type = bidirectional @ sch lib-18_mirrored_footprint.kicad_sch
+pin U5 8 name GND unit 1 net unconnected-(U5-GND-Pad8)
+pin U5 8 type = power_in @ sch lib-18_mirrored_footprint.kicad_sch
 sheet / name "" file lib-18_mirrored_footprint.kicad_sch uuid /
 source file lib-18_mirrored_footprint.kicad_pcb
 source file lib-18_mirrored_footprint.kicad_sch

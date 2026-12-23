@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** GPIO pins (`NET-7`) of MCUs, SoCs and FPGAs whose footprint is a leadless package (QFN, DFN, BGA, LGA, CSP), and the test points and headers on their nets.
+**Looks at.** GPIO pins (`NET-7`) of MCUs, SoCs and FPGAs whose footprint is a leadless package (QFN, DFN, SON, MLF, BGA, LGA, CSP), and the test points and headers on their nets.
 
 **What it catches.** A controller with free GPIOs under a leadless package, and no GPIO of it on a pad for spare use. One finding for the controller, however many pins are free. In a package with leads a wire can be soldered to the pin itself, so nothing is reported there.
 
@@ -39,6 +39,10 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
   suggestion DBG-23 #7bq    U1.4 (PA1) and U1.6 (PA3) are free, and no GPIO of U1 is on a test point or header for spare use: in its package (QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm) none can be reached for a rework
                             part U1
                             related: pin U1.4, pin U1.6
+                            fix: a test point, or a pad of an unfitted header, on one or two of the free GPIOs
+  suggestion DBG-23 #nv3    U6.4 (PA1), U6.5 (PA2) and U6.6 (PA3) are free, and no GPIO of U6 is on a test point or header for spare use: in its package (WSON-8-1EP_3x3mm_P0.5mm_EP1.6x2.0mm) none can be reached for a rework
+                            part U6
+                            related: pin U6.4, pin U6.5, pin U6.6
                             fix: a test point, or a pad of an unfitted header, on one or two of the free GPIOs
 ```
 

@@ -54,6 +54,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a load switch with output discharge in the card's supply, its enable on a GPIO with a pull to off, and the card's lines low or floating while it is off
 ```
 
-MEM-12 also fires on the test schematics of other checks: `conn-18_supply_next_to_ground`, `dbg-13_card_without_warning`, `dbg-13_watched_input`.
+MEM-12 also fires on the test schematics of other checks: `conn-18_supply_next_to_ground`, `dbg-13_card_without_warning`, `dbg-13_watched_input`, `seq-3_card_supply`.
 
 <!-- berc:generated-end -->

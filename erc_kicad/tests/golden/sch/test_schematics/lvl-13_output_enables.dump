@@ -67,6 +67,7 @@ label / local SW_EN at 205.74,45.72 net /SW_EN
 label / local SW_EN at 274.32,41.91 net /SW_EN
 label / power +1V8 at 30.48,81.28 net +1V8
 label / power +1V8 at 30.48,121.92 net +1V8
+label / power +1V8 at 57.15,187.96 net +1V8
 label / power +1V8 at 88.9,81.28 net +1V8
 label / power +1V8 at 88.9,121.92 net +1V8
 label / power +1V8 at 147.32,81.28 net +1V8
@@ -75,6 +76,9 @@ label / power +1V8 at 147.32,121.92 net +1V8
 label / power +1V8 at 147.32,132.08 net +1V8
 label / power +1V8 at 167.64,40.64 net +1V8
 label / power +1V8 at 205.74,121.92 net +1V8
+label / power +3V3 at 13.97,193.04 net +3V3
+label / power +3V3 at 19.05,190.5 net +3V3
+label / power +3V3 at 24.13,187.96 net +3V3
 label / power +3V3 at 30.48,40.64 net +3V3
 label / power +3V3 at 50.8,81.28 net +3V3
 label / power +3V3 at 50.8,121.92 net +3V3
@@ -88,6 +92,8 @@ label / power +3V3_SW at 109.22,121.92 net +3V3_SW
 label / power +3V3_SW at 167.64,81.28 net +3V3_SW
 label / power +3V3_SW at 226.06,40.64 net +3V3_SW
 label / power +3V3_SW at 274.32,82.55 net +3V3_SW
+label / power GND at 19.05,198.12 net GND
+label / power GND at 24.13,195.58 net GND
 label / power GND at 30.48,43.18 net GND
 label / power GND at 30.48,83.82 net GND
 label / power GND at 30.48,124.46 net GND
@@ -177,13 +183,31 @@ net unconnected-(U2-OE-Pad6) class = Default @ sch lvl-13_output_enables.kicad_s
 net unconnected-(U2-OE-Pad6) kind unconnected
 net unconnected-(U8-OE-Pad6) class = Default @ sch lvl-13_output_enables.kicad_sch note "effective net class"
 net unconnected-(U8-OE-Pad6) kind unconnected
+net unconnected-(U11-1A1-Pad4) class = Default @ sch lvl-13_output_enables.kicad_sch note "effective net class"
+net unconnected-(U11-1A1-Pad4) kind unconnected
+net unconnected-(U11-1A2-Pad5) class = Default @ sch lvl-13_output_enables.kicad_sch note "effective net class"
+net unconnected-(U11-1A2-Pad5) kind unconnected
+net unconnected-(U11-1B1-Pad13) class = Default @ sch lvl-13_output_enables.kicad_sch note "effective net class"
+net unconnected-(U11-1B1-Pad13) kind unconnected
+net unconnected-(U11-1B2-Pad12) class = Default @ sch lvl-13_output_enables.kicad_sch note "effective net class"
+net unconnected-(U11-1B2-Pad12) kind unconnected
+net unconnected-(U11-2A1-Pad6) class = Default @ sch lvl-13_output_enables.kicad_sch note "effective net class"
+net unconnected-(U11-2A1-Pad6) kind unconnected
+net unconnected-(U11-2A2-Pad7) class = Default @ sch lvl-13_output_enables.kicad_sch note "effective net class"
+net unconnected-(U11-2A2-Pad7) kind unconnected
+net unconnected-(U11-2B1-Pad11) class = Default @ sch lvl-13_output_enables.kicad_sch note "effective net class"
+net unconnected-(U11-2B1-Pad11) kind unconnected
+net unconnected-(U11-2B2-Pad10) class = Default @ sch lvl-13_output_enables.kicad_sch note "effective net class"
+net unconnected-(U11-2B2-Pad10) kind unconnected
+net unconnected-(U11-2~{OE}-Pad14) class = Default @ sch lvl-13_output_enables.kicad_sch note "effective net class"
+net unconnected-(U11-2~{OE}-Pad14) kind unconnected
 part J1 field Value = "+3V3 in" @ sch lvl-13_output_enables.kicad_sch
 part J1 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
 part J1 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J1 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J1 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J1 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J1 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000014 line 175 at 99.06,45.72 rot 0
+part J1 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000014 line 200 at 99.06,45.72 rot 0
 part J1 value = qty 3.3 V @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J2 field Value = A @ sch lvl-13_output_enables.kicad_sch
 part J2 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -191,7 +215,7 @@ part J2 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J2 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J2 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J2 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000069 line 315 at 35.56,104.14 rot 0
+part J2 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000069 line 340 at 35.56,104.14 rot 0
 part J2 value = text A @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J3 field Value = B @ sch lvl-13_output_enables.kicad_sch
 part J3 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -199,7 +223,7 @@ part J3 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J3 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J3 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J3 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000074 line 325 at 55.88,104.14 rot 0
+part J3 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000074 line 350 at 55.88,104.14 rot 0
 part J3 value = text B @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J4 field Value = A @ sch lvl-13_output_enables.kicad_sch
 part J4 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -207,7 +231,7 @@ part J4 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J4 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J4 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J4 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J4 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000100 line 376 at 93.98,104.14 rot 0
+part J4 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000100 line 401 at 93.98,104.14 rot 0
 part J4 value = text A @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J5 field Value = B @ sch lvl-13_output_enables.kicad_sch
 part J5 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -215,7 +239,7 @@ part J5 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J5 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J5 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J5 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J5 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000105 line 386 at 114.3,104.14 rot 0
+part J5 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000105 line 411 at 114.3,104.14 rot 0
 part J5 value = text B @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J6 field Value = A @ sch lvl-13_output_enables.kicad_sch
 part J6 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -223,7 +247,7 @@ part J6 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J6 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J6 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J6 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J6 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000132 line 443 at 152.4,104.14 rot 0
+part J6 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000132 line 468 at 152.4,104.14 rot 0
 part J6 value = text A @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J7 field Value = B @ sch lvl-13_output_enables.kicad_sch
 part J7 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -231,7 +255,7 @@ part J7 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J7 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J7 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J7 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J7 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000137 line 453 at 172.72,104.14 rot 0
+part J7 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000137 line 478 at 172.72,104.14 rot 0
 part J7 value = text B @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J8 field Value = A @ sch lvl-13_output_enables.kicad_sch
 part J8 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -239,7 +263,7 @@ part J8 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J8 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J8 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J8 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J8 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000163 line 504 at 35.56,144.78 rot 0
+part J8 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000163 line 529 at 35.56,144.78 rot 0
 part J8 value = text A @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J9 field Value = B @ sch lvl-13_output_enables.kicad_sch
 part J9 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -247,7 +271,7 @@ part J9 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J9 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J9 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J9 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J9 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000168 line 514 at 55.88,144.78 rot 0
+part J9 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000168 line 539 at 55.88,144.78 rot 0
 part J9 value = text B @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J10 field Value = A @ sch lvl-13_output_enables.kicad_sch
 part J10 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -255,7 +279,7 @@ part J10 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J10 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J10 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J10 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J10 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000194 line 565 at 93.98,144.78 rot 0
+part J10 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000194 line 590 at 93.98,144.78 rot 0
 part J10 value = text A @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J11 field Value = B @ sch lvl-13_output_enables.kicad_sch
 part J11 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -263,7 +287,7 @@ part J11 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J11 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J11 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J11 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J11 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000199 line 575 at 114.3,144.78 rot 0
+part J11 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000199 line 600 at 114.3,144.78 rot 0
 part J11 value = text B @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J12 field Value = A @ sch lvl-13_output_enables.kicad_sch
 part J12 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -271,7 +295,7 @@ part J12 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J12 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J12 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J12 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J12 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000226 line 632 at 152.4,144.78 rot 0
+part J12 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000226 line 657 at 152.4,144.78 rot 0
 part J12 value = text A @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J13 field Value = B @ sch lvl-13_output_enables.kicad_sch
 part J13 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -279,7 +303,7 @@ part J13 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J13 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J13 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J13 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J13 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000231 line 642 at 172.72,144.78 rot 0
+part J13 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000231 line 667 at 172.72,144.78 rot 0
 part J13 value = text B @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J14 field Value = A @ sch lvl-13_output_enables.kicad_sch
 part J14 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -287,7 +311,7 @@ part J14 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J14 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J14 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J14 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J14 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000256 line 692 at 210.82,144.78 rot 0
+part J14 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000256 line 717 at 210.82,144.78 rot 0
 part J14 value = text A @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part J15 field Value = B @ sch lvl-13_output_enables.kicad_sch
 part J15 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -295,7 +319,7 @@ part J15 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part J15 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part J15 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part J15 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
-part J15 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000261 line 702 at 231.14,144.78 rot 0
+part J15 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000261 line 727 at 231.14,144.78 rot 0
 part J15 value = text B @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part R1 field Value = 100k @ sch lvl-13_output_enables.kicad_sch
 part R1 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -303,7 +327,7 @@ part R1 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part R1 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part R1 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part R1 lib Device:R sheet / symbol Device:R
-part R1 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000043 line 259 at 274.32,45.72 rot 0
+part R1 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000043 line 284 at 274.32,45.72 rot 0
 part R1 value = text 100k @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part R2 field Value = 10k @ sch lvl-13_output_enables.kicad_sch
 part R2 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -311,7 +335,7 @@ part R2 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part R2 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part R2 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part R2 lib Device:R sheet / symbol Device:R
-part R2 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000266 line 712 at 215.9,86.36 rot 0
+part R2 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000266 line 737 at 215.9,86.36 rot 0
 part R2 value = text 10k @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part R3 field Value = 10k @ sch lvl-13_output_enables.kicad_sch
 part R3 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -319,7 +343,7 @@ part R3 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part R3 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part R3 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part R3 lib Device:R sheet / symbol Device:R
-part R3 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000272 line 728 at 274.32,86.36 rot 0
+part R3 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000272 line 753 at 274.32,86.36 rot 0
 part R3 value = text 10k @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part U1 field Value = STM32G0B1 @ sch lvl-13_output_enables.kicad_sch
 part U1 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -327,7 +351,7 @@ part U1 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part U1 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part U1 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part U1 lib MCU_Fixture:MCU_Pins sheet / symbol MCU_Fixture:MCU_Pins
-part U1 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000001 line 147 at 40.64,45.72 rot 0
+part U1 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000001 line 172 at 40.64,45.72 rot 0
 part U1 value = text STM32G0B1 @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part U2 field Value = TXS0102 @ sch lvl-13_output_enables.kicad_sch
 part U2 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -335,7 +359,7 @@ part U2 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part U2 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part U2 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part U2 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
-part U2 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000050 line 276 at 40.64,86.36 rot 0
+part U2 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000050 line 301 at 40.64,86.36 rot 0
 part U2 value = text TXS0102 @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part U3 field Value = TXS0102 @ sch lvl-13_output_enables.kicad_sch
 part U3 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -343,7 +367,7 @@ part U3 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part U3 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part U3 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part U3 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
-part U3 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000080 line 336 at 99.06,86.36 rot 0
+part U3 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000080 line 361 at 99.06,86.36 rot 0
 part U3 value = text TXS0102 @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part U4 field Value = TXS0102 @ sch lvl-13_output_enables.kicad_sch
 part U4 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -351,7 +375,7 @@ part U4 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part U4 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part U4 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part U4 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
-part U4 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000111 line 397 at 157.48,86.36 rot 0
+part U4 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000111 line 422 at 157.48,86.36 rot 0
 part U4 value = text TXS0102 @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part U5 field Value = TXS0102 @ sch lvl-13_output_enables.kicad_sch
 part U5 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -359,7 +383,7 @@ part U5 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part U5 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part U5 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part U5 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
-part U5 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000143 line 464 at 40.64,127 rot 0
+part U5 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000143 line 489 at 40.64,127 rot 0
 part U5 value = text TXS0102 @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part U6 field Value = TXS0102 @ sch lvl-13_output_enables.kicad_sch
 part U6 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -367,7 +391,7 @@ part U6 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part U6 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part U6 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part U6 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
-part U6 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000174 line 525 at 99.06,127 rot 0
+part U6 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000174 line 550 at 99.06,127 rot 0
 part U6 value = text TXS0102 @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part U7 field Value = TXS0102 @ sch lvl-13_output_enables.kicad_sch
 part U7 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -375,7 +399,7 @@ part U7 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part U7 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part U7 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part U7 lib Logic_LevelTranslator:Auto_OE_Test sheet / symbol Logic_LevelTranslator:Auto_OE_Test
-part U7 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000205 line 586 at 157.48,127 rot 0
+part U7 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000205 line 611 at 157.48,127 rot 0
 part U7 value = text TXS0102 @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part U8 field Value = TXU0304 @ sch lvl-13_output_enables.kicad_sch
 part U8 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -383,7 +407,7 @@ part U8 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part U8 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part U8 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part U8 lib Logic_LevelTranslator:Fixed_OE_Test sheet / symbol Logic_LevelTranslator:Fixed_OE_Test
-part U8 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000237 line 653 at 215.9,127 rot 0
+part U8 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000237 line 678 at 215.9,127 rot 0
 part U8 value = text TXU0304 @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part U9 field Value = LoadSwitch_Test @ sch lvl-13_output_enables.kicad_sch
 part U9 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -391,7 +415,7 @@ part U9 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part U9 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part U9 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part U9 lib Power_Fixture:LoadSwitch_Out sheet / symbol Power_Fixture:LoadSwitch_Out
-part U9 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000031 line 227 at 215.9,45.72 rot 0
+part U9 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000031 line 252 at 215.9,45.72 rot 0
 part U9 value = text LoadSwitch_Test @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 part U10 field Value = "LDO 1.8V" @ sch lvl-13_output_enables.kicad_sch
 part U10 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
@@ -399,8 +423,16 @@ part U10 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
 part U10 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
 part U10 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
 part U10 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
-part U10 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000021 line 197 at 157.48,45.72 rot 0
+part U10 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000021 line 222 at 157.48,45.72 rot 0
 part U10 value = text "LDO 1.8V" @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
+part U11 field Value = SN74AVC4T245PWR @ sch lvl-13_output_enables.kicad_sch
+part U11 flag dnp = no @ sch lvl-13_output_enables.kicad_sch
+part U11 flag exclude_from_sim = no @ sch lvl-13_output_enables.kicad_sch
+part U11 flag in_bom = yes @ sch lvl-13_output_enables.kicad_sch
+part U11 flag on_board = yes @ sch lvl-13_output_enables.kicad_sch
+part U11 lib Logic_LevelTranslator:SN74AVC4T245 sheet / symbol Logic_LevelTranslator:SN74AVC4T245
+part U11 unit 1 sheet / uuid 12c13001-0000-4000-8000-000000000279 line 770 at 40.64,195.58 rot 0
+part U11 value = text SN74AVC4T245PWR @ sch lvl-13_output_enables.kicad_sch note "from the Value field"
 pin J1 1 name Pin_1 unit 1 net +3V3
 pin J1 1 type = passive @ sch lvl-13_output_enables.kicad_sch
 pin J1 2 name Pin_2 unit 1 net GND
@@ -609,6 +641,36 @@ pin U10 2 name GND unit 1 net GND
 pin U10 2 type = power_in @ sch lvl-13_output_enables.kicad_sch
 pin U10 3 name VOUT unit 1 net +1V8
 pin U10 3 type = power_out @ sch lvl-13_output_enables.kicad_sch
+pin U11 1 name VCCA unit 1 net +3V3
+pin U11 1 type = power_in @ sch lvl-13_output_enables.kicad_sch
+pin U11 2 name 1DIR unit 1 net +3V3
+pin U11 2 type = input @ sch lvl-13_output_enables.kicad_sch
+pin U11 3 name 2DIR unit 1 net +3V3
+pin U11 3 type = input @ sch lvl-13_output_enables.kicad_sch
+pin U11 4 name 1A1 unit 1 net unconnected-(U11-1A1-Pad4)
+pin U11 4 type = bidirectional @ sch lvl-13_output_enables.kicad_sch
+pin U11 5 name 1A2 unit 1 net unconnected-(U11-1A2-Pad5)
+pin U11 5 type = bidirectional @ sch lvl-13_output_enables.kicad_sch
+pin U11 6 name 2A1 unit 1 net unconnected-(U11-2A1-Pad6)
+pin U11 6 type = bidirectional @ sch lvl-13_output_enables.kicad_sch
+pin U11 7 name 2A2 unit 1 net unconnected-(U11-2A2-Pad7)
+pin U11 7 type = bidirectional @ sch lvl-13_output_enables.kicad_sch
+pin U11 8 name GND unit 1 net GND
+pin U11 8 type = power_in @ sch lvl-13_output_enables.kicad_sch
+pin U11 10 name 2B2 unit 1 net unconnected-(U11-2B2-Pad10)
+pin U11 10 type = bidirectional @ sch lvl-13_output_enables.kicad_sch
+pin U11 11 name 2B1 unit 1 net unconnected-(U11-2B1-Pad11)
+pin U11 11 type = bidirectional @ sch lvl-13_output_enables.kicad_sch
+pin U11 12 name 1B2 unit 1 net unconnected-(U11-1B2-Pad12)
+pin U11 12 type = bidirectional @ sch lvl-13_output_enables.kicad_sch
+pin U11 13 name 1B1 unit 1 net unconnected-(U11-1B1-Pad13)
+pin U11 13 type = bidirectional @ sch lvl-13_output_enables.kicad_sch
+pin U11 14 name 2~{OE} unit 1 net unconnected-(U11-2~{OE}-Pad14)
+pin U11 14 type = input @ sch lvl-13_output_enables.kicad_sch
+pin U11 15 name 1~{OE} unit 1 net GND
+pin U11 15 type = input @ sch lvl-13_output_enables.kicad_sch
+pin U11 16 name VCCB unit 1 net +1V8
+pin U11 16 type = power_in @ sch lvl-13_output_enables.kicad_sch
 sheet / name "" file lvl-13_output_enables.kicad_sch uuid /
 source file lvl-13_output_enables.kicad_sch
 source tool kicad
@@ -657,6 +719,27 @@ symbol Logic_LevelTranslator:Fixed_OE_Test pin 6 unit 1 body 1 name OE type inpu
 symbol Logic_LevelTranslator:Fixed_OE_Test pin 7 unit 1 body 1 name B1Y type output style line
 symbol Logic_LevelTranslator:Fixed_OE_Test pin 8 unit 1 body 1 name B2Y type output style line
 symbol Logic_LevelTranslator:Fixed_OE_Test units 1
+symbol Logic_LevelTranslator:SN74AVC4T245 description "4-Bit Dual-Supply Bus Transceiver with direction control"
+symbol Logic_LevelTranslator:SN74AVC4T245 field Description "4-Bit Dual-Supply Bus Transceiver with direction control"
+symbol Logic_LevelTranslator:SN74AVC4T245 field Reference U
+symbol Logic_LevelTranslator:SN74AVC4T245 field Value SN74AVC4T245
+symbol Logic_LevelTranslator:SN74AVC4T245 hash 94473d2cb79084df
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 1 unit 1 body 1 name VCCA type power_in style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 2 unit 1 body 1 name 1DIR type input style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 3 unit 1 body 1 name 2DIR type input style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 4 unit 1 body 1 name 1A1 type bidirectional style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 5 unit 1 body 1 name 1A2 type bidirectional style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 6 unit 1 body 1 name 2A1 type bidirectional style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 7 unit 1 body 1 name 2A2 type bidirectional style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 8 unit 1 body 1 name GND type power_in style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 10 unit 1 body 1 name 2B2 type bidirectional style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 11 unit 1 body 1 name 2B1 type bidirectional style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 12 unit 1 body 1 name 1B2 type bidirectional style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 13 unit 1 body 1 name 1B1 type bidirectional style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 14 unit 1 body 1 name 2~{OE} type input style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 15 unit 1 body 1 name 1~{OE} type input style line
+symbol Logic_LevelTranslator:SN74AVC4T245 pin 16 unit 1 body 1 name VCCB type power_in style line
+symbol Logic_LevelTranslator:SN74AVC4T245 units 1
 symbol MCU_Fixture:MCU_Pins description "Microcontroller, test symbol"
 symbol MCU_Fixture:MCU_Pins field Description "Microcontroller, test symbol"
 symbol MCU_Fixture:MCU_Pins field Reference U

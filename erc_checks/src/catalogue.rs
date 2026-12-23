@@ -419,7 +419,7 @@ mod tests {
             !text.contains('`') && !text.contains("**") && !text.contains("<a "),
             "{text}"
         );
-        let planned = explain("LEAK-6").unwrap();
+        let planned = explain("SEQ-1").unwrap();
         assert!(!planned.implemented);
         assert!(
             planned

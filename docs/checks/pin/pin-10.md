@@ -24,9 +24,9 @@
 
 The project file has to state a current: `[nets."NAME"] current`. Without one the check does not run. It goes through the fuse when the fuse is the only way into the net's rail: no regulator on that side and no path around it. A current stated for the net in front counts when nothing else takes any of it. When the direction is not clear, nothing is reported.
 
-The hottest ambient is the `max` of `[intent] ambient`. Above 25 °C the hold current is read on a straight line between the datasheet's values at room temperature and at 85 °C, and the finding is an estimate. Without an ambient, the value at room temperature counts.
+The hottest ambient is the `max` of `[intent] ambient`. Above 25 °C the hold current is read on a straight line through the datasheet's values at room temperature and at 85 °C, and on past 85 °C, and the finding is an estimate. Without an ambient, the value at room temperature counts.
 
-A fuse that is not in the part data is not judged. A supply that has to be more accurate than `max_drop` allows is not known to the check: set a lower `max_drop` for such a board.
+A fuse that is not in the part data is not judged. A supply that has to be more accurate than `max_drop` allows is not known to the check: set a lower `max_drop` for such a board. The 5 % is a chosen value.
 
 **Fix.** A PTC with a hold current above the worst-case load at the hottest ambient, or an eFuse whose current limit is accurate and whose on-resistance is milliohms.
 
@@ -56,7 +56,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
 ```text
   warning    PIN-10 #8vv    F1 (MF-MSMF010) carries the 120 mA of +3V3_A and holds only 59.2 mA at 60 °C: it can trip in normal use (estimate)
                             net +3V3, net +3V3_A, part F1
-                            F1 hold current at 60 °C = 59.2 mA (assumed on a line between MFMSMF electrical characteristics p. 1, 23 °C and MFMSMF thermal derating table p. 9, 85 °C)
+                            F1 hold current at 60 °C = 59.2 mA (assumed on a line through MFMSMF electrical characteristics p. 1, 23 °C and MFMSMF thermal derating table p. 9, 85 °C)
                             ambient = 60 °C (project pin-10_polyfuse_hold.berc.toml intent.ambient)
                             +3V3_A current = 120 mA (project pin-10_polyfuse_hold.berc.toml nets."+3V3_A".current)
                             fix: a fuse that holds the load's current at the hottest ambient, or an eFuse with a set current limit
@@ -71,7 +71,7 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:97bcbc585733e843
   warning    PIN-10 #9zw    F2 (MF-MSMF110/16) carries the 900 mA of +5V_B and holds only 808 mA at 60 °C: it can trip in normal use (estimate)
                             net +5V, net +5V_B, part F2
-                            F2 hold current at 60 °C = 808 mA (assumed on a line between MFMSMF electrical characteristics p. 1, 23 °C and MFMSMF thermal derating table p. 9, 85 °C)
+                            F2 hold current at 60 °C = 808 mA (assumed on a line through MFMSMF electrical characteristics p. 1, 23 °C and MFMSMF thermal derating table p. 9, 85 °C)
                             ambient = 60 °C (project pin-10_polyfuse_hold.berc.toml intent.ambient)
                             +5V_B current = 900 mA (project pin-10_polyfuse_hold.berc.toml nets."+5V_B".current)
                             fix: a fuse that holds the load's current at the hottest ambient, or an eFuse with a set current limit

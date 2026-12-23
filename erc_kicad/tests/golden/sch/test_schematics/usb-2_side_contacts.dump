@@ -11,6 +11,8 @@ label / local CC1_4 at 43.18,233.68 net /CC1_4
 label / local CC1_4 at 88.9,232.41 net /CC1_4
 label / local CC1_5 at 43.18,297.18 net /CC1_5
 label / local CC1_5 at 88.9,295.91 net /CC1_5
+label / local CC1_6 at 43.18,370.84 net /CC1_6
+label / local CC1_6 at 111.76,367.03 net /CC1_6
 label / local CC2_1 at 43.18,63.5 net /CC2_1
 label / local CC2_1 at 101.6,41.91 net /CC2_1
 label / local CC2_2 at 43.18,127 net /CC2_2
@@ -23,6 +25,8 @@ label / local CC2_4 at 43.18,254 net /CC2_4
 label / local CC2_4 at 101.6,232.41 net /CC2_4
 label / local CC2_5 at 43.18,317.5 net /CC2_5
 label / local CC2_5 at 101.6,295.91 net /CC2_5
+label / local CC2_6 at 43.18,391.16 net /CC2_6
+label / local CC2_6 at 172.72,367.03 net /CC2_6
 label / local SBU1_1 at 43.18,50.8 net /SBU1_1
 label / local SBU1_1 at 228.6,40.64 net /SBU1_1
 label / local SBU1_2 at 43.18,114.3 net /SBU1_2
@@ -38,6 +42,13 @@ label / local SBU1_5 at 114.3,295.91 net /SBU1_5
 label / local SBU1_5P at 114.3,303.53 net /SBU1_5P
 label / local SBU1_5P at 152.4,295.91 net /SBU1_5P
 label / local SBU1_5P at 228.6,294.64 net /SBU1_5P
+label / local SBU1_6 at 43.18,378.46 net /SBU1_6
+label / local SBU1_6 at 233.68,367.03 net /SBU1_6
+label / local SBU1_6P at 233.68,374.65 net /SBU1_6P
+label / local SBU1_6P at 294.64,367.03 net /SBU1_6P
+label / local SBU1_6P at 355.6,367.03 net /SBU1_6P
+label / local SBU1_6Q at 355.6,374.65 net /SBU1_6Q
+label / local SBU1_6Q at 586.74,365.76 net /SBU1_6Q
 label / local SBU2_1 at 43.18,71.12 net /SBU2_1
 label / local SBU2_1 at 228.6,43.18 net /SBU2_1
 label / local SBU2_2 at 43.18,134.62 net /SBU2_2
@@ -53,6 +64,13 @@ label / local SBU2_5 at 127,295.91 net /SBU2_5
 label / local SBU2_5P at 127,303.53 net /SBU2_5P
 label / local SBU2_5P at 177.8,295.91 net /SBU2_5P
 label / local SBU2_5P at 228.6,297.18 net /SBU2_5P
+label / local SBU2_6 at 43.18,398.78 net /SBU2_6
+label / local SBU2_6 at 416.56,367.03 net /SBU2_6
+label / local SBU2_6P at 416.56,374.65 net /SBU2_6P
+label / local SBU2_6P at 477.52,367.03 net /SBU2_6P
+label / local SBU2_6P at 538.48,367.03 net /SBU2_6P
+label / local SBU2_6Q at 538.48,374.65 net /SBU2_6Q
+label / local SBU2_6Q at 586.74,368.3 net /SBU2_6Q
 label / local VBUS_1 at 43.18,40.64 net /VBUS_1
 label / local VBUS_1 at 43.18,53.34 net /VBUS_1
 label / local VBUS_1 at 43.18,60.96 net /VBUS_1
@@ -73,6 +91,10 @@ label / local VBUS_5 at 43.18,294.64 net /VBUS_5
 label / local VBUS_5 at 43.18,307.34 net /VBUS_5
 label / local VBUS_5 at 43.18,314.96 net /VBUS_5
 label / local VBUS_5 at 43.18,327.66 net /VBUS_5
+label / local VBUS_6 at 43.18,368.3 net /VBUS_6
+label / local VBUS_6 at 43.18,381 net /VBUS_6
+label / local VBUS_6 at 43.18,388.62 net /VBUS_6
+label / local VBUS_6 at 43.18,401.32 net /VBUS_6
 label / power +3V3 at 177.8,104.14 net +3V3
 label / power +3V3 at 177.8,167.64 net +3V3
 label / power +3V3 at 215.9,104.14 net +3V3
@@ -81,6 +103,7 @@ label / power +3V3 at 254,104.14 net +3V3
 label / power +3V3 at 254,167.64 net +3V3
 label / power +3V3 at 254,231.14 net +3V3
 label / power +3V3 at 254,294.64 net +3V3
+label / power +3V3 at 612.14,365.76 net +3V3
 label / power GND at 43.18,38.1 net GND
 label / power GND at 43.18,55.88 net GND
 label / power GND at 43.18,58.42 net GND
@@ -106,6 +129,11 @@ label / power GND at 43.18,309.88 net GND
 label / power GND at 43.18,312.42 net GND
 label / power GND at 43.18,330.2 net GND
 label / power GND at 43.18,332.74 net GND
+label / power GND at 43.18,365.76 net GND
+label / power GND at 43.18,383.54 net GND
+label / power GND at 43.18,386.08 net GND
+label / power GND at 43.18,403.86 net GND
+label / power GND at 43.18,406.4 net GND
 label / power GND at 88.9,49.53 net GND
 label / power GND at 88.9,176.53 net GND
 label / power GND at 88.9,240.03 net GND
@@ -114,9 +142,11 @@ label / power GND at 101.6,49.53 net GND
 label / power GND at 101.6,176.53 net GND
 label / power GND at 101.6,240.03 net GND
 label / power GND at 101.6,303.53 net GND
+label / power GND at 111.76,374.65 net GND
 label / power GND at 152.4,114.3 net GND
 label / power GND at 152.4,177.8 net GND
 label / power GND at 152.4,303.53 net GND
+label / power GND at 172.72,374.65 net GND
 label / power GND at 177.8,303.53 net GND
 label / power GND at 190.5,109.22 net GND
 label / power GND at 228.6,50.8 net GND
@@ -124,6 +154,9 @@ label / power GND at 228.6,114.3 net GND
 label / power GND at 228.6,177.8 net GND
 label / power GND at 228.6,241.3 net GND
 label / power GND at 228.6,304.8 net GND
+label / power GND at 294.64,374.65 net GND
+label / power GND at 477.52,374.65 net GND
+label / power GND at 586.74,375.92 net GND
 net +3V3 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net +3V3 kind power
 net /CC1_1 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
@@ -138,6 +171,8 @@ net /CC1_4 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective n
 net /CC1_4 kind named
 net /CC1_5 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net /CC1_5 kind named
+net /CC1_6 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net /CC1_6 kind named
 net /CC2_1 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net /CC2_1 kind named
 net /CC2_2 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
@@ -150,6 +185,8 @@ net /CC2_4 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective n
 net /CC2_4 kind named
 net /CC2_5 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net /CC2_5 kind named
+net /CC2_6 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net /CC2_6 kind named
 net /SBU1_1 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net /SBU1_1 kind named
 net /SBU1_2 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
@@ -164,6 +201,12 @@ net /SBU1_5 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective 
 net /SBU1_5 kind named
 net /SBU1_5P class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net /SBU1_5P kind named
+net /SBU1_6 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net /SBU1_6 kind named
+net /SBU1_6P class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net /SBU1_6P kind named
+net /SBU1_6Q class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net /SBU1_6Q kind named
 net /SBU2_1 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net /SBU2_1 kind named
 net /SBU2_2 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
@@ -178,6 +221,12 @@ net /SBU2_5 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective 
 net /SBU2_5 kind named
 net /SBU2_5P class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net /SBU2_5P kind named
+net /SBU2_6 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net /SBU2_6 kind named
+net /SBU2_6P class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net /SBU2_6P kind named
+net /SBU2_6Q class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net /SBU2_6Q kind named
 net /VBUS_1 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net /VBUS_1 kind named
 net /VBUS_2 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
@@ -188,6 +237,8 @@ net /VBUS_4 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective 
 net /VBUS_4 kind named
 net /VBUS_5 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net /VBUS_5 kind named
+net /VBUS_6 class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net /VBUS_6 kind named
 net GND class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net GND kind power
 net unconnected-(J1-D+-PadA6) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
@@ -230,6 +281,14 @@ net unconnected-(J5-D--PadA7) class = Default @ sch usb-2_side_contacts.kicad_sc
 net unconnected-(J5-D--PadA7) kind unconnected
 net unconnected-(J5-D--PadB7) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net unconnected-(J5-D--PadB7) kind unconnected
+net unconnected-(J6-D+-PadA6) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net unconnected-(J6-D+-PadA6) kind unconnected
+net unconnected-(J6-D+-PadB6) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net unconnected-(J6-D+-PadB6) kind unconnected
+net unconnected-(J6-D--PadA7) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net unconnected-(J6-D--PadA7) kind unconnected
+net unconnected-(J6-D--PadB7) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net unconnected-(J6-D--PadB7) kind unconnected
 net unconnected-(U1-2D+-Pad3) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net unconnected-(U1-2D+-Pad3) kind unconnected
 net unconnected-(U1-2D--Pad4) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
@@ -290,6 +349,18 @@ net unconnected-(U5-S-Pad9) class = Default @ sch usb-2_side_contacts.kicad_sch 
 net unconnected-(U5-S-Pad9) kind unconnected
 net unconnected-(U5-~{OE}-Pad6) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net unconnected-(U5-~{OE}-Pad6) kind unconnected
+net unconnected-(U6-2D+-Pad3) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net unconnected-(U6-2D+-Pad3) kind unconnected
+net unconnected-(U6-2D--Pad4) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net unconnected-(U6-2D--Pad4) kind unconnected
+net unconnected-(U6-D+-Pad8) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net unconnected-(U6-D+-Pad8) kind unconnected
+net unconnected-(U6-D--Pad7) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net unconnected-(U6-D--Pad7) kind unconnected
+net unconnected-(U6-S-Pad9) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net unconnected-(U6-S-Pad9) kind unconnected
+net unconnected-(U6-~{OE}-Pad6) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
+net unconnected-(U6-~{OE}-Pad6) kind unconnected
 net unconnected-(U22-C_SBU1-Pad1) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
 net unconnected-(U22-C_SBU1-Pad1) kind unconnected
 net unconnected-(U22-C_SBU2-Pad2) class = Default @ sch usb-2_side_contacts.kicad_sch note "effective net class"
@@ -322,6 +393,22 @@ part D52 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
 part D52 lib Device:D_Zener sheet / symbol Device:D_Zener
 part D52 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000367 line 850 at 177.8,299.72 rot 0
 part D52 value = qty 5.6 V @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
+part D61 field Value = 5V6 @ sch usb-2_side_contacts.kicad_sch
+part D61 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
+part D61 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
+part D61 flag in_bom = yes @ sch usb-2_side_contacts.kicad_sch
+part D61 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
+part D61 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D61 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000444 line 1007 at 294.64,370.84 rot 0
+part D61 value = qty 5.6 V @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
+part D62 field Value = 5V6 @ sch usb-2_side_contacts.kicad_sch
+part D62 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
+part D62 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
+part D62 flag in_bom = yes @ sch usb-2_side_contacts.kicad_sch
+part D62 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
+part D62 lib Device:D_Zener sheet / symbol Device:D_Zener
+part D62 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000460 line 1043 at 477.52,370.84 rot 0
+part D62 value = qty 5.6 V @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
 part J1 field Value = USB_C_Receptacle @ sch usb-2_side_contacts.kicad_sch
 part J1 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
 part J1 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
@@ -362,6 +449,14 @@ part J5 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
 part J5 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
 part J5 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000303 line 716 at 50.8,299.72 rot 0
 part J5 value = text USB_C_Receptacle @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
+part J6 field Value = USB_C_Receptacle @ sch usb-2_side_contacts.kicad_sch
+part J6 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
+part J6 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
+part J6 flag in_bom = yes @ sch usb-2_side_contacts.kicad_sch
+part J6 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
+part J6 lib Connector:USB_C_Receptacle_USB2.0_16P sheet / symbol Connector:USB_C_Receptacle_USB2.0_16P
+part J6 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000391 line 899 at 50.8,373.38 rot 0
+part J6 value = text USB_C_Receptacle @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
 part R11 field Value = 5k1 @ sch usb-2_side_contacts.kicad_sch
 part R11 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
 part R11 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
@@ -442,6 +537,54 @@ part R54 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
 part R54 lib Device:R sheet / symbol Device:R
 part R54 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000356 line 824 at 127,299.72 rot 0
 part R54 value = text 200 @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
+part R61 field Value = 5k1 @ sch usb-2_side_contacts.kicad_sch
+part R61 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
+part R61 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
+part R61 flag in_bom = yes @ sch usb-2_side_contacts.kicad_sch
+part R61 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
+part R61 lib Device:R sheet / symbol Device:R
+part R61 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000427 line 965 at 111.76,370.84 rot 0
+part R61 value = text 5k1 @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
+part R62 field Value = 5k1 @ sch usb-2_side_contacts.kicad_sch
+part R62 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
+part R62 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
+part R62 flag in_bom = yes @ sch usb-2_side_contacts.kicad_sch
+part R62 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
+part R62 lib Device:R sheet / symbol Device:R
+part R62 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000433 line 981 at 172.72,370.84 rot 0
+part R62 value = text 5k1 @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
+part R63 field Value = 200 @ sch usb-2_side_contacts.kicad_sch
+part R63 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
+part R63 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
+part R63 flag in_bom = yes @ sch usb-2_side_contacts.kicad_sch
+part R63 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
+part R63 lib Device:R sheet / symbol Device:R
+part R63 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000439 line 997 at 233.68,370.84 rot 0
+part R63 value = text 200 @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
+part R64 field Value = 200 @ sch usb-2_side_contacts.kicad_sch
+part R64 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
+part R64 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
+part R64 flag in_bom = yes @ sch usb-2_side_contacts.kicad_sch
+part R64 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
+part R64 lib Device:R sheet / symbol Device:R
+part R64 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000455 line 1033 at 416.56,370.84 rot 0
+part R64 value = text 200 @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
+part R65 field Value = 22 @ sch usb-2_side_contacts.kicad_sch
+part R65 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
+part R65 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
+part R65 flag in_bom = yes @ sch usb-2_side_contacts.kicad_sch
+part R65 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
+part R65 lib Device:R sheet / symbol Device:R
+part R65 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000450 line 1023 at 355.6,370.84 rot 0
+part R65 value = text 22 @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
+part R66 field Value = 22 @ sch usb-2_side_contacts.kicad_sch
+part R66 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
+part R66 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
+part R66 flag in_bom = yes @ sch usb-2_side_contacts.kicad_sch
+part R66 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
+part R66 lib Device:R sheet / symbol Device:R
+part R66 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000466 line 1059 at 538.48,370.84 rot 0
+part R66 value = text 22 @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
 part U1 field Value = TS3USB221A @ sch usb-2_side_contacts.kicad_sch
 part U1 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
 part U1 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
@@ -482,6 +625,14 @@ part U5 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
 part U5 lib Analog_Switch:TS3USB221A sheet / symbol Analog_Switch:TS3USB221A
 part U5 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000373 line 866 at 241.3,299.72 rot 0
 part U5 value = text TS3USB221A @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
+part U6 field Value = TS3USB221A @ sch usb-2_side_contacts.kicad_sch
+part U6 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
+part U6 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
+part U6 flag in_bom = yes @ sch usb-2_side_contacts.kicad_sch
+part U6 flag on_board = yes @ sch usb-2_side_contacts.kicad_sch
+part U6 lib Analog_Switch:TS3USB221A sheet / symbol Analog_Switch:TS3USB221A
+part U6 unit 1 sheet / uuid 2b020000-0000-4000-8000-000000000471 line 1069 at 599.44,370.84 rot 0
+part U6 value = text TS3USB221A @ sch usb-2_side_contacts.kicad_sch note "from the Value field"
 part U21 field Value = STM32G0B1CETx @ sch usb-2_side_contacts.kicad_sch
 part U21 flag dnp = no @ sch usb-2_side_contacts.kicad_sch
 part U21 flag exclude_from_sim = no @ sch usb-2_side_contacts.kicad_sch
@@ -514,6 +665,14 @@ pin D52 1 name K unit 1 net /SBU2_5P
 pin D52 1 type = passive @ sch usb-2_side_contacts.kicad_sch
 pin D52 2 name A unit 1 net GND
 pin D52 2 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin D61 1 name K unit 1 net /SBU1_6P
+pin D61 1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin D61 2 name A unit 1 net GND
+pin D61 2 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin D62 1 name K unit 1 net /SBU2_6P
+pin D62 1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin D62 2 name A unit 1 net GND
+pin D62 2 type = passive @ sch usb-2_side_contacts.kicad_sch
 pin J1 A1 name GND unit 1 net GND
 pin J1 A1 type = passive @ sch usb-2_side_contacts.kicad_sch
 pin J1 A4 name VBUS unit 1 net /VBUS_1
@@ -684,6 +843,40 @@ pin J5 B12 name GND unit 1 net GND
 pin J5 B12 type = passive @ sch usb-2_side_contacts.kicad_sch
 pin J5 S1 name SHIELD unit 1 net GND
 pin J5 S1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin J6 A1 name GND unit 1 net GND
+pin J6 A1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin J6 A4 name VBUS unit 1 net /VBUS_6
+pin J6 A4 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin J6 A5 name CC1 unit 1 net /CC1_6
+pin J6 A5 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin J6 A6 name D+ unit 1 net unconnected-(J6-D+-PadA6)
+pin J6 A6 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin J6 A7 name D- unit 1 net unconnected-(J6-D--PadA7)
+pin J6 A7 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin J6 A8 name SBU1 unit 1 net /SBU1_6
+pin J6 A8 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin J6 A9 name VBUS unit 1 net /VBUS_6
+pin J6 A9 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin J6 A12 name GND unit 1 net GND
+pin J6 A12 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin J6 B1 name GND unit 1 net GND
+pin J6 B1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin J6 B4 name VBUS unit 1 net /VBUS_6
+pin J6 B4 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin J6 B5 name CC2 unit 1 net /CC2_6
+pin J6 B5 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin J6 B6 name D+ unit 1 net unconnected-(J6-D+-PadB6)
+pin J6 B6 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin J6 B7 name D- unit 1 net unconnected-(J6-D--PadB7)
+pin J6 B7 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin J6 B8 name SBU2 unit 1 net /SBU2_6
+pin J6 B8 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin J6 B9 name VBUS unit 1 net /VBUS_6
+pin J6 B9 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin J6 B12 name GND unit 1 net GND
+pin J6 B12 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin J6 S1 name SHIELD unit 1 net GND
+pin J6 S1 type = passive @ sch usb-2_side_contacts.kicad_sch
 pin R11 1 name "" unit 1 net /CC1_1
 pin R11 1 type = passive @ sch usb-2_side_contacts.kicad_sch
 pin R11 2 name "" unit 1 net GND
@@ -724,6 +917,30 @@ pin R54 1 name "" unit 1 net /SBU2_5
 pin R54 1 type = passive @ sch usb-2_side_contacts.kicad_sch
 pin R54 2 name "" unit 1 net /SBU2_5P
 pin R54 2 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R61 1 name "" unit 1 net /CC1_6
+pin R61 1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R61 2 name "" unit 1 net GND
+pin R61 2 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R62 1 name "" unit 1 net /CC2_6
+pin R62 1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R62 2 name "" unit 1 net GND
+pin R62 2 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R63 1 name "" unit 1 net /SBU1_6
+pin R63 1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R63 2 name "" unit 1 net /SBU1_6P
+pin R63 2 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R64 1 name "" unit 1 net /SBU2_6
+pin R64 1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R64 2 name "" unit 1 net /SBU2_6P
+pin R64 2 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R65 1 name "" unit 1 net /SBU1_6P
+pin R65 1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R65 2 name "" unit 1 net /SBU1_6Q
+pin R65 2 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R66 1 name "" unit 1 net /SBU2_6P
+pin R66 1 type = passive @ sch usb-2_side_contacts.kicad_sch
+pin R66 2 name "" unit 1 net /SBU2_6Q
+pin R66 2 type = passive @ sch usb-2_side_contacts.kicad_sch
 pin U1 1 name 1D+ unit 1 net /SBU1_1
 pin U1 1 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
 pin U1 2 name 1D- unit 1 net /SBU2_1
@@ -824,6 +1041,26 @@ pin U5 9 name S unit 1 net unconnected-(U5-S-Pad9)
 pin U5 9 type = input @ sch usb-2_side_contacts.kicad_sch
 pin U5 10 name VCC unit 1 net +3V3
 pin U5 10 type = power_in @ sch usb-2_side_contacts.kicad_sch
+pin U6 1 name 1D+ unit 1 net /SBU1_6Q
+pin U6 1 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin U6 2 name 1D- unit 1 net /SBU2_6Q
+pin U6 2 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin U6 3 name 2D+ unit 1 net unconnected-(U6-2D+-Pad3)
+pin U6 3 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin U6 4 name 2D- unit 1 net unconnected-(U6-2D--Pad4)
+pin U6 4 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin U6 5 name GND unit 1 net GND
+pin U6 5 type = power_in @ sch usb-2_side_contacts.kicad_sch
+pin U6 6 name ~{OE} unit 1 net unconnected-(U6-~{OE}-Pad6)
+pin U6 6 type = input @ sch usb-2_side_contacts.kicad_sch
+pin U6 7 name D- unit 1 net unconnected-(U6-D--Pad7)
+pin U6 7 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin U6 8 name D+ unit 1 net unconnected-(U6-D+-Pad8)
+pin U6 8 type = bidirectional @ sch usb-2_side_contacts.kicad_sch
+pin U6 9 name S unit 1 net unconnected-(U6-S-Pad9)
+pin U6 9 type = input @ sch usb-2_side_contacts.kicad_sch
+pin U6 10 name VCC unit 1 net +3V3
+pin U6 10 type = power_in @ sch usb-2_side_contacts.kicad_sch
 pin U21 6 name VDD/VDDA unit 1 net +3V3
 pin U21 6 type = power_in @ sch usb-2_side_contacts.kicad_sch
 pin U21 7 name VSS/VSSA unit 1 net GND

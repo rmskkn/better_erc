@@ -2,7 +2,7 @@
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part R1", "part R2", "part R3"]
+subjects = ["part R1", "part R11", "part R2", "part R3"]
 
 [[finding]]
 check = "BOM-1"
@@ -10,7 +10,11 @@ subjects = ["part R1", "part R2", "part R5"]
 
 [[finding]]
 check = "BOM-1"
-subjects = ["part R4", "part R5", "part R6", "part R7", "part R8", "part R9"]
+subjects = ["part R10", "part R12", "part R13", "part R14", "part R15", "part R16", "part R17", "part R18", "part R4", "part R6", "part R7", "part R8", "part R9"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R10", "part R12", "part R15", "part R16", "part R17", "part R18", "part R4", "part R5", "part R6", "part R7", "part R8", "part R9"]
 
 [[finding]]
 check = "BOM-14"
@@ -19,6 +23,18 @@ subjects = ["board boot-3_wrong_boot_level"]
 [[finding]]
 check = "BOOT-3"
 subjects = ["net /+3V3", "pin U2.94"]
+
+[[finding]]
+check = "BOOT-3"
+subjects = ["net /KEY", "pin U12.94"]
+
+[[finding]]
+check = "BOOT-3"
+subjects = ["net /LONG", "pin U10.94"]
+
+[[finding]]
+check = "BOOT-3"
+subjects = ["net /PAIR", "pin U11.94"]
 
 [[finding]]
 check = "BOOT-3"
@@ -106,7 +122,7 @@ subjects = ["net /SCL", "net /SDA"]
 
 [[finding]]
 check = "DBG-3"
-subjects = ["part U1", "part U2", "part U3", "part U4", "part U5", "part U6", "part U7", "part U8"]
+subjects = ["part U1", "part U10", "part U11", "part U12", "part U13", "part U14", "part U2", "part U3", "part U4", "part U5", "part U6", "part U7", "part U8"]
 
 [[finding]]
 check = "DBG-4"
@@ -130,7 +146,27 @@ subjects = ["net unconnected-(U8-RUN-Pad26)", "pin U8.26"]
 
 [[finding]]
 check = "IO-16"
+subjects = ["net /MID", "part R11", "part R12"]
+
+[[finding]]
+check = "IO-16"
+subjects = ["net /PAIR", "part R13", "part R14", "part R15"]
+
+[[finding]]
+check = "IO-16"
 subjects = ["net /STRAP", "part R3", "part R4"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net /+3V3", "part R11", "part R12"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net /+3V3", "part R13", "part R15"]
+
+[[finding]]
+check = "LEAK-1"
+subjects = ["net /+3V3", "part R14", "part R15"]
 
 [[finding]]
 check = "LEAK-1"

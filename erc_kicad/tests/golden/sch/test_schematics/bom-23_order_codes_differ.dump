@@ -79,6 +79,18 @@ net unconnected-(U6-NC-Pad4) class = Default @ sch bom-23_order_codes_differ.kic
 net unconnected-(U6-NC-Pad4) kind unconnected
 net unconnected-(U6-OUT-Pad5) class = Default @ sch bom-23_order_codes_differ.kicad_sch note "effective net class"
 net unconnected-(U6-OUT-Pad5) kind unconnected
+net unconnected-(U7-GND-Pad2) class = Default @ sch bom-23_order_codes_differ.kicad_sch note "effective net class"
+net unconnected-(U7-GND-Pad2) kind unconnected
+net unconnected-(U7-IO1-Pad3) class = Default @ sch bom-23_order_codes_differ.kicad_sch note "effective net class"
+net unconnected-(U7-IO1-Pad3) kind unconnected
+net unconnected-(U7-IO2-Pad4) class = Default @ sch bom-23_order_codes_differ.kicad_sch note "effective net class"
+net unconnected-(U7-IO2-Pad4) kind unconnected
+net unconnected-(U7-IO3-Pad5) class = Default @ sch bom-23_order_codes_differ.kicad_sch note "effective net class"
+net unconnected-(U7-IO3-Pad5) kind unconnected
+net unconnected-(U7-IO4-Pad6) class = Default @ sch bom-23_order_codes_differ.kicad_sch note "effective net class"
+net unconnected-(U7-IO4-Pad6) kind unconnected
+net unconnected-(U7-VDD-Pad1) class = Default @ sch bom-23_order_codes_differ.kicad_sch note "effective net class"
+net unconnected-(U7-VDD-Pad1) kind unconnected
 part D1 field Footprint = Diode_SMD:D_SOD-523 @ sch bom-23_order_codes_differ.kicad_sch
 part D1 field Mpn1 = MM5Z5V6T1G @ sch bom-23_order_codes_differ.kicad_sch
 part D1 field Mpn2 = MM5Z3V6T1G @ sch bom-23_order_codes_differ.kicad_sch
@@ -188,6 +200,17 @@ part U6 flag on_board = yes @ sch bom-23_order_codes_differ.kicad_sch
 part U6 lib Fixture:LDO5 sheet / symbol Fixture:LDO5
 part U6 unit 1 sheet / uuid b0230000-0000-4000-8000-000000000046 line 169 at 101.6,152.4 rot 0
 part U6 value = text LDO5 @ sch bom-23_order_codes_differ.kicad_sch note "from the Value field"
+part U7 field Footprint = Package_SO:SOIC-8_3.9x4.9mm_P1.27mm @ sch bom-23_order_codes_differ.kicad_sch
+part U7 field Mpn1 = EXAMPLE-S8 @ sch bom-23_order_codes_differ.kicad_sch
+part U7 field Mpn2 = EXAMPLE-M10 @ sch bom-23_order_codes_differ.kicad_sch
+part U7 field Value = IC6 @ sch bom-23_order_codes_differ.kicad_sch
+part U7 flag dnp = no @ sch bom-23_order_codes_differ.kicad_sch
+part U7 flag exclude_from_sim = no @ sch bom-23_order_codes_differ.kicad_sch
+part U7 flag in_bom = yes @ sch bom-23_order_codes_differ.kicad_sch
+part U7 flag on_board = yes @ sch bom-23_order_codes_differ.kicad_sch
+part U7 lib Fixture:IC6 sheet / symbol Fixture:IC6
+part U7 unit 1 sheet / uuid b0230000-0000-4000-8000-000000000052 line 181 at 152.4,152.4 rot 0
+part U7 value = text IC6 @ sch bom-23_order_codes_differ.kicad_sch note "from the Value field"
 pin D1 1 name K unit 1 net unconnected-(D1-K-Pad1)
 pin D1 1 type = passive @ sch bom-23_order_codes_differ.kicad_sch
 pin D1 2 name A unit 1 net unconnected-(D1-A-Pad2)
@@ -268,6 +291,18 @@ pin U6 4 name NC unit 1 nc net unconnected-(U6-NC-Pad4)
 pin U6 4 type = no_connect @ sch bom-23_order_codes_differ.kicad_sch
 pin U6 5 name OUT unit 1 net unconnected-(U6-OUT-Pad5)
 pin U6 5 type = power_out @ sch bom-23_order_codes_differ.kicad_sch
+pin U7 1 name VDD unit 1 net unconnected-(U7-VDD-Pad1)
+pin U7 1 type = power_in @ sch bom-23_order_codes_differ.kicad_sch
+pin U7 2 name GND unit 1 net unconnected-(U7-GND-Pad2)
+pin U7 2 type = power_in @ sch bom-23_order_codes_differ.kicad_sch
+pin U7 3 name IO1 unit 1 net unconnected-(U7-IO1-Pad3)
+pin U7 3 type = bidirectional @ sch bom-23_order_codes_differ.kicad_sch
+pin U7 4 name IO2 unit 1 net unconnected-(U7-IO2-Pad4)
+pin U7 4 type = bidirectional @ sch bom-23_order_codes_differ.kicad_sch
+pin U7 5 name IO3 unit 1 net unconnected-(U7-IO3-Pad5)
+pin U7 5 type = bidirectional @ sch bom-23_order_codes_differ.kicad_sch
+pin U7 6 name IO4 unit 1 net unconnected-(U7-IO4-Pad6)
+pin U7 6 type = bidirectional @ sch bom-23_order_codes_differ.kicad_sch
 sheet / name "" file bom-23_order_codes_differ.kicad_sch uuid /
 source file bom-23_order_codes_differ.kicad_sch
 source tool kicad

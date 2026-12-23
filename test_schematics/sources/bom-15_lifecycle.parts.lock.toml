@@ -37,6 +37,22 @@ facts = [
 ]
 
 [[part]]
+mpn = "RES-LIFEBUY"
+match = "found"
+missing = []
+facts = [
+    { key = "lifecycle", text = "LIFEBUY", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
+mpn = "RES-NRND"
+match = "found"
+missing = []
+facts = [
+    { key = "lifecycle", text = "Not Recommended for New Design", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]
+
+[[part]]
 mpn = "RES-OBS"
 match = "found"
 missing = []

@@ -20,7 +20,7 @@
 
 **Example.** An AOZ1375DI has a 14.5 kΩ limit resistor and a 5 mΩ shunt, and a note on the sheet promises a limit of 5.5 A. The datasheet formula is 160 / RLIM for a 10 mΩ RSENSE: 160 / 14.5 = 11 A, already outside the 1-6 A range the datasheet guarantees, before the 5 mΩ shunt is taken into account. It also limits one direction only: "no current limiting function when configured as sink".
 
-**How to check.** Find the resistance from the limit pin to ground and evaluate the part's formula. Compare the resistor, and the limit it sets with the sense resistor of the formula, with the datasheet's range. Scale the limit to the sense resistor on the board. Compare the lowest limit with `current` of the output net in `berc.toml`, and the highest one with `contact_current` of a connector times its contacts on the rail. A resistor that a transistor switches is not judged, and a limit stated only in a note on the sheet is not read.
+**How to check.** Find the resistance from the limit pin to ground and evaluate the part's formula. Compare the resistor, and the limit it sets with the sense resistor of the formula, with the datasheet's range. Scale the limit to the sense resistor on the board. Compare the lowest limit with `current` of the output net in `berc.toml`, and the highest one with `contact_current` of a connector times its contacts on the rail. A resistor that a transistor switches is not judged, and a limit stated only in a note on the sheet is not read. The limit of 1 Ω for a sense resistor (`max_shunt`) is a chosen value.
 
 **Fix.** Recompute R from the formula for the actual shunt; when the part's range does not reach the wanted limit, change the shunt or the part.
 

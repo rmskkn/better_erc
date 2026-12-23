@@ -20,7 +20,7 @@
 
 **Example.** A 0.5 mm FPC to a display module, 0.5 A per contact in its datasheet: backlight supply 1 A on two pins, its ground on two pins, and four pins left NC. Doubling both to four pins puts each contact at 0.25 A.
 
-**How to check.** The current of each contact is found as in `CONN-11`: the stated current of a net whose whole current goes through the connector, divided by the number of its contacts, and the same for the ground it comes back through. The check reports a net above `max_share` (0.7) of the contact rating when the connector has at least one contact that is not connected. Shell and mounting pins do not count.
+**How to check.** The current of each contact is found as in `CONN-11`: the stated current of a net whose whole current goes through the connector, divided by the number of its contacts, and the same for the ground it comes back through. The check reports a net above `max_share` (0.7, a chosen value) of the contact rating when the connector has at least one contact that is not connected. Shell and mounting pins do not count.
 
 Above the rating itself `CONN-11` reports. Not judged: a connector without a stated rating, a net without a stated current, and a connector whose pins a standard or the part it mates with fixes.
 
