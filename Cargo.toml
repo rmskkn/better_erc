@@ -18,6 +18,7 @@ members = [
     "draw_check",
     "better_erc",
     "better_erc_app",
+    "better_erc_review",
     "better_erc_cxx",
     "erc_analysis",
     "erc_book",
@@ -34,7 +35,7 @@ members = [
 ]
 
 [profile.release]
-opt-level = 2 # fast and small wasm
+opt-level = 2 # fast and small
 
 # just install: release, but incremental so a rebuild after a small change is quick
 [profile.deploy]

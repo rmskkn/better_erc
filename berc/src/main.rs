@@ -930,6 +930,7 @@ fn open_options(config: &better_erc::Config) -> better_erc::OpenOptions {
         config: config.clone(),
         kicad_font: better_erc::kicad::settings::default_font(),
         font_dirs: Vec::new(),
+        boards: None,
     }
 }
 

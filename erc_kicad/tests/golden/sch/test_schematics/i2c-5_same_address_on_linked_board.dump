@@ -1,0 +1,411 @@
+board i2c-5_same_address_on_linked_board
+label / local NRST at 63.5,84.76 net /NRST
+label / local NRST at 127,103.81 net /NRST
+label / local SCL at 20.32,160 net /SCL
+label / local SCL at 68.58,157.46 net /SCL
+label / local SCL at 88.9,105.08 net /SCL
+label / local SDA at 20.32,162.54 net /SDA
+label / local SDA at 68.58,160 net /SDA
+label / local SDA at 88.9,107.62 net /SDA
+label / power +3V3 at 20.32,154.92 net +3V3
+label / power +3V3 at 68.58,30 net +3V3
+label / power +3V3 at 68.58,152.38 net +3V3
+label / power +3V3 at 76.2,79.68 net +3V3
+label / power +3V3 at 78.74,79.68 net +3V3
+label / power +3V3 at 127,96.19 net +3V3
+label / power +3V3 at 127,156.19 net +3V3
+label / power +3V3 at 152.4,26.19 net +3V3
+label / power +3V3 at 152.4,96.19 net +3V3
+label / power +3V3 at 177.8,96.19 net +3V3
+label / power +5V at 20.32,24.92 net +5V
+label / power +5V at 68.58,32.54 net +5V
+label / power +5V at 127,26.19 net +5V
+label / power GND at 20.32,27.46 net GND
+label / power GND at 20.32,157.46 net GND
+label / power GND at 63.5,89.84 net GND
+label / power GND at 68.58,27.46 net GND
+label / power GND at 68.58,154.92 net GND
+label / power GND at 68.58,162.54 net GND
+label / power GND at 68.58,165.08 net GND
+label / power GND at 76.2,120.32 net GND
+label / power GND at 127,33.81 net GND
+label / power GND at 127,163.81 net GND
+label / power GND at 152.4,33.81 net GND
+label / power GND at 152.4,103.81 net GND
+label / power GND at 177.8,103.81 net GND
+net +3V3 class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net +5V kind power
+net /NRST class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net /NRST kind named
+net /SCL class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net /SCL kind named
+net /SDA class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net /SDA kind named
+net GND class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J2-Pin_3-Pad3) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_3-Pad3) kind unconnected
+net unconnected-(J2-Pin_4-Pad4) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(J2-Pin_4-Pad4) kind unconnected
+net unconnected-(U1-PA0-Pad6) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PA0-Pad6) kind unconnected
+net unconnected-(U1-PA1-Pad7) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PA1-Pad7) kind unconnected
+net unconnected-(U1-PA2-Pad8) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PA2-Pad8) kind unconnected
+net unconnected-(U1-PA3-Pad9) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PA3-Pad9) kind unconnected
+net unconnected-(U1-PA4-Pad10) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PA4-Pad10) kind unconnected
+net unconnected-(U1-PA5-Pad11) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PA5-Pad11) kind unconnected
+net unconnected-(U1-PA6-Pad12) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PA6-Pad12) kind unconnected
+net unconnected-(U1-PA7-Pad13) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PA7-Pad13) kind unconnected
+net unconnected-(U1-PA13-Pad19) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PA13-Pad19) kind unconnected
+net unconnected-(U1-PA14-Pad20) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PA14-Pad20) kind unconnected
+net unconnected-(U1-PB1-Pad14) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PB1-Pad14) kind unconnected
+net unconnected-(U1-PF0-Pad2) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PF0-Pad2) kind unconnected
+net unconnected-(U1-PF1-Pad3) class = Default @ sch i2c-5_same_address_on_linked_board.kicad_sch note "effective net class"
+net unconnected-(U1-PF1-Pad3) kind unconnected
+part C1 field Value = 10u @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C1 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C1 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C1 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C1 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 11a60000-0000-4000-8000-000000000014 line 649 at 127,30 rot 0
+part C1 value = text 10u @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+part C2 field Value = 10u @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C2 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C2 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C2 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C2 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 11a60000-0000-4000-8000-00000000001b line 671 at 152.4,30 rot 0
+part C2 value = text 10u @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+part C3 field Value = 100n @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C3 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C3 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C3 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C3 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 11a60000-0000-4000-8000-000000000049 line 766 at 152.4,100 rot 0
+part C3 value = text 100n @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+part C4 field Value = 100n @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C4 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C4 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C4 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C4 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 11a60000-0000-4000-8000-000000000050 line 788 at 177.8,100 rot 0
+part C4 value = text 100n @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+part C5 field Value = 100n @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C5 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C5 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C5 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C5 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 11a60000-0000-4000-8000-000000000212 line 880 at 127,160 rot 0
+part C5 value = text 100n @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+part J1 field Internals = sensor:J1 @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J1 field Value = SENSOR @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J1 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J1 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J1 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J1 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J1 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J1 unit 1 sheet / uuid 11a60000-0000-4000-8000-000000000057 line 810 at 25.4,160 rot 0
+part J1 value = text SENSOR @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+part J2 field Value = PWR_IN @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J2 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J2 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J2 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J2 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid 11a60000-0000-4000-8000-000000000001 line 595 at 25.4,30 rot 0
+part J2 value = text PWR_IN @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part R1 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part R1 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part R1 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part R1 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 11a60000-0000-4000-8000-000000000043 line 750 at 127,100 rot 0
+part R1 value = text 10k @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+part U1 field Value = STM32F030F4Px @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U1 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U1 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U1 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U1 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U1 lib MCU_ST_STM32F0:STM32F030F4Px sheet / symbol MCU_ST_STM32F0:STM32F030F4Px
+part U1 unit 1 sheet / uuid 11a60000-0000-4000-8000-000000000022 line 693 at 76.2,100 rot 0
+part U1 value = text STM32F030F4Px @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+part U2 field Value = AMS1117-3.3 @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U2 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U2 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U2 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U2 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U2 lib Regulator_Linear:AMS1117-3.3 sheet / symbol Regulator_Linear:AMS1117-3.3
+part U2 unit 1 sheet / uuid 11a60000-0000-4000-8000-00000000000a line 619 at 76.2,30 rot 0
+part U2 value = text AMS1117-3.3 @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+part U3 field Value = INA226 @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U3 flag dnp = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U3 flag exclude_from_sim = no @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U3 flag in_bom = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U3 flag on_board = yes @ sch i2c-5_same_address_on_linked_board.kicad_sch
+part U3 lib Sensor_Fixture:INA226 sheet / symbol Sensor_Fixture:INA226
+part U3 unit 1 sheet / uuid 11a60000-0000-4000-8000-000000000201 line 838 at 76.2,160 rot 0
+part U3 value = text INA226 @ sch i2c-5_same_address_on_linked_board.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +5V
+pin C1 1 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin C2 1 name "" unit 1 net +3V3
+pin C2 1 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin C3 1 name "" unit 1 net +3V3
+pin C3 1 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin C4 1 name "" unit 1 net +3V3
+pin C4 1 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin C5 1 name "" unit 1 net +3V3
+pin C5 1 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +3V3
+pin J1 1 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /SCL
+pin J1 3 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin J1 4 name Pin_4 unit 1 net /SDA
+pin J1 4 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +5V
+pin J2 1 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin J2 3 name Pin_3 unit 1 net unconnected-(J2-Pin_3-Pad3)
+pin J2 3 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin J2 4 name Pin_4 unit 1 net unconnected-(J2-Pin_4-Pad4)
+pin J2 4 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin R1 2 name "" unit 1 net /NRST
+pin R1 2 type = passive @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 1 name BOOT0 unit 1 net GND
+pin U1 1 type = input @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 2 name PF0 unit 1 net unconnected-(U1-PF0-Pad2)
+pin U1 2 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 3 name PF1 unit 1 net unconnected-(U1-PF1-Pad3)
+pin U1 3 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 4 name NRST unit 1 net /NRST
+pin U1 4 type = input @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 5 name VDDA unit 1 net +3V3
+pin U1 5 type = power_in @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 6 name PA0 unit 1 net unconnected-(U1-PA0-Pad6)
+pin U1 6 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 7 name PA1 unit 1 net unconnected-(U1-PA1-Pad7)
+pin U1 7 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 8 name PA2 unit 1 net unconnected-(U1-PA2-Pad8)
+pin U1 8 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 9 name PA3 unit 1 net unconnected-(U1-PA3-Pad9)
+pin U1 9 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 10 name PA4 unit 1 net unconnected-(U1-PA4-Pad10)
+pin U1 10 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 11 name PA5 unit 1 net unconnected-(U1-PA5-Pad11)
+pin U1 11 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 12 name PA6 unit 1 net unconnected-(U1-PA6-Pad12)
+pin U1 12 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 13 name PA7 unit 1 net unconnected-(U1-PA7-Pad13)
+pin U1 13 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 14 name PB1 unit 1 net unconnected-(U1-PB1-Pad14)
+pin U1 14 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 15 name VSS unit 1 net GND
+pin U1 15 type = power_in @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 16 name VDD unit 1 net +3V3
+pin U1 16 type = power_in @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 17 name PA9 unit 1 net /SCL
+pin U1 17 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 18 name PA10 unit 1 net /SDA
+pin U1 18 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 19 name PA13 unit 1 net unconnected-(U1-PA13-Pad19)
+pin U1 19 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U1 20 name PA14 unit 1 net unconnected-(U1-PA14-Pad20)
+pin U1 20 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U2 1 name GND unit 1 net GND
+pin U2 1 type = power_in @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U2 2 name VO unit 1 net +3V3
+pin U2 2 type = power_out @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U2 3 name VI unit 1 net +5V
+pin U2 3 type = power_in @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U3 1 name A1 unit 1 net GND
+pin U3 1 type = input @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U3 2 name A0 unit 1 net GND
+pin U3 2 type = input @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U3 4 name SDA unit 1 net /SDA
+pin U3 4 type = bidirectional @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U3 5 name SCL unit 1 net /SCL
+pin U3 5 type = input @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U3 6 name VS unit 1 net +3V3
+pin U3 6 type = power_in @ sch i2c-5_same_address_on_linked_board.kicad_sch
+pin U3 7 name GND unit 1 net GND
+pin U3 7 type = power_in @ sch i2c-5_same_address_on_linked_board.kicad_sch
+sheet / name "" file i2c-5_same_address_on_linked_board.kicad_sch uuid /
+source file i2c-5_same_address_on_linked_board.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 0ed87b7ff5defbf3
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_ST_STM32F0:STM32F030F4Px description "STMicroelectronics Arm Cortex-M0 MCU, 16KB flash, 4KB RAM, 48 MHz, 2.4-3.6V, 15 GPIO, TSSOP20"
+symbol MCU_ST_STM32F0:STM32F030F4Px field Datasheet https://www.st.com/resource/en/datasheet/stm32f030f4.pdf
+symbol MCU_ST_STM32F0:STM32F030F4Px field Description "STMicroelectronics Arm Cortex-M0 MCU, 16KB flash, 4KB RAM, 48 MHz, 2.4-3.6V, 15 GPIO, TSSOP20"
+symbol MCU_ST_STM32F0:STM32F030F4Px field Footprint Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+symbol MCU_ST_STM32F0:STM32F030F4Px field Reference U
+symbol MCU_ST_STM32F0:STM32F030F4Px field Value STM32F030F4Px
+symbol MCU_ST_STM32F0:STM32F030F4Px fp-filter TSSOP*4.4x6.5mm*P0.65mm*
+symbol MCU_ST_STM32F0:STM32F030F4Px hash d26785c4d0152d59
+symbol MCU_ST_STM32F0:STM32F030F4Px keywords "Arm Cortex-M0 STM32F0 STM32F0x0 Value Line"
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 1 unit 1 body 1 name BOOT0 type input style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 2 unit 1 body 1 alt RCC_OSC_IN type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 2 unit 1 body 1 name PF0 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 3 unit 1 body 1 alt RCC_OSC_OUT type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 3 unit 1 body 1 name PF1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 4 unit 1 body 1 name NRST type input style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 5 unit 1 body 1 name VDDA type power_in style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 6 unit 1 body 1 alt ADC_IN0 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 6 unit 1 body 1 alt RTC_TAMP2 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 6 unit 1 body 1 alt SYS_WKUP1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 6 unit 1 body 1 alt USART1_CTS type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 6 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 7 unit 1 body 1 alt ADC_IN1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 7 unit 1 body 1 alt USART1_DE type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 7 unit 1 body 1 alt USART1_RTS type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 7 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 8 unit 1 body 1 alt ADC_IN2 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 8 unit 1 body 1 alt USART1_TX type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 8 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 9 unit 1 body 1 alt ADC_IN3 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 9 unit 1 body 1 alt USART1_RX type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 9 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 10 unit 1 body 1 alt ADC_IN4 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 10 unit 1 body 1 alt SPI1_NSS type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 10 unit 1 body 1 alt TIM14_CH1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 10 unit 1 body 1 alt USART1_CK type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 10 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 11 unit 1 body 1 alt ADC_IN5 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 11 unit 1 body 1 alt SPI1_SCK type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 11 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 12 unit 1 body 1 alt ADC_IN6 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 12 unit 1 body 1 alt SPI1_MISO type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 12 unit 1 body 1 alt TIM1_BKIN type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 12 unit 1 body 1 alt TIM3_CH1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 12 unit 1 body 1 alt TIM16_CH1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 12 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 13 unit 1 body 1 alt ADC_IN7 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 13 unit 1 body 1 alt SPI1_MOSI type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 13 unit 1 body 1 alt TIM1_CH1N type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 13 unit 1 body 1 alt TIM3_CH2 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 13 unit 1 body 1 alt TIM14_CH1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 13 unit 1 body 1 alt TIM17_CH1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 13 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 14 unit 1 body 1 alt ADC_IN9 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 14 unit 1 body 1 alt TIM1_CH3N type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 14 unit 1 body 1 alt TIM3_CH4 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 14 unit 1 body 1 alt TIM14_CH1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 14 unit 1 body 1 name PB1 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 15 unit 1 body 1 name VSS type power_in style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 16 unit 1 body 1 name VDD type power_in style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 17 unit 1 body 1 alt I2C1_SCL type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 17 unit 1 body 1 alt TIM1_CH2 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 17 unit 1 body 1 alt USART1_TX type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 17 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 18 unit 1 body 1 alt I2C1_SDA type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 18 unit 1 body 1 alt TIM1_CH3 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 18 unit 1 body 1 alt TIM17_BKIN type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 18 unit 1 body 1 alt USART1_RX type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 18 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 19 unit 1 body 1 alt IR_OUT type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 19 unit 1 body 1 alt SYS_SWDIO type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 19 unit 1 body 1 name PA13 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 20 unit 1 body 1 alt SYS_SWCLK type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 20 unit 1 body 1 alt USART1_TX type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px pin 20 unit 1 body 1 name PA14 type bidirectional style line
+symbol MCU_ST_STM32F0:STM32F030F4Px units 1
+symbol Regulator_Linear:AMS1117-3.3 description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+symbol Regulator_Linear:AMS1117-3.3 field Description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+symbol Regulator_Linear:AMS1117-3.3 field Reference U
+symbol Regulator_Linear:AMS1117-3.3 field Value AMS1117-3.3
+symbol Regulator_Linear:AMS1117-3.3 hash dcf6229fe3551f6d
+symbol Regulator_Linear:AMS1117-3.3 pin 1 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:AMS1117-3.3 pin 2 unit 1 body 1 name VO type power_out style line
+symbol Regulator_Linear:AMS1117-3.3 pin 3 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:AMS1117-3.3 units 1
+symbol Sensor_Fixture:INA226 description "Current and power monitor with I2C, address and bus pins"
+symbol Sensor_Fixture:INA226 field Description "Current and power monitor with I2C, address and bus pins"
+symbol Sensor_Fixture:INA226 field Reference U
+symbol Sensor_Fixture:INA226 field Value INA226
+symbol Sensor_Fixture:INA226 hash c3b2cfc6509c48c3
+symbol Sensor_Fixture:INA226 pin 1 unit 1 body 1 name A1 type input style line
+symbol Sensor_Fixture:INA226 pin 2 unit 1 body 1 name A0 type input style line
+symbol Sensor_Fixture:INA226 pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Sensor_Fixture:INA226 pin 5 unit 1 body 1 name SCL type input style line
+symbol Sensor_Fixture:INA226 pin 6 unit 1 body 1 name VS type power_in style line
+symbol Sensor_Fixture:INA226 pin 7 unit 1 body 1 name GND type power_in style line
+symbol Sensor_Fixture:INA226 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

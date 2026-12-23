@@ -40,3 +40,8 @@ test_schematics/generated_netlists
 # Python prototypes (proto/)
 __pycache__/
 .pytest_cache/
+
+# What egui_kittest writes beside a picture that differs
+**/tests/snapshots/**/*.diff.png
+**/tests/snapshots/**/*.old.png
+**/tests/snapshots/**/*.new.png

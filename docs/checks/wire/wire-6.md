@@ -65,4 +65,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: make it a local label, or give the label on the other sheet the same name
 ```
 
+WIRE-6 also fires on the test schematics of other checks: `i2c-11_sensors_on_second_sheet`.
+
 <!-- berc:generated-end -->

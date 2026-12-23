@@ -145,7 +145,7 @@ cargo install --locked --path berc             # the command line tool
 cargo install --locked --path better_erc_app   # the desktop app, binary better_erc
 ```
 
-The desktop app opens any design the importers read and shows its findings with their explanations. It has tabs for nets, I2C buses and [footprint review](footprint-review-app.md). Start it with `better_erc`, or `just run` from the clone.
+The desktop app opens the designs that the importers read and has the [footprint review](footprint-review-app.md). Start it with `better_erc`, with the designs to open as arguments, or with `just run` from the clone.
 
 The default build has no network code. The cargo feature `mx3` adds the mx3 part store as a part source for `berc parts refresh` and `berc fp accept`, through an HTTP client (reqwest with rustls):
 

@@ -162,6 +162,7 @@ fn check(
             config: config.clone(),
             kicad_font: None,
             font_dirs: Vec::new(),
+            boards: None,
         };
         let project = Project::open_edited(Path::new(project), &edited, &open)?;
         let mut opts = CheckOptions::default();
