@@ -106,6 +106,8 @@ pub(crate) struct PowerStates {
     last: Option<Arc<Vec<ProjectStates>>>,
     /// The state being written; `None` while its dialog is closed
     draft: Option<Draft>,
+    /// How many times the dialog was opened
+    openings: u64,
 }
 
 impl PowerStates {
@@ -117,12 +119,13 @@ impl PowerStates {
         let mut out = Vec::new();
         let known = states.value.as_deref().map_or(&[][..], Vec::as_slice);
         if let Some(draft) = picker(ui, &projects, known, &mut out) {
-            self.draft = Some(draft);
+            self.openings += 1;
+            self.draft = Some(draft.opened(self.openings));
         }
         if let Some(draft) = self.draft.take() {
             // A project closed meanwhile takes the dialog with it
             let of = known.iter().find(|p| p.project == *draft.project());
-            self.draft = of.and_then(|of| draft.show(ui.ctx(), of, &mut out));
+            self.draft = of.and_then(|of| draft.show(ui.ctx(), (of, states.pending), &mut out));
         }
         session.apply(out);
     }
