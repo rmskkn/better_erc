@@ -237,7 +237,8 @@ fn behind_a_diode() -> Bench {
     ];
     let bench = Bench::new()
         .volts("+BATT", 4.2)
-        .part("D1", "Device:D_Schottky", "BENCH-D", &pins)
+        .part("D1", "Device:D_Schottky", "D_Schottky", &pins)
+        .field("D1", "MPN", "BENCH-D")
         .part_file("bench.toml", PARTS);
     mcu(bench, "U2", "/VIN").field("U2", "MPN", "BENCH-MCU")
 }
@@ -256,7 +257,8 @@ fn a_net_behind_two_diodes_follows_neither() {
         Pin::passive("2", "A", "+5V"),
     ];
     let bench = behind_a_diode()
-        .part("D2", "Device:D_Schottky", "BENCH-D", &pins)
+        .part("D2", "Device:D_Schottky", "D_Schottky", &pins)
+        .field("D2", "MPN", "BENCH-D")
         .build();
     // The other supply holds the net up, so it is a supply of its own
     let entry = bench.entry("sag", &[]);

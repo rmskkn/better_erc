@@ -41,14 +41,16 @@ fn mcu(bench: Bench, name: &str, supply: &str, io: &str) -> Bench {
     bench.part(name, "Test:MCU", "MCU", &pins)
 }
 
-fn led(bench: Bench, name: &str, [anode, cathode]: [&str; 2]) -> Bench {
+fn led(bench: Bench, name: &str, nets: [&str; 2]) -> Bench {
+    led_without_data(bench, name, nets).field(name, "MPN", "BENCH-LED")
+}
+
+fn led_without_data(bench: Bench, name: &str, [anode, cathode]: [&str; 2]) -> Bench {
     let pins = [
         Pin::passive("1", "K", cathode),
         Pin::passive("2", "A", anode),
     ];
-    bench
-        .part(name, "Device:LED", "RED", &pins)
-        .field(name, "MPN", "BENCH-LED")
+    bench.part(name, "Device:LED", "RED", &pins)
 }
 
 /// A linear regulator from +5V to +3V3
@@ -220,7 +222,7 @@ fn an_led_without_data_says_so() {
     let bench = bench()
         .volts("+3V3", 3.3)
         .resistor("R1", "1k", ["+3V3", "/LED"]);
-    let bench = led(bench, "D1", ["/LED", "GND"]).field("D1", "MPN", "OTHER");
+    let bench = led_without_data(bench, "D1", ["/LED", "GND"]);
     let entry = entry(bench, "+3V3 current", &[]);
     let why = reason(&figure(&entry, "Total current").value).to_owned();
     assert!(why.contains("D1"), "{why}");
@@ -250,7 +252,8 @@ fn what_is_behind_a_diode_counts_on_the_supply() {
     ];
     let bench = bench()
         .volts("+5V", 5.0)
-        .part("D1", "Device:D_Schottky", "BENCH-D", &diode)
+        .part("D1", "Device:D_Schottky", "D_Schottky", &diode)
+        .field("D1", "MPN", "BENCH-D")
         .resistor("R1", "4k7", ["/VIN", "GND"])
         .field("R1", "Tolerance", "0%");
     let bench = mcu(bench, "U2", "/VIN", "/IO");
