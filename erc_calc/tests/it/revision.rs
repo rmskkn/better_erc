@@ -355,5 +355,6 @@ fn the_board_id_of_a_schematic() {
     let entry = entry.unwrap_or_else(|| panic!("no entry for BOARD_ID: {answer:#?}"));
     // 10 kΩ twice
     close([found(entry, "Share of the top voltage")[1]], [0.5]);
-    close([found(entry, "Voltage")[1]], [1.65]);
+    // The regulator makes +3V3: 0.6 V at its feedback pin under 45.3 kΩ and 10 kΩ is 3.318 V
+    close([found(entry, "Voltage")[1]], [0.6 * 55.3 / 10.0 / 2.0]);
 }
