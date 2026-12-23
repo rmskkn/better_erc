@@ -38,12 +38,11 @@ fn harness(socket: &Path, fake: &FakeSpacenavd) -> Harness<'static, FootprintRev
     };
     let mut review = FootprintReview::with(settings, Arc::new(|_: &str| {}));
     review.rt.puck.socket = Some(socket.to_path_buf());
-    let mut cx = Context::new();
     let mut h = Harness::builder()
         .with_size(vec2(1200.0, 900.0))
         .with_step_dt(DT)
         .build_ui_state(
-            move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new("fp puck")),
+            move |ui, state: &mut FootprintReview| state.ui(ui, Id::new("fp puck")),
             review,
         );
     h.step();

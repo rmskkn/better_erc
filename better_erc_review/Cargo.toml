@@ -1,0 +1,49 @@
+[package]
+name = "better_erc_review"
+description = "The better_erc footprint review (egui): a footprint drawn over its datasheet, and the app's settings"
+authors.workspace = true
+edition.workspace = true
+version.workspace = true
+rust-version.workspace = true
+license.workspace = true
+include.workspace = true
+
+[features]
+# `FootprintReview::with`: a review that reads nothing of this computer, for the tests of crates that show it
+test-support = []
+
+[dependencies]
+egui = "0.36"
+eframe = { version = "0.36", default-features = false, features = ["wgpu", "wayland"] }
+egui-phosphor = { version = "0.14", features = ["fill"] }
+rfd = "0.15"
+
+log = "0.4.27"
+serde = { version = "1.0.219", features = ["derive"] }
+
+hayro = { version = "0.9", default-features = false }
+bytemuck = { version = "1", default-features = false, features = ["derive"] }
+serde_json = "1"
+toml = { version = "1", default-features = false, features = ["std", "serde", "parse", "display"] }
+
+better_erc = { path = "../better_erc", features = ["mx3"] }
+erc_step = { path = "../erc_step" }
+# The document library's by_mpn and docs endpoints (VIEW-26), over mx3_api_lab's blocking client; better_erc's mx3
+# feature gives erc_parts::mx3::Connection, but not the library endpoint types or the roots helper
+mx3_api_lab = { git = "https://github.com/vhrdtech/mx3_api", default-features = false, features = ["client"] }
+
+# The SpaceMouse: spacenavd's socket, the mapping and its calibrate step, pie menus
+ve_spacemouse = { git = "https://github.com/vhrdtech/vhrd_egui" }
+# The vhrd look: IBM Plex, the brand's dark and light styles, the property-panel widgets of the side panel
+ve_theme = { git = "https://github.com/vhrdtech/vhrd_egui", features = ["serde"] }
+# The footprint's 3D model: offscreen wgpu mesh view, camera, CPU picking (VIEW-23)
+ve_view3d = { git = "https://github.com/vhrdtech/vhrd_egui" }
+i_overlay = { version = "9", default-features = false }
+notify = { version = "8", default-features = false }
+jiff = { version = "0.2", default-features = false, features = ["std", "tz-system"] }
+
+[dev-dependencies]
+tempfile = "3"
+egui_kittest = { version = "0.36", features = ["wgpu"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+erc_fake_mx3 = { path = "../erc_fake_mx3" }

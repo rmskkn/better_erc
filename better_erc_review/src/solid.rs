@@ -686,7 +686,6 @@ mod tests {
             centre_cross_px: 6.0,
             ..Default::default()
         };
-        let mut cx = Context::new();
         let h = Harness::builder()
             .with_size(vec2(1200.0, 1000.0))
             .with_step_dt(0.05)
@@ -694,7 +693,7 @@ mod tests {
                 rs.clone(),
             ))
             .build_ui_state(
-                move |ui, state: &mut FootprintReview| state.ui(ui, &mut cx, Id::new(name)),
+                move |ui, state: &mut FootprintReview| state.ui(ui, Id::new(name)),
                 FootprintReview::with(settings, Arc::new(|_: &str| {})),
             );
         blend::register(&h.ctx, &rs, 1, None);

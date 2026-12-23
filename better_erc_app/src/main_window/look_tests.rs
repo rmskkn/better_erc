@@ -4,9 +4,9 @@
 
 use super::*;
 use crate::context::Loaded;
-use crate::settings::FootprintReviewSettings;
 use crate::tabs::TabKind;
-use crate::tabs::footprint_review::FootprintReview;
+use better_erc_review::FootprintReview;
+use better_erc_review::settings::FootprintReviewSettings;
 use egui::vec2;
 use egui_kittest::Harness;
 use egui_kittest::kittest::Queryable;

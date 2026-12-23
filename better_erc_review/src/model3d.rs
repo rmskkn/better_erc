@@ -1430,16 +1430,13 @@ pub(super) mod tests {
             library_name: Vec::new(),
             ..Default::default()
         };
-        let mut cx = Context::new();
         let mut h = Harness::builder()
             .with_size(vec2(1200.0, 900.0))
             .renderer(egui_kittest::wgpu::WgpuTestRenderer::from_render_state(
                 rs.clone(),
             ))
             .build_ui_state(
-                move |ui, state: &mut FootprintReview| {
-                    state.ui(ui, &mut cx, Id::new("fp model gpu"))
-                },
+                move |ui, state: &mut FootprintReview| state.ui(ui, Id::new("fp model gpu")),
                 FootprintReview::with(settings, Arc::new(|_: &str| {})),
             );
         register(&h.ctx, &rs);

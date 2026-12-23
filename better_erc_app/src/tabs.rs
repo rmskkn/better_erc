@@ -1,8 +1,8 @@
 use crate::prelude::*;
+use better_erc_review::FootprintReview;
 use egui_tiles::{SimplificationOptions, Tile, TileId, Tiles, UiResponse};
 use std::fmt::Debug;
 
-pub(crate) mod footprint_review;
 mod i2c;
 mod inputs;
 pub mod nets;
@@ -18,7 +18,7 @@ pub enum Tab {
     I2C(i2c::I2C),
     Style(style::Style),
     Inputs(inputs::Inputs),
-    FootprintReview(Box<footprint_review::FootprintReview>),
+    FootprintReview(Box<FootprintReview>),
 }
 
 /// The colour a finding of this severity is shown in
@@ -47,7 +47,7 @@ impl Tab {
                 Tab::I2C(t) => t.ui(ui, cx, id),
                 Tab::Style(t) => t.ui(ui, cx, id),
                 Tab::Inputs(t) => t.ui(ui, cx, id),
-                Tab::FootprintReview(t) => t.ui(ui, cx, id),
+                Tab::FootprintReview(t) => t.ui(ui, id),
             });
         // if dragged {
         //     UiResponse::DragStarted
@@ -64,7 +64,7 @@ impl Tab {
             Tab::I2C(t) => t.init(cx),
             Tab::Style(t) => t.init(cx),
             Tab::Inputs(t) => t.init(cx),
-            Tab::FootprintReview(t) => t.init(cx),
+            Tab::FootprintReview(t) => t.init(),
         }
     }
 
