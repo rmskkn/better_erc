@@ -7,7 +7,8 @@ use crate::engine::{RunError, RunOptions, run_imported};
 use crate::finding::{BaselineState, Finding};
 use crate::kicad_libraries::KicadLibraries;
 use crate::meta::{Need, Severity};
-use crate::project_file::waiver;
+use crate::project_file::edit::{Edit, EditError, Seen};
+use crate::project_file::waiver::{self, Accepted};
 use crate::project_file::{self, ProjectFile, ProjectFileError};
 use crate::report::Note;
 use crate::report::{Render, Report, SCHEMA_VERSION};
@@ -590,28 +591,29 @@ impl Project {
         notes
     }
 
-    /// Appends a waiver of `finding` to the project file (creating `<name>.berc.toml` beside the design when there
-    /// is none), pinned to the finding's input hash, and names the board when the design has several; the waiver
-    /// and the file written
+    /// Adds a waiver of each of `findings` to the project file (creating `<name>.berc.toml` beside the design when
+    /// there is none), pinned to the finding's input hash, and names the board when the design has several; the
+    /// waivers and the file written
     pub fn waive(
         &self,
-        finding: &Finding,
-        who: &str,
-        reason: &str,
-        expires: Option<Time>,
-        today: Time,
-    ) -> std::io::Result<(waiver::Waiver, PathBuf)> {
-        let w = waiver::Waiver {
-            fingerprint: finding.fingerprint.clone(),
-            board: (self.imported.design.boards.len() > 1).then(|| finding.board.clone()),
-            input_hash: finding.input_hash.clone(),
-            who: who.to_owned(),
-            date: today,
-            reason: reason.to_owned(),
-            expires,
-        };
-        let path = project_file::append_waiver(&self.dir, &self.main, &w)?;
-        Ok((w, path))
+        findings: &[&Finding],
+        accepted: &Accepted,
+    ) -> Result<(Vec<waiver::Waiver>, PathBuf), EditError> {
+        let boards = self.imported.design.boards.len();
+        let waivers: Vec<waiver::Waiver> = findings
+            .iter()
+            .map(|finding| waiver::Waiver::of(finding, boards, accepted))
+            .collect();
+        let edits: Vec<Edit> = waivers.iter().cloned().map(Edit::AddWaiver).collect();
+        let path = project_file::write(&self.dir, &self.main, &self.seen(), &edits)?;
+        Ok((waivers, path))
+    }
+
+    /// The project file this was read with, for [`project_file::write`]
+    pub fn seen(&self) -> Seen {
+        self.file
+            .as_ref()
+            .map_or(Seen::Absent, |file| file.seen.clone())
     }
 
     /// Where the parts snapshot is: the project file's `[parts] lock`, else `parts.lock.toml`, in [`Project::dir`]

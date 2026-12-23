@@ -5,6 +5,7 @@ use super::cache::{BoardCache, CachedOpen};
 use super::inputs::Inputs;
 use super::snapshot::Snapshot;
 use super::{LoadError, OpenSpec, ProjectName};
+use crate::review;
 use erc_checks::link::LinkedKind;
 use erc_checks::project_file::{
     FALLBACK_NAME, FILE_SIZE_BYTES_MAX, ProjectFile, candidate_names, part_files,
@@ -81,8 +82,8 @@ fn message(panic: &(dyn std::any::Any + Send)) -> String {
         .to_owned()
 }
 
-/// The files an open reads besides the imports: the project file, what it names, the parts snapshot and part files.
-/// The imports tell what they read themselves.
+/// The files an open reads besides the imports: the project file, what it names, the review file, the parts snapshot
+/// and part files. The imports tell what they read themselves.
 fn planned(spec: &OpenSpec) -> Inputs {
     let path = spec.path.as_path();
     let mut files: Vec<PathBuf> = spec.others.clone();
@@ -91,6 +92,8 @@ fn planned(spec: &OpenSpec) -> Inputs {
         // Which design it holds is known after the open: the project file of each
         dirs.push(path.to_path_buf());
         let names = DirFiles(path.to_path_buf()).list();
+        let reviews = names.iter().filter(|n| n.ends_with(".review.toml"));
+        files.extend(reviews.map(|n| path.join(n)));
         let own = names.into_iter().filter(|n| n.ends_with(".berc.toml"));
         let settings: Vec<String> = own.chain([FALLBACK_NAME.to_owned()]).collect();
         (path.to_path_buf(), settings)
@@ -98,6 +101,7 @@ fn planned(spec: &OpenSpec) -> Inputs {
         files.push(path.to_path_buf());
         let dir = path.parent().unwrap_or(Path::new("")).to_path_buf();
         let main = path.file_name().unwrap_or_default().to_string_lossy();
+        files.push(dir.join(review::file_name(&main)));
         (dir, candidate_names(&main).to_vec())
     };
     files.push(dir.join(erc_parts::lock::FILE_NAME));

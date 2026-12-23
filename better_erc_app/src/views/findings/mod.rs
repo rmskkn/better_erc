@@ -8,13 +8,16 @@ mod detail;
 mod list;
 mod order;
 mod page;
+pub(crate) mod panel;
 mod query;
 mod sign;
 mod toolbar;
+mod waive;
 
+pub use panel::FindingsFilter;
 pub use query::FindingsQuery;
 
-use crate::draw;
+use crate::draw::{self, Filtered};
 use crate::session::{Focus, Request, Session, ViewScope};
 use list::{Click, Shared};
 use order::{Choice, Order};
@@ -69,13 +72,20 @@ impl Widget for FindingsView {
         let scope = self.scope.of(&focus);
         let findings = session.ask(&scope, &FindingsQuery);
 
+        let filter = session.filters(&scope).findings;
+        let page = Filtered {
+            scope: &scope,
+            current: filter.as_ref(),
+        };
+
         let mut out = Vec::new();
         ui.push_id(id, |ui| {
             if let Some(findings) = &findings.value {
-                self.kept.order.update(findings, &self.choice);
+                self.kept.order.update(findings, &self.choice, page.current);
             }
             let answer = findings.value.as_deref();
             toolbar::show(ui, &mut self.choice, &mut self.kept.order, answer, |ui| {
+                page.chip(ui, &mut out);
                 draw::scope_picker(ui, &mut self.scope, &session);
             });
             draw::content(
@@ -83,7 +93,7 @@ impl Widget for FindingsView {
                 (&projects, &scope),
                 (WHAT, &findings),
                 &mut out,
-                |ui, findings, out| self.show(ui, &focus, findings, out),
+                |ui, findings, out| self.show(ui, (&focus, page), findings, out),
             );
         });
         session.apply(out);
@@ -103,7 +113,7 @@ impl FindingsView {
     fn show(
         &mut self,
         ui: &mut Ui,
-        focus: &Focus,
+        (focus, page): (&Focus, Filtered<'_, FindingsFilter>),
         findings: &Arc<Findings>,
         out: &mut Vec<Request>,
     ) {
@@ -111,7 +121,7 @@ impl FindingsView {
             notice(ui, Tone::Crit, not_checked(project));
         }
         // The choice may have changed in the toolbar
-        self.kept.order.update(findings, &self.choice);
+        self.kept.order.update(findings, &self.choice, page.current);
         let Kept {
             order,
             follow,
@@ -119,7 +129,11 @@ impl FindingsView {
             pages,
         } = &mut self.kept;
         let Some(first) = order.first() else {
-            return none_left(ui, findings, &mut self.choice);
+            if none_left(ui, findings) {
+                self.choice.clear();
+                page.clear(out);
+            }
+            return;
         };
         let opened = open
             .as_ref()
@@ -175,12 +189,13 @@ fn not_checked(project: &NotChecked) -> String {
 }
 
 /// No row shows: nothing was checked, the filter hides them, or the checks found nothing
-fn none_left(ui: &mut Ui, findings: &Findings, choice: &mut Choice) {
+/// Says why no finding shows; whether the person wants every one back
+fn none_left(ui: &mut Ui, findings: &Findings) -> bool {
     if findings.checked.is_empty() {
         let _nothing_to_click = EmptyState::new("The checks could not run")
             .text("The reason is above.")
             .show(ui);
-        return;
+        return false;
     }
     if !findings.rows.is_empty() {
         let hidden = match findings.rows.len() {
@@ -192,15 +207,13 @@ fn none_left(ui: &mut Ui, findings: &Findings, choice: &mut Choice) {
             .text(hidden)
             .action(EmptyAction::new(CLEAR, "Clear the filters", help))
             .show(ui);
-        if shown.clicked.is_some() {
-            choice.clear();
-        }
-        return;
+        return shown.clicked.is_some();
     }
     let ran: Vec<String> = findings.checked.iter().map(ran).collect();
     let _nothing_to_click = EmptyState::new("The checks that ran found nothing")
         .text(ran.join("\n"))
         .show(ui);
+    false
 }
 
 /// How far a project was checked, in words

@@ -1,7 +1,8 @@
 //! The drawing: it reads the rows and the focus, and returns what the person asked for as requests.
 
+use super::panel::PartsFilter;
 use super::query::{By, PartChoice};
-use crate::draw::{self, Shown};
+use crate::draw::{self, Filtered, Shown};
 use crate::session::{Focus, Request};
 use better_erc::workspace::query::{FindingCounts, PartRow};
 use egui::{Align, Button, Layout, RichText, Ui, WidgetInfo, WidgetType};
@@ -73,7 +74,7 @@ const COLUMNS: [(By, &str, &str, f32); 9] = [
 /// What the table keeps between frames, none of it saved
 #[derive(Default)]
 pub(super) struct Table {
-    shown: Shown<Vec<PartRow>, PartChoice>,
+    shown: Shown<Vec<PartRow>, (PartChoice, Option<PartsFilter>)>,
     follow: draw::Follow,
 }
 
@@ -93,10 +94,6 @@ impl Table {
                     filter_field(ui, &mut choice.text, "Filter by any text of a part");
                 },
             );
-            ui.check(&mut choice.with_findings, "With findings")
-                .on_hover_text("Show the parts the checks found something about");
-            ui.check(&mut choice.not_fitted, "Not fitted")
-                .on_hover_text("Show the parts left out in the checked variant");
             scope(ui);
             if let Some(total) = total {
                 ui.muted_label(format!("{} of {total}", self.shown.len()))
@@ -109,14 +106,19 @@ impl Table {
     pub(super) fn show(
         &mut self,
         ui: &mut Ui,
-        focus: &Focus,
+        (focus, page): (&Focus, Filtered<'_, PartsFilter>),
         parts: &Arc<Vec<PartRow>>,
         choice: &mut PartChoice,
         out: &mut Vec<Request>,
     ) {
-        let shown = self.shown.rows(parts, choice, |parts, c| c.rows(parts));
+        let key = (choice.clone(), page.current.cloned());
+        let shown = (self.shown).rows(parts, &key, |parts, (c, f)| c.rows(parts, f.as_ref()));
         if shown.is_empty() {
-            return none_left(ui, parts.is_empty(), choice);
+            if none_left(ui, parts.is_empty()) {
+                choice.clear();
+                page.clear(out);
+            }
+            return;
         }
         let place = || shown.iter().position(|i| selects(focus, &parts[*i]));
         let scroll_to = self.follow.row(focus, place);
@@ -265,18 +267,17 @@ fn supply(ui: &mut Ui, part: &PartRow) {
         .on_hover_text(format!("Supplied from {}", rails.join(", ")));
 }
 
-fn none_left(ui: &mut Ui, has_none: bool, choice: &mut PartChoice) {
+/// Says why no row is there; whether the person wants every part back
+fn none_left(ui: &mut Ui, has_none: bool) -> bool {
     if has_none {
         let _nothing_to_click = EmptyState::new("No parts")
             .text("The boards in scope have no parts.")
             .show(ui);
-        return;
+        return false;
     }
-    let clear = EmptyAction::new(CLEAR, "Clear the filter", "Show every part again");
-    let shown = EmptyState::new("No part matches the filter")
+    let clear = EmptyAction::new(CLEAR, "Clear the filters", "Show every part again");
+    let shown = EmptyState::new("No part matches the filters")
         .action(clear)
         .show(ui);
-    if shown.clicked.is_some() {
-        choice.clear();
-    }
+    shown.clicked.is_some()
 }

@@ -20,7 +20,7 @@ mod list;
 mod net;
 mod part;
 mod resolve;
-mod text;
+pub(crate) mod text;
 
 pub use list::{DesignParts, PartsReport, parts};
 pub use net::{Branch, BranchRole, Divider, FarNet, NetName, NetReport, OnSheet, PartRails, net};

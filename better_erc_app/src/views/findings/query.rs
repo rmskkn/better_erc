@@ -1,13 +1,14 @@
 //! What the view asks: every finding of the scope, waived or not. Which of them show, and in which groups, is the
 //! view's own matter ([`super::order`]), so a letter typed in the filter asks nothing again.
 
-use better_erc::model::{Provenance, Subject};
+use better_erc::model::Subject;
 use better_erc::workspace::query::Selected;
 use better_erc::workspace::query::{FindingFilter, FindingRow, GroupBy, Named, Waived};
 use better_erc::workspace::{ItemRef, ProjectName, Selection, Snapshot};
 use better_erc::{BaselineState, Confidence, Finding, SubjectRef};
 use std::collections::{BTreeMap, VecDeque};
 
+use crate::draw::source;
 use crate::session::Query;
 
 /// Asks for the findings and for what was checked
@@ -48,6 +49,8 @@ pub struct Row {
     pub related: Vec<Item>,
     /// Every item of `subjects`: what a click on the finding selects
     pub members: Vec<ItemRef>,
+    /// The sheets its subjects are on; a net's only when it names nothing else
+    pub sheets: Vec<ItemRef>,
     pub facts: Vec<Figure>,
     /// Checks whose findings this one stands for too
     pub also: Vec<String>,
@@ -207,6 +210,7 @@ impl Row {
             subjects: Vec::new(),
             related: Vec::new(),
             members: Vec::new(),
+            sheets: Vec::new(),
             facts: Vec::new(),
             also: Vec::new(),
             variant: None,
@@ -222,6 +226,7 @@ impl Row {
         self.related = items(&f.related);
         let members = self.subjects.iter().flat_map(|s| s.members.iter().cloned());
         self.members = members.collect();
+        self.sheets = sheets(snapshot, &f.subjects);
         let figure = |fact: &better_erc::checks::FindingFact| Figure {
             name: fact.name.clone(),
             value: fact.value.clone(),
@@ -304,32 +309,32 @@ fn members(snapshot: &Snapshot, subject: Subject) -> Option<Vec<ItemRef>> {
     )
 }
 
-/// Where a fact comes from, in words
-fn source(from: &Provenance) -> String {
-    match from {
-        Provenance::Schematic { file } => format!("from the schematic {file}"),
-        Provenance::Netlist { file } => format!("from the netlist {file}"),
-        Provenance::Board { file } => format!("from the board file {file}"),
-        Provenance::Placement { file } => format!("from the placement file {file}"),
-        Provenance::Pdf { file, .. } if from.is_estimate() => {
-            format!("read from how {file} is drawn")
+/// The sheets of what a finding is about, each once
+fn sheets(snapshot: &Snapshot, subjects: &[SubjectRef]) -> Vec<ItemRef> {
+    let on = |subject: Subject| {
+        let board = snapshot.design.board(subject.board());
+        let of_part = |part| board.part(part).sheet;
+        match subject {
+            Subject::Part(_, part) => vec![of_part(part)],
+            Subject::Pin(_, pin) => vec![of_part(board.pin(pin).part)],
+            Subject::Sheet(_, sheet) => vec![sheet],
+            Subject::Label(_, label) => vec![board.label(label).sheet],
+            Subject::Net(_, net) => {
+                let pins = board.net(net).pins.iter();
+                pins.map(|p| of_part(board.pin(*p).part)).collect()
+            }
+            Subject::Board(_) | Subject::Pad(..) => Vec::new(),
         }
-        Provenance::Pdf { file, .. } => format!("from {file}"),
-        Provenance::KicadProject { file } => format!("from the KiCad project {file}"),
-        Provenance::ProjectFile { file, key } => format!("set in {file}, {key}"),
-        Provenance::Internals { name, pin } => {
-            format!("from what is inside the part: {name}, pin {pin}")
-        }
-        Provenance::PartDb { file, entry } => format!("from the part data {file}, {entry}"),
-        Provenance::Store { part } => format!("from the part store, part {part}"),
-        Provenance::Vendor { name } => format!("from the vendor {name}"),
-        Provenance::Datasheet { doc } => format!("from the datasheet {doc}"),
-        Provenance::Distributor { name } => format!("from the distributor {name}"),
-        Provenance::Llm { model } => {
-            format!("read from a datasheet by {model}, not reviewed yet")
-        }
-        Provenance::Manual { who } => format!("entered by {who}"),
-        Provenance::Derived { rule } => format!("worked out: {rule}"),
-        Provenance::Assumed { rule } => format!("assumed: {rule}"),
-    }
+    };
+    let is_net = |s: &&SubjectRef| matches!(s.subject, Subject::Net(..));
+    let only_nets = subjects.iter().all(|s| is_net(&s));
+    let mut sheets: Vec<ItemRef> = subjects
+        .iter()
+        .filter(|s| only_nets || !is_net(s))
+        .flat_map(|s| on(s.subject).into_iter().map(|id| (s.subject.board(), id)))
+        .filter_map(|(board, id)| snapshot.item(Subject::Sheet(board, id)))
+        .collect();
+    sheets.sort();
+    sheets.dedup();
+    sheets
 }

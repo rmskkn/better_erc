@@ -45,6 +45,7 @@ mod watch;
 pub use event::{Event, Events, Stage};
 pub use item::{Item, ItemRef, ItemRefError, Nth};
 pub use query::{FindingFilter, GroupBy, Scope, Selection, SelectionKey};
+pub(crate) use snapshot::circuits_of;
 pub use snapshot::{Analyses, Circuit, Snapshot};
 
 use erc_checks::{CheckError, CheckOptions, OpenOptions};

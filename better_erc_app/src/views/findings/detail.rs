@@ -4,14 +4,11 @@ use super::list::items_wrapped;
 use super::page::{self, Pages};
 use super::query::{Row, WaiverState};
 use super::sign::{self, sign};
-use super::{copy, query};
+use super::{copy, query, waive};
 use crate::session::{Focus, Request};
 use egui::{Label, RichText, ScrollArea, Ui};
 use ve_theme::props::{Facts, SubPane, notice};
 use ve_theme::{ActionButton, Tone, UiExt};
-
-const WAIVE_OFF: &str = "The app does not change the project file yet: that comes with editing. Until then \
-                         `berc waive` writes a waiver.";
 
 /// Draws the finding in a pane of its own
 pub(super) fn show(
@@ -99,8 +96,7 @@ fn actions(ui: &mut Ui, row: &Row, focus: &Focus, out: &mut Vec<Request>) {
         if ui.add(ActionButton::new("Copy as text", help)).clicked() {
             ui.ctx().copy_text(copy::text(row));
         }
-        let waive = ActionButton::new("Waive…", "Accepts the finding in the project file");
-        ui.add(waive.disabled_because(Some(WAIVE_OFF)));
+        waive::button(ui, row, out);
     });
 }
 

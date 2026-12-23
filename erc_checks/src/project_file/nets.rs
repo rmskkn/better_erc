@@ -7,6 +7,8 @@ use erc_analysis::power::{
 };
 use erc_model::{Board, Fact, NetId, Provenance};
 use serde::{Deserialize, Serialize};
+use std::fmt;
+use std::str::FromStr;
 
 /// The facts of one net
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
@@ -150,6 +152,73 @@ impl NetVoltage {
         self.min.abs().max(self.max.abs())
     }
 }
+
+/// `3.3 V`, `3 to 4.2 V`, or `3.7 V (3 to 4.2 V)` with a nominal value in the range
+impl fmt::Display for NetVoltage {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        let NetVoltage { nominal, min, max } = self;
+        match nominal {
+            Some(nominal) if !self.is_range() => write!(f, "{nominal} V"),
+            Some(nominal) => write!(f, "{nominal} V ({min} to {max} V)"),
+            None => write!(f, "{min} to {max} V"),
+        }
+    }
+}
+
+/// Reads what [`NetVoltage`]'s `Display` writes; each `V` may be missing
+impl FromStr for NetVoltage {
+    type Err = VoltageError;
+
+    fn from_str(text: &str) -> Result<NetVoltage, VoltageError> {
+        let number = |text: &str| {
+            let text = text.trim();
+            let digits = text.strip_suffix(['V', 'v']).unwrap_or(text).trim_end();
+            match digits.parse::<f64>() {
+                Ok(v) if v.is_finite() => Ok(v),
+                _ => Err(VoltageError::Number(text.to_owned())),
+            }
+        };
+        let (nominal, range) = match text.trim().strip_suffix(')').map(|t| t.split_once('(')) {
+            Some(Some((nominal, range))) => (Some(number(nominal)?), range),
+            _ => (None, text),
+        };
+        let Some((min, max)) = range.split_once("to") else {
+            return Ok(NetVoltage::fixed(number(text)?));
+        };
+        let v = NetVoltage {
+            nominal,
+            min: number(min)?,
+            max: number(max)?,
+        };
+        let is_inside = nominal.is_none_or(|n| (v.min..=v.max).contains(&n));
+        match v.min <= v.max && is_inside {
+            true => Ok(v),
+            false => Err(VoltageError::Order),
+        }
+    }
+}
+
+/// Why a text is not a voltage
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum VoltageError {
+    /// This part of it is no number of volts
+    Number(String),
+    /// The lowest voltage is above the highest, or the nominal one is outside them
+    Order,
+}
+
+impl fmt::Display for VoltageError {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        match self {
+            VoltageError::Number(text) => write!(f, "{text:?} is not a number of volts"),
+            VoltageError::Order => {
+                f.write_str("the lowest, nominal and highest voltage are not in order")
+            }
+        }
+    }
+}
+
+impl std::error::Error for VoltageError {}
 
 /// The project's nets as a source for the power analysis: a net with a voltage is a rail (of its stated `kind`, else
 /// the kind its name says, a supply otherwise), or a ground when the voltage is 0 V and the name reads as one or nothing

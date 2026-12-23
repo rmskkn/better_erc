@@ -1,5 +1,6 @@
 //! All I2C buses in a table: a line for each bus and, under it, one for each part on it.
 
+use super::panel::BusesFilter;
 use super::query::{Bus, BusPart, BusTree, Buses, Clash, CrossingKind};
 use super::words;
 use crate::draw::{self, Shown};
@@ -61,19 +62,19 @@ pub(super) struct Table {
 /// [`Shown`] gives places of rows; the lines here are made of nested ones
 #[derive(Default)]
 struct ShownPlaces {
-    rows: Shown<Buses, String>,
+    rows: Shown<Buses, (String, Option<BusesFilter>)>,
     lines: Vec<Place>,
     of: Option<Arc<Buses>>,
 }
 
 impl Table {
-    /// The lines that show under `filter`; `false` when none is left
+    /// The lines that show under the text and the page's filter; `false` when none is left
     pub(super) fn show(
         &mut self,
         ui: &mut Ui,
         focus: &Focus,
         buses: &Arc<Buses>,
-        filter: &str,
+        (text, on_page): (&str, Option<&BusesFilter>),
         out: &mut Vec<Request>,
     ) -> bool {
         if !self
@@ -86,8 +87,12 @@ impl Table {
             self.shown.of = Some(buses.clone());
         }
         let all = &self.shown.lines;
-        let shown = (self.shown.rows).rows(buses, &filter.trim().to_lowercase(), |buses, text| {
-            matching(buses, all, text)
+        let key = (text.trim().to_lowercase(), on_page.cloned());
+        let shown = (self.shown.rows).rows(buses, &key, |buses, (text, on_page)| {
+            let bus = |i: &usize| &buses.trees[all[*i].tree].buses[all[*i].bus];
+            let mut lines = matching(buses, all, text);
+            lines.retain(|i| on_page.as_ref().is_none_or(|f| f.shows_bus(bus(i))));
+            lines
         });
         if shown.is_empty() {
             return false;

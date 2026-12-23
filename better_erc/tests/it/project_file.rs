@@ -2,6 +2,7 @@
 //! waivers applied, stale, expired and unmatched, `Project::waive` appending one that reads back.
 
 use better_erc::checks::Ctx;
+use better_erc::checks::project_file::waiver::Accepted;
 use better_erc::checks::project_file::waiver::WaiverStatus;
 use better_erc::model::{BoardId, Provenance, Time};
 use better_erc::{CheckError, CheckOptions, Project, RunOptions};
@@ -70,6 +71,15 @@ reason = "the part was removed"
 [intent]
 vibration = true
 "#;
+
+fn accepted(who: &str, reason: &str) -> Accepted {
+    Accepted {
+        who: who.to_owned(),
+        reason: reason.to_owned(),
+        date: opts().today,
+        expires: None,
+    }
+}
 
 #[test]
 fn net_voltages_reach_the_power_analysis() {
@@ -180,13 +190,7 @@ fn waive_appends_an_entry_that_applies() {
     let picked = better_erc::checks::project::select(&run.report, "RAIL-1", &["U4".into()]);
     assert_eq!(picked.len(), 1);
     let (w, file) = p
-        .waive(
-            picked[0],
-            "Jane Doe",
-            "fitted with its supply",
-            None,
-            opts().today,
-        )
+        .waive(&picked, &accepted("Jane Doe", "fitted with its supply"))
         .unwrap();
     assert_eq!(file, path.with_file_name("board.berc.toml"));
     let text = std::fs::read_to_string(&file).unwrap();
@@ -195,7 +199,7 @@ fn waive_appends_an_entry_that_applies() {
         "{text}"
     );
     let again = Project::open(&path).unwrap();
-    assert_eq!(again.file.as_ref().unwrap().waivers, vec![w]);
+    assert_eq!(again.file.as_ref().unwrap().waivers, w);
     assert_eq!(again.file.as_ref().unwrap().config.derating.resistor_p, 2.5);
     let run = again.check(&opts()).unwrap();
     assert_eq!(run.report.summary.waived, 1);
@@ -206,7 +210,7 @@ fn waive_appends_an_entry_that_applies() {
     let picked =
         better_erc::checks::project::select(&run.report, "RAIL-1:net /VDD_EN|part U3", &[]);
     assert_eq!(picked.len(), 1);
-    let (_, file) = p.waive(picked[0], "J", "r", None, opts().today).unwrap();
+    let (_, file) = p.waive(&picked, &accepted("J", "r")).unwrap();
     assert!(
         std::fs::read_to_string(file)
             .unwrap()

@@ -1,18 +1,20 @@
 //! The pins of each controller (VIEW-42) and the report a firmware programmer needs of them (RPT-13).
 
 mod circuit;
+pub(crate) mod panel;
 mod query;
 mod report;
 mod rom;
 mod table;
 
+pub use panel::McuFilter;
 pub use query::McuQuery;
 
-use crate::draw;
+use crate::draw::{self, Filtered};
 use crate::session::{Session, ViewScope};
 use crate::task;
 use query::Controller;
-use table::{Choice, Table, toolbar};
+use table::{Choice, Table, place, toolbar};
 use ve_app::prelude::*;
 use ve_dash::Message;
 use ve_theme::{ActionButton, Tone};
@@ -45,15 +47,21 @@ impl Widget for McuView {
         let scope = self.scope.of(&focus);
         let mcus = session.ask(&scope, &McuQuery);
 
+        let filter = session.filters(&scope).mcu;
+        let page = Filtered {
+            scope: &scope,
+            current: filter.as_ref(),
+        };
+
         let mut out = Vec::new();
         ui.push_id(id, |ui| {
             let answer = mcus.value.as_deref();
             if let Some(mcus) = answer {
-                self.table.follow(&focus, mcus, &mut self.choice);
+                self.table.follow(&focus, mcus, page, &mut out);
             }
-            let place = answer.and_then(|m| self.choice.place(m));
-            let shown = answer.zip(place).map(|(m, place)| &m.controllers[place]);
-            toolbar(ui, &mut self.choice, answer, |ui| {
+            let shown = answer.and_then(|m| Some(&m.controllers[place(m, page.current)?]));
+            toolbar(ui, &mut self.choice, shown, |ui| {
+                page.chip(ui, &mut out);
                 draw::scope_picker(ui, &mut self.scope, &session);
                 report_buttons(ui, &session, shown);
             });
@@ -63,7 +71,8 @@ impl Widget for McuView {
                 (WHAT, &mcus),
                 &mut out,
                 |ui, mcus, out| {
-                    self.table.show(ui, &focus, mcus, &mut self.choice, out);
+                    self.table
+                        .show(ui, (&focus, page), mcus, &mut self.choice, out);
                 },
             );
         });

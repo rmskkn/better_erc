@@ -86,6 +86,16 @@ impl Inputs {
         )
     }
 
+    /// Whether these and `now` were met with other contents of `path` and of nothing else
+    pub(super) fn differ_only_in(&self, now: &Inputs, path: &Path) -> bool {
+        let path = plain(path);
+        let others = |i: &Inputs| {
+            let mut i = i.clone();
+            i.files.remove(&path).map(|_| i)
+        };
+        self != now && others(self).is_some_and(|was| Some(was) == others(now))
+    }
+
     /// Whether a change of `path` (as [`plain`] gives it) may change these
     pub(super) fn touches(&self, path: &Path) -> bool {
         self.files.contains_key(path)
