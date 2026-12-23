@@ -10,7 +10,8 @@
 
 use super::{Session, lock};
 use crate::views::{
-    BoardsFilter, BusesFilter, FindingsFilter, McuFilter, NetsFilter, PartsFilter, PowerFilter,
+    BoardsFilter, BusesFilter, CompareFilter, FindingsFilter, McuFilter, NetsFilter, PartsFilter,
+    PowerFilter, ReviewFilter,
 };
 use better_erc::workspace::Scope;
 use serde::{Deserialize, Serialize};
@@ -86,6 +87,8 @@ page_filters! {
     boards: Boards(BoardsFilter),
     buses: Buses(BusesFilter),
     mcu: Mcu(McuFilter),
+    compare: Compare(CompareFilter),
+    review: Review(ReviewFilter),
 }
 
 impl Session {

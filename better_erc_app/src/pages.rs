@@ -3,9 +3,10 @@
 use crate::session::{Query, Request, Session};
 use crate::summary::{count, counts_in_words, worst};
 use crate::views::{
-    BoardsView, BusesView, FindingsView, McuView, NetsView, PartsView, PowerView, TraceView,
+    BoardsView, BusesView, CompareView, FindingsView, McuView, NetsView, PartsView, PowerView,
+    ReviewView, TraceView,
 };
-use crate::views::{boards, buses, findings, mcu, nets, parts, power};
+use crate::views::{boards, buses, compare, findings, mcu, nets, parts, power, review};
 use better_erc::workspace::query::FindingCounts;
 use better_erc::workspace::{FindingFilter, GroupBy, Selection};
 use egui::Ui;
@@ -43,6 +44,8 @@ pub enum Page {
     Buses,
     Trace,
     Mcu,
+    Compare,
+    Review,
 }
 
 /// What the app shows of a page
@@ -59,7 +62,7 @@ struct About {
 
 impl Page {
     /// Every page in the panel's order; the first shows in a fresh layout
-    pub const ALL: [Page; 8] = [
+    pub const ALL: [Page; 10] = [
         Page::Findings,
         Page::Parts,
         Page::Nets,
@@ -68,6 +71,8 @@ impl Page {
         Page::Buses,
         Page::Trace,
         Page::Mcu,
+        Page::Compare,
+        Page::Review,
     ];
 
     const fn about(self) -> About {
@@ -136,6 +141,22 @@ impl Page {
                 action: "page.mcu",
                 keys: &["Ctrl+8"],
             },
+            Page::Compare => About {
+                key: "compare",
+                title: "Compare",
+                icon: ph::GIT_DIFF,
+                summary: "The nets, parts and BOM lines that changed since another revision",
+                action: "page.compare",
+                keys: &[],
+            },
+            Page::Review => About {
+                key: "review",
+                title: "Review",
+                icon: ph::SEAL_CHECK,
+                summary: "Each net and part to approve, reject or comment",
+                action: "page.review",
+                keys: &[],
+            },
         }
     }
 
@@ -165,6 +186,8 @@ impl Page {
             Page::Buses => Box::<BusesView>::default(),
             Page::Trace => Box::<TraceView>::default(),
             Page::Mcu => Box::<McuView>::default(),
+            Page::Compare => Box::<CompareView>::default(),
+            Page::Review => Box::<ReviewView>::default(),
         }
     }
 
@@ -178,6 +201,8 @@ impl Page {
             Page::Boards => Some(boards::panel::panel),
             Page::Buses => Some(buses::panel::panel),
             Page::Mcu => Some(mcu::panel::panel),
+            Page::Compare => Some(compare::panel::panel),
+            Page::Review => Some(review::panel::panel),
             Page::Trace => None,
         }
     }

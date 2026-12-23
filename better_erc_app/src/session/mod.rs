@@ -11,6 +11,7 @@
 
 mod answers;
 mod bridge;
+mod edit;
 mod focus;
 mod page_filters;
 mod request;

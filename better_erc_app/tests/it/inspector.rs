@@ -1,12 +1,14 @@
 //! The inspector on test schematics: each kind of item, linked boards and several items at once.
 
-use crate::support::{app, options, schematic, settle};
+use crate::support::{app, copy, options, schematic, settle, settle_until};
 use better_erc::workspace::{Item, ItemRef, Nth};
 use better_erc_app::BetterErcApp;
 use better_erc_app::session::Request;
 use better_erc_app::views::PartsView;
+use egui::Key;
 use egui_kittest::Harness;
 use egui_kittest::kittest::Queryable;
+use std::path::PathBuf;
 use ve_app::Layout;
 
 const DESIGN: &str = "i2c-11_sensors_on_second_sheet/i2c-11_sensors_on_second_sheet";
@@ -17,7 +19,11 @@ fn parts_view() -> Layout {
 }
 
 fn open(design: &str) -> Harness<'static, BetterErcApp> {
-    let mut options = options(vec![schematic(design)], parts_view);
+    open_path(schematic(design))
+}
+
+fn open_path(path: PathBuf) -> Harness<'static, BetterErcApp> {
+    let mut options = options(vec![path], parts_view);
     options.shell = options.shell.slot_panels(false, true);
     app(options)
 }
@@ -144,4 +150,80 @@ fn every_statement_of_a_voltage_shows() {
     select(&mut h, vec![rail]);
     h.get_by_label("Stated voltages (2)");
     h.snapshot("inspector_stated");
+}
+
+const VOLTS_FIELD: &str = "Voltage of +3V3_SENS in the project file";
+
+/// The app on a copy of the design with this project file, the rail selected
+fn rail_of_copy(scratch: &str, project_file: &str) -> (Harness<'static, BetterErcApp>, PathBuf) {
+    let path = copy(DESIGN, scratch, project_file);
+    let file = path.with_extension("berc.toml");
+    let mut h = open_path(path);
+    let rail = item(&h, None, Item::Net(Nth::first("+3V3_SENS")));
+    select(&mut h, vec![rail]);
+    (h, file)
+}
+
+/// Types a voltage in place of the one in the field
+fn set_volts(h: &mut Harness<'static, BetterErcApp>, text: &str) {
+    h.get_by_label(VOLTS_FIELD).focus();
+    h.run();
+    h.key_press_modifiers(egui::Modifiers::COMMAND, Key::A);
+    h.key_press(Key::Backspace);
+    h.run();
+    if !text.is_empty() {
+        h.get_by_label(VOLTS_FIELD).type_text(text);
+    }
+    h.run();
+    h.key_press(Key::Enter);
+    h.run();
+}
+
+fn stated(h: &Harness<'static, BetterErcApp>) -> Option<String> {
+    let workspace = h.state().session().workspace();
+    let snapshot = workspace.snapshot(&workspace.projects()[0].name)?;
+    let file = snapshot.project_file.as_ref()?;
+    let facts = file.config.nets.get("+3V3_SENS")?;
+    facts.voltage.map(|v| v.to_string())
+}
+
+#[test]
+fn the_voltage_of_a_net_is_set_in_the_project_file_and_taken_back() {
+    let (mut h, file) = rail_of_copy("inspector-set", "");
+    set_volts(&mut h, "3.0");
+    settle_until(&mut h, "the reload", |h| stated(h).is_some());
+    assert_eq!(
+        std::fs::read_to_string(&file).unwrap(),
+        "[nets.\"+3V3_SENS\"]\nvoltage = 3.0\n"
+    );
+    assert!(h.query_all_by_label("3 V").count() > 0);
+    h.snapshot("inspector_net_stated");
+    set_volts(&mut h, "");
+    settle_until(&mut h, "the reload", |h| stated(h).is_none());
+    assert_eq!(std::fs::read_to_string(&file).unwrap(), "");
+}
+
+#[test]
+fn an_edit_of_a_file_that_changed_is_refused_with_the_reason() {
+    let (mut h, file) = rail_of_copy("inspector-changed", "# old\n");
+    std::fs::write(&file, "# new\n").unwrap();
+    set_volts(&mut h, "3.0");
+    settle_until(&mut h, "the message", |h| {
+        h.query_by_label_contains("changed since it was read")
+            .is_some()
+    });
+    assert_eq!(std::fs::read_to_string(&file).unwrap(), "# new\n");
+}
+
+#[test]
+fn a_text_that_is_no_voltage_stays_in_the_field() {
+    let (mut h, file) = rail_of_copy("inspector-wrong", "");
+    set_volts(&mut h, "three");
+    settle(&mut h);
+    h.get_by_label_contains("\"three\" is not a number of volts");
+    assert_eq!(
+        h.get_by_label(VOLTS_FIELD).value().as_deref(),
+        Some("three")
+    );
+    assert!(!file.exists());
 }

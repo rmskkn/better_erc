@@ -82,8 +82,8 @@ fn message(panic: &(dyn std::any::Any + Send)) -> String {
         .to_owned()
 }
 
-/// The files an open reads besides the imports: the project file, what it names, the review file, the parts snapshot and part files.
-/// The imports tell what they read themselves.
+/// The files an open reads besides the imports: the project file, what it names, the review file, the parts snapshot
+/// and part files. The imports tell what they read themselves.
 fn planned(spec: &OpenSpec) -> Inputs {
     let path = spec.path.as_path();
     let mut files: Vec<PathBuf> = spec.others.clone();

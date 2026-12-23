@@ -823,6 +823,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [CFG-9 Parts snapshot](features/cfg/CFG-9-parts-snapshot.md): Parts snapshot `parts.lock.toml`: the part facts and footprint reviews the checks use, written by `berc parts refresh` from a part source.
 - ✅ [CFG-10 Position units](features/cfg/CFG-10-position-units.md): Units of positions in messages: mm, mil or in.
 - ✅ [CFG-11 Part internals](features/cfg/CFG-11-part-internals.md): Part internals: pin roles of connectors and modules from the `Internals` field, built-ins, `[parts.REF]` and pinouts of your own ([docs/part-internals.md](docs/part-internals.md)).
+- ✅ [CFG-12 Project file writer](features/cfg/CFG-12-project-file-writer.md): One writer of the project file that keeps comments, order and formatting: waivers, net voltages, power states, links.
 
 ## Reports and calculators (`RPT`)
 
@@ -870,7 +871,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 🚧 [VIEW-14 Power state view](features/view/VIEW-14-power-state-view.md): Power state view: a click on a switch shows a state, what goes down is grey with the reason on hover.
 - 📋 [VIEW-15 Parasitics](features/view/VIEW-15-parasitics.md): Parasitics and internal circuitry (transformers, transistors, passives, IC pins).
 - 📋 [VIEW-16 Alterations](features/view/VIEW-16-alterations.md): Alterations: parts recognised as MCUs, pins converted to tristate, changes from config files.
-- 📋 [VIEW-17 Pedantic review mode](features/view/VIEW-17-pedantic-review-mode.md): Pedantic review mode: each net with its interface, approve or reject, comments by audience.
+- 🚧 [VIEW-17 Pedantic review mode](features/view/VIEW-17-pedantic-review-mode.md): Pedantic review mode: each net with its interface, approve or reject, comments by audience.
 - 📋 [VIEW-18 Net highlight in KiCad](features/view/VIEW-18-net-highlight-in-kicad.md): Highlight the selected net in KiCad, or in the browser for Altium 365.
 - ✅ [VIEW-19 Footprint review app](features/view/VIEW-19-footprint-review-tab.md): Footprint review, the app `berc-footprints`: a footprint drawn over its datasheet drawing, scaled by a ruler, with copper, mask and paste views; Accept records the review.
 - 🚧 [VIEW-20 SpaceMouse in footprint review](features/view/VIEW-20-spacemouse-in-footprint-review.md): Footprint review on a SpaceMouse: pan, zoom, pie menus, shared `spacemouse.toml`.
@@ -902,6 +903,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - 📋 [VIEW-47 Boards panel](features/view/VIEW-47-boards-panel.md): Panel of the Boards page: the boards with the number of their links; a click shows the links of one.
 - 📋 [VIEW-48 Buses panel](features/view/VIEW-48-buses-panel.md): Panel of the Buses page: the I2C buses by name and the other interfaces by kind.
 - 📋 [VIEW-49 MCU pins panel](features/view/VIEW-49-mcu-panel.md): Panel of the MCU pins page: the controllers with the number of their conflicts.
+- 📋 [VIEW-50 Compare page](features/view/VIEW-50-compare-page.md): Two revisions of a design compared: the changed nets, parts and BOM lines, grouped.
 
 ## App (`APP`)
 
@@ -914,6 +916,7 @@ Status: ✅ done · 🧪 testing · 🚧 in progress · 🐛 has known bugs · �
 - ✅ [APP-7 Brand strip](features/app/APP-7-brand-strip.md): Brand strip at the start of the top bar, with the app menu.
 - 🚧 [APP-8 Shared selection and hover](features/app/APP-8-shared-selection.md): One selection and one hover for all views: a name lights the same item everywhere, and a click selects it.
 - ✅ [APP-9 Power state picker](features/app/APP-9-power-state-picker.md): The power state of each project, picked in the top bar, applies to every view.
+- 🚧 [APP-10 Edits from the app](features/app/APP-10-edits-from-the-app.md): The project file changed from the app: the voltage of a net in the inspector.
 
 ## Tools (`TOOL`)
 

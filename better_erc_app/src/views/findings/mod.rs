@@ -12,6 +12,7 @@ pub(crate) mod panel;
 mod query;
 mod sign;
 mod toolbar;
+mod waive;
 
 pub use panel::FindingsFilter;
 pub use query::FindingsQuery;

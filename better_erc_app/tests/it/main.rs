@@ -3,6 +3,7 @@
 mod boards;
 mod buses;
 mod closing;
+mod compare;
 mod draw;
 mod findings;
 mod inspector;
@@ -13,6 +14,9 @@ mod page_filters;
 mod panels;
 mod parts;
 mod power;
+mod power_states;
 mod projects;
+mod review;
 mod support;
 mod trace;
+mod waive;

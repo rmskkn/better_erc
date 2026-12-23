@@ -14,4 +14,4 @@ Groups by check, severity, item or board, and they fold. Filters: text, severity
 finding opens it and selects its items in every view; a click on a name selects that item. "Copy as text" gives the
 whole finding. A project whose checks could not run is named on top with the reason.
 
-Missing: writing a waiver (the button is off until the app edits project files), a baseline to compare with.
+Missing: writing a waiver (the button is off until then, CFG-3), a baseline to compare with.
