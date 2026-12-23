@@ -10,3 +10,4 @@ mod place;
 mod probe;
 mod probe_parts;
 mod project_file;
+mod workspace;

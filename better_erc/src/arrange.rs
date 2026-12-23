@@ -59,6 +59,7 @@ pub fn arrange(path: &Path, opts: &ArrangeOptions) -> Result<Vec<BoardPlans>, Ar
         config: opts.config.clone(),
         kicad_font: None,
         font_dirs: Vec::new(),
+        boards: None,
     };
     let project = Project::open_with(path, &open, &mut |_| {}).map_err(ArrangeError::Open)?;
     let design = &project.imported.design;

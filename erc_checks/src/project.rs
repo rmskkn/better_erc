@@ -13,8 +13,8 @@ use crate::report::Note;
 use crate::report::{Render, Report, SCHEMA_VERSION};
 use erc_import::Registry;
 use erc_model::{
-    BoardId, Confidence, DirFiles, Files, ImportError, ImportOptions, Imported, MemFiles, Source,
-    Time,
+    BoardId, Confidence, DirFiles, Files, ImportError, ImportOptions, Imported, Importer, MemFiles,
+    Source, Time,
 };
 use erc_parts::{LockError, PartsLock};
 use serde::{Deserialize, Serialize};
@@ -53,6 +53,52 @@ pub struct OpenOptions {
     pub kicad_font: Option<String>,
     /// Directories whose font files are looked in before the system's
     pub font_dirs: Vec<PathBuf>,
+    /// Where the design's and its linked boards' imports come from; `None`: each open imports them itself
+    pub boards: Option<Arc<dyn BoardSource>>,
+}
+
+/// Gives an open its imports: a session with several projects keeps them, so a board opened alone and linked to
+/// another is imported once
+pub trait BoardSource: fmt::Debug + Send + Sync {
+    /// What `request` imports, now or earlier. A kept import must be of the same request with the same contents of
+    /// every file it read.
+    ///
+    /// # Errors
+    ///
+    /// What [`ImportRequest::run`] gives.
+    fn import(&self, request: &ImportRequest) -> Result<Arc<Imported>, ImportError>;
+}
+
+/// One import an open asks for
+pub struct ImportRequest<'a> {
+    /// The directory `files` are relative to
+    pub dir: &'a Path,
+    /// The main file in `dir`
+    pub main: &'a str,
+    pub files: &'a dyn Files,
+    /// The importer the registry picked
+    pub importer: &'a dyn Importer,
+    pub options: &'a ImportOptions,
+}
+
+impl ImportRequest<'_> {
+    /// Imports the design from its files
+    ///
+    /// # Errors
+    ///
+    /// A file is missing or cannot be read as the importer's format.
+    pub fn run(&self) -> Result<Imported, ImportError> {
+        let source = Source::new(self.main, self.files);
+        self.importer.import(&source, self.options)
+    }
+
+    /// The import from `boards`, or [`ImportRequest::run`] without one
+    pub(crate) fn from(&self, boards: Option<&dyn BoardSource>) -> Result<Imported, ImportError> {
+        match boards {
+            Some(boards) => boards.import(self).map(Arc::unwrap_or_clone),
+            None => self.run(),
+        }
+    }
 }
 
 /// Whether an open reads the parts snapshot
@@ -420,15 +466,22 @@ impl Project {
         };
         if let Some(pf) = &mut project_file {
             // Boards linked to the design's parts (NET-13), read like the design
-            pf.read_linked(&dir, &import)
+            pf.read_linked_from(&dir, &import, opts.boards.as_deref())
                 .map_err(|error| CheckError::ProjectFile {
                     dir: dir.clone(),
                     error,
                 })?;
         }
         progress(Stage::Importing(main.clone()));
-        let imported = importer
-            .import(&src, &import)
+        let request = ImportRequest {
+            dir: &dir,
+            main: &main,
+            files,
+            importer,
+            options: &import,
+        };
+        let imported = request
+            .from(opts.boards.as_deref())
             .map_err(|error| CheckError::Import { file, error })?;
         let file = project_file;
         let lock_name = file
