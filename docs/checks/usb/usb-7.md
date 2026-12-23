@@ -10,7 +10,7 @@
 
 <!-- berc:facts-end -->
 
-**Looks at.** CC nets of each Type-C connector, through series resistors and port protectors: the resistors to ground and to a rail, and the IC pins that terminate CC internally (UCPD pins by the MCU's pin data, a controller's `CC` pins by name).
+**Looks at.** CC nets of each Type-C connector, through series resistors and port protectors (connector side `C_CC1`, `CC1C` or `CC1c`, system side `CC1` or `CC1S`): the resistors to ground and to a rail, and the IC pins that terminate CC internally (UCPD pins by the MCU's pin data, a controller's `CC` pins by name).
 
 **What it catches.** Two terminations on one CC pin: a fixed 5.1 kΩ next to a PD controller or MCU (STM32 UCPD) that switches its own Rd on, several pull-downs that together make less than an Rd, or two Rp. An Rp and an Rd on one line are left to `IO-16`; on a line that joins two connectors, one at each end is the normal state.
 
