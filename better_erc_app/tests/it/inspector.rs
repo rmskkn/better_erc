@@ -1,6 +1,6 @@
 //! The inspector on test schematics: each kind of item, linked boards and several items at once.
 
-use crate::support::{app, copy, options, schematic, settle, settle_until};
+use crate::support::{app, copy, options, painted, schematic, settle, settle_until};
 use better_erc::workspace::{Item, ItemRef, Nth};
 use better_erc_app::BetterErcApp;
 use better_erc_app::session::Request;
@@ -226,4 +226,20 @@ fn a_text_that_is_no_voltage_stays_in_the_field() {
         Some("three")
     );
     assert!(!file.exists());
+}
+
+#[test]
+fn what_a_finding_leads_to_is_under_it_and_not_counted() {
+    let mut h = open("i2c-11_device_off_on_live_bus");
+    let net = item(&h, None, Item::Net(Nth::first("/A_SCL")));
+    select(&mut h, vec![net]);
+    // 1 + 2: TEST-5 is under DBG-18 and not in the numbers
+    h.get_by_label_contains("Findings (3)");
+    let texts = painted(&h);
+    assert!(texts.iter().any(|t| t.text() == "1 error, 2 suggestions"));
+    h.get_by_label("leads to");
+    h.get_by_label("TEST-5");
+    // I2C-5 is about the devices of the bus
+    h.get_by_label_contains("Also named in (1)");
+    h.get_by_label("I2C-5");
 }

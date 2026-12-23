@@ -3,6 +3,7 @@
 use super::order::{Choice, Order, SEVERITIES};
 use super::query::Findings;
 use super::sign;
+use crate::draw;
 use better_erc::workspace::query::{GroupBy, Waived};
 use better_erc::{Confidence, Severity};
 use egui::Ui;
@@ -39,6 +40,19 @@ pub(super) fn show(
     findings: Option<&Findings>,
     scope: impl FnOnce(&mut Ui),
 ) {
+    let unknown = findings.map_or(Some("The checks did not end yet".to_owned()), not_known);
+    // A dash for a count that is not known: 0 would say that all is well
+    let shown = |count: usize| match unknown {
+        Some(_) => "—".to_owned(),
+        None => count.to_string(),
+    };
+    // What a count leaves out, for the hover text
+    let missing = findings.map(not_checked_in_words).unwrap_or_default();
+    let but = unknown.as_ref().unwrap_or(&missing);
+    let but = match but.is_empty() {
+        true => String::new(),
+        false => format!("\n{but}"),
+    };
     ui.horizontal_wrapped(|ui| {
         let room = egui::vec2(FILTER_WIDTH, ui.spacing().interact_size.y);
         ui.allocate_ui(room, |ui| {
@@ -46,8 +60,9 @@ pub(super) fn show(
         });
         for (severity, count) in SEVERITIES.into_iter().zip(order.counts) {
             let mut is_on = !choice.hidden_severities.contains(&severity);
-            let chip = ToggleChip::new(&mut is_on, format!("{} {count}", plural(severity)));
-            let help = format!("{}\nClick: show or hide them", sign::help(severity));
+            let chip =
+                ToggleChip::new(&mut is_on, format!("{} {}", plural(severity), shown(count)));
+            let help = format!("{}{but}\nClick: show or hide them", sign::help(severity));
             if ui.add(chip.tooltip(help)).changed() {
                 if is_on {
                     choice.hidden_severities.remove(&severity);
@@ -67,8 +82,8 @@ pub(super) fn show(
             .item(Waived::Show, "All", "Waived findings among the others")
             .item(
                 Waived::Only,
-                format!("Waived {waived}"),
-                "Only what the project file accepts",
+                format!("Waived {}", shown(waived)),
+                format!("Only what the project file accepts{but}"),
             )
             .id_salt("waived")
             .show(ui);
@@ -104,15 +119,35 @@ pub(super) fn show(
         scope(ui);
         if let Some(findings) = findings {
             let total = findings.count();
+            if let Some(why) = &unknown {
+                draw::text_or_dash(ui, None, why);
+                return;
+            }
             let ran: Vec<String> = findings.checked.iter().map(super::ran).collect();
             ui.muted_label(format!("{} of {total}", order.len()))
                 .on_hover_text(format!(
                     "The findings that show, of those on the boards in scope. What a finding leads to is listed \
-                     under it and not counted\n{}",
+                     under it and not counted\n{}{but}",
                     ran.join("\n")
                 ));
         }
     });
+}
+
+/// Why no count is known: no project in scope could be checked
+fn not_known(findings: &Findings) -> Option<String> {
+    let is_known = !findings.checked.is_empty() || findings.not_checked.is_empty();
+    (!is_known).then(|| not_checked_in_words(findings))
+}
+
+/// Which projects the counts leave out, with the reason of each
+fn not_checked_in_words(findings: &Findings) -> String {
+    let words: Vec<String> = findings
+        .not_checked
+        .iter()
+        .map(super::not_checked)
+        .collect();
+    words.join("\n")
 }
 
 pub(super) fn plural(severity: Severity) -> &'static str {

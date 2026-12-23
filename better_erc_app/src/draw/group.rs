@@ -1,5 +1,6 @@
 //! A page's panel: the groups a click filters the page by, and the chip that shows the filter in a view's toolbar.
 
+use super::sign::{Side, with_icon};
 use crate::session::{GroupFilter, Request};
 use better_erc::workspace::Scope;
 use egui::{
@@ -93,7 +94,7 @@ impl<F: GroupFilter> Filtered<'_, F> {
         let label = filter.label();
         let t = ui.tokens();
         let ink = t.legible(t.colors.text, t.colors.selection);
-        let text = RichText::new(format!("{label} {}", ph::X)).color(ink);
+        let text = with_icon(ui, (Side::After, ph::X), &label, ink);
         let chip = ui
             .add(Button::new(text).fill(t.colors.selection))
             .on_hover_ui(|ui| {

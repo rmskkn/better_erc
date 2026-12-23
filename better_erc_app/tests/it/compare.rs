@@ -1,6 +1,6 @@
 //! The Compare page (VIEW-50): the open design against another revision of it.
 
-use crate::support::{app, copy, options, schematic, settle};
+use crate::support::{app, copy, options, schematic, settle, wrong_icons};
 use better_erc::diff::revision::Revision;
 use better_erc::workspace::Scope;
 use better_erc_app::BetterErcApp;
@@ -10,6 +10,7 @@ use better_erc_app::views::{CompareFilter, CompareQuery, CompareView};
 use egui::{Key, Modifiers};
 use egui_kittest::kittest::{NodeT, Queryable};
 use egui_kittest::{Harness, Node};
+use std::collections::BTreeSet;
 use std::path::PathBuf;
 use ve_app::Layout;
 
@@ -127,6 +128,7 @@ fn older(h: &App) -> Option<Revision> {
 #[test]
 fn the_changes_show_by_kind_with_their_counts() {
     let mut h = compared("compare-kinds");
+    assert_eq!(wrong_icons(&h), BTreeSet::new());
     assert_eq!(shown(&h).len(), 5);
     for head in ["Fold Nets: 2", "Fold Parts: 1", "Fold BOM lines: 2"] {
         h.get_by_label(head);

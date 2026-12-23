@@ -3,13 +3,13 @@
 use super::form::review;
 use super::interface::OnInterface;
 use super::query::{ReviewRow, Reviewed};
-use crate::draw;
+use crate::draw::{self, Side};
 use crate::session::{Focus, Request};
 use crate::summary::counts_in_words;
 use better_erc::checks::project_file::waiver::day;
 use better_erc::review::{Standing, Verdict};
 use better_erc::workspace::query::FindingCounts;
-use egui::{Align, Label, Layout, RichText, Sense, Ui, WidgetInfo, WidgetType};
+use egui::{Align, Label, Layout, Sense, Ui, WidgetInfo, WidgetType};
 use egui_extras::{Column, TableBuilder, TableRow};
 use ve_theme::UiExt;
 use ve_theme::icons::ph;
@@ -138,9 +138,8 @@ pub(super) fn standing(ui: &mut Ui, standing: &Standing) {
             Verdict::Comment => (ph::CHAT_TEXT, "comment", c.text),
         },
     };
-    let response = ui.add(Label::new(
-        RichText::new(format!("{sign} {word}")).color(ink),
-    ));
+    let text = draw::with_icon(ui, (Side::Before, sign), word, ink);
+    let response = ui.add(Label::new(text));
     response.widget_info(|| WidgetInfo::labeled(WidgetType::Label, true, word));
     response.on_hover_text(about(standing));
 }
@@ -203,7 +202,12 @@ fn findings(ui: &mut Ui, counts: Option<&FindingCounts>) {
     let said = counts_in_words(counts);
     ui.spacing_mut().item_spacing.x = t.space.s;
     for (n, sign, ink) in kinds.into_iter().filter(|(n, ..)| *n > 0) {
-        let response = ui.label(RichText::new(format!("{sign} {n}")).color(ink));
+        let response = ui.label(draw::with_icon(
+            ui,
+            (Side::Before, sign),
+            &n.to_string(),
+            ink,
+        ));
         response.widget_info(|| WidgetInfo::labeled(WidgetType::Label, true, &said));
         response.on_hover_text(&said);
     }

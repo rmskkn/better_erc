@@ -1,6 +1,6 @@
 //! The review on a test schematic: 16 nets and 12 parts, so 28 items to review.
 
-use crate::support::{app, copy, options, settle, settle_until};
+use crate::support::{app, copy, options, settle, settle_until, wrong_icons};
 use better_erc::review::{ReviewEdit, Standing, Verdict, connections};
 use better_erc_app::BetterErcApp;
 use better_erc_app::pages::Page;
@@ -9,6 +9,7 @@ use better_erc_app::views::{ReviewFilter, ReviewQuery, ReviewRow, ReviewView, Re
 use egui::accesskit::Role;
 use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT, Queryable};
+use std::collections::BTreeSet;
 use std::fmt::Write;
 use std::path::{Path, PathBuf};
 use std::time::{Duration, Instant};
@@ -212,6 +213,7 @@ fn an_item_shows_with_its_verdict_interface_and_findings() {
     h.get_by_label("Pulled up to +3V3 by");
     h.get_by_label("Pins (5)");
     assert_eq!(comment(&h), "Keep it away from the converter");
+    assert_eq!(wrong_icons(&h), BTreeSet::new());
     h.snapshot("review");
 }
 
@@ -608,4 +610,31 @@ fn a_verdict_shows_when_the_file_is_written_and_read_again() {
         row(h, Reviewed::Nets, "/A_SDA").standing == Standing::Open
     });
     settle(&mut h);
+}
+
+#[test]
+fn the_open_item_counts_what_the_list_counts() {
+    let mut h = open("review-counts");
+    for (what, tab) in [(Reviewed::Nets, "Nets"), (Reviewed::Parts, "Parts")] {
+        for row in rows(&h, what) {
+            let count = row.findings.unwrap();
+            let all = [count.errors, count.warnings, count.suggestions, count.infos];
+            let counted: usize = all.iter().sum();
+            if counted == 0 {
+                continue;
+            }
+            pick(&mut h, tab);
+            open_item(&mut h, &row.item.name);
+            let title = format!("Findings ({counted})");
+            assert!(
+                h.query_by_label_contains(&title).is_some(),
+                "{}: {title}",
+                row.item.name
+            );
+        }
+    }
+    pick(&mut h, "Nets");
+    open_item(&mut h, "/A_SCL");
+    h.get_by_label("leads to");
+    h.get_by_label_contains("Also named in (1)");
 }

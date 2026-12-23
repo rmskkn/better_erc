@@ -5,13 +5,17 @@ use better_erc::workspace::WorkspaceOptions;
 use better_erc_app::session::{AnswerOptions, SessionOptions};
 use better_erc_app::views::NetsView;
 use better_erc_app::{AppOptions, BetterErcApp, shell_options};
+use egui::{Context, FontFamily, FontId, Galley, Shape};
 use egui_kittest::Harness;
+use std::collections::BTreeSet;
 use std::path::{Path, PathBuf};
+use std::sync::Arc;
 use std::time::{Duration, Instant};
 use ve_app::ve_shell::ResumeGuard;
 use ve_app::{Layout, ShellOptions};
 use ve_basics::BuildInfo;
 use ve_basics::perf::{ManualClock, Recorder, RingRecorder, Settings};
+use ve_theme::icons::ICON_FAMILY;
 
 /// How long a test waits for the threads before it fails
 const PATIENCE: Duration = Duration::from_secs(60);
@@ -137,8 +141,10 @@ pub fn settle_until(
     while !is_done(h) {
         assert!(start.elapsed() < PATIENCE, "{what} does not happen");
         std::thread::sleep(Duration::from_millis(5));
-        settle(h);
+        // Not `settle`: the thread asks for frames when it ends, so the drawing need not come to rest yet
+        h.run_steps(2);
     }
+    settle(h);
 }
 
 /// A layout without views
@@ -149,4 +155,50 @@ pub fn no_views() -> Layout {
 /// The Nets view alone
 pub fn nets_view() -> Layout {
     Layout::tabs_of(vec![Box::<NetsView>::default()])
+}
+
+/// The texts on the screen, also those that no accessibility node has
+pub fn painted(h: &Harness<'static, BetterErcApp>) -> Vec<Arc<Galley>> {
+    fn add(shape: &Shape, to: &mut Vec<Arc<Galley>>) {
+        match shape {
+            Shape::Text(text) => to.push(text.galley.clone()),
+            Shape::Vec(shapes) => shapes.iter().for_each(|s| add(s, to)),
+            _ => {}
+        }
+    }
+    let mut texts = Vec::new();
+    for clipped in &h.output().shapes {
+        add(&clipped.shape, &mut texts);
+    }
+    texts
+}
+
+/// The place of a glyph's picture in the font texture: the same for two fonts when the glyph is from the same face
+fn picture(ctx: &Context, glyph: char, family: FontFamily) -> ([u16; 2], [u16; 2]) {
+    let font = FontId::new(20.0, family);
+    let ink = egui::Color32::WHITE;
+    let galley = ctx.fonts_mut(|f| f.layout_no_wrap(glyph.to_string(), font, ink));
+    let uv = galley.rows[0].glyphs[0].uv_rect;
+    (uv.min, uv.max)
+}
+
+/// The icons on the screen that a text font draws with another picture
+pub fn wrong_icons(h: &Harness<'static, BetterErcApp>) -> BTreeSet<String> {
+    let mut wrong = BTreeSet::new();
+    for text in painted(h) {
+        for section in &text.job.sections {
+            let family = &section.format.font_id.family;
+            let part = &text.job.text[section.byte_range.start.0..section.byte_range.end.0];
+            for glyph in part
+                .chars()
+                .filter(|c| ('\u{e000}'..='\u{f8ff}').contains(c))
+            {
+                let icon = picture(&h.ctx, glyph, FontFamily::Name(ICON_FAMILY.into()));
+                if picture(&h.ctx, glyph, family.clone()) != icon {
+                    wrong.insert(format!("U+{:X} in {part:?}", glyph as u32));
+                }
+            }
+        }
+    }
+    wrong
 }

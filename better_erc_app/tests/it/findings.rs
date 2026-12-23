@@ -1,6 +1,6 @@
 //! The Findings view on the test schematics.
 
-use crate::support::{app, copy, no_views, options, schematic, settle};
+use crate::support::{app, copy, no_views, options, painted, schematic, settle};
 use better_erc::Severity;
 use better_erc::workspace::Scope;
 use better_erc_app::BetterErcApp;
@@ -393,7 +393,52 @@ fn the_panel_says_that_a_project_was_not_checked() {
     click_group(&mut h, "Infos");
     let infos = FindingsFilter::Severity(Severity::Info);
     assert_eq!(page_filter(&h), Some(infos));
-    h.snapshot("findings_panel_not_checked");
+    // Every severity and what is waived
+    let texts = painted(&h);
+    assert_eq!(texts.iter().filter(|t| t.text() == "—").count(), 5);
+}
+
+/// What the hover text of the toolbar's `button` says
+fn hover_text(h: &mut App, button: &str) -> String {
+    h.get_by_label_contains(button).hover();
+    // A tooltip waits for the pointer to rest
+    h.run_steps(60);
+    let texts = painted(h).into_iter().map(|t| t.text().to_owned());
+    let of_button = texts.filter(|t| t.contains("show or hide them"));
+    of_button.collect::<Vec<_>>().join("\n")
+}
+
+#[test]
+fn counts_that_nobody_knows_are_dashes() {
+    let project_file = "[drawing]\nnotes = \"no_such.toml\"\n";
+    let broken = copy(ESTIMATES, "toolbar_not_checked", project_file);
+    let mut h = app(options(vec![broken], view));
+    for label in [
+        "Errors —",
+        "Warnings —",
+        "Suggestions —",
+        "Infos —",
+        "Waived —",
+    ] {
+        h.get_by_label(label);
+    }
+    assert!(h.query_by_label("0 of 0").is_none());
+    let said = hover_text(&mut h, "Errors —");
+    assert!(said.contains("drawing.notes"), "{said}");
+}
+
+#[test]
+fn counts_say_which_project_they_leave_out() {
+    let project_file = "[drawing]\nnotes = \"no_such.toml\"\n";
+    let broken = copy(ESTIMATES, "toolbar_one_not_checked", project_file);
+    let mut h = app(options(vec![schematic(DESIGN), broken], view));
+    h.state()
+        .session()
+        .apply([Request::Scope(Scope::Workspace)]);
+    settle(&mut h);
+    assert!(h.query_all_by_label_contains("Errors —").next().is_none());
+    let said = hover_text(&mut h, "Errors ");
+    assert!(said.contains(ESTIMATES), "{said}");
 }
 
 #[test]

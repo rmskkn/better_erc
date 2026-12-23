@@ -2,10 +2,10 @@
 
 use super::panel::PartsFilter;
 use super::query::{By, PartChoice};
-use crate::draw::{self, Filtered, Shown};
+use crate::draw::{self, Filtered, Shown, Side};
 use crate::session::{Focus, Request};
 use better_erc::workspace::query::{FindingCounts, PartRow};
-use egui::{Align, Button, Layout, RichText, Ui, WidgetInfo, WidgetType};
+use egui::{Align, Button, Layout, RichText, Ui, WidgetInfo, WidgetText, WidgetType};
 use egui_extras::{Column, TableBuilder, TableRow};
 use std::sync::Arc;
 use ve_theme::icons::ph;
@@ -158,11 +158,11 @@ fn selects(focus: &Focus, part: &PartRow) -> bool {
 fn column_title(ui: &mut Ui, choice: &mut PartChoice, (by, title, help): (By, &str, &str)) {
     let muted = ui.tokens().colors.text_muted;
     let text = match (choice.by == by, choice.reverse) {
-        (false, _) => title.to_owned(),
-        (true, false) => format!("{title} {}", ph::CARET_UP),
-        (true, true) => format!("{title} {}", ph::CARET_DOWN),
+        (false, _) => WidgetText::from(RichText::new(title).color(muted)),
+        (true, false) => draw::with_icon(ui, (Side::After, ph::CARET_UP), title, muted).into(),
+        (true, true) => draw::with_icon(ui, (Side::After, ph::CARET_DOWN), title, muted).into(),
     };
-    let button = Button::new(RichText::new(text).color(muted)).frame(false);
+    let button = Button::new(text).frame(false);
     let response = ui.add(button).on_hover_ui(|ui| {
         ui.label(help);
         ui.muted_label("Click: order by it. Click again: turn the order round.");
@@ -231,7 +231,7 @@ fn findings(ui: &mut Ui, counts: Option<&FindingCounts>) {
     ui.spacing_mut().item_spacing.x = t.space.s;
     for (n, kind, sign, ink) in kinds.into_iter().filter(|(n, ..)| *n > 0) {
         let said = format!("{n} {kind}{}", if n == 1 { "" } else { "s" });
-        let text = RichText::new(format!("{sign} {n}")).color(ink);
+        let text = draw::with_icon(ui, (Side::Before, sign), &n.to_string(), ink);
         let response = ui.label(text);
         response.widget_info(|| WidgetInfo::labeled(WidgetType::Label, true, &said));
         response.on_hover_text(&said);

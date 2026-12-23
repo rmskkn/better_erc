@@ -1,13 +1,14 @@
 //! What the inspector shows: the details of one item, or a line for each of several.
 
 use super::source::Source;
+use crate::item_findings::ItemFindings;
 use crate::session::Query;
 use better_erc::analysis::power_tree::{Span, VoltageBy};
 use better_erc::checks::project_file::nets::NetVoltage;
 use better_erc::model::{NetId, Subject};
 use better_erc::parts::mpn::mpn_entries;
-use better_erc::workspace::query::{FindingRow, Named, NetDetail, PartDetail, PartPin, Selected};
-use better_erc::workspace::{Circuit, FindingFilter, GroupBy, Item, ItemRef, Selection, Snapshot};
+use better_erc::workspace::query::{Named, NetDetail, PartDetail, PartPin, Selected};
+use better_erc::workspace::{Circuit, Item, ItemRef, Selection, Snapshot};
 use std::collections::BTreeMap;
 
 /// The details of the selected items
@@ -36,7 +37,7 @@ pub(super) struct Brief {
 pub(super) struct Detail {
     pub what: What,
     /// The findings about it; why they are not known when the checks could not run
-    pub findings: Result<Vec<FindingRow>, String>,
+    pub findings: Result<ItemFindings, String>,
 }
 
 #[derive(Debug)]
@@ -135,7 +136,7 @@ impl Query for DetailQuery {
         match briefs.as_slice() {
             [one] => Details::One(Box::new(Detail {
                 what: what(on, &one.named.item),
-                findings: findings(on, &one.named.item),
+                findings: ItemFindings::of(on, &one.named.item, &one.members),
             })),
             _ => Details::Several(briefs),
         }
@@ -255,19 +256,6 @@ fn in_file(snapshot: &Snapshot, net: &NetDetail) -> Result<InFile, String> {
         net: name.name.clone(),
         voltage: facts.and_then(|f| f.voltage),
     })
-}
-
-fn findings(on: &Selection, item: &ItemRef) -> Result<Vec<FindingRow>, String> {
-    let not_checked = on.not_checked();
-    if let Some((_, error)) = not_checked.iter().find(|(p, _)| *p == item.project) {
-        return Err(error.to_string());
-    }
-    let filter = FindingFilter {
-        item: Some(item.clone()),
-        ..FindingFilter::default()
-    };
-    let groups = on.findings(&filter, GroupBy::Severity);
-    Ok(groups.into_iter().flat_map(|g| g.findings).collect())
 }
 
 fn board_facts(selected: &Selected, subject: Subject) -> BoardFacts {

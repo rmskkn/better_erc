@@ -4,10 +4,10 @@
 use super::panel::CompareFilter;
 use super::query::CompareQuery;
 use super::rows::{Change, Changes, Row};
-use crate::draw::{self, Filtered, Shown};
+use crate::draw::{self, Filtered, Shown, Side};
 use crate::session::{Focus, Query, Request};
 use better_erc::workspace::ItemRef;
-use egui::{Align, Button, Label, Layout, RichText, Ui, WidgetInfo, WidgetType};
+use egui::{Align, Button, Label, Layout, Ui, WidgetInfo, WidgetType};
 use egui_extras::{Column, TableBuilder, TableRow};
 use std::sync::Arc;
 use ve_theme::icons::ph;
@@ -198,7 +198,8 @@ fn head(
             true => (ph::CARET_RIGHT, "Show"),
             false => (ph::CARET_DOWN, "Fold"),
         };
-        let text = RichText::new(format!("{sign} {}  {count}", kind.title())).color(ink);
+        let title = format!("{}  {count}", kind.title());
+        let text = draw::with_icon(ui, (Side::Before, sign), &title, ink);
         let button = ui.add(Button::new(text).frame(false)).on_hover_ui(|ui| {
             ui.label(kind.help());
             ui.muted_label(match is_folded {

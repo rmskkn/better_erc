@@ -1,6 +1,7 @@
 //! The choice of the revision to compare with: a field for git, dialogs for a file or a folder.
 
 use super::revision_name;
+use crate::draw::{self, Side};
 use crate::session::{Request, Session};
 use crate::task;
 use better_erc::diff::revision::Revision;
@@ -207,12 +208,12 @@ pub(super) fn revision(
 /// Another design by its name, the whole path on hover; whether it was clicked, to take it back
 fn path_chip(ui: &mut Ui, old: &Revision, path: &Path) -> bool {
     let name = revision_name(old);
-    let chip = ui
-        .add(Button::new(format!("{name} {}", ph::X)))
-        .on_hover_ui(|ui| {
-            ui.label(path.display().to_string());
-            ui.muted_label("Click: compare with nothing");
-        });
+    let ink = ui.tokens().colors.text;
+    let text = draw::with_icon(ui, (Side::After, ph::X), &name, ink);
+    let chip = ui.add(Button::new(text)).on_hover_ui(|ui| {
+        ui.label(path.display().to_string());
+        ui.muted_label("Click: compare with nothing");
+    });
     let said = format!("Stop comparing with {name}");
     chip.widget_info(|| WidgetInfo::labeled(WidgetType::Button, true, &said));
     chip.clicked()

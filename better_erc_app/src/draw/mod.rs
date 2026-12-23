@@ -9,6 +9,7 @@
 //! | A voltage, or a dash with what is missing | [`volts`], [`net_volts`] |
 //! | Where a value comes from, in words | [`source`] |
 //! | A text that may be missing | [`text_or_dash`] |
+//! | An icon beside a text in one label or button | [`with_icon`] |
 //! | Which boards a view shows | [`scope_picker`] |
 //! | A group of a page's panel | [`Filtered::row`] |
 //! | The page's filter in a view's toolbar | [`Filtered::chip`] |
@@ -21,6 +22,7 @@ mod list;
 mod name;
 mod part_icon;
 mod scope;
+mod sign;
 mod source;
 mod supply;
 
@@ -30,6 +32,7 @@ pub use list::{Follow, Shown};
 pub use name::{name, name_width, names, net_name};
 pub use part_icon::{part_icon, part_type};
 pub use scope::{scope_name, scope_picker};
+pub use sign::{Side, with_icon};
 pub use source::source;
 pub use supply::{net_volts, supply, volts};
 

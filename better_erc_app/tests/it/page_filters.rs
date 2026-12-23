@@ -1,6 +1,6 @@
 //! The view of each page follows the page's filter, set as a panel sets it.
 
-use crate::support::{app, options, schematic, settle};
+use crate::support::{app, options, schematic, settle, wrong_icons};
 use better_erc::analysis::buses::InterfaceKind;
 use better_erc::workspace::query::Named;
 use better_erc::workspace::{Item, ItemRef, Selection};
@@ -12,6 +12,7 @@ use better_erc_app::views::{
 };
 use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT, Queryable};
+use std::collections::BTreeSet;
 use ve_app::Layout;
 
 const NETS: &str = "i2c-11_device_off_on_live_bus";
@@ -39,6 +40,7 @@ fn filter(h: &mut App, filter: impl Into<PageFilter>) {
     session.apply([Request::Filter(session.focus().scope, filter.into())]);
     settle(h);
     h.get_by_label_contains("Clear the page's filter");
+    assert_eq!(wrong_icons(h), BTreeSet::new());
 }
 
 fn net(h: &App, name: &str) -> Named {

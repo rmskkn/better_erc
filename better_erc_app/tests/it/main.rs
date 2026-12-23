@@ -7,6 +7,7 @@ mod closing;
 mod compare;
 mod draw;
 mod findings;
+mod icons;
 mod inspector;
 mod launcher;
 mod mcu;
