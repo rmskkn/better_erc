@@ -22,7 +22,7 @@
 
 These are right: TTL inputs that a 3.3 V MCU drives, an MCU pin whose part data says that it takes the voltage, a divider on RXD, and a translator between the two parts.
 
-This check owns every level fault between the output of a transceiver or an MCU, SoC or FPGA and an input of the other, so `LVL-2` and `LVL-10` leave those lines out. A transceiver and an MCU give one finding, whatever the number of lines. A transceiver beside any other part, and a line that only a pull-up holds high, are `LVL-2`'s and `LVL-10`'s.
+This check owns every level fault between the output of a transceiver or an MCU, SoC or FPGA and an input of the other, so `LVL-2` and `LVL-10` leave those lines out. A transceiver and an MCU give one finding, whatever the number of lines. A transceiver beside any other part, and a line that only a pull-up holds high, are `LVL-2`'s and `LVL-10`'s. The 10 %, and the 1 mA and 100 Ω that excuse a level (as in `LVL-10`), are chosen values.
 
 **Fix.** VIO from the MCU's IO rail; a transceiver with a VIO pin when the bus supply differs from the logic.
 
