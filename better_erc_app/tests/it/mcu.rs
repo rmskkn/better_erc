@@ -1,10 +1,10 @@
 //! The MCU pins view on test schematics.
 
-use crate::support::{app, options, schematic, settle};
+use crate::support::{app, copy, options, schematic, settle};
 use better_erc_app::BetterErcApp;
 use better_erc_app::session::Request;
 use better_erc_app::views::McuView;
-use egui::OutputCommand;
+use egui::{Key, Modifiers, OutputCommand};
 use egui_kittest::Harness;
 use egui_kittest::kittest::{NodeT, Queryable};
 use std::path::PathBuf;
@@ -194,4 +194,49 @@ fn nothing_open_is_no_empty_table() {
 fn a_design_without_a_controller_says_so() {
     let h = mcu(vec![schematic("draw-1_ground_direction")]);
     h.get_by_label("No controllers");
+}
+
+/// The MCU pins page with its panel, the pages' panels shown
+fn with_panel(path: PathBuf) -> Harness<'static, BetterErcApp> {
+    let mut options = options(vec![path], || {
+        Layout::tabs_of(vec![Box::<McuView>::default()])
+    });
+    options.shell = options.shell.slot_panels(true, false);
+    let mut h = app(options);
+    h.key_press_modifiers(Modifiers::COMMAND, Key::Num8);
+    settle(&mut h);
+    h
+}
+
+#[test]
+fn a_controller_without_conflicts_shows_from_the_panel() {
+    let mut h = with_panel(schematic(DESIGN));
+    h.get_by_label("/USB_SEL");
+    click(&mut h, "U8");
+    assert!(h.query_by_label("/USB_SEL").is_none());
+    h.get_by_label("No conflicts");
+    h.snapshot("mcu_panel");
+    // A second click clears the filter, and the page shows the first controller again
+    click(&mut h, "U8");
+    h.get_by_label("/USB_SEL");
+}
+
+#[test]
+fn conflicts_that_are_not_known_say_why() {
+    let project_file = "[drawing]\nnotes = \"no_such.toml\"\n";
+    let mut h = with_panel(copy(DESIGN, "mcu_not_checked", project_file));
+    h.get_by_label("U8").hover();
+    settle(&mut h);
+    let why = h.get_by_label_contains("How many is not known");
+    let text = why.accesskit_node().value().unwrap_or_default();
+    assert!(text.contains("drawing.notes"), "{text}");
+}
+
+#[test]
+fn the_panel_says_that_there_is_no_controller() {
+    let h = with_panel(schematic("draw-1_ground_direction"));
+    h.get_by_label("Controllers and their conflicts");
+    // The panel and the view
+    let text = "The boards in scope have no fitted MCU, SoC or FPGA.";
+    assert_eq!(h.get_all_by_label(text).count(), 2);
 }
