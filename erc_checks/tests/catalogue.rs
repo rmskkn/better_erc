@@ -3,7 +3,7 @@
 //! other catalogue id as planned.
 
 use erc_checks::catalogue::{catalogue, detail, needs_text};
-use erc_checks::{CheckState, list, registered};
+use erc_checks::{CheckState, check, list, registered};
 use std::collections::BTreeSet;
 
 #[test]
@@ -45,6 +45,10 @@ fn registered_checks_match_the_catalogue() {
             ));
         }
         for o in m.overlaps {
+            // Two checks that supersede each other fold both findings away
+            if check(o).is_some_and(|c| c.meta().overlaps.contains(&m.id)) {
+                wrong.push(format!("{}: overlaps {o}, which overlaps it too", m.id));
+            }
             let marked = |a: &str, b: &str| {
                 cat.entry(a)
                     .is_some_and(|x| x.title.contains(&format!("≈ {b}")))
@@ -87,7 +91,7 @@ fn list_reports_the_rest_as_planned() {
     assert_eq!(i2c3.link, "docs/checks/i2c/i2c-3.md");
     let e = erc_checks::explain("I2C-3").unwrap();
     assert!(e.implemented && e.text.contains("**What it catches.**"));
-    assert!(!erc_checks::explain("PIN-2").unwrap().implemented);
+    assert!(!erc_checks::explain("LEAK-6").unwrap().implemented);
 }
 
 /// Every index line of `docs/checks.md` parses, whatever its severity (an info line too)

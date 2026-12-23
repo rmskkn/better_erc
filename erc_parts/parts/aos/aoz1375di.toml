@@ -12,6 +12,14 @@ vin = { min = 3.4, max = 23.0, doc = "AOZ1375DI p. 3" }
 vin_abs_max = { max = 28.0, doc = "AOZ1375DI p. 3" }
 iout_max = { max = 8.0, doc = "AOZ1375DI p. 3, continuous" }
 
+[part.current_limit]
+pin = "ILIM"
+output = "VBUS"
+typ = { amps_at_1k = 160.0 }
+sense = { pins = ["CSP", "CSN"], ohms = 0.01 }
+range = { min = 1.0, max = 6.0, doc = "AOZ1375DI p. 12" }
+doc = "AOZ1375DI p. 12, for a sense resistor of 10 mΩ"
+
 [[part.pin]]
 names = ["VINT", "VBUS"]
 abs_max = { volts = 28.0 }

@@ -1,0 +1,79 @@
+# What better_erc finds on rate-7_led_brightness.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part R1", "part R3", "part R4", "part R5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part D5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R5"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DRV-17"
+subjects = ["part D6"]
+
+[[finding]]
+check = "LIB-1"
+subjects = ["part U1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J2.1"]
+
+[[finding]]
+check = "RATE-7"
+subjects = ["part D1"]
+confidence = "estimate"
+
+[[finding]]
+check = "RATE-7"
+subjects = ["part D3"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

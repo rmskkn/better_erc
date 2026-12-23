@@ -1,4 +1,5 @@
 [docs]
+AN2606 = "STMicroelectronics Introduction to system memory boot mode on STM32 MCUs, AN2606 Rev 71, November 2026"
 DS12110 = "STMicroelectronics STM32H742, STM32H743, DS12110 Rev. 11, January 2026"
 RM0433 = "STMicroelectronics STM32H742, STM32H743/753 and STM32H750 reference manual, RM0433 Rev 8, January 2023"
 
@@ -14,6 +15,8 @@ dac_load_cap = { max = 50e-12, doc = "DS12110 table 177 p. 281, buffer on, condi
 dac_load_ohms = { min = 5e3, doc = "DS12110 table 177 p. 281, buffer on, to ground; 25 kΩ to the supply" }
 dac_out_ohms = { min = 10.3e3, typ = 13e3, max = 16e3, doc = "DS12110 table 177 p. 281, buffer off" }
 frequency_in = { min = 4e6, max = 48e6, doc = "DS12110 table 34 p. 125" }
+io_sink_total = { max = 0.14, doc = "DS12110 table 12 p. 104" }
+io_source_total = { max = 0.14, doc = "DS12110 table 12 p. 104" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "DS12110 table 35 p. 126, low to high drive" }
 osc_gm_crit = { max = 1.5e-3, doc = "DS12110 table 34 p. 125, at startup" }
 reset_delay = { typ = 377e-6, doc = "DS12110 table 17 p. 107, tRSTTEMPO" }
@@ -142,3 +145,70 @@ kind = "capacitor"
 to = "ground"
 value = { typ = 1e-6, doc = "DS12110 figure 15 p. 102, 1 µF beside 100 nF" }
 doc = "DS12110 figure 15 p. 102, 1 µF beside 100 nF"
+
+[[part.rom_interface]]
+name = "USART1"
+pins = ["PA9", "PA10"]
+doc = "AN2606 table 145 p. 342, TX an input until a host is detected"
+
+[[part.rom_interface]]
+name = "USART1"
+pins = ["PB14", "PB15"]
+drives_high = ["PB14"]
+doc = "AN2606 table 145 p. 342, TX push-pull with a pull-up"
+
+[[part.rom_interface]]
+name = "USART2"
+pins = ["PA2", "PA3"]
+doc = "AN2606 table 145 p. 343, TX an input until a host is detected"
+
+[[part.rom_interface]]
+name = "USART3"
+pins = ["PB10", "PB11"]
+doc = "AN2606 table 145 p. 343, TX an input until a host is detected"
+
+[[part.rom_interface]]
+name = "I2C1"
+pins = ["PB6", "PB9"]
+doc = "AN2606 table 145 p. 343"
+
+[[part.rom_interface]]
+name = "I2C2"
+pins = ["PF0", "PF1"]
+doc = "AN2606 table 145 p. 343"
+
+[[part.rom_interface]]
+name = "I2C3"
+pins = ["PA8", "PC9"]
+doc = "AN2606 table 145 p. 343"
+
+[[part.rom_interface]]
+name = "SPI1"
+pins = ["PA5", "PA6", "PA7"]
+doc = "AN2606 table 145 p. 344"
+
+[[part.rom_interface]]
+name = "SPI2"
+pins = ["PI1", "PI2", "PI3"]
+doc = "AN2606 table 145 p. 344"
+
+[[part.rom_interface]]
+name = "SPI3"
+pins = ["PC10", "PC11", "PC12"]
+doc = "AN2606 table 145 p. 344"
+
+[[part.rom_interface]]
+name = "SPI4"
+pins = ["PE12", "PE13", "PE14"]
+doc = "AN2606 table 145 p. 345"
+
+[[part.rom_interface]]
+name = "USB"
+pins = ["PA11", "PA12"]
+doc = "AN2606 table 145 p. 345"
+
+[[part.rom_interface]]
+name = "FDCAN1"
+pins = ["PH13", "PH14"]
+drives_high = ["PH13"]
+doc = "AN2606 table 145 p. 345, TX push-pull with a pull-up"

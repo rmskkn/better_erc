@@ -187,6 +187,11 @@ check = "SEQ-3"
 subjects = ["net /VDD_SD3", "part J3"]
 
 [[finding]]
+check = "SEQ-6"
+subjects = ["net /VDD_SD4", "part Q2"]
+confidence = "estimate"
+
+[[finding]]
 check = "TEST-4"
 subjects = ["net +3V3"]
 

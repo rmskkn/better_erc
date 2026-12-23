@@ -1,0 +1,116 @@
+board draw-26_no_calculation
+label / power +3V3_A at 139.7,76.2 net +3V3_A
+label / power +5V at 114.3,66.04 net +5V
+label / power GND at 116.84,83.82 net GND
+label / power GND at 139.7,101.6 net GND
+net +3V3_A class = Default @ sch draw-26_no_calculation.kicad_sch note "effective net class"
+net +3V3_A kind power
+net +5V class = Default @ sch draw-26_no_calculation.kicad_sch note "effective net class"
+net +5V kind power
+net GND class = Default @ sch draw-26_no_calculation.kicad_sch note "effective net class"
+net GND kind power
+net Net-(U1-FB) class = Default @ sch draw-26_no_calculation.kicad_sch note "effective net class"
+net Net-(U1-FB) kind auto
+net Net-(U1-SW) class = Default @ sch draw-26_no_calculation.kicad_sch note "effective net class"
+net Net-(U1-SW) kind auto
+part L1 field Value = 1uH @ sch draw-26_no_calculation.kicad_sch
+part L1 flag dnp = no @ sch draw-26_no_calculation.kicad_sch
+part L1 flag exclude_from_sim = no @ sch draw-26_no_calculation.kicad_sch
+part L1 flag in_bom = yes @ sch draw-26_no_calculation.kicad_sch
+part L1 flag on_board = yes @ sch draw-26_no_calculation.kicad_sch
+part L1 lib Device:L sheet / symbol Device:L
+part L1 unit 1 sheet / uuid d2600000-0000-4000-8000-000000000016 line 101 at 127,78.74 rot 90
+part L1 value = qty 0.000001 H @ sch draw-26_no_calculation.kicad_sch note "from the Value field"
+part R1 field Value = 45.3k @ sch draw-26_no_calculation.kicad_sch
+part R1 flag dnp = no @ sch draw-26_no_calculation.kicad_sch
+part R1 flag exclude_from_sim = no @ sch draw-26_no_calculation.kicad_sch
+part R1 flag in_bom = yes @ sch draw-26_no_calculation.kicad_sch
+part R1 flag on_board = yes @ sch draw-26_no_calculation.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid d2600000-0000-4000-8000-000000000025 line 122 at 139.7,85.09 rot 0
+part R1 value = text 45.3k @ sch draw-26_no_calculation.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch draw-26_no_calculation.kicad_sch
+part R2 flag dnp = no @ sch draw-26_no_calculation.kicad_sch
+part R2 flag exclude_from_sim = no @ sch draw-26_no_calculation.kicad_sch
+part R2 flag in_bom = yes @ sch draw-26_no_calculation.kicad_sch
+part R2 flag on_board = yes @ sch draw-26_no_calculation.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid d2600000-0000-4000-8000-000000000031 line 134 at 139.7,95.25 rot 0
+part R2 value = text 10k @ sch draw-26_no_calculation.kicad_sch note "from the Value field"
+part U1 field Value = RT5760A @ sch draw-26_no_calculation.kicad_sch
+part U1 flag dnp = no @ sch draw-26_no_calculation.kicad_sch
+part U1 flag exclude_from_sim = no @ sch draw-26_no_calculation.kicad_sch
+part U1 flag in_bom = yes @ sch draw-26_no_calculation.kicad_sch
+part U1 flag on_board = yes @ sch draw-26_no_calculation.kicad_sch
+part U1 lib Regulator_Switching:Buck_Test sheet / symbol Regulator_Switching:Buck_Test
+part U1 unit 1 sheet / uuid d2600000-0000-4000-8000-000000000002 line 69 at 101.6,76.2 rot 0 mirror y
+part U1 value = text RT5760A @ sch draw-26_no_calculation.kicad_sch note "from the Value field"
+pin L1 1 name "" unit 1 net Net-(U1-SW)
+pin L1 1 type = passive @ sch draw-26_no_calculation.kicad_sch
+pin L1 2 name "" unit 1 net +3V3_A
+pin L1 2 type = passive @ sch draw-26_no_calculation.kicad_sch
+pin R1 1 name "" unit 1 net +3V3_A
+pin R1 1 type = passive @ sch draw-26_no_calculation.kicad_sch
+pin R1 2 name "" unit 1 net Net-(U1-FB)
+pin R1 2 type = passive @ sch draw-26_no_calculation.kicad_sch
+pin R2 1 name "" unit 1 net Net-(U1-FB)
+pin R2 1 type = passive @ sch draw-26_no_calculation.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch draw-26_no_calculation.kicad_sch
+pin U1 1 name VIN unit 1 net +5V
+pin U1 1 type = power_in @ sch draw-26_no_calculation.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch draw-26_no_calculation.kicad_sch
+pin U1 3 name SW unit 1 net Net-(U1-SW)
+pin U1 3 type = output @ sch draw-26_no_calculation.kicad_sch
+pin U1 4 name FB unit 1 net Net-(U1-FB)
+pin U1 4 type = input @ sch draw-26_no_calculation.kicad_sch
+sheet / name "" file draw-26_no_calculation.kicad_sch uuid /
+source file draw-26_no_calculation.kicad_sch
+source tool kicad
+source version 8.0
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Switching:Buck_Test description "Step-down converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Description "Step-down converter, test symbol"
+symbol Regulator_Switching:Buck_Test field Reference U
+symbol Regulator_Switching:Buck_Test field Value Buck_Test
+symbol Regulator_Switching:Buck_Test hash 81db0e3e9f35e782
+symbol Regulator_Switching:Buck_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Switching:Buck_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Switching:Buck_Test pin 3 unit 1 body 1 name SW type output style line
+symbol Regulator_Switching:Buck_Test pin 4 unit 1 body 1 name FB type input style line
+symbol Regulator_Switching:Buck_Test units 1
+symbol power:+3V3_A description "Power symbol +3V3_A"
+symbol power:+3V3_A field Description "Power symbol +3V3_A"
+symbol power:+3V3_A field Reference "#PWR"
+symbol power:+3V3_A field Value +3V3_A
+symbol power:+3V3_A hash cac8e9b52d0bdb07
+symbol power:+3V3_A pin 1 unit 1 body 1 name +3V3_A type power_in style line
+symbol power:+3V3_A units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash aa8c3f475abe7609
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

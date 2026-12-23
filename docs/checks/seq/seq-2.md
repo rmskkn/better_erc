@@ -68,6 +68,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:eb43288418df7331
 ```
 
-SEQ-2 also fires on the test schematics of other checks: `rail-14_power_good_pull_ups`.
+SEQ-2 also fires on the test schematics of other checks: `logic-5_waiting_controllers`, `rail-14_power_good_pull_ups`.
 
 <!-- berc:generated-end -->

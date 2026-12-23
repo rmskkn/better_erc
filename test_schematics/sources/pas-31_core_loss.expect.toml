@@ -1,0 +1,189 @@
+# What better_erc finds on pas-31_core_loss.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C19"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C29"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C39"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R11"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R12"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R13"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R21"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R22"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R23"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R31"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R32"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R33"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U11"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U12"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U13"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R11", "part R12", "part R21", "part R22", "part R31", "part R32"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3_A", "part U11"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3_B", "part U12"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +3V3_C", "part U13"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW1", "part U1"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW2", "part U2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW3", "part U3"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C19", "part C29", "part C39"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R13", "part R21", "part R23", "part R31"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U11", "part U3"]
+
+[[finding]]
+check = "PAS-31"
+subjects = ["part L1"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-6"
+subjects = ["net +12V", "part J1", "part U1", "part U2", "part U3"]
+
+[[finding]]
+check = "RAIL-22"
+subjects = ["part L1"]
+
+[[finding]]
+check = "RAIL-22"
+subjects = ["part L3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3_C"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

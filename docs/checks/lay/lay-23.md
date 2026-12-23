@@ -73,6 +73,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:288678791addfaab
 ```
 
-LAY-23 also fires on the test schematics of other checks: `lay-10_large_pad_paste`, `lay-6_hidden_marks`, `lib-12_missing_courtyard`, `lib-16_pins_and_pads`, `lib-20_board_footprint`, `lib-28_no_model_shown`, `lib-31_mount_attribute`, `test-8_pogo_needles`.
+LAY-23 also fires on the test schematics of other checks: `lay-10_large_pad_paste`, `lay-6_hidden_marks`, `lib-12_missing_courtyard`, `lib-16_pins_and_pads`, `lib-18_mirrored_footprint`, `lib-20_board_footprint`, `lib-28_no_model_shown`, `lib-31_mount_attribute`, `lib-8_chip_pads`, `test-8_pogo_needles`.
 
 <!-- berc:generated-end -->

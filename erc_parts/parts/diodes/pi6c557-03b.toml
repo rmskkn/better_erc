@@ -1,0 +1,11 @@
+[docs]
+DS45359-1-2 = "Diodes Incorporated PI6C557-03B, DS45359, rev. 1-2, November 2022"
+
+[[part]]
+name = "PI6C557-03B"
+match = ["PI6C557-03B*"]
+
+[part.clock_outputs]
+pins = ["CLK0", "CLK0#", "CLK1", "CLK1#"]
+standard = "hcsl"
+doc = "DS45359-1-2 output termination p. 3, layout guidelines p. 4, 49.9 Ω to ground"

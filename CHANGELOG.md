@@ -11,6 +11,61 @@ grouped by month; it was backfilled on 6 Oct 2026 from the git history.
 
 ## [Unreleased]
 
+### Added
+
+- `ANA-18`: ADC inputs on long cables without a filter capacitor.
+- `ANA-23`: Shunt sense lines that include current-carrying copper or parts, or leave at the pad's outer edge.
+- `BOM-15`: MPNs that are obsolete, on last orders or not recommended for new designs, from the parts snapshot.
+- `BOM-23`: Order codes of one part with different output voltage, gain, zener or stand-off voltage, or lead count.
+- `BOOT-6`: ROM bootloaders reachable only through a part that the MCU's own firmware wakes or configures.
+- `CONN-7`: Pin headers where a plug turned round shorts a supply or puts it on a signal.
+- `CONN-20`: Buttons, encoders and potentiometers whose metal frame has no path to ground.
+- `DBG-15`: Assembly variants that differ in a driven IC, with no strap that firmware can read.
+- `DRAW-26`: Sheets with calculated parts and no note giving a number or naming one of them.
+- `DRAW-31`: Sheets of several different sections without any heading.
+- `DRAW-33`: Notes typed as tables with padded columns or one code per line.
+- `DRAW-37`: Note boxes about one part, far from it and without a leader.
+- `DRAW-38`: Leaders that run through wires, parts, labels or text.
+- `DRV-15`: Half bridges switched by one signal and its inverter without dead time.
+- `ETH-8`: Ethernet pairs that are split, on wrong contacts or reversed between PHY and jack.
+- `ETH-12`: PHY resets released before an MCU starts the PHY's clock.
+- `HS-3`: SPI and SD clocks that pass other buffers or translators than their data.
+- `HS-16`: HCSL, low-power HCSL and LVPECL clock outputs without their termination or with one too many.
+- `IO-9`: Control inputs pulled low on a pin that the ROM bootloader drives high.
+- `LAY-16`: Tracks that together carry less than the stated current of their net, by the IPC-2221 formula.
+- `LAY-25`: Crystals, references, ADCs and temperature sensors that a linear regulator or series resistor warms.
+- `LIB-8`: Chip footprints whose pads are too short, long, narrow, wide, far apart or uneven for their case size.
+- `LIB-18`: Footprints whose pads are numbered as the mirror image of their package.
+- `LOGIC-4`: LED and resistor currents of an MCU's pins that add up to more than its total limit.
+- `LOGIC-5`: Controllers that wait for their own firmware to start, or to reach their debug port.
+- `MEM-2`: DDR data on another byte lane than its strobe, crossed strobes, exchanged address lines.
+- `MEM-9`: DDR VREF dividers off half the supply and shared address lines without VTT termination.
+- `MEM-12`: Memory cards whose supply the host cannot switch off.
+- `PAS-31`: Converter inductors whose core loss takes over a third of their loss budget for a 40 K rise.
+- `PAS-32`: Unshielded and semi-shielded power inductors near crystals, magnetic sensors, microphones and shunts.
+- `PIN-2`: Fast fuses that the inrush into the bulk capacitance behind them can melt.
+- `PIN-11`: Fuses rated above the contacts of the connector they protect.
+- `RAIL-6`: Current-limit resistors against the datasheet range, the stated load current and the connector contacts.
+- `RATE-5`: MOSFETs whose conduction loss heats them above their junction limit.
+- `RATE-6`: Linear regulators whose stated load exceeds their rated current.
+- `RATE-7`: Indicator LEDs that are far brighter than an indicator needs.
+- `RATE-8`: Parts whose temperature range does not cover the board's, or falls short of the parts beside them.
+- `RATE-25`: Converter input and output capacitors that carry more ripple current than their rating.
+- `RATE-27`: Inrush, discharge and snubber resistors that take more than their pulse or power rating.
+- `RATE-28`: Inductors whose stated current heats them above their thermal rating or maximum temperature.
+- `RATE-30`: Film snubber capacitors whose dV/dt rating is below the slew of the switching node.
+- `SEQ-4`: MOSFET soft starts too fast for their supply or too slow for the MOSFET.
+- `SEQ-6`: P-channel switches that turn hard on into capacitors and pull their supply down.
+- `SEQ-9`: Switched supplies that keep their charge for a card or a part that needs a full reset.
+- `SER-21`: USB-UART bridge RTS/DTR directly on a reset, or open beside a ROM bootloader UART.
+- `SER-23`: CAN and RS-485 connectors without the ground of the bus side.
+- `USB-12`: USB devices that stay powered without VBUS and cannot see that it is gone.
+
+### Fixed
+
+- `CLK-5`: A reset that a pull-down holds until a controller releases it needs no pull-up.
+- `IMP-13`: Pin names and numbers with a space are read as KiCad reads them, with `_`.
+
 ## [0.15.0] - 2026-12-23
 
 ### Added

@@ -35,7 +35,7 @@ References used throughout:
 | [`LAY-13` Track barely touching a via or pad it should connect to (DRC passes, the connection is a sliver)](lay-13.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LAY-14` Creepage and clearance below the requirement across high voltage and isolation barriers](lay-14.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LAY-15` Mounting holes without a decision (grounded, chassis, or isolated with a keepout), or without clearance for the screw head and washer](lay-15.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`LAY-16` Trace width below the current it carries (per net current, from the project data)](lay-16.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`LAY-16` Trace width below the current it carries (per net current, from the project data)](lay-16.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LAY-17` Decoupling capacitor far from the pin it serves](lay-17.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LAY-18` No keepout under the antenna or around the crystal](lay-18.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LAY-19` Assembly drawing without the marking codes of parts that are hard to tell apart](lay-19.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
@@ -44,6 +44,6 @@ References used throughout:
 | [`LAY-22` Copper or parts too close to the board edge or a V-score line (copper under 0.5 mm, parts under 3 mm)](lay-22.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LAY-23` Silk over pads or vias, text too small for the fab, bottom text not mirrored](lay-23.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`LAY-24` Fab notes without the stackup, controlled-impedance nets and targets, or an IPC-356 netlist (catches inverted inner layers)](lay-24.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
-| [`LAY-25` Hot parts next to oscillators, references, ADCs or temperature sensors](lay-25.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`LAY-25` Hot parts next to oscillators, references, ADCs or temperature sensors](lay-25.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 
 <!-- berc:checks-end -->

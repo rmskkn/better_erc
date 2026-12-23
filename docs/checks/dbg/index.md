@@ -37,7 +37,7 @@ References used throughout:
 | [`DBG-12` Spot potentially useful 0R series resistors (AI?)](dbg-12.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
 | [`DBG-13` No early power-fail signal on a board that writes storage (SD, eMMC, flash): a comparator on the input ahead of the rail lets firmware stop writing before the rail drops](dbg-13.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-14` No UART console reachable on a header or test points](dbg-14.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
-| [`DBG-15` Board revision and variant not readable by firmware (ID resistor divider on an ADC pin, straps): the firmware cannot tell boards apart](dbg-15.md) | suggestion | <span class="berc-dot berc-planned">○</span> planned |
+| [`DBG-15` Board revision and variant not readable by firmware (ID resistor divider on an ADC pin, straps): the firmware cannot tell boards apart](dbg-15.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`DBG-16` No firmware-driven LED (heartbeat), only power LEDs ≈ DBG-3](dbg-16.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-17` SWD header without NRST (and SWO): the probe cannot reset a stuck target or trace](dbg-17.md) | suggestion | <span class="berc-dot berc-done">●</span> done |
 | [`DBG-18` I2C or SPI buses not reachable at a header or test points for a bus analyser](dbg-18.md) | suggestion | <span class="berc-dot berc-done">●</span> done |

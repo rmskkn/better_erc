@@ -9,18 +9,6 @@ check = "CLK-5"
 subjects = ["net /~{AUX_RST}", "pin U7.3"]
 
 [[finding]]
-check = "CLK-5"
-subjects = ["net /~{HUB_RST}", "pin U2.3"]
-
-[[finding]]
-check = "CLK-5"
-subjects = ["net /~{NET_RST}", "pin U6.3"]
-
-[[finding]]
-check = "CLK-5"
-subjects = ["net /~{PHY_RST}", "pin U5.3"]
-
-[[finding]]
 check = "CLK-7"
 subjects = ["net /NRST", "pin U1.3"]
 

@@ -57,6 +57,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:69dcff21c56d7c90
 ```
 
-DRV-2 also fires on the test schematics of other checks: `io-11_gate_pulls`.
+DRV-2 also fires on the test schematics of other checks: `io-11_gate_pulls`, `rate-5_mosfet_heat`.
 
 <!-- berc:generated-end -->

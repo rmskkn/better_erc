@@ -66,6 +66,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: 10 kΩ (up to 47 kΩ) from CMD and every DAT line to the card's VDD (SD) or VCCQ (eMMC), near the socket
 ```
 
-MEM-1 also fires on the test schematics of other checks: `conn-16_floating_shell`, `conn-18_supply_next_to_ground`, `mem-5_card_detect_switch`, `mem-6_emmc_supply_and_reset`, `mem-7_uhs_on_fixed_supply`, `seq-3_card_supply`.
+MEM-1 also fires on the test schematics of other checks: `conn-16_floating_shell`, `conn-18_supply_next_to_ground`, `hs-3_buffered_clock`, `mem-12_card_power`, `mem-5_card_detect_switch`, `mem-6_emmc_supply_and_reset`, `mem-7_uhs_on_fixed_supply`, `seq-3_card_supply`, `seq-9_switched_supplies`.
 
 <!-- berc:generated-end -->

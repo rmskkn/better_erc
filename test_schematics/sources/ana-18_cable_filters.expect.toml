@@ -1,0 +1,90 @@
+# What better_erc finds on ana-18_cable_filters.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "ANA-18"
+subjects = ["part J1", "pin U1.1", "pin U1.2"]
+confidence = "candidate"
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board ana-18_cable_filters"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-1"
+subjects = ["part J4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /REF_2V5"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /CS", "pin U1.12"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_0", "pin U1.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_2", "pin U1.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_3", "pin U1.4"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /IN_4", "pin U1.5"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /MOSI", "pin U1.10"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SCK", "pin U1.9"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /SENSOR_B", "pin U2.3"]
+also = ["IO-6"]
+
+[[finding]]
+check = "LOGIC-8"
+subjects = ["net /CS", "part U1"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /CS", "pin U1.12"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J5.6"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /REF_2V5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

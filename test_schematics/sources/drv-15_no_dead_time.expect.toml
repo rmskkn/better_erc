@@ -1,0 +1,153 @@
+# What better_erc finds on drv-15_no_dead_time.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board drv-15_no_dead_time"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /PWM_1", "pin J1.1", "pin U1.2"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /PWM_2", "pin J1.2", "pin U2.2"]
+
+[[finding]]
+check = "CONN-2"
+subjects = ["net /PWM_5", "pin J1.6", "pin U5.2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "DRV-15"
+subjects = ["net /NODE_1", "part Q1", "part Q2"]
+
+[[finding]]
+check = "DRV-15"
+subjects = ["net /NODE_2", "part Q3", "part Q4"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /NODE_1", "part Q1", "part Q2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /NODE_2", "part Q3", "part Q4"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /NODE_3", "part Q5", "part Q6"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /NODE_4", "part Q7", "part Q8"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /NODE_5", "part Q10", "part Q9"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /HG_1", "pin Q1.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /HG_5", "pin Q9.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /LG_3", "pin Q6.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /PWM_1", "pin U1.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /PWM_2", "pin Q11.1", "pin U2.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /PWM_3H", "pin Q12.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /PWM_4", "pin U3.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /PWM_5", "pin U5.2"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /HG_1", "part Q1"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /HG_5", "part Q9"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /LG_3", "part Q6"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /PWM_2", "part Q11"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /PWM_3H", "part Q12"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /INV_1", "pin U1.4"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /INV_2", "pin U2.4"]
+
+[[finding]]
+check = "NAME-10"
+subjects = ["net /INV_5", "pin U5.4"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U3", "part U5"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board drv-15_no_dead_time"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J1.8"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +5V", "pin J1.7"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

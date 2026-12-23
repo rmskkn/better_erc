@@ -8,7 +8,7 @@
 
 **Missing:** snubber, inrush and discharge resistors (RATE-27).
 
-**Data it needs:** graph, part classes, signal following, passive technology, passive roles. **Folds in:** [`RATE-27`](../rate/rate-27.md).
+**Data it needs:** graph, part classes, signal following, passive technology, passive roles.
 
 <!-- berc:facts-end -->
 

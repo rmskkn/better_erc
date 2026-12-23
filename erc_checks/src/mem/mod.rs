@@ -4,12 +4,17 @@
 mod mem_1;
 mod mem_10;
 mod mem_11;
+mod mem_12;
+pub(crate) mod mem_12_supply;
+mod mem_2;
+mod mem_2_pins;
 mod mem_3;
 mod mem_4;
 mod mem_5;
 mod mem_6;
 mod mem_7;
 mod mem_8;
+mod mem_9;
 
 use crate::Ctx;
 use erc_analysis::access::series_neighbours;

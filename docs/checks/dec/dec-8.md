@@ -44,6 +44,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: put the capacitors on the load side, at the pins
 ```
 
-DEC-8 also fires on the test schematics of other checks: `dec-1_no_decoupling`, `mem-5_card_detect_switch`, `mem-7_uhs_on_fixed_supply`, `rail-5_unsourced_rail`, `short-6_sense_nets`.
+DEC-8 also fires on the test schematics of other checks: `dec-1_no_decoupling`, `mem-5_card_detect_switch`, `mem-7_uhs_on_fixed_supply`, `rail-5_unsourced_rail`, `rate-28_inductor_heating`, `rate-6_regulator_current`, `short-6_sense_nets`.
 
 <!-- berc:generated-end -->

@@ -30,11 +30,11 @@ References used throughout:
 | [`ETH-5` Unused pairs and centre taps without Bob Smith termination (75 Ω to a 1 nF 2 kV capacitor to chassis), or with it returned to signal ground, on the PHY side, or through a cap below 2 kV](eth-5.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`ETH-6` RMII REF_CLK direction wrong: both or neither side sources the 50 MHz](eth-6.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`ETH-7` PHY LED pins that double as configuration straps: the LED and its pull set a mode at reset](eth-7.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`ETH-8` MDI pair polarity or pair order against the jack's pinout (Auto-MDIX saves pair swaps, not always polarity)](eth-8.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`ETH-8` MDI pair polarity or pair order against the jack's pinout (Auto-MDIX saves pair swaps, not always polarity)](eth-8.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`ETH-9` PHY crystal tolerance above ±50 ppm](eth-9.md) | warning | <span class="berc-dot berc-done">●</span> done |
 | [`ETH-10` PoE powered device without isolation of the PD side, or without the classification resistor](eth-10.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`ETH-11` RGMII / RMII lines without the series resistors the PHY's reference design uses](eth-11.md) | suggestion | <span class="berc-dot berc-in-progress">◐</span> in progress |
-| [`ETH-12` PHY reset released before its clock is stable, or with no pull at all](eth-12.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`ETH-12` PHY reset released before its clock is stable, or with no pull at all](eth-12.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`ETH-13` Magnetics not rated for the design: isolation under 1500 Vac, or not PoE-rated where PoE current biases the core](eth-13.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`ETH-14` PHY multi-level strap divider computed without the pin's internal pull (9k-40k, ±25 %), with 5 % resistors, or with a capacitor straight on the strap](eth-14.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 

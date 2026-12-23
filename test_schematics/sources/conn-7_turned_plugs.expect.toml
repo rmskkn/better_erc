@@ -1,0 +1,73 @@
+# What better_erc finds on conn-7_turned_plugs.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board conn-7_turned_plugs"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part J6"]
+
+[[finding]]
+check = "CONN-17"
+subjects = ["part J1", "part J7"]
+
+[[finding]]
+check = "CONN-17"
+subjects = ["part J2", "part J5"]
+
+[[finding]]
+check = "CONN-17"
+subjects = ["part J2", "part J8"]
+
+[[finding]]
+check = "CONN-17"
+subjects = ["part J5", "part J8"]
+
+[[finding]]
+check = "CONN-18"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-18"
+subjects = ["part J3"]
+
+[[finding]]
+check = "CONN-18"
+subjects = ["part J4"]
+
+[[finding]]
+check = "CONN-18"
+subjects = ["part J5"]
+
+[[finding]]
+check = "CONN-7"
+subjects = ["part J1"]
+
+[[finding]]
+check = "CONN-7"
+subjects = ["part J2"]
+
+[[finding]]
+check = "CONN-7"
+subjects = ["part J3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

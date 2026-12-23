@@ -1,4 +1,5 @@
 [docs]
+AN2606 = "STMicroelectronics Introduction to system memory boot mode on STM32 MCUs, AN2606 Rev 71, November 2026"
 DS13564 = "STMicroelectronics STM32G0C1, DS13564 Rev 5, November 2024"
 ES0549 = "STMicroelectronics STM32G0C1xC/xE device errata, ES0549 Rev 4, September 2026"
 
@@ -22,3 +23,54 @@ when = { beside_crystal = { crystal = ["PC14", "PC15"], signal = ["PC13"] } }
 effect = "each edge on it disturbs the 32 kHz oscillator, and the clock runs wrong"
 fix = "a signal on it that keeps its level while the crystal runs, or another pin for the signal"
 doc = "ES0549 section 2.2.6 p. 6"
+
+[[part.rom_interface]]
+name = "USART1"
+pins = ["PA9", "PA10"]
+drives_high = ["PA9"]
+doc = "AN2606 table 112 p. 270, TX push-pull with a pull-up"
+
+[[part.rom_interface]]
+name = "USART2"
+pins = ["PA2", "PA3"]
+drives_high = ["PA2"]
+doc = "AN2606 table 112 p. 270, TX push-pull with a pull-up"
+
+[[part.rom_interface]]
+name = "USART3"
+pins = ["PC10", "PC11"]
+drives_high = ["PC10"]
+doc = "AN2606 table 112 p. 270, TX push-pull with a pull-up"
+
+[[part.rom_interface]]
+name = "I2C1"
+pins = ["PB6", "PB7"]
+doc = "AN2606 table 112 p. 271"
+
+[[part.rom_interface]]
+name = "I2C2"
+pins = ["PB10", "PB11"]
+doc = "AN2606 table 112 p. 271"
+
+[[part.rom_interface]]
+name = "SPI1"
+pins = ["PA5", "PA6", "PA7"]
+drives_high = ["PA6"]
+doc = "AN2606 table 112 p. 271, note 1 p. 272: MISO goes to 3.3 V when the bootloader starts"
+
+[[part.rom_interface]]
+name = "SPI2"
+pins = ["PB13", "PB14", "PB15"]
+drives_high = ["PB14"]
+doc = "AN2606 table 112 p. 272, note 1 p. 272: MISO goes to 3.3 V when the bootloader starts"
+
+[[part.rom_interface]]
+name = "USB"
+pins = ["PA11", "PA12"]
+doc = "AN2606 table 112 p. 272"
+
+[[part.rom_interface]]
+name = "FDCAN1"
+pins = ["PD0", "PD1"]
+drives_high = ["PD1"]
+doc = "AN2606 table 112 p. 272, TX push-pull with a pull-up"

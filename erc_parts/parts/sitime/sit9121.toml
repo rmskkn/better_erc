@@ -1,0 +1,11 @@
+[docs]
+"SiT9121-1.08" = "SiTime SiT9121, rev. 1.08, 17 August 2019"
+
+[[part]]
+name = "SiT9121 LVPECL"
+match = ["SiT9121A[CI]-1*"]
+
+[part.clock_outputs]
+pins = ["OUT+", "OUT-"]
+standard = "lvpecl"
+doc = "SiT9121-1.08 figures 3 to 5 p. 5, ordering information p. 8"

@@ -1,0 +1,64 @@
+# What better_erc finds on conn-20_floating_frames.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board conn-20_floating_frames"]
+
+[[finding]]
+check = "CONN-20"
+subjects = ["part RV2", "pin RV2.MP1", "pin RV2.MP2"]
+confidence = "candidate"
+
+[[finding]]
+check = "CONN-20"
+subjects = ["part SW1", "pin SW1.SH"]
+confidence = "candidate"
+
+[[finding]]
+check = "CONN-20"
+subjects = ["part SW3", "pin SW3.MP1", "pin SW3.MP2"]
+confidence = "candidate"
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "GND-7"
+subjects = ["net /CHASSIS_4"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C11", "part C2"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R11", "part R2", "part R4", "part R7"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +3V3", "pin J1.9"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +3V3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /CHASSIS_4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /FRAME_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /FRAME_2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

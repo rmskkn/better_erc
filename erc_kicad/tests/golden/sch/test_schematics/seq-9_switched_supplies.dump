@@ -1,0 +1,759 @@
+board seq-9_switched_supplies
+label / local CARD1_OFF at 170.18,48.26 net /CARD1_OFF
+label / local CARD1_OFF at 233.68,43.18 net /CARD1_OFF
+label / local CARD1_OFF at 304.8,54.61 net /CARD1_OFF
+label / local CARD3_OFF at 170.18,53.34 net /CARD3_OFF
+label / local CARD3_OFF at 297.18,88.9 net /CARD3_OFF
+label / local CARD3_OFF at 368.3,100.33 net /CARD3_OFF
+label / local CARD4_OFF at 170.18,55.88 net /CARD4_OFF
+label / local CARD4_OFF at 170.18,134.62 net /CARD4_OFF
+label / local CARD4_OFF at 241.3,146.05 net /CARD4_OFF
+label / local CARD5_EN at 38.1,193.04 net /CARD5_EN
+label / local CARD5_EN at 114.3,184.15 net /CARD5_EN
+label / local CARD5_EN at 170.18,58.42 net /CARD5_EN
+label / local EXP_OFF at 43.18,88.9 net /EXP_OFF
+label / local EXP_OFF at 114.3,100.33 net /EXP_OFF
+label / local EXP_OFF at 170.18,50.8 net /EXP_OFF
+label / local I2C1_SCL at 170.18,60.96 net /I2C1_SCL
+label / local I2C1_SCL at 170.18,99.06 net /I2C1_SCL
+label / local I2C1_SCL at 360.68,190.5 net /I2C1_SCL
+label / local I2C1_SDA at 170.18,63.5 net /I2C1_SDA
+label / local I2C1_SDA at 170.18,101.6 net /I2C1_SDA
+label / local I2C1_SDA at 360.68,193.04 net /I2C1_SDA
+label / local ILIM5 at 38.1,198.12 net /ILIM5
+label / local ILIM5 at 177.8,184.15 net /ILIM5
+label / local VDD_CARD1 at 233.68,48.26 net /VDD_CARD1
+label / local VDD_CARD1 at 360.68,50.8 net /VDD_CARD1
+label / local VDD_CARD1 at 431.8,46.99 net /VDD_CARD1
+label / local VDD_CARD3 at 50.8,138.43 net /VDD_CARD3
+label / local VDD_CARD3 at 114.3,138.43 net /VDD_CARD3
+label / local VDD_CARD3 at 297.18,93.98 net /VDD_CARD3
+label / local VDD_CARD3 at 424.18,96.52 net /VDD_CARD3
+label / local VDD_CARD4 at 170.18,139.7 net /VDD_CARD4
+label / local VDD_CARD4 at 297.18,142.24 net /VDD_CARD4
+label / local VDD_CARD4 at 368.3,138.43 net /VDD_CARD4
+label / local VDD_CARD4 at 431.8,138.43 net /VDD_CARD4
+label / local VDD_CARD5 at 38.1,200.66 net /VDD_CARD5
+label / local VDD_CARD5 at 233.68,187.96 net /VDD_CARD5
+label / local VDD_CARD5 at 304.8,184.15 net /VDD_CARD5
+label / local VDD_EXP at 43.18,93.98 net /VDD_EXP
+label / local VDD_EXP at 170.18,93.98 net /VDD_EXP
+label / local VDD_EXP at 241.3,92.71 net /VDD_EXP
+label / power +3V3 at 38.1,187.96 net +3V3
+label / power +3V3 at 43.18,91.44 net +3V3
+label / power +3V3 at 106.68,48.26 net +3V3
+label / power +3V3 at 114.3,92.71 net +3V3
+label / power +3V3 at 170.18,43.18 net +3V3
+label / power +3V3 at 170.18,137.16 net +3V3
+label / power +3V3 at 233.68,45.72 net +3V3
+label / power +3V3 at 241.3,138.43 net +3V3
+label / power +3V3 at 297.18,91.44 net +3V3
+label / power +3V3 at 304.8,46.99 net +3V3
+label / power +3V3 at 360.68,185.42 net +3V3
+label / power +3V3 at 360.68,195.58 net +3V3
+label / power +3V3 at 368.3,92.71 net +3V3
+label / power +3V3 at 431.8,184.15 net +3V3
+label / power +5V at 45.72,43.18 net +5V
+label / power +5V at 106.68,43.18 net +5V
+label / power GND at 38.1,190.5 net GND
+label / power GND at 45.72,45.72 net GND
+label / power GND at 50.8,146.05 net GND
+label / power GND at 106.68,45.72 net GND
+label / power GND at 114.3,146.05 net GND
+label / power GND at 114.3,191.77 net GND
+label / power GND at 170.18,45.72 net GND
+label / power GND at 170.18,96.52 net GND
+label / power GND at 170.18,104.14 net GND
+label / power GND at 170.18,106.68 net GND
+label / power GND at 170.18,109.22 net GND
+label / power GND at 177.8,191.77 net GND
+label / power GND at 233.68,193.04 net GND
+label / power GND at 233.68,200.66 net GND
+label / power GND at 241.3,100.33 net GND
+label / power GND at 297.18,147.32 net GND
+label / power GND at 297.18,154.94 net GND
+label / power GND at 304.8,191.77 net GND
+label / power GND at 360.68,55.88 net GND
+label / power GND at 360.68,63.5 net GND
+label / power GND at 360.68,187.96 net GND
+label / power GND at 360.68,198.12 net GND
+label / power GND at 360.68,200.66 net GND
+label / power GND at 368.3,146.05 net GND
+label / power GND at 424.18,101.6 net GND
+label / power GND at 424.18,109.22 net GND
+label / power GND at 431.8,54.61 net GND
+label / power GND at 431.8,146.05 net GND
+label / power GND at 431.8,191.77 net GND
+nc / at 38.1,195.58 pin U5 4
+nc / at 233.68,180.34 pin J5 1
+nc / at 233.68,182.88 pin J5 2
+nc / at 233.68,185.42 pin J5 3
+nc / at 233.68,190.5 pin J5 5
+nc / at 233.68,195.58 pin J5 7
+nc / at 233.68,198.12 pin J5 8
+nc / at 297.18,134.62 pin J4 1
+nc / at 297.18,137.16 pin J4 2
+nc / at 297.18,139.7 pin J4 3
+nc / at 297.18,144.78 pin J4 5
+nc / at 297.18,149.86 pin J4 7
+nc / at 297.18,152.4 pin J4 8
+nc / at 360.68,43.18 pin J1 1
+nc / at 360.68,45.72 pin J1 2
+nc / at 360.68,48.26 pin J1 3
+nc / at 360.68,53.34 pin J1 5
+nc / at 360.68,58.42 pin J1 7
+nc / at 360.68,60.96 pin J1 8
+nc / at 424.18,88.9 pin J3 1
+nc / at 424.18,91.44 pin J3 2
+nc / at 424.18,93.98 pin J3 3
+nc / at 424.18,99.06 pin J3 5
+nc / at 424.18,104.14 pin J3 7
+nc / at 424.18,106.68 pin J3 8
+net +3V3 class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net +5V kind power
+net /CARD1_OFF class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /CARD1_OFF kind named
+net /CARD3_OFF class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /CARD3_OFF kind named
+net /CARD4_OFF class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /CARD4_OFF kind named
+net /CARD5_EN class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /CARD5_EN kind named
+net /EXP_OFF class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /EXP_OFF kind named
+net /I2C1_SCL class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /I2C1_SCL kind named
+net /I2C1_SDA class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /I2C1_SDA kind named
+net /ILIM5 class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /ILIM5 kind named
+net /VDD_CARD1 class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /VDD_CARD1 kind named
+net /VDD_CARD3 class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /VDD_CARD3 kind named
+net /VDD_CARD4 class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /VDD_CARD4 kind named
+net /VDD_CARD5 class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /VDD_CARD5 kind named
+net /VDD_EXP class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net /VDD_EXP kind named
+net GND class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(J1-CLK-Pad5) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J1-CLK-Pad5) kind unconnected
+net unconnected-(J1-CMD-Pad3) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J1-CMD-Pad3) kind unconnected
+net unconnected-(J1-DAT0-Pad7) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J1-DAT0-Pad7) kind unconnected
+net unconnected-(J1-DAT1-Pad8) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J1-DAT1-Pad8) kind unconnected
+net unconnected-(J1-DAT2-Pad1) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J1-DAT2-Pad1) kind unconnected
+net unconnected-(J1-DAT3{slash}CD-Pad2) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J1-DAT3{slash}CD-Pad2) kind unconnected
+net unconnected-(J3-CLK-Pad5) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J3-CLK-Pad5) kind unconnected
+net unconnected-(J3-CMD-Pad3) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J3-CMD-Pad3) kind unconnected
+net unconnected-(J3-DAT0-Pad7) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J3-DAT0-Pad7) kind unconnected
+net unconnected-(J3-DAT1-Pad8) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J3-DAT1-Pad8) kind unconnected
+net unconnected-(J3-DAT2-Pad1) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J3-DAT2-Pad1) kind unconnected
+net unconnected-(J3-DAT3{slash}CD-Pad2) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J3-DAT3{slash}CD-Pad2) kind unconnected
+net unconnected-(J4-CLK-Pad5) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J4-CLK-Pad5) kind unconnected
+net unconnected-(J4-CMD-Pad3) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J4-CMD-Pad3) kind unconnected
+net unconnected-(J4-DAT0-Pad7) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J4-DAT0-Pad7) kind unconnected
+net unconnected-(J4-DAT1-Pad8) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J4-DAT1-Pad8) kind unconnected
+net unconnected-(J4-DAT2-Pad1) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J4-DAT2-Pad1) kind unconnected
+net unconnected-(J4-DAT3{slash}CD-Pad2) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J4-DAT3{slash}CD-Pad2) kind unconnected
+net unconnected-(J5-CLK-Pad5) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J5-CLK-Pad5) kind unconnected
+net unconnected-(J5-CMD-Pad3) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J5-CMD-Pad3) kind unconnected
+net unconnected-(J5-DAT0-Pad7) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J5-DAT0-Pad7) kind unconnected
+net unconnected-(J5-DAT1-Pad8) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J5-DAT1-Pad8) kind unconnected
+net unconnected-(J5-DAT2-Pad1) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J5-DAT2-Pad1) kind unconnected
+net unconnected-(J5-DAT3{slash}CD-Pad2) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(J5-DAT3{slash}CD-Pad2) kind unconnected
+net unconnected-(U5-FAULT-Pad4) class = Default @ sch seq-9_switched_supplies.kicad_sch note "effective net class"
+net unconnected-(U5-FAULT-Pad4) kind unconnected
+part C1 field Value = 10uF @ sch seq-9_switched_supplies.kicad_sch
+part C1 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part C1 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part C1 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part C1 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000076 line 323 at 431.8,50.8 rot 0
+part C1 value = qty 0.00001 F @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part C2 field Value = 10uF @ sch seq-9_switched_supplies.kicad_sch
+part C2 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part C2 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part C2 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part C2 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000115 line 417 at 241.3,96.52 rot 0
+part C2 value = qty 0.00001 F @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part C3 field Value = 10uF @ sch seq-9_switched_supplies.kicad_sch
+part C3 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part C3 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part C3 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part C3 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000156 line 503 at 50.8,142.24 rot 0
+part C3 value = qty 0.00001 F @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part C4 field Value = 10uF @ sch seq-9_switched_supplies.kicad_sch
+part C4 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part C4 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part C4 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part C4 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000203 line 605 at 368.3,142.24 rot 0
+part C4 value = qty 0.00001 F @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part C5 field Value = 10uF @ sch seq-9_switched_supplies.kicad_sch
+part C5 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part C5 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part C5 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part C5 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000263 line 735 at 304.8,187.96 rot 0
+part C5 value = qty 0.00001 F @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part C6 field Value = 10uF @ sch seq-9_switched_supplies.kicad_sch
+part C6 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part C6 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part C6 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part C6 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000289 line 801 at 431.8,187.96 rot 0
+part C6 value = qty 0.00001 F @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part J1 field Value = Micro_SD_Card @ sch seq-9_switched_supplies.kicad_sch
+part J1 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part J1 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part J1 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part J1 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part J1 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J1 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000055 line 287 at 368.3,50.8 rot 0
+part J1 value = text Micro_SD_Card @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part J3 field Value = Micro_SD_Card @ sch seq-9_switched_supplies.kicad_sch
+part J3 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part J3 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part J3 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part J3 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part J3 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J3 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000135 line 467 at 431.8,96.52 rot 0
+part J3 value = text Micro_SD_Card @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part J4 field Value = Micro_SD_Card @ sch seq-9_switched_supplies.kicad_sch
+part J4 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part J4 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part J4 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part J4 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part J4 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J4 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000182 line 569 at 304.8,142.24 rot 0
+part J4 value = text Micro_SD_Card @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part J5 field Value = Micro_SD_Card @ sch seq-9_switched_supplies.kicad_sch
+part J5 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part J5 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part J5 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part J5 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part J5 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J5 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000242 line 699 at 241.3,187.96 rot 0
+part J5 value = text Micro_SD_Card @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part J20 field Value = PWR @ sch seq-9_switched_supplies.kicad_sch
+part J20 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part J20 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part J20 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part J20 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part J20 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J20 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000003 line 165 at 50.8,50.8 rot 0
+part J20 value = text PWR @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part Q1 field Value = AO3401A @ sch seq-9_switched_supplies.kicad_sch
+part Q1 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part Q1 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part Q1 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part Q1 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
+part Q1 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000041 line 253 at 241.3,50.8 rot 0
+part Q1 value = text AO3401A @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part Q2 field Value = AO3401A @ sch seq-9_switched_supplies.kicad_sch
+part Q2 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part Q2 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part Q2 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part Q2 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
+part Q2 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000082 line 339 at 50.8,96.52 rot 0
+part Q2 value = text AO3401A @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part Q3 field Value = AO3401A @ sch seq-9_switched_supplies.kicad_sch
+part Q3 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part Q3 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part Q3 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part Q3 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part Q3 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
+part Q3 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000121 line 433 at 304.8,96.52 rot 0
+part Q3 value = text AO3401A @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part Q4 field Value = AO3401A @ sch seq-9_switched_supplies.kicad_sch
+part Q4 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part Q4 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part Q4 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part Q4 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part Q4 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
+part Q4 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000168 line 535 at 177.8,142.24 rot 0
+part Q4 value = text AO3401A @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch seq-9_switched_supplies.kicad_sch
+part R1 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part R1 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part R1 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part R1 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000049 line 271 at 304.8,50.8 rot 0
+part R1 value = text 10k @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch seq-9_switched_supplies.kicad_sch
+part R2 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part R2 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part R2 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part R2 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000090 line 357 at 114.3,96.52 rot 0
+part R2 value = text 10k @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch seq-9_switched_supplies.kicad_sch
+part R3 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part R3 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part R3 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part R3 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000129 line 451 at 368.3,96.52 rot 0
+part R3 value = text 10k @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part R4 field Value = 100k @ sch seq-9_switched_supplies.kicad_sch
+part R4 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part R4 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part R4 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part R4 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000162 line 519 at 114.3,142.24 rot 0
+part R4 value = text 100k @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch seq-9_switched_supplies.kicad_sch
+part R5 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part R5 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part R5 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part R5 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000176 line 553 at 241.3,142.24 rot 0
+part R5 value = text 10k @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part R6 field Value = 1k @ sch seq-9_switched_supplies.kicad_sch
+part R6 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part R6 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part R6 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part R6 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000209 line 621 at 431.8,142.24 rot 0
+part R6 value = text 1k @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch seq-9_switched_supplies.kicad_sch
+part R7 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part R7 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part R7 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part R7 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000230 line 667 at 114.3,187.96 rot 0
+part R7 value = text 10k @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part R8 field Value = 49.9k @ sch seq-9_switched_supplies.kicad_sch
+part R8 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part R8 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part R8 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part R8 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part R8 lib Device:R sheet / symbol Device:R
+part R8 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000236 line 683 at 177.8,187.96 rot 0
+part R8 value = text 49.9k @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part U1 field Value = MCU_GPIO @ sch seq-9_switched_supplies.kicad_sch
+part U1 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part U1 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part U1 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part U1 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part U1 lib MCU_Fixture:MCU_GPIO sheet / symbol MCU_Fixture:MCU_GPIO
+part U1 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000020 line 217 at 177.8,50.8 rot 0
+part U1 value = text MCU_GPIO @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part U2 field Value = TCA9535PWR @ sch seq-9_switched_supplies.kicad_sch
+part U2 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part U2 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part U2 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part U2 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part U2 lib Interface_Expansion:TCA9535 sheet / symbol Interface_Expansion:TCA9535
+part U2 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000096 line 373 at 177.8,96.52 rot 0
+part U2 value = text TCA9535PWR @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part U3 field Value = TCA9535PWR @ sch seq-9_switched_supplies.kicad_sch
+part U3 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part U3 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part U3 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part U3 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part U3 lib Interface_Expansion:TCA9535 sheet / symbol Interface_Expansion:TCA9535
+part U3 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000269 line 751 at 368.3,187.96 rot 0
+part U3 value = text TCA9535PWR @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part U5 field Value = AP22653W6-7 @ sch seq-9_switched_supplies.kicad_sch
+part U5 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part U5 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part U5 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part U5 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part U5 lib Power_Management:AP22653 sheet / symbol Power_Management:AP22653
+part U5 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000215 line 637 at 50.8,187.96 rot 0
+part U5 value = text AP22653W6-7 @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+part U20 field Value = LDO_3V3 @ sch seq-9_switched_supplies.kicad_sch
+part U20 flag dnp = no @ sch seq-9_switched_supplies.kicad_sch
+part U20 flag exclude_from_sim = no @ sch seq-9_switched_supplies.kicad_sch
+part U20 flag in_bom = yes @ sch seq-9_switched_supplies.kicad_sch
+part U20 flag on_board = yes @ sch seq-9_switched_supplies.kicad_sch
+part U20 lib Regulator_Linear:LDO sheet / symbol Regulator_Linear:LDO
+part U20 unit 1 sheet / uuid 5e090001-0000-4000-8000-000000000010 line 187 at 114.3,50.8 rot 0
+part U20 value = text LDO_3V3 @ sch seq-9_switched_supplies.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /VDD_CARD1
+pin C1 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C2 1 name "" unit 1 net /VDD_EXP
+pin C2 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C3 1 name "" unit 1 net /VDD_CARD3
+pin C3 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C4 1 name "" unit 1 net /VDD_CARD4
+pin C4 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C5 1 name "" unit 1 net /VDD_CARD5
+pin C5 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C6 1 name "" unit 1 net +3V3
+pin C6 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J1 1 name DAT2 unit 1 nc net unconnected-(J1-DAT2-Pad1)
+pin J1 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J1 2 name DAT3/CD unit 1 nc net unconnected-(J1-DAT3{slash}CD-Pad2)
+pin J1 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J1 3 name CMD unit 1 nc net unconnected-(J1-CMD-Pad3)
+pin J1 3 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J1 4 name VDD unit 1 net /VDD_CARD1
+pin J1 4 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J1 5 name CLK unit 1 nc net unconnected-(J1-CLK-Pad5)
+pin J1 5 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J1 6 name VSS unit 1 net GND
+pin J1 6 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J1 7 name DAT0 unit 1 nc net unconnected-(J1-DAT0-Pad7)
+pin J1 7 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J1 8 name DAT1 unit 1 nc net unconnected-(J1-DAT1-Pad8)
+pin J1 8 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J1 9 name SHIELD unit 1 net GND
+pin J1 9 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J3 1 name DAT2 unit 1 nc net unconnected-(J3-DAT2-Pad1)
+pin J3 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J3 2 name DAT3/CD unit 1 nc net unconnected-(J3-DAT3{slash}CD-Pad2)
+pin J3 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J3 3 name CMD unit 1 nc net unconnected-(J3-CMD-Pad3)
+pin J3 3 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J3 4 name VDD unit 1 net /VDD_CARD3
+pin J3 4 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J3 5 name CLK unit 1 nc net unconnected-(J3-CLK-Pad5)
+pin J3 5 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J3 6 name VSS unit 1 net GND
+pin J3 6 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J3 7 name DAT0 unit 1 nc net unconnected-(J3-DAT0-Pad7)
+pin J3 7 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J3 8 name DAT1 unit 1 nc net unconnected-(J3-DAT1-Pad8)
+pin J3 8 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J3 9 name SHIELD unit 1 net GND
+pin J3 9 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J4 1 name DAT2 unit 1 nc net unconnected-(J4-DAT2-Pad1)
+pin J4 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J4 2 name DAT3/CD unit 1 nc net unconnected-(J4-DAT3{slash}CD-Pad2)
+pin J4 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J4 3 name CMD unit 1 nc net unconnected-(J4-CMD-Pad3)
+pin J4 3 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J4 4 name VDD unit 1 net /VDD_CARD4
+pin J4 4 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J4 5 name CLK unit 1 nc net unconnected-(J4-CLK-Pad5)
+pin J4 5 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J4 6 name VSS unit 1 net GND
+pin J4 6 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J4 7 name DAT0 unit 1 nc net unconnected-(J4-DAT0-Pad7)
+pin J4 7 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J4 8 name DAT1 unit 1 nc net unconnected-(J4-DAT1-Pad8)
+pin J4 8 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J4 9 name SHIELD unit 1 net GND
+pin J4 9 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J5 1 name DAT2 unit 1 nc net unconnected-(J5-DAT2-Pad1)
+pin J5 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J5 2 name DAT3/CD unit 1 nc net unconnected-(J5-DAT3{slash}CD-Pad2)
+pin J5 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J5 3 name CMD unit 1 nc net unconnected-(J5-CMD-Pad3)
+pin J5 3 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J5 4 name VDD unit 1 net /VDD_CARD5
+pin J5 4 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J5 5 name CLK unit 1 nc net unconnected-(J5-CLK-Pad5)
+pin J5 5 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J5 6 name VSS unit 1 net GND
+pin J5 6 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J5 7 name DAT0 unit 1 nc net unconnected-(J5-DAT0-Pad7)
+pin J5 7 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J5 8 name DAT1 unit 1 nc net unconnected-(J5-DAT1-Pad8)
+pin J5 8 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J5 9 name SHIELD unit 1 net GND
+pin J5 9 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J20 1 name Pin_1 unit 1 net +5V
+pin J20 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin J20 2 name Pin_2 unit 1 net GND
+pin J20 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin Q1 1 name G unit 1 net /CARD1_OFF
+pin Q1 1 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin Q1 2 name S unit 1 net +3V3
+pin Q1 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin Q1 3 name D unit 1 net /VDD_CARD1
+pin Q1 3 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin Q2 1 name G unit 1 net /EXP_OFF
+pin Q2 1 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin Q2 2 name S unit 1 net +3V3
+pin Q2 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin Q2 3 name D unit 1 net /VDD_EXP
+pin Q2 3 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin Q3 1 name G unit 1 net /CARD3_OFF
+pin Q3 1 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin Q3 2 name S unit 1 net +3V3
+pin Q3 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin Q3 3 name D unit 1 net /VDD_CARD3
+pin Q3 3 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin Q4 1 name G unit 1 net /CARD4_OFF
+pin Q4 1 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin Q4 2 name S unit 1 net +3V3
+pin Q4 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin Q4 3 name D unit 1 net /VDD_CARD4
+pin Q4 3 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R1 1 name "" unit 1 net +3V3
+pin R1 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R1 2 name "" unit 1 net /CARD1_OFF
+pin R1 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R2 2 name "" unit 1 net /EXP_OFF
+pin R2 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R3 2 name "" unit 1 net /CARD3_OFF
+pin R3 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R4 1 name "" unit 1 net /VDD_CARD3
+pin R4 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R5 1 name "" unit 1 net +3V3
+pin R5 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R5 2 name "" unit 1 net /CARD4_OFF
+pin R5 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R6 1 name "" unit 1 net /VDD_CARD4
+pin R6 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R7 1 name "" unit 1 net /CARD5_EN
+pin R7 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R8 1 name "" unit 1 net /ILIM5
+pin R8 1 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin R8 2 name "" unit 1 net GND
+pin R8 2 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch seq-9_switched_supplies.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch seq-9_switched_supplies.kicad_sch
+pin U1 3 name PA0 unit 1 net /CARD1_OFF
+pin U1 3 type = bidirectional @ sch seq-9_switched_supplies.kicad_sch
+pin U1 4 name PA1 unit 1 net /EXP_OFF
+pin U1 4 type = bidirectional @ sch seq-9_switched_supplies.kicad_sch
+pin U1 5 name PA2 unit 1 net /CARD3_OFF
+pin U1 5 type = bidirectional @ sch seq-9_switched_supplies.kicad_sch
+pin U1 6 name PA3 unit 1 net /CARD4_OFF
+pin U1 6 type = bidirectional @ sch seq-9_switched_supplies.kicad_sch
+pin U1 7 name PA4 unit 1 net /CARD5_EN
+pin U1 7 type = bidirectional @ sch seq-9_switched_supplies.kicad_sch
+pin U1 8 name PB6 unit 1 net /I2C1_SCL
+pin U1 8 type = bidirectional @ sch seq-9_switched_supplies.kicad_sch
+pin U1 9 name PB7 unit 1 net /I2C1_SDA
+pin U1 9 type = bidirectional @ sch seq-9_switched_supplies.kicad_sch
+pin U2 1 name VCC unit 1 net /VDD_EXP
+pin U2 1 type = power_in @ sch seq-9_switched_supplies.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch seq-9_switched_supplies.kicad_sch
+pin U2 3 name SCL unit 1 net /I2C1_SCL
+pin U2 3 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin U2 4 name SDA unit 1 net /I2C1_SDA
+pin U2 4 type = bidirectional @ sch seq-9_switched_supplies.kicad_sch
+pin U2 5 name A0 unit 1 net GND
+pin U2 5 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin U2 6 name A1 unit 1 net GND
+pin U2 6 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin U2 7 name A2 unit 1 net GND
+pin U2 7 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin U3 1 name VCC unit 1 net +3V3
+pin U3 1 type = power_in @ sch seq-9_switched_supplies.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch seq-9_switched_supplies.kicad_sch
+pin U3 3 name SCL unit 1 net /I2C1_SCL
+pin U3 3 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin U3 4 name SDA unit 1 net /I2C1_SDA
+pin U3 4 type = bidirectional @ sch seq-9_switched_supplies.kicad_sch
+pin U3 5 name A0 unit 1 net +3V3
+pin U3 5 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin U3 6 name A1 unit 1 net GND
+pin U3 6 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin U3 7 name A2 unit 1 net GND
+pin U3 7 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin U5 1 name IN unit 1 net +3V3
+pin U5 1 type = power_in @ sch seq-9_switched_supplies.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch seq-9_switched_supplies.kicad_sch
+pin U5 3 name EN unit 1 net /CARD5_EN
+pin U5 3 type = input @ sch seq-9_switched_supplies.kicad_sch
+pin U5 4 name FAULT unit 1 nc net unconnected-(U5-FAULT-Pad4)
+pin U5 4 type = open_collector @ sch seq-9_switched_supplies.kicad_sch
+pin U5 5 name ILIM unit 1 net /ILIM5
+pin U5 5 type = passive @ sch seq-9_switched_supplies.kicad_sch
+pin U5 6 name OUT unit 1 net /VDD_CARD5
+pin U5 6 type = power_out @ sch seq-9_switched_supplies.kicad_sch
+pin U20 1 name VI unit 1 net +5V
+pin U20 1 type = power_in @ sch seq-9_switched_supplies.kicad_sch
+pin U20 2 name GND unit 1 net GND
+pin U20 2 type = power_in @ sch seq-9_switched_supplies.kicad_sch
+pin U20 3 name VO unit 1 net +3V3
+pin U20 3 type = power_out @ sch seq-9_switched_supplies.kicad_sch
+sheet / name "" file seq-9_switched_supplies.kicad_sch uuid /
+source file seq-9_switched_supplies.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Micro_SD_Card description "Micro SD Card Socket"
+symbol Connector:Micro_SD_Card field Description "Micro SD Card Socket"
+symbol Connector:Micro_SD_Card field Reference J
+symbol Connector:Micro_SD_Card field Value Micro_SD_Card
+symbol Connector:Micro_SD_Card hash 210dfd9ecda2a084
+symbol Connector:Micro_SD_Card pin 1 unit 1 body 1 name DAT2 type passive style line
+symbol Connector:Micro_SD_Card pin 2 unit 1 body 1 name DAT3/CD type passive style line
+symbol Connector:Micro_SD_Card pin 3 unit 1 body 1 name CMD type passive style line
+symbol Connector:Micro_SD_Card pin 4 unit 1 body 1 name VDD type passive style line
+symbol Connector:Micro_SD_Card pin 5 unit 1 body 1 name CLK type passive style line
+symbol Connector:Micro_SD_Card pin 6 unit 1 body 1 name VSS type passive style line
+symbol Connector:Micro_SD_Card pin 7 unit 1 body 1 name DAT0 type passive style line
+symbol Connector:Micro_SD_Card pin 8 unit 1 body 1 name DAT1 type passive style line
+symbol Connector:Micro_SD_Card pin 9 unit 1 body 1 name SHIELD type passive style line
+symbol Connector:Micro_SD_Card units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 9d5a102eadbd54ad
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_Expansion:TCA9535 description "16-bit I2C IO expander, address and bus pins"
+symbol Interface_Expansion:TCA9535 field Description "16-bit I2C IO expander, address and bus pins"
+symbol Interface_Expansion:TCA9535 field Reference U
+symbol Interface_Expansion:TCA9535 field Value TCA9535
+symbol Interface_Expansion:TCA9535 hash 108a39f51e7963bb
+symbol Interface_Expansion:TCA9535 pin 1 unit 1 body 1 name VCC type power_in style line
+symbol Interface_Expansion:TCA9535 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Interface_Expansion:TCA9535 pin 3 unit 1 body 1 name SCL type input style line
+symbol Interface_Expansion:TCA9535 pin 4 unit 1 body 1 name SDA type bidirectional style line
+symbol Interface_Expansion:TCA9535 pin 5 unit 1 body 1 name A0 type input style line
+symbol Interface_Expansion:TCA9535 pin 6 unit 1 body 1 name A1 type input style line
+symbol Interface_Expansion:TCA9535 pin 7 unit 1 body 1 name A2 type input style line
+symbol Interface_Expansion:TCA9535 units 1
+symbol MCU_Fixture:MCU_GPIO description "MCU, the pins this schematic uses"
+symbol MCU_Fixture:MCU_GPIO field Description "MCU, the pins this schematic uses"
+symbol MCU_Fixture:MCU_GPIO field Reference U
+symbol MCU_Fixture:MCU_GPIO field Value MCU_GPIO
+symbol MCU_Fixture:MCU_GPIO hash 6c58695ca579a52c
+symbol MCU_Fixture:MCU_GPIO pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_GPIO pin 2 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:MCU_GPIO pin 3 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 4 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 5 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 6 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 7 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 8 unit 1 body 1 name PB6 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO pin 9 unit 1 body 1 name PB7 type bidirectional style line
+symbol MCU_Fixture:MCU_GPIO units 1
+symbol Power_Management:AP22653 description "Current-limited power switch, load switch"
+symbol Power_Management:AP22653 field Description "Current-limited power switch, load switch"
+symbol Power_Management:AP22653 field Reference U
+symbol Power_Management:AP22653 field Value AP22653
+symbol Power_Management:AP22653 hash 428d44146e2d955e
+symbol Power_Management:AP22653 pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Management:AP22653 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Management:AP22653 pin 3 unit 1 body 1 name EN type input style line
+symbol Power_Management:AP22653 pin 4 unit 1 body 1 name FAULT type open_collector style line
+symbol Power_Management:AP22653 pin 5 unit 1 body 1 name ILIM type passive style line
+symbol Power_Management:AP22653 pin 6 unit 1 body 1 name OUT type power_out style line
+symbol Power_Management:AP22653 units 1
+symbol Regulator_Linear:LDO description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Reference U
+symbol Regulator_Linear:LDO field Value LDO
+symbol Regulator_Linear:LDO hash 689b53487341f293
+symbol Regulator_Linear:LDO pin 1 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:LDO pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO pin 3 unit 1 body 1 name VO type power_out style line
+symbol Regulator_Linear:LDO units 1
+symbol Transistor_FET:AO3401A description "P-Channel MOSFET"
+symbol Transistor_FET:AO3401A field Description "P-Channel MOSFET"
+symbol Transistor_FET:AO3401A field Reference Q
+symbol Transistor_FET:AO3401A field Value AO3401A
+symbol Transistor_FET:AO3401A hash 133a2d1fb1569028
+symbol Transistor_FET:AO3401A pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:AO3401A pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:AO3401A pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:AO3401A units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

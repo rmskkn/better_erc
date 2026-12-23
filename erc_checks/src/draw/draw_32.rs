@@ -11,7 +11,7 @@ use erc_model::geometry::{DrawnTextBox, Text};
 
 pub struct Draw32;
 
-const GROUP_HEADING_SIZE: Param = Param {
+pub(super) const GROUP_HEADING_SIZE: Param = Param {
     name: "drawing.group_heading_size",
     default: 1.905,
     unit: "mm",

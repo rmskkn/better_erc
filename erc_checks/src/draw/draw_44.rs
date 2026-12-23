@@ -9,7 +9,7 @@ use erc_model::geometry::Rect;
 
 pub struct Draw44;
 
-const SECTION_GAP: Param = Param {
+pub(super) const SECTION_GAP: Param = Param {
     name: "drawing.section_gap",
     default: 10.0,
     unit: "mm",

@@ -1,0 +1,65 @@
+[docs]
+LITTELFUSE-466 = "Littelfuse 466 Series 1206 fast-acting fuse, revised 06/21/23"
+
+[[part]]
+name = "Littelfuse 466"
+
+[[part.variant]]
+match = ["0466.125*"]
+figures.melting_i2t = { typ = 0.00064, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0466.200*"]
+figures.melting_i2t = { typ = 0.00055, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0466.250*"]
+figures.melting_i2t = { typ = 0.0022, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0466.375*"]
+figures.melting_i2t = { typ = 0.0045, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0466.500*"]
+figures.melting_i2t = { typ = 0.006, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0466.750*"]
+figures.melting_i2t = { typ = 0.0276, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0466001.*"]
+figures.melting_i2t = { typ = 0.0423, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["04661.25*"]
+figures.melting_i2t = { typ = 0.064, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["046601.5*"]
+figures.melting_i2t = { typ = 0.1103, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["04661.75*"]
+figures.melting_i2t = { typ = 0.1835, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0466002.*"]
+figures.melting_i2t = { typ = 0.2326, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["046602.5*"]
+figures.melting_i2t = { typ = 0.3516, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0466003.*"]
+figures.melting_i2t = { typ = 0.576, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0466004.*"]
+figures.melting_i2t = { typ = 1.024, doc = "LITTELFUSE-466 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0466005.*"]
+figures.melting_i2t = { typ = 1.6, doc = "LITTELFUSE-466 p. 1, nominal" }

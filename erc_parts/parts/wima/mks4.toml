@@ -1,0 +1,157 @@
+# Metallised polyester capacitors up to 68 nF, the values of snubbers. For 0.1 µF to 0.68 µF the rows of the table of the
+# data sheet are out of order, so they are left out.
+[docs]
+MKS4 = "WIMA MKS 4, metallized polyester capacitors, 03.26"
+
+[[part]]
+name = "MKS4D0 10 nF to 22 nF"
+match = ["MKS4D02[12]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 100, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 30e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4D0 33 nF to 68 nF"
+match = ["MKS4D02[346]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 100, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 15e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4F0 10 nF to 22 nF"
+match = ["MKS4F02[12]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 250, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 35e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4F0 33 nF to 68 nF"
+match = ["MKS4F02[346]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 250, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 20e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4G0 10 nF to 22 nF"
+match = ["MKS4G02[12]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 400, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 38e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4G0 33 nF to 68 nF"
+match = ["MKS4G02[346]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 400, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 25e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4J0 10 nF to 22 nF"
+match = ["MKS4J02[12]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 630, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 40e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4J0 33 nF to 68 nF"
+match = ["MKS4J02[346]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 630, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 32e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4O1 1 nF to 6.8 nF"
+match = ["MKS4O11[12346]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 1000, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 70e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4O1 10 nF to 22 nF"
+match = ["MKS4O12[12]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 1000, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 50e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4O1 33 nF to 68 nF"
+match = ["MKS4O12[346]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 1000, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 26e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4S0 1 nF to 6.8 nF"
+match = ["MKS4S01[12346]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 1500, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 90e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4S0 10 nF to 22 nF"
+match = ["MKS4S02[12]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 1500, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 50e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4S0 33 nF to 68 nF"
+match = ["MKS4S02[346]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 1500, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 35e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4U0 1 nF to 6.8 nF"
+match = ["MKS4U01[12346]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 2000, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 100e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4U0 10 nF to 22 nF"
+match = ["MKS4U02[12]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 2000, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 60e6, doc = "MKS4 maximum pulse rise time p. 1" }
+
+[[part]]
+name = "MKS4U0 33 nF to 68 nF"
+match = ["MKS4U02[346]*"]
+
+[part.passive]
+technology = { is = "film_pet", doc = "MKS4 p. 1" }
+rated_voltage = { is = 2000, doc = "MKS4 general data p. 2-5" }
+dv_dt = { is = 40e6, doc = "MKS4 maximum pulse rise time p. 1" }

@@ -1,0 +1,297 @@
+# What better_erc finds on rate-28_inductor_heating.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C2", "part C3", "part C4", "part C5", "part C6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C5"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part C6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part L6"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R11"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R12"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R21"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R22"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R31"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R32"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R41"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R42"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R61"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part R62"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U1"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U11"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U12"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U13"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U14"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U15"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U16"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U2"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U3"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U4"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["part U6"]
+
+[[finding]]
+check = "BOM-16"
+subjects = ["part R11", "part R12", "part R21", "part R22", "part R31", "part R32", "part R41", "part R42", "part R61", "part R62"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V_F"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_A"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_D"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +5V_F"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U1.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U2.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U3.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U4.3"]
+
+[[finding]]
+check = "DBG-7"
+subjects = ["net +12V", "pin U6.3"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +12V_F", "part U15"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +24V", "part U13"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V_A", "part U11"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V_B", "part U12"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V_D", "part U14"]
+
+[[finding]]
+check = "DEC-7"
+subjects = ["net +5V_F", "part U16"]
+
+[[finding]]
+check = "DEC-8"
+subjects = ["net +12V", "part L5"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW1", "part U1"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW2", "part U2"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW3", "part U3"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW4", "part U4"]
+
+[[finding]]
+check = "DRV-7"
+subjects = ["net /SW6", "part U6"]
+
+[[finding]]
+check = "NAME-13"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R12", "part R21", "part R22", "part R31", "part R32", "part R41", "part R42", "part R61"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part U11", "part U4", "part U6"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board rate-28_inductor_heating"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-3"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "RATE-28"
+subjects = ["part L1"]
+
+[[finding]]
+check = "RATE-28"
+subjects = ["part L3"]
+
+[[finding]]
+check = "RATE-28"
+subjects = ["part L5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +24V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_A"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_B"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_D"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +5V_F"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

@@ -29,7 +29,7 @@ static META: CheckMeta = CheckMeta {
         Need::PassiveTech,
         Need::PassiveRoles,
     ],
-    overlaps: &["RATE-27"],
+    overlaps: &[],
     params: &[Param {
         name: "min_length",
         default: 1.6,

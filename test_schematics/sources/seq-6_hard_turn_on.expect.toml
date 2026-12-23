@@ -1,0 +1,202 @@
+# What better_erc finds on seq-6_hard_turn_on.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C1", "part C11", "part C13", "part C14", "part C15", "part C16", "part C4", "part C5", "part C6"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C11", "part C12", "part C13", "part C14", "part C15", "part C16"]
+
+[[finding]]
+check = "BOM-1"
+subjects = ["part C12", "part C21", "part C22", "part C23", "part C24", "part C25"]
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board seq-6_hard_turn_on"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SUP_1"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SUP_2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SUP_3"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SUP_4"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net /SUP_5"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /ON_1", "pin Q11.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /ON_2", "pin Q12.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /ON_3", "pin Q13.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /ON_4", "pin Q14.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /ON_5", "pin Q15.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-10"
+subjects = ["net /ON_6", "pin Q16.1"]
+also = ["IO-6"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /ON_1", "part Q11"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /ON_2", "part Q12"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /ON_3", "part Q13"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /ON_4", "part Q14"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /ON_5", "part Q15"]
+
+[[finding]]
+check = "IO-11"
+subjects = ["net /ON_6", "part Q16"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /SUP_1", "part U1"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /SUP_2", "part U2"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /SUP_3", "part U3"]
+
+[[finding]]
+check = "NAME-3"
+subjects = ["net /SUP_4", "part U4"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part C1", "part C11", "part C16", "part C21", "part C25", "part C3", "part C45", "part C6"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part Q11", "part Q6"]
+
+[[finding]]
+check = "NAME-5"
+subjects = ["part R11", "part R16", "part R21", "part R23", "part R6"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board seq-6_hard_turn_on"]
+
+[[finding]]
+check = "PIN-1"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-4"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "PIN-5"
+subjects = ["net +12V", "pin J1.1"]
+
+[[finding]]
+check = "RAIL-8"
+subjects = ["net /SUP_1", "part U1"]
+confidence = "estimate"
+
+[[finding]]
+check = "RAIL-8"
+subjects = ["net /SUP_2", "part U2"]
+confidence = "estimate"
+
+[[finding]]
+check = "RAIL-8"
+subjects = ["net /SUP_3", "part U3"]
+confidence = "estimate"
+
+[[finding]]
+check = "RAIL-8"
+subjects = ["net /SUP_4", "part U4"]
+confidence = "estimate"
+
+[[finding]]
+check = "RAIL-8"
+subjects = ["net /SUP_5", "part U5"]
+confidence = "estimate"
+
+[[finding]]
+check = "SEQ-6"
+subjects = ["net /LOAD_1", "part Q1"]
+confidence = "estimate"
+
+[[finding]]
+check = "SEQ-6"
+subjects = ["net /LOAD_2", "part Q2"]
+confidence = "estimate"
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net +12V"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SUP_1"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SUP_2"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SUP_3"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SUP_4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net /SUP_5"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net GND"]

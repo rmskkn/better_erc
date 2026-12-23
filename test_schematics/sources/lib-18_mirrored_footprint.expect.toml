@@ -1,0 +1,185 @@
+# What better_erc finds on lib-18_mirrored_footprint.kicad_sch (test_schematics/cases/tests/schematics.rs; BLESS=1 rewrites it)
+
+[[finding]]
+check = "BOM-14"
+subjects = ["board lib-18_mirrored_footprint"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part J1"]
+
+[[finding]]
+check = "BOM-3"
+subjects = ["part Q2"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U1-VDD-Pad1)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U2-VDD-Pad1)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U3-VDD-PadA1)"]
+
+[[finding]]
+check = "DBG-4"
+subjects = ["net unconnected-(U4-VDD-PadA1)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U1-VDD-Pad1)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U2-VDD-Pad1)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U3-VDD-PadA1)"]
+
+[[finding]]
+check = "DEC-1"
+subjects = ["net unconnected-(U4-VDD-PadA1)"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(Q1-B-Pad1)", "pin Q1.1"]
+
+[[finding]]
+check = "IO-1"
+subjects = ["net unconnected-(Q2-B-Pad1)", "pin Q2.1"]
+
+[[finding]]
+check = "LAY-23"
+subjects = ["board lib-18_mirrored_footprint"]
+
+[[finding]]
+check = "LAY-23"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LIB-18"
+subjects = ["part Q1"]
+
+[[finding]]
+check = "LIB-18"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-18"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part J1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part Q1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part Q2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LIB-28"
+subjects = ["part U4"]
+
+[[finding]]
+check = "LIB-9"
+subjects = ["part U1"]
+
+[[finding]]
+check = "LIB-9"
+subjects = ["part U2"]
+
+[[finding]]
+check = "LIB-9"
+subjects = ["part U3"]
+
+[[finding]]
+check = "LIB-9"
+subjects = ["part U4"]
+
+[[finding]]
+check = "NAME-7"
+subjects = ["board lib-18_mirrored_footprint"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U1-VDD-Pad1)", "part U1"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U2-VDD-Pad1)", "part U2"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U3-VDD-PadA1)", "part U3"]
+
+[[finding]]
+check = "RAIL-1"
+subjects = ["net unconnected-(U4-VDD-PadA1)", "part U4"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U1-VDD-Pad1)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U2-VDD-Pad1)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U3-VDD-PadA1)"]
+
+[[finding]]
+check = "TEST-4"
+subjects = ["net unconnected-(U4-VDD-PadA1)"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part J1", "pin J1.1", "pin J1.2", "pin J1.3", "pin J1.4"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part Q1", "pin Q1.2", "pin Q1.3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part Q2", "pin Q2.2", "pin Q2.3"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U1", "pin U1.1", "pin U1.2", "pin U1.3", "pin U1.4", "pin U1.5", "pin U1.6", "pin U1.7", "pin U1.8"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U2", "pin U2.1", "pin U2.2", "pin U2.3", "pin U2.4", "pin U2.5", "pin U2.6", "pin U2.7", "pin U2.8"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U3", "pin U3.A1", "pin U3.A2", "pin U3.B1", "pin U3.B2"]
+also = ["TEST-1"]
+
+[[finding]]
+check = "WIRE-8"
+subjects = ["part U4", "pin U4.A1", "pin U4.A2", "pin U4.B1", "pin U4.B2"]
+also = ["TEST-1"]

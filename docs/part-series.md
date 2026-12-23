@@ -96,10 +96,15 @@ Write a fact into the scheme file if the scheme language can state it. The table
 | `leakage_x85`, `leakage_x105`, `leakage_x125` | How many times that leakage the maker allows at 85, 105 and 125 °C |
 | `insulation`, `insulation_rc` | The least insulation resistance of a ceramic or film capacitor, in Ω and in Ω·F: `10e9` and `500` for "10 GΩ or 500 MΩ·µF, whichever is less" |
 | `power` | W, at the temperature that the datasheet rates it for |
+| `pulse_10us`, `pulse_100us`, `pulse_1ms`, `pulse_10ms`, `pulse_100ms`, `pulse_1s` | W: the power that a resistor takes in one rectangular pulse of that length, from the single-pulse graph of its data sheet |
+| `ripple_current` | A, RMS: the ripple current of a capacitor at 100 kHz and its highest temperature. Leave it out if the data sheet gives only another frequency |
+| `dv_dt` | V/s: the steepest voltage slope of a film capacitor at its rated voltage. A data sheet that says 10 V/µs is `10e6` |
 | `termination` | `standard`, `soft`, `fail_open` or `series_stack` |
 | `safety_class` | The IEC 60384-14 class, `X1` to `X3` or `Y1` to `Y4`, or `none` for a series whose maker does not certify it |
 | `core`, `shielding`, `construction` | Inductors and beads |
 | `isat`, `isat_drop` | The saturation current of an inductor in A, and the loss of inductance in percent that the data sheet gives it at. State both from one document |
+| `irms`, `irms_rise` | The current of an inductor in A that heats it by `irms_rise`, in K. State both from one document |
+| `temperature_max` | °C: the highest temperature that an inductor may have, with its own heating included |
 | `temperature_min` | °C, may be negative: the lowest ambient temperature that a capacitor is specified for |
 | `cold_ratio_25`, `cold_ratio_40` | The largest impedance of an electrolytic capacitor at −25 °C and at −40 °C over that at 20 °C |
 | `aec_q200`, `anti_sulfur`, `polarized` | `true` or `false` |

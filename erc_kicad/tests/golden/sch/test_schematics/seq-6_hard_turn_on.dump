@@ -1,0 +1,989 @@
+board seq-6_hard_turn_on
+label / local GATE_1 at 81.28,140.97 net /GATE_1
+label / local GATE_1 at 99.06,35.56 net /GATE_1
+label / local GATE_1 at 106.68,153.67 net /GATE_1
+label / local GATE_2 at 233.68,140.97 net /GATE_2
+label / local GATE_2 at 259.08,153.67 net /GATE_2
+label / local GATE_2 at 266.7,35.56 net /GATE_2
+label / local GATE_3 at 99.06,58.42 net /GATE_3
+label / local GATE_3 at 335.28,140.97 net /GATE_3
+label / local GATE_3 at 360.68,153.67 net /GATE_3
+label / local GATE_4 at 132.08,166.37 net /GATE_4
+label / local GATE_4 at 157.48,179.07 net /GATE_4
+label / local GATE_4 at 266.7,58.42 net /GATE_4
+label / local GATE_5 at 99.06,81.28 net /GATE_5
+label / local GATE_5 at 284.48,166.37 net /GATE_5
+label / local GATE_5 at 309.88,179.07 net /GATE_5
+label / local GATE_5 at 335.28,179.07 net /GATE_5
+label / local GATE_6 at 81.28,191.77 net /GATE_6
+label / local GATE_6 at 106.68,204.47 net /GATE_6
+label / local GATE_6 at 322.58,81.28 net /GATE_6
+label / local LOAD_1 at 99.06,40.64 net /LOAD_1
+label / local LOAD_1 at 132.08,140.97 net /LOAD_1
+label / local LOAD_1 at 157.48,140.97 net /LOAD_1
+label / local LOAD_2 at 210.82,81.28 net /LOAD_2
+label / local LOAD_2 at 266.7,40.64 net /LOAD_2
+label / local LOAD_3 at 30.48,166.37 net /LOAD_3
+label / local LOAD_3 at 55.88,166.37 net /LOAD_3
+label / local LOAD_3 at 99.06,63.5 net /LOAD_3
+label / local LOAD_4 at 182.88,166.37 net /LOAD_4
+label / local LOAD_4 at 208.28,166.37 net /LOAD_4
+label / local LOAD_4 at 266.7,63.5 net /LOAD_4
+label / local LOAD_5 at 30.48,191.77 net /LOAD_5
+label / local LOAD_5 at 99.06,86.36 net /LOAD_5
+label / local LOAD_5 at 360.68,166.37 net /LOAD_5
+label / local LOAD_6 at 132.08,191.77 net /LOAD_6
+label / local LOAD_6 at 157.48,191.77 net /LOAD_6
+label / local LOAD_6 at 322.58,86.36 net /LOAD_6
+label / local ON_1 at 154.94,35.56 net /ON_1
+label / local ON_1 at 266.7,106.68 net /ON_1
+label / local ON_2 at 266.7,109.22 net /ON_2
+label / local ON_2 at 322.58,35.56 net /ON_2
+label / local ON_3 at 154.94,58.42 net /ON_3
+label / local ON_3 at 266.7,111.76 net /ON_3
+label / local ON_4 at 266.7,114.3 net /ON_4
+label / local ON_4 at 322.58,58.42 net /ON_4
+label / local ON_5 at 154.94,81.28 net /ON_5
+label / local ON_5 at 266.7,116.84 net /ON_5
+label / local ON_6 at 210.82,101.6 net /ON_6
+label / local ON_6 at 266.7,119.38 net /ON_6
+label / local PULL_1 at 81.28,153.67 net /PULL_1
+label / local PULL_1 at 154.94,40.64 net /PULL_1
+label / local PULL_2 at 233.68,153.67 net /PULL_2
+label / local PULL_2 at 322.58,40.64 net /PULL_2
+label / local PULL_3 at 154.94,63.5 net /PULL_3
+label / local PULL_3 at 335.28,153.67 net /PULL_3
+label / local PULL_4 at 132.08,179.07 net /PULL_4
+label / local PULL_4 at 322.58,63.5 net /PULL_4
+label / local PULL_5 at 154.94,86.36 net /PULL_5
+label / local PULL_5 at 284.48,179.07 net /PULL_5
+label / local PULL_6 at 81.28,204.47 net /PULL_6
+label / local PULL_6 at 210.82,106.68 net /PULL_6
+label / local SUP_1 at 43.18,38.1 net /SUP_1
+label / local SUP_1 at 55.88,140.97 net /SUP_1
+label / local SUP_1 at 99.06,38.1 net /SUP_1
+label / local SUP_1 at 106.68,140.97 net /SUP_1
+label / local SUP_2 at 208.28,140.97 net /SUP_2
+label / local SUP_2 at 210.82,38.1 net /SUP_2
+label / local SUP_2 at 259.08,140.97 net /SUP_2
+label / local SUP_2 at 266.7,38.1 net /SUP_2
+label / local SUP_3 at 43.18,60.96 net /SUP_3
+label / local SUP_3 at 99.06,60.96 net /SUP_3
+label / local SUP_3 at 309.88,140.97 net /SUP_3
+label / local SUP_3 at 360.68,140.97 net /SUP_3
+label / local SUP_4 at 106.68,166.37 net /SUP_4
+label / local SUP_4 at 157.48,166.37 net /SUP_4
+label / local SUP_4 at 210.82,60.96 net /SUP_4
+label / local SUP_4 at 266.7,60.96 net /SUP_4
+label / local SUP_5 at 43.18,83.82 net /SUP_5
+label / local SUP_5 at 99.06,83.82 net /SUP_5
+label / local SUP_5 at 259.08,166.37 net /SUP_5
+label / local SUP_5 at 309.88,166.37 net /SUP_5
+label / local SUP_5 at 335.28,166.37 net /SUP_5
+label / local SUP_6 at 55.88,191.77 net /SUP_6
+label / local SUP_6 at 106.68,191.77 net /SUP_6
+label / local SUP_6 at 266.7,81.28 net /SUP_6
+label / local SUP_6 at 322.58,83.82 net /SUP_6
+label / power +12V at 30.48,140.97 net +12V
+label / power +12V at 43.18,40.64 net +12V
+label / power +12V at 43.18,63.5 net +12V
+label / power +12V at 43.18,86.36 net +12V
+label / power +12V at 81.28,166.37 net +12V
+label / power +12V at 182.88,140.97 net +12V
+label / power +12V at 210.82,40.64 net +12V
+label / power +12V at 210.82,63.5 net +12V
+label / power +12V at 233.68,166.37 net +12V
+label / power +12V at 266.7,101.6 net +12V
+label / power +12V at 284.48,140.97 net +12V
+label / power GND at 30.48,153.67 net GND
+label / power GND at 30.48,179.07 net GND
+label / power GND at 30.48,204.47 net GND
+label / power GND at 43.18,35.56 net GND
+label / power GND at 43.18,58.42 net GND
+label / power GND at 43.18,81.28 net GND
+label / power GND at 55.88,153.67 net GND
+label / power GND at 55.88,179.07 net GND
+label / power GND at 55.88,204.47 net GND
+label / power GND at 81.28,179.07 net GND
+label / power GND at 106.68,179.07 net GND
+label / power GND at 132.08,153.67 net GND
+label / power GND at 132.08,204.47 net GND
+label / power GND at 154.94,38.1 net GND
+label / power GND at 154.94,60.96 net GND
+label / power GND at 154.94,83.82 net GND
+label / power GND at 157.48,153.67 net GND
+label / power GND at 157.48,204.47 net GND
+label / power GND at 182.88,153.67 net GND
+label / power GND at 182.88,179.07 net GND
+label / power GND at 208.28,153.67 net GND
+label / power GND at 208.28,179.07 net GND
+label / power GND at 210.82,35.56 net GND
+label / power GND at 210.82,58.42 net GND
+label / power GND at 210.82,83.82 net GND
+label / power GND at 210.82,104.14 net GND
+label / power GND at 233.68,179.07 net GND
+label / power GND at 259.08,179.07 net GND
+label / power GND at 266.7,83.82 net GND
+label / power GND at 266.7,104.14 net GND
+label / power GND at 284.48,153.67 net GND
+label / power GND at 309.88,153.67 net GND
+label / power GND at 322.58,38.1 net GND
+label / power GND at 322.58,60.96 net GND
+label / power GND at 360.68,179.07 net GND
+net +12V class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net +12V kind power
+net /GATE_1 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /GATE_1 kind named
+net /GATE_2 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /GATE_2 kind named
+net /GATE_3 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /GATE_3 kind named
+net /GATE_4 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /GATE_4 kind named
+net /GATE_5 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /GATE_5 kind named
+net /GATE_6 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /GATE_6 kind named
+net /LOAD_1 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /LOAD_1 kind named
+net /LOAD_2 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /LOAD_2 kind named
+net /LOAD_3 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /LOAD_3 kind named
+net /LOAD_4 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /LOAD_4 kind named
+net /LOAD_5 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /LOAD_5 kind named
+net /LOAD_6 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /LOAD_6 kind named
+net /ON_1 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /ON_1 kind named
+net /ON_2 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /ON_2 kind named
+net /ON_3 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /ON_3 kind named
+net /ON_4 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /ON_4 kind named
+net /ON_5 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /ON_5 kind named
+net /ON_6 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /ON_6 kind named
+net /PULL_1 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /PULL_1 kind named
+net /PULL_2 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /PULL_2 kind named
+net /PULL_3 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /PULL_3 kind named
+net /PULL_4 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /PULL_4 kind named
+net /PULL_5 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /PULL_5 kind named
+net /PULL_6 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /PULL_6 kind named
+net /SUP_1 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /SUP_1 kind named
+net /SUP_2 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /SUP_2 kind named
+net /SUP_3 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /SUP_3 kind named
+net /SUP_4 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /SUP_4 kind named
+net /SUP_5 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /SUP_5 kind named
+net /SUP_6 class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net /SUP_6 kind named
+net GND class = Default @ sch seq-6_hard_turn_on.kicad_sch note "effective net class"
+net GND kind power
+part C1 field Value = 100u @ sch seq-6_hard_turn_on.kicad_sch
+part C1 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C1 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C1 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C1 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 5e60010c-0000-4000-8000-000000000000 line 698 at 132.08,147.32 rot 0
+part C1 value = text 100u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C3 field Value = 1u @ sch seq-6_hard_turn_on.kicad_sch
+part C3 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C3 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C3 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C3 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 5e60015a-0000-4000-8000-000000000000 line 884 at 30.48,172.72 rot 0
+part C3 value = text 1u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C4 field Value = 100u @ sch seq-6_hard_turn_on.kicad_sch
+part C4 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C4 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C4 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C4 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 5e600189-0000-4000-8000-000000000000 line 997 at 182.88,172.72 rot 0
+part C4 value = text 100u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C5 field Value = 100u @ sch seq-6_hard_turn_on.kicad_sch
+part C5 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C5 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C5 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C5 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 5e6001bf-0000-4000-8000-000000000000 line 1123 at 360.68,172.72 rot 0
+part C5 value = text 100u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C6 field Value = 100u @ sch seq-6_hard_turn_on.kicad_sch
+part C6 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C6 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C6 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C6 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C6 lib Device:C sheet / symbol Device:C
+part C6 unit 1 sheet / uuid 5e6001e5-0000-4000-8000-000000000000 line 1209 at 132.08,198.12 rot 0
+part C6 value = text 100u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C11 field Value = 47u @ sch seq-6_hard_turn_on.kicad_sch
+part C11 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C11 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C11 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C11 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C11 lib Device:C sheet / symbol Device:C
+part C11 unit 1 sheet / uuid 5e6000f6-0000-4000-8000-000000000000 line 652 at 55.88,147.32 rot 0
+part C11 value = text 47u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C12 field Value = 22u @ sch seq-6_hard_turn_on.kicad_sch
+part C12 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C12 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C12 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C12 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C12 lib Device:C sheet / symbol Device:C
+part C12 unit 1 sheet / uuid 5e600125-0000-4000-8000-000000000000 line 765 at 208.28,147.32 rot 0
+part C12 value = text 22u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C13 field Value = 47u @ sch seq-6_hard_turn_on.kicad_sch
+part C13 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C13 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C13 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C13 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C13 lib Device:C sheet / symbol Device:C
+part C13 unit 1 sheet / uuid 5e600144-0000-4000-8000-000000000000 line 838 at 309.88,147.32 rot 0
+part C13 value = text 47u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C14 field Value = 47u @ sch seq-6_hard_turn_on.kicad_sch
+part C14 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C14 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C14 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C14 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C14 lib Device:C sheet / symbol Device:C
+part C14 unit 1 sheet / uuid 5e600173-0000-4000-8000-000000000000 line 951 at 106.68,172.72 rot 0
+part C14 value = text 47u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C15 field Value = 47u @ sch seq-6_hard_turn_on.kicad_sch
+part C15 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C15 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C15 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C15 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C15 lib Device:C sheet / symbol Device:C
+part C15 unit 1 sheet / uuid 5e6001a2-0000-4000-8000-000000000000 line 1064 at 259.08,172.72 rot 0
+part C15 value = text 47u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C16 field Value = 47u @ sch seq-6_hard_turn_on.kicad_sch
+part C16 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C16 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C16 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C16 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C16 lib Device:C sheet / symbol Device:C
+part C16 unit 1 sheet / uuid 5e6001cf-0000-4000-8000-000000000000 line 1163 at 55.88,198.12 rot 0
+part C16 value = text 47u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C21 field Value = 10u @ sch seq-6_hard_turn_on.kicad_sch
+part C21 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C21 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C21 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C21 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C21 lib Device:C sheet / symbol Device:C
+part C21 unit 1 sheet / uuid 5e6000ed-0000-4000-8000-000000000000 line 625 at 30.48,147.32 rot 0
+part C21 value = text 10u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C22 field Value = 10u @ sch seq-6_hard_turn_on.kicad_sch
+part C22 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C22 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C22 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C22 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C22 lib Device:C sheet / symbol Device:C
+part C22 unit 1 sheet / uuid 5e60011c-0000-4000-8000-000000000000 line 738 at 182.88,147.32 rot 0
+part C22 value = text 10u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C23 field Value = 10u @ sch seq-6_hard_turn_on.kicad_sch
+part C23 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C23 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C23 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C23 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C23 lib Device:C sheet / symbol Device:C
+part C23 unit 1 sheet / uuid 5e60013b-0000-4000-8000-000000000000 line 811 at 284.48,147.32 rot 0
+part C23 value = text 10u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C24 field Value = 10u @ sch seq-6_hard_turn_on.kicad_sch
+part C24 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C24 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C24 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C24 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C24 lib Device:C sheet / symbol Device:C
+part C24 unit 1 sheet / uuid 5e60016a-0000-4000-8000-000000000000 line 924 at 81.28,172.72 rot 0
+part C24 value = text 10u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C25 field Value = 10u @ sch seq-6_hard_turn_on.kicad_sch
+part C25 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C25 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C25 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C25 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C25 lib Device:C sheet / symbol Device:C
+part C25 unit 1 sheet / uuid 5e600199-0000-4000-8000-000000000000 line 1037 at 233.68,172.72 rot 0
+part C25 value = text 10u @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part C45 field Value = 100n @ sch seq-6_hard_turn_on.kicad_sch
+part C45 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part C45 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part C45 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C45 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part C45 lib Device:C sheet / symbol Device:C
+part C45 unit 1 sheet / uuid 5e6001b8-0000-4000-8000-000000000000 line 1110 at 335.28,172.72 rot 0
+part C45 value = text 100n @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part J1 field Value = Conn_01x08 @ sch seq-6_hard_turn_on.kicad_sch
+part J1 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part J1 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part J1 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part J1 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part J1 lib Connector_Generic:Conn_01x08 sheet / symbol Connector_Generic:Conn_01x08
+part J1 unit 1 sheet / uuid 5e6000d2-0000-4000-8000-000000000000 line 580 at 284.48,101.6 rot 0
+part J1 value = text Conn_01x08 @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x02 @ sch seq-6_hard_turn_on.kicad_sch
+part J2 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part J2 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part J2 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part J2 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part J2 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J2 unit 1 sheet / uuid 5e6000ac-0000-4000-8000-000000000000 line 500 at 228.6,81.28 rot 0
+part J2 value = text Conn_01x02 @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part J3 field Value = Conn_01x02 @ sch seq-6_hard_turn_on.kicad_sch
+part J3 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part J3 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part J3 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part J3 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part J3 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J3 unit 1 sheet / uuid 5e6000b4-0000-4000-8000-000000000000 line 520 at 284.48,81.28 rot 0
+part J3 value = text Conn_01x02 @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q1 field Value = AO3401A @ sch seq-6_hard_turn_on.kicad_sch
+part Q1 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q1 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q1 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q1 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
+part Q1 unit 1 sheet / uuid 5e60000e-0000-4000-8000-000000000000 line 180 at 116.84,35.56 rot 0
+part Q1 value = text AO3401A @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q2 field Value = AO3401A @ sch seq-6_hard_turn_on.kicad_sch
+part Q2 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q2 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q2 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q2 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q2 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
+part Q2 unit 1 sheet / uuid 5e600030-0000-4000-8000-000000000000 line 250 at 284.48,35.56 rot 0
+part Q2 value = text AO3401A @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q3 field Value = AO3401A @ sch seq-6_hard_turn_on.kicad_sch
+part Q3 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q3 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q3 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q3 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q3 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
+part Q3 unit 1 sheet / uuid 5e600052-0000-4000-8000-000000000000 line 320 at 116.84,58.42 rot 0
+part Q3 value = text AO3401A @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q4 field Value = AO3401A @ sch seq-6_hard_turn_on.kicad_sch
+part Q4 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q4 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q4 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q4 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q4 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
+part Q4 unit 1 sheet / uuid 5e600074-0000-4000-8000-000000000000 line 390 at 284.48,58.42 rot 0
+part Q4 value = text AO3401A @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q5 field Value = AO3401A @ sch seq-6_hard_turn_on.kicad_sch
+part Q5 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q5 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q5 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q5 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q5 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
+part Q5 unit 1 sheet / uuid 5e600096-0000-4000-8000-000000000000 line 460 at 116.84,81.28 rot 0
+part Q5 value = text AO3401A @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q6 field Value = AO3401A @ sch seq-6_hard_turn_on.kicad_sch
+part Q6 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q6 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q6 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q6 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q6 lib Device:Q_PMOS_GSD sheet / symbol Device:Q_PMOS_GSD
+part Q6 unit 1 sheet / uuid 5e6000bc-0000-4000-8000-000000000000 line 540 at 340.36,81.28 rot 0
+part Q6 value = text AO3401A @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q11 field Value = 2N7002 @ sch seq-6_hard_turn_on.kicad_sch
+part Q11 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q11 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q11 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q11 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q11 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q11 unit 1 sheet / uuid 5e600019-0000-4000-8000-000000000000 line 197 at 172.72,35.56 rot 0
+part Q11 value = text 2N7002 @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q12 field Value = 2N7002 @ sch seq-6_hard_turn_on.kicad_sch
+part Q12 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q12 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q12 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q12 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q12 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q12 unit 1 sheet / uuid 5e60003b-0000-4000-8000-000000000000 line 267 at 340.36,35.56 rot 0
+part Q12 value = text 2N7002 @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q13 field Value = 2N7002 @ sch seq-6_hard_turn_on.kicad_sch
+part Q13 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q13 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q13 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q13 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q13 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q13 unit 1 sheet / uuid 5e60005d-0000-4000-8000-000000000000 line 337 at 172.72,58.42 rot 0
+part Q13 value = text 2N7002 @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q14 field Value = 2N7002 @ sch seq-6_hard_turn_on.kicad_sch
+part Q14 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q14 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q14 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q14 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q14 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q14 unit 1 sheet / uuid 5e60007f-0000-4000-8000-000000000000 line 407 at 340.36,58.42 rot 0
+part Q14 value = text 2N7002 @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q15 field Value = 2N7002 @ sch seq-6_hard_turn_on.kicad_sch
+part Q15 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q15 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q15 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q15 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q15 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q15 unit 1 sheet / uuid 5e6000a1-0000-4000-8000-000000000000 line 477 at 172.72,81.28 rot 0
+part Q15 value = text 2N7002 @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part Q16 field Value = 2N7002 @ sch seq-6_hard_turn_on.kicad_sch
+part Q16 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q16 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part Q16 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q16 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part Q16 lib Device:Q_NMOS_GSD sheet / symbol Device:Q_NMOS_GSD
+part Q16 unit 1 sheet / uuid 5e6000c7-0000-4000-8000-000000000000 line 557 at 228.6,101.6 rot 0
+part Q16 value = text 2N7002 @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R1 field Value = 100R @ sch seq-6_hard_turn_on.kicad_sch
+part R1 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R1 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R1 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R1 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 5e6000fe-0000-4000-8000-000000000000 line 672 at 81.28,147.32 rot 0
+part R1 value = qty 100 ohm @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R2 field Value = 100R @ sch seq-6_hard_turn_on.kicad_sch
+part R2 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R2 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R2 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R2 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 5e60012d-0000-4000-8000-000000000000 line 785 at 233.68,147.32 rot 0
+part R2 value = qty 100 ohm @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R3 field Value = 100R @ sch seq-6_hard_turn_on.kicad_sch
+part R3 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R3 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R3 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R3 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 5e60014c-0000-4000-8000-000000000000 line 858 at 335.28,147.32 rot 0
+part R3 value = qty 100 ohm @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R4 field Value = 100k @ sch seq-6_hard_turn_on.kicad_sch
+part R4 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R4 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R4 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R4 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 5e60017b-0000-4000-8000-000000000000 line 971 at 132.08,172.72 rot 0
+part R4 value = text 100k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R5 field Value = 10k @ sch seq-6_hard_turn_on.kicad_sch
+part R5 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R5 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R5 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R5 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 5e6001aa-0000-4000-8000-000000000000 line 1084 at 284.48,172.72 rot 0
+part R5 value = text 10k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R6 field Value = 100R @ sch seq-6_hard_turn_on.kicad_sch
+part R6 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R6 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R6 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R6 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 5e6001d7-0000-4000-8000-000000000000 line 1183 at 81.28,198.12 rot 0
+part R6 value = qty 100 ohm @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R11 field Value = 100k @ sch seq-6_hard_turn_on.kicad_sch
+part R11 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R11 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R11 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R11 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R11 lib Device:R sheet / symbol Device:R
+part R11 unit 1 sheet / uuid 5e600105-0000-4000-8000-000000000000 line 685 at 106.68,147.32 rot 0
+part R11 value = text 100k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R12 field Value = 100k @ sch seq-6_hard_turn_on.kicad_sch
+part R12 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R12 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R12 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R12 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R12 lib Device:R sheet / symbol Device:R
+part R12 unit 1 sheet / uuid 5e600134-0000-4000-8000-000000000000 line 798 at 259.08,147.32 rot 0
+part R12 value = text 100k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R13 field Value = 100k @ sch seq-6_hard_turn_on.kicad_sch
+part R13 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R13 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R13 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R13 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R13 lib Device:R sheet / symbol Device:R
+part R13 unit 1 sheet / uuid 5e600153-0000-4000-8000-000000000000 line 871 at 360.68,147.32 rot 0
+part R13 value = text 100k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R14 field Value = 100k @ sch seq-6_hard_turn_on.kicad_sch
+part R14 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R14 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R14 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R14 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R14 lib Device:R sheet / symbol Device:R
+part R14 unit 1 sheet / uuid 5e600182-0000-4000-8000-000000000000 line 984 at 157.48,172.72 rot 0
+part R14 value = text 100k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R15 field Value = 100k @ sch seq-6_hard_turn_on.kicad_sch
+part R15 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R15 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R15 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R15 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R15 lib Device:R sheet / symbol Device:R
+part R15 unit 1 sheet / uuid 5e6001b1-0000-4000-8000-000000000000 line 1097 at 309.88,172.72 rot 0
+part R15 value = text 100k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R16 field Value = 100k @ sch seq-6_hard_turn_on.kicad_sch
+part R16 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R16 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R16 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R16 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R16 lib Device:R sheet / symbol Device:R
+part R16 unit 1 sheet / uuid 5e6001de-0000-4000-8000-000000000000 line 1196 at 106.68,198.12 rot 0
+part R16 value = text 100k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R21 field Value = 1k @ sch seq-6_hard_turn_on.kicad_sch
+part R21 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R21 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R21 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R21 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R21 lib Device:R sheet / symbol Device:R
+part R21 unit 1 sheet / uuid 5e600114-0000-4000-8000-000000000000 line 718 at 157.48,147.32 rot 0
+part R21 value = text 1k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R23 field Value = 1k @ sch seq-6_hard_turn_on.kicad_sch
+part R23 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R23 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R23 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R23 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R23 lib Device:R sheet / symbol Device:R
+part R23 unit 1 sheet / uuid 5e600162-0000-4000-8000-000000000000 line 904 at 55.88,172.72 rot 0
+part R23 value = text 1k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R24 field Value = 1k @ sch seq-6_hard_turn_on.kicad_sch
+part R24 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R24 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R24 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R24 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R24 lib Device:R sheet / symbol Device:R
+part R24 unit 1 sheet / uuid 5e600191-0000-4000-8000-000000000000 line 1017 at 208.28,172.72 rot 0
+part R24 value = text 1k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R25 field Value = 1k @ sch seq-6_hard_turn_on.kicad_sch
+part R25 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R25 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R25 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R25 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R25 lib Device:R sheet / symbol Device:R
+part R25 unit 1 sheet / uuid 5e6001c7-0000-4000-8000-000000000000 line 1143 at 30.48,198.12 rot 0
+part R25 value = text 1k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part R26 field Value = 1k @ sch seq-6_hard_turn_on.kicad_sch
+part R26 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part R26 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part R26 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R26 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part R26 lib Device:R sheet / symbol Device:R
+part R26 unit 1 sheet / uuid 5e6001ed-0000-4000-8000-000000000000 line 1229 at 157.48,198.12 rot 0
+part R26 value = text 1k @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part U1 field Value = NCP1117ST50T3G @ sch seq-6_hard_turn_on.kicad_sch
+part U1 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part U1 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part U1 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part U1 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part U1 lib Regulator_Linear:NCP1117 sheet / symbol Regulator_Linear:NCP1117
+part U1 unit 1 sheet / uuid 5e600002-0000-4000-8000-000000000000 line 150 at 60.96,35.56 rot 0
+part U1 value = text NCP1117ST50T3G @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part U2 field Value = NCP1117ST50T3G @ sch seq-6_hard_turn_on.kicad_sch
+part U2 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part U2 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part U2 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part U2 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part U2 lib Regulator_Linear:NCP1117 sheet / symbol Regulator_Linear:NCP1117
+part U2 unit 1 sheet / uuid 5e600024-0000-4000-8000-000000000000 line 220 at 228.6,35.56 rot 0
+part U2 value = text NCP1117ST50T3G @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part U3 field Value = NCP1117ST50T3G @ sch seq-6_hard_turn_on.kicad_sch
+part U3 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part U3 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part U3 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part U3 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part U3 lib Regulator_Linear:NCP1117 sheet / symbol Regulator_Linear:NCP1117
+part U3 unit 1 sheet / uuid 5e600046-0000-4000-8000-000000000000 line 290 at 60.96,58.42 rot 0
+part U3 value = text NCP1117ST50T3G @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part U4 field Value = NCP1117ST50T3G @ sch seq-6_hard_turn_on.kicad_sch
+part U4 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part U4 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part U4 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part U4 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part U4 lib Regulator_Linear:NCP1117 sheet / symbol Regulator_Linear:NCP1117
+part U4 unit 1 sheet / uuid 5e600068-0000-4000-8000-000000000000 line 360 at 228.6,58.42 rot 0
+part U4 value = text NCP1117ST50T3G @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+part U5 field Value = NCP1117ST50T3G @ sch seq-6_hard_turn_on.kicad_sch
+part U5 flag dnp = no @ sch seq-6_hard_turn_on.kicad_sch
+part U5 flag exclude_from_sim = no @ sch seq-6_hard_turn_on.kicad_sch
+part U5 flag in_bom = yes @ sch seq-6_hard_turn_on.kicad_sch
+part U5 flag on_board = yes @ sch seq-6_hard_turn_on.kicad_sch
+part U5 lib Regulator_Linear:NCP1117 sheet / symbol Regulator_Linear:NCP1117
+part U5 unit 1 sheet / uuid 5e60008a-0000-4000-8000-000000000000 line 430 at 60.96,81.28 rot 0
+part U5 value = text NCP1117ST50T3G @ sch seq-6_hard_turn_on.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net /LOAD_1
+pin C1 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C3 1 name "" unit 1 net /LOAD_3
+pin C3 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C4 1 name "" unit 1 net /LOAD_4
+pin C4 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C5 1 name "" unit 1 net /LOAD_5
+pin C5 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C6 1 name "" unit 1 net /LOAD_6
+pin C6 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C6 2 name "" unit 1 net GND
+pin C6 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C11 1 name "" unit 1 net /SUP_1
+pin C11 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C11 2 name "" unit 1 net GND
+pin C11 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C12 1 name "" unit 1 net /SUP_2
+pin C12 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C12 2 name "" unit 1 net GND
+pin C12 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C13 1 name "" unit 1 net /SUP_3
+pin C13 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C13 2 name "" unit 1 net GND
+pin C13 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C14 1 name "" unit 1 net /SUP_4
+pin C14 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C14 2 name "" unit 1 net GND
+pin C14 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C15 1 name "" unit 1 net /SUP_5
+pin C15 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C15 2 name "" unit 1 net GND
+pin C15 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C16 1 name "" unit 1 net /SUP_6
+pin C16 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C16 2 name "" unit 1 net GND
+pin C16 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C21 1 name "" unit 1 net +12V
+pin C21 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C21 2 name "" unit 1 net GND
+pin C21 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C22 1 name "" unit 1 net +12V
+pin C22 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C22 2 name "" unit 1 net GND
+pin C22 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C23 1 name "" unit 1 net +12V
+pin C23 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C23 2 name "" unit 1 net GND
+pin C23 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C24 1 name "" unit 1 net +12V
+pin C24 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C24 2 name "" unit 1 net GND
+pin C24 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C25 1 name "" unit 1 net +12V
+pin C25 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C25 2 name "" unit 1 net GND
+pin C25 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C45 1 name "" unit 1 net /SUP_5
+pin C45 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin C45 2 name "" unit 1 net /GATE_5
+pin C45 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J1 1 name Pin_1 unit 1 net +12V
+pin J1 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /ON_1
+pin J1 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J1 4 name Pin_4 unit 1 net /ON_2
+pin J1 4 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J1 5 name Pin_5 unit 1 net /ON_3
+pin J1 5 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J1 6 name Pin_6 unit 1 net /ON_4
+pin J1 6 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J1 7 name Pin_7 unit 1 net /ON_5
+pin J1 7 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J1 8 name Pin_8 unit 1 net /ON_6
+pin J1 8 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J2 1 name Pin_1 unit 1 net /LOAD_2
+pin J2 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J2 2 name Pin_2 unit 1 net GND
+pin J2 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J3 1 name Pin_1 unit 1 net /SUP_6
+pin J3 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND
+pin J3 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q1 1 name G unit 1 net /GATE_1
+pin Q1 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q1 2 name S unit 1 net /SUP_1
+pin Q1 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q1 3 name D unit 1 net /LOAD_1
+pin Q1 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q2 1 name G unit 1 net /GATE_2
+pin Q2 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q2 2 name S unit 1 net /SUP_2
+pin Q2 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q2 3 name D unit 1 net /LOAD_2
+pin Q2 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q3 1 name G unit 1 net /GATE_3
+pin Q3 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q3 2 name S unit 1 net /SUP_3
+pin Q3 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q3 3 name D unit 1 net /LOAD_3
+pin Q3 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q4 1 name G unit 1 net /GATE_4
+pin Q4 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q4 2 name S unit 1 net /SUP_4
+pin Q4 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q4 3 name D unit 1 net /LOAD_4
+pin Q4 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q5 1 name G unit 1 net /GATE_5
+pin Q5 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q5 2 name S unit 1 net /SUP_5
+pin Q5 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q5 3 name D unit 1 net /LOAD_5
+pin Q5 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q6 1 name G unit 1 net /GATE_6
+pin Q6 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q6 2 name S unit 1 net /SUP_6
+pin Q6 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q6 3 name D unit 1 net /LOAD_6
+pin Q6 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q11 1 name G unit 1 net /ON_1
+pin Q11 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q11 2 name S unit 1 net GND
+pin Q11 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q11 3 name D unit 1 net /PULL_1
+pin Q11 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q12 1 name G unit 1 net /ON_2
+pin Q12 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q12 2 name S unit 1 net GND
+pin Q12 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q12 3 name D unit 1 net /PULL_2
+pin Q12 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q13 1 name G unit 1 net /ON_3
+pin Q13 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q13 2 name S unit 1 net GND
+pin Q13 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q13 3 name D unit 1 net /PULL_3
+pin Q13 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q14 1 name G unit 1 net /ON_4
+pin Q14 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q14 2 name S unit 1 net GND
+pin Q14 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q14 3 name D unit 1 net /PULL_4
+pin Q14 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q15 1 name G unit 1 net /ON_5
+pin Q15 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q15 2 name S unit 1 net GND
+pin Q15 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q15 3 name D unit 1 net /PULL_5
+pin Q15 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q16 1 name G unit 1 net /ON_6
+pin Q16 1 type = input @ sch seq-6_hard_turn_on.kicad_sch
+pin Q16 2 name S unit 1 net GND
+pin Q16 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin Q16 3 name D unit 1 net /PULL_6
+pin Q16 3 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R1 1 name "" unit 1 net /GATE_1
+pin R1 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R1 2 name "" unit 1 net /PULL_1
+pin R1 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R2 1 name "" unit 1 net /GATE_2
+pin R2 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R2 2 name "" unit 1 net /PULL_2
+pin R2 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R3 1 name "" unit 1 net /GATE_3
+pin R3 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R3 2 name "" unit 1 net /PULL_3
+pin R3 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R4 1 name "" unit 1 net /GATE_4
+pin R4 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R4 2 name "" unit 1 net /PULL_4
+pin R4 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R5 1 name "" unit 1 net /GATE_5
+pin R5 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R5 2 name "" unit 1 net /PULL_5
+pin R5 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R6 1 name "" unit 1 net /GATE_6
+pin R6 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R6 2 name "" unit 1 net /PULL_6
+pin R6 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R11 1 name "" unit 1 net /SUP_1
+pin R11 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R11 2 name "" unit 1 net /GATE_1
+pin R11 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R12 1 name "" unit 1 net /SUP_2
+pin R12 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R12 2 name "" unit 1 net /GATE_2
+pin R12 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R13 1 name "" unit 1 net /SUP_3
+pin R13 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R13 2 name "" unit 1 net /GATE_3
+pin R13 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R14 1 name "" unit 1 net /SUP_4
+pin R14 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R14 2 name "" unit 1 net /GATE_4
+pin R14 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R15 1 name "" unit 1 net /SUP_5
+pin R15 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R15 2 name "" unit 1 net /GATE_5
+pin R15 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R16 1 name "" unit 1 net /SUP_6
+pin R16 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R16 2 name "" unit 1 net /GATE_6
+pin R16 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R21 1 name "" unit 1 net /LOAD_1
+pin R21 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R21 2 name "" unit 1 net GND
+pin R21 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R23 1 name "" unit 1 net /LOAD_3
+pin R23 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R23 2 name "" unit 1 net GND
+pin R23 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R24 1 name "" unit 1 net /LOAD_4
+pin R24 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R24 2 name "" unit 1 net GND
+pin R24 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R25 1 name "" unit 1 net /LOAD_5
+pin R25 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R25 2 name "" unit 1 net GND
+pin R25 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R26 1 name "" unit 1 net /LOAD_6
+pin R26 1 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin R26 2 name "" unit 1 net GND
+pin R26 2 type = passive @ sch seq-6_hard_turn_on.kicad_sch
+pin U1 1 name GND unit 1 net GND
+pin U1 1 type = power_in @ sch seq-6_hard_turn_on.kicad_sch
+pin U1 2 name VO unit 1 net /SUP_1
+pin U1 2 type = power_out @ sch seq-6_hard_turn_on.kicad_sch
+pin U1 3 name VI unit 1 net +12V
+pin U1 3 type = power_in @ sch seq-6_hard_turn_on.kicad_sch
+pin U2 1 name GND unit 1 net GND
+pin U2 1 type = power_in @ sch seq-6_hard_turn_on.kicad_sch
+pin U2 2 name VO unit 1 net /SUP_2
+pin U2 2 type = power_out @ sch seq-6_hard_turn_on.kicad_sch
+pin U2 3 name VI unit 1 net +12V
+pin U2 3 type = power_in @ sch seq-6_hard_turn_on.kicad_sch
+pin U3 1 name GND unit 1 net GND
+pin U3 1 type = power_in @ sch seq-6_hard_turn_on.kicad_sch
+pin U3 2 name VO unit 1 net /SUP_3
+pin U3 2 type = power_out @ sch seq-6_hard_turn_on.kicad_sch
+pin U3 3 name VI unit 1 net +12V
+pin U3 3 type = power_in @ sch seq-6_hard_turn_on.kicad_sch
+pin U4 1 name GND unit 1 net GND
+pin U4 1 type = power_in @ sch seq-6_hard_turn_on.kicad_sch
+pin U4 2 name VO unit 1 net /SUP_4
+pin U4 2 type = power_out @ sch seq-6_hard_turn_on.kicad_sch
+pin U4 3 name VI unit 1 net +12V
+pin U4 3 type = power_in @ sch seq-6_hard_turn_on.kicad_sch
+pin U5 1 name GND unit 1 net GND
+pin U5 1 type = power_in @ sch seq-6_hard_turn_on.kicad_sch
+pin U5 2 name VO unit 1 net /SUP_5
+pin U5 2 type = power_out @ sch seq-6_hard_turn_on.kicad_sch
+pin U5 3 name VI unit 1 net +12V
+pin U5 3 type = power_in @ sch seq-6_hard_turn_on.kicad_sch
+sheet / name "" file seq-6_hard_turn_on.kicad_sch uuid /
+source file seq-6_hard_turn_on.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x02 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash b4b76ca31c6631e3
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x08 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x08 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x08 field Reference J
+symbol Connector_Generic:Conn_01x08 field Value Conn_01x08
+symbol Connector_Generic:Conn_01x08 hash ccea2b09bea82e62
+symbol Connector_Generic:Conn_01x08 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 7 unit 1 body 1 name Pin_7 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 8 unit 1 body 1 name Pin_8 type passive style line
+symbol Connector_Generic:Conn_01x08 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:D_Schottky description "Schottky diode"
+symbol Device:D_Schottky field Description "Schottky diode"
+symbol Device:D_Schottky field Reference D
+symbol Device:D_Schottky field Value D_Schottky
+symbol Device:D_Schottky hash 6555ff281469d822
+symbol Device:D_Schottky pin 1 unit 1 body 1 name K type passive style line
+symbol Device:D_Schottky pin 2 unit 1 body 1 name A type passive style line
+symbol Device:D_Schottky units 1
+symbol Device:L description Inductor
+symbol Device:L field Description Inductor
+symbol Device:L field Reference L
+symbol Device:L field Value L
+symbol Device:L hash c56a8cbe187fa0ce
+symbol Device:L pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:L pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:L units 1
+symbol Device:Q_NMOS_GSD description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Description "N-MOSFET transistor, gate/source/drain"
+symbol Device:Q_NMOS_GSD field Reference Q
+symbol Device:Q_NMOS_GSD field Value Q_NMOS_GSD
+symbol Device:Q_NMOS_GSD hash 21a79c2103fae903
+symbol Device:Q_NMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Device:Q_NMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Device:Q_NMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Device:Q_NMOS_GSD units 1
+symbol Device:Q_PMOS_GSD description "P-MOSFET transistor, gate/source/drain"
+symbol Device:Q_PMOS_GSD field Description "P-MOSFET transistor, gate/source/drain"
+symbol Device:Q_PMOS_GSD field Reference Q
+symbol Device:Q_PMOS_GSD field Value Q_PMOS_GSD
+symbol Device:Q_PMOS_GSD hash 7e89f5297de9d469
+symbol Device:Q_PMOS_GSD pin 1 unit 1 body 1 name G type input style line
+symbol Device:Q_PMOS_GSD pin 2 unit 1 body 1 name S type passive style line
+symbol Device:Q_PMOS_GSD pin 3 unit 1 body 1 name D type passive style line
+symbol Device:Q_PMOS_GSD units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Regulator_Linear:NCP1117 description "Low drop-out regulator, positive, fixed output, SOT-223"
+symbol Regulator_Linear:NCP1117 field Description "Low drop-out regulator, positive, fixed output, SOT-223"
+symbol Regulator_Linear:NCP1117 field Reference U
+symbol Regulator_Linear:NCP1117 field Value NCP1117
+symbol Regulator_Linear:NCP1117 hash c09eddddaf8f6aaa
+symbol Regulator_Linear:NCP1117 pin 1 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:NCP1117 pin 2 unit 1 body 1 name VO type power_out style line
+symbol Regulator_Linear:NCP1117 pin 3 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:NCP1117 units 1
+symbol power:+12V description "Power symbol +12V"
+symbol power:+12V field Description "Power symbol +12V"
+symbol power:+12V field Reference "#PWR"
+symbol power:+12V field Value +12V
+symbol power:+12V hash d7b0720d7961ef78
+symbol power:+12V pin 1 unit 1 body 1 name +12V type power_in style line
+symbol power:+12V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

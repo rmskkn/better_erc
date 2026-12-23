@@ -60,6 +60,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: the card's decoupling capacitors at the socket, behind the switch or resistor
 ```
 
-SEQ-3 also fires on the test schematics of other checks: `conn-16_floating_shell`, `conn-18_supply_next_to_ground`, `dbg-13_card_without_warning`, `dbg-13_watched_input`, `mem-1_sd_pull_ups`, `mem-3_clk_and_detect_pulls`.
+SEQ-3 also fires on the test schematics of other checks: `conn-16_floating_shell`, `conn-18_supply_next_to_ground`, `dbg-13_card_without_warning`, `dbg-13_watched_input`, `hs-3_buffered_clock`, `mem-12_card_power`, `mem-1_sd_pull_ups`, `mem-3_clk_and_detect_pulls`.
 
 <!-- berc:generated-end -->

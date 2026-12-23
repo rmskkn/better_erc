@@ -17,6 +17,8 @@ pub(crate) struct SpiSlave {
     /// Its active-low chip selects
     pub selects: Vec<PinId>,
     pub clocks: Vec<PinId>,
+    /// The pins it takes data on
+    pub inputs: Vec<PinId>,
     /// The pins it answers on
     pub outputs: Vec<PinId>,
 }
@@ -87,6 +89,7 @@ pub(crate) fn spi_slave(cx: &Ctx, part: PartId) -> Option<SpiSlave> {
         part,
         selects,
         clocks,
+        inputs,
         outputs,
     })
 }

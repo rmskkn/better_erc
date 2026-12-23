@@ -1,4 +1,5 @@
 [docs]
+AN2606 = "STMicroelectronics Introduction to system memory boot mode on STM32 MCUs, AN2606 Rev 71, November 2026"
 DS12288 = "STMicroelectronics STM32G474, DS12288 Rev. 6"
 ES0430 = "STMicroelectronics STM32G471xx/473xx/474xx/483xx/484xx device errata, ES0430 Rev 10, November 2026"
 
@@ -12,6 +13,8 @@ dac_load_cap = { max = 50e-12, doc = "DS12288 table 74 p. 153, buffer on" }
 dac_load_ohms = { min = 5e3, doc = "DS12288 table 74 p. 153, buffer on, to ground; 25 kΩ to the supply" }
 dac_out_ohms = { min = 9.6e3, typ = 11.7e3, max = 13.8e3, doc = "DS12288 table 74 p. 153, buffer off" }
 frequency_in = { min = 4e6, max = 48e6, doc = "DS12288 table 41 p. 117" }
+io_sink_total = { max = 0.1, doc = "DS12288 table 15 p. 83" }
+io_source_total = { max = 0.1, doc = "DS12288 table 15 p. 83" }
 low_speed_gm_crit = { min = 0.5e-6, max = 2.7e-6, doc = "DS12288 table 42 p. 119, low to high drive" }
 osc_gm_crit = { max = 1.5e-3, doc = "DS12288 table 41 p. 117, at startup" }
 reset_delay = { typ = 250e-6, max = 400e-6, doc = "DS12288 table 19 p. 85, tRSTTEMPO" }
@@ -131,3 +134,53 @@ when = { beside_crystal = { crystal = ["PC14", "PC15"], signal = ["PC13"] } }
 effect = "each edge on it disturbs the 32 kHz oscillator, and the clock runs wrong"
 fix = "a signal on it that keeps its level while the crystal runs, or another pin for the signal"
 doc = "ES0430 section 2.2.8 p. 10"
+
+[[part.rom_interface]]
+name = "USART1"
+pins = ["PA9", "PA10"]
+drives_high = ["PA9"]
+doc = "AN2606 table 118 p. 284, TX push-pull with a pull-up"
+
+[[part.rom_interface]]
+name = "USART2"
+pins = ["PA2", "PA3"]
+drives_high = ["PA2"]
+doc = "AN2606 table 118 p. 284, TX push-pull with a pull-up"
+
+[[part.rom_interface]]
+name = "USART3"
+pins = ["PC10", "PC11"]
+drives_high = ["PC10"]
+doc = "AN2606 table 118 p. 284, TX push-pull with a pull-up"
+
+[[part.rom_interface]]
+name = "I2C2"
+pins = ["PC4", "PA8"]
+doc = "AN2606 table 118 p. 285"
+
+[[part.rom_interface]]
+name = "I2C3"
+pins = ["PC8", "PC9"]
+doc = "AN2606 table 118 p. 285"
+
+[[part.rom_interface]]
+name = "I2C4"
+pins = ["PC6", "PC7"]
+doc = "AN2606 table 118 p. 285"
+
+[[part.rom_interface]]
+name = "SPI1"
+pins = ["PA5", "PA6", "PA7"]
+drives_high = ["PA6"]
+doc = "AN2606 table 118 p. 285, note 1 p. 286: MISO goes to 3.3 V when the bootloader starts"
+
+[[part.rom_interface]]
+name = "SPI2"
+pins = ["PB13", "PB14", "PB15"]
+drives_high = ["PB14"]
+doc = "AN2606 table 118 p. 286, note 1 p. 286: MISO goes to 3.3 V when the bootloader starts"
+
+[[part.rom_interface]]
+name = "USB"
+pins = ["PA11", "PA12"]
+doc = "AN2606 table 118 p. 286"

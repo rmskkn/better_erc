@@ -69,6 +69,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: split the opening into window panes over 50 to 70 % of the pad, or as the part's datasheet says
 ```
 
-LAY-10 also fires on the test schematics of other checks: `lib-28_no_model_shown`.
+LAY-10 also fires on the test schematics of other checks: `lib-28_no_model_shown`, `lib-8_chip_pads`.
 
 <!-- berc:generated-end -->

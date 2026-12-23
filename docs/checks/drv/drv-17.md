@@ -48,6 +48,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a series resistor (V - Vf) / I, or an LED driver
 ```
 
-DRV-17 also fires on the test schematics of other checks: `clk-4_crystal_pin_loads`.
+DRV-17 also fires on the test schematics of other checks: `clk-4_crystal_pin_loads`, `rate-7_led_brightness`.
 
 <!-- berc:generated-end -->

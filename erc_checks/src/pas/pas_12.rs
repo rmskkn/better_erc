@@ -26,7 +26,7 @@ static META: CheckMeta = CheckMeta {
         Need::PassiveRoles,
         Need::PassiveTech,
     ],
-    overlaps: &["RATE-25", "RATE-30"],
+    overlaps: &["RATE-25"],
     params: &[Param {
         name: "swing",
         default: 30.0,
@@ -38,10 +38,10 @@ static META: CheckMeta = CheckMeta {
 
 /// A rail and its highest voltage
 #[derive(Clone)]
-struct Swing {
-    rail: NetId,
-    volts: f64,
-    source: Provenance,
+pub(crate) struct Swing {
+    pub rail: NetId,
+    pub volts: f64,
+    pub source: Provenance,
 }
 
 impl Check for Pas12 {
@@ -108,7 +108,7 @@ fn is_lossy(body: &Body) -> bool {
 }
 
 /// The capacitors that damp a switching node
-fn snubbers<'c>(cx: &'c Ctx) -> impl Iterator<Item = &'c Edge> {
+pub(crate) fn snubbers<'c>(cx: &'c Ctx) -> impl Iterator<Item = &'c Edge> {
     capacitors(cx).filter(move |edge| {
         cx.passive_roles()
             .get(edge.part)
@@ -124,7 +124,7 @@ pub(super) fn snubber_parts(cx: &Ctx) -> BTreeSet<PartId> {
 
 /// The highest rail that the node of a snubber switches: of the converter whose node it is, on the other side of the
 /// snubber, or behind an inductor. A transformer adds to it, so it is the least the node swings.
-fn swing(cx: &Ctx, edge: &Edge) -> Option<Swing> {
+pub(crate) fn swing(cx: &Ctx, edge: &Edge) -> Option<Swing> {
     let graph = cx.conduction();
     let mut ends = BTreeSet::from([edge.a, edge.b]);
     for net in signal_ends(cx, edge) {

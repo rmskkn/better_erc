@@ -1,0 +1,317 @@
+board lib-8_chip_pads
+fp C1 gfx F.CrtYd width 0.05 rect 126,98 134,102
+fp C1 lib Fixture:C_0402_WidePads value 100nF side front at 130,100 rot 0 mount smd
+fp C1 text F.Fab 100nF at 130,100 size 1
+fp C1 text F.SilkS C1 at 130,100 size 1
+fp C2 gfx F.CrtYd width 0.05 rect 141,98 149,102
+fp C2 lib Fixture:C_0402_UnevenPads value 100nF side front at 145,100 rot 0 mount smd
+fp C2 text F.Fab 100nF at 145,100 size 1
+fp C2 text F.SilkS C2 at 145,100 size 1
+fp C3 gfx B.CrtYd width 0.05 rect 96,128 104,132
+fp C3 lib Fixture:C_0402_Upright value 100nF side back at 100,130 rot 0 mount smd
+fp C3 text B.Fab 100nF at 100,130 size 1
+fp C3 text B.SilkS C3 at 100,130 size 1
+fp D1 gfx F.CrtYd width 0.05 rect 96,113 104,117
+fp D1 lib Fixture:D_0805_PadsApart value DIODE side front at 100,115 rot 0 mount smd
+fp D1 text F.Fab DIODE at 100,115 size 1
+fp D1 text F.SilkS D1 at 100,115 size 1
+fp FB1 gfx F.CrtYd width 0.05 rect 111,128 119,132
+fp FB1 lib Fixture:L_0603_TurnedPads value 600R side front at 115,130 rot 0 mount smd
+fp FB1 text F.Fab 600R at 115,130 size 1
+fp FB1 text F.SilkS FB1 at 115,130 size 1
+fp R1 gfx F.CrtYd width 0.05 rect 96,98 104,102
+fp R1 lib Fixture:R_0603_ShortToe value 10k side front at 100,100 rot 0 mount smd
+fp R1 text F.Fab 10k at 100,100 size 1
+fp R1 text F.SilkS R1 at 100,100 size 1
+fp R2 gfx F.CrtYd width 0.05 rect 111,98 119,102
+fp R2 lib Fixture:R_1206_PadsUnderBody value 10k side front at 115,100 rot 0 mount smd
+fp R2 text F.Fab 10k at 115,100 size 1
+fp R2 text F.SilkS R2 at 115,100 size 1
+fp R3 gfx F.CrtYd width 0.05 rect 126,113 134,117
+fp R3 lib Resistor_SMD:R_0402_1005Metric value 10k side front at 130,115 rot 0 mount smd
+fp R3 text F.Fab 10k at 130,115 size 1
+fp R3 text F.SilkS R3 at 130,115 size 1
+fp R4 gfx F.CrtYd width 0.05 rect 141,113 149,117
+fp R4 lib Resistor_SMD:R_2512_6332Metric value 1R side front at 145,115 rot 0 mount smd
+fp R4 text F.Fab 1R at 145,115 size 1
+fp R4 text F.SilkS R4 at 145,115 size 1
+fp R5 gfx F.CrtYd width 0.05 rect 126,128 134,132
+fp R5 lib Fixture:R_2512_SplitPad value 1R side front at 130,130 rot 0 mount smd
+fp R5 text F.Fab 1R at 130,130 size 1
+fp R5 text F.SilkS R5 at 130,130 size 1
+fp R6 gfx F.CrtYd width 0.05 rect 141,128 149,132
+fp R6 lib Fixture:R_OwnShape value 10k side front at 145,130 rot 0 mount smd
+fp R6 text F.Fab 10k at 145,130 size 1
+fp R6 text F.SilkS R6 at 145,130 size 1
+fp R7 gfx F.CrtYd width 0.05 rect 111,113 119,117
+fp R7 lib Fixture:R_ShortToe value 10k side front at 115,115 rot 0 mount smd
+fp R7 text F.Fab 10k at 115,115 size 1
+fp R7 text F.SilkS R7 at 115,115 size 1
+layout file lib-8_chip_pads.kicad_pcb
+net unconnected-(C1-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(C1-Pad1) kind unconnected
+net unconnected-(C1-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(C1-Pad2) kind unconnected
+net unconnected-(C2-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(C2-Pad1) kind unconnected
+net unconnected-(C2-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(C2-Pad2) kind unconnected
+net unconnected-(C3-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(C3-Pad1) kind unconnected
+net unconnected-(C3-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(C3-Pad2) kind unconnected
+net unconnected-(D1-A-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(D1-A-Pad2) kind unconnected
+net unconnected-(D1-K-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(D1-K-Pad1) kind unconnected
+net unconnected-(FB1-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(FB1-Pad1) kind unconnected
+net unconnected-(FB1-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(FB1-Pad2) kind unconnected
+net unconnected-(R1-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R1-Pad1) kind unconnected
+net unconnected-(R1-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R1-Pad2) kind unconnected
+net unconnected-(R2-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R2-Pad1) kind unconnected
+net unconnected-(R2-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R2-Pad2) kind unconnected
+net unconnected-(R3-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R3-Pad1) kind unconnected
+net unconnected-(R3-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R3-Pad2) kind unconnected
+net unconnected-(R4-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R4-Pad1) kind unconnected
+net unconnected-(R4-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R4-Pad2) kind unconnected
+net unconnected-(R5-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R5-Pad1) kind unconnected
+net unconnected-(R5-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R5-Pad2) kind unconnected
+net unconnected-(R6-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R6-Pad1) kind unconnected
+net unconnected-(R6-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R6-Pad2) kind unconnected
+net unconnected-(R7-Pad1) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R7-Pad1) kind unconnected
+net unconnected-(R7-Pad2) class = Default @ sch lib-8_chip_pads.kicad_sch note "effective net class"
+net unconnected-(R7-Pad2) kind unconnected
+pad C1 1 kind smd shape rect at 129.52,100 rot 0 size 0.56,1 layers F.Cu,F.Paste,F.Mask
+pad C1 2 kind smd shape rect at 130.48,100 rot 0 size 0.56,1 layers F.Cu,F.Paste,F.Mask
+pad C2 1 kind smd shape rect at 144.52,100 rot 0 size 0.56,0.62 layers F.Cu,F.Paste,F.Mask
+pad C2 2 kind smd shape rect at 145.48,100 rot 0 size 0.56,0.5 layers F.Cu,F.Paste,F.Mask
+pad C3 1 kind smd shape rect at 100,130.48 rot 0 size 0.62,0.56 layers B.Cu,B.Paste,B.Mask
+pad C3 2 kind smd shape rect at 100,129.52 rot 0 size 0.62,0.56 layers B.Cu,B.Paste,B.Mask
+pad D1 1 kind smd shape rect at 98.5,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad D1 2 kind smd shape rect at 101.5,115 rot 0 size 0.9,1.2 layers F.Cu,F.Paste,F.Mask
+pad FB1 1 kind smd shape rect at 114.125,130 rot 90 size 0.95,1.05 layers F.Cu,F.Paste,F.Mask
+pad FB1 2 kind smd shape rect at 115.875,130 rot 90 size 0.95,1.05 layers F.Cu,F.Paste,F.Mask
+pad R1 1 kind smd shape rect at 99.45,100 rot 0 size 0.56,0.7 layers F.Cu,F.Paste,F.Mask
+pad R1 2 kind smd shape rect at 100.55,100 rot 0 size 0.56,0.7 layers F.Cu,F.Paste,F.Mask
+pad R2 1 kind smd shape rect at 113.8,100 rot 0 size 0.6,1.6 layers F.Cu,F.Paste,F.Mask
+pad R2 2 kind smd shape rect at 116.2,100 rot 0 size 0.6,1.6 layers F.Cu,F.Paste,F.Mask
+pad R3 1 kind smd shape rect at 129.49,115 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask
+pad R3 2 kind smd shape rect at 130.51,115 rot 0 size 0.54,0.64 layers F.Cu,F.Paste,F.Mask
+pad R4 1 kind smd shape rect at 142.0375,115 rot 0 size 1.225,3.35 layers F.Cu,F.Paste,F.Mask
+pad R4 2 kind smd shape rect at 147.9625,115 rot 0 size 1.225,3.35 layers F.Cu,F.Paste,F.Mask
+pad R5 1 kind smd shape rect at 127.0375,130 rot 0 size 1.225,3.35 layers F.Cu,F.Paste,F.Mask
+pad R5 2 #2 kind smd shape rect at 132.9625,131 rot 0 size 1.225,1.2 layers F.Cu,F.Paste,F.Mask
+pad R5 2 kind smd shape rect at 132.9625,129 rot 0 size 1.225,1.2 layers F.Cu,F.Paste,F.Mask
+pad R6 1 kind smd shape rect at 144.45,130 rot 0 size 0.56,0.7 layers F.Cu,F.Paste,F.Mask
+pad R6 2 kind smd shape rect at 145.55,130 rot 0 size 0.56,0.7 layers F.Cu,F.Paste,F.Mask
+pad R7 1 kind smd shape rect at 114.45,115 rot 0 size 0.56,0.7 layers F.Cu,F.Paste,F.Mask
+pad R7 2 kind smd shape rect at 115.55,115 rot 0 size 0.56,0.7 layers F.Cu,F.Paste,F.Mask
+part C1 field Footprint = Fixture:C_0402_WidePads @ sch lib-8_chip_pads.kicad_sch
+part C1 field Value = 100nF @ sch lib-8_chip_pads.kicad_sch
+part C1 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part C1 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part C1 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part C1 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part C1 lib Fixture:C sheet / symbol Fixture:C
+part C1 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000008 line 64 at 152.4,50.8 rot 0
+part C1 value = qty 0.0000001 F @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part C2 field Footprint = Fixture:C_0402_UnevenPads @ sch lib-8_chip_pads.kicad_sch
+part C2 field Value = 100nF @ sch lib-8_chip_pads.kicad_sch
+part C2 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part C2 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part C2 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part C2 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part C2 lib Fixture:C sheet / symbol Fixture:C
+part C2 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000011 line 71 at 203.2,50.8 rot 0
+part C2 value = qty 0.0000001 F @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part C3 field Footprint = Fixture:C_0402_Upright @ sch lib-8_chip_pads.kicad_sch
+part C3 field Value = 100nF @ sch lib-8_chip_pads.kicad_sch
+part C3 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part C3 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part C3 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part C3 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part C3 lib Fixture:C sheet / symbol Fixture:C
+part C3 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000026 line 107 at 50.8,152.4 rot 0
+part C3 value = qty 0.0000001 F @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part D1 field Footprint = Fixture:D_0805_PadsApart @ sch lib-8_chip_pads.kicad_sch
+part D1 field Value = DIODE @ sch lib-8_chip_pads.kicad_sch
+part D1 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part D1 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part D1 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part D1 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part D1 lib Fixture:D sheet / symbol Fixture:D
+part D1 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000014 line 78 at 50.8,101.6 rot 0
+part D1 value = text DIODE @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part FB1 field Footprint = Fixture:L_0603_TurnedPads @ sch lib-8_chip_pads.kicad_sch
+part FB1 field Value = 600R @ sch lib-8_chip_pads.kicad_sch
+part FB1 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part FB1 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part FB1 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part FB1 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part FB1 lib Fixture:FB sheet / symbol Fixture:FB
+part FB1 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000029 line 114 at 101.6,152.4 rot 0
+part FB1 value = qty 600 ohm @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part R1 field Footprint = Fixture:R_0603_ShortToe @ sch lib-8_chip_pads.kicad_sch
+part R1 field Value = 10k @ sch lib-8_chip_pads.kicad_sch
+part R1 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part R1 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part R1 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part R1 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part R1 lib Fixture:R sheet / symbol Fixture:R
+part R1 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000002 line 50 at 50.8,50.8 rot 0
+part R1 value = text 10k @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part R2 field Footprint = Fixture:R_1206_PadsUnderBody @ sch lib-8_chip_pads.kicad_sch
+part R2 field Value = 10k @ sch lib-8_chip_pads.kicad_sch
+part R2 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part R2 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part R2 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part R2 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part R2 lib Fixture:R sheet / symbol Fixture:R
+part R2 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000005 line 57 at 101.6,50.8 rot 0
+part R2 value = text 10k @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part R3 field Footprint = Resistor_SMD:R_0402_1005Metric @ sch lib-8_chip_pads.kicad_sch
+part R3 field Value = 10k @ sch lib-8_chip_pads.kicad_sch
+part R3 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part R3 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part R3 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part R3 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part R3 lib Fixture:R sheet / symbol Fixture:R
+part R3 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000020 line 93 at 152.4,101.6 rot 0
+part R3 value = text 10k @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part R4 field Footprint = Resistor_SMD:R_2512_6332Metric @ sch lib-8_chip_pads.kicad_sch
+part R4 field Value = 1R @ sch lib-8_chip_pads.kicad_sch
+part R4 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part R4 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part R4 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part R4 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part R4 lib Fixture:R sheet / symbol Fixture:R
+part R4 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000023 line 100 at 203.2,101.6 rot 0
+part R4 value = qty 1 ohm @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part R5 field Footprint = Fixture:R_2512_SplitPad @ sch lib-8_chip_pads.kicad_sch
+part R5 field Value = 1R @ sch lib-8_chip_pads.kicad_sch
+part R5 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part R5 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part R5 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part R5 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part R5 lib Fixture:R sheet / symbol Fixture:R
+part R5 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000032 line 121 at 152.4,152.4 rot 0
+part R5 value = qty 1 ohm @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part R6 field Footprint = Fixture:R_OwnShape @ sch lib-8_chip_pads.kicad_sch
+part R6 field Value = 10k @ sch lib-8_chip_pads.kicad_sch
+part R6 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part R6 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part R6 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part R6 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part R6 lib Fixture:R sheet / symbol Fixture:R
+part R6 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000035 line 128 at 203.2,152.4 rot 0
+part R6 value = text 10k @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+part R7 field Footprint = Fixture:R_ShortToe @ sch lib-8_chip_pads.kicad_sch
+part R7 field Mpn1 = RES-0603 @ sch lib-8_chip_pads.kicad_sch
+part R7 field Value = 10k @ sch lib-8_chip_pads.kicad_sch
+part R7 flag dnp = no @ sch lib-8_chip_pads.kicad_sch
+part R7 flag exclude_from_sim = no @ sch lib-8_chip_pads.kicad_sch
+part R7 flag in_bom = yes @ sch lib-8_chip_pads.kicad_sch
+part R7 flag on_board = yes @ sch lib-8_chip_pads.kicad_sch
+part R7 lib Fixture:R sheet / symbol Fixture:R
+part R7 unit 1 sheet / uuid 1b080000-0000-4000-8000-000000000017 line 85 at 101.6,101.6 rot 0
+part R7 value = text 10k @ sch lib-8_chip_pads.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net unconnected-(C1-Pad1)
+pin C1 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin C1 2 name "" unit 1 net unconnected-(C1-Pad2)
+pin C1 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin C2 1 name "" unit 1 net unconnected-(C2-Pad1)
+pin C2 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin C2 2 name "" unit 1 net unconnected-(C2-Pad2)
+pin C2 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin C3 1 name "" unit 1 net unconnected-(C3-Pad1)
+pin C3 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin C3 2 name "" unit 1 net unconnected-(C3-Pad2)
+pin C3 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin D1 1 name K unit 1 net unconnected-(D1-K-Pad1)
+pin D1 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin D1 2 name A unit 1 net unconnected-(D1-A-Pad2)
+pin D1 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin FB1 1 name "" unit 1 net unconnected-(FB1-Pad1)
+pin FB1 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin FB1 2 name "" unit 1 net unconnected-(FB1-Pad2)
+pin FB1 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R1 1 name "" unit 1 net unconnected-(R1-Pad1)
+pin R1 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R1 2 name "" unit 1 net unconnected-(R1-Pad2)
+pin R1 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R2 1 name "" unit 1 net unconnected-(R2-Pad1)
+pin R2 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R2 2 name "" unit 1 net unconnected-(R2-Pad2)
+pin R2 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R3 1 name "" unit 1 net unconnected-(R3-Pad1)
+pin R3 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R3 2 name "" unit 1 net unconnected-(R3-Pad2)
+pin R3 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R4 1 name "" unit 1 net unconnected-(R4-Pad1)
+pin R4 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R4 2 name "" unit 1 net unconnected-(R4-Pad2)
+pin R4 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R5 1 name "" unit 1 net unconnected-(R5-Pad1)
+pin R5 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R5 2 name "" unit 1 net unconnected-(R5-Pad2)
+pin R5 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R6 1 name "" unit 1 net unconnected-(R6-Pad1)
+pin R6 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R6 2 name "" unit 1 net unconnected-(R6-Pad2)
+pin R6 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R7 1 name "" unit 1 net unconnected-(R7-Pad1)
+pin R7 1 type = passive @ sch lib-8_chip_pads.kicad_sch
+pin R7 2 name "" unit 1 net unconnected-(R7-Pad2)
+pin R7 2 type = passive @ sch lib-8_chip_pads.kicad_sch
+sheet / name "" file lib-8_chip_pads.kicad_sch uuid /
+source file lib-8_chip_pads.kicad_pcb
+source file lib-8_chip_pads.kicad_sch
+source tool kicad
+source version 8.0
+symbol Fixture:C description "Unpolarized capacitor"
+symbol Fixture:C field Description "Unpolarized capacitor"
+symbol Fixture:C field Reference C
+symbol Fixture:C field Value C
+symbol Fixture:C hash 2126313c99f09dcd
+symbol Fixture:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:C units 1
+symbol Fixture:D description Diode
+symbol Fixture:D field Description Diode
+symbol Fixture:D field Reference D
+symbol Fixture:D field Value D
+symbol Fixture:D hash a7174dec1fa5aac1
+symbol Fixture:D pin 1 unit 1 body 1 name K type passive style line
+symbol Fixture:D pin 2 unit 1 body 1 name A type passive style line
+symbol Fixture:D units 1
+symbol Fixture:FB description "Ferrite bead"
+symbol Fixture:FB field Description "Ferrite bead"
+symbol Fixture:FB field Reference FB
+symbol Fixture:FB field Value FB
+symbol Fixture:FB hash 64c8388f6437a72d
+symbol Fixture:FB pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:FB pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:FB units 1
+symbol Fixture:R description Resistor
+symbol Fixture:R field Description Resistor
+symbol Fixture:R field Reference R
+symbol Fixture:R field Value R
+symbol Fixture:R hash 26ba6d5f7b1a6d15
+symbol Fixture:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Fixture:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Fixture:R units 1

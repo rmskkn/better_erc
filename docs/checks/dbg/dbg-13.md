@@ -44,4 +44,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             fix: a divider from the input to a comparator or ADC pin of the controller, or a supervisor on the input with its output on an interrupt pin, and enough capacitance behind it to finish a block
 ```
 
+DBG-13 also fires on the test schematics of other checks: `mem-12_card_power`.
+
 <!-- berc:generated-end -->

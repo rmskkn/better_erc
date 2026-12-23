@@ -1,0 +1,908 @@
+board mem-12_card_power
+label / local ILIM4 at 165.1,152.4 net /ILIM4
+label / local ILIM4 at 304.8,138.43 net /ILIM4
+label / local SD1_CLK at 170.18,53.34 net /SD1_CLK
+label / local SD1_CLK at 233.68,60.96 net /SD1_CLK
+label / local SD1_CMD at 170.18,48.26 net /SD1_CMD
+label / local SD1_CMD at 233.68,58.42 net /SD1_CMD
+label / local SD1_D0 at 170.18,58.42 net /SD1_D0
+label / local SD1_D0 at 233.68,48.26 net /SD1_D0
+label / local SD1_D1 at 170.18,60.96 net /SD1_D1
+label / local SD1_D1 at 233.68,50.8 net /SD1_D1
+label / local SD1_D2 at 170.18,43.18 net /SD1_D2
+label / local SD1_D2 at 233.68,53.34 net /SD1_D2
+label / local SD1_D3 at 170.18,45.72 net /SD1_D3
+label / local SD1_D3 at 233.68,55.88 net /SD1_D3
+label / local SD2_CLK at 360.68,53.34 net /SD2_CLK
+label / local SD2_CLK at 424.18,60.96 net /SD2_CLK
+label / local SD2_CMD at 360.68,48.26 net /SD2_CMD
+label / local SD2_CMD at 424.18,58.42 net /SD2_CMD
+label / local SD2_D0 at 360.68,58.42 net /SD2_D0
+label / local SD2_D0 at 424.18,48.26 net /SD2_D0
+label / local SD2_D1 at 360.68,60.96 net /SD2_D1
+label / local SD2_D1 at 424.18,50.8 net /SD2_D1
+label / local SD2_D2 at 360.68,43.18 net /SD2_D2
+label / local SD2_D2 at 424.18,53.34 net /SD2_D2
+label / local SD2_D3 at 360.68,45.72 net /SD2_D3
+label / local SD2_D3 at 424.18,55.88 net /SD2_D3
+label / local SD3_CLK at 233.68,99.06 net /SD3_CLK
+label / local SD3_CLK at 297.18,106.68 net /SD3_CLK
+label / local SD3_CMD at 233.68,93.98 net /SD3_CMD
+label / local SD3_CMD at 297.18,104.14 net /SD3_CMD
+label / local SD3_D0 at 233.68,104.14 net /SD3_D0
+label / local SD3_D0 at 297.18,93.98 net /SD3_D0
+label / local SD3_D1 at 233.68,106.68 net /SD3_D1
+label / local SD3_D1 at 297.18,96.52 net /SD3_D1
+label / local SD3_D2 at 233.68,88.9 net /SD3_D2
+label / local SD3_D2 at 297.18,99.06 net /SD3_D2
+label / local SD3_D3 at 233.68,91.44 net /SD3_D3
+label / local SD3_D3 at 297.18,101.6 net /SD3_D3
+label / local SD4_CLK at 43.18,144.78 net /SD4_CLK
+label / local SD4_CLK at 106.68,152.4 net /SD4_CLK
+label / local SD4_CMD at 43.18,139.7 net /SD4_CMD
+label / local SD4_CMD at 106.68,149.86 net /SD4_CMD
+label / local SD4_D0 at 43.18,149.86 net /SD4_D0
+label / local SD4_D0 at 106.68,139.7 net /SD4_D0
+label / local SD4_D1 at 43.18,152.4 net /SD4_D1
+label / local SD4_D1 at 106.68,142.24 net /SD4_D1
+label / local SD4_D2 at 43.18,134.62 net /SD4_D2
+label / local SD4_D2 at 106.68,144.78 net /SD4_D2
+label / local SD4_D3 at 43.18,137.16 net /SD4_D3
+label / local SD4_D3 at 106.68,147.32 net /SD4_D3
+label / local SD4_EN at 106.68,154.94 net /SD4_EN
+label / local SD4_EN at 165.1,147.32 net /SD4_EN
+label / local SD4_EN at 241.3,138.43 net /SD4_EN
+label / local SD5_CLK at 43.18,198.12 net /SD5_CLK
+label / local SD5_CLK at 424.18,144.78 net /SD5_CLK
+label / local SD5_CMD at 43.18,195.58 net /SD5_CMD
+label / local SD5_CMD at 424.18,139.7 net /SD5_CMD
+label / local SD5_D0 at 43.18,185.42 net /SD5_D0
+label / local SD5_D0 at 424.18,149.86 net /SD5_D0
+label / local SD5_D1 at 43.18,187.96 net /SD5_D1
+label / local SD5_D1 at 424.18,152.4 net /SD5_D1
+label / local SD5_D2 at 43.18,190.5 net /SD5_D2
+label / local SD5_D2 at 424.18,134.62 net /SD5_D2
+label / local SD5_D3 at 43.18,193.04 net /SD5_D3
+label / local SD5_D3 at 424.18,137.16 net /SD5_D3
+label / local SD5_OFF at 43.18,200.66 net /SD5_OFF
+label / local SD5_OFF at 106.68,180.34 net /SD5_OFF
+label / local SD5_OFF at 177.8,191.77 net /SD5_OFF
+label / local SD6_CLK at 297.18,190.5 net /SD6_CLK
+label / local SD6_CLK at 360.68,193.04 net /SD6_CLK
+label / local SD6_CMD at 297.18,185.42 net /SD6_CMD
+label / local SD6_CMD at 360.68,190.5 net /SD6_CMD
+label / local SD6_D0 at 297.18,195.58 net /SD6_D0
+label / local SD6_D0 at 360.68,180.34 net /SD6_D0
+label / local SD6_D1 at 297.18,198.12 net /SD6_D1
+label / local SD6_D1 at 360.68,182.88 net /SD6_D1
+label / local SD6_D2 at 297.18,180.34 net /SD6_D2
+label / local SD6_D2 at 360.68,185.42 net /SD6_D2
+label / local SD6_D3 at 297.18,182.88 net /SD6_D3
+label / local SD6_D3 at 360.68,187.96 net /SD6_D3
+label / local VDD_SD2 at 114.3,100.33 net /VDD_SD2
+label / local VDD_SD2 at 177.8,92.71 net /VDD_SD2
+label / local VDD_SD2 at 360.68,50.8 net /VDD_SD2
+label / local VDD_SD2_F at 50.8,100.33 net /VDD_SD2_F
+label / local VDD_SD2_F at 114.3,92.71 net /VDD_SD2_F
+label / local VDD_SD3 at 233.68,96.52 net /VDD_SD3
+label / local VDD_SD3 at 360.68,93.98 net /VDD_SD3
+label / local VDD_SD3 at 431.8,92.71 net /VDD_SD3
+label / local VDD_SD4 at 43.18,142.24 net /VDD_SD4
+label / local VDD_SD4 at 165.1,154.94 net /VDD_SD4
+label / local VDD_SD4 at 368.3,138.43 net /VDD_SD4
+label / local VDD_SD5 at 106.68,185.42 net /VDD_SD5
+label / local VDD_SD5 at 241.3,184.15 net /VDD_SD5
+label / local VDD_SD5 at 424.18,142.24 net /VDD_SD5
+label / power +3V3 at 43.18,180.34 net +3V3
+label / power +3V3 at 50.8,92.71 net +3V3
+label / power +3V3 at 106.68,48.26 net +3V3
+label / power +3V3 at 106.68,134.62 net +3V3
+label / power +3V3 at 106.68,182.88 net +3V3
+label / power +3V3 at 165.1,142.24 net +3V3
+label / power +3V3 at 170.18,50.8 net +3V3
+label / power +3V3 at 177.8,184.15 net +3V3
+label / power +3V3 at 233.68,43.18 net +3V3
+label / power +3V3 at 297.18,88.9 net +3V3
+label / power +3V3 at 297.18,187.96 net +3V3
+label / power +3V3 at 304.8,46.99 net +3V3
+label / power +3V3 at 360.68,195.58 net +3V3
+label / power +3V3 at 424.18,43.18 net +3V3
+label / power +5V at 45.72,43.18 net +5V
+label / power +5V at 106.68,43.18 net +5V
+label / power +5V at 360.68,88.9 net +5V
+label / power GND at 43.18,147.32 net GND
+label / power GND at 43.18,154.94 net GND
+label / power GND at 43.18,182.88 net GND
+label / power GND at 45.72,45.72 net GND
+label / power GND at 106.68,45.72 net GND
+label / power GND at 106.68,137.16 net GND
+label / power GND at 165.1,144.78 net GND
+label / power GND at 170.18,55.88 net GND
+label / power GND at 170.18,63.5 net GND
+label / power GND at 177.8,100.33 net GND
+label / power GND at 233.68,45.72 net GND
+label / power GND at 233.68,101.6 net GND
+label / power GND at 233.68,109.22 net GND
+label / power GND at 241.3,146.05 net GND
+label / power GND at 241.3,191.77 net GND
+label / power GND at 297.18,91.44 net GND
+label / power GND at 297.18,193.04 net GND
+label / power GND at 297.18,200.66 net GND
+label / power GND at 304.8,54.61 net GND
+label / power GND at 304.8,146.05 net GND
+label / power GND at 360.68,55.88 net GND
+label / power GND at 360.68,63.5 net GND
+label / power GND at 360.68,91.44 net GND
+label / power GND at 360.68,198.12 net GND
+label / power GND at 368.3,146.05 net GND
+label / power GND at 424.18,45.72 net GND
+label / power GND at 424.18,147.32 net GND
+label / power GND at 424.18,154.94 net GND
+label / power GND at 431.8,100.33 net GND
+nc / at 43.18,203.2 pin U5 10
+nc / at 106.68,157.48 pin U4 10
+nc / at 165.1,149.86 pin U22 4
+nc / at 233.68,63.5 pin U1 9
+nc / at 233.68,66.04 pin U1 10
+nc / at 297.18,109.22 pin U3 9
+nc / at 297.18,111.76 pin U3 10
+nc / at 424.18,63.5 pin U2 9
+nc / at 424.18,66.04 pin U2 10
+net +3V3 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net +5V kind power
+net /ILIM4 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /ILIM4 kind named
+net /SD1_CLK class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD1_CLK kind named
+net /SD1_CMD class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD1_CMD kind named
+net /SD1_D0 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD1_D0 kind named
+net /SD1_D1 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD1_D1 kind named
+net /SD1_D2 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD1_D2 kind named
+net /SD1_D3 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD1_D3 kind named
+net /SD2_CLK class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD2_CLK kind named
+net /SD2_CMD class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD2_CMD kind named
+net /SD2_D0 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD2_D0 kind named
+net /SD2_D1 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD2_D1 kind named
+net /SD2_D2 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD2_D2 kind named
+net /SD2_D3 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD2_D3 kind named
+net /SD3_CLK class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD3_CLK kind named
+net /SD3_CMD class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD3_CMD kind named
+net /SD3_D0 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD3_D0 kind named
+net /SD3_D1 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD3_D1 kind named
+net /SD3_D2 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD3_D2 kind named
+net /SD3_D3 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD3_D3 kind named
+net /SD4_CLK class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD4_CLK kind named
+net /SD4_CMD class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD4_CMD kind named
+net /SD4_D0 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD4_D0 kind named
+net /SD4_D1 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD4_D1 kind named
+net /SD4_D2 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD4_D2 kind named
+net /SD4_D3 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD4_D3 kind named
+net /SD4_EN class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD4_EN kind named
+net /SD5_CLK class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD5_CLK kind named
+net /SD5_CMD class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD5_CMD kind named
+net /SD5_D0 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD5_D0 kind named
+net /SD5_D1 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD5_D1 kind named
+net /SD5_D2 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD5_D2 kind named
+net /SD5_D3 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD5_D3 kind named
+net /SD5_OFF class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD5_OFF kind named
+net /SD6_CLK class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD6_CLK kind named
+net /SD6_CMD class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD6_CMD kind named
+net /SD6_D0 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD6_D0 kind named
+net /SD6_D1 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD6_D1 kind named
+net /SD6_D2 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD6_D2 kind named
+net /SD6_D3 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /SD6_D3 kind named
+net /VDD_SD2 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /VDD_SD2 kind named
+net /VDD_SD2_F class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /VDD_SD2_F kind named
+net /VDD_SD3 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /VDD_SD3 kind named
+net /VDD_SD4 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /VDD_SD4 kind named
+net /VDD_SD5 class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net /VDD_SD5 kind named
+net GND class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA0-Pad9) class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net unconnected-(U1-PA0-Pad9) kind unconnected
+net unconnected-(U1-PA1-Pad10) class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net unconnected-(U1-PA1-Pad10) kind unconnected
+net unconnected-(U2-PA0-Pad9) class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net unconnected-(U2-PA0-Pad9) kind unconnected
+net unconnected-(U2-PA1-Pad10) class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net unconnected-(U2-PA1-Pad10) kind unconnected
+net unconnected-(U3-PA0-Pad9) class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net unconnected-(U3-PA0-Pad9) kind unconnected
+net unconnected-(U3-PA1-Pad10) class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net unconnected-(U3-PA1-Pad10) kind unconnected
+net unconnected-(U4-PA1-Pad10) class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net unconnected-(U4-PA1-Pad10) kind unconnected
+net unconnected-(U5-PA1-Pad10) class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net unconnected-(U5-PA1-Pad10) kind unconnected
+net unconnected-(U22-FAULT-Pad4) class = Default @ sch mem-12_card_power.kicad_sch note "effective net class"
+net unconnected-(U22-FAULT-Pad4) kind unconnected
+part C1 field Value = 4.7uF @ sch mem-12_card_power.kicad_sch
+part C1 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part C1 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part C1 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part C1 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part C1 lib Device:C sheet / symbol Device:C
+part C1 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000065 line 313 at 304.8,50.8 rot 0
+part C1 value = qty 0.0000047 F @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part C2 field Value = 4.7uF @ sch mem-12_card_power.kicad_sch
+part C2 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part C2 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part C2 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part C2 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part C2 lib Device:C sheet / symbol Device:C
+part C2 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000127 line 435 at 177.8,96.52 rot 0
+part C2 value = qty 0.0000047 F @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part C3 field Value = 4.7uF @ sch mem-12_card_power.kicad_sch
+part C3 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part C3 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part C3 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part C3 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part C3 lib Device:C sheet / symbol Device:C
+part C3 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000186 line 549 at 431.8,96.52 rot 0
+part C3 value = qty 0.0000047 F @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part C4 field Value = 4.7uF @ sch mem-12_card_power.kicad_sch
+part C4 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part C4 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part C4 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part C4 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part C4 lib Device:C sheet / symbol Device:C
+part C4 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000263 line 701 at 368.3,142.24 rot 0
+part C4 value = qty 0.0000047 F @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part C5 field Value = 4.7uF @ sch mem-12_card_power.kicad_sch
+part C5 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part C5 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part C5 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part C5 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part C5 lib Device:C sheet / symbol Device:C
+part C5 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000327 line 825 at 241.3,187.96 rot 0
+part C5 value = qty 0.0000047 F @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part FB1 field Value = 600R @ sch mem-12_card_power.kicad_sch
+part FB1 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part FB1 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part FB1 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part FB1 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part FB1 lib Device:FerriteBead sheet / symbol Device:FerriteBead
+part FB1 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000116 line 409 at 50.8,96.52 rot 0
+part FB1 value = qty 600 ohm @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part J1 field Value = Micro_SD_Card @ sch mem-12_card_power.kicad_sch
+part J1 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part J1 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part J1 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part J1 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part J1 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J1 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000020 line 233 at 177.8,50.8 rot 0
+part J1 value = text Micro_SD_Card @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part J2 field Value = Micro_SD_Card @ sch mem-12_card_power.kicad_sch
+part J2 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part J2 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part J2 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part J2 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part J2 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J2 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000072 line 335 at 368.3,50.8 rot 0
+part J2 value = text Micro_SD_Card @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part J3 field Value = Micro_SD_Card @ sch mem-12_card_power.kicad_sch
+part J3 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part J3 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part J3 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part J3 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part J3 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J3 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000133 line 451 at 241.3,96.52 rot 0
+part J3 value = text Micro_SD_Card @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part J4 field Value = Micro_SD_Card @ sch mem-12_card_power.kicad_sch
+part J4 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part J4 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part J4 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part J4 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part J4 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J4 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000192 line 565 at 50.8,142.24 rot 0
+part J4 value = text Micro_SD_Card @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part J5 field Value = Micro_SD_Card @ sch mem-12_card_power.kicad_sch
+part J5 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part J5 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part J5 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part J5 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part J5 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J5 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000269 line 717 at 431.8,142.24 rot 0
+part J5 value = text Micro_SD_Card @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part J6 field Value = Micro_SD_Card @ sch mem-12_card_power.kicad_sch
+part J6 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part J6 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part J6 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part J6 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part J6 lib Connector:Micro_SD_Card sheet / symbol Connector:Micro_SD_Card
+part J6 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000333 line 841 at 304.8,187.96 rot 0
+part J6 value = text Micro_SD_Card @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part J7 field Value = HOST @ sch mem-12_card_power.kicad_sch
+part J7 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part J7 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part J7 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part J7 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part J7 lib Connector_Generic:Conn_01x08 sheet / symbol Connector_Generic:Conn_01x08
+part J7 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000355 line 883 at 368.3,187.96 rot 0
+part J7 value = text HOST @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part J20 field Value = PWR @ sch mem-12_card_power.kicad_sch
+part J20 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part J20 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part J20 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part J20 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part J20 lib Connector_Generic:Conn_01x02 sheet / symbol Connector_Generic:Conn_01x02
+part J20 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000003 line 181 at 50.8,50.8 rot 0
+part J20 value = text PWR @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part Q1 field Value = AO3401A @ sch mem-12_card_power.kicad_sch
+part Q1 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part Q1 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part Q1 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part Q1 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part Q1 lib Transistor_FET:AO3401A sheet / symbol Transistor_FET:AO3401A
+part Q1 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000313 line 791 at 114.3,187.96 rot 0
+part Q1 value = text AO3401A @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part R1 field Value = 2R2 @ sch mem-12_card_power.kicad_sch
+part R1 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part R1 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part R1 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part R1 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000122 line 425 at 114.3,96.52 rot 0
+part R1 value = qty 2.2 ohm @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch mem-12_card_power.kicad_sch
+part R2 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part R2 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part R2 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part R2 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000251 line 669 at 241.3,142.24 rot 0
+part R2 value = text 10k @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part R3 field Value = 49.9k @ sch mem-12_card_power.kicad_sch
+part R3 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part R3 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part R3 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part R3 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000257 line 685 at 304.8,142.24 rot 0
+part R3 value = text 49.9k @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch mem-12_card_power.kicad_sch
+part R4 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part R4 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part R4 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part R4 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000321 line 809 at 177.8,187.96 rot 0
+part R4 value = text 10k @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part U1 field Value = MCU_SDMMC @ sch mem-12_card_power.kicad_sch
+part U1 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part U1 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part U1 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part U1 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part U1 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U1 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000042 line 275 at 241.3,50.8 rot 0
+part U1 value = text MCU_SDMMC @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part U2 field Value = MCU_SDMMC @ sch mem-12_card_power.kicad_sch
+part U2 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part U2 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part U2 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part U2 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part U2 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U2 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000093 line 371 at 431.8,50.8 rot 0
+part U2 value = text MCU_SDMMC @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part U3 field Value = MCU_SDMMC @ sch mem-12_card_power.kicad_sch
+part U3 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part U3 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part U3 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part U3 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part U3 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U3 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000154 line 487 at 304.8,96.52 rot 0
+part U3 value = text MCU_SDMMC @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part U4 field Value = MCU_SDMMC @ sch mem-12_card_power.kicad_sch
+part U4 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part U4 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part U4 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part U4 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part U4 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U4 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000213 line 601 at 114.3,142.24 rot 0
+part U4 value = text MCU_SDMMC @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part U5 field Value = MCU_SDMMC @ sch mem-12_card_power.kicad_sch
+part U5 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part U5 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part U5 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part U5 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part U5 lib MCU_Fixture:MCU_SDMMC sheet / symbol MCU_Fixture:MCU_SDMMC
+part U5 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000290 line 753 at 50.8,187.96 rot 0
+part U5 value = text MCU_SDMMC @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part U20 field Value = LDO_3V3 @ sch mem-12_card_power.kicad_sch
+part U20 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part U20 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part U20 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part U20 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part U20 lib Regulator_Linear:LDO sheet / symbol Regulator_Linear:LDO
+part U20 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000010 line 203 at 114.3,50.8 rot 0
+part U20 value = text LDO_3V3 @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part U21 field Value = LDO_3V3 @ sch mem-12_card_power.kicad_sch
+part U21 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part U21 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part U21 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part U21 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part U21 lib Regulator_Linear:LDO sheet / symbol Regulator_Linear:LDO
+part U21 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000177 line 525 at 368.3,96.52 rot 0
+part U21 value = text LDO_3V3 @ sch mem-12_card_power.kicad_sch note "from the Value field"
+part U22 field Value = AP22653W6-7 @ sch mem-12_card_power.kicad_sch
+part U22 flag dnp = no @ sch mem-12_card_power.kicad_sch
+part U22 flag exclude_from_sim = no @ sch mem-12_card_power.kicad_sch
+part U22 flag in_bom = yes @ sch mem-12_card_power.kicad_sch
+part U22 flag on_board = yes @ sch mem-12_card_power.kicad_sch
+part U22 lib Power_Management:AP22653 sheet / symbol Power_Management:AP22653
+part U22 unit 1 sheet / uuid 3e120001-0000-4000-8000-000000000236 line 639 at 177.8,142.24 rot 0
+part U22 value = text AP22653W6-7 @ sch mem-12_card_power.kicad_sch note "from the Value field"
+pin C1 1 name "" unit 1 net +3V3
+pin C1 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin C1 2 name "" unit 1 net GND
+pin C1 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin C2 1 name "" unit 1 net /VDD_SD2
+pin C2 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin C2 2 name "" unit 1 net GND
+pin C2 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin C3 1 name "" unit 1 net /VDD_SD3
+pin C3 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin C3 2 name "" unit 1 net GND
+pin C3 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin C4 1 name "" unit 1 net /VDD_SD4
+pin C4 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin C4 2 name "" unit 1 net GND
+pin C4 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin C5 1 name "" unit 1 net /VDD_SD5
+pin C5 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin C5 2 name "" unit 1 net GND
+pin C5 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin FB1 1 name "" unit 1 net +3V3
+pin FB1 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin FB1 2 name "" unit 1 net /VDD_SD2_F
+pin FB1 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin J1 1 name DAT2 unit 1 net /SD1_D2
+pin J1 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin J1 2 name DAT3/CD unit 1 net /SD1_D3
+pin J1 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin J1 3 name CMD unit 1 net /SD1_CMD
+pin J1 3 type = passive @ sch mem-12_card_power.kicad_sch
+pin J1 4 name VDD unit 1 net +3V3
+pin J1 4 type = passive @ sch mem-12_card_power.kicad_sch
+pin J1 5 name CLK unit 1 net /SD1_CLK
+pin J1 5 type = passive @ sch mem-12_card_power.kicad_sch
+pin J1 6 name VSS unit 1 net GND
+pin J1 6 type = passive @ sch mem-12_card_power.kicad_sch
+pin J1 7 name DAT0 unit 1 net /SD1_D0
+pin J1 7 type = passive @ sch mem-12_card_power.kicad_sch
+pin J1 8 name DAT1 unit 1 net /SD1_D1
+pin J1 8 type = passive @ sch mem-12_card_power.kicad_sch
+pin J1 9 name SHIELD unit 1 net GND
+pin J1 9 type = passive @ sch mem-12_card_power.kicad_sch
+pin J2 1 name DAT2 unit 1 net /SD2_D2
+pin J2 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin J2 2 name DAT3/CD unit 1 net /SD2_D3
+pin J2 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin J2 3 name CMD unit 1 net /SD2_CMD
+pin J2 3 type = passive @ sch mem-12_card_power.kicad_sch
+pin J2 4 name VDD unit 1 net /VDD_SD2
+pin J2 4 type = passive @ sch mem-12_card_power.kicad_sch
+pin J2 5 name CLK unit 1 net /SD2_CLK
+pin J2 5 type = passive @ sch mem-12_card_power.kicad_sch
+pin J2 6 name VSS unit 1 net GND
+pin J2 6 type = passive @ sch mem-12_card_power.kicad_sch
+pin J2 7 name DAT0 unit 1 net /SD2_D0
+pin J2 7 type = passive @ sch mem-12_card_power.kicad_sch
+pin J2 8 name DAT1 unit 1 net /SD2_D1
+pin J2 8 type = passive @ sch mem-12_card_power.kicad_sch
+pin J2 9 name SHIELD unit 1 net GND
+pin J2 9 type = passive @ sch mem-12_card_power.kicad_sch
+pin J3 1 name DAT2 unit 1 net /SD3_D2
+pin J3 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin J3 2 name DAT3/CD unit 1 net /SD3_D3
+pin J3 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin J3 3 name CMD unit 1 net /SD3_CMD
+pin J3 3 type = passive @ sch mem-12_card_power.kicad_sch
+pin J3 4 name VDD unit 1 net /VDD_SD3
+pin J3 4 type = passive @ sch mem-12_card_power.kicad_sch
+pin J3 5 name CLK unit 1 net /SD3_CLK
+pin J3 5 type = passive @ sch mem-12_card_power.kicad_sch
+pin J3 6 name VSS unit 1 net GND
+pin J3 6 type = passive @ sch mem-12_card_power.kicad_sch
+pin J3 7 name DAT0 unit 1 net /SD3_D0
+pin J3 7 type = passive @ sch mem-12_card_power.kicad_sch
+pin J3 8 name DAT1 unit 1 net /SD3_D1
+pin J3 8 type = passive @ sch mem-12_card_power.kicad_sch
+pin J3 9 name SHIELD unit 1 net GND
+pin J3 9 type = passive @ sch mem-12_card_power.kicad_sch
+pin J4 1 name DAT2 unit 1 net /SD4_D2
+pin J4 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin J4 2 name DAT3/CD unit 1 net /SD4_D3
+pin J4 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin J4 3 name CMD unit 1 net /SD4_CMD
+pin J4 3 type = passive @ sch mem-12_card_power.kicad_sch
+pin J4 4 name VDD unit 1 net /VDD_SD4
+pin J4 4 type = passive @ sch mem-12_card_power.kicad_sch
+pin J4 5 name CLK unit 1 net /SD4_CLK
+pin J4 5 type = passive @ sch mem-12_card_power.kicad_sch
+pin J4 6 name VSS unit 1 net GND
+pin J4 6 type = passive @ sch mem-12_card_power.kicad_sch
+pin J4 7 name DAT0 unit 1 net /SD4_D0
+pin J4 7 type = passive @ sch mem-12_card_power.kicad_sch
+pin J4 8 name DAT1 unit 1 net /SD4_D1
+pin J4 8 type = passive @ sch mem-12_card_power.kicad_sch
+pin J4 9 name SHIELD unit 1 net GND
+pin J4 9 type = passive @ sch mem-12_card_power.kicad_sch
+pin J5 1 name DAT2 unit 1 net /SD5_D2
+pin J5 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin J5 2 name DAT3/CD unit 1 net /SD5_D3
+pin J5 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin J5 3 name CMD unit 1 net /SD5_CMD
+pin J5 3 type = passive @ sch mem-12_card_power.kicad_sch
+pin J5 4 name VDD unit 1 net /VDD_SD5
+pin J5 4 type = passive @ sch mem-12_card_power.kicad_sch
+pin J5 5 name CLK unit 1 net /SD5_CLK
+pin J5 5 type = passive @ sch mem-12_card_power.kicad_sch
+pin J5 6 name VSS unit 1 net GND
+pin J5 6 type = passive @ sch mem-12_card_power.kicad_sch
+pin J5 7 name DAT0 unit 1 net /SD5_D0
+pin J5 7 type = passive @ sch mem-12_card_power.kicad_sch
+pin J5 8 name DAT1 unit 1 net /SD5_D1
+pin J5 8 type = passive @ sch mem-12_card_power.kicad_sch
+pin J5 9 name SHIELD unit 1 net GND
+pin J5 9 type = passive @ sch mem-12_card_power.kicad_sch
+pin J6 1 name DAT2 unit 1 net /SD6_D2
+pin J6 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin J6 2 name DAT3/CD unit 1 net /SD6_D3
+pin J6 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin J6 3 name CMD unit 1 net /SD6_CMD
+pin J6 3 type = passive @ sch mem-12_card_power.kicad_sch
+pin J6 4 name VDD unit 1 net +3V3
+pin J6 4 type = passive @ sch mem-12_card_power.kicad_sch
+pin J6 5 name CLK unit 1 net /SD6_CLK
+pin J6 5 type = passive @ sch mem-12_card_power.kicad_sch
+pin J6 6 name VSS unit 1 net GND
+pin J6 6 type = passive @ sch mem-12_card_power.kicad_sch
+pin J6 7 name DAT0 unit 1 net /SD6_D0
+pin J6 7 type = passive @ sch mem-12_card_power.kicad_sch
+pin J6 8 name DAT1 unit 1 net /SD6_D1
+pin J6 8 type = passive @ sch mem-12_card_power.kicad_sch
+pin J6 9 name SHIELD unit 1 net GND
+pin J6 9 type = passive @ sch mem-12_card_power.kicad_sch
+pin J7 1 name Pin_1 unit 1 net /SD6_D0
+pin J7 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin J7 2 name Pin_2 unit 1 net /SD6_D1
+pin J7 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin J7 3 name Pin_3 unit 1 net /SD6_D2
+pin J7 3 type = passive @ sch mem-12_card_power.kicad_sch
+pin J7 4 name Pin_4 unit 1 net /SD6_D3
+pin J7 4 type = passive @ sch mem-12_card_power.kicad_sch
+pin J7 5 name Pin_5 unit 1 net /SD6_CMD
+pin J7 5 type = passive @ sch mem-12_card_power.kicad_sch
+pin J7 6 name Pin_6 unit 1 net /SD6_CLK
+pin J7 6 type = passive @ sch mem-12_card_power.kicad_sch
+pin J7 7 name Pin_7 unit 1 net +3V3
+pin J7 7 type = passive @ sch mem-12_card_power.kicad_sch
+pin J7 8 name Pin_8 unit 1 net GND
+pin J7 8 type = passive @ sch mem-12_card_power.kicad_sch
+pin J20 1 name Pin_1 unit 1 net +5V
+pin J20 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin J20 2 name Pin_2 unit 1 net GND
+pin J20 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin Q1 1 name G unit 1 net /SD5_OFF
+pin Q1 1 type = input @ sch mem-12_card_power.kicad_sch
+pin Q1 2 name S unit 1 net +3V3
+pin Q1 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin Q1 3 name D unit 1 net /VDD_SD5
+pin Q1 3 type = passive @ sch mem-12_card_power.kicad_sch
+pin R1 1 name "" unit 1 net /VDD_SD2_F
+pin R1 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin R1 2 name "" unit 1 net /VDD_SD2
+pin R1 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin R2 1 name "" unit 1 net /SD4_EN
+pin R2 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin R3 1 name "" unit 1 net /ILIM4
+pin R3 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch mem-12_card_power.kicad_sch
+pin R4 2 name "" unit 1 net /SD5_OFF
+pin R4 2 type = passive @ sch mem-12_card_power.kicad_sch
+pin U1 1 name VDD unit 1 net +3V3
+pin U1 1 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U1 2 name GND unit 1 net GND
+pin U1 2 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U1 3 name PC8/SDMMC1_D0 unit 1 net /SD1_D0
+pin U1 3 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U1 4 name PC9/SDMMC1_D1 unit 1 net /SD1_D1
+pin U1 4 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U1 5 name PC10/SDMMC1_D2 unit 1 net /SD1_D2
+pin U1 5 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U1 6 name PC11/SDMMC1_D3 unit 1 net /SD1_D3
+pin U1 6 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U1 7 name PD2/SDMMC1_CMD unit 1 net /SD1_CMD
+pin U1 7 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U1 8 name PC12/SDMMC1_CK unit 1 net /SD1_CLK
+pin U1 8 type = output @ sch mem-12_card_power.kicad_sch
+pin U1 9 name PA0 unit 1 nc net unconnected-(U1-PA0-Pad9)
+pin U1 9 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U1 10 name PA1 unit 1 nc net unconnected-(U1-PA1-Pad10)
+pin U1 10 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U2 1 name VDD unit 1 net +3V3
+pin U2 1 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U2 3 name PC8/SDMMC1_D0 unit 1 net /SD2_D0
+pin U2 3 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U2 4 name PC9/SDMMC1_D1 unit 1 net /SD2_D1
+pin U2 4 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U2 5 name PC10/SDMMC1_D2 unit 1 net /SD2_D2
+pin U2 5 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U2 6 name PC11/SDMMC1_D3 unit 1 net /SD2_D3
+pin U2 6 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U2 7 name PD2/SDMMC1_CMD unit 1 net /SD2_CMD
+pin U2 7 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U2 8 name PC12/SDMMC1_CK unit 1 net /SD2_CLK
+pin U2 8 type = output @ sch mem-12_card_power.kicad_sch
+pin U2 9 name PA0 unit 1 nc net unconnected-(U2-PA0-Pad9)
+pin U2 9 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U2 10 name PA1 unit 1 nc net unconnected-(U2-PA1-Pad10)
+pin U2 10 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U3 2 name GND unit 1 net GND
+pin U3 2 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U3 3 name PC8/SDMMC1_D0 unit 1 net /SD3_D0
+pin U3 3 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U3 4 name PC9/SDMMC1_D1 unit 1 net /SD3_D1
+pin U3 4 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U3 5 name PC10/SDMMC1_D2 unit 1 net /SD3_D2
+pin U3 5 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U3 6 name PC11/SDMMC1_D3 unit 1 net /SD3_D3
+pin U3 6 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U3 7 name PD2/SDMMC1_CMD unit 1 net /SD3_CMD
+pin U3 7 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U3 8 name PC12/SDMMC1_CK unit 1 net /SD3_CLK
+pin U3 8 type = output @ sch mem-12_card_power.kicad_sch
+pin U3 9 name PA0 unit 1 nc net unconnected-(U3-PA0-Pad9)
+pin U3 9 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U3 10 name PA1 unit 1 nc net unconnected-(U3-PA1-Pad10)
+pin U3 10 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U4 2 name GND unit 1 net GND
+pin U4 2 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U4 3 name PC8/SDMMC1_D0 unit 1 net /SD4_D0
+pin U4 3 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U4 4 name PC9/SDMMC1_D1 unit 1 net /SD4_D1
+pin U4 4 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U4 5 name PC10/SDMMC1_D2 unit 1 net /SD4_D2
+pin U4 5 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U4 6 name PC11/SDMMC1_D3 unit 1 net /SD4_D3
+pin U4 6 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U4 7 name PD2/SDMMC1_CMD unit 1 net /SD4_CMD
+pin U4 7 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U4 8 name PC12/SDMMC1_CK unit 1 net /SD4_CLK
+pin U4 8 type = output @ sch mem-12_card_power.kicad_sch
+pin U4 9 name PA0 unit 1 net /SD4_EN
+pin U4 9 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U4 10 name PA1 unit 1 nc net unconnected-(U4-PA1-Pad10)
+pin U4 10 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U5 2 name GND unit 1 net GND
+pin U5 2 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U5 3 name PC8/SDMMC1_D0 unit 1 net /SD5_D0
+pin U5 3 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U5 4 name PC9/SDMMC1_D1 unit 1 net /SD5_D1
+pin U5 4 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U5 5 name PC10/SDMMC1_D2 unit 1 net /SD5_D2
+pin U5 5 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U5 6 name PC11/SDMMC1_D3 unit 1 net /SD5_D3
+pin U5 6 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U5 7 name PD2/SDMMC1_CMD unit 1 net /SD5_CMD
+pin U5 7 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U5 8 name PC12/SDMMC1_CK unit 1 net /SD5_CLK
+pin U5 8 type = output @ sch mem-12_card_power.kicad_sch
+pin U5 9 name PA0 unit 1 net /SD5_OFF
+pin U5 9 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U5 10 name PA1 unit 1 nc net unconnected-(U5-PA1-Pad10)
+pin U5 10 type = bidirectional @ sch mem-12_card_power.kicad_sch
+pin U20 1 name VI unit 1 net +5V
+pin U20 1 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U20 2 name GND unit 1 net GND
+pin U20 2 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U20 3 name VO unit 1 net +3V3
+pin U20 3 type = power_out @ sch mem-12_card_power.kicad_sch
+pin U21 1 name VI unit 1 net +5V
+pin U21 1 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U21 2 name GND unit 1 net GND
+pin U21 2 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U21 3 name VO unit 1 net /VDD_SD3
+pin U21 3 type = power_out @ sch mem-12_card_power.kicad_sch
+pin U22 1 name IN unit 1 net +3V3
+pin U22 1 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U22 2 name GND unit 1 net GND
+pin U22 2 type = power_in @ sch mem-12_card_power.kicad_sch
+pin U22 3 name EN unit 1 net /SD4_EN
+pin U22 3 type = input @ sch mem-12_card_power.kicad_sch
+pin U22 4 name FAULT unit 1 nc net unconnected-(U22-FAULT-Pad4)
+pin U22 4 type = open_collector @ sch mem-12_card_power.kicad_sch
+pin U22 5 name ILIM unit 1 net /ILIM4
+pin U22 5 type = passive @ sch mem-12_card_power.kicad_sch
+pin U22 6 name OUT unit 1 net /VDD_SD4
+pin U22 6 type = power_out @ sch mem-12_card_power.kicad_sch
+sheet / name "" file mem-12_card_power.kicad_sch uuid /
+source file mem-12_card_power.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector:Micro_SD_Card description "Micro SD Card Socket"
+symbol Connector:Micro_SD_Card field Description "Micro SD Card Socket"
+symbol Connector:Micro_SD_Card field Reference J
+symbol Connector:Micro_SD_Card field Value Micro_SD_Card
+symbol Connector:Micro_SD_Card hash 210dfd9ecda2a084
+symbol Connector:Micro_SD_Card pin 1 unit 1 body 1 name DAT2 type passive style line
+symbol Connector:Micro_SD_Card pin 2 unit 1 body 1 name DAT3/CD type passive style line
+symbol Connector:Micro_SD_Card pin 3 unit 1 body 1 name CMD type passive style line
+symbol Connector:Micro_SD_Card pin 4 unit 1 body 1 name VDD type passive style line
+symbol Connector:Micro_SD_Card pin 5 unit 1 body 1 name CLK type passive style line
+symbol Connector:Micro_SD_Card pin 6 unit 1 body 1 name VSS type passive style line
+symbol Connector:Micro_SD_Card pin 7 unit 1 body 1 name DAT0 type passive style line
+symbol Connector:Micro_SD_Card pin 8 unit 1 body 1 name DAT1 type passive style line
+symbol Connector:Micro_SD_Card pin 9 unit 1 body 1 name SHIELD type passive style line
+symbol Connector:Micro_SD_Card units 1
+symbol Connector_Generic:Conn_01x02 description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x02 field Reference J
+symbol Connector_Generic:Conn_01x02 field Value Conn_01x02
+symbol Connector_Generic:Conn_01x02 hash 9d5a102eadbd54ad
+symbol Connector_Generic:Conn_01x02 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x02 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x02 units 1
+symbol Connector_Generic:Conn_01x08 description "Generic connector"
+symbol Connector_Generic:Conn_01x08 field Description "Generic connector"
+symbol Connector_Generic:Conn_01x08 field Reference J
+symbol Connector_Generic:Conn_01x08 field Value Conn_01x08
+symbol Connector_Generic:Conn_01x08 hash b494f060c81eb30d
+symbol Connector_Generic:Conn_01x08 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 7 unit 1 body 1 name Pin_7 type passive style line
+symbol Connector_Generic:Conn_01x08 pin 8 unit 1 body 1 name Pin_8 type passive style line
+symbol Connector_Generic:Conn_01x08 units 1
+symbol Device:C description "Unpolarized capacitor"
+symbol Device:C field Description "Unpolarized capacitor"
+symbol Device:C field Reference C
+symbol Device:C field Value C
+symbol Device:C hash 44903c860f3903ef
+symbol Device:C pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:C pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:C units 1
+symbol Device:FerriteBead description "Ferrite bead"
+symbol Device:FerriteBead field Description "Ferrite bead"
+symbol Device:FerriteBead field Reference FB
+symbol Device:FerriteBead field Value FerriteBead
+symbol Device:FerriteBead hash 80acd11562c9b610
+symbol Device:FerriteBead pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:FerriteBead units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_SDMMC description "Microcontroller with SDMMC"
+symbol MCU_Fixture:MCU_SDMMC field Description "Microcontroller with SDMMC"
+symbol MCU_Fixture:MCU_SDMMC field Reference U
+symbol MCU_Fixture:MCU_SDMMC field Value MCU_SDMMC
+symbol MCU_Fixture:MCU_SDMMC hash beb9ea158d90f162
+symbol MCU_Fixture:MCU_SDMMC pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_SDMMC pin 2 unit 1 body 1 name GND type power_in style line
+symbol MCU_Fixture:MCU_SDMMC pin 3 unit 1 body 1 name PC8/SDMMC1_D0 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 4 unit 1 body 1 name PC9/SDMMC1_D1 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 5 unit 1 body 1 name PC10/SDMMC1_D2 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 6 unit 1 body 1 name PC11/SDMMC1_D3 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 7 unit 1 body 1 name PD2/SDMMC1_CMD type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 8 unit 1 body 1 name PC12/SDMMC1_CK type output style line
+symbol MCU_Fixture:MCU_SDMMC pin 9 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC pin 10 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_SDMMC units 1
+symbol Power_Management:AP22653 description "Current-limited power switch, load switch"
+symbol Power_Management:AP22653 field Description "Current-limited power switch, load switch"
+symbol Power_Management:AP22653 field Reference U
+symbol Power_Management:AP22653 field Value AP22653
+symbol Power_Management:AP22653 hash 428d44146e2d955e
+symbol Power_Management:AP22653 pin 1 unit 1 body 1 name IN type power_in style line
+symbol Power_Management:AP22653 pin 2 unit 1 body 1 name GND type power_in style line
+symbol Power_Management:AP22653 pin 3 unit 1 body 1 name EN type input style line
+symbol Power_Management:AP22653 pin 4 unit 1 body 1 name FAULT type open_collector style line
+symbol Power_Management:AP22653 pin 5 unit 1 body 1 name ILIM type passive style line
+symbol Power_Management:AP22653 pin 6 unit 1 body 1 name OUT type power_out style line
+symbol Power_Management:AP22653 units 1
+symbol Regulator_Linear:LDO description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Description "Low dropout regulator"
+symbol Regulator_Linear:LDO field Reference U
+symbol Regulator_Linear:LDO field Value LDO
+symbol Regulator_Linear:LDO hash 689b53487341f293
+symbol Regulator_Linear:LDO pin 1 unit 1 body 1 name VI type power_in style line
+symbol Regulator_Linear:LDO pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO pin 3 unit 1 body 1 name VO type power_out style line
+symbol Regulator_Linear:LDO units 1
+symbol Transistor_FET:AO3401A description "P-Channel MOSFET"
+symbol Transistor_FET:AO3401A field Description "P-Channel MOSFET"
+symbol Transistor_FET:AO3401A field Reference Q
+symbol Transistor_FET:AO3401A field Value AO3401A
+symbol Transistor_FET:AO3401A hash 133a2d1fb1569028
+symbol Transistor_FET:AO3401A pin 1 unit 1 body 1 name G type input style line
+symbol Transistor_FET:AO3401A pin 2 unit 1 body 1 name S type passive style line
+symbol Transistor_FET:AO3401A pin 3 unit 1 body 1 name D type passive style line
+symbol Transistor_FET:AO3401A units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

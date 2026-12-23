@@ -6,10 +6,10 @@ use super::pin_merge;
 use super::{Bound, FIGURES, PartFileError};
 use erc_model::PartClass;
 use erc_model::part_data::{
-    Behaviour, BiasCurve, CardDetect, CoilData, ConfigPins, Erratum, ErratumWhen, EthernetPhy,
-    Exclusive, Figure, FuelGauge, GateDriver, I2cData, Magnetics, OneWire, OptoChannel, PartData,
-    PinData, PoweredDevice, RadioData, Required, RequiredKind, RequiredTo, Selection, StrapWindow,
-    SupplyOrder, UsbHub,
+    Behaviour, BiasCurve, CardDetect, ClockOutputs, CoilData, ConfigPins, CurrentLimit, Erratum,
+    ErratumWhen, EthernetPhy, Exclusive, Figure, FuelGauge, GateDriver, I2cData, Magnetics,
+    OneWire, OptoChannel, PartData, PinData, PoweredDevice, PulsePower, RadioData, Required,
+    RequiredKind, RequiredTo, RomInterface, Selection, StrapWindow, SupplyOrder, UsbHub,
 };
 use erc_model::passive::PassiveParam;
 use serde::Deserialize;
@@ -50,6 +50,10 @@ struct PartTable {
     #[serde(default)]
     fuel_gauge: Option<FuelGauge>,
     #[serde(default)]
+    current_limit: Option<CurrentLimit>,
+    #[serde(default)]
+    pulse_power: Option<PulsePower>,
+    #[serde(default)]
     card_detect: Option<CardDetect>,
     #[serde(default)]
     radio: Option<RadioData>,
@@ -57,6 +61,8 @@ struct PartTable {
     ethernet_phy: Option<EthernetPhy>,
     #[serde(default)]
     magnetics: Option<Magnetics>,
+    #[serde(default)]
+    clock_outputs: Option<ClockOutputs>,
     #[serde(default)]
     powered_device: Option<PoweredDevice>,
     #[serde(default)]
@@ -77,6 +83,8 @@ struct PartTable {
     config_pins: Vec<ConfigPins>,
     #[serde(default)]
     usb_hub: Option<UsbHub>,
+    #[serde(default, rename = "rom_interface")]
+    rom_interfaces: Vec<RomInterface>,
     #[serde(default, rename = "variant")]
     variants: Vec<VariantTable>,
 }
@@ -302,6 +310,12 @@ impl Problems<'_> {
         if let Some(gauge) = &part.fuel_gauge {
             self.fuel_gauge("fuel_gauge", gauge);
         }
+        if let Some(limit) = &part.current_limit {
+            self.current_limit("current_limit", limit);
+        }
+        if let Some(curve) = &part.pulse_power {
+            self.pulse_power(curve);
+        }
         if let Some(detect) = &part.card_detect {
             if detect.pads == 0 {
                 self.add("card_detect.pads", "the contact has no pad");
@@ -319,6 +333,7 @@ impl Problems<'_> {
         if let Some(hub) = &part.usb_hub {
             self.usb_hub(hub);
         }
+        self.rom_interfaces(&part.rom_interfaces);
         if let Some(device) = &part.one_wire {
             self.one_wire("one_wire", device);
         }
@@ -372,13 +387,17 @@ impl Problems<'_> {
                 errata: part.errata,
                 config_pins: part.config_pins,
                 usb_hub: part.usb_hub,
+                rom_interfaces: part.rom_interfaces,
                 i2c: part.i2c,
                 gate_driver: part.gate_driver,
                 fuel_gauge: part.fuel_gauge,
+                current_limit: part.current_limit,
+                pulse_power: part.pulse_power,
                 card_detect: part.card_detect,
                 radio: part.radio,
                 ethernet_phy: part.ethernet_phy,
                 magnetics: part.magnetics,
+                clock_outputs: part.clock_outputs,
                 powered_device: part.powered_device,
                 one_wire: part.one_wire,
                 coils: part.coils,
@@ -613,6 +632,25 @@ impl Problems<'_> {
         self.doc("usb_hub", &hub.doc);
     }
 
+    /// Named interfaces, and driven pins that are pins of theirs
+    fn rom_interfaces(&mut self, interfaces: &[RomInterface]) {
+        for (i, interface) in interfaces.iter().enumerate() {
+            let key = format!("rom_interface[{i}]");
+            if interface.name.trim().is_empty() {
+                self.add(format!("{key}.name"), "empty");
+            }
+            self.names(&format!("{key}.pins"), &interface.pins);
+            if !interface
+                .drives_high
+                .iter()
+                .all(|p| interface.pins.contains(p))
+            {
+                self.add(format!("{key}.drives_high"), "not a pin of `pins`");
+            }
+            self.doc(&key, &interface.doc);
+        }
+    }
+
     /// Named pins, patterns that read, and texts for the finding
     fn errata(&mut self, errata: &[Erratum]) {
         for (i, erratum) in errata.iter().enumerate() {
@@ -671,7 +709,7 @@ impl Problems<'_> {
         }
     }
 
-    /// Named pins and documents of an Ethernet PHY, its magnetics and a PoE powered device
+    /// Named pins and documents of an Ethernet PHY, its magnetics, a differential clock and a PoE powered device
     fn ethernet(&mut self, part: &PartTable) {
         if let Some(phy) = &part.ethernet_phy {
             self.names("ethernet_phy.lines", &phy.lines);
@@ -688,7 +726,16 @@ impl Problems<'_> {
         }
         if let Some(magnetics) = &part.magnetics {
             self.names("magnetics.phy_taps", &magnetics.phy_taps);
+            for (i, winding) in magnetics.windings.iter().enumerate() {
+                let key = format!("magnetics.windings[{i}]");
+                self.pads(&format!("{key}.phy"), &winding.phy);
+                self.pads(&format!("{key}.cable"), &winding.cable);
+            }
             self.doc("magnetics", &magnetics.doc);
+        }
+        if let Some(clock) = &part.clock_outputs {
+            self.names("clock_outputs.pins", &clock.pins);
+            self.doc("clock_outputs", &clock.doc);
         }
         let Some(device) = &part.powered_device else {
             return;
@@ -774,6 +821,60 @@ impl Problems<'_> {
             }
         }
         self.doc(key, &gauge.doc);
+    }
+
+    /// A curve with longer and longer pulses that never stands more power
+    fn pulse_power(&mut self, curve: &PulsePower) {
+        let points = &curve.watts;
+        let falls = points
+            .iter()
+            .zip(points.iter().skip(1))
+            .all(|(a, b)| a[0] < b[0] && a[1] >= b[1]);
+        if points.len() < 2 || !falls {
+            self.add(
+                "pulse_power.watts",
+                "two points or more, longer pulses with less power",
+            );
+        }
+        if !points.iter().flatten().all(|v| v.is_finite() && *v > 0.0) {
+            self.add("pulse_power.watts", "not a number above zero");
+        }
+        self.doc("pulse_power", &curve.doc);
+    }
+
+    /// Named pins, formulas and resistances above zero
+    fn current_limit(&mut self, key: &str, limit: &CurrentLimit) {
+        let mut pins = vec![("pin", &limit.pin), ("output", &limit.output)];
+        if let Some(sense) = &limit.sense {
+            pins.extend(sense.pins.iter().map(|name| ("sense.pins", name)));
+        }
+        for (end, name) in pins {
+            if name.trim().is_empty() {
+                self.add(format!("{key}.{end}"), "a pin name is missing or empty");
+            }
+        }
+        let formulas = [
+            ("min", limit.min.as_ref()),
+            ("typ", Some(&limit.typ)),
+            ("max", limit.max.as_ref()),
+        ];
+        let mut numbers: Vec<(&str, f64)> = formulas
+            .into_iter()
+            .filter_map(|(name, formula)| Some((name, formula?)))
+            .flat_map(|(name, f)| [(name, f.amps_at_1k), (name, f.power)])
+            .collect();
+        numbers.extend(limit.sense.as_ref().map(|s| ("sense.ohms", s.ohms)));
+        for (name, number) in numbers {
+            if !number.is_finite() || number <= 0.0 {
+                self.add(format!("{key}.{name}"), "not a number above zero");
+            }
+        }
+        for (name, figure) in [("range", &limit.range), ("resistor", &limit.resistor)] {
+            if let Some(figure) = figure {
+                self.figure(&format!("{key}.{name}"), figure);
+            }
+        }
+        self.doc(key, &limit.doc);
     }
 
     /// Addresses within 7 bits, strap pins with something to add, named channels
@@ -1092,6 +1193,81 @@ doc = "DS1 p. 5"
         assert_eq!(entries, 0);
         assert!(
             errors[0].starts_with("ex.toml: part.EX100.fuel_gauge.load_pin: "),
+            "{errors:?}"
+        );
+    }
+
+    #[test]
+    fn a_pulse_power_curve() {
+        let curve = r#"[part.pulse_power]
+watts = [[0.01, 10.0], [1.0, 1.0]]
+doc = "DS1 p. 5"
+
+[[part.required]]"#;
+        let text = FILE.replacen("[[part.required]]", curve, 1);
+        let mut errors = Vec::new();
+        let entries = read("ex.toml", &text, &mut errors);
+        assert_eq!(errors, []);
+        let curve = entries[0].data.pulse_power.as_ref().unwrap();
+        assert_eq!(curve.at(0.001), None);
+        assert!((curve.at(0.1).unwrap() - 10f64.sqrt()).abs() < 1e-9);
+        assert_eq!(curve.at(5.0), Some(1.0));
+        let (entries, errors) = errors_of(&text.replacen("[1.0, 1.0]", "[1.0, 20.0]", 1));
+        assert_eq!(entries, 0);
+        assert!(
+            errors[0].starts_with("ex.toml: part.EX100.pulse_power.watts: "),
+            "{errors:?}"
+        );
+    }
+
+    #[test]
+    fn a_current_limit() {
+        let limit = r#"[part.current_limit]
+pin = "ILIM"
+output = "OUT"
+min = { amps_at_1k = 20.0, power = 2.0 }
+typ = { amps_at_1k = 30.0 }
+sense = { pins = ["CSP", "CSN"], ohms = 0.01 }
+resistor = { min = 10e3, doc = "DS1 p. 5" }
+doc = "DS1 p. 5"
+
+[[part.required]]"#;
+        let text = FILE.replacen("[[part.required]]", limit, 1);
+        let mut errors = Vec::new();
+        let entries = read("ex.toml", &text, &mut errors);
+        assert_eq!(errors, []);
+        let limit = entries[0].data.current_limit.as_ref().unwrap();
+        let close = |a: f64, b: f64| (a - b).abs() < 1e-9;
+        assert!(close(limit.typ.amps(10e3), 3.0));
+        assert!(close(limit.min.unwrap().amps(10e3), 0.2));
+        let (entries, errors) =
+            errors_of(&text.replacen("amps_at_1k = 30.0", "amps_at_1k = 0.0", 1));
+        assert_eq!(entries, 0);
+        assert!(
+            errors[0].starts_with("ex.toml: part.EX100.current_limit.typ: "),
+            "{errors:?}"
+        );
+    }
+
+    #[test]
+    fn rom_bootloader_interfaces() {
+        let tables = r#"[[part.rom_interface]]
+name = "USART1"
+pins = ["PA9", "PA10"]
+drives_high = ["PA9"]
+doc = "DS1 table 9 p. 12"
+
+[[part.required]]"#;
+        let text = FILE.replacen("[[part.required]]", tables, 1);
+        let mut errors = Vec::new();
+        let entries = read("ex.toml", &text, &mut errors);
+        assert_eq!(errors, []);
+        assert_eq!(entries[0].data.rom_interfaces[0].drives_high, ["PA9"]);
+        let (entries, errors) =
+            errors_of(&text.replacen("high = [\"PA9\"]", "high = [\"PA8\"]", 1));
+        assert_eq!(entries, 0);
+        assert!(
+            errors[0].starts_with("ex.toml: part.EX100.rom_interface[0].drives_high: "),
             "{errors:?}"
         );
     }

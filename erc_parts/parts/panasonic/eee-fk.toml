@@ -1,0 +1,995 @@
+# Rated ripple current and impedance of each order code. The impedance at 100 kHz is almost all resistance: the largest
+# equivalent series resistance.
+[docs]
+FK = "Panasonic Aluminum Electrolytic Capacitors, Surface Mount Type, FK series, ABA0000C1181, 10-Feb-26"
+
+[[part]]
+name = "EEE-FK B 90 mA"
+match = [
+    "EEEFK0J220R",
+    "EEE-FK0J220R",
+    "EEEFK0J470UR",
+    "EEE-FK0J470UR",
+    "EEEFK1A220R",
+    "EEE-FK1A220R",
+    "EEEFK1A330UR",
+    "EEE-FK1A330UR",
+    "EEEFK1C100R",
+    "EEE-FK1C100R",
+    "EEEFK1C220UR",
+    "EEE-FK1C220UR",
+]
+
+[part.passive]
+ripple_current = { is = 0.09, doc = "FK characteristics list p. 3, 100 kHz and 105 °C" }
+esr = { is = 1.35, doc = "FK characteristics list p. 3, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK C 160 mA"
+match = [
+    "EEEFK0J470R",
+    "EEE-FK0J470R",
+    "EEEFK0J101UR",
+    "EEE-FK0J101UR",
+    "EEEFK1A330R",
+    "EEE-FK1A330R",
+    "EEEFK1C220R",
+    "EEE-FK1C220R",
+    "EEEFK1C470UR",
+    "EEE-FK1C470UR",
+]
+
+[part.passive]
+ripple_current = { is = 0.16, doc = "FK characteristics list p. 3, 100 kHz and 105 °C" }
+esr = { is = 0.7, doc = "FK characteristics list p. 3, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK D 240 mA"
+match = [
+    "EEEFK0J101P",
+    "EEE-FK0J101P",
+    "EEEFK0J101V",
+    "EEE-FK0J101V",
+    "EEEFK0J221P",
+    "EEE-FK0J221P",
+    "EEEFK0J221V",
+    "EEE-FK0J221V",
+    "EEEFK1A151P",
+    "EEE-FK1A151P",
+    "EEEFK1A151V",
+    "EEE-FK1A151V",
+    "EEEFK1C470P",
+    "EEE-FK1C470P",
+    "EEEFK1C470V",
+    "EEE-FK1C470V",
+    "EEEFK1C680P",
+    "EEE-FK1C680P",
+    "EEEFK1C680V",
+    "EEE-FK1C680V",
+    "EEEFK1C101P",
+    "EEE-FK1C101P",
+    "EEEFK1C101V",
+    "EEE-FK1C101V",
+]
+
+[part.passive]
+ripple_current = { is = 0.24, doc = "FK characteristics list p. 3, 100 kHz and 105 °C" }
+esr = { is = 0.36, doc = "FK characteristics list p. 3, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK D8 280 mA"
+match = [
+    "EEEFK0J331XP",
+    "EEE-FK0J331XP",
+    "EEEFK0J331XV",
+    "EEE-FK0J331XV",
+    "EEEFK1A221XP",
+    "EEE-FK1A221XP",
+    "EEEFK1A221XV",
+    "EEE-FK1A221XV",
+    "EEEFK1C151XP",
+    "EEE-FK1C151XP",
+    "EEEFK1C151XV",
+    "EEE-FK1C151XV",
+    "EEEFK1C221XP",
+    "EEE-FK1C221XP",
+    "EEEFK1C221XV",
+    "EEE-FK1C221XV",
+]
+
+[part.passive]
+ripple_current = { is = 0.28, doc = "FK characteristics list p. 3, 100 kHz and 105 °C" }
+esr = { is = 0.34, doc = "FK characteristics list p. 3, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK E 300 mA"
+match = [
+    "EEEFK0J331P",
+    "EEE-FK0J331P",
+    "EEEFK0J331V",
+    "EEE-FK0J331V",
+    "EEEFK1A221P",
+    "EEE-FK1A221P",
+    "EEEFK1A221V",
+    "EEE-FK1A221V",
+    "EEEFK1C221P",
+    "EEE-FK1C221P",
+    "EEEFK1C221V",
+    "EEE-FK1C221V",
+]
+
+[part.passive]
+ripple_current = { is = 0.3, doc = "FK characteristics list p. 3, 100 kHz and 105 °C" }
+esr = { is = 0.26, doc = "FK characteristics list p. 3, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK F 600 mA"
+match = [
+    "EEEFK0J471P",
+    "EEE-FK0J471P",
+    "EEEFK0J471V",
+    "EEE-FK0J471V",
+    "EEEFK0J102P",
+    "EEE-FK0J102P",
+    "EEEFK0J102V",
+    "EEE-FK0J102V",
+    "EEEFK1A331P",
+    "EEE-FK1A331P",
+    "EEEFK1A331V",
+    "EEE-FK1A331V",
+    "EEEFK1A471P",
+    "EEE-FK1A471P",
+    "EEEFK1A471V",
+    "EEE-FK1A471V",
+    "EEEFK1A681P",
+    "EEE-FK1A681P",
+    "EEEFK1A681V",
+    "EEE-FK1A681V",
+    "EEEFK1C331P",
+    "EEE-FK1C331P",
+    "EEEFK1C331V",
+    "EEE-FK1C331V",
+    "EEEFK1C471P",
+    "EEE-FK1C471P",
+    "EEEFK1C471V",
+    "EEE-FK1C471V",
+]
+
+[part.passive]
+ripple_current = { is = 0.6, doc = "FK characteristics list p. 3, 100 kHz and 105 °C" }
+esr = { is = 0.16, doc = "FK characteristics list p. 3, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK G 850 mA"
+match = [
+    "EEEFK0J152P",
+    "EEE-FK0J152P",
+    "EEEFK0J152V",
+    "EEE-FK0J152V",
+    "EEEFK1A102P",
+    "EEE-FK1A102P",
+    "EEEFK1A102V",
+    "EEE-FK1A102V",
+    "EEEFK1C681P",
+    "EEE-FK1C681P",
+    "EEEFK1C681V",
+    "EEE-FK1C681V",
+]
+
+[part.passive]
+ripple_current = { is = 0.85, doc = "FK characteristics list p. 3, 100 kHz and 105 °C" }
+esr = { is = 0.08, doc = "FK characteristics list p. 3, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK H13 1100 mA"
+match = [
+    "EEVFK0J332Q",
+    "EEV-FK0J332Q",
+    "EEVFK0J332V",
+    "EEV-FK0J332V",
+    "EEVFK1A222Q",
+    "EEV-FK1A222Q",
+    "EEVFK1A222V",
+    "EEV-FK1A222V",
+    "EEVFK1C152Q",
+    "EEV-FK1C152Q",
+    "EEVFK1C152V",
+    "EEV-FK1C152V",
+]
+
+[part.passive]
+ripple_current = { is = 1.1, doc = "FK characteristics list p. 3, 100 kHz and 105 °C" }
+esr = { is = 0.06, doc = "FK characteristics list p. 3, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK J16 1800 mA"
+match = [
+    "EEVFK0J682M",
+    "EEV-FK0J682M",
+    "EEVFK0J682V",
+    "EEV-FK0J682V",
+    "EEVFK1A472M",
+    "EEV-FK1A472M",
+    "EEVFK1A472V",
+    "EEV-FK1A472V",
+    "EEVFK1C332M",
+    "EEV-FK1C332M",
+    "EEVFK1C332V",
+    "EEV-FK1C332V",
+]
+
+[part.passive]
+ripple_current = { is = 1.8, doc = "FK characteristics list p. 3, 100 kHz and 105 °C" }
+esr = { is = 0.035, doc = "FK characteristics list p. 3, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK K16 2060 mA"
+match = [
+    "EEVFK1A682M",
+    "EEV-FK1A682M",
+    "EEVFK1A682V",
+    "EEV-FK1A682V",
+    "EEVFK1C472M",
+    "EEV-FK1C472M",
+    "EEVFK1C472V",
+    "EEV-FK1C472V",
+]
+
+[part.passive]
+ripple_current = { is = 2.06, doc = "FK characteristics list p. 3, 100 kHz and 105 °C" }
+esr = { is = 0.033, doc = "FK characteristics list p. 3, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK B 90 mA (2)"
+match = [
+    "EEEFK1E100R",
+    "EEE-FK1E100R",
+    "EEEFK1V4R7R",
+    "EEE-FK1V4R7R",
+    "EEEFK1V100UR",
+    "EEE-FK1V100UR",
+]
+
+[part.passive]
+ripple_current = { is = 0.09, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 1.35, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK C 160 mA (2)"
+match = [
+    "EEEFK1E220R",
+    "EEE-FK1E220R",
+    "EEEFK1E330UR",
+    "EEE-FK1E330UR",
+    "EEEFK1V100R",
+    "EEE-FK1V100R",
+    "EEEFK1V220R",
+    "EEE-FK1V220R",
+]
+
+[part.passive]
+ripple_current = { is = 0.16, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.7, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK D 240 mA (2)"
+match = [
+    "EEEFK1E330P",
+    "EEE-FK1E330P",
+    "EEEFK1E330V",
+    "EEE-FK1E330V",
+    "EEEFK1E470P",
+    "EEE-FK1E470P",
+    "EEEFK1E470V",
+    "EEE-FK1E470V",
+    "EEEFK1E680P",
+    "EEE-FK1E680P",
+    "EEEFK1E680V",
+    "EEE-FK1E680V",
+    "EEEFK1V330P",
+    "EEE-FK1V330P",
+    "EEEFK1V330V",
+    "EEE-FK1V330V",
+    "EEEFK1V470P",
+    "EEE-FK1V470P",
+    "EEEFK1V470V",
+    "EEE-FK1V470V",
+]
+
+[part.passive]
+ripple_current = { is = 0.24, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.36, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK D8 280 mA (2)"
+match = [
+    "EEEFK1E101XP",
+    "EEE-FK1E101XP",
+    "EEEFK1E101XV",
+    "EEE-FK1E101XV",
+    "EEEFK1V680XP",
+    "EEE-FK1V680XP",
+    "EEEFK1V680XV",
+    "EEE-FK1V680XV",
+    "EEEFK1V101XP",
+    "EEE-FK1V101XP",
+    "EEEFK1V101XV",
+    "EEE-FK1V101XV",
+]
+
+[part.passive]
+ripple_current = { is = 0.28, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.34, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK E 300 mA (2)"
+match = [
+    "EEEFK1E101P",
+    "EEE-FK1E101P",
+    "EEEFK1E101V",
+    "EEE-FK1E101V",
+]
+
+[part.passive]
+ripple_current = { is = 0.3, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.26, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK F 600 mA (2)"
+match = [
+    "EEEFK1E151P",
+    "EEE-FK1E151P",
+    "EEEFK1E151V",
+    "EEE-FK1E151V",
+    "EEEFK1E221P",
+    "EEE-FK1E221P",
+    "EEEFK1E221V",
+    "EEE-FK1E221V",
+    "EEEFK1E331P",
+    "EEE-FK1E331P",
+    "EEEFK1E331V",
+    "EEE-FK1E331V",
+    "EEEFK1V101P",
+    "EEE-FK1V101P",
+    "EEEFK1V101V",
+    "EEE-FK1V101V",
+    "EEEFK1V151P",
+    "EEE-FK1V151P",
+    "EEEFK1V151V",
+    "EEE-FK1V151V",
+    "EEEFK1V221P",
+    "EEE-FK1V221P",
+    "EEEFK1V221V",
+    "EEE-FK1V221V",
+]
+
+[part.passive]
+ripple_current = { is = 0.6, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.16, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK G 850 mA (2)"
+match = [
+    "EEEFK1E471P",
+    "EEE-FK1E471P",
+    "EEEFK1E471V",
+    "EEE-FK1E471V",
+    "EEEFK1V331P",
+    "EEE-FK1V331P",
+    "EEEFK1V331V",
+    "EEE-FK1V331V",
+]
+
+[part.passive]
+ripple_current = { is = 0.85, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.08, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK H13 1100 mA (2)"
+match = [
+    "EEVFK1E102Q",
+    "EEV-FK1E102Q",
+    "EEVFK1E102V",
+    "EEV-FK1E102V",
+    "EEVFK1V471Q",
+    "EEV-FK1V471Q",
+    "EEVFK1V471V",
+    "EEV-FK1V471V",
+    "EEVFK1V681Q",
+    "EEV-FK1V681Q",
+    "EEVFK1V681V",
+    "EEV-FK1V681V",
+]
+
+[part.passive]
+ripple_current = { is = 1.1, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.06, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK J16 1800 mA (2)"
+match = [
+    "EEVFK1E152M",
+    "EEV-FK1E152M",
+    "EEVFK1E152V",
+    "EEV-FK1E152V",
+    "EEVFK1E222M",
+    "EEV-FK1E222M",
+    "EEVFK1E222V",
+    "EEV-FK1E222V",
+    "EEVFK1V102M",
+    "EEV-FK1V102M",
+    "EEVFK1V102V",
+    "EEV-FK1V102V",
+    "EEVFK1V152M",
+    "EEV-FK1V152M",
+    "EEVFK1V152V",
+    "EEV-FK1V152V",
+]
+
+[part.passive]
+ripple_current = { is = 1.8, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.035, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK K16 2060 mA (2)"
+match = [
+    "EEVFK1E332M",
+    "EEV-FK1E332M",
+    "EEVFK1E332V",
+    "EEV-FK1E332V",
+]
+
+[part.passive]
+ripple_current = { is = 2.06, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.033, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK B 60 mA"
+match = [
+    "EEEFK1H4R7R",
+    "EEE-FK1H4R7R",
+]
+
+[part.passive]
+ripple_current = { is = 0.06, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 2.9, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK C 85 mA"
+match = [
+    "EEEFK1H100UR",
+    "EEE-FK1H100UR",
+]
+
+[part.passive]
+ripple_current = { is = 0.085, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 1.52, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK D 165 mA"
+match = [
+    "EEEFK1H100P",
+    "EEE-FK1H100P",
+    "EEEFK1H100V",
+    "EEE-FK1H100V",
+    "EEEFK1H220P",
+    "EEE-FK1H220P",
+    "EEEFK1H220V",
+    "EEE-FK1H220V",
+]
+
+[part.passive]
+ripple_current = { is = 0.165, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.88, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK D8 195 mA"
+match = [
+    "EEEFK1H330XP",
+    "EEE-FK1H330XP",
+    "EEEFK1H330XV",
+    "EEE-FK1H330XV",
+    "EEEFK1H470XP",
+    "EEE-FK1H470XP",
+    "EEEFK1H470XV",
+    "EEE-FK1H470XV",
+]
+
+[part.passive]
+ripple_current = { is = 0.195, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.68, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK E 195 mA"
+match = [
+    "EEEFK1H330P",
+    "EEE-FK1H330P",
+    "EEEFK1H330V",
+    "EEE-FK1H330V",
+    "EEEFK1H470P",
+    "EEE-FK1H470P",
+    "EEEFK1H470V",
+    "EEE-FK1H470V",
+]
+
+[part.passive]
+ripple_current = { is = 0.195, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.68, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK F 350 mA"
+match = [
+    "EEEFK1H101P",
+    "EEE-FK1H101P",
+    "EEEFK1H101V",
+    "EEE-FK1H101V",
+]
+
+[part.passive]
+ripple_current = { is = 0.35, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.34, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK G 670 mA"
+match = [
+    "EEEFK1H151P",
+    "EEE-FK1H151P",
+    "EEEFK1H151V",
+    "EEE-FK1H151V",
+    "EEEFK1H221P",
+    "EEE-FK1H221P",
+    "EEEFK1H221V",
+    "EEE-FK1H221V",
+]
+
+[part.passive]
+ripple_current = { is = 0.67, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.18, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK H13 900 mA"
+match = [
+    "EEVFK1H331Q",
+    "EEV-FK1H331Q",
+    "EEVFK1H331V",
+    "EEV-FK1H331V",
+    "EEVFK1H391Q",
+    "EEV-FK1H391Q",
+    "EEVFK1H391V",
+    "EEV-FK1H391V",
+]
+
+[part.passive]
+ripple_current = { is = 0.9, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.12, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK J16 1610 mA"
+match = [
+    "EEVFK1H471M",
+    "EEV-FK1H471M",
+    "EEVFK1H471V",
+    "EEV-FK1H471V",
+    "EEVFK1H561M",
+    "EEV-FK1H561M",
+    "EEVFK1H561V",
+    "EEV-FK1H561V",
+    "EEVFK1H681M",
+    "EEV-FK1H681M",
+    "EEVFK1H681V",
+    "EEV-FK1H681V",
+    "EEVFK1H102M",
+    "EEV-FK1H102M",
+    "EEVFK1H102V",
+    "EEV-FK1H102V",
+]
+
+[part.passive]
+ripple_current = { is = 1.61, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.073, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK C 50 mA"
+match = [
+    "EEEFK1J4R7R",
+    "EEE-FK1J4R7R",
+]
+
+[part.passive]
+ripple_current = { is = 0.05, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 3, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK D 80 mA"
+match = [
+    "EEEFK1J100P",
+    "EEE-FK1J100P",
+    "EEEFK1J100V",
+    "EEE-FK1J100V",
+]
+
+[part.passive]
+ripple_current = { is = 0.08, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 1.5, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK D8 120 mA"
+match = [
+    "EEEFK1J220XP",
+    "EEE-FK1J220XP",
+    "EEEFK1J220XV",
+    "EEE-FK1J220XV",
+]
+
+[part.passive]
+ripple_current = { is = 0.12, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 1.2, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK E 120 mA"
+match = [
+    "EEEFK1J220P",
+    "EEE-FK1J220P",
+    "EEEFK1J220V",
+    "EEE-FK1J220V",
+]
+
+[part.passive]
+ripple_current = { is = 0.12, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 1.2, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK F 250 mA"
+match = [
+    "EEEFK1J330P",
+    "EEE-FK1J330P",
+    "EEEFK1J330V",
+    "EEE-FK1J330V",
+    "EEEFK1J470P",
+    "EEE-FK1J470P",
+    "EEEFK1J470V",
+    "EEE-FK1J470V",
+    "EEEFK1J680UP",
+    "EEE-FK1J680UP",
+    "EEEFK1J680UV",
+    "EEE-FK1J680UV",
+]
+
+[part.passive]
+ripple_current = { is = 0.25, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.65, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK G 400 mA"
+match = [
+    "EEEFK1J101P",
+    "EEE-FK1J101P",
+    "EEEFK1J101V",
+    "EEE-FK1J101V",
+]
+
+[part.passive]
+ripple_current = { is = 0.4, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.35, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK H13 800 mA"
+match = [
+    "EEVFK1J151Q",
+    "EEV-FK1J151Q",
+    "EEVFK1J151V",
+    "EEV-FK1J151V",
+    "EEVFK1J221Q",
+    "EEV-FK1J221Q",
+    "EEVFK1J221V",
+    "EEV-FK1J221V",
+]
+
+[part.passive]
+ripple_current = { is = 0.8, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.16, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK J16 1410 mA"
+match = [
+    "EEVFK1J471M",
+    "EEV-FK1J471M",
+    "EEVFK1J471V",
+    "EEV-FK1J471V",
+]
+
+[part.passive]
+ripple_current = { is = 1.41, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.082, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK K16 1690 mA"
+match = [
+    "EEVFK1J681M",
+    "EEV-FK1J681M",
+    "EEVFK1J681V",
+    "EEV-FK1J681V",
+]
+
+[part.passive]
+ripple_current = { is = 1.69, doc = "FK characteristics list p. 4, 100 kHz and 105 °C" }
+esr = { is = 0.08, doc = "FK characteristics list p. 4, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK C 25 mA"
+match = [
+    "EEEFK1K3R3R",
+    "EEE-FK1K3R3R",
+]
+
+[part.passive]
+ripple_current = { is = 0.025, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 5, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK D 40 mA"
+match = [
+    "EEEFK1K4R7P",
+    "EEE-FK1K4R7P",
+    "EEEFK1K4R7V",
+    "EEE-FK1K4R7V",
+]
+
+[part.passive]
+ripple_current = { is = 0.04, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 3, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK D8 60 mA"
+match = [
+    "EEEFK1K100XP",
+    "EEE-FK1K100XP",
+    "EEEFK1K100XV",
+    "EEE-FK1K100XV",
+]
+
+[part.passive]
+ripple_current = { is = 0.06, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 2.4, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK E 60 mA"
+match = [
+    "EEEFK1K100P",
+    "EEE-FK1K100P",
+    "EEEFK1K100V",
+    "EEE-FK1K100V",
+]
+
+[part.passive]
+ripple_current = { is = 0.06, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 2.4, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK F 130 mA"
+match = [
+    "EEEFK1K220P",
+    "EEE-FK1K220P",
+    "EEEFK1K220V",
+    "EEE-FK1K220V",
+    "EEEFK1K330P",
+    "EEE-FK1K330P",
+    "EEEFK1K330V",
+    "EEE-FK1K330V",
+    "EEEFK2A220P",
+    "EEE-FK2A220P",
+    "EEEFK2A220V",
+    "EEE-FK2A220V",
+]
+
+[part.passive]
+ripple_current = { is = 0.13, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 1.3, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK G 200 mA"
+match = [
+    "EEEFK1K470P",
+    "EEE-FK1K470P",
+    "EEEFK1K470V",
+    "EEE-FK1K470V",
+    "EEEFK2A330P",
+    "EEE-FK2A330P",
+    "EEEFK2A330V",
+    "EEE-FK2A330V",
+]
+
+[part.passive]
+ripple_current = { is = 0.2, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 0.7, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK H13 500 mA"
+match = [
+    "EEVFK1K680Q",
+    "EEV-FK1K680Q",
+    "EEVFK1K680V",
+    "EEV-FK1K680V",
+    "EEVFK1K101Q",
+    "EEV-FK1K101Q",
+    "EEVFK1K101V",
+    "EEV-FK1K101V",
+    "EEVFK1K151Q",
+    "EEV-FK1K151Q",
+    "EEVFK1K151V",
+    "EEV-FK1K151V",
+    "EEVFK2A470Q",
+    "EEV-FK2A470Q",
+    "EEVFK2A470V",
+    "EEV-FK2A470V",
+    "EEVFK2A680Q",
+    "EEV-FK2A680Q",
+    "EEVFK2A680V",
+    "EEV-FK2A680V",
+]
+
+[part.passive]
+ripple_current = { is = 0.5, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 0.32, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK J16 793 mA"
+match = [
+    "EEVFK1K331M",
+    "EEV-FK1K331M",
+    "EEVFK1K331V",
+    "EEV-FK1K331V",
+    "EEVFK2A101M",
+    "EEV-FK2A101M",
+    "EEVFK2A101V",
+    "EEV-FK2A101V",
+    "EEVFK2A151M",
+    "EEV-FK2A151M",
+    "EEVFK2A151V",
+    "EEV-FK2A151V",
+]
+
+[part.passive]
+ripple_current = { is = 0.793, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 0.17, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK K16 917 mA"
+match = [
+    "EEVFK1K471M",
+    "EEV-FK1K471M",
+    "EEVFK1K471V",
+    "EEV-FK1K471V",
+    "EEVFK2A221M",
+    "EEV-FK2A221M",
+    "EEVFK2A221V",
+    "EEV-FK2A221V",
+    "EEVFK2A331M",
+    "EEV-FK2A331M",
+    "EEVFK2A331V",
+    "EEV-FK2A331V",
+]
+
+[part.passive]
+ripple_current = { is = 0.917, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 0.153, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK F 600 mA (3)"
+match = [
+    "EEEFK0J471GP",
+    "EEE-FK0J471GP",
+    "EEEFK0J471GV",
+    "EEE-FK0J471GV",
+    "EEEFK0J102GP",
+    "EEE-FK0J102GP",
+    "EEEFK0J102GV",
+    "EEE-FK0J102GV",
+    "EEEFK1A331GP",
+    "EEE-FK1A331GP",
+    "EEEFK1A331GV",
+    "EEE-FK1A331GV",
+    "EEEFK1A471GP",
+    "EEE-FK1A471GP",
+    "EEEFK1A471GV",
+    "EEE-FK1A471GV",
+    "EEEFK1A681GP",
+    "EEE-FK1A681GP",
+    "EEEFK1A681GV",
+    "EEE-FK1A681GV",
+    "EEEFK1C331GP",
+    "EEE-FK1C331GP",
+    "EEEFK1C331GV",
+    "EEE-FK1C331GV",
+    "EEEFK1C471GP",
+    "EEE-FK1C471GP",
+    "EEEFK1C471GV",
+    "EEE-FK1C471GV",
+    "EEEFK1E151GP",
+    "EEE-FK1E151GP",
+    "EEEFK1E151GV",
+    "EEE-FK1E151GV",
+    "EEEFK1E221GP",
+    "EEE-FK1E221GP",
+    "EEEFK1E221GV",
+    "EEE-FK1E221GV",
+    "EEEFK1E331GP",
+    "EEE-FK1E331GP",
+    "EEEFK1E331GV",
+    "EEE-FK1E331GV",
+    "EEEFK1V101GP",
+    "EEE-FK1V101GP",
+    "EEEFK1V101GV",
+    "EEE-FK1V101GV",
+    "EEEFK1V151GP",
+    "EEE-FK1V151GP",
+    "EEEFK1V151GV",
+    "EEE-FK1V151GV",
+    "EEEFK1V221GP",
+    "EEE-FK1V221GP",
+    "EEEFK1V221GV",
+    "EEE-FK1V221GV",
+]
+
+[part.passive]
+ripple_current = { is = 0.6, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 0.16, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK G 850 mA (3)"
+match = [
+    "EEEFK0J152GP",
+    "EEE-FK0J152GP",
+    "EEEFK0J152GV",
+    "EEE-FK0J152GV",
+    "EEEFK1A102GP",
+    "EEE-FK1A102GP",
+    "EEEFK1A102GV",
+    "EEE-FK1A102GV",
+    "EEEFK1C681GP",
+    "EEE-FK1C681GP",
+    "EEEFK1C681GV",
+    "EEE-FK1C681GV",
+    "EEEFK1E471GP",
+    "EEE-FK1E471GP",
+    "EEEFK1E471GV",
+    "EEE-FK1E471GV",
+    "EEEFK1V331GP",
+    "EEE-FK1V331GP",
+    "EEEFK1V331GV",
+    "EEE-FK1V331GV",
+]
+
+[part.passive]
+ripple_current = { is = 0.85, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 0.08, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK F 350 mA (2)"
+match = [
+    "EEEFK1H101GP",
+    "EEE-FK1H101GP",
+    "EEEFK1H101GV",
+    "EEE-FK1H101GV",
+]
+
+[part.passive]
+ripple_current = { is = 0.35, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 0.34, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }
+
+[[part]]
+name = "EEE-FK G 670 mA (2)"
+match = [
+    "EEEFK1H151GP",
+    "EEE-FK1H151GP",
+    "EEEFK1H151GV",
+    "EEE-FK1H151GV",
+    "EEEFK1H221GP",
+    "EEE-FK1H221GP",
+    "EEEFK1H221GV",
+    "EEE-FK1H221GV",
+]
+
+[part.passive]
+ripple_current = { is = 0.67, doc = "FK characteristics list p. 5, 100 kHz and 105 °C" }
+esr = { is = 0.18, doc = "FK characteristics list p. 5, impedance at 100 kHz and 20 °C" }

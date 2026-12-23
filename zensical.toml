@@ -374,7 +374,7 @@ nav = [
             { "SER-20 RS-232 levels (±12 V) straight into MCU pins, no transceiver" = "checks/ser/ser-20.md" },
             { "SER-21 USB-UART bridge RTS / DTR wired to boot and reset for auto-programming, or deliberately not: say which" = "checks/ser/ser-21.md" },
             { "SER-22 1-Wire with parasitically powered devices and only a weak pull-up: suggest a strong pull-up switch" = "checks/ser/ser-22.md" },
-            { "SER-23 RS-485 or CAN node with no ground reference to the bus (no ground wire, no isolation), or its ground tied straight to the remote ground (loop): the standards want a resistor-separated ground or an isolated node" = "checks/ser/ser-23.md" },
+            { "SER-23 RS-485 or CAN node with no ground reference to the bus (no ground wire, no isolation), or its ground tied straight to the remote ground (loop): the standards want a resistor-separated ground or an isolated node ≈ CONN-4" = "checks/ser/ser-23.md" },
             { "SER-24 RS-485 unit-load budget exceeded: nodes plus the bias network over 32 UL (256 with 1/8-UL transceivers)" = "checks/ser/ser-24.md" },
         ] },
         { "Ethernet" = [
@@ -662,6 +662,7 @@ nav = [
             { "BOM-20 MPN on the board but not in the parts snapshot (`parts.lock.toml`): its facts and footprint reviews go unchecked" = "checks/bom/bom-20.md" },
             { "BOM-21 MPN whose maker is not settled: several parts in the part source and no `MfgN` beside it (the makers named), or an `MfgN` the source knows no part of that MPN by, or does not know at all (SN74LVC1G17DCKR by TI and UMW, maker-less stubs)" = "checks/bom/bom-21.md" },
             { "BOM-22 Maker field (`MfgN`) filled without the MPN field it belongs beside (`MpnN`)" = "checks/bom/bom-22.md" },
+            { "BOM-23 Order codes of one part (`Mpn1`, `Mpn2`) that are not the same part: another output or zener voltage, gain, load capacitance, stand-off voltage or number of leads" = "checks/bom/bom-23.md" },
         ] },
         { "Naming and conventions" = [
             "checks/name/index.md",

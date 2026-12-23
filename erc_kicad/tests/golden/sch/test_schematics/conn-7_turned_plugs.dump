@@ -1,0 +1,286 @@
+board conn-7_turned_plugs
+label / local IO_A at 22.86,27.94 net /IO_A
+label / local IO_A at 71.12,25.4 net /IO_A
+label / local IO_A at 119.38,27.94 net /IO_A
+label / local IO_A at 167.64,27.94 net /IO_A
+label / local IO_A at 264.16,27.94 net /IO_A
+label / local IO_A at 312.42,25.4 net /IO_A
+label / local IO_B at 22.86,30.48 net /IO_B
+label / local IO_B at 71.12,27.94 net /IO_B
+label / local IO_B at 119.38,30.48 net /IO_B
+label / local IO_B at 264.16,30.48 net /IO_B
+label / local IO_B at 312.42,27.94 net /IO_B
+label / local IO_C at 22.86,33.02 net /IO_C
+label / local IO_C at 215.9,27.94 net /IO_C
+label / local IO_C at 264.16,33.02 net /IO_C
+label / local IO_C at 312.42,30.48 net /IO_C
+label / power +3V3 at 71.12,22.86 net +3V3
+label / power +3V3 at 119.38,35.56 net +3V3
+label / power +3V3 at 215.9,25.4 net +3V3
+label / power +3V3 at 360.68,30.48 net +3V3
+label / power +5V at 22.86,25.4 net +5V
+label / power +5V at 119.38,22.86 net +5V
+label / power +5V at 167.64,25.4 net +5V
+label / power +5V at 167.64,30.48 net +5V
+label / power +5V at 264.16,25.4 net +5V
+label / power +5V at 312.42,22.86 net +5V
+label / power +5V at 360.68,22.86 net +5V
+label / power GND at 22.86,22.86 net GND
+label / power GND at 22.86,35.56 net GND
+label / power GND at 71.12,30.48 net GND
+label / power GND at 119.38,25.4 net GND
+label / power GND at 119.38,33.02 net GND
+label / power GND at 167.64,22.86 net GND
+label / power GND at 167.64,33.02 net GND
+label / power GND at 215.9,22.86 net GND
+label / power GND at 215.9,30.48 net GND
+label / power GND at 264.16,22.86 net GND
+label / power GND at 264.16,35.56 net GND
+label / power GND at 312.42,33.02 net GND
+label / power GND at 360.68,25.4 net GND
+label / power GND at 360.68,27.94 net GND
+net +3V3 class = Default @ sch conn-7_turned_plugs.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch conn-7_turned_plugs.kicad_sch note "effective net class"
+net +5V kind power
+net /IO_A class = Default @ sch conn-7_turned_plugs.kicad_sch note "effective net class"
+net /IO_A kind named
+net /IO_B class = Default @ sch conn-7_turned_plugs.kicad_sch note "effective net class"
+net /IO_B kind named
+net /IO_C class = Default @ sch conn-7_turned_plugs.kicad_sch note "effective net class"
+net /IO_C kind named
+net GND class = Default @ sch conn-7_turned_plugs.kicad_sch note "effective net class"
+net GND kind power
+part J1 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical @ sch conn-7_turned_plugs.kicad_sch
+part J1 field Value = Conn_01x06 @ sch conn-7_turned_plugs.kicad_sch
+part J1 flag dnp = no @ sch conn-7_turned_plugs.kicad_sch
+part J1 flag exclude_from_sim = no @ sch conn-7_turned_plugs.kicad_sch
+part J1 flag in_bom = yes @ sch conn-7_turned_plugs.kicad_sch
+part J1 flag on_board = yes @ sch conn-7_turned_plugs.kicad_sch
+part J1 lib Connector_Generic:Conn_01x06 sheet / symbol Connector_Generic:Conn_01x06
+part J1 unit 1 sheet / uuid ea822c93-0000-4000-8000-000000000001 line 107 at 30.48,30.48 rot 0
+part J1 value = text Conn_01x06 @ sch conn-7_turned_plugs.kicad_sch note "from the Value field"
+part J2 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical @ sch conn-7_turned_plugs.kicad_sch
+part J2 field Value = Conn_01x04 @ sch conn-7_turned_plugs.kicad_sch
+part J2 flag dnp = no @ sch conn-7_turned_plugs.kicad_sch
+part J2 flag exclude_from_sim = no @ sch conn-7_turned_plugs.kicad_sch
+part J2 flag in_bom = yes @ sch conn-7_turned_plugs.kicad_sch
+part J2 flag on_board = yes @ sch conn-7_turned_plugs.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid ea822c93-0000-4000-8000-000000000017 line 143 at 78.74,30.48 rot 0
+part J2 value = text Conn_01x04 @ sch conn-7_turned_plugs.kicad_sch note "from the Value field"
+part J3 field Footprint = Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical @ sch conn-7_turned_plugs.kicad_sch
+part J3 field Value = Conn_02x03 @ sch conn-7_turned_plugs.kicad_sch
+part J3 flag dnp = no @ sch conn-7_turned_plugs.kicad_sch
+part J3 flag exclude_from_sim = no @ sch conn-7_turned_plugs.kicad_sch
+part J3 flag in_bom = yes @ sch conn-7_turned_plugs.kicad_sch
+part J3 flag on_board = yes @ sch conn-7_turned_plugs.kicad_sch
+part J3 lib Connector_Generic:Conn_02x03_Odd_Even sheet / symbol Connector_Generic:Conn_02x03_Odd_Even
+part J3 unit 1 sheet / uuid ea822c93-0000-4000-8000-000000000028 line 169 at 127,30.48 rot 0
+part J3 value = text Conn_02x03 @ sch conn-7_turned_plugs.kicad_sch note "from the Value field"
+part J4 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical @ sch conn-7_turned_plugs.kicad_sch
+part J4 field Value = Conn_01x05 @ sch conn-7_turned_plugs.kicad_sch
+part J4 flag dnp = no @ sch conn-7_turned_plugs.kicad_sch
+part J4 flag exclude_from_sim = no @ sch conn-7_turned_plugs.kicad_sch
+part J4 flag in_bom = yes @ sch conn-7_turned_plugs.kicad_sch
+part J4 flag on_board = yes @ sch conn-7_turned_plugs.kicad_sch
+part J4 lib Connector_Generic:Conn_01x05 sheet / symbol Connector_Generic:Conn_01x05
+part J4 unit 1 sheet / uuid ea822c93-0000-4000-8000-000000000045 line 211 at 175.26,30.48 rot 0
+part J4 value = text Conn_01x05 @ sch conn-7_turned_plugs.kicad_sch note "from the Value field"
+part J5 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical @ sch conn-7_turned_plugs.kicad_sch
+part J5 field Value = Conn_01x04 @ sch conn-7_turned_plugs.kicad_sch
+part J5 flag dnp = no @ sch conn-7_turned_plugs.kicad_sch
+part J5 flag exclude_from_sim = no @ sch conn-7_turned_plugs.kicad_sch
+part J5 flag in_bom = yes @ sch conn-7_turned_plugs.kicad_sch
+part J5 flag on_board = yes @ sch conn-7_turned_plugs.kicad_sch
+part J5 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J5 unit 1 sheet / uuid ea822c93-0000-4000-8000-000000000060 line 251 at 223.52,30.48 rot 0
+part J5 value = text Conn_01x04 @ sch conn-7_turned_plugs.kicad_sch note "from the Value field"
+part J6 field Footprint = Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical @ sch conn-7_turned_plugs.kicad_sch
+part J6 field Value = Conn_01x06 @ sch conn-7_turned_plugs.kicad_sch
+part J6 flag dnp = no @ sch conn-7_turned_plugs.kicad_sch
+part J6 flag exclude_from_sim = no @ sch conn-7_turned_plugs.kicad_sch
+part J6 flag in_bom = yes @ sch conn-7_turned_plugs.kicad_sch
+part J6 flag on_board = yes @ sch conn-7_turned_plugs.kicad_sch
+part J6 lib Connector_Generic:Conn_01x06 sheet / symbol Connector_Generic:Conn_01x06
+part J6 unit 1 sheet / uuid ea822c93-0000-4000-8000-000000000072 line 283 at 271.78,30.48 rot 0
+part J6 value = text Conn_01x06 @ sch conn-7_turned_plugs.kicad_sch note "from the Value field"
+part J7 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical @ sch conn-7_turned_plugs.kicad_sch
+part J7 field Value = Conn_01x06 @ sch conn-7_turned_plugs.kicad_sch
+part J7 flag dnp = no @ sch conn-7_turned_plugs.kicad_sch
+part J7 flag exclude_from_sim = no @ sch conn-7_turned_plugs.kicad_sch
+part J7 flag in_bom = yes @ sch conn-7_turned_plugs.kicad_sch
+part J7 flag on_board = yes @ sch conn-7_turned_plugs.kicad_sch
+part J7 lib Connector_Generic:Conn_01x06_Key sheet / symbol Connector_Generic:Conn_01x06_Key
+part J7 unit 1 sheet / uuid ea822c93-0000-4000-8000-000000000088 line 319 at 320.04,30.48 rot 0
+part J7 value = text Conn_01x06 @ sch conn-7_turned_plugs.kicad_sch note "from the Value field"
+part J8 field Footprint = Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical @ sch conn-7_turned_plugs.kicad_sch
+part J8 field Value = Conn_01x04 @ sch conn-7_turned_plugs.kicad_sch
+part J8 flag dnp = no @ sch conn-7_turned_plugs.kicad_sch
+part J8 flag exclude_from_sim = no @ sch conn-7_turned_plugs.kicad_sch
+part J8 flag in_bom = yes @ sch conn-7_turned_plugs.kicad_sch
+part J8 flag on_board = yes @ sch conn-7_turned_plugs.kicad_sch
+part J8 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J8 unit 1 sheet / uuid ea822c93-0000-4000-8000-000000000101 line 347 at 368.3,30.48 rot 0
+part J8 value = text Conn_01x04 @ sch conn-7_turned_plugs.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net GND
+pin J1 1 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J1 2 name Pin_2 unit 1 net +5V
+pin J1 2 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /IO_A
+pin J1 3 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J1 4 name Pin_4 unit 1 net /IO_B
+pin J1 4 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J1 5 name Pin_5 unit 1 net /IO_C
+pin J1 5 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J1 6 name Pin_6 unit 1 net GND
+pin J1 6 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +3V3
+pin J2 1 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /IO_A
+pin J2 2 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /IO_B
+pin J2 3 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J2 4 name Pin_4 unit 1 net GND
+pin J2 4 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +5V
+pin J3 1 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J3 2 name Pin_2 unit 1 net GND
+pin J3 2 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J3 3 name Pin_3 unit 1 net /IO_A
+pin J3 3 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J3 4 name Pin_4 unit 1 net /IO_B
+pin J3 4 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J3 5 name Pin_5 unit 1 net GND
+pin J3 5 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J3 6 name Pin_6 unit 1 net +3V3
+pin J3 6 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J4 1 name Pin_1 unit 1 net GND
+pin J4 1 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J4 2 name Pin_2 unit 1 net +5V
+pin J4 2 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J4 3 name Pin_3 unit 1 net /IO_A
+pin J4 3 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J4 4 name Pin_4 unit 1 net +5V
+pin J4 4 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J4 5 name Pin_5 unit 1 net GND
+pin J4 5 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J5 1 name Pin_1 unit 1 net GND
+pin J5 1 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J5 2 name Pin_2 unit 1 net +3V3
+pin J5 2 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J5 3 name Pin_3 unit 1 net /IO_C
+pin J5 3 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J5 4 name Pin_4 unit 1 net GND
+pin J5 4 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J6 1 name Pin_1 unit 1 net GND
+pin J6 1 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J6 2 name Pin_2 unit 1 net +5V
+pin J6 2 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J6 3 name Pin_3 unit 1 net /IO_A
+pin J6 3 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J6 4 name Pin_4 unit 1 net /IO_B
+pin J6 4 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J6 5 name Pin_5 unit 1 net /IO_C
+pin J6 5 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J6 6 name Pin_6 unit 1 net GND
+pin J6 6 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J7 1 name Pin_1 unit 1 net +5V
+pin J7 1 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J7 3 name Pin_3 unit 1 net /IO_A
+pin J7 3 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J7 4 name Pin_4 unit 1 net /IO_B
+pin J7 4 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J7 5 name Pin_5 unit 1 net /IO_C
+pin J7 5 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J7 6 name Pin_6 unit 1 net GND
+pin J7 6 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J8 1 name Pin_1 unit 1 net +5V
+pin J8 1 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J8 2 name Pin_2 unit 1 net GND
+pin J8 2 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J8 3 name Pin_3 unit 1 net GND
+pin J8 3 type = passive @ sch conn-7_turned_plugs.kicad_sch
+pin J8 4 name Pin_4 unit 1 net +3V3
+pin J8 4 type = passive @ sch conn-7_turned_plugs.kicad_sch
+sheet / name "" file conn-7_turned_plugs.kicad_sch uuid /
+source file conn-7_turned_plugs.kicad_sch
+source tool kicad
+source version 8.0
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 21d40971f7ca9c14
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Connector_Generic:Conn_01x05 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x05 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x05 field Reference J
+symbol Connector_Generic:Conn_01x05 field Value Conn_01x05
+symbol Connector_Generic:Conn_01x05 hash 0a4b7930abe3ac46
+symbol Connector_Generic:Conn_01x05 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x05 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x05 units 1
+symbol Connector_Generic:Conn_01x06 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x06 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x06 field Reference J
+symbol Connector_Generic:Conn_01x06 field Value Conn_01x06
+symbol Connector_Generic:Conn_01x06 hash ba1a45fd2341742c
+symbol Connector_Generic:Conn_01x06 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x06 pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x06 units 1
+symbol Connector_Generic:Conn_01x06_Key description "Generic connector, single row, pin 2 left out"
+symbol Connector_Generic:Conn_01x06_Key field Description "Generic connector, single row, pin 2 left out"
+symbol Connector_Generic:Conn_01x06_Key field Reference J
+symbol Connector_Generic:Conn_01x06_Key field Value Conn_01x06_Key
+symbol Connector_Generic:Conn_01x06_Key hash 96f0618f2a913453
+symbol Connector_Generic:Conn_01x06_Key pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x06_Key pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x06_Key pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x06_Key pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_01x06_Key pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_01x06_Key units 1
+symbol Connector_Generic:Conn_02x03_Odd_Even description "Generic connector, double row"
+symbol Connector_Generic:Conn_02x03_Odd_Even field Description "Generic connector, double row"
+symbol Connector_Generic:Conn_02x03_Odd_Even field Reference J
+symbol Connector_Generic:Conn_02x03_Odd_Even field Value Conn_02x03_Odd_Even
+symbol Connector_Generic:Conn_02x03_Odd_Even hash b3dd623692d7729c
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 5 unit 1 body 1 name Pin_5 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even pin 6 unit 1 body 1 name Pin_6 type passive style line
+symbol Connector_Generic:Conn_02x03_Odd_Even units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

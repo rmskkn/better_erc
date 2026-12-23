@@ -1,0 +1,29 @@
+[docs]
+LITTELFUSE-468 = "Littelfuse 468 Series 1206 Slo-Blo fuse, revised 11/24/22"
+
+[[part]]
+name = "Littelfuse 468"
+
+[[part.variant]]
+match = ["0468.500*"]
+figures.melting_i2t = { typ = 0.031, doc = "LITTELFUSE-468 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0468001.*"]
+figures.melting_i2t = { typ = 0.127, doc = "LITTELFUSE-468 p. 1, nominal" }
+
+[[part.variant]]
+match = ["046801.5*"]
+figures.melting_i2t = { typ = 0.288, doc = "LITTELFUSE-468 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0468002.*"]
+figures.melting_i2t = { typ = 0.506, doc = "LITTELFUSE-468 p. 1, nominal" }
+
+[[part.variant]]
+match = ["046802.5*"]
+figures.melting_i2t = { typ = 1.011, doc = "LITTELFUSE-468 p. 1, nominal" }
+
+[[part.variant]]
+match = ["0468003.*"]
+figures.melting_i2t = { typ = 1.27, doc = "LITTELFUSE-468 p. 1, nominal" }

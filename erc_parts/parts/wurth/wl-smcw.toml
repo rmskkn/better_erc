@@ -7,3 +7,5 @@ match = ["150060BS75000*"]
 
 [part.figures]
 forward_voltage = { typ = 3.2, max = 3.5, doc = "150060BS75000 electrical and optical properties p. 2, at 20 mA" }
+luminous_intensity = { min = 0.09, typ = 0.145, doc = "150060BS75000 electrical and optical properties p. 2" }
+luminous_current = { typ = 0.02, doc = "150060BS75000 electrical and optical properties p. 2" }

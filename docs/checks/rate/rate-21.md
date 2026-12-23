@@ -82,4 +82,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:e10822ab22f397d4
 ```
 
+RATE-21 also fires on the test schematics of other checks: `lay-25_hot_neighbours`, `rate-6_regulator_current`.
+
 <!-- berc:generated-end -->

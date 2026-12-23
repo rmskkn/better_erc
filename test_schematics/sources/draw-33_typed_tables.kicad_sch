@@ -1,0 +1,15 @@
+(kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0")
+(uuid "d3300000-0000-4000-8000-000000000001")
+(paper "A4")
+(lib_symbols
+
+)
+(text "Notes" (exclude_from_sim yes) (at 40.64 30.48 0) (effects (font (size 2.54 2.54) (bold yes)) (justify left bottom)) (uuid "d3300000-0000-4000-8000-000000000002"))
+(text_box "Mode    Pull    Rate\nIdle    Weak    Slow\nRun     Strong  Fast" (exclude_from_sim yes) (at 40.64 40.64 0) (size 50.8 10.16) (margins 0.9525 0.95 0.9525 0.9525) (stroke (width 0.1524) (type dash) (color 110 110 110 1)) (fill (type none)) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "d3300000-0000-4000-8000-000000000003"))
+(text "Pinout:\n1: Reserved\n2: Low line\n3: Return\n4: High line" (exclude_from_sim yes) (at 40.64 60.96 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "d3300000-0000-4000-8000-000000000004"))
+(text_box "Input = 4.5 V to 40 V\nOutput = 3.3 V\nLoad = 0.6 A\nRate = 2 MHz" (exclude_from_sim yes) (at 111.76 40.64 0) (size 50.8 10.16) (margins 0.9525 0.95 0.9525 0.9525) (stroke (width 0.1524) (type solid) (color 56 142 60 1)) (fill (type none)) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "d3300000-0000-4000-8000-000000000005"))
+(text_box "1. Fit the jumper.\n2. Measure the output.\n3. Remove the jumper." (exclude_from_sim yes) (at 111.76 60.96 0) (size 50.8 10.16) (margins 0.9525 0.95 0.9525 0.9525) (stroke (width 0.1524) (type dash) (color 110 110 110 1)) (fill (type none)) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "d3300000-0000-4000-8000-000000000006"))
+(text_box "* Reset: low until the supply is up\n* Enable: high turns it on\n* Fault: low in a short" (exclude_from_sim yes) (at 111.76 81.28 0) (size 50.8 10.16) (margins 0.9525 0.95 0.9525 0.9525) (stroke (width 0.1524) (type dash) (color 110 110 110 1)) (fill (type none)) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "d3300000-0000-4000-8000-000000000007"))
+(text_box "0: off\n1: on" (exclude_from_sim yes) (at 40.64 81.28 0) (size 50.8 7.62) (margins 0.9525 0.95 0.9525 0.9525) (stroke (width 0.1524) (type dash) (color 110 110 110 1)) (fill (type none)) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "d3300000-0000-4000-8000-000000000008"))
+(sheet_instances (path "/" (page "1")))
+)

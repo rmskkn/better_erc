@@ -61,6 +61,14 @@ check = "DEC-1"
 subjects = ["net /+5V"]
 
 [[finding]]
+check = "IO-9"
+subjects = ["net /EN_A", "pin U1.13"]
+
+[[finding]]
+check = "IO-9"
+subjects = ["net /EN_B", "pin U1.17"]
+
+[[finding]]
 check = "LOGIC-8"
 subjects = ["net /RESET_A", "part U2"]
 

@@ -1,0 +1,717 @@
+board logic-5_waiting_controllers
+label / local CLK5 at 22.86,73.66 net /CLK5
+label / local CLK5 at 71.12,76.2 net /CLK5
+label / local CLK5_OUT at 71.12,81.28 net /CLK5_OUT
+label / local CLK5_OUT at 167.64,68.58 net /CLK5_OUT
+label / local CLK10 at 167.64,119.38 net /CLK10
+label / local CLK10 at 215.9,121.92 net /CLK10
+label / local CLK10_OUT at 215.9,127 net /CLK10_OUT
+label / local CLK10_OUT at 312.42,114.3 net /CLK10_OUT
+label / local DIO5 at 22.86,71.12 net /DIO5
+label / local DIO5 at 71.12,73.66 net /DIO5
+label / local DIO5_OUT at 71.12,78.74 net /DIO5_OUT
+label / local DIO5_OUT at 167.64,66.04 net /DIO5_OUT
+label / local DIO10 at 167.64,116.84 net /DIO10
+label / local DIO10 at 215.9,119.38 net /DIO10
+label / local DIO10_OUT at 215.9,124.46 net /DIO10_OUT
+label / local DIO10_OUT at 312.42,111.76 net /DIO10_OUT
+label / local EN_A at 71.12,35.56 net /EN_A
+label / local EN_A at 119.38,27.94 net /EN_A
+label / local EN_A at 175.26,26.67 net /EN_A
+label / local EN_B at 215.9,76.2 net /EN_B
+label / local EN_B at 264.16,68.58 net /EN_B
+label / local EN_B at 320.04,67.31 net /EN_B
+label / local EN_B at 368.3,74.93 net /EN_B
+label / local RST3 at 215.9,27.94 net /RST3
+label / local RST3 at 264.16,35.56 net /RST3
+label / local RST3 at 320.04,26.67 net /RST3
+label / local RST4 at 215.9,35.56 net /RST4
+label / local RST4 at 264.16,27.94 net /RST4
+label / local RST4 at 368.3,26.67 net /RST4
+label / local RST8 at 22.86,114.3 net /RST8
+label / local RST8 at 71.12,121.92 net /RST8
+label / local RST8 at 127,113.03 net /RST8
+label / local SW5_OFF at 22.86,76.2 net /SW5_OFF
+label / local SW5_OFF at 71.12,71.12 net /SW5_OFF
+label / local SW5_OFF at 127,74.93 net /SW5_OFF
+label / local SW10_OFF at 167.64,121.92 net /SW10_OFF
+label / local SW10_OFF at 215.9,116.84 net /SW10_OFF
+label / local SW10_OFF at 271.78,113.03 net /SW10_OFF
+label / local VDD_A at 71.12,22.86 net /VDD_A
+label / local VDD_A at 119.38,30.48 net /VDD_A
+label / local VDD_B at 215.9,63.5 net /VDD_B
+label / local VDD_B at 264.16,71.12 net /VDD_B
+label / power +3V3 at 22.86,27.94 net +3V3
+label / power +3V3 at 22.86,63.5 net +3V3
+label / power +3V3 at 22.86,109.22 net +3V3
+label / power +3V3 at 71.12,63.5 net +3V3
+label / power +3V3 at 71.12,109.22 net +3V3
+label / power +3V3 at 127,67.31 net +3V3
+label / power +3V3 at 167.64,63.5 net +3V3
+label / power +3V3 at 167.64,109.22 net +3V3
+label / power +3V3 at 215.9,22.86 net +3V3
+label / power +3V3 at 215.9,109.22 net +3V3
+label / power +3V3 at 264.16,22.86 net +3V3
+label / power +3V3 at 312.42,109.22 net +3V3
+label / power +5V at 22.86,22.86 net +5V
+label / power +5V at 119.38,22.86 net +5V
+label / power +5V at 264.16,63.5 net +5V
+label / power +5V at 368.3,67.31 net +5V
+label / power GND at 22.86,25.4 net GND
+label / power GND at 22.86,66.04 net GND
+label / power GND at 22.86,111.76 net GND
+label / power GND at 71.12,25.4 net GND
+label / power GND at 71.12,66.04 net GND
+label / power GND at 71.12,68.58 net GND
+label / power GND at 71.12,111.76 net GND
+label / power GND at 119.38,25.4 net GND
+label / power GND at 127,120.65 net GND
+label / power GND at 167.64,71.12 net GND
+label / power GND at 167.64,111.76 net GND
+label / power GND at 175.26,34.29 net GND
+label / power GND at 215.9,25.4 net GND
+label / power GND at 215.9,66.04 net GND
+label / power GND at 215.9,111.76 net GND
+label / power GND at 215.9,114.3 net GND
+label / power GND at 264.16,25.4 net GND
+label / power GND at 264.16,66.04 net GND
+label / power GND at 271.78,120.65 net GND
+label / power GND at 312.42,116.84 net GND
+label / power GND at 320.04,34.29 net GND
+label / power GND at 320.04,74.93 net GND
+label / power GND at 368.3,34.29 net GND
+nc / at 22.86,68.58 pin U5 3
+nc / at 22.86,78.74 pin U5 7
+nc / at 22.86,116.84 pin U8 4
+nc / at 22.86,119.38 pin U8 5
+nc / at 22.86,121.92 pin U8 6
+nc / at 22.86,124.46 pin U8 7
+nc / at 71.12,27.94 pin U1 3
+nc / at 71.12,30.48 pin U1 4
+nc / at 71.12,33.02 pin U1 5
+nc / at 71.12,38.1 pin U1 7
+nc / at 71.12,83.82 pin U7 3
+nc / at 71.12,86.36 pin U7 4
+nc / at 71.12,114.3 pin U9 3
+nc / at 71.12,116.84 pin U9 4
+nc / at 71.12,119.38 pin U9 5
+nc / at 71.12,124.46 pin U9 7
+nc / at 167.64,114.3 pin U10 3
+nc / at 167.64,124.46 pin U10 7
+nc / at 215.9,30.48 pin U3 4
+nc / at 215.9,33.02 pin U3 5
+nc / at 215.9,38.1 pin U3 7
+nc / at 215.9,68.58 pin U6 3
+nc / at 215.9,71.12 pin U6 4
+nc / at 215.9,73.66 pin U6 5
+nc / at 215.9,78.74 pin U6 7
+nc / at 215.9,129.54 pin U12 3
+nc / at 215.9,132.08 pin U12 4
+nc / at 264.16,30.48 pin U4 4
+nc / at 264.16,33.02 pin U4 5
+nc / at 264.16,38.1 pin U4 7
+net +3V3 class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net +5V kind power
+net /CLK5 class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /CLK5 kind named
+net /CLK5_OUT class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /CLK5_OUT kind named
+net /CLK10 class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /CLK10 kind named
+net /CLK10_OUT class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /CLK10_OUT kind named
+net /DIO5 class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /DIO5 kind named
+net /DIO5_OUT class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /DIO5_OUT kind named
+net /DIO10 class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /DIO10 kind named
+net /DIO10_OUT class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /DIO10_OUT kind named
+net /EN_A class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /EN_A kind named
+net /EN_B class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /EN_B kind named
+net /RST3 class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /RST3 kind named
+net /RST4 class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /RST4 kind named
+net /RST8 class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /RST8 kind named
+net /SW5_OFF class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /SW5_OFF kind named
+net /SW10_OFF class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /SW10_OFF kind named
+net /VDD_A class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /VDD_A kind named
+net /VDD_B class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net /VDD_B kind named
+net GND class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA1-Pad7) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U1-PA1-Pad7) kind unconnected
+net unconnected-(U1-SWCLK-Pad5) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U1-SWCLK-Pad5) kind unconnected
+net unconnected-(U1-SWDIO-Pad4) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U1-SWDIO-Pad4) kind unconnected
+net unconnected-(U1-~{RESET}-Pad3) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U1-~{RESET}-Pad3) kind unconnected
+net unconnected-(U3-PA1-Pad7) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U3-PA1-Pad7) kind unconnected
+net unconnected-(U3-SWCLK-Pad5) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U3-SWCLK-Pad5) kind unconnected
+net unconnected-(U3-SWDIO-Pad4) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U3-SWDIO-Pad4) kind unconnected
+net unconnected-(U4-PA1-Pad7) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U4-PA1-Pad7) kind unconnected
+net unconnected-(U4-SWCLK-Pad5) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U4-SWCLK-Pad5) kind unconnected
+net unconnected-(U4-SWDIO-Pad4) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U4-SWDIO-Pad4) kind unconnected
+net unconnected-(U5-PA1-Pad7) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U5-PA1-Pad7) kind unconnected
+net unconnected-(U5-~{RESET}-Pad3) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U5-~{RESET}-Pad3) kind unconnected
+net unconnected-(U6-PA1-Pad7) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-PA1-Pad7) kind unconnected
+net unconnected-(U6-SWCLK-Pad5) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-SWCLK-Pad5) kind unconnected
+net unconnected-(U6-SWDIO-Pad4) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-SWDIO-Pad4) kind unconnected
+net unconnected-(U6-~{RESET}-Pad3) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U6-~{RESET}-Pad3) kind unconnected
+net unconnected-(U7-2D+-Pad3) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U7-2D+-Pad3) kind unconnected
+net unconnected-(U7-2D--Pad4) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U7-2D--Pad4) kind unconnected
+net unconnected-(U8-PA0-Pad6) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U8-PA0-Pad6) kind unconnected
+net unconnected-(U8-PA1-Pad7) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U8-PA1-Pad7) kind unconnected
+net unconnected-(U8-SWCLK-Pad5) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U8-SWCLK-Pad5) kind unconnected
+net unconnected-(U8-SWDIO-Pad4) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U8-SWDIO-Pad4) kind unconnected
+net unconnected-(U9-PA1-Pad7) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U9-PA1-Pad7) kind unconnected
+net unconnected-(U9-SWCLK-Pad5) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U9-SWCLK-Pad5) kind unconnected
+net unconnected-(U9-SWDIO-Pad4) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U9-SWDIO-Pad4) kind unconnected
+net unconnected-(U9-~{RESET}-Pad3) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U9-~{RESET}-Pad3) kind unconnected
+net unconnected-(U10-PA1-Pad7) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U10-PA1-Pad7) kind unconnected
+net unconnected-(U10-~{RESET}-Pad3) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U10-~{RESET}-Pad3) kind unconnected
+net unconnected-(U12-2D+-Pad3) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U12-2D+-Pad3) kind unconnected
+net unconnected-(U12-2D--Pad4) class = Default @ sch logic-5_waiting_controllers.kicad_sch note "effective net class"
+net unconnected-(U12-2D--Pad4) kind unconnected
+part J1 field Value = Conn_01x03 @ sch logic-5_waiting_controllers.kicad_sch
+part J1 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part J1 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part J1 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part J1 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part J1 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J1 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000001 line 131 at 30.48,30.48 rot 0
+part J1 value = text Conn_01x03 @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x04 @ sch logic-5_waiting_controllers.kicad_sch
+part J2 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part J2 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part J2 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part J2 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000137 line 417 at 175.26,71.12 rot 0
+part J2 value = text Conn_01x04 @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part J3 field Value = Conn_01x04 @ sch logic-5_waiting_controllers.kicad_sch
+part J3 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part J3 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part J3 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part J3 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part J3 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J3 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000274 line 699 at 320.04,116.84 rot 0
+part J3 value = text Conn_01x04 @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part R1 field Value = 100k @ sch logic-5_waiting_controllers.kicad_sch
+part R1 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part R1 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part R1 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R1 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000038 line 213 at 175.26,30.48 rot 0
+part R1 value = text 100k @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch logic-5_waiting_controllers.kicad_sch
+part R2 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part R2 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part R2 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R2 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000078 line 293 at 320.04,30.48 rot 0
+part R2 value = text 10k @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch logic-5_waiting_controllers.kicad_sch
+part R3 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part R3 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part R3 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R3 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000084 line 309 at 368.3,30.48 rot 0
+part R3 value = text 10k @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch logic-5_waiting_controllers.kicad_sch
+part R4 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part R4 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part R4 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R4 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000131 line 401 at 127,71.12 rot 0
+part R4 value = text 10k @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part R5 field Value = 100k @ sch logic-5_waiting_controllers.kicad_sch
+part R5 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part R5 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part R5 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R5 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R5 lib Device:R sheet / symbol Device:R
+part R5 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000175 line 495 at 320.04,71.12 rot 0
+part R5 value = text 100k @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part R6 field Value = 10k @ sch logic-5_waiting_controllers.kicad_sch
+part R6 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part R6 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part R6 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R6 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R6 lib Device:R sheet / symbol Device:R
+part R6 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000221 line 591 at 127,116.84 rot 0
+part R6 value = text 10k @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part R7 field Value = 10k @ sch logic-5_waiting_controllers.kicad_sch
+part R7 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part R7 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part R7 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R7 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part R7 lib Device:R sheet / symbol Device:R
+part R7 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000268 line 683 at 271.78,116.84 rot 0
+part R7 value = text 10k @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part SW1 field Value = SW_Push @ sch logic-5_waiting_controllers.kicad_sch
+part SW1 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part SW1 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part SW1 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part SW1 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part SW1 lib Switch:SW_Push sheet / symbol Switch:SW_Push
+part SW1 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000181 line 511 at 368.3,71.12 rot 0
+part SW1 value = text SW_Push @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U1 field Value = MCU_RST @ sch logic-5_waiting_controllers.kicad_sch
+part U1 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U1 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U1 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U1 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U1 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U1 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000011 line 161 at 78.74,30.48 rot 0
+part U1 value = text MCU_RST @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U2 field Value = LDO_Test @ sch logic-5_waiting_controllers.kicad_sch
+part U2 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U2 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U2 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U2 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U2 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U2 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000027 line 187 at 127,30.48 rot 0
+part U2 value = text LDO_Test @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U3 field Value = MCU_RST @ sch logic-5_waiting_controllers.kicad_sch
+part U3 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U3 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U3 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U3 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U3 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U3 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000044 line 229 at 223.52,30.48 rot 0
+part U3 value = text MCU_RST @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U4 field Value = MCU_RST @ sch logic-5_waiting_controllers.kicad_sch
+part U4 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U4 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U4 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U4 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U4 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U4 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000061 line 261 at 271.78,30.48 rot 0
+part U4 value = text MCU_RST @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U5 field Value = MCU_RST @ sch logic-5_waiting_controllers.kicad_sch
+part U5 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U5 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U5 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U5 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U5 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U5 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000090 line 325 at 30.48,71.12 rot 0
+part U5 value = text MCU_RST @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U6 field Value = MCU_RST @ sch logic-5_waiting_controllers.kicad_sch
+part U6 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U6 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U6 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U6 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U6 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U6 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000148 line 443 at 223.52,71.12 rot 0
+part U6 value = text MCU_RST @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U7 field Value = TS3USB221ARSER @ sch logic-5_waiting_controllers.kicad_sch
+part U7 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U7 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U7 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U7 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U7 lib Analog_Switch:TS3USB221A sheet / symbol Analog_Switch:TS3USB221A
+part U7 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000107 line 357 at 78.74,71.12 rot 0
+part U7 value = text TS3USB221ARSER @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U8 field Value = MCU_RST @ sch logic-5_waiting_controllers.kicad_sch
+part U8 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U8 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U8 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U8 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U8 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U8 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000187 line 527 at 30.48,116.84 rot 0
+part U8 value = text MCU_RST @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U9 field Value = MCU_RST @ sch logic-5_waiting_controllers.kicad_sch
+part U9 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U9 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U9 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U9 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U9 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U9 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000204 line 559 at 78.74,116.84 rot 0
+part U9 value = text MCU_RST @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U10 field Value = MCU_RST @ sch logic-5_waiting_controllers.kicad_sch
+part U10 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U10 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U10 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U10 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U10 lib MCU_Fixture:MCU_RST sheet / symbol MCU_Fixture:MCU_RST
+part U10 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000227 line 607 at 175.26,116.84 rot 0
+part U10 value = text MCU_RST @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U11 field Value = LDO_Test @ sch logic-5_waiting_controllers.kicad_sch
+part U11 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U11 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U11 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U11 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U11 lib Regulator_Linear:LDO_Test sheet / symbol Regulator_Linear:LDO_Test
+part U11 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000164 line 469 at 271.78,71.12 rot 0
+part U11 value = text LDO_Test @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+part U12 field Value = TS3USB221ARSER @ sch logic-5_waiting_controllers.kicad_sch
+part U12 flag dnp = no @ sch logic-5_waiting_controllers.kicad_sch
+part U12 flag exclude_from_sim = no @ sch logic-5_waiting_controllers.kicad_sch
+part U12 flag in_bom = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U12 flag on_board = yes @ sch logic-5_waiting_controllers.kicad_sch
+part U12 lib Analog_Switch:TS3USB221A sheet / symbol Analog_Switch:TS3USB221A
+part U12 unit 1 sheet / uuid 547f9c71-0000-4000-8000-000000000244 line 639 at 223.52,116.84 rot 0
+part U12 value = text TS3USB221ARSER @ sch logic-5_waiting_controllers.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin J1 2 name Pin_2 unit 1 net GND
+pin J1 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin J1 3 name Pin_3 unit 1 net +3V3
+pin J1 3 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +3V3
+pin J2 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /DIO5_OUT
+pin J2 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /CLK5_OUT
+pin J2 3 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin J2 4 name Pin_4 unit 1 net GND
+pin J2 4 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +3V3
+pin J3 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /DIO10_OUT
+pin J3 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin J3 3 name Pin_3 unit 1 net /CLK10_OUT
+pin J3 3 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin J3 4 name Pin_4 unit 1 net GND
+pin J3 4 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R1 1 name "" unit 1 net /EN_A
+pin R1 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R2 1 name "" unit 1 net /RST3
+pin R2 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R2 2 name "" unit 1 net GND
+pin R2 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R3 1 name "" unit 1 net /RST4
+pin R3 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R3 2 name "" unit 1 net GND
+pin R3 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R4 1 name "" unit 1 net +3V3
+pin R4 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R4 2 name "" unit 1 net /SW5_OFF
+pin R4 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R5 1 name "" unit 1 net /EN_B
+pin R5 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R5 2 name "" unit 1 net GND
+pin R5 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R6 1 name "" unit 1 net /RST8
+pin R6 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R6 2 name "" unit 1 net GND
+pin R6 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R7 1 name "" unit 1 net /SW10_OFF
+pin R7 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin R7 2 name "" unit 1 net GND
+pin R7 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin SW1 1 name 1 unit 1 net +5V
+pin SW1 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin SW1 2 name 2 unit 1 net /EN_B
+pin SW1 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U1 1 name VDD unit 1 net /VDD_A
+pin U1 1 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U1 2 name VSS unit 1 net GND
+pin U1 2 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U1 3 name ~{RESET} unit 1 nc net unconnected-(U1-~{RESET}-Pad3)
+pin U1 3 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U1 4 name SWDIO unit 1 nc net unconnected-(U1-SWDIO-Pad4)
+pin U1 4 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U1 5 name SWCLK unit 1 nc net unconnected-(U1-SWCLK-Pad5)
+pin U1 5 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U1 6 name PA0 unit 1 net /EN_A
+pin U1 6 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U1 7 name PA1 unit 1 nc net unconnected-(U1-PA1-Pad7)
+pin U1 7 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U2 1 name VIN unit 1 net +5V
+pin U2 1 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U2 2 name GND unit 1 net GND
+pin U2 2 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U2 3 name EN unit 1 net /EN_A
+pin U2 3 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U2 5 name VOUT unit 1 net /VDD_A
+pin U2 5 type = power_out @ sch logic-5_waiting_controllers.kicad_sch
+pin U3 1 name VDD unit 1 net +3V3
+pin U3 1 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U3 2 name VSS unit 1 net GND
+pin U3 2 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U3 3 name ~{RESET} unit 1 net /RST3
+pin U3 3 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U3 4 name SWDIO unit 1 nc net unconnected-(U3-SWDIO-Pad4)
+pin U3 4 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U3 5 name SWCLK unit 1 nc net unconnected-(U3-SWCLK-Pad5)
+pin U3 5 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U3 6 name PA0 unit 1 net /RST4
+pin U3 6 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U3 7 name PA1 unit 1 nc net unconnected-(U3-PA1-Pad7)
+pin U3 7 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U4 1 name VDD unit 1 net +3V3
+pin U4 1 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U4 2 name VSS unit 1 net GND
+pin U4 2 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U4 3 name ~{RESET} unit 1 net /RST4
+pin U4 3 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U4 4 name SWDIO unit 1 nc net unconnected-(U4-SWDIO-Pad4)
+pin U4 4 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U4 5 name SWCLK unit 1 nc net unconnected-(U4-SWCLK-Pad5)
+pin U4 5 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U4 6 name PA0 unit 1 net /RST3
+pin U4 6 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U4 7 name PA1 unit 1 nc net unconnected-(U4-PA1-Pad7)
+pin U4 7 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U5 1 name VDD unit 1 net +3V3
+pin U5 1 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U5 2 name VSS unit 1 net GND
+pin U5 2 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U5 3 name ~{RESET} unit 1 nc net unconnected-(U5-~{RESET}-Pad3)
+pin U5 3 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U5 4 name SWDIO unit 1 net /DIO5
+pin U5 4 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U5 5 name SWCLK unit 1 net /CLK5
+pin U5 5 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U5 6 name PA0 unit 1 net /SW5_OFF
+pin U5 6 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U5 7 name PA1 unit 1 nc net unconnected-(U5-PA1-Pad7)
+pin U5 7 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U6 1 name VDD unit 1 net /VDD_B
+pin U6 1 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U6 2 name VSS unit 1 net GND
+pin U6 2 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U6 3 name ~{RESET} unit 1 nc net unconnected-(U6-~{RESET}-Pad3)
+pin U6 3 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U6 4 name SWDIO unit 1 nc net unconnected-(U6-SWDIO-Pad4)
+pin U6 4 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U6 5 name SWCLK unit 1 nc net unconnected-(U6-SWCLK-Pad5)
+pin U6 5 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U6 6 name PA0 unit 1 net /EN_B
+pin U6 6 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U6 7 name PA1 unit 1 nc net unconnected-(U6-PA1-Pad7)
+pin U6 7 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U7 1 name 1D+ unit 1 net /DIO5_OUT
+pin U7 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U7 2 name 1D- unit 1 net /CLK5_OUT
+pin U7 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U7 3 name 2D+ unit 1 nc net unconnected-(U7-2D+-Pad3)
+pin U7 3 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U7 4 name 2D- unit 1 nc net unconnected-(U7-2D--Pad4)
+pin U7 4 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U7 5 name GND unit 1 net GND
+pin U7 5 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U7 6 name ~{OE} unit 1 net /SW5_OFF
+pin U7 6 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U7 7 name D+ unit 1 net /DIO5
+pin U7 7 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U7 8 name D- unit 1 net /CLK5
+pin U7 8 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U7 9 name S unit 1 net GND
+pin U7 9 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U7 10 name VCC unit 1 net +3V3
+pin U7 10 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U8 1 name VDD unit 1 net +3V3
+pin U8 1 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U8 2 name VSS unit 1 net GND
+pin U8 2 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U8 3 name ~{RESET} unit 1 net /RST8
+pin U8 3 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U8 4 name SWDIO unit 1 nc net unconnected-(U8-SWDIO-Pad4)
+pin U8 4 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U8 5 name SWCLK unit 1 nc net unconnected-(U8-SWCLK-Pad5)
+pin U8 5 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U8 6 name PA0 unit 1 nc net unconnected-(U8-PA0-Pad6)
+pin U8 6 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U8 7 name PA1 unit 1 nc net unconnected-(U8-PA1-Pad7)
+pin U8 7 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U9 1 name VDD unit 1 net +3V3
+pin U9 1 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U9 2 name VSS unit 1 net GND
+pin U9 2 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U9 3 name ~{RESET} unit 1 nc net unconnected-(U9-~{RESET}-Pad3)
+pin U9 3 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U9 4 name SWDIO unit 1 nc net unconnected-(U9-SWDIO-Pad4)
+pin U9 4 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U9 5 name SWCLK unit 1 nc net unconnected-(U9-SWCLK-Pad5)
+pin U9 5 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U9 6 name PA0 unit 1 net /RST8
+pin U9 6 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U9 7 name PA1 unit 1 nc net unconnected-(U9-PA1-Pad7)
+pin U9 7 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U10 1 name VDD unit 1 net +3V3
+pin U10 1 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U10 2 name VSS unit 1 net GND
+pin U10 2 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U10 3 name ~{RESET} unit 1 nc net unconnected-(U10-~{RESET}-Pad3)
+pin U10 3 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U10 4 name SWDIO unit 1 net /DIO10
+pin U10 4 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U10 5 name SWCLK unit 1 net /CLK10
+pin U10 5 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U10 6 name PA0 unit 1 net /SW10_OFF
+pin U10 6 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U10 7 name PA1 unit 1 nc net unconnected-(U10-PA1-Pad7)
+pin U10 7 type = bidirectional @ sch logic-5_waiting_controllers.kicad_sch
+pin U11 1 name VIN unit 1 net +5V
+pin U11 1 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U11 2 name GND unit 1 net GND
+pin U11 2 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U11 3 name EN unit 1 net /EN_B
+pin U11 3 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U11 5 name VOUT unit 1 net /VDD_B
+pin U11 5 type = power_out @ sch logic-5_waiting_controllers.kicad_sch
+pin U12 1 name 1D+ unit 1 net /DIO10_OUT
+pin U12 1 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U12 2 name 1D- unit 1 net /CLK10_OUT
+pin U12 2 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U12 3 name 2D+ unit 1 nc net unconnected-(U12-2D+-Pad3)
+pin U12 3 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U12 4 name 2D- unit 1 nc net unconnected-(U12-2D--Pad4)
+pin U12 4 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U12 5 name GND unit 1 net GND
+pin U12 5 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+pin U12 6 name ~{OE} unit 1 net /SW10_OFF
+pin U12 6 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U12 7 name D+ unit 1 net /DIO10
+pin U12 7 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U12 8 name D- unit 1 net /CLK10
+pin U12 8 type = passive @ sch logic-5_waiting_controllers.kicad_sch
+pin U12 9 name S unit 1 net GND
+pin U12 9 type = input @ sch logic-5_waiting_controllers.kicad_sch
+pin U12 10 name VCC unit 1 net +3V3
+pin U12 10 type = power_in @ sch logic-5_waiting_controllers.kicad_sch
+sheet / name "" file logic-5_waiting_controllers.kicad_sch uuid /
+source file logic-5_waiting_controllers.kicad_sch
+source tool kicad
+source version 8.0
+symbol Analog_Switch:TS3USB221A description "USB 2.0 1:2 switch"
+symbol Analog_Switch:TS3USB221A field Description "USB 2.0 1:2 switch"
+symbol Analog_Switch:TS3USB221A field Reference U
+symbol Analog_Switch:TS3USB221A field Value TS3USB221A
+symbol Analog_Switch:TS3USB221A hash d7148faae2ce8a0d
+symbol Analog_Switch:TS3USB221A pin 1 unit 1 body 1 name 1D+ type passive style line
+symbol Analog_Switch:TS3USB221A pin 2 unit 1 body 1 name 1D- type passive style line
+symbol Analog_Switch:TS3USB221A pin 3 unit 1 body 1 name 2D+ type passive style line
+symbol Analog_Switch:TS3USB221A pin 4 unit 1 body 1 name 2D- type passive style line
+symbol Analog_Switch:TS3USB221A pin 5 unit 1 body 1 name GND type power_in style line
+symbol Analog_Switch:TS3USB221A pin 6 unit 1 body 1 name ~{OE} type input style line
+symbol Analog_Switch:TS3USB221A pin 7 unit 1 body 1 name D+ type passive style line
+symbol Analog_Switch:TS3USB221A pin 8 unit 1 body 1 name D- type passive style line
+symbol Analog_Switch:TS3USB221A pin 9 unit 1 body 1 name S type input style line
+symbol Analog_Switch:TS3USB221A pin 10 unit 1 body 1 name VCC type power_in style line
+symbol Analog_Switch:TS3USB221A units 1
+symbol Connector_Generic:Conn_01x03 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Reference J
+symbol Connector_Generic:Conn_01x03 field Value Conn_01x03
+symbol Connector_Generic:Conn_01x03 hash 413aba5a4e317b82
+symbol Connector_Generic:Conn_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x03 units 1
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 21d40971f7ca9c14
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol MCU_Fixture:MCU_RST description "Fixture microcontroller with reset and debug pins"
+symbol MCU_Fixture:MCU_RST field Description "Fixture microcontroller with reset and debug pins"
+symbol MCU_Fixture:MCU_RST field Reference U
+symbol MCU_Fixture:MCU_RST field Value MCU_RST
+symbol MCU_Fixture:MCU_RST hash 51ac615e61629212
+symbol MCU_Fixture:MCU_RST pin 1 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:MCU_RST pin 2 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:MCU_RST pin 3 unit 1 body 1 name ~{RESET} type input style line
+symbol MCU_Fixture:MCU_RST pin 4 unit 1 body 1 name SWDIO type bidirectional style line
+symbol MCU_Fixture:MCU_RST pin 5 unit 1 body 1 name SWCLK type bidirectional style line
+symbol MCU_Fixture:MCU_RST pin 6 unit 1 body 1 name PA0 type bidirectional style line
+symbol MCU_Fixture:MCU_RST pin 7 unit 1 body 1 name PA1 type bidirectional style line
+symbol MCU_Fixture:MCU_RST units 1
+symbol Regulator_Linear:LDO_Test description "Linear regulator with enable"
+symbol Regulator_Linear:LDO_Test field Description "Linear regulator with enable"
+symbol Regulator_Linear:LDO_Test field Reference U
+symbol Regulator_Linear:LDO_Test field Value LDO_Test
+symbol Regulator_Linear:LDO_Test hash ddf7a8c5ce9565fe
+symbol Regulator_Linear:LDO_Test pin 1 unit 1 body 1 name VIN type power_in style line
+symbol Regulator_Linear:LDO_Test pin 2 unit 1 body 1 name GND type power_in style line
+symbol Regulator_Linear:LDO_Test pin 3 unit 1 body 1 name EN type input style line
+symbol Regulator_Linear:LDO_Test pin 5 unit 1 body 1 name VOUT type power_out style line
+symbol Regulator_Linear:LDO_Test units 1
+symbol Switch:SW_Push description "Push button switch"
+symbol Switch:SW_Push field Description "Push button switch"
+symbol Switch:SW_Push field Reference SW
+symbol Switch:SW_Push field Value SW_Push
+symbol Switch:SW_Push hash 2554083f271494f6
+symbol Switch:SW_Push pin 1 unit 1 body 1 name 1 type passive style line
+symbol Switch:SW_Push pin 2 unit 1 body 1 name 2 type passive style line
+symbol Switch:SW_Push units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

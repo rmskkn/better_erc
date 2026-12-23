@@ -37,7 +37,7 @@ References used throughout:
 | [`USB-9` CC1 and CC2 tied together on a receptacle: orientation detection and PD are gone, and a cable's VCONN lands on the device](usb-9.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-10` Plug or captive cable with Rd on both CC pins: one is CC, the other is VCONN](usb-10.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-11` Type-C receptacle with USB 2.0 wired to one orientation only: A6/B6 and A7/B7 must be joined](usb-11.md) | error | <span class="berc-dot berc-done">●</span> done |
-| [`USB-12` Self-powered USB device without VBUS detection: it must not pull D+ up before VBUS is there](usb-12.md) | warning | <span class="berc-dot berc-planned">○</span> planned |
+| [`USB-12` Self-powered USB device without VBUS detection: it must not pull D+ up before VBUS is there](usb-12.md) | warning | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`USB-13` VBUS straight into a sense pin above its rating: a PD-capable VBUS reaches 20 V, a divider is needed](usb-13.md) | error | <span class="berc-dot berc-done">●</span> done |
 | [`USB-14` USB hub configuration straps and upstream VBUS detect not wired per its datasheet (non-removable ports, self/bus powered)](usb-14.md) | error | <span class="berc-dot berc-in-progress">◐</span> in progress |
 | [`USB-15` USB 3 SuperSpeed pairs on a Type-C receptacle without an orientation mux (or a PHY that handles both orientations)](usb-15.md) | error | <span class="berc-dot berc-done">●</span> done |

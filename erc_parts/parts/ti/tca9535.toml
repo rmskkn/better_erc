@@ -6,6 +6,7 @@ name = "TCA9535"
 match = ["TCA9535*"]
 
 [part.figures]
+power_off_volts = { max = 0.7, doc = "SCPS201F table 7-2 p. 29, 50 mV below the lowest VPORF of 0.75 V" }
 vin = { min = 1.65, max = 5.5, doc = "SCPS201F table 5.3 p. 6" }
 vin_abs_max = { max = 6.0, doc = "SCPS201F table 5.1 p. 5" }
 

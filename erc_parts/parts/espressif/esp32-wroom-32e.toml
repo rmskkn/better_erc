@@ -37,3 +37,8 @@ names = ["IO5"]
 pull = { side = "up", doc = "ESP32-WROOM-32E table 4 p. 13" }
 strap = {}
 doc = "ESP32-WROOM-32E table 4 p. 13, table 3 p. 12"
+
+[[part.rom_interface]]
+name = "UART0"
+pins = ["TXD0", "RXD0"]
+doc = "ESP32-WROOM-32E table 3 p. 12, table 6 p. 14"

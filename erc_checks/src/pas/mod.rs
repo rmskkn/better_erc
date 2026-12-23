@@ -4,7 +4,7 @@
 mod pas_1;
 mod pas_10;
 mod pas_11;
-mod pas_12;
+pub(crate) mod pas_12;
 mod pas_13;
 mod pas_14;
 mod pas_15;
@@ -24,6 +24,8 @@ mod pas_28;
 mod pas_29;
 mod pas_3;
 mod pas_30;
+mod pas_31;
+mod pas_32;
 mod pas_34;
 mod pas_35;
 mod pas_36;

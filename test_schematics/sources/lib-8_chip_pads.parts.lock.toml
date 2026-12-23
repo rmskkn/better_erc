@@ -1,0 +1,13 @@
+# The parts snapshot of lib-8_chip_pads.kicad_sch: R7's MPN, whose case its footprint's name does not give
+version = 1
+source = "file parts.toml"
+keys = ["case_eia"]
+unknown_keys = []
+
+[[part]]
+mpn = "RES-0603"
+match = "found"
+missing = []
+facts = [
+    { key = "case_eia", text = "0603", source = "manual", rank = 100, at = "2026-12-23T00:00:00Z" },
+]

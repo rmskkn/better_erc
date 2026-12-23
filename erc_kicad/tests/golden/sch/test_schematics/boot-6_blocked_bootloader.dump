@@ -1,0 +1,946 @@
+board boot-6_blocked_bootloader
+label / local DN1_N at 22.86,60.96 net /DN1_N
+label / local DN1_N at 71.12,43.18 net /DN1_N
+label / local DN1_P at 22.86,63.5 net /DN1_P
+label / local DN1_P at 71.12,40.64 net /DN1_P
+label / local DN3_N at 22.86,129.54 net /DN3_N
+label / local DN3_N at 71.12,111.76 net /DN3_N
+label / local DN3_P at 22.86,132.08 net /DN3_P
+label / local DN3_P at 71.12,109.22 net /DN3_P
+label / local DN4_N at 215.9,129.54 net /DN4_N
+label / local DN4_N at 264.16,111.76 net /DN4_N
+label / local DN4_P at 215.9,132.08 net /DN4_P
+label / local DN4_P at 264.16,109.22 net /DN4_P
+label / local HUB1_RST at 22.86,27.94 net /HUB1_RST
+label / local HUB1_RST at 71.12,27.94 net /HUB1_RST
+label / local HUB1_RST at 127,26.67 net /HUB1_RST
+label / local HUB3_RST at 22.86,96.52 net /HUB3_RST
+label / local HUB3_RST at 71.12,96.52 net /HUB3_RST
+label / local HUB3_RST at 127,102.87 net /HUB3_RST
+label / local HUB4_RST at 215.9,96.52 net /HUB4_RST
+label / local HUB4_RST at 264.16,96.52 net /HUB4_RST
+label / local HUB4_RST at 320.04,95.25 net /HUB4_RST
+label / local MUX_N at 215.9,60.96 net /MUX_N
+label / local MUX_N at 264.16,35.56 net /MUX_N
+label / local MUX_P at 215.9,63.5 net /MUX_P
+label / local MUX_P at 264.16,33.02 net /MUX_P
+label / local SW_OFF at 215.9,27.94 net /SW_OFF
+label / local SW_OFF at 264.16,30.48 net /SW_OFF
+label / local SW_OFF at 320.04,34.29 net /SW_OFF
+label / local UART_RX at 22.86,162.56 net /UART_RX
+label / local UART_RX at 215.9,101.6 net /UART_RX
+label / local UART_TX at 22.86,160.02 net /UART_TX
+label / local UART_TX at 215.9,99.06 net /UART_TX
+label / local UP1_N at 71.12,38.1 net /UP1_N
+label / local UP1_N at 167.64,25.4 net /UP1_N
+label / local UP1_P at 71.12,35.56 net /UP1_P
+label / local UP1_P at 167.64,27.94 net /UP1_P
+label / local UP2_N at 264.16,40.64 net /UP2_N
+label / local UP2_N at 360.68,25.4 net /UP2_N
+label / local UP2_P at 264.16,38.1 net /UP2_P
+label / local UP2_P at 360.68,27.94 net /UP2_P
+label / local UP3_N at 71.12,106.68 net /UP3_N
+label / local UP3_N at 167.64,93.98 net /UP3_N
+label / local UP3_P at 71.12,104.14 net /UP3_P
+label / local UP3_P at 167.64,96.52 net /UP3_P
+label / local UP4_N at 264.16,106.68 net /UP4_N
+label / local UP4_N at 360.68,93.98 net /UP4_N
+label / local UP4_P at 264.16,104.14 net /UP4_P
+label / local UP4_P at 360.68,96.52 net /UP4_P
+label / local UP5_N at 71.12,198.12 net /UP5_N
+label / local UP5_N at 119.38,162.56 net /UP5_N
+label / local UP5_P at 71.12,200.66 net /UP5_P
+label / local UP5_P at 119.38,165.1 net /UP5_P
+label / power +3V3 at 22.86,22.86 net +3V3
+label / power +3V3 at 22.86,91.44 net +3V3
+label / power +3V3 at 71.12,22.86 net +3V3
+label / power +3V3 at 71.12,91.44 net +3V3
+label / power +3V3 at 71.12,160.02 net +3V3
+label / power +3V3 at 127,95.25 net +3V3
+label / power +3V3 at 215.9,22.86 net +3V3
+label / power +3V3 at 215.9,91.44 net +3V3
+label / power +3V3 at 264.16,22.86 net +3V3
+label / power +3V3 at 264.16,91.44 net +3V3
+label / power +3V3 at 320.04,26.67 net +3V3
+label / power +5V at 119.38,160.02 net +5V
+label / power +5V at 167.64,22.86 net +5V
+label / power +5V at 167.64,91.44 net +5V
+label / power +5V at 360.68,22.86 net +5V
+label / power +5V at 360.68,91.44 net +5V
+label / power GND at 22.86,25.4 net GND
+label / power GND at 22.86,93.98 net GND
+label / power GND at 22.86,165.1 net GND
+label / power GND at 71.12,25.4 net GND
+label / power GND at 71.12,30.48 net GND
+label / power GND at 71.12,33.02 net GND
+label / power GND at 71.12,93.98 net GND
+label / power GND at 71.12,99.06 net GND
+label / power GND at 71.12,101.6 net GND
+label / power GND at 71.12,162.56 net GND
+label / power GND at 119.38,167.64 net GND
+label / power GND at 127,34.29 net GND
+label / power GND at 167.64,30.48 net GND
+label / power GND at 167.64,99.06 net GND
+label / power GND at 215.9,25.4 net GND
+label / power GND at 215.9,93.98 net GND
+label / power GND at 264.16,25.4 net GND
+label / power GND at 264.16,27.94 net GND
+label / power GND at 264.16,93.98 net GND
+label / power GND at 264.16,99.06 net GND
+label / power GND at 264.16,101.6 net GND
+label / power GND at 320.04,102.87 net GND
+label / power GND at 360.68,30.48 net GND
+label / power GND at 360.68,99.06 net GND
+nc / at 22.86,30.48 pin U1 13
+nc / at 22.86,33.02 pin U1 14
+nc / at 22.86,35.56 pin U1 15
+nc / at 22.86,38.1 pin U1 16
+nc / at 22.86,40.64 pin U1 17
+nc / at 22.86,43.18 pin U1 18
+nc / at 22.86,45.72 pin U1 24
+nc / at 22.86,48.26 pin U1 25
+nc / at 22.86,50.8 pin U1 26
+nc / at 22.86,53.34 pin U1 27
+nc / at 22.86,55.88 pin U1 29
+nc / at 22.86,58.42 pin U1 32
+nc / at 22.86,66.04 pin U1 38
+nc / at 22.86,68.58 pin U1 39
+nc / at 22.86,99.06 pin U3 13
+nc / at 22.86,101.6 pin U3 14
+nc / at 22.86,104.14 pin U3 15
+nc / at 22.86,106.68 pin U3 16
+nc / at 22.86,109.22 pin U3 17
+nc / at 22.86,111.76 pin U3 18
+nc / at 22.86,114.3 pin U3 24
+nc / at 22.86,116.84 pin U3 25
+nc / at 22.86,119.38 pin U3 26
+nc / at 22.86,121.92 pin U3 27
+nc / at 22.86,124.46 pin U3 29
+nc / at 22.86,127 pin U3 32
+nc / at 22.86,134.62 pin U3 38
+nc / at 22.86,137.16 pin U3 39
+nc / at 71.12,165.1 pin U5 1
+nc / at 71.12,167.64 pin U5 13
+nc / at 71.12,170.18 pin U5 14
+nc / at 71.12,172.72 pin U5 15
+nc / at 71.12,175.26 pin U5 16
+nc / at 71.12,177.8 pin U5 17
+nc / at 71.12,180.34 pin U5 18
+nc / at 71.12,182.88 pin U5 24
+nc / at 71.12,185.42 pin U5 25
+nc / at 71.12,187.96 pin U5 26
+nc / at 71.12,190.5 pin U5 27
+nc / at 71.12,193.04 pin U5 29
+nc / at 71.12,195.58 pin U5 32
+nc / at 71.12,203.2 pin U5 38
+nc / at 71.12,205.74 pin U5 39
+nc / at 215.9,30.48 pin U2 13
+nc / at 215.9,33.02 pin U2 14
+nc / at 215.9,35.56 pin U2 15
+nc / at 215.9,38.1 pin U2 16
+nc / at 215.9,40.64 pin U2 17
+nc / at 215.9,43.18 pin U2 18
+nc / at 215.9,45.72 pin U2 24
+nc / at 215.9,48.26 pin U2 25
+nc / at 215.9,50.8 pin U2 26
+nc / at 215.9,53.34 pin U2 27
+nc / at 215.9,55.88 pin U2 29
+nc / at 215.9,58.42 pin U2 32
+nc / at 215.9,66.04 pin U2 38
+nc / at 215.9,68.58 pin U2 39
+nc / at 215.9,104.14 pin U4 15
+nc / at 215.9,106.68 pin U4 16
+nc / at 215.9,109.22 pin U4 17
+nc / at 215.9,111.76 pin U4 18
+nc / at 215.9,114.3 pin U4 24
+nc / at 215.9,116.84 pin U4 25
+nc / at 215.9,119.38 pin U4 26
+nc / at 215.9,121.92 pin U4 27
+nc / at 215.9,124.46 pin U4 29
+nc / at 215.9,127 pin U4 32
+nc / at 215.9,134.62 pin U4 38
+nc / at 215.9,137.16 pin U4 39
+nc / at 264.16,43.18 pin U7 3
+nc / at 264.16,45.72 pin U7 4
+net +3V3 class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net +3V3 kind power
+net +5V class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net +5V kind power
+net /DN1_N class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /DN1_N kind named
+net /DN1_P class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /DN1_P kind named
+net /DN3_N class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /DN3_N kind named
+net /DN3_P class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /DN3_P kind named
+net /DN4_N class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /DN4_N kind named
+net /DN4_P class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /DN4_P kind named
+net /HUB1_RST class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /HUB1_RST kind named
+net /HUB3_RST class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /HUB3_RST kind named
+net /HUB4_RST class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /HUB4_RST kind named
+net /MUX_N class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /MUX_N kind named
+net /MUX_P class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /MUX_P kind named
+net /SW_OFF class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /SW_OFF kind named
+net /UART_RX class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UART_RX kind named
+net /UART_TX class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UART_TX kind named
+net /UP1_N class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UP1_N kind named
+net /UP1_P class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UP1_P kind named
+net /UP2_N class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UP2_N kind named
+net /UP2_P class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UP2_P kind named
+net /UP3_N class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UP3_N kind named
+net /UP3_P class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UP3_P kind named
+net /UP4_N class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UP4_N kind named
+net /UP4_P class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UP4_P kind named
+net /UP5_N class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UP5_N kind named
+net /UP5_P class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net /UP5_P kind named
+net GND class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net GND kind power
+net unconnected-(U1-PA2-Pad13) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PA2-Pad13) kind unconnected
+net unconnected-(U1-PA3-Pad14) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PA3-Pad14) kind unconnected
+net unconnected-(U1-PA4-Pad15) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PA4-Pad15) kind unconnected
+net unconnected-(U1-PA5-Pad16) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PA5-Pad16) kind unconnected
+net unconnected-(U1-PA6-Pad17) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PA6-Pad17) kind unconnected
+net unconnected-(U1-PA7-Pad18) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PA7-Pad18) kind unconnected
+net unconnected-(U1-PA9-Pad29) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PA9-Pad29) kind unconnected
+net unconnected-(U1-PA10-Pad32) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PA10-Pad32) kind unconnected
+net unconnected-(U1-PB12-Pad24) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PB12-Pad24) kind unconnected
+net unconnected-(U1-PB13-Pad25) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PB13-Pad25) kind unconnected
+net unconnected-(U1-PB14-Pad26) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PB14-Pad26) kind unconnected
+net unconnected-(U1-PB15-Pad27) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PB15-Pad27) kind unconnected
+net unconnected-(U1-PD0-Pad38) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PD0-Pad38) kind unconnected
+net unconnected-(U1-PD1-Pad39) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U1-PD1-Pad39) kind unconnected
+net unconnected-(U2-PA2-Pad13) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PA2-Pad13) kind unconnected
+net unconnected-(U2-PA3-Pad14) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PA3-Pad14) kind unconnected
+net unconnected-(U2-PA4-Pad15) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PA4-Pad15) kind unconnected
+net unconnected-(U2-PA5-Pad16) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PA5-Pad16) kind unconnected
+net unconnected-(U2-PA6-Pad17) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PA6-Pad17) kind unconnected
+net unconnected-(U2-PA7-Pad18) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PA7-Pad18) kind unconnected
+net unconnected-(U2-PA9-Pad29) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PA9-Pad29) kind unconnected
+net unconnected-(U2-PA10-Pad32) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PA10-Pad32) kind unconnected
+net unconnected-(U2-PB12-Pad24) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PB12-Pad24) kind unconnected
+net unconnected-(U2-PB13-Pad25) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PB13-Pad25) kind unconnected
+net unconnected-(U2-PB14-Pad26) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PB14-Pad26) kind unconnected
+net unconnected-(U2-PB15-Pad27) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PB15-Pad27) kind unconnected
+net unconnected-(U2-PD0-Pad38) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PD0-Pad38) kind unconnected
+net unconnected-(U2-PD1-Pad39) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U2-PD1-Pad39) kind unconnected
+net unconnected-(U3-PA2-Pad13) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PA2-Pad13) kind unconnected
+net unconnected-(U3-PA3-Pad14) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PA3-Pad14) kind unconnected
+net unconnected-(U3-PA4-Pad15) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PA4-Pad15) kind unconnected
+net unconnected-(U3-PA5-Pad16) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PA5-Pad16) kind unconnected
+net unconnected-(U3-PA6-Pad17) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PA6-Pad17) kind unconnected
+net unconnected-(U3-PA7-Pad18) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PA7-Pad18) kind unconnected
+net unconnected-(U3-PA9-Pad29) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PA9-Pad29) kind unconnected
+net unconnected-(U3-PA10-Pad32) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PA10-Pad32) kind unconnected
+net unconnected-(U3-PB12-Pad24) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PB12-Pad24) kind unconnected
+net unconnected-(U3-PB13-Pad25) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PB13-Pad25) kind unconnected
+net unconnected-(U3-PB14-Pad26) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PB14-Pad26) kind unconnected
+net unconnected-(U3-PB15-Pad27) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PB15-Pad27) kind unconnected
+net unconnected-(U3-PD0-Pad38) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PD0-Pad38) kind unconnected
+net unconnected-(U3-PD1-Pad39) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U3-PD1-Pad39) kind unconnected
+net unconnected-(U4-PA4-Pad15) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PA4-Pad15) kind unconnected
+net unconnected-(U4-PA5-Pad16) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PA5-Pad16) kind unconnected
+net unconnected-(U4-PA6-Pad17) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PA6-Pad17) kind unconnected
+net unconnected-(U4-PA7-Pad18) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PA7-Pad18) kind unconnected
+net unconnected-(U4-PA9-Pad29) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PA9-Pad29) kind unconnected
+net unconnected-(U4-PA10-Pad32) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PA10-Pad32) kind unconnected
+net unconnected-(U4-PB12-Pad24) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PB12-Pad24) kind unconnected
+net unconnected-(U4-PB13-Pad25) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PB13-Pad25) kind unconnected
+net unconnected-(U4-PB14-Pad26) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PB14-Pad26) kind unconnected
+net unconnected-(U4-PB15-Pad27) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PB15-Pad27) kind unconnected
+net unconnected-(U4-PD0-Pad38) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PD0-Pad38) kind unconnected
+net unconnected-(U4-PD1-Pad39) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U4-PD1-Pad39) kind unconnected
+net unconnected-(U5-PA2-Pad13) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PA2-Pad13) kind unconnected
+net unconnected-(U5-PA3-Pad14) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PA3-Pad14) kind unconnected
+net unconnected-(U5-PA4-Pad15) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PA4-Pad15) kind unconnected
+net unconnected-(U5-PA5-Pad16) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PA5-Pad16) kind unconnected
+net unconnected-(U5-PA6-Pad17) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PA6-Pad17) kind unconnected
+net unconnected-(U5-PA7-Pad18) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PA7-Pad18) kind unconnected
+net unconnected-(U5-PA9-Pad29) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PA9-Pad29) kind unconnected
+net unconnected-(U5-PA10-Pad32) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PA10-Pad32) kind unconnected
+net unconnected-(U5-PB12-Pad24) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PB12-Pad24) kind unconnected
+net unconnected-(U5-PB13-Pad25) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PB13-Pad25) kind unconnected
+net unconnected-(U5-PB14-Pad26) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PB14-Pad26) kind unconnected
+net unconnected-(U5-PB15-Pad27) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PB15-Pad27) kind unconnected
+net unconnected-(U5-PC13-Pad1) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PC13-Pad1) kind unconnected
+net unconnected-(U5-PD0-Pad38) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PD0-Pad38) kind unconnected
+net unconnected-(U5-PD1-Pad39) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U5-PD1-Pad39) kind unconnected
+net unconnected-(U7-2D+-Pad3) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U7-2D+-Pad3) kind unconnected
+net unconnected-(U7-2D--Pad4) class = Default @ sch boot-6_blocked_bootloader.kicad_sch note "effective net class"
+net unconnected-(U7-2D--Pad4) kind unconnected
+part J1 field Value = Conn_01x04 @ sch boot-6_blocked_bootloader.kicad_sch
+part J1 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J1 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J1 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J1 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J1 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J1 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000071 line 257 at 175.26,30.48 rot 0
+part J1 value = text Conn_01x04 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part J2 field Value = Conn_01x04 @ sch boot-6_blocked_bootloader.kicad_sch
+part J2 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J2 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J2 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J2 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J2 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J2 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000153 line 399 at 368.3,30.48 rot 0
+part J2 value = text Conn_01x04 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part J3 field Value = Conn_01x04 @ sch boot-6_blocked_bootloader.kicad_sch
+part J3 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J3 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J3 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J3 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J3 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J3 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000234 line 545 at 175.26,99.06 rot 0
+part J3 value = text Conn_01x04 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part J4 field Value = Conn_01x04 @ sch boot-6_blocked_bootloader.kicad_sch
+part J4 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J4 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J4 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J4 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J4 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J4 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000315 line 691 at 368.3,99.06 rot 0
+part J4 value = text Conn_01x04 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part J5 field Value = Conn_01x03 @ sch boot-6_blocked_bootloader.kicad_sch
+part J5 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J5 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J5 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J5 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J5 lib Connector_Generic:Conn_01x03 sheet / symbol Connector_Generic:Conn_01x03
+part J5 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000326 line 717 at 30.48,167.64 rot 0
+part J5 value = text Conn_01x03 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part J6 field Value = Conn_01x04 @ sch boot-6_blocked_bootloader.kicad_sch
+part J6 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J6 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part J6 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J6 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part J6 lib Connector_Generic:Conn_01x04 sheet / symbol Connector_Generic:Conn_01x04
+part J6 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000375 line 791 at 127,167.64 rot 0
+part J6 value = text Conn_01x04 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part R1 field Value = 10k @ sch boot-6_blocked_bootloader.kicad_sch
+part R1 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part R1 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part R1 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part R1 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part R1 lib Device:R sheet / symbol Device:R
+part R1 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000065 line 241 at 127,30.48 rot 0
+part R1 value = text 10k @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part R2 field Value = 10k @ sch boot-6_blocked_bootloader.kicad_sch
+part R2 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part R2 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part R2 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part R2 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part R2 lib Device:R sheet / symbol Device:R
+part R2 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000147 line 383 at 320.04,30.48 rot 0
+part R2 value = text 10k @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part R3 field Value = 10k @ sch boot-6_blocked_bootloader.kicad_sch
+part R3 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part R3 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part R3 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part R3 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part R3 lib Device:R sheet / symbol Device:R
+part R3 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000228 line 529 at 127,99.06 rot 0
+part R3 value = text 10k @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part R4 field Value = 10k @ sch boot-6_blocked_bootloader.kicad_sch
+part R4 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part R4 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part R4 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part R4 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part R4 lib Device:R sheet / symbol Device:R
+part R4 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000309 line 675 at 320.04,99.06 rot 0
+part R4 value = text 10k @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part U1 field Value = STM32G0B1CBT6 @ sch boot-6_blocked_bootloader.kicad_sch
+part U1 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U1 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U1 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U1 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U1 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U1 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000001 line 137 at 30.48,30.48 rot 0
+part U1 value = text STM32G0B1CBT6 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part U2 field Value = STM32G0B1CBT6 @ sch boot-6_blocked_bootloader.kicad_sch
+part U2 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U2 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U2 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U2 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U2 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U2 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000082 line 283 at 223.52,30.48 rot 0
+part U2 value = text STM32G0B1CBT6 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part U3 field Value = STM32G0B1CBT6 @ sch boot-6_blocked_bootloader.kicad_sch
+part U3 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U3 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U3 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U3 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U3 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U3 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000164 line 425 at 30.48,99.06 rot 0
+part U3 value = text STM32G0B1CBT6 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part U4 field Value = STM32G0B1CBT6 @ sch boot-6_blocked_bootloader.kicad_sch
+part U4 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U4 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U4 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U4 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U4 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U4 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000245 line 571 at 223.52,99.06 rot 0
+part U4 value = text STM32G0B1CBT6 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part U5 field Value = STM32G0B1CBT6 @ sch boot-6_blocked_bootloader.kicad_sch
+part U5 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U5 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U5 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U5 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U5 lib MCU_Fixture:G0 sheet / symbol MCU_Fixture:G0
+part U5 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000334 line 735 at 78.74,167.64 rot 0
+part U5 value = text STM32G0B1CBT6 @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part U6 field Value = USB2514B @ sch boot-6_blocked_bootloader.kicad_sch
+part U6 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U6 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U6 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U6 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U6 lib Interface_USB:Hub_Fixture sheet / symbol Interface_USB:Hub_Fixture
+part U6 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000042 line 193 at 78.74,30.48 rot 0
+part U6 value = text USB2514B @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part U7 field Value = TS3USB221ARSER @ sch boot-6_blocked_bootloader.kicad_sch
+part U7 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U7 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U7 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U7 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U7 lib Analog_Switch:TS3USB221A sheet / symbol Analog_Switch:TS3USB221A
+part U7 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000123 line 339 at 271.78,30.48 rot 0
+part U7 value = text TS3USB221ARSER @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part U8 field Value = USB2514B @ sch boot-6_blocked_bootloader.kicad_sch
+part U8 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U8 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U8 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U8 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U8 lib Interface_USB:Hub_Fixture sheet / symbol Interface_USB:Hub_Fixture
+part U8 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000205 line 481 at 78.74,99.06 rot 0
+part U8 value = text USB2514B @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+part U9 field Value = USB2514B @ sch boot-6_blocked_bootloader.kicad_sch
+part U9 flag dnp = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U9 flag exclude_from_sim = no @ sch boot-6_blocked_bootloader.kicad_sch
+part U9 flag in_bom = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U9 flag on_board = yes @ sch boot-6_blocked_bootloader.kicad_sch
+part U9 lib Interface_USB:Hub_Fixture sheet / symbol Interface_USB:Hub_Fixture
+part U9 unit 1 sheet / uuid 9fb5f4f7-0000-4000-8000-000000000286 line 627 at 271.78,99.06 rot 0
+part U9 value = text USB2514B @ sch boot-6_blocked_bootloader.kicad_sch note "from the Value field"
+pin J1 1 name Pin_1 unit 1 net +5V
+pin J1 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J1 2 name Pin_2 unit 1 net /UP1_N
+pin J1 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J1 3 name Pin_3 unit 1 net /UP1_P
+pin J1 3 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J1 4 name Pin_4 unit 1 net GND
+pin J1 4 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J2 1 name Pin_1 unit 1 net +5V
+pin J2 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J2 2 name Pin_2 unit 1 net /UP2_N
+pin J2 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J2 3 name Pin_3 unit 1 net /UP2_P
+pin J2 3 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J2 4 name Pin_4 unit 1 net GND
+pin J2 4 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J3 1 name Pin_1 unit 1 net +5V
+pin J3 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J3 2 name Pin_2 unit 1 net /UP3_N
+pin J3 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J3 3 name Pin_3 unit 1 net /UP3_P
+pin J3 3 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J3 4 name Pin_4 unit 1 net GND
+pin J3 4 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J4 1 name Pin_1 unit 1 net +5V
+pin J4 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J4 2 name Pin_2 unit 1 net /UP4_N
+pin J4 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J4 3 name Pin_3 unit 1 net /UP4_P
+pin J4 3 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J4 4 name Pin_4 unit 1 net GND
+pin J4 4 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J5 1 name Pin_1 unit 1 net /UART_TX
+pin J5 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J5 2 name Pin_2 unit 1 net /UART_RX
+pin J5 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J5 3 name Pin_3 unit 1 net GND
+pin J5 3 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J6 1 name Pin_1 unit 1 net +5V
+pin J6 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J6 2 name Pin_2 unit 1 net /UP5_N
+pin J6 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J6 3 name Pin_3 unit 1 net /UP5_P
+pin J6 3 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin J6 4 name Pin_4 unit 1 net GND
+pin J6 4 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin R1 1 name "" unit 1 net /HUB1_RST
+pin R1 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin R1 2 name "" unit 1 net GND
+pin R1 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin R2 1 name "" unit 1 net +3V3
+pin R2 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin R2 2 name "" unit 1 net /SW_OFF
+pin R2 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin R3 1 name "" unit 1 net +3V3
+pin R3 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin R3 2 name "" unit 1 net /HUB3_RST
+pin R3 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin R4 1 name "" unit 1 net /HUB4_RST
+pin R4 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin R4 2 name "" unit 1 net GND
+pin R4 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 1 name PC13 unit 1 net /HUB1_RST
+pin U1 1 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 6 name VDD unit 1 net +3V3
+pin U1 6 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 7 name VSS unit 1 net GND
+pin U1 7 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 13 name PA2 unit 1 nc net unconnected-(U1-PA2-Pad13)
+pin U1 13 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 14 name PA3 unit 1 nc net unconnected-(U1-PA3-Pad14)
+pin U1 14 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 15 name PA4 unit 1 nc net unconnected-(U1-PA4-Pad15)
+pin U1 15 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 16 name PA5 unit 1 nc net unconnected-(U1-PA5-Pad16)
+pin U1 16 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 17 name PA6 unit 1 nc net unconnected-(U1-PA6-Pad17)
+pin U1 17 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 18 name PA7 unit 1 nc net unconnected-(U1-PA7-Pad18)
+pin U1 18 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 24 name PB12 unit 1 nc net unconnected-(U1-PB12-Pad24)
+pin U1 24 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 25 name PB13 unit 1 nc net unconnected-(U1-PB13-Pad25)
+pin U1 25 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 26 name PB14 unit 1 nc net unconnected-(U1-PB14-Pad26)
+pin U1 26 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 27 name PB15 unit 1 nc net unconnected-(U1-PB15-Pad27)
+pin U1 27 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 29 name PA9 unit 1 nc net unconnected-(U1-PA9-Pad29)
+pin U1 29 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 32 name PA10 unit 1 nc net unconnected-(U1-PA10-Pad32)
+pin U1 32 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 33 name PA11_[PA9] unit 1 net /DN1_N
+pin U1 33 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 34 name PA12_[PA10] unit 1 net /DN1_P
+pin U1 34 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 38 name PD0 unit 1 nc net unconnected-(U1-PD0-Pad38)
+pin U1 38 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U1 39 name PD1 unit 1 nc net unconnected-(U1-PD1-Pad39)
+pin U1 39 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 1 name PC13 unit 1 net /SW_OFF
+pin U2 1 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 6 name VDD unit 1 net +3V3
+pin U2 6 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 7 name VSS unit 1 net GND
+pin U2 7 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 13 name PA2 unit 1 nc net unconnected-(U2-PA2-Pad13)
+pin U2 13 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 14 name PA3 unit 1 nc net unconnected-(U2-PA3-Pad14)
+pin U2 14 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 15 name PA4 unit 1 nc net unconnected-(U2-PA4-Pad15)
+pin U2 15 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 16 name PA5 unit 1 nc net unconnected-(U2-PA5-Pad16)
+pin U2 16 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 17 name PA6 unit 1 nc net unconnected-(U2-PA6-Pad17)
+pin U2 17 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 18 name PA7 unit 1 nc net unconnected-(U2-PA7-Pad18)
+pin U2 18 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 24 name PB12 unit 1 nc net unconnected-(U2-PB12-Pad24)
+pin U2 24 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 25 name PB13 unit 1 nc net unconnected-(U2-PB13-Pad25)
+pin U2 25 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 26 name PB14 unit 1 nc net unconnected-(U2-PB14-Pad26)
+pin U2 26 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 27 name PB15 unit 1 nc net unconnected-(U2-PB15-Pad27)
+pin U2 27 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 29 name PA9 unit 1 nc net unconnected-(U2-PA9-Pad29)
+pin U2 29 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 32 name PA10 unit 1 nc net unconnected-(U2-PA10-Pad32)
+pin U2 32 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 33 name PA11_[PA9] unit 1 net /MUX_N
+pin U2 33 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 34 name PA12_[PA10] unit 1 net /MUX_P
+pin U2 34 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 38 name PD0 unit 1 nc net unconnected-(U2-PD0-Pad38)
+pin U2 38 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U2 39 name PD1 unit 1 nc net unconnected-(U2-PD1-Pad39)
+pin U2 39 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 1 name PC13 unit 1 net /HUB3_RST
+pin U3 1 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 6 name VDD unit 1 net +3V3
+pin U3 6 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 7 name VSS unit 1 net GND
+pin U3 7 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 13 name PA2 unit 1 nc net unconnected-(U3-PA2-Pad13)
+pin U3 13 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 14 name PA3 unit 1 nc net unconnected-(U3-PA3-Pad14)
+pin U3 14 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 15 name PA4 unit 1 nc net unconnected-(U3-PA4-Pad15)
+pin U3 15 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 16 name PA5 unit 1 nc net unconnected-(U3-PA5-Pad16)
+pin U3 16 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 17 name PA6 unit 1 nc net unconnected-(U3-PA6-Pad17)
+pin U3 17 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 18 name PA7 unit 1 nc net unconnected-(U3-PA7-Pad18)
+pin U3 18 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 24 name PB12 unit 1 nc net unconnected-(U3-PB12-Pad24)
+pin U3 24 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 25 name PB13 unit 1 nc net unconnected-(U3-PB13-Pad25)
+pin U3 25 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 26 name PB14 unit 1 nc net unconnected-(U3-PB14-Pad26)
+pin U3 26 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 27 name PB15 unit 1 nc net unconnected-(U3-PB15-Pad27)
+pin U3 27 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 29 name PA9 unit 1 nc net unconnected-(U3-PA9-Pad29)
+pin U3 29 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 32 name PA10 unit 1 nc net unconnected-(U3-PA10-Pad32)
+pin U3 32 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 33 name PA11_[PA9] unit 1 net /DN3_N
+pin U3 33 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 34 name PA12_[PA10] unit 1 net /DN3_P
+pin U3 34 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 38 name PD0 unit 1 nc net unconnected-(U3-PD0-Pad38)
+pin U3 38 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U3 39 name PD1 unit 1 nc net unconnected-(U3-PD1-Pad39)
+pin U3 39 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 1 name PC13 unit 1 net /HUB4_RST
+pin U4 1 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 6 name VDD unit 1 net +3V3
+pin U4 6 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 7 name VSS unit 1 net GND
+pin U4 7 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 13 name PA2 unit 1 net /UART_TX
+pin U4 13 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 14 name PA3 unit 1 net /UART_RX
+pin U4 14 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 15 name PA4 unit 1 nc net unconnected-(U4-PA4-Pad15)
+pin U4 15 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 16 name PA5 unit 1 nc net unconnected-(U4-PA5-Pad16)
+pin U4 16 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 17 name PA6 unit 1 nc net unconnected-(U4-PA6-Pad17)
+pin U4 17 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 18 name PA7 unit 1 nc net unconnected-(U4-PA7-Pad18)
+pin U4 18 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 24 name PB12 unit 1 nc net unconnected-(U4-PB12-Pad24)
+pin U4 24 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 25 name PB13 unit 1 nc net unconnected-(U4-PB13-Pad25)
+pin U4 25 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 26 name PB14 unit 1 nc net unconnected-(U4-PB14-Pad26)
+pin U4 26 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 27 name PB15 unit 1 nc net unconnected-(U4-PB15-Pad27)
+pin U4 27 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 29 name PA9 unit 1 nc net unconnected-(U4-PA9-Pad29)
+pin U4 29 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 32 name PA10 unit 1 nc net unconnected-(U4-PA10-Pad32)
+pin U4 32 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 33 name PA11_[PA9] unit 1 net /DN4_N
+pin U4 33 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 34 name PA12_[PA10] unit 1 net /DN4_P
+pin U4 34 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 38 name PD0 unit 1 nc net unconnected-(U4-PD0-Pad38)
+pin U4 38 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U4 39 name PD1 unit 1 nc net unconnected-(U4-PD1-Pad39)
+pin U4 39 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 1 name PC13 unit 1 nc net unconnected-(U5-PC13-Pad1)
+pin U5 1 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 6 name VDD unit 1 net +3V3
+pin U5 6 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 7 name VSS unit 1 net GND
+pin U5 7 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 13 name PA2 unit 1 nc net unconnected-(U5-PA2-Pad13)
+pin U5 13 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 14 name PA3 unit 1 nc net unconnected-(U5-PA3-Pad14)
+pin U5 14 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 15 name PA4 unit 1 nc net unconnected-(U5-PA4-Pad15)
+pin U5 15 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 16 name PA5 unit 1 nc net unconnected-(U5-PA5-Pad16)
+pin U5 16 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 17 name PA6 unit 1 nc net unconnected-(U5-PA6-Pad17)
+pin U5 17 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 18 name PA7 unit 1 nc net unconnected-(U5-PA7-Pad18)
+pin U5 18 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 24 name PB12 unit 1 nc net unconnected-(U5-PB12-Pad24)
+pin U5 24 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 25 name PB13 unit 1 nc net unconnected-(U5-PB13-Pad25)
+pin U5 25 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 26 name PB14 unit 1 nc net unconnected-(U5-PB14-Pad26)
+pin U5 26 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 27 name PB15 unit 1 nc net unconnected-(U5-PB15-Pad27)
+pin U5 27 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 29 name PA9 unit 1 nc net unconnected-(U5-PA9-Pad29)
+pin U5 29 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 32 name PA10 unit 1 nc net unconnected-(U5-PA10-Pad32)
+pin U5 32 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 33 name PA11_[PA9] unit 1 net /UP5_N
+pin U5 33 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 34 name PA12_[PA10] unit 1 net /UP5_P
+pin U5 34 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 38 name PD0 unit 1 nc net unconnected-(U5-PD0-Pad38)
+pin U5 38 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U5 39 name PD1 unit 1 nc net unconnected-(U5-PD1-Pad39)
+pin U5 39 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U6 1 name USBDM_DN1 unit 1 net /DN1_N
+pin U6 1 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U6 2 name USBDP_DN1 unit 1 net /DN1_P
+pin U6 2 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U6 5 name VDD33 unit 1 net +3V3
+pin U6 5 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U6 24 name CFG_SEL0 unit 1 net GND
+pin U6 24 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U6 25 name CFG_SEL1 unit 1 net GND
+pin U6 25 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U6 26 name RESET_N unit 1 net /HUB1_RST
+pin U6 26 type = input @ sch boot-6_blocked_bootloader.kicad_sch
+pin U6 30 name USBDM_UP unit 1 net /UP1_N
+pin U6 30 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U6 31 name USBDP_UP unit 1 net /UP1_P
+pin U6 31 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U6 37 name VSS unit 1 net GND
+pin U6 37 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U7 1 name 1D+ unit 1 net /UP2_P
+pin U7 1 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin U7 2 name 1D- unit 1 net /UP2_N
+pin U7 2 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin U7 3 name 2D+ unit 1 nc net unconnected-(U7-2D+-Pad3)
+pin U7 3 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin U7 4 name 2D- unit 1 nc net unconnected-(U7-2D--Pad4)
+pin U7 4 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin U7 5 name GND unit 1 net GND
+pin U7 5 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U7 6 name ~{OE} unit 1 net /SW_OFF
+pin U7 6 type = input @ sch boot-6_blocked_bootloader.kicad_sch
+pin U7 7 name D+ unit 1 net /MUX_P
+pin U7 7 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin U7 8 name D- unit 1 net /MUX_N
+pin U7 8 type = passive @ sch boot-6_blocked_bootloader.kicad_sch
+pin U7 9 name S unit 1 net GND
+pin U7 9 type = input @ sch boot-6_blocked_bootloader.kicad_sch
+pin U7 10 name VCC unit 1 net +3V3
+pin U7 10 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U8 1 name USBDM_DN1 unit 1 net /DN3_N
+pin U8 1 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U8 2 name USBDP_DN1 unit 1 net /DN3_P
+pin U8 2 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U8 5 name VDD33 unit 1 net +3V3
+pin U8 5 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U8 24 name CFG_SEL0 unit 1 net GND
+pin U8 24 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U8 25 name CFG_SEL1 unit 1 net GND
+pin U8 25 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U8 26 name RESET_N unit 1 net /HUB3_RST
+pin U8 26 type = input @ sch boot-6_blocked_bootloader.kicad_sch
+pin U8 30 name USBDM_UP unit 1 net /UP3_N
+pin U8 30 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U8 31 name USBDP_UP unit 1 net /UP3_P
+pin U8 31 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U8 37 name VSS unit 1 net GND
+pin U8 37 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U9 1 name USBDM_DN1 unit 1 net /DN4_N
+pin U9 1 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U9 2 name USBDP_DN1 unit 1 net /DN4_P
+pin U9 2 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U9 5 name VDD33 unit 1 net +3V3
+pin U9 5 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+pin U9 24 name CFG_SEL0 unit 1 net GND
+pin U9 24 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U9 25 name CFG_SEL1 unit 1 net GND
+pin U9 25 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U9 26 name RESET_N unit 1 net /HUB4_RST
+pin U9 26 type = input @ sch boot-6_blocked_bootloader.kicad_sch
+pin U9 30 name USBDM_UP unit 1 net /UP4_N
+pin U9 30 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U9 31 name USBDP_UP unit 1 net /UP4_P
+pin U9 31 type = bidirectional @ sch boot-6_blocked_bootloader.kicad_sch
+pin U9 37 name VSS unit 1 net GND
+pin U9 37 type = power_in @ sch boot-6_blocked_bootloader.kicad_sch
+sheet / name "" file boot-6_blocked_bootloader.kicad_sch uuid /
+source file boot-6_blocked_bootloader.kicad_sch
+source tool kicad
+source version 8.0
+symbol Analog_Switch:TS3USB221A description "USB 2.0 1:2 switch"
+symbol Analog_Switch:TS3USB221A field Description "USB 2.0 1:2 switch"
+symbol Analog_Switch:TS3USB221A field Reference U
+symbol Analog_Switch:TS3USB221A field Value TS3USB221A
+symbol Analog_Switch:TS3USB221A hash d7148faae2ce8a0d
+symbol Analog_Switch:TS3USB221A pin 1 unit 1 body 1 name 1D+ type passive style line
+symbol Analog_Switch:TS3USB221A pin 2 unit 1 body 1 name 1D- type passive style line
+symbol Analog_Switch:TS3USB221A pin 3 unit 1 body 1 name 2D+ type passive style line
+symbol Analog_Switch:TS3USB221A pin 4 unit 1 body 1 name 2D- type passive style line
+symbol Analog_Switch:TS3USB221A pin 5 unit 1 body 1 name GND type power_in style line
+symbol Analog_Switch:TS3USB221A pin 6 unit 1 body 1 name ~{OE} type input style line
+symbol Analog_Switch:TS3USB221A pin 7 unit 1 body 1 name D+ type passive style line
+symbol Analog_Switch:TS3USB221A pin 8 unit 1 body 1 name D- type passive style line
+symbol Analog_Switch:TS3USB221A pin 9 unit 1 body 1 name S type input style line
+symbol Analog_Switch:TS3USB221A pin 10 unit 1 body 1 name VCC type power_in style line
+symbol Analog_Switch:TS3USB221A units 1
+symbol Connector_Generic:Conn_01x03 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x03 field Reference J
+symbol Connector_Generic:Conn_01x03 field Value Conn_01x03
+symbol Connector_Generic:Conn_01x03 hash 413aba5a4e317b82
+symbol Connector_Generic:Conn_01x03 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x03 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x03 units 1
+symbol Connector_Generic:Conn_01x04 description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Description "Generic connector, single row"
+symbol Connector_Generic:Conn_01x04 field Reference J
+symbol Connector_Generic:Conn_01x04 field Value Conn_01x04
+symbol Connector_Generic:Conn_01x04 hash 21d40971f7ca9c14
+symbol Connector_Generic:Conn_01x04 pin 1 unit 1 body 1 name Pin_1 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 2 unit 1 body 1 name Pin_2 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 3 unit 1 body 1 name Pin_3 type passive style line
+symbol Connector_Generic:Conn_01x04 pin 4 unit 1 body 1 name Pin_4 type passive style line
+symbol Connector_Generic:Conn_01x04 units 1
+symbol Device:R description Resistor
+symbol Device:R field Description Resistor
+symbol Device:R field Reference R
+symbol Device:R field Value R
+symbol Device:R hash 8d4237cb2cb756ad
+symbol Device:R pin 1 unit 1 body 1 name "" type passive style line
+symbol Device:R pin 2 unit 1 body 1 name "" type passive style line
+symbol Device:R units 1
+symbol Interface_USB:Hub_Fixture description "USB 2.0 hub, one of its ports"
+symbol Interface_USB:Hub_Fixture field Description "USB 2.0 hub, one of its ports"
+symbol Interface_USB:Hub_Fixture field Reference U
+symbol Interface_USB:Hub_Fixture field Value Hub_Fixture
+symbol Interface_USB:Hub_Fixture hash b5b88abfa1814606
+symbol Interface_USB:Hub_Fixture pin 1 unit 1 body 1 name USBDM_DN1 type bidirectional style line
+symbol Interface_USB:Hub_Fixture pin 2 unit 1 body 1 name USBDP_DN1 type bidirectional style line
+symbol Interface_USB:Hub_Fixture pin 5 unit 1 body 1 name VDD33 type power_in style line
+symbol Interface_USB:Hub_Fixture pin 24 unit 1 body 1 name CFG_SEL0 type bidirectional style line
+symbol Interface_USB:Hub_Fixture pin 25 unit 1 body 1 name CFG_SEL1 type bidirectional style line
+symbol Interface_USB:Hub_Fixture pin 26 unit 1 body 1 name RESET_N type input style line
+symbol Interface_USB:Hub_Fixture pin 30 unit 1 body 1 name USBDM_UP type bidirectional style line
+symbol Interface_USB:Hub_Fixture pin 31 unit 1 body 1 name USBDP_UP type bidirectional style line
+symbol Interface_USB:Hub_Fixture pin 37 unit 1 body 1 name VSS type power_in style line
+symbol Interface_USB:Hub_Fixture units 1
+symbol MCU_Fixture:G0 description "Fixture microcontroller, part of its ports"
+symbol MCU_Fixture:G0 field Description "Fixture microcontroller, part of its ports"
+symbol MCU_Fixture:G0 field Reference U
+symbol MCU_Fixture:G0 field Value G0
+symbol MCU_Fixture:G0 hash db802d6e8eb03580
+symbol MCU_Fixture:G0 pin 1 unit 1 body 1 name PC13 type bidirectional style line
+symbol MCU_Fixture:G0 pin 6 unit 1 body 1 name VDD type power_in style line
+symbol MCU_Fixture:G0 pin 7 unit 1 body 1 name VSS type power_in style line
+symbol MCU_Fixture:G0 pin 13 unit 1 body 1 name PA2 type bidirectional style line
+symbol MCU_Fixture:G0 pin 14 unit 1 body 1 name PA3 type bidirectional style line
+symbol MCU_Fixture:G0 pin 15 unit 1 body 1 name PA4 type bidirectional style line
+symbol MCU_Fixture:G0 pin 16 unit 1 body 1 name PA5 type bidirectional style line
+symbol MCU_Fixture:G0 pin 17 unit 1 body 1 name PA6 type bidirectional style line
+symbol MCU_Fixture:G0 pin 18 unit 1 body 1 name PA7 type bidirectional style line
+symbol MCU_Fixture:G0 pin 24 unit 1 body 1 name PB12 type bidirectional style line
+symbol MCU_Fixture:G0 pin 25 unit 1 body 1 name PB13 type bidirectional style line
+symbol MCU_Fixture:G0 pin 26 unit 1 body 1 name PB14 type bidirectional style line
+symbol MCU_Fixture:G0 pin 27 unit 1 body 1 name PB15 type bidirectional style line
+symbol MCU_Fixture:G0 pin 29 unit 1 body 1 name PA9 type bidirectional style line
+symbol MCU_Fixture:G0 pin 32 unit 1 body 1 name PA10 type bidirectional style line
+symbol MCU_Fixture:G0 pin 33 unit 1 body 1 name PA11_[PA9] type bidirectional style line
+symbol MCU_Fixture:G0 pin 34 unit 1 body 1 name PA12_[PA10] type bidirectional style line
+symbol MCU_Fixture:G0 pin 38 unit 1 body 1 name PD0 type bidirectional style line
+symbol MCU_Fixture:G0 pin 39 unit 1 body 1 name PD1 type bidirectional style line
+symbol MCU_Fixture:G0 units 1
+symbol power:+3V3 description "Power symbol +3V3"
+symbol power:+3V3 field Description "Power symbol +3V3"
+symbol power:+3V3 field Reference "#PWR"
+symbol power:+3V3 field Value +3V3
+symbol power:+3V3 hash 592d8a6e92bbae8b
+symbol power:+3V3 pin 1 unit 1 body 1 name +3V3 type power_in style line
+symbol power:+3V3 units 1 power global
+symbol power:+5V description "Power symbol +5V"
+symbol power:+5V field Description "Power symbol +5V"
+symbol power:+5V field Reference "#PWR"
+symbol power:+5V field Value +5V
+symbol power:+5V hash 544a98283458acaa
+symbol power:+5V pin 1 unit 1 body 1 name +5V type power_in style line
+symbol power:+5V units 1 power global
+symbol power:GND description "Power symbol GND"
+symbol power:GND field Description "Power symbol GND"
+symbol power:GND field Reference "#PWR"
+symbol power:GND field Value GND
+symbol power:GND hash b3d7b78f63fe31f5
+symbol power:GND pin 1 unit 1 body 1 name GND type power_in style line
+symbol power:GND units 1 power global

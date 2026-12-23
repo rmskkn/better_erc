@@ -55,6 +55,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:d45365d8ade85ac1
 ```
 
-PAS-11 also fires on the test schematics of other checks: `pas-1_datasheet_kind`.
+PAS-11 also fires on the test schematics of other checks: `pas-1_datasheet_kind`, `rate-8_temperature_ranges`.
 
 <!-- berc:generated-end -->

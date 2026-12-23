@@ -73,6 +73,6 @@ Each schematic below is in `test_schematics/sources`. The block under it is what
                             input in1:4f99ac6c8c8f8f1b
 ```
 
-RAIL-26 also fires on the test schematics of other checks: `rail-3_wrong_voltage_names`.
+RAIL-26 also fires on the test schematics of other checks: `rail-3_wrong_voltage_names`, `rate-25_ripple_current`, `rate-27_resistor_pulses`.
 
 <!-- berc:generated-end -->
