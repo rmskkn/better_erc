@@ -89,7 +89,7 @@ const INPUTS: &[InputSpec] = &[
     InputSpec {
         key: "bits",
         title: "ADC bits",
-        help: "The bits of the ADC that reads the output. Without it, the current of one ADC step is unknown.",
+        help: "The bits of the ADC that reads the output, with the sign bit of a monitor without an output. Without it, the current of one ADC step is unknown.",
         kind: InputKind::Number {
             unit: Unit::One,
             default: None,
@@ -830,6 +830,7 @@ fn sense_reader(
             "No source states the full scale of {name}, which has no output pin: the input `full_scale` can state it."
         ))
     });
+    // A monitor has a sign: TI, INA226 datasheet SBOS547C, the shunt voltage register, where 7FFF is the full scale
     let mut reader = Reader {
         label: channel.unit.label(cx.board()),
         parts: vec![part],
@@ -837,12 +838,17 @@ fn sense_reader(
         hot,
         gain: no_gain("the monitor reads the shunt voltage itself"),
         zero: Ok(Amount::exact(0.0)),
-        floor: Ok(Amount::exact(0.0)),
+        floor: combine(&[&full_scale], |v| 0.0 - v[0]),
         ceiling: full_scale.clone(),
-        adc_volts: full_scale,
+        adc_volts: combine(&[&full_scale], |v| 2.0 * v[0]),
         notes: Vec::new(),
     };
     let Some(out) = channel.unit.out else {
+        if full_scale.is_ok() {
+            reader.notes.push(format!(
+                "{name} is taken to measure both directions, with one of the ADC bits as the sign. One that measures a single direction starts at 0 A and has steps half as large."
+            ));
+        }
         return reader;
     };
     let of_part = || {

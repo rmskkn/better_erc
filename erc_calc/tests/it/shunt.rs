@@ -472,9 +472,12 @@ fn a_monitor_without_an_output_needs_its_full_scale() {
     assert_eq!(entry.title, "R1 with U1");
     let highest = &figure(&entry, "Highest measured current").value;
     assert!(reason(highest).contains("full_scale"));
-    // 80 mV over 10 mΩ
-    let entry = bench.entry("shunt", &[("full_scale", "0.08")]);
-    close(found(&entry, "Highest measured current"), [8.0; 3]);
+    // 81.92 mV over 10 mΩ both ways; 2.5 µV for each of the 32768 steps of a direction (SBOS547C p. 24)
+    let entry = bench.entry("shunt", &[("full_scale", "0.08192"), ("bits", "16")]);
+    close(found(&entry, "Highest measured current"), [8.192; 3]);
+    close(range(&entry), [-8.192, 8.192]);
+    close(found(&entry, "Current per ADC step"), [0.25e-3; 3]);
+    assert!(has_note(&entry, "both directions"), "{:?}", entry.notes);
 }
 
 #[test]
