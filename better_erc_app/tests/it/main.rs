@@ -6,3 +6,4 @@ mod nets;
 mod panels;
 mod projects;
 mod support;
+mod trace;
