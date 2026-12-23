@@ -5,6 +5,6 @@ mod battery;
 mod leak_1;
 mod leak_2;
 mod leak_3;
-mod leak_4;
+pub(crate) mod leak_4;
 mod leak_5;
 mod leak_7;

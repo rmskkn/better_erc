@@ -22,10 +22,10 @@
 
 **How to check.** better_erc (`erc_checks/src/boot/boot_3.rs`) takes the pins from the vendor's data (`NET-12`) and expects a chip that starts from its flash:
 
-- BOOT0 is a finding when resistors hold it at `high_share` (70 %) of the rail or more, or it is on the rail. An I2C pull-up on `PB8-BOOT0` counts.
+- BOOT0 is a finding when resistors hold it at `high_share` (70 %) of the rail or more, or it is on the rail. All resistors around the pin count, with those in parallel and a divider behind a series resistor. An I2C pull-up on `PB8-BOOT0` counts. 70 % is the VIH of most STM32 inputs (DS12110, Table 50). BOOT0 of the STM32H7 already reads high from 0.17 VDD + 0.6 V; a divider that ends between the two is `IO-16`'s.
 - QSPI_SS of an RP2350 is a finding when `strong_pull_down` (10 kΩ) or less holds it low with no pull-up: low at reset starts the USB bootloader (RP2350 datasheet, "Check BOOTSEL").
 
-A pin that a push-pull output, a transistor, a switch or a three-pin header between a rail and ground also sets is chosen on the board and not judged.
+A pin that a push-pull output, a transistor, a latching switch or a three-pin header between a rail and ground also sets is chosen on the board and not judged. A push button is open at power-up, so the resistors set the level. `strong_pull_down` is a chosen value: it is well under the 32 kΩ that the RP2350's own pull-up has at least (RP2350 datasheet, Table 1683).
 
 **Fix.** Flip the pull, move the other function off the strap, or burn the eFuse/option byte that overrides the pin (ESP32 `EFUSE_SDIO_FORCE`, ESP32 §3.2).
 
