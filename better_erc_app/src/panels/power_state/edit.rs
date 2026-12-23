@@ -157,7 +157,7 @@ impl Draft {
             name: self.name,
             state,
         };
-        out.push(Request::Edit(self.project, edit));
+        out.push(Request::Edit(self.project, vec![edit]));
         None
     }
 
