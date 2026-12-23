@@ -1,13 +1,15 @@
 //! The question of the Boards view: the boards in scope, the links between them, and what each pair of pins carries.
 
+use super::link::internals_of;
 use crate::session::Query;
 use better_erc::analysis::graph::net_degree;
+use better_erc::checks::internals::Spec;
 use better_erc::lookup::NetPower;
-use better_erc::model::{BoardId, Subject, natural_cmp};
+use better_erc::model::{BoardId, PartId, Subject, natural_cmp};
 use better_erc::workspace::query::{
     LinkEnd, LinkOrientation, LinkPin, LinkRow, LinkTable, NetRow, Selected, Supply,
 };
-use better_erc::workspace::{Item, ItemRef, Selection, query::Named};
+use better_erc::workspace::{Item, ItemRef, Selection, Snapshot, query::Named};
 use std::collections::{BTreeMap, HashMap};
 
 /// The boards in scope with the links between them
@@ -29,6 +31,8 @@ pub struct BoardBox {
     pub parts: usize,
     /// Whether one of its rails has its supply in the chosen power state; `None` for a board without rails
     pub power: Option<Supply>,
+    /// The connectors that name one of a linked board (`J2 (sensor:J9)`) and have no link
+    pub not_linked: Vec<String>,
 }
 
 /// Two connectors plugged into each other, or all the needles of one board on another
@@ -170,6 +174,29 @@ fn bundled(tables: Vec<LinkTable>) -> Vec<Vec<LinkTable>> {
     out
 }
 
+/// The connectors of a project's first board, where its links start, that name a linked board and have no link
+fn not_linked(snapshot: &Snapshot) -> Vec<String> {
+    let config = snapshot.project_file.as_ref().map(|f| &f.config);
+    let (Some(board), Some(config)) = (snapshot.design.boards.first(), config) else {
+        return Vec::new();
+    };
+    let is_linked = |part: PartId| {
+        let mut links = snapshot.design.links.iter();
+        links.any(|l| l.a == (BoardId::from_index(0), part))
+    };
+    let mut out = Vec::new();
+    for (at, part) in board.parts.iter().enumerate() {
+        let Some(text) = internals_of(part, Some(config)) else {
+            continue;
+        };
+        let names_board = Spec::parse(text).is_some_and(|s| config.linked.contains_key(&s.name));
+        if names_board && !is_linked(PartId::from_index(at)) {
+            out.push(format!("{} ({text})", part.designator));
+        }
+    }
+    out
+}
+
 fn board_of(item: &ItemRef) -> ItemRef {
     ItemRef {
         item: Item::Board,
@@ -204,6 +231,10 @@ impl Reader<'_> {
                     .iter()
                     .filter(|p| !p.designator.starts_with('#'));
                 out.push(BoardBox {
+                    not_linked: match index {
+                        0 => not_linked(&selected.snapshot),
+                        _ => Vec::new(),
+                    },
                     power: power(&item, nets),
                     board: Named {
                         item,
